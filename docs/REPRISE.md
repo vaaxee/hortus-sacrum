@@ -256,9 +256,10 @@ coquilles : tout corriger. ») ; `fr` garde la forme imprimée ; tableau dans l'
 
 **Propres, Carême du temps** (1er janvier 2027, branche `claude/hugueny-careme`) : `hugueny/careme-temps.json`, 630 pièces, des Cendres
 au samedi avant la Passion (fasc. V et VI ; plan, § 14). **Temps de la Passion** (même jour, branche `claude/hugueny-passion`) : `hugueny/passion-temps.json`,
-358 pièces, jusqu'au mercredi saint (fasc. VI ; plan, § 15). **Suite** : saints de février et mars (fasc. 3 des saints), Triduum et
-Pâques (fasc. VII), puis le reste de l'année, une PR par temps liturgique. Les 19 coquilles des deux lots
-sont corrigées à l'écran (accord du 1er janvier 2027) : audit.
+358 pièces, jusqu'au mercredi saint (fasc. VI ; plan, § 15). **Saints de février et mars** (même jour, branche
+`claude/hugueny-saints-fevrier-mars`) : `hugueny/saints-fevrier-mars.json`, 633 pièces, du 1er février au 24 mars (fasc. II à IV des saints ;
+plan, § 16). **Suite** : Triduum et Pâques (fasc. VII du temps), Septuagésime, puis le reste de l'année, une PR par temps liturgique.
+Les 19 coquilles du Carême et de la Passion sont corrigées à l'écran (accord du 1er janvier 2027) ; les 16 des saints attendent : audit.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
@@ -812,6 +813,9 @@ Lecture › Bibliothèque (`/lecture/bibliotheque`) : des livres entiers, télé
 Premier livre : l'Imitation (abbé Dassance, Curmer, 1837). Données `data/livres/`, produites par `engine/livres/assembler.py` depuis
 `engine/livres/<id>/texte.txt` : corriger là, jamais dans `data/livres`. Ordre des livres suivants (une PR chacun), droits et
 méthode : `docs/conception/GRANDE_BIBLIOTHEQUE.md`.
+Deuxième livre (branche `claude/introduction-vie-devote`) : l'Introduction à la vie dévote, texte de 1619 (abbé Boulenger, Poussielgue,
+1909). « Un passage par jour » y donne le chapitre entier. Doutes et fautes gardées :
+`docs/audits/INTRODUCTION_VIE_DEVOTE_2027-01-01.md`.
 
 ## Chant grégorien (1er janv. 2027, branche `claude/chant-gregorien`)
 
@@ -876,7 +880,7 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
     data/somme`. Les fichiers intermédiaires (R.json, V.json, LA.json, TL.json, Dsel.json, scans) sont hors dépôt : à
     régénérer avec les scripts s'ils sont perdus. App : `app/src/lib/somme.ts` (article du jour d'après le marque-page
     de l'appareil, meta `marque-somme`), `/lecture/doctrine` (latin en regard comme l'Évangile), `lec:doctrine` comptée
-    dans « Lectures du jour » (programme, révision 2). **Suite** : q. 6-11 faites (25 nov., branche `claude/somme-suite`, « § » en tête d'une ligne corrigée = numéro qu'omet Lachat) ; q. 12-13 faites (29 déc., branche `claude/somme-q12-13` : pages entières dans `engine/somme/texte/`, portées dans `corrections_fr.txt` ; `R.json` n'est plus nécessaire pour elles ; « ¤ » en tête d'une ligne = raison du *Sed contra* que Lachat numérote avec les objections).  Points douteux : `SOURCES_UTILISEES.md` (Somme).
+    dans « Lectures du jour » (programme, révision 2). **Suite** : q. 6-11 faites (25 nov., branche `claude/somme-suite`, « § » en tête d'une ligne corrigée = numéro qu'omet Lachat) ; q. 12-13 faites (29 déc., branche `claude/somme-q12-13` : pages entières dans `engine/somme/texte/`, portées dans `corrections_fr.txt` ; `R.json` n'est plus nécessaire pour elles ; « ¤ » en tête d'une ligne = raison du *Sed contra* que Lachat numérote avec les objections) ; q. 14-26 faites, tome I complet (1er janv. 2027, branches `claude/somme-q14`, `claude/somme-q19` ; q. 27-43, tome II, pages dans `texte/t2/`, branches `claude/somme-q39`, `claude/somme-q33`, `claude/somme-q27` : pages entières prises directement par `construire.py`, exemplaire de 1855 en contrôle, outils `comparer.py` et `bandes.py`, audit `docs/audits/RELECTURE_SOMME_2027-01-01.md`) ; suite décidée jusqu'à la q. 43. Points douteux : `SOURCES_UTILISEES.md` (Somme).
 14. **Cartes de communion et de communion spirituelle : faites (24 déc., branche `claude/carte-communion`).** Deux boutons sur
     Aujourd'hui ; conception et décisions dans `docs/conception/CARTE_COMMUNION_2026-12-24.md`.
     **Motif du jour pour chaque fin : fait (24 déc., branche `claude/carte-communion-motifs`)** : tableau approuvé dans
@@ -937,6 +941,9 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
     seulement ; un fond d'or 348 jours sur 364, 158 œuvres différentes. Même document, « Fonds d'or ».
     **Chaque prière ouverte, une œuvre de son sujet : fait (26 déc., branche `claude/prieres-illustrees`)** : prières et fiches de
     dévotion ; tables `prieres` d'`illustrations.json`, relues prière par prière ; seize œuvres de plus. Même document › Prières.
+    **Le tableau d'abord : fait (1er janv. 2027, branche `claude/beaux-tableaux`)** : 75 tableaux baroques, classiques et romantiques,
+    gardés par l'utilisateur ; ils passent d'abord en latine et en française, le médiéval reste aux bréviaires, l'or au grec ; aucune
+    image de plus par jour. Même document › Le tableau d'abord.
 16. **Prière du matin allégée : faite (24 déc., branche `claude/priere-du-matin`).** L'offrande pour gagner les
     indulgences chaque jour, une autre intention et un devoir par jour de la semaine, une supplique chaque jour (litanies de l'humilité dimanche, mardi, jeudi, samedi ; litanies de la bonne mort en trois parties lundi, mercredi, vendredi), invocations de saint Joseph et de tous les saints matin et soir,
     Confiteor le soir seulement, en latin :
@@ -982,9 +989,6 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
       ni sauvegarde, mis de côté si un autre compte s'ouvre ici (`intime.ts`) ; les trêves passées restent notées.
       Ni `journee()` ni une seule ligne du programme ne change.
       Prière du voyage : l'Itinéraire (`heuresnoailles1762:itineraire`), latin et français de 1762, choix de l'utilisateur (1er janv. 2027).
-    - **Mes défunts.** Page `/profil/moi/defunts` (Profil › Moi), vide et facultative : une ligne de `db.fetes`, rubrique `defunt`, titre précédé
-      de « † », donc sur l'appareil et dans le compte comme les anniversaires (choix 2 A). Le jour de la mort, Aujourd'hui montre le nom, le temps
-      passé et deux prières (`anniversaires.ts`) ; rien les autres jours. Les rappels ne disent jamais le nom (`rappels.ts`).
     - **Prière en famille.** La page de saint Jean Eudes (`eudes1906:priere-en-famille`) porte « Le lecteur » et « Tous » là où la voix change,
       selon la rubrique du livre (l'italique au lecteur, les actes à tous) : `reperes.ts`, au rendu seulement, le texte ne bouge pas.
     - **Préparer sa confession.** Page `/examen/confession` (lien dans l'Examen particulier) : le combat du carnet depuis la dernière
@@ -992,6 +996,15 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
       seulement, ni compte ni sauvegarde (`LOCAL_APPAREIL`) ; « Confession faite » efface les notes. Si un
       autre compte s'ouvre sur l'appareil, elles sont mises de côté avant même le choix (`intime.ts`), jamais emportées, et reviennent au
       premier compte quand il se reconnecte. Aucune liste de péchés n'est proposée.
+    - **Mes défunts.** Page `/profil/moi/defunts` (Profil › Moi), vide et facultative : une ligne de `db.fetes`, rubrique `defunt`, titre précédé
+      de « † », donc sur l'appareil et dans le compte comme les anniversaires (choix 2 A). Le jour de la mort, Aujourd'hui montre le nom, le temps
+      passé et deux prières (`anniversaires.ts`) ; rien les autres jours. Les rappels ne disent jamais le nom (`rappels.ts`).
     - **Signaler une faute.** Bouton au bas de chaque prière livrée et non modifiée (`SignalerFaute.svelte`, `fautes.ts`) : partent, au seul
       toucher sur « Envoyer la remarque », la prière, le passage et la remarque ; ni nom, ni courriel, ni compte. Table `fautes_signalees` en
       ajout seul, lue par l'utilisateur dans le tableau de bord. Migration appliquée le 1er janv. 2027, avec son accord écrit.
+
+## Récollection du mois (1er janv. 2027, branche `claude/recollection-du-mois`)
+
+Facultative : un ou deux jours par mois, au jour choisi, un exercice différent chaque mois dans le cadre du P. Chaignon. Un encadré
+d'Aujourd'hui l'ouvre ; jamais une ligne, jamais manquée. L'exercice de saint Jean Eudes peut se faire en heures, une par année vécue ;
+la date de naissance reste sur l'appareil. Décisions, modèle et points à savoir : `docs/conception/RECOLLECTION_DU_MOIS_2026-12-31.md`.

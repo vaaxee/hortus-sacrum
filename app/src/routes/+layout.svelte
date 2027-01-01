@@ -160,7 +160,9 @@
 		{ icone: 'calendrier', nom: 'Calendrier', href: '/calendrier' }
 	] as const;
 	// le Profil n'est plus un onglet : une icône en haut à droite (SPEC § 11, navigation)
-	const profilActif = $derived(['/reglages', '/profil', '/historique', '/fetes', '/imprimer'].some((h) => page.url.pathname.startsWith(h)));
+	const profilActif = $derived(
+		['/reglages', '/profil', '/historique', '/fetes', '/imprimer', '/recollection'].some((h) => page.url.pathname.startsWith(h))
+	);
 	const actif = (href: string) => (href === '/' ? page.url.pathname === '/' : page.url.pathname.startsWith(href));
 </script>
 

@@ -1,0 +1,460 @@
+{
+ "ref": "Iª q. 43",
+ "partie": "Ia",
+ "question": 43,
+ "titre": {
+  "la": "De missione divinarum Personarum",
+  "fr": "De la mission des personnes divines."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum de missione divinarum personarum. Et circa hoc quaeruntur octo. Primo, utrum alicui divinae personae conveniat mitti. Secundo, utrum missio sit aeterna, vel temporalis tantum. Tertio, secundum quid divina persona invisibiliter mittatur. Quarto, utrum cuilibet personae conveniat mitti. Quinto, utrum invisibiliter mittatur tam filius, quam spiritus sanctus. Sexto, ad quos fiat missio invisibilis. Septimo, de missione visibili. Octavo, utrum aliqua persona mittat seipsam, visibiliter aut invisibiliter.",
+  "fr": "Il nous reste à parler de la mission des personnes divines.\n\nOn demande huit choses sur cette question : 1° Les personnes divines peuvent-elles être envoyées? 2° La mission des personnes divines est-elle éternelle ou temporelle? 3° Cette mission s’opère-t-elle seulement par le don de la grace sanctifiante? 4° Le Père peut-il être envoyé? 5° Le Fils peut-il être envoyé invisiblement? 6° Les personnes divines sont-elles envoyées invisiblement à tous ceux qui ont la grace? 7° Le Saint-Esprit peut-il être envoyé visiblement? 8° Les personnes divines peuvent-elles être envoyées par d’autres personnes que celles dont elles procèdent éternellement?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 43 a. 1",
+   "titre": {
+    "la": "Utrum alicui Personae divinae conveniat mitti",
+    "fr": "Les personnes divines peuvent-elles être envoyées?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod personae divinae non conveniat mitti. Missus enim minor est mittente. Sed una persona divina non est minor alia. Ergo una persona non mittitur ab alia.",
+     "fr": "Il paroît que les personnes divines ne peuvent être envoyées. 1° L’envoyé est inférieur à celui qui l’envoie. Or les personnes divines repoussent toute infériorité : donc elles ne peuvent être envoyées."
+    },
+    {
+     "la": "Praeterea, omne quod mittitur, separatur a mittente, unde Hieronymus dicit, super Ezechiel., *quod coniunctum est, et in corpore uno copulatum, mitti non potest*. Sed in divinis personis nihil est separabile, ut Hilarius dicit. Ergo una persona non mittitur ab alia.",
+     "fr": "2° La chose envoyée se sépare de celui qui l’envoie; d’où saint Jérôme dit, sup. Ezech. : « Ce qui est conjoint et uni dans un seul corps ne peut être envoyé. » Or les personnes divines, n’ont rien de séparable, comme l’écrit saint Hilaire : donc elles ne peuvent être envoyées les unes par les autres."
+    },
+    {
+     "la": "Praeterea, quicumque mittitur, ab aliquo loco discedit, et ad aliquem locum de novo vadit. Hoc autem divinae personae non convenit, cum ubique sit. Ergo divinae personae non convenit mitti.",
+     "fr": "3° L’envoyé sort d’un lieu pour aller dans un autre. Or les personnes divines ne peuvent faire cela, puisqu’elles sont partout : donc elles ne peuvent être envoyées."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Ioan. VIII, *non sum ego solus, sed ego et qui misit me, pater*.",
+    "fr": "Mais il est écrit Jean, VIII, 16 : « Je ne suis pas seul, mais moi et le Père qui m’a envoyé. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod in ratione missionis duo importantur, quorum unum est habitudo missi ad eum a quo mittitur; aliud est habitudo missi ad terminum ad quem mittitur. Per hoc autem quod aliquis mittitur, ostenditur processio quaedam missi a mittente; vel secundum imperium, sicut dominus mittit servum; vel secundum consilium, ut si consiliarius mittere dicatur regem ad bellandum; vel secundum originem, ut si dicatur quod flos emittitur ab arbore. Ostenditur etiam habitudo ad terminum ad quem mittitur, ut aliquo modo ibi esse incipiat; vel quia prius ibi omnino non erat quo mittitur; vel quia incipit ibi aliquo modo esse, quo prius non erat. Missio igitur divinae personae convenire potest, secundum quod importat ex una parte processionem originis a mittente; et secundum quod importat ex alia parte novum modum existendi in aliquo. Sicut filius dicitur esse missus a patre in mundum, secundum quod incoepit esse in mundo visibiliter per carnem assumptam, et tamen ante in mundo erat, ut dicitur Ioan. I.",
+    "fr": "Il faut dire ceci : la mission implique deux choses dans l’envoyé : un rapport avec celui qui l’envoie, puis un rapport avec le terme où il est envoyé. Le premier rapport forme, toujours dans le délégué, une procession qui peut avoir trois causes : le commandement, comme lorsque le maître envoie le serviteur; le conseil, comme lorsque le ministre envoie par ses avis le roi contre les ennemis; enfin l’origine, comme lorsque le soleil nous envoie ses rayons. Ensuite le second rapport, avec le terme, fait que le délégué commence d’être dans un lieu, soit qu’il n’y fût d’aucune sorte auparavant, soit qu’il y paroisse d’une nouvelle manière. On voit par là que la mission convient aux personnes divines sous deux rapports, comme impliquant une procession d’origine, et comme créant une nouvelle manière d’être dans un autre : ainsi le Fils a été envoyé par le Père dans le monde; car, bien qu’il y fût déjà, il a commencé d’y être d’une nouvelle manière par l’Incarnation."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod missio importat minorationem in eo qui mittitur, secundum quod importat processionem a principio mittente aut secundum imperium, aut secundum consilium, quia imperans est maior, et consilians est sapientior. Sed in divinis non importat nisi processionem originis; quae est secundum aequalitatem, ut supra dictum est.",
+     "fr": "Je réponds aux arguments : 1° La mission dénonce l’infériorité dans l’envoyé, quand elle implique la procession qui résulte du commandement ou du conseil; car celui qui conseille et celui qui commande sont, l’un plus sage et l’autre supérieur. Mais la mission n’emporte, dans les personnes adorables, que la procession d’origine, et nous savons que cette sorte de procession se fonde sur l’égalité."
+    },
+    {
+     "la": "Ad secundum dicendum quod illud quod sic mittitur ut incipiat esse ubi prius nullo modo erat, sua missione localiter movetur, unde oportet quod loco separetur a mittente. Sed hoc non accidit in missione divinae personae, quia persona divina missa, sicut non incipit esse ubi prius non fuerat, ita nec desinit esse ubi fuerat. Unde talis missio est sine separatione; sed habet solam distinctionem originis.",
+     "fr": "2° La chose envoyée de telle sorte qu’elle commence d’être dans un lieu où elle n’étoit pas, est mue localement et partant séparée de celui qui l’envoie. Mais cela n’a pas lieu dans la mission des personnes divines; car de même qu’elles ne commencent pas d’être dans un lieu où elles n’étoient pas, semblablement elles ne cessent point d’être là où elles étoient. Leur mission n’implique donc pas séparation, mais seulement distinction d’origine."
+    },
+    {
+     "la": "Ad tertium dicendum quod obiectio illa procedit de missione quae fit secundum motum localem; quae non habet locum in divinis.",
+     "fr": "3° L’argument parle de la mission qui emporte le mouvement local, et cette sorte de mission n’a pas lieu dans la Trinité."
+    }
+   ],
+   "pages": {
+    "fr": [
+     295,
+     298
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 43 a. 2",
+   "titre": {
+    "la": "Utrum missio sit aeterna, vel temporalis tantum",
+    "fr": "La mission des personnes divines est-elle éternelle ou temporelle?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod missio possit esse aeterna. Dicit enim Gregorius, eo mittitur filius, quo generatur. Sed generatio filii est aeterna. Ergo et missio.",
+     "fr": "Il paroît que la mission des personnes divines peut être éternelle.\n\n1° Saint Grégoire dit, Hom. XXVI, in Evangelia : « Le Fils est envoyé par cela qu’il est engendré. » Or la génération du Fils est éternelle : donc sa mission l’est aussi."
+    },
+    {
+     "la": "Praeterea, cuicumque convenit aliquid temporaliter, illud mutatur. Sed persona divina non mutatur. Ergo missio divinae personae non est temporalis, sed aeterna.",
+     "fr": "2° L’être qui a quelque chose de temporel peut changer. Or les personnes divines ne peuvent changer : donc leur mission n’est pas temporelle, mais éternelle."
+    },
+    {
+     "la": "Praeterea, missio processionem importat. Sed processio divinarum personarum est aeterna. Ergo et missio.",
+     "fr": "3° La mission implique la procession. Or la procession des personnes divines est éternelle : donc leur mission l’est pareillement."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Galat. IV, *cum venit plenitudo temporis, misit Deus filium suum*.",
+    "fr": "Mais l’Apôtre dit, Gal., IV, 4 : « Lorsqu’est venue la plénitude des temps, Dieu a envoyé son Fils fait de la femme. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod in his quae important originem divinarum personarum, est quaedam differentia attendenda. Quaedam enim in sui significatione important solam habitudinem ad principium, ut processio et exitus. Quaedam vero, cum habitudine ad principium, determinant processionis terminum. Quorum quaedam determinant terminum aeternum, sicut generatio et spiratio, nam generatio est processio divinae personae in naturam divinam; et spiratio, passive accepta, importat processionem amoris subsistentis. Quaedam vero, cum habitudine ad principium, important terminum temporalem, sicut missio et datio, mittitur enim aliquid ad hoc ut sit in aliquo, et datur ad hoc quod habeatur; personam autem divinam haberi ab aliqua creatura, vel esse novo modo existendi in ea, est quoddam temporale. Unde missio et datio in divinis dicuntur temporaliter tantum. Generatio autem et spiratio solum ab aeterno. Processio autem et exitus dicuntur in divinis et aeternaliter et temporaliter, nam filius ab aeterno processit ut sit Deus; temporaliter autem ut etiam sit homo, secundum missionem visibilem; vel etiam ut sit in homine, secundum invisibilem missionem.",
+    "fr": "Il faut dire ceci : les choses peuvent impliquer, dans leur signification, l’origine des personnes divines de deux manières; les unes désignent seulement le rapport au principe, comme la procession et la sortie; les autres dénoncent de plus le terme de la procession.\n\nCes dernières choses se subdivisent également en deux catégories : il en est qui révèlent, avec le rapport au principe, un terme éternel; mais il en est d’autres qui dénotent un terme temporel. Celles qui accusent un terme éternel sont la génération et la spiration : car la génération est la procession de la personne dans la nature divine, et la spiration passive implique la procession de l’amour subsistant, immense, infini. Ensuite les choses qui indiquent un terme temporel, sont la mission et la donation : car un objet est envoyé pour qu’il soit quelque part, de même qu’il est donné pour qu’il soit possédé par un autre; or qu’une personne divine soit possédée par telle ou telle créature, ou qu’elle se trouve en elle d’une nouvelle manière, cela est temporel.\n\nEn conséquence la mission et la donation en Dieu sont temporelles, mais la génération et la spiration sont éternelles. Ensuite la procession et la sortie sont éternelles et temporelles tout à la fois : éternelles, parce que le Fils procède de toute éternité pour être Dieu; temporelles, parce que le Fils procède dans le temps, soit par mission visible pour être homme comme il est Dieu, soit par mission invisible pour être dans l’homme."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Gregorius loquitur de generatione temporali filii, non a patre, sed a matre. Vel, quia ex hoc ipso filius habet quod possit mitti, quod est ab aeterno genitus.",
+     "fr": "Je réponds aux arguments : 1° Dans le texte objecté, saint Grégoire parle de la mission temporelle par laquelle le Fils procède, non pas de son Père, mais de sa Mère; ou bien il veut dire que ce divin Fils peut être envoyé, par cela qu’il est engendré de toute éternité."
+    },
+    {
+     "la": "Ad secundum dicendum quod divinam personam esse novo modo in aliquo, vel ab aliquo haberi temporaliter, non est propter mutationem divinae personae, sed propter mutationem creaturae, sicut et Deus temporaliter dicitur dominus, propter mutationem creaturae.",
+     "fr": "2° Que les personnes divines puissent être quelque part d’une nouvelle manière, ou possédées temporellement par quelqu’un, cela n’implique pas un changement dans ces subsistances ineffables, mais dans les êtres créés. Ainsi Dieu est appelé Seigneur sous un rapport temporel, parce que les créatures changent."
+    },
+    {
+     "la": "Ad tertium dicendum quod missio non solum importat processionem a principio, sed determinat processionis terminum temporalem. Unde missio solum est temporalis. Vel, missio includit processionem aeternam, et aliquid addit, scilicet temporalem effectum, habitudo enim divinae personae ad suum principium non est nisi ab aeterno. Unde gemina dicitur processio, aeterna scilicet et temporalis, non propter hoc quod habitudo ad principium geminetur, sed geminatio est ex parte termini temporalis et aeterni.",
+     "fr": "3° Ou la mission révèle la procession qui découle d’un principe, et tout ensemble un terme temporel de procession, et dans ce cas elle tombe sous la loi du temps; ou elle dénonce primitivement une procession éternelle et secondairement un effet temporel, et dans cette hypothèse elle appartient à l’éternité, car les rapports des personnes sont avant l’origine des siècles. Ainsi deux sortes de processions, l’une temporelle et l’autre éternelle : non pas que le rapport au principe soit double, mais parce qu’il y a deux termes qui sont l’un dans le temps et l’autre dans l’éternité."
+    }
+   ],
+   "pages": {
+    "fr": [
+     298,
+     300
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 43 a. 3",
+   "titre": {
+    "la": "Utrum missio invisibilis divinae Personae sit solum secundum donum gratiae gratum facientis",
+    "fr": "La mission invisible des personnes divines a-t-elle lieu seulement par le don de la grace sanctifiante?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod missio invisibilis divinae personae non sit solum secundum donum gratiae gratum facientis. Divinam enim personam mitti, est ipsam donari. Si igitur divina persona mittitur solum secundum dona gratiae gratum facientis, non donabitur ipsa persona divina, sed solum dona eius. Quod est error dicentium spiritum sanctum non dari, sed eius dona.",
+     "fr": "Il paroît que la mission invisible des personnes divines n’a pas lieu seulement par le don de la grace sanctifiante. 1° Envoyer une personne divine, c’est la donner. Or si la mission des personnes divines avoit lieu seulement par le don de la grace sanctifiante, la grace seule seroit donnée, mais non les personnes : qu’est-ce que cela, sinon l’erreur de ceux qui disent que le Saint-Esprit donne ses dons sans se donner lui-même?"
+    },
+    {
+     "la": "Praeterea, haec praepositio secundum denotat habitudinem alicuius causae. Sed persona divina est causa quod habeatur donum gratiae gratum facientis, et non e converso; secundum illud Rom. V, *caritas Dei diffusa est in cordibus nostris per spiritum sanctum, qui datus est nobis*. Ergo inconvenienter dicitur quod persona divina secundum dona gratiae gratum facientis mittatur.",
+     "fr": "2° La préposition par indique une cause. Or la personne divine est la cause que nous possédons la grace sanctifiante, mais ce n’est pas la grace qui est la cause que nous possédons la personne divine; car saint Paul dit, Rom., V, 5 : « La charité de Dieu est répandue en nos cœurs par l’Esprit saint, qui nous a été donné. » Donc la mission des personnes divines ne s’opère pas seulement par le don de la grace sanctifiante."
+    },
+    {
+     "la": "Praeterea, Augustinus dicit, IV de Trin., quod *filius, cum ex tempore mente percipitur, mitti dicitur*. Sed filius cognoscitur non solum per gratiam gratum facientem, sed etiam per gratiam gratis datam, sicut per fidem et per scientiam. Non ergo persona divina mittitur secundum solam gratiam gratum facientem.",
+     "fr": "3° Nous lisons dans saint Augustin, De Trin., IV. 20 : « On dit que le Fils est envoyé, parce qu’on le connoît temporellement par l’intelligence. » Or le Fils est connu non-seulement par la grace sanctifiante, mais encore par la grace gratuite, de même qu’il est connu par la foi et par la science. Donc la mission des personnes divines ne s’opère pas seulement par le don de la grace justifiante."
+    },
+    {
+     "la": "Praeterea, Rabanus dicit quod spiritus sanctus datus est apostolis ad operationem miraculorum. Hoc autem non est donum gratiae gratum facientis, sed gratiae gratis datae. Ergo persona divina non solum datur secundum gratiam gratum facientem.",
+     "fr": "4° Raban-Maur dit que « le Saint-Esprit a été donné aux Apôtres pour faire des miracles. » Or le don des miracles n’est pas un don de la grace sanctifiante, mais de la grace gratuite. Donc les personnes adorables ne sont pas données seulement par le don de la grace sanctifiante."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, XV de Trin., quod spiritus sanctus procedit temporaliter ad sanctificandam creaturam. Missio autem est temporalis processio. Cum igitur sanctificatio creaturae non sit nisi per gratiam gratum facientem, sequitur quod missio divinae personae non sit nisi per gratiam gratum facientem.",
+    "fr": "Mais saint Augustin écrit, De Trin., III, 4 : « L’Esprit saint procède temporellement pour sanctifier les créatures. » Or la mission des personnes divines est leur procession temporelle. Puis donc que la sanctification des créatures ne s’opère que par la grace sanctifiante, la mission des personnes divines ne s’accomplit non plus que par cette grace."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod divinae personae convenit mitti, secundum quod novo modo existit in aliquo; dari autem, secundum quod habetur ab aliquo. Neutrum autem horum est nisi secundum gratiam gratum facientem. Est enim unus communis modus quo Deus est in omnibus rebus per essentiam, potentiam et praesentiam, sicut causa in effectibus participantibus bonitatem ipsius. Super istum modum autem communem, est unus specialis, qui convenit creaturae rationali, in qua Deus dicitur esse sicut cognitum in cognoscente et amatum in amante. Et quia, cognoscendo et amando, creatura rationalis sua operatione attingit ad ipsum Deum, secundum istum specialem modum Deus non solum dicitur esse in creatura rationali, sed etiam habitare in ea sicut in templo suo. Sic igitur nullus alius effectus potest esse ratio quod divina persona sit novo modo in rationali creatura, nisi gratia gratum faciens. Unde secundum solam gratiam gratum facientem, mittitur et procedit temporaliter persona divina. Similiter illud solum habere dicimur, quo libere possumus uti vel frui. Habere autem potestatem fruendi divina persona, est solum secundum gratiam gratum facientem. Sed tamen in ipso dono gratiae gratum facientis, spiritus sanctus habetur, et inhabitat hominem. Unde ipsemet spiritus sanctus datur et mittitur.",
+    "fr": "Il faut dire ceci : les personnes divines sont envoyées et données, comme nous l’avons vu, pour qu’elles soient dans un lieu d’une nouvelle manière et possédées par la créature. Or cette présence et cette possession s’accomplissent uniquement par le don de la grace justifiante. Dieu est dans toutes les choses d’une manière générale par son essence, par sa puissance et par sa présence, de même que la cause est dans les effets qui participent de ses propriétés; puis il est dans les natures raisonnables d’une manière particulière, ainsi que le connu est dans le connoissant et l’objet aimé dans le cœur aimant. Et vu que les créatures raisonnables s’élèvent à Dieu par la connoissance et par l’amour, les livres saints disent non-seulement que Dieu est dans les créatures raisonnables, mais qu’il habite en elles comme dans son temple. Or pourquoi les personnes divines résident-elles ainsi, d’une nouvelle manière, dans les êtres intelligents, sinon pour y répandre la grace sanctifiante? Aucun autre effet ne seroit digne de leur puissance, de leur sagesse, de leur bonté. Ces augustes personnes ne procèdent donc temporellement et ne sont envoyées, que pour communiquer la grace qui rend juste et saint. Ensuite nous possédons une chose, quand nous pouvons en user ou en jouir librement : or on n’a le pouvoir de jouir des personnes divines que par la grace sanctifiante. Mais en recevant cette grace, on reçoit aussi le Saint-Esprit : l’Esprit saint est donc aussi envoyé et donné lui-même."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod per donum gratiae gratum facientis perficitur creatura rationalis, ad hoc quod libere non solum ipso dono creato utatur, sed ut ipsa divina persona fruatur. Et ideo missio invisibilis fit secundum donum gratiae gratum facientis, et tamen ipsa persona divina datur.",
+     "fr": "Je réponds aux arguments : 1° La grace sanctifiante perfectionne la créature raisonnable à ce point qu’elle peut, non-seulement user du don de la grace, mais jouir même de la personne divine. Ainsi la mission invisible emporte et le don de la grace justifiante, et le don de la personne adorable."
+    },
+    {
+     "la": "Ad secundum dicendum quod gratia gratum faciens disponit animam ad habendam divinam personam, et significatur hoc, cum dicitur quod spiritus sanctus datur secundum donum gratiae. Sed tamen ipsum donum gratiae est a spiritu sancto, et hoc significatur, cum dicitur quod caritas Dei diffunditur in cordibus nostris per spiritum sanctum.",
+     "fr": "2° La grace sanctifiante dispose l’ame à posséder la personne divine, et c’est pourquoi l’on dit que l’Esprit saint est donné par le don de la grace. Mais ce don céleste vient lui-même du Saint-Esprit; et voilà précisément ce que signifie le texte objecté : « La charité de Dieu est répandue en nos cœurs par l’Esprit saint. »"
+    },
+    {
+     "la": "Ad tertium dicendum quod, licet per aliquos effectus filius cognosci possit a nobis, non tamen per aliquos effectus nos inhabitat, vel etiam habetur a nobis.",
+     "fr": "3° La grace gratuite peut nous faire connoître le Fils; mais nous ne le possédons, mais il n’habite en nous que par la grace justifiante."
+    },
+    {
+     "la": "Ad quartum dicendum quod operatio miraculorum est manifestativa gratiae gratum facientis, sicut et donum prophetiae, et quaelibet gratia gratis data. Unde I Cor. XII, gratia gratis data nominatur manifestatio spiritus. Sic igitur apostolis dicitur datus spiritus sanctus ad operationem miraculorum, quia data est eis gratia gratum faciens cum signo manifestante. Si autem daretur solum signum gratiae gratum facientis sine gratia, non diceretur dari simpliciter spiritus sanctus; nisi forte cum aliqua determinatione, secundum quod dicitur quod alicui datur spiritus propheticus vel miraculorum, inquantum a spiritu sancto habet virtutem prophetandi vel miracula faciendi.",
+     "fr": "4° L’accomplissement des miracles manifeste, comme les prophéties, comme la guérison des maladies, la présence de la grace sanctifiante; et c’est pour cela que saint Paul appelle la grace gratuite la manifestation de l’Esprit. Si l’auteur nommé dans l’argument, Raban-Maur, dit que les Apôtres ont reçu le Saint-Esprit pour faire des miracles, c’est qu’ils reçurent la grace justifiante avec le signe qui la manifeste. Supposé que le signe de la grace ait été donné à tel ou tel sans la grace elle-même, on ne diroit pas purement et simplement, sans déterminatif que le Saint-Esprit lui a été donné; mais on diroit qu’il a reçu l’Esprit de prophétie, l’Esprit des miracles."
+    }
+   ],
+   "pages": {
+    "fr": [
+     300,
+     304
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 43 a. 4",
+   "titre": {
+    "la": "Utrum Patri conveniat mitti",
+    "fr": "Le Père peut-il être envoyé?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod etiam patri conveniat mitti. Mitti enim divinam personam est ipsam dari. Sed pater dat seipsum, cum haberi non possit, nisi se ipso donante. Ergo potest dici quod pater mittat seipsum.",
+     "fr": "Il paroît que le Père peut être envoyé. 1° Envoyer une personne divine, c’est la donner. Or le Père se donne (car autrement, nous ne pourrions le posséder) : donc le Père s’envoie lui-même."
+    },
+    {
+     "la": "Praeterea, persona divina mittitur secundum inhabitationem gratiae. Sed per gratiam tota Trinitas inhabitat in nobis, secundum illud Ioan. XIV, *ad eum veniemus, et mansionem apud eum faciemus*. Ergo quaelibet divinarum personarum mittitur.",
+     "fr": "2° La personne divine est envoyée pour habiter en nous par la grace. Or toute la Trinité habite en nous, conformément à cette parole, Jean, XIV, 23 : « Nous viendrons à lui, et nous ferons notre demeure en lui. » Donc toutes les personnes divines sont envoyées."
+    },
+    {
+     "la": "Praeterea, quidquid convenit alicui personae, convenit omnibus, praeter notiones et personas. Sed missio non significat aliquam personam, neque etiam notionem, cum sint tantum quinque notiones, ut supra dictum est. Ergo cuilibet personae divinae convenit mitti.",
+     "fr": "3° Ce qui convient à une personne convient à toutes, si ce n’est les notions. Or la mission n’est pas une notion, car elle ne se trouve pas dans les cinq que nous avons assignées plus haut. Donc toutes les personnes divines peuvent être envoyées."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, in II libro de Trin., quod *solus pater nunquam legitur missus*.",
+    "fr": "Mais saint Augustin prononce cette parole, De Trin., III : « Le Père est la seule personne dont on ne lise pas dans l’Ecriture qu’elle est envoyée. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod missio in sui ratione importat processionem ab alio; et in divinis, secundum originem, ut supra dictum est. Unde, cum pater non sit ab alio, nullo modo convenit sibi mitti; sed solum filio et spiritui sancto, quibus convenit esse ab alio.",
+    "fr": "Il faut dire ceci : la mission prise en général implique procession d’un autre, et la mission divine implique procession d’origine : voilà ce que nous avons vu dans les articles précédents. Or le Père ne procède pas d’un autre : il ne peut donc être envoyé, mais bien le Fils et le Saint-Esprit, parce qu’ils procèdent."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod si dare importet liberalem communicationem alicuius, sic pater dat seipsum, inquantum se liberaliter communicat creaturae ad fruendum. Si vero importet auctoritatem dantis respectu eius quod datur, sic non convenit dari in divinis nisi personae quae est ab alio; sicut nec mitti.",
+     "fr": "Je réponds aux arguments : 1° Lorsque le mot donner emporte uniquement le don gratuit, le Père se donne lui-même en se communiquant aux créatures raisonnables par pure libéralité; mais quand notre verbe implique autorité dans celui qui donne à l’égard du don, les personnes qui procèdent d’une autre peuvent seules être données et envoyées."
+    },
+    {
+     "la": "Ad secundum dicendum quod, licet effectus gratiae sit etiam a patre, qui inhabitat per gratiam, sicut et filius et spiritus sanctus; quia tamen non est ab alio, non dicitur mitti. Et hoc est quod dicit Augustinus, IV de Trin., quod *pater, cum in tempore a quoquam cognoscitur, non dicitur missus, non enim habet de quo sit, aut ex quo procedat*.",
+     "fr": "2° Le Père est la cause de la grace, il habite en nous par ce don céleste ainsi que le Fils et le Saint-Esprit; mais comme il ne procède pas d’un autre, on ne dit pas qu’il est envoyé. C’est ce qu’enseigne saint Augustin dans ces paroles, De Trin., IV, 20 : « Quoique le Père soit connu par l’homme temporellement, il n’est pas envoyé; car il n’a pas de principe dont il procède. »"
+    },
+    {
+     "la": "Ad tertium dicendum quod missio, inquantum importat processionem a mittente, includit in sui significatione notionem, non quidem in speciali, sed in generali, prout esse ab alio est commune duabus notionibus.",
+     "fr": "3° Puisque la mission emporte procession de celui qui envoie, elle accuse une notion, non pas une notion propre, mais une notion commune, celle qui caractérise le Fils et le Saint-Esprit comme procédant d’un autre."
+    }
+   ],
+   "pages": {
+    "fr": [
+     304,
+     306
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 43 a. 5",
+   "titre": {
+    "la": "Utrum Filio conveniat invisibiliter mitti",
+    "fr": "Le Fils peut-il être envoyé invisiblement?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod filio non conveniat invisibiliter mitti. Missio enim invisibilis divinae personae attenditur secundum dona gratiae. Sed omnia dona gratiae pertinent ad spiritum sanctum, secundum illud I Cor. XII, *omnia operatur unus atque idem spiritus*. Ergo invisibiliter non mittitur nisi spiritus sanctus.",
+     "fr": "Il paroît que le Fils ne peut être envoyé invisiblement. 1° La personne divine est envoyée d’une manière invisible pour donner la grace. Or toutes les graces sont données par le Saint-Esprit, conformément à cette parole, I. Cor., XII, 11 : « Toutes ces choses, un seul et même Esprit les opère, donnant à chacun comme il veut. » Donc le Saint-Esprit seul est envoyé d’une manière invisible."
+    },
+    {
+     "la": "Praeterea, missio divinae personae fit secundum gratiam gratum facientem. Sed dona quae pertinent ad perfectionem intellectus, non sunt dona gratiae gratum facientis, cum sine caritate possint haberi, secundum illud I ad Cor. XIII, *si habuero prophetiam, et noverim mysteria omnia, et omnem scientiam, et si habuero omnem fidem, ita ut montes transferam, caritatem autem non habeam, nihil sum*. Cum ergo filius procedat ut verbum intellectus, videtur quod non conveniat sibi invisibiliter mitti.",
+     "fr": "2° La mission des personnes divines s’opère par la grace sanctifiante, comme nous l’avons vu. Or les dons qui perfectionnent l’intelligence n’appartiennent point à la grace sanctifiante; car on peut les avoir sans la charité, ainsi que saint Paul nous le fait comprendre, I. Cor., XIII, 2 : « Si j’ai le don de prophétie, et pénètre tous les mystères, et possède toute science; et si j’ai toute foi, de sorte que je transporte les montagnes, si je n’ai point la charité, je ne suis rien. » Puis donc que le Fils procède comme Verbe de l’intelligence, il ne peut recevoir de mission invisible."
+    },
+    {
+     "la": "Praeterea, missio divinae personae est quaedam processio, ut dictum est. Sed alia est processio filii, alia spiritus sancti. Ergo et alia missio, si uterque mittitur. Et sic altera earum superflueret, cum una sit sufficiens ad sanctificandam creaturam.",
+     "fr": "3° La mission divine est une sorte de procession. Or la procession du Fils et celle du Saint-Esprit sont distinctes : donc leurs missions se distingueroient pareillement, s’ils étoient envoyés tous les deux; donc l’une ou l’autre de ces missions seroit inutile, puisqu’une seule suffit pour sanctifier les créatures."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Sap. IX dicitur de divina sapientia, *mitte illam de caelis sanctis tuis, et a sede magnitudinis tuae*.",
+    "fr": "Mais il est écrit de la Sagesse divine, Sag., IX, 10 : « Envoyez-la du ciel, votre sanctuaire, et du trône de votre grandeur. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod per gratiam gratum facientem tota Trinitas inhabitat mentem, secundum illud Ioan. XIV, *ad eum veniemus, et mansionem apud eum faciemus*. Mitti autem personam divinam ad aliquem per invisibilem gratiam, significat novum modum inhabitandi illius personae, et originem eius ab alia. Unde, cum tam filio quam spiritui sancto conveniat et inhabitare per gratiam et ab alio esse, utrique convenit invisibiliter mitti. Patri autem licet conveniat inhabitare per gratiam, non tamen sibi convenit ab alio esse; et per consequens nec mitti.",
+    "fr": "Il faut dire ceci : si, d’une part, toute la Trinité habite dans les ames par la grace sanctifiante, conformément à cette parole, Jean, XIV, 23 : « Nous viendrons à lui et nous ferons notre demeure en lui; » d’une autre part, les personnes divines sont envoyées par la grace, quand elles habitent d’une nouvelle manière dans les créatures raisonnables et qu’elles tirent leur origine d’une autre personne. Or le Fils et le Saint-Esprit habitent dans les créatures par la grace et tous deux ont un principe d’origine : ils peuvent donc être envoyés; mais si le Père habite dans les ames, il n’est pas d’un autre : la mission ne peut donc lui convenir."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, licet omnia dona, inquantum dona sunt, attribuantur spiritui sancto, quia habet rationem primi doni, secundum quod est amor, ut supra dictum est; aliqua tamen dona, secundum proprias rationes, attribuuntur per quandam appropriationem filio, scilicet illa quae pertinent ad intellectum et secundum illa dona attenditur missio filii. Unde Augustinus dicit, IV de Trin., quod *tunc invisibiliter filius cuiquam mittitur, cum a quoquam cognoscitur atque percipitur*.",
+     "fr": "Je réponds aux arguments : 1° Tous les dons sont attribués comme tels au Saint-Esprit (parce qu’il est lui-même en tant qu’amour le premier de tous); mais il en est pourtant qui, vu leur caractère particulier, s’approprient au Fils, et ce sont ces dons-là qui entrent dans l’idée de sa mission. Voilà pourquoi saint Augustin dit, De Trin., IV, 40 : « Le Fils est envoyé d’une manière invisible, quand il est connu et perçu. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod anima per gratiam conformatur Deo. Unde ad hoc quod aliqua persona divina mittatur ad aliquem per gratiam, oportet quod fiat assimilatio illius ad divinam personam quae mittitur per aliquod gratiae donum. Et quia spiritus sanctus est amor, per donum caritatis anima spiritui sancto assimilatur, unde secundum donum caritatis attenditur missio spiritus sancti. Filius autem est verbum, non qualecumque, sed spirans amorem, unde Augustinus dicit, in IX libro de Trin., *verbum quod insinuare intendimus, cum amore notitia est*. Non igitur secundum quamlibet perfectionem intellectus mittitur filius, sed secundum talem instructionem intellectus, qua prorumpat in affectum amoris, ut dicitur Ioan. VI, *omnis qui audivit a patre, et didicit, venit ad me*; et in Psalm., *in meditatione mea exardescet ignis*. Et ideo signanter dicit Augustinus quod filius mittitur, cum a quoquam cognoscitur atque percipitur, perceptio enim experimentalem quandam notitiam significat. Et haec proprie dicitur sapientia, quasi sapida scientia, secundum illud Eccli. VI, *sapientia doctrinae secundum nomen eius est*.",
+     "fr": "2° La grace rend l’ame conforme à Dieu. Lors donc que l’ame est devenue semblable à la personne divine par la grace, alors, mais alors seulement la personne divine lui est envoyée. Or, puisque le Saint-Esprit est amour, l’ame lui est assimilée par la charité : cette vertu surnaturelle entre donc, intellectuellement, dans la mission du Saint-Esprit. Quant au Fils, il est le Verbe, et le Verbe produisant l’amour par spiration : « Nous entendons, dit saint Augustin, De Trin., IX, 10; nous entendons par Verbe la connoissance jointe à l’amour. » Le Fils n’est donc pas envoyé pour perfectionner l’intelligence d’une manière quelconque, mais pour lui donner une perfection qui fait naître l’amour. De là le Maître dit, Jean, VI, 45 : « Quiconque a écouté le Père et appris de lui, vient à moi; » et le Prophète, Ps. XXXVIII, 4 : « Mon cœur s’est échauffé au-dedans de moi; et pendant que je méditois, un feu s’y est embrasé. » Nous devons comprendre maintenant les paroles, que nous lisions tout à l’heure, de saint Augustin : « Le Fils est envoyé d’une manière invisible, quand il est connu et perçu. » Le dernier participe dit plus que le premier : percevoir énonce une connoissance en quelque sorte expérimentale. De même le mot sagesse implique l’idée de science et de saveur; et l’Esprit saint dit, Eccli., VI, 23 : « La sagesse de la doctrine est ce que son nom signifie. »"
+    },
+    {
+     "la": "Ad tertium dicendum quod, cum missio importet originem personae missae et inhabitationem per gratiam, ut supra dictum est, si loquamur de missione quantum ad originem, sic missio filii distinguitur a missione spiritus sancti, sicut et generatio a processione. Si autem quantum ad effectum gratiae, sic communicant duae missiones in radice gratiae, sed distinguuntur in effectibus gratiae, qui sunt illuminatio intellectus, et inflammatio affectus. Et sic manifestum est quod una non potest esse sine alia, quia neutra est sine gratia gratum faciente, nec una persona separatur ab alia.",
+     "fr": "3° Comme nous l’avons dit, la mission emporte, dans la personne envoyée, la procession d’origine et l’habitation par la grace. Or, si nous nous plaçons au point de vue de l’origine, la mission du Fils se distinguera de la mission du Saint-Esprit comme la génération se distingue de la procession. Si, au contraire, nous partons du séjour de la grace dans les ames, ces deux missions seront une dans l’idée de la grace, mais elles se distingueront dans leurs effets, c’est-à-dire dans l’illumination de l’intelligence et dans l’embrasement de la volonté. De même donc que le Fils ne peut être séparé du Saint-Esprit, de même leurs missions ne peuvent être l’une sans l’autre; car elles emportent toutes les deux la grace sanctifiante."
+    }
+   ],
+   "pages": {
+    "fr": [
+     306,
+     309
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 43 a. 6",
+   "titre": {
+    "la": "Utrum missio invisibilis fiat ad omnes qui sunt participes gratiae",
+    "fr": "Les personnes divines sont-elles envoyées invisiblement à tous ceux qui ont la grace?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod missio invisibilis non fiat ad omnes qui sunt participes gratiae. Patres enim veteris testamenti gratiae participes fuerunt. Sed ad illos non videtur fuisse facta missio invisibilis, dicitur enim Ioan. VII, *nondum erat spiritus datus, quia nondum erat Iesus glorificatus*. Ergo missio invisibilis non fit ad omnes qui sunt participes gratiae.",
+     "fr": "Il paroît que les personnes divines ne sont pas envoyées invisiblement à tous ceux qui ont la grace. 1° Les justes de l’ancienne alliance avoient la grace. Or les personnes divines ne leur furent pas envoyées; car l’Evangile dit, Jean, VI, 39 : « L’Esprit n’étoit pas donné encore, parce que Jésus n’étoit pas encore glorifié. » Donc les personnes divines ne sont pas envoyées à tous ceux qui ont la grace."
+    },
+    {
+     "la": "Praeterea, profectus in virtute non est nisi per gratiam. Sed missio invisibilis non videtur attendi secundum profectum virtutis, quia profectus virtutis videtur esse continuus, cum caritas semper aut proficiat aut deficiat; et sic missio esset continua. Ergo missio invisibilis non fit ad omnes participes gratiae.",
+     "fr": "2° Le progrès dans la vertu ne s’accomplit que par la grace. Or la mission invisible des personnes ne suit pas le progrès dans la vertu. En effet, cette mission n’est point permanente; mais le progrès dans la vertu est continu, car la charité défaillit dès qu’elle cesse de s’accroître. Donc les personnes divines ne sont pas envoyées à tous ceux qui ont la grace."
+    },
+    {
+     "la": "Praeterea, Christus et beati plenissime habent gratiam. Sed ad eos non videtur fieri missio, quia missio fit ad aliquid distans; Christus autem, secundum quod homo, et omnes beati perfecte sunt uniti Deo. Non ergo ad omnes participes gratiae fit missio invisibilis.",
+     "fr": "3° Jésus-Christ et les bienheureux possèdent la grace dans toute sa plénitude. Or les personnes divines ne leur sont pas envoyées; car elles ne le sont qu’aux ames séparées d’elles par la distance, et le Christ et les bienheureux sont unis à Dieu de la manière la plus étroite. Donc les personnes suprêmes ne sont pas envoyées à tous ceux qui ont la grace."
+    },
+    {
+     "la": "Praeterea, sacramenta novae legis continent gratiam. Nec tamen ad ea dicitur fieri missio invisibilis. Non ergo ad omnia quae habent gratiam, fit missio invisibilis.",
+     "fr": "4° Les sacrements de la nouvelle loi contiennent la grace, et cependant les personnes divines n’y sont point envoyées. Donc ces personnes ineffables ne sont point envoyées à toutes les choses qui ont la grace."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod, secundum Augustinum, missio invisibilis fit ad sanctificandam creaturam. Omnis autem creatura habens gratiam sanctificatur. Ergo ad omnem creaturam huiusmodi fit missio invisibilis.",
+    "fr": "Mais saint Augustin dit que les personnes adorables sont envoyées pour sanctifier les créatures. Or toutes les créatures qui ont la grace sont sanctifiées : donc les personnes adorables leur sont envoyées à toutes."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra dictum est, missio de sui ratione importat quod ille qui mittitur vel incipiat esse ubi prius non fuit, sicut accidit in rebus creatis; vel incipiat esse ubi prius fuit, sed quodam modo novo, secundum quod missio attribuitur divinis personis. Sic ergo in eo ad quem fit missio, oportet duo considerare, scilicet inhabitationem gratiae, et innovationem quandam per gratiam. Ad omnes ergo fit missio invisibilis, in quibus haec duo inveniuntur.",
+    "fr": "Il faut dire ceci : la nature de la mission consiste, pour les créatures, en ce que le délégué commence d’être où il n’étoit pas encore; pour l’Etre immense, en ce que la personne également envoyée commence d’être d’une nouvelle manière où elle étoit déjà. La mission divine produit donc ou l’habitation de la grace ou l’innovation par la grace; les personnes suprêmes sont donc envoyées partout où se trouve une de ces deux, conséquemment à tous ceux qui ont la grace."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod missio invisibilis est facta ad patres veteris testamenti. Unde dicit Augustinus, IV de Trin., quod secundum quod filius mittitur invisibiliter, *fit in hominibus aut cum hominibus; hoc autem antea factum est in patribus et prophetis*. Quod ergo dicitur, nondum erat datus spiritus, intelligitur de illa datione cum signo visibili, quae facta est in die Pentecostes.",
+     "fr": "Je réponds aux arguments : 1° Les justes de la première alliance ont reçu les personnes divines; d’où saint Augustin dit, De Trin., IV, 20 : « Le Fils est envoyé invisiblement pour être dans l’homme ou avec l’homme, et c’est ainsi que les Pères et les Prophètes de l’ancien Testament l’ont reçu. » Quand donc l’Evangile écrit : « L’Esprit n’étoit pas donné encore, » cela veut dire qu’il n’avoit pas encore été donné d’une manière visible, comme il le fut le jour de la Pentecôte."
+    },
+    {
+     "la": "Ad secundum dicendum quod etiam secundum profectum virtutis, aut augmentum gratiae, fit missio invisibilis. Unde Augustinus dicit, IV de Trin., quod *tunc cuiquam mittitur filius, cum a quoquam cognoscitur atque percipitur, quantum cognosci et percipi potest pro captu vel proficientis in Deum, vel perfectae in Deo animae rationalis*. Sed tamen secundum illud augmentum gratiae praecipue missio invisibilis attenditur, quando aliquis proficit in aliquem novum actum, vel novum statum gratiae, ut puta cum aliquis proficit in gratiam miraculorum aut prophetiae, vel in hoc quod ex fervore caritatis exponit se martyrio, aut abrenuntiat his quae possidet, aut quodcumque opus arduum aggreditur.",
+     "fr": "2° La mission invisible accompagne le progrès dans la vertu ou l’augmentation de la sainteté : « Le Fils est envoyé, dit saint Augustin, De Trin., IV, 20, quand il est connu et perçu, soit que l’ame raisonnable saisisse plus clairement sa céleste lumière, soit qu’elle se consomme par la perfection dans la connoissance. » Mais cette mission invisible, qui augmente la sainteté, s’accomplit principalement lorsque le chrétien consomme un nouveau sacrifice ou s’élève à un nouvel état de la grace, par exemple lorsqu’il reçoit le don des miracles, celui de science, celui de prophétie, ou qu’embrasé par la charité surnaturelle il s’expose au martyre, renonce à ses biens ou fait un acte héroïque de vertu."
+    },
+    {
+     "la": "Ad tertium dicendum quod ad beatos est facta missio invisibilis in ipso principio beatitudinis. Postmodum autem ad eos fit missio invisibilis, non secundum intensionem gratiae, sed secundum quod aliqua mysteria eis revelantur de novo, quod est usque ad diem iudicii. Quod quidem augmentum attenditur secundum extensionem gratiae ad plura se extendentis. Ad Christum autem fuit facta invisibilis missio in principio suae conceptionis, non autem postea, cum a principio suae conceptionis fuerit plenus omni sapientia et gratia.",
+     "fr": "3° Les bienheureux dans le ciel reçoivent les personnes adorables au commencement de leur béatitude, puis dans la suite, jusqu’au jour du jugement, lorsque de nouveaux mystères leur sont révélés. Cette mission divine a pour but, non de rendre la grace plus abondante dans leur ame, mais de l’étendre à un plus grand nombre d’objets. Quant à Jésus-Christ, la mission invisible s’accomplit en lui dès le commencement de sa conception, mais non dans la suite; car il fut dès le premier moment rempli de toute sagesse et de toute grace."
+    },
+    {
+     "la": "Ad quartum dicendum quod gratia est in sacramentis novae legis instrumentaliter, sicut forma artificiati est in instrumentis artis, secundum quendam decursum ab agente in patiens. Missio autem non dicitur fieri nisi respectu termini. Unde missio divinae personae non fit ad sacramenta, sed ad eos qui per sacramenta gratiam suscipiunt.",
+     "fr": "4° La grace est instrumentalement dans les sacrements de la nouvelle loi, comme la forme de l’œuvre est dans les instruments de l’art par la transmission de l’action qui passe de l’agent à l’objet. Or la mission divine se fait â l’égard du terme où les personnes sont envoyées : elle ne s’accomplit donc pas dans les sacrements, mais dans ceux qui reçoivent la grace par les sacrements."
+    }
+   ],
+   "pages": {
+    "fr": [
+     309,
+     311
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 43 a. 7",
+   "titre": {
+    "la": "Utrum Spiritui Sancto conveniat visibiliter mitti",
+    "fr": "Le Saint-Esprit peut-il être envoyé visiblement?"
+   },
+   "objections": [
+    {
+     "la": "Ad septimum sic proceditur. Videtur quod spiritui sancto non conveniat visibiliter mitti. Filius enim, secundum quod visibiliter missus est in mundum, dicitur esse minor patre. Sed nunquam legitur spiritus sanctus minor patre. Ergo spiritui sancto non convenit visibiliter mitti.",
+     "fr": "Il paroît que le Saint-Esprit ne peut être envoyé visiblement. 1° Le Fils est dit plus petit que le Père, parce qu’il a été envoyé visiblement. Or l’Ecriture ne dit nulle part que le Saint-Esprit est plus petit que le Père : donc il n’a pas été envoyé visiblement."
+    },
+    {
+     "la": "Praeterea, missio visibilis attenditur secundum aliquam creaturam visibilem assumptam, sicut missio filii secundum carnem. Sed spiritus sanctus non assumpsit aliquam creaturam visibilem. Unde non potest dici quod in aliquibus creaturis visibilibus sit alio modo quam in aliis, nisi forte sicut in signo; sicut est etiam in sacramentis, et in omnibus figuris legalibus. Non ergo spiritus sanctus visibiliter mittitur, vel oportet dicere quod secundum omnia huiusmodi, eius missio visibilis attenditur.",
+     "fr": "2° Les personnes divines sont envoyées visiblement, quand elles prennent la forme d’une chose visible : ainsi le Fils l’a été quand il a pris notre chair. Or l’Esprit saint n’a pris la forme d’aucune chose visible : aussi n’est-il pas dans telle ou telle plus particulièrement que dans telle ou telle autre, si ce n’est peut-être dans les sacrements de la nouvelle alliance et dans les cérémonies légales de l’ancienne. Donc l’Esprit saint n’est pas envoyé visiblement, ou il l’est dans toutes les choses que nous avons nommées."
+    },
+    {
+     "la": "Praeterea, quaelibet creatura visibilis est effectus demonstrans totam Trinitatem. Non ergo per illas creaturas visibiles magis mittitur spiritus sanctus quam alia persona.",
+     "fr": "3° Les symboles des personnes divines représentent toute la sainte Trinité. Donc la mission du Saint-Esprit ne s’accomplit pas plus dans ces symboles que celle d’une autre personne."
+    },
+    {
+     "la": "Praeterea, filius visibiliter est missus secundum dignissimam visibilium creaturarum, scilicet secundum naturam humanam. Si igitur spiritus sanctus visibiliter mittitur, debuit mitti secundum aliquas creaturas rationales.",
+     "fr": "4° La mission du Fils s’est accomplie dans la plus digne des créatures visibles, c’est-à-dire dans la nature humaine. Si donc l’Esprit saint a été envoyé, sa mission a dû se réaliser dans une créature raisonnable."
+    },
+    {
+     "la": "Praeterea, quae visibiliter fiunt divinitus, dispensantur per ministerium Angelorum, ut Augustinus dicit, III de Trin. Si ergo aliquae species visibiles apparuerunt, hoc factum fuit per Angelos. Et sic ipsi Angeli mittuntur, et non spiritus sanctus.",
+     "fr": "5° Les emblèmes qui représentent Dieu visiblement sont formés, comme le dit saint Augustin, par le ministère des anges. Si donc des symboles visibles ont manifesté le Saint-Esprit, ils ont été produits par les anges; donc ce sont les anges qui sont envoyés, et non le Saint-Esprit."
+    },
+    {
+     "la": "Praeterea, si spiritus sanctus visibiliter mittatur, hoc non est nisi ad manifestandum invisibilem missionem, quia invisibilia per visibilia manifestantur. Ergo ad quem missio invisibilis facta non fuit, nec missio visibilis fieri debuit, et ad omnes ad quos fit missio invisibilis, sive in novo sive in veteri testamento, missio visibilis fieri debet, quod patet esse falsum. Non ergo spiritus sanctus visibiliter mittitur.",
+     "fr": "6° L’Esprit saint ne peut être envoyé visiblement que dans un seul but, pour manifester sa mission invisible; car les choses invisibles sont révélées par les choses visibles. Donc le Saint-Esprit n’a pas dû être envoyé visiblement à ceux qui n’ont pas reçu sa mission invisible, mais il a dû l’être à tous ceux qui l’ont reçue (soit sous le nouveau, soit sous l’ancien Testament). Or cela n’a pas eu lieu : donc l’Esprit saint n’est pas envoyé visiblement."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Matth. III, quod spiritus sanctus descendit super dominum baptizatum in specie columbae.",
+    "fr": "Mais l’Evangile raconte que l’Esprit saint descendit sur le Seigneur, dans son baptême, sous la forme de colombe."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod Deus providet omnibus secundum uniuscuiusque modum. Est autem modus connaturalis hominis, ut per visibilia ad invisibilia manuducatur, ut ex supra dictis patet, et ideo invisibilia Dei oportuit homini per visibilia manifestari. Sicut igitur seipsum Deus, et processiones aeternas personarum, per creaturas visibiles, secundum aliqua indicia, hominibus quodammodo demonstravit; ita conveniens fuit ut etiam invisibiles missiones divinarum personarum secundum aliquas visibiles creaturas manifestarentur. Aliter tamen filius et spiritus sanctus. Nam spiritui sancto, inquantum procedit ut amor, competit esse sanctificationis donum, filio autem, inquantum est spiritus sancti principium, competit esse sanctificationis huius auctorem. Et ideo filius visibiliter missus est tanquam sanctificationis auctor, sed spiritus sanctus tanquam sanctificationis indicium.",
+    "fr": "Il faut dire ceci : Dieu pourvoit aux besoins des êtres selon leur nature. Or la nature de l’homme est telle qu’il va des choses visibles aux choses invisibles; il falloit donc que les mystères cachés dans le monde spirituel lui fussent révélés par le monde qui tombe sous les yeux. De même donc que Dieu s’est manifesté lui-même et les processions divines par certains traits qui éclatent dans les créatures, de même il étoit convenable qu’il manifestât les missions invisibles des personnes adorables par certaines réalités visibles. Mais la mission du Fils devoit se révéler autrement que celle du Saint-Esprit. Comme le Fils est principe de procession et que l’Esprit saint procède par amour, nous pouvons dire que le premier est la source et le dernier le don de la sainteté; et c’est pour cela qu’ils ont été envoyés, l’un comme auteur et l’autre comme signe de la sanctification."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod filius creaturam visibilem in qua apparuit, in unitatem personae assumpsit, sic ut quod de illa creatura dicitur, de filio Dei dici possit. Et sic, ratione naturae assumptae, filius dicitur minor patre. Sed spiritus sanctus non assumpsit creaturam visibilem in qua apparuit, in unitatem personae, ut quod illi convenit, de illo praedicetur. Unde non potest dici minor patre propter visibilem creaturam.",
+     "fr": "Je réponds aux arguments : 1° Le Fils a pris substantiellement, pour ne former qu’une personne avec elle, la nature dans laquelle il a paru; si bien qu’on peut dire de lui tout ce qu’on dit de cette nature, et voilà pourquoi l’Evangéliste écrit qu’il est plus petit que le Père. Mais le Saint-Esprit ne formoit pas une seule personne avec les symboles qui l’ont manifesté; on ne peut lui attribuer ce qui convient à ces signes; l’Ecrivain sacré ne devoit donc pas dire qu’il est plus petit que le Père."
+    },
+    {
+     "la": "Ad secundum dicendum quod missio visibilis spiritus sancti non attenditur secundum visionem imaginariam, quae est visio prophetica. Quia, ut Augustinus dicit, II de Trin., *visio prophetica non est exhibita corporeis oculis per formas corporeas, sed in spiritu per spirituales corporum imagines, columbam vero illam et ignem oculis viderunt quicumque viderunt. Neque iterum sic se habuit spiritus sanctus ad huiusmodi species, sicut filius ad petram (quia dicitur, petra erat Christus). Illa enim petra iam erat in creatura, et per actionis modum nuncupata est nomine Christi, quem significabat, sed illa columba et ignis ad haec tantum significanda repente extiterunt. Sed videntur esse similia flammae illi quae in rubo apparuit Moysi, et illi columnae quam populus in eremo sequebatur, et fulgoribus ac tonitruis quae fiebant cum lex daretur in monte, ad hoc enim rerum illarum corporalis extitit species, ut aliquid significaret, atque praeteriret*. Sic igitur patet quod missio visibilis neque attenditur secundum visiones propheticas, quae fuerunt imaginariae, et non corporales, neque secundum signa sacramentalia veteris et novi testamenti, in quibus quaedam res praeexistentes assumuntur ad aliquid significandum. Sed spiritus sanctus visibiliter dicitur esse missus, inquantum fuit monstratus in quibusdam creaturis, sicut in signis, ad hoc specialiter factis.",
+     "fr": "2° La mission visible de l’Esprit saint n’a pas lieu par la vision imaginaire, c’est-à-dire par la vision prophétique. Saint Augustin dit, De Trin., II, 6 : « La vision prophétique s’accomplit dans l’ame à l’aide d’images spirituelles, et non dans l’œil corporel par des formes sensibles; mais tous ceux qui virent la colombe et les langues de feu, les virent des yeux du corps. Ensuite le Saint-Esprit se trouvoit dans ces symboles autrement que le Fils dans le rocher dont saint Paul dit qu’il étoit le Christ. » En effet ce rocher, qui représentoit le Messie futur, existoit avant le prodige qui s’accomplit en lui; mais la colombe et les langues de feu furent formées d’une manière soudaine, et dans le seul but de figurer le Saint-Esprit. Au reste, les flammes de la Pentecôte paroissent semblables à celles que Moïse vit dans le buisson ardent, à la colonne de feu que les Hébreux suivoient dans le désert, aux foudres et au tonnerre qui éclatoient pendant que Dieu donna sa loi sur le Sinaï : tous ces symboles corporels eurent pour fin de figurer et d’annoncer les mystères de Dieu. On voit donc que la mission visible des personnes adorables ne s’accomplit, ni par la vision prophétique, qui ne se consomme pas dans le corps mais dans l’imagination; ni par les sacrements de la nouvelle ou de l’ancienne alliance, qui ont des choses préexistantes pour symboles; mais on dit que le Saint-Esprit est envoyé visiblement, parce qu’il se manifeste dans certains emblèmes formés spécialement pour le représenter."
+    },
+    {
+     "la": "Ad tertium dicendum quod, licet illas creaturas visibiles tota Trinitas operata sit, tamen factae sunt ad demonstrandum specialiter hanc vel illam personam. Sicut enim diversis nominibus significantur pater et filius et spiritus sanctus, ita etiam diversis rebus significari potuerunt; quamvis inter eos nulla sit separatio aut diversitas.",
+     "fr": "3° Bien que tous ces emblèmes visibles aient été formés par toute la Trinité, ils l’ont néanmoins été pour représenter particulièrement telle ou telle personne. De même donc que le Père, le Fils et le Saint-Esprit sont désignés par divers noms, de même ils peuvent être signifiés par des choses diverses, quoiqu’ils ne puissent être séparés."
+    },
+    {
+     "la": "Ad quartum dicendum quod personam filii declarari oportuit ut sanctificationis auctorem, ut dictum est, et ideo oportuit quod missio visibilis filii fieret secundum naturam rationalem, cuius est agere, et cui potest competere sanctificare. Indicium autem sanctificationis esse potuit quaecumque alia creatura. Neque oportuit quod creatura visibilis ad hoc formata, esset assumpta a spiritu sancto in unitatem personae, cum non assumeretur ad aliquid agendum, sed ad indicandum tantum. Et propter hoc etiam non oportuit quod duraret, nisi quandiu perageret officium suum.",
+     "fr": "4° Il étoit convenable, nous l’avons vu, que le Fils se manifestât comme l’auteur de la sanctification; sa mission visible devoit donc s’opérer dans une créature intelligente et libre, capable d’agir et de sanctifier. Mais la chose formée pour être le signe de la sanctification pouvoit avoir telle ou telle nature aussi bien que telle ou telle autre; puis il n’étoit pas nécessaire qu’elle fût unie personnellement au Saint-Esprit, vu qu’elle devoit non pas agir, mais former un symbole; puis enfin, et pour cela même, elle pouvoit disparoître après la manifestation divine."
+    },
+    {
+     "la": "Ad quintum dicendum quod illae creaturae visibiles formatae sunt ministerio Angelorum, non tamen ad significandum personam Angeli, sed ad significandam personam spiritus sancti. Quia igitur spiritus sanctus erat in illis creaturis visibilibus sicut signatum in signo, propter hoc secundum eas spiritus sanctus visibiliter mitti dicitur, et non Angelus.",
+     "fr": "5° Ce sont les anges qui ont formé les emblèmes visibles du Saint-Esprit, cela est vrai; mais ils les ont formés pour représenter la personne divine, et non eux-mêmes. Puis donc que ces symboles renfermoient le Saint-Esprit, comme le signe renferme la chose signifiée, nous disons que l’Esprit saint a été envoyé sous ces figures, et non les anges."
+    },
+    {
+     "la": "Ad sextum dicendum quod non est de necessitate invisibilis missionis, ut semper manifestetur per aliquod signum visibile exterius, sed, sicut dicitur I Cor. XII, *manifestatio spiritus datur alicui ad utilitatem*, scilicet Ecclesiae. Quae quidem utilitas est, ut per huiusmodi visibilia signa fides confirmetur et propagetur. Quod quidem principaliter factum est per Christum et per apostolos, secundum illud Hebr. II, *cum initium accepisset enarrari per dominum, ab eis qui audierunt in nos confirmata est*. Et ideo specialiter debuit fieri missio visibilis spiritus sancti ad Christum et ad apostolos, et ad aliquos primitivos sanctos, in quibus quodammodo Ecclesia fundabatur, ita tamen quod visibilis missio facta ad Christum, demonstraret missionem invisibilem non tunc, sed in principio suae conceptionis, ad eum factam. Facta autem est missio visibilis ad Christum, in Baptismo quidem sub specie columbae, quod est animal fecundum, ad ostendendum in Christo auctoritatem donandi gratiam per spiritualem regenerationem, unde vox patris intonuit, *hic est filius meus dilectus*, ut ad similitudinem unigeniti alii regenerarentur. In transfiguratione vero, sub specie nubis lucidae, ad ostendendam exuberantiam doctrinae, unde dictum est, *ipsum audite*. Ad apostolos autem, sub specie flatus, ad ostendendam potestatem ministerii in dispensatione sacramentorum, unde dictum est eis, *quorum remiseritis peccata, remittuntur eis*. Sed sub linguis igneis, ad ostendendum officium doctrinae, unde dicitur quod *coeperunt loqui variis linguis*. Ad patres autem veteris testamenti, missio visibilis spiritus sancti fieri non debuit quia prius debuit perfici missio visibilis filii quam spiritus sancti, cum spiritus sanctus manifestet filium, sicut filius patrem. Fuerunt tamen factae visibiles apparitiones divinarum personarum patribus veteris testamenti. Quae quidem missiones visibiles dici non possunt, quia non fuerunt factae, secundum Augustinum, ad designandum inhabitationem divinae personae per gratiam, sed ad aliquid aliud manifestandum.",
+     "fr": "6° Rien n’exige que la mission invisible soit toujours révélée d’une manière extérieure, par des signes visibles; mais comme le dit l’Apôtre, I. Cor., XII, 7 : « La manifestation de l’Esprit est donnée à chacun pour l’utilité » de l’Eglise, c’est-à-dire pour l’affermissement et la propagation de la foi par les signes qui frappent les yeux. Cela s’est réalisé principalement par Jésus-Christ et par les Apôtres, conformément à ce qui est écrit, Hebr., II, 3 : « Le salut qui a commencé d’être annoncé par le Seigneur, a été confirmé parmi nous par ceux qui l’ont entendu. » La mission visible devoit donc s’accomplir surtout aussi dans Jésus-Christ, pour manifester la mission invisible qui avoit été faite en lui dès sa conception, puis dans les Apôtres et dans les saints qui sont comme les fondements de l’Eglise. Elle s’est consommée dans le Rédempteur de deux manières : premièrement lorsqu’il fut baptisé, sous la figure d’un animal fécond, de la colombe, pour montrer qu’il a le pouvoir de donner la grace par la rénovation spirituelle, et de là cette voix venue du Père : « Celui-ci est mon Fils bien-aimé, » mon Fils unique à la ressemblance duquel les autres sont régénérés; secondement dans la transfiguration, sous l’emblème d’une nuée lumineuse, pour figurer la fécondité de sa doctrine, d’où la parole qui se fit entendre : « Ecoutez-le. » La mission visible s’opéra semblablement dans les Apôtres à l’aide d’un double symbole : d’abord sous la figure d’un vent impétueux pour manifester le pouvoir de leur ministère dans la dispensation des sacrements, et c’est pour cela qu’il leur a été dit, Jean, XX, 23 : « Ceux à qui vous remettrez les péchés, ils leur seront remis; » ensuite sous la forme de langues de feu, pour signifier leur apostolat dans la doctrine, et c’est ce qui a fait écrire à l’historien sacré : « Ils commencèrent à parler diverses langues. » Aucune mission visible, par contre, ne s’est accomplie dans les Pères de l’ancien Testament : le Fils devoit être envoyé visiblement avant le Saint-Esprit; car le Saint-Esprit manifeste le Fils, comme le Fils manifeste le Père. Il est vrai que les personnes divines apparurent aux justes de l’ancienne Alliance, mais ces apparitions ne peuvent être appelées des missions visibles; car elles eurent pour but, non pas de scéler en quelque sorte l’habitation de la grace dans les ames, mais de révéler les mystères et les volontés de Dieu. C’est la doctrine qu’enseigne saint Augustin, De Trin., II, 17."
+    }
+   ],
+   "pages": {
+    "fr": [
+     312,
+     318
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 43 a. 8",
+   "titre": {
+    "la": "Utrum nulla Persona divina mittatur nisi ab ea a qua procedit aeternaliter",
+    "fr": "Les personnes divines peuvent-elles être envoyées par une autre que celle dont elles procèdent éternellement?"
+   },
+   "objections": [
+    {
+     "la": "Ad octavum sic proceditur. Videtur quod nulla persona divina mittatur nisi ab ea a qua procedit aeternaliter. Quia, sicut dicit Augustinus, IV de Trin., *pater a nullo mittitur, quia a nullo est*. Si ergo aliqua persona divina mittitur ab alia, oportet quod sit ab illa.",
+     "fr": "Il paroît que les personnes divines ne peuvent être envoyées par une autre que celle dont elles procèdent éternellement. Saint Augustin dit, De Trin., IV, 21 : « Le Père n’est pas envoyé parce qu’il ne procède pas d’un autre. » Donc les personnes divines ne peuvent être envoyées que par celles dont elles procèdent."
+    },
+    {
+     "la": "Praeterea, mittens habet auctoritatem respectu missi. Sed respectu divinae personae non potest haberi auctoritas nisi secundum originem. Ergo oportet quod divina persona quae mittitur, sit a persona mittente.",
+     "fr": "2° Celui qui envoie doit avoir autorité sur l’envoyé. Or l’origine seule produit l’autorité dans l’adorable Trinité : donc la personne envoyée doit procéder de celle qui l’envoie."
+    },
+    {
+     "la": "Praeterea, si persona divina potest mitti ab eo a quo non est, nihil prohibebit dicere quod spiritus sanctus detur ab homine, quamvis non sit ab eo. Quod est contra Augustinum, XV de Trin. Ergo divina persona non mittitur nisi ab ea a qua est.",
+     "fr": "3° Si une personne divine pouvoit être envoyée par une personne dont elle ne procède pas, rien n’empêcheroit de dire que l’Esprit est donné par l’homme. Or saint Augustin s’élève contre cette doctrine : donc les personnes suprêmes ne sont envoyées que par celle dont elles procèdent."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod filius mittitur a spiritu sancto, secundum illud Isaiae XLVIII, *et nunc misit me dominus Deus, et spiritus eius*. Filius autem non est a spiritu sancto. Ergo persona divina mittitur ab ea a qua non est.",
+    "fr": "Mais le Fils est envoyé par le Saint-Esprit; car il dit, Is., XLVIII, 16 : « Le Seigneur Dieu et son Esprit m’ont envoyé. » Donc les personnes divines ne sont pas toujours envoyées par celle dont elles procèdent éternellement."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod circa hoc inveniuntur aliqui diversimode locuti esse. Secundum quosdam enim, persona divina non mittitur nisi ab eo a quo est aeternaliter. Et secundum hoc, cum dicitur filius Dei missus a spiritu sancto, referendum est hoc ad humanam naturam, secundum quam missus est ad praedicandum a spiritu sancto. Augustinus autem dicit, II de Trin., quod filius mittitur et a se et a spiritu sancto; et spiritus sanctus etiam mittitur et a se et a filio, ut sic mitti in divinis non conveniat cuilibet personae, sed solum personae ab alio existenti; mittere autem conveniat cuilibet personae. Utrumque autem habet aliquo modo veritatem. Quia cum dicitur aliqua persona mitti, designatur et ipsa persona ab alio existens, et effectus visibilis aut invisibilis, secundum quem missio divinae personae attenditur. Si igitur mittens designetur ut principium personae quae mittitur, sic non quaelibet persona mittit, sed solum illa cui convenit esse principium illius personae. Et sic filius mittitur tantum a patre, spiritus sanctus autem a patre et filio. Si vero persona mittens intelligatur esse principium effectus secundum quem attenditur missio, sic tota Trinitas mittit personam missam. Non autem propter hoc homo dat spiritum sanctum, quia nec effectum gratiae potest causare.",
+    "fr": "Il faut dire ceci : les docteurs ne s’expriment pas tous de la même manière sur la question présente. Les uns disent que les personnes divines ne sont envoyées que par celle dont elles procèdent de toute éternité. Dans ce sentiment, quand nous lisons que le Fils a été envoyé par le Saint-Esprit, nous devons entendre qu’il l’a été comme homme, quant à la nature humaine pour annoncer la doctrine du salut. Saint Augustin dit, d’une autre part, que le Fils est envoyé soit par lui-même, soit par le Saint-Esprit, et que le Saint-Esprit l’est aussi par lui-même et par le Fils. Dans cette opinion, toutes les personnes divines peuvent envoyer, mais les personnes procédantes peuvent seules être envoyées.\n\nLes deux sentiments que nous venons d’exposer sont vrais, chacun sous un rapport. Quand on dit qu’une personne est envoyée, on entend qu’elle procède du sein de Dieu, ou qu’elle habite dans la créature pour y produire un effet visible ou invisible. Si l’on entend qu’elle procède du sein de Dieu, elle n’est envoyée que par la personne dont elle provient comme de son principe, et dans ce cas le Fils l’est par le Père et le Saint-Esprit par le Père et par le Fils; si l’on entend, au contraire, qu’elle habite dans la créature pour y produire un effet, alors c’est toute la Trinité qui l’envoie. — Mais il ne suit pas de là que l’homme donne le Saint-Esprit, car il ne peut produire l’effet de la grace."
+   },
+   "reponses": [
+    {
+     "la": "Et per hoc patet solutio ad obiecta.",
+     "fr": "Ces réflexions renferment la réponse aux objections."
+    }
+   ],
+   "pages": {
+    "fr": [
+     318,
+     320
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   295,
+   320
+  ]
+ },
+ "revision": 1
+}

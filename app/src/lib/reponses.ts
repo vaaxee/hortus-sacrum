@@ -7,6 +7,7 @@
 import { iso } from './calendrier.ts';
 import { CLE_TEMPS, ECARTES, estUnChoix, niveauDe, type Reponses } from './choix.ts';
 import { db } from './db.ts';
+import { avecRecollection, estDeLaRecollection } from './recollection.ts';
 import { departDesQuatre, seuilHabituel } from './seuil.ts';
 
 export const META_REPONSES = 'profil-reponses';
@@ -20,9 +21,10 @@ export interface Reponse {
 	v: string;
 	/** Instant de la réponse (ISO) : départage deux appareils, et borne les jours où elle vaut. */
 	le: string;
-	/** Cases et temps (choix.ts) : ce qui valait avant, du plus récent au plus ancien. Un jour passé garde ainsi sa liste. */
-	avant?: { v: string; le: string }[];
+	/** Cases, temps (choix.ts) et récollection : ce qui valait avant, du plus récent au plus ancien. Un jour passé garde ainsi les siens. */
+	avant?: Dite[];
 }
+type Dite = { v: string; le: string };
 
 export interface ProfilReponses {
 	/** Dernière écriture (synchronisation : le plus récent l'emporte). */
@@ -34,14 +36,17 @@ export interface ProfilReponses {
 	reponses: Record<string, Reponse>;
 }
 
-/** Les réponses qui valent un jour donné (AAAA-MM-JJ) : celles données ce jour-là ou avant. Rien si aucune ne vaut. */
+/**
+ * Les réponses qui valent un jour donné (AAAA-MM-JJ) : celles données ce jour-là ou avant, et la récollection qu'elles
+ * mettent à ce jour (recollection.ts). Rien si aucune ne vaut.
+ */
 export function reponsesDu(p: ProfilReponses | undefined | null, date: string): Record<string, string> | undefined {
 	const out: Record<string, string> = {};
 	for (const [k, r] of Object.entries(p?.reponses ?? {})) {
 		const v = r && [r, ...(r.avant ?? [])].find((x) => jourDe(x.le) <= date)?.v;
 		if (v) out[k] = v;
 	}
-	return Object.keys(out).length ? out : undefined;
+	return Object.keys(out).length ? avecRecollection(date, out) : undefined;
 }
 
 /**
@@ -65,7 +70,8 @@ function jourDe(le: string): string {
 	return Number.isNaN(d.getTime()) ? '' : iso(d);
 }
 
-type Dite = { v: string; le: string };
+/** Les réponses qui gardent ce qui valait avant elles : les autres ne valent que depuis leur date. */
+const gardeAvant = (cle: string) => estUnChoix(cle) || estDeLaRecollection(cle);
 const AVANT = 12;
 /** Une réponse et celles d'avant elle : une par jour (la dernière du jour), sans répétition, douze au plus. */
 function enFile(dites: Dite[]): Reponse {
@@ -91,7 +97,7 @@ export function fusionnerReponses(a: ProfilReponses | undefined, b: ProfilRepons
 	const reponses: Record<string, Reponse> = { ...a.reponses };
 	for (const [k, r] of Object.entries(b.reponses ?? {})) {
 		const ici = reponses[k];
-		if (ici && estUnChoix(k)) reponses[k] = enFile([ici, r, ...(ici.avant ?? []), ...(r.avant ?? [])]);
+		if (ici && gardeAvant(k)) reponses[k] = enFile([ici, r, ...(ici.avant ?? []), ...(r.avant ?? [])]);
 		else if (!ici || instant(r.le) > instant(ici.le)) reponses[k] = r;
 	}
 	const recent = instant(a.date) >= instant(b.date) ? a : b;
@@ -104,7 +110,7 @@ export async function lireReponses(): Promise<ProfilReponses | undefined> {
 	return (await db.meta.get(META_REPONSES))?.valeur as ProfilReponses | undefined;
 }
 
-/** Enregistre une réponse aussitôt ; `null` l'efface (« non renseigné »). Les écritures se suivent, sans s'écraser. */
+/** Enregistre une réponse aussitôt ; `null` l'efface (« non renseigné ») ; inchangée, elle garde sa date. Les écritures se suivent, sans s'écraser. */
 let file: Promise<unknown> = Promise.resolve();
 export const repondre = (cle: string, v: string | null, maintenant = new Date()): Promise<void> =>
 	repondreTout({ [cle]: v }, false, maintenant);
@@ -120,7 +126,7 @@ export function repondreTout(dites: Record<string, string | null>, redire = fals
 		if (!neuves.length) return;
 		const neuve = (k: string, x: Dite) => {
 			const avant = p?.reponses?.[k];
-			return avant && estUnChoix(k) ? enFile([x, avant, ...(avant.avant ?? [])]) : x;
+			return avant && gardeAvant(k) ? enFile([x, avant, ...(avant.avant ?? [])]) : x;
 		};
 		const reponses = { ...p?.reponses, ...Object.fromEntries(neuves.map(([k, v]) => [k, neuve(k, { v: v ?? '', le })])) };
 		await db.meta.put({ cle: META_REPONSES, valeur: { ...p, date: le, reponses } });
