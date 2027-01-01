@@ -252,8 +252,9 @@ est calculé (`engine/office/hugueny_pascal.py --ecrire`) : ne pas le corriger �
 coquilles : tout corriger. ») ; `fr` garde la forme imprimée ; tableau dans l'audit. Une coquille nouvelle se soumet avant d'être corrigée.
 
 **Propres, Carême du temps** (1er janvier 2027, branche `claude/hugueny-careme`) : `hugueny/careme-temps.json`, 630 pièces, des Cendres
-au samedi avant la Passion (fasc. V et VI ; plan, § 14). **Suite** : temps de la Passion, saints de février et mars (fasc. 3 des
-saints), puis le reste de l'année, une PR par temps liturgique.
+au samedi avant la Passion (fasc. V et VI ; plan, § 14). **Temps de la Passion** (même jour, branche `claude/hugueny-passion`) : `hugueny/passion-temps.json`,
+358 pièces, jusqu'au mercredi saint (fasc. VI ; plan, § 15). **Suite** : saints de février et mars (fasc. 3 des saints), Triduum et
+Pâques (fasc. VII), puis le reste de l'année, une PR par temps liturgique. Coquilles des deux lots en attente d'accord : audit.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
@@ -728,6 +729,8 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
 - **Second regard sur tout le parcours** (branche `claude/chaignon-second-regard`) : les 708 pages comparées en entier à l'image, 58 fautes corrigées (une
   pour douze pages) ; coquilles évidentes de l'imprimé corrigées, forme imprimée dans `note_interne`. De même pour l'année liturgique (30 déc., branche
   `claude/chaignon-annee-second-regard`) : 813 pages, 68 fautes de transcription et 36 coquilles du livre corrigées ; préambule ajouté (`L:141`).
+- **Hamon et Chaignon, passages de « Mon jardin »** (1er janv. 2027) : 19 fautes de transcription corrigées sur l'image ; 6 douteux et 16 formes
+  imprimées gardés et soumis (`docs/audits/FAUTES_HAMON_CHAIGNON_2027-01-01.md`).
 - Clés de jour : corrigées le 29 déc. (cinquante, d'après le titre imprimé ;
   essai sur 2026-2030 dans `meditations.test.ts`).
 
