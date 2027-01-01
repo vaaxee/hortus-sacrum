@@ -1,6 +1,8 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
 	import { db } from './db.ts';
+	import { antienneFinale } from './chant.ts';
+	import Partition from './Partition.svelte';
 	import Case from './design/Case.svelte';
 	import Illustration from './design/Illustration.svelte';
 	import { credit } from './illustrations.ts';
@@ -75,6 +77,7 @@
 	}
 	const enluminure = $derived(heure ? enluminures?.[heure.cle] : undefined);
 	const texte = $derived(heure ? (extraire(corps, heure.extrait) ?? '') : '');
+	const antienne = $derived(heure?.cle === 'complies' ? antienneFinale(texte) : undefined);
 	const morceaux = $derived(enluminure ? decouper(texte) : [{ texte }]);
 	const oeuvreDe = (p?: Partie) => (p && enluminure?.parties[p]) || null;
 	const creditees = $derived(morceaux.flatMap((m) => (oeuvreDe(m.partie) ? [{ partie: m.partie!, o: oeuvreDe(m.partie)! }] : [])));
@@ -119,6 +122,7 @@
 					{@html rendu(m.texte, heure.cle)}
 				{/each}
 			</div>
+			{#if antienne}{#key antienne}<Partition {antienne} />{/key}{/if}
 			{#if creditees.length}
 				<div class="colophon">
 					<p class="etiquette">Enluminures de cette heure</p>

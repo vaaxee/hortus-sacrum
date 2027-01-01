@@ -765,6 +765,29 @@ pascal passent avant. Le parcours de Chaignon attend pendant les mois consacrés
 continue d'une année à l'autre depuis l'Avent 2026 : les 106 passent en tête avant la fin d'août 2028. Le rang se compte sur le
 calendrier (`rangParcours`, `anneesDuParcours`), il n'est pas enregistré.
 
+## Chant grégorien (1er janv. 2027, branche `claude/chant-gregorien`)
+
+Choix de l'utilisateur : l'Introït du jour et les quatre antiennes à la Sainte Vierge, avec les signes de Solesmes, sans aucun son.
+- Un bouton « Partition », replié : sous l'Introït d'Aujourd'hui, sous les quatre antiennes des Prières, à la fin de Complies. Un
+  jour sans partition contrôlée n'a pas de bouton.
+- `engine/chant/construire.py` lit `gregobase.json` (saisies CC0), `releve.json` (livre, page, corrections vues sur l'image) et
+  `choix.json` (quel Introït, quelle pièce), et écrit `data/chant/chant.json`. L'app lit ce fichier par `app/src/lib/chant.ts` et le
+  dessine avec `exsurge-ts` (`app/src/lib/Partition.svelte`) ; les notes se chargent
+  quand l'Introït se déplie (ou à l'appui, pour une antienne), l'outil de dessin à l'appui ; tout est gardé pour le hors-ligne.
+- **Premier lot** : 105 Introïts et 4 antiennes, 850 jours sur 2 191 de 2025 à 2031, 288 dimanches sur 313 ; tous les dimanches du Temps y sont.
+  Les 25 autres sont des fêtes tombées un dimanche (Apôtres, Assomption, Toussaint, Maternité…).
+- **Second lot** (même branche) : 78 Introïts de plus (grandes fêtes, Apôtres, communs) ; 2 156 jours sur
+  2 179 ont leur partition. Douze pièces, lues dans un livre ou sur un
+  feuillet aux droits incertains, sont en notes seules. L'alléluia du temps pascal
+  absent d'une page est contrôlé sur la table de 1908, p. 120*. Ajouter une pièce : la comparer à l'image, remplir `releve.json` et
+  `choix.json`, relancer le script, puis `chant.test.ts`. Ce qui manque : `A_FOURNIR.md`.
+- **Messes remises** (`messe_du_jour`, `engine/hebdo/enrich.py`) : l'Introït suit la messe, non l'office, pour les dimanches après
+  l'Épiphanie repris en novembre (« Dicit Dóminus »), le dimanche dans l'octave de l'Épiphanie cédé à la Sainte Famille (« In excélso
+  throno », le lendemain, ou le 19 janvier) et les féries entre la Trinité et la Fête-Dieu (« Dómine, in tua misericórdia »).
+- Trois versets collés à leur référence (2 juin, français de quelques jours) se lisent de nouveau en entier.
+- Huit coquilles de Divinum Officium trouvées en comparant les paroles sont corrigées dans `COQUILLES_INTROIT`.
+Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`, `app/tests/e2e/partition.spec.ts`.
+
 ## Reste à faire
 
 1. **Guéranger** : **fait en partie** (13 nov.) : 202 lectures sur 423 reprises du texte propre de domgueranger.net (Avent → temps pascal) et d'abbe-pivert.com (jours et saints choisis jusqu'au temps après la Pentecôte), appariées à l'OCR par recoupement de suites de mots (`engine/recueils/relecture/gueranger/`). Ces transcriptions omettent les pièces latines. Restent en OCR surtout les t. 8, 9, 12-15 (temps après la Pentecôte, sanctoral de juin à novembre) : à corriger sur scans comme Berlioux, ou à reprendre d'une autre transcription.
