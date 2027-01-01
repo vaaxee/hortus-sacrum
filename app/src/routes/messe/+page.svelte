@@ -12,6 +12,7 @@
 	import { chargerLectures, dimancheDe, estSamedi, lecturesDe, rappelDuSamedi, reglerRappelDuSamedi } from '#lib/messe.ts';
 	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
 	import SansCalendrier from '#lib/SansCalendrier.svelte';
+	import TitreLie from '#lib/design/TitreLie.svelte';
 
 	/**
 	 * La messe du dimanche, à lire la veille : l'Introït, l'épître et l'évangile. Facultative : on y vient par Lecture, ou par
@@ -80,7 +81,7 @@
 			<a class="retour interface" href="/lecture{laDate.suffixe}"><Icone nom="retour" taille={16} /> Lecture</a>
 			<div class="tete-page">
 				<p class="etiquette">{demain ? 'La messe de demain' : 'La messe du dimanche'}</p>
-				<h1>{jour.office}</h1>
+				<h1><TitreLie texte={jour.office} /></h1>
 				<p class="petit">{dateLongue} · {rangLisible(jour)} · {jour.couleur}</p>
 				<Ornement nom="fleuron" />
 			</div>
@@ -113,7 +114,7 @@
 				</section>
 			{/each}
 			{#if charge && !lectures.length}<p class="petit centre">L’épître et l’évangile ne sont pas encore sur cet appareil.</p>{/if}
-			<div class="cul"><Ornement nom="cherubin" taille={30} /></div>
+			<div class="cul"><Ornement nom="pampre" /></div>
 			<p class="source petit">
 				Introït et choix des lectures : Missel romain d’avant 1955, d’après Divinum Officium.{#if source}&#32;Texte suivi de la Bible : {source
 						.fr.ouvrage}, {source.fr.edition} ; latin : {source.la.ouvrage}. Au missel, les premiers mots diffèrent parfois.{/if}

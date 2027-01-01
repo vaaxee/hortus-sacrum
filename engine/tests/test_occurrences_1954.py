@@ -34,7 +34,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "engine"))
 
-from hebdo import build, liturgy  # noqa: E402
+from hebdo import build, do, liturgy  # noqa: E402
 
 IC2 = "2e jour dans l’octave de l’Immaculée Conception"
 NOEL6 = "6e jour dans l’octave de Noël"
@@ -211,8 +211,27 @@ class Occurrences(unittest.TestCase):
             else:
                 vus.add(j["fichier_divinum_officium"])
                 self.assertEqual(j["introit_incipit"], "Si díligis me", d)
-                self.assertIn("Si tu m’aimes, Simon-Pierre", j["introit"]["fr"][1], d)
+                self.assertRegex(j["introit"]["fr"][1], "Si tu m’aimes, Simon[- ]Pierre", d)
         self.assertEqual(len(vus), 21)
+
+    def test_introit_francais_du_latin(self):
+        """Le français est celui de l'Introït latin, jamais celui d'une autre messe (docs/audits/INTROITS_DEUX_LANGUES_2027-01-01.md)."""
+        for date, fr in (("2026-03-07", "Au milieu de l’assemblée"), ("2026-07-21", "Je parlerai de vos prescriptions"),
+                         ("2026-10-27", "Que les gémissements des captifs"), ("2025-12-13", "Vous avez aimé la justice"),
+                         ("2026-05-22", "Écoutez, Seigneur, ma voix"), ("2026-05-23", "Quand j'aurai fait éclater ma sainteté"),
+                         ("2029-01-08", "Sur un trône élevé"), ("2030-12-29", "Tandis qu'un profond silence")):
+            self.assertIn(fr, self.jours[date]["introit"]["fr"][1], date)
+
+    def test_docteurs_de_1954(self):
+        """Tout office dont le titre latin de 1954 porte « Ecclésiæ Doctóris » est nommé Docteur en français."""
+        vus = set()
+        for d, j in self.jours.items():
+            f = j["fichier_divinum_officium"] or ""
+            if f.startswith("Sancti/") and "Doctoris" in (do.title(f)[1] or ""):
+                vus.add(f)
+                self.assertIn("Docteur", j["office"], d)
+        self.assertGreater(len(vus), 25)
+        self.assertIn("Sancti/06-13", vus)
 
     def test_introit_du_11_janvier(self):
         """Dans l'octave de l'Épiphanie, la messe de la fête ; S. Hygin, pape, n'a qu'une mémoire."""

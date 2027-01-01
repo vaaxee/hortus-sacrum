@@ -369,13 +369,16 @@ test('grecque : au premier chapitre, où une flèche manque, la référence rest
 
 test('grecque : le linteau est à la même hauteur dans toutes les pages d’un même type', async ({ page }) => {
 	await page.setViewportSize({ width: 390, height: 844 });
-	// la page entre en glissant de quelques pixels : on mesure sans ce mouvement
+	// la page entre en glissant de quelques pixels ; « moins d'animations » ôte ce mouvement dès la première image
 	await page.emulateMedia({ reducedMotion: 'reduce' });
 	await ouvrir(page, 'grecque');
 	const haut = async (chemin: string) => {
 		await page.goto(chemin);
 		const tete = page.locator('.tete-page, .portique').first();
 		await expect(tete).toBeVisible({ timeout: 60_000 });
+		expect(await page.locator('main.entree').evaluateAll((l) => l.map((e) => getComputedStyle(e).animationName).join()), chemin).toMatch(
+			/^(none)?$/
+		);
 		return tete.evaluate((e) => e.getBoundingClientRect().top + scrollY + parseFloat(getComputedStyle(e, '::before').top));
 	};
 	// sans lien de retour ; puis avec

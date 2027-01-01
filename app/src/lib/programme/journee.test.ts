@@ -268,7 +268,7 @@ describe('journee()', () => {
 		expect(textesDe(jr, 'prog:devotion-samedi')).toContain('beringer:coeur-afflige-de-marie');
 		expect(textesDe(jr, 'prog:devotion-samedi').filter((t) => t?.includes('litanies'))).toHaveLength(0);
 		expect(textesDe(jr, 'prog:chapelet').filter((t) => t?.includes('litanies'))).toEqual([
-			'jardin:litanies-de-notre-dame-des-sept-douleurs'
+			'lefebvre1870:litanies-notre-dame-des-sept-douleurs'
 		]);
 	});
 
@@ -1089,18 +1089,22 @@ describe('lot A des archiconfréries intégré (décisions du 26 nov.)', () => {
 		'lefebvre1870:autre-testament-spirituel',
 		'lefebvre1870:priere-sainte-gertrude-ave-candidum'
 	];
-	it('vendredi : les litanies de la Passion et des Sept-Douleurs (Lefebvre) entrent dans la roue, une par semaine', () => {
-		const vendredis = ['2026-12-04', '2026-12-11', '2026-12-18', '2027-01-08', '2027-01-15', '2027-01-22', '2027-01-29', '2027-02-05'];
-		const vues = new Set(vendredis.flatMap((d) => t(d, 'prog:chapelet')).filter((x) => x?.includes('litanies')));
-		expect(vues).toEqual(
-			new Set([
-				'beringer:litanies-sacre-coeur',
-				'jardin:litanies-de-notre-dame-des-sept-douleurs',
-				'lefebvre1870:litanies-de-la-passion',
-				'lefebvre1870:litanies-notre-dame-des-sept-douleurs'
-			])
-		);
-		for (const d of vendredis) expect(t(d, 'prog:chapelet').filter((x) => x?.includes('litanies'))).toHaveLength(1);
+	it('litanies du vendredi et du samedi : deux par jour, une semaine sur deux, hors des fêtes et du temps pascal (31 déc.)', () => {
+		const litanie = (d: string) => t(d, 'prog:chapelet').filter((x) => x?.includes('litanies'));
+		const [SACRE_COEUR, PASSION] = ['beringer:litanies-sacre-coeur', 'lefebvre1870:litanies-de-la-passion'];
+		const [JARDIN, LEFEBVRE] = ['jardin:litanies-de-notre-dame-des-sept-douleurs', 'lefebvre1870:litanies-notre-dame-des-sept-douleurs'];
+		for (const [vendredi, samedi, v, s] of [
+			['2027-01-15', '2027-01-16', SACRE_COEUR, JARDIN],
+			['2027-01-22', '2027-01-23', PASSION, LEFEBVRE],
+			['2027-01-29', '2027-01-30', SACRE_COEUR, JARDIN],
+			['2027-02-05', '2027-02-06', PASSION, LEFEBVRE]
+		]) {
+			expect(litanie(vendredi), vendredi).toEqual([v]);
+			expect(litanie(samedi), samedi).toEqual([s]);
+		}
+		// au temps pascal, la règle du temps l'emporte sur l'alternance
+		for (const d of ['2027-04-09', '2027-04-16', '2027-04-23']) expect(litanie(d), d).toEqual([SACRE_COEUR]);
+		for (const d of ['2027-04-10', '2027-04-17']) expect([JARDIN, LEFEBVRE], d).not.toContain(litanie(d)[0]);
 	});
 	it('premier vendredi : un texte de préparation à la mort, qui change chaque mois', () => {
 		const premiers = ['2026-12-04', '2027-02-05', '2027-03-05', '2027-05-07', '2027-06-04', '2027-07-02', '2027-08-06', '2027-09-03'];

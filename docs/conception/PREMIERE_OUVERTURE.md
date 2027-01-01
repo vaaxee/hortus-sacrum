@@ -429,7 +429,7 @@ Dans le questionnaire :
 4. **Jour du baptême.** a) L'exercice de 1785, écrit pour ce jour, à la place de la prière actuelle : 7 à 9 minutes, langue sévère (danses, romans, jeux) (**conseillé**, après relecture sur l'image). b) Garder la prière actuelle.
 5. **Jardin de l'année.** Une feuille dès qu'une prière est cochée dans la journée (**conseillé**), ou seulement si toute la liste est faite.
 
-La migration du serveur est appliquée (27 déc. 2026). Restent à faire côté serveur : les modèles de courriel et le SMTP (`supabase/README.md`).
+La migration du serveur est appliquée (27 déc. 2026). L'envoi de courriels est abandonné (décision de l'utilisateur, 1er janv. 2027 ; `supabase/README.md`).
 
 Choix pris sans les demander, réversibles : qui passe la question du cordon le garde ; compte conseillé mais facultatif ; préparation de Montfort inchangée (33 jours) ; Vendredi saint seul à décor nu.
 
