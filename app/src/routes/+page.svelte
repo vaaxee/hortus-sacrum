@@ -25,7 +25,7 @@
 	import { depliees } from '#lib/langues.ts';
 	import { rendre } from '#lib/markup.ts';
 	import { eloges, rendreEloge } from '#lib/martyrologe.ts';
-	import { creer, enregistrer } from '#lib/db.ts';
+	import NoteLibre from '#lib/NoteLibre.svelte';
 	import { occurrenceDu } from '#lib/pratiques.ts';
 	import type { Coche, Fait, FetePerso, NoteJour, Rang } from '#lib/types.ts';
 	import Icone from '#lib/design/Icone.svelte';
@@ -290,7 +290,7 @@
 	const fetesDuJour = $derived(fetes.v.filter((f) => !f.supprimeLe));
 	const elogesDuJour = $derived(eloges(jour?.martyrologe ?? []));
 
-	// note du jour
+	// note du jour : dépliée quand elle est écrite
 	const note = vivantSelon(
 		() => {
 			const k = `note:${date}`;
@@ -298,13 +298,6 @@
 		},
 		undefined as NoteJour | undefined
 	);
-	async function noter(corps: string) {
-		const jour = date;
-		occupe = false;
-		const existante = await db.notes.get(`note:${jour}`);
-		if (existante) await enregistrer('notes', { ...existante, corps });
-		else if (corps.trim()) await creer<NoteJour>('notes', { id: `note:${jour}`, origine: 'personnel', date: jour, corps });
-	}
 	const decaler = (n: number) => {
 		const x = new Date(d);
 		x.setDate(x.getDate() + n);
@@ -771,14 +764,16 @@
 
 			<details class="note-jour" open={!!note.v?.corps}>
 				<summary class="pc">Note du jour</summary>
-				<textarea
-					rows="3"
-					aria-label="Note du jour"
-					value={note.v?.corps ?? ''}
-					onfocus={garderLeJour}
-					onblur={(ev) => noter(ev.currentTarget.value)}
-					placeholder="Une intention, une résolution, une grâce reçue"
-				></textarea>
+				{#key date}
+					<NoteLibre
+						id="note:{date}"
+						{date}
+						nom="Note du jour"
+						placeholder="Une intention, une résolution, une grâce reçue"
+						debut={garderLeJour}
+						fin={() => (occupe = false)}
+					/>
+				{/key}
 			</details>
 
 			<details class="martyrologe">
@@ -1074,7 +1069,7 @@
 		padding: 12px 0;
 		color: var(--hs-encre-douce);
 	}
-	.note-jour textarea {
+	.note-jour :global(textarea) {
 		margin-bottom: var(--hs-e4);
 	}
 	.acces-examen {
