@@ -432,6 +432,12 @@
 		background: radial-gradient(ellipse at 50% 38%, color-mix(in srgb, var(--hs-or) 14%, var(--hs-fond)), var(--hs-fond) 68%);
 		font-size: var(--hs-t1);
 	}
+	/* `hidden` laisse encore défiler par programme : un bouton touché pendant qu'un volet tourne faisait remonter la carte */
+	@supports (overflow: clip) {
+		.carte-communion {
+			overflow: clip;
+		}
+	}
 	.carte-communion[open] {
 		animation: paraitre 500ms var(--hs-courbe);
 	}
