@@ -249,8 +249,9 @@ est calculé (`engine/office/hugueny_pascal.py --ecrire`) : ne pas le corriger �
 coquilles : tout corriger. ») ; `fr` garde la forme imprimée ; tableau dans l'audit. Une coquille nouvelle se soumet avant d'être corrigée.
 
 **Propres, Carême du temps** (1er janvier 2027, branche `claude/hugueny-careme`) : `hugueny/careme-temps.json`, 630 pièces, des Cendres
-au samedi avant la Passion (fasc. V et VI ; plan, § 14). **Suite** : temps de la Passion, saints de février et mars (fasc. 3 des
-saints), puis le reste de l'année, une PR par temps liturgique.
+au samedi avant la Passion (fasc. V et VI ; plan, § 14). **Temps de la Passion** (même jour, branche `claude/hugueny-passion`) : `hugueny/passion-temps.json`,
+358 pièces, jusqu'au mercredi saint (fasc. VI ; plan, § 15). **Suite** : saints de février et mars (fasc. 3 des saints), Triduum et
+Pâques (fasc. VII), puis le reste de l'année, une PR par temps liturgique. Coquilles des deux lots en attente d'accord : audit.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
