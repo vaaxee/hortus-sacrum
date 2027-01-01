@@ -58,6 +58,8 @@ export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 	'hs-habits': 'oui',
 	/** Le samedi, une ligne d'Aujourd'hui vers la messe du lendemain (messe.ts) : éteinte d'office. */
 	'messe-samedi': 'non',
+	/** Sommaire de Hamon la veille au soir, bouquet spirituel à l'Angélus (oraison.ts) : éteints d'office. */
+	'oraison-preparee': 'non',
 	'accueil-image': 'jour',
 	'somme-latin': '0',
 	'breviaire-francais': '1',
