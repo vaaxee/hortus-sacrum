@@ -5,11 +5,10 @@
 	 * deux se réunissent à l'enregistrement (notes-libres.ts).
 	 */
 	import { onDestroy, untrack } from 'svelte';
-	import { creer, db, enregistrer } from './db.ts';
+	import { garderNote } from './brouillons.ts';
+	import { db } from './db.ts';
 	import { vivant } from './live.ts';
-	import { fondre } from './notes-libres.ts';
 	import { estPleine } from './place.ts';
-	import type { NoteJour } from './types.ts';
 
 	interface Props {
 		/** Clé de la note ; le composant se refait quand elle change ({#key}). */
@@ -46,13 +45,7 @@
 		base = ici;
 		suite = suite.then(async () => {
 			try {
-				await db.transaction('rw', db.notes, db.versions, async () => {
-					const existante = await db.notes.get(cle);
-					const la = existante?.corps ?? '';
-					const corps = la === depuis ? ici : fondre(la, ici, depuis);
-					if (existante) await enregistrer('notes', { ...existante, corps });
-					else if (corps.trim()) await creer<NoteJour>('notes', { id: cle, origine: 'personnel', date: jour, corps });
-				});
+				await garderNote(cle, { jour, depuis, ici });
 				erreur = '';
 				// rien d'autre n'a été tapé entre-temps
 				if (quitte && !actif && texte === ici) {

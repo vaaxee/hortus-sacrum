@@ -23,6 +23,7 @@
 	import { initialiserCompte } from '#lib/sync.ts';
 	import AvisRappels from '#lib/AvisRappels.svelte';
 	import { suivreRappels } from '#lib/rappels.ts';
+	import { reprendreBrouillons } from '#lib/brouillons.ts';
 	import { memoirePleine, surveillerLaPlace } from '#lib/place.ts';
 	import { leverLAttente } from '#lib/attente.ts';
 	import { installerHorsLigne } from '#lib/hors-ligne.ts';
@@ -74,6 +75,7 @@
 	onNavigate(deployer);
 	onMount(() => jourCourant.suivre());
 	onMount(surveillerLaPlace);
+	onMount(() => void reprendreBrouillons().catch((e) => console.error('brouillons', e)));
 	onMount(() => suivreLesBoutons(tick));
 	// habit des grandes fêtes : celui du jour montré, d'après la table livrée ; « ?habit= » en montre un autre (lib/habits.ts)
 	$effect(() => {

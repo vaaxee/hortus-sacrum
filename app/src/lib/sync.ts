@@ -24,6 +24,7 @@ import { direction, eglise, lireDirection, reglerBascule, revoirTheme, theme, ty
 import { iso } from './calendrier.ts';
 import { SUPABASE_CLE, SUPABASE_URL } from './config.ts';
 import { contenu, db, mettreALaCorbeille, pareil, textesDe, versions } from './db.ts';
+import { reprendreBrouillons } from './brouillons.ts';
 import { habitsActifs } from './habits.ts';
 import { reunirCombats } from './examen/carnet.ts';
 import { fondre, noteLibre } from './notes-libres.ts';
@@ -492,6 +493,7 @@ async function changerDeCompte(uid: string) {
 	const ancien = await proprietaire(uid);
 	// ce qui n'est pas encore en file y entre, pour être mis de côté avec le reste ; ensuite, l'absence d'un objet dans la base neuve
 	// ne doit pas passer pour un effacement
+	await reprendreBrouillons();
 	await Promise.all(enVol);
 	await rattraper();
 	generation++;

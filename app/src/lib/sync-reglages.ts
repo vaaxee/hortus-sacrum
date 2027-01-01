@@ -68,7 +68,14 @@ export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 	seuil: null
 };
 /** Clés de `localStorage` sans intérêt au-delà de l'appareil. */
-export const LOCAL_APPAREIL = ['jour-leve', 'jaculatoire-derniere', 'invite-reponses', 'langues-depliees', 'sync-a-noter'] as const;
+export const LOCAL_APPAREIL = [
+	'jour-leve',
+	'jaculatoire-derniere',
+	'invite-reponses',
+	'langues-depliees',
+	'sync-a-noter',
+	'note-attente:'
+] as const;
 
 /** Valeur actuelle d'un réglage local, ou ce que vaut son absence. */
 export function lireLocal(cle: string, aujourdhui: string): string | null {

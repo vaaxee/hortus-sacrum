@@ -156,6 +156,19 @@ test('mémoire pleine : l’app le dit, garde ce qui l’était déjà, et la no
 	await expect(avis).toHaveCount(0);
 });
 
+test('page rechargée à l’instant où l’on quitte la note : elle est gardée', async ({ context }) => {
+	const page = await app(context);
+	// appareil lent : la base n'a pas le temps d'écrire avant que la page s'en aille
+	const lenteur = await context.newCDPSession(page);
+	await noter(page, 'Tapée au dernier moment');
+	await lenteur.send('Emulation.setCPUThrottlingRate', { rate: 12 });
+	await champ(page).blur();
+	await page.reload({ waitUntil: 'commit' });
+	await lenteur.send('Emulation.setCPUThrottlingRate', { rate: 1 });
+	await prete(page);
+	await expect(champ(page)).toHaveValue('Tapée au dernier moment', { timeout: 30_000 });
+});
+
 test('sans compte : un seul avis, après une semaine, fermé pour de bon', async ({ context }) => {
 	const page = await app(context);
 	const avis = page.getByRole('note').filter({ hasText: 'ne sont que sur cet appareil' });

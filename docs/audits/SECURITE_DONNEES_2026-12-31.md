@@ -11,6 +11,7 @@ serveur ; rien n'a été lu ni écrit sur le vrai serveur, aucun compte n'y a é
 | Même prière modifiée sur deux appareils | l'autre version disparaissait | la plus récente s'affiche, l'autre est dans l'historique |
 | Un autre appareil écrit pendant l'envoi | l'écriture refusée était crue envoyée | elle reste en attente, on relit et on renvoie |
 | App fermée juste après une écriture | le compte ne la recevait pas | reprise à l'ouverture suivante |
+| Page rechargée à l'instant où l'on quitte une note | la note pouvait se perdre (1 essai sur 4) | reprise à l'ouverture (`brouillons.ts`) |
 | Vieux fichier de sauvegarde, « Tout remplacer » | examens et réglages absents du fichier vidés | conservés |
 | Vieux fichier, « Tout remplacer », avec un compte | les textes livrés depuis étaient ôtés de tous les appareils | ils restent |
 | Horloge d'un appareil en avance | des réglages changés sur l'autre pouvaient ne jamais partir | accordés avec la version du compte, puis renvoyés |

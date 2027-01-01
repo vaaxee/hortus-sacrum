@@ -1145,6 +1145,35 @@ describe('rien ne se perd', () => {
 		await b.fini();
 		expect(await corps(b)).toBe('De Marthe.');
 	});
+	it('page rechargée avant que la base ait la note : elle revient, une seule fois, et pas dans un autre compte', async () => {
+		const a = await (await neuf()).connecter(U);
+		const { garderNote } = await import('./brouillons.ts');
+		await a.note('2027-01-10', 'Avant.');
+		const b = { jour: '2027-01-10', depuis: 'Avant.', ici: 'Avant.\nTapé au dernier moment.' };
+		const coupe = vi.spyOn(a.db, 'transaction').mockRejectedValue(new Error('page partie'));
+		await expect(garderNote(JOUR, b)).rejects.toThrow('page partie');
+		coupe.mockRestore();
+		expect(await corps(a)).toBe('Avant.');
+		await a.ouvrir();
+		const ici = await import('./brouillons.ts');
+		await ici.reprendreBrouillons();
+		await ici.reprendreBrouillons();
+		expect(await corps(a)).toBe(b.ici);
+		expect([...a.stockage.m.keys()].filter((k) => k.startsWith('note-attente'))).toEqual([]);
+		// restée en attente au changement de compte : elle part avec l'ancien
+		a.stockage.setItem(`note-attente:${JOUR}`, JSON.stringify({ ...b, depuis: b.ici, ici: 'De Marthe.' }));
+		await a.sync.deconnecter();
+		await a.connecter('marie');
+		await a.sync.choisir('ouvrir');
+		await a.fini();
+		expect(await corps(a)).toBeUndefined();
+		expect(serveur.de('marie')).toEqual([]);
+		await a.sync.deconnecter();
+		await a.connecter(U);
+		await a.sync.choisir('ouvrir');
+		await a.fini();
+		expect(await corps(a)).toBe('De Marthe.');
+	});
 	it('horloge en avance ailleurs : une coche remise après avoir été ôtée là-bas reste', async () => {
 		const [a, b] = await deux();
 		await b.poser().cocher('x');
