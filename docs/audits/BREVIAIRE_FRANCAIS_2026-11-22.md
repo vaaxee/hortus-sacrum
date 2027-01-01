@@ -442,11 +442,15 @@ corriger. », rapporté par la session principale). Forme juste dans `a_l_ecran`
 l'image, comparée mot à mot à deux lectures de machine ; écarts tranchés sur l'image. Contre-lecture à part de **toutes** les
 pages où un texte est pris : aucun écart. Puis chaque
 français revu en entier, ou au début et à la fin pour les longues leçons, face à son latin. Le livre glisse « ne discernant pas le corps du
-Seigneur » un verset trop tôt (p. 40, I Cor. 11, 27) et le redit à sa place : gardé, dit dans la `lecture`.
+Seigneur » un verset trop tôt (p. 40, I Cor. 11, 27) et le redit à sa place : gardé, dit dans la `lecture`. De même, revus sur
+l'image après relecture face au latin et gardés tels quels : p. 19, « nos iniquités » pour *dolóres nostros* ; p. 89, *et éfficax* non rendu ; p. 157,
+« d'après Jean, ils auraient reçu l'ordre de rester dans la ville », où le livre saute *Spíritum Sanctum accéperint* et donne à Jean ce que
+le latin dit de Luc.
 
-**Coquilles du Triduum et de Pâques : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+**Coquilles du Triduum et de Pâques : corrigé, accord du 1er janvier 2027** (« 14 coquilles de Pâques : tout corriger. », rapporté par la
+session principale). Forme juste dans `a_l_ecran`, `fr` inchangé.
 
-| N° | Imprimé | Proposé | Fasc., page | Raison |
+| N° | Imprimé | Montré | Fasc., page | Raison |
 |---|---|---|---|---|
 | 1 | il a alourdi ma chaine | chaîne | VII, 68 | usage |
 | 2 | s'ils ne les avait pas fortifiés | s'il ne les avait | VII, 77 | sujet « le Seigneur » |
@@ -459,6 +463,6 @@ Seigneur » un verset trop tôt (p. 40, I Cor. 11, 27) et le redit à sa place :
 | 9 | Moise, en effet | Moïse | VII, 119 | petites capitales sans tréma |
 | 10 | lorsqu'il s'agit d'un testament ; il est nécessaire | testament, il | VII, 119 | ponctuation |
 | 11 | Un Ange du Seigneur, descendit du ciel | du Seigneur descendit | VII, 133 | ponctuation ; deux pièces |
-| 12 | vos concitoyens ? (guillemet ouvert à « Qu'ils s'effraient », jamais fermé) | vos concitoyens ? » | VII, 136 | fin des paroles de l'Ange ; l'endroit est à confirmer |
+| 12 | vos concitoyens ? (guillemet ouvert à « Qu'ils s'effraient », jamais fermé) | vos concitoyens ? » | VII, 136 | fin des paroles de l'Ange |
 | 13 | jusqu'à ce qu'ils aient revêtus de la force d'en haut | soient revêtus | VII, 157 | latin *induántur* |
 | 14 | les fêtes pascales nous méritions | pascales, nous | VII, 175 | ponctuation |
