@@ -1,6 +1,7 @@
 /** Récollection du mois (décisions du 31 déc. 2026) : le jour choisi, l'exercice du mois, les textes. Dates inventées. */
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { ECARTES, type Niveau } from './choix.ts';
 import { corps, CALENDRIER, PLAN, PROGRAMME } from './programme/donnees-de-test.ts';
 import { journee } from './programme/journee.ts';
 import { dateDuMois, EXERCICES, exerciceDuMois, jourChoisi, prochaine, recollectionDu } from './recollection.ts';
@@ -132,5 +133,17 @@ describe('les textes', () => {
 	it('sans jour choisi, rien n’est proposé de l’année', () => {
 		for (const jour of CALENDRIER.filter((_, i) => i % 7 === 0))
 			expect(journee(PROGRAMME, { jour, pratiques: PLAN, corps }).proposees.some((l) => l.dans === 'aujourdhui')).toBe(false);
+	});
+
+	it('les cases de « Choisir mes prières » ne l’écartent pas, quel que soit le temps choisi', () => {
+		for (const n of Object.keys(ECARTES) as Niveau[])
+			for (const jour of CALENDRIER) {
+				const reponses = { ...ECARTES[n], recollection: 'seul', 'recollection-exercice': 'vertus' };
+				const jr = journee(PROGRAMME, { jour, pratiques: PLAN, corps, reponses });
+				const ici = jr.proposees.filter((l) => l.dans === 'aujourdhui');
+				expect(ici.length, `${n} ${jour.date}`).toBe(1);
+				const litanies = ici[0].sections.some((s) => s.extrait?.de === '## Litanies de la bonne mort.');
+				expect(litanies, `${n} ${jour.date}`).toBe(!jr.textes.has('beringer:pour-une-bonne-mort'));
+			}
 	});
 });

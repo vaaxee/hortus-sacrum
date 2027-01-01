@@ -5,10 +5,11 @@
 	import { afterNavigate, goto, pushState } from '$app/navigation';
 	import { page } from '$app/state';
 	import { introitVersCorps, iso, rangLisible, solennite, teinte } from '#lib/calendrier.ts';
+	import { planEcarte } from '#lib/choix.ts';
 	import { db } from '#lib/db.ts';
 	import { appNeuve } from '#lib/sync.ts';
-	import { seuilDu, seuilHabituel } from '#lib/seuil.ts';
-	import { aReprendre, jamaisVu, TOTAL as TOTAL_DES_QUESTIONS } from '#lib/ouverture/etat.ts';
+	import { seuilDu, seuilHabituel, seuilSansChoixDuJour } from '#lib/seuil.ts';
+	import { aReprendre, jamaisVu } from '#lib/ouverture/etat.ts';
 	import { lireReponses, type ProfilReponses } from '#lib/reponses.ts';
 	import { leverLAttente } from '#lib/attente.ts';
 	import SansCalendrier from '#lib/SansCalendrier.svelte';
@@ -129,7 +130,8 @@
 
 	// jour chargé : seules les pratiques du rang choisi et au-dessus (réglage gardé pour ce jour, sur cet appareil)
 	// le choix du jour, sinon le choix habituel (« Vos réponses »), sinon tout
-	let seuil = $derived<Rang>(seuilDu(date));
+	// relu quand les réponses changent : un temps choisi sur un autre appareil arrive avec elles
+	let seuil = $derived<Rang>((void vie.reponses, seuilDu(date)));
 	// retour d'une pratique marquée « faite » (/?#ligne-<id>) : la liste se calcule après coup, on y va une fois rendue
 	// (de même au retour d'une prière quittée sans la cocher : on retrouve sa ligne)
 	let ancreFaite = '';
@@ -270,7 +272,7 @@
 	// promesses attachées aux pratiques du jour
 	const promesses = $derived(
 		vie.pratiques
-			.filter((p) => p.active && !p.supprimeLe && p.promesses?.trim())
+			.filter((p) => p.active && !p.supprimeLe && p.promesses?.trim() && !planEcarte(p.id, vie.reponses))
 			.map((p) => ({ p, o: occurrenceDu(p, date) }))
 			.filter((x) => x.o)
 	);
@@ -385,7 +387,7 @@
 		if (inviteFermee || !accueilPret) return undefined;
 		if (aReprendre(p))
 			return {
-				texte: p?.etape ? `Reprendre mes questions (${p.etape} sur ${TOTAL_DES_QUESTIONS})` : 'Répondre aux questions',
+				texte: 'Choisir mes prières',
 				ouvrir: async () => {
 					await chargerLeParcours();
 					parcours = { depart: 'reprise', profil: p };
@@ -446,12 +448,9 @@
 		{date}
 		depart={parcours.depart}
 		profilAuDepart={parcours.profil}
-		{jr}
-		sans={vie.sansReponses}
-		pratiques={vie.pratiques}
-		corps={vie.corps}
-		programme={vie.programme}
+		{vie}
 		oeuvres={illustrationsLivrees?.oeuvres ?? []}
+		paraitre={() => (seuil = seuilDu(date))}
 		entrer={() => (fermerLeParcours(), entrer())}
 		plusTard={fermerLeParcours}
 	/>
@@ -750,13 +749,18 @@
 				{/each}
 				{#if laissees > 0}
 					<div class="laissees">
-						<p>
-							{laissees}
-							{laissees > 1 ? 'dévotions laissées' : 'dévotion laissée'} de côté aujourd’hui
-						</p>
+						{#if seuil === seuilSansChoixDuJour()}
+							<!-- le choix de chaque jour : rien n'est compté comme laissé, le reste se propose -->
+							<p>D’autres prières se proposent aussi.</p>
+						{:else}
+							<p>
+								{laissees}
+								{laissees > 1 ? 'dévotions laissées' : 'dévotion laissée'} de côté aujourd’hui
+							</p>
+						{/if}
 						<button class="discret" onclick={() => regler('supererogatoria')}>Tout afficher</button>
 						<p>
-							<a href="/profil/moi/reponses?temps">Mon temps de chaque jour</a> ·
+							<a href="/profil/prieres/choisir">Choisir mes prières</a> ·
 							<a href="/programme#rangs">Choisir ce qui est optionnel</a>
 						</p>
 					</div>

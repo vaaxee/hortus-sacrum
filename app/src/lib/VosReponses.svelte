@@ -1,60 +1,31 @@
 <script lang="ts">
 	/**
-	 * « Vos réponses » (docs/conception/PREMIERE_OUVERTURE.md, lot 2) : ce que l'utilisateur porte et le temps qu'il veut
-	 * donner chaque jour. Rien n'est renseigné d'avance ; sans réponse, la journée reste celle de tous. Chaque réponse
+	 * « Vos réponses » (docs/conception/PREMIERE_OUVERTURE.md, lot 2) : ce que l'utilisateur porte. Le temps et
+	 * les prières : ChoisirMesPrieres.svelte. Rien n'est renseigné d'avance ; sans réponse, la journée reste celle de tous. Chaque réponse
 	 * s'enregistre aussitôt (reponses.ts) et entre dans la journée par `Quand.reponses`. Les explications viennent du plan,
 	 * avec leur source ; rien n'y est dit obligatoire que le livre ne dise.
 	 */
+	import { estUnChoix } from './choix.ts';
 	import { dateDuProfil } from './dates-profil.ts';
-	import { db } from './db.ts';
 	import { vivant } from './live.ts';
-	import { chargerProgramme } from './programme/charger.ts';
-	import type { Programme, ReglageProgramme } from './programme/types.ts';
 	import { estDeLaRecollection } from './recollection.ts';
 	import { lireReponses, repondre, type ProfilReponses } from './reponses.ts';
-	import { commenceParLEssentiel, seuilHabituel } from './seuil.ts';
-	import {
-		CHOISIES,
-		choisirReponse as choisir,
-		choisirTemps as poserTemps,
-		garderAvecLEssentiel,
-		seuilDuTemps,
-		suiteDesReponses,
-		type Temps
-	} from './vos-reponses.ts';
+	import { choisirReponse as choisir, suiteDesReponses } from './vos-reponses.ts';
 
 	const profil = vivant(lireReponses, undefined as ProfilReponses | undefined);
 	const valeur = (cle: string) => $profil?.reponses?.[cle]?.v ?? '';
 	// la neuvaine du baptême n'est demandée qu'à qui a donné la date de son baptême
 	const bapteme = vivant(() => dateDuProfil('bapteme'), undefined);
 
-	// ---- temps de chaque jour : rang affiché d'habitude, et les dévotions gardées avec l'essentiel
-	let programme = $state.raw<Programme | null>(null);
-	chargerProgramme().then((p) => (programme = p));
-	const reglages = vivant(() => db.programme.toArray(), [] as ReglageProgramme[]);
-	const gardees = $derived(new Set($reglages.filter((r) => r.rang === 'praecipua' && CHOISIES.includes(r.id)).map((r) => r.id)));
-	let seuil = $state(seuilHabituel());
-	let aChoisir = $state(false);
-	const temps = $derived<Temps>(
-		seuil === 'supererogatoria' ? 'tout' : seuil === 'praecipua' ? (aChoisir || gardees.size ? 'choisi' : 'essentiel') : ''
+	// le temps et les cases de « Choisir mes prières » sont gardés au même endroit, mais se règlent là-haut ; la récollection, sur sa page
+	const deSoi = $derived(
+		Object.entries($profil?.reponses ?? {}).filter(([cle, r]) => r.v && !estUnChoix(cle) && !estDeLaRecollection(cle))
 	);
-	async function choisirTemps(v: Temps) {
-		aChoisir = v === 'choisi';
-		seuil = seuilDuTemps(v);
-		await poserTemps(v);
-	}
-	async function basculer(id: string, oui: boolean) {
-		await garderAvecLEssentiel(id, oui);
-		await suiteDesReponses();
-	}
-
-	const renseigne = $derived(
-		Object.entries($profil?.reponses ?? {}).some(([cle, r]) => r.v && !estDeLaRecollection(cle)) || seuil !== null
-	);
+	const renseigne = $derived(deSoi.length > 0);
 	let confirmer = $state(false);
 	async function toutEffacer() {
-		for (const [cle, r] of Object.entries($profil?.reponses ?? {})) if (r.v && !estDeLaRecollection(cle)) await repondre(cle, null);
-		await choisirTemps('');
+		for (const [cle] of deSoi) await repondre(cle, null);
+		await suiteDesReponses();
 		confirmer = false;
 	}
 </script>
@@ -62,8 +33,7 @@
 <section id="reponses">
 	<h2>Vos réponses</h2>
 	<p class="aide">
-		Ce que vous portez, et le temps que vous voulez donner chaque jour. Rien n’est renseigné d’avance : sans réponse, votre journée reste
-		celle de tous{#if commenceParLEssentiel()}, et Aujourd’hui en montre d’abord l’essentiel{/if}. Seul un «&nbsp;non&nbsp;» retire une
+		Ce que vous portez. Rien n’est renseigné d’avance : sans réponse, votre journée ne change pas. Seul un «&nbsp;non&nbsp;» retire une
 		ligne ; tout se rallume ici.
 	</p>
 
@@ -145,12 +115,9 @@
 			>
 		</p>
 		{#if valeur('medaille-miraculeuse') === 'non'}
-			<p class="effet" role="status">
-				La supplique du 27 et son rappel de 17 h 30 ne vous sont plus proposés. L’invocation à la fin de chaque dizaine du chapelet reste,
-				comme pour tous.
-			</p>
+			<p class="effet" role="status">La supplique du 27 et son rappel de 17 h 30 ne vous sont plus proposés.</p>
 		{:else if valeur('medaille-miraculeuse') === 'oui'}
-			<p class="effet" role="status">Rien ne change : la supplique du 27 et l’invocation des dizaines sont déjà dans votre journée.</p>
+			<p class="effet" role="status">La supplique du 27 est dans votre journée, à son jour.</p>
 		{/if}
 	</div>
 
@@ -190,11 +157,11 @@
 		</p>
 		{#if valeur('cordon-saint-joseph') === 'non'}
 			<p class="effet" role="status">
-				Les sept Gloria Patri et le renouvellement du mercredi ne vous sont plus proposés. La prière à saint Joseph pour la pureté reste
-				chaque jour.
+				Les sept Gloria Patri et le renouvellement du mercredi ne vous sont plus proposés. Si vous avez coché saint Joseph, une courte
+				prière pour la pureté prend leur place.
 			</p>
 		{:else if valeur('cordon-saint-joseph') === 'oui'}
-			<p class="effet" role="status">Rien ne change : les sept Gloria Patri sont déjà dans votre journée.</p>
+			<p class="effet" role="status">Les sept Gloria Patri sont dans votre journée, tant que saint Joseph est coché.</p>
 		{/if}
 	</div>
 
@@ -219,49 +186,6 @@
 			{/if}
 		</div>
 	{/if}
-
-	<div class="question">
-		<label
-			><span>Combien de temps voulez-vous prier chaque jour&nbsp;?</span>
-			<select value={temps} onchange={(ev) => choisirTemps(ev.currentTarget.value as Temps)}>
-				<option value="">Non renseigné</option>
-				<option value="essentiel">L’essentiel</option>
-				<option value="tout">Tout</option>
-				<option value="choisi">L’essentiel et ce que je choisis</option>
-			</select></label
-		>
-		<p class="aide">
-			L’essentiel : la prière du matin, l’Angélus, le chapelet, la prière du soir et les dévotions du plan de l’année. C’est un choix de
-			l’application, non une règle : le reste n’est pas supprimé, et se retrouve pour un jour sur Aujourd’hui (sous la liste, «&nbsp;Tout
-			afficher&nbsp;»).
-		</p>
-		{#if temps === 'choisi'}
-			<div class="gardees" role="group" aria-label="Gardées avec l’essentiel">
-				{#each CHOISIES as id (id)}
-					{@const e = programme?.entrees.find((x) => x.id === id)}
-					{#if e}
-						<label class="case"
-							><input type="checkbox" checked={gardees.has(id)} onchange={(ev) => basculer(id, ev.currentTarget.checked)} />
-							<span class="titre"
-								>{e.titre}{#if e.duree}&nbsp;<span class="duree">({e.duree}&nbsp;min)</span>{/if}</span
-							></label
-						>
-					{/if}
-				{/each}
-			</div>
-		{/if}
-		{#if temps === '' && commenceParLEssentiel()}
-			<p class="effet" role="status">
-				Sans réponse, Aujourd’hui ne montre d’abord que l’essentiel. Pour voir toute la journée chaque jour, choisissez «&nbsp;Tout&nbsp;».
-			</p>
-		{/if}
-		{#if temps === 'essentiel' || temps === 'choisi'}
-			<p class="effet" role="status">
-				Aujourd’hui ne montre d’abord que l’essentiel{#if gardees.size}&nbsp;et ce que vous gardez{/if}. Les rappels à heure fixe suivent le
-				même choix.
-			</p>
-		{/if}
-	</div>
 
 	{#if renseigne}
 		<div class="rangee effacer">
@@ -313,28 +237,6 @@
 		margin: var(--hs-e2) 0 0;
 		font-style: italic;
 		color: var(--hs-encre);
-	}
-	.gardees {
-		display: grid;
-		gap: var(--hs-e2);
-		margin-top: var(--hs-e3);
-	}
-	.gardees .case {
-		min-height: 44px;
-		display: flex;
-		align-items: center;
-		gap: var(--hs-e2);
-	}
-	.gardees .titre {
-		display: inline;
-		font: inherit;
-		font-variant-caps: normal;
-		letter-spacing: 0;
-		color: inherit;
-		margin: 0;
-	}
-	.duree {
-		color: var(--hs-encre-douce);
 	}
 	.effacer {
 		margin-top: var(--hs-e4);

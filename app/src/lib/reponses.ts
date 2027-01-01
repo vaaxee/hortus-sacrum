@@ -5,8 +5,10 @@
  * recalculent sans elle (Historique). Effacer une réponse n'écrit rien d'autre : la journée redevient celle de tous.
  */
 import { iso } from './calendrier.ts';
+import { CLE_TEMPS, ECARTES, estUnChoix, niveauDe, type Reponses } from './choix.ts';
 import { db } from './db.ts';
 import { avecRecollection, estDeLaRecollection } from './recollection.ts';
+import { departDesQuatre, seuilHabituel } from './seuil.ts';
 
 export const META_REPONSES = 'profil-reponses';
 
@@ -15,7 +17,7 @@ export interface Reponse {
 	v: string;
 	/** Instant de la réponse (ISO) : départage deux appareils, et borne les jours où elle vaut. */
 	le: string;
-	/** Récollection : ce qui valait avant, du plus récent au plus ancien. Un jour passé garde ainsi la sienne. */
+	/** Cases, temps (choix.ts) et récollection : ce qui valait avant, du plus récent au plus ancien. Un jour passé garde ainsi les siens. */
 	avant?: Dite[];
 }
 type Dite = { v: string; le: string };
@@ -43,12 +45,29 @@ export function reponsesDu(p: ProfilReponses | undefined | null, date: string): 
 	return Object.keys(out).length ? avecRecollection(date, out) : undefined;
 }
 
+/**
+ * Qui a passé le questionnaire sur une app neuve commence par les quatre, jusqu'au jour où il choisit son temps (seuil.ts) :
+ * les jours d'avant ce choix restent ceux des quatre.
+ */
+export function duDepart(p: ProfilReponses | undefined | null, date: string): Reponses {
+	if (!departDesQuatre() || niveauDe(reponsesDu(p, date))) return {};
+	return p?.reponses?.[CLE_TEMPS] || seuilHabituel() === null ? ECARTES.essentiel : {};
+}
+
+/** Les réponses qui valent un jour donné, celles du départ comprises : ce que reçoit `journee()`. */
+export function reponsesDuJour(p: ProfilReponses | undefined | null, date: string): Reponses | undefined {
+	const r = { ...duDepart(p, date), ...reponsesDu(p, date) };
+	return Object.keys(r).length ? r : undefined;
+}
+
 /** Jour civil, à l'heure de l'appareil, d'un instant ISO ; une date illisible vaut depuis toujours. */
 function jourDe(le: string): string {
 	const d = new Date(le);
 	return Number.isNaN(d.getTime()) ? '' : iso(d);
 }
 
+/** Les réponses qui gardent ce qui valait avant elles : les autres ne valent que depuis leur date. */
+const gardeAvant = (cle: string) => estUnChoix(cle) || estDeLaRecollection(cle);
 const AVANT = 12;
 /** Une réponse et celles d'avant elle : une par jour (la dernière du jour), sans répétition, douze au plus. */
 function enFile(dites: Dite[]): Reponse {
@@ -74,7 +93,7 @@ export function fusionnerReponses(a: ProfilReponses | undefined, b: ProfilRepons
 	const reponses: Record<string, Reponse> = { ...a.reponses };
 	for (const [k, r] of Object.entries(b.reponses ?? {})) {
 		const ici = reponses[k];
-		if (ici && estDeLaRecollection(k)) reponses[k] = enFile([ici, r, ...(ici.avant ?? []), ...(r.avant ?? [])]);
+		if (ici && gardeAvant(k)) reponses[k] = enFile([ici, r, ...(ici.avant ?? []), ...(r.avant ?? [])]);
 		else if (!ici || instant(r.le) > instant(ici.le)) reponses[k] = r;
 	}
 	const recent = instant(a.date) >= instant(b.date) ? a : b;
@@ -89,15 +108,24 @@ export async function lireReponses(): Promise<ProfilReponses | undefined> {
 
 /** Enregistre une réponse aussitôt ; `null` l'efface (« non renseigné ») ; inchangée, elle garde sa date. Les écritures se suivent, sans s'écraser. */
 let file: Promise<unknown> = Promise.resolve();
-export function repondre(cle: string, v: string | null, maintenant = new Date()): Promise<void> {
+export const repondre = (cle: string, v: string | null, maintenant = new Date()): Promise<void> =>
+	repondreTout({ [cle]: v }, false, maintenant);
+/**
+ * Plusieurs réponses en une écriture ; ce qui ne change pas garde sa date, sauf `redire` : un choix entier, redit en bloc,
+ * doit l'emporter partout sur celui d'un autre appareil.
+ */
+export function repondreTout(dites: Record<string, string | null>, redire = false, maintenant = new Date()): Promise<void> {
 	const suite = file.then(async () => {
 		const p = await lireReponses();
-		const avant = p?.reponses?.[cle];
-		if ((avant?.v ?? '') === (v ?? '')) return;
 		const le = maintenant.toISOString();
-		const neuve = { v: v ?? '', le };
-		const dite = avant && estDeLaRecollection(cle) ? enFile([neuve, avant, ...(avant.avant ?? [])]) : neuve;
-		await db.meta.put({ cle: META_REPONSES, valeur: { ...p, date: le, reponses: { ...p?.reponses, [cle]: dite } } });
+		const neuves = Object.entries(dites).filter(([k, v]) => redire || (p?.reponses?.[k]?.v ?? '') !== (v ?? ''));
+		if (!neuves.length) return;
+		const neuve = (k: string, x: Dite) => {
+			const avant = p?.reponses?.[k];
+			return avant && gardeAvant(k) ? enFile([x, avant, ...(avant.avant ?? [])]) : x;
+		};
+		const reponses = { ...p?.reponses, ...Object.fromEntries(neuves.map(([k, v]) => [k, neuve(k, { v: v ?? '', le })])) };
+		await db.meta.put({ cle: META_REPONSES, valeur: { ...p, date: le, reponses } });
 	});
 	file = suite.catch(() => {});
 	return suite;

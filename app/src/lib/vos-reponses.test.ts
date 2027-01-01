@@ -1,7 +1,6 @@
 /**
- * Le rang dans la surcouche (`ReglageProgramme.rang`) : un seul champ, écrit par « Vos réponses » et par « Régler le
- * programme » ; la dernière écriture l'emporte, le retour au défaut ne touche à rien d'autre. Vraie base (IndexedDB en
- * mémoire).
+ * Le rang dans la surcouche (`ReglageProgramme.rang`), écrit par « Régler le programme » : le retour au défaut ne touche à
+ * rien d'autre. Vraie base (IndexedDB en mémoire).
  */
 import Dexie from 'dexie';
 import { IDBFactory, IDBKeyRange } from 'fake-indexeddb';
@@ -41,25 +40,6 @@ describe('rang réglé par l’utilisateur', () => {
 		const r = await db.programme.get(COURONNE);
 		expect(r).toMatchObject({ duree: 12, heures: ['07:00'] });
 		expect(r && 'rang' in r).toBe(false);
-	});
-	it('« Vos réponses » et « Régler le programme » écrivent le même champ : la dernière écriture l’emporte', async () => {
-		await vr.garderAvecLEssentiel(COURONNE, true);
-		expect((await db.programme.get(COURONNE))?.rang).toBe('praecipua');
-		await vr.reglerRang(COURONNE, 'supererogatoria');
-		expect((await db.programme.get(COURONNE))?.rang).toBe('supererogatoria');
-		await vr.garderAvecLEssentiel(COURONNE, true);
-		expect((await db.programme.get(COURONNE))?.rang).toBe('praecipua');
-		await vr.garderAvecLEssentiel(COURONNE, false);
-		expect(await db.programme.get(COURONNE)).toBeUndefined();
-	});
-	it('quitter « ce que je choisis » ne retire que ce qui était gardé avec l’essentiel', async () => {
-		await vr.reglerRang(COURONNE, 'praecipua');
-		await vr.reglerRang('prog:brigitte', 'supererogatoria');
-		await vr.reglerRang('prog:chapelet', 'pia');
-		await vr.choisirTemps('tout');
-		expect(await db.programme.get(COURONNE)).toBeUndefined();
-		expect((await db.programme.get('prog:brigitte'))?.rang).toBe('supererogatoria');
-		expect((await db.programme.get('prog:chapelet'))?.rang).toBe('pia');
 	});
 });
 

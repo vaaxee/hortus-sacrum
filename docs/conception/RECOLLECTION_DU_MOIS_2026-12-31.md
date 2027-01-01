@@ -53,6 +53,8 @@ Durée : mots / 120 (`durees.ts`) ; saint Ignace : une heure par exercice (annot
 - Changer de jour, de durée ou d'exercice ne vaut que pour la suite : la réponse garde celles d'avant (`Reponse.avant`, douze au plus, une
   par jour), et un jour passé garde sa récollection. Une réponse redite sans changement garde sa date. « Effacer mes réponses » ne touche
   pas à la récollection, qui se règle sur sa page.
+- Le mécanisme est celui des cases de « Choisir mes prières » (`reponses.ts`, un seul `avant`, pour les deux familles de clés). Aucune case ne
+  range la récollection (`DEMANDEES`, `choix.ts`) et aucune ne l'écarte : elle garde son bouton, quel que soit le temps choisi.
 
 ## 5. Unicité
 
@@ -64,7 +66,7 @@ Durée : mots / 120 (`durees.ts`) ; saint Ignace : une heure par exercice (annot
 ## 6. À savoir
 
 - Au temps pascal et aux fêtes, le programme ne dit pas de prière pour la bonne mort. La récollection garde la sienne : Chaignon la demande
-  chaque mois, et l'utilisateur a voulu ce cadre chaque mois. Chaque partie peut se passer.
+  chaque mois, et l'utilisateur a voulu ce cadre chaque mois (confirmé le 1er janv. 2027). Chaque partie peut se passer.
 
 ## 7. Choix approuvés par l'utilisateur
 

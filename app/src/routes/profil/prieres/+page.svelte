@@ -23,8 +23,8 @@
 	<Rangs
 		nom="Mes prières"
 		rangs={[
-			{ href: '/profil/moi/reponses?temps', titre: 'Mon temps de chaque jour', note: 'l’essentiel, ou tout' },
-			{ href: '/programme', titre: 'Choisir et ordonner mes prières', note: 'les garder, leurs jours, leurs heures' },
+			{ href: '/profil/prieres/choisir', titre: 'Choisir mes prières', note: 'le temps de chaque jour, et quoi prier' },
+			{ href: '/programme', titre: 'Régler le programme', note: 'l’ordre, les jours, les heures' },
 			{ href: '/recollection', titre: 'Récollection du mois', note: 'un ou deux jours, si vous le souhaitez' },
 			{
 				href: '/historique',
