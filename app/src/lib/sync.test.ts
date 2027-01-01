@@ -1802,6 +1802,36 @@ describe('le carnet d’examen reste sur l’appareil', () => {
 		guet.mockRestore();
 		expect(auCompte()[0].contenu.comptes).toEqual({ [JEUDI]: { midi: 7, soir: null } });
 	});
+	it('coupure entre la relecture et l’effacement, ou au milieu : tout est ici ; la reprise finit le retrait', async () => {
+		serveur.poser(U, 'examens', combat({ [LUNDI]: { midi: 1, soir: 2 } }));
+		serveur.poser(U, 'examens', combat({ [MARDI]: { midi: 5, soir: null } }, { id: 'y' }));
+		const a = await (await neuf()).connecter(U);
+		const tout = async () => [await comptes(a), await comptes(a, 'y')];
+		const avant = await tout();
+		vi.spyOn(console, 'error').mockImplementation(() => undefined);
+		const ote = vi.spyOn(serveur.docs, 'delete');
+		// la relecture est faite, le réseau tombe avant le premier effacement
+		const relue = vi.spyOn(a.db.examens, 'get').mockImplementation(((id: string) => {
+			if (id === 'y') serveur.panne = true;
+			return a.db.table('examens').where('id').equals(id).first();
+		}) as never);
+		expect(await a.sync.retirerCarnetDuServeur()).toMatch(/Rien n’est perdu/);
+		relue.mockRestore();
+		expect(ote).not.toHaveBeenCalled();
+		expect(auCompte()).toHaveLength(2);
+		// puis après le premier
+		ote.mockImplementationOnce((k) => ((serveur.panne = true), Map.prototype.delete.call(serveur.docs, k)));
+		expect(await a.sync.retirerCarnetDuServeur()).toMatch(/Rien n’est perdu/);
+		expect(auCompte()).toHaveLength(1);
+		expect(await tout()).toEqual(avant);
+		// l'app rouverte, la personne redemande
+		await a.ouvrir();
+		await a.fini();
+		expect(await tout()).toEqual(avant);
+		expect(await a.sync.retirerCarnetDuServeur()).toBeNull();
+		expect(auCompte()).toEqual([]);
+		expect(await tout()).toEqual(avant);
+	});
 	it('un autre compte ouvert ici ne voit pas le carnet du premier, qui le retrouve à son retour', async () => {
 		const a = await (await neuf()).connecter(U);
 		await mettre(a, combat({ [LUNDI]: { midi: 1, soir: 2 } }));
