@@ -305,8 +305,9 @@ recueils de lecture et l'office français, en liste seulement (`liste_lectures.t
 Demande de l'utilisateur : une app supprimée puis réinstallée doit retrouver ses données. Décision : courriel et mot de passe ; mot de
 passe oublié par code reçu par courriel et saisi dans l'app. La connexion par code reste comme secours.
 - **Côté serveur** (`supabase/README.md`) : la migration `collection_reglages` et les réglages d'authentification (compte ouvert sans
-  attendre de courriel, mot de passe de 8 caractères) sont **appliqués en production depuis le 27 déc. 2026**. **Restent à faire** : les
-  modèles de courriel et le SMTP (offre gratuite) ; d'ici là, « Mot de passe oublié » et la connexion par code ne marchent pas.
+  attendre de courriel, mot de passe de 8 caractères) sont **appliqués en production depuis le 27 déc. 2026**. **Envoi de
+  courriels abandonné** (décision de l'utilisateur, 1er janv. 2027 : « on abandonne de brancher les courriels ») : ni service d'envoi, ni
+  réglage. « Mot de passe oublié » et la connexion par code restent fermés ; ne plus le proposer.
 - **Où** : « Mon compte » en haut du Profil (`MonCompte.svelte`) ; « Retrouver mes données » sur l'accueil d'une app neuve ; un avis dans
   le Profil, refermé une fois pour toutes (`AvisCompte.svelte`).
 - **Ce qui est gardé** : ce que l'utilisateur a touché, dans toutes les tables (textes modifiés ou ajoutés, pratiques, programme, recueils,
@@ -328,7 +329,8 @@ passe oublié par code reçu par courriel et saisi dans l'app. La connexion par 
   - *Sauvegarde* : le fichier porte aussi les réglages locaux ; il est vérifié avant tout changement ; une table absente du fichier
     n'est plus vidée ; « Fusionner » garde tout ; « Revenir à l'état d'avant ».
   - *Sans compte* (choix 2A) : un seul avis dans Aujourd'hui après une semaine, fermé une fois pour toutes (`sans-compte.ts`).
-  - *Mot de passe oublié* (choix 3A) : dit « pas encore disponible » tant que `static/secours.json` porte `courriel: false`.
+  - *Mot de passe oublié* (choix 3A) : remplacé par la décision du 1er janv. 2027 (plus haut) : `static/secours.json` reste à `courriel: false`, et
+    l'app dit qu'elle ne peut pas remplacer un mot de passe oublié.
 
 ## Clair ou sombre selon l'heure (28 déc., branche `claude/theme-selon-heure`)
 

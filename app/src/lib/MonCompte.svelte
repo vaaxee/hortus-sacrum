@@ -94,7 +94,7 @@
 			await aller('repos');
 			message = $courrielPret
 				? 'Votre compte est ouvert. Vérifiez l’adresse : c’est là que viendra le code si vous oubliez votre mot de passe.'
-				: 'Votre compte est ouvert. Notez votre mot de passe : l’app ne sait pas encore le remplacer s’il est oublié.';
+				: 'Votre compte est ouvert. Notez votre mot de passe : l’app ne peut pas le remplacer s’il est oublié.';
 		} else if (etape === 'connexion') {
 			const r = await faire(() => seConnecter(courriel, mdp));
 			if (r.ok) await (r.code ? attendreCode(r.code) : aller('repos'));
@@ -183,7 +183,7 @@
 		>
 	</div>
 	{#if genre === 'new-password'}<p class="aide" id="aide-mdp">
-			{LONGUEUR_MIN} caractères au moins.{$courrielPret ? '' : ' Notez-le bien : l’app ne sait pas encore le remplacer s’il est oublié.'}
+			{LONGUEUR_MIN} caractères au moins.{$courrielPret ? '' : ' Notez-le bien : l’app ne peut pas le remplacer s’il est oublié.'}
 		</p>{/if}
 {/snippet}
 
@@ -192,9 +192,7 @@
 
 	{#if etape === 'indisponible' && !connecte}
 		<div class="choix">
-			<p>
-				Ce secours n’est pas encore disponible : l’app ne peut pas encore vous envoyer de courriel. Vos données restent dans votre compte.
-			</p>
+			<p>L’app n’envoie pas de courriel : elle ne peut pas remplacer un mot de passe oublié. Vos données restent dans votre compte.</p>
 			<ul>
 				<li>Regardez dans les mots de passe enregistrés de votre téléphone ou de votre navigateur.</li>
 				<li>
