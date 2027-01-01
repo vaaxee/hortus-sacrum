@@ -5,25 +5,7 @@ import type { Jour } from './calendrier.ts';
 const dossier = new URL('../../../data/calendar/', import.meta.url);
 const annees = readdirSync(dossier).filter((f) => f.endsWith('.json'));
 
-/** Divinum Officium y donne le français d'un autre Introït : docs/audits/INTROITS_PAPES_2027-01-01.md, à décider. */
-const AUTRE_INTROIT = [
-	'Sancti/01-08g',
-	'Sancti/03-07',
-	'Sancti/04-27',
-	'Sancti/05-27',
-	'Sancti/06-13',
-	'Sancti/06-18',
-	'Sancti/07-21',
-	'Sancti/08-20',
-	'Sancti/09-30',
-	'Sancti/10-27',
-	'Sancti/11-24',
-	'Sancti/12-13',
-	'Tempora/Nat1-0a',
-	'Tempora/Pasc6-5',
-	'Tempora/Pasc6-6'
-];
-/** Même texte dans les deux langues ; seule la référence est mal écrite dans l'une. */
+/** Même texte dans les deux langues, vérifié ; seule la référence est écrite autrement, ou mal, dans l'une (DO) : toléré. */
 const REFERENCE_MAL_ECRITE = [
 	'Sancti/01-05',
 	'Sancti/01-13',
@@ -33,6 +15,7 @@ const REFERENCE_MAL_ECRITE = [
 	'Sancti/07-24',
 	'Sancti/09-27',
 	'Sancti/12-03',
+	'Sancti/12-11',
 	'Tempora/Pasc0-6',
 	'Tempora/Pent05-0',
 	'Tempora/Pent05-3',
@@ -79,6 +62,6 @@ describe('Introït du jour (data/calendar)', () => {
 				.filter((j) => j.introit?.fr && String(refs(j.introit.la)) !== String(refs(j.introit.fr)))
 				.map((j) => j.fichier_divinum_officium!)
 		);
-		expect([...ecarts].sort()).toEqual([...AUTRE_INTROIT, ...REFERENCE_MAL_ECRITE].sort());
+		expect([...ecarts].sort()).toEqual(REFERENCE_MAL_ECRITE.sort());
 	});
 });

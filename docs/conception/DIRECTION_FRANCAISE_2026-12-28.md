@@ -1,5 +1,8 @@
 # Direction « française » : « le vitrail et le missel »
 
+> **Remplacée le 1er janvier 2027** par `DIRECTION_FRANCAISE_2026-12-31.md`, à la demande de l'utilisateur. Gardée pour mémoire ;
+> le classement des œuvres faites en France, décrit ici, reste en vigueur.
+
 État au 29 décembre 2026 : **le parti A est choisi par l'utilisateur et livré** (branche
 `claude/direction-francaise-maquettes`), à côté de la latine et de la grecque, dans Profil › Apparence › « Française ».
 La latine reste la direction d'office ; le réglage de personne n'est changé. Les partis B et C, leurs polices, leurs
