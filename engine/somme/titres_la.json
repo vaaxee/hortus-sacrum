@@ -553,5 +553,63 @@
    "2": "Utrum summum bonum, quod est Deus, sit causa mali",
    "3": "Utrum sit unum summum malum, quod sit causa omnis mali"
   }
+ },
+ "50": {
+  "titre": "De substantia Angelorum absolute",
+  "page_scan": 12,
+  "articles": {
+   "1": "Utrum Angelus sit omnino incorporeus",
+   "2": "Utrum Angelus sit compositus ex materia et forma",
+   "3": "Utrum Angeli sint in aliquo magno numero",
+   "4": "Utrum Angeli differant specie",
+   "5": "Utrum Angeli sint incorruptibiles"
+  }
+ },
+ "51": {
+  "titre": "De comparatione Angelorum ad corpora",
+  "page_scan": 23,
+  "articles": {
+   "1": "Utrum Angeli habeant corpora naturaliter sibi unita",
+   "2": "Utrum Angeli assumant corpora",
+   "3": "Utrum Angeli in corporibus assumptis opera vitae exerceant"
+  }
+ },
+ "52": {
+  "titre": "De comparatione Angelorum ad loca",
+  "page_scan": 29,
+  "articles": {
+   "1": "Utrum Angelus sit in loco",
+   "2": "Utrum Angelus possit esse in pluribus locis simul",
+   "3": "Utrum plures Angeli possint simul esse in eodem loco"
+  }
+ },
+ "53": {
+  "titre": "De motu locali Angelorum",
+  "page_scan": 39,
+  "articles": {
+   "1": "Utrum Angelus possit moveri localiter",
+   "2": "Utrum Angelus transeat per medium",
+   "3": "Utrum motus Angeli sit in instanti"
+  }
+ },
+ "54": {
+  "titre": "De cognitione Angelorum",
+  "page_scan": 48,
+  "articles": {
+   "1": "Utrum intelligere Angeli sit eius substantia",
+   "2": "Utrum intelligere Angeli sit eius esse",
+   "3": "Utrum potentia intellectiva Angeli sit eius essentia",
+   "4": "Utrum in Angelo sit intellectus agens et possibilis",
+   "5": "Utrum in Angelis sit sola intellectiva cognitio"
+  }
+ },
+ "55": {
+  "titre": "De medio cognitionis angelicae",
+  "page_scan": 63,
+  "articles": {
+   "1": "Utrum Angeli cognoscant omnia per suam substantiam",
+   "2": "Utrum Angeli intelligant per species a rebus acceptas",
+   "3": "Utrum superiores Angeli intelligant per species magis universales quam inferiores"
+  }
  }
 }
