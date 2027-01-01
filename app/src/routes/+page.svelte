@@ -774,7 +774,7 @@
 						id="note:{date}"
 						{date}
 						nom="Note du jour"
-						placeholder="Une intention, une résolution, une grâce reçue"
+						placeholder="Une résolution, une grâce reçue"
 						debut={garderLeJour}
 						fin={() => (occupe = false)}
 					/>
