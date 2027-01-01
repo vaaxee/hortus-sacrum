@@ -1,4 +1,5 @@
 <script lang="ts">
+	import PasEncoreLa from '#lib/PasEncoreLa.svelte';
 	import BoutonLangue from '#lib/BoutonLangue.svelte';
 	import { page } from '$app/state';
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
@@ -35,21 +36,36 @@
 	let marque = $state<Marque | undefined>();
 	let question = $state<Question | null>(null);
 	let charge = $state(false);
+	/** Ni sur l'appareil, ni par le réseau : l'index, ou la question de cet article. */
+	let manque = $state(false);
+	let essai = $state(0);
 
 	$effect(() => {
-		chargerIndex().then((i) => (index = i));
+		void essai;
+		chargerIndex().then((i) => {
+			index = i;
+			manque = !i;
+		});
 		lireMarque().then((m) => (marque = m));
 	});
 	const duJour = $derived(index && index.articles.length ? articleDuJour(index, marque, date) : null);
 	const entree = $derived(index ? (demande && index.articles.find((a) => a.ref === demande)) || duJour?.entree : undefined);
 	$effect(() => {
 		const e = entree;
+		void essai;
 		if (!e) return;
+		let vivant = true;
 		charge = false;
+		manque = false;
 		chargerQuestion(e.fichier).then((q) => {
+			if (!vivant) return;
 			question = q;
+			manque = !q;
 			charge = true;
 		});
+		return () => {
+			vivant = false;
+		};
 	});
 	const article = $derived<Article | undefined>(question?.articles.find((a) => a.ref === entree?.ref));
 	const vue = oeuvreDePage(
@@ -171,6 +187,8 @@
 							.source.la.edition}.{/if}
 				</p>
 			</article>
+		{:else if manque}
+			<PasEncoreLa quoi="Cet article de la Somme" reessayer={() => essai++} />
 		{:else if charge || (index && !index.articles.length)}
 			<p class="centre">Cet article n’est pas dans l’app.</p>
 		{/if}

@@ -12,6 +12,7 @@
 	import { enregistrerUneCopie } from '#lib/copie.ts';
 	import { estPleine } from '#lib/place.ts';
 	import { etatSync, refleterTout } from '#lib/sync.ts';
+	import { gracesRecues } from '#lib/graces.ts';
 	import { db, exporter, importer, sortirDeLaCorbeille, supprimerDefinitivement, type Sauvegarde } from '#lib/db.ts';
 	import { vivant } from '#lib/live.ts';
 	import type { Texte } from '#lib/types.ts';
@@ -135,6 +136,8 @@
 	/** L'état d'avant un « Tout remplacer », gardé le temps de cette page : un geste de trop se rattrape. */
 	let avant: Sauvegarde | undefined = $state.raw();
 	let importe = $state(false);
+	const SANS_GRACES =
+		'Mais la mémoire de cet appareil est pleine : le carnet de grâces du fichier n’a pas pu être gardé. Celui qui était ici n’a pas changé. Gardez le fichier, libérez de la place, puis recommencez.';
 	async function importerIci(s: Sauvegarde, mode: 'remplacer' | 'fusionner', retour = false): Promise<number | null> {
 		importe = true;
 		try {
@@ -158,10 +161,17 @@
 		if (n === null) return;
 		avant = precedent;
 		message = `Import terminé : ${n} élément${n > 1 ? 's' : ''} ${mode === 'remplacer' ? 'restaurés' : 'ajoutés ou mis à jour'}.`;
+		if (!gracesRecues(attente.graces)) message += ` ${SANS_GRACES}`;
 		attente = undefined;
 	}
 	async function revenir() {
 		if (!avant || (await importerIci(avant, 'remplacer', true)) === null) return;
+		if (!gracesRecues(avant.graces)) {
+			// l'état d'avant reste à portée : c'est alors la seule copie de ce carnet
+			message =
+				'Le reste est revenu, mais pas le carnet de grâces : la mémoire de cet appareil est pleine. Ne quittez pas cette page ; libérez de la place, puis recommencez.';
+			return;
+		}
 		avant = undefined;
 		message = 'Tout est revenu comme avant l’import.';
 	}
