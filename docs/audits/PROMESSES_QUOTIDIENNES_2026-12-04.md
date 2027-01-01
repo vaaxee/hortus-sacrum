@@ -134,7 +134,7 @@ partielles (SPEC § 11) : ces plénières ne sont pas comptées. Données du liv
 |---|---|---|---|
 | Sept offrandes du Précieux Sang (`jardin:les-sept-offrandes-du-precieux-sang`) | plénière « si les offrandes sont faites chaque jour pendant un mois » (livret : Ench. n° 220 ; pas de fiche dans `indulgences.json`) | 5 (vendredis de juillet) | chaque jour de **juillet** (mois du Précieux Sang) : +26 jours, ~3 minutes ; la retirer alors de `prog:devotion-vendredi` |
 | Sept Douleurs et Allégresses de saint Joseph (`jardin:les-sept-douleurs-et-les-sept-allegresses-de-saint-joseph`) | plénière « si ces prières sont dites chaque jour pendant un mois » (livret ; fiche : Ench. n° 470, le livret disait 410) | 19, dont 14 en mars | chaque jour de **mars** (mois de saint Joseph) : +17 jours, ~6 minutes ; régler les doublons avec les sept dimanches, la neuvaine du plan et le mercredi |
-| Sept Douleurs de Marie, *Iesu mitis* (Triple Couronne), chapelet | plénière si dits chaque jour un mois (n° 383, 227, 395) | septembre 30 / 30 ; 364 ; 364 | déjà dits chaque jour (depuis le 31 déc., la Triple Couronne n'est plus dite chaque jour : *Iesu mitis* non plus) |
+| Sept Douleurs de Marie, *Iesu mitis* (Triple Couronne), chapelet | plénière si dits chaque jour un mois (n° 383, 227, 395) | septembre 30 / 30 ; 364 ; 364 | déjà dits chaque jour (depuis le 31 déc., *Iesu mitis* se dit une fois à la prière du soir, et non plus par la Triple Couronne) |
 
 ## 6. Bilan
 

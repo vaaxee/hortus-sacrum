@@ -1593,6 +1593,14 @@
       "forme": ["oraison"],
       "devinee": ["fin", "objet", "grace", "personne", "forme"]
     },
+    "thesaurisons:jac-85": {
+      "fin": ["demande"],
+      "objet": ["sacre-coeur"],
+      "grace": ["vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["jaculatoire"],
+      "releve": "2027-01-01"
+    },
     "thesaurisons:oraison-de-prime": {
       "fin": ["demande"],
       "objet": ["trinite"],

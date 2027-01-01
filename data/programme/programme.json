@@ -2620,6 +2620,19 @@
       ]
     },
     {
+      "id": "prog:jesus-doux-et-humble",
+      "titre": "Jésus, doux et humble de cœur",
+      "motif": {"fins": ["demande"], "objets": ["sacre-coeur"], "note": "une fois chaque soir, pour que l'invocation soit dite chaque jour du mois (Ench. 1952, n° 227)",
+        "pourquoi": [
+          {"texte": "Chaque soir, une fois, pour demander un cœur doux et humble.", "source": "Enchiridion de 1952, n° 227 ; le soir : choix de l’app"}
+        ]},
+      "revision": 1,
+      "source": "Décision de l'utilisateur du 31 déc. 2026 : la Triple Couronne n'étant plus dite chaque jour, l'invocation s'ajoute une fois à la prière du soir ; Ench. 1952, n° 227, p. 146, relu sur l'image : 500 jours, plénière aux conditions ordinaires si elle est dite chaque jour pendant un mois entier ; français de Thésaurisons, n° 85",
+      "insertions": [
+        {"hote": "prog:priere-du-soir", "point": "fin", "sections": [{"texte": "thesaurisons:jac-85"}]}
+      ]
+    },
+    {
       "id": "prog:saint-michel-du-soir",
       "titre": "Courte prière à saint Michel",
       "motif": {
@@ -3394,6 +3407,12 @@
       "entrees": ["prog:priere-du-matin", "prog:priere-du-soir"],
       "raison": "Les trois Ave de saint Alphonse se disent matin et soir : saint Alphonse recommandait cette pratique « pour chaque matin et chaque soir » (Beringer 1925, n° 444) ; l'indulgence (Ench. 1952, n° 358, 300 jours) se gagne chaque fois.",
       "source": "Décision de l'utilisateur du 2 déc. 2026 (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md, § Suite du 2 déc.)"
+    },
+    {
+      "texte": "thesaurisons:jac-85",
+      "entrees": ["prog:jesus-doux-et-humble", "prog:heure-sainte"],
+      "raison": "Le jeudi, l'invocation est aussi dans les trois couronnes de l'heure sainte, à chaque mystère : elle y fait partie de la prière, qui n'est pas coupée. L'heure sainte est facultative ; le soir, l'invocation reste dite chaque jour du mois sans exception, et l'indulgence partielle (Ench. 1952, n° 227, 500 jours) se gagne chaque fois.",
+      "source": "Décision de l'utilisateur du 31 déc. 2026 (docs/REPRISE.md, « Heure sainte du jeudi »)"
     }
   ],
   "renvois": [

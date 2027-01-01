@@ -305,7 +305,8 @@ export interface RenvoiDeclare extends Renvoi {
 
 /**
  * Exception déclarée à l'unicité (SPEC § 11, principe 1) : le même texte, porté par chacune de ces entrées, est gardé
- * dans chacune le même jour (ex. les trois Ave de saint Alphonse, matin et soir, décision du 2 déc. 2026).
+ * dans chacune le même jour (ex. les trois Ave de saint Alphonse, matin et soir, décision du 2 déc. 2026). L'une d'elles
+ * peut le porter à l'intérieur d'une prière plus longue (l'invocation du soir, dans l'heure sainte).
  */
 export interface Repetition {
 	texte: string;
