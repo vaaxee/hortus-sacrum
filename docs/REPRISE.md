@@ -339,6 +339,17 @@ au premier plan. Quatre clés synchronisées (`hs-theme-heure`, `-soir`, `-matin
 la bascule** (`storageState` de `playwright.config.ts`), sauf `theme-heure.spec.ts` et `compte.spec.ts`. Détail :
 `docs/conception/THEME_SELON_HEURE_2026-12-28.md`.
 
+## Questionnaire du début : le temps, puis les prières à cocher (1er janv. 2027, branche `claude/questionnaire`)
+
+Conception : `docs/conception/QUESTIONNAIRE_2027-01.md`. Il remplace les sept questions du lot 4 ci-dessous.
+- **Parcours** : temps (l'essentiel, un peu plus, tout), trois pages de cases, « Votre journée », entrée. Les quatre prières (matin,
+  Angélus, chapelet, soir) sont toujours là ; « Passer » et « Plus tard » les laissent seules (`seuil-depart` = `quatre`).
+- **Un seul système** : le temps est le rang habituel ; une case note seulement son écart (`choix:<id>` dans les réponses).
+  Catalogue et calcul : `choix.ts` ; écriture : `choisir.ts` ; Profil : `/profil/prieres/choisir`.
+- **Ajouter une entrée au programme** oblige à la ranger dans une case de `choix.ts` (`choix.test.ts` la nomme sinon).
+- **Qui a déjà l'app** : rien ne change tant qu'aucune case n'est touchée (essai sur l'année entière).
+- Aujourd'hui ne compte plus comme « laissé de côté » ce que le choix habituel n'a pas pris ; seul un choix d'un jour se compte.
+
 ## « Vos réponses » et socle du questionnaire (27 déc., branche `claude/reponses-socle`)
 
 Conception et plan des lots : `docs/conception/PREMIERE_OUVERTURE.md` (lots 1 à 4 faits, 5 à 7 à faire).

@@ -5,6 +5,9 @@ foi pour les lots à venir. **Réserve sur les textes** : les citations du plan 
 ont été relues sur l'image (§ 9), les autres restent à relire avant d'entrer dans `data/`. Les décisions de l'utilisateur
 (§ 8) priment sur le reste du plan.
 
+**Depuis le 1er janvier 2027, le parcours lui-même (lot 4) et la question du temps sont ceux de `QUESTIONNAIRE_2027-01.md`** : le
+temps, les prières à cocher, puis « Me parler de vous ». Le socle décrit ici (réponses, `Quand.reponses`, dates) ne change pas.
+
 ## État (27 déc. 2026, branche `claude/reponses-socle`)
 
 Lots 1 et 2 du § 4.6 réalisés (PR #254). Lot 3 réalisé (branche `claude/reponses-textes`). Lot 4 réalisé (branche

@@ -31,33 +31,56 @@ export function poserSeuilHabituel(r: Rang | null): void {
 }
 
 /**
- * Une installation nouvelle, qui n'a pas (encore) dit son temps, commence par l'essentiel. Écrit par la seule première
+ * Une installation nouvelle, qui n'a pas (encore) dit son temps, commence par l'essentiel. Depuis janvier 2027, c'est par les
+ * quatre prières seules (« quatre », choix.ts) ; qui avait commencé avant (« praecipua ») garde sa liste. Écrit par la seule première
  * ouverture, à part du choix habituel : ce n'est pas une réponse, et toute réponse l'emporte. Un appareil ou un compte qui
  * servait déjà ne l'a pas, et ne doit pas le recevoir (sync.ts, `importer`) : sa liste ne change pas.
  */
 export function commenceParLEssentiel(): boolean {
 	try {
-		return localStorage.getItem(SEUIL_DEPART) === 'praecipua';
+		return ['praecipua', 'quatre'].includes(localStorage.getItem(SEUIL_DEPART) ?? '');
 	} catch {
 		return false;
 	}
 }
-export function poserDepart(oui: boolean): void {
+/** Les quatre prières seules, sans les petites prières insérées, ni le plan de l'année, ni les lectures. */
+export function departDesQuatre(): boolean {
 	try {
-		if (oui) localStorage.setItem(SEUIL_DEPART, 'praecipua');
+		return localStorage.getItem(SEUIL_DEPART) === 'quatre';
+	} catch {
+		return false;
+	}
+}
+/** Le départ tel qu'il est gardé, pour la sauvegarde. */
+export const departGarde = (): boolean | 'quatre' => (departDesQuatre() ? 'quatre' : commenceParLEssentiel());
+export function poserDepart(oui: boolean, valeur: 'quatre' | 'praecipua' = 'quatre'): void {
+	try {
+		if (oui) localStorage.setItem(SEUIL_DEPART, valeur);
 		else localStorage.removeItem(SEUIL_DEPART);
 	} catch {
 		/* stockage indisponible */
 	}
 }
 
-/** Le rang le plus bas affiché ce jour-là. */
-export function seuilDu(date: string): Rang {
-	let duJour: Rang | null = null;
+/** Le rang le plus bas affiché d'habitude, sans regarder le choix d'un jour. */
+export const seuilSansChoixDuJour = (): Rang => seuilHabituel() ?? (commenceParLEssentiel() ? 'praecipua' : 'supererogatoria');
+
+/** Le choix fait pour ce seul jour, sur Aujourd'hui (« jour chargé »). */
+export function seuilDuJourSeul(date: string): Rang | null {
 	try {
-		duJour = rang(localStorage.getItem(`seuil:${date}`));
+		return rang(localStorage.getItem(`seuil:${date}`));
+	} catch {
+		return null;
+	}
+}
+/** Un temps choisi après coup l'emporte sur le choix du jour : le dernier geste compte. */
+export function accorderLeJour(date: string, r: Rang): void {
+	try {
+		if (seuilDuJourSeul(date)) localStorage.setItem(`seuil:${date}`, r);
 	} catch {
 		/* stockage indisponible */
 	}
-	return duJour ?? seuilHabituel() ?? (commenceParLEssentiel() ? 'praecipua' : 'supererogatoria');
 }
+
+/** Le rang le plus bas affiché ce jour-là. */
+export const seuilDu = (date: string): Rang => seuilDuJourSeul(date) ?? seuilSansChoixDuJour();
