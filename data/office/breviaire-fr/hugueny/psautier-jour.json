@@ -15,7 +15,6 @@
   }
  },
  "droits": "Hugueny mort en 1942 ; date de mort de l’abbé Obert non trouvée, droits non établis. L’utilisateur a décidé le 31 décembre 2026 de transcrire quand même.",
- "non_branche": "Données seulement : ni chargeur, ni affichage.",
  "methode": "Français recopié mot pour mot sur l’image, puis comparé mot à mot à deux lectures de machine ; désaccords tranchés sur l’image. Tirets longs des hymnes et lignes de vers rendus par un saut de ligne ; coupures de fin de ligne recollées ; espace avant ; : ? ! uniformisée ; numéros de verset, appels de note, notes et rubriques non repris.",
  "abreges": "La dernière strophe d'une hymne et sa doxologie font une seule pièce, car la doxologie change de mots d'une férie à l'autre. L'« Ainsi soit-il » qui les suit est la pièce « Amen » de l'Ordinaire. Quand un même latin a plusieurs français selon la férie, une seule forme est gardée ; « note » donne les autres.",
  "alignement": "« la » : ligne, ou suite de lignes, telle que la portent les paragraphes de data/office/breviaire/<année>/communs.json ; « la_sha1 » : 12 premiers caractères de son SHA-1. « heure » : heure où le livre donne ce français ; le même latin peut en avoir un autre à l’autre heure. « apres » : la pièce vaut seulement quand la ligne latine précédente est celle-là, et l’emporte alors sur la pièce sans « apres ». « page » : page imprimée du volume « corps », sauf « source ». « lecture » : point douteux ou coquille.",

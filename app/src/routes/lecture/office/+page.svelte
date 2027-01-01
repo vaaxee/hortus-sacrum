@@ -17,7 +17,8 @@
 	import { breviaireDuJour, chargerCommuns, horsDuBreviaire, prechargerSemaine, type JourBreviaire } from '#lib/office/breviaire.ts';
 	import { enluminuresDuJour } from '#lib/office/enluminures.ts';
 	import { chargerParvum, parvumDuJour, type DonneesParvum } from '#lib/office/parvum.ts';
-	import { chargerPsautierFr, rendreAvecFillion, type PsautierFr } from '#lib/office/psautier-fr.ts';
+	import { chargerHeureFr, rendreEnFrancais, type HeureFr } from '#lib/office/hugueny-fr.ts';
+	import { chargerPsautierFr, type PsautierFr } from '#lib/office/psautier-fr.ts';
 	import { extraire } from '#lib/programme/texte.ts';
 	import { heuresDe } from '#lib/programme/heures.ts';
 	import { heuresDeLaLecture } from '#lib/programme/lectures.ts';
@@ -30,8 +31,8 @@
 	 * Lecture › Office (REFONTE § 4.4) : le bréviaire du jour, une heure à la fois. Le Petit bréviaire du Sacré-Cœur est
 	 * l'office compté dans « Lectures du jour ». L'Officium parvum (latin, d'après Divinum Officium) s'affiche dans le
 	 * même composant, ses heures cochées à part (« lec:parvum:<heure> ») ; le Bréviaire romain aussi (« lec:romain:<heure> »,
-	 * heures complètes d'après le moteur de Divinum Officium, lot 9), le français de Fillion (1917) en regard des psaumes
-	 * et des cantiques, sur demande ; le latin reste le texte de l'office (CLAUDE.md § 15).
+	 * heures complètes d'après le moteur de Divinum Officium, lot 9), en latin, et sous le bouton « Français » Fillion (1917)
+	 * en regard des psaumes et des cantiques, Hugueny (1934) en regard du reste ; le latin reste le texte de l'office (CLAUDE.md § 15).
 	 */
 	const laDate = dateDeLaPage({ priere: true });
 	const date = $derived(laDate.date);
@@ -87,18 +88,23 @@
 		chargerCommuns(2026).then((c) => (sourceRomain = c?.source.depot ?? ''));
 	});
 	const heuresRomain = $derived(romain ? heuresDe(romain.corps) : []);
-	// psautier de Fillion en regard (préférence gardée sur l'appareil ; affiché par défaut)
+	// le français en regard (préférence gardée sur l'appareil) : fermé d'abord, une seule langue à l'écran (langues.ts)
 	let fillion = $state<PsautierFr | null | undefined>();
-	let francais = $state(true);
+	let hugueny = $state.raw<Record<string, HeureFr | null>>({});
+	let francais = $state(false);
 	$effect(() => {
 		try {
-			francais = localStorage.getItem('breviaire-francais') !== '0';
+			francais = localStorage.getItem('breviaire-francais') === '1';
 		} catch {
 			/* stockage indisponible : réglage par défaut */
 		}
 	});
 	$effect(() => {
 		if (breviaire === 'romain' && francais && fillion === undefined) chargerPsautierFr().then((d) => (fillion = d));
+	});
+	$effect(() => {
+		const h = heureVue;
+		if (breviaire === 'romain' && francais && h) chargerHeureFr(h).then((d) => (hugueny = { ...hugueny, [h]: d }));
 	});
 	function basculerFrancais() {
 		francais = !francais;
@@ -109,7 +115,7 @@
 		}
 	}
 	const enRegard = $derived(breviaire === 'romain' && francais && !!fillion && !!romain);
-	const renduRomain = $derived(francais && fillion ? (t: string) => rendreAvecFillion(t, fillion!) : undefined);
+	const renduRomain = $derived(enRegard ? (t: string, h: string) => rendreEnFrancais(t, fillion, hugueny[h]) : undefined);
 	const renduDuTexte = $derived(texte && ((t: string) => avecSonBouton(rendrePriere(texte, t), texte.id)));
 	const jourParvum = $derived(parvum ? parvumDuJour(parvum, date) : undefined);
 	const heuresParvum = $derived(jourParvum ? heuresDe(jourParvum.corps) : []);
@@ -178,7 +184,7 @@
 		{:else if breviaire === 'romain'}
 			{#if romain && heuresRomain.length}
 				<div class="bascule-fr">
-					<p class="petit"><em lang="la">{romain.office}</em> · latin{francais ? ', psaumes en regard' : ''}</p>
+					<p class="petit"><em lang="la">{romain.office}</em> · latin{enRegard ? ' et français' : ''}</p>
 					<BoutonLangue nom="Français" ouvert={francais} basculer={basculerFrancais} />
 				</div>
 				<Office
@@ -194,10 +200,12 @@
 					bind:heureVue
 				/>
 				<p class="source">
-					Texte de <a href={sourceRomain}>Divinum Officium</a>, rubriques de 1954 (<em>Divino afflatu</em>).{#if francais && fillion}
-						Psaumes et cantiques en français : L.-Cl. Fillion, <a href={fillion.source.url}
-							><em>Le nouveau psautier du Bréviaire romain</em></a
-						>, 7<sup>e</sup> éd., Paris, Lecoffre-Gabalda, 1917 (<em>imprimatur</em> Paris, 1912).{/if} La traduction des leçons est sur
+					Texte de <a href={sourceRomain}>Divinum Officium</a>, rubriques de 1954 (<em>Divino afflatu</em>).{#if enRegard && fillion}
+						Français : P. Hugueny, O. P., et abbé Obert, <a href="https://archive.org/details/le-breviaire-romain-000001439"
+							><em>Le Bréviaire romain, textes latins et français</em></a
+						>, Paris, Labergerie, 1934. Psaumes et cantiques : L.-Cl. Fillion,
+						<a href={fillion.source.url}><em>Le nouveau psautier du Bréviaire romain</em></a>, 7<sup>e</sup> éd., Paris, Lecoffre-Gabalda,
+						1917 (<em>imprimatur</em> Paris, 1912).{/if} La traduction des leçons est sur
 					<a href="/saint{q}">la page du saint</a>.
 				</p>
 			{:else if romain === null && !horsCalcul}
