@@ -189,10 +189,12 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
     `cihm_04796`, et Beringer t. I-II) ; courtes prières du cordon (notice de Québec 1876, Beringer t. II n° 272).
 - **Indulgences à vérifier sur le scan de l'*Enchiridion* 1952** : n° 594 (prières pour chaque jour de la semaine
   pour les âmes) et n° 643 (*Fac nos, Domine Iesu*) : numéros et teneur lus sur l'OCR seulement.
-- **Somme théologique (lot 10)** : Iª q. 1-13 livrées (q. 1-5 le 22 nov., q. 6-11 le 25 nov., q. 12-13 le 29 déc.). Deux endroits effacés sur les exemplaires de 1880 et de 1874, rendus « […] », à lire sur un troisième : t. I, p. 241, dernière ligne (« […] l'égard des êtres inférieurs ») ; p. 244, ligne 1 (« dépendanc[…] »). **Suite** : au-delà de la q. 13 : tomes suivants de Lachat (archive.org, même édition Vivès) à repérer. Mots abîmés à la même
-  place sur les deux exemplaires (1874, 1880 : même planche), complétés par le contexte immédiat et à revoir sur un
-  troisième exemplaire : q. 10 « seulement » (p. 162), « toujours » (p. 168), « si l'on » (p. 169) ; q. 11 « par
-  son » (p. 173). Latin : relecture intégrale sur l'image de l'édition léonine non faite (seulement les écarts
+- **Somme théologique (lot 10)** : Iª q. 1-43 livrées (q. 1-5 le 22 nov., q. 6-11 le 25 nov., q. 12-13 le 29 déc., q. 14-26 le
+  1er janv. ; tome I complet ; q. 27-43, tome II). Endroits effacés en 1880 et 1874 : **tous lus** le 1er janv. sur un troisième exemplaire, celui de 1855
+  (archive.org `sommetheologique0001thom`, même composition) : p. 241 « à l'égard des êtres inférieurs », p. 244
+  « dépendance » ; q. 10 « seulement », « toujours », « si l'on », q. 11 « par son » confirmés. **Suite** : en cours
+  jusqu'à la q. 43 (décision de l'utilisateur, 1er janv. : traité de la Trinité compris), dans le
+  t. II (`sommetheologique02thom`, 1880 ; `sommetheologique0002thom`, 1855). Latin : relecture intégrale sur l'image de l'édition léonine non faite (seulement les écarts
   isolés de l'alignement et les intitulés).
 - **Bréviaire romain et Officium parvum en français (édition bilingue ancienne)** : recherche du 22 nov.,
   `docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md`. *Petit office* : retenu **Montréal 1905** (archive.org `cihm_98272`,
@@ -220,7 +222,7 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   et « Qui tecum vivit » en entier (le livre les abrège toujours). **Psautier des heures du jour transcrit**
   (`hugueny/psautier-jour.json`). **Matines de l'Ordinaire et du Psautier transcrites** (`hugueny/matines.json`), sauf le
   psaume 94 de l'invitatoire (celui d'Hugueny suit l'hébreu). **Commun des saints commencé** (`hugueny/commun-apotres.json` : Apôtres,
-  Évangélistes, Temps pascal ; `commun-martyrs.json` : un et plusieurs martyrs ; `commun-confesseurs.json` : confesseurs, docteurs, abbés ; `commun-vierges.json` : vierges, saintes femmes, octave de la Dédicace, Sainte Vierge, samedi, souverains pontifes). Le Commun est fini. **Propres** : Carême du temps transcrit (`careme-temps.json`, des Cendres au samedi avant la Passion), temps de la Passion aussi, jusqu'au mercredi saint (`passion-temps.json`) ; manquent le Triduum (fasc. VII), les saints et le reste de l'année. **Omission du livre même** : « Dixit ergo Móyses : Vadam, et vidébo… » (IVe dimanche de Carême, fasc. VI, p. 6) n'est pas traduit. Tout ce qui est transcrit est affiché depuis le 1er janvier 2027 ; ce qui manque reste en latin seul. **Oraison incomplète dans le livre même** : mémoire d'un second souverain pontife, « O Dieu qui avez fondé votre Église… » (p. [289]), coupée après « Souverain Pontife, » ; une autre édition la donnerait ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du
+  Évangélistes, Temps pascal ; `commun-martyrs.json` : un et plusieurs martyrs ; `commun-confesseurs.json` : confesseurs, docteurs, abbés ; `commun-vierges.json` : vierges, saintes femmes, octave de la Dédicace, Sainte Vierge, samedi, souverains pontifes). Le Commun est fini. **Propres** : Carême du temps transcrit (`careme-temps.json`, des Cendres au samedi avant la Passion), temps de la Passion aussi, jusqu'au mercredi saint (`passion-temps.json`), saints du 1er février au 24 mars (`saints-fevrier-mars.json`) ; manquent le Triduum (fasc. VII), la Septuagésime et le reste de l'année. **Omission du livre même** : « Dixit ergo Móyses : Vadam, et vidébo… » (IVe dimanche de Carême, fasc. VI, p. 6) n'est pas traduit. Tout ce qui est transcrit est affiché depuis le 1er janvier 2027 ; ce qui manque reste en latin seul. **Oraison incomplète dans le livre même** : mémoire d'un second souverain pontife, « O Dieu qui avez fondé votre Église… » (p. [289]), coupée après « Souverain Pontife, » ; une autre édition la donnerait ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du
   dimanche in albis au
   samedi avant le IVe dimanche après Pâques) manque sur archive.org**, mais il est sur canadienfrancais.org (trouvé le 29 déc.). Crampon 1923 écarté pour le psautier liturgique (hébreu, numérotation décalée).
 - **Oraisons du saint encore en latin** (recherche du 26 déc. : deux trouvées, deux manquantes) :
@@ -587,13 +589,12 @@ la p. 148, dont la marge droite est coupée, servirait aussi de contrôle.
   25 septembre, 3 octobre, 23 octobre, 14 novembre, 27 novembre, 26 décembre (noms dans `docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`).
   Dire si l'éloge y est lu ce jour-là, et son texte.
 
-## Itinéraire (prière du départ en voyage) : trouvé, en attente d'une décision
+## Itinéraire (prière du départ en voyage) : livré, un passage sans français
 
-Pour la page « Malade ou en voyage ». Latin et français transcrits et relus sur l'image : `docs/notes_sources/itineraire.json`, **non livrés** :
-- latin : *Breviarium Romanum*, Pars hiemalis, Ratisbonne, Pustet, 1888, p. [197]-[198] (archive.org `p1breviariumroma00cathuoft`), sûr ;
-- français : *Heures imprimées par l'ordre de Mgr le cardinal de Noailles*, Paris, Hérissant, 1762, p. 305-307 (archive.org
-  `bub_gb_80JRRY3bnkIC`) : livre du milieu janséniste, à l'utilisateur de dire s'il l'accepte ; sinon, le latin seul, ou une autre
-  traduction à trouver (L. Veuillot, *Çà et là*, 1860, vers la p. 35, archive.org `bub_gb_4D7hnpwjoAgC`, vue en extrait seulement).
+Livré en latin (Bréviaire romain, 1888) et en français (Heures du cardinal de Noailles, 1762), choix de l'utilisateur. Le livre de 1762
+renvoie, pour le **Cantique de Zacharie**, à l'Office de la Vierge, que le volume numérisé n'a pas : ce français de 1762 manque (le latin est
+entier). Il ne donne pas non plus le *Kyrie*, *Dominus vobiscum* ni *Procedamus in pace*. Une édition des mêmes Heures avec l'Office de la
+Vierge est à trouver.
 
 ## Chant grégorien : Introïts sans partition (1er janv. 2027)
 

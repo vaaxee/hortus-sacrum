@@ -1,0 +1,256 @@
+{
+ "ref": "Iª q. 20",
+ "partie": "Ia",
+ "question": 20,
+ "titre": {
+  "la": "De amore Dei",
+  "fr": "De l’amour de Dieu."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de his quae absolute ad voluntatem Dei pertinent. In parte autem appetitiva inveniuntur in nobis et passiones animae, ut gaudium, amor, et huiusmodi; et habitus moralium virtutum, ut iustitia, fortitudo, et huiusmodi. Unde primo considerabimus de amore Dei; secundo, de iustitia Dei, et misericordia eius. Circa primum quaeruntur quatuor. Primo, utrum in Deo sit amor. Secundo, utrum amet omnia. Tertio, utrum magis amet unum quam aliud. Quarto, utrum meliora magis amet.",
+  "fr": "Nous devons parler maintenant des choses qui se rapportent directement à la volonté de Dieu.\n\nOr nous trouvons dans notre partie appétitive, d’abord les passions, telles que la joie, l’amour, etc.; puis les vertus morales, telles que la force, la justice et d’autres : nous traiterons donc, premièrement, de l’amour de Dieu; deuxièmement, de sa justice et de sa miséricorde.\n\nOn demande quatre choses sur le premier point : 1° Y a-t-il amour en Dieu? 2° Dieu aime-t-il toutes les choses? 3° Dieu aime-t-il toutes les choses également? 4° Dieu aime-t-il davantage les meilleures choses?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 20 a. 1",
+   "titre": {
+    "la": "Utrum amor sit in Deo",
+    "fr": "Y-a-t-il amour en Dieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod amor non sit in Deo. Nulla enim passio est in Deo. Amor est passio. Ergo amor non est in Deo.",
+     "fr": "Il paroît que l’amour n’est pas en Dieu. 1° Dieu n’a aucune passion; or l’amour est une passion : donc l’amour n’est pas en Dieu."
+    },
+    {
+     "la": "Praeterea, amor, ira, tristitia, et huiusmodi, contra se dividuntur. Sed tristitia et ira non dicuntur de Deo nisi metaphorice. Ergo nec amor.",
+     "fr": "2° L’amour, la colère, la tristesse et les sentiments pareils sont opposés les uns aux autres. Or la tristesse et la colère ne sont en Dieu que dans un sens métaphorique : donc l’amour n’y est pas autrement."
+    },
+    {
+     "la": "Praeterea, Dionysius dicit, IV cap. de Div. Nom., *amor est vis unitiva et concretiva*. Hoc autem in Deo locum habere non potest, cum sit simplex. Ergo in Deo non est amor.",
+     "fr": "3° L’Aréopagite dit, De div. Nom., IV : « L’amour est une force d’union et de concrétion. » Or une semblable force ne peut être en Dieu : donc l’amour n’y est pas non plus."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur I Ioan. IV, *Deus caritas est*.",
+    "fr": "Mais saint Jean dit, Epist. IV, 16 : « Dieu est amour. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est ponere amorem in Deo. Primus enim motus voluntatis, et cuiuslibet appetitivae virtutis, est amor. Cum enim actus voluntatis, et cuiuslibet appetitivae virtutis tendat in bonum et malum, sicut in propria obiecta; bonum autem principalius et per se est obiectum voluntatis et appetitus, malum autem secundario et per aliud, inquantum scilicet opponitur bono, oportet naturaliter esse priores actus voluntatis et appetitus qui respiciunt bonum, his qui respiciunt malum; ut gaudium quam tristitia, et amor quam odium. Semper enim quod est per se, prius est eo quod est per aliud. Rursus, quod est communius, naturaliter est prius, unde et intellectus per prius habet ordinem ad verum commune, quam ad particularia quaedam vera. Sunt autem quidam actus voluntatis et appetitus, respicientes bonum sub aliqua speciali conditione, sicut gaudium et delectatio est de bono praesenti et habito; desiderium autem et spes, de bono nondum adepto. Amor autem respicit bonum in communi, sive sit habitum, sive non habitum. Unde amor naturaliter est primus actus voluntatis et appetitus. Et propter hoc, omnes alii motus appetitivi praesupponunt amorem, quasi primam radicem. Nullus enim desiderat aliquid, nisi bonum amatum, neque aliquis gaudet, nisi de bono amato. Odium etiam non est nisi de eo quod contrariatur rei amatae. Et similiter tristitiam, et cetera huiusmodi, manifestum est in amorem referri, sicut in primum principium. Unde in quocumque est voluntas vel appetitus, oportet esse amorem, remoto enim primo, removentur alia. Ostensum est autem in Deo esse voluntatem. Unde necesse est in eo ponere amorem.",
+    "fr": "Il faut dire ceci : L’amour est nécessairement en Dieu. Cette affection forme le premier mouvement de la volonté et de toute faculté appétitive. Comme, d’une part, les actes de la volonté et de toute faculté appétitive tendent au bien ou au mal comme vers leurs objets propres; comme, d’une autre part, le bien est primitivement et par soi l’objet de la volonté, tandis que le mal l’est secondairement et par un autre, à savoir par le bien dont il est le contraire, les sentiments qui se rapportent au bien précèdent naturellement ceux qui se rapportent au mal; de sorte que la joie vient avant la tristesse et l’amour avant la haine, car ce qui est par soi jouit de l’antériorité sur ce qui est par un autre.\n\nD’une autre part, le général possède le même privilége à l’encontre du particulier, et voilà pourquoi les premiers principes se présentent à l’esprit avant leurs conséquences. Or certains actes de la volonté se rapportent au bien dans des conditions spéciales, mais certains autres l’embrassent dans toutes les conjonctures : ainsi la joie et la délectation sont d’un bien présent et possédé; le désir et l’espérance ont pour objet un bien futur et non possédé; mais l’amour s’attache au bien en général, présent ou futur, possédé ou non possédé. L’amour est donc le premier mouvement de la volonté et de l’appétit; tous les actes de l’appétit et de la volonté supposent donc l’amour comme leur première racine et leur principe générateur; nul ne désire que le bien aimé, nul ne se délecte que dans le bien aimé, nul ne hait que ce qui s’oppose au bien aimé. Il est clair aussi que la tristesse et les sentiments pareils ont également l’amour pour cause et pour principe.\n\nAinsi, partout où se trouve la volonté, là est l’amour nécessairement; car, dans une série de choses qui se produisent les unes les autres, les dernières certifient l’existence de la première. Or nous avons prouvé que Dieu a la volonté; donc il a aussi l’amour."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod vis cognitiva non movet, nisi mediante appetitiva. Et sicut in nobis ratio universalis movet mediante ratione particulari, ut dicitur in III de anima; ita appetitus intellectivus, qui dicitur voluntas, movet in nobis mediante appetitu sensitivo. Unde proximum motivum corporis in nobis est appetitus sensitivus. Unde semper actum appetitus sensitivi concomitatur aliqua transmutatio corporis; et maxime circa cor, quod est primum principium motus in animali. Sic igitur actus appetitus sensitivi, inquantum habent transmutationem corporalem annexam, passiones dicuntur, non autem actus voluntatis. Amor igitur et gaudium et delectatio, secundum quod significant actus appetitus sensitivi, passiones sunt, non autem secundum quod significant actus appetitus intellectivi. Et sic ponuntur in Deo. Unde dicit philosophus, in VII Ethic., quod *Deus una et simplici operatione gaudet*. Et eadem ratione, sine passione amat.",
+     "fr": "Je réponds aux arguments : 1° La faculté cognoscitive met directement en jeu la faculté appétitive; puis l’appétit intellectif, c’est-à-dire la volonté ébranle à son tour l’appétit sensitif; puis enfin l’appétit sensitif transmet au corps l’impulsion qu’il a reçue. Tout acte de l’appétit sensitif opère donc un changement dans le corps, surtout vers la région du cœur, qui est le principe du mouvement dans l’animal. En conséquence de ce changement, de cette affection, on nomme passions les actes de notre partie sensitive; mais on ne donne pas ce nom aux actes de la volonté. Ainsi l’amour et la joie, et la délectation sont des passions, quand on les considère comme acte de l’appétit sensitif; mais ils n’en sont pas, quand on les envisage comme acte de l’appétit intellectif. Or c’est sous ce dernier point de vue que nous les attribuons au souverain Etre : l’amour n’est donc point une passion dans son cœur. Le Philosophe dit : « Les opérations de Dieu sont unes et simples; » il aime donc sans passion."
+    },
+    {
+     "la": "Ad secundum dicendum quod in passionibus sensitivi appetitus, est considerare aliquid quasi materiale, scilicet corporalem transmutationem; et aliquid quasi formale, quod est ex parte appetitus. Sicut in ira, ut dicitur in I de anima, materiale est accensio sanguinis circa cor, vel aliquid huiusmodi; formale vero, appetitus vindictae. Sed rursus, ex parte eius quod est formale, in quibusdam horum designatur aliqua imperfectio; sicut in desiderio, quod est boni non habiti; et in tristitia, quae est mali habiti. Et eadem ratio est de ira, quae tristitiam supponit. Quaedam vero nullam imperfectionem designant, ut amor et gaudium. Cum igitur nihil horum Deo conveniat secundum illud quod est materiale in eis, ut dictum est; illa quae imperfectionem important etiam formaliter, Deo convenire non possunt nisi metaphorice, propter similitudinem effectus, ut supra dictum est. Quae autem imperfectionem non important, de Deo proprie dicuntur, ut amor et gaudium, tamen sine passione, ut dictum est.",
+     "fr": "2° Il y a deux choses à considérer dans les passions de l’appétit sensitif : d’abord un élément pour ainsi dire matériel, le changement qui survient dans le corps; ensuite un élément en quelque sorte formel, l’acte même de l’appétit : ainsi, dans la colère, nous avons l’inflammation du sang, c’est l’élément matériel; puis le désir de la vengeance, c’est l’élément formel. De plus, certaines passions, comme le désir qui est d’un bien qu’on n’a pas, la tristesse qui concerne un mal qu’on a, la colère qui suppose ce dernier sentiment, sont imparfaites dans leur principe formel; mais d’autres passions, comme l’amour et la joie, n’impliquent aucune imperfection sous ce rapport. Cela posé, disons d’abord que les actes de l’appétit ne conviennent pas à Dieu dans leur élément matériel; puis ceux qui sont imparfaits dans leur élément formel ne lui conviennent que métaphoriquement, d’après l’analogie de la cause et de l’effet, puis, enfin, ceux qui n’emportent aucune imperfection, comme l’amour et la joie, lui conviennent proprement, mais sans passion, comme nous l’avons dit."
+    },
+    {
+     "la": "Ad tertium dicendum quod actus amoris semper tendit in duo, scilicet in bonum quod quis vult alicui; et in eum cui vult bonum. Hoc enim est proprie amare aliquem, velle ei bonum. Unde in eo quod aliquis amat se, vult bonum sibi. Et sic illud bonum quaerit sibi unire, inquantum potest. Et pro tanto dicitur amor vis unitiva, etiam in Deo, sed absque compositione, quia illud bonum quod vult sibi, non est aliud quam ipse, qui est per suam essentiam bonus, ut supra ostensum est. In hoc vero quod aliquis amat alium, vult bonum illi. Et sic utitur eo tanquam seipso, referens bonum ad illum, sicut ad seipsum. Et pro tanto dicitur amor vis concretiva, quia alium aggregat sibi habens se ad eum sicut ad seipsum. Et sic etiam amor divinus est vis concretiva, absque compositione quae sit in Deo, inquantum aliis bona vult.",
+     "fr": "3° L’acte de l’amour tend vers deux objets : vers le bien qu’on veut et vers celui à qui l’on veut du bien. Car aimer, c’est proprement vouloir du bien. Celui qui s’aime se veut du bien et cherche à s’unir autant que possible à cet objet de sa volonté Sous ce rapport, l’amour est, même dans le souverain Etre, une force unitive, mais il n’emporte aucune composition; car le bien que Dieu se veut n’est autre chose que lui-même, puisqu’il est bon par son essence, comme on l’a vu précédemment. Ensuite, quand on aime quelqu’un, on lui veut aussi du bien, on désire son bonheur comme le sien propre, on en fait un autre soi-même. A cet égard, l’amour est, aussi dans Dieu, une force concrétive, mais il n’implique non plus aucune composition; car l’Etre infiniment simple ne s’identifie quoi que ce soit, pas la moindre des choses, en voulant du bien à ses créatures."
+    }
+   ],
+   "pages": {
+    "fr": [
+     418,
+     422
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 20 a. 2",
+   "titre": {
+    "la": "Utrum Deus omnia amet",
+    "fr": "Dieu aime-t-il toutes les choses?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod Deus non omnia amet. Quia, secundum Dionysium, IV cap. de Div. Nom., amor amantem extra se ponit, et eum quodammodo in amatum transfert. Inconveniens autem est dicere quod Deus, extra se positus, in alia transferatur. Ergo inconveniens est dicere quod Deus alia a se amet.",
+     "fr": "Il paroît que Dieu n’aime pas toutes les choses. 1° L’Aréopagite dit, De div. Nom. IV : « Celui qui aime sort de son être, et passe en quelque façon dans l’objet aimé. » Or on ne peut dire que Dieu sort de son être, pour se transporter dans les créatures. Donc Dieu n’aime pas ce qui n’est pas lui."
+    },
+    {
+     "la": "Praeterea, amor Dei aeternus est. Sed ea quae sunt alia a Deo, non sunt ab aeterno nisi in Deo. Ergo Deus non amat ea nisi in seipso. Sed secundum quod sunt in eo, non sunt aliud ab eo. Ergo Deus non amat alia a seipso.",
+     "fr": "2° L’amour de Dieu est éternel. Or les autres choses que Dieu ne sont éternelles qu’en Dieu. Donc Dieu ne les aime qu’en lui. Mais les choses considérées dans Dieu ne sont pas autres que lui; donc Dieu n’aime pas les autres choses que lui."
+    },
+    {
+     "la": "Praeterea, duplex est amor, scilicet concupiscentiae, et amicitiae. Sed Deus creaturas irrationales non amat amore concupiscentiae, quia nullius extra se eget, nec etiam amore amicitiae, quia non potest ad res irrationales haberi, ut patet per philosophum, in VIII Ethic. Ergo Deus non omnia amat.",
+     "fr": "3° Il y a deux sortes d’amour : l’amour de concupiscence et l’amour d’amitié. Or Dieu n’aime pas, d’un amour de concupiscence, les créatures privées de raison, parce qu’il n’a besoin de rien hors de lui; il ne les aime pas non plus d’un amour d’amitié, parce qu’elles ne peuvent être l’objet de ce noble sentiment. Donc Dieu n’aime pas toutes les choses."
+    },
+    {
+     "la": "Praeterea, in Psalmo dicitur, *odisti omnes qui operantur iniquitatem*. Nihil autem simul odio habetur et amatur. Ergo Deus non omnia amat.",
+     "fr": "4° Le Prophète Royal dit, Ps. V, 6 : « Vous haïssez tous ceux qui opèrent l’iniquité. » Or l’on n’aime pas ce que l’on hait : donc Dieu n’aime pas tous les êtres."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Sap. XI, *diligis omnia quae sunt, et nihil odisti eorum quae fecisti*.",
+    "fr": "Mais l’Esprit-Saint dit, Sag. XI, 25 : « Vous aimez tout ce qui est, et vous ne haïssez rien de ce que vous avez fait. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod Deus omnia existentia amat. Nam omnia existentia, inquantum sunt, bona sunt, ipsum enim esse cuiuslibet rei quoddam bonum est, et similiter quaelibet perfectio ipsius. Ostensum est autem supra quod voluntas Dei est causa omnium rerum et sic oportet quod intantum habeat aliquid esse, aut quodcumque bonum, inquantum est volitum a Deo. Cuilibet igitur existenti Deus vult aliquod bonum. Unde, cum amare nil aliud sit quam velle bonum alicui, manifestum est quod Deus omnia quae sunt, amat. Non tamen eo modo sicut nos. Quia enim voluntas nostra non est causa bonitatis rerum, sed ab ea movetur sicut ab obiecto, amor noster, quo bonum alicui volumus, non est causa bonitatis ipsius, sed e converso bonitas eius, vel vera vel aestimata, provocat amorem, quo ei volumus et bonum conservari quod habet, et addi quod non habet, et ad hoc operamur. Sed amor Dei est infundens et creans bonitatem in rebus.",
+    "fr": "Il faut dire ceci : Dieu aime toutes les choses. Tout ce qui existe est bon par cela même qu’il est; car l’être est un bien, de même que la perfection. Or nous avons montré plus haut que la volonté de Dieu est la cause de tout; si donc les choses ont l’être et quelque bien, c’est parce que Dieu l’a voulu. Dieu veut donc du bien à toutes les choses; mais vouloir du bien, qu’est-ce sinon aimer? Dieu aime donc toutes les choses qui sont. Cependant il n’aime pas de la même manière que nous aimons. Comme notre volonté, loin de donner l’existence aux êtres, en reçoit plutôt l’impulsion qui la porte à l’acte, l’amour par lequel nous leur voulons du bien n’est pas la cause de leur bonté, mais leur bonté fait naître l’amour en vertu duquel nous voulons qu’ils conservent le bien qu’ils ont et qu’ils acquièrent celui qu’ils n’ont pas. Il n’en est pas ainsi de Dieu : son amour répand et crée la bonté dans les choses."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod amans sic fit extra se in amatum translatus, inquantum vult amato bonum, et operatur per suam providentiam, sicut et sibi. Unde et Dionysius dicit, IV cap. de Div. Nom., *audendum est autem et hoc pro veritate dicere, quod et ipse omnium causa, per abundantiam amativae bonitatis, extra seipsum fit ad omnia existentia providentiis*.",
+     "fr": "Je réponds aux arguments : 1° La parole de l’Aréopagite : « Celui qui aime sort de son être et passe en quelque façon dans l’objet aimé, » doit s’entendre en ce sens qu’il lui veut du bien et qu’il s’efforce de procurer son avantage comme le sien propre. C’est bien là le sens de notre auteur; car il écrit dans un autre endroit, Div. Nom., IV : « Il faut oser le dire par amour de la vérité, Dieu est la cause de tout dans l’excès de sa tendresse; il sort de lui-même pour se renfermer dans les créatures par sa providence. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod, licet creaturae ab aeterno non fuerint nisi in Deo, tamen per hoc quod ab aeterno in Deo fuerunt, ab aeterno Deus cognovit res in propriis naturis, et eadem ratione amavit. Sicut et nos per similitudines rerum, quae in nobis sunt, cognoscimus res in seipsis existentes.",
+     "fr": "2° Il est vrai que les choses créées ne sont éternelles qu’en Dieu; mais c’est précisément parce qu’elles ont été en lui de toute éternité, qu’il les a toujours connues et toujours aimées dans leur nature. Et nons-mêmes, comment connoissons-nous les choses dans leur existence propre? N’est-ce pas par les images et les similitudes qu’elles ont dans notre esprit?"
+    },
+    {
+     "la": "Ad tertium dicendum quod amicitia non potest haberi nisi ad rationales creaturas, in quibus contingit esse redamationem, et communicationem in operibus vitae, et quibus contingit bene evenire vel male, secundum fortunam et felicitatem, sicut et ad eas proprie benevolentia est. Creaturae autem irrationales non possunt pertingere ad amandum Deum, neque ad communicationem intellectualis et beatae vitae, qua Deus vivit. Sic igitur Deus, proprie loquendo, non amat creaturas irrationales amore amicitiae, sed amore quasi concupiscentiae; inquantum ordinat eas ad rationales creaturas, et etiam ad seipsum; non quasi eis indigeat, sed propter suam bonitatem et nostram utilitatem. Concupiscimus enim aliquid et nobis et aliis.",
+     "fr": "3 On n’a d’amitié que pour les créatures raisonnables, parce qu’elles peuvent seules rendre amour pour amour et se mettre en rapport avec nous dans les actes de la vie; on n’a de bienveillance que pour elles, parce qu’elles sont seules susceptibles de bonheur ou de malheur. Comme les choses privées de raison ne peuvent aimer leur premier Auteur, ni participer à sa vie bienheureuse, Dieu ne les aime pas, rigoureusement parlant, d’un amour d’amitié, mais il les aime en quelque sorte d’un amour de concupiscence; il les fait et les conserve pour les créatures raisonnables, et aussi pour lui, non pas qu’il en ait besoin, mais parce qu’il veut manifester sa bonté et nous faire du bien; car on peut vouloir une chose, et pour soi et pour les autres."
+    },
+    {
+     "la": "Ad quartum dicendum quod nihil prohibet unum et idem secundum aliquid amari, et secundum aliquid odio haberi. Deus autem peccatores, inquantum sunt naturae quaedam, amat, sic enim et sunt, et ab ipso sunt. Inquantum vero peccatores sunt, non sunt, sed ab esse deficiunt, et hoc in eis a Deo non est. Unde secundum hoc ab ipso odio habentur.",
+     "fr": "4° Rien n’empêche qu’on aime une chose sous un rapport et qu’on la haïsse sous un autre. Ainsi Dieu aime les pécheurs comme êtres, car à cet égard ils sont et sont par lui; mais il les hait comme pécheurs, car à ce point de vue ils ne sont pas, ils ont perdu l’être de leur propre faute."
+    }
+   ],
+   "pages": {
+    "fr": [
+     422,
+     425
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 20 a. 3",
+   "titre": {
+    "la": "Utrum Deus aequaliter diligat omnia",
+    "fr": "Dieu aime-t-il toutes les choses également?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod Deus aequaliter diligat omnia. Dicitur enim Sap. VI, *aequaliter est ei cura de omnibus*. Sed providentia Dei, quam habet de rebus, est ex amore quo amat res. Ergo aequaliter amat omnia.",
+     "fr": "Il paroît que Dieu aime toutes les choses également. 1° On lit dans le livre de la Sagesse, VI, 8 : « Il a également soin de toutes les choses. » Or les soins que Dieu a des choses viennent de l’amour qu’il leur porte. Donc Dieu aime toutes les choses également."
+    },
+    {
+     "la": "Praeterea, amor Dei est eius essentia. Sed essentia Dei magis et minus non recipit. Ergo nec amor eius. Non igitur quaedam aliis magis amat.",
+     "fr": "2° L’amour de Dieu ne diffère pas de son essence. Or l’essence de Dieu n’admet ni le plus ni le moins : donc son amour ne l’admet pas davantage, donc il n’aime pas certaines choses plus que d’autres."
+    },
+    {
+     "la": "Praeterea, sicut amor Dei se extendit ad res creatas, ita et scientia et voluntas. Sed Deus non dicitur scire quaedam magis quam alia, neque magis velle. Ergo nec magis quaedam aliis diligit.",
+     "fr": "3° L’amour de Dieu se rapporte aux choses créées de la même manière que sa science et sa volonté. Or on ne dit pas que Dieu connoît et veut les choses créées plus les unes que les autres; donc on ne doit pas dire non plus qu’il les aime à des degrés différents."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Augustinus, super Ioann., *omnia diligit Deus quae fecit; et inter ea magis diligit creaturas rationales; et de illis eas amplius, quae sunt membra unigeniti sui; et multo magis ipsum unigenitum suum*.",
+    "fr": "Mais saint Augustin dit, Tract. CX super Joan : « Dieu aime tout ce qu’il a fait; mais il aime davantage les créatures raisonnables, et parmi celles-ci les membres de son Fils, et surtout son Fils lui-même. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, cum amare sit velle bonum alicui, duplici ratione potest aliquid magis vel minus amari. Uno modo, ex parte ipsius actus voluntatis, qui est magis vel minus intensus. Et sic Deus non magis quaedam aliis amat, quia omnia amat uno et simplici actu voluntatis, et semper eodem modo se habente. Alio modo, ex parte ipsius boni quod aliquis vult amato. Et sic dicimur aliquem magis alio amare, cui volumus maius bonum; quamvis non magis intensa voluntate. Et hoc modo necesse est dicere quod Deus quaedam aliis magis amat. Cum enim amor Dei sit causa bonitatis rerum, ut dictum est, non esset aliquid alio melius, si Deus non vellet uni maius bonum quam alteri.",
+    "fr": "Il faut dire ceci : Comme aimer c’est vouloir du bien, l’amour de prédilection qui affectionne plus une chose qu’une a son origine dans deux causes. D’abord il peut venir de la volonté, qui est plus ou moins intense dans son action. Or Dieu n’aime pas de cette sorte plus ceci que cela; car il aime tout d’un égal mouvement de sa volonté, par un acte pur et simple, qui est toujours le même. Ensuite l’amour de prédilection peut dériver du bien voulu; car on apprécie l’affection sur la somme de bonheur que l’on désire à son ami. Or Dieu aime de cette manière certaines créatures plus que d’autres. En effet, c’est son amour qui produit leur bonté, comme nous l’avons vu plus haut; or la bonté est plus grande dans telles et telles que dans telles et telles autres; donc il veut plus de bien à celles-là qu’à celles-ci; donc il aime plus les premières que les secondes."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod dicitur Deo aequaliter esse cura de omnibus, non quia aequalia bona sua cura omnibus dispenset; sed quia ex aequali sapientia et bonitate omnia administrat.",
+     "fr": "Je réponds aux arguments : 1° « Dieu a également soin de toutes les choses : » cela ne veut pas dire qu’il répand également les mêmes biens sur toutes les créatures, mais qu’il les gouverne toutes avec la même sagesse et la même bonté."
+    },
+    {
+     "la": "Ad secundum dicendum quod ratio illa procedit de intensione amoris ex parte actus voluntatis, qui est divina essentia. Bonum autem quod Deus creaturae vult, non est divina essentia. Unde nihil prohibet illud intendi vel remitti.",
+     "fr": "2° Sans doute la volonté de Dieu est son essence, mais le bien qu’il veut aux créatures ne l’est pas; ce bien peut donc être plus ou moins grand."
+    },
+    {
+     "la": "Ad tertium dicendum quod intelligere et velle significant solum actus, non autem in sua significatione includunt aliqua obiecta, ex quorum diversitate possit dici Deus magis vel minus scire aut velle; sicut circa amorem dictum est.",
+     "fr": "3° Les mots connoître et vouloir dénoncent un acte purement et simplement; ils n’impliquent pas l’idée d’objets divers, qui puissent faire dire que Dieu veut ou connoît plus ou moins. Il en est autrement de l’amour, comme nous l’avons vu plus haut."
+    }
+   ],
+   "pages": {
+    "fr": [
+     426,
+     427
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 20 a. 4",
+   "titre": {
+    "la": "An Deus semper magis diligat meliora",
+    "fr": "Dieu aime-t-il toujours davantage les meilleures choses."
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod Deus non semper magis diligat meliora. Manifestum est enim quod Christus est melior toto genere humano, cum sit Deus et homo. Sed Deus magis dilexit genus humanum quam Christum, quia dicitur Rom. VIII, *proprio filio suo non pepercit, sed pro nobis omnibus tradidit illum*. Ergo Deus non semper magis diligit meliora.",
+     "fr": "Il paroît que Dieu n’aime pas toujours davantage les meilleures choses. 1° Jésus-Christ est meilleur que tout le genre humain, puisqu’il est Dieu et homme tout ensemble. Or Dieu a plus aimé le genre humain que Jésus-Christ; car saint Paul dit, Rom., VIII, 32 : « Il n’a pas épargné son propre Fils, mais il l’a livré pour nous tous. » Donc Dieu n’a pas toujours plus d’amour pour les meilleures choses."
+    },
+    {
+     "la": "Praeterea, Angelus est melior homine, unde in Psalmo VIII dicitur de homine, *minuisti eum paulo minus ab Angelis*. Sed Deus plus dilexit hominem quam Angelum, dicitur enim Hebr. II, *nusquam Angelos apprehendit, sed semen Abrahae apprehendit*. Ergo Deus non semper magis diligit meliora.",
+     "fr": "2° L’ange est meilleur que l’homme, puisqu’il est écrit, Ps. VIII, 7 : « Vous l’avez placé (l’homme) un peu au-dessous des anges. » Cependant Dieu a plus aimé l’homme que l’ange; car nous lisons, Hébr, II, 16 : « Il n’a point prit la nature des anges, mais il a pris la nature de la postérité d’Abraham. Donc Dieu n’aime pas davantage ce qui est meilleur."
+    },
+    {
+     "la": "Praeterea, Petrus fuit melior Ioanne, quia plus Christum diligebat. Unde dominus, sciens hoc esse verum, interrogavit Petrum, dicens, *Simon Ioannis, diligis me plus his?* Sed tamen Christus plus dilexit Ioannem quam Petrum, ut enim dicit Augustinus, super illud Ioan. XXI, *Simon Ioannis diligis me? Hoc ipso signo Ioannes a ceteris discipulis discernitur; non quod solum eum, sed quod plus eum ceteris diligebat*. Non ergo semper magis diligit meliora.",
+     "fr": "3° Parmi les Apôtres, Pierre étoit meilleur que Jean, parce qu’il aimoit davantage son divin Maître; c’est pourquoi le Seigneur, connoissant ses sentiments, lui demanda : Jean, XXI, 15, « Simon, fils de Jean, m’aimes-tu plus que ceux-ci? » Or le Christ avoit plus d’amour pour Jean que pour Pierre; car saint Augustin, commentant ces paroles, Jean, XXI, 20 : « Il vit le disciple que Jésus aimoit, » dit, Tract. ult. : « Ce trait distingue Jean des autres apôtres, non pas que Jésus n’aimât que lui, mais parce qu’il l’aimoit davantage. » Donc Dieu n’a pas toujours un plus grand amour pour ceux qui l’emportent en mérite."
+    },
+    {
+     "la": "Praeterea, melior est innocens poenitente; *cum poenitentia sit secunda tabula post naufragium*, ut dicit Hieronymus. Sed Deus plus diligit poenitentem quam innocentem, quia plus de eo gaudet, dicitur enim Luc. XV, *dico vobis quod maius gaudium erit in caelo super uno peccatore poenitentiam agente, quam super nonaginta novem iustis, qui non indigent poenitentia*. Ergo Deus non semper magis diligit meliora.",
+     "fr": "4° L’homme innocent est meilleur que l’homme pénitent, car saint Jérôme appelle la pénitence la seconde planche après le naufrage. Or Dieu aime plus le pécheur converti que le juste persévérant, puisqu’il a plus de joie dans lui. En effet, l’Evangile dit, Luc., XV, 7 : « Il y aura plus de joie dans le ciel pour un pécheur qui fait pénitence, que pour quatre-vingt-dix-neuf justes qui n’ont pas besoin de pénitenee. » Donc Dieu n’aime pas toujours davantage ceux qui l’emportent en bonté."
+    },
+    {
+     "la": "Praeterea, melior est iustus praescitus, quam peccator praedestinatus. Sed Deus plus diligit peccatorem praedestinatum, quia vult ei maius bonum, scilicet vitam aeternam. Ergo Deus non semper magis diligit meliora.",
+     "fr": "5° Le juste qui doit tomber est meilleur que le pécheur prédestiné. Néanmoins Dieu aime davantage le pécheur prédestiné; car il lui veut un plus grand bien, savoir la vie éternelle. Donc Dieu n’a pas toujours plus d’amour pour les meilleures choses."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, unumquodque diligit sibi simile; ut patet per illud quod habetur Eccli. XIII, *omne animal diligit sibi simile*. Sed intantum aliquid est melius, inquantum est Deo similius. Ergo meliora magis diliguntur a Deo.",
+    "fr": "Mais tout être aime les autres êtres en proportion de la ressemblance qu’ils ont avec lui; c’est là ce que nous apprend le mot du Sage, Eccli., XIII, 19 : « Tout animal aime son semblable. » Or les meilleures choses sont celles qui ressemblent le plus à Dieu; donc Dieu aime davantage les meilleures choses."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est dicere, secundum praedicta, quod Deus magis diligat meliora. Dictum est enim quod Deum diligere magis aliquid, nihil aliud est quam ei maius bonum velle, voluntas enim Dei est causa bonitatis in rebus. Et sic, ex hoc sunt aliqua meliora, quod Deus eis maius bonum vult. Unde sequitur quod meliora plus amet.",
+    "fr": "Il faut dire ceci : Dieu a plus d’amour pour les meilleures choses. Cette vérité découle nécessairement de ce qui précède. En effet, nous avons dit qu’aimer davantage, c’est vouloir plus de bien. Or la volonté de Dieu produit la bonté dans les choses; si donc certaines choses sont meilleures que d’autres, c’est que Dieu leur veut plus de bien, c’est qu’il les aime davantage."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Deus Christum diligit, non solum plus quam totum humanum genus, sed etiam magis quam totam universitatem creaturarum, quia scilicet ei maius bonum voluit, quia dedit ei nomen, quod est super omne nomen, ut verus Deus esset. Nec eius excellentiae deperiit ex hoc quod Deus dedit eum in mortem pro salute humani generis, quinimo ex hoc factus est victor gloriosus; *factus enim est principatus super humerum eius*, ut dicitur Isaiae IX.",
+     "fr": "Je réponds aux arguments : 1° Dieu a aimé le Christ, non-seulement plus que tout le genre humain, mais plus que toutes les créatures ensemble; et la preuve, c’est qu’il lui a voulu plus de bien; e’est qu’il lui a donné, Philipp., II, 9, « un nom qui est au-dessus de tous les noms; » c’est qu’il l’a fait proclamer Dieu d’un bout à l’autre de l’univers. Et s’il l’a livré pour le salut des hommes, cet abaissement n’a point terni sa gloire; au contraire, la sujétion, dit le prophète Isaïe, IX, 6, « a mis la principauté sur ses épaules, » et la mort lui a fait remporter le plus grand de tous les triomphes."
+    },
+    {
+     "la": "Ad secundum dicendum quod naturam humanam assumptam a Dei verbo in persona Christi, secundum praedicta, Deus plus amat quam omnes Angelos, et melior est, maxime ratione unionis. Sed loquendo de humana natura communiter, eam angelicae comparando, secundum ordinem ad gratiam et gloriam, aequalitas invenitur; cum eadem sit mensura hominis et Angeli, ut dicitur Apoc. XXI; ita tamen quod quidam Angeli quibusdam hominibus, et quidam homines quibusdam Angelis, quantum ad hoc, potiores inveniuntur. Sed quantum ad conditionem naturae, Angelus est melior homine. Nec ideo naturam humanam assumpsit Deus, quia hominem absolute plus diligeret, sed quia plus indigebat. Sicut bonus paterfamilias aliquid pretiosius dat servo aegrotanti, quod non dat filio sano.",
+     "fr": "2° On peut considérer la nature humaine sous trois points de vue. D’abord l’humanité revêtue par le Verbe éternel dans la personne du Christ l’emporte en bonté, grâce à l’union hypostatique, sur tous les anges et Dieu l’aime davantage. Ensuite, quand les docteurs comparent la nature humaine en général avec la nature angélique dans l’ordre de la grâce et dans celui de la gloire, ils les trouvent également favorisées dans l’amour et dans la munificence du souverain Être; car il est donné, comme on le voit dans l’Apocalypse, XX, aux enfants d’Adam et aux enfants de lumière avec la même mesure; et si certains anges s’élèvent au-dessus de certains hommes par les dons célestes, il y a certains hommes qui surpassent certains anges. Enfin, si l’on considère les choses en elles-mêmes, dans leur essence, la nature de l’ange l’emporte sur la nature de l’homme. Dieu n’a donc pas pris la nature humaine parce qu’il aimoit davantage une race coupable, mais parce que nous avions plus besoin de secours : ainsi le bon père de famille donne, à son serviteur malade, les mets délicats qu’il refuse à son fils en bonne santé."
+    },
+    {
+     "la": "Ad tertium dicendum quod haec dubitatio de Petro et Ioanne multipliciter solvitur. Augustinus namque refert hoc ad mysterium, dicens quod vita activa, quae significatur per Petrum, plus diligit Deum quam vita contemplativa, quae significatur per Ioannem, quia magis sentit praesentis vitae angustias, et aestuantius ab eis liberari desiderat, et ad Deum ire. Contemplativam vero vitam Deus plus diligit, quia magis eam conservat; non enim finitur simul cum vita corporis, sicut vita activa. Quidam vero dicunt quod Petrus plus dilexit Christum in membris; et sic etiam a Christo plus fuit dilectus; unde ei Ecclesiam commendavit. Ioannes vero plus dilexit Christum in seipso; et sic etiam plus ab eo fuit dilectus; unde ei commendavit matrem. Alii vero dicunt quod incertum est quis horum plus Christum dilexerit amore caritatis, et similiter quem Deus plus dilexerit in ordine ad maiorem gloriam vitae aeternae. Sed Petrus dicitur plus dilexisse, quantum ad quandam promptitudinem vel fervorem, Ioannes vero plus dilectus, quantum ad quaedam familiaritatis indicia, quae Christus ei magis demonstrabat, propter eius iuventutem et puritatem. Alii vero dicunt quod Christus plus dilexit Petrum, quantum ad excellentius donum caritatis, Ioannem vero plus, quantum ad donum intellectus. Unde simpliciter Petrus fuit melior, et magis dilectus, sed Ioannes secundum quid. Praesumptuosum tamen videtur hoc diiudicare, quia, ut dicitur Prov. XVI, *spirituum ponderator est dominus*, et non alius.",
+     "fr": "3° La difficulté relative aux deux disciples du divin Maître se résout de plusieurs manières. Saint Augustin, recourant à l’interprétation mystique, dit, ubi supra : La vie active représentée par Pierre suppose dans l’homme plus d’amour de Dieu que la vie contemplative dont Jean nous offre l’image, car elle ressent avec plus d’ardeur les angoisses de la vie présente et désire plus instamment de rompre ses chaînes pour prendre son essor vers le ciel; mais Dieu témoigne plus d’amour pour la vie contemplative, car il la conserve plus longtemps puisqu’elle ne finit pas, comme la première, avec la vie corporelle. D’autres disent : Pierre aimoit plus Jésus-Christ comme Seigneur, dans ses membres, c’est-à-dire dans ses disciples, et Jésus-Christ avoit pour lui plus d’amour à cet égard, et c’est pour cela qu’il lui a confié son Eglise; mais Jean aimoit davantage Jésus-Christ comme ami, dans sa personne, et Jésus-Christ lui portoit plus d’affection sous ce rapport, et c’est pourquoi il lui confia sa Mère. Une autre opinion dit encore : On ne sait, ni lequel des deux disciples aimoit plus Jésus-Christ d’amour de charité, ni celui que Jésus Christ aimoit le plus de l’amour qui donne la gloire éternelle; mais on dit que Pierre aimoit davantage parce que son affection avoit plus d’ardeur et plus de véhémence, et que Jean étoit plus aimé parce que le Sauveur lui témoignoit une affection plus tendre et plus familière à cause de sa jeunesse et de sa pureté virginale. Enfin quelques-uns pensent que Pierre l’emportoit par le don de la charité, et Jean par le don de l’intelligence; si bien que l’amour de Jésus-Christ préféroit le Prince des apôtres à tous égards, et le Disciple bien-aimé sous un rapport. Au demeurant, ces sortes de jugements nous paroissent téméraires et présomptueux : car « Dieu pèse les esprits, disent les Proverbes, XVI, 2, ct non pas le foible mortel."
+    },
+    {
+     "la": "Ad quartum dicendum quod poenitentes et innocentes se habent sicut excedentia et excessa. Nam sive sint innocentes, sive poenitentes, illi sunt meliores et magis dilecti, qui plus habent de gratia. Ceteris tamen paribus, innocentia dignior est et magis dilecta. Dicitur tamen Deus plus gaudere de poenitente quam de innocente, quia plerumque poenitentes cautiores, humiliores et ferventiores resurgunt. Unde Gregorius dicit ibidem, quod *dux in praelio eum militem plus diligit, qui post fugam conversus, fortiter hostem premit, quam qui nunquam fugit, nec unquam fortiter fecit*. Vel, alia ratione, quia aequale donum gratiae plus est, comparatum poenitenti, qui meruit poenam, quam innocenti, qui non meruit. Sicut centum marcae maius donum est, si dentur pauperi, quam si dentur regi.",
+     "fr": "4° L’innocence et la pénitence varient du plus au moins. Dans l’un ou dans l’autre de ces deux états, l’homme a plus ou moins de mérite selon qu’il a plus ou moins de grâce; mais toutes choses égales d’ailleurs, l’innocence l’emporte sur la pénitence. Cepcndant il est dit que le Ciel a plus de joie dans la conversion du pécheur que dans la persévérance du juste, pourquoi? Parce que le pécheur se relève ordiuairement de ses fautes plus prudent, plus humble et plus fervent. « Le soldat, dit saint Jérôme, Hom., XXXIV; le soldat qui, après avoir lâché prise, revient à la charge et presse l’ennemi vigoureusement, est plus aimé du général que celui qui n’a jamais pris la fuite, mais qui n’a jamais fait non plus un acte de valeur. » On peut dire aussi que la même grâce accordée au pécheur qui a encouru la colère divine est plus grande que si elle étoit accordée au juste qui n’a pas mérité les coups de la justice : ainsi cent pièces d’argent sont un plus grand présent lorsqu’on les donne à un pauvre que lorsqu’on les donne à un roi."
+    },
+    {
+     "la": "Ad quintum dicendum quod, cum voluntas Dei sit causa bonitatis in rebus, secundum illud tempus pensanda est bonitas eius qui amatur a Deo, secundum quod dandum est ei ex bonitate divina aliquod bonum. Secundum ergo illud tempus quo praedestinato peccatori dandum est ex divina voluntate maius bonum, melior est; licet secundum aliquod aliud tempus, sit peior; quia et secundum aliquod tempus, non est nec bonus neque malus.",
+     "fr": "5° Comme c’est la volonté de Dieu qui crée la bonté dans les êtres, pour apprécier le mérite de l’homme, il faut le considérer dans le temps où Dieu veut lui donner la grâce. Puis donc que le pécheur prédestiné doit recevoir le plus grand bien, il l’emporte en bonté, relativement au temps de sa glorification, sur le juste qui doit tomber; mais il peut moins valoir à l’égard d’un autre temps, il peut même n’être ni bon ni mauvais dans une époque donnée, avant sa naissance."
+    }
+   ],
+   "pages": {
+    "fr": [
+     428,
+     433
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome premier (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique01thom",
+   "controle": "https://archive.org/details/sommetheologique0001thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   418,
+   433
+  ]
+ },
+ "revision": 1
+}

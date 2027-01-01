@@ -53,6 +53,8 @@ export interface Chapitre {
 export interface Livre {
 	id: string;
 	revision: number;
+	/** « Un passage par jour » donne le chapitre entier : les numéros imprimés n'y sont que les points d'une méditation. */
+	passage?: 'chapitre';
 	chapitres: Chapitre[];
 }
 export interface PassageChoisi {
@@ -203,8 +205,9 @@ export async function marquerPage(livre: string, cle: string, le = new Date()): 
 }
 
 /** Les passages d'un livre, dans l'ordre : chaque chapitre se coupe aux numéros imprimés (« 2. … »), jamais ailleurs ; un intertitre
- *  placé juste avant un numéro ouvre le passage avec lui. */
+ *  placé juste avant un numéro ouvre le passage avec lui. Un livre peut demander le chapitre entier (`passage`). */
 export function passagesDe(l: Livre): Passage[] {
+	if (l.passage === 'chapitre') return l.chapitres.map(({ cle, corps }) => ({ cle, corps }));
 	return l.chapitres.flatMap(({ cle, corps }) => {
 		const r: Passage[] = [];
 		const alineas = corps.split(/\n{2,}/);

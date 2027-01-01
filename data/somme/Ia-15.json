@@ -1,0 +1,199 @@
+{
+ "ref": "Iª q. 15",
+ "partie": "Ia",
+ "question": 15,
+ "titre": {
+  "la": "De ideis",
+  "fr": "Des idées."
+ },
+ "prooemium": {
+  "la": "Post considerationem de scientia Dei, restat considerare de ideis. Et circa hoc quaeruntur tria. Primo, an sint ideae. Secundo, utrum sint plures, vel una tantum. Tertio, utrum sint omnium quae cognoscuntur a Deo.",
+  "fr": "Après avoir parlé de la science de Dieu, nous devons traiter des idées qui existent dans son intelligence.\n\nTrois questions se présentent à cet égard : 1° Y a-t-il des idées en Dieu? 2° Y a-t-il en Dieu plusieurs idées? 3° Dieu a-t-il les idées de tout ce qu’il connoît?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 15 a. 1",
+   "titre": {
+    "la": "Utrum ideae sint",
+    "fr": "Y a-t-il des idées en Dieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod ideae non sint. Dicit enim Dionysius, VII cap. de Div. Nom., quod Deus non cognoscit res secundum ideam. Sed ideae non ponuntur ad aliud, nisi ut per eas cognoscantur res. Ergo ideae non sunt.",
+     "fr": "Il paroît qu’il n’y a pas d’idées en Dieu. 1° Denys le Philosophe dit, Noms div., VII, que Dieu ne connoît pas les choses à l’aide d’idées. Or pourquoi devrions-nous admettre des idées en Dieu, sinon parce qu’elles lui seroient nécessaires pour connoître les choses? Donc il n’y a pas d’idées en Dieu."
+    },
+    {
+     "la": "Praeterea, Deus in seipso cognoscit omnia, ut supra dictum est. Sed seipsum non cognoscit per ideam. Ergo nec alia.",
+     "fr": "2° Dieu connoît tout en se connoissant lui-même, comme nous l’avons dit plus haut. Or Dieu ne se connoît pas à l’aide d’idées; donc il ne connoît pas non plus les autres êtres par ce moyen."
+    },
+    {
+     "la": "Praeterea, idea ponitur ut principium cognoscendi et operandi. Sed essentia divina est sufficiens principium cognoscendi et operandi omnia. Non ergo necesse est ponere ideas.",
+     "fr": "3° Les idées ne pourroient être en Dieu que le principe de connoissance et d’action. Or Dieu trouve ce principe dans son essence; donc il n’y a pas d’idées en Dieu."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Augustinus, in libro octoginta trium quaest., *tanta vis in ideis constituitur, ut, nisi his intellectis, sapiens esse nemo possit*.",
+    "fr": "Mais saint Augustin dit, liv. des LXXXIII Quest., q. 46 : « Il y a une si grande force dans les idées qu’on ne peut avoir la sagesse sans en connoître la nature. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est ponere in mente divina ideas. Idea enim Graece, Latine forma dicitur, unde per ideas intelliguntur formae aliarum rerum, praeter ipsas res existentes. Forma autem alicuius rei praeter ipsam existens, ad duo esse potest, vel ut sit exemplar eius cuius dicitur forma; vel ut sit principium cognitionis ipsius, secundum quod formae cognoscibilium dicuntur esse in cognoscente. Et quantum ad utrumque est necesse ponere ideas. Quod sic patet. In omnibus enim quae non a casu generantur, necesse est formam esse finem generationis cuiuscumque. Agens autem non ageret propter formam, nisi inquantum similitudo formae est in ipso. Quod quidem contingit dupliciter. In quibusdam enim agentibus praeexistit forma rei fiendae secundum esse naturale, sicut in his quae agunt per naturam; sicut homo generat hominem, et ignis ignem. In quibusdam vero secundum esse intelligibile, ut in his quae agunt per intellectum; sicut similitudo domus praeexistit in mente aedificatoris. Et haec potest dici idea domus, quia artifex intendit domum assimilare formae quam mente concepit. Quia igitur mundus non est casu factus, sed est factus a Deo per intellectum agente, ut infra patebit, necesse est quod in mente divina sit forma, ad similitudinem cuius mundus est factus. Et in hoc consistit ratio ideae.",
+    "fr": "Il faut dire ceci : Nous devons nécessairement admettre des idées dans l’entendement divin. L’idée, ainsi nommée par les Grecs, s’appelle forme en latin. Qu’est-ce donc que l’idée? C’est la forme qui représente les choses hors d’elles-mêmes. Cette forme peut remplir deux fonctions : elle peut être, ou l’exemplaire des choses, ou le principe qui les fait connoître, car nous savons que le connu doit être par sa forme dans le connoissant. Eh bien, nous devons admettre, sous ce double point de vue, qu’il existe des idées dans l’intelligence suprême, et la preuve la voici.\n\nDans toutes les choses qui ne sont pas faites par le hasard, la forme est de toute nécessité la fin de l’action. Or l’agent ne peut produire une forme sans en avoir la ressemblance en lui-même : comment l’aura-t-il? Certains agents, ceux qui opèrent physiquement, l’ont dans leur être matériel, comme lorsque l’homme engendre l’homme, lorsque le feu produit le feu; d’autres agents, ceux qui opèrent intellectuellement, l’ont dans leur être spirituel, comme lorsque l’architecte élève un édifice. Dans le premier cas, la ressemblance ne s’appelle point idée, mais elle porte justement ce nom dans le second, parce que l’artisan se propose de reproduire dans l’effet le type, le modèle qu’il a dans l’esprit. Or, comme ce n’est pas le hasard qui a fait le monde, mais Dieu agissant intellectuellement, il faut admettre dans l’intelligence divine la forme dont le monde est l’image : voilà précisément ce qui constitue la nature de l’idée."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Deus non intelligit res secundum ideam extra se existentem. Et sic etiam Aristoteles improbat opinionem Platonis de ideis, secundum quod ponebat eas per se existentes, non in intellectu.",
+     "fr": "Je réponds aux arguments : 1° Dieu ne connoît pas les choses à l’aide d’idées existantes hors de son intelligence. Aristote partoit de ce point de vue pour combattre Platon qui soutenoit que les idées existent en elles-mêmes, et non dans l’esprit."
+    },
+    {
+     "la": "Ad secundum dicendum quod, licet Deus per essentiam suam se et alia cognoscat, tamen essentia sua est principium operativum aliorum, non autem sui ipsius, et ideo habet rationem ideae secundum quod ad alia comparatur, non autem secundum quod comparatur ad ipsum Deum.",
+     "fr": "2° Dieu se connoît et les autres êtres par son essence, il est vrai; mais cette essence ne forme un principe d’action que pour les autres êtres et non pour lui; elle n’est donc pas idée relativement à Dieu, mais seulement à l’égard des choses créées."
+    },
+    {
+     "la": "Ad tertium dicendum quod Deus secundum essentiam suam est similitudo omnium rerum. Unde idea in Deo nihil est aliud quam Dei essentia.",
+     "fr": "3° Dieu est par son essence la similitude de tous les êtres : l’idée n’est donc autre chose en Dieu que son essence."
+    }
+   ],
+   "pages": {
+    "fr": [
+     320,
+     323
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 15 a. 2",
+   "titre": {
+    "la": "Utrum sint plures ideae",
+    "fr": "Y a-t-il en Dieu plusieurs idées?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod non sint plures ideae. Idea enim in Deo est eius essentia. Sed essentia Dei est una tantum. Ergo et idea est una.",
+     "fr": "Il paroît qu’il n’y a pas en Dieu plusieurs idées. 1° L’idée en Dieu, c’est son essence. Or Dieu n’a qu’une essence : donc il n’a non plus qu’une idée."
+    },
+    {
+     "la": "Praeterea, sicut idea est principium cognoscendi et operandi, ita ars et sapientia. Sed in Deo non sunt plures artes et sapientiae. Ergo nec plures ideae.",
+     "fr": "2° De même que l’idée, l’art et la sagesse sont des principes de connoissance et d’action. Or il n’y a en Dieu ni plusieurs arts ni plusieurs sagesses : donc il n’y a pas plusieurs idées."
+    },
+    {
+     "la": "Si dicatur quod ideae multiplicantur secundum respectus ad diversas creaturas, contra, pluralitas idearum est ab aeterno. Si ergo ideae sunt plures, creaturae autem sunt temporales, ergo temporale erit causa aeterni.",
+     "fr": "3° Si l’on disoit que les idées se multiplient dans Dieu par leurs rapports aux créatures, nous ferions ce raisonnement. Si Dieu a plusieurs idées, ces idées sont en Dieu de toute éternité. Or les créatures sont temporelles : donc les choses temporelles produiroient des choses éternelles, si les idées divines se multiplioient par leurs rapports aux créatures."
+    },
+    {
+     "la": "Praeterea, respectus isti aut sunt secundum rem in creaturis tantum, aut etiam in Deo. Si in creaturis tantum, cum creaturae non sint ab aeterno, pluralitas idearum non erit ab aeterno, si multiplicentur solum secundum huiusmodi respectus. Si autem realiter sunt in Deo, sequitur quod alia pluralitas realis sit in Deo quam pluralitas personarum, quod est contra Damascenum, dicentem quod in divinis omnia unum sunt, praeter ingenerationem, generationem et processionem. Sic igitur non sunt plures ideae.",
+     "fr": "4° D une autre part, ou ces rapports ne sont en réalité que dans les créatures, ou ils sont aussi dans Dieu. S’ils ne sont que dans les créatures, la pluralité d’idées n’existera pas de toute éternité, puisqu’elle est produite par des relations temporelles; s’ils sont réellement en Dieu, il y aura dans cet être simple une autre pluralité que celle des personnes. Mais cette conséquence est contraire aux paroles de saint Jean Damascène Foi orth., I, 9 : « En Dieu tout est un, si ce n’est la paternité, la génération et la procession. » Donc il n’y a pas plusieurs idées en Dieu."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Augustinus, in libro octoginta trium quaest., *ideae sunt principales quaedam formae vel rationes rerum stabiles atque incommutabiles, quia ipsae formatae non sunt, ac per hoc aeternae ac semper eodem modo se habentes, quae divina intelligentia continentur. Sed cum ipsae neque oriantur neque intereant, secundum eas tamen formari dicitur omne quod oriri et interire potest, et omne quod oritur et interit*.",
+    "fr": "Mais saint Augustin dit, liv. des LXXXIII Quest. q. 46 : « Les idées sont les formes principales des choses, leurs types immuables et permanents, qui n’ont pas été créés; leurs exemplaires éternels et toujours les mêmes, renfermés dans l’intelligence divine. Et bien qu’elles ne commencent ni ne finissent elles-mêmes, ces idées sont le modèle de tout ce qui peut commencer et finir, comme de tout ce qui commence et finit réellement. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est ponere plures ideas. Ad cuius evidentiam, considerandum est quod in quolibet effectu illud quod est ultimus finis, proprie est intentum a principali agente; sicut ordo exercitus a duce. Illud autem quod est optimum in rebus existens, est bonum ordinis universi, ut patet per philosophum in XII Metaphys. Ordo igitur universi est proprie a Deo intentus, et non per accidens proveniens secundum successionem agentium, prout quidam dixerunt quod Deus creavit primum creatum tantum, quod creatum creavit secundum creatum, et sic inde quousque producta est tanta rerum multitudo, secundum quam opinionem, Deus non haberet nisi ideam primi creati. Sed si ipse ordo universi est per se creatus ab eo, et intentus ab ipso, necesse est quod habeat ideam ordinis universi. Ratio autem alicuius totius haberi non potest, nisi habeantur propriae rationes eorum ex quibus totum constituitur, sicut aedificator speciem domus concipere non posset, nisi apud ipsum esset propria ratio cuiuslibet partium eius. Sic igitur oportet quod in mente divina sint propriae rationes omnium rerum. Unde dicit Augustinus, in libro octoginta trium quaest., quod *singula propriis rationibus a Deo creata sunt*. Unde sequitur quod in mente divina sint plures ideae. Hoc autem quomodo divinae simplicitati non repugnet, facile est videre, si quis consideret ideam operati esse in mente operantis sicut quod intelligitur; non autem sicut species qua intelligitur, quae est forma faciens intellectum in actu. Forma enim domus in mente aedificatoris est aliquid ab eo intellectum, ad cuius similitudinem domum in materia format. Non est autem contra simplicitatem divini intellectus, quod multa intelligat, sed contra simplicitatem eius esset, si per plures species eius intellectus formaretur. Unde plures ideae sunt in mente divina ut intellectae ab ipso. Quod hoc modo potest videri. Ipse enim essentiam suam perfecte cognoscit, unde cognoscit eam secundum omnem modum quo cognoscibilis est. Potest autem cognosci non solum secundum quod in se est, sed secundum quod est participabilis secundum aliquem modum similitudinis a creaturis. Unaquaeque autem creatura habet propriam speciem, secundum quod aliquo modo participat divinae essentiae similitudinem. Sic igitur inquantum Deus cognoscit suam essentiam ut sic imitabilem a tali creatura, cognoscit eam ut propriam rationem et ideam huius creaturae. Et similiter de aliis. Et sic patet quod Deus intelligit plures rationes proprias plurium rerum; quae sunt plures ideae.",
+    "fr": "Il faut dire ceci : Nous devons admettre plusieurs idées dans l’entendement divin. Pour comprendre cela, considérons que l’agent principal se propose, dans chaque opération, la fin dernière; le général, par exemple, se propose le bon état de son armée. Or l’ordre universel, voilà, d’après le Philosophe, ce qu’il y a de meilleur et de plus parfait dans le monde, voilà la fin dernière de la création. Dieu s’est donc proposé l’ordre universel pour but; il se l’est proposé formellement, proprement, et non pas d’une manière secondaire; il n’a pas voulu l’établir à l’aide d’ouvriers en sous-œuvre, selon ce que disent certains auteurs, qu’il s’est contenté de créer le premier être en le chargeant d’en produire un deuxième, puis celui-ci d’en former un troisième, ainsi de suite jusqu’au dernier. Mais si Dieu s’est proposé l’ordre universel, s’il l’a établi de sa propre main, il s’ensuit nécessairement qu’il en avoit l’idée dans son intelligence. Or on ne peut avoir l’idée d’un ensemble, d’un tout organique, sans avoir celle des parties qui le composent : l’architecte, par exemple, s’efforceroit vainement de concevoir le plan d’un édifice, s’il n’en connoissoit point les bases, les proportions, les détails, les appartements. Dieu a donc les images de toutes les choses : « Il a, dit saint Augustin, liv. des LXXXIII Quest. q. 46, les types du tout ce qu’il a créé; » en un mot, il a plusieurs idées.\n\nMais comment cette pluralité de formes ne detruit-elle pas sa suprême simplicité? L’œuvre est dans l’esprit de l’agent comme une idée comprise, et non comme l’espèce par laquelle il comprend, non comme la forme qui met son intelligence en acte : ainsi l’image de l’édifice est dans l’architecte un type, une conception qu’il se propose de réaliser extérieurement. Or il n’est pas contraire à la nature de l’entendement infini de comprendre plusieurs choses, mais il répugneroit à sa simplicité de comprendre à l’aide de plusieurs espèces. Les idées sont dans l’intelligence divine à l’état de notions, et voici comment. Dieu connoît son intelligence parfaitement, c’est-à-dire autant qu’elle peut être connue. Or cette ineffable essence peut être connue, non-seulement dans son être, mais encore dans les ressemblances et les perfections qu’elle peut refléter au sein des créatures. Ces perfections et ces ressemblances constituent les formes des êtres, leurs espèces intelligibles, leurs images. Puis donc que Dieu connoît son essence autant qu’elle peut l’être, sous tous les rapports, dans ses similitudes extérieures, il a par cela même les idées de tout ce qui existe. Voilà comment Dieu connoît les natures particulières de plusieurs choses, voilà comment il a plusieurs idées."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod idea non nominat divinam essentiam inquantum est essentia, sed inquantum est similitudo vel ratio huius vel illius rei. Unde secundum quod sunt plures rationes intellectae ex una essentia, secundum hoc dicuntur plures ideae.",
+     "fr": "Je réponds aux arguments : 1° L’essence de Dieu n’est pas idée comme essence, mais comme image et type des êtres. Puis donc que cette essence infinie renferme les images et les types de toute chose, elle a nécessairement plusieurs idées."
+    },
+    {
+     "la": "Ad secundum dicendum quod sapientia et ars significantur ut quo Deus intelligit, sed idea ut quod Deus intelligit. Deus autem uno intelligit multa; et non solum secundum quod in seipsis sunt, sed etiam secundum quod intellecta sunt; quod est intelligere plures rationes rerum. Sicut artifex, dum intelligit formam domus in materia, dicitur intelligere domum, dum autem intelligit formam domus ut a se speculatam, ex eo quod intelligit se intelligere eam, intelligit ideam vel rationem domus. Deus autem non solum intelligit multas res per essentiam suam, sed etiam intelligit se intelligere multa per essentiam suam. Sed hoc est intelligere plures rationes rerum; vel, plures ideas esse in intellectu eius ut intellectas.",
+     "fr": "2° La sagesse et l’art sont, en Dieu, ce par quoi il connoît; mais l’idée est tout simplement ce qu’il connoît. Lorsque l’architecte voit un palais, qu’il en considère les dimensions, en examine la forme extérieure, on dit qu’il connoît cet édifice; mais quand il revient sur ses impressions, qu’il les passe en revue dans lui-même, qu’il les médite et les combine avec la conscience qu’elles sont au fond de son âme, on dit qu’il connoît l’idée du même monument. Or non-seulement Dieu connoît plusieurs choses par son essence, mais il sait qu’il en a les exemplaires dans son être, il connoît qu’il les connoît. C’est là connoître les types et les raisons des êtres, c’est là ce qu’on appelle avoir plusieurs idées à l’état de connoissance."
+    },
+    {
+     "la": "Ad tertium dicendum quod huiusmodi respectus, quibus multiplicantur ideae, non causantur a rebus, sed ab intellectu divino, comparante essentiam suam ad res.",
+     "fr": "3° Les rapports qui multiplient les idées dans l’intelligence suprême ne sont pas produits par les objets, mais par Dieu, lorsqu’il compare son essence avec les êtres."
+    },
+    {
+     "la": "Ad quartum dicendum quod respectus multiplicantes ideas, non sunt in rebus creatis, sed in Deo. Non tamen sunt reales respectus, sicut illi quibus distinguuntur personae, sed respectus intellecti a Deo.",
+     "fr": "4° Ces mêmes rapports n’existent pas dans les choses créées, ils existent en Dieu. Cependant ils ne sont pas réels, comme ceux qui distinguent les personnes adorables; ils sont des relations conçues par l’intelligence infinie, voilà tout."
+    }
+   ],
+   "pages": {
+    "fr": [
+     323,
+     326
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 15 a. 3",
+   "titre": {
+    "la": "Utrum omnium quae cognoscit Deus, sint ideae",
+    "fr": "Dieu a-t-il les idées de toutes les choses qu’il connoît?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod non omnium quae cognoscit Deus, sint ideae in ipso. Mali enim idea non est in Deo, quia sequeretur malum esse in Deo. Sed mala cognoscuntur a Deo. Ergo non omnium quae cognoscuntur a Deo, sunt ideae.",
+     "fr": "Il paroît que Dieu n’a pas les idées de toutes les choses qu’il connoît. 1° Dieu n’a pas l’idée du mal; car, autrement, le mal seroit en Dieu. Or Dieu connoît le mal : donc Dieu n’a pas l’idée de toutes les choses qu’il connoît."
+    },
+    {
+     "la": "Praeterea, Deus cognoscit ea quae nec sunt nec erunt nec fuerunt, ut supra dictum est. Sed horum non sunt ideae, quia dicit Dionysius, V cap. de Div. Nom., quod *exemplaria sunt divinae voluntates, determinativae et effectivae rerum*. Ergo non omnium quae a Deo cognoscuntur, sunt ideae in ipso.",
+     "fr": "2° Dieu connoît, ainsi que nous l’avons dit plus haut, les choses qui ne sont pas, qui n’ont jamais été et ne seront jamais. Or Dieu n’a pas l’idée de ces choses; car l’Aréopagite dit, Noms div., V : « Les exemplaires des êtres, ce sont les volontés divines qui déterminent et font ce qui est. » Donc Dieu n’a pas l’idée de toutes les choses qu’il fait."
+    },
+    {
+     "la": "Praeterea, Deus cognoscit materiam primam, quae non potest habere ideam, cum nullam habeat formam. Ergo idem quod prius.",
+     "fr": "3° Dieu connoît la matière première. Or la matière première ne peut être représentée par une idée, puisqu’elle n’a point de forme. Donc, etc."
+    },
+    {
+     "la": "Praeterea, constat quod Deus scit non solum species, sed etiam genera et singularia et accidentia. Sed horum non sunt ideae, secundum positionem Platonis, qui primus ideas introduxit, ut dicit Augustinus. Non ergo omnium cognitorum a Deo sunt ideae in ipso.",
+     "fr": "4° Il est constant que Dieu connoît, non-seulement les espèces, mais les genres, les individus et les accidents. Or tout cela ne peut être l’objet d’une idée : le philosophe qui a parlé le premier de ces images représentatives, Platon le reconnoît formellement. Donc Dieu n’a pas les idées de toutes les choses qu’il connoît."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, ideae sunt rationes in mente divina existentes, ut per Augustinum patet. Sed omnium quae cognoscit, Deus habet proprias rationes. Ergo omnium quae cognoscit, habet ideam.",
+    "fr": "Mais saint Augustin dit, et nous avons cité ses paroles plus haut, que les idées sont les types et les raisons des choses dans l’entendement divin. Or Dieu a les raisons et les types de tout ce qu’il connoît : donc il en a l’idée."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, cum ideae a Platone ponerentur principia cognitionis rerum et generationis ipsarum, ad utrumque se habet idea, prout in mente divina ponitur. Et secundum quod est principium factionis rerum, exemplar dici potest, et ad practicam cognitionem pertinet. Secundum autem quod principium cognoscitivum est, proprie dicitur ratio; et potest etiam ad scientiam speculativam pertinere. Secundum ergo quod exemplar est, secundum hoc se habet ad omnia quae a Deo fiunt secundum aliquod tempus. Secundum vero quod principium cognoscitivum est, se habet ad omnia quae cognoscuntur a Deo, etiam si nullo tempore fiant; et ad omnia quae a Deo cognoscuntur secundum propriam rationem, et secundum quod cognoscuntur ab ipso per modum speculationis.",
+    "fr": "Il faut dire ceci : Les idées sont, d’après Platon, le principe de la connoissance et de la production des choses : principe de production, elles forment les exemplaires et les types des êtres et se rapportent à la science pratique; principe de connoissance, elles s’appellent proprement les raisons des êtres, les images de leur nature, et se rapportent à la science spéculative. Or Dieu a, comme exemplaires et types des êtres, les idées de toutes les choses qu’il fait; puis il a, comme espèces et raisons des êtres, les idées des choses qu’il ne fait pas, qu’il connoît spéculativement."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod malum cognoscitur a Deo non per propriam rationem, sed per rationem boni. Et ideo malum non habet in Deo ideam, neque secundum quod idea est exemplar, neque secundum quod est ratio.",
+     "fr": "Je réponds aux arguments : 1° Dieu connoît le mal, non par l’espèce du mal, mais par celle du bien. L’idée du mal n’est donc pas en Dieu, ni comme exemplaire, ni comme raison."
+    },
+    {
+     "la": "Ad secundum dicendum quod eorum quae neque sunt neque erunt neque fuerunt, Deus non habet practicam cognitionem, nisi virtute tantum. Unde respectu eorum non est idea in Deo, secundum quod idea significat exemplar, sed solum secundum quod significat rationem.",
+     "fr": "2° Dieu n’a pas la connoissance pratique, si ce n’est virtuellement, de ce qui n’est pas, n’a pas été, ni ne sera. Il n’a donc pas de ces choses l’idée qu’on appelle exemplaire, mais il en a l’idée qui est la raison des êtres."
+    },
+    {
+     "la": "Ad tertium dicendum quod Plato, secundum quosdam, posuit materiam non creatam, et ideo non posuit ideam esse materiae, sed materiae concausam. Sed quia nos ponimus materiam creatam a Deo, non tamen sine forma, habet quidem materia ideam in Deo, non tamen aliam ab idea compositi. Nam materia secundum se neque esse habet, neque cognoscibilis est.",
+     "fr": "3° Platon disoit, d’après quelques interprètes, que la matière est incréée, qu’ainsi l’idée ne la représente pas, mais qu’elle forme avec elle une des causes du monde. Pour nous, comme nous enseignons que la matière a été créée avec la forme, nous disons que Dieu en a l’idée, bien qu’il ne la conçoive que dans les êtres composés; car la matière n’a pas l’être et ne peut être connue en elle-même."
+    },
+    {
+     "la": "Ad quartum dicendum quod genera non possunt habere ideam aliam ab idea speciei, secundum quod idea significat exemplar, quia nunquam genus fit nisi in aliqua specie. Similiter etiam est de accidentibus quae inseparabiliter concomitantur subiectum, quia haec simul fiunt cum subiecto. Accidentia autem quae superveniunt subiecto, specialem ideam habent. Artifex enim per formam domus facit omnia accidentia quae a principio concomitantur domum, sed ea quae superveniunt domui iam factae, ut picturae vel aliquid aliud, facit per aliquam aliam formam. Individua vero, secundum Platonem, non habebant aliam ideam quam ideam speciei, tum quia singularia individuantur per materiam, quam ponebat esse increatam, ut quidam dicunt, et concausam ideae; tum quia intentio naturae consistit in speciebus, nec particularia producit, nisi ut in eis species salventur. Sed providentia divina non solum se extendit ad species, sed ad singularia, ut infra dicetur.",
+     "fr": "4° Comme c’est l’espèce qui produit le genre, on ne peut avoir l’idée type, exemplaire du genre sans l’idée de l’espèce. Les accidents qui suivent inséparablement le sujet, ne s’offrent pas non plus à l’esprit sous une idée spéciale, parce qu’ils sont produits dans le même temps que l’être qui leur sert de support; mais les accidents qui surviennent au sujet après sa naissance, ont une idée particulière pour image représentative : ainsi l’architecte produit, par la forme typique du palais, tous les accidents qui l’accompagnent dès le principe; mais ceux qui viennent après la construction de l’édifice, comme les peintures, les sculptures, les ornements, il les produit par une autre forme. Quant aux individus, Platon disoit qu’ils ne renferment pas d’autres idées que celles de l’espèce, soit parce qu’ils reçoivent leur individualisation de la matière que ce philosophe croyoit incréée, soit parce que la nature, continuoit-il, n’embrasse que les espèces et ne produit les individus que pour les conserver. Cette doctrine est fausse : la providence divine s’étend, comme nous le verrons plus tard, non-seulement aux espèces, mais aux individus."
+    }
+   ],
+   "pages": {
+    "fr": [
+     327,
+     330
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome premier (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique01thom",
+   "controle": "https://archive.org/details/sommetheologique0001thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   320,
+   330
+  ]
+ },
+ "revision": 1
+}

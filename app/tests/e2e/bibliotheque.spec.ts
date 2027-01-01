@@ -72,6 +72,24 @@ test('télécharger, lire, reprendre, retirer', async ({ page }, info) => {
 	expect(erreurs, erreurs.join('\n')).toEqual([]);
 });
 
+test('Introduction à la vie dévote : la table, une méditation, un chapitre entier par jour', async ({ page }) => {
+	await page.goto('/lecture/bibliotheque/introduction-vie-devote');
+	await page.getByRole('button', { name: 'Télécharger' }).click();
+	await expect(page.getByRole('heading', { name: 'Cinquième partie' })).toBeVisible();
+	expect(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1), 'défilement horizontal').toBe(false);
+	await page.goto('/lecture/bibliotheque/introduction-vie-devote?ch=I-9');
+	await expect(page.locator('.etiquette')).toHaveText('Première partie, chapitre IX');
+	await expect(page.getByRole('heading', { name: 'Considérations' })).toBeVisible();
+
+	await page.goto('/lecture/bibliotheque?date=2027-02-01');
+	await page.getByRole('combobox', { name: 'Livre' }).selectOption({ label: 'Introduction à la vie dévote' });
+	await expect(page.locator('.source a')).toContainText('En tête du livre, oraison dédicatoire');
+	// dixième jour suivant : la méditation entière, de la préparation à la conclusion
+	await page.goto('/lecture/bibliotheque?date=2027-02-11');
+	await expect(page.locator('.source a')).toContainText('Première partie, chapitre IX');
+	for (const t of ['Préparation', 'Conclusion']) await expect(page.locator('.lecture').getByRole('heading', { name: t })).toBeVisible();
+});
+
 test('un livre téléchargé se lit sans réseau ; un autre attend le réseau', async ({ page, context }) => {
 	test.setTimeout(120_000);
 	await page.goto('/lecture/bibliotheque/imitation');
@@ -128,7 +146,7 @@ test('un livre retiré pendant qu’il se rafraîchit ne revient pas', async ({ 
 		await expect.poll(() => retenues).toBe(1);
 		expect(await garde()).toBe(true);
 		await page.getByRole('button', { name: 'Retirer de cet appareil' }).click();
-		await expect(page.getByRole('button', { name: /^Télécharger/ })).toBeVisible();
+		await expect(page.getByRole('button', { name: /^Télécharger : L’Imitation/ })).toBeVisible();
 		lacher();
 		await page.waitForTimeout(1500);
 		expect(await garde()).toBe(false);
