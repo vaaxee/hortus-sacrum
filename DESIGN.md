@@ -219,7 +219,7 @@ or en grecque nuit avant la bichromie), et non le bleu lapis.
 
 ### Secondary
 
-- **Or** (`or`) : filets, ornements, niche de l'onglet actif, losange des bascules ; jamais en aplat, jamais en texte
+- **Or** (`or`) : filets, ornements, médaillon du jour, losange des bascules ; jamais en aplat, jamais en texte
   courant sur fond clair.
 - **Or assombri** (`or-texte`) : anneau de focus, losange des bascules, cartouche « Livret » : l'or là où il doit rester
   lisible sur le clair.
@@ -253,12 +253,12 @@ Elle est entièrement recouverte par les deux directions, mais sert encore aux m
 ### Named Rules
 
 **La règle de l'or au trait.** L'or dessine (filets, ornements, focus), il ne remplit jamais une surface.
-Seule exception (25 décembre 2026) : les couronnes des quêtes achevées, où le ruban, les baies et le cœur des fleurs sont dorés
-en plein ; leurs couleurs restent dans `couronnes.css`.
+Exceptions : (25 décembre 2026) : les couronnes des quêtes achevées, où le ruban, les baies et le cœur des fleurs sont dorés
+en plein ; leurs couleurs restent dans `couronnes.css`. De même, depuis le 1er janvier 2027, les petites perles du médaillon de la barre du bas.
 
 **La règle de la rubrique.** Le rouge de rubrique est réservé à ce que le livre imprimé mettrait en rouge : ℣, ℟,
 rubriques, lettrines, intitulés liturgiques, jeûne. L'accent interactif a sa propre variable. **En grec seulement**, le cinabre trace aussi les lignes de
-base qui portent les palmettes (tapis, pylè, onglet actif), comme dans les évangéliaires byzantins ; jamais un bouton ni un lien.
+base qui portent les palmettes (tapis, pylè), comme dans les évangéliaires byzantins ; jamais un bouton ni un lien.
 
 **La règle de l'encre.** Jamais de noir pur : l'encre est un brun très sombre (latine) ou une encre d'outremer
 (grecque) ; la nuit, une encre d'ivoire.

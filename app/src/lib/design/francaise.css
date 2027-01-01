@@ -63,13 +63,6 @@
 		--fr-bande-h: 22px;
 		--fr-lettrine: #ecca74;
 	}
-	/* un motif du clair ou du sombre seulement, dans cette direction (« fr-jour », « fr-nuit », avec « da-francaise ») */
-	:root[data-da='francaise'][data-clarte='nuit'] .fr-jour {
-		display: none !important;
-	}
-}
-:root[data-da='francaise']:not([data-clarte='nuit']) .fr-nuit {
-	display: none !important;
 }
 
 /* artefacts au bleu de roi le jour, à l'or la nuit : cases et entrées actives */
@@ -78,10 +71,6 @@
 }
 :root[data-da='francaise'] .hs nav.sommaire a.actif {
 	color: var(--hs-lapis);
-}
-/* l'onglet actif garde le plein cintre, de nuit aussi */
-:root[data-da='francaise'] .hs .onglets .arc.fr-nuit {
-	display: none !important;
 }
 
 /* ---- le bandeau du haut et les frises de l'accueil : d'un bord à l'autre ---- */

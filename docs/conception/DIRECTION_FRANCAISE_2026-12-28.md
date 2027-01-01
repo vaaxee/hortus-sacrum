@@ -15,7 +15,7 @@ l'historique de la branche.
 | ------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
 | Jetons, titres, arche, lettrine, impression | `app/src/lib/design/francaise.css` ; motifs dans `app/src/lib/design/francais/*.svg`                     |
 | Choix, validation, thème résolu             | `app/src/lib/apparence.ts` (`DIRECTIONS`, `lireDirection`, `data-clarte`), `app/src/app.html`, `sync.ts` |
-| Motifs des composants                       | classes `da-francaise`, `fr-jour`, `fr-nuit` : `Ornement`, `Arche`, `Case`, `Souffle`, l'onglet actif    |
+| Motifs des composants                       | classes `da-francaise`, `fr-jour`, `fr-nuit` : `Ornement`, `Arche`, `Case`, `Souffle`                    |
 | Première ouverture                          | `ouverture/arche.ts` : troisième forme, l'arc brisé (sombre) ; les rameaux sur le plein cintre (clair)   |
 | Œuvres                                      | `illustrations.json` : clé `francaises` (50) et marque `fr` sur le fonds commun ; `selonDirection()`     |
 | Police                                      | `app/static/polices/pirataone-400-normal.woff2` (13 Ko), licence OFL jointe ; demandée en sombre seul    |

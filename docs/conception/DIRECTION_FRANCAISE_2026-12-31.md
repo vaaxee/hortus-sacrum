@@ -41,4 +41,5 @@ Contrastes (texte sur fonds et cartes) : 4,6 au moins pour la lettrine, 5,6 pour
 - Essais : `app/tests/e2e/francaise.spec.ts`.
 
 Retirés : l'arc brisé (masques, cadres de fête, arche d'avancement), la police Pirata One, les motifs de vitrail, le dessin du chérubin.
-Dans la barre du bas, l'ancienne ogive est seulement cachée par `francaise.css` : la barre est refaite par un autre travail.
+La barre du bas (`BARRE_DU_BAS_2026-12-31.md`) prend les couleurs de la direction par les variables communes : `francaise.css` n'a aucune
+règle pour elle.
