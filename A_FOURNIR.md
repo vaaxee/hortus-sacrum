@@ -21,6 +21,8 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
 - **Hamon, huit notes de bas de page abîmées (26 déc.)** : le scan de Google Livres y est illisible ; l'app met « … ». À fournir : une
   autre copie ou une photo de ces pages (numéro de l'image dans le PDF) : t. 1, p. 197 et 377 ; t. 2, p. 28, 215, 350 et 398 ; t. 3,
   p. 35 et 436. Détail : `docs/audits/NOTES_HAMON_2026-12-26.md`.
+  **1er janv. 2027 : quatre notes lues** sur une autre édition (Lecoffre, 1883, t. I et II, bibliotheque-catholique.com) : t. 1, p. 197 et 377 ;
+  t. 2, p. 28 et 215. Lectures : `docs/audits/BIBLIOTHEQUE_CATHOLIQUE_2027-01-01.md`. À reporter dans l'app. Restent t. 2, p. 350 et 398, t. 3, p. 35 et 436.
 - **Supplique de la Médaille miraculeuse (25 déc.)** : aucune édition d'avant 1955 trouvée pour
   `utilisateur:supplique-medaille-miraculeuse`, ni pour l'usage du 27 de chaque mois. Cherché : plein texte d'archive.org en
   français, italien, espagnol et anglais ; pages modernes (le texte y circule en italien, sans source ni date). **Non
@@ -91,6 +93,8 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
 - **Olier, *La Journée chrétienne* (Œuvres, Paris, Migne, 1856), col. 215-218 (29 déc.)** — ces deux pages manquent dans le scan
   d'archive.org `uvrescompltesru00oliegoog` : le chapelet sur Notre-Seigneur, qui y commence, n'est pas repris. À fournir :
   un autre exemplaire, ou une autre édition ancienne de *La Journée chrétienne*.
+  **Trouvé le 1er janv. 2027** : autre scan du même livre (bibliotheque-catholique.com), pages entières, PDF p. 113-114 (`docs/audits/BIBLIOTHEQUE_CATHOLIQUE_2027-01-01.md`). À transcrire si
+  l'utilisateur le veut.
 - **Gautier, *Prières à la Vierge* (Tours, Mame, 1897), p. 229 (9 déc.)** — dans le scan Numelyo (PDF de
   bibliotheque-catholique.com, vue 239), la marge gauche des six premières lignes est rognée : quelques lettres
   perdues, marquées […] dans `gautier1897:mai-15` (« […]inuait », « l'en[…]t », « […] famille », « […]nstituée »,
@@ -148,7 +152,7 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   p. 37-117). **Introuvables au corpus** (Beringer ne donne que la concession, prières au choix) :
   neuvaine « de la grâce » de S. François Xavier (4-12 mars), neuf mardis et neuvaine à sainte Anne, neuvaines à
   S. Raphaël et à l'Ange gardien, neuvaine avant la Fête-Dieu, neuvaine pour les âmes du purgatoire (chercher le
-  *Livre d'or des âmes du purgatoire*). Cherché : Beringer 1925, t. I (n° 639-786, texte d'archive.org), corpus
+  *Livre d'or des âmes du purgatoire*). Le *Livre d'or*, vu le 1er janv. 2027, n'a pas de neuvaine. Cherché : Beringer 1925, t. I (n° 639-786, texte d'archive.org), corpus
   `sources.json`, `jardin.json`, recueils, audits des archiconfréries. **À trancher** : indulgence n° 250 de la neuvaine
   du premier vendredi (double compte avec S. Alphonse du 26 mai au 3 juin 2027) ; date de la neuvaine de la sainte
   Face ; date des Sept dimanches de S. Camille.
@@ -479,6 +483,7 @@ Script rejouable : `engine/indulgences/beringer1925.py` (après `composer.py`, `
 Aucune phrase d'adoration adressée au Saint-Esprit seul dans la bibliothèque (cherché dans `sources.json`). À la Pentecôte,
 la carte cite une adoration de la Trinité. À trouver : une prière ancienne, adoration du Saint-Esprit (saint Jean Eudes,
 Olier, neuvaines de la Pentecôte).
+**Trouvé le 1er janv. 2027, à soumettre à l'utilisateur** : saint Alphonse, *Neuvaine du Saint-Esprit*, trad. Dujardin, Casterman, 1862, p. 43-44 (`docs/audits/BIBLIOTHEQUE_CATHOLIQUE_2027-01-01.md`).
 
 ### Illustrations (24 décembre 2026)
 En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux tons.
@@ -605,3 +610,5 @@ Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1
 - **Douloureux avec les saints Anges** (mardi) : rien sur la Flagellation et le Portement de croix ; la Sainte Face est proposée le mardi.
 - **Août** (Cœur immaculé) et **septembre** (Sept Douleurs) : aucun livre du Rosaire propre.
 - Tesnière et Monsabré sur le Rosaire : trouvés en anglais seulement ; l'original français est à fournir. Gallica n'a pas pu être consulté (accès refusé).
+- **Pistes du 1er janv. 2027** (`docs/audits/BIBLIOTHEQUE_CATHOLIQUE_2027-01-01.md`) : *Livre d'or des âmes du purgatoire*, 1925, p. 31-40 (joyeux « lundi et jeudi ») ; Gay, *Entretiens sur les mystères du
+  Saint Rosaire*, 1887 (les quinze mystères). Rien pour saint Joseph ni pour les Anges.
