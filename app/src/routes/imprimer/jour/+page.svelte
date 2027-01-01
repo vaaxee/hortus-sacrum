@@ -9,6 +9,7 @@
 	import type { FetePerso, Pratique } from '#lib/types.ts';
 	import type { Ligne, Moment } from '#lib/programme/types.ts';
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
+	import TitreLie from '#lib/design/TitreLie.svelte';
 
 	/** Fiche du jour (A5) : propre, liste à cocher, roue, saints du martyrologe, place pour une note. */
 	const laDate = dateDeLaPage();
@@ -69,7 +70,7 @@
 		<header>
 			<p class="date pc">{dateLongue}</p>
 			<p class="temps">{jour.temps}</p>
-			<h1><span class="pastille" style="--p: {teinte(jour)}"></span>{jour.office}</h1>
+			<h1><span class="pastille" style="--p: {teinte(jour)}"></span><TitreLie texte={jour.office} /></h1>
 			<p class="rang">
 				{rangLisible(jour)}{#if jour.commemoraisons.length}
 					{` — comm. ${jour.commemoraisons.join(' ; ')}`}{/if}

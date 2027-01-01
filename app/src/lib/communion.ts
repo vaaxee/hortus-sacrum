@@ -7,6 +7,7 @@
 import { iso, RANG, type Jour } from './calendrier.ts';
 import { mentionDuTexte } from './indulgences.ts';
 import { occurrenceDu } from './pratiques.ts';
+import { themeDeLaSemaine } from './programme/contexte.ts';
 import { datesDuProfil, vaut, type JourDuProgramme } from './programme/quand.ts';
 import { extraire } from './programme/texte.ts';
 import type { Cycles, Extrait, Journee, Programme, Quand } from './programme/types.ts';
@@ -289,7 +290,7 @@ export function motifsDuJour({ jour, jr, programme, pratiques = [], cycles, fete
 
 	const d = new Date(jour.date + 'T12:00:00');
 	out.push({ genre: 'Temps', texte: jour.temps });
-	const semaine = cycles?.jour_semaine[String(d.getDay())]?.note;
+	const semaine = themeDeLaSemaine(jour, cycles)?.note;
 	if (semaine) out.push({ genre: 'Semaine', texte: majuscule(semaine) });
 	const mois = cycles?.mois[String(d.getMonth() + 1)]?.note;
 	if (mois) out.push({ genre: 'Mois', texte: majuscule(mois) });
