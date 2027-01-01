@@ -41,7 +41,7 @@ test('télécharger, lire, reprendre, retirer', async ({ page }, info) => {
 
 	// un passage par jour : au choix, rien d'office
 	await page.goto('/lecture/bibliotheque?date=2027-02-01');
-	const choix = page.getByLabel('Livre', { exact: true });
+	const choix = page.getByRole('combobox', { name: 'Livre' });
 	await expect(choix).toHaveValue('');
 	await expect(page.locator('.lecture')).toHaveCount(0);
 	await choix.selectOption({ label: 'L’Imitation de Jésus-Christ' });
