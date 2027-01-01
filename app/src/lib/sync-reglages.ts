@@ -54,6 +54,8 @@ export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 	'hs-habits': 'oui',
 	/** Le samedi, une ligne d'Aujourd'hui vers la messe du lendemain (messe.ts) : éteinte d'office. */
 	'messe-samedi': 'non',
+	/** « Malade ou en voyage » (treve.ts) : jours où l'essentiel suffit. */
+	treves: null,
 	'accueil-image': 'jour',
 	'somme-latin': '0',
 	'breviaire-francais': '1',

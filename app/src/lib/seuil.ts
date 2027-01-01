@@ -5,6 +5,7 @@
  * seuil pour Aujourd'hui, le rappel du soir et les rappels à heure fixe.
  */
 import { ORDRE_RANG } from './rangs.ts';
+import { treveDu } from './treve.ts';
 import type { Rang } from './types.ts';
 
 const SEUIL_HABITUEL = 'seuil-habituel';
@@ -51,7 +52,7 @@ export function poserDepart(oui: boolean): void {
 	}
 }
 
-/** Le rang le plus bas affiché ce jour-là. */
+/** Le rang le plus bas affiché ce jour-là. Malade ou en voyage (treve.ts) : l'essentiel, sauf choix fait pour ce jour. */
 export function seuilDu(date: string): Rang {
 	let duJour: Rang | null = null;
 	try {
@@ -59,5 +60,5 @@ export function seuilDu(date: string): Rang {
 	} catch {
 		/* stockage indisponible */
 	}
-	return duJour ?? seuilHabituel() ?? (commenceParLEssentiel() ? 'praecipua' : 'supererogatoria');
+	return duJour ?? (treveDu(date) ? 'praecipua' : null) ?? seuilHabituel() ?? (commenceParLEssentiel() ? 'praecipua' : 'supererogatoria');
 }

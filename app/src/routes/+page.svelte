@@ -8,6 +8,7 @@
 	import { db } from '#lib/db.ts';
 	import { appNeuve } from '#lib/sync.ts';
 	import { seuilDu, seuilHabituel } from '#lib/seuil.ts';
+	import { NOM_DE_LA_TREVE, treveDu } from '#lib/treve.ts';
 	import { aReprendre, jamaisVu, TOTAL as TOTAL_DES_QUESTIONS } from '#lib/ouverture/etat.ts';
 	import { lireReponses, type ProfilReponses } from '#lib/reponses.ts';
 	import { leverLAttente } from '#lib/attente.ts';
@@ -127,6 +128,8 @@
 	// jour chargé : seules les pratiques du rang choisi et au-dessus (réglage gardé pour ce jour, sur cet appareil)
 	// le choix du jour, sinon le choix habituel (« Vos réponses »), sinon tout
 	let seuil = $derived<Rang>(seuilDu(date));
+	/** Malade ou en voyage ce jour-là : l'essentiel suffit. */
+	const treve = $derived(seuil === 'praecipua' ? treveDu(date) : undefined);
 	// retour d'une pratique marquée « faite » (/?#ligne-<id>) : la liste se calcule après coup, on y va une fois rendue
 	// (de même au retour d'une prière quittée sans la cocher : on retrouve sa ligne)
 	let ancreFaite = '';
@@ -750,6 +753,7 @@
 				{/each}
 				{#if laissees > 0}
 					<div class="laissees">
+						{#if treve}<p>{NOM_DE_LA_TREVE[treve.genre]}&nbsp;: l’essentiel suffit. <a href="/treve">Changer</a></p>{/if}
 						<p>
 							{laissees}
 							{laissees > 1 ? 'dévotions laissées' : 'dévotion laissée'} de côté aujourd’hui
