@@ -10,6 +10,7 @@
 	import { db } from '#lib/db.ts';
 	import { appNeuve } from '#lib/sync.ts';
 	import { seuilDu, seuilHabituel, seuilSansChoixDuJour } from '#lib/seuil.ts';
+	import { NOM_DE_LA_TREVE, treveDu } from '#lib/treve.ts';
 	import { aReprendre, jamaisVu } from '#lib/ouverture/etat.ts';
 	import { lireReponses, type ProfilReponses } from '#lib/reponses.ts';
 	import { leverLAttente } from '#lib/attente.ts';
@@ -133,6 +134,8 @@
 	// le choix du jour, sinon le choix habituel (« Vos réponses »), sinon tout
 	// relu quand les réponses changent : un temps choisi sur un autre appareil arrive avec elles
 	let seuil = $derived<Rang>((void vie.reponses, seuilDu(date)));
+	/** Malade ou en voyage ce jour-là : l'essentiel suffit. */
+	const treve = $derived(seuil === 'praecipua' ? treveDu(date) : undefined);
 	// retour d'une pratique marquée « faite » (/?#ligne-<id>) : la liste se calcule après coup, on y va une fois rendue
 	// (de même au retour d'une prière quittée sans la cocher : on retrouve sa ligne)
 	let ancreFaite = '';
@@ -744,8 +747,9 @@
 				{/each}
 				{#if laissees > 0}
 					<div class="laissees">
-						{#if seuil === seuilSansChoixDuJour()}
-							<!-- le choix de chaque jour : rien n'est compté comme laissé, le reste se propose -->
+						{#if treve}<p>{NOM_DE_LA_TREVE[treve.genre]}&nbsp;: l’essentiel suffit. <a href="/treve">Changer</a></p>{/if}
+						{#if treve || seuil === seuilSansChoixDuJour()}
+							<!-- le choix de chaque jour, ou la maladie, ou le voyage : rien n'est compté comme laissé, le reste se propose -->
 							<p>D’autres prières se proposent aussi.</p>
 						{:else}
 							<p>
