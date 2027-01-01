@@ -174,7 +174,7 @@ des lignes propres.
 | Indulgences : Enchiridion de 1952 seul, can. 934 § 2 | appliqué / en cours | Note du can. 934 sur les pages ; latin en premier non fusionné | — |
 | Une PR fusionnée après chaque lot | appliqué | PR n° 34 à 37 (lots 0, 1 et 3) | Branche `claude/magical-franklin-3m4y2s` en avance sur `main` (latin en premier, décisions Beringer et Pater, Gertrude, Guéranger, Dimensions) : à fusionner |
 | Synchronisation entre téléphone et PC (CONSIGNE § 2) | appliqué (code) | `app/src/lib/sync.ts` | Pas éprouvée ici |
-| « Ave Maria de la mort » retiré ; propre de France ; modèle d'e-mail Supabase | abandonné | A_FOURNIR n° 1 et 7 ; REPRISE pt 5 | Décisions écrites |
+| « Ave Maria de la mort » retiré ; propre de France ; modèle d'e-mail Supabase | abandonné | A_FOURNIR n° 1 et 7 ; REPRISE pt 5 | Décisions écrites (propre de France : décision renversée le 1er janv. 2027) |
 
 ## À traiter
 
