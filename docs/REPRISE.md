@@ -220,7 +220,7 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
 - **Ouverture** : elle n'attend plus la session Supabase, qui pouvait attendre jusqu'à 30 s sans réseau. La
   synchronisation ne part pas hors ligne. Le stockage persistant est demandé au navigateur.
 - **Test** : `tests/e2e/hors-ligne.spec.ts`.
-- **Grandes images (31 déc., décision de l'utilisateur)** : Profil › Réglages › « Garder aussi les grandes images » (éteint
+- **Grandes images (31 déc., décision de l'utilisateur)** : Profil › L'application › Sans réseau › « Garder aussi les grandes images » (éteint
   d'office, propre à l'appareil, poids mesuré à la construction) prend `/oeuvres/` après tout le reste ; décocher arrête
   sans rien effacer. Il laisse toujours 50 Mo libres, pour que les notes et les coches s'enregistrent encore. Test : `tests/e2e/grandes-images.spec.ts`.
 - **Attention** : `vite preview` ne sert pas `/index.html` (404). Ne jamais ajouter ce chemin au préchargement : un

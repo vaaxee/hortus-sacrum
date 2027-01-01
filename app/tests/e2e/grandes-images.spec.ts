@@ -1,4 +1,4 @@
-// « Garder aussi les grandes images » (Profil › Réglages) : éteint d'office ; coché, les /oeuvres/ sont prises après le
+// « Garder aussi les grandes images » (Profil › L'application › Sans réseau) : éteint d'office ; coché, les /oeuvres/ sont prises après le
 // reste, l'avancement se dit, une coupure se reprend, et elles se lisent sans réseau.
 import { readdirSync, statSync } from 'node:fs';
 import { expect, test, type BrowserContext, type Page } from '@playwright/test';
@@ -20,7 +20,7 @@ const gardees = (page: Page) =>
 
 async function ouvrirReglages(page: Page) {
 	await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
-	await page.goto('/profil');
+	await page.goto('/profil/application/sans-reseau');
 	await expect(page.locator('[data-test="hors-ligne"]')).toHaveText(/Tout est sur cet appareil/, { timeout: 120_000 });
 }
 
