@@ -808,9 +808,9 @@
    "la_sha1": "7441be48f702",
    "la": "Deus, qui inter cétera poténtiæ tuæ mirácula étiam in sexu frágili victóriam martýrii contulísti: concéde propítius; ut, qui beátæ Sabínæ Mártyris tuæ natalícia cólimus, per ejus ad te exémpla gradiámur.",
    "heure": "laudes, vêpres",
-   "fr": "O Dieu qui parmi les autres miracles de votre puissance, avez donné au sexe faible, la victoire du martyre, accordez-nous miséricordieusement, que fêtant la naissance au ciel de la bienheureuse N... votre Vierge et Martyre, nous nous servions de ses exemples pour monter vers vous.",
-   "page": "[172]",
-   "note": "le livre met « N... » à la place du nom, et « votre Vierge et Martyre » ; pour une martyre non vierge (p. [190]) : « votre Martyre »"
+   "fr": "O Dieu qui parmi les autres miracles de votre puissance, avez donné au sexe faible, la victoire du martyre, accordez-nous miséricordieusement, que fêtant la naissance au ciel de la bienheureuse N. votre Martyre, nous nous servions de ses exemples pour monter vers vous.",
+   "page": "[190]",
+   "note": "le livre met « N. » à la place du nom"
   },
   {
    "la_sha1": "d32816d63b82",
@@ -871,14 +871,6 @@
   {
    "la_sha1": "b0648467d74e",
    "la": "Exáudi nos, Deus, salutáris noster: ut sicut de beátæ Claræ Vírginis tuæ festivitáte gaudémus; ita piæ devotiónis erudiámur afféctu.",
-   "heure": "matines, laudes, tierce, sexte, none, vêpres",
-   "fr": "Exaucez-nous, ô Dieu notre Sauveur, en sorte que tout en nous donnant la joie, la fête de la bienheureuse N. votre Martyre, nous instruise par le sentiment d'une pieuse dévotion.",
-   "page": "[172]",
-   "note": "le livre met « N. » à la place du nom ; il imprime « votre Martyre » sous le titre « Pour une vierge non martyre »"
-  },
-  {
-   "la_sha1": "b6ac7eda2a0b",
-   "la": "Exáudi nos, Deus, salutáris noster: ut sicut de beátæ Terésiæ Vírginis tuæ festivitáte gaudémus; ita cæléstis ejus doctrínæ pábulo nutriámur, et piæ devotiónis erudiámur afféctu.",
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "Exaucez-nous, ô Dieu notre Sauveur, en sorte que tout en nous donnant la joie, la fête de la bienheureuse N. votre Martyre, nous instruise par le sentiment d'une pieuse dévotion.",
    "page": "[172]",
@@ -1596,8 +1588,9 @@
    "la_sha1": "b9ffa45711f0",
    "la": "Rex Christe, virtus fórtium,\nQui magna solus éfficis,\nHujus precátu, quǽsumus,\nAudi benígnus súpplices.\n\nDeo Patri sit glória,\nEt Fílio, qui a mórtuis\nSurréxit, ac Paráclito,\nIn sempitérna sǽcula.",
    "heure": "laudes",
-   "fr": "Christ Roi, énergie des forts,\nToi qui seul fais de grandes choses,\nA la prière de cette Sainte, nous le demandons,\nÉcoute, bienveillant, des suppliants.\n\nA Dieu le Père soit la gloire\nEt à son Fils unique,\nAvec l'Esprit Paraclet,\nMaintenant et dans tous les siècles.",
-   "page": "[189]"
+   "fr": "Christ Roi, énergie des forts,\nToi qui seul fais de grandes choses,\nA la prière de cette Sainte, nous le demandons,\nÉcoute, bienveillant, des suppliants.\n\nQu'à Dieu le Père soit la gloire,\net au Fils qui, d'entre les morts,\nest ressuscité, ainsi qu'au Paraclet,\ndans les siècles éternels.",
+   "page": "[189]",
+   "note": "strophe p. [189] ; doxologie du temps pascal tirée de la p. XX (« Ainsi se terminent toutes les Hymnes de même mètre, jusqu'à la Vigile de l'Ascension inclusivement »), le Commun n'imprimant ici que la doxologie ordinaire"
   },
   {
    "la_sha1": "bffb09e1d7d9",
@@ -2579,22 +2572,8 @@
    "page": "[214]"
   },
   {
-   "la_sha1": "9a27e879438c",
-   "la": "In illo témpore: Loquénte Jesu ad turbas, ecce Mater ejus et fratres stabant foris quæréntes loqui ei. Et réliqua.",
-   "heure": "matines",
-   "fr": "En ce temps-là, comme Jésus parlait aux foules, une femme, élevant la voix du milieu de la foule, lui dit : Heureux le sein qui vous a porté. Et le reste.",
-   "page": "[215]"
-  },
-  {
    "la_sha1": "4066623560b3",
    "la": "In illo témpore: Loquénte Jesu ad turbas, extóllens vocem quædam múlier de turba dixit illi: Beátus venter qui te portávit. Et réliqua.",
-   "heure": "matines",
-   "fr": "En ce temps-là, comme Jésus parlait aux foules, une femme, élevant la voix du milieu de la foule, lui dit : Heureux le sein qui vous a porté. Et le reste.",
-   "page": "[215]"
-  },
-  {
-   "la_sha1": "c82d8cbadbb1",
-   "la": "In illo témpore: Loquénte Jesu ad turbas, ecce princeps unus accéssit et adorábat eum dicens: Dómine, fília mea modo defúncta est. Et réliqua.",
    "heure": "matines",
    "fr": "En ce temps-là, comme Jésus parlait aux foules, une femme, élevant la voix du milieu de la foule, lui dit : Heureux le sein qui vous a porté. Et le reste.",
    "page": "[215]"
@@ -3387,6 +3366,18 @@
   {
    "la": "Ab ætérno ordináta sum et ex antíquis, ántequam terra fíeret.",
    "raison": "le livre ne rend que « Dès l'éternité j'ai été établie. » (p. [205]) ; « et ex antíquis, ántequam terra fíeret » n'y est pas"
+  },
+  {
+   "la": "In illo témpore: Loquénte Jesu ad turbas, ecce Mater ejus et fratres stabant foris quæréntes loqui ei. Et réliqua.",
+   "raison": "évangile du samedi de la Sainte Vierge, « ecce Mater ejus et fratres » : le Commun n'en imprime que le français d'un autre (« Loquénte Jesu… extóllens vocem », p. [215])"
+  },
+  {
+   "la": "In illo témpore: Loquénte Jesu ad turbas, ecce princeps unus accéssit et adorábat eum dicens: Dómine, fília mea modo defúncta est. Et réliqua.",
+   "raison": "évangile du samedi de la Sainte Vierge, « ecce princeps unus accéssit » : le Commun n'en imprime que le français d'un autre (« Loquénte Jesu… extóllens vocem », p. [215])"
+  },
+  {
+   "la": "Exáudi nos, Deus, salutáris noster: ut sicut de beátæ Terésiæ Vírginis tuæ festivitáte gaudémus; ita cæléstis ejus doctrínæ pábulo nutriámur, et piæ devotiónis erudiámur afféctu.",
+   "raison": "oraison propre de sainte Thérèse : « cæléstis ejus doctrínæ pábulo nutriámur » n'est pas dans l'oraison du Commun (p. [172]) ; à prendre au propre"
   }
  ]
 }
