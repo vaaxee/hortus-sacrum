@@ -7,7 +7,7 @@
 	import { chargerIllustrations, illustrationDuMois, selonDirection, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import PasEncoreLa from '#lib/PasEncoreLa.svelte';
-	import { rendreLecture } from '#lib/markup.ts';
+	import { lecturePliee } from '#lib/langues.ts';
 	import {
 		chargerRecueil,
 		cleDuMois,
@@ -67,7 +67,7 @@
 		<p>Aujourd’hui, {NOM_COURT[recueil?.id ?? ''] ?? ''} : <a href="/meditation{laDate.suffixe}">{entree.titre}</a></p>
 		{#if pratique}
 			<h2>Pour la pratique de ce jour</h2>
-			<div class="lecture">{@html rendreLecture(pratique)}</div>
+			<div class="lecture">{@html lecturePliee(pratique, recueil?.id ?? '')}</div>
 			<p class="petit source">{recueil?.auteur}, <em>{recueil?.titre}</em>, {recueil?.editions['1']}.</p>
 		{/if}
 	{:else if manque}

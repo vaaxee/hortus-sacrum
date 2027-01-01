@@ -53,6 +53,18 @@ test('la journée s’ouvre sans attendre toutes les prières ; leur liste, elle
 	await expect(page.getByRole('heading', { level: 1, name: 'Prières' })).toBeVisible();
 });
 
+test('livret coupé au premier lancement : l’app le dit, et « Réessayer » reprend tout du début', async ({ page }) => {
+	await sansAccueil(page);
+	let coupe = true;
+	await page.route('**/data/prieres/jardin.json', (r) => (coupe ? r.abort() : r.continue()));
+	await page.goto('/prieres');
+	await expect(page.getByText('Les prières du livret n’ont pas pu être chargées')).toBeVisible({ timeout: 60_000 });
+	coupe = false;
+	await page.getByRole('button', { name: 'Réessayer' }).click();
+	await expect(page.getByRole('heading', { level: 1, name: 'Prières' })).toBeVisible({ timeout: 60_000 });
+	await expect(page.getByText('Les prières du livret n’ont pas pu être chargées')).toHaveCount(0);
+});
+
 test('un fichier de l’app qui n’arrive pas : l’attente le dit, et propose de recharger', async ({ page }) => {
 	await page.route('**/_app/immutable/entry/app.*.js', (r) => r.abort());
 	await page.goto('/');

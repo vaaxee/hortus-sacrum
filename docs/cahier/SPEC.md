@@ -402,7 +402,7 @@ Après chaque implémentation :
 - Données : `data/prieres/indulgences.json` ; scripts `engine/indulgences/ench1952.py`, `verif1952.py`, `beringer1925.py`, puis `thesaurisons_livret.py`. Un test vérifie que chaque fiche
   comptée cite l'Enchiridion de 1952. Les mentions d'indulgence recopiées des anciens manuels ne sont pas affichées.
 - **Décision du 20 novembre : latin en premier.** Pour une prière concédée en latin (ou en italien) sans traduction
-  française approuvée, la page s'ouvre sur le latin, qui porte l'indulgence ; le français reste en regard, avec la note
+  française approuvée, la page s'ouvre sur le latin, qui porte l'indulgence ; le français est sous un bouton (décision du 31 déc. 2026), avec la note
   du can. 934, et ne compte pas. Quand une traduction approuvée existe, le français vient en premier. Recherche d'un
   recueil français approuvé (1938-1958) en cours ; rien ne sera utilisé avant d'être soumis à l'utilisateur.
 - **Décisions du 20 novembre (après recherche)** :

@@ -106,4 +106,59 @@ part pour ne rien insérer dans celui du lot 0. Le même essai contrôle tous le
 - Contrôle : pages lues sur l'image, comparaison mot à mot avec Tesseract et ABBYY, puis seconde lecture indépendante à l'œil sur
   10 pages (91 morceaux) : aucune faute de mot, d'accent ni de ponctuation, hors les points de suspension laissés de côté exprès.
 - Reste des lignes sans français : antiennes, hymnes, capitules et versets du Psautier (morceau suivant), Commun (lot 2), propres.
-- Ensuite : Psautier des heures du jour, puis Matines (invitatoires, hymnes, absolutions, bénédictions, *Te Deum*).
+
+## 10. Lot 1, deuxième morceau : Psautier des heures du jour
+
+`data/office/breviaire-fr/hugueny/psautier-jour.json` : antiennes, capitules, hymnes et versets de Laudes, Tierce, Sexte, None et
+Vêpres, du dimanche au samedi (pp. 14-301). Prime et Complies étaient au lot 0 ; les psaumes restent à Fillion.
+
+- Une antienne a jusqu'à trois formes latines dans les données (entière, avec l'astérisque, premiers mots) : une pièce pour chacune.
+  Les premiers mots français sont ceux que le livre imprime avant le psaume ; à défaut, tirés de l'antienne (`note` : extrait).
+- La dernière strophe d'une hymne et sa doxologie font une pièce : la doxologie varie d'une férie à l'autre.
+- Un même latin traduit de plusieurs façons selon la férie (*Nox præcéssit*, *Benedíctus Deus et Pater*, *Repléti sumus*,
+  *Dirigátur*) n'a qu'une forme ; `note` donne les autres. Servir la forme de chaque férie demanderait une clé de jour.
+- `hors_annee` garde l'hymne de Laudes du lundi (*Splendor patérnæ glóriæ*), que l'année 2026-2027 ne dit jamais.
+- Suite : Matines (invitatoires, hymnes, absolutions, bénédictions, *Te Deum*, antiennes et versets du Psautier), puis lot 2.
+
+## 11. Lot 1, troisième morceau : Matines
+
+`data/office/breviaire-fr/hugueny/matines.json` : Ordinaire de Matines (pp. X-XXIX : invitatoires et hymnes des temps, absolutions,
+bénédictions, *Te Deum*) et Psautier de Matines (pp. 1-273 : invitatoires, hymnes, antiennes et versets, du dimanche au samedi).
+
+- Le psaume 94 de l'invitatoire n'est pas pris chez Hugueny (traduit de l'hébreu). Son latin est celui du Psautier romain, pas celui
+  de la Vulgate que traduit Fillion : l'accord des cinq strophes avec Fillion reste à décider au branchement.
+- La reprise « Veníte, adorémus » change de français avec l'invitatoire : elle est laissée sans français (`manquent`). Au branchement,
+  la tirer de la seconde moitié de l'invitatoire du jour.
+- Les versets de l'Avent, du Carême, de la Passion et du temps pascal reviennent plusieurs jours, traduits un peu autrement : la
+  première forme est gardée, `note` donne les autres. De même pour l'antienne qui change après le psaume : la forme d'après prévaut.
+- La bénédiction « Cujus festum » est imprimée avec ses variantes (« celui, ou celle, ou ceux, ou celles ») : quatre pièces.
+- L'essai couvre maintenant les huit heures ; à Matines, leçons et répons comptent parmi les lignes sans français.
+- Suite : lot 2, Commun des saints ; puis nouveau point avec l'utilisateur avant les propres.
+
+## 12. Lot 2 : Commun des saints
+
+Un fichier par morceau, `data/office/breviaire-fr/hugueny/commun-*.json`. Pages citées entre crochets : le Commun a sa pagination.
+
+- **Premier morceau** (pp. [1]-[54]), `commun-apotres.json` : vigiles, Apôtres, Évangélistes, Apôtres et Martyrs au temps pascal,
+  avec les leçons et les répons.
+- **Deuxième morceau** (pp. [55]-[106]), `commun-martyrs.json` : un martyr, plusieurs martyrs (pontifes ou non), 324 pièces.
+- **Troisième morceau** (pp. [107]-[161]), `commun-confesseurs.json` : confesseurs pontifes, docteurs, confesseurs non pontifes, abbés,
+  368 pièces. Le livre a une page [140a] entre [140] et [141].
+- Méthode : deux lectures de machine comparées mot à mot, écarts et lettrines tranchés sur l'image, puis relecture à part d'une
+  partie des pages. Le français d'une pièce est toujours extrait du texte lu, jamais retapé.
+- Garde-fou de `test_hugueny.py` contre un français tronqué : rapport de longueur français/latin, et membres de phrase latins sans
+  vis-à-vis ; les cas courts mais conformes au livre sont dans `COURTES`, chacun vu sur l'image. Un français partiel dans le livre
+  même est dit dans `note` (un mot omis) ou mis dans `manquent` (un membre de phrase omis).
+- Hymnes : la doxologie varie avec le temps, et le Commun n'imprime que l'ordinaire. Au temps pascal, celle de la p. XX, selon sa
+  rubrique. L'essai refuse un français donné à un autre latin que le sien (doxologie propre, ou même
+  français pour deux latins) ; les cas voulus par le livre sont dans `MEMES`.
+- Coquilles du livre gardées telles quelles (« prémisse », « régles »… ; liste dans l'audit) : au branchement, décider avec
+  l'utilisateur de leur affichage.
+- Le Commun donne une ligne une fois pour toutes : `heure` nomme toutes les heures où le Bréviaire livré la dit.
+- Répons : la partie après l'étoile est redonnée entière, comme en latin ; le livre n'en imprime que le premier mot.
+- Oraisons : le livre met « N. » là où le latin livré a déjà le nom du saint. « N. » est gardé dans `fr` et signalé dans `note` ; au
+  branchement, il faudra décider s'il est remplacé par le nom.
+- Temps pascal : l'« alléluia » que le livre fait ajouter par une règle (p. [3]) sans l'imprimer n'est pas ajouté.
+- **Quatrième et dernier morceau** (pp. [162]-[232] et [289]-[291]), `commun-vierges.json` : vierges, saintes femmes, octave de la
+  Dédicace, fêtes et samedi de la Sainte Vierge, souverains pontifes, 463 pièces.
+- **Lot 2 fini.** Avant les propres : nouveau point avec l'utilisateur. Rien n'est branché.

@@ -13,7 +13,7 @@
 	} from '#lib/illustrations.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import Pourquoi from '#lib/design/Pourquoi.svelte';
-	import { rendreLecture } from '#lib/markup.ts';
+	import { lecturePliee } from '#lib/langues.ts';
 	import LectureGueranger from '#lib/LectureGueranger.svelte';
 	import PasEncoreLa from '#lib/PasEncoreLa.svelte';
 	import {
@@ -175,13 +175,13 @@
 					{#if m.sommaire}
 						<details class="sommaire">
 							<summary class="pc">Sommaire pour la veille au soir</summary>
-							<div class="lecture">{@html rendreLecture(m.sommaire)}</div>
+							<div class="lecture">{@html lecturePliee(m.sommaire, recueil?.id ?? '')}</div>
 						</details>
 					{/if}
-					<div class="lecture">{@html rendreLecture(m.corps)}</div>
+					<div class="lecture">{@html lecturePliee(m.corps, recueil?.id ?? '')}</div>
 					{#if m.pratique}
 						<h2 class="pc pratique">Pratique</h2>
-						<div class="lecture">{@html rendreLecture(m.pratique)}</div>
+						<div class="lecture">{@html lecturePliee(m.pratique, recueil?.id ?? '')}</div>
 					{/if}
 					{#if m.corrige}<p class="petit corrige">Texte corrigé par vous (Méditations › recueil › «&nbsp;Corriger&nbsp;»).</p>{/if}
 				</article>

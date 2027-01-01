@@ -55,6 +55,8 @@ export interface DonneesIllustrations {
 	mois: Record<string, string[]>;
 	/** Pratique → sujets, ou sujets selon le sous-titre du jour (mystères du chapelet). */
 	pages: Record<string, string[] | Record<string, string[]>>;
+	/** Une page dont la prière change avec la fête : titre de la ligne ce jour-là (`titres` du programme) → sujets. */
+	titres_de_fete?: Record<string, string[]>;
 	/** Office → heure → sujets, à la manière des livres d'heures ; le Bréviaire romain n'y est pas : il suit le jour. */
 	heures: Record<'parvum' | 'sacre-coeur', Record<string, string[]>>;
 	/** Dans les bréviaires, une œuvre par partie de l'heure (office/enluminures.ts). */
@@ -244,10 +246,16 @@ export function choisirAPart(d: DonneesIllustrations, sujets: string[], j: JourI
 	return choisir({ ...d, oeuvres: d.oeuvres.filter((o) => !prises.has(o)) }, sujets, j.date) ?? choisir(d, sujets, j.date);
 }
 
-/** Une pratique du programme : ses sujets propres, sinon ceux du jour. */
-export function illustrationDePage(d: DonneesIllustrations, id: string, sousTitre: string | undefined, j: JourIllustre): Oeuvre | null {
+/** Une pratique du programme : les sujets que la fête lui donne, sinon ses sujets propres, sinon ceux du jour. */
+export function illustrationDePage(
+	d: DonneesIllustrations,
+	id: string,
+	sousTitre: string | undefined,
+	j: JourIllustre,
+	titre = ''
+): Oeuvre | null {
 	const p = d.pages[id];
-	const propres = Array.isArray(p) ? p : p?.[sousTitre ?? ''];
+	const propres = d.titres_de_fete?.[titre] ?? (Array.isArray(p) ? p : p?.[sousTitre ?? '']);
 	if (propres) return choisirAPart(d, propres, j);
 	return PRATIQUES[id] ? illustrationDeLEcran(d, PRATIQUES[id], j) : choisirAPart(d, sujetsDuJour(d, j), j);
 }
