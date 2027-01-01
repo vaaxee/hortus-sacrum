@@ -72,7 +72,7 @@
 	import { etatDesLectures } from '#lib/programme/lectures.ts';
 	import { cocher, direJaculatoire } from '#lib/programme/suivi.ts';
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
-	import { DIMENSIONS, type Ligne, type Moment } from '#lib/programme/types.ts';
+	import { AUJOURDHUI, DIMENSIONS, type Ligne, type Moment } from '#lib/programme/types.ts';
 	import TitreLie from '#lib/design/TitreLie.svelte';
 
 	/**
@@ -136,6 +136,8 @@
 	let seuil = $derived<Rang>((void vie.reponses, seuilDu(date)));
 	/** Malade ou en voyage ce jour-là : l'essentiel suffit. */
 	const treve = $derived(seuil === 'praecipua' ? treveDu(date) : undefined);
+	/** Récollection du mois, les jours choisis ; jamais un jour de trêve, quel que soit le temps affiché. */
+	const proposees = $derived(treveDu(date) ? [] : (jr?.proposees.filter((l) => l.dans === AUJOURDHUI) ?? []));
 	// retour d'une pratique marquée « faite » (/?#ligne-<id>) : la liste se calcule après coup, on y va une fois rendue
 	// (de même au retour d'une prière quittée sans la cocher : on retrouve sa ligne)
 	let ancreFaite = '';
@@ -516,7 +518,7 @@
 				<p class="rang pc" title="Couleur liturgique : {jour.couleur}">{rangLisible(jour)} · {jour.couleur}</p>
 				<NoteDuReport {jour} />
 				{#if jour.commemoraisons.length}
-					<p class="comm"><span class="pc">Comm.</span> {jour.commemoraisons.join(' ; ')}</p>
+					<p class="comm"><span class="pc">Comm.</span> {jour.commemoraisons.join('\u00a0; ')}</p>
 				{/if}
 				{#if jour.jeune_abstinence}<p class="jeune rub pc">{jour.jeune_abstinence.libelle}</p>{/if}
 			</Arche>
@@ -683,6 +685,14 @@
 				{#if !jr}
 					<p class="aide attente">Le programme du jour se prépare…</p>
 				{/if}
+				{#each proposees as x (x.id)}
+					<aside class="proposee" aria-labelledby="proposee-{x.id}">
+						<p class="etiquette">Si vous le souhaitez</p>
+						<h2 id="proposee-{x.id}">{x.titre}</h2>
+						<p class="petit">≈ {enMinutes(minutesDUneRecitation(x, vie.corps))} de lecture{finie(x) ? ' · faite' : ''}</p>
+						<p><a class="bouton" href="/pratique/{encodeURIComponent(x.id)}{laDate.suffixe}">Ouvrir : {x.titre}</a></p>
+					</aside>
+				{/each}
 				{#each MOMENTS as [moment, nom] (moment)}
 					{@const elements = lignes.filter((l) => l.moment === moment)}
 					{#if elements.length || (moment === 'journee' && lectures.length)}
@@ -1413,6 +1423,19 @@
 	}
 	.bilan[open] summary {
 		margin-bottom: var(--hs-e2);
+	}
+	.proposee {
+		margin: var(--hs-e4) 0 var(--hs-e5);
+		padding: var(--hs-e4) 0;
+		border-block: var(--hs-cheveu) solid var(--hs-or-trait);
+		text-align: center;
+	}
+	.proposee h2 {
+		margin: 0;
+		font-size: var(--hs-t3);
+	}
+	.proposee p {
+		margin: 0 0 var(--hs-e2);
 	}
 	.attente {
 		margin-top: var(--hs-e5);

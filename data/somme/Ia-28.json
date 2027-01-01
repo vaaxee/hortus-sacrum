@@ -1,0 +1,256 @@
+{
+ "ref": "Iª q. 28",
+ "partie": "Ia",
+ "question": 28,
+ "titre": {
+  "la": "De relationibus divinis",
+  "fr": "Des relations en Dieu."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de relationibus divinis. Et circa hoc quaeruntur quatuor. Primo, utrum in Deo sint aliquae relationes reales. Secundo, utrum illae relationes sint ipsa essentia divina, vel sint extrinsecus affixae. Tertio, utrum possint esse in Deo plures relationes realiter distinctae ab invicem. Quarto, de numero harum relationum.",
+  "fr": "Nous allons parler maintenant des relations divines.\n\nOn demande quatre choses sur ce sujet : 1° Y a-t-il des relations réelles en Dieu? 2° Les relations en Dieu sont-elles la même chose que son essence? 3° Les relations en Dieu sont-elles réellement distinctes les unes des autres? 4° Enfin y a-t-il seulement quatre relations en Dieu?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 28 a. 1",
+   "titre": {
+    "la": "Utrum in Deo sint aliquae relationes reales",
+    "fr": "Y a-t-il des relations réelles en Dieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod in Deo non sint aliquae relationes reales. Dicit enim Boetius, in libro de Trin., quod *cum quis praedicamenta in divinam vertit praedicationem, cuncta mutantur in substantiam quae praedicari possunt; ad aliquid vero omnino non potest praedicari*. Sed quidquid est realiter in Deo, de ipso praedicari potest. Ergo relatio non est realiter in Deo.",
+     "fr": "Il paroît qu’il n’y a pas de relations réelles en Dieu. 1° Boèce dit, De Trin, IV : « Quand on applique à Dieu les prédicaments, tout ce qu’on peut affirmer de lui se change en substance, de manière qu’on ne peut lui attribuer aucune relation. » Or tout ce qui existe réellement en Dieu peut être affirmé de lui : donc il n’y a pas de relation réelle en Dieu."
+    },
+    {
+     "la": "Praeterea, dicit Boetius in eodem libro, quod *similis est relatio in Trinitate patris ad filium, et utriusque ad spiritum sanctum, ut eius quod est idem, ad id quod est idem*. Sed huiusmodi relatio est rationis tantum, quia omnis relatio realis exigit duo extrema realiter. Ergo relationes quae ponuntur in divinis, non sunt reales relationes, sed rationis tantum.",
+     "fr": "2° Boèce dit encore, ibid. : « Dans la Trinité, la relation du Père au Fils, celle de ces deux personnes au Saint-Esprit ne sont autre chose que la relation d’identité, ou du même au même. » Or la relation d’identité est purement rationnelle, car toute relation réelle exige deux rapports réellement existants. Donc les relations divines sont rationnelles, et non réelles."
+    },
+    {
+     "la": "Praeterea, relatio paternitatis est relatio principii. Sed cum dicitur, Deus est principium creaturarum, non importatur aliqua relatio realis, sed rationis tantum. Ergo nec paternitas in divinis est relatio realis. Et eadem ratione nec aliae relationes quae ponuntur ibi.",
+     "fr": "3° La relation de paternité est une relation de principe. Or la relation de principe, telle qu’elle s’exprime dans cette phrase : « Dieu est la cause et l’origine des créatures, » n’est pas réelle, mais seulement de raison. Donc la relation de paternité n’est pas réelle en Dieu; donc les autres relations qu’il peut renfermer ne le sont pas non plus."
+    },
+    {
+     "la": "Praeterea, generatio in divinis est secundum intelligibilis verbi processionem. Sed relationes quae consequuntur operationem intellectus, sunt relationes rationis. Ergo paternitas et filiatio, quae dicuntur in divinis secundum generationem, sunt relationes rationis tantum.",
+     "fr": "4° La génération a pour fondement, dans la Trinité, la procession intellectuelle du Verbe. Or les relations produites par l’acte de l’intelligence sont purement rationnelles. Donc la paternité et la filiation, qui reposent en Dieu sur la génération, sont des relations purement rationnelles."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod pater non dicitur nisi a paternitate, et filius a filiatione. Si igitur paternitas et filiatio non sunt in Deo realiter, sequitur quod Deus non sit realiter pater aut filius, sed secundum rationem intelligentiae tantum, quod est haeresis Sabelliana.",
+    "fr": "Mais la qualité de père est fondée sur la paternité, et la qualité de fils sur la filiation. Si donc la paternité et la filiation n’existoient pas réellement en Dieu, il s’ensuivroit que Dieu n’est ni Père ni Fils dans la réalité de leur être, mais seulement dans les idées de notre esprit. Or qu’est-ce que cela, sinon l’hérésie de Sabellius?"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod relationes quaedam sunt in divinis realiter. Ad cuius evidentiam, considerandum est quod solum in his quae dicuntur ad aliquid, inveniuntur aliqua secundum rationem tantum, et non secundum rem. Quod non est in aliis generibus, quia alia genera, ut quantitas et qualitas, secundum propriam rationem significant aliquid alicui inhaerens. Ea vero quae dicuntur ad aliquid, significant secundum propriam rationem solum respectum ad aliud. Qui quidem respectus aliquando est in ipsa natura rerum; utpote quando aliquae res secundum suam naturam ad invicem ordinatae sunt, et invicem inclinationem habent. Et huiusmodi relationes oportet esse reales. Sicut in corpore gravi est inclinatio et ordo ad locum medium, unde respectus quidam est in ipso gravi respectu loci medii. Et similiter est de aliis huiusmodi. Aliquando vero respectus significatus per ea quae dicuntur ad aliquid, est tantum in ipsa apprehensione rationis conferentis unum alteri, et tunc est relatio rationis tantum; sicut cum comparat ratio hominem animali, ut speciem ad genus. Cum autem aliquid procedit a principio eiusdem naturae, necesse est quod ambo, scilicet procedens et id a quo procedit, in eodem ordine conveniant, et sic oportet quod habeant reales respectus ad invicem. Cum igitur processiones in divinis sint in identitate naturae, ut ostensum est, necesse est quod relationes quae secundum processiones divinas accipiuntur, sint relationes reales.",
+    "fr": "Il faut dire ceci : La sainte Trinité renferme des relations réelles : quelques observations vont le faire comprendre. Il y a des entités purement rationnelles dans la relation, mais cela n’a pas lieu dans les autres catégories : voici pourquoi. La quantité, la qualité et les prédicaments de cette sorte impliquent des modalités inhérentes au sujet; mais la relation n’accuse, dans sa notion particulière, qu’un rapport d’un être à un autre. Or ce rapport est fondé sur la nature des choses, quand il a pour termes des êtres essentiellement liés par une coordination réciproque, qui cherchent à se rapprocher les uns des autres : alors les relations sont réelles, comme dans les corps pesants qui tendent vers la terre et qui ont une connexion nécessaire avec leur centre de gravité. D’autres fois le rapport, fondé sur une simple perception qui rapproche deux choses, n’existe que dans notre esprit : alors la relation est purement rationnelle, comme lorsque nous comparons l’homme à l’animal par l’analogie de l’espèce avec le genre. Mais supposons une entité substantielle procédant d’un principe avec la même nature, les deux termes appartiendront au même ordre de choses et seront enchaînés mutuellement par des rapports réels. Puis donc que les relations divines reposent sur l’identité de nature, comme nous l’avons dit, il faut de toute nécessité que les relations qu’elles déterminent soient des relations réelles."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ad aliquid dicitur omnino non praedicari in Deo, secundum propriam rationem eius quod dicitur ad aliquid; inquantum scilicet propria ratio eius quod ad aliquid dicitur, non accipitur per comparationem ad illud cui inest relatio, sed per respectum ad alterum. Non ergo per hoc excludere voluit quod relatio non esset in Deo, sed quod non praedicaretur per modum inhaerentis secundum propriam relationis rationem, sed magis per modum ad aliud se habentis.",
+     "fr": "Je réponds aux arguments : 1° Comme la relation n’est pas, dans sa nature spéciale, une qualité inhérente au sujet, mais un rapport entre deux choses, aucune entité relative ne peut s’affirmer de Dieu proprement, rigoureusement, selon l’idée qui la constitue. Boèce ne veut donc pas exclure la relation du sein de Dieu; il déclare seulement qu’elle ne peut s’affirmer de l’Être absolu selon sa nature, comme modalité résidant dans un sujet d’adhésion, mais comme un rapport qui coordonne deux termes respectivement opposés."
+    },
+    {
+     "la": "Ad secundum dicendum quod relatio quae importatur per hoc nomen idem, est relatio rationis tantum, si accipiatur simpliciter idem, quia huiusmodi relatio non potest consistere nisi in quodam ordine quem ratio adinvenit alicuius ad seipsum, secundum aliquas eius duas considerationes. Secus autem est, cum dicuntur aliqua eadem esse, non in numero, sed in natura generis sive speciei. Boetius igitur relationes quae sunt in divinis, assimilat relationi identitatis, non quantum ad omnia, sed quantum ad hoc solum, quod per huiusmodi relationes non diversificatur substantia, sicut nec per relationem identitatis.",
+     "fr": "2° La relation d’identité est purement rationnelle, quand elle repose sur un seul être; car, alors, elle consiste uniquement dans un rapport que l’esprit établit entre deux faces d’une même chose; mais quand elle a pour sujets deux êtres différents dans le nombre et semblables dans la nature du genre et de l’espèce, elle est réelle. Boèce n’assimile donc pas la relation divine et la relation d’identité sous tous les rapports; il veut seulement nous faire comprendre que la première n’entraîne pas, non plus que la dernière, diversité de substance."
+    },
+    {
+     "la": "Ad tertium dicendum quod, cum creatura procedat a Deo in diversitate naturae, Deus est extra ordinem totius creaturae, nec ex eius natura est eius habitudo ad creaturas. Non enim producit creaturas ex necessitate suae naturae, sed per intellectum et per voluntatem, ut supra dictum est. Et ideo in Deo non est realis relatio ad creaturas. Sed in creaturis est realis relatio ad Deum, quia creaturae continentur sub ordine divino, et in earum natura est quod dependeant a Deo. Sed processiones divinae sunt in eadem natura. Unde non est similis ratio.",
+     "fr": "3° Comme les êtres créés ne procèdent pas de Dieu avec la nature de leur principe, Dieu est hors de l’ordre des êtres créés et ne leur est uni par aucune relation fondée sur sa nature; car il ne les produit point, comme nous l’avons vu plus haut, par la nécessité de son être, mais par son intelligence et par sa volonté. Dieu n’a donc pas de relations réelles avec les créatures, mais les créatures ont des relations réelles avec Dieu, parce qu’elles sont subordonnées à l’ordre qu’il a établi et que leur nature est de dépendre de son souverain domaine. Mais quand nous considérons l’essence suprême, nous voyons les relations divines se déployer dans une même nature : on ne peut donc les comparer aux relations des créatures avec le Créateur."
+    },
+    {
+     "la": "Ad quartum dicendum quod relationes quae consequuntur solam operationem intellectus in ipsis rebus intellectis, sunt relationes rationis tantum, quia scilicet eas ratio adinvenit inter duas res intellectas. Sed relationes quae consequuntur operationem intellectus, quae sunt inter verbum intellectualiter procedens et illud a quo procedit, non sunt relationes rationis tantum, sed rei, quia et ipse intellectus et ratio est quaedam res, et comparatur realiter ad id quod procedit intelligibiliter, sicut res corporalis ad id quod procedit corporaliter. Et sic paternitas et filiatio sunt relationes reales in divinis.",
+     "fr": "4° Les relations que l’acte de l’intelligence produit au dehors en comparant les objets de ses connoissances, ne sont que des relations rationnelles, parce que la raison seule les établit entre deux idées; mais les relations que l’acte de l’intelligence produit, au sein de l’être spirituel, entre le verbe et le principe dont il procède, sont des relations réelles, parce que la raison elle-même et l’entité qu’elle enfante constituent des réalités, et le rapport intellectuel qui unit ces deux termes existe aussi réellement que le rapport matériel qui rattache la cause à l’effet dans les choses physiques. La paternité et la filiation sont donc des relations réelles en Dieu."
+    }
+   ],
+   "pages": {
+    "fr": [
+     20,
+     25
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 28 a. 2",
+   "titre": {
+    "la": "Utrum relatio in Deo sit idem quod sua essentia",
+    "fr": "La relation en Dieu est-elle la même chose que son essence?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod relatio in Deo non sit idem quod sua essentia. Dicit enim Augustinus, in V de Trin., quod *non omne quod dicitur in Deo, dicitur secundum substantiam. Dicitur enim ad aliquid, sicut pater ad filium, sed haec non secundum substantiam dicuntur*. Ergo relatio non est divina essentia.",
+     "fr": "Il paroît que la relation en Dieu n’est pas la même chose que son essence. 1° Saint Augustin dit, De Trin., V, 5 : « Tout ce qu’on affirme de Dieu ne se rapporte pas à sa substance; » car on lui attribue des choses qui se rapportent à un autre être, comme la paternité relative au Fils. Donc ces sortes de choses ne s’affirment pas de sa substance; donc les relations ne sont pas la même chose que son essence."
+    },
+    {
+     "la": "Praeterea, Augustinus dicit, VII de Trin., *omnis res quae relative dicitur, est etiam aliquid excepto relativo; sicut homo dominus, et homo servus*. Si igitur relationes aliquae sunt in Deo, oportet esse in Deo aliquid aliud praeter relationes. Sed hoc aliud non potest esse nisi essentia. Ergo essentia est aliud a relationibus.",
+     "fr": "2° L’évêque d’Hippone dit encore, ibid., VII, 1 : « Toute entité relative implique, outre elle-même, une réalité indépendante, jouissant d’une existence propre; ainsi le maître et l’esclave sont hommes indépendamment du rapport qui les unit. » Si donc il existe des relations en Dieu, il faut qu’il y ait dans son être, outre ces relations, une réalité primordiale et foncière existant par elle-même. Or cette réalité ne peut être que l’essence divine : donc cette essence n’est pas la même chose que les relations."
+    },
+    {
+     "la": "Praeterea, esse relativi est ad aliud se habere, ut dicitur in praedicamentis. Si igitur relatio sit ipsa divina essentia, sequitur quod esse divinae essentiae sit ad aliud se habere, quod repugnat perfectioni divini esse, quod est maxime absolutum et per se subsistens, ut supra ostensum est. Non igitur relatio est ipsa essentia divina.",
+     "fr": "3° Le propre de l’être relatif est de se rapporter à un autre. Si donc la relation et l’essence divine ne sont qu’une seule et même chose, il s’ensuit que le propre de l’essence divine est de se rapporter à un autre. Or cela répugne à la perfection de l’être absolu, subsistant par lui-même : donc la relation et l’essence divine ne sont pas la même chose."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, omnis res quae non est divina essentia, est creatura. Sed relatio realiter competit Deo. Si ergo non est divina essentia, erit creatura, et ita ei non erit adoratio latriae exhibenda, contra quod in praefatione cantatur, *ut in personis proprietas, et in maiestate adoretur aequalitas*.",
+    "fr": "Mais tout ce qui n’est pas l’essence divine est créature. Or la relation appartient véritablement à Dieu. Si donc la relation n’est pas l’essence divine, elle est créature, et dès lors on ne doit point lui rendre l’adoration suprême. Mais cette conséquence est contraire aux paroles de l’Église, qui chante au milieu de la solennité des saints mystères : « Nous adorons la propriété dans les personnes, l’unité dans l’essence et l’égalité dans la majesté. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod circa hoc dicitur Gilbertus Porretanus errasse, sed errorem suum postmodum in Remensi Concilio revocasse. Dixit enim quod relationes in divinis sunt assistentes, sive extrinsecus affixae. Ad cuius evidentiam, considerandum est quod in quolibet novem generum accidentis est duo considerare. Quorum unum est esse quod competit unicuique ipsorum secundum quod est accidens. Et hoc communiter in omnibus est inesse subiecto, accidentis enim esse est inesse. Aliud quod potest considerari in unoquoque, est propria ratio uniuscuiusque illorum generum. Et in aliis quidem generibus a relatione, utpote quantitate et qualitate, etiam propria ratio generis accipitur secundum comparationem ad subiectum, nam quantitas dicitur mensura substantiae, qualitas vero dispositio substantiae. Sed ratio propria relationis non accipitur secundum comparationem ad illud in quo est, sed secundum comparationem ad aliquid extra. Si igitur consideremus, etiam in rebus creatis, relationes secundum id quod relationes sunt, sic inveniuntur esse assistentes, non intrinsecus affixae; quasi significantes respectum quodammodo contingentem ipsam rem relatam, prout ab ea tendit in alterum. Si vero consideretur relatio secundum quod est accidens, sic est inhaerens subiecto, et habens esse accidentale in ipso. Sed Gilbertus Porretanus consideravit relationem primo modo tantum. Quidquid autem in rebus creatis habet esse accidentale, secundum quod transfertur in Deum, habet esse substantiale, nihil enim est in Deo ut accidens in subiecto, sed quidquid est in Deo, est eius essentia. Sic igitur ex ea parte qua relatio in rebus creatis habet esse accidentale in subiecto, relatio realiter existens in Deo habet esse essentiae divinae, idem omnino ei existens. In hoc vero quod ad aliquid dicitur, non significatur aliqua habitudo ad essentiam, sed magis ad suum oppositum. Et sic manifestum est quod relatio realiter existens in Deo, est idem essentiae secundum rem; et non differt nisi secundum intelligentiae rationem, prout in relatione importatur respectus ad suum oppositum, qui non importatur in nomine essentiae. Patet ergo quod in Deo non est aliud esse relationis et esse essentiae, sed unum et idem.",
+    "fr": "Il faut dire ceci : Gilbert de la Porrée soutenoit que les relations divines sont assistantes, c’est-à-dire conjointes à la substance infinie d’une manière extrinsèque; mais il se rétracta au concile de Reims. Voyons en quoi sa doctrine s’écartoit de la vérité.\n\nIl y a deux choses à considérer dans les neuf dernières catégories : d’abord ce qu’elles ont de général et de commun, l’accident qui s’attache à un sujet, car l’inhérence est le caractère de cette entité; ensuite ce qu’elles ont de propre et de spécial, la nature particulière qui les distingue. Or huit de ces catégories, celles qui ne sont pas la relation, trouvent leur nature propre dans l’adhésion au sujet : ainsi la quantité est la mesure de la substance, et la qualité en est la disposition. Mais la relation ne puise pas sa nature dans la connexion qu’elle peut avoir avec le sujet, elle consiste fondamentalement dans le rapport d’un être à un autre. Si donc l’on considère les relations dans leur nature propre, du côté de leur caractère particulier, on voit qu’elles forment un rapport en quelque sorte contingent avec une chose étrangère, qu’elles sont dès lors assistantes, attachées à la substance par des nœuds extrinsèques; mais si on les envisage dans leur notion générique et commune, on découvre qu’elles sont inhérentes au sujet et qu’elles y puisent un être accidentel : voilà ce que ne comprenoit pas Gilbert de la Porrée. Or tout ce qui est accidentel dans les êtres créés, devient substantiel dès qu’on le transporte en Dieu; car il n’y a dans son être rien qui existe à la manière de l’accident dans le sujet, mais tout ce qui est en lui est son essence.\n\nAinsi, quand on envisage la relation comme possédant un être accidentel inhérent au sujet dans les créatures, elle a dans Dieu un être substantiel et n’est autre chose que l’essence infinie; toutefois les entités relatives qu’elle exprime ne se rapportent point à cette adorable essence, mais à leur extrême opposé Il est donc clair que la relation et l’essence ne diffèrent pas en Dieu dans la réalité des choses, mais seulement dans la manière de les concevoir : la relation dénonce un rapport à un terme, mais l’essence n’affirme rien de relatif, voilà tout. Disons donc que l’être relatif et l’être absolu ne forment pas en Dieu deux entités différentes, mais qu’ils sont une seule et même chose."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod verba illa Augustini non pertinent ad hoc, quod paternitas, vel alia relatio quae est in Deo, secundum esse suum non sit idem quod divina essentia; sed quod non praedicatur secundum modum substantiae, ut existens in eo de quo dicitur, sed ut ad alterum se habens. Et propter hoc dicuntur duo tantum esse praedicamenta in divinis. Quia alia praedicamenta important habitudinem ad id de quo dicuntur, tam secundum suum esse, quam secundum proprii generis rationem, nihil autem quod est in Deo, potest habere habitudinem ad id in quo est, vel de quo dicitur, nisi habitudinem identitatis, propter summam Dei simplicitatem.",
+     "fr": "Je réponds aux arguments : 1° Saint Augustin n’enseigne pas que la paternité et les autres relations divines sont, dans leur être, autre chose que l’essence adorable; il dit seulement, dans les paroles citées, qu’elles ne s’affirment pas de la substance, comme existant dans ce sujet, mais comme se rapportant à un terme opposé, corrélatif. Voilà pourquoi l’on ne reconnoît, en Dieu, que deux prédicaments; car tous les autres impliquent un rapport à leur sujet d’affirmation, tant dans leur être que dans leur nature particulière; au lieu que tout ce qui est en Dieu, tout ce qu’on affirme de lui ne peut avoir avec son essence, à cause de sa simplicité suprême, qu’un rapport d’identité."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut in rebus creatis, in illo quod dicitur relative, non solum est invenire respectum ad alterum, sed etiam aliquid absolutum, ita et in Deo, sed tamen aliter et aliter. Nam id quod invenitur in creatura praeter id quod continetur sub significatione nominis relativi, est alia res, in Deo autem non est alia res, sed una et eadem, quae non perfecte exprimitur relationis nomine, quasi sub significatione talis nominis comprehensa. Dictum est enim supra, cum de divinis nominibus agebatur, quod plus continetur in perfectione divinae essentiae, quam aliquo nomine significari possit. Unde non sequitur quod in Deo, praeter relationem, sit aliquid aliud secundum rem; sed solum considerata nominum ratione.",
+     "fr": "2° Les relations présentent quelque chose de relatif et quelque chose d’absolu; double caractère qu’elles conservent en Dieu comme dans les êtres créés, mais avec quelque différence. Dans les créatures, l’absolu se distingue réellement du relatif; mais, en Dieu, c’est la même chose. Cette entité parfaite dans l’Être simple, le mot relation l’énonce imparfaitement, ne la comprend pas tout entière dans sa signification; car il néglige ce qu’elle a d’absolu pour ne dénoncer que ce qu’elle a de relatif. Et pourquoi cela? Parce que l’essence infinie renferme, comme nous l’avons dit en parlant des noms de Dieu, plus de richesse et de perfection que le langage humain ne pourra jamais en exprimer. Quelle que soit la conclusion que paroisse autoriser la valeur nominale et ordinaire des termes, on auroit tort de conclure qu’il existe en Dieu, outre l’entité de la relation, une entité primordiale et foncière."
+    },
+    {
+     "la": "Ad tertium dicendum quod, si in perfectione divina nihil plus contineretur quam quod significat nomen relativum, sequeretur quod esse eius esset imperfectum, utpote ad aliquid aliud se habens, sicut si non contineretur ibi plus quam quod nomine sapientiae significatur, non esset aliquid subsistens. Sed quia divinae essentiae perfectio est maior quam quod significatione alicuius nominis comprehendi possit, non sequitur, si nomen relativum, vel quodcumque aliud nomen dictum de Deo, non significat aliquid perfectum, quod divina essentia habeat esse imperfectum, quia divina essentia comprehendit in se omnium generum perfectionem, ut supra dictum est.",
+     "fr": "3° Si Dieu ne renfermoit pas plus de perfection que n’en dénonce le terme de relation, sa nature seroit imparfaite comme se rapportant à un autre; de même que s’il n’avoit pas plus de sagesse que n’en exprime ce mot, il ne seroit plus l’Être nécessaire, subsistant par lui-même. Mais, qu’on ne l’oublie pas, la perfection de l’essence divine surpasse infiniment toute expression. Si donc le terme de relation accuse et décèle une imperfection, il ne s’ensuit nullement que la nature ineffable soit imparfaite; car nous avons vu plus haut qu’elle renferme, d’une manière infinie, tous les genres de perfection."
+    }
+   ],
+   "pages": {
+    "fr": [
+     25,
+     30
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 28 a. 3",
+   "titre": {
+    "la": "Utrum relationes quae sunt in Deo, realiter ab invicem distinguantur",
+    "fr": "Les relations divines sont-elles réellement distinctes les unes des autres?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod relationes quae sunt in Deo, realiter ab invicem non distinguantur. Quaecumque enim uni et eidem sunt eadem, sibi invicem sunt eadem. Sed omnis relatio in Deo existens est idem secundum rem cum divina essentia. Ergo relationes secundum rem ab invicem non distinguuntur.",
+     "fr": "Il paroît que les relations divines ne sont pas réellement distinctes les unes des autres. 1° Les choses identiques à une seule et même chose sont identiques entre elles. Or les relations dans Dieu sont réellement identiques à son essence : donc elles ne sont pas réellement distinctes les unes des autres."
+    },
+    {
+     "la": "Praeterea, sicut paternitas et filiatio secundum nominis rationem distinguuntur ab essentia divina, ita et bonitas et potentia. Sed propter huiusmodi rationis distinctionem non est aliqua realis distinctio bonitatis et potentiae divinae. Ergo neque paternitatis et filiationis.",
+     "fr": "2° Comme la paternité et la filiation diffèrent, par les termes et par l’idée, de l’essence divine, de même la bonté et la puissance en diffèrent aussi. Or cette différence rationnelle n’entraîne pas une distinction réelle entre la puissance et la bonté : donc elle ne rend pas non plus la paternité et la filiation réellement distinctes l’une de l’autre."
+    },
+    {
+     "la": "Praeterea, in divinis non est distinctio realis nisi secundum originem. Sed una relatio non videtur oriri ex alia. Ergo relationes non distinguuntur realiter ab invicem.",
+     "fr": "3° Les choses ne se distinguent réellement en Dieu, que lorsqu’elles procèdent les unes des autres. Or les relations ne procèdent pas les unes des autres : donc elles ne se distinguent pas entre elles."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Boetius, in libro de Trin., quod *substantia in divinis continet unitatem, relatio multiplicat Trinitatem*. Si ergo relationes non distinguuntur ab invicem realiter, non erit in divinis Trinitas realis, sed rationis tantum, quod est Sabelliani erroris.",
+    "fr": "Mais Boèce dit, De Trin., ad finem : « En Dieu, la substance renferme l’unité et la relation fait la trinité. » Si donc les relations n’étoient pas réellement distinctes les unes des autres, la trinité divine ne seroit qu’une trinité de raison, et nous devrions souscrire à l’hérésie de Sabellius."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod ex eo quod aliquid alicui attribuitur, oportet quod attribuantur ei omnia quae sunt de ratione illius, sicut cuicumque attribuitur homo, oportet quod attribuatur ei esse rationale. De ratione autem relationis est respectus unius ad alterum, secundum quem aliquid alteri opponitur relative. Cum igitur in Deo realiter sit relatio, ut dictum est, oportet quod realiter sit ibi oppositio. Relativa autem oppositio in sui ratione includit distinctionem. Unde oportet quod in Deo sit realis distinctio, non quidem secundum rem absolutam, quae est essentia, in qua est summa unitas et simplicitas; sed secundum rem relativam.",
+    "fr": "Il faut dire ceci : Dès qu’on affirme une entité quelconque, on affirme par cela même tout ce qui constitue l’essence de cette entité : ainsi, quand on dit d’une créature qu’elle est homme, on dit qu’elle est douée de raison. Or ce qui constitue fondamentalement l’essence de la relation, c’est le rapport qui unit deux choses en les opposant respectivement l’une à l’autre. Puisque la relation existe réellement en Dieu, il y a nécessairement opposition réelle dans son être; et qui dit opposition réelle, dit distinction. Dieu trouve conséquemment des distinctions réelles en lui-même; il les trouve dans son être relatif, et non dans son être absolu, non dans son essence où règne l’unité souveraine, la suprême simplicité."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, secundum philosophum in III Physic., argumentum illud tenet, quod quaecumque uni et eidem sunt eadem, sibi invicem sunt eadem, in his quae sunt idem re et ratione, sicut tunica et indumentum, non autem in his quae differunt ratione. Unde ibidem dicit quod, licet actio sit idem motui, similiter et passio, non tamen sequitur quod actio et passio sint idem, quia in actione importatur respectus ut a quo est motus in mobili, in passione vero ut qui est ab alio. Et similiter, licet paternitas sit idem secundum rem cum essentia divina, et similiter filiatio, tamen haec duo in suis propriis rationibus important oppositos respectus. Unde distinguuntur ab invicem.",
+     "fr": "Je réponds aux arguments : 1° L’axiome allégué dans l’objection, que les choses identiques à une seule et même chose sont identiques entre elles, est vrai quand il y a identité réelle et rationnelle entre les choses comparées, comme entre habit et vêtement; mais il est faux quand l’identité n’est que réelle, et non rationnelle : ainsi le Philosophe, qui nous a donné notre axiome, remarque que l’action et la passion, pour être identiques au mouvement, n’en sont pas identiques entre elles; car l’action implique l’idée de mouvement communiqué par le moteur, et la passion l’idée de mouvement reçu par le mobile. Ces principes s’appliquent comme d’eux-mêmes à notre sujet : bien que la paternité et la filiation soient réellement identiques à l’essence divine, elles présentent rationnellement des rapports opposés, et voilà précisément ce qui les distingue l’une de l’autre."
+    },
+    {
+     "la": "Ad secundum dicendum quod potentia et bonitas non important in suis rationibus aliquam oppositionem, unde non est similis ratio.",
+     "fr": "2° La puissance et la bonté n’impliquent point opposition dans leurs idées : il n’y a donc point parité entre les deux termes de l’objection."
+    },
+    {
+     "la": "Ad tertium dicendum quod, quamvis relationes, proprie loquendo, non oriantur vel procedant ab invicem, tamen accipiuntur per oppositum secundum processionem alicuius ab alio.",
+     "fr": "3° A parler proprement, les relations ne procèdent pas les unes des autres, il est vrai; mais elles dérivent de l’opposition que produisent les processions."
+    }
+   ],
+   "pages": {
+    "fr": [
+     31,
+     33
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 28 a. 4",
+   "titre": {
+    "la": "Utrum in Deo sint tantum quatuor relationes reales, scilicet paternitas, filiatio, spiratio et processio",
+    "fr": "Y a-t-il seulement quatre relations réelles en Dieu : la paternité, la filiation, la spiration et la procession?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod in Deo non sint tantum quatuor relationes reales, scilicet paternitas, filiatio, spiratio et processio. Est enim considerare in Deo relationes intelligentis ad intellectum, et volentis ad volitum, quae videntur esse relationes reales, neque sub praedictis continentur. Non ergo sunt solum quatuor relationes reales in Deo.",
+     "fr": "Il paroît qu’il n’y a pas seulement quatre relations réelles en Dieu : la paternité, la filiation, la spiration et la procession. 1° Les rapports de l’intelligence à l’objet connu, ceux de la volonté à la chose voulue forment en Dieu des relations réelles, qui ne sont pas comprises dans les précédentes. Donc il n’y a pas seulement quatre relations réelles en Dieu."
+    },
+    {
+     "la": "Praeterea, relationes reales accipiuntur in Deo secundum processionem intelligibilem verbi. Sed relationes intelligibiles multiplicantur in infinitum, ut Avicenna dicit. Ergo in Deo sunt infinitae relationes reales.",
+     "fr": "Les relations réelles sont déterminées, dans les personnes divines, par la procession intellectuelle du Verbe. Or les relations intellectuelles se multiplient indéfiniment, comme le dit Avicenne. Donc le nombre des relations réelles dans les personnes divines est indéfini."
+    },
+    {
+     "la": "Praeterea, ideae sunt in Deo ab aeterno, ut supra dictum est. Non autem distinguuntur ab invicem nisi secundum respectum ad res, ut supra dictum est. Ergo in Deo sunt multo plures relationes aeternae.",
+     "fr": "3° Les idées sont en Dieu, comme nous l’avons établi plus haut, de toute éternité. Or les idées, nous l’avons démontré pareillement, se distinguent entre elles par leurs rapports avec les choses : donc il y a un très-grand nombre de relations éternelles en Dieu."
+    },
+    {
+     "la": "Praeterea, aequalitas et similitudo et identitas sunt relationes quaedam; et sunt in Deo ab aeterno. Ergo plures relationes sunt ab aeterno in Deo, quam quae dictae sunt.",
+     "fr": "4° Légalité, la ressemblance et l’identité sont de véritables relations qui existent en Dieu de toute éternité. Donc il y a plus de quatre relations éternelles en Dieu."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, videtur quod sint pauciores. Quia secundum philosophum, in III Physic., *eadem via est de Athenis ad Thebas, et de Thebis ad Athenas*. Ergo videtur quod pari ratione eadem sit relatio de patre ad filium, quae dicitur paternitas, et de filio ad patrem, quae dicitur filiatio. Et sic non sunt quatuor relationes in Deo.",
+    "fr": "5° Mais, pour argumenter dans le sens contraire, il paroît qu’il y a moins de quatre relations en Dieu. Comme le remarque le Philosophe, le chemin qui conduit d’Athènes à Thèbes est le même que celui qui ramène de Thèbes à Athènes. Donc la relation du Père au Fils, la paternité, est la même chose que la relation du Fils au Père, que la filiation; donc il y a moins de quatre relations en Dieu."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, secundum philosophum, in V Metaphys., relatio omnis fundatur vel supra quantitatem, ut duplum et dimidium; vel supra actionem et passionem, ut faciens et factum, pater et filius, dominus et servus, et huiusmodi. Cum autem quantitas non sit in Deo (est enim sine quantitate magnus, ut dicit Augustinus). Relinquitur ergo quod realis relatio in Deo esse non possit, nisi super actionem fundata. Non autem super actiones secundum quas procedit aliquid extrinsecum a Deo, quia relationes Dei ad creaturas non sunt realiter in ipso, ut supra dictum est. Unde relinquitur quod relationes reales in Deo non possunt accipi, nisi secundum actiones secundum quas est processio in Deo, non extra, sed intra. Huiusmodi autem processiones sunt duae tantum, ut supra dictum est, quarum una accipitur secundum actionem intellectus, quae est processio verbi; alia secundum actionem voluntatis, quae est processio amoris. Secundum quamlibet autem processionem oportet duas accipere relationes oppositas, quarum una sit procedentis a principio, et alia ipsius principii. Processio autem verbi dicitur generatio, secundum propriam rationem qua competit rebus viventibus. Relatio autem principii generationis in viventibus perfectis dicitur paternitas, relatio vero procedentis a principio dicitur filiatio. Processio vero amoris non habet nomen proprium, ut supra dictum est, unde neque relationes quae secundum ipsam accipiuntur. Sed vocatur relatio principii huius processionis spiratio; relatio autem procedentis, processio; quamvis haec duo nomina ad ipsas processiones vel origines pertineant, et non ad relationes.",
+    "fr": "Il faut dire ceci : Toute relation est fondée, selon la remarque du Philosophe, ou sur la quantité, comme double et simple; ou sur l’action et la passion, comme cause et effet, père et fils, maître et serviteur, et autres relations pareilles. Or Dieu ne renferme pas la quantité; car, suivant la belle expression de saint Augustin, il est grand sans étendue : les relations divines ont donc pour fondement, quoi? L’action : non pas l’action transitive qui passe à l’extérieur, puisque les rapports du Créateur aux créatures n’existent pas réellement dans l’essence absolue; mais l’action immanente, renfermée dans l’agent, qui détermine les processions intrinsèques au sein de l’Etre infini. Eh bien, deux actions de cette nature, mais deux seulement, se consomment dans l’essence divine : l’action de l’intelligence, qui produit la procession du Verbe; puis l’action de la volonté, qui cause la procession de l’amour. De chacune de ces processions naissent, par opposition, deux relations correspondant l’une à l’autre, s’avoir : la relation du terme au principe et la relation du principe au terme. Rappelons-nous maintenant que la procession du Verbe est une génération proprement dite, telle qu’elle appartient aux êtres vivants. Or, dans la sphère de la vie, la relation du principe générateur se nomme paternité, et l’on appelle filiation la relation du terme avec le principe. Quant à la procession de l’amour, comme elle n’a pas de nom propre qui la caractérise, les relations qu’elle produit ne portent pas non plus de dénomination spéciale; celle du principe s’appelle spiration, et celle du terme procession. Il est vrai que ces noms dénotent l’origine ou la procession, plutôt que la relation."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod in his in quibus differt intellectus et intellectum, volens et volitum, potest esse realis relatio et scientiae ad rem scitam, et volentis ad rem volitam. Sed in Deo est idem omnino intellectus et intellectum, quia intelligendo se intelligit omnia alia, et eadem ratione voluntas et volitum. Unde in Deo huiusmodi relationes non sunt reales, sicut neque relatio eiusdem ad idem. Sed tamen relatio ad verbum est realis, quia verbum intelligitur ut procedens per actionem intelligibilem, non autem ut res intellecta. Cum enim intelligimus lapidem, id quod ex re intellecta concipit intellectus, vocatur verbum.",
+     "fr": "Je réponds aux arguments : 1° Là où l’intelligence et la volonté diffèrent réellement de l’objet su et voulu, comme dans l’homme, il peut y avoir relation réelle entre le connoissant et le connu, entre le voulant et le voulu. Mais, en Dieu, l’intelligence et la volonté ne forment qu’une seule et même essence avec l’objet su et voulu; car l’Etre universel connoît et veut toutes les choses en se connoissant et en se voulant lui-même. Les relations des facultés divines avec leur objet ne sont donc pas réelles, parce qu’elles sont des relations d’identité, du même au même. Mais la relation du Verbe éternel est réelle, parce que le Verbe s’offre à nous comme une réalité divine produite intellectuellement dans le sein du grand Être, et non comme une chose extérieure perçue par l’intelligence. Lorsque nous avons l’idée d’une pierre, par exemple, ce qui reçoit le nom de verbe, ce n’est pas la pierre, mais la perception de notre esprit."
+    },
+    {
+     "la": "Ad secundum dicendum quod in nobis relationes intelligibiles in infinitum multiplicantur, quia alio actu intelligit homo lapidem, et alio actu intelligit se intelligere lapidem, et alio etiam intelligit hoc intelligere, et sic in infinitum multiplicantur actus intelligendi, et per consequens relationes intellectae. Sed hoc in Deo non habet locum, quia uno actu tantum omnia intelligit.",
+     "fr": "2° L’homme voit les relations idéales se succéder sans cesse dans son être intelligent : il perçoit l’idée de la pierre par un acte particulier, il perçoit qu’il a cette idée par un acte particulier, il perçoit qu’il possède la conscience de cette idée par un acte particulier; les actes de l’intelligence, et par eux les relations intellectuelles, vont en lui se multipliant toujours, indéfiniment. Mais cette multiplicité de perceptions, cette succession de pensées n’a pas lieu dans Dieu; car il perçoit et comprend tout par un seul acte."
+    },
+    {
+     "la": "Ad tertium dicendum quod respectus ideales sunt ut intellecti a Deo. Unde ex eorum pluralitate non sequitur quod sint plures relationes in Deo, sed quod Deus cognoscat plures relationes.",
+     "fr": "3° Dieu connoît les rapports des idées entre elles, personne ne songe à le contester; mais de ce qu’il y a pluralité dans les objets de sa connoissance, il ne s’ensuit pas qu’il y ait en lui, sous ce rapport, pluralité de relations; tout ce qu’on peut en conclure légitimement, c’est qu’il voit et connoît des relations multiples."
+    },
+    {
+     "la": "Ad quartum dicendum quod aequalitas et similitudo in Deo non sunt relationes reales, sed rationis tantum, ut infra patebit.",
+     "fr": "4° L’égalité et la ressemblance ne sont pas en Dieu des relations réelles, mais des relations idéales : nous le verrons plus clairement encore dans la suite."
+    },
+    {
+     "la": "Ad quintum dicendum quod via est eadem ab uno termino ad alterum, et e converso; sed tamen respectus sunt diversi. Unde ex hoc non potest concludi quod eadem sit relatio patris ad filium, et e converso, sed posset hoc concludi de aliquo absoluto, si esset medium inter ea.",
+     "fr": "5° Le chemin qui conduit à un terme et ramène au point de départ est le même, mais les rapports sont divers. On ne peut donc pas dire que la relation du Père au Fils est la même que celle du Fils au Père. On pourroit tirer cette conclusion s’il s’agissoit d’une chose absolue, et non relative, qui servît d’intermédiaire entre ces deux termes."
+    }
+   ],
+   "pages": {
+    "fr": [
+     33,
+     36
+    ]
+   },
+   "notes": [
+    "Lachat numérote les raisons du « Sed contra » à la suite des objections ; les numéros sont rendus tels quels.",
+    "Lachat n’imprime pas le numéro de l’objection 2 ; le paragraphe est rendu tel quel."
+   ]
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   20,
+   36
+  ]
+ },
+ "revision": 1
+}

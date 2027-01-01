@@ -1,0 +1,278 @@
+{
+ "ref": "Iª q. 29",
+ "partie": "Ia",
+ "question": 29,
+ "titre": {
+  "la": "De Personis divinis",
+  "fr": "Des personnes en Dieu."
+ },
+ "prooemium": {
+  "la": "Praemissis autem his quae de processionibus et relationibus praecognoscenda videbantur, necessarium est aggredi de personis. Et primo, secundum considerationem absolutam; et deinde secundum comparativam considerationem. Oportet autem absolute de personis, primo quidem in communi considerare; deinde de singulis personis. Ad communem autem considerationem personarum quatuor pertinere videntur, primo quidem, significatio huius nominis persona; secundo vero, numerus personarum; tertio, ea quae consequuntur numerum personarum, vel ei opponuntur, ut diversitas et solitudo, et huiusmodi; quarto vero, ea quae pertinent ad notitiam personarum. Circa primum quaeruntur quatuor. Primo, de definitione personae. Secundo, de comparatione personae ad essentiam, subsistentiam et hypostasim. Tertio, utrum nomen personae competat in divinis. Quarto, quid ibi significet.",
+  "fr": "Après avoir donné les notions préliminaires des processions et des relations en Dieu, nous allons aborder la question des personnes.\n\nCe sujet exige des considérations générales et des considérations particulières. En conséquence nous parlerons en général de toutes les personnes considérées dans leur nature commune, puis en particulier de chacune des personnes envisagées dans leurs propriétés spéciales.\n\nDans les considérations générales, nous examinerons : premièrement, la signification du mot personne; deuxièmement, le nombre des personnes; troisièmement, ce que renferme et ce qu’exclut ce nombre, comme la diversité, la ressemblance et d’autres choses pareilles; quatrièmement, enfin, ce qui se rapporte à la connoissance des personnes.\n\nOn demande quatre choses sur le premier point : 1° Peut-on définir la personne une substance individuelle de nature raisonnable? 2° La personne est-elle la même chose que l’hypostase, la subsistance et l’essence? 3° Doit-on se servir du mot personne en parlant de Dieu? 4° Ce nom signifie-t-il la relation?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 29 a. 1",
+   "titre": {
+    "la": "De definitione personae",
+    "fr": "Peut-on définir la personne une substance individuelle de nature raisonnable?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod incompetens sit definitio personae quam Boetius assignat in libro de duabus naturis, quae talis est, *persona est rationalis naturae individua substantia*. Nullum enim singulare definitur. Sed persona significat quoddam singulare. Ergo persona inconvenienter definitur.",
+     "fr": "Il paroît qu’on ne peut définir la personne comme Boèce la définit, une substance individuelle de nature raisonnable. 1° On ne peut définir l’être singulier. Or la personne est un être singulier : donc on ne peut la définir."
+    },
+    {
+     "la": "Praeterea, substantia, prout ponitur in definitione personae, aut sumitur pro substantia prima, aut pro substantia secunda. Si pro substantia prima, superflue additur individua, quia substantia prima est substantia individua. Si vero stat pro substantia secunda, falso additur, et est oppositio in adiecto, nam secundae substantiae dicuntur genera vel species. Ergo definitio est male assignata.",
+     "fr": "2° Substance se prend, dans la définition de la personne, ou pour la substance première ou pour la substance seconde. Si pour la substance première, l’adjectif individuelle est inutile, puisque la substance première appartient nécessairement à l’individu; si pour la substance seconde, la même épithète est fausse et contredit le sens du substantif, car les substances secondes sont les genres et les espèces : donc la définition est mal posée."
+    },
+    {
+     "la": "Praeterea, nomen intentionis non debet poni in definitione rei. Non enim esset bona assignatio, si quis diceret, homo est species animalis, homo enim est nomen rei, et species est nomen intentionis. Cum igitur persona sit nomen rei (significat enim substantiam quandam rationalis naturae), inconvenienter individuum, quod est nomen intentionis, in eius definitione ponitur.",
+     "fr": "3° On ne doit pas mettre de nom abstrait dans la définition d’une chose réelle; on ne doit pas dire, par exemple : « L’homme est une espèce d’animal, » parce que le mot homme exprime un être réel, et le mot espèce un être abstrait. Puis donc que le terme de personne est un nom de chose réelle (car il désigne une substance de nature raisonnable), on ne doit pas mettre dans sa définition le connotatif individuelle, qui est un nom abstrait."
+    },
+    {
+     "la": "Praeterea, natura est principium motus et quietis in eo in quo est per se et non per accidens, ut dicitur in II Physic. Sed persona est in rebus immobilibus, sicut in Deo et in Angelis. Non ergo in definitione personae debuit poni natura, sed magis essentia.",
+     "fr": "4° La nature est, d’après Aristote, le principe du changement et du repos dans les êtres qu’elle informe essentiellement. Or la personne peut exister dans les substances immuables, comme dans les anges et dans Dieu. Donc l ne falloit pas se servir, dans la définition de la personne, du mot nature, mais plutôt du mot essence."
+    },
+    {
+     "la": "Praeterea, anima separata est rationalis naturae individua substantia. Non autem est persona. Inconvenienter ergo persona sic definitur.",
+     "fr": "5° L’ame séparée du corps est une substance individuelle de nature raisonnable. Or elle ne forme pas une personne : donc la définition donnée précédement est défectueuse."
+    }
+   ],
+   "sed_contra": {
+    "la": "",
+    "fr": "Mais l’autorité de Boèce, qui nous a fourni lui-même notre définition, milite contre ces arguments."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, licet universale et particulare inveniantur in omnibus generibus, tamen speciali quodam modo individuum invenitur in genere substantiae. Substantia enim individuatur per seipsam, sed accidentia individuantur per subiectum, quod est substantia, dicitur enim haec albedo, inquantum est in hoc subiecto. Unde etiam convenienter individua substantiae habent aliquod speciale nomen prae aliis, dicuntur enim hypostases, vel primae substantiae. Sed adhuc quodam specialiori et perfectiori modo invenitur particulare et individuum in substantiis rationalibus, quae habent dominium sui actus, et non solum aguntur, sicut alia, sed per se agunt, actiones autem in singularibus sunt. Et ideo etiam inter ceteras substantias quoddam speciale nomen habent singularia rationalis naturae. Et hoc nomen est persona. Et ideo in praedicta definitione personae ponitur substantia individua, inquantum significat singulare in genere substantiae, additur autem rationalis naturae, inquantum significat singulare in rationalibus substantiis.",
+    "fr": "Il faut dire ceci : si le général et le particulier se trouvent dans toutes les catégories, l’individu ne se rencontre que dans la catégorie de la substance; car la substance s’individualise par elle-même, au lieu que les accidents ne sont individualisés que par un sujet substantiel : ainsi la blancheur ne devient telle et telle blancheur que dans tel et tel corps. De là les individus portent avec droit un nom spécial, qui les met avant les autres : ils s’appellent hypostases ou substances premières.\n\nMais le particulier et l’individuel existent, d’une manière plus spéciale et plus parfaite encore, dans les substances raisonnables qui ont le domaine de leurs actes, qui non-seulement sont mues comme les autres, mais qui se meuvent elles-mêmes. En conséquence les individus de nature raisonnable ont, parmi les substances, un nom qui les distingue et les ennoblit; ce nom est celui de personne. Ainsi nous disons, dans notre définition, que la personne est une substance individuelle, pour marquer qu’elle est un individu dans le genre de la substance; et nous ajoutons qu’elle est de nature raisonnable, pour placer son individualité dans l’ordre supérieur des substances intelligentes."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, licet hoc singulare vel illud definiri non possit, tamen id quod pertinet ad communem rationem singularitatis, definiri potest, et sic philosophus definit substantiam primam. Et hoc modo definit Boetius personam.",
+     "fr": "Je réponds aux arguments : 1° Il est vrai qu’on ne peut pas définir en particulier tel ou tel être individuel; mais on peut fort bien définir en général ce qui constitue la nature individuelle d’un être singulier. Aristote a défini la substance première d’après ce principe : pourquoi donc Boèce n’aurait-il pu définir la personne de la même manière?"
+    },
+    {
+     "la": "Ad secundum dicendum quod, secundum quosdam, substantia in definitione personae ponitur pro substantia prima, quae est hypostasis. Neque tamen superflue additur individua. Quia nomine hypostasis vel substantiae primae, excluditur ratio universalis et partis (non enim dicimus quod homo communis sit hypostasis, neque etiam manus, cum sit pars), sed per hoc quod additur individuum, excluditur a persona ratio assumptibilis; humana enim natura in Christo non est persona, quia est assumpta a digniori, scilicet a verbo Dei. Sed melius dicendum est quod substantia accipitur communiter, prout dividitur per primam et secundam, et per hoc quod additur individua, trahitur ad standum pro substantia prima.",
+     "fr": "2° Quelques auteurs croient que substance se prend, dans la définition de la personne, pour substance première, c’est-à-dire pour hypostase. Ces deux derniers noms bannissent, il est vrai, l’idée de l’universel et du partiel, puisqu’on ne les donne ni à l’homme en général ni à la main, par exemple; mais le déterminatif qui les accompagne dans notre définition, individuelle, n’en remplit pas un rôle moins important : il refuse la personnalité à la substance assumée par une substance plus noble, et cela justement; car la nature humaine de Jésus-Christ n’est pas une personne parce qu’elle est revêtue par une personne plus digne, par le Verbe divin. Mais le mot substance, pris en général, n’a pas le sens que nous avons admis pour un instant; il désigne ordinairement et la substance première et la substance seconde; de sorte que l’adjectif individuelle en restreint l’acception à la substance première."
+    },
+    {
+     "la": "Ad tertium dicendum quod, quia substantiales differentiae non sunt nobis notae, vel etiam nominatae non sunt, oportet interdum uti differentiis accidentalibus loco substantialium, puta si quis diceret, ignis est corpus simplex, calidum et siccum, accidentia enim propria sunt effectus formarum substantialium, et manifestant eas. Et similiter nomina intentionum possunt accipi ad definiendum res, secundum quod accipiuntur pro aliquibus nominibus rerum quae non sunt posita. Et sic hoc nomen individuum ponitur in definitione personae, ad designandum modum subsistendi qui competit substantiis particularibus.",
+     "fr": "3° Comme nous ne connoissons pas dans la matière les différences substantielles, et que nous manquons de termes pour les exprimer, nous sommes quelquefois obligés de nous servir, dans les définitions, de différences qui dénoncent des accidents au lieu de différences propres aux substances, comme lorsque nous disons que le feu est un corps simple, chaud et sec; car les accidents sont les effets des formes substantielles et les manifestent. On peut donc employer, dans la définition des choses réelles, des noms abstraits, en leur donnant le sens d’autres mots qu’on ne décline pas. C’est ainsi qu’on se sert du mot individuelle, dans la définition de la personne, pour indiquer une manière de subsister qui convient aux substances particulières."
+    },
+    {
+     "la": "Ad quartum dicendum quod, secundum philosophum, in V Metaphys., nomen naturae primo impositum est ad significandam generationem viventium, quae dicitur nativitas. Et quia huiusmodi generatio est a principio intrinseco, extensum est hoc nomen ad significandum principium intrinsecum cuiuscumque motus. Et sic definitur natura in II Physic. Et quia huiusmodi principium est formale vel materiale, communiter tam materia quam forma dicitur natura. Et quia per formam completur essentia uniuscuiusque rei, communiter essentia uniuscuiusque rei, quam significat eius definitio, vocatur natura. Et sic accipitur hic natura. Unde Boetius in eodem libro dicit quod *natura est unumquodque informans specifica differentia*, specifica enim differentia est quae complet definitionem, et sumitur a propria forma rei. Et ideo convenientius fuit quod in definitione personae, quae est singulare alicuius generis determinati, uteretur nomine naturae, quam essentiae, quae sumitur ab esse, quod est communissimum.",
+     "fr": "4° Le mot nature a d’abord signifié, comme le remarque le Philosophe, la génération des êtres vivants, en d’autres termes la naissance; puis, comme la génération dérive d’un principe intrinsèque, on a étendu le sens de ce mot pour lui faire exprimer le principe du mouvement, et c’est ainsi qu’Aristote le définit. De plus le principe moteur étant formel ou matériel, on a appliqué le terme nature aussi bien à la forme qu’à la matière. Enfin, parce que la forme complète et constitue radicalement les êtres, on a donné le même nom à l’essence, aux propriétés fondamentales qu’énonce la définition, et c’est ce dernier sens qu’il présente dans notre phrase descriptive de la personne. « La nature, dit Boèce, est la différence spécifique qui informe chaque être; » or la différence spécifique est ce qui complète la définition, et se tire de la forme. Ainsi, comme la personne est un être singulier d’un genre déterminé, il valoit mieux employer, pour la définir, le mot nature que celui d’essence, car le dernier vient d’esse, être, terme qui désigne ce qu’il y a de plus général."
+    },
+    {
+     "la": "Ad quintum dicendum quod anima est pars humanae speciei, et ideo, licet sit separata, quia tamen retinet naturam unibilitatis, non potest dici substantia individua quae est hypostasis vel substantia prima; sicut nec manus, nec quaecumque alia partium hominis. Et sic non competit ei neque definitio personae, neque nomen.",
+     "fr": "5° L’ame est une partie de l’homme; séparée du corps, elle doit toujours, en vertu de sa nature, pour se compléter, s’unir un autre être. Dès lors elle ne mérite pas, non plus que la main ou toute autre partie de nous-mêmes, le nom de substance individuelle, qui est l’hypostase ou la substance première. On ne peut donc lui attribuer ni la qualification, ni la définition de la personne."
+    }
+   ],
+   "pages": {
+    "fr": [
+     37,
+     43
+    ]
+   },
+   "notes": [
+    "L’édition léonine n’a pas de « Sed contra » dans cet article ; Lachat en donne un : le français est donné seul."
+   ]
+  },
+  {
+   "ref": "Iª q. 29 a. 2",
+   "titre": {
+    "la": "Utrum persona sit idem quod hypostasis, subsistentia et essentia",
+    "fr": "La personne est-telle la même chose que l’hypostase, la subsistance et l’essence?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod persona sit idem quod hypostasis, subsistentia et essentia. Dicit enim Boetius, in libro de Duab. Natur., quod *Graeci naturae rationalis individuam substantiam hypostaseos nomine vocaverunt*. Sed hoc etiam, apud nos, significat nomen personae. Ergo persona omnino idem est quod hypostasis.",
+     "fr": "Il paroît que la personne est la même chose que l’hypostase, la subsistance et l’essence. 1° Boèce dit que les Grecs appellent du nom d’hypostase la substance individuelle de nature raisonnable. Or cette substance, nous la désignons dans notre langue par le mot de personne : donc la personne est absolument la même chose que l’hypostase."
+    },
+    {
+     "la": "Praeterea, sicut in divinis dicimus tres personas, ita in divinis dicimus tres subsistentias, quod non esset, nisi persona et subsistentia idem significarent. Ergo idem significant persona et subsistentia.",
+     "fr": "2° Comme nous disons qu’il y a trois personnes en Dieu, de même nous pouvons dire qu’il y a trois subsistances. Or cette manière de parler ne nous seroit pas permise, si personne et subsistance avoient des significations différentes : donc ces deux mots désignent la même chose."
+    },
+    {
+     "la": "Praeterea, Boetius dicit, in commento praedicamentorum, quod usia, quod est idem quod essentia, significat compositum ex materia et forma. Id autem quod est compositum ex materia et forma, est individuum substantiae, quod et hypostasis et persona dicitur. Ergo omnia praedicta nomina idem significare videntur.",
+     "fr": "3° L’essence (en grec ousia) dénote, comme le remarque Boèce, ce qui est composé de matière et de forme. Or ce qui est composé de matière et de forme constitue la substance individuelle, qu’on appelle du nom d’hypostase et de personne : donc ces noms présentent la même signification."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Boetius dicit, in libro de Duab. Natur., quod *genera et species subsistunt tantum; individua vero non modo subsistunt, verum etiam substant*. Sed a subsistendo dicuntur subsistentiae, sicut a substando substantiae vel hypostases. Cum igitur esse hypostases vel personas non conveniat generibus vel speciebus, hypostases vel personae non sunt idem quod subsistentiae.\n\nPraeterea, Boetius dicit, in commento praedicamentorum, quod hypostasis dicitur materia, usiosis autem, idest subsistentia, dicitur forma. Sed neque forma neque materia potest dici persona. Ergo persona differt a praedictis.",
+    "fr": "4° Le même philosophe, Boèce dit, De duabus naturis : « Les genres et les espèces subsistent (subsistunt) seulement, au lieu que les individus subsistent comme suppôt (substant). Or subsistance a été fait de subsister (subsistere), et substance (en grec hypostase) de subsister comme suppôt (substare). Puis donc que les genres et les espèces ne sont pas des hypostases ou des personnes, il s’ensuit que ces deux mots n’expriment pas la même chose que subsistance.\n\n5° Boèce dit encore, Comm. Præd. : « L’hypostase est la matière, et la subsistance (ousiôsis) est la forme. » Or ni la matière ni la forme ne peuvent être appelées du nom de personne : donc la personne n’est pas la même chose que l’hypostase et l’essence."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, secundum philosophum, in V Metaphys., substantia dicitur dupliciter. Uno modo dicitur substantia quidditas rei, quam significat definitio, secundum quod dicimus quod definitio significat substantiam rei, quam quidem substantiam Graeci usiam vocant, quod nos essentiam dicere possumus. Alio modo dicitur substantia subiectum vel suppositum quod subsistit in genere substantiae. Et hoc quidem, communiter accipiendo, nominari potest et nomine significante intentionem, et sic dicitur suppositum. Nominatur etiam tribus nominibus significantibus rem, quae quidem sunt res naturae, subsistentia et hypostasis, secundum triplicem considerationem substantiae sic dictae. Secundum enim quod per se existit et non in alio, vocatur subsistentia, illa enim subsistere dicimus, quae non in alio, sed in se existunt. Secundum vero quod supponitur alicui naturae communi, sic dicitur res naturae; sicut hic homo est res naturae humanae. Secundum vero quod supponitur accidentibus, dicitur hypostasis vel substantia. Quod autem haec tria nomina significant communiter in toto genere substantiarum, hoc nomen persona significat in genere rationalium substantiarum.",
+    "fr": "Il faut dire ceci : le mot substance se prend, comme le remarque le Philosophe, dans deux sens. D’abord il signifie la quiddité des choses, les propriétés fondamentales que fait ressortir la définition; c’est l’entité que les Grecs appellent ousia, et que nous pouvons dire essence. Ensuite substance signifie le sujet résidant dans le genre qu’elle exprime. Quand on envisage ce sujet en général, on peut le désigner par le terme abstrait de suppôt; mais quand on le considère en particulier, on lui donne trois noms concrets correspondant à trois points de vue différents; on l’appelle chose de nature, subsistance et hypostase. Regarde-t-on son existence en lui-même et non dans un autre, on le nomme subsistance, car nous disons d’un être qu’il subsiste quand il trouve en soi l’appui de son existence, et non dans un sujet d’adhésion; le conçoit-on revêtu d’une essence générale, on l’appelle chose de nature, nom qu’on donne à l’homme individuel; enfin se le représente-t-on comme soutien des accidents, on le dit hypostase ou substance. Eh bien, ce que ces trois noms désignent dans la catégorie totale des substances, le mot personne l’exprime dans la catégorie particulière des substances raisonnables."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod hypostasis, apud Graecos, ex propria significatione nominis habet quod significet quodcumque individuum substantiae, sed ex usu loquendi habet quod sumatur pro individuo rationalis naturae, ratione suae excellentiae.",
+     "fr": "Je réponds aux arguments : 1° Le mot grec hypostase exprime, dans sa signification propre, toute substances individuelle; mais l’usage a prévalu de le donner, à cause de leur excellence, aux substances particulières de nature raisonnable."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut nos dicimus in divinis pluraliter tres personas et tres subsistentias, ita Graeci dicunt tres hypostases. Sed quia nomen substantiae, quod secundum proprietatem significationis respondet hypostasi, aequivocatur apud nos, cum quandoque significet essentiam, quandoque hypostasim; ne possit esse erroris occasio, maluerunt pro hypostasi transferre subsistentiam, quam substantiam.",
+     "fr": "2° Comme nous disons au nombre pluriel qu’il y a trois personnes ou trois subsistances en Dieu, de même les Grecs disent qu’il y a trois hypostases. Le mot substance répondoit bien, dans sa signification naturelle, étymologique, à celui d’hypostase; mais comme il prête à l’équivoque dans notre langue (puisqu’il signifie l’essence aussi bien que la substance), on l’a remplacé, pour écarter tout péril d’erreur, par celui de subsistance."
+    },
+    {
+     "la": "Ad tertium dicendum quod essentia proprie est id quod significatur per definitionem. Definitio autem complectitur principia speciei, non autem principia individualia. Unde in rebus compositis ex materia et forma, essentia significat non solum formam, nec solum materiam, sed compositum ex materia et forma communi, prout sunt principia speciei. Sed compositum ex hac materia et ex hac forma, habet rationem hypostasis et personae, anima enim et caro et os sunt de ratione hominis, sed haec anima et haec caro et hoc os sunt de ratione huius hominis. Et ideo hypostasis et persona addunt supra rationem essentiae principia individualia; neque sunt idem cum essentia in compositis ex materia et forma, ut supra dictum est, cum de simplicitate divina ageretur.",
+     "fr": "3° L’essence est proprement ce que dénonce la définition. Or la définition dénonce les principes qui constituent l’espèce, et non les principes qui l’individualisent : l’essence n’est donc pas seulement, dans les êtres qui renferment ces deux entités, la matière et la forme; elle est tout le composé qui résulte de ces deux éléments pris en général, comme principes constitutifs de l’espèce. Mais les êtres qui ont une matière et une forme particulières, revêtent le caractère de l’hypostase ou de la personne; car si l’ame, la chair et les os forment l’homme en général, telle ame, telle chair et tels os constituent l’homme individuel. Ainsi les noms d’hypostase et de personne ajoutent à l’idée d’essence les principes qui individualisent l’espèce, et ne signifient pas la même chose dans les êtres composés de matière et de forme. Nous avons déjà fait cette remarque en parlant de la simplicité de Dieu."
+    },
+    {
+     "la": "Ad quartum dicendum quod Boetius dicit genera et species subsistere, inquantum individuis aliquibus competit subsistere, ex eo quod sunt sub generibus et speciebus in praedicamento substantiae comprehensis, non quod ipsae species vel genera subsistant, nisi secundum opinionem Platonis, qui posuit species rerum separatim subsistere a singularibus. Substare vero competit eisdem individuis in ordine ad accidentia, quae sunt praeter rationem generum et specierum.",
+     "fr": "4° Quand Boèce dit que les genres et les espèces subsistent, il l’entend des individus que ces entités renferment dans le prédicament de la substance : mais les espèces et les genres ne subsistent eux-mêmes que dans l’opinion de Platon, qui leur accorde une existence propre, hors des êtres particuliers. Au contraire, les individus subsistent et servent de sujet aux accidents, qui ne sont pas renfermés dans les genres et les espèces."
+    },
+    {
+     "la": "Ad quintum dicendum quod individuum compositum ex materia et forma, habet quod substet accidenti, ex proprietate materiae. Unde et Boetius dicit, in libro de Trin., *forma simplex subiectum esse non potest*. Sed quod per se subsistat, habet ex proprietate suae formae, quae non advenit rei subsistenti, sed dat esse actuale materiae, ut sic individuum subsistere possit. Propter hoc ergo hypostasim attribuit materiae, et usiosim, sive subsistentiam, formae, quia materia est principium substandi, et forma est principium subsistendi.",
+     "fr": "5° Les individus composés de matière et de forme remplissent comme une double fonction : par la matière, ils offrent un suppôt aux accidents, d’où Boèce dit que « la forme simple ne peut être sujet; » par la forme, qui donne à la matière l’être actuel et l’existence particulière, ils subsistent en eux-mêmes. En conséquence il faut attribuer, et c’est ce que fait Boèce dans le passage cité plus haut, l’hypostase ou le suppôt à la matière, et la subsistance ou l’ousiôsis à la forme; car c’est la matière qui sert de sujet, et la forme qui subsiste."
+    }
+   ],
+   "pages": {
+    "fr": [
+     43,
+     46
+    ]
+   },
+   "notes": [
+    "Lachat numérote les raisons du « Sed contra » à la suite des objections ; les numéros sont rendus tels quels."
+   ]
+  },
+  {
+   "ref": "Iª q. 29 a. 3",
+   "titre": {
+    "la": "Utrum nomen personae sit ponendum in divinis",
+    "fr": "Peut-on appliquer à Dieu le nom de personne?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod nomen personae non sit ponendum in divinis. Dicit enim Dionysius, in principio de Div. Nom. *universaliter non est audendum aliquid dicere nec cogitare de supersubstantiali occulta divinitate, praeter ea quae divinitus nobis ex sanctis eloquiis sunt expressa*. Sed nomen personae non exprimitur nobis in sacra Scriptura novi vel veteris testamenti. Ergo non est nomine personae utendum in divinis.",
+     "fr": "Il paroît qu’on ne peut appliquer à Dieu le nom de personne. 1° Saint Denys dit, De divin. nom., I : « Que personne n’ose affirmer ni penser, de la divinité substantiellement surnaturelle, incompréhensible, autre chose que ce qui est révélé par les oracles divins. » Or le mot personne ne se trouve ni dans l’ancien, ni dans le nouveau Testament : donc il ne faut point se servir de ce mot en parlant de Dieu."
+    },
+    {
+     "la": "Praeterea, Boetius dicit, in libro de Duab. Natur., *nomen personae videtur traductum ex his personis quae in comoediis tragoediisque homines repraesentabant; persona enim dicta est a personando, quia concavitate ipsa maior necesse est ut volvatur sonus. Graeci vero has personas prosopa vocant, ab eo quod ponantur in facie, atque ante oculos obtegant vultum*. Sed hoc non potest competere in divinis, nisi forte secundum metaphoram. Ergo nomen personae non dicitur de Deo nisi metaphorice.",
+     "fr": "2° On lit dans Boèce, De duab. nat. : « Le mot personne paroît pris des acteurs qui représentoient les personnages dans les tragédies et dans les comédies; car il vient de personare, résonner avec bruit, parce que la voix, comprimée sous un masque qui enveloppoit la tête entière, retentissoit plus fortement. Les Grecs appellent les acteurs prosôpa, de ce qu’ils portent un masque qui dérobe leur figure aux regards. » Or rien de tout cela ne peut convenir à Dieu que figurément : donc le mot personne se dit de Dieu au sens figuré."
+    },
+    {
+     "la": "Praeterea, omnis persona est hypostasis. Sed nomen hypostasis non videtur Deo competere, cum, secundum Boetium, significet id quod subiicitur accidentibus, quae in Deo non sunt. Hieronymus etiam dicit quod in hoc nomine hypostasis, venenum latet sub melle. Ergo hoc nomen persona non est dicendum de Deo.",
+     "fr": "3° Toute personne est une hypostase. Or le nom d’hypostase ne peut s’attribuer à Dieu, puisqu’il signifie, d’après Boèce, ce qui supporte les accidents et que Dieu n’en renferme pas. Saint Jérôme dit aussi que « ce nom cache le venin sous le miel. » Donc on ne doit pas donner à Dieu le nom de personne."
+    },
+    {
+     "la": "Praeterea, a quocumque removetur definitio, et definitum. Sed definitio personae supra posita non videtur Deo competere. Tum quia ratio importat discursivam cognitionem, quae non competit Deo, ut supra ostensum est, et sic Deus non potest dici rationalis naturae. Tum etiam quia Deus dici non potest individua substantia, cum principium individuationis sit materia, Deus autem immaterialis est; neque etiam accidentibus substat, ut substantia dici possit. Nomen ergo personae Deo attribui non debet.",
+     "fr": "4° Lorsque la définition ne convient pas à un être, la chose ne lui convient pas non plus. Or la définition de la personne, telle que nous l’avons donnée plus haut, ne convient pas à Dieu : d’abord on ne peut lui attribuer la qualification de nature raisonnable, car la raison suppose le raisonnement et partant la science discursive, qui ne se trouve pas dans l’intelligence infinie; ensuite on ne peut le dire un être individuel, puisque la matière est le principe de l’individualisation et qu’il est immatériel; enfin on ne peut l’appeler une substance, vu qu’il ne supporte point d’accident. Donc on ne doit point donner à Dieu le nom de personne."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur in symbolo Athanasii, *alia est persona patris, alia filii, alia spiritus sancti*.",
+    "fr": "Mais le Symbole de saint Athanase dit : « Autre est la personne du Père, autre celle du Fils, autre celle du Saint-Esprit. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod persona significat id quod est perfectissimum in tota natura, scilicet subsistens in rationali natura. Unde, cum omne illud quod est perfectionis, Deo sit attribuendum, eo quod eius essentia continet in se omnem perfectionem; conveniens est ut hoc nomen persona de Deo dicatur. Non tamen eodem modo quo dicitur de creaturis, sed excellentiori modo; sicut et alia nomina quae, creaturis a nobis imposita, Deo attribuuntur; sicut supra ostensum est, cum de divinis nominibus ageretur.",
+    "fr": "Il faut dire ceci : le mot personne exprime ce qu’il y a de plus parfait dans toute la nature, l’être subsistant et raisonnable. Or on doit attribuer à Dieu tout ce qu’il y a de parfait, puisque toutes les perfections sont renfermées dans son essence : il faut donc lui donner le nom de personne, non comme aux créatures, mais dans une signification plus élevée, de même que tous les noms qu’on prend aux êtres limités pour les prêter à l’Être infini. C’est là ce que nous avons dit précédemment, en parlant des noms divins."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, licet nomen personae in Scriptura veteris vel novi testamenti non inveniatur dictum de Deo, tamen id quod nomen significat, multipliciter in sacra Scriptura invenitur assertum de Deo; scilicet quod est maxime per se ens, et perfectissime intelligens. Si autem oporteret de Deo dici solum illa, secundum vocem, quae sacra Scriptura de Deo tradit, sequeretur quod nunquam in alia lingua posset aliquis loqui de Deo, nisi in illa in qua primo tradita est Scriptura veteris vel novi testamenti. Ad inveniendum autem nova nomina, antiquam fidem de Deo significantia, coegit necessitas disputandi cum haereticis. Nec haec novitas vitanda est, cum non sit profana, utpote a Scripturarum sensu non discordans, docet autem apostolus profanas vocum novitates vitare, I ad Tim. ult.",
+     "fr": "Je réponds aux arguments : 1° Ni l’Ancien, ni le Nouveau Testament ne donnent à Dieu le nom de personne, cela est vrai; mais ils lui attribuent, dans mille passages, les perfections que ce mot exprime, ils disent qu’il est l’être subsistant par excellence et souverainement intelligent. Or, si nous ne pouvions parler de Dieu que dans les termes consacrés par les oracles célestes, nous devrions employer, toutes les fois que nous agitons une question sur le souverain Être, la langue originale des écrivains sacrés. L’hérésie nous a imposé d’autres devoirs : elle nous a forcés, par ses attaques, d’exprimer l’antique croyance dans des termes nouveaux. Qui voudroit condamner cette nouveauté de langage? Elle n’est ni contraire au sens des Écritures, ni profane par conséquent, et saint Paul nous commande seulement d’éviter « les nouveautés profanes d’expressions. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod, quamvis hoc nomen persona non conveniat Deo quantum ad id a quo impositum est nomen, tamen quantum ad id ad quod significandum imponitur, maxime Deo convenit. Quia enim in comoediis et tragoediis repraesentabantur aliqui homines famosi, impositum est hoc nomen persona ad significandum aliquos dignitatem habentes. Unde consueverunt dici personae in Ecclesiis, quae habent aliquam dignitatem. Propter quod quidam definiunt personam, dicentes quod *persona est hypostasis proprietate distincta ad dignitatem pertinente*. Et quia magnae dignitatis est in rationali natura subsistere, ideo omne individuum rationalis naturae dicitur persona, ut dictum est. Sed dignitas divinae naturae excedit omnem dignitatem, et secundum hoc maxime competit Deo nomen personae.",
+     "fr": "2° Sans doute le nom de personne ne convient pas à Dieu dans la signification que lui donne l’étymologie; mais il lui convient éminemment dans le sens qu’il tient de l’usage. Comme les acteurs dramatiques représentoient sur la scène des héros fameux, on s’en est servi pour désigner les hommes constitués en dignité; et c’est de là qu’on donne aux dignitaires, dans l’Eglise et dans l’Etat, le nom de personnage. Plusieurs définissent la personne une hypostase distinguée par une dignité particulière; et comme c’est une grande dignité que de subsister dans une nature raisonnable, on donne le nom dont il s’agit aux êtres individuels qui ont cette éminente prérogative. Or la dignité divine surpasse toute dignité; le nom de personne convient donc à Dieu mieux qu’à tout autre être."
+    },
+    {
+     "la": "Ad tertium dicendum quod nomen hypostasis non competit Deo quantum ad id a quo est impositum nomen, cum non substet accidentibus, competit autem ei quantum ad id, quod est impositum ad significandum rem subsistentem. Hieronymus autem dicit sub hoc nomine venenum latere, quia antequam significatio huius nominis esset plene nota apud Latinos, haeretici per hoc nomen simplices decipiebant, ut confiterentur plures essentias, sicut confitentur plures hypostases; propter hoc quod nomen substantiae, cui respondet in Graeco nomen hypostasis, communiter accipitur apud nos pro essentia.",
+     "fr": "3° Dieu n’est pas hypostase dans le sens étymologique du mot, car il ne supporte aucun accident; mais il l’est dans le sens déterminé par l’usage, car il forme un être subsistant. Quant à saint Jérôme, s’il dit que le même terme renferme un poison, c’est que les hérétiques s’en servoient, lorsque les Latins n’en avoient pas encore bien saisi la signification, pour tromper les simples en leur faisant admettre plusieurs essences en Dieu, comme nous y reconnoissons plusieurs hypostases; et cette ruse leur réussissoit d’autant plus souvent, que le nom de substance, auquel répond le grec hypostase, se prend aussi pour essence."
+    },
+    {
+     "la": "Ad quartum dicendum quod Deus potest dici rationalis naturae, secundum quod ratio non importat discursum, sed communiter intellectualem naturam. Individuum autem Deo competere non potest quantum ad hoc quod individuationis principium est materia, sed solum secundum quod importat incommunicabilitatem. Substantia vero convenit Deo, secundum quod significat existere per se. Quidam tamen dicunt quod definitio superius a Boetio data, non est definitio personae secundum quod personas in Deo dicimus. Propter quod Ricardus de sancto Victore, corrigere volens hanc definitionem, dixit quod persona, secundum quod de Deo dicitur, est divinae naturae incommunicabilis existentia.",
+     "fr": "4° On peut dire que Dieu est une nature raisonnable, non pas en tant que le mot raison dénonce la science discursive, mais en tant qu’il révèle la substance intelligente. Pour le qualificatif individuelle, il ne convient pas à Dieu comme impliquant le principe matériel de l’individualisation, mais comme indiquant l’incommunicabilité de l’être. Enfin le mot substance lui appartient dans ce sens, qu’il marque l’existence par soi. Quelques théologiens pensent, toutefois, que la définition de Boèce ne peut s’appliquer aux subsistances ineffables; Richard de Saint-Victor a voulu la corriger, disant : « La personne suprême est l’existence incommunicable de la nature divine. »"
+    }
+   ],
+   "pages": {
+    "fr": [
+     47,
+     51
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 29 a. 4",
+   "titre": {
+    "la": "Utrum hoc nomen persona significet relationem",
+    "fr": "Le nom de personne signifie-t-il la relation en Dieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod hoc nomen persona non significet relationem, sed substantiam, in divinis. Dicit enim Augustinus, in VII de Trin., *cum dicimus personam patris, non aliud dicimus quam substantiam patris; ad se quippe dicitur persona, non ad filium*.",
+     "fr": "Il paroît que le nom de personne ne signifie pas en Dieu la relation, mais la substance. 1° Saint Augustin dit, De Trin., VII, 6 : « Quand nous disons la personne du Père, nous exprimons tout simplement sa substance; car ce mot personne se rapporte à lui, non au Fils. »"
+    },
+    {
+     "la": "Praeterea, quid quaerit de essentia. Sed, sicut dicit Augustinus in eodem loco, cum dicitur, *tres sunt qui testimonium dant in caelo, pater, verbum et spiritus* sanctus; et quaeritur, quid tres? Respondetur, tres personae. Ergo hoc nomen persona significat essentiam.",
+     "fr": "2° Ce qui répond à la question Qu’est-ce que? forme l’essence. Or, comme l’expose le Père cité, quand on lit dans les Ecritures : « Ils sont trois qui rendent témoignage dans le ciel : le Père, le Verbe et le Saint-Esprit, » et qu’on demande : « Qu’est-ce que sont ces trois? » on répond : « Trois personnes. » Donc le mot personne désigne l’essence."
+    },
+    {
+     "la": "Praeterea, secundum philosophum, IV Metaphys., id quod significatur per nomen, est eius definitio. Sed definitio personae est rationalis naturae individua substantia, ut dictum est. Ergo hoc nomen persona significat substantiam.",
+     "fr": "3° La définition d’un mot, comme le remarque le Philosophe, en donne la signification. Or la définition de la personne est, nous le savons, renfermée dans ces termes : « Une substance individuelle de nature raisonnable. » Donc le mot personne signifie substance."
+    },
+    {
+     "la": "Praeterea, persona in hominibus et Angelis non significat relationem, sed aliquid absolutum. Si igitur in Deo significaret relationem, diceretur aequivoce de Deo et hominibus et Angelis.",
+     "fr": "4° Le mot personne ne désigne pas, dans les anges et dans les hommes, une relation, mais quelque chose d’absolu. Si donc il signifioit une relation dans Dieu, il s’affirmeroit de l’Etre infini et des êtres limités dans un sens différent, équivoquement."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Boetius, in libro de Trin., quod omne nomen ad personas pertinens, relationem significat. Sed nullum nomen magis pertinet ad personas, quam hoc nomen persona. Ergo hoc nomen persona relationem significat.",
+    "fr": "Mais Boèce dit, De Trin., V : « Tout nom qui appartient aux personnes divines, signifie une relation. » Or il n’y point de nom qui appartienne aux personnes divines plus particulièrement que ce nom même. Donc il signifie une relation."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod circa significationem huius nominis persona in divinis, difficultatem ingerit quod pluraliter de tribus praedicatur, praeter naturam essentialium nominum; neque etiam ad aliquid dicitur, sicut nomina quae relationem significant. Unde quibusdam visum est quod hoc nomen persona simpliciter, ex virtute vocabuli, essentiam significet in divinis, sicut hoc nomen Deus, et hoc nomen sapiens, sed propter instantiam haereticorum, est accommodatum, ex ordinatione Concilii, ut possit poni pro relativis; et praecipue in plurali, vel cum nomine partitivo, ut cum dicimus tres personas, vel alia est persona patris, alia filii. In singulari vero potest sumi pro absoluto, et pro relativo. Sed haec non videtur sufficiens ratio. Quia si hoc nomen persona, ex vi suae significationis, non habet quod significet nisi essentiam in divinis; ex hoc quod dictum est tres personas, non fuisset haereticorum quietata calumnia, sed maioris calumniae data esset eis occasio. Et ideo alii dixerunt quod hoc nomen persona in divinis significat simul essentiam et relationem. Quorum quidam dixerunt quod significat essentiam in recto, et relationem in obliquo. Quia persona dicitur quasi per se una, unitas autem pertinet ad essentiam. Quod autem dicitur per se, implicat relationem oblique, intelligitur enim pater per se esse, quasi relatione distinctus a filio. Quidam vero dixerunt e converso, quod significat relationem in recto, et essentiam in obliquo, quia in definitione personae, natura ponitur in obliquo. Et isti propinquius ad veritatem accesserunt. Ad evidentiam igitur huius quaestionis, considerandum est quod aliquid est de significatione minus communis, quod tamen non est de significatione magis communis, rationale enim includitur in significatione hominis, quod tamen non est de significatione animalis. Unde aliud est quaerere de significatione animalis, et aliud est quaerere de significatione animalis quod est homo. Similiter aliud est quaerere de significatione huius nominis persona in communi, et aliud de significatione personae divinae. Persona enim in communi significat substantiam individuam rationalis naturae, ut dictum est. Individuum autem est quod est in se indistinctum, ab aliis vero distinctum. Persona igitur, in quacumque natura, significat id quod est distinctum in natura illa sicut in humana natura significat has carnes et haec ossa et hanc animam, quae sunt principia individuantia hominem; quae quidem, licet non sint de significatione personae, sunt tamen de significatione personae humanae. Distinctio autem in divinis non fit nisi per relationes originis, ut dictum est supra. Relatio autem in divinis non est sicut accidens inhaerens subiecto, sed est ipsa divina essentia, unde est subsistens, sicut essentia divina subsistit. Sicut ergo deitas est Deus, ita paternitas divina est Deus pater, qui est persona divina. Persona igitur divina significat relationem ut subsistentem. Et hoc est significare relationem per modum substantiae quae est hypostasis subsistens in natura divina; licet subsistens in natura divina non sit aliud quam natura divina. Et secundum hoc, verum est quod hoc nomen persona significat relationem in recto, et essentiam in obliquo, non tamen relationem inquantum est relatio, sed inquantum significatur per modum hypostasis. Similiter etiam significat essentiam in recto, et relationem in obliquo, inquantum essentia idem est quod hypostasis; hypostasis autem significatur in divinis ut relatione distincta; et sic relatio, per modum relationis significata, cadit in ratione personae in obliquo. Et secundum hoc etiam dici potest, quod haec significatio huius nominis persona non erat percepta ante haereticorum calumniam, unde non erat in usu hoc nomen persona, nisi sicut unum aliorum absolutorum. Sed postmodum accommodatum est hoc nomen persona ad standum pro relativo, ex congruentia suae significationis, ut scilicet hoc quod stat pro relativo, non solum habeat ex usu, ut prima opinio dicebat, sed etiam ex significatione sua.",
+    "fr": "Il faut dire ceci : Ce qui rend difficile de circonscrire nettement le sens du mot personne dans la Trinité, c’est, d’une part, qu’il se dit au pluriel, contrairement aux noms qui désignent l’essence, de trois suppôts; c’est, d’une autre part, qu’il n’exprime rien de relatif, également à l’inverse des noms qui marquent les rapports des êtres. Aussi quelques docteurs ont-ils pensé que ce terme, à teneur de la lettre, par sa nature, signifie simplement, comme Dieu, comme sage, l’essence divine; mais que l’Eglise, pour imposer silence aux hérétiques, en a déterminé l’usage de telle sorte qu’il se prend pour relation, surtout au pluriel ou dans un sens partitif, comme lorsque nous disons : « Il y a trois personnes en Dieu; » ou dans cette phrase : « Autre est la personne du Père, autre celle du Fils. » La raison sur laquelle s’appuie cette explication, n’est pas satisfaisante. En effet, si le mot personne dénotoit seulement l’essence divine dans sa signification naturelle, en disant qu’il y a trois personnes en Dieu, l’Eglise n’auroit point fait taire les hérétiques, elle eût fourni plus ample matière à leurs calomnies.\n\nCette considération a fait adopter une autre explication : quelques auteurs ont enseigné que le mot si souvent décliné signifie tout ensemble et l’essence et la relation; mais quand ils ont voulu déterminer clairement ce double sens, ils se sont divisés de sentiment. Les uns ont dit : « Le mot qui exprime les subsistances divines, signifie l’essence primitivement et la relation secondairement. Personne vient de par soi une (per se una) et l’unité se rapporte à l’essence; mais, d’une autre part, ce qui est par soi suppose des rapports, ainsi le Père se distingue du Fils par la relation. » Les autres ont dit, au contraire : « Le mot personne signifie la relation dans le sens primitif, et l’essence dans le sens secondaire, pourquoi? Parce qu’il occupe un rang subordonné dans la définition de l’entité qu’il désigne. » Ce dernier sentiment est plus près de la vérité.\n\nSi nous voulons pénétrer le fond de la question, considérons que le même mot renferme dans sa signification restreinte des choses qu’il ne renferme pas dans sa signification plus étendue : ainsi animal comprend dans le sens étroit d’être humain la raison, qui n’est pas contenue dans le sens large d’être animé. Autre chose est donc de rechercher la signification du mot animal considéré en général, autre chose de rechercher la signification du même mot dans le sens particulier d’homme. Nous devons en dire autant du mot personne. Pris en général, il signifie, comme nous l’avons vu, la substance individuelle de nature raisonnable. Or l’individu, sans distinction réelle en lui-même, se distingue de tout autre individu. Quest-ce donc que la personne? Dans quelqu’état qu’on la considère, elle est quelque chose de distinct dans une nature particulière; elle est dans la nature humaine, par exemple, telles et telles chairs, tels et tels os, telle et telle ame; elle est les principes de l’individualisation de l’homme : principes qui, pour ne pas appartenir à l’essence de la personne en général, n’en rentrent pas moins dans l’idée fondamentale de la personne humaine. Mais en Dieu la distinction s’opère, ainsi que nous l’avons dit, par les relations d’origine. Or les relations divines ne sont pas des entités modales inhérentes au sujet; elles sont l’essence infinie, par conséquent elles subsistent à la manière de cette essence elle-même. Comme donc la Déité est Dieu, semblablement la paternité divine est Dieu le Père, qui est une personne divine. Ainsi personne divine signifie la relation subsistante, c’est-à-dire elle signifie la relation conçue comme la substance qui est l’hypostase dans la nature suprême, quoique tout ce qui est dans cette nature n’en diffère pas réellement.\n\nD’après cela, si l’on prend la relation non comme relation, mais comme hypostase, elle est signifiée primitivement par le mot personne, et l’essence l’est secondairement; mais si l’on attache à l’essence l’idée d’hypostase, l’essence est signifiée dans le sens primitif, et la relation dans le sens secondaire; car l’hypostase se distingue dans la Trinité par la relation, et la relation considérée dans sa nature propre n’entre qu’indirectement dans l’idée de la personne. Il faut reconnoître aussi que le mot personne n’a pas toujours été compris dans le sens que nous venons d’expliquer : on s’en servoit communément, avant les disputes soulevées par les hérétiques, comme d’un terme absolu; dans la suite on en fit, d’après sa signification naturelle, un terme relatif; l’acception actuelle ne repose donc pas seulement sur l’usage, comme on nous l’a dit plus haut, mais sur le sens propre du mot."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod hoc nomen persona dicitur ad se, non ad alterum, quia significat relationem, non per modum relationis, sed per modum substantiae quae est hypostasis. Et secundum hoc Augustinus dicit quod significat essentiam, prout in Deo essentia est idem cum hypostasi, quia in Deo non differt quod est et quo est.",
+     "fr": "Je réponds aux arguments : 1° Le nom personne se rapporte au sujet dont on l’affirme, et non à un autre; car il ne signifie pas la relation comme telle, mais comme la substance qui est l’hypostase. Si donc saint Augustin dit que ce nom désigne l’essence divine, c’est que l’essence ne diffère pas en Dieu de l’hypostase, puisque l’être et le mode d’être ne sont en lui qu’une seule et même chose."
+    },
+    {
+     "la": "Ad secundum dicendum quod quid quandoque quaerit de natura quam significat definitio; ut cum quaeritur, quid est homo? Et respondetur, animal rationale mortale. Quandoque vero quaerit suppositum; ut cum quaeritur, quid natat in mari? Et respondetur, piscis. Et sic quaerentibus quid tres? Responsum est, tres personae.",
+     "fr": "2° Souvent la question : Quest-ce que? s’enquiert de l’essence que dénote la définition, comme lorsqu’on demande : « Quest-ce que l’homme? » et qu’on répond : « Un animal raisonnable et mortel. » D’autres fois cette question amène le suppôt pour réponse; ainsi, quand on dit : « Qu’est-ce qui nage dans la mer? » on répond : « Les poissons. » C’est dans ce dernier sens que sont conçues la question et la réponse posées dans l’argument : « Qu’est-ce que sont les trois qui rendent témoignage dans le ciel? » Trois personnes."
+    },
+    {
+     "la": "Ad tertium dicendum quod in intellectu substantiae individuae, idest distinctae vel incommunicabilis, intelligitur in divinis relatio, ut dictum est.",
+     "fr": "3° L’idée de substance individuelle (c’est-à-dire distincte, incommunicable) implique, sous le point de vue que nous avons indiqué, relation dans la nature divine."
+    },
+    {
+     "la": "Ad quartum dicendum quod diversa ratio minus communium non facit aequivocationem in magis communi. Licet enim sit alia propria definitio equi et asini, tamen univocantur in nomine animalis, quia communis definitio animalis convenit utrique. Unde non sequitur quod, licet in significatione personae divinae contineatur relatio, non autem in significatione angelicae personae vel humanae, quod nomen personae aequivoce dicatur. Licet nec etiam dicatur univoce, cum nihil univoce de Deo dici possit et de creaturis, ut supra ostensum est.",
+     "fr": "4° La diversité de nature dans deux êtres dont l’un est plus général que l’autre, ne produit pas l’équivoque : ainsi la nature propre du cheval n’est pas celle de l’âne; mais le mot animal ne se dit pas moins univoquement de l’un et de l’autre, parce qu’il convient à tous les deux. De ce donc que la personne divine renferme une relation qui n’est pas contenue dans la personne angélique ou humaine, il ne s’ensuit pas que le mot personne s’applique équivoquement à ces trois subsistances. Il ne s’en affirme pas non plus d’une manière univoque; car rien ne se dit dans ce sens, comme nous l’avons vu précédemment, de Dieu et des créatures."
+    }
+   ],
+   "pages": {
+    "fr": [
+     51,
+     58
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   37,
+   58
+  ]
+ },
+ "revision": 1
+}

@@ -5,7 +5,7 @@ import { expect, test, type Page } from '@playwright/test';
 
 type Da = 'latine' | 'grecque' | 'francaise';
 const CLARTES = ['jour', 'nuit'] as const;
-const DEGRES = { ordinaire: '2027-01-12', deuxieme: '2027-02-02', premiere: '2026-12-25', nue: '2027-03-26' };
+const DEGRES = { ordinaire: '2027-01-11', deuxieme: '2027-02-02', premiere: '2026-12-25', nue: '2027-03-26' };
 const LONGUE = '/prieres/' + encodeURIComponent('gautier1897:vie-vie-chretienne');
 const PRIERE = '/prieres/' + encodeURIComponent('desgenettes:priere-salut-de-la-france');
 

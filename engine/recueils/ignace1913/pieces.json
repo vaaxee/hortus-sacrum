@@ -1,0 +1,104 @@
+[
+ {
+  "id": "ignace1913:fondement",
+  "titre": "Principe et Fondement (saint Ignace)",
+  "partie": "Récollection du mois",
+  "categorie": "",
+  "usage": "Première semaine des Exercices spirituels.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Exercices spirituels de saint Ignace de Loyola, annotés par le P. Roothaan, traduits sur le texte espagnol par le P. Pierre Jennesseaux, S. J.",
+   "edition": "17e édition, Paris, J. de Gigord, 1913 ; scan archive.org. Texte du saint seul, sans les notes du P. Roothaan",
+   "page": "22-25 (vues 50-53)",
+   "url": "https://archive.org/details/exercicesspirit00igna"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "fondement.md"
+ },
+ {
+  "id": "ignace1913:premier-exercice",
+  "titre": "Premier exercice : sur le premier, le second et le troisième péché (saint Ignace)",
+  "partie": "Récollection du mois",
+  "categorie": "",
+  "usage": "Première semaine des Exercices spirituels ; méditation selon les trois puissances de l’âme.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Exercices spirituels de saint Ignace de Loyola, annotés par le P. Roothaan, traduits sur le texte espagnol par le P. Pierre Jennesseaux, S. J.",
+   "edition": "17e édition, Paris, J. de Gigord, 1913 ; scan archive.org. Texte du saint seul, sans les notes du P. Roothaan",
+   "page": "60-67 (vues 90-97)",
+   "url": "https://archive.org/details/exercicesspirit00igna"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "premier-exercice.md"
+ },
+ {
+  "id": "ignace1913:deuxieme-exercice",
+  "titre": "Deuxième exercice : sur ses propres péchés (saint Ignace)",
+  "partie": "Récollection du mois",
+  "categorie": "",
+  "usage": "Première semaine des Exercices spirituels.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Exercices spirituels de saint Ignace de Loyola, annotés par le P. Roothaan, traduits sur le texte espagnol par le P. Pierre Jennesseaux, S. J.",
+   "edition": "17e édition, Paris, J. de Gigord, 1913 ; scan archive.org. Texte du saint seul, sans les notes du P. Roothaan",
+   "page": "68-71 (vues 98-101)",
+   "url": "https://archive.org/details/exercicesspirit00igna"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "deuxieme-exercice.md"
+ },
+ {
+  "id": "ignace1913:deux-etendards",
+  "titre": "Méditation de deux étendards (saint Ignace)",
+  "partie": "Récollection du mois",
+  "categorie": "",
+  "usage": "Seconde semaine des Exercices spirituels, quatrième jour.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Exercices spirituels de saint Ignace de Loyola, annotés par le P. Roothaan, traduits sur le texte espagnol par le P. Pierre Jennesseaux, S. J.",
+   "edition": "17e édition, Paris, J. de Gigord, 1913 ; scan archive.org. Texte du saint seul, sans les notes du P. Roothaan",
+   "page": "182-192 (vues 218-228)",
+   "url": "https://archive.org/details/exercicesspirit00igna"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "deux-etendards.md"
+ },
+ {
+  "id": "ignace1913:trois-classes",
+  "titre": "Méditation de trois classes d’hommes (saint Ignace)",
+  "partie": "Récollection du mois",
+  "categorie": "",
+  "usage": "Seconde semaine des Exercices spirituels, quatrième jour.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Exercices spirituels de saint Ignace de Loyola, annotés par le P. Roothaan, traduits sur le texte espagnol par le P. Pierre Jennesseaux, S. J.",
+   "edition": "17e édition, Paris, J. de Gigord, 1913 ; scan archive.org. Texte du saint seul, sans les notes du P. Roothaan",
+   "page": "192-197 (vues 228-233)",
+   "url": "https://archive.org/details/exercicesspirit00igna"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "trois-classes.md"
+ },
+ {
+  "id": "ignace1913:contemplation-amour",
+  "titre": "Contemplation pour obtenir l’amour divin (saint Ignace)",
+  "partie": "Récollection du mois",
+  "categorie": "",
+  "usage": "Quatrième semaine des Exercices spirituels ; elle contient la prière « Prenez, Seigneur, et recevez ».",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Exercices spirituels de saint Ignace de Loyola, annotés par le P. Roothaan, traduits sur le texte espagnol par le P. Pierre Jennesseaux, S. J.",
+   "edition": "17e édition, Paris, J. de Gigord, 1913 ; scan archive.org. Texte du saint seul, sans les notes du P. Roothaan",
+   "page": "244-255 (vues 286-297)",
+   "url": "https://archive.org/details/exercicesspirit00igna"
+  },
+  "latin": "",
+  "revision": 1,
+  "fichier": "contemplation-amour.md"
+ }
+]
