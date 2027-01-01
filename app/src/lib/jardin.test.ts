@@ -220,16 +220,20 @@ describe('dessin et lectures', () => {
 		const utiles = new Set([0, 20, 60, 108].flatMap((m) => [...dessinDuJardin(m, 'x').matchAll(/var\((--j-[\w-]+)\)/g)].map((x) => x[1])));
 		expect([...utiles].filter((v) => !css.includes(`${v}:`))).toEqual([]);
 	});
-	it('trente-six lectures, chacune une seule fois, toutes dans Hamon', () => {
-		const d = lire('programme/jardin.json') as { lectures: { tome: number; page: number; titre: string; minutes: number }[][] };
-		const entrees = lire('recueils/hamon.json').entrees as { tome: number; page: number; titre: string; corps: string }[];
-		expect(d.lectures.map((l) => l.length)).toEqual([12, 12, 12]);
-		const toutes = d.lectures.flat();
-		expect(new Set(toutes.map((l) => `${l.tome}|${l.page}|${l.titre}`)).size).toBe(36);
-		for (const l of toutes) {
-			const e = entrees.filter((x) => x.tome === l.tome && x.page === l.page && x.titre === l.titre);
-			expect(e.length, l.titre).toBe(1);
-			expect(l.minutes).toBe(Math.round(e[0].corps.split(/\s+/).filter(Boolean).length / 200));
+	it('cent huit lectures, chacune une seule fois, toutes dans leur recueil', () => {
+		type L = { tome: number; page: number; titre: string; minutes: number; corps?: string };
+		const d = lire('programme/jardin.json') as { tours: { recueil: string; lectures: L[][] }[] };
+		expect(d.tours.map((t) => t.lectures.map((l) => l.length))).toEqual(Array(3).fill([12, 12, 12]));
+		const vues = new Set<string>();
+		for (const { recueil, lectures } of d.tours) {
+			const entrees = lire(`recueils/${recueil}.json`).entrees as L[];
+			for (const l of lectures.flat()) {
+				vues.add(`${recueil}|${l.tome}|${l.page}|${l.titre}`);
+				const e = entrees.filter((x) => x.tome === l.tome && x.page === l.page && x.titre === l.titre);
+				expect(e.length, l.titre).toBe(1);
+				expect(l.minutes, l.titre).toBe(Math.round(e[0].corps!.split(/\s+/).filter((m) => /[\p{L}\d]/u.test(m)).length / 200));
+			}
 		}
+		expect(vues.size).toBe(108);
 	});
 });

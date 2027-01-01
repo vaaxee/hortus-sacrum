@@ -726,7 +726,7 @@ tour dure trois ans (se purifier, s'éclairer, s'unir à Dieu) ; l'année suivan
 année manquée ne retire rien. Carnet : `meta['jardin']`. À savoir :
 - pour **montrer** des pratiques, lire `lirePratiques()` (`jardin.ts`), non `db.pratiques` : les trente-trois jours de
   Montfort y suivent la date de la personne. Sans date, la liste est celle de la base ;
-- reste à choisir les lectures des tours 2 et 3.
+- lectures : cent huit renvois dans `data/programme/jardin.json` (Hamon pour les tours 1 et 2, Chaignon pour le troisième).
 
 ## Profil en trois portes, « Mon année de prière » (1er janv. 2027, branche `claude/profil-statistiques`)
 
