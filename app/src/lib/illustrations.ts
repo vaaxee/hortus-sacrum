@@ -13,6 +13,8 @@ export interface Oeuvre {
 	id: string;
 	/** En couleur seulement : ni gravure, ni grisaille. */
 	genre: 'tableau' | 'enluminure' | 'émail';
+	/** Tableau de la haute Renaissance, baroque, classique ou romantique : passe d'abord, hors des bréviaires, en latine et en française. */
+	classique?: true;
 	sujets: string[];
 	titre: string;
 	auteur: string;
@@ -103,8 +105,8 @@ export interface DonneesIllustrations {
 	grecques: Oeuvre[];
 	/** Œuvres faites en France, montrées seulement en direction française, de même. */
 	francaises: Oeuvre[];
-	/** Posé par selonDirection : la marque des œuvres qui passent d'abord, pour chaque sujet. */
-	dAbord?: 'or' | 'fr';
+	/** Posé par selonDirection : qui passe d'abord, pour chaque sujet (ORDRES). */
+	dAbord?: Ordre;
 }
 interface RegleDeCle {
 	cle: string;
@@ -131,25 +133,39 @@ export function chargerIllustrations(fetchFn: typeof fetch = fetch): Promise<Don
 }
 
 /**
- * Les données telles que la direction artistique les montre. Latine : telles quelles. Grecque : les fonds d'or réservés
- * s'ajoutent, et pour chaque sujet les fonds d'or passent d'abord. Française : de même avec les œuvres faites en France.
- * Un sujet qui n'en a pas garde l'œuvre commune.
+ * Le rang d'une œuvre parmi celles de son sujet : les plus petits passent d'abord. Décision de l'utilisateur (31 déc. 2026) :
+ * le tableau avant l'œuvre médiévale en latine et en française ; les fonds d'or en grecque ; les bréviaires restent médiévaux.
+ */
+const ORDRES = {
+	latine: (o: Oeuvre) => (o.classique ? 0 : 1),
+	francaise: (o: Oeuvre) => (o.classique ? 0 : 2) + (o.fr ? 0 : 1),
+	grecque: (o: Oeuvre) => (o.or ? 0 : 1),
+	'breviaire-latine': (o: Oeuvre) => (o.classique ? 1 : 0),
+	'breviaire-francaise': (o: Oeuvre) => (o.classique ? 2 : o.fr ? 0 : 1),
+	'breviaire-grecque': (o: Oeuvre) => (o.or ? 0 : o.classique ? 2 : 1)
+};
+type Ordre = keyof typeof ORDRES;
+/**
+ * Les données telles que la direction artistique les montre : les fonds d'or réservés s'ajoutent en grecque, les œuvres
+ * faites en France en française, et chaque sujet a son ordre. Un sujet sans œuvre de tête garde l'œuvre commune.
  */
 const RESERVEES = { grecque: ['or', 'grecques'], francaise: ['fr', 'francaises'] } as const;
-const vues = {
-	grecque: new WeakMap<DonneesIllustrations, DonneesIllustrations>(),
-	francaise: new WeakMap<DonneesIllustrations, DonneesIllustrations>()
-};
-export function selonDirection(d: DonneesIllustrations, direction: Direction): DonneesIllustrations {
-	if (direction === 'latine') return d;
-	let v = vues[direction].get(d);
-	if (!v) {
-		const [marque, liste] = RESERVEES[direction];
-		v = { ...d, oeuvres: [...d.oeuvres, ...d[liste].map((o) => ({ ...o, [marque]: true as const }))], dAbord: marque };
-		vues[direction].set(d, v);
-	}
-	return v;
+const vues = new WeakMap<DonneesIllustrations, Map<string, DonneesIllustrations>>();
+function vue(d: DonneesIllustrations, nom: string, faire: () => DonneesIllustrations): DonneesIllustrations {
+	if (!vues.has(d)) vues.set(d, new Map());
+	const v = vues.get(d)!;
+	if (!v.has(nom)) v.set(nom, faire());
+	return v.get(nom)!;
 }
+export const selonDirection = (d: DonneesIllustrations, direction: Direction): DonneesIllustrations =>
+	vue(d, direction, () => {
+		if (direction === 'latine') return { ...d, dAbord: direction };
+		const [marque, liste] = RESERVEES[direction];
+		return { ...d, oeuvres: [...d.oeuvres, ...d[liste].map((o) => ({ ...o, [marque]: true as const }))], dAbord: direction };
+	});
+/** Les mêmes, dans l'ordre des bréviaires : l'œuvre médiévale d'abord, le tableau seulement si son sujet n'en a pas d'autre. */
+export const pourLeBreviaire = (d: DonneesIllustrations): DonneesIllustrations =>
+	d.dAbord && !d.dAbord.startsWith('breviaire') ? vue(d, 'breviaire', () => ({ ...d, dAbord: `breviaire-${d.dAbord}` as Ordre })) : d;
 
 export const fichier = (o: Oeuvre) => `/illustrations/${o.id}.webp`;
 /** Le même, en grand : chargé seulement là où l'image est montrée en grand (hors du téléchargement d'avance). */
@@ -177,31 +193,41 @@ export const sujetsDuJour = (d: DonneesIllustrations, j: JourIllustre): string[]
 const avecSujets = (d: DonneesIllustrations, sujets: string[]) => [
 	...new Set(sujets.flatMap((s) => d.oeuvres.filter((x) => x.sujets.includes(s))))
 ];
-/** Celles parmi lesquelles on choisit une seule image : les fonds d'or (grecque) ou les œuvres françaises (française) s'il y en a. */
-const preferees = (d: DonneesIllustrations, o: Oeuvre[]) => {
-	const m = d.dAbord;
-	const tete = m ? o.filter((x) => x[m]) : [];
-	return tete.length ? tete : o;
-};
+/** Les œuvres par rang, le premier d'abord ; un seul rang sans direction. */
+function parRang(d: DonneesIllustrations, o: Oeuvre[]): Oeuvre[][] {
+	if (!d.dAbord) return o.length ? [o] : [];
+	const rang = ORDRES[d.dAbord];
+	return [0, 1, 2, 3].map((n) => o.filter((x) => rang(x) === n)).filter((g) => g.length);
+}
+const jourNumero = (date: string) => Math.round(Date.parse(date + 'T12:00:00Z') / 864e5);
 
 /** Les œuvres de ces sujets, dans l'ordre où elles passent à partir de cette date : une autre en tête chaque jour (`pas` : la n-ième suivante). */
 export function aTourDeRole(d: DonneesIllustrations, sujets: string[], date: string, pas = 1): Oeuvre[] {
-	const tourner = (o: Oeuvre[]) => {
-		const rang = o.length && (Math.round(Date.parse(date + 'T12:00:00Z') / 864e5) * pas) % o.length;
+	return parRang(d, avecSujets(d, sujets)).flatMap((o) => {
+		const rang = (jourNumero(date) * pas) % o.length;
 		return [...o.slice(rang), ...o.slice(0, rang)];
-	};
-	const o = avecSujets(d, sujets);
-	const tete = preferees(d, o);
-	return tete === o ? tourner(o) : [...tourner(tete), ...tourner(o.filter((x) => !tete.includes(x)))];
+	});
+}
+
+/** Moins de tableaux que cela pour un sujet qui revient souvent : ils alternent avec ses autres œuvres. */
+const ASSEZ = 3;
+/** Parmi ces œuvres, la n-ième : toujours du premier rang, sauf s'il compte trop peu de tableaux ; alors une fois sur deux. */
+function niemeDe(d: DonneesIllustrations, o: Oeuvre[], n: number): Oeuvre | null {
+	const [tete, ...reste] = parRang(d, o);
+	if (!tete) return null;
+	const autres = reste.flat();
+	if (tete.length >= ASSEZ || !autres.length || !tete[0].classique) return tete[n % tete.length];
+	return n % 2 ? autres[((n - 1) / 2) % autres.length] : tete[(n / 2) % tete.length];
 }
 
 /** L'œuvre du jour parmi celles de ces sujets ; `decalage` : celle d'un autre rang, pour une autre page du même jour. */
 export const choisir = (d: DonneesIllustrations, sujets: string[], date: string, decalage = 0): Oeuvre | null => {
-	const o = preferees(d, aTourDeRole(d, sujets, date));
-	return o.length ? o[((decalage % o.length) + o.length) % o.length] : null;
+	const tete = parRang(d, avecSujets(d, sujets))[0]?.length ?? 0;
+	return tete ? aTourDeRole(d, sujets, date)[((decalage % tete) + tete) % tete] : null;
 };
 
-export const illustrationDuJour = (d: DonneesIllustrations, j: JourIllustre) => choisir(d, sujetsDuJour(d, j), j.date);
+/** L'œuvre d'Aujourd'hui : la première de celles que les écrans se partagent. */
+export const illustrationDuJour = (d: DonneesIllustrations, j: JourIllustre): Oeuvre | null => oeuvresDuJour(d, j)[0] ?? null;
 
 /** Les écrans d'un même jour, chacun à son rang : aucun ne montre l'œuvre d'un autre. */
 const RANGS = { jour: 0, matin: 1, soir: 2, communion: 3, accueil: 4, meditation: 5, spirituelle: 6, office: 7 } as const;
@@ -210,13 +236,17 @@ const PRATIQUES: Record<string, Ecran> = { 'prog:priere-du-matin': 'matin', 'pro
 
 /**
  * Les œuvres du jour dans l'ordre où les écrans se les partagent : celles de la fête, puis, quand elle n'en a pas assez
- * pour tous, celles du temps et de la dévotion du jour de la semaine. La première est celle d'Aujourd'hui.
+ * pour tous, celles du temps et de la dévotion du jour de la semaine. La première est celle d'Aujourd'hui : le tableau le
+ * jour de la fête ; dans une octave, un temps ou une dévotion de la semaine qui en a trop peu, un jour sur deux (niemeDe).
  */
 export function oeuvresDuJour(d: DonneesIllustrations, j: JourIllustre): Oeuvre[] {
 	const suite = [sujetsDuJour(d, j), premiere(d.temps, j) ?? [], premiere(d.semaine, j) ?? []].flatMap((sujets) =>
 		aTourDeRole(d, sujets, j.date)
 	);
-	return [...new Set(suite)];
+	const fete = sujetsDeLaFete(d, j);
+	const revient = !fete || /octave|^(?:Lundi|Mardi|Mercredi|Jeudi|Vendredi|Samedi) (?:de|dans)/i.test(j.office ?? '');
+	const premier = revient && niemeDe(d, avecSujets(d, sujetsDuJour(d, j)), jourNumero(j.date));
+	return [...new Set(premier ? [premier, ...suite] : suite)];
 }
 
 export function illustrationDeLEcran(d: DonneesIllustrations, ecran: Ecran, j: JourIllustre): Oeuvre | null {
@@ -254,10 +284,7 @@ export function illustrationDePage(d: DonneesIllustrations, id: string, sousTitr
 
 /** Le mois : la même image du premier au dernier jour, une autre l'année suivante. */
 export function illustrationDuMois(d: DonneesIllustrations, an: number, mois: number): Oeuvre | null {
-	const o = preferees(
-		d,
-		(d.mois[mois] ?? []).flatMap((s) => d.oeuvres.filter((x) => x.sujets.includes(s)))
-	);
+	const o = parRang(d, avecSujets(d, d.mois[mois] ?? []))[0] ?? [];
 	return o.length ? o[an % o.length] : null;
 }
 
@@ -269,8 +296,9 @@ export type Breviaire = 'sacre-coeur' | 'romain' | 'parvum';
  * préférence aucune de celles des autres écrans. Toutes en hauteur : la page ne bouge pas quand on change d'heure.
  */
 export function oeuvreDeLHeure(d: DonneesIllustrations, breviaire: Breviaire, heure: string, j: JourIllustre): Oeuvre | null {
-	if (breviaire !== 'romain') return aPart(d, d.heures[breviaire][heure] ?? [], j);
-	const suite = autresDuJour(d, j);
+	const b = pourLeBreviaire(d);
+	if (breviaire !== 'romain') return aPart(d, d.heures[breviaire][heure] ?? [], j, b);
+	const suite = autresDuJour(d, j, b);
 	const rang = Math.max(
 		0,
 		HEURES_CANONIALES.findIndex((h) => h.cle === heure)
@@ -282,19 +310,19 @@ export function oeuvreDeLHeure(d: DonneesIllustrations, breviaire: Breviaire, he
 const convient = (duJour: Oeuvre[]) => (o: Oeuvre) => o !== duJour[0] && o.l <= o.h * 1.15;
 
 /** L'œuvre du jour parmi celles de ces sujets : jamais celle d'Aujourd'hui, de préférence aucune de celles des autres écrans. */
-function aPart(d: DonneesIllustrations, sujets: string[], j: JourIllustre): Oeuvre | null {
+function aPart(d: DonneesIllustrations, sujets: string[], j: JourIllustre, ordre = d): Oeuvre | null {
 	const duJour = oeuvresDuJour(d, j);
 	const ecrans = new Set(duJour.slice(0, RANGS.office));
-	const possibles = aTourDeRole({ ...d, oeuvres: d.oeuvres.filter(convient(duJour)) }, sujets, j.date);
+	const possibles = aTourDeRole({ ...ordre, oeuvres: d.oeuvres.filter(convient(duJour)) }, sujets, j.date);
 	return possibles.find((o) => !ecrans.has(o)) ?? possibles[0] ?? null;
 }
 
 /** Les œuvres du jour que les écrans laissent : la fête ou le saint, puis le temps, le jour de la semaine et le mois. */
-function autresDuJour(d: DonneesIllustrations, j: JourIllustre): Oeuvre[] {
+function autresDuJour(d: DonneesIllustrations, j: JourIllustre, ordre = d): Oeuvre[] {
 	const duJour = oeuvresDuJour(d, j);
 	const ecrans = new Set(duJour.slice(0, RANGS.office));
-	const fete = aTourDeRole(d, sujetsDeLaFete(d, j) ?? [], j.date);
-	const autres = [...duJour, ...aTourDeRole(d, d.mois[Number(j.date.slice(5, 7))] ?? [], j.date)];
+	const fete = aTourDeRole(ordre, sujetsDeLaFete(d, j) ?? [], j.date);
+	const autres = [...(ordre === d ? duJour : oeuvresDuJour(ordre, j)), ...aTourDeRole(ordre, d.mois[Number(j.date.slice(5, 7))] ?? [], j.date)];
 	return [...new Set([...fete, ...autres.filter((o) => !ecrans.has(o)), ...autres])].filter(convient(duJour));
 }
 
@@ -400,15 +428,16 @@ export function sujetsDeLaPriere(
 
 /**
  * L'œuvre d'une prière ouverte (`cle` : son identifiant) : parmi celles de ses sujets, une autre chaque jour, et le plus
- * souvent une autre que sa voisine ; en direction grecque ou française, d'abord les siennes. En hauteur, jamais celle d'Aujourd'hui.
+ * souvent une autre que sa voisine ; d'abord celles de la direction (ORDRES). En hauteur, jamais celle d'Aujourd'hui.
  * Aucune œuvre de ces sujets : une autre œuvre du jour.
  */
 export function oeuvreDePriere(d: DonneesIllustrations, sujets: string[], cle: string, j: JourIllustre): Oeuvre | null {
-	const possibles = preferees(d, avecSujets(d, sujets).filter(convient(oeuvresDuJour(d, j))));
-	const suite = possibles.length ? possibles : autresDuJour(d, j);
+	const possibles = avecSujets(d, sujets).filter(convient(oeuvresDuJour(d, j)));
 	let rang = 0;
 	for (const c of cle) rang = (rang * 31 + c.charCodeAt(0)) % 1_000_003;
-	return suite.length ? suite[(rang + Math.round(Date.parse(j.date + 'T12:00:00Z') / 864e5)) % suite.length] : null;
+	const n = rang + jourNumero(j.date);
+	const suite = possibles.length ? possibles : autresDuJour(d, j);
+	return possibles.length ? niemeDe(d, possibles, n) : (suite[n % suite.length] ?? null);
 }
 
 /** Une dévotion : les sujets de sa page au programme, sinon ce que dit son titre, sinon ceux de sa première prière. */
