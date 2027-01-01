@@ -39,13 +39,16 @@ GRANDES = RACINE / "app" / "static" / "oeuvres"
 PETIT = (560, 840)
 GRAND = (1200, 1800)
 QUALITE = {PETIT: 68, GRAND: 62}
+# Wikimedia : un robot qui se nomme, et ses vignettes de tailles convenues (1280, 960) plutôt que les originaux. Depuis le
+# 1er janvier 2027 il refuse un robot sans adresse de contact : ne pas contourner ; les fichiers livrés ne se redemandent pas.
+AGENT = "ArtImageFetchBot/1.0"
 SEUIL = 9
 # marge rognée par défaut, en % : le bord du papier et le fond de la photographie
 MARGE = {"tableau": [1, 1, 1, 1], "enluminure": [2, 2, 2, 2], "émail": [1, 1, 1, 1]}
 
 
 def telecharger(url: str) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": AGENT})
     for essai in range(4):
         try:
             with urllib.request.urlopen(req, timeout=60) as r:

@@ -211,7 +211,12 @@ deux, avec ses autres œuvres : sinon le même tableau resterait huit jours. Le 
 Sujets nouveaux : `carmel`, `emmaus`, `apparitions`, `bon-pasteur`, `saint-basile`, `saint-ignace`, `saint-louis`.
 
 Provenance : Wikimedia Commons en plus des musées, domaine public seulement, jamais un fichier sous licence de photographe.
-`construire.py` demande à ce serveur un fichier à la fois et attend quand il le demande (compter trois quarts d'heure pour soixante).
+Ce serveur refuse depuis le 1er janvier 2027 un robot qui ne donne pas d'adresse de contact : `construire.py` se nomme, ne demande
+qu'une vignette à la fois et s'arrête au refus ; les fichiers déjà livrés ne sont jamais redemandés. Vingt-huit tableaux
+n'ont que 960 points de large, ce qui suffit au téléphone.
+
+**Poids** : téléchargement d'avance + 2,3 Mo (petites images, 31,6 → 33,8 Mo) ; grandes, prises une à une quand on les voit,
+109,9 → 117,6 Mo sur le serveur. Rien de plus avant l'accueil que dix kilo-octets de données.
 
 ## Hors ligne
 

@@ -15,6 +15,8 @@ export interface Oeuvre {
 	genre: 'tableau' | 'enluminure' | 'émail';
 	/** Tableau de la haute Renaissance, baroque, classique ou romantique : passe d'abord, hors des bréviaires, en latine et en française. */
 	classique?: true;
+	/** Peinture très sombre, regardée et gardée, sous le seuil de couleur du contrôle. */
+	sombre?: true;
 	sujets: string[];
 	titre: string;
 	auteur: string;
@@ -192,14 +194,28 @@ export const sujetsDuTemps = (d: DonneesIllustrations, j: JourIllustre): string[
 export const sujetsDuJour = (d: DonneesIllustrations, j: JourIllustre): string[] =>
 	sujetsDeLaFete(d, j) ?? premiere(d.temps, j) ?? premiere(d.semaine, j) ?? [];
 
-const avecSujets = (d: DonneesIllustrations, sujets: string[]) => [
-	...new Set(sujets.flatMap((s) => d.oeuvres.filter((x) => x.sujets.includes(s))))
-];
+/** Sujet → œuvres, par liste d'œuvres. */
+const parSujet = new WeakMap<Oeuvre[], Map<string, Oeuvre[]>>();
+function avecSujets(d: DonneesIllustrations, sujets: string[]): Oeuvre[] {
+	if (!parSujet.has(d.oeuvres)) parSujet.set(d.oeuvres, new Map());
+	const connus = parSujet.get(d.oeuvres)!;
+	const de = (s: string) => {
+		if (!connus.has(s))
+			connus.set(
+				s,
+				d.oeuvres.filter((x) => x.sujets.includes(s))
+			);
+		return connus.get(s)!;
+	};
+	return [...new Set(sujets.flatMap(de))];
+}
 /** Les œuvres par rang, le premier d'abord ; un seul rang sans direction. */
 function parRang(d: DonneesIllustrations, o: Oeuvre[]): Oeuvre[][] {
 	if (!d.dAbord) return o.length ? [o] : [];
 	const rang = ORDRES[d.dAbord];
-	return [0, 1, 2, 3].map((n) => o.filter((x) => rang(x) === n)).filter((g) => g.length);
+	const groupes: Oeuvre[][] = [[], [], [], []];
+	for (const x of o) groupes[rang(x)].push(x);
+	return groupes.filter((g) => g.length);
 }
 const jourNumero = (date: string) => Math.round(Date.parse(date + 'T12:00:00Z') / 864e5);
 
@@ -242,12 +258,13 @@ const PRATIQUES: Record<string, Ecran> = { 'prog:priere-du-matin': 'matin', 'pro
  * jour de la fête ; dans une octave, un temps ou une dévotion de la semaine qui en a trop peu, un jour sur deux (niemeDe).
  */
 export function oeuvresDuJour(d: DonneesIllustrations, j: JourIllustre): Oeuvre[] {
-	const suite = [sujetsDuJour(d, j), premiere(d.temps, j) ?? [], premiere(d.semaine, j) ?? []].flatMap((sujets) =>
-		aTourDeRole(d, sujets, j.date)
-	);
 	const fete = sujetsDeLaFete(d, j);
+	const temps = premiere(d.temps, j);
+	const semaine = premiere(d.semaine, j);
+	const sujets = fete ?? temps ?? semaine ?? [];
+	const suite = [sujets, temps ?? [], semaine ?? []].flatMap((s) => aTourDeRole(d, s, j.date));
 	const revient = !fete || /octave|^(?:Lundi|Mardi|Mercredi|Jeudi|Vendredi|Samedi) (?:de|dans)/i.test(j.office ?? '');
-	const premier = revient && niemeDe(d, avecSujets(d, sujetsDuJour(d, j)), jourNumero(j.date));
+	const premier = revient && niemeDe(d, avecSujets(d, sujets), jourNumero(j.date));
 	return [...new Set(premier ? [premier, ...suite] : suite)];
 }
 
@@ -330,7 +347,10 @@ function autresDuJour(d: DonneesIllustrations, j: JourIllustre, ordre = d): Oeuv
 	const duJour = oeuvresDuJour(d, j);
 	const ecrans = new Set(duJour.slice(0, RANGS.office));
 	const fete = aTourDeRole(ordre, sujetsDeLaFete(d, j) ?? [], j.date);
-	const autres = [...(ordre === d ? duJour : oeuvresDuJour(ordre, j)), ...aTourDeRole(ordre, d.mois[Number(j.date.slice(5, 7))] ?? [], j.date)];
+	const autres = [
+		...(ordre === d ? duJour : oeuvresDuJour(ordre, j)),
+		...aTourDeRole(ordre, d.mois[Number(j.date.slice(5, 7))] ?? [], j.date)
+	];
 	return [...new Set([...fete, ...autres.filter((o) => !ecrans.has(o)), ...autres])].filter(convient(duJour));
 }
 

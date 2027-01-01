@@ -913,6 +913,9 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
     seulement ; un fond d'or 348 jours sur 364, 158 œuvres différentes. Même document, « Fonds d'or ».
     **Chaque prière ouverte, une œuvre de son sujet : fait (26 déc., branche `claude/prieres-illustrees`)** : prières et fiches de
     dévotion ; tables `prieres` d'`illustrations.json`, relues prière par prière ; seize œuvres de plus. Même document › Prières.
+    **Le tableau d'abord : fait (1er janv. 2027, branche `claude/beaux-tableaux`)** : 75 tableaux baroques, classiques et romantiques,
+    gardés par l'utilisateur ; ils passent d'abord en latine et en française, le médiéval reste aux bréviaires, l'or au grec ; aucune
+    image de plus par jour. Même document › Le tableau d'abord.
 16. **Prière du matin allégée : faite (24 déc., branche `claude/priere-du-matin`).** L'offrande pour gagner les
     indulgences chaque jour, une autre intention et un devoir par jour de la semaine, une supplique chaque jour (litanies de l'humilité dimanche, mardi, jeudi, samedi ; litanies de la bonne mort en trois parties lundi, mercredi, vendredi), invocations de saint Joseph et de tous les saints matin et soir,
     Confiteor le soir seulement, en latin :
