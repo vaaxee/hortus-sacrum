@@ -403,6 +403,18 @@ Demande de l'utilisateur : « un truc pour régler ce qui est dans optionnel ».
   inchangé, à décider.
 - Tests : `vos-reponses.test.ts`, `programme/reponses.test.ts`, `e2e/regler-rang.spec.ts`.
 
+## Moins de notes, pages repliées (31 déc., branche `claude/suggestions`)
+
+Choix de l'utilisateur sur les suggestions de la mission 14 (4 A et 5 A). Rien n'est supprimé des données ; `journee()` ne change pas.
+- **Bilan du jour** : le français paraît sous chaque bouton latin ; la phrase « Textes encore à trouver pour ce jour » est retirée
+  (`a_fournir` reste calculé, et `A_FOURNIR.md` tient la liste). Le titre du volet « Fins, objets, grâces, personnes,
+  formes » ne cite plus les manques, qui restent dedans. La ligne sous la date reste, telle que la PR #330 l'a corrigée. Le compte
+  de ce qui reste est gardé (choix 2 B).
+- **« Régler le programme »** : les réglages de chaque ligne sont fermés ; « Régler · ordinaire » dit le rang et les ouvre.
+- **« Imprimer »** : les parties du livret sont fermées ; la recherche (`recherche.ts`, sans accents, sur le titre, l'ouvrage et la
+  partie) les ouvre. Les prières prises sont listées dans leur ordre, même quand leur partie est fermée.
+- Tests : `e2e/pages-repliees.spec.ts`, `e2e/regler-rang.spec.ts`.
+
 ## Examen particulier (11 déc., branche `claude/examen-particulier`, PR #161)
 
 Conception validée par l'utilisateur (§ 9 de `docs/conception/EXAMEN_PARTICULIER_2026-12-11.md`). Lot 1 (inventaire de
