@@ -54,6 +54,8 @@ describe('la messe du dimanche', () => {
 			);
 		expect(de('2027-02-21')).toEqual({ epitre: ['1 Th 4, 1-7'], evangile: ['Mt 17, 1-9'] });
 		expect(de('2027-08-15')?.evangile).toEqual(['Lc 1, 41-50']);
+		// Saints Pierre et Paul : « Tu es Petrus », que DO donne par le commun des Souverains Pontifes
+		expect(de('2031-06-29')).toEqual({ epitre: ['Ac 12, 1-11'], evangile: ['Mt 16, 13-19'] });
 		// Maternité de la Sainte Vierge : l'Ecclésiastique n'a pas les mêmes numéros dans Crampon et dans la Vulgate
 		expect(de('2026-10-11')?.epitre).toEqual(['Si 24, 17-21 | 24, 23-31']);
 	});
