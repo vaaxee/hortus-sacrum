@@ -124,3 +124,64 @@ test('premiers vendredis et samedis : encore là après la série comptée (28 d
 	await page.goto('/?date=2027-05-01');
 	await expect(page.locator('[id="ligne-prog:chapelet"]')).toContainText('Cinq premiers samedis du mois');
 });
+
+/** Remet les roues de litanies d'avant le 31 déc. : quatre le vendredi ; celle du samedi retouchée, sans la roue nouvelle. */
+const remettreAnciennesRoues = (page: Page, retouchee: boolean) =>
+	page.evaluate(async (retouchee) => {
+		const db = await new Promise<IDBDatabase>((ok, non) => {
+			const r = indexedDB.open('hebdomada');
+			r.onsuccess = () => ok(r.result);
+			r.onerror = () => non(r.error);
+		});
+		const t = db.transaction(['pratiques', 'meta'], 'readwrite');
+		const table = t.objectStore('pratiques');
+		const lire = <T>(o: IDBObjectStore, id: string) =>
+			new Promise<T>((ok) => {
+				const r = o.get(id);
+				r.onsuccess = () => ok(r.result);
+			});
+		const avec = (r: Record<string, unknown>, textes: string[]) => ({
+			...r,
+			textes,
+			elements: textes.map((texte) => ({ fr: texte, texte }))
+		});
+		const roue = await lire<Record<string, unknown>>(table, 'roue:litanies-5');
+		const anciennes = [
+			'beringer:litanies-sacre-coeur',
+			'jardin:litanies-de-notre-dame-des-sept-douleurs',
+			'lefebvre1870:litanies-de-la-passion',
+			'lefebvre1870:litanies-notre-dame-des-sept-douleurs'
+		];
+		const livree = avec(JSON.parse(roue.original as string), anciennes);
+		table.put({ ...avec(roue, anciennes), original: JSON.stringify(livree), ...(retouchee && { notes: 'à moi' }) });
+		// l'ancienne roue du samedi, retouchée par l'utilisateur : elle ne doit pas revenir dans le chapelet
+		table.put({ ...avec(roue, ['beringer:litanies-saint-joseph']), id: 'roue:litanies-6', titre: 'Litanies du samedi' });
+		table.delete('roue:litanies-samedi');
+		const meta = t.objectStore('meta');
+		const livrees = await lire<{ cle: string; valeur: string[] }>(meta, 'roues-litanies');
+		meta.put({ ...livrees, valeur: [...livrees.valeur.filter((x) => x !== 'roue:litanies-samedi'), 'roue:litanies-6'] });
+		await new Promise((ok) => (t.oncomplete = ok));
+		db.close();
+	}, retouchee);
+
+for (const retouchee of [false, true])
+	test(`litanies, appareil déjà installé : ${retouchee ? 'une roue retouchée reste la sienne' : 'les roues livrées suivent'}`, async ({
+		page
+	}) => {
+		const chapelet = (date: string) => page.goto('/pratique/' + encodeURIComponent('prog:chapelet') + `?date=${date}`);
+		const litanies = (titre: string) => page.getByText(titre, { exact: true }).first();
+		await chapelet('2027-01-22');
+		await expect(litanies('Litanies de la Passion de Notre-Seigneur Jésus-Christ')).toBeVisible({ timeout: 60_000 });
+		await remettreAnciennesRoues(page, retouchee);
+		await page.reload();
+		await expect(
+			litanies(
+				retouchee
+					? 'Litanies de Notre-Dame des Sept Douleurs (attribuées à Pie VII)'
+					: 'Litanies de la Passion de Notre-Seigneur Jésus-Christ'
+			)
+		).toBeVisible({ timeout: 60_000 });
+		await chapelet('2027-01-23');
+		await expect(litanies('Litanies de Notre-Dame des Sept Douleurs (attribuées à Pie VII)')).toBeVisible({ timeout: 60_000 });
+		await expect(litanies('Litanies de saint Joseph')).toHaveCount(0);
+	});
