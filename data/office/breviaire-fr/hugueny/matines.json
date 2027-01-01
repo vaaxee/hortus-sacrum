@@ -211,7 +211,13 @@
    "heure": "matines",
    "fr": "« Par nos péchés, nous avons offensé\nta clémence, ô notre Dieu :\nrépands sur nous, du haut du ciel,\nDieu du pardon, ton indulgence.",
    "page": "XV-XVI",
-   "lecture": "guillemet ouvert et jamais fermé à l'impression"
+   "lecture": "guillemet ouvert et jamais fermé à l'impression",
+   "a_l_ecran": [
+    [
+     "« Par nos péchés",
+     "Par nos péchés"
+    ]
+   ]
   },
   {
    "la_sha1": "c934cb2bb8e5",
@@ -726,7 +732,13 @@
    "heure": "matines",
    "fr": "Chaque jour, nous te bénissons",
    "page": "XXVIII",
-   "lecture": "sans ponctuation finale à l'impression"
+   "lecture": "sans ponctuation finale à l'impression",
+   "a_l_ecran": [
+    [
+     "nous te bénissons",
+     "nous te bénissons ;"
+    ]
+   ]
   },
   {
    "la_sha1": "d487c483686a",
@@ -1369,7 +1381,17 @@
    "heure": "matines",
    "fr": "Nous te prions encore suppliants\nQue tu tranches en nous tout ce qui nuit\nEt que la bouche de ceux qui te chantent\nTe loue vraiment en tout temps.\n\nFais nous ce don, Père très bon\nEt toi l'Unique, égal au Père\nAvec l'Esprit Paraclet\nRègnant dans tous les siècles.",
    "page": "55",
-   "lecture": "« Règnant » à l'impression, « Régnant » aux autres féries"
+   "lecture": "« Règnant » à l'impression, « Régnant » aux autres féries ; « Fais nous » à l'impression",
+   "a_l_ecran": [
+    [
+     "Fais nous",
+     "Fais-nous"
+    ],
+    [
+     "Règnant",
+     "Régnant"
+    ]
+   ]
   },
   {
    "la_sha1": "44b3b2853614",

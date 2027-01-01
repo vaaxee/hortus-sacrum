@@ -592,5 +592,4 @@ Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1
 - **Joyeux de l'Avent** : rien sur la Présentation et le Recouvrement. **Glorieux de Noël** : rien.
 - **Douloureux avec les saints Anges** (mardi) : rien sur la Flagellation et le Portement de croix ; la Sainte Face est proposée le mardi.
 - **Août** (Cœur immaculé) et **septembre** (Sept Douleurs) : aucun livre du Rosaire propre.
-- **Rose mystique effeuillée**, 4e mystère joyeux, 2e considération, p. 25 : transcrite mais laissée hors de l'app, passage douteux (Marie nommée « le véritable Prêtre ») ; **décision de l'utilisateur à donner** (A : la laisser dehors, conseil ; B : la remettre telle quelle).
 - Tesnière et Monsabré sur le Rosaire : trouvés en anglais seulement ; l'original français est à fournir. Gallica n'a pas pu être consulté (accès refusé).

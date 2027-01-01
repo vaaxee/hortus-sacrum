@@ -123,6 +123,8 @@ interface App {
 	pieces: ReturnType<typeof piece>[];
 	roues?: Ligne[];
 	reels?: boolean;
+	/** Une mise en ligne passe entre la lecture du manifeste et celle des lots : les lots, eux, sont de cette version. */
+	lots?: ReturnType<typeof piece>[];
 	/** Le réseau tombe avant la suite des textes. */
 	coupee?: () => boolean;
 	/** Le serveur refuse ce fichier (503). */
@@ -150,7 +152,8 @@ const livrer = (app: App) => async (u: string) => {
 	if (u.endsWith('jardin.json')) return rep({ pieces: [] });
 	if (app.coupee?.() && u.includes('suite-')) throw new TypeError('Failed to fetch');
 	// « a » et « b » avant le premier écran, le reste ensuite
-	const { manifeste, lots } = decouper(app.pieces, new Set(['a', 'b']));
+	const { manifeste } = decouper(app.pieces, new Set(['a', 'b', 'entre']));
+	const { lots } = decouper(app.lots ?? app.pieces, new Set(['a', 'b', 'entre']));
 	if (u.endsWith('sources-manifeste.json')) return rep(manifeste);
 	if (u.includes('/textes/')) return rep({ pieces: lots[nomDuLot(u)] });
 	if (u.endsWith('roues.json')) return rep({ roues: app.roues ?? [] });
@@ -905,7 +908,7 @@ describe('livraison en deux temps (seed.ts)', () => {
 		a.uid = U;
 		await a.ouvrir({ ...APP, coupee: () => coupe });
 		expect((await a.db.textes.toArray()).map((t) => t.id).sort()).toEqual(['a', 'b']);
-		expect(a.etat().genre).toBe('erreur');
+		expect(a.etat()).toMatchObject({ genre: 'erreur', message: expect.stringContaining('Ce que vous avez noté est gardé ici') });
 		await a.fete('f');
 		await a.fini();
 		expect(await a.attente()).toContain('fetes:f');
@@ -915,6 +918,56 @@ describe('livraison en deux temps (seed.ts)', () => {
 		expect((await a.db.textes.orderBy('ordre').toArray()).map((t) => t.id)).toEqual(['a', 'b', 'c', 'd']);
 		expect((await a.texte('c')).corps).toBe('Ma version de c.');
 		expect(serveur.doc(U, 'fetes:f')).toBeTruthy();
+	});
+	const avec = (...ids: string[]) => ['a', 'b', 'c', 'd', ...ids].map((x) => piece(x, `Corps de ${x}.`));
+	it('mise en ligne entre le manifeste et le lot : le texte pas encore annoncé revient au passage suivant, à sa place', async () => {
+		const a = await neuf({ ...APP, lots: avec('entre') });
+		expect((await a.db.textes.orderBy('ordre').toArray()).map((t) => t.id)).toEqual(['a', 'b', 'c', 'd']);
+		expect(await a.texte('entre')).toBeUndefined();
+		await a.ouvrir({ pieces: avec('entre') });
+		expect((await a.db.textes.orderBy('ordre').toArray()).map((t) => t.id)).toEqual(['a', 'b', 'c', 'd', 'entre']);
+	});
+	it('appareil déjà servi, nouveautés refusées (503) : il garde ses pages, et elles arrivent ensuite', async () => {
+		vi.spyOn(console, 'error').mockImplementation(() => undefined);
+		const a = await neuf();
+		const refus = { pieces: avec('n1', 'entre'), refuse: (u: string) => u.includes('suite-') };
+		for (let fois = 0; fois < 2; fois++) {
+			await a.ouvrir(refus);
+			const { toutEstLa } = await import('./seed.ts');
+			expect(await a.texte('n1')).toBeUndefined();
+			expect(await a.texte('entre')).toBeTruthy();
+			expect(await toutEstLa()).toBe(true);
+		}
+		await a.ouvrir({ pieces: avec('n1', 'entre') });
+		expect(await a.texte('n1')).toBeTruthy();
+		// une première visite coupée, elle, n'a pas tout
+		const b = await neuf({ ...APP, coupee: () => true });
+		b.poser();
+		expect(await (await import('./seed.ts')).toutEstLa()).toBe(false);
+	});
+	it('appareil déjà servi, nouveautés refusées : ce qui est noté part, et ce que le compte dit d’elles attend', async () => {
+		vi.spyOn(console, 'error').mockImplementation(() => undefined);
+		const a = await (await neuf()).connecter(U);
+		const neuve: App = { pieces: avec('n1', 'n2') };
+		const b = await (await neuf(neuve)).connecter(U);
+		await b.base.enregistrer('textes', { ...(await b.texte('n1')), corps: 'Ma version de n1.' });
+		await b.base.supprimerDefinitivement('textes', 'n2');
+		await b.fete('de-b');
+		await b.fini();
+		let refuse = true;
+		await a.ouvrir({ ...neuve, refuse: (u) => refuse && u.includes('suite-') });
+		await a.fete('de-a');
+		await a.fini();
+		expect(a.etat().genre).toBe('a_jour');
+		expect(serveur.doc(U, 'fetes:de-a')).toBeTruthy();
+		expect(await a.db.fetes.get('de-b')).toBeTruthy();
+		expect(await a.texte('n1')).toBeUndefined();
+		refuse = false;
+		await a.fini();
+		expect((await a.texte('n1')).corps).toBe('Ma version de n1.');
+		expect((await a.texte('n1')).original).toContain('Corps de n1.');
+		expect(await a.texte('n2')).toBeUndefined();
+		expect(serveur.doc(U, 'textes:n1')).toMatchObject({ efface: false, contenu: { corps: 'Ma version de n1.' } });
 	});
 	it('un texte supprimé n’est pas remis, un texte modifié n’est pas corrigé', async () => {
 		const a = await neuf();

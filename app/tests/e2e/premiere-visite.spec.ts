@@ -65,6 +65,33 @@ test('la suite des prières ne part qu’une fois l’accueil à l’écran : el
 	expect(enAttente).not.toContain(true);
 });
 
+test.describe('appareil déjà servi', () => {
+	test.use({ serviceWorkers: 'block' });
+	test('des prières nouvelles refusées par le serveur : toutes ses pages restent', async ({ page }) => {
+		await sansAccueil(page);
+		await page.goto('/prieres');
+		await expect(page.getByRole('heading', { level: 1, name: 'Prières' })).toBeVisible({ timeout: 60_000 });
+		// deux textes de plus dans la livraison suivante : l'un du jour, qui arrive, l'autre de la suite, refusé
+		await page.route('**/data/prieres/sources-manifeste.json', async (r) => {
+			const m = await (await r.fetch()).json();
+			for (const [id, lot] of Object.entries({ 'nouveau-du-jour': 'jour', nouveau: 'suite-0' })) [m.pieces[id], m.lot[id]] = [0, lot];
+			await r.fulfill({ json: m });
+		});
+		await page.route('**/data/prieres/textes/jour.json', async (r) => {
+			const l = await (await r.fetch()).json();
+			await r.fulfill({ json: { pieces: [...l.pieces, { ...l.pieces[0], id: 'nouveau-du-jour' }] } });
+		});
+		let refus = 0;
+		await page.route('**/data/prieres/textes/suite-0.json', (r) => (refus++, r.fulfill({ status: 503 })));
+		for (let fois = 1; fois <= 2; fois++) {
+			await page.reload();
+			await expect.poll(() => refus, { timeout: 30_000 }).toBeGreaterThanOrEqual(fois);
+			await expect(page.getByRole('heading', { level: 1, name: 'Prières' })).toBeVisible();
+			await expect(page.getByText('Une partie des prières n’est pas encore sur cet appareil', { exact: false })).toHaveCount(0);
+		}
+	});
+});
+
 test('livret coupé au premier lancement : l’app le dit, et « Réessayer » reprend tout du début', async ({ page }) => {
 	await sansAccueil(page);
 	let coupe = true;

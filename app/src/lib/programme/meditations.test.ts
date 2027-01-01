@@ -133,13 +133,18 @@ describe('chapelet selon le temps et le jour', () => {
 				expect(!!s.meditation!.hors_chapelet).toBe(/^gueranger:|^liguori:meditations-neuvaine-noel/.test(s.texte!));
 	});
 
-	it('la Rose mystique : le fruit nommé d’abord ; le passage douteux de la p. 25 manque, et la fiche le dit', () => {
+	it('la Rose mystique : le fruit nommé d’abord ; la 2e considération du 4e joyeux (p. 25) mot pour mot, à sa place', () => {
 		const rose = TEXTES.get('rosemystique1862:quinze-mysteres')!;
 		const mysteres = rose.corps.split(/^(?=## )/m);
 		expect(mysteres).toHaveLength(15);
 		for (const m of mysteres) expect(meditationDe(m).fruit, m.slice(0, 50)).toMatch(/^\*Fruit du mystère : /);
-		expect(rose.corps).not.toContain('véritable Prêtre');
-		expect(rose.usage).toMatch(/2e considération du quatrième mystère joyeux \(p\. 25\) manque ici/);
+		expect(mysteres[3]).toContain(
+			`le commencement du Calvaire.
+
+**2e Considération.** Si Jésus est la victime, Marie en est le véritable Prêtre, c'est elle qui l'offre pour notre salut, c'est elle qui le sacrifie. Oh ! sachons le reconnaître et rendre à Marie sacrifice pour sacrifice, amour pour amour.
+
+*Fruit du mystère : L'obéissance.*`
+		);
 	});
 });
 
