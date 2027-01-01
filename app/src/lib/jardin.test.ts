@@ -202,7 +202,7 @@ describe('dessin et lectures', () => {
 				vues.add(`${recueil}|${l.tome}|${l.page}|${l.titre}`);
 				const e = entrees.filter((x) => x.tome === l.tome && x.page === l.page && x.titre === l.titre);
 				expect(e.length, l.titre).toBe(1);
-				expect(l.minutes, l.titre).toBe(Math.round(e[0].corps!.split(/\s+/).filter(Boolean).length / 200));
+				expect(l.minutes, l.titre).toBe(Math.round(e[0].corps!.split(/\s+/).filter((m) => /[\p{L}\d]/u.test(m)).length / 200));
 			}
 		}
 		expect(vues.size).toBe(108);

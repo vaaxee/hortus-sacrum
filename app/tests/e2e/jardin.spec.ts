@@ -222,7 +222,7 @@ test('lectures des deuxième et troisième tours : celle du mois ouvre son texte
 	await expect(page.getByText('L’arbre est déjà là, tout petit.')).toBeVisible();
 	for (const [renouvellements, titre, source] of [
 		[3, 'L’Examen de conscience', 'Hamon, Méditations, t. I, p. 331'],
-		[6, 'Les péchés propres et personnels', 'Chaignon, La Méditation, t. I, p. 142']
+		[6, 'Sources de nos péchés', 'Chaignon, La Méditation, t. I, p. 154']
 	] as const) {
 		// une consécration du 15 août 2010, renouvelée tant de fois ; on regarde quelques jours après l'anniversaire
 		await page.evaluate(async (n) => {

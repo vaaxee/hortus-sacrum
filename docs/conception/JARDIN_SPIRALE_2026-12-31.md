@@ -58,7 +58,7 @@ Ce qui n'est **pas** établi, à dire tel quel dans l'app :
 
 ## 5. Lectures
 
-Douze par an, une par mois, 4 à 7 minutes, à ouvrir soi-même. Premier tour : Hamon, déjà livré. Numéros = index dans `data/recueils/hamon.json` (`entrees`) ; l'app les retrouve par tome, page et titre (`data/programme/jardin.json`).
+Douze par an, une par mois, 3 à 9 minutes, à ouvrir soi-même. Premier tour : Hamon, déjà livré. Numéros = index dans `data/recueils/hamon.json` (`entrees`) ; l'app les retrouve par tome, page et titre (`data/programme/jardin.json`).
 
 - Se purifier : 302, 303, 307, 326, 336, 338, 339, 343, 344, 346, 357, 394.
 - S'éclairer : 289, 14, 15, 437, 239, 246, 250, 256, 258, 329, 383, 392.
@@ -67,16 +67,16 @@ Douze par an, une par mois, 4 à 7 minutes, à ouvrir soi-même. Premier tour : 
 Tour 2 (Hamon, 3 à 6 minutes) :
 
 - Se purifier : 108, 109, 120, 121, 122, 127, 128, 129, 130, 105, 345, 347.
-- S'éclairer : 46, 47, 45, 50, 51, 180, 182, 57, 78, 79, 80, 96.
+- S'éclairer : 46, 47, 45, 50, 51, 180, 182, 113, 78, 79, 80, 96.
 - S'unir : 49, 52, 185, 170, 188, 189, 366, 368, 371, 257, 264, 378.
 
-Tour 3 (Chaignon, 5 à 10 minutes ; index dans `data/recueils/chaignon.json`). Son « parcours » passe lui-même du péché à l'imitation de Jésus-Christ, puis au ciel :
+Tour 3 (Chaignon, 4 à 9 minutes ; index dans `data/recueils/chaignon.json`). Son « parcours » passe lui-même du péché à l'imitation de Jésus-Christ, puis au ciel :
 
-- Se purifier : 19, 21, 22, 24, 25, 31, 229, 42, 43, 44, 45, 47.
-- S'éclairer : 49, 55, 56, 57, 59, 60, 62, 74, 75, 76, 77, 79.
-- S'unir : 7, 8, 234, 52, 53, 69, 70, 91, 95, 238, 239, 92.
+- Se purifier : 21, 22, 24, 25, 28, 31, 229, 42, 43, 44, 45, 47.
+- S'éclairer : 49, 50, 55, 56, 57, 59, 62, 63, 74, 75, 77, 79.
+- S'unir : 7, 8, 234, 53, 69, 70, 80, 90, 91, 95, 239, 92.
 
-Écartés : textes qui renvoient à la fête ou à l'évangile du jour, renvois à la méditation de la veille, pages mal numérotées.
+Écartés : textes qui renvoient à la fête ou à l'évangile du jour, renvois à la méditation de la veille, pages mal numérotées. Relecture entière : `docs/audits/LECTURES_JARDIN_2027-01-01.md`.
 
 ## 6. Réalisé (1er janvier 2027)
 
