@@ -18,6 +18,7 @@
 	import OraisonEnLatin from '#lib/OraisonEnLatin.svelte';
 	import { priereDuSaintVivante } from '#lib/priere-du-saint.svelte.ts';
 	import SourcesPriereDuSaint from '#lib/SourcesPriereDuSaint.svelte';
+	import TitreLie from '#lib/design/TitreLie.svelte';
 
 	/** Office du jour et vie du saint : leçons du IIe nocturne du Bréviaire (Divino Afflatu), français et latin. */
 	const laDate = dateDeLaPage({ priere: true });
@@ -68,7 +69,7 @@
 		<header class="portique">
 			<p class="etiquette">Office du jour · {dateLongue}</p>
 			{#if jour}
-				<h1>{jour.office}</h1>
+				<h1><TitreLie texte={jour.office} /></h1>
 				<p class="usage">
 					<em>{rangAffiche(jour)}{jour.commemoraisons.length ? ` ; mémoire : ${jour.commemoraisons.join(', ')}` : ''}</em>
 				</p>
@@ -96,7 +97,7 @@
 					</details>
 				</aside>
 			</div>
-			<div class="cul"><Ornement nom="cherubin" taille={30} /></div>
+			<div class="cul"><Ornement nom="pampre" taille={30} /></div>
 		{:else if charge && !breviaire}
 			<PasEncoreLa quoi="Le livre des leçons" reessayer={() => essai++} />
 		{:else if charge}

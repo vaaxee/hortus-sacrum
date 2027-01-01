@@ -70,6 +70,7 @@
 	import { cocher, direJaculatoire } from '#lib/programme/suivi.ts';
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
 	import { DIMENSIONS, type Ligne, type Moment } from '#lib/programme/types.ts';
+	import TitreLie from '#lib/design/TitreLie.svelte';
 
 	/**
 	 * Aujourd'hui (SPEC § 11) : la journée calculée par le programme unique. Une page par pratique, une seule fois par
@@ -502,11 +503,12 @@
 			{#if !estAujourdhui}<p class="revenir"><a href="/">Revenir à aujourd’hui</a></p>{/if}
 			<p class="temps">
 				<span class="etiquette">{jour.temps}</span>
+				{#if ligneDeContexte}<span class="contexte" title={sourcesDuContexte}><TitreLie texte={ligneDeContexte} /></span>{/if}
 			</p>
 
 			<Arche solennite={degre} couleur={jour.couleur}>
 				{#snippet tympan()}<Illustration {oeuvre} taille="min(100vw, 26rem)" attendre={false} grande pleine />{/snippet}
-				<h1 class:fete>{jour.office}</h1>
+				<h1 class:fete class:etendu={jour.office.length > 40}><TitreLie texte={jour.office} /></h1>
 				<p class="rang pc" title="Couleur liturgique : {jour.couleur}">{rangLisible(jour)} · {jour.couleur}</p>
 				<NoteDuReport {jour} />
 				{#if jour.commemoraisons.length}
@@ -625,7 +627,6 @@
 					{#if jr && vie.vocabulaire}
 						<details class="cadre" bind:open={voletOuvert}>
 							<summary class="aide">Fins, objets, grâces, personnes, formes</summary>
-							{#if ligneDeContexte}<p class="aide contexte" title={sourcesDuContexte}>Ce jour : {ligneDeContexte}.</p>{/if}
 							{#each DIMENSIONS as d (d)}
 								{@const couvertes = jr.couverture[d]}
 								{@const manques = jr.manques.filter((m) => m.dimension === d)}
@@ -841,6 +842,14 @@
 		height: 40px;
 		color: var(--hs-encre-douce);
 	}
+	.contexte {
+		font-size: 0.9375rem;
+		font-style: italic;
+		color: var(--hs-encre-douce);
+	}
+	.contexte::before {
+		content: '· ';
+	}
 	ul.manques {
 		margin: 0 0 var(--hs-e2);
 		padding-left: 1.2em;
@@ -871,6 +880,10 @@
 	}
 	h1 {
 		font-size: var(--hs-t3);
+	}
+	/* un long titre de fête : « Circoncision de » tient sur une ligne au téléphone */
+	:global(:root[data-da][data-clarte] .hs .arche.en-fete) h1.etendu {
+		font-size: min(var(--hs-t4), 8.6cqi);
 	}
 	h1.fete {
 		color: var(--hs-rubrique);
