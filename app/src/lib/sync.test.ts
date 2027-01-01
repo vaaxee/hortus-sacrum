@@ -9,6 +9,8 @@ import Dexie from 'dexie';
 import { IDBFactory, IDBKeyRange } from 'fake-indexeddb';
 import { get } from 'svelte/store';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { decouper, textesCites } from '../../scripts/lots.mjs';
+import type { Sauvegarde } from './db.ts';
 import type { FetePerso, NoteJour, Pratique, Texte } from './types.ts';
 
 type Ligne = Record<string, unknown>;
@@ -121,18 +123,39 @@ interface App {
 	pieces: ReturnType<typeof piece>[];
 	roues?: Ligne[];
 	reels?: boolean;
+	/** Une mise en ligne passe entre la lecture du manifeste et celle des lots : les lots, eux, sont de cette version. */
+	lots?: ReturnType<typeof piece>[];
+	/** Le réseau tombe avant la suite des textes. */
+	coupee?: () => boolean;
+	/** Le serveur refuse ce fichier (503). */
+	refuse?: (u: string) => boolean;
+	/** Ce fichier est coupé en route. */
+	coupe?: (u: string) => boolean;
 }
 const APP: App = { pieces: ['a', 'b', 'c', 'd'].map((x) => piece(x, `Corps de ${x}.`)) };
 
+const nomDuLot = (u: string) => u.split('/').pop()!.replace('.json', '');
+let reelsLus: ReturnType<typeof decouper> | undefined;
+const lotsReels = () =>
+	(reelsLus ??= decouper(JSON.parse(readFileSync('../data/prieres/sources.json', 'utf-8')).pieces, textesCites('..')));
 const livrer = (app: App) => async (u: string) => {
 	const rep = (x: unknown) => ({ ok: x !== undefined, json: async () => structuredClone(x) });
+	if (app.coupe?.(u)) throw new TypeError('Failed to fetch');
+	if (app.refuse?.(u)) return { ok: false, status: 503, json: async () => ({}) };
 	if (app.reels) {
-		if (u.endsWith('sources-manifeste.json')) return rep(undefined);
+		const reels = u.includes('/prieres/') && lotsReels();
+		if (reels && u.endsWith('sources-manifeste.json')) return rep(reels.manifeste);
+		if (reels && u.includes('/textes/')) return rep({ pieces: reels.lots[nomDuLot(u)] });
 		const f = `../data${u.replace('/data', '')}`;
 		return rep(existsSync(f) ? JSON.parse(readFileSync(f, 'utf-8')) : undefined);
 	}
 	if (u.endsWith('jardin.json')) return rep({ pieces: [] });
-	if (u.endsWith('sources.json')) return rep({ pieces: app.pieces });
+	if (app.coupee?.() && u.includes('suite-')) throw new TypeError('Failed to fetch');
+	// « a » et « b » avant le premier écran, le reste ensuite
+	const { manifeste } = decouper(app.pieces, new Set(['a', 'b', 'entre']));
+	const { lots } = decouper(app.lots ?? app.pieces, new Set(['a', 'b', 'entre']));
+	if (u.endsWith('sources-manifeste.json')) return rep(manifeste);
+	if (u.includes('/textes/')) return rep({ pieces: lots[nomDuLot(u)] });
 	if (u.endsWith('roues.json')) return rep({ roues: app.roues ?? [] });
 	return rep(undefined);
 };
@@ -165,6 +188,7 @@ class Appareil {
 	db!: typeof import('./db.ts').db;
 	base!: typeof import('./db.ts');
 	sync!: typeof import('./sync.ts');
+	suite!: () => Promise<void>;
 	session = () => (this.uid ? { user: { id: this.uid, email: `${this.uid}@exemple.invalid` } } : null);
 	client = {
 		auth: {
@@ -205,10 +229,12 @@ class Appareil {
 		Dexie.dependencies.IDBKeyRange = IDBKeyRange as never;
 		this.base = await import('./db.ts');
 		this.db = this.base.db;
-		const { amorcer } = await import('./seed.ts');
+		const { amorcer, livrerLaSuite } = await import('./seed.ts');
+		this.suite = () => livrerLaSuite();
 		this.sync = await import('./sync.ts');
 		await amorcer();
 		await this.sync.initialiserCompte();
+		await this.suite().catch(() => undefined);
 		await this.fini();
 		return this;
 	}
@@ -298,7 +324,9 @@ describe('réinstallation', () => {
 			{ cle: 'couronnes-vues', valeur: ['k1'] },
 			{ cle: 'communion-intentions', valeur: ['Une intention'] },
 			{ cle: 'recueils-masques', valeur: ['z'] },
-			{ cle: 'marque-somme', valeur: { ref: 'I, 1', date: '2027-01-10' } }
+			{ cle: 'marque-somme', valeur: { ref: 'I, 1', date: '2027-01-10' } },
+			{ cle: 'marque-livres', valeur: { imitation: { cle: 'I-2', le: '2027-01-10T08:00:00.000Z' } } },
+			{ cle: 'passage-livre', valeur: { livre: 'imitation', depuis: '2027-01-10' } }
 		]);
 		a.stockage.setItem('hs-theme', 'nuit');
 		a.stockage.setItem('hs-da', 'grecque');
@@ -329,7 +357,7 @@ describe('réinstallation', () => {
 			).toEqual((await a.db.table(t).toArray()).map((o) => ({ ...o, ...(typeof o.id === 'number' ? { id: 0 } : {}) })));
 		// les rappels sont à réactiver sur cet appareil, avec les mêmes heures
 		expect((await b.db.meta.get('rappels'))?.valeur).toEqual({ matin: '05:45' });
-		for (const k of ['couronnes-vues', 'communion-intentions', 'recueils-masques', 'marque-somme'])
+		for (const k of ['couronnes-vues', 'communion-intentions', 'recueils-masques', 'marque-somme', 'marque-livres', 'passage-livre'])
 			expect(await b.db.meta.get(k)).toEqual(await a.db.meta.get(k));
 		expect(b.stockage.getItem('hs-theme')).toBe('nuit');
 		expect(b.stockage.getItem('hs-da')).toBe('grecque');
@@ -571,6 +599,106 @@ describe('données faites avant de se connecter', () => {
 		await b.fini();
 		await a.fini();
 		for (const x of [a, b]) expect(await lire(x)).toEqual({ cordon: 'oui', medaille: 'non', carmel: 'porte', michel: 'oui' });
+	});
+	it('les marque-pages de la bibliothèque se réunissent livre par livre', async () => {
+		const marque = (cle: string) => ({ cle, le: new Date().toISOString() });
+		const poser = async (x: Appareil, m: Record<string, { cle: string; le: string }>) => {
+			const avant = ((await x.db.meta.get('marque-livres'))?.valeur ?? {}) as object;
+			await x.db.meta.put({ cle: 'marque-livres', valeur: { ...avant, ...m } });
+		};
+		const a = await (await neuf()).connecter(U);
+		const b = await (await neuf()).connecter(U);
+		await poser(a, { imitation: marque('I-4') });
+		await plusTard();
+		await poser(b, { combat: marque('3') });
+		for (const x of [a, b, a]) await x.fini();
+		for (const x of [a, b])
+			expect((await x.db.meta.get('marque-livres'))?.valeur).toMatchObject({ imitation: { cle: 'I-4' }, combat: { cle: '3' } });
+	});
+	it('un réglage nouveau : l’app mise à jour relit le compte avant d’y écrire', async () => {
+		const marque = (cle: string) => ({ cle, le: new Date().toISOString() });
+		const a = await (await neuf()).connecter(U);
+		// b garde une version d'avant, qui ne connaît pas les marque-pages
+		vi.doMock('./sync-reglages.ts', async (vrai) => {
+			const m = await vrai<typeof import('./sync-reglages.ts')>();
+			return { ...m, META_DU_COMPTE: m.META_DU_COMPTE.filter((k) => k !== 'marque-livres' && k !== 'passage-livre') };
+		});
+		const b = await (await neuf()).connecter(U);
+		vi.doUnmock('./sync-reglages.ts');
+		await a.poser().db.meta.bulkPut([
+			{ cle: 'marque-livres', valeur: { imitation: marque('III-5') } },
+			{ cle: 'passage-livre', valeur: { livre: 'imitation', depuis: '2027-01-10' } }
+		]);
+		await a.fini();
+		await plusTard();
+		await b.fini();
+		await b.cocher('x');
+		await b.fini();
+		expect(await b.db.meta.get('marque-livres')).toBeUndefined();
+		// des jours passent : le curseur de b dépasse ce que a avait écrit, même avec la minute relue d'office
+		await b.db.meta.put({ cle: `sync-curseur:${U}`, valeur: new Date(Date.now() + 3_600_000).toISOString() });
+		// mise à jour, et première écriture avant toute synchronisation
+		vi.stubGlobal('navigator', { onLine: false });
+		await b.ouvrir();
+		await b.db.meta.put({ cle: 'marque-livres', valeur: { combat: marque('3') } });
+		vi.stubGlobal('navigator', { onLine: true });
+		await b.fini();
+		await a.fini();
+		for (const x of [a, b]) {
+			expect((await x.db.meta.get('marque-livres'))?.valeur).toMatchObject({ imitation: { cle: 'III-5' }, combat: { cle: '3' } });
+			expect((await x.db.meta.get('passage-livre'))?.valeur).toMatchObject({ livre: 'imitation' });
+		}
+		// une seule relecture : la suivante repart du curseur
+		const lire = vi.spyOn(serveur, 'lire');
+		await b.fini(1);
+		expect(lire.mock.calls.every(([, depuis]) => Date.parse(depuis) > Date.parse('2001-01-01'))).toBe(true);
+	});
+	it('une page rouverte l’emporte sur une page plus ancienne d’un autre appareil', async () => {
+		const a = await (await neuf()).connecter(U);
+		const livresA = await import('./livres.ts');
+		const b = await neuf();
+		const livresB = await import('./livres.ts');
+		await a.poser();
+		await livresA.marquerPage('imitation', 'I-1', new Date('2027-01-01T08:00:00Z'));
+		await b.poser();
+		await livresB.marquerPage('imitation', 'I-9', new Date('2027-01-02T08:00:00Z'));
+		await a.poser();
+		await livresA.marquerPage('imitation', 'I-1', new Date('2027-01-03T08:00:00Z'));
+		await a.fini();
+		await b.connecter(U);
+		await a.fini();
+		for (const x of [a, b])
+			expect((await x.db.meta.get('marque-livres'))?.valeur).toEqual({ imitation: { cle: 'I-1', le: '2027-01-03T08:00:00.000Z' } });
+	});
+	it('une page ouverte puis quittée aussitôt reste marquée', async () => {
+		const a = await neuf();
+		const { marquerPage } = await import('./livres.ts');
+		await marquerPage('imitation', 'I-2', new Date('2027-01-01T08:00:00Z'));
+		expect(a.stockage.getItem('marque-attente')).toBeNull();
+		// l'app est quittée avant qu'IndexedDB n'écrive : deux chapitres, dont aucun n'arrive en base
+		vi.spyOn(a.db, 'transaction').mockReturnValue(new Promise(() => undefined) as never);
+		void marquerPage('imitation', 'I-3', new Date('2027-01-01T08:05:00Z'));
+		void marquerPage('combat', '1', new Date('2027-01-01T08:06:00Z'));
+		const b = await a.ouvrir();
+		const livres = await import('./livres.ts');
+		expect(await livres.lireMarques()).toMatchObject({ imitation: { cle: 'I-3' }, combat: { cle: '1' } });
+		expect(b.stockage.getItem('marque-attente')).toBeNull();
+		// une attente plus ancienne que la base (autre appareil) ne la défait pas
+		b.stockage.setItem('marque-attente', JSON.stringify({ imitation: { cle: 'I-1', le: '2026-12-31T08:00:00.000Z' } }));
+		expect((await livres.lireMarques()).imitation.cle).toBe('I-3');
+	});
+	it('« fusionner » une sauvegarde réunit les marque-pages livre par livre', async () => {
+		const m = (cle: string, le: string) => ({ cle, le: `${le}T08:00:00.000Z` });
+		const a = await neuf();
+		await a.db.meta.put({ cle: 'marque-livres', valeur: { imitation: m('II-2', '2027-01-05'), combat: m('3', '2027-01-01') } });
+		const s = structuredClone(await a.base.exporter());
+		const b = await neuf();
+		await b.db.meta.put({ cle: 'marque-livres', valeur: { imitation: m('I-1', '2027-01-02'), combat: m('7', '2027-01-04') } });
+		await b.base.importer(s, 'fusionner');
+		expect((await b.db.meta.get('marque-livres'))?.valeur).toEqual({
+			imitation: m('II-2', '2027-01-05'),
+			combat: m('7', '2027-01-04')
+		});
 	});
 });
 
@@ -851,6 +979,28 @@ describe('déconnexion et autre compte', () => {
 		expect(serveur.doc('marie', 'fetes:f')).toBeTruthy();
 		expect(serveur.doc('marie', 'textes:a')?.contenu.corps).toBe('De Marthe.');
 	});
+	it.each(['ouvrir', 'emporter'] as const)('« Malade » reste sur l’appareil, et ne se montre pas à l’autre compte (%s)', async (choix) => {
+		const treves = JSON.stringify([{ genre: 'malade', de: '2027-01-10' }]);
+		const a = await (await neuf()).connecter(U);
+		a.stockage.setItem('treves', treves);
+		await a.fete('f');
+		await a.fini();
+		await a.sync.deconnecter();
+		expect(a.stockage.getItem('treves')).toBe(treves);
+		await a.connecter('marie');
+		expect(a.etat().genre).toBe('choix');
+		expect(a.stockage.getItem('treves')).toBeNull();
+		await a.sync.choisir(choix);
+		await a.fini();
+		expect(a.stockage.getItem('treves')).toBeNull();
+		await a.sync.deconnecter();
+		await a.connecter(U);
+		await a.sync.choisir('ouvrir');
+		await a.fini();
+		expect(a.stockage.getItem('treves')).toBe(treves);
+		expect(JSON.stringify([...serveur.de(U), ...serveur.de('marie')])).not.toMatch(/malade|treves/);
+		expect(JSON.stringify(await a.base.exporter())).not.toMatch(/"treves"|"genre":"malade"/);
+	});
 	it('effacer du serveur : tout reste ici, et repart si l’on se reconnecte', async () => {
 		const a = await (await neuf()).connecter(U);
 		await a.fete('f');
@@ -860,6 +1010,220 @@ describe('déconnexion et autre compte', () => {
 		expect(await a.db.fetes.count()).toBe(1);
 		await a.connecter(U);
 		expect(serveur.doc(U, 'fetes:f')).toBeTruthy();
+	});
+});
+
+describe('livraison en deux temps (seed.ts)', () => {
+	it('les textes gardent l’ordre du fichier, et rien de livré ne part au compte', async () => {
+		const app: App = { pieces: ['c', 'a', 'd', 'b'].map((x) => piece(x, `Corps de ${x}.`)) };
+		const a = await neuf(app);
+		const lus = (await a.db.textes.orderBy('ordre').toArray()) as Texte[];
+		expect(lus.map((t) => t.id)).toEqual(['c', 'a', 'd', 'b']);
+		expect(await a.db.meta.get('sources-rangs')).toBeUndefined();
+		expect((await a.attente()).filter((k) => !k.startsWith('reglages:'))).toEqual([]);
+		await a.connecter(U);
+		expect(serveur.de(U).filter((d) => d.collection === 'textes')).toEqual([]);
+	});
+	it('réseau coupé avant la suite : le compte attend, ce qui est noté reste, et tout reprend au retour', async () => {
+		const b = await (await neuf()).connecter(U);
+		await b.base.enregistrer('textes', { ...(await b.texte('c')), corps: 'Ma version de c.' });
+		await b.fini();
+		let coupe = true;
+		const a = new Appareil();
+		a.uid = U;
+		await a.ouvrir({ ...APP, coupee: () => coupe });
+		expect((await a.db.textes.toArray()).map((t) => t.id).sort()).toEqual(['a', 'b']);
+		expect(a.etat()).toMatchObject({ genre: 'erreur', message: expect.stringContaining('Ce que vous avez noté est gardé ici') });
+		await a.fete('f');
+		await a.fini();
+		expect(await a.attente()).toContain('fetes:f');
+		coupe = false;
+		await a.fini();
+		expect(a.etat().genre).toBe('a_jour');
+		expect((await a.db.textes.orderBy('ordre').toArray()).map((t) => t.id)).toEqual(['a', 'b', 'c', 'd']);
+		expect((await a.texte('c')).corps).toBe('Ma version de c.');
+		expect(serveur.doc(U, 'fetes:f')).toBeTruthy();
+	});
+	const avec = (...ids: string[]) => ['a', 'b', 'c', 'd', ...ids].map((x) => piece(x, `Corps de ${x}.`));
+	it('mise en ligne entre le manifeste et le lot : le texte pas encore annoncé revient au passage suivant, à sa place', async () => {
+		const a = await neuf({ ...APP, lots: avec('entre') });
+		expect((await a.db.textes.orderBy('ordre').toArray()).map((t) => t.id)).toEqual(['a', 'b', 'c', 'd']);
+		expect(await a.texte('entre')).toBeUndefined();
+		await a.ouvrir({ pieces: avec('entre') });
+		expect((await a.db.textes.orderBy('ordre').toArray()).map((t) => t.id)).toEqual(['a', 'b', 'c', 'd', 'entre']);
+	});
+	it('appareil déjà servi, nouveautés refusées (503) : il garde ses pages, et elles arrivent ensuite', async () => {
+		vi.spyOn(console, 'error').mockImplementation(() => undefined);
+		const a = await neuf();
+		const refus = { pieces: avec('n1', 'entre'), refuse: (u: string) => u.includes('suite-') };
+		for (let fois = 0; fois < 2; fois++) {
+			await a.ouvrir(refus);
+			const { toutEstLa } = await import('./seed.ts');
+			expect(await a.texte('n1')).toBeUndefined();
+			expect(await a.texte('entre')).toBeTruthy();
+			expect(await toutEstLa()).toBe(true);
+		}
+		await a.ouvrir({ pieces: avec('n1', 'entre') });
+		expect(await a.texte('n1')).toBeTruthy();
+		// une première visite coupée, elle, n'a pas tout
+		const b = await neuf({ ...APP, coupee: () => true });
+		b.poser();
+		expect(await (await import('./seed.ts')).toutEstLa()).toBe(false);
+	});
+	it('appareil déjà servi, nouveautés refusées : ce qui est noté part, et ce que le compte dit d’elles attend', async () => {
+		vi.spyOn(console, 'error').mockImplementation(() => undefined);
+		const a = await (await neuf()).connecter(U);
+		const neuve: App = { pieces: avec('n1', 'n2') };
+		const b = await (await neuf(neuve)).connecter(U);
+		await b.base.enregistrer('textes', { ...(await b.texte('n1')), corps: 'Ma version de n1.' });
+		await b.base.supprimerDefinitivement('textes', 'n2');
+		await b.fete('de-b');
+		await b.fini();
+		let refuse = true;
+		await a.ouvrir({ ...neuve, refuse: (u) => refuse && u.includes('suite-') });
+		await a.fete('de-a');
+		await a.fini();
+		expect(a.etat().genre).toBe('a_jour');
+		expect(serveur.doc(U, 'fetes:de-a')).toBeTruthy();
+		expect(await a.db.fetes.get('de-b')).toBeTruthy();
+		expect(await a.texte('n1')).toBeUndefined();
+		refuse = false;
+		await a.fini();
+		expect((await a.texte('n1')).corps).toBe('Ma version de n1.');
+		expect((await a.texte('n1')).original).toContain('Corps de n1.');
+		expect(await a.texte('n2')).toBeUndefined();
+		expect(serveur.doc(U, 'textes:n1')).toMatchObject({ efface: false, contenu: { corps: 'Ma version de n1.' } });
+	});
+	it('un texte supprimé n’est pas remis, un texte modifié n’est pas corrigé', async () => {
+		const a = await neuf();
+		await a.base.supprimerDefinitivement('textes', 'c');
+		await a.base.enregistrer('textes', { ...(await a.texte('d')), corps: 'À moi.' });
+		await a.ouvrir({ pieces: ['a', 'b', 'c', 'd'].map((x) => piece(x, `Corrigé ${x}.`, 1)) });
+		expect(await a.texte('c')).toBeUndefined();
+		expect((await a.texte('d')).corps).toBe('À moi.');
+		expect((await a.texte('a')).corps).toBe('Corrigé a.');
+	});
+	it.each(['suite-3', 'sources-manifeste', 'jour'])(
+		'« %s » refusé par le serveur : l’échec est dit, ce qui est arrivé reste, et tout reprend',
+		async (nom) => {
+			let refuse = true;
+			const reels: App = { pieces: [], reels: true };
+			const temoin = await neuf(reels);
+			const a = await neuf({ ...reels, refuse: (u) => refuse && u.endsWith(`${nom}.json`) });
+			const partiel = await a.db.textes.count();
+			expect(partiel).toBeGreaterThan(0);
+			expect(partiel).toBeLessThan(await temoin.db.textes.count());
+			a.poser();
+			await expect(a.suite()).rejects.toThrow('503');
+			refuse = false;
+			await a.suite();
+			const ids = async (x: Appareil) => (await x.db.textes.toArray()).map((t) => t.id).sort();
+			expect(await ids(a)).toEqual(await ids(temoin));
+			const rangs = (await a.db.textes.toArray()).map((t) => t.ordre);
+			expect(new Set(rangs).size).toBe(rangs.length);
+		}
+	);
+	/** Enregistre une copie comme sur iPhone, et rend le fichier. */
+	async function copier(x: Appareil): Promise<Sauvegarde> {
+		x.poser();
+		let fichier: File | undefined;
+		const share = async ({ files }: { files: File[] }) => void (fichier = files[0]);
+		vi.stubGlobal('navigator', { onLine: true, userAgent: 'iPhone', canShare: () => true, share });
+		const { enregistrerUneCopie } = await import('./copie.ts');
+		expect(await enregistrerUneCopie()).toBe(true);
+		return JSON.parse(await fichier!.text()) as Sauvegarde;
+	}
+	const textesDe = async (x: Appareil) => (await x.db.textes.toArray()).map((t) => t.id).sort();
+	it('copie faite avant que tous les textes soient là : elle les attend, et elle est entière', async () => {
+		let coupe = true;
+		const a = await neuf({ ...APP, coupee: () => coupe });
+		expect(await textesDe(a)).toEqual(['a', 'b']);
+		coupe = false;
+		const s = await copier(a);
+		expect((s.tables.textes as Texte[]).map((t) => t.id).sort()).toEqual(['a', 'b', 'c', 'd']);
+	});
+	it.each(['remplacer', 'fusionner'] as const)(
+		'copie sans réseau au milieu de la livraison (%s) : rien n’est tenu pour reçu ni pour effacé',
+		async (mode) => {
+			const a = await neuf({ ...APP, coupee: () => true });
+			await a.fete('f');
+			const s = await copier(a);
+			expect((s.tables.fetes as Ligne[]).map((f) => f.id)).toEqual(['f']);
+			const b = await (await neuf()).connecter(U);
+			await b.base.enregistrer('textes', { ...(await b.texte('c')), corps: 'Ma version de c.' });
+			await b.fini();
+			b.poser();
+			await b.base.importer(s, mode);
+			await b.fini();
+			expect(await textesDe(b)).toEqual(['a', 'b', 'c', 'd']);
+			// « Tout remplacer » ôte l'historique d'ici, pas un texte
+			expect(serveur.de(U).filter((d) => d.efface && d.collection === 'textes')).toEqual([]);
+			const c = await neuf({ ...APP, coupee: () => true });
+			await c.base.importer(s, mode);
+			await c.ouvrir();
+			expect(await textesDe(c)).toEqual(['a', 'b', 'c', 'd']);
+		}
+	);
+	it('une livraison passée pendant la lecture ne fausse pas la copie', async () => {
+		let coupe = true;
+		const a = await neuf({ ...APP, coupee: () => coupe });
+		coupe = false;
+		a.poser();
+		const [s] = await Promise.all([a.base.exporter(), a.suite()]);
+		const sources = (s.tables.meta as { cle: string; valeur: string[] }[]).find((m) => m.cle === 'sources')!.valeur;
+		expect(sources.toSorted()).toEqual((s.tables.textes as Texte[]).map((t) => t.id).sort());
+	});
+	it('changer de compte, la suite coupée : rien ne part comme effacé, et les versions du compte arrivent au retour', async () => {
+		const marie = await (await neuf()).connecter('marie');
+		await marie.base.enregistrer('textes', { ...(await marie.texte('c')), corps: 'De Marie.' });
+		await marie.fini();
+		const a = await (await neuf()).connecter(U);
+		await a.base.enregistrer('textes', { ...(await a.texte('d')), corps: 'De Marthe.' });
+		await a.fini();
+		await a.sync.deconnecter();
+		let coupe = true;
+		vi.stubGlobal('fetch', livrer({ ...APP, coupee: () => coupe }));
+		await a.connecter('marie');
+		expect(a.etat().genre).toBe('choix');
+		vi.spyOn(console, 'error').mockImplementation(() => undefined);
+		await a.sync.choisir('ouvrir');
+		await a.fini();
+		expect(a.etat().genre).toBe('erreur');
+		expect(await textesDe(a)).toEqual(['a', 'b']);
+		coupe = false;
+		await a.fini();
+		expect(a.etat().genre).toBe('a_jour');
+		expect((await a.texte('c')).corps).toBe('De Marie.');
+		expect((await a.texte('d')).corps).toBe('Corps de d.');
+		expect([...serveur.de('marie'), ...serveur.de(U)].filter((d) => d.efface)).toEqual([]);
+		expect(serveur.doc(U, 'textes:d')?.contenu).toMatchObject({ corps: 'De Marthe.' });
+	});
+	it('une écriture à rattraper sur un texte encore en route ne l’efface pas du compte', async () => {
+		const b = await (await neuf()).connecter(U);
+		await b.base.enregistrer('textes', { ...(await b.texte('c')), corps: 'Ma version de c.' });
+		await b.fini();
+		const a = new Appareil();
+		a.uid = U;
+		a.stockage.setItem('sync-a-noter', JSON.stringify({ 'textes:c': new Date().toISOString() }));
+		vi.spyOn(console, 'error').mockImplementation(() => undefined);
+		let coupe = true;
+		await a.ouvrir({ ...APP, coupee: () => coupe });
+		expect(await a.attente()).not.toContain('textes:c');
+		coupe = false;
+		await a.fini();
+		expect(serveur.doc(U, 'textes:c')?.efface).toBe(false);
+		expect((await a.texte('c')).corps).toBe('Ma version de c.');
+	});
+	it('livret coupé au premier lancement : la suite attend le livret, et la liste garde son ordre', async () => {
+		const reels: App = { pieces: [], reels: true };
+		const temoin = await neuf(reels);
+		const a = new Appareil();
+		await expect(a.ouvrir({ ...reels, coupe: (u) => u.endsWith('jardin.json') })).rejects.toThrow('Failed to fetch');
+		await expect(a.suite()).rejects.toThrow('livret');
+		expect(await a.db.textes.count()).toBe(0);
+		await a.ouvrir(reels);
+		const liste = async (x: Appareil) => (await x.db.textes.orderBy('ordre').toArray()).map((t) => `${t.ordre} ${t.id}`);
+		expect(await liste(a)).toEqual(await liste(temoin));
 	});
 });
 

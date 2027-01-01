@@ -1,4 +1,4 @@
-import Dexie, { type Table } from 'dexie';
+import Dexie, { type Table, type Transaction } from 'dexie';
 import type {
 	Base,
 	Coche,
@@ -18,6 +18,7 @@ import type { ReglageProgramme } from './programme/types.ts';
 import { reunirCombats, type CombatExamen } from './examen/carnet.ts';
 import { commenceParLEssentiel, departGarde, poserDepart, poserSeuilHabituel, seuilHabituel } from './seuil.ts';
 import { TABLES } from './types';
+import { fusionnerMarques, META_MARQUES, type MarquesLivres } from './marques-livres.ts';
 import { fondre, noteLibre } from './notes-libres.ts';
 import { fusionnerReponses, REPONSES_REUNIES, type ProfilReponses } from './reponses.ts';
 import { LOCAL_DU_COMPTE, lireLocal, META_LISTES, poserLocal, propreALAppareil } from './sync-reglages.ts';
@@ -67,6 +68,12 @@ export class HebdoDB extends Dexie {
 }
 
 export const db = new HebdoDB();
+
+/**
+ * Transactions qui n'écrivent rien de l'utilisateur : ce que l'app livre après l'ouverture (seed.ts), ce qui vient du compte
+ * (sync.ts). La file d'envoi ne les suit pas.
+ */
+export const sansEnvoi = new WeakSet<Transaction>();
 
 const maintenant = () => new Date().toISOString();
 
@@ -200,11 +207,17 @@ const LOCAUX_DU_FICHIER = Object.keys(LOCAL_DU_COMPTE).filter((k) => !k.startsWi
 
 export async function exporter(): Promise<Sauvegarde> {
 	const tables: Record<string, unknown[]> = {};
-	for (const nom of [...TABLES, 'programme', 'examens', 'versions', 'coches', 'faits', 'meta'] as const) {
-		tables[nom] = await (db[nom] as Table).toArray();
-		// l'identifiant de l'appareil, son abonnement aux rappels et l'état de sa synchronisation ne valent que pour lui
-		if (nom === 'meta') tables[nom] = (tables[nom] as { cle: string }[]).filter((m) => !propreALAppareil(m.cle));
-	}
+	const noms = [...TABLES, 'programme', 'examens', 'versions', 'coches', 'faits', 'meta'] as const;
+	// d'un seul tenant : une livraison passée entre deux tables dirait reçus des textes que le fichier n'a pas
+	await db.transaction(
+		'r',
+		noms.map((x) => db[x] as Table),
+		async () => {
+			for (const nom of noms) tables[nom] = await (db[nom] as Table).toArray();
+		}
+	);
+	// l'identifiant de l'appareil, son abonnement aux rappels et l'état de sa synchronisation ne valent que pour lui
+	tables.meta = (tables.meta as { cle: string }[]).filter((m) => !propreALAppareil(m.cle));
 	return {
 		format: 'hebdomada',
 		version: 1,
@@ -307,6 +320,7 @@ async function fusionnerLigne(nom: string, l: Record<string, unknown>, duFichier
 		let valeur: unknown = a;
 		if (META_LISTES.includes(l.cle as string) && Array.isArray(a) && Array.isArray(b)) valeur = [...new Set([...a, ...b])];
 		else if (REPONSES_REUNIES.includes(l.cle as string)) valeur = fusionnerReponses(a as ProfilReponses, b as ProfilReponses);
+		else if (l.cle === META_MARQUES) valeur = fusionnerMarques(a as MarquesLivres, b as MarquesLivres);
 		if (pareil(valeur, a)) return false;
 		return (await t.put({ ...ici, valeur }), true);
 	}

@@ -1,4 +1,7 @@
-/** Lecture du calendrier généré par le moteur (static/data/calendar/AAAA-AAAA.json). */
+/**
+ * Lecture du calendrier généré par le moteur : les années (static/data/calendar/AAAA-AAAA.json) et, à part, les éloges du
+ * martyrologe, un fichier par mois pour toutes les années (calendar/martyrologe/MM.json, scripts/martyrologe.mjs).
+ */
 
 export interface Jour {
 	date: string;
@@ -26,6 +29,9 @@ export interface Jour {
 	report?: Report;
 }
 
+/** Un jour lu dans son année, sans les éloges du martyrologe : seul `jourDu` les ajoute. */
+export type JourDeLAnnee = Omit<Jour, 'martyrologe'>;
+
 /** Un dimanche pris par une fête : sa date, la fête et son rang, tels que le calendrier les donne. */
 export interface Report {
 	dimanche: string;
@@ -40,7 +46,7 @@ export type FetesCelebrees = Record<string, string[]>;
  * Donne à chaque jour les fêtes célébrées dans son année liturgique, pour les dévotions qui suivent une fête transférée
  * (`Quand.autour`, ancre `{ fete }`). Rien n'est calculé ici : la date est celle du calendrier du moteur.
  */
-export function avecFetes(annee: Jour[]): Jour[] {
+export function avecFetes<J extends JourDeLAnnee>(annee: J[]): J[] {
 	const fetes: FetesCelebrees = {};
 	for (const j of annee) {
 		const cle = j.fichier_divinum_officium;
@@ -56,7 +62,7 @@ const estDimanche = (date: string) => new Date(date + 'T12:00:00').getDay() === 
  * la translation (table `Transfer` de Divinum Officium) ; ici, on retrouve seulement le dimanche et la fête qui l'a pris,
  * pour le dire à l'écran. Les dimanches anticipés au samedi le disent déjà dans leur titre.
  */
-export function avecReports(annee: Jour[]): Jour[] {
+export function avecReports<J extends JourDeLAnnee>(annee: J[]): J[] {
 	return annee.map((j) => {
 		if (j.fichier_divinum_officium !== 'Tempora/Nat1-0' || estDimanche(j.date)) return j;
 		const d = annee.findLast((x) => x.date < j.date && estDimanche(x.date));
@@ -68,14 +74,14 @@ export function avecReports(annee: Jour[]): Jour[] {
 export const CALENDRIER_LIVRE = { debut: '2025-11-30', fin: '2031-11-29' };
 export const horsDuCalendrier = (date: string) => date < CALENDRIER_LIVRE.debut || date > CALENDRIER_LIVRE.fin;
 
-const cache = new Map<number, Promise<Jour[] | null>>();
+const cache = new Map<number, Promise<JourDeLAnnee[] | null>>();
 
-function annee(a: number, fetchFn: typeof fetch): Promise<Jour[] | null> {
+function annee(a: number, fetchFn: typeof fetch): Promise<JourDeLAnnee[] | null> {
 	if (!cache.has(a)) {
 		cache.set(
 			a,
 			fetchFn(`/data/calendar/${a}-${a + 1}.json`)
-				.then((r) => (r.ok ? (r.json() as Promise<Jour[]>).then((l) => avecReports(avecFetes(l))) : null))
+				.then((r) => (r.ok ? (r.json() as Promise<JourDeLAnnee[]>).then((l) => avecReports(avecFetes(l))) : null))
 				// pas de réseau : la prochaine demande réessaie
 				.catch(() => (cache.delete(a), null))
 		);
@@ -84,7 +90,7 @@ function annee(a: number, fetchFn: typeof fetch): Promise<Jour[] | null> {
 }
 
 /** Tous les jours de l'année liturgique qui commence à l'Avent de l'année a (ou null si elle n'est pas générée). */
-export function anneeLiturgique(a: number, fetchFn: typeof fetch = fetch): Promise<Jour[] | null> {
+export function anneeLiturgique(a: number, fetchFn: typeof fetch = fetch): Promise<JourDeLAnnee[] | null> {
 	return annee(a, fetchFn);
 }
 
@@ -101,12 +107,39 @@ export function anneesPossibles(date: string): number[] {
 	return date.slice(5) > '12-03' ? [y, y - 1] : [y - 1, y];
 }
 
-/** Le jour liturgique d'une date (AAAA-MM-JJ), ou undefined si l'année n'est pas générée. */
-export async function jourDu(date: string, fetchFn: typeof fetch = fetch): Promise<Jour | undefined> {
+/** Éloges d'un mois : chacun une fois, et les rangs de ceux de chaque date, toutes années réunies. */
+interface MoisDuMartyrologe {
+	eloges: Jour['martyrologe'];
+	jours: Record<string, number[]>;
+}
+const cacheEloges = new Map<string, Promise<MoisDuMartyrologe>>();
+
+/** Éloges du martyrologe d'une date ; un fichier qui ne se lit pas fait échouer l'appel, et n'est pas gardé. */
+async function elogesDu(date: string, fetchFn: typeof fetch): Promise<Jour['martyrologe']> {
+	const mois = date.slice(5, 7);
+	if (!cacheEloges.has(mois)) {
+		const lu = fetchFn(`/data/calendar/martyrologe/${mois}.json`).then((r) => {
+			if (!r.ok) throw new Error(`martyrologe ${mois} : ${r.status}`);
+			return r.json() as Promise<MoisDuMartyrologe>;
+		});
+		cacheEloges.set(mois, lu);
+		lu.catch(() => cacheEloges.delete(mois));
+	}
+	const { eloges, jours } = await cacheEloges.get(mois)!;
+	return (jours[date] ?? []).map((k) => eloges[k]);
+}
+
+async function dansLAnnee(date: string, fetchFn: typeof fetch): Promise<JourDeLAnnee | undefined> {
 	for (const a of anneesPossibles(date)) {
 		const trouve = (await annee(a, fetchFn))?.find((j) => j.date === date);
 		if (trouve) return trouve;
 	}
+}
+
+/** Le jour liturgique d'une date (AAAA-MM-JJ), ou undefined si l'année n'est pas générée ou ne se lit pas. */
+export async function jourDu(date: string, fetchFn: typeof fetch = fetch): Promise<Jour | undefined> {
+	const [jour, martyrologe] = await Promise.all([dansLAnnee(date, fetchFn), elogesDu(date, fetchFn).catch(() => null)]);
+	return jour && martyrologe ? { ...jour, martyrologe } : undefined;
 }
 
 /** Fêtes célébrées dans les années liturgiques qui touchent ces dates (les années non générées n'apportent rien). */
@@ -114,7 +147,7 @@ export async function fetesDes(dates: string[], fetchFn: typeof fetch = fetch): 
 	const out: FetesCelebrees = {};
 	const lues = new Set<FetesCelebrees>();
 	for (const d of dates) {
-		const f = (await jourDu(d, fetchFn))?.fetes;
+		const f = (await dansLAnnee(d, fetchFn))?.fetes;
 		if (!f || lues.has(f)) continue;
 		lues.add(f);
 		for (const [cle, jours] of Object.entries(f)) out[cle] = [...(out[cle] ?? []), ...jours];
@@ -123,9 +156,9 @@ export async function fetesDes(dates: string[], fetchFn: typeof fetch = fetch): 
 }
 
 /** Tous les jours d'un mois civil. */
-export async function moisDu(an: number, mois: number, fetchFn: typeof fetch = fetch): Promise<Jour[]> {
+export async function moisDu(an: number, mois: number, fetchFn: typeof fetch = fetch): Promise<JourDeLAnnee[]> {
 	const prefixe = `${an}-${String(mois).padStart(2, '0')}-`;
-	const out: Jour[] = [];
+	const out: JourDeLAnnee[] = [];
 	// de janvier à octobre, un mois est tout entier dans l'année liturgique commencée à l'Avent précédent
 	for (const a of mois <= 10 ? [an - 1] : [an - 1, an]) {
 		for (const j of (await annee(a, fetchFn)) ?? []) if (j.date.startsWith(prefixe)) out.push(j);

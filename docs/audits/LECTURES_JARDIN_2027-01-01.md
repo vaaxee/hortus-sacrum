@@ -31,7 +31,8 @@ changent aussi. L'essai `jardin.test.ts` recompte les cent huit.
 
 ## Fautes de lecture vues au passage
 
-Non corrigées ici : elles demandent l'image du livre, et touchent les recueils, non le jardin. À reprendre dans un travail à part.
+Reprises sur l'image le même jour : dix-neuf corrigées, les autres imprimées ainsi ou douteuses
+(`FAUTES_HAMON_CHAIGNON_2027-01-01.md`).
 
 - Hamon : 57 « ans son berceau » ; 46 « dipose » ; 47 « pus confondus », « nous présenterons » ; 50 « il : n'estimait » ; 80 « cette
   divins société », « y est-il ! connu » ; 96 « ne prit aucun souci » ; 105 « en nous révélant fond mauvais » ; 108 « de « main » ; 109

@@ -3,7 +3,7 @@
  * temps liturgiques, dévotions de chaque mois, dévotions personnelles à jours comptés (en séries, rangées sur des
  * couloirs pour voir ce qui se suit et ce qui se superpose) et dates du profil spirituel.
  */
-import { classe, type Jour } from './calendrier.ts';
+import { classe, type JourDeLAnnee } from './calendrier.ts';
 import { occurrences, versIso } from './pratiques.ts';
 import type { FetePerso, Pratique } from './types.ts';
 
@@ -33,7 +33,7 @@ export interface Segment {
 }
 
 /** Les temps liturgiques, en segments continus (le temps de l'Épiphanie qui revient pendant l'octave est fondu). */
-export function temps(jours: Jour[]): Segment[] {
+export function temps(jours: JourDeLAnnee[]): Segment[] {
 	const out: Segment[] = [];
 	for (const j of jours) {
 		const t = j.temps.replace(/^Temps de l’Épiphanie$/, 'Temps de l’Épiphanie');
@@ -166,7 +166,7 @@ export interface GrandeFete {
  * Les jours dans les octaves de Pâques et de la Pentecôte, tous de 1re classe, tiennent sur une ligne ; ceux de l'octave du
  * Saint-Sacrement ne sont pas répétés.
  */
-export function fetesParRang(jours: Jour[]): { premiere: GrandeFete[]; deuxieme: GrandeFete[] } {
+export function fetesParRang(jours: JourDeLAnnee[]): { premiere: GrandeFete[]; deuxieme: GrandeFete[] } {
 	const premiere: GrandeFete[] = [];
 	const deuxieme: GrandeFete[] = [];
 	for (const j of jours) {
@@ -183,4 +183,4 @@ export function fetesParRang(jours: Jour[]): { premiere: GrandeFete[]; deuxieme:
 }
 
 /** Les jours de jeûne (avec ou sans abstinence). L'abstinence seule, celle des vendredis, n'en est pas. */
-export const estJeune = (j: Pick<Jour, 'jeune_abstinence'>) => !!j.jeune_abstinence?.code.startsWith('J');
+export const estJeune = (j: Pick<JourDeLAnnee, 'jeune_abstinence'>) => !!j.jeune_abstinence?.code.startsWith('J');

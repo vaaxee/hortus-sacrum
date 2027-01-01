@@ -13,6 +13,7 @@ réglé, et le rend après une réinstallation ou sur un autre appareil. Code : 
 | 2. Réglages d'authentification : compte ouvert sans attendre de courriel (`mailer_autoconfirm`), mot de passe de 8 caractères (`password_min_length`) | **appliqués le 27 déc. 2026** |
 | 2. Modèles de courriel (`mailer_subjects_*`, `mailer_templates_*_content`) | **abandonnés** (décision de l'utilisateur, 1er janv. 2027) |
 | 3. Envoi des courriels (SMTP) | **abandonné** (décision de l'utilisateur, 1er janv. 2027) |
+| 4. Migration `20270101100000_fautes_signalees` (« Signaler une faute » : table en ajout seul, 100 lignes par jour) | **appliquée le 1er janv. 2027**, accord écrit de l'utilisateur ; lecture anonyme refusée (vérifié) ; numéro de version du serveur à relever |
 
 Conséquence : créer un compte, se connecter par mot de passe et retrouver ses données, réglages et « Vos réponses »
 compris, marchent. « Mot de passe oublié » et la connexion par code restent fermés (point 3).

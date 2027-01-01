@@ -15,7 +15,7 @@
 		observances,
 		rangLisible,
 		teinte,
-		type Jour
+		type JourDeLAnnee
 	} from '#lib/calendrier.ts';
 	import Arche from '#lib/design/Arche.svelte';
 	import Icone from '#lib/design/Icone.svelte';
@@ -41,7 +41,7 @@
 	const an = $derived(Number(cle.slice(0, 4)));
 	const mois = $derived(Number(cle.slice(5, 7)));
 	const oeuvre = $derived(illustrations && illustrationDuMois(illustrations, an, mois));
-	let jours: Jour[] = $state([]);
+	let jours: JourDeLAnnee[] = $state([]);
 	$effect(() => {
 		charge = false;
 		moisDu(an, mois).then((j) => {
