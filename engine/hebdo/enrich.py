@@ -12,6 +12,11 @@ MOIS = {'janvier': 1, 'février': 2, 'mars': 3, 'avril': 4, 'mai': 5, 'juin': 6,
 
 
 def _vide(path: str) -> str | None:
+    # un office tiré d'une autre fête (« ex Sancti/01-06 » au rang) en a la messe : le 11 janvier, dans l'octave de l'Épiphanie,
+    # [Rule] ne renvoie au commun des papes que pour la mémoire de S. Hygin
+    for l in do.missa("Latin", path, "Rank") or []:
+        if m := re.search(r";;ex ((?:Sancti|Tempora)/[\w-]+)", l):
+            return m.group(1)
     for sec in ("Rule", "Rank"):
         for l in do.missa("Latin", path, sec) or []:
             m = re.search(r"\b(?:vide|ex)\s+([A-Za-z0-9/\-]+)", l)
@@ -88,6 +93,10 @@ INTROITS_SAMEDI_FR = {
 COQUILLES_INTROIT = {"fasssent": "fassent", "qui tácitis verbum": "qui fácitis verbum"}
 
 
+# Commun des Souverains Pontifes, « Si díligis me » (1942).
+PAPES = "Commune/C4b"
+
+
 def messe_du_samedi(d: dt.date) -> str:
     """Fichier DO de la messe de la Sainte Vierge le samedi : « Vultum tuum » de Noël à la Purification, sinon « Salve »."""
     return "Commune/C10b" if (d.month, d.day) >= (12, 25) or (d.month, d.day) < (2, 2) else "Commune/C10"
@@ -131,10 +140,14 @@ def office_introit(office_name: str, path: str, d: dt.date, tempora: str | None)
     if not path or sans_introit(path):
         return None
     out = {}
+    papes = introit_lines(PAPES)
     for cle, lang in (("la", "Latin"), ("fr", "Francais")):
         b = introit_lines(path, lang)
         if not b and path.startswith("Tempora/"):
             b = introit_lines(path.rsplit("-", 1)[0] + "-0", lang)
+        # les communs français des papes martyrs n'ont pas suivi celui de 1942 : on le lit là où le latin est écrit
+        if cle == "fr" and out["la"] == papes:
+            b = introit_lines(PAPES, lang)
         out[cle] = [corrige_introit(l) for l in b] if b else None
     return out if out["la"] else None
 
