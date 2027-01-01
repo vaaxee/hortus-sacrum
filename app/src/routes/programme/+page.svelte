@@ -119,7 +119,6 @@
 			tantum&nbsp;» ne garde que les principales, «&nbsp;Sine supererogatoriis&nbsp;» laisse les optionnelles, «&nbsp;Omnia&nbsp;» montre
 			tout. Les rappels à heure fixe suivent le même choix.
 		</p>
-		<p class="petit"><a href="/treve">Malade ou en voyage</a>&nbsp;: quelques jours à l’essentiel, puis tout revient.</p>
 	</div>
 
 	{#each MOMENTS as [m, nom] (m)}

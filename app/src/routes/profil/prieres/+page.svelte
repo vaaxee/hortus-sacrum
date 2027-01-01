@@ -25,6 +25,7 @@
 		rangs={[
 			{ href: '/profil/moi/reponses?temps', titre: 'Mon temps de chaque jour', note: 'l’essentiel, ou tout' },
 			{ href: '/programme', titre: 'Choisir et ordonner mes prières', note: 'les garder, leurs jours, leurs heures' },
+			{ href: '/treve', titre: 'Malade ou en voyage', note: 'quelques jours à l’essentiel' },
 			{
 				href: '/historique',
 				titre: 'Mon année de prière',

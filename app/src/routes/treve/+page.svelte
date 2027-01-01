@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { jourCourant } from '#lib/jour.svelte.ts';
 	import { db } from '#lib/db.ts';
-	import Ornement from '#lib/design/Ornement.svelte';
+	import PageProfil from '#lib/profil/PageProfil.svelte';
 	import { commencerTreve, finirTreve, lireTreves, NOM_DE_LA_TREVE, treveAVenir, type GenreDeTreve } from '#lib/treve.ts';
 	import type { Texte } from '#lib/types.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
@@ -47,19 +47,11 @@
 	const jourLong = (d: string) => new Date(d + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
 </script>
 
-<svelte:head><title>Malade ou en voyage — Hortus Sacrum</title></svelte:head>
-
-<main class="page entree">
-	<div class="tete-page">
-		<p class="etiquette"><a href="/programme">Régler le programme</a></p>
-		<h1>Malade ou en voyage</h1>
-		<Ornement nom="fleuron" />
-		<p class="petit">
-			Pendant ces jours, Aujourd’hui et les rappels ne gardent que les prières principales. Aucun jour n’est compté comme manqué dans vos
-			dévotions. Rien n’est effacé&nbsp;: ensuite, tout revient. Ce réglage ne quitte pas cet appareil.
-		</p>
-	</div>
-
+<PageProfil
+	titre="Malade ou en voyage"
+	retour={['/profil/prieres', 'Mes prières']}
+	note="Pendant ces jours, Aujourd’hui et les rappels ne gardent que les prières principales. Aucun jour n’est compté comme manqué dans vos dévotions. Rien n’est effacé&nbsp;: ensuite, tout revient. Ce réglage ne quitte pas cet appareil."
+>
 	<section>
 		<div class="choix" role="group" aria-label="Ces jours-ci">
 			{#each ['malade', 'voyage'] as const as g (g)}
@@ -103,7 +95,7 @@
 			</section>
 		{/if}
 	{/each}
-</main>
+</PageProfil>
 
 <style>
 	section {
