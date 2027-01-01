@@ -7,7 +7,7 @@ test('prière en famille : « Le lecteur » et « Tous » au-dessus du texte ; a
 	await expect(voix.first()).toHaveText('Le lecteur', { timeout: 60_000 });
 	await expect(voix.nth(1)).toHaveText('Tous');
 	// le repère de « Tous » est juste devant l'acte que chacun dit
-	const acte = page.locator('main .voix + p').filter({ hasText: 'O grand Dieu, je vous adore' });
+	const acte = page.locator('main .voix + .lecture').filter({ hasText: 'O grand Dieu, je vous adore' });
 	await expect(acte).toHaveCount(1);
 	expect(await acte.evaluate((e) => e.previousElementSibling?.textContent)).toBe('Tous');
 	expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
