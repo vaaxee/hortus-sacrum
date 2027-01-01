@@ -478,7 +478,7 @@ chaque jour, le matin.
   « Promesses » du livret, sans source, en sort : `moissaintmichel1893:origine-couronne-angelique` (*Nouveau mois de saint
   Michel*, Saint-Hyacinthe, 1893, p. 40-41) la remplace, en notice repliée, sous le titre « Origine et promesses de la
   couronne (révélation privée) ». Nouveau bloc du livret : `sous-titre` (« ### », `livret.ts`).
-- **Programme** : `prog:couronne-angelique`, chaque jour, rang ordinaire, 16 min, le **matin**, ordre 25 (après la prière du
+- **Programme** : `prog:couronne-angelique`, chaque jour, rang ordinaire (optionnel depuis le 31 déc.), 16 min, le **matin**, ordre 25 (après la prière du
   matin et le cordon de saint Joseph : la première promesse regarde la communion). Retirée de `prog:devotion-mardi` ; la
   neuvaine du plan (`neuvaine-a-s-michel`) demande le même texte et annote la ligne. `prog:devotion-lundi` : le chapelet des
   Morts seul est retiré (pièce `beringer:chapelet-des-morts` gardée dans Prières) ; le *De profundis*, sous son titre, et la
@@ -659,6 +659,13 @@ année manquée ne retire rien. Carnet : `meta['jardin']`. À savoir :
 - pour **montrer** des pratiques, lire `lirePratiques()` (`jardin.ts`), non `db.pratiques` : les trente-trois jours de
   Montfort y suivent la date de la personne. Sans date, la liste est celle de la base ;
 - reste à choisir les lectures des tours 2 et 3.
+
+## Audit à l'usage : un vrai niveau intermédiaire (31 déc., branche `claude/audit-usage`)
+
+Petite couronne, chapelet de saint Michel et oraisons de sainte Brigitte sont livrés au rang **optionnel** (décision de
+l'utilisateur) : « Omnia » les montre chaque jour, « Sine supererogatoriis » les laisse (1 h 12 au lieu de 2 h 04, en médiane).
+Un rang réglé par l'utilisateur l'emporte. **Aucune rotation n'est changée** (sa décision) ; chiffres sur cinq ans et quatre choix
+en attente dans `docs/audits/USAGE_2026-12-31.md`.
 
 ## Reste à faire
 
