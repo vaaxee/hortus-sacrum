@@ -14,6 +14,7 @@ const PAGES = [
 	{ nom: 'Mes saints et mes fêtes', chemin: '/profil/moi/saints' },
 	{ nom: 'Mes consécrations', chemin: '/profil/moi/consecrations' },
 	{ nom: 'Carnet de grâces', chemin: '/profil/moi/graces' },
+	{ nom: 'Mes défunts', chemin: '/profil/moi/defunts' },
 	{ nom: 'Vos réponses', chemin: '/profil/moi/reponses' },
 	{ nom: 'Mon tempérament', chemin: '/profil/moi/temperament' },
 	{ nom: 'Mon jardin', chemin: '/jardin' },

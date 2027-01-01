@@ -13,6 +13,9 @@ export const META_DU_COMPTE = [
 	'intentions-ecartees',
 	'recueils-masques',
 	'marque-somme',
+	/** Marque-pages de la grande bibliothèque (livres.ts) : réunis livre par livre, le plus récent l'emporte. */
+	'marque-livres',
+	'passage-livre',
 	'programme-v1',
 	/** « Vos réponses » (reponses.ts) : réunies réponse par réponse, la plus récente l'emporte. */
 	'profil-reponses',
@@ -86,8 +89,11 @@ export const LOCAL_APPAREIL = [
 	'langues-depliees',
 	'sync-a-noter',
 	'note-attente:',
+	'marque-attente',
 	'treves',
 	'graces',
+	'confession-notes',
+	'confession-derniere',
 	'intime-de-cote:',
 	'intention-attente'
 ] as const;

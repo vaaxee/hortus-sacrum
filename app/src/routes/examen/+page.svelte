@@ -372,6 +372,8 @@
 					</p>
 				{/if}
 
+				<p class="petit"><a href="/examen/confession">Préparer ma confession</a></p>
+
 				{#if passes.length}
 					<details class="reste">
 						<summary>Archives ({passes.length})</summary>
