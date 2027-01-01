@@ -312,3 +312,15 @@ leçons du livre que l'année 2026-2027 ne dit pas (plusieurs mois du samedi, se
 **Garde-fou de longueur** (1er janvier 2027) passé sur tous les fichiers d'Hugueny : une seule coupure due à la transcription, l'homélie
 de la p. [22], complétée. Omissions du livre lui-même : signalées dans `note` (pp. [87], XXXII, CIV) ou dans `manquent` (pp. [22], [164],
 [205]).
+
+**Latin livré fautif** (relevé le 1er janvier 2027, non corrigé) : Commun d'un confesseur pontife, sermon de saint Maxime, tel que
+Divinum Officium le donne pour saint Grégoire le Thaumaturge (17 novembre, `Latin/Sancti/11-17.txt`). Il porte « scutum timoris Dei
+tamdiu, donec ad victoriam perveníret », sans verbe ; Hugueny imprime, page latine en regard de la p. [129], « scutum timoris Dei
+támdiu infatigabíliter ténuit, donec ad victóriam perveníret », et traduit « Il a tenu infatigablement le bouclier de la crainte de
+Dieu » (p. [129]). Les mots « infatigabíliter ténuit » manquent donc au latin livré.
+
+**Seconde contre-lecture du Commun** (1er janvier 2027) : 32 pages tirées au sort (8 par morceau), 388 textes, aucun mot faux ni
+manquant par rapport aux images. Elle a montré un autre défaut : un français juste, mais donné à un autre latin. Trois hymnes du temps
+pascal portaient la doxologie ordinaire (pp. [73], [99], [189]) ; l'essai cherche maintenant ce défaut partout et en a trouvé cinq
+autres : deux évangiles du samedi de la Sainte Vierge (p. [215]), l'oraison de sainte Thérèse (p. [172]) et la strophe des Stigmates
+de saint François (p. [107]), passés dans `manquent` ; l'oraison de sainte Sabine, prise maintenant à la p. [190].
