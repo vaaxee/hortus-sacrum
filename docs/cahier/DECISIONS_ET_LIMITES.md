@@ -143,3 +143,13 @@ Références : rubriques latines reproduites par Divinum Officium (commit `454a8
 - Les promesses des saintes Plaies sont absentes faute de source française.
 - La Raccolta de 1943 et l’Enchiridion de 1952 ont servi aux indulgences.
 - Le « petit chapelet de l’Immaculée » n’est pas dans l’Enchiridion de 1952 : on a gardé la concession de Pie IX (1855).
+
+## Propre de France (1er janvier 2027)
+
+Calculé par le même moteur, par-dessus le calendrier universel, qui reste intact : `docs/conception/PROPRE_DE_FRANCE.md`.
+
+- **Ste Jeanne d'Arc empêchée le 30 mai** passe au premier jour libre (*Additiones*, tit. IV, n. 3) : 2 juin 2026, 7 juin 2027, 1er juin
+  2030. Limite : en 2027 elle passe après Marie Reine, remise au 5 juin ; c'est notre lecture du tit. X, n. 7, sans ordo pour le vérifier.
+- **Dédicace du 6 novembre** : simple mention, l'office du jour ne change pas.
+- **Solennités remises au dimanche** : pas encore traitées.
+- L'app ne montre pas encore cette couche.

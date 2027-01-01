@@ -1,0 +1,74 @@
+# Propre de France (1er janvier 2027)
+
+Décision de l'utilisateur, 1er janvier 2027 : l'app suit aussi le propre de France, sans diocèse particulier. Elle remplace
+celle du 12 novembre 2026 (« pas de propre de France, calendrier romain universel »).
+
+## Principe
+
+- **Un seul moteur.** `engine/hebdo/propres.py` déclare les fêtes ; `liturgy.register_local` les fait entrer dans la précédence
+  commune (occurrence, mémoires, translation des fêtes de 1re et 2e classe empêchées). Aucune date d'année n'est posée à la main.
+- **Le calendrier universel de 1954 reste intact** : `data/calendar` ne change pas, `compare_2026.py` donne toujours 0 écart.
+- **Une couche nommée** : `data/calendar-france/AAAA-AAAA.json` ne garde, par date, que les champs qui diffèrent. Environ 5 Ko par
+  an, contre 2 Mo pour l'année ; `cd engine && python3 -m hebdo.propres 2025 2026 …` les refait, après `hebdo.build`.
+- `fete_propre` (« France/05-30 ») suit la fête jusqu'au jour où elle est remise ; `titre_propre` dit le patronage ; `mentions`
+  signale ce qui ne change pas l'office. Une fête déjà universelle garde son fichier DO : neuvaines et rappels la retrouvent.
+
+**État : calculé, pas encore montré.** L'app ne lit pas cette couche. Elle ne le fera que lorsque l'office du Bréviaire, vêpres de
+la veille comprises, suivra la même date.
+
+## Les fêtes et leurs preuves
+
+Pièces d'avant 1955, lues sur l'image : **A** propre d'Avignon, bréviaire, Mame, imprimatur du 12 avril 1949, avec les fascicules
+« Officia propria pro Gallia » (archive.org `propre-d-avignon-1948-breviaire`) ; **L** calendrier de Lille, 1950
+(`propre-de-lille-1950-breviaire`) ; **R** calendrier de Rouen, 1951 (`propre-de-rouen-1951-breviaire`).
+**M** : *La Maison-Dieu*, n° 72, 1962, « Le nouveau Propre de France », qui donne la liste nationale de 1914 à 1961 (texte
+numérisé, non vu sur l'image). **M est la seule pièce qui donne la liste entière comme nationale.** Les pièces de 1949-1951
+confirment les rangs, et la mention « pro Gallia » ou « in Proprio Galliæ » pour les fêtes marquées ✻.
+
+| Date | Fête | Rang retenu | Avant 1955 | Effet sur l'universel |
+|---|---|---|---|---|
+| 3 janv. | Ste Geneviève ✻ | double | A, L | nouvelle |
+| 15 mai | S. Jean-Baptiste de la Salle | double | R : double majeur, propre au diocèse ; M : double | aucun |
+| 30 mai | Ste Jeanne d'Arc ✻, patronne secondaire | 2e classe | A, L, R ; AAS 14 (1922), p. 185-187 | nouvelle |
+| 3 juin | Ste Clotilde ✻ | double | A, L, R | nouvelle |
+| 19 juil. | S. Vincent de Paul | double majeur | A, L | rang |
+| 9 août | S. Jean-Marie Vianney ✻ | double | A, L, R | aucun |
+| 15 août | Assomption, patronne principale | 1re classe | A, L, R ; AAS 14 (1922) | titre |
+| 25 août | S. Louis ✻ | double majeur | A, L | rang |
+| 1er oct. | S. Remi ✻ | double majeur | A, L ; R au 5 octobre | rang |
+| 3 oct. | Ste Thérèse de l'Enfant-Jésus ✻, patronne secondaire | 2e classe | A, L, R ; AAS 36 (1944), p. 329-330 | rang |
+| 9 oct. | S. Denis et ses compagnons ✻ | double | A, R ; L seul : double majeur | passe devant S. Jean Léonardi |
+| 6 nov. | Dédicace de l'église propre | 1re classe, églises consacrées | A, L, R | simple mention |
+| 11 nov. | S. Martin | double majeur | A, L | rang |
+
+Écarté : S. Louis de 2e classe (Chartres, 1917-1921), S. Denis double majeur (Lille), et les propres de diocèse.
+
+## Choix soumis à l'utilisateur (codés ainsi, chacun se change en un endroit de `propres.py` ou de `_libre`)
+
+1. **Dédicace du 6 novembre** : simple mention, car elle dépend de l'église où l'on est.
+2. **Solennités remises au dimanche** : une ligne, dans une PR à part.
+3. **S. Denis** : double.
+4. **Ste Jeanne d'Arc en 2027** : lundi 7 juin. Le 30 mai est dans l'octave du Saint-Sacrement ; le premier jour libre est le 5 juin,
+   où Marie Reine (2e classe, instituée en 1954) est déjà remise ; le 6 est un dimanche.
+
+Preuve de la règle : *Le Foyer paroissial*, Saint-Pierre, n° 161, 15 mai 1937, p. 92, « Calendrier du mois de juin 1937 », vu sur
+l'image, porte « 5 samedi, Ste Jeanne d'Arc » ; Pâques tombait aussi le 28 mars. C'est un calendrier paroissial, non un ordo. Le
+moteur, privé de Marie Reine, rend ce 5 juin 1937. **Reste une interprétation** : l'ordre entre Marie Reine et Jeanne d'Arc, du même
+rang (Rubriques générales, tit. X, n. 7 : la plus digne d'abord). Aucun ordo français de 1954 n'a été trouvé pour le vérifier.
+
+Dates de 2026 à 2031 : 2 juin 2026, 7 juin 2027, 30 mai 2028, 30 mai 2029, 1er juin 2030, 30 mai 2031.
+
+## Indult du 9 avril 1802 (Caprara)
+
+*Moniteur universel*, n° 318, 18 thermidor an X (6 août 1802), p. 1301-1302, latin et français, vu sur l'image (archive.org
+`gazettenationale1802panc`). Il réduit les fêtes de précepte à Noël, l'Ascension, l'Assomption et la Toussaint, et remet au dimanche
+le plus proche l'Épiphanie, la Fête-Dieu, les saints Pierre et Paul et les patrons de diocèse et de paroisse. Il ordonne aussi la
+mémoire de tous les apôtres aux saints Pierre et Paul et de tous les martyrs à saint Étienne, et met la Dédicace de toutes les
+églises au dimanche après l'octave de la Toussaint. Les calendriers de 1949-1951 ont pour celle-ci le 6 novembre.
+
+## Suite, par petites PR
+
+1. App : réglage (France d'office, retour à l'universel), fêtes personnelles sans doublon, avec l'office du Bréviaire (vêpres de
+   la veille ; Commun et oraison propre quand elle est sourcée, sinon l'app le dit). Avant juin 2027.
+2. Textes manquants : voir `A_FOURNIR.md`.
+3. Solennités du dimanche, selon la réponse de l'utilisateur.
