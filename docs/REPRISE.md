@@ -56,6 +56,8 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   EB Garamond romain écrivait tous les u latins en v (forme locale `locl` de `lang="la"`) : la règle est retirée des trois
   fichiers `ebgaramond-*-normal.woff2` (26 déc., décision de l'utilisateur ; système « LAT » de la table GSUB). Si la police est
   reprise de Google Fonts, refaire ce retrait : `latin-et-texte-agrandi.spec.ts` le vérifie.
+- **Barre du bas** (téléphone, modèle choisi le 31 déc.) : Aujourd'hui au milieu dans un médaillon à douze perles, raccourcis à
+  l'appui long, barre effacée en descendant : `docs/conception/BARRE_DU_BAS_2026-12-31.md`.
 - Texte agrandi à 150 % au téléphone (26 déc.) : les titres (`--hs-t3` à `--hs-t6`) et les noms des onglets ne grandissent que de la
   place disponible, le reste suit le réglage ; à 100 %, rien ne change. Même test.
 - `data/recueils/breviaire.json` se régénère par `python3 engine/recueils/breviaire.py` : les conditions et renvois de Divinum
