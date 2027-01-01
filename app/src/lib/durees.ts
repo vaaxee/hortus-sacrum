@@ -33,8 +33,9 @@ export function minutesDuTexte(corps: string): number {
 	return Math.max(0.5, mots / MOTS_PAR_MINUTE);
 }
 
-/** « 5 min », « 1 h 05 » ; arrondi à la minute (« < 1 min » pour moins d'une minute). */
+/** « 5 min », « 1 h 05 » ; arrondi à la minute (« < 1 min » pour moins d'une minute, « 0 min » quand rien n'est fait). */
 export function enMinutes(m: number): string {
+	if (m <= 0) return '0 min';
 	const r = Math.round(m);
 	if (r < 1) return '< 1 min';
 	if (r < 60) return `${r} min`;

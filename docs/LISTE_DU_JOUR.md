@@ -38,12 +38,12 @@ Règle d'arbitrage donnée par l'utilisateur : **piété, cohérence, praticité
 | Laudate Dominum (Ps. CXVI), après chaque Angélus — **trois fois** | ordinaire | Ench. 1952, n° 25 (latin) ; Guéranger, 1911, t. III, p. 100 (français) ; pratique de sainte Mechtilde | `gueranger:laudate-dominum` ✔ |
 | Flèche d'or — **rappelée trois fois** | ordinaire | *Jardin*, p. 39 | livret ✔ |
 | Chapelet, **avec les litanies du jour à la fin** (décision du 26 déc. ; tableau plus bas) | ordinaire | — | — |
-| **Petite couronne de la sainte Vierge**, chaque jour, sur sa propre ligne après le chapelet ; à la fin, les litanies de la sainte Vierge (décision du 26 déc.) | ordinaire | Quérard, Sherbrooke, 1898, p. 253-259 ; rubrique : Montfort, *Traité*, Gaume, 1843, p. 204 | `querard1898:petite-couronne` ✔ |
+| **Petite couronne de la sainte Vierge**, chaque jour, sur sa propre ligne après le chapelet ; à la fin, les litanies de la sainte Vierge (décision du 26 déc.) | optionnelle | Quérard, Sherbrooke, 1898, p. 253-259 ; rubrique : Montfort, *Traité*, Gaume, 1843, p. 204 | `querard1898:petite-couronne` ✔ |
 | ~~Couronne du Sacré-Cœur = *Triple Couronne d'or*, chaque jour~~ : **n'est plus une ligne du jour** (décision du 31 déc.) ; les trois couronnes se disent dans l'**heure sainte du jeudi soir**, facultative, ouverte par un bouton à la fin de la dévotion du jeudi | — | *Jardin*, p. 21-25 | livret ✔ |
-| **Couronne angélique = chapelet de S. Michel, chaque jour, le matin**, sur sa propre ligne, après la prière du matin et le cordon de saint Joseph (décisions du 28 déc.) ; il n'est plus redit le mardi ; pendant la neuvaine du plan (20-28 sept.), la neuvaine annote cette ligne | ordinaire | Beringer 1925, t. I, n° 913, p. 478-479 (à la place du français du livret) ; notice repliée des promesses, révélation privée : *Nouveau mois de saint Michel*, Saint-Hyacinthe, 1893, p. 40-41 | `jardin:chapelet-de-saint-michel-archange` (révisé) ✔ |
+| **Couronne angélique = chapelet de S. Michel, chaque jour, le matin**, sur sa propre ligne, après la prière du matin et le cordon de saint Joseph (décisions du 28 déc.) ; il n'est plus redit le mardi ; pendant la neuvaine du plan (20-28 sept.), la neuvaine annote cette ligne | optionnelle | Beringer 1925, t. I, n° 913, p. 478-479 (à la place du français du livret) ; notice repliée des promesses, révélation privée : *Nouveau mois de saint Michel*, Saint-Hyacinthe, 1893, p. 40-41 | `jardin:chapelet-de-saint-michel-archange` (révisé) ✔ |
 | ~~Chapelet des Morts (Pie IX, 1873), le lundi~~ : **retiré du programme** (décision du 28 déc.) ; le texte reste dans Prières ; lui seul est retiré : le *De profundis* et la prière de sainte Gertrude restent le lundi | — | Beringer 1925, t. II | — |
 | (rotation des couronnes : formule (a), révisable) | | | |
-| 15 oraisons de sainte Brigitte (chaque jour, sans terme, sans les promesses) | ordinaire | *Jardin*, p. 43 | livret ✔ |
+| 15 oraisons de sainte Brigitte (chaque jour, sans terme, sans les promesses) | optionnelle | *Jardin*, p. 43 | livret ✔ |
 | Vendredi, 15 h : devant le Crucifix | propre | *Jardin*, p. 71 | livret ✔ |
 
 **Pièces à répéter dans la journée** : une case cochée le matin reste visible
@@ -118,8 +118,9 @@ Chaque ligne a un rang, qui dit quand elle paraît sur Aujourd'hui selon le choi
 | Optionnelle | `supererogatoria` | « Omnia » seulement |
 
 Livrées principales : prière du matin et offrande, Angélus, chapelet, prière du soir (et les dévotions du plan de l'année) ;
-tout le reste est ordinaire. L'utilisateur change le rang de chaque ligne dans « Régler le programme » (trois boutons, retour
-au défaut) ; ce choix va dans la surcouche (`ReglageProgramme.rang`), le même champ que « l'essentiel et ce que je choisis » de
+les trois longues prières ajoutées au chapelet (petite couronne, chapelet de saint Michel, quinze oraisons de sainte Brigitte) sont **optionnelles** depuis le 31 décembre 2026 (décision de l'utilisateur, `docs/audits/USAGE_2026-12-31.md`) :
+« Omnia » les montre chaque jour comme avant, « Sine supererogatoriis » les laisse ; tout le reste est ordinaire. L'utilisateur
+change le rang de chaque ligne dans « Régler le programme » (trois boutons, retour au défaut) ; ce choix va dans la surcouche (`ReglageProgramme.rang`), le même champ que « l'essentiel et ce que je choisis » de
 « Vos réponses ». Il peut rétrograder une prière principale : l'écran le lui dit, sans l'empêcher. Les rappels à heure fixe
 suivent le rang.
 
