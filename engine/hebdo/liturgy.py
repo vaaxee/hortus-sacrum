@@ -342,11 +342,48 @@ def transfer_table(d: D) -> dict[str, str]:
 
 # ------------------------------------------------------------------ propres locaux
 _LOCAL: dict[str, list[dict]] = {}
+_TRANSLATIONS: dict[int, tuple[dict[D, list[dict]], dict[D, list[dict]]]] = {}
 
 
 def register_local(md: str, entry: dict) -> None:
-    """Ajoute une fête d'un propre local (ex. propre de France) : voir propres.py."""
-    _LOCAL.setdefault(md, []).append(entry)
+    """Ajoute une fête d'un propre local (ex. propre de France) : voir propres.py.
+
+    `remplace` : fichier DO de la même fête au calendrier universel, qui lui cède la place (élévation de rang)."""
+    _LOCAL.setdefault(md, []).append({**entry, "md": md})
+    _TRANSLATIONS.clear()
+
+
+def clear_local() -> None:
+    _LOCAL.clear()
+    _TRANSLATIONS.clear()
+
+
+def _libre(d: D) -> bool:
+    """Jour où peut passer une fête de 1re ou 2e classe empêchée : ni dimanche, ni fête de 1re ou 2e classe, ni vigile
+    privilégiée, ni jour qui exclut ces fêtes, comme l'octave du Saint-Sacrement (Additiones, tit. IV, n. 3). DO donne à
+    tous ces jours un rang d'au moins 5, sauf à la vigile de l'Épiphanie. Une fête universelle transférée garde la place
+    que lui donne la table de DO : la fête locale passe après."""
+    cands = _precedence(_cands(d, translations=False)[0])
+    return d.weekday() != 6 and cands[0][0] < 5 and not cands[0][1].startswith("Vigile de l’Épiphanie")
+
+
+def _translations(y: int) -> tuple[dict[D, list[dict]], dict[D, list[dict]]]:
+    """Fêtes locales de 1re et 2e classe empêchées dans l'année civile y : (ôtées de leur jour, mises à un autre)."""
+    if y not in _TRANSLATIONS:
+        otees: dict[D, list[dict]] = {}
+        mises: dict[D, list[dict]] = {}
+        for md, entrees in sorted(_LOCAL.items()):
+            for loc in entrees:
+                d = D(y, int(md[:2]), int(md[3:]))
+                if loc["rank_value"] < 5 or _precedence(_cands(d, translations=False)[0])[0][5] is loc:
+                    continue
+                otees.setdefault(d, []).append(loc)
+                d += TD(1)
+                while not _libre(d) or d in mises:
+                    d += TD(1)
+                mises.setdefault(d, []).append(loc)
+        _TRANSLATIONS[y] = (otees, mises)
+    return _TRANSLATIONS[y]
 
 
 # ------------------------------------------------------------------ office du jour
@@ -390,7 +427,7 @@ def sous_dimanche_place(k: str, md: str, files: list[str]) -> list[str]:
     return files
 
 
-def _cands(d: D):
+def _cands(d: D, translations: bool = True):
     md = kal_key(d)
     T = transfer_table(d)
     moved = set()
@@ -431,9 +468,12 @@ def _cands(d: D):
             continue
         r = do.rank_value("Sancti/" + f) if i == 0 else min(do.rank_value("Sancti/" + f), 1.1)
         cands.append([r, fixname(frname(f)), do.title("Sancti/" + f)[1] or "", False, "Sancti/" + f, None])
-    for loc in _LOCAL.get(md, []):
+    otees, mises = _translations(d.year) if translations and _LOCAL else ({}, {})
+    for loc in [x for x in _LOCAL.get(md, []) if x not in otees.get(d, [])] + mises.get(d, []):
         if loc.get("years") and d.year not in loc["years"]:
             continue
+        if loc.get("remplace"):
+            cands = [c for c in cands if c[4] != loc["remplace"]]
         cands.append([loc["rank_value"], loc["office"], loc.get("latin", ""), False, loc.get("path", ""), loc])
     if not cands and md == "12-30":
         # seul jour de l'octave de Noël sans fête : quand le dimanche n'y est pas transféré, on fait de l'octave
@@ -468,7 +508,8 @@ def _precedence(cands: list) -> list:
 
 def _se_commemore(c, win, win_rang: str) -> bool:
     """Un office empêché se commémore-t-il sous un double de 1re ou 2e classe ? (Additiones, tit. VII, n. 1 et 2)"""
-    if not (win[4] and do.rank_text(win[4]).startswith("Duplex") and win_rang in ("1re cl.", "2e cl.")):
+    double = win[5] is not None or (win[4] and do.rank_text(win[4]).startswith("Duplex"))
+    if not (double and win_rang in ("1re cl.", "2e cl.")):
         return True         # (un jour dans l'octave du Saint-Sacrement est un semi-double)
     if c[0] <= 2.0 and "infra Octavam" in c[2]:
         return False        # jour dans une octave commune : seules les octaves privilégiées (rang DO > 2) se commémorent
@@ -493,6 +534,8 @@ def office(d: D) -> Office:
     if sabbat:
         cands = cands[-1:] + cands[:-1]
     win = cands[0]
+    if win[5] is not None:
+        origin = win[5]["md"]
     win_rang = win[5]["rank"] if win[5] is not None else rlabel(win[4], win[3], win[1], win[0])
     comms = [c[1] for c in cands[1:] if not (c[3] and c[0] <= 1.0) and c[1] not in FERIAS and _se_commemore(c, win, win_rang)]
     E = easter(d.year)

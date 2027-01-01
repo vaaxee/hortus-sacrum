@@ -24,7 +24,7 @@
     },
     {
      "la": "Praeterea, bonum est quod omnia appetunt. Sed Deum non omnia appetunt, quia non omnia cognoscunt ipsum, nihil autem appetitur nisi notum. Ergo esse bonum non convenit Deo.",
-     "fr": "Le bien est ce que toutes les créatures appètent. Or toutes les créatures n’appètent pas Dieu, puisqu’elles ne le connaissent pas toutes, et que l’on n’appète que ce que l’on connoît. Donc la bonté ne convient pas à Dieu."
+     "fr": "2° Le bien est ce que toutes les créatures appètent. Or toutes les créatures n’appètent pas Dieu, puisqu’elles ne le connaissent pas toutes, et que l’on n’appète que ce que l’on connoît. Donc la bonté ne convient pas à Dieu."
     }
    ],
    "sed_contra": {
@@ -33,7 +33,7 @@
    },
    "respondeo": {
     "la": "Respondeo dicendum quod bonum esse praecipue Deo convenit. Bonum enim aliquid est, secundum quod est appetibile. Unumquodque autem appetit suam perfectionem. Perfectio autem et forma effectus est quaedam similitudo agentis, cum omne agens agat sibi simile. Unde ipsum agens est appetibile, et habet rationem boni, hoc enim est quod de ipso appetitur, ut eius similitudo participetur. Cum ergo Deus sit prima causa effectiva omnium, manifestum est quod sibi competit ratio boni et appetibilis. Unde Dionysius, in libro de Div. Nom., attribuit bonum Deo sicut primae causae efficienti, dicens quod bonus dicitur Deus, *sicut ex quo omnia subsistunt*.",
-    "fr": "Il faut dire ceci : La bonté convient principalement à Dieu. Le bon, c’est ce qu’on appète. Or les êtres appètent, quoi? leurs perfections.\n\nMais la perfection d’un effet consiste dans sa ressemblance avec la cause, puisque la cause doit produire un effet semblable à elle; donc l’effet, appète la ressemblance avec la cause, donc la cause a l’appétibilité et la bonté par cela même. Eh bien, Dieu est la première cause efficiente de tous les êtres; donc il renferme dans sa nature l’appétible et le bon. Aussi l’Aréopagite lui attribue-t il la bonté comme à la première cause, disant qu’il est bon parce qu’il est le principe de tout."
+    "fr": "Il faut dire ceci : La bonté convient principalement à Dieu. Le bon, c’est ce qu’on appète. Or les êtres appètent, quoi? leurs perfections.\n\nMais la perfection d’un effet consiste dans sa ressemblance avec la cause, puisque la cause doit produire un effet semblable à elle; donc l’effet, appète la ressemblance avec la cause, donc la cause a l’appétibilité et la bonté par cela même. Eh bien, Dieu est la première cause efficiente de tous les êtres; donc il renferme dans sa nature l’appétible et le bon. Aussi l’Aréopagite lui attribue-t-il la bonté comme à la première cause, disant qu’il est bon parce qu’il est le principe de tout."
    },
    "reponses": [
     {
@@ -50,16 +50,13 @@
      104,
      106
     ]
-   },
-   "notes": [
-    "Lachat n’imprime pas le numéro de l’objection 2 ; le paragraphe est rendu tel quel."
-   ]
+   }
   },
   {
    "ref": "Iª q. 6 a. 2",
    "titre": {
     "la": "Utrum Deus sit summum bonum",
-    "fr": "Dieu est il-le souverain bien?"
+    "fr": "Dieu est-il le souverain bien?"
    },
    "objections": [
     {
@@ -77,7 +74,7 @@
    ],
    "sed_contra": {
     "la": "Sed contra est quod dicit Augustinus, I de Trin., quod *Trinitas divinarum personarum est summum bonum, quod purgatissimis mentibus cernitur*.",
-    "fr": "Mais saint Augustin dit, De la Trin., I. 2 : « Dieu en trois personnes est le souverain bien, que voient les esprits purifiés. »"
+    "fr": "Mais saint Augustin dit, De la Trin., I, 2 : « Dieu en trois personnes est le souverain bien, que voient les esprits purifiés. »"
    },
    "respondeo": {
     "la": "Respondeo dicendum quod Deus est summum bonum simpliciter, et non solum in aliquo genere vel ordine rerum. Sic enim bonum Deo attribuitur, ut dictum est, inquantum omnes perfectiones desideratae effluunt ab eo, sicut a prima causa. Non autem effluunt ab eo sicut ab agente univoco, ut ex superioribus patet, sed sicut ab agente quod non convenit cum suis effectibus, neque in ratione speciei, nec in ratione generis. Similitudo autem effectus in causa quidem univoca invenitur uniformiter, in causa autem aequivoca invenitur excellentius, sicut calor excellentiori modo est in sole quam in igne. Sic ergo oportet quod cum bonum sit in Deo sicut in prima causa omnium non univoca, quod sit in eo excellentissimo modo. Et propter hoc dicitur summum bonum.",
@@ -108,7 +105,7 @@
    "ref": "Iª q. 6 a. 3",
    "titre": {
     "la": "Utrum esse bonum per essentiam sit proprium Dei",
-    "fr": "Dieu seul est-il-bon par essence?"
+    "fr": "Dieu seul est-il bon par essence?"
    },
    "objections": [
     {
@@ -121,7 +118,7 @@
     },
     {
      "la": "Praeterea, omnis res per suam bonitatem est bona. Si igitur aliqua res est quae non sit bona per suam essentiam, oportebit quod eius bonitas non sit sua essentia. Illa ergo bonitas, cum sit ens quoddam, oportet quod sit bona, et si quidem alia bonitate, iterum de illa bonitate quaeretur. Aut ergo erit procedere in infinitum, aut venire ad aliquam bonitatem quae non erit bona per aliam bonitatem. Eadem ergo ratione standum est in primo. Res igitur quaelibet est bona per suam essentiam.",
-     "fr": "3° Toute chose est bonne par sa bonté. Si donc il y a des choses qui ne soient essentiellement bonnes, elles le seront par une bonté qui n’est pas leur essence. Mais cette dernière bonté devra être bonne elle-même, puisqu’elle est être; elle exigera donc une nouvelle bonté pour la rendre bonne, celle ci de même, et jusqu’à l’infini; nous serons donc obligés de parcourir une série de bontés sans fin, ce qui est absurde. Donc chaque chose est bonne par essence."
+     "fr": "3° Toute chose est bonne par sa bonté. Si donc il y a des choses qui ne soient pas essentiellement bonnes, elles le seront par une bonté qui n’est pas leur essence. Mais cette dernière bonté devra être bonne elle-même, puisqu’elle est être; elle exigera donc une nouvelle bonté pour la rendre bonne, celle ci de même, et jusqu’à l’infini; nous serons donc obligés de parcourir une série de bontés sans fin, ce qui est absurde. Donc chaque chose est bonne par essence."
     }
    ],
    "sed_contra": {
@@ -197,7 +194,7 @@
    "edition": "Paris, Louis Vivès, 4e édition, 1880, tome premier (même composition que l’édition de 1874)",
    "url": "https://archive.org/details/sommetheologique01thom",
    "controle": "https://archive.org/details/sommethologique07lachgoog",
-   "relecture": "vote de quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1874, même composition) ; chaque ligne sans accord relue sur l’image (corrections_fr.txt) ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+   "relecture": "vote de quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1874, même composition) ; chaque ligne sans accord relue sur l’image (corrections_fr.txt) ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées"
   },
   "la": {
    "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
@@ -211,5 +208,5 @@
    114
   ]
  },
- "revision": 1
+ "revision": 2
 }

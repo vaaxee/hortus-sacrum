@@ -30,6 +30,6 @@
 - Une trouvaille pour votre usage : **Pie VI (5 avril 1786)** a indulgencié le *Salve Regina* le matin et le *Sub tuum* le soir, **avec leurs versets**. La référence est Beringer, éd. 1925, n° 429. C'est exactement votre pratique du matin et du soir. Les versets doivent être dits pour gagner l'indulgence.
 
 ## Non fait, ou en attente de vous
-- **Propre de France** : absent des données de Divinum Officium. Le moteur peut l'accueillir (`register_local`), mais il faut une source (A_FOURNIR n° 9).
+- **Propre de France** : absent des données de Divinum Officium. Le moteur peut l'accueillir (`register_local`), mais il faut une source (A_FOURNIR n° 9). *Fait le 1er janvier 2027 : `docs/conception/PROPRE_DE_FRANCE.md`.*
 - **Annonce de la lune** du martyrologe (lecture de Prime) : à calculer à l'étape 2.
 - **Textes nouveaux** : aucun n'a encore été recopié dans la base. Les sources repérées et les questions sont dans `A_FOURNIR.md`.

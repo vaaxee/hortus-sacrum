@@ -200,7 +200,7 @@ L'utilisateur peut ajouter, retirer ou modifier à la main à peu près tout, da
 - Export et import complets en JSON ; export PDF d'une sélection de prières.
 - Les règles sur les sources s'appliquent à ce que l'assistant ajoute. Les ajouts de l'utilisateur ne sont pas bloqués : ils sont marqués « Ajout personnel ».
 
-**Décisions liées** : pas de propre de France (calendrier romain universel ; fêtes personnelles ajoutées dans l'app) ; « Ave Maria de la mort » retiré ; chapelet des Morts (Pie IX, 1873) à la place des 50 Requiem ; prières du matin et du soir du *Paroissien romain* (Tours, Mame, 1890).
+**Décisions liées** : propre de France, sans diocèse particulier (décision de l'utilisateur du 1er janvier 2027, qui remplace celle du 12 novembre : voir `docs/conception/PROPRE_DE_FRANCE.md`) ; fêtes personnelles ajoutées dans l'app ; « Ave Maria de la mort » retiré ; chapelet des Morts (Pie IX, 1873) à la place des 50 Requiem ; prières du matin et du soir du *Paroissien romain* (Tours, Mame, 1890).
 
 ## 10. Critique du 17 novembre 2026 et réponses (prioritaire)
 
