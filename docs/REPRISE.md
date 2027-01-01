@@ -235,7 +235,10 @@ Dans la donnée, `fr` reste la forme imprimée ; `a_l_ecran` dit les mots rempla
 est calculé (`engine/office/hugueny_pascal.py --ecrire`) : ne pas le corriger à la main. Détail : plan, § 13.
 **Coquilles du livre** (1er janvier 2027) : vingt et une des vingt-deux de la liste, corrigées à l'écran par `a_l_ecran` (accord de l'utilisateur, « 22
 coquilles : tout corriger. ») ; `fr` garde la forme imprimée ; tableau dans l'audit. Une coquille nouvelle se soumet avant d'être corrigée.
-**Restent** : les propres, à partir du Carême.
+
+**Propres, Carême du temps** (1er janvier 2027, branche `claude/hugueny-careme`) : `hugueny/careme-temps.json`, 630 pièces, des Cendres
+au samedi avant la Passion (fasc. V et VI ; plan, § 14). **Suite** : temps de la Passion, saints de février et mars (fasc. 3 des
+saints), puis le reste de l'année, une PR par temps liturgique.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
@@ -745,6 +748,29 @@ Passion, samedi, les deux litanies des Sept Douleurs, une semaine sur deux (`rou
 pascal passent avant. Le parcours de Chaignon attend pendant les mois consacrés et les jours de fête qui ont leur méditation, et
 continue d'une année à l'autre depuis l'Avent 2026 : les 106 passent en tête avant la fin d'août 2028. Le rang se compte sur le
 calendrier (`rangParcours`, `anneesDuParcours`), il n'est pas enregistré.
+
+## Chant grégorien (1er janv. 2027, branche `claude/chant-gregorien`)
+
+Choix de l'utilisateur : l'Introït du jour et les quatre antiennes à la Sainte Vierge, avec les signes de Solesmes, sans aucun son.
+- Un bouton « Partition », replié : sous l'Introït d'Aujourd'hui, sous les quatre antiennes des Prières, à la fin de Complies. Un
+  jour sans partition contrôlée n'a pas de bouton.
+- `engine/chant/construire.py` lit `gregobase.json` (saisies CC0), `releve.json` (livre, page, corrections vues sur l'image) et
+  `choix.json` (quel Introït, quelle pièce), et écrit `data/chant/chant.json`. L'app lit ce fichier par `app/src/lib/chant.ts` et le
+  dessine avec `exsurge-ts` (`app/src/lib/Partition.svelte`) ; les notes se chargent
+  quand l'Introït se déplie (ou à l'appui, pour une antienne), l'outil de dessin à l'appui ; tout est gardé pour le hors-ligne.
+- **Premier lot** : 105 Introïts et 4 antiennes, 850 jours sur 2 191 de 2025 à 2031, 288 dimanches sur 313 ; tous les dimanches du Temps y sont.
+  Les 25 autres sont des fêtes tombées un dimanche (Apôtres, Assomption, Toussaint, Maternité…).
+- **Second lot** (même branche) : 78 Introïts de plus (grandes fêtes, Apôtres, communs) ; 2 156 jours sur
+  2 179 ont leur partition. Douze pièces, lues dans un livre ou sur un
+  feuillet aux droits incertains, sont en notes seules. L'alléluia du temps pascal
+  absent d'une page est contrôlé sur la table de 1908, p. 120*. Ajouter une pièce : la comparer à l'image, remplir `releve.json` et
+  `choix.json`, relancer le script, puis `chant.test.ts`. Ce qui manque : `A_FOURNIR.md`.
+- **Messes remises** (`messe_du_jour`, `engine/hebdo/enrich.py`) : l'Introït suit la messe, non l'office, pour les dimanches après
+  l'Épiphanie repris en novembre (« Dicit Dóminus »), le dimanche dans l'octave de l'Épiphanie cédé à la Sainte Famille (« In excélso
+  throno », le lendemain, ou le 19 janvier) et les féries entre la Trinité et la Fête-Dieu (« Dómine, in tua misericórdia »).
+- Trois versets collés à leur référence (2 juin, français de quelques jours) se lisent de nouveau en entier.
+- Huit coquilles de Divinum Officium trouvées en comparant les paroles sont corrigées dans `COQUILLES_INTROIT`.
+Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`, `app/tests/e2e/partition.spec.ts`.
 
 ## Reste à faire
 

@@ -49,6 +49,12 @@ COURTES = {
     "2a6ce004fa08": "p. [113] : entier, un seul verbe pour « ament » et « díligant »",
     "0eec5e8388ea": "p. [224] : entier, tour plus bref",
     "44b0b45bfa49": "p. [74] : entier, phrases liées autrement",
+    "0a8a5968b7e4": "Carême, p. 79 : entier, tour plus bref",
+    "b525cf5f4577": "Carême, p. 99 : entier, phrases liées autrement",
+    "e51e5893e4f4": "Carême, p. 145 : entier, « mieux vaut le vendre »",
+    "ab463c3eba46": "Carême, p. 146 : entier, tour plus bref",
+    "e1bedc6eac55": "Carême, p. 61 : entier, tour plus bref",
+    "59b4d1b23581": "Carême, p. 89 : entier, tour plus bref",
 }
 
 # Doxologies propres : ce que dit le latin, et ce que le français de la même strophe doit donc dire.
@@ -73,6 +79,7 @@ MEMES = {
     "2b77a80a6dc5": "p. [17], « cæli » et « cælum »",
     "378a96466736": "p. [176], « deprecátus » et « deprecáta »",
     "1867ecfc0fd4": "p. [221], « María » en moins",
+    "cd834809e8e9": "Carême, p. 42, mêmes mots dans un autre ordre",
 }
 
 
