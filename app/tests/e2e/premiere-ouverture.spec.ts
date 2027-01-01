@@ -214,7 +214,8 @@ test('le temps coche, on ajoute et on retire : la durée, l’arche, « Votre jo
 		'choix:plaies': 'non',
 		'choix:semaine': 'non',
 		'choix:saint': 'non',
-		'choix:breviaire': 'non'
+		'choix:breviaire': 'non',
+		'choix:temps': 'plus'
 	});
 
 	// le Profil : les mêmes cases ; un autre temps les remplace
@@ -225,7 +226,7 @@ test('le temps coche, on ajoute et on retire : la durée, l’arche, « Votre jo
 	await expect(prieres.getByRole('checkbox', { name: /Somme théologique/ })).toBeChecked();
 	await prieres.getByRole('radio', { name: /^Tout/ }).check();
 	for (const c of await prieres.getByRole('checkbox').all()) await expect(c).toBeChecked();
-	await expect.poll(() => reponses(page)).toEqual({});
+	await expect.poll(() => reponses(page)).toEqual({ 'choix:temps': 'tout' });
 	expect(await deborde(page)).toBeLessThanOrEqual(0);
 	expect(erreurs, erreurs.join('\n')).toEqual([]);
 });
@@ -425,6 +426,34 @@ test('« Plus tard » : les quatre prières, puis « Tout » dans le Profil tien
 	await accueil(page).getByRole('button', { name: 'Entrer au jardin' }).click({ timeout: 60_000 });
 	await expect(ligne(page, BRIGITTE)).toBeVisible();
 	await expect(page.locator('.laissees')).toHaveCount(0);
+});
+
+test('les quatre prières dites : l’Historique dit la journée tenue, et ne montre rien de facultatif', async ({ page }) => {
+	test.setTimeout(120_000);
+	await ouvrir(page);
+	await bouton(page, 'Plus tard').click();
+	await accueil(page).getByRole('button', { name: 'Entrer au jardin' }).click();
+	await expect.poll(() => lignes(page)).toEqual(LES_QUATRE);
+	// les quatre, dites la veille et aujourd'hui (l'Angélus trois fois)
+	await page.evaluate(
+		(ids) =>
+			new Promise<void>((ok, non) => {
+				const o = indexedDB.open('hebdomada');
+				o.onsuccess = () => {
+					const tx = o.result.transaction('coches', 'readwrite');
+					for (const date of ['2027-02-24', '2027-02-25'])
+						for (const elementId of ids) tx.objectStore('coches').add({ date, elementId, heure: '09:00' });
+					tx.oncomplete = () => (o.result.close(), ok());
+					tx.onerror = () => non(tx.error);
+				};
+			}),
+		[...LES_QUATRE, 'prog:angelus', 'prog:angelus']
+	);
+	await page.goto('/historique');
+	await expect(page.getByText('liste entière tenue 1 jour de suite')).toBeVisible({ timeout: 60_000 });
+	const devotions = page.locator('section').filter({ hasText: 'Régularité de chaque dévotion' }).locator('li');
+	await expect(devotions).toHaveCount(4);
+	await expect(page.getByText('Pratiques et séries')).toHaveCount(0);
 });
 
 test('utilisateur actuel : rien ne s’ouvre ; un lien discret vers « Vos réponses », qui se referme', async ({ page }) => {

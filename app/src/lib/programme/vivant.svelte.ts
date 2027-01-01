@@ -12,7 +12,7 @@ import { chargerClassements, chargerCycles, chargerVocabulaire } from './dimensi
 import { journee } from './journee.ts';
 import { datesDuProfil } from './quand.ts';
 import { combatDuJour, type CombatExamen } from '../examen/carnet.ts';
-import { lireReponses, reponsesDuJour, type ProfilReponses } from '../reponses.ts';
+import { duDepart, lireReponses, reponsesDuJour, type ProfilReponses } from '../reponses.ts';
 import type { ClassementTexte, Cycles, Journee, Programme, ReglageProgramme, Vocabulaire } from './types.ts';
 
 /** Le jour liturgique d'une date qui change (rien tant qu'elle est nulle). */
@@ -103,6 +103,10 @@ export function journeeVivante(date: () => string, autreDate: () => string | nul
 		/** « Vos réponses » telles qu'elles valent ce jour-là. */
 		get reponses() {
 			return reponsesDuJour(reponses.v, date());
+		},
+		/** Ce que vaut une app neuve sans temps choisi (reponses.ts). */
+		get depart() {
+			return duDepart(reponses.v, date());
 		},
 		/** Journée de `autreDate`, ou null si aucune n'est demandée. */
 		get jrAutre() {

@@ -10,7 +10,6 @@ import { minutesDeLaLigne } from './programme/bilan.ts';
 import { lignesAuRang } from './programme/compte.ts';
 import type { Journee } from './programme/types.ts';
 import type { journeeVivante } from './programme/vivant.svelte.ts';
-import { duDepart } from './reponses.ts';
 import { seuilHabituel, seuilSansChoixDuJour } from './seuil.ts';
 import type { Rang } from './types.ts';
 
@@ -22,12 +21,16 @@ const seulementLesChoix = (r: Reponses | undefined) =>
 	);
 
 export function choixVivants(vie: ReturnType<typeof journeeVivante>) {
-	let habituel = $state(seuilHabituel());
+	/** Le temps touché, avant que la base le rende ; sinon celui qui est gardé, relu avec les réponses. */
+	let touche = $state.raw<Rang | null>(null);
+	const habituel = $derived(touche ?? (void vie.reponses, seuilHabituel()));
 	/** Ce que le dernier geste va écrire, le temps que la base le rende. */
 	let prevu = $state.raw<Reponses | null>(null);
 	let ecrit = $state(true);
 	$effect(() => {
-		if (prevu && ecrit && seulementLesChoix(prevu) === seulementLesChoix(vie.reponses)) prevu = null;
+		if (!ecrit || !prevu || seulementLesChoix(prevu) !== seulementLesChoix(vie.reponses)) return;
+		prevu = null;
+		touche = null;
 	});
 	const reponses = $derived(prevu ?? vie.reponses);
 	const seuil = $derived<Rang>(habituel ?? (void vie.reponses, seuilSansChoixDuJour()));
@@ -51,15 +54,19 @@ export function choixVivants(vie: ReturnType<typeof journeeVivante>) {
 		);
 	});
 
+	let gestes = 0;
 	async function ecrire(suite: Reponses, faire: () => Promise<void>) {
+		const geste = ++gestes;
 		prevu = suite;
 		ecrit = false;
-		try {
-			await faire();
-		} catch (e) {
+		let garde = true;
+		await faire().catch((e) => {
 			console.error(e);
-			prevu = null;
-		}
+			garde = false;
+		});
+		// un geste plus récent attend encore : c'est lui qui dira la fin
+		if (geste !== gestes) return;
+		if (!garde) prevu = touche = null;
 		ecrit = true;
 	}
 
@@ -87,12 +94,12 @@ export function choixVivants(vie: ReturnType<typeof journeeVivante>) {
 			return m > 0 ? enMinutes(m) : (c.quand ?? '');
 		},
 		choisirNiveau(n: Niveau) {
-			habituel = rangDuNiveau(n);
+			touche = rangDuNiveau(n);
 			return ecrire(reponsesDuNiveau(n, reponses), () => choisirNiveau(n));
 		},
 		cocher(c: Choix, oui: boolean) {
 			if (!etat) return;
-			const depart = duDepart();
+			const depart = vie.depart;
 			const { reponse } = basculer(c, oui, etat, depart);
 			const { [cleDuChoix(c.id)]: _, ...suite } = reponses ?? {};
 			const v = reponse ?? depart[cleDuChoix(c.id)];

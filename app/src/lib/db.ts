@@ -16,7 +16,7 @@ import type {
 } from './types';
 import type { ReglageProgramme } from './programme/types.ts';
 import type { CombatExamen } from './examen/carnet.ts';
-import { commenceParLEssentiel, poserDepart, poserSeuilHabituel, seuilHabituel } from './seuil.ts';
+import { commenceParLEssentiel, departGarde, poserDepart, poserSeuilHabituel, seuilHabituel } from './seuil.ts';
 import { TABLES } from './types';
 import { propreALAppareil } from './sync-reglages.ts';
 
@@ -185,7 +185,7 @@ export interface Sauvegarde {
 	date: string;
 	tables: Record<string, unknown[]>;
 	/** Depuis le 30 déc. 2026 : le temps de chaque jour (seuil.ts), gardé hors des tables. */
-	temps?: { habituel: Rang | null; depart: boolean };
+	temps?: { habituel: Rang | null; depart: boolean | 'quatre' };
 }
 
 export async function exporter(): Promise<Sauvegarde> {
@@ -200,7 +200,7 @@ export async function exporter(): Promise<Sauvegarde> {
 		version: 1,
 		date: maintenant(),
 		tables,
-		temps: { habituel: seuilHabituel(), depart: commenceParLEssentiel() }
+		temps: { habituel: seuilHabituel(), depart: departGarde() }
 	};
 }
 
@@ -212,6 +212,7 @@ export async function importer(s: Sauvegarde, mode: 'remplacer' | 'fusionner'): 
 	if (habituel && (mode === 'remplacer' || !seuilHabituel())) poserSeuilHabituel(habituel);
 	// la sauvegarde de qui servait déjà : sa liste ne se réduit pas à l'essentiel parce que l'app vient d'être réinstallée
 	if (!s.temps?.depart) poserDepart(false);
+	else if (s.temps.depart !== 'quatre' && commenceParLEssentiel()) poserDepart(true, 'praecipua');
 	let n = 0;
 	const noms = [...TABLES, 'programme', 'examens', 'versions', 'coches', 'faits', 'meta'] as const;
 	await db.transaction(

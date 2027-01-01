@@ -11,7 +11,9 @@
 	import { chargerProgramme } from '#lib/programme/charger.ts';
 	import { journee } from '#lib/programme/journee.ts';
 	import { datesDuProfil } from '#lib/programme/quand.ts';
-	import { lireReponses, reponsesDuJour, type ProfilReponses } from '#lib/reponses.ts';
+	import { planEcarte } from '#lib/choix.ts';
+	import { garde } from '#lib/rangs.ts';
+	import { lireReponses, reponsesDuJour, seuilVecu, type ProfilReponses } from '#lib/reponses.ts';
 	import { traduireCoche } from '#lib/programme/migration.ts';
 	import type { Ligne, Programme, ReglageProgramme } from '#lib/programme/types.ts';
 	import { combatDuJour, type CombatExamen } from '#lib/examen/carnet.ts';
@@ -57,17 +59,19 @@
 		if (!programme) return m;
 		for (const d of jours) {
 			if (!compte(d)) continue;
+			const dites = reponsesDuJour($reponses, d);
 			const jr = journee(programme, {
 				jour: { date: d, fetes },
 				pratiques: $pratiques,
 				reglages: $reglages,
 				profil,
 				examenActif: !!combatDuJour($examens, d),
-				reponses: reponsesDuJour($reponses, d)
+				reponses: dites
 			});
 			m.set(
 				d,
-				jr.lignes.filter((l) => !idsPratiques.has(l.id))
+				// une prière laissée par le temps choisi ce jour-là n'est pas manquée ; dite quand même, elle compte
+				jr.lignes.filter((l) => !idsPratiques.has(l.id) && (garde(l.rang ?? 'pia', seuilVecu($reponses, d)) || fait(l, d)))
 			);
 		}
 		return m;
@@ -122,7 +126,9 @@
 				// une dévotion aux données anciennes ou incomplètes ne doit jamais faire tomber la page
 				let occ: ReturnType<typeof occurrences> = [];
 				try {
-					occ = occurrences(p.regle, jours[0] < premier! ? premier! : jours[0], iso(auj));
+					occ = occurrences(p.regle, jours[0] < premier! ? premier! : jours[0], iso(auj)).filter(
+						(o) => faitsSet.has(`${p.id}|${o.date}`) || !planEcarte(p.id, reponsesDuJour($reponses, o.date))
+					);
 				} catch {
 					occ = [];
 				}

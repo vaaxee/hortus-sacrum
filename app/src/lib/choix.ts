@@ -242,6 +242,12 @@ export const NIVEAUX: { id: Niveau; nom: string; rang: Rang }[] = [
 	{ id: 'plus', nom: 'Un peu plus', rang: 'pia' },
 	{ id: 'tout', nom: 'Tout', rang: 'supererogatoria' }
 ];
+/**
+ * Le temps, gardé aussi comme réponse datée : le rang habituel (seuil.ts) ne dit que le choix d'aujourd'hui, l'Historique a
+ * besoin de celui de chaque jour.
+ */
+export const CLE_TEMPS = cleDuChoix('temps');
+export const niveauDe = (reponses?: Reponses): Niveau | null => NIVEAUX.find((n) => n.id === reponses?.[CLE_TEMPS])?.id ?? null;
 export const niveauDuRang = (r: Rang | null): Niveau | null => NIVEAUX.find((n) => n.rang === r)?.id ?? null;
 export const rangDuNiveau = (n: Niveau): Rang => NIVEAUX.find((x) => x.id === n)!.rang;
 
@@ -255,7 +261,14 @@ export const ECARTES: Record<Niveau, Reponses> = {
 /** Les réponses, avec les cases du temps choisi à la place de celles d'avant. */
 export const reponsesDuNiveau = (n: Niveau, avant?: Reponses): Reponses => ({
 	...Object.fromEntries(Object.entries(avant ?? {}).filter(([k]) => !estUnChoix(k))),
-	...ECARTES[n]
+	...ECARTES[n],
+	[CLE_TEMPS]: n
+});
+/** La même chose pour la base : chaque case y est, vide quand elle suit le temps, pour l'emporter sur un autre appareil. */
+export const aEcrire = (n: Niveau): Record<string, string | null> => ({
+	...Object.fromEntries(CHOIX.map((c) => [cleDuChoix(c.id), null])),
+	...ECARTES[n],
+	[CLE_TEMPS]: n
 });
 
 // ------------------------------------------------------------------ effet sur la journée
@@ -265,7 +278,7 @@ export const reponsesDuNiveau = (n: Niveau, avant?: Reponses): Reponses => ({
  * temps. Un réglage fait à la main dans « Régler le programme » l'emporte. Sans case, rien n'est ajouté.
  */
 export function appliquerChoix(reglages: ReglageProgramme[] = [], reponses?: Reponses): ReglageProgramme[] {
-	if (!reponses || !Object.keys(reponses).some(estUnChoix)) return reglages;
+	if (!reponses || !Object.keys(reponses).some((k) => estUnChoix(k) && k !== CLE_TEMPS)) return reglages;
 	const out = new Map(reglages.map((r) => [r.id, r]));
 	const poser = (id: string, champ: 'actif' | 'rang', v: ReglageProgramme[typeof champ]) => {
 		const r = out.get(id);
@@ -287,9 +300,11 @@ export function appliquerChoix(reglages: ReglageProgramme[] = [], reponses?: Rep
 	return [...out.values()];
 }
 
-/** Cette pratique du plan de l'année (sa clé, sans l'année) est-elle écartée par une case ? */
-export const planEcarte = (cle: string, reponses?: Reponses): boolean =>
-	reponses?.[cleDuChoix(LONGUES.includes(cle) ? 'longues' : 'neuvaines')] === 'non';
+/** Cette pratique du plan de l'année est-elle écartée par une case ? Jamais une pratique ajoutée à la main. */
+export function planEcarte(id: string, reponses?: Reponses): boolean {
+	const cle = /^plan:(?:\d{4}:)?(.+)$/.exec(id)?.[1];
+	return !!cle && reponses?.[cleDuChoix(LONGUES.includes(cle) ? 'longues' : 'neuvaines')] === 'non';
+}
 
 // ------------------------------------------------------------------ l'état d'une case
 

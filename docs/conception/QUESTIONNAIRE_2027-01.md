@@ -30,6 +30,15 @@ lot 4 de `PREMIERE_OUVERTURE.md` et s'appuie sur le même socle (« Vos réponse
 5. **« Passer » et « Plus tard »** : `seuil-depart` = `quatre` (app neuve seulement) ; les « non » de l'essentiel sont alors
    sous-entendus (`duDepart`, `reponses.ts`) et jamais écrits. L'ancien `seuil-depart` = `praecipua` garde sa liste.
 6. **Écriture** : `choisir.ts` (`choisirNiveau`, `cocher`), pour le parcours comme pour le Profil.
+7. **Le temps est aussi une réponse datée** (`choix:temps`) et chaque case garde ce qui valait avant (`avant`, un état par jour,
+   douze au plus). `seuilVecu(profil, date)` rend le rang d'un jour passé ; l'Historique ne compte que les lignes de ce rang, plus
+   celles dites quand même. **Changer de temps ne change aucun jour passé, et rien de laissé n'y paraît manqué.** Un jour allégé
+   reste allégé ; « Tout afficher » n'engage à rien. Sans temps choisi, qui avait déjà l'app garde son Historique d'avant.
+8. **Deux appareils** : choisir un temps redit les quinze cases, vides comprises, à la même date ; le dernier temps l'emporte donc
+   en entier. Un `seuil-depart` = `praecipua` n'est jamais remplacé par `quatre`.
+9. **Annonces** : les rappels, les promesses d'Aujourd'hui et « Pratiques et séries » taisent une pratique du plan écartée
+   (`planEcarte`) ; jamais une pratique ajoutée à la main.
+10. **Décocher une prière** réglée à la main dans « Régler le programme » l'éteint sans effacer le rang choisi.
 
 ## 3. Durées
 
@@ -57,4 +66,4 @@ touche pas.
 ## 5. Essais
 
 `choix.test.ts` (toute l'année, trois temps, chaque case seule, unicité, aucune différence sans réponse), `choisir.test.ts`
-(écriture), `ouverture/parcours.test.ts`, `e2e/premiere-ouverture`, `premiere-visite`, `vos-reponses`, `regler-rang`.
+(écriture, jours passés, deux appareils), `sync.test.ts`, `rappels.test.ts`, `ouverture/parcours.test.ts`, `e2e/premiere-ouverture`, `premiere-visite`, `vos-reponses`, `regler-rang`.

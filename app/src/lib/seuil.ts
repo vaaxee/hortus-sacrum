@@ -51,9 +51,11 @@ export function departDesQuatre(): boolean {
 		return false;
 	}
 }
-export function poserDepart(oui: boolean): void {
+/** Le départ tel qu'il est gardé, pour la sauvegarde. */
+export const departGarde = (): boolean | 'quatre' => (departDesQuatre() ? 'quatre' : commenceParLEssentiel());
+export function poserDepart(oui: boolean, valeur: 'quatre' | 'praecipua' = 'quatre'): void {
 	try {
-		if (oui) localStorage.setItem(SEUIL_DEPART, 'quatre');
+		if (oui) localStorage.setItem(SEUIL_DEPART, valeur);
 		else localStorage.removeItem(SEUIL_DEPART);
 	} catch {
 		/* stockage indisponible */
@@ -63,13 +65,22 @@ export function poserDepart(oui: boolean): void {
 /** Le rang le plus bas affiché d'habitude, sans regarder le choix d'un jour. */
 export const seuilSansChoixDuJour = (): Rang => seuilHabituel() ?? (commenceParLEssentiel() ? 'praecipua' : 'supererogatoria');
 
-/** Le rang le plus bas affiché ce jour-là. */
-export function seuilDu(date: string): Rang {
-	let duJour: Rang | null = null;
+/** Le choix fait pour ce seul jour, sur Aujourd'hui (« jour chargé »). */
+export function seuilDuJourSeul(date: string): Rang | null {
 	try {
-		duJour = rang(localStorage.getItem(`seuil:${date}`));
+		return rang(localStorage.getItem(`seuil:${date}`));
+	} catch {
+		return null;
+	}
+}
+/** Un temps choisi après coup l'emporte sur le choix du jour : le dernier geste compte. */
+export function accorderLeJour(date: string, r: Rang): void {
+	try {
+		if (seuilDuJourSeul(date)) localStorage.setItem(`seuil:${date}`, r);
 	} catch {
 		/* stockage indisponible */
 	}
-	return duJour ?? seuilSansChoixDuJour();
 }
+
+/** Le rang le plus bas affiché ce jour-là. */
+export const seuilDu = (date: string): Rang => seuilDuJourSeul(date) ?? seuilSansChoixDuJour();

@@ -287,7 +287,7 @@ export function journee(programme: Programme, ctx: Contexte): Journee {
 		const o = occurrenceDu(p, date);
 		if (!o) continue;
 		const cle = cleDuPlan(p.id);
-		if (vus.has(cle) || planEcarte(cle, ctx.reponses)) continue;
+		if (vus.has(cle) || planEcarte(p.id, ctx.reponses)) continue;
 		vus.add(cle);
 		const regle = programme.plan[cle];
 		const compteur = o.total ? ` — ${o.rang}/${o.total}` : '';

@@ -5,6 +5,7 @@
 import { liveQuery } from 'dexie';
 import { iso, jourDu, type Jour } from './calendrier.ts';
 import { SUPABASE_URL, VAPID_PUBLIC } from './config.ts';
+import { planEcarte } from './choix.ts';
 import { db, estModifie } from './db.ts';
 import { combatDuJour, type CombatExamen } from './examen/carnet.ts';
 import { occurrenceDu } from './pratiques.ts';
@@ -109,8 +110,10 @@ export async function rappelsDu(date: string, r: ReglagesRappels, ctx: Contexte)
 	const demain = plusJours(date, 1);
 	const jd = await ctx.jour(demain);
 	const formules = ctx.programme?.formules ?? [];
+	// une neuvaine ou une dévotion que l'utilisateur n'a pas prise (choix.ts) ne s'annonce pas
+	const [dites, ditesDemain] = [date, demain].map((x) => reponsesDuJour(ctx.reponses, x));
 	const pratiques = ctx.pratiques
-		.filter((p) => p.active && !p.supprimeLe)
+		.filter((p) => p.active && !p.supprimeLe && !planEcarte(p.id, dites))
 		.map((p) => ({ p, o: occurrenceDu(p, date) }))
 		.filter((x) => x.o);
 
@@ -133,7 +136,7 @@ export async function rappelsDu(date: string, r: ReglagesRappels, ctx: Contexte)
 			reglages: ctx.reglages,
 			profil: datesDuProfil(ctx.fetes),
 			examenActif: !!combatDuJour(ctx.examens ?? [], date),
-			reponses: reponsesDuJour(ctx.reponses, date)
+			reponses: dites
 		});
 		const seuil = ctx.seuil?.(date) ?? 'supererogatoria';
 		for (const l of jr.lignes) {
@@ -169,7 +172,7 @@ export async function rappelsDu(date: string, r: ReglagesRappels, ctx: Contexte)
 		if (r.premiersVendrediSamedi && dd.getDate() <= 7 && (dd.getDay() === 5 || dd.getDay() === 6))
 			veille.push(dd.getDay() === 5 ? 'premier vendredi du mois' : 'premier samedi du mois');
 		if (r.veillePratiques) {
-			for (const p of ctx.pratiques.filter((p) => p.active && !p.supprimeLe)) {
+			for (const p of ctx.pratiques.filter((p) => p.active && !p.supprimeLe && !planEcarte(p.id, ditesDemain))) {
 				const o = occurrenceDu(p, demain);
 				if (o && o.rang === 1) veille.push(`début : ${p.titre}`);
 			}

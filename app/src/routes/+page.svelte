@@ -5,6 +5,7 @@
 	import { afterNavigate, goto, pushState } from '$app/navigation';
 	import { page } from '$app/state';
 	import { introitVersCorps, iso, rangLisible, solennite, teinte } from '#lib/calendrier.ts';
+	import { planEcarte } from '#lib/choix.ts';
 	import { db } from '#lib/db.ts';
 	import { appNeuve } from '#lib/sync.ts';
 	import { seuilDu, seuilHabituel, seuilSansChoixDuJour } from '#lib/seuil.ts';
@@ -128,7 +129,8 @@
 
 	// jour chargé : seules les pratiques du rang choisi et au-dessus (réglage gardé pour ce jour, sur cet appareil)
 	// le choix du jour, sinon le choix habituel (« Vos réponses »), sinon tout
-	let seuil = $derived<Rang>(seuilDu(date));
+	// relu quand les réponses changent : un temps choisi sur un autre appareil arrive avec elles
+	let seuil = $derived<Rang>((void vie.reponses, seuilDu(date)));
 	// retour d'une pratique marquée « faite » (/?#ligne-<id>) : la liste se calcule après coup, on y va une fois rendue
 	// (de même au retour d'une prière quittée sans la cocher : on retrouve sa ligne)
 	let ancreFaite = '';
@@ -270,7 +272,7 @@
 	// promesses attachées aux pratiques du jour
 	const promesses = $derived(
 		vie.pratiques
-			.filter((p) => p.active && !p.supprimeLe && p.promesses?.trim())
+			.filter((p) => p.active && !p.supprimeLe && p.promesses?.trim() && !planEcarte(p.id, vie.reponses))
 			.map((p) => ({ p, o: occurrenceDu(p, date) }))
 			.filter((x) => x.o)
 	);

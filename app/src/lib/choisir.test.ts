@@ -2,7 +2,7 @@
 import Dexie from 'dexie';
 import { IDBFactory, IDBKeyRange } from 'fake-indexeddb';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { CHOIX, cleDuChoix, ECARTES } from './choix.ts';
+import { CHOIX, cleDuChoix, CLE_TEMPS, ECARTES } from './choix.ts';
 import { PROGRAMME } from './programme/donnees-de-test.ts';
 
 let db: (typeof import('./db.ts'))['db'];
@@ -34,21 +34,19 @@ describe('le temps', () => {
 		await rep.repondre('medaille-miraculeuse', 'oui');
 		await ch.choisirNiveau('essentiel');
 		expect(stockage.get('seuil-habituel')).toBe('praecipua');
-		expect(await dites()).toEqual({ 'medaille-miraculeuse': 'oui', ...ECARTES.essentiel });
+		expect(await dites()).toEqual({ 'medaille-miraculeuse': 'oui', ...ECARTES.essentiel, [CLE_TEMPS]: 'essentiel' });
 		await ch.choisirNiveau('plus');
 		expect(stockage.get('seuil-habituel')).toBe('pia');
-		expect(await dites()).toEqual({ 'medaille-miraculeuse': 'oui', ...ECARTES.plus });
+		expect(await dites()).toEqual({ 'medaille-miraculeuse': 'oui', ...ECARTES.plus, [CLE_TEMPS]: 'plus' });
 		await ch.choisirNiveau('tout');
 		expect(stockage.get('seuil-habituel')).toBe('supererogatoria');
-		expect(await dites()).toEqual({ 'medaille-miraculeuse': 'oui' });
+		expect(await dites()).toEqual({ 'medaille-miraculeuse': 'oui', [CLE_TEMPS]: 'tout' });
 	});
-	it('une réponse qui ne change pas garde son jour', async () => {
+	it('le choix du jour cède au temps choisi après lui', async () => {
+		const { iso } = await import('./calendrier.ts');
+		stockage.set(`seuil:${iso(new Date())}`, 'supererogatoria');
 		await ch.choisirNiveau('essentiel');
-		const cle = cleDuChoix('somme');
-		const avant = (await rep.lireReponses())!.reponses[cle].le;
-		await new Promise((r) => setTimeout(r, 5));
-		await ch.choisirNiveau('plus');
-		expect((await rep.lireReponses())!.reponses[cle]).toEqual({ v: 'non', le: avant });
+		expect(stockage.get(`seuil:${iso(new Date())}`)).toBe('praecipua');
 	});
 	it('reprend « l’essentiel et ce que je choisis » d’avant, et ne touche à aucun autre réglage', async () => {
 		const modifieLe = '2026-12-30T00:00:00.000Z';
@@ -71,9 +69,9 @@ describe('une case', () => {
 		await ch.choisirNiveau('essentiel');
 		await Promise.all([ch.cocher(choix('brigitte'), true), ch.cocher(choix('courtes'), true)]);
 		const { [cleDuChoix('courtes')]: _, ...reste } = ECARTES.essentiel;
-		expect(await dites()).toEqual({ ...reste, [cleDuChoix('brigitte')]: 'oui' });
+		expect(await dites()).toEqual({ ...reste, [CLE_TEMPS]: 'essentiel', [cleDuChoix('brigitte')]: 'oui' });
 		await ch.cocher(choix('brigitte'), false);
-		expect(await dites()).toEqual(reste);
+		expect(await dites()).toEqual({ ...reste, [CLE_TEMPS]: 'essentiel' });
 	});
 	it('sans temps choisi, une app neuve : la case s’écrit par-dessus les quatre', async () => {
 		stockage.set('seuil-depart', 'quatre');
@@ -94,5 +92,57 @@ describe('une case', () => {
 		const r = await db.programme.get('prog:brigitte');
 		expect(r).toMatchObject({ id: 'prog:brigitte', duree: 12 });
 		expect(r).not.toHaveProperty('actif');
+	});
+});
+
+describe('chaque jour garde ce qui valait alors', () => {
+	const jour = (n: number) => new Date(2027, 0, n, 12);
+	const le = (n: number) => `2027-01-${String(n).padStart(2, '0')}`;
+	it('une app neuve : les quatre jusqu’au temps choisi, puis un temps après l’autre', async () => {
+		stockage.set('seuil-depart', 'quatre');
+		const { aEcrire } = await import('./choix.ts');
+		await rep.repondreTout(aEcrire('tout'), true, jour(13));
+		stockage.set('seuil-habituel', 'supererogatoria');
+		await rep.repondreTout(aEcrire('plus'), true, jour(15));
+		stockage.set('seuil-habituel', 'pia');
+		const p = await rep.lireReponses();
+		expect([12, 13, 14, 15, 20].map((n) => rep.seuilVecu(p, le(n)))).toEqual([
+			'praecipua',
+			'supererogatoria',
+			'supererogatoria',
+			'pia',
+			'pia'
+		]);
+		expect(rep.reponsesDuJour(p, le(12))).toEqual(ECARTES.essentiel);
+		expect(rep.reponsesDuJour(p, le(14))).toEqual({ [CLE_TEMPS]: 'tout' });
+		expect(rep.reponsesDuJour(p, le(15))).toEqual({ ...ECARTES.plus, [CLE_TEMPS]: 'plus' });
+	});
+	it('un jour allégé reste allégé ; « Tout afficher » n’engage à rien', async () => {
+		stockage.set('seuil-habituel', 'pia');
+		stockage.set(`seuil:${le(3)}`, 'praecipua');
+		stockage.set(`seuil:${le(4)}`, 'supererogatoria');
+		expect([3, 4, 5].map((n) => rep.seuilVecu(undefined, le(n)))).toEqual(['praecipua', 'pia', 'pia']);
+	});
+	it('un temps choisi avant la mise à jour vaut encore pour les jours passés', async () => {
+		stockage.set('seuil-habituel', 'pia');
+		await ch.choisirNiveau('tout');
+		const p = await rep.lireReponses();
+		expect(rep.seuilVecu(p, '2026-12-20')).toBe('pia');
+		expect(rep.reponsesDuJour(p, '2026-12-20')).toEqual({ [CLE_TEMPS]: 'plus' });
+		expect(rep.seuilVecu(p, '2099-01-01')).toBe('supererogatoria');
+	});
+	it('qui avait déjà l’app, sans rien choisir : tout, comme avant', () => {
+		expect(rep.seuilVecu(undefined, le(5))).toBe('supererogatoria');
+		expect(rep.reponsesDuJour(undefined, le(5))).toBeUndefined();
+	});
+	it('deux appareils hors ligne : le dernier temps l’emporte en entier, même « Tout »', async () => {
+		const { aEcrire } = await import('./choix.ts');
+		await rep.repondreTout(aEcrire('essentiel'), true, new Date(2027, 0, 5, 10, 0));
+		const telephone = await rep.lireReponses();
+		await db.meta.clear();
+		await rep.repondreTout(aEcrire('tout'), true, new Date(2027, 0, 5, 10, 5));
+		const tablette = await rep.lireReponses();
+		for (const p of [rep.fusionnerReponses(telephone, tablette), rep.fusionnerReponses(tablette, telephone)])
+			expect(rep.reponsesDu(p, le(6))).toEqual({ [CLE_TEMPS]: 'tout' });
 	});
 });

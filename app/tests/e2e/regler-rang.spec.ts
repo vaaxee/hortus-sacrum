@@ -154,12 +154,16 @@ test('« Choisir mes prières » et « Régler le programme » montrent le même
 	await expect(ligne(page, BRIGITTE)).toBeVisible({ timeout: 60_000 });
 	await expect(ligne(page, COURONNE)).toHaveCount(0);
 
-	// décochée au Profil : « Régler le programme » la montre à son rang livré
+	// décochée au Profil : « Régler le programme » la montre éteinte, et le rang choisi à la main reste
 	await profil();
 	await brigitte.uncheck();
 	await page.waitForTimeout(500);
 	await programme();
-	await expect(choix(BR, 'Optionnelle')).toHaveAttribute('aria-pressed', 'true');
+	await expect(choix(BR, 'Principale')).toHaveAttribute('aria-pressed', 'true');
+	await expect(page.getByRole('checkbox', { name: BR, exact: true })).not.toBeChecked();
+	await page.goto(LE_27);
+	await expect(ligne(page, CHAPELET)).toBeVisible({ timeout: 60_000 });
+	await expect(ligne(page, BRIGITTE)).toHaveCount(0);
 
 	// cochée au Profil, puis rendue optionnelle dans « Régler le programme » : la case se décoche
 	await profil();
