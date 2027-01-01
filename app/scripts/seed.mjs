@@ -82,7 +82,11 @@ const calendrier = separer(
 		readdirSync(join(racine, 'data', 'calendar')).map((f) => [f, JSON.parse(readFileSync(join(racine, 'data', 'calendar', f), 'utf-8'))])
 	)
 );
-for (const [f, jours] of Object.entries(calendrier.annees)) writeFileSync(join(cible, 'calendar', f), JSON.stringify(jours));
+// propre de France : chaque jour porte ce que la France y change (`france`) ; l'app le pose ou l'ôte selon le réglage
+for (const [f, jours] of Object.entries(calendrier.annees)) {
+	const { jours: france } = JSON.parse(readFileSync(join(racine, 'data', 'calendar-france', f), 'utf-8'));
+	writeFileSync(join(cible, 'calendar', f), JSON.stringify(jours.map((j) => (france[j.date] ? { ...j, france: france[j.date] } : j))));
+}
 mkdirSync(join(cible, 'calendar', 'martyrologe'), { recursive: true });
 for (const [m, x] of Object.entries(calendrier.mois)) writeFileSync(join(cible, 'calendar', 'martyrologe', `${m}.json`), JSON.stringify(x));
 // recueils de méditations et de lectures, découpés par jour (data/recueils/*.json)

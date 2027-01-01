@@ -13,8 +13,22 @@ celle du 12 novembre 2026 (« pas de propre de France, calendrier romain univers
 - `fete_propre` (« France/05-30 ») suit la fête jusqu'au jour où elle est remise ; `titre_propre` dit le patronage ; `mentions`
   signale ce qui ne change pas l'office. Une fête déjà universelle garde son fichier DO : neuvaines et rappels la retrouvent.
 
-**État : calculé, pas encore montré.** L'app ne lit pas cette couche. Elle ne le fera que lorsque l'office du Bréviaire, vêpres de
-la veille comprises, suivra la même date.
+## Dans l'app
+
+- **Lecture** : `scripts/seed.mjs` joint à chaque jour livré ce que la France y change (`france`) ; un seul fichier par année, pas de
+  second téléchargement, environ 23 Ko de plus pour six ans. `calendrier.ts` (`annee`) pose ces champs ou les ôte
+  (`propre-de-france.ts`, `avecFrance`) ; tout le reste de l'app lit le jour comme avant. `universel` garde l'office, le rang et les
+  mémoires du calendrier universel.
+- **Réglage** : Profil › L'application › Calendrier, « Fêtes propres à la France » (`calendrier-france`, allumé d'office, gardé dans le
+  compte). Éteint, chaque jour est celui de `data/calendar`. Rien d'autre ne change, et les rappels sont refaits.
+- **Bréviaire romain** : ses heures livrées suivent encore l'universel. Quand la France fait un autre office, ou élève un simple
+  (S. Remi), `breviaireDuJour` et `oraisonDuJour` ne rendent rien et la page le dit. Quand seuls le rang ou une mémoire changent, les
+  heures restent, avec une ligne. La veille d'une fête changée, une ligne avertit que les vêpres suivent encore l'universel.
+- **Messe et office absents** (Ste Geneviève, Ste Jeanne d'Arc, Ste Clotilde) : la page du jour et celle du saint le disent.
+- **Fêtes personnelles** : celle qui porte le nom du saint de France fêté ce jour ne fait pas une seconde ligne (`sansDoublon`) ; elle
+  n'est jamais effacée, et les dates du profil restent.
+- **Gardes** : `propre-de-france.test.ts` essaie les 49 jours changés (journée de prière identique et sans conflit, Bréviaire, veilles,
+  réglage) ; `tests/e2e/propre-de-france.spec.ts` les écrans.
 
 ## Les fêtes et leurs preuves
 
@@ -68,7 +82,7 @@ mémoire de tous les apôtres aux saints Pierre et Paul et de tous les martyrs �
 
 ## Suite, par petites PR
 
-1. App : réglage (France d'office, retour à l'universel), fêtes personnelles sans doublon, avec l'office du Bréviaire (vêpres de
-   la veille ; Commun et oraison propre quand elle est sourcée, sinon l'app le dit). Avant juin 2027.
+1. Office du Bréviaire pour la France, calculé hors ligne, vêpres de la veille comprises ; Commun et oraison propre quand elle est
+   sourcée, sinon l'app le dit. Avant juin 2027. L'avertissement et la retenue de `propre-de-france.ts` tombent alors.
 2. Textes manquants : voir `A_FOURNIR.md`.
 3. Solennités du dimanche, selon la réponse de l'utilisateur.

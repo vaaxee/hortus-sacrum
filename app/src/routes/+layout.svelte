@@ -13,6 +13,7 @@
 	import { page } from '$app/state';
 	import { couleurDeLApp, initialiserApparence, direction } from '#lib/apparence.ts';
 	import { jourDu } from '#lib/calendrier.ts';
+	import { franceActive } from '#lib/propre-de-france.ts';
 	import { apercuDemande, chargerHabits, habit, habitDuJour, habitsActifs, initialiserHabits, parure } from '#lib/habits.ts';
 	import { deployer } from '#lib/deploiement.ts';
 	import BarreDuBas from '#lib/design/BarreDuBas.svelte';
@@ -101,6 +102,7 @@
 		const demande = apercuDemande(page.url);
 		if (demande) return habit.set(demande === 'aucun' ? null : demande);
 		const actif = $habitsActifs;
+		void $franceActive;
 		const date = page.url.searchParams.get('date') ?? jourCourant.date;
 		let courant = true;
 		Promise.all([chargerHabits(), jourDu(date)]).then(([table, jour]) => {

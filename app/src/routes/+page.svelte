@@ -45,6 +45,8 @@
 		type DonneesIllustrations
 	} from '#lib/illustrations.ts';
 	import NoteDuReport from '#lib/NoteDuReport.svelte';
+	import NoteDeFrance from '#lib/NoteDeFrance.svelte';
+	import { sansDoublon } from '#lib/propre-de-france.ts';
 	import SaintDuJour from '#lib/SaintDuJour.svelte';
 	import { actif, avancement, type CombatExamen } from '#lib/examen/carnet.ts';
 	import { chargerExamens } from '#lib/examen/donnees.ts';
@@ -299,7 +301,12 @@
 		return () => db.fetes.where('[mois+jour]').equals(md).toArray();
 	}, [] as FetePerso[]);
 	const graceDUnAn = $derived(gracesIlYAUnAn(date).length > 0);
-	const fetesDuJour = $derived(fetes.v.filter((f) => !f.supprimeLe && (f.profil !== 'defunt' || memoireDuDefunt(f, d.getFullYear()))));
+	const fetesDuJour = $derived(
+		sansDoublon(
+			fetes.v.filter((f) => !f.supprimeLe && (f.profil !== 'defunt' || memoireDuDefunt(f, d.getFullYear()))),
+			jour
+		)
+	);
 	const elogesDuJour = $derived(eloges(jour?.martyrologe ?? []));
 
 	// note du jour : dépliée quand elle est écrite
@@ -519,6 +526,7 @@
 				<h1 class:fete class:etendu={jour.office.length > 40}><TitreLie texte={jour.office} /></h1>
 				<p class="rang pc" title="Couleur liturgique : {jour.couleur}">{rangLisible(jour)} · {jour.couleur}</p>
 				<NoteDuReport {jour} />
+				<NoteDeFrance {jour} />
 				{#if jour.commemoraisons.length}
 					<p class="comm"><span class="pc">Comm.</span> {jour.commemoraisons.join('\u00a0; ')}</p>
 				{/if}
