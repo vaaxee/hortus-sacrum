@@ -5,6 +5,9 @@ foi pour les lots à venir. **Réserve sur les textes** : les citations du plan 
 ont été relues sur l'image (§ 9), les autres restent à relire avant d'entrer dans `data/`. Les décisions de l'utilisateur
 (§ 8) priment sur le reste du plan.
 
+**Depuis le 1er janvier 2027, le parcours lui-même (lot 4) et la question du temps sont ceux de `QUESTIONNAIRE_2027-01.md`** : le
+temps, les prières à cocher, puis « Me parler de vous ». Le socle décrit ici (réponses, `Quand.reponses`, dates) ne change pas.
+
 ## État (27 déc. 2026, branche `claude/reponses-socle`)
 
 Lots 1 et 2 du § 4.6 réalisés (PR #254). Lot 3 réalisé (branche `claude/reponses-textes`). Lot 4 réalisé (branche
@@ -429,7 +432,7 @@ Dans le questionnaire :
 4. **Jour du baptême.** a) L'exercice de 1785, écrit pour ce jour, à la place de la prière actuelle : 7 à 9 minutes, langue sévère (danses, romans, jeux) (**conseillé**, après relecture sur l'image). b) Garder la prière actuelle.
 5. **Jardin de l'année.** Une feuille dès qu'une prière est cochée dans la journée (**conseillé**), ou seulement si toute la liste est faite.
 
-La migration du serveur est appliquée (27 déc. 2026). Restent à faire côté serveur : les modèles de courriel et le SMTP (`supabase/README.md`).
+La migration du serveur est appliquée (27 déc. 2026). L'envoi de courriels est abandonné (décision de l'utilisateur, 1er janv. 2027 ; `supabase/README.md`).
 
 Choix pris sans les demander, réversibles : qui passe la question du cordon le garde ; compte conseillé mais facultatif ; préparation de Montfort inchangée (33 jours) ; Vendredi saint seul à décor nu.
 

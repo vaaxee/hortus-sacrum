@@ -1,8 +1,11 @@
 <script lang="ts">
+	import { iso } from '#lib/calendrier.ts';
+	import { appliquerChoix } from '#lib/choix.ts';
 	import { db, nouvelId } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
 	import type { EntreeProgramme, Moment, Programme, ReglageProgramme } from '#lib/programme/types.ts';
+	import { lireReponses, reponsesDuJour, type ProfilReponses } from '#lib/reponses.ts';
 	import { ORDRE_RANG, RANGS } from '#lib/rangs.ts';
 	import type { Rang, Texte } from '#lib/types.ts';
 	import { reglerRang, suiteDesReponses } from '#lib/vos-reponses.ts';
@@ -17,6 +20,8 @@
 	chargerProgramme().then((p) => (programme = p));
 	const reglages = vivantSelon(() => () => db.programme.toArray(), [] as ReglageProgramme[]);
 	const textes = vivantSelon(() => () => db.textes.toArray(), [] as Texte[]);
+	const profil = vivantSelon(() => lireReponses, undefined as ProfilReponses | undefined);
+	const reponses = $derived(reponsesDuJour(profil.v, iso(new Date())));
 	const parId = $derived(new Map(reglages.v.map((r) => [r.id, r])));
 
 	const MOMENTS: [Moment, string][] = [
@@ -36,7 +41,9 @@
 	const momentDe = (e: EntreeProgramme): Moment =>
 		e.page?.moment ?? programme?.entrees.find((x) => x.id === e.insertions?.[0]?.hote)?.page?.moment ?? 'journee';
 	const ordreDe = (e: EntreeProgramme) => parId.get(e.id)?.ordre ?? e.page?.ordre ?? 0;
-	const actif = (e: EntreeProgramme) => parId.get(e.id)?.actif !== false;
+	/** Les réglages, avec ce que disent les cases de « Choisir mes prières » : la ligne se montre telle qu'elle paraîtra. */
+	const effectifs = $derived(new Map(appliquerChoix(reglages.v, reponses).map((r) => [r.id, r])));
+	const actif = (e: EntreeProgramme) => effectifs.get(e.id)?.actif !== false;
 	const titreDe = (id: string) => programme?.entrees.find((x) => x.id === id)?.titre ?? '';
 	const hote = (e: EntreeProgramme) => titreDe(e.insertions?.[0]?.hote ?? '');
 	/** La ligne, ou une de ses parties, dépend de « Vos réponses » (`Quand.reponses`) : cochée ici, elle peut ne pas paraître. */
@@ -48,11 +55,13 @@
 
 	/** Rang livré (ou celui de l'ajout personnel) : le défaut auquel on revient. Sans rang déclaré, la ligne est ordinaire. */
 	const rangLivre = (e: EntreeProgramme): Rang => e.rang ?? 'pia';
-	const rangDe = (e: EntreeProgramme): Rang => parId.get(e.id)?.rang ?? rangLivre(e);
+	const rangDe = (e: EntreeProgramme): Rang => effectifs.get(e.id)?.rang ?? rangLivre(e);
 	const simple = (r: Rang) => RANGS.find((x) => x.cle === r)!.simple;
 	/** Le rang choisi ; celui qui est livré efface le réglage. Le compte et les rappels déjà préparés suivent. */
 	async function choisirRang(e: EntreeProgramme, r: Rang) {
-		await reglerRang(e.id, r === rangLivre(e) ? undefined : r);
+		// une case cochée relève la ligne : revenir au rang livré doit alors se dire
+		const releve = !parId.get(e.id)?.rang && effectifs.has(e.id);
+		await reglerRang(e.id, r === rangLivre(e) && !releve ? undefined : r);
 		await suiteDesReponses();
 	}
 

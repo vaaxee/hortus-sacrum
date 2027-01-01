@@ -1,7 +1,7 @@
 /**
- * Parcours de première ouverture (docs/conception/PREMIERE_OUVERTURE.md, lot 4) : les questions, dans l'ordre, et ce
- * qu'elles écrivent. Rien n'est stocké ici : les réponses vont dans `meta['profil-reponses']` (reponses.ts), les dates
- * dans le Profil (dates-profil.ts), le temps dans le seuil habituel (vos-reponses.ts). « Passer » n'écrit rien.
+ * « Me parler de vous », la partie facultative de la première ouverture (docs/conception/QUESTIONNAIRE_2027-01.md) : les
+ * questions, dans l'ordre, et ce qu'elles écrivent. Rien n'est stocké ici : les réponses vont dans `meta['profil-reponses']`
+ * (reponses.ts), les dates dans le Profil (dates-profil.ts). « Passer » n'écrit rien. Le temps et les prières : choix.ts.
  * Les phrases sont celles de « Vos réponses » (Profil) : rien n'y est dit obligatoire que le livre ne dise.
  */
 import type { Journee } from '../programme/types.ts';
@@ -15,12 +15,12 @@ export interface Choix {
 }
 export interface Question {
 	id: string;
-	/** Rang de la question pour qui la lit (« 2 sur 7 ») ; une sous-question garde celui de sa question. */
+	/** Rang de la question pour qui la lit (« 2 sur 6 ») ; une sous-question garde celui de sa question. */
 	numero: number;
 	/** Œuvre ancienne déjà livrée (data/programme/illustrations.json). */
 	oeuvre: string;
 	titre: string;
-	genre: 'choix' | 'bapteme' | 'sacrements' | 'temps';
+	genre: 'choix' | 'bapteme' | 'sacrements';
 	/** Clé de la réponse (`Quand.reponses`). */
 	cle?: string;
 	choix?: Choix[];
@@ -89,13 +89,12 @@ const LISTE: Question[] = [
 			{
 				v: 'oui',
 				nom: 'Oui',
-				effet: 'La supplique du 27 de chaque mois et l’invocation des dizaines du chapelet sont dans votre journée.'
+				effet: 'La supplique du 27 de chaque mois est dans votre journée, à son jour.'
 			},
 			{
 				v: 'non',
 				nom: 'Non',
-				effet:
-					'La supplique du 27 et son rappel de 17 h 30 ne vous sont pas proposés. L’invocation à la fin de chaque dizaine du chapelet reste, comme pour tous.'
+				effet: 'La supplique du 27 et son rappel de 17 h 30 ne vous sont pas proposés.'
 			}
 		],
 		aide: 'Aucune prière n’est obligatoire ; on conseille de redire souvent son invocation. Faites-la bénir : ses indulgences le demandent.',
@@ -133,7 +132,7 @@ const LISTE: Question[] = [
 				v: 'non',
 				nom: 'Non',
 				effet:
-					'Les sept Gloria Patri et le renouvellement du mercredi ne vous sont pas proposés. La prière à saint Joseph pour la pureté reste chaque jour.'
+					'Les sept Gloria Patri et le renouvellement du mercredi ne vous sont pas proposés. Si vous avez coché saint Joseph, une courte prière pour la pureté prend leur place.'
 			}
 		],
 		aide: 'Un cordon bénit, porté pour honorer la pureté de saint Joseph. Sept Gloria par jour sont conseillés, non obligatoires.',
@@ -156,14 +155,6 @@ const LISTE: Question[] = [
 		titre: 'Et vos autres sacrements ?',
 		genre: 'sacrements',
 		aide: 'Pour chaque date donnée : un rappel la veille, et une action de grâces proposée le jour même. C’est un choix de l’application. Le mariage, l’ordination et le saint patron se renseignent dans le Profil.'
-	},
-	{
-		id: 'temps',
-		numero: 7,
-		oeuvre: 'jerome-cima',
-		titre: 'Combien de temps voulez-vous prier chaque jour ?',
-		genre: 'temps',
-		aide: 'L’essentiel : la prière du matin, l’Angélus, le chapelet, la prière du soir et les dévotions du plan de l’année. C’est un choix de l’application, non une règle : le reste n’est pas supprimé, et se retrouve pour un jour sur Aujourd’hui (bouton « Omnia »).'
 	}
 ];
 
@@ -179,11 +170,6 @@ export const QUESTIONS: Question[] = LISTE.map((q) => ({
 /** Les questions posées à cette personne, dans l'ordre : une sous-question ne paraît que sur la réponse qui l'appelle. */
 export function questionsPosees(p: ProfilReponses | undefined): Question[] {
 	return QUESTIONS.filter((q) => !q.si || valeur(p, q.si.cle) === q.si.v);
-}
-
-/** Où reprendre : la première question dont le rang n'est pas encore passé ; rien si tout l'est. */
-export function reprise(p: ProfilReponses | undefined): Question | undefined {
-	return questionsPosees(p).find((q) => q.numero > (p?.etape ?? 0));
 }
 
 export interface Changement {

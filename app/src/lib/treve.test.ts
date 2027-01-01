@@ -1,6 +1,11 @@
 import { beforeEach, expect, it, vi } from 'vitest';
 import { etat } from './pratiques.ts';
-import { seuilDu } from './seuil.ts';
+import { ECARTES, QUATRE } from './choix.ts';
+import { lignesAuRang } from './programme/compte.ts';
+import { CALENDRIER, corps, PLAN, PROGRAMME } from './programme/donnees-de-test.ts';
+import { journee } from './programme/journee.ts';
+import { reponsesDuJour } from './reponses.ts';
+import { departDesQuatre, poserDepart, poserSeuilHabituel, seuilDu } from './seuil.ts';
 import { commencerTreve, finirTreve, lireTreves, treveAVenir, treveDu } from './treve.ts';
 import type { Pratique } from './types.ts';
 
@@ -55,4 +60,24 @@ it('une série suivie pendant la trêve n’est pas dite interrompue ces jours-l
 	expect(etat(p, '2027-01-13', faits).manquees).toHaveLength(3);
 	const treves = [{ genre: 'malade', de: '2027-01-10', a: '2027-01-11' }] as const;
 	expect(etat(p, '2027-01-13', faits, (d) => !!treveDu(d, [...treves])).manquees.map((o) => o.date)).toEqual(['2027-01-12']);
+});
+
+it('le départ des quatre prières reste juste avant, pendant et après une trêve ; un temps choisi aussi', () => {
+	const jours = ['2027-01-09', '2027-01-10', '2027-01-12', '2027-01-13'];
+	const vues = (d: string) => {
+		const jour = CALENDRIER.find((j) => j.date === d)!;
+		const jr = journee(PROGRAMME, { jour, pratiques: PLAN, corps, reponses: reponsesDuJour(undefined, d) });
+		return { lignes: lignesAuRang(jr, PLAN, seuilDu(d)).map((l) => l.id), lectures: jr.lectures.length };
+	};
+	const quatre = { lignes: QUATRE, lectures: 0 };
+	poserDepart(true);
+	commencerTreve({ genre: 'malade', de: '2027-01-10', a: '2027-01-12' }, '2027-01-10');
+	for (const d of jours) expect(vues(d), d).toEqual(quatre);
+	finirTreve('2027-01-12');
+	expect(departDesQuatre()).toBe(true);
+	expect(reponsesDuJour(undefined, '2027-01-12')).toEqual(ECARTES.essentiel);
+	for (const d of jours) expect(vues(d), d).toEqual(quatre);
+	// « Tout » choisi ensuite : les jours de la trêve restent à l'essentiel, les autres montrent tout
+	poserSeuilHabituel('supererogatoria');
+	expect(jours.map(seuilDu)).toEqual(['supererogatoria', 'praecipua', 'supererogatoria', 'supererogatoria']);
 });
