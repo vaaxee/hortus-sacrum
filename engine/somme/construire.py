@@ -26,6 +26,9 @@ import sys
 GARDE_TRAIT = {'elle', 'elles', 'il', 'ils', 'on', 'même', 'mêmes', 'dessus', 'dessous', 'ci', 'là', 'unes', 'uns',
                'Christ', 'Esprit', 'Saint', 'dire'}
 
+# mots composés coupés à leur trait d'union : « non-/seulement », « tout-/puissant »
+COMPOSES = {('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'simple')}
+
 
 def charger_corrections(path):
     cor = collections.defaultdict(dict)
@@ -67,6 +70,9 @@ def recoller(a, b):
         return a + ' ' + b
     suite = b.split(' ', 1)[0]
     nu = re.sub(r'[^\wÀ-ÿœæ-]', '', suite)
+    avant = re.search(r'(\w+)-$', a)
+    if avant and (avant.group(1).lower(), nu[:7]) in COMPOSES:
+        return a + b
     if nu in GARDE_TRAIT or '-' in nu or (nu[:1].isupper() and not a[-2:-1].isupper()):
         return a + b
     return a[:-1] + b

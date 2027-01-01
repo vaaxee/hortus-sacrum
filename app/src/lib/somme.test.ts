@@ -61,7 +61,7 @@ describe('Somme : données', () => {
 				expect(a.objections[0].fr, a.ref).toMatch(/^Il paro[iî]t/);
 				if (a.sed_contra.fr)
 					expect(a.sed_contra.fr, a.ref).toMatch(
-						a.notes?.some((n) => n.includes('numérote les raisons')) ? /^\d° / : /^(Mais|D’une autre part,) /
+						a.notes?.some((n) => n.includes('numérote les raisons')) ? /^\d° / : /^(Mais,?|D’une autre part,) /
 					);
 				expect(a.reponses[0].fr, a.ref).toMatch(
 					/^(Je réponds aux |Je réponds arguments |Ces observations|Ces réflexions donnent la réponse)/
@@ -77,6 +77,8 @@ describe('Somme : données', () => {
 			const t = JSON.stringify([q.titre, q.prooemium, q.articles]);
 			expect(t).not.toMatch(/[⟦⟧⁞¶§]/);
 			expect(t).not.toMatch(/\(Conclusion/);
+			// trait d'union gardé à la coupure de fin de ligne
+			expect(t).not.toMatch(/nonseulement|toute?puissan/i);
 		}
 	});
 
