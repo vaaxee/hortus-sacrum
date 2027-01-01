@@ -149,7 +149,7 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   1. migration `20261226180000_rappels_fiables.sql` ; 2. fonction `rappels-appareil` ; 3. fonction `envoyer-rappels` (deux fichiers :
   `index.ts` et `regles.ts`) ; toutes deux sans vérification JWT, comme avant. Avant ce déploiement, l'app neuve marche avec les
   anciennes fonctions (le soir, elle replanifie tout) ; après, l'ancienne app encore installée marche avec les nouvelles.
-- Charte : grecque (outremer `#0E0C52`, cobalt) et latine (nacre `#faf5ef` / rubis `#7a1f2b` le jour ; bordeaux `#22080f` / rubis vif `#f08593` la nuit) ; depuis le 29 déc., française (papier `#f8f6f0` / bleu de roi `#22367a` / vermillon `#a8281c` le jour ; nef `#0d1020` et vitrail la nuit) ; motifs fleur de lys, croix pattée, rinceaux.
+- Charte : grecque (outremer `#0E0C52`, cobalt) et latine (nacre `#faf5ef` / rubis `#7a1f2b` le jour ; bordeaux `#22080f` / rubis vif `#f08593` la nuit) ; française, refaite le 1er janv. 2027 (blanc `#ffffff` / bleu de roi `#1f3c96` / or le jour ; azur `#0c1a4a` et or la nuit) ; motifs fleur de lys, croix pattée, rinceaux.
 - **Mode église** (décision du 22 nov.) : bouton-cierge (`app/src/lib/ModeEglise.svelte`) sur `/pratique/[id]` et `/lecture/office` ; pose `<html data-eglise>` (lecture ×1,3 par `--hs-echelle-eglise`, barre d'onglets, profil, ornements du bandeau et liens « la prière seule » masqués, dans `app.css`), garde l'écran allumé (Screen Wake Lock, repris à `visibilitychange`, relâché à la sortie du mode ou de la page ; sans l'API, le mode marche quand même). Choix gardé sur l'appareil (`hs-eglise`, `apparence.ts`), appliqué seulement sur ces pages. Test : `app/tests/e2e/mode-eglise.spec.ts`.
 - **Le chapelet grain à grain** (25 déc., branche `claude/anim-chapelet`) : une autre façon de dire les cinq dizaines de
   `prog:chapelet`, en plein écran (`design/ChapeletGrains.svelte`, étape de l'historique `page.state.grains`). Un toucher, un grain.
@@ -758,11 +758,12 @@ en attente dans `docs/audits/USAGE_2026-12-31.md`.
     repli), puis Caudex réservée aux capitales, linteau court au-dessus du titre à la place du portique qui encadrait l'image, tapis et
     bandes en miroir, pendants grecs des motifs latins restés là ; le 29 déc., hauteurs, axes et débordements restants. Même document,
     « Reprise ».
-    **Une troisième direction, la française : faite (29 déc., branche `claude/direction-francaise-maquettes`)** : parti A choisi par
-    l'utilisateur, « le vitrail et le missel ». Clair : missel parisien du Grand Siècle, noir, rouge et bleu de roi ; sombre : arc brisé,
-    bordure de vitrail, titres en lettre de forme (jamais le texte d'une prière ; les titres très longs restent en romain). Œuvres faites
-    en France d'abord. Tout est dans `francaise.css` et `design/francais/` ; la latine reste d'office, latine et grecque ne changent pas :
-    `docs/conception/DIRECTION_FRANCAISE_2026-12-28.md`. Les habits des grandes fêtes s'y posent (cadre en arc brisé la nuit).
+    **Une troisième direction, la française : refaite (1er janv. 2027, branche `claude/styles-francais`)**. La première version
+    (« le vitrail et le missel », 29 déc.) a déplu à l'utilisateur ; elle est retirée. Il a choisi : clair « blanc et or » (Louis XIV,
+    chapelle de Versailles), sombre « la voûte du roi » (saint Louis, Sainte-Chapelle), et la vigne et le blé à la place des têtes
+    d'anges, en latine aussi (la grecque garde sa palmette). Décors pris sur des planches anciennes libres de droits. Œuvres faites en
+    France d'abord. Tout est dans `francaise.css` et `design/francais/` ; la latine reste d'office :
+    `docs/conception/DIRECTION_FRANCAISE_2026-12-31.md`. Les habits des grandes fêtes s'y posent (plein cintre, jour et nuit).
     **Les bréviaires, une œuvre par heure : fait (26 déc., branche `claude/breviaires-illustres`)** : les Heures de la Vierge à l'Officium
     parvum, la Passion au Petit bréviaire du Sacré-Cœur, la fête ou le temps au Bréviaire romain, au téléphone comme au bureau ; 16 feuillets
     et miniatures de plus. Un office inséré dans une pratique garde l'œuvre de sa page : `docs/conception/ILLUSTRATIONS_2026-12-24.md` › Bréviaires.
@@ -817,12 +818,13 @@ en attente dans `docs/audits/USAGE_2026-12-31.md`.
       au bas de la page (`messe-samedi`, éteinte d'office). À relancer quand une année du calendrier s'ajoute (`messe.test.ts` le dit).
     - **Malade ou en voyage.** Page `/treve` (par « Régler le programme ») : du jour choisi à la fin, facultative, Aujourd'hui et les rappels
       reviennent à l'essentiel (`seuilDu` : le choix fait pour un jour passe devant, le choix habituel derrière), et un jour sans coche n'est
-      pas dit manqué dans Dévotions (`etat(…, excuse)`). Réglage `treves` (`treve.ts`), suivi par le compte ; les trêves passées restent notées.
+      pas dit manqué dans Dévotions (`etat(…, excuse)`). Réglage `treves` (`treve.ts`), sur l'appareil seulement, ni compte
+      ni sauvegarde, mis de côté si un autre compte s'ouvre ici (`intime.ts`) ; les trêves passées restent notées.
       Ni `journee()` ni une seule ligne du programme ne change.
     - **Prière en famille.** La page de saint Jean Eudes (`eudes1906:priere-en-famille`) porte « Le lecteur » et « Tous » là où la voix change,
       selon la rubrique du livre (l'italique au lecteur, les actes à tous) : `reperes.ts`, au rendu seulement, le texte ne bouge pas.
     - **Préparer sa confession.** Page `/examen/confession` (lien dans l'Examen particulier) : le combat du carnet depuis la dernière
       confession, des notes, les prières d'avant et d'après déjà livrées. Notes et date de la dernière confession : `localStorage`, sur l'appareil
       seulement, ni compte ni sauvegarde (`LOCAL_APPAREIL`) ; « Confession faite » efface les notes. Si un
-      autre compte s'ouvre sur l'appareil, elles sont mises de côté avant même le choix (`mettreDeCote`), jamais emportées, et reviennent au
+      autre compte s'ouvre sur l'appareil, elles sont mises de côté avant même le choix (`intime.ts`), jamais emportées, et reviennent au
       premier compte quand il se reconnecte. Aucune liste de péchés n'est proposée.

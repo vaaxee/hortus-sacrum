@@ -54,8 +54,6 @@ export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 	'hs-habits': 'oui',
 	/** Le samedi, une ligne d'Aujourd'hui vers la messe du lendemain (messe.ts) : éteinte d'office. */
 	'messe-samedi': 'non',
-	/** « Malade ou en voyage » (treve.ts) : jours où l'essentiel suffit. */
-	treves: null,
 	'accueil-image': 'jour',
 	'somme-latin': '0',
 	'breviaire-francais': '1',
@@ -71,17 +69,18 @@ export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 	/** Rangs affichés aujourd'hui : « AAAA-MM-JJ|rang » ; un par jour dans localStorage (`seuil:<date>`). */
 	seuil: null
 };
-/** Clés de `localStorage` sans intérêt au-delà de l'appareil, ou trop intimes pour le quitter (`confession-*` : confession.ts). */
+/** Clés de `localStorage` sans intérêt au-delà de l'appareil, ou trop intimes pour le quitter (intime.ts). */
 export const LOCAL_APPAREIL = [
 	'jour-leve',
 	'jaculatoire-derniere',
 	'invite-reponses',
 	'langues-depliees',
+	'sync-a-noter',
+	'note-attente:',
+	'treves',
 	'confession-notes',
 	'confession-derniere',
-	'confession-de-cote:',
-	'sync-a-noter',
-	'note-attente:'
+	'intime-de-cote:'
 ] as const;
 
 /** Valeur actuelle d'un réglage local, ou ce que vaut son absence. */

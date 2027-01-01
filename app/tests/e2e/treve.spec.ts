@@ -8,6 +8,8 @@ test.beforeEach(async ({ page }) => {
 });
 
 test('malade : l’essentiel seulement, puis tout revient', async ({ page }) => {
+	const sorties: string[] = [];
+	page.on('request', (r) => sorties.push(r.method() === 'GET' ? '' : (r.postData() ?? '')));
 	await page.goto('/');
 	const lignes = page.locator('[id^="ligne-"]');
 	await expect(lignes.first()).toBeVisible({ timeout: 45_000 });
@@ -26,4 +28,5 @@ test('malade : l’essentiel seulement, puis tout revient', async ({ page }) => 
 	await page.goto('/');
 	await expect(lignes).toHaveCount(tout);
 	await expect(page.getByText('l’essentiel suffit')).toHaveCount(0);
+	expect(sorties.filter((s) => /malade|treve/i.test(s))).toEqual([]);
 });
