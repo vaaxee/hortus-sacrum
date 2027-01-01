@@ -3,7 +3,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import type { Jour } from './calendrier.ts';
 import { LIVRES, lireRef, type Livre } from './ecriture.ts';
-import { dimancheDe, estSamedi, lecturesDe, type DonneesMesse } from './messe.ts';
+import { dimancheDe, estSamedi, lecturesDe, livresAVenir, type DonneesMesse } from './messe.ts';
 
 const json = <T>(f: string) => JSON.parse(readFileSync(`../data/${f}`, 'utf-8')) as T;
 const donnees = json<DonneesMesse>('messe/lectures.json');
@@ -58,6 +58,22 @@ describe('la messe du dimanche', () => {
 		expect(de('2031-06-29')).toEqual({ epitre: ['Ac 12, 1-11'], evangile: ['Mt 16, 13-19'] });
 		// Maternité de la Sainte Vierge : l'Ecclésiastique n'a pas les mêmes numéros dans Crampon et dans la Vulgate
 		expect(de('2026-10-11')?.epitre).toEqual(['Si 24, 17-21 | 24, 23-31']);
+	});
+
+	it('les livres des huit semaines à venir, dimanche après dimanche, même à cheval sur deux années', async () => {
+		const lire = (async (u: string) => new Response(readFileSync(`..${u}`))) as typeof fetch;
+		for (const date of ['2026-10-20', '2026-11-28', '2027-01-01', '2027-11-27']) {
+			const livres = await livresAVenir(date, lire);
+			const attendus = dimanches
+				.filter((j) => j.date >= date)
+				.sort((a, b) => (a.date < b.date ? -1 : 1))
+				.slice(0, 8)
+				.flatMap((j) => [...lecturesDe(donnees, j)!.epitre, ...lecturesDe(donnees, j)!.evangile])
+				.map((x) => `/data/ecriture/${LIVRES[lireRef(x)!.livre].id}.json`);
+			expect(livres, date).toEqual(expect.arrayContaining(attendus));
+			expect(livres[0], date).toBe(attendus[0]);
+			expect(livres.length, date).toBeLessThan(25);
+		}
 	});
 
 	it('le dimanche d’une date', () => {

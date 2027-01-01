@@ -3,8 +3,27 @@
  * le bouquet spirituel du jour à l'Angélus. Les mots sont ceux du livre, sans rien d'ajouté ; rien n'est coché ni compté.
  */
 import { anneeLiturgique, iso, jourDu } from './calendrier.ts';
-import { chargerRecueil, choisirAvecMois, recueilDuMois, moisDuLivre, type EntreeRecueil, type Recueil } from './meditations.ts';
-import { avecSurcharges, recueilDuMoisPerso, recueilsMasques, recueilsPerso, toutesLesMeditations } from './recueils-perso.ts';
+import {
+	anneesDuParcours,
+	chargerRecueil,
+	choisirAvecMois,
+	estOrdinaire,
+	moisDuLivre,
+	NOM_COURT,
+	recueilDuMois,
+	type EntreeRecueil,
+	type Recueil
+} from './meditations.ts';
+import {
+	avecSurcharges,
+	choixPerso,
+	recueilDuMoisPerso,
+	recueilsMasques,
+	recueilsPerso,
+	toutesLesMeditations,
+	versRecueil
+} from './recueils-perso.ts';
+import { debutAnnee } from './roues-calcul.ts';
 
 const CLE = 'oraison-preparee';
 /** L'oraison à la prière du soir et à l'Angélus : seulement si on l'a demandé (case au bas de la page Méditation). */
@@ -76,4 +95,34 @@ export async function oraisonDeHamon(date: string): Promise<{ titre: string; lir
 			return (livre && avecSurcharges(livre, meds).entrees[rang]) ?? null;
 		}
 	};
+}
+
+/**
+ * Ce que la page Méditation ouvre ce jour-là (le premier choix) : son titre, son livre et sa clé, par les tables légères des
+ * livres. Rien si aucune méditation n'est trouvée.
+ */
+export async function meditationDuJour(
+	date: string
+): Promise<{ titre: string; livre: string; recueil: string; cle: string | null } | undefined> {
+	const [jour, perso, meds, masques] = await Promise.all([jourDu(date), recueilsPerso(), toutesLesMeditations(), recueilsMasques()]);
+	const table = async (id: string | undefined): Promise<Recueil | null> => {
+		if (!id || masques.includes(id)) return null;
+		const r = await chargerRecueil(`index/${id}`);
+		return r && avecSurcharges({ ...r, id }, meds);
+	};
+	const duMois = recueilDuMoisPerso(perso, Number(date.slice(5, 7)));
+	const remplace = duMois ?? recueilDuMoisPerso(perso, moisDuLivre(date));
+	// le parcours de Chaignon ne se compte que les jours où il peut passer en tête
+	const a = debutAnnee(date).getFullYear();
+	const parcours =
+		estOrdinaire(date, jour) && !recueilDuMois(date) ? await Promise.all(anneesDuParcours(a).map((x) => anneeLiturgique(x))) : [];
+	const [hamon, chaignon, mois] = await Promise.all([
+		table('hamon'),
+		table('chaignon'),
+		duMois ? versRecueil(duMois, meds) : table(remplace ? undefined : recueilDuMois(date))
+	]);
+	const annees = parcours.every((x) => x) ? parcours.flatMap((x) => x!) : [];
+	const siens = perso.map((r) => versRecueil(r, meds));
+	const c = [...choisirAvecMois(date, jour, annees, hamon, chaignon, mois), ...choixPerso(siens, date, jour)][0];
+	return c && { titre: c.entree.titre, livre: NOM_COURT[c.recueil.id] ?? c.recueil.titre, recueil: c.recueil.id, cle: c.entree.cle };
 }

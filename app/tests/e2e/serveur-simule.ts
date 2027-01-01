@@ -41,14 +41,22 @@ export class Serveur {
 		const corps = (req.postData() ? req.postDataJSON() : {}) as Record<string, string> & Doc[];
 		if (url.pathname.startsWith('/rest/v1/documents')) {
 			const uid = (req.headers().authorization ?? '').split('.')[1];
+			// « .eq() » : seules ces lignes
+			const voulu = (d: Doc) =>
+				(['collection', 'id', 'maj_serveur'] as const).every((c) => {
+					const v = url.searchParams.get(c);
+					return !v?.startsWith('eq.') || v === `eq.${d[c]}`;
+				});
 			if (req.method() === 'GET') {
+				if (!url.searchParams.get('maj_serveur'))
+					return dire([...this.docs].filter(([k, d]) => k.startsWith(`${uid}/`) && voulu(d)).map(([, d]) => d));
 				const depuis = Date.parse(url.searchParams.get('maj_serveur')!.replace('gte.', ''));
 				const de = Number(url.searchParams.get('offset') ?? 0);
 				const tous = [...this.docs].filter(([k, d]) => k.startsWith(`${uid}/`) && Date.parse(d.maj_serveur) >= depuis).map(([, d]) => d);
 				return dire(tous.sort((a, b) => a.maj_serveur.localeCompare(b.maj_serveur)).slice(de, de + 500));
 			}
 			if (req.method() === 'DELETE') {
-				for (const k of [...this.docs.keys()]) if (k.startsWith(`${uid}/`)) this.docs.delete(k);
+				for (const [k, d] of [...this.docs]) if (k.startsWith(`${uid}/`) && voulu(d)) this.docs.delete(k);
 				return route.fulfill({ status: 204, headers: cors });
 			}
 			for (const d of corps)
