@@ -142,6 +142,8 @@ Un fichier par morceau, `data/office/breviaire-fr/hugueny/commun-*.json`. Pages 
 - **Premier morceau** (pp. [1]-[54]), `commun-apotres.json` : vigiles, Apôtres, Évangélistes, Apôtres et Martyrs au temps pascal,
   avec les leçons et les répons.
 - **Deuxième morceau** (pp. [55]-[106]), `commun-martyrs.json` : un martyr, plusieurs martyrs (pontifes ou non), 324 pièces.
+- **Troisième morceau** (pp. [107]-[161]), `commun-confesseurs.json` : confesseurs pontifes, docteurs, confesseurs non pontifes, abbés,
+  368 pièces. Le livre a une page [140a] entre [140] et [141].
 - Méthode : deux lectures de machine comparées mot à mot, écarts et lettrines tranchés sur l'image, puis relecture à part d'une
   partie des pages. Le français d'une pièce est toujours extrait du texte lu, jamais retapé.
 - Garde-fou de `test_hugueny.py` contre un français tronqué : rapport de longueur français/latin, et membres de phrase latins sans
@@ -157,5 +159,5 @@ Un fichier par morceau, `data/office/breviaire-fr/hugueny/commun-*.json`. Pages 
 - Oraisons : le livre met « N. » là où le latin livré a déjà le nom du saint. « N. » est gardé dans `fr` et signalé dans `note` ; au
   branchement, il faudra décider s'il est remplacé par le nom.
 - Temps pascal : l'« alléluia » que le livre fait ajouter par une règle (p. [3]) sans l'imprimer n'est pas ajouté.
-- Suite : confesseurs, vierges et saintes femmes, Dédicace, Sainte Vierge ; puis nouveau point avec l'utilisateur avant
+- Suite : vierges et saintes femmes, Dédicace, Sainte Vierge ; puis nouveau point avec l'utilisateur avant
   les propres.

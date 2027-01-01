@@ -297,3 +297,13 @@ virgule. Formes surprenantes gardées telles qu'imprimées : « croyez-en la lum
 l'image (136 textes) : une faute, un mot coupé entre deux pages mal recollé (« maintenant », p. [79]) ; cause corrigée dans l'outil, seul
 cas du morceau. Douteux, gardés dans la donnée (`lecture`) : « abreuvée » pour « abreuvé » (p. [67]), « cnemin » pour « chemin » (p. [90]),
 peut-être « réssuscitons » (p. [79]). Deux répons sans étoile dans le livre (p. [97]) : la réclame en donne la place (`note`).
+
+**Confesseurs pontifes, docteurs, confesseurs non pontifes, abbés** (31 décembre 2026), `hugueny/commun-confesseurs.json`. Contre-lecture
+à part de 10 pages sur l'image (54 textes) : aucun écart de texte ; elle a fait voir un décalage d'une page après la page [140a], corrigé
+(les morceaux précédents ne sont pas touchés). Gardé tel qu'imprimé : « convoîté » (p. [157]).
+
+**Latin livré fautif** (relevé le 1er janvier 2027, non corrigé) : Commun d'un confesseur pontife, sermon de saint Maxime, tel que
+Divinum Officium le donne pour saint Grégoire le Thaumaturge (17 novembre, `Latin/Sancti/11-17.txt`). Il porte « scutum timoris Dei
+tamdiu, donec ad victoriam perveníret », sans verbe ; Hugueny imprime, page latine en regard de la p. [129], « scutum timoris Dei
+támdiu infatigabíliter ténuit, donec ad victóriam perveníret », et traduit « Il a tenu infatigablement le bouclier de la crainte de
+Dieu » (p. [129]). Les mots « infatigabíliter ténuit » manquent donc au latin livré.
