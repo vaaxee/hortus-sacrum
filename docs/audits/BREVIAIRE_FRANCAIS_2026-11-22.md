@@ -430,7 +430,7 @@ début et à la fin de son latin. Non rendus par le livre, dits dans la `lecture
 | 10 | la prison destinée aux aux fous | aux fous | III, 79 | mot répété d'une ligne à l'autre |
 | 11 | jusqu'à ce qu'il eut arraché | eût | III, 79 | usage |
 | 12 | Gregoire le Grand | Grégoire | III, 90 | petites capitales sans accent |
-| 13 | tant que vécut Constantin | Constance | III, 98 | latin *Constántio* ; « l'empereur Constance » à la leçon suivante. Erreur du livre plutôt que coquille |
+| 13 | tant que vécut Constantin | Constance | III, 98 | latin *Constantius* ; « l'empereur Constance » à la leçon suivante. Erreur du livre plutôt que coquille |
 | 14 | Léon XIII1 | Léon XIII | III, 99 | signe parasite |
 | 15 | saint Athanase, Evêque | Évêque | III, 99 | usage |
 | 16 | de toute le terre d'Égypte | la terre | III, 107 | latin *terræ* |

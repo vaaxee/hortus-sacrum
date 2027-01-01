@@ -216,5 +216,5 @@ pp. 89-129, `s2` ; III, pp. 5-120, `s3` ; IV, pp. 4-25, `s4`). Mêmes règles qu
 - Part des lignes du 1er février au 24 mars qui ont leur français : Matines 96 %, Laudes et petites heures 99 %, Vêpres 99 %, Complies 99 %.
   Le reste : leçons et répons de la Septuagésime, psaume 94, conclusions abrégées par le livre.
 - Restent en latin : titre des leçons de S. Augustin sur le psaume 86 (S. Matthias) ; *Stabant juxta crucem*, mémoire des Sept Douleurs le
-  19 mars ; *Múlier.* et les autres antiennes abrégées, elles, reçoivent les premiers mots de l'antienne entière.
+  19 mars.
 - Suite : Triduum et Pâques (fascicule VII, à télécharger), Septuagésime, puis le reste de l'année.
