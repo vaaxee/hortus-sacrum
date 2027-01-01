@@ -1,0 +1,120 @@
+/*
+ * Couleurs du jardin en spirale (jardin-dessin.ts), jour et nuit. Mêmes valeurs dans les deux blocs de nuit : pas de
+ * light-dark(), que les navigateurs d'avant 2024 ignorent.
+ */
+.jardin-spirale {
+	--j-souci: #e89a1c;
+	--j-souci-c: #a8551a;
+	--j-soleil: #f0c552;
+	--j-fruit-t: #8a5a12;
+	--j-bois: #6d4a2c;
+	--j-tige: #3f6b34;
+	--j-feuille: #5d9149;
+	--j-feuille-c: #86b45c;
+	--j-feuille-o: #3a6b3a;
+	--j-fleur: #fff3f0;
+	--j-lis: #fffdf4;
+	--j-lis-t: #a9a582;
+	--j-rose: #c22f45;
+	--j-rose-c: #7d1428;
+	--j-terre0: #8d6a45;
+	--j-terre1: #7c7a3c;
+	--j-terre2: #8a5a48;
+	--j-eau: #5a9bc4;
+	--j-eau-c: #e4f4fb;
+	--j-ombre: rgb(20 30 20/0.28);
+	--j-halo: rgb(255 226 130/0.5);
+	--j-ciel: #22408a;
+	--j-losange: #c9a14a;
+	--j-losange2: #7aa3e0;
+	--j-pierre: #e2d3b0;
+	--j-pierre-c: #f7ecd2;
+	--j-pierre-o: #b89f75;
+	--j-pierre-l: #cdbf9f;
+	--j-creux: #6d4e3b;
+	--j-creux-c: #3a3350;
+	--j-toit: #56688a;
+	--j-toit-t: #3e4f70;
+	--j-verre: #2a56b8;
+	--j-verre-r: #d23a45;
+	--j-pre: #8fae5c;
+	--j-pre-haut: #a6c46d;
+	--j-allee: #efdba7;
+	--j-allee-att: #b9c486;
+	--j-mur: #d9c69c;
+	--j-mur-o: #b59c70;
+	--j-arete: #f8eed3;
+	--j-bordure: #a98d5c;
+	--j-cadre: #a8282f;
+	--j-cadre2: #f0d58a;
+}
+@media screen {
+	:root[data-theme='nuit'] .jardin-spirale {
+		--j-feuille: #4f8350;
+		--j-feuille-c: #76a765;
+		--j-feuille-o: #2c5338;
+		--j-rose: #d2475a;
+		--j-rose-c: #7d1a30;
+		--j-terre0: #5b4634;
+		--j-terre1: #4c5530;
+		--j-terre2: #5b3d3a;
+		--j-eau: #3f74a8;
+		--j-eau-c: #bcdcf2;
+		--j-ciel: #111b45;
+		--j-losange: #8a7440;
+		--j-pierre: #8c866f;
+		--j-pierre-c: #b9b194;
+		--j-pierre-o: #625d50;
+		--j-pierre-l: #77735f;
+		--j-creux: #251f2e;
+		--j-creux-c: #16152b;
+		--j-toit: #2c395c;
+		--j-toit-t: #1c2745;
+		--j-verre: #3f6fe0;
+		--j-pre: #38563a;
+		--j-pre-haut: #466a45;
+		--j-allee: #a89468;
+		--j-allee-att: #506a4c;
+		--j-mur: #878069;
+		--j-mur-o: #5e5849;
+		--j-arete: #c4bb9b;
+		--j-bordure: #655d47;
+		--j-cadre: #8f2a3a;
+		--j-cadre2: #d8b765;
+	}
+}
+@media screen and (prefers-color-scheme: dark) {
+	:root:not([data-theme='jour']) .jardin-spirale {
+		--j-feuille: #4f8350;
+		--j-feuille-c: #76a765;
+		--j-feuille-o: #2c5338;
+		--j-rose: #d2475a;
+		--j-rose-c: #7d1a30;
+		--j-terre0: #5b4634;
+		--j-terre1: #4c5530;
+		--j-terre2: #5b3d3a;
+		--j-eau: #3f74a8;
+		--j-eau-c: #bcdcf2;
+		--j-ciel: #111b45;
+		--j-losange: #8a7440;
+		--j-pierre: #8c866f;
+		--j-pierre-c: #b9b194;
+		--j-pierre-o: #625d50;
+		--j-pierre-l: #77735f;
+		--j-creux: #251f2e;
+		--j-creux-c: #16152b;
+		--j-toit: #2c395c;
+		--j-toit-t: #1c2745;
+		--j-verre: #3f6fe0;
+		--j-pre: #38563a;
+		--j-pre-haut: #466a45;
+		--j-allee: #a89468;
+		--j-allee-att: #506a4c;
+		--j-mur: #878069;
+		--j-mur-o: #5e5849;
+		--j-arete: #c4bb9b;
+		--j-bordure: #655d47;
+		--j-cadre: #8f2a3a;
+		--j-cadre2: #d8b765;
+	}
+}

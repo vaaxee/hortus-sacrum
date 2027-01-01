@@ -34,7 +34,7 @@ import { amorcer, DEPART } from './seed.ts';
 import { adopter, dateDe, estDepart, fetesEnDouble, fusionner, instant, livre, touche, type Ligne } from './sync-fusion.ts';
 import { commenceParLEssentiel, poserDepart } from './seuil.ts';
 import { fusionnerMarques, META_MARQUES, type MarquesLivres } from './marques-livres.ts';
-import { fusionnerReponses, META_REPONSES, type ProfilReponses } from './reponses.ts';
+import { fusionnerReponses, META_JARDIN, META_REPONSES, REPONSES_REUNIES, type ProfilReponses } from './reponses.ts';
 import { LOCAL_DU_COMPTE, META_DU_COMPTE, META_LISTES, lireLocal, poserLocal, propreALAppareil } from './sync-reglages.ts';
 import { TABLES } from './types.ts';
 
@@ -604,7 +604,13 @@ export const compteDejaServi = () => compteServait;
 
 /** Cet appareil a déjà servi : quelque chose y a été noté, coché ou répondu. */
 async function dejaServi(): Promise<boolean> {
-	return !!((await db.fetes.count()) || (await db.coches.count()) || (await db.notes.count()) || (await db.meta.get(META_REPONSES)));
+	return !!(
+		(await db.fetes.count()) ||
+		(await db.coches.count()) ||
+		(await db.notes.count()) ||
+		(await db.meta.get(META_REPONSES)) ||
+		(await db.meta.get(META_JARDIN))
+	);
 }
 
 const DEPART_ESSENTIEL = 'local:seuil-depart';
@@ -872,8 +878,9 @@ function fusionnerReglage(id: string, local: unknown, distant: unknown, localPlu
 			...Object.fromEntries(Object.entries(local as object).filter(([c, v]) => v !== REGLAGES_DEFAUT[c as keyof typeof REGLAGES_DEFAUT]))
 		};
 	// un compte qui a déjà renoncé à « l'essentiel d'abord » ne le reprend pas d'un appareil neuf
-	if (id === DEPART_ESSENTIEL) return distant;
-	if (k === META_REPONSES) return fusionnerReponses(local as ProfilReponses, distant as ProfilReponses);
+	// et qui avait commencé avant les quatre prières seules garde sa liste (seuil.ts)
+	if (id === DEPART_ESSENTIEL) return distant && local === 'praecipua' ? local : distant;
+	if (REPONSES_REUNIES.includes(k)) return fusionnerReponses(local as ProfilReponses, distant as ProfilReponses);
 	if (k === META_MARQUES) return fusionnerMarques(distant as MarquesLivres, local as MarquesLivres);
 	return localPlusRecent ? local : distant;
 }
@@ -901,9 +908,14 @@ function appliquer(lignes: Distant[], premiere: boolean): Promise<Distant[]> {
 
 			if (r.collection === REGLAGES) {
 				const distant = r.efface ? undefined : r.contenu.valeur;
-				// les réponses du profil se réunissent toujours une à une (deux appareils répondent chacun à leur question), et les
-				// marque-pages livre par livre
-				if ((premiere || r.id === `meta:${META_REPONSES}` || r.id === `meta:${META_MARQUES}`) && a && !a.efface && distant !== undefined) {
+				// les réponses du profil et les gestes du jardin se réunissent toujours un à un (deux appareils répondent chacun à leur
+				// question), et les marque-pages livre par livre
+				if (
+					(premiere || [...REPONSES_REUNIES, META_MARQUES].some((x) => r.id === `meta:${x}`)) &&
+					a &&
+					!a.efface &&
+					distant !== undefined
+				) {
 					const v = fusionnerReglage(r.id, (a.contenu as Ligne).valeur, distant, plusRecent);
 					await poserReglage(r.id, v);
 					if (pareil(v, distant)) await db.sortie.delete(k);

@@ -16,11 +16,11 @@ import type {
 } from './types';
 import type { ReglageProgramme } from './programme/types.ts';
 import { reunirCombats, type CombatExamen } from './examen/carnet.ts';
-import { commenceParLEssentiel, poserDepart, poserSeuilHabituel, seuilHabituel } from './seuil.ts';
+import { commenceParLEssentiel, departGarde, poserDepart, poserSeuilHabituel, seuilHabituel } from './seuil.ts';
 import { TABLES } from './types';
 import { fusionnerMarques, META_MARQUES, type MarquesLivres } from './marques-livres.ts';
 import { fondre, noteLibre } from './notes-libres.ts';
-import { fusionnerReponses, META_REPONSES, type ProfilReponses } from './reponses.ts';
+import { fusionnerReponses, REPONSES_REUNIES, type ProfilReponses } from './reponses.ts';
 import { LOCAL_DU_COMPTE, lireLocal, META_LISTES, poserLocal, propreALAppareil } from './sync-reglages.ts';
 
 /** Base locale (IndexedDB) ; la synchronisation avec le compte s'y branche (sync.ts). */
@@ -191,7 +191,7 @@ export interface Sauvegarde {
 	date: string;
 	tables: Record<string, unknown[]>;
 	/** Depuis le 30 déc. 2026 : le temps de chaque jour (seuil.ts), gardé hors des tables. */
-	temps?: { habituel: Rang | null; depart: boolean };
+	temps?: { habituel: Rang | null; depart: boolean | 'quatre' };
 	/** Depuis le 31 déc. 2026 : les autres réglages gardés hors des tables, quand ils ne sont pas ceux d'office. */
 	locaux?: Record<string, string>;
 }
@@ -211,7 +211,7 @@ export async function exporter(): Promise<Sauvegarde> {
 		version: 1,
 		date: maintenant(),
 		tables,
-		temps: { habituel: seuilHabituel(), depart: commenceParLEssentiel() },
+		temps: { habituel: seuilHabituel(), depart: departGarde() },
 		locaux: Object.fromEntries(
 			LOCAUX_DU_FICHIER.map((k) => [k, lireLocal(k, '')] as const).filter(
 				(x): x is [string, string] => x[1] !== null && x[1] !== LOCAL_DU_COMPTE[x[0]]
@@ -307,7 +307,7 @@ async function fusionnerLigne(nom: string, l: Record<string, unknown>, duFichier
 		const [a, b] = [ici.valeur, l.valeur];
 		let valeur: unknown = a;
 		if (META_LISTES.includes(l.cle as string) && Array.isArray(a) && Array.isArray(b)) valeur = [...new Set([...a, ...b])];
-		else if (l.cle === META_REPONSES) valeur = fusionnerReponses(a as ProfilReponses, b as ProfilReponses);
+		else if (REPONSES_REUNIES.includes(l.cle as string)) valeur = fusionnerReponses(a as ProfilReponses, b as ProfilReponses);
 		else if (l.cle === META_MARQUES) valeur = fusionnerMarques(a as MarquesLivres, b as MarquesLivres);
 		if (pareil(valeur, a)) return false;
 		return (await t.put({ ...ici, valeur }), true);
@@ -359,9 +359,10 @@ function importerLocaux(s: Sauvegarde, mode: 'remplacer' | 'fusionner', retour: 
 	if (habituel && (mode === 'remplacer' || !seuilHabituel())) poserSeuilHabituel(habituel);
 	// la sauvegarde de qui servait déjà : sa liste ne se réduit pas à l'essentiel parce que l'app vient d'être réinstallée
 	if (!s.temps?.depart) poserDepart(false);
+	else if (s.temps.depart !== 'quatre' && commenceParLEssentiel()) poserDepart(true, 'praecipua');
 	if (retour && s.temps) {
 		poserSeuilHabituel(s.temps.habituel);
-		poserDepart(s.temps.depart);
+		poserDepart(!!s.temps.depart, s.temps.depart === 'quatre' ? 'quatre' : 'praecipua');
 	}
 	if (!s.locaux) return;
 	for (const k of LOCAUX_DU_FICHIER) {

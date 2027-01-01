@@ -138,3 +138,25 @@ test('un livre retiré pendant qu’il se rafraîchit ne revient pas', async ({ 
 		s.close();
 	}
 });
+
+test('la page ouverte est gardée même si l’on part aussitôt', async ({ page }) => {
+	await page.goto('/lecture/bibliotheque/imitation');
+	await page.getByRole('button', { name: 'Télécharger' }).click();
+	await page.locator('.table a').nth(1).click();
+	await expect(page.locator('.etiquette')).toHaveText('Livre premier, chapitre II');
+	for (const n of ['III', 'IV', 'V']) {
+		// on quitte l'app dès que le chapitre suivant s'affiche, sans laisser à la base le temps d'écrire
+		await page.evaluate(() => {
+			const e = document.querySelector('.etiquette')!;
+			new MutationObserver(() => location.assign('/lecture/bibliotheque')).observe(e, {
+				characterData: true,
+				childList: true,
+				subtree: true
+			});
+			[...document.querySelectorAll('a')].find((a) => /suivant/.test(a.textContent!))!.click();
+		});
+		await expect(page.locator('.ou')).toHaveText(`Livre premier, chapitre ${n}`);
+		await page.getByRole('link', { name: /^Reprendre/ }).click();
+		await expect(page.locator('.etiquette')).toHaveText(`Livre premier, chapitre ${n}`);
+	}
+});

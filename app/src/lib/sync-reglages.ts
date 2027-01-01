@@ -17,6 +17,8 @@ export const META_DU_COMPTE = [
 	'programme-v1',
 	/** « Vos réponses » (reponses.ts) : réunies réponse par réponse, la plus récente l'emporte. */
 	'profil-reponses',
+	/** « Mon jardin » (jardin.ts) : réuni de la même façon, geste par geste. */
+	'jardin',
 	'liste-v1-archive'
 ] as const;
 /** Listes : à la première connexion, celles de l'appareil et du compte se réunissent. */
@@ -79,7 +81,8 @@ export const LOCAL_APPAREIL = [
 	'invite-reponses',
 	'langues-depliees',
 	'sync-a-noter',
-	'note-attente:'
+	'note-attente:',
+	'marque-attente'
 ] as const;
 
 /** Valeur actuelle d'un réglage local, ou ce que vaut son absence. */

@@ -526,11 +526,11 @@ describe('données faites avant de se connecter', () => {
 			expect((await x.db.meta.get('rappels'))?.valeur).toMatchObject({ matin: '05:45', soir: '20:00' });
 		}
 	});
-	it('les réponses du profil se réunissent une à une, la plus récente l’emporte', async () => {
+	it.each(['profil-reponses', 'jardin'])('%s : se réunit clé par clé, la plus récente l’emporte', async (cle) => {
 		const rep = (reponses: Record<string, [string, string]>) => {
 			const r = Object.fromEntries(Object.entries(reponses).map(([k, [v, le]]) => [k, { v, le }]));
 			return {
-				cle: 'profil-reponses',
+				cle,
 				valeur: {
 					date: Object.values(r)
 						.map((x) => x.le)
@@ -542,9 +542,10 @@ describe('données faites avant de se connecter', () => {
 		};
 		const lire = async (x: Appareil) =>
 			Object.fromEntries(
-				Object.entries(((await x.db.meta.get('profil-reponses'))?.valeur as { reponses: Record<string, { v: string }> }).reponses).map(
-					([k, r]) => [k, r.v]
-				)
+				Object.entries(((await x.db.meta.get(cle))?.valeur as { reponses: Record<string, { v: string }> }).reponses).map(([k, r]) => [
+					k,
+					r.v
+				])
 			);
 		const a = await (await neuf()).connecter(U);
 		await a.db.meta.put(rep({ cordon: ['non', '2026-01-02T10:00:00.000Z'], medaille: ['oui', '2026-01-02T10:00:00.000Z'] }));
@@ -558,14 +559,14 @@ describe('données faites avant de se connecter', () => {
 		for (const x of [a, b]) expect(await lire(x)).toEqual({ cordon: 'oui', medaille: 'oui', carmel: 'porte' });
 		// plus tard, chacun répond à une question avant de synchroniser : aucune des deux réponses ne se perd
 		const maintenant = () => new Date().toISOString();
-		const garde = (await a.db.meta.get('profil-reponses'))!.valeur as { reponses: Record<string, unknown> };
+		const garde = (await a.db.meta.get(cle))!.valeur as { reponses: Record<string, unknown> };
 		await a.db.meta.put({
-			cle: 'profil-reponses',
+			cle,
 			valeur: { date: maintenant(), reponses: { ...garde.reponses, michel: { v: 'oui', le: maintenant() } } }
 		});
 		await plusTard();
 		await b.db.meta.put({
-			cle: 'profil-reponses',
+			cle,
 			valeur: { date: maintenant(), reponses: { ...garde.reponses, medaille: { v: 'non', le: maintenant() } } }
 		});
 		await a.fini();
@@ -643,6 +644,23 @@ describe('données faites avant de se connecter', () => {
 		for (const x of [a, b])
 			expect((await x.db.meta.get('marque-livres'))?.valeur).toEqual({ imitation: { cle: 'I-1', le: '2027-01-03T08:00:00.000Z' } });
 	});
+	it('une page ouverte puis quittée aussitôt reste marquée', async () => {
+		const a = await neuf();
+		const { marquerPage } = await import('./livres.ts');
+		await marquerPage('imitation', 'I-2', new Date('2027-01-01T08:00:00Z'));
+		expect(a.stockage.getItem('marque-attente')).toBeNull();
+		// l'app est quittée avant qu'IndexedDB n'écrive : deux chapitres, dont aucun n'arrive en base
+		vi.spyOn(a.db, 'transaction').mockReturnValue(new Promise(() => undefined) as never);
+		void marquerPage('imitation', 'I-3', new Date('2027-01-01T08:05:00Z'));
+		void marquerPage('combat', '1', new Date('2027-01-01T08:06:00Z'));
+		const b = await a.ouvrir();
+		const livres = await import('./livres.ts');
+		expect(await livres.lireMarques()).toMatchObject({ imitation: { cle: 'I-3' }, combat: { cle: '1' } });
+		expect(b.stockage.getItem('marque-attente')).toBeNull();
+		// une attente plus ancienne que la base (autre appareil) ne la défait pas
+		b.stockage.setItem('marque-attente', JSON.stringify({ imitation: { cle: 'I-1', le: '2026-12-31T08:00:00.000Z' } }));
+		expect((await livres.lireMarques()).imitation.cle).toBe('I-3');
+	});
 	it('« fusionner » une sauvegarde réunit les marque-pages livre par livre', async () => {
 		const m = (cle: string, le: string) => ({ cle, le: `${le}T08:00:00.000Z` });
 		const a = await neuf();
@@ -693,6 +711,19 @@ describe('« l’essentiel d’abord », pour les seules installations nouvelles
 		const c = await (await nouveau()).connecter(U);
 		await a.fini();
 		expect([vu(a), vu(b), vu(c)]).toEqual(['supererogatoria', 'supererogatoria', 'supererogatoria']);
+	});
+	it('qui avait commencé avant les quatre prières seules garde son départ, par le compte et par la sauvegarde', async () => {
+		const b = await neuf();
+		b.stockage.setItem(DEPART_CLE, 'quatre');
+		await b.connecter(U);
+		const a = await (await nouveau()).connecter(U);
+		expect(a.stockage.getItem(DEPART_CLE)).toBe('praecipua');
+		a.poser();
+		const s = structuredClone(await a.base.exporter());
+		const c = await neuf();
+		c.stockage.setItem(DEPART_CLE, 'quatre');
+		await c.base.importer(s, 'remplacer');
+		expect(c.stockage.getItem(DEPART_CLE)).toBe('praecipua');
 	});
 	it('« Tout » choisi reste « Tout », par le compte et par la sauvegarde', async () => {
 		const a = await (await nouveau()).connecter(U);
@@ -1369,6 +1400,24 @@ describe('sauvegarde', () => {
 		expect(((await b.db.meta.get('communion-intentions'))!.valeur as string[]).sort()).toEqual(['Du fichier', 'D’ici']);
 		expect(b.stockage.getItem('hs-da')).toBe('francaise');
 	});
+	it('fusionner une copie réunit les gestes du jardin, sans en perdre d’un côté ni de l’autre', async () => {
+		const carnet = (r: Record<string, [string, string]>) => ({
+			cle: 'jardin',
+			valeur: { date: '2026-01-05', reponses: Object.fromEntries(Object.entries(r).map(([k, [v, le]]) => [k, { v, le }])) }
+		});
+		const a = await neuf();
+		await a.db.meta.put(carnet({ date: ['2024-08-15', '2026-01-01'], 'renouvelee:2025': ['oui', '2026-01-01'] }));
+		const s = await a.base.exporter();
+		const b = await neuf();
+		await b.db.meta.put(carnet({ date: ['2024-09-08', '2026-01-02'], 'renouvelee:2026': ['oui', '2026-01-02'] }));
+		await b.base.importer(s, 'fusionner');
+		const { reponses } = (await b.db.meta.get('jardin'))!.valeur as { reponses: Record<string, { v: string }> };
+		expect(Object.fromEntries(Object.entries(reponses).map(([k, r]) => [k, r.v]))).toEqual({
+			date: '2024-09-08',
+			'renouvelee:2025': 'oui',
+			'renouvelee:2026': 'oui'
+		});
+	});
 	it('fusionner une note qui diffère garde les deux textes', async () => {
 		const { s } = await pleine();
 		const b = await neuf();
@@ -1444,12 +1493,18 @@ describe('sauvegarde', () => {
 	});
 	it('revenir à l’état d’avant rend aussi le temps de chaque jour', async () => {
 		const { a, s } = await pleine();
-		seuil.poserSeuilHabituel(null);
-		seuil.poserDepart(true);
-		const avant = structuredClone(await a.base.exporter());
-		await a.base.importer({ ...s, temps: { habituel: 'praecipua', depart: false } }, 'remplacer');
-		await a.base.importer(avant, 'remplacer', true);
-		expect((await a.base.exporter()).temps).toEqual({ habituel: null, depart: true });
+		// les deux départs (seuil.ts) : les quatre prières seules, et celui d'avant janvier 2027
+		for (const [valeur, depart] of [
+			['quatre', 'quatre'],
+			['praecipua', true]
+		] as const) {
+			seuil.poserSeuilHabituel(null);
+			seuil.poserDepart(true, valeur);
+			const avant = structuredClone(await a.base.exporter());
+			await a.base.importer({ ...s, temps: { habituel: 'praecipua', depart: false } }, 'remplacer');
+			await a.base.importer(avant, 'remplacer', true);
+			expect((await a.base.exporter()).temps).toEqual({ habituel: null, depart });
+		}
 	});
 	it('un vieux fichier, d’avant l’examen et le programme, ne vide pas ce qu’il ne connaît pas', async () => {
 		const { a, s } = await pleine();

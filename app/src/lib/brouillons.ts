@@ -4,6 +4,7 @@
  * sinon il est repris à l'ouverture suivante.
  */
 import { creer, db, enregistrer } from './db.ts';
+import { reprendreMarques } from './livres.ts';
 import { fondre } from './notes-libres.ts';
 import type { NoteJour } from './types.ts';
 
@@ -38,7 +39,7 @@ export async function garderNote(cle: string, b: Brouillon): Promise<void> {
 	}
 }
 
-/** Les notes que la dernière page n'a pas eu le temps d'enregistrer. */
+/** Les notes et le marque-page que la dernière page n'a pas eu le temps d'enregistrer. */
 export async function reprendreBrouillons(): Promise<void> {
 	let cles: string[];
 	try {
@@ -58,4 +59,5 @@ export async function reprendreBrouillons(): Promise<void> {
 		}
 		await garderNote(k.slice(PREFIXE.length), b);
 	}
+	await reprendreMarques();
 }

@@ -7,7 +7,7 @@
  * (facultatif) : meta « passage-livre » = { livre, depuis } ; les passages se suivent de jour en jour, sans rien compter.
  */
 import { db } from './db.ts';
-import { META_MARQUES, type MarquesLivres } from './marques-livres.ts';
+import { fusionnerMarques, META_MARQUES, type MarquesLivres } from './marques-livres.ts';
 
 export { fusionnerMarques, META_MARQUES, type MarqueLivre, type MarquesLivres } from './marques-livres.ts';
 
@@ -152,15 +152,54 @@ export function enClairChapitre(f: FicheLivre, cle: string): string {
 	return '';
 }
 
+/**
+ * La page ouverte se note d'abord ici, d'un seul coup : IndexedDB n'écrit qu'un instant plus tard, et l'app peut être quittée avant.
+ * Repris à la lecture suivante des marque-pages, ou à l'ouverture de l'app (brouillons.ts).
+ */
+const ATTENTE = 'marque-attente';
+function marquesEnAttente(): { lu: string; marques: MarquesLivres } | null {
+	try {
+		const lu = localStorage.getItem(ATTENTE);
+		return lu ? { lu, marques: JSON.parse(lu) as MarquesLivres } : null;
+	} catch {
+		return null;
+	}
+}
+/** L'attente est en base ; une page ouverte entre-temps attend son tour. */
+function oublierAttente(lu: string): void {
+	try {
+		if (localStorage.getItem(ATTENTE) === lu) localStorage.removeItem(ATTENTE);
+	} catch {
+		/* stockage indisponible */
+	}
+}
+export async function reprendreMarques(): Promise<void> {
+	const a = marquesEnAttente();
+	if (!a) return;
+	await db.transaction('rw', db.meta, async () => {
+		const m = ((await db.meta.get(META_MARQUES))?.valeur as MarquesLivres | undefined) ?? {};
+		await db.meta.put({ cle: META_MARQUES, valeur: fusionnerMarques(a.marques, m) });
+	});
+	oublierAttente(a.lu);
+}
 export async function lireMarques(): Promise<MarquesLivres> {
+	await reprendreMarques();
 	return ((await db.meta.get(META_MARQUES))?.valeur as MarquesLivres | undefined) ?? {};
 }
 /** Rouvrir la même page en renouvelle la date : elle l'emporte sur une page plus ancienne d'un autre appareil. */
 export async function marquerPage(livre: string, cle: string, le = new Date()): Promise<void> {
+	const marque = { cle, le: le.toISOString() };
+	const attente = JSON.stringify({ ...marquesEnAttente()?.marques, [livre]: marque });
+	try {
+		localStorage.setItem(ATTENTE, attente);
+	} catch {
+		/* stockage indisponible */
+	}
 	await db.transaction('rw', db.meta, async () => {
 		const m = ((await db.meta.get(META_MARQUES))?.valeur as MarquesLivres | undefined) ?? {};
-		await db.meta.put({ cle: META_MARQUES, valeur: { ...m, [livre]: { cle, le: le.toISOString() } } });
+		await db.meta.put({ cle: META_MARQUES, valeur: { ...m, [livre]: marque } });
 	});
+	oublierAttente(attente);
 }
 
 /** Les passages d'un livre, dans l'ordre : chaque chapitre se coupe aux numéros imprimés (« 2. … »), jamais ailleurs ; un intertitre

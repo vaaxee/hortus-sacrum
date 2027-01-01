@@ -4,6 +4,7 @@
  * À appeler pendant l'initialisation.
  */
 import {
+	avecLesPriees,
 	dansLAnnee,
 	gestesParJour,
 	lignesDuJour,
@@ -20,12 +21,13 @@ import { db } from '../db.ts';
 import { dimensionsEffectives } from '../dimensions.ts';
 import { minutesDuTexte } from '../durees.ts';
 import { combatDuJour } from '../examen/carnet.ts';
+import { lirePratiques, titresDuJardin } from '../jardin.ts';
 import { vivant } from '../live.ts';
 import { ancienneListe } from '../programme/bascule.ts';
 import { chargerProgramme } from '../programme/charger.ts';
 import { chargerClassements } from '../programme/dimensions.ts';
 import { datesDuProfil } from '../programme/quand.ts';
-import { lireReponses, reponsesDu } from '../reponses.ts';
+import { lireReponses, reponsesDuJour } from '../reponses.ts';
 import { fromStore } from 'svelte/store';
 
 /** Rend la main à l'écran dès qu'une tranche de calcul a pris ce temps (ms). */
@@ -33,20 +35,21 @@ const TRANCHE = 12;
 const souffler = () => new Promise<void>((r) => setTimeout(r));
 
 const lirePrie = async () => {
-	const [coches, faits, programme, ancienne] = await Promise.all([
+	const [coches, faits, programme, ancienne, pratiques] = await Promise.all([
 		db.coches.toArray(),
 		db.faits.toArray(),
 		chargerProgramme(),
-		ancienneListe()
+		ancienneListe(),
+		db.pratiques.toArray()
 	]);
 	const personnels = new Set(ancienne.filter((e) => e.origine === 'personnel').map((e) => e.id));
-	const titres = new Map(ancienne.map((e) => [e.id, e.titre]));
+	const titres = new Map([...ancienne.map((e): [string, string] => [e.id, e.titre]), ...titresDuJardin(pratiques)]);
 	return { jours: gestesParJour(coches, faits, programme, personnels), programme, titres };
 };
 
 const lireContexte = async () => {
 	const [pratiques, reglages, fetes, examens, reponses] = await Promise.all([
-		db.pratiques.toArray(),
+		lirePratiques(),
 		db.programme.toArray(),
 		db.fetes.toArray(),
 		db.examens.toArray(),
@@ -85,12 +88,16 @@ export function anneeVivante(annee: () => Annee) {
 		const lus: [string, Gestes, ReturnType<typeof lignesDuJour>][] = [];
 		const ids = new Set<string>();
 		for (const [d, gestes] of jours) {
-			const jr = lignesDuJour(savoir, {
-				jour: parDate.get(d) ?? { date: d },
-				profil: c.profil,
-				examenActif: !!combatDuJour(c.examens, d),
-				reponses: reponsesDu(c.reponses, d)
-			});
+			const alors = avecLesPriees({ reglages: c.reglages, reponses: reponsesDuJour(c.reponses, d) }, gestes);
+			const jr = lignesDuJour(
+				{ ...savoir, reglages: alors.reglages },
+				{
+					jour: parDate.get(d) ?? { date: d },
+					profil: c.profil,
+					examenActif: !!combatDuJour(c.examens, d),
+					reponses: alors.reponses
+				}
+			);
 			lus.push([d, gestes, jr]);
 			for (const t of textesPries(jr.lignes, gestes)) ids.add(t);
 			await pause();

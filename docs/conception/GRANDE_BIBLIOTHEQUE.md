@@ -36,6 +36,8 @@ prières : ces deux systèmes ne changent pas.
 - Ouvrir le chapitre du passage du jour (`&passage=1`), et lire au-delà, ne déplace pas le marque-page de la lecture suivie.
 - Une version d'avant ignore les réglages nouveaux, mais son curseur les dépasse : l'app mise à jour relit donc le compte en entier, une
   fois, avant son premier envoi (`sync-cles:<compte>`, `sync.ts`). Vaut pour tout réglage ajouté à `sync-reglages.ts`.
+- La page ouverte se note aussitôt dans `localStorage` (`marque-attente`, propre à l'appareil), puis en base : quitter l'app dans l'instant
+  ne la perd pas. Même principe que les notes (`brouillons.ts`).
 - Un livre retiré pendant que le service worker le rafraîchit n'est pas remis en cache.
 
 ## Ordre de livraison
