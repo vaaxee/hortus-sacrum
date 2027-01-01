@@ -134,6 +134,10 @@ déclarés à part, dans `data/programme/cycles.json`, et ne font que **qualifie
 
 **Les valeurs de `semaine_du_mois` ci-dessus sont un exemple, pas une décision** : question 1 (§ 8).
 
+**La fête l'emporte** (1er janv. 2027) : `fete_sur_semaine` est une condition `Quand` ; les jours où elle vaut (octaves de Noël, de
+Pâques et de la Pentecôte, fêtes de première classe hors du Carême), `themeDeLaSemaine()` tait le thème de `jour_semaine`. Le mois,
+le temps et les fêtes qualifient toujours le jour. `coherence.test.ts` compare ces jours au rang du calendrier, sur toutes les années.
+
 ### 4.1 Contexte du jour
 
 `journee()` reçoit déjà le jour liturgique. Il calcule en plus un `contexte` lisible :
