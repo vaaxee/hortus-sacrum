@@ -260,8 +260,9 @@ coquilles : tout corriger. ») ; `fr` garde la forme imprimée ; tableau dans l'
 au samedi avant la Passion (fasc. V et VI ; plan, § 14). **Temps de la Passion** (même jour, branche `claude/hugueny-passion`) : `hugueny/passion-temps.json`,
 358 pièces, jusqu'au mercredi saint (fasc. VI ; plan, § 15). **Saints de février et mars** (même jour, branche
 `claude/hugueny-saints-fevrier-mars`) : `hugueny/saints-fevrier-mars.json`, 633 pièces, du 1er février au 24 mars (fasc. II à IV des saints ;
-plan, § 16). **Suite** : Triduum et Pâques (fasc. VII du temps), Septuagésime, puis le reste de l'année, une PR par temps liturgique.
-Les 36 coquilles des trois lots sont corrigées à l'écran (accords du 1er janvier 2027) : audit.
+plan, § 16). **Triduum et octave de Pâques** (même jour, branche `claude/hugueny-triduum-paques`) : `hugueny/paques-temps.json`, 497 pièces
+(fasc. VII du temps ; plan, § 17). **Suite** : Septuagésime, puis le reste de l'année, une PR par temps liturgique.
+Les 50 coquilles des quatre premiers lots de propres sont corrigées à l'écran (accords du 1er janvier 2027) : audit.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
