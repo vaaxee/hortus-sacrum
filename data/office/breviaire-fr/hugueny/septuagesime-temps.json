@@ -1,0 +1,3569 @@
+{
+ "titre": "Bréviaire romain en français (Hugueny) : propre du temps, 4. de la Septuagésime au mercredi des Cendres",
+ "source": {
+  "ouvrage": "Le Bréviaire romain, textes latins et français, par le P. Étienne Hugueny, O. P., avec la collaboration de l’abbé Obert",
+  "edition": "Paris, Labergerie, 1934 (nouvelle édition 1947) ; scan de la Bibliothèque Saint Libère sur archive.org",
+  "volumes": {
+   "t4": {
+    "titre": "Propre du temps, fascicule 4",
+    "url": "https://archive.org/details/le-breviaire-romain-propre-du-temps-fascicule-4-000001183"
+   },
+   "t5": {
+    "titre": "Propre du temps, fascicule 5",
+    "url": "https://archive.org/details/le-breviaire-romain-propre-du-temps-fascicule-5-000001184"
+   }
+  }
+ },
+ "droits": "Hugueny mort en 1942 ; date de mort de l’abbé Obert non trouvée, droits non établis. L’utilisateur a décidé le 31 décembre 2026 de transcrire quand même.",
+ "methode": "Français lu sur l'image de chaque page, puis comparé mot à mot à deux lectures de machine (Tesseract sur la colonne française, et texte d'archive.org) ; écarts tranchés sur l'image. Lignes de vers rendues par un saut de ligne ; coupures de fin de ligne recollées ; espace avant ; : ? ! uniformisée ; numéros de verset, appels de note, notes et rubriques non repris.",
+ "abreges": "Antiennes abrégées de la récitation : premiers mots extraits de l'antienne entière, comme en latin (« note »). La réclame d'un répons, abrégée dans le livre, est rendue par la partie entière après l'étoile, comme en latin.",
+ "alignement": "« la » : ligne, ou suite de lignes, telle que la portent les paragraphes de data/office/breviaire/<année>/communs.json ; « la_sha1 » : 12 premiers caractères de son SHA-1. « heure » : heure où le livre donne ce français ; le même latin peut en avoir un autre à l’autre heure. « apres » : la pièce vaut seulement quand la ligne latine précédente est celle-là, et l’emporte alors sur la pièce sans « apres ». « page » : page imprimée du volume « corps », sauf « source ». « lecture » : point douteux ou coquille. « heure » nomme ici toutes les heures où le Bréviaire livré dit cette ligne. Quand un texte revient dans le livre avec un français un peu différent, le premier est donné, et l'autre noté.",
+ "pieces": [
+  {
+   "la_sha1": "04fad8c2b022",
+   "la": "In princípio creávit Deus cælum et terram.",
+   "heure": "matines",
+   "fr": "Au commencement, Dieu créa le ciel et la terre.",
+   "page": "118",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "540922e031a0",
+   "la": "Terra autem erat inánis et vácua, et ténebræ erant super fáciem abýssi: et spíritus Dei ferebátur super aquas.",
+   "heure": "matines",
+   "fr": "Mais la terre était informe et nue, et les ténèbres étaient sur la face de l'abîme, et l'Esprit de Dieu était porté sur les eaux.",
+   "page": "118",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "e7f48e9f46f7",
+   "la": "Dixítque Deus: Fiat lux. Et facta est lux.",
+   "heure": "matines",
+   "fr": "Or Dieu dit : « Que la lumière soit ». Et la lumière fut.",
+   "page": "118",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "3080ee4a72a2",
+   "la": "Et vidit Deus lucem quod esset bona: et divísit lucem a ténebris.",
+   "heure": "matines",
+   "fr": "Et Dieu vit que la lumière était bonne, et il sépara la lumière des ténèbres.",
+   "page": "118",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "f27fa09566ca",
+   "la": "Appellavítque lucem Diem, et ténebras Noctem: factúmque est véspere et mane, dies unus.",
+   "heure": "matines",
+   "fr": "Et il appela la lumière, Jour, et les ténèbres, Nuit ; et il y eut un soir et un matin, et ce fut un jour.",
+   "page": "118",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "4cf06bbe96fd",
+   "la": "Et fecit Deus firmaméntum, divisítque aquas, quæ erant sub firmaménto, ab his, quæ erant super firmaméntum. Et factum est ita.",
+   "heure": "matines",
+   "fr": "Et Dieu fit le firmament et il sépara les eaux qui étaient sous le firmament de celles qui étaient sur le firmament. Et il fut fait ainsi.",
+   "page": "119",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "6593e8aa2864",
+   "la": "Vocavítque Deus firmaméntum, Cælum: et factum est véspere et mane, dies secúndus.",
+   "heure": "matines",
+   "fr": "Or Dieu nomma le firmament Ciel ; et il y eut un soir et un matin, second jour.",
+   "page": "119",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "1009dafd0382",
+   "la": "℟. In princípio creávit Deus cælum, et terram, et fecit in ea hóminem,",
+   "heure": "matines",
+   "fr": "℟. Au commencement Dieu créa le ciel et la terre, et sur la terre il fit l'homme,",
+   "page": "119",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "3af8d39cf0b6",
+   "la": "* Ad imáginem et similitúdinem suam.",
+   "heure": "matines",
+   "fr": "* A son image et à sa ressemblance.",
+   "page": "119",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "04979d90c919",
+   "la": "℣. Formávit ígitur Deus hóminem de limo terræ, et inspirávit in fáciem ejus spiráculum vitæ.",
+   "heure": "matines",
+   "fr": "℣. Dieu forma donc l'homme du limon de la terre et insuffla dans son visage un souffle de vie.",
+   "page": "119",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "60956ce19362",
+   "la": "℟. Ad imáginem et similitúdinem suam.",
+   "heure": "matines",
+   "fr": "℟. A son image et à sa ressemblance.",
+   "page": "119",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "857917ac0439",
+   "la": "Dixit vero Deus: Congregéntur aquæ, quæ sub cælo sunt, in locum unum: et appáreat árida. Et factum est ita.",
+   "heure": "matines",
+   "fr": "Dieu dit ensuite : « Que les eaux qui sont sous le ciel se rassemblent en un seul lieu, et que la partie sèche paraisse. »",
+   "page": "119",
+   "source": "t4",
+   "lecture": "le français imprimé ne rend pas « Et factum est ita »"
+  },
+  {
+   "la_sha1": "cd39ed1d9721",
+   "la": "Et vocávit Deus áridam Terram, congregationésque aquárum appellávit Mária. Et vidit Deus quod esset bonum.",
+   "heure": "matines",
+   "fr": "Or Dieu nomma la partie sèche, Terre, et les amas d'eaux, il les appela Mer. Et Dieu vit que cela était bon.",
+   "page": "119",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "623275e27d05",
+   "la": "Et ait: Gérminet terra herbam viréntem, et faciéntem semen, et lignum pomíferum fáciens fructum juxta genus suum, cujus semen in semetípso sit super terram. Et factum est ita.",
+   "heure": "matines",
+   "fr": "Et il dit : « Que la terre produise de l'herbe verdoyante et faisant de la semence, et des arbres fruitiers, faisant du fruit selon leur espèce, et ayant en eux leur semence sur la terre. » Et il fut fait ainsi.",
+   "page": "119",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "1dd5fb7b0eaf",
+   "la": "Et prótulit terra herbam viréntem, et faciéntem semen juxta genus suum, lignúmque fáciens fructum, et habens unumquódque seméntem secúndum spéciem suam. Et vidit Deus quod esset bonum.",
+   "heure": "matines",
+   "fr": "Et la terre produisit de l'herbe verdoyante et faisant de la semence selon son espèce, et des arbres faisant du fruit, et ayant chacun de la semence selon son espèce. Et Dieu vit que cela était bon.",
+   "page": "120",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "dc54da512841",
+   "la": "Et factum est véspere et mane, dies tértius.",
+   "heure": "matines",
+   "fr": "Et il y eut un soir et un matin, troisième jour.",
+   "page": "120",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "c80927cf22d2",
+   "la": "Dixit autem Deus: Fiant luminária in firmaménto cæli, et dívidant diem ac noctem, et sint in signa et témpora, et dies et annos:",
+   "heure": "matines",
+   "fr": "Dieu dit aussi : « Qu'il y ait des luminaires dans le firmament du ciel, et qu'ils séparent le jour de la nuit et qu'ils servent de signes pour marquer et les temps et les jours et les années ;",
+   "page": "120",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "8d516b3c63bd",
+   "la": "Ut lúceant in firmaménto cæli, et illúminent terram. Et factum est ita.",
+   "heure": "matines",
+   "fr": "qu'ils luisent dans le firmament du Ciel et qu'ils éclairent la terre. » Et il fut fait ainsi.",
+   "page": "120",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "7c1d3065d5e4",
+   "la": "Fecítque Deus duo luminária magna: lumináre majus, ut præésset diéi: et lumináre minus, ut præésset nocti: et stellas.",
+   "heure": "matines",
+   "fr": "Dieu fit donc deux grands luminaires, l'un plus grand pour présider au jour, l'autre moins grand pour présider à la nuit, et les étoiles.",
+   "page": "120",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "8461e68cb41f",
+   "la": "Et pósuit eas in firmaménto cæli, ut lucérent super terram,",
+   "heure": "matines",
+   "fr": "Et il les plaça dans le firmament du Ciel pour luire sur la terre,",
+   "page": "120",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "19106117da35",
+   "la": "Et præéssent diéi ac nocti, et divíderent lucem ac ténebras. Et vidit Deus quod esset bonum.",
+   "heure": "matines",
+   "fr": "pour présider au jour et à la nuit, et pour séparer la lumière des ténèbres. Et Dieu vit que cela était bon.",
+   "page": "120",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "4f9b88839937",
+   "la": "Et factum est véspere et mane, dies quartus.",
+   "heure": "matines",
+   "fr": "Et il y eut un soir et un matin, quatrième jour.",
+   "page": "120",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "7235973a1356",
+   "la": "℟. In princípio creávit Deus cælum et terram, et Spíritus Dei ferebátur super aquas:",
+   "heure": "matines",
+   "fr": "℟. Au commencement Dieu créa le ciel et la terre, et l'Esprit de Dieu était porté sur les eaux ;",
+   "page": "120",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "7551b4fa578f",
+   "la": "* Et vidit Deus cuncta quæ fécerat, et erant valde bona.",
+   "heure": "matines",
+   "fr": "* Et Dieu vit que toutes les choses qu'il avait faites étaient très bonnes.",
+   "page": "120",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "5dd4127b4463",
+   "la": "℣. Igitur perfécti sunt cæli et terra, et omnis ornátus eórum.",
+   "heure": "matines",
+   "fr": "℣. C'est donc ainsi que furent achevés les cieux et la terre et tout leur ornement.",
+   "page": "121",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "7923166115c8",
+   "la": "℟. Et vidit Deus cuncta quæ fécerat, et erant valde bona.",
+   "heure": "matines",
+   "fr": "℟. Et Dieu vit que toutes les choses qu'il avait faites étaient très bonnes.",
+   "page": "120",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "639026564bbe",
+   "la": "Dixit étiam Deus: Prodúcant aquæ réptile ánimæ vivéntis, et volátile super terram sub firmaménto cæli.",
+   "heure": "matines",
+   "fr": "Dieu dit encore : « Que les eaux produisent le reptile ayant âme vivante, et le volatile sur la terre, sous le firmament du Ciel. »",
+   "page": "121",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "f8aa29f2dbe5",
+   "la": "Creavítque Deus cete grándia, et omnem ánimam vivéntem atque motábilem, quam prodúxerant aquæ in spécies suas, et omne volátile secúndum genus suum. Et vidit Deus quod esset bonum.",
+   "heure": "matines",
+   "fr": "Dieu donc créa les grands poissons, et toute âme vivante et se mouvant, que les eaux produisirent selon leurs espèces, et tout volatile selon son espèce. Et Dieu vit que cela était bon.",
+   "page": "121",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "fbe95b6cf57c",
+   "la": "Benedixítque eis, dicens: Créscite, et multiplicámini, et repléte aquas maris: avésque multiplicéntur super terram.",
+   "heure": "matines",
+   "fr": "Il les bénit, disant : « Croissez et multipliez-vous, et remplissez les eaux de la mer ; et que les oiseaux se multiplient sur la terre. »",
+   "page": "121",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "721948c94706",
+   "la": "Et factum est véspere et mane, dies quintus.",
+   "heure": "matines",
+   "fr": "Et il y eut un soir et un matin, cinquième jour.",
+   "page": "121",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "59e8d96af38b",
+   "la": "Dixit quoque Deus: Prodúcat terra ánimam vivéntem in génere suo, juménta, et reptília, et béstias terræ secúndum spécies suas. Factúmque est ita.",
+   "heure": "matines",
+   "fr": "Dieu dit aussi : « Que la terre produise des âmes vivantes selon leur espèce, des animaux domestiques, des reptiles et des bêtes de la terre selon leurs espèces. » Et il fut fait ainsi.",
+   "page": "121",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "145fe099026e",
+   "la": "Et fecit Deus béstias terræ juxta spécies suas, et juménta, et omne réptile terræ in génere suo. Et vidit Deus quod esset bonum,",
+   "heure": "matines",
+   "fr": "Dieu fit donc les bêtes de la terre selon leurs espèces, les animaux domestiques et tous les reptiles de la terre, selon leurs espèces. Et Dieu vit que cela était bon.",
+   "page": "121",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "9885fd8ac9cf",
+   "la": "Et ait: Faciámus hóminem ad imáginem et similitúdinem nostram: et præsit píscibus maris, et volatílibus cæli, et béstiis, universǽque terræ, omníque réptili, quod movétur in terra.",
+   "heure": "matines",
+   "fr": "Il dit ensuite : « Faisons un homme à notre image et à notre ressemblance ; et qu'il domine sur les poissons de la mer, sur les volatiles du ciel, et sur les bêtes, et sur toute la terre, et sur tous les reptiles qui se meuvent sur la terre. »",
+   "page": "121",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "571aacf1b6c3",
+   "la": "℟. Formávit Dóminus hóminem de limo terræ,",
+   "heure": "matines",
+   "fr": "℟. Le Seigneur forma l'homme du limon de la terre,",
+   "page": "122",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "81e8fb1204dd",
+   "la": "* Et inspirávit in fáciem ejus spiráculum vitæ, et factus est homo in ánimam vivéntem.",
+   "heure": "matines",
+   "fr": "* Et insuffla dans son visage un souffle de vie, et l'homme devint âme vivante.",
+   "page": "122",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "4508a5dcd4de",
+   "la": "℣. In princípio fecit Deus cælum et terram, et plasmávit in ea hóminem.",
+   "heure": "matines",
+   "fr": "℣. Au commencement Dieu fit le ciel et la terre, et forma l'homme sur la terre.",
+   "page": "122",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "ddd01c59613e",
+   "la": "℟. Et inspirávit in fáciem ejus spiráculum vitæ, et factus est homo in ánimam vivéntem.",
+   "heure": "matines",
+   "fr": "℟. Et insuffla dans son visage un souffle de vie, et l'homme devint âme vivante.",
+   "page": "122",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "8a4394ccb198",
+   "la": "Ex libro Enchirídii sancti Augustíni Epíscopi",
+   "heure": "matines",
+   "fr": "De l'Enchiridion de saint Augustin Évêque",
+   "page": "122",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "5c55cd5b9bdf",
+   "la": "Mortis supplícium Dóminus hómini comminátus fúerat, si peccáret: sic eum múnerans líbero arbítrio, ut tamen régeret império, terréret exítio: atque in paradísi felicitáte, tamquam in umbra vitæ, unde justítia custodíta in melióra conscénderet, collocávit. Hinc post peccátum exsul efféctus, stirpem quoque suam, quam peccándo in se tamquam in radíce vitiáverat, pœna mortis et damnatióne obstrínxit: ut quidquid prolis ex illo, et simul damnáta, per quam peccáverat, cónjuge, per carnálem concupiscéntiam, in qua inobediéntiæ pœna símilis retribúta est, nascerétur, tráheret originále peccátum, quo traherétur per erróres dolorésque divérsos ad illud extrémum cum desertóribus ángelis, vitiatóribus et possessóribus et consórtibus suis, sine fine supplícium.",
+   "heure": "matines",
+   "fr": "Dieu avait menacé l'homme de le punir de mort, s'il venait à pécher ; il lui avait fait don du libre arbitre, mais tout en le gouvernant par son commandement et en lui faisant craindre sa ruine. Il le plaça dans un jardin de délices, qui n'était que l'ombre de la vie et d'où il serait monté à un monde meilleur, s'il avait conservé la justice. Exilé de là, après sa faute, le premier homme entraîna dans la mort et la réprobation tous ses descendants, corrompus en sa personne comme dans leur source, de telle sorte que toute la race qui devait naître de lui et de son épouse, condamnée comme lui après l'avoir porté au péché, naissant par la concupiscence charnelle, désobéissante, à l'imitation et en punition de la première désobéissance, contracterait la faute originelle et serait par elle entraînée à travers diverses erreurs et douleurs, jusqu'au supplice sans fin, avec les anges infidèles, ses corrupteurs, ses maîtres et les compagnons de son malheureux sort.",
+   "page": "122",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "d1645b3dafd5",
+   "la": "℟. Tulit Dóminus hóminem, et pósuit eum in paradíso voluptátis:",
+   "heure": "matines",
+   "fr": "℟. Le Seigneur prit l'homme et le plaça dans un jardin de délices,",
+   "page": "140",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "fb70e0c4f043",
+   "la": "* Ut operarétur et custodíret illum.",
+   "heure": "matines",
+   "fr": "* Pour y travailler et le garder.",
+   "page": "123",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "bc02c331d1ff",
+   "la": "℣. Plantáverat autem Dóminus Deus paradísum voluptátis a princípio, in quo pósuit hóminem quem formáverat.",
+   "heure": "matines",
+   "fr": "℣. Le Seigneur Dieu avait planté dès le commencement un jardin de délices, dans lequel il plaça l'homme qu'il avait formé.",
+   "page": "123",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "32ab62e0b650",
+   "la": "℟. Ut operarétur et custodíret illum.",
+   "heure": "matines",
+   "fr": "℟. Pour y travailler et le garder.",
+   "page": "123",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "277c9f888199",
+   "la": "Sic per unum hóminem peccátum intrávit in mundum, et per peccátum mors: et ita in omnes hómines pertránsiit, in quo omnes peccavérunt. Mundum quippe appellávit eo loco Apóstolus univérsum genus humánum. Ita ergo res se habébant. Jacébat in malis, vel étiam volvebátur, et de malis in mala præcipitabátur totíus humáni géneris massa damnáta: et adjúncta parti eórum, qui peccáverant, angelórum, luébat ímpiæ desertiónis digníssimas pœnas.",
+   "heure": "matines",
+   "fr": "C'est ainsi que par un seul homme le péché est entré dans le monde, et, avec le péché, la mort, qui a passé à tous les hommes, de par celui en qui tous ont péché. Ce que l'Apôtre appelle ici le monde, c'est l'humanité entière. Tel était donc l'état des choses. Toute la masse du genre humain gisait condamnée dans le mal et même roulait et était précipitée de maux en maux. Associé aux Anges coupables, l'homme subissait les peines très méritées de son impie prévarication.",
+   "page": "123",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "4ffd3f810944",
+   "la": "℟. Dixit Dóminus Deus: Non est bonum hóminem esse solum:",
+   "heure": "matines",
+   "fr": "℟. Il dit, le Seigneur Dieu : Il n'est pas bon que l'homme soit seul ;",
+   "page": "124",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "b799f1f576b9",
+   "la": "* Faciámus ei adjutórium símile sibi.",
+   "heure": "matines",
+   "fr": "* Faisons-lui une aide semblable à lui.",
+   "page": "124",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "028e4372720f",
+   "la": "℣. Adæ vero non inveniebátur adjútor símilis sibi: dixit vero Deus.",
+   "heure": "matines",
+   "fr": "℣. Adam ne se trouvait pas d'aide qui lui fût semblable ; alors Dieu dit.",
+   "page": "124",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "becf74651496",
+   "la": "℟. Faciámus ei adjutórium símile sibi.",
+   "heure": "matines",
+   "fr": "℟. Faisons-lui une aide semblable à lui.",
+   "page": "124",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "754d77c38d51",
+   "la": "Ad iram quippe Dei pértinet justam, quidquid cæca et indómita concupiscéntia fáciunt libénter mali, et quidquid maniféstis opertísque pœnis patiúntur invíti: non sane Creatóris desisténte bonitáte, et malis ángelis subministráre vitam, vivacémque poténtiam, (quæ subministrátio si auferátur, interíbunt) et hóminum, quamvis de propágine vitiáta damnatáque nascéntium, formáre sémina, et animáre, et ordináre membra per témporum ætátes, per locórum spátia vegetáre sensus, aliménta donáre. Mélius enim judicáre de malis bene fácere, quam mala nulla esse permíttere.",
+   "heure": "matines",
+   "fr": "Car il faut considérer comme une conséquence de la juste colère de Dieu, les désordres auxquels les méchants sont portés par une concupiscence aveugle et sans frein, ainsi que les maux visibles ou invisibles qu'ils souffrent malgré eux. Cependant la bonté du Créateur n'a pas cessé de se manifester envers les mauvais anges, en leur conservant la vie et la puissance toujours active sans laquelle ils cesseraient d'être ; comme envers les hommes, en en propageant la race, bien qu'issue d'une souche viciée et condamnée. Il forme leur corps qu'il anime du souffle de la vie ; il dispose leurs membres qu'il met en harmonie avec les différents âges ; il entretient la vicacité de leurs sens, suivant la disposition des organes ; il leur fournit des aliments. Dans sa sagesse, il a mieux aimé tirer le bien du mal, que de ne permettre aucun mal.",
+   "page": "124",
+   "source": "t4",
+   "lecture": "« vicacité » : ainsi imprimé"
+  },
+  {
+   "la_sha1": "62abce20b75f",
+   "la": "℟. Immísit Dóminus sopórem in Adam, et tulit unam de costis ejus: † Et ædificávit costam, quam túlerat Dóminus de Adam, in mulíerem, et addúxit eam ad Adam, ut vidéret quid vocáret eam:",
+   "heure": "matines",
+   "fr": "℟. Le Seigneur envoya un profond sommeil à Adam et lui prit une côte : * Et le Seigneur bâtit en femme la côte qu'il avait prise à Adam, et il l'amena à Adam, pour voir quel nom celui-ci lui donnerait ;",
+   "page": "125",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "0a75925aba4d",
+   "la": "* Et vocávit nomen ejus Virágo, quia de viro sumpta est.",
+   "heure": "matines",
+   "fr": "* Et il l'appela du nom d'Hommasse, parce qu'elle avait été tirée de l'homme.",
+   "page": "125",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "ee9c94ceddbf",
+   "la": "℣. Cumque obdormísset, tulit unam de costis ejus, et replévit carnem pro ea.",
+   "heure": "matines",
+   "fr": "℣. Et lorsqu'il se fut endormi, il lui prit une côte et la remplaça par de la chair.",
+   "page": "125",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "30ca5009c9ce",
+   "la": "℟. Et ædificávit costam, quam túlerat Dóminus de Adam, in mulíerem, et addúxit eam ad Adam, ut vidéret quid vocáret eam.",
+   "heure": "matines",
+   "fr": "℟. Et le Seigneur bâtit en femme la côte qu'il avait prise à Adam, et il l'amena à Adam, pour voir quel nom celui-ci lui donnerait ;",
+   "page": "125",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "8010da75cf7e",
+   "la": "℟. Et vocávit nomen ejus Virágo, quia de viro sumpta est.",
+   "heure": "matines",
+   "fr": "℟. Et il l'appela du nom d'Hommasse, parce qu'elle avait été tirée de l'homme.",
+   "page": "125",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "69febfa4758c",
+   "la": "In illo témpore: Dixit Jesus discípulis suis parábolam hanc: Símile est regnum cælórum hómini patrifamílias, qui éxiit primo mane condúcere operários in víneam suam. Et réliqua.",
+   "heure": "matines",
+   "fr": "En ce temps-là, Jésus dit à ses disciples cette parabole. Le royaume des cieux est semblable à un père de famille qui sortit de grand matin, afin de louer des ouvriers pour sa vigne. Et le reste.",
+   "page": "126",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "b73bcecd133a",
+   "la": "Regnum cælórum hómini patrifamílias símile dícitur, qui ad excoléndam víneam suam operários condúcit. Quis vero patrisfamílias similitúdinem réctius tenet, quam Cónditor noster, qui regit quos cóndidit, et eléctos suos sic in hoc mundo póssidet, quasi subjéctos dóminus in domo? Qui habet víneam, universálem scílicet Ecclésiam, quæ ab Abel justo usque ad últimum eléctum, qui in fine mundi nascitúrus est, quot Sanctos prótulit, quasi tot pálmites misit.",
+   "heure": "matines",
+   "fr": "Il est dit que le royaume des cieux est semblable à un père de famille qui loue des ouvriers pour cultiver sa vigne. Or, qui peut être plus justement représenté par le père de famille que notre Créateur, qui gouverne ceux qu'il a créés, et qui possède ses élus dans ce monde, comme un maître a ses serviteurs dans sa maison ? Il possède une vigne, à savoir l'Église universelle qui a poussé autant de sarments qu'elle a produit de saints, depuis le juste Abel jusqu'au dernier élu qui doit naître à la fin du monde.",
+   "page": "126",
+   "source": "t4",
+   "lecture": "« comme un maître a ses serviteurs » : ainsi imprimé, sans accent"
+  },
+  {
+   "la_sha1": "447e1ff3e7bd",
+   "la": "℟. Plantáverat autem Dóminus Deus paradísum voluptátis a princípio:",
+   "heure": "matines",
+   "fr": "℟. Le Seigneur Dieu avait planté, dès le commencement, un jardin de délices,",
+   "page": "126",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "7bf34eb3c666",
+   "la": "* In quo pósuit hóminem, quem formáverat.",
+   "heure": "matines",
+   "fr": "* Dans lequel il plaça l'homme qu'il avait formé.",
+   "page": "127",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "f2e4be63553b",
+   "la": "℣. Produxítque Dóminus Deus de humo omne lignum pulchrum visu, et ad vescéndum suáve; lignum étiam vitæ in médio paradísi.",
+   "heure": "matines",
+   "fr": "℣. Et le Seigneur Dieu fit pousser du sol toute sorte d'arbres beaux à voir, avec des fruits doux à manger ; et il y avait encore l'arbre de vie au milieu du jardin.",
+   "page": "127",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "c37f6324f312",
+   "la": "℟. In quo pósuit hóminem, quem formáverat.",
+   "heure": "matines",
+   "fr": "℟. Dans lequel il plaça l'homme qu'il avait formé.",
+   "page": "127",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "25c7c4bda484",
+   "la": "Hic ítaque paterfamílias ad excoléndam víneam suam, mane, hora tértia, sexta, nona et undécima operários condúcit: quia a mundi hujus inítio usque in finem ad erudiéndam plebem fidélium, prædicatóres congregáre non desístit. Mane étenim mundi fuit ab Adam usque ad Noë: hora vero tértia a Noë usque ad Abraham: sexta quoque ab Abraham usque ad Móysen: nona autem a Móyse usque ad advéntum Dómini: undécima vero ab advéntu Dómini usque ad finem mundi. In qua prædicatóres sancti Apóstoli missi sunt, qui mercédem plenam et tarde veniéntes accepérunt.",
+   "heure": "matines",
+   "fr": "Ce divin père de famille loue donc des ouvriers pour cultiver sa vigne, dès la pointe du jour, à la troisième heure, à la sixième, à la neuvième et à la onzième, parce qu'il ne cesse point, depuis le commencement de ce monde jusqu'à la fin, de réunir des prédicateurs pour enseigner les fidèles. Le matin du monde peut s'entendre du temps qui s'est écoulé depuis Adam jusqu'à Noé ; la troisième heure, de Noé à Abraham ; la sixième d'Abraham à Moïse ; la neuvième de Moïse à la venue du Sauveur, et la onzième, depuis la venue du Sauveur jusqu'à la fin du monde. Les Apôtres ont été envoyés pour prêcher en cette dernière heure, et quoique venant si tard, ils ont reçu pleine récompense.",
+   "page": "127",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "90b3de7f786d",
+   "la": "℟. Ecce Adam quasi unus ex nobis factus est sciens bonum et malum:",
+   "heure": "matines",
+   "fr": "℟. Voici qu'Adam est devenu comme l'un de nous, sachant le bien et le mal ;",
+   "page": "128",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "c190968fecd4",
+   "la": "* Vidéte, ne forte sumat de ligno vitæ, et vivat in ætérnum.",
+   "heure": "matines",
+   "fr": "* Veillez à ce qu'il ne cueille rien à l'arbre de vie, pour vivre éternellement.",
+   "page": "128",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "0ba72a6e134d",
+   "la": "℣. Fecit quoque Dóminus Deus Adæ túnicam pellíceam, et índuit eum, et dixit.",
+   "heure": "matines",
+   "fr": "℣. Le Seigneur Dieu fit aussi pour Adam une tunique de peau et l'en revêtit et dit.",
+   "page": "128",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "d67a9a9fd0fc",
+   "la": "℟. Vidéte, ne forte sumat de ligno vitæ, et vivat in ætérnum.",
+   "heure": "matines",
+   "fr": "℟. Veillez à ce qu'il ne cueille rien à l'arbre de vie, pour vivre éternellement.",
+   "page": "128",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "ac8c1aa70c8f",
+   "la": "Ad erudiéndam ergo Dóminus plebem suam, quasi ad excoléndam víneam suam, nullo témpore déstitit operários míttere: quia et prius per Patres, et póstmodum per legis Doctóres et Prophétas, ad extrémum vero per Apóstolos, dum plebis suæ mores excóluit, quasi per operários in víneæ cultúra laborávit: quamvis in quólibet módulo vel mensúra, quisquis cum fide recta bonæ prædicátor actiónis éxstitit, hujus víneæ operárius fuit. Operátor ergo mane, hora tértia, sexta, et nona, antíquus ille et Hebráicus pópulus designátur: qui in eléctis suis ab ipso mundi exórdio, dum recta fide Deum stúduit cólere, quasi non déstitit in víneæ cultúra laboráre. Ad undécimam vero Gentíles vocántur, quibus et dícitur: Quid hic statis tota die otiósi?",
+   "heure": "matines",
+   "fr": "Le Seigneur ne cesse donc en aucun temps d'envoyer des ouvriers pour cultiver sa vigne, c'est-à-dire pour instruire son peuple. Par les Patriarches d'abord, ensuite par les Docteurs de la Loi et les Prophètes et enfin par les Apôtres, cultivant les mœurs de son peuple, il a travaillé, comme par le moyen d'ouvriers, à la culture de sa vigne ; mais cela n'empêche pas que tous ceux qui, avec une foi droite, se sont appliqués et ont exhorté à faire le bien, ne puissent être considérés aussi, chacun dans sa mesure et à un certain degré, comme les ouvriers de cette vigne. Ceux de la première heure ainsi que ceux de la troisième, de la sixième et de la neuvième, désignent l'ancien peuple hébreu qui, depuis le commencement du monde, s'efforçant, en la personne de ses saints, de servir Dieu avec une foi droite, n'a pour ainsi dire pas cessé de travailler à la culture de la vigne. Mais à la onzième heure, les Gentils sont appelés, c'est à eux que s'adressent ces paroles : Pourquoi êtes-vous ici tout le jour sans rien faire ?",
+   "page": "128",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "f61a4b786c6d",
+   "la": "℟. Ubi est Abel frater tuus? dixit Dóminus ad Cain. Néscio, Dómine, numquid custos fratris mei sum ego? Et dixit ad eum: Quid fecísti?",
+   "heure": "matines",
+   "fr": "℟. Où est Abel, ton frère ? dit le Seigneur à Caïn. Je ne sais, Seigneur ; suis-je le gardien de mon frère ? Et le Seigneur lui dit : Qu'as-tu fait ?",
+   "page": "129",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "247415cfd00c",
+   "la": "* Ecce vox sánguinis fratris tui Abel clamat ad me de terra.",
+   "heure": "matines",
+   "fr": "* Voici que la voix du sang de ton frère Abel crie vers moi, de la terre.",
+   "page": "129",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "8e285b195cb2",
+   "la": "℣. Maledíctus eris super terram, quæ apéruit os suum, et suscépit sánguinem fratris tui de manu tua.",
+   "heure": "matines",
+   "fr": "℣. Maudit seras-tu sur la terre qui a ouvert sa bouche et reçu de ta main le sang de ton frère.",
+   "page": "129",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "3dd132345e81",
+   "la": "℟. Ecce vox sánguinis fratris tui Abel clamat ad me de terra.",
+   "heure": "matines",
+   "fr": "℟. Voici que la voix du sang de ton frère Abel crie vers moi, de la terre.",
+   "page": "129",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "4f404830bb2b",
+   "la": "Preces pópuli tui, quǽsumus, Dómine, cleménter exáudi: ut, qui juste pro peccátis nostris afflígimur, pro tui nóminis glória misericórditer liberémur.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "Les prières de votre peuple, nous vous demandons, Seigneur, de les exaucer avec clémence, afin que, justement affligés à cause de nos péchés, nous soyons miséricordieusement libérés pour la gloire de votre nom.",
+   "page": "116",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "0f5bdfff3c9c",
+   "la": "[r]Ant.[/r] Miserére mei, Deus, et a delícto meo munda me: quia tibi soli peccávi.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Ayez pitié de moi, ô Dieu, et purifiez-moi de mon péché, car j'ai péché contre vous seul.",
+   "page": "129",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "7d9d54d17641",
+   "la": "[r]Ant.[/r] Confitébor.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Je vous louerai.",
+   "page": "129",
+   "source": "t4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "a9abe912f6e4",
+   "la": "[r]Ant.[/r] Confitébor tibi, quóniam exaudísti me.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Je vous louerai, parce que vous m'avez exaucé.",
+   "page": "129",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "9c92e099e6c2",
+   "la": "[r]Ant.[/r] Deus, Deus meus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] O Dieu, ô mon Dieu.",
+   "page": "130",
+   "source": "t4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "93a17f207ffb",
+   "la": "[r]Ant.[/r] Deus, Deus meus, ad te de luce vígilo, quia factus es adjútor meus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] O Dieu, ô mon Dieu, c'est vous que je cherche dès l'aurore, car vous vous êtes fait mon secours.",
+   "page": "130",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "453956ed20c2",
+   "la": "[r]Ant.[/r] Benedíctus es.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Vous êtes béni.",
+   "page": "130",
+   "source": "t4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "203e570e7d6b",
+   "la": "[r]Ant.[/r] Benedíctus es in firmaménto cæli, et laudábilis in sǽcula, Deus noster.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Vous êtes béni au firmament du ciel, et louable à travers les siècles, notre Dieu.",
+   "page": "130",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "de36feca306e",
+   "la": "[r]Ant.[/r] Laudáte Dóminum de cælis.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Louez le Seigneur, du haut des cieux.",
+   "page": "130",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "6b8b5be0e2d8",
+   "la": "Fratres: Nescítis quod ii qui in stádio currunt, omnes quidem currunt, sed unus áccipit bravíum? Sic cúrrite ut comprehendátis.",
+   "heure": "laudes, tierce, vêpres",
+   "fr": "Frères : Ignorez-vous que, dans les courses du stade, tous courent, mais qu'un seul remporte le prix ? Courez de telle sorte que vous l'obteniez.",
+   "page": "130",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "4d66d55a2515",
+   "la": "[r]Ant.[/r] Símile est.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Le royaume des cieux.",
+   "page": "131",
+   "source": "t4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "f9e2c6f535a1",
+   "la": "[r]Ant.[/r] Símile est regnum cælórum hómini patrifamílias, qui éxiit primo mane condúcere operários in víneam suam, dicit Dóminus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Le royaume des cieux est semblable à un père de famille qui est sorti dès le matin afin de louer des ouvriers pour sa vigne, dit le Seigneur.",
+   "page": "131",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "f01b57201bd3",
+   "la": "[r]Ant.[/r] Conventióne autem.",
+   "heure": "prime",
+   "fr": "[r]Ant.[/r] Étant convenu.",
+   "page": "132",
+   "source": "t4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "e0e88b0a04d2",
+   "la": "[r]Ant.[/r] Conventióne autem facta cum operáriis ex denário diúrno, misit eos in víneam suam.",
+   "heure": "prime",
+   "fr": "[r]Ant.[/r] Étant convenu avec les ouvriers d'un denier par jour, il les envoya à sa vigne.",
+   "page": "132",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "fe89940902e9",
+   "la": "[r]Ant.[/r] Ite et vos.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Allez, vous aussi.",
+   "page": "132",
+   "source": "t4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "699ac75c043d",
+   "la": "[r]Ant.[/r] Ite et vos in víneam meam, et quod justum fúerit, dabo vobis.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Allez, vous aussi, à ma vigne, et je vous donnerai ce qui est juste.",
+   "page": "132",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "f99c02ef6f02",
+   "la": "[r]Ant.[/r] Quid hic statis.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Pourquoi vous tenez-vous.",
+   "page": "133",
+   "source": "t4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "3322c4e3e041",
+   "la": "[r]Ant.[/r] Quid hic statis tota die otiósi? respondérunt, et dixérunt: Quia nemo nos condúxit.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Pourquoi vous tenez-vous ainsi tout le jour oisifs ? Ils répondirent : Parce que personne ne nous a embauchés.",
+   "page": "133",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "77688ff02c59",
+   "la": "Omnis autem, qui in agóne conténdit, ab ómnibus se ábstinet: et illi quidem ut corruptíbilem corónam accípiant, nos autem incorrúptam.",
+   "heure": "sexte",
+   "fr": "Or quiconque concourt pour la lutte s'impose toute espèce de privations : ces gens pour recevoir une couronne corruptible, mais nous pour une incorruptible.",
+   "page": "133",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "98286fccbb9b",
+   "la": "[r]Ant.[/r] Voca operários.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Appelle les ouvriers.",
+   "page": "133",
+   "source": "t4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "d804106eaed7",
+   "la": "[r]Ant.[/r] Voca operários, et redde illis mercédem suam, dicit Dóminus.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Appelle les ouvriers, et paie-leur leur salaire, dit le Seigneur.",
+   "page": "133",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "0e0b705ae6e9",
+   "la": "Bibébant autem de spiritáli, consequénte eos, petra: petra autem erat Christus: sed non in plúribus eórum beneplácitum est Deo.",
+   "heure": "none",
+   "fr": "Ils buvaient en vérité à la pierre spirituelle qui les accompagnait ; et cette pierre était le Christ ; mais la plupart d'entre eux n'ont pas su plaire à Dieu.",
+   "page": "134",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "2641c3c4d825",
+   "la": "[r]Ant.[/r] Dixit paterfamílias.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Père de famille.",
+   "page": "135",
+   "source": "t4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "11ffbbe9a37f",
+   "la": "[r]Ant.[/r] Dixit paterfamílias operáriis suis: Quid hic statis tota die otiósi? At illi respondéntes dixérunt: Quia nemo nos condúxit. Ite et vos in víneam meam: et quod justum fúerit, dabo vobis.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Père de famille dit à ses ouvriers : Pourquoi vous tenez-vous ici tout le jour oisifs ? Mais eux lui répondirent : Parce que personne ne nous a embauchés. Allez donc, vous aussi, à ma vigne et je vous donnerai ce qui est juste.",
+   "page": "135",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "1a5850b6e7d2",
+   "la": "Tulit ergo Dóminus Deus hóminem, et pósuit eum in paradíso voluptátis, ut operarétur, et custodíret illum:",
+   "heure": "matines",
+   "fr": "Le Seigneur Dieu prit donc l'homme et le mit dans le jardin de délices, pour y travailler et le garder.",
+   "page": "140",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "b709eee291dc",
+   "la": "Præcepítque ei, dicens: Ex omni ligno paradísi cómede;",
+   "heure": "matines",
+   "fr": "Et il lui fit ce précepte : « Mange des fruits de tous les arbres du paradis ;",
+   "page": "140",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "425545a3f92b",
+   "la": "De ligno autem sciéntiæ boni et mali ne cómedas: in quocúmque enim die coméderis ex eo, morte moriéris.",
+   "heure": "matines",
+   "fr": "mais quant au fruit de l'arbre de la science du bien et du mal, n'en mange pas ; car au jour où tu en mangeras, tu mourras de mort. »",
+   "page": "140",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "66d32af836c6",
+   "la": "Dixit quoque Dóminus Deus: Non est bonum esse hóminem solum: faciámus ei adjutórium símile sibi.",
+   "heure": "matines",
+   "fr": "Le Seigneur Dieu dit aussi : « Il n'est pas bon que l'homme soit seul ; faisons-lui une aide semblable à lui. »",
+   "page": "140",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "ec8c70eddf5e",
+   "la": "Formátis ígitur Dóminus Deus de humo cunctis animántibus terræ, et univérsis volatílibus cæli, addúxit ea ad Adam, ut vidéret quid vocáret ea: omne enim quod vocávit Adam ánimæ vivéntis, ipsum est nomen ejus.",
+   "heure": "matines",
+   "fr": "Tous les animaux de la terre et tous les volatiles du ciel ayant donc été formés de la terre, le Seigneur Dieu les fit venir devant Adam, afin de voir comment il les nommerait : or le nom qu'Adam donna à toute âme vivante est son vrai nom.",
+   "page": "141",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "10d30c237ee5",
+   "la": "Appellavítque Adam nomínibus suis cuncta animántia, et univérsa volatília cæli, et omnes béstias terræ: Adæ vero non inveniebátur adjútor símilis ejus.",
+   "heure": "matines",
+   "fr": "Ainsi Adam appela par leurs noms tous les animaux, tous les volatiles du ciel, et toutes les bêtes de la terre ; mais pour Adam, il ne se trouvait point d'aide semblable à lui.",
+   "page": "141",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "ce6b23825436",
+   "la": "Immísit ergo Dóminus Deus sopórem in Adam: cumque obdormísset, tulit unam de costis ejus, et replévit carnem pro ea.",
+   "heure": "matines",
+   "fr": "Le Seigneur envoya donc à Adam un profond sommeil ; et lorsqu'Adam se fut endormi, il lui prit une côte et mit de la chair à la place.",
+   "page": "141",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "31ca28377f27",
+   "la": "Et ædificávit Dóminus Deus costam, quam túlerat de Adam, in mulíerem: et addúxit eam ad Adam.",
+   "heure": "matines",
+   "fr": "Puis le Seigneur Dieu bâtit en femme la côte qu'il avait tirée d'Adam, et l'amena devant Adam.",
+   "page": "141",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "cc059dd3df08",
+   "la": "Dixítque Adam: Hoc nunc os ex óssibus meis, et caro de carne mea: hæc vocábitur Virágo, quóniam de viro sumpta est.",
+   "heure": "matines",
+   "fr": "Et Adam dit : « Voici maintenant l'os de mes os, et la chair de ma chair ; celle-ci s'appellera Hommasse, parce qu'elle a été tirée de l'homme.",
+   "page": "141",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "94fe7bfb7fe3",
+   "la": "Quam ob rem relínquet homo patrem suum, et matrem, et adhærébit uxóri suæ: et erunt duo in carne una.",
+   "heure": "matines",
+   "fr": "C'est pourquoi l'homme quittera son père et sa mère, et s'attachera à sa femme, et ils seront deux dans une seule chair. »",
+   "page": "142",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "46800930fb3c",
+   "la": "Sed et serpens erat callídior cunctis animántibus terræ quæ fécerat Dóminus Deus. Qui dixit ad mulíerem: Cur præcépit vobis Deus ut non comederétis de omni ligno paradísi?",
+   "heure": "matines",
+   "fr": "Mais le serpent était le plus rusé de tous les animaux de la terre qu'avait faits le Seigneur Dieu. Il dit à la femme : « Pourquoi Dieu vous a-t-il commandé de ne pas manger du fruit de tous les arbres du paradis ? »",
+   "page": "142",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "f579d18682f1",
+   "la": "Cui respóndit múlier: De fructu lignórum, quæ sunt in paradíso, véscimur:",
+   "heure": "matines",
+   "fr": "La femme lui répondit : « Nous mangeons du fruit des arbres qui sont dans le paradis ;",
+   "page": "143",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "754459d04568",
+   "la": "De fructu vero ligni quod est in médio paradísi, præcépit nobis Deus ne comederémus, et ne tangerémus illud, ne forte moriámur.",
+   "heure": "matines",
+   "fr": "mais pour le fruit de l'arbre qui est au milieu du paradis, Dieu nous a défendu d'en manger et d'y toucher, de peur que nous ne mourions. »",
+   "page": "143",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "05b6d060fef9",
+   "la": "Dixit autem serpens ad mulíerem: Nequáquam morte moriémini.",
+   "heure": "matines",
+   "fr": "Mais le serpent dit à la femme : « Point du tout, vous ne mourrez pas de mort.",
+   "page": "143",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "1677ccd2cc65",
+   "la": "Scit enim Deus quod in quocúmque die comedéritis ex eo, aperiéntur óculi vestri, et éritis sicut dii, sciéntes bonum et malum.",
+   "heure": "matines",
+   "fr": "Mais Dieu sait qu'en quelque jour que ce soit que vous en mangiez, vos yeux s'ouvriront, et vous serez comme des dieux sachant le bien et le mal. »",
+   "page": "143",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "e114ef0a2a2e",
+   "la": "Vidit ígitur múlier quod bonum esset lignum ad vescéndum, et pulchrum óculis, aspectúque delectábile: et tulit de fructu illíus, et comédit: dedítque viro suo, qui comédit.",
+   "heure": "matines",
+   "fr": "La femme vit donc que le fruit de l'arbre était bon à manger, beau à voir et d'un aspect appétissant ; elle en prit, en mangea et en donna à son mari qui en mangea aussi.",
+   "page": "143",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "da8a31226ef0",
+   "la": "Et apérti sunt óculi ambórum;",
+   "heure": "matines",
+   "fr": "Et leurs yeux s'ouvrirent à tous deux.",
+   "page": "143",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "0d54725217b6",
+   "la": "Cumque cognovíssent se esse nudos, consuérunt fólia ficus, et fecérunt sibi perizómata.",
+   "heure": "matines",
+   "fr": "Et lorsqu'ils eurent connu qu'ils étaient nus, ils entrelacèrent des feuilles de figuier et s'en firent des ceintures.",
+   "page": "144",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "a8efbac127c7",
+   "la": "Et cum audíssent vocem Dómini Dei deambulántis in paradíso ad auram post merídiem, abscóndit se Adam et uxor ejus a fácie Dómini Dei in médio ligni paradísi.",
+   "heure": "matines",
+   "fr": "Et entendant la voix du Seigneur Dieu qui se promenait dans le paradis, à la brise du soir, Adam et sa femme se cachèrent au regard du Seigneur au milieu des arbres du paradis.",
+   "page": "144",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "c4a1d49b311c",
+   "la": "Vocavítque Dóminus Deus Adam, et dixit ei: Ubi es?",
+   "heure": "matines",
+   "fr": "Mais le Seigneur Dieu appela Adam, et lui dit : « Où es-tu ? »",
+   "page": "144",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "7968251e7b72",
+   "la": "Qui ait: Vocem tuam audívi in paradíso, et tímui, eo quod nudus essem, et abscóndi me.",
+   "heure": "matines",
+   "fr": "Adam répondit : « J'ai entendu votre voix dans le jardin et j'ai eu peur, parce que j'étais nu, et je me suis caché. »",
+   "page": "144",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "053c47de93d0",
+   "la": "Cui dixit: Quis enim indicávit tibi quod nudus esses, nisi quod ex ligno de quo præcéperam tibi ne coméderes, comedísti?",
+   "heure": "matines",
+   "fr": "Dieu lui dit : « Mais qui t'a appris que tu étais nu, si ce n'est que tu as mangé du fruit de l'arbre dont je t'avais défendu de manger ? »",
+   "page": "144",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "7163292824bd",
+   "la": "Dixítque Adam: Múlier, quam dedísti mihi sóciam, dedit mihi de ligno, et comédi.",
+   "heure": "matines",
+   "fr": "Et Adam répondit : « La femme que vous m'avez donnée pour compagne m'a présenté du fruit de l'arbre et j'en ai mangé. »",
+   "page": "144",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "a8b50b015c30",
+   "la": "Et dixit Dóminus Deus ad mulíerem: Quare hoc fecísti? Quæ respóndit: Serpens decépit me, et comédi.",
+   "heure": "matines",
+   "fr": "Alors le Seigneur Dieu dit à la femme : « Pourquoi as-tu fait cela ? » Elle répondit : « Le serpent m'a trompée et j'ai mangé. »",
+   "page": "144",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "006a42de6687",
+   "la": "Et ait Dóminus Deus ad serpéntem: Quia fecísti hoc, maledíctus es inter ómnia animántia, et béstias terræ: super pectus tuum gradiéris, et terram cómedes cunctis diébus vitæ tuæ.",
+   "heure": "matines",
+   "fr": "Le Seigneur Dieu dit au serpent : « Parce que tu as fait cela, tu es maudit entre tous les animaux de la terre : tu ramperas sur ton ventre, et tu mangeras de la terre tous les jours de ta vie.",
+   "page": "145",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "d17c87b94df6",
+   "la": "Inimicítias ponam inter te et mulíerem, et semen tuum et semen illíus: ipsa cónteret caput tuum, et tu insidiáberis calcáneo ejus.",
+   "heure": "matines",
+   "fr": "Je mettrai des inimitiés entre toi et la femme, entre ta postérité et sa postérité. Elle te brisera la tête, et toi, tu menaceras son talon ».",
+   "page": "145",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "1a9a1eda3636",
+   "la": "Mulíeri quoque dixit: Multiplicábo ærúmnas tuas, et concéptus tuos: in dolóre páries fílios, et sub viri potestáte eris, et ipse dominábitur tui.",
+   "heure": "matines",
+   "fr": "Il dit encore à la femme : « Je multiplierai tes peines et tes grossesses : c'est dans la douleur que tu mettras au monde des enfants, tu seras sous la puissance de ton mari, et lui te dominera. »",
+   "page": "145",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "30a0f6910db7",
+   "la": "Adæ vero dixit: Quia audísti vocem uxóris tuæ, et comedísti de ligno, ex quo præcéperam tibi ne coméderes, maledícta terra in ópere tuo: in labóribus cómedes ex ea cunctis diébus vitæ tuæ.",
+   "heure": "matines",
+   "fr": "Mais à Adam, il dit : « Puisque tu as écouté la voix de ta femme, et que tu as mangé du fruit dont je t'avais défendu de manger, maudite sera la terre sous ton travail ; et c'est avec labeur que tu en tireras ta nourriture, tous les jours de ta vie.",
+   "page": "145",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "972f32bd0b57",
+   "la": "Spinas et tríbulos germinábit tibi, et cómedes herbam terræ.",
+   "heure": "matines",
+   "fr": "Elle te produira des épines et des ronces, et tu mangeras l'herbe de la terre.",
+   "page": "146",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "ad7ccc038f8d",
+   "la": "In sudóre vultus tui vescéris pane, donec revertáris in terram de qua sumptus es: quia pulvis es et in púlverem revertéris.",
+   "heure": "matines",
+   "fr": "C'est à la sueur de ton front que tu te nourriras de pain, jusqu'à ce que tu retournes à la terre d'où tu as été tiré ; puisque tu es poussière, tu retourneras à la poussière. »",
+   "page": "146",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "a2b4047167f0",
+   "la": "Et vocávit Adam nomen uxóris suæ, Heva: eo quod mater esset cunctórum vivéntium.",
+   "heure": "matines",
+   "fr": "Adam donna à sa femme le nom d'Ève, parce qu'elle était la mère de tous les vivants.",
+   "page": "146",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "556a62f4015f",
+   "la": "Adam vero cognóvit uxórem suam Hevam, quæ concépit et péperit Cain, dicens: Possédi hóminem per Deum.",
+   "heure": "matines",
+   "fr": "Or Adam s'étant uni à Ève, sa femme, elle conçut et enfanta Caïn, disant : « J'ai maintenant un homme par la grâce de Dieu. »",
+   "page": "147",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "caa6f365a87c",
+   "la": "Rursúmque péperit fratrem ejus Abel. Fuit autem Abel pastor óvium, et Cain agrícola.",
+   "heure": "matines",
+   "fr": "Et de nouveau elle enfanta son frère Abel. Or Abel fut pasteur de brebis, et Caïn laboureur.",
+   "page": "147",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "c19aa00eeb26",
+   "la": "Factum est autem post multos dies ut offérret Cain de frúctibus terræ múnera Dómino.",
+   "heure": "matines",
+   "fr": "Et il arriva, après bien des jours, que Caïn offrait des fruits de la terre en présent au Seigneur.",
+   "page": "147",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "9ac2bbcfa16d",
+   "la": "Abel quoque óbtulit de primogénitis gregis sui, et de adípibus eórum: et respéxit Dóminus ad Abel, et ad múnera ejus.",
+   "heure": "matines",
+   "fr": "Abel aussi offrit des premiers-nés de son troupeau, et de leur graisse ; et le Seigneur considéra Abel et ses dons,",
+   "page": "147",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "6e42676c9fa7",
+   "la": "Ad Cain vero, et ad múnera illíus non respéxit: iratúsque est Cain veheménter, et cóncidit vultus ejus.",
+   "heure": "matines",
+   "fr": "mais non pas Caïn et ses dons. Aussi Caïn en fut-il violemment irrité et son visage en fut abattu.",
+   "page": "147",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "07c9d8e6fa70",
+   "la": "Dixítque Dóminus ad eum: Quare irátus es? et cur cóncidit fácies tua?",
+   "heure": "matines",
+   "fr": "Et le Seigneur lui dit : « Pourquoi es-tu irrité et pourquoi ton visage est-il abattu ?",
+   "page": "147",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "94b8317b972a",
+   "la": "Nonne si bene égeris, recípies: sin autem male, statim in fóribus peccátum áderit? sed sub te erit appetítus ejus, et tu domináberis illíus.",
+   "heure": "matines",
+   "fr": "Si tu fais bien, n'en recevras-tu pas la récompense ? et si tu fais mal, le péché ne sera-t-il pas soudain à ta porte ? Mais la convoitise qui t'entraîne vers lui sera sous toi et tu la domineras. »",
+   "page": "147",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "ff43b4ce1760",
+   "la": "Dixítque Cain ad Abel fratrem suum: Egrediámur foras. Cumque essent in agro, consurréxit Cain advérsus fratrem suum Abel, et interfécit eum.",
+   "heure": "matines",
+   "fr": "Or Caïn dit à Abel, son frère : « Sortons ». Et lorsqu'ils étaient dans la campagne, Caïn se dressa contre son frère Abel et le tua.",
+   "page": "148",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "9d8906ce77f2",
+   "la": "Et ait Dóminus ad Cain: Ubi est Abel frater tuus? Qui respóndit: Néscio: num custos fratris mei sum ego?",
+   "heure": "matines",
+   "fr": "Le Seigneur dit alors à Caïn : « Où est Abel ton frère ? » Il répondit : « Je ne sais ; suis-je le gardien de mon frère, moi ? »",
+   "page": "148",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "714d6ca0115d",
+   "la": "Dixítque ad eum: Quid fecísti? vox sánguinis fratris tui clamat ad me de terra.",
+   "heure": "matines",
+   "fr": "Mais le Seigneur lui répartit : « Qu'as-tu fait ? La voix du sang de ton frère crie de la terre jusqu'à moi.",
+   "page": "148",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "7a7b29501099",
+   "la": "Nunc ígitur maledíctus eris super terram, quæ apéruit os suum, et suscépit sánguinem fratris tui de manu tua.",
+   "heure": "matines",
+   "fr": "Maintenant tu seras maudit sur la terre. qui a ouvert sa bouche pour recevoir de ta main le sang de ton frère.",
+   "page": "148",
+   "source": "t4",
+   "lecture": "« sur la terre. qui a ouvert » : ainsi imprimé, un point pour une virgule"
+  },
+  {
+   "la_sha1": "5c83ca40674d",
+   "la": "Cum operátus fúeris eam, non dabit tibi fructus suos: vagus et prófugus eris super terram.",
+   "heure": "matines",
+   "fr": "Lors même que tu l'auras cultivée, elle ne te donnera pas ses fruits ; tu seras errant et fugitif sur la terre. »",
+   "page": "148",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "67d9433707eb",
+   "la": "Dixítque Cain ad Dóminum: Major est iníquitas mea, quam ut véniam mérear.",
+   "heure": "matines",
+   "fr": "Mais Caïn dit au Seigneur : « Mon iniquité est trop grande pour que je mérite le pardon.",
+   "page": "149",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "597f91d56ce9",
+   "la": "Ecce éicis me hódie a fácie terræ, et a fácie tua abscóndar, et ero vagus et prófugus in terra: omnis ígitur qui invénerit me, occídet me.",
+   "heure": "matines",
+   "fr": "Voilà que vous me rejetez aujourd'hui de la face de la terre ; je me cacherai de votre face et je serai errant et fugitif sur la terre ; quiconque donc me trouvera, me tuera. »",
+   "page": "149",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "fb9b45a2ca8a",
+   "la": "Dixítque ei Dóminus: Nequáquam ita fiet: sed omnis qui occíderit Cain, séptuplum puniétur. Posuítque Dóminus Cain signum, ut non interfíceret eum omnis qui invenísset eum.",
+   "heure": "matines",
+   "fr": "Mais le Seigneur lui répondit : « Non, il n'en sera pas ainsi ; car quiconque tuera Caïn, sera puni sept fois. » Et le Seigneur mit un signe sur Caïn, afin que quiconque le trouverait ne le tuât point.",
+   "page": "149",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "d5c45f2cff9d",
+   "la": "Egressúsque Cain a fácie Dómini, habitávit prófugus in terra ad orientálem plagam Eden.",
+   "heure": "matines",
+   "fr": "Étant donc sorti de la présence du Seigneur, Caïn fugitif habita dans le pays qui est à l'orient d'Eden.",
+   "page": "149",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "5ac9a23e558d",
+   "la": "Cognóvit autem Cain uxórem suam, quæ concépit, et péperit Henoch: et ædificávit civitátem, vocavítque nomen ejus ex nómine fílii sui, Henoch.",
+   "heure": "matines",
+   "fr": "Or Caïn s'étant uni à son épouse, elle conçut et enfanta Hénoch, et il bâtit une ville, à laquelle il donna un nom tiré du nom de son fils, Hénoch.",
+   "page": "150",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "5d328cda54bb",
+   "la": "Porro Henoch génuit Irad, et Irad génuit Mavíaël, et Mavíaël génuit Mathúsaël, et Mathúsaël génuit Lamech.",
+   "heure": "matines",
+   "fr": "Or Hénoch engendra Irad, Irad engendra Maviaël, Maviaël engendra Mathusaël et Mathusaël engendra Lamech,",
+   "page": "150",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "9fd9fc1bd5c3",
+   "la": "Qui accépit duas uxóres, nomen uni Ada, et nomen álteri Sella.",
+   "heure": "matines",
+   "fr": "lequel prit deux femmes ; le nom de l'une était Ada, et le nom de l'autre, Sella.",
+   "page": "150",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "46e24ffae9b2",
+   "la": "Genuítque Ada Jabel, qui fuit pater habitántium in tentóriis, atque pastórum.",
+   "heure": "matines",
+   "fr": "Et Ada enfanta Jabel qui fut le père de ceux qui habitent sous les tentes, et des pasteurs.",
+   "page": "150",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "a0b88996bdfa",
+   "la": "Et nomen fratris ejus Jubal: ipse fuit pater canéntium cíthara et órgano.",
+   "heure": "matines",
+   "fr": "Et le nom de son frère était Jubal ; c'est le père de ceux qui jouent de la harpe et de l'orgue.",
+   "page": "150",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "d954d2b84600",
+   "la": "Sella quoque génuit Tubálcain, qui fuit malleátor et faber in cuncta ópera æris et ferri. Soror vero Tubálcain, Noéma.",
+   "heure": "matines",
+   "fr": "Sella aussi engendra Tubalcaïn, qui fut forgeron et fabriquait toutes sortes d'ouvrages d'airain et de fer. La sœur de Tubalcaïn fut Noëma.",
+   "page": "150",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "f40c37e9da6d",
+   "la": "Dixítque Lamech uxóribus suis Adæ et Sellæ: Audíte vocem meam, uxóres Lamech; auscultáte sermónem meum: quóniam occídi virum in vulnus meum, et adolescéntulum in livórem meum.",
+   "heure": "matines",
+   "fr": "Or Lamech dit à ses femmes Ada et Sella : « Entendez ma voix, femmes de Lamech, prêtez l'oreille à mes paroles ; j'ai tué un homme à cause de ma blessure, et un jeune homme à cause de ma meurtrissure.",
+   "page": "151",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "9931b304b281",
+   "la": "Séptuplum últio dábitur de Cain: de Lamech vero septuágies sépties.",
+   "heure": "matines",
+   "fr": "Cain sera vengé sept fois, mais Lamech septante fois sept fois. »",
+   "page": "151",
+   "source": "t4",
+   "lecture": "« Cain » : ainsi imprimé, sans tréma"
+  },
+  {
+   "la_sha1": "5d8d08de6948",
+   "la": "Cognóvit quoque adhuc Adam uxórem suam: et péperit fílium, vocavítque nomen ejus Seth, dicens: Pósuit mihi Deus semen áliud pro Abel, quem occídit Cain.",
+   "heure": "matines",
+   "fr": "Adam eut encore de sa femme un fils, et il l'appela du nom de Seth, disant : « Dieu m'a donné un autre fils à la place d'Abel qu'a tué Caïn. »",
+   "page": "151",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "9bb7b1f91275",
+   "la": "Sed et Seth natus est fílius, quem vocávit Enos: iste cœpit invocáre nomen Dómini.",
+   "heure": "matines",
+   "fr": "Et à Seth aussi naquit un fils, qu'il appela Enos ; c'est lui qui commença à invoquer le nom du Seigneur.",
+   "page": "151",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "9057bde5ef69",
+   "la": "Hic est liber generatiónis Adam. In die qua creávit Deus hóminem, ad similitúdinem Dei fecit illum.",
+   "heure": "matines",
+   "fr": "Voici le livre de la génération d'Adam. Au jour où Dieu créa l'homme et le fit à la ressemblance de Dieu,",
+   "page": "152",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "52fac4a161e0",
+   "la": "Másculum et féminam creávit eos, et benedíxit illis: et vocávit nomen eórum Adam, in die quo creáti sunt.",
+   "heure": "matines",
+   "fr": "il les créa mâle et femelle, et il les bénit ; et il les appela du nom d'Adam au jour où ils furent créés.",
+   "page": "152",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "9de0f87d03bd",
+   "la": "Vixit autem Adam centum trigínta annis: et génuit ad imáginem et similitúdinem suam, vocavítque nomen ejus Seth.",
+   "heure": "matines",
+   "fr": "Or Adam vécut cent trente ans, et il engendra un fils à son image et à sa ressemblance, et il l'appela du nom de Seth.",
+   "page": "152",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "d220726082c5",
+   "la": "Et facti sunt dies Adam, postquam génuit Seth, octingénti anni: genuítque fílios et fílias.",
+   "heure": "matines",
+   "fr": "Et les jours d'Adam, après qu'il eut engendré Seth, furent de huit cents ans ; et il eut encore des fils et des filles.",
+   "page": "152",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "e92a5aaaa80f",
+   "la": "Et factum est omne tempus quod vixit Adam, anni nongénti trigínta, et mórtuus est.",
+   "heure": "matines",
+   "fr": "Ainsi Adam vécut en tout neuf cent trente ans, et il mourut.",
+   "page": "152",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "0037ced19a23",
+   "la": "Vixit autem Maláleel sexagínta quinque annis, et génuit Jared.",
+   "heure": "matines",
+   "fr": "Quant à Malaléel, il vécut soixante-cinq ans, et il engendra Jared.",
+   "page": "153",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "d0f66a1ef823",
+   "la": "Et vixit Maláleel, postquam génuit Jared, octingéntis trigínta annis, et génuit fílios et fílias.",
+   "heure": "matines",
+   "fr": "Et Malaléel vécut, après qu'il eut engendré Jared, huit cent trente ans, et il engendra des fils et des filles.",
+   "page": "153",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "b3aea968ffdf",
+   "la": "Et facti sunt omnes dies Maláleel octingénti nonagínta quinque anni, et mórtuus est.",
+   "heure": "matines",
+   "fr": "Ainsi tous les jours de Malaléel furent de huit cent quatre-vingt-quinze ans, et il mourut.",
+   "page": "153",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "7614be8820c1",
+   "la": "Vixítque Jared centum sexagínta duóbus annis, et génuit Henoch.",
+   "heure": "matines",
+   "fr": "Jared vécut cent soixante-deux ans, et il engendra Hénoch.",
+   "page": "153",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "66025b0f547e",
+   "la": "Et vixit Jared, postquam génuit Henoch, octingéntis annis, et génuit fílios et fílias.",
+   "heure": "matines",
+   "fr": "Et Jared vécut, après qu'il eut engendré Hénoch, huit cents ans ; et il engendra des fils et des filles.",
+   "page": "153",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "ef2b3f5743d0",
+   "la": "Et facti sunt omnes dies Jared nongénti sexagínta duo anni, et mórtuus est.",
+   "heure": "matines",
+   "fr": "Ainsi tous les jours de Jared furent de neuf cent soixante-deux ans, et il mourut.",
+   "page": "153",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "31413243b1f7",
+   "la": "Porro Henoch vixit sexagínta quinque annis, et génuit Mathúsalam.",
+   "heure": "matines",
+   "fr": "Hénoch vécut soixante-cinq ans, et il engendra Mathusalem.",
+   "page": "153",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "12838177c40c",
+   "la": "Et ambulávit Henoch cum Deo: et vixit, postquam génuit Mathúsalam, trecéntis annis, et génuit fílios et fílias.",
+   "heure": "matines",
+   "fr": "Or Hénoch marcha avec Dieu, et vécut, après qu'il eut engendré Mathusalem, trois cents ans et il engendra des fils et des filles.",
+   "page": "154",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "2261a679e0ff",
+   "la": "Et facti sunt omnes dies Henoch trecénti sexagínta quinque anni.",
+   "heure": "matines",
+   "fr": "Ainsi tous les jours d'Hénoch furent de trois cent soixante-cinq ans.",
+   "page": "154",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "52c73fc236c5",
+   "la": "Ambulavítque cum Deo, et non appáruit: quia tulit eum Deus.",
+   "heure": "matines",
+   "fr": "Il marcha donc avec Dieu, et il disparut, parce que Dieu l'enleva.",
+   "page": "154",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "7844492015ad",
+   "la": "Vixit quoque Mathúsala centum octogínta septem annis, et génuit Lamech.",
+   "heure": "matines",
+   "fr": "Mathusalem aussi vécut cent quatre-vingt-sept ans, et il engendra Lamech.",
+   "page": "154",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "90fb82b65977",
+   "la": "Et vixit Mathúsala, postquam génuit Lamech, septingéntis octogínta duóbus annis, et génuit fílios et fílias.",
+   "heure": "matines",
+   "fr": "Or Mathusalem vécut, après qu'il eut engendré Lamech, sept cent quatre-vingt-deux ans, et il engendra des fils et des filles.",
+   "page": "154",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "dcccf94a06b5",
+   "la": "Et facti sunt omnes dies Mathúsala nongénti sexagínta novem anni, et mórtuus est.",
+   "heure": "matines",
+   "fr": "Ainsi tous les jours de Mathusalem furent de neuf cent soixante-neuf ans, et il mourut.",
+   "page": "154",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "df5a5518f046",
+   "la": "Vixit autem Lamech centum octogínta duóbus annis, et génuit fílium:",
+   "heure": "matines",
+   "fr": "Lamech vécut cent quatre-vingt-deux ans, et il engendra un fils,",
+   "page": "155",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "3c1822972167",
+   "la": "Vocavítque nomen ejus Noë, dicens: Iste consolábitur nos ab opéribus et labóribus mánuum nostrárum in terra, cui maledíxit Dóminus.",
+   "heure": "matines",
+   "fr": "qu'il appela du nom de Noé, disant : « Celui-ci nous consolera des œuvres et des travaux pénibles de nos mains, dans cette terre maudite par le Seigneur. »",
+   "page": "155",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "afff96fa71c2",
+   "la": "Vixítque Lamech, postquam génuit Noë, quingéntis nonagínta quinque annis, et génuit fílios et fílias.",
+   "heure": "matines",
+   "fr": "Et Lamech vécut, après qu'il eut engendré Noé, cinq cent quatre-vingt-quinze ans, et il engendra des fils et des filles.",
+   "page": "155",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "e862d64be19d",
+   "la": "Et facti sunt omnes dies Lamech septingénti septuagínta septem anni, et mórtuus est.",
+   "heure": "matines",
+   "fr": "Ainsi tous les jours de Lamech furent de sept cent soixante-dix-sept ans, et il mourut.",
+   "page": "155",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "4b10a34393f2",
+   "la": "Fratres: Libénter suffértis insipiéntes, cum sitis ipsi sapiéntes: sustinétis enim si quis vos in servitútem rédigit, si quis dévorat, si quis áccipit, si quis extóllitur, si quis in fáciem vos cædit.",
+   "heure": "laudes, tierce, vêpres",
+   "fr": "Frères, vous supportez volontiers les insensés, vous qui êtes sages, car vous supportez qu'on vous réduise en servitude, qu'on vous dévore, qu'on vous pille, qu'on soit arrogant, qu'on vous frappe au visage.",
+   "page": "156",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "2dee05fbb01f",
+   "la": "[r]Ant.[/r] Dixit Dóminus ad Noë: Finis univérsæ carnis venit coram me: fac tibi arcam de lignis lævigátis, ut salvétur univérsum semen in ea.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur dit à Noé : La fin de toute chair est décidée devant moi : fais-toi une arche de pièces de bois polies pour qu'en elle soit sauvée toute semence de vie.",
+   "page": "157",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "98f6883c07e2",
+   "la": "Deus, qui cónspicis, quia ex nulla nostra actióne confídimus: concéde propítius; ut, contra advérsa ómnia Doctóris géntium protectióne muniámur.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "O Dieu, qui voyez que nous ne mettons notre confiance en aucune action qui soit nôtre, accordez-nous la faveur d'être défendus contre tout ce qui nous est contraire, par la protection du Docteur des nations.",
+   "page": "157",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "b2dc002fa4ac",
+   "la": "Noë vero cum quingentórum esset annórum, génuit Sem, Cham et Japheth.",
+   "heure": "matines",
+   "fr": "Noé, à l'âge de cinq cents ans, engendra Sem, Cham et Japhet.",
+   "page": "158",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "4421a9b1f779",
+   "la": "Cumque cœpíssent hómines multiplicári super terram, et fílias procreássent,",
+   "heure": "matines",
+   "fr": "Lorsque les hommes eurent commencé à se multiplier sur la terre et qu'ils eurent procréé des filles,",
+   "page": "158",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "f4cfe0ba0655",
+   "la": "Vidéntes fílii Dei fílias hóminum quod essent pulchræ, accepérunt sibi uxóres ex ómnibus, quas elégerant.",
+   "heure": "matines",
+   "fr": "les fils de Dieu voyant que ces filles étaient belles se choisirent des épouses parmi toutes ces filles.",
+   "page": "158",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "d37ca8ca8615",
+   "la": "Dixítque Deus: Non permanébit spíritus meus in hómine in ætérnum, quia caro est: erúntque dies illíus centum vigínti annórum.",
+   "heure": "matines",
+   "fr": "Et Dieu dit : « Mon esprit ne demeurera pas dans l'homme pour toujours, parce qu'il est chair, et ses jours seront de cent vingt ans. »",
+   "page": "158",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "ad6afb5e007a",
+   "la": "Gigántes autem erant super terram in diébus illis: postquam enim ingréssi sunt fílii Dei ad fílias hóminum, illǽque genuérunt, isti sunt poténtes a sǽculo viri famósi.",
+   "heure": "matines",
+   "fr": "Or il y avait des géants sur la terre en ces jours-là. Car après que les enfants de Dieu se furent approchés des filles des hommes, celles-ci enfantèrent, et de là sont venus ces hommes puissants, fameux dès les temps anciens.",
+   "page": "158",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "8dd092eb5b8a",
+   "la": "℟. Dixit Dóminus ad Noë: Finis univérsæ carnis venit coram me: repléta est terra iniquitáte eórum,",
+   "heure": "matines",
+   "fr": "℟. Le Seigneur dit à Noé : La fin de toute chair est décidée devant moi ; la terre a été remplie de leur iniquité,",
+   "page": "158",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "4dae277d72a0",
+   "la": "* Et ego dispérdam eos cum terra.",
+   "heure": "matines",
+   "fr": "* Et je les perdrai avec la terre.",
+   "page": "158",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "c55d09e553f0",
+   "la": "℣. Fac tibi arcam de lignis lævigátis, mansiúnculas in ea fácies.",
+   "heure": "matines",
+   "fr": "℣. Fais-toi une arche de pièces de bois polies, tu feras dedans des compartiments.",
+   "page": "158",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "f76e30c921c3",
+   "la": "℟. Et ego dispérdam eos cum terra.",
+   "heure": "matines",
+   "fr": "℟. Et je les perdrai avec la terre.",
+   "page": "158",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "9f5484489a1d",
+   "la": "Videns autem Deus quod multa malítia hóminum esset in terra, et cuncta cogitátio cordis inténta esset ad malum omni témpore,",
+   "heure": "matines",
+   "fr": "Mais Dieu, voyant que la malice des hommes était grande sur la terre et que les pensées de leurs cœurs étaient tournées au mal en tout temps,",
+   "page": "159",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "cb25d63fb8c5",
+   "la": "Pœnítuit eum quod hóminem fecísset in terra. Et tactus dolóre cordis intrínsecus,",
+   "heure": "matines",
+   "fr": "se repentit d'avoir fait l'homme sur la terre ; et touché de douleur jusqu'au fond du cœur :",
+   "page": "159",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "05236a7190ac",
+   "la": "Delébo, inquit, hóminem, quem creávi, a fácie terræ, ab hómine usque ad animántia, a réptili usque ad vólucres cæli: pœ́nitet enim me fecísse eos.",
+   "heure": "matines",
+   "fr": "« J'exterminerai, dit-il, l'homme que j'ai créé, de la face de la terre ; depuis l'homme jusqu'aux animaux, depuis le reptile jusqu'aux oiseaux du ciel ; car je me repens de les avoir faits. »",
+   "page": "159",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "a7c5902da534",
+   "la": "Noë vero invénit grátiam coram Dómino.",
+   "heure": "matines",
+   "fr": "Mais Noé trouva grâce devant le Seigneur.",
+   "page": "159",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "2da1be639a2e",
+   "la": "℟. Noë, vir justus atque perféctus, cum Deo ambulávit:",
+   "heure": "matines",
+   "fr": "℟. Noé, homme juste et intègre, a marché avec Dieu ;",
+   "page": "159",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "751dbe94dbcc",
+   "la": "* Et fecit ómnia quæcúmque præcépit ei Deus.",
+   "heure": "matines",
+   "fr": "* Et il a fait tout ce que Dieu lui a commandé.",
+   "page": "159",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "37fd6d86b7a9",
+   "la": "℣. Fecit sibi arcam, ut salvarétur univérsum semen.",
+   "heure": "matines",
+   "fr": "℣. Il s'est fait une arche, pour sauver toute semence de vie.",
+   "page": "159",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "2f03461579b2",
+   "la": "℟. Et fecit ómnia quæcúmque præcépit ei Deus.",
+   "heure": "matines",
+   "fr": "℟. Et il a fait tout ce que Dieu lui a commandé.",
+   "page": "159",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "4a951ad19a5a",
+   "la": "Hæ sunt generatiónes Noë: Noë vir justus atque perféctus fuit in generatiónibus suis; cum Deo ambulávit.",
+   "heure": "matines",
+   "fr": "Voici les générations de Noé : Noé fut un homme juste et parfait au milieu de tous ceux de son temps ; il marcha avec Dieu.",
+   "page": "159",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "329a69c592a1",
+   "la": "Et génuit tres fílios, Sem, Cham et Japheth.",
+   "heure": "matines",
+   "fr": "Et Noé engendra trois fils : Sem, Cham et Japhet.",
+   "page": "159",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "5ae380c007bb",
+   "la": "Corrúpta est autem terra coram Deo, et repléta est iniquitáte.",
+   "heure": "matines",
+   "fr": "Or la terre fut corrompue et remplie d'iniquité.",
+   "page": "159",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "6b76d436065f",
+   "la": "Cumque vidísset Deus terram esse corrúptam (omnis quippe caro corrúperat viam suam super terram),",
+   "heure": "matines",
+   "fr": "Lors donc que Dieu eut vu que la terre était corrompue (car toute chair avait corrompu sa voie sur la terre),",
+   "page": "159",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "c27de90c8a90",
+   "la": "Dixit ad Noë: Finis univérsæ carnis venit coram me: repléta est terra iniquitáte a fácie eórum, et ego dispérdam eos cum terra.",
+   "heure": "matines",
+   "fr": "il dit à Noé : « La fin de toute chair est décidée devant moi ; la terre est remplie d'iniquité à cause d'eux, et moi, je les exterminerai avec la terre.",
+   "page": "160",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "8f2b1a8d2b13",
+   "la": "Fac tibi arcam de lignis lævigátis; mansiúnculas in arca fácies, et bitúmine línies intrínsecus et extrínsecus.",
+   "heure": "matines",
+   "fr": "Fais-toi une arche de pièces de bois polies ; tu y feras des compartiments, et tu l'enduiras de bitume intérieurement et extérieurement.",
+   "page": "160",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "0f56da10beee",
+   "la": "Et sic fácies eam: trecentórum cubitórum erit longitúdo arcæ, quinquagínta cubitórum latitúdo, et trigínta cubitórum altitúdo illíus.",
+   "heure": "matines",
+   "fr": "Et voici comment tu la feras : la longueur de l'arche sera de trois cent coudées ; sa largeur de cinquante coudées et sa hauteur de trente coudées. »",
+   "page": "160",
+   "source": "t4",
+   "lecture": "« trois cent coudées » : ainsi imprimé"
+  },
+  {
+   "la_sha1": "cc3a56806a24",
+   "la": "℟. Quadragínta dies et noctes apérti sunt cæli, et ex omni carne habénte spíritum vitæ ingréssa sunt in arcam:",
+   "heure": "matines",
+   "fr": "℟. Durant quarante jours et quarante nuits, les cataractes du ciel furent ouvertes, et de toute chair ayant souffle de vie, il entra dans l'arche ;",
+   "page": "160",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "7ac91658ba6e",
+   "la": "* Et clausit a foris óstium Dóminus.",
+   "heure": "matines",
+   "fr": "* Et le Seigneur ferma la porte, du dehors.",
+   "page": "160",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "cda02cb29671",
+   "la": "℣. In artículo diéi illíus ingréssus est Noë in arcam et fílii ejus, et uxor illíus et uxóres filiórum ejus.",
+   "heure": "matines",
+   "fr": "℣. En ce jour même, Noé entra dans l'arche, et ses fils, et son épouse, et les épouses de ses fils.",
+   "page": "160",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "94028c0b8eca",
+   "la": "℟. Et clausit a foris óstium Dóminus.",
+   "heure": "matines",
+   "fr": "℟. Et le Seigneur ferma la porte, du dehors.",
+   "page": "160",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "28df0ef4ec2e",
+   "la": "Ex libro sancti Ambrósii Epíscopi de Noë et arca",
+   "heure": "matines",
+   "fr": "Du livre de saint Ambroise Évêque sur Noé et l'Arche",
+   "page": "160",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "aa665d6665d0",
+   "la": "Habes, quia irátus Dóminus est: quóniam quamvis cogitáret, hoc est sciret, quia homo pósitus in terræ regióne, carnem portans, sine peccáto esse non possit, (terra enim velut quidam tentatiónum locus est, caróque corruptélæ illécebra) tamen cum habérent mentem ratiónis capácem, virtutémque ánimæ infusam córpori, sine consideratióne áliqua in lapsum ruérunt, ex quo revocáre se nollent. Neque enim Deus cógitat sicut hómines, ut áliqua ei nova succédat senténtia, neque iráscitur quasi mutábilis: sed ídeo hæc legúntur, ut exprimátur peccatórum nostrórum acérbitas, quæ divínam merúerit offénsam: tamquam eoúsque incréverit culpa, ut étiam Deus, qui naturáliter non movétur aut ira, aut ódio, aut passióne ulla, provocátus videátur ad iracúndiam.",
+   "heure": "matines",
+   "fr": "On nous dit que le Seigneur fut irrité, car bien que Dieu eût pensé, c'est-à-dire eût su que l'homme, placé en ce bas monde et chargé du poids de la chair, ne peut être sans péché (car la terre est comme un lieu de tentation et la chair comme un appât de corruption), cependant les hommes ont un esprit doué de raison et une force d'âme infuse à leur corps, et ils avaient dû écarter toute réflexion, pour se précipiter dans une déchéance d'où ils ne voulaient pas revenir. Dieu ne pense point à la manière des hommes, en sorte qu'un sentiment nouveau puisse succéder pour lui à une opinion précédente, il ne s'irrite pas non plus comme s'il était sujet au changement ; mais ces expressions se trouvent dans l'Écriture afin de marquer la malice de nos péchés, qui a mérité la disgrâce divine. C'est comme si l'écrivain sacré nous disait que nos fautes sont montées jusqu'à un tel excès qu'elles ont même paru provoquer Dieu à la colère, tout incapable qu'il soit, par sa nature, d'être ému de colère, de haine ou de quelque autre passion.",
+   "page": "160",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "2dac95ee10f4",
+   "la": "℟. Ædificávit Noë altáre Dómino, ófferens super illud holocáustum: odoratúsque est Dóminus odórem suavitátis, et benedíxit ei, dicens:",
+   "heure": "matines",
+   "fr": "℟. Noé édifia un autel au Seigneur, y offrant un holocauste dont l'odeur fut agréable au Seigneur ; il bénit Noé, disant :",
+   "page": "162",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "1d57220b160e",
+   "la": "* Créscite, et multiplicámini, et repléte terram.",
+   "heure": "matines",
+   "fr": "* Croissez et multipliez-vous et remplissez la terre.",
+   "page": "162",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "4e30fbe398ad",
+   "la": "℣. Ecce ego státuam pactum meum vobíscum, et cum sémine vestro post vos.",
+   "heure": "matines",
+   "fr": "℣. Voici que j'établirai mon alliance avec vous et avec votre race après vous.",
+   "page": "162",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "94301b9ec233",
+   "la": "℟. Créscite, et multiplicámini, et repléte terram.",
+   "heure": "matines",
+   "fr": "℟. Croissez et multipliez-vous et remplissez la terre.",
+   "page": "162",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "a23e00575a5f",
+   "la": "Minitátus est prætérea, quod deléret hóminem. Ab hómine, inquit, usque ad pecus, et a reptílibus usque ad volatília delébo. Quid læserant irrationabília? Sed quia propter hóminem illa facta erant, eo útique deléto, propter quem facta sunt, cónsequens erat, ut étiam illa deleréntur, quia non erat qui his uterétur. Sensu autem altióre illud manifestátur: quia homo mens est, quæ est ratiónis capax. Homo enim definítur ánimal vivum, mortále, rationábile. Principáli ígitur exstíncto, étiam sensus omnis exstínguitur: eo quod nihil réliqui ad salútem supérsit, cum salútis fundaméntum virtus defécerit.",
+   "heure": "matines",
+   "fr": "De plus, Dieu menace d'exterminer l'homme : « J'exterminerai, dit-il, depuis l'homme jusqu'aux animaux, depuis le reptile jusqu'aux oiseaux du ciel. » En quoi les créatures dépourvues de raison avaient-elles offensé Dieu ? Elles n'avaient point péché, mais comme elles étaient faites pour l'homme, il était logique que leur destruction suivît celle de l'homme à cause de qui elles avaient été créées, du moment que celui-ci n'existerait plus pour s'en servir. Dans un sens plus élevé, ce passage nous manifeste ceci, que l'homme possède une intelligence capable de raison. L'homme se définit en effet un animal vivant, mortel et raisonnable. Quand ce qu'il y a de meilleur en l'homme vient à s'éteindre en lui, le sens s'éteint aussi ; il n'y a plus rien en lui à sauver, lorsque le fondement du salut, qui est la vertu, fait défaut.",
+   "page": "162",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "a7478bb25ea6",
+   "la": "℟. Ponam arcum meum in núbibus cæli, dixit Dóminus ad Noë:",
+   "heure": "matines",
+   "fr": "℟. Je poserai mon arc dans les nuées du ciel, dit le Seigneur à Noé ;",
+   "page": "163",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "4f8c83b808f0",
+   "la": "* Et recordábor fœ́deris mei, quod pépigi tecum.",
+   "heure": "matines",
+   "fr": "* Et je me souviendrai de l'alliance que j'ai conclue avec toi.",
+   "page": "163",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "c68f0392e986",
+   "la": "℣. Cumque obdúxero núbibus cælum, apparébit arcus meus in núbibus.",
+   "heure": "matines",
+   "fr": "℣. Et quand je couvrirai le ciel de nuées, mon arc apparaîtra dans les nuées.",
+   "page": "163",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "23eb5136e305",
+   "la": "℟. Et recordábor fœ́deris mei, quod pépigi tecum.",
+   "heure": "matines",
+   "fr": "℟. Et je me souviendrai de l'alliance que j'ai conclue avec toi.",
+   "page": "163",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "2de807fc07cb",
+   "la": "Ad condemnatiónem autem ceterórum, et ad expressiónem pietátis divínæ, dícitur Noë apud Deum grátiam invenísse. Simul osténditur, quod hóminem justum non obúmbret aliórum offénsio, quando ipse ad totíus géneris reservátur seminárium. Qui non generatiónis nobilitáte, sed justítiæ et perfectiónis mérito laudátur. Probáti enim viri genus, virtútis prosápia est: quia sicut hóminum genus hómines, ita animárum genus virtútes sunt. Etenim famíliæ hóminum splendóre géneris nobilitántur, animárum autem clarificátur grátia splendóre virtútis.",
+   "heure": "matines",
+   "fr": "C'est pour condamner les autres hommes et nous manifester la bonté divine, que l'Écriture nous dit que Noé a trouvé grâce devant Dieu. On voit en même temps que l'homme juste n'est point noirci par les crimes des pécheurs, puisque Noé, loin de périr, est réservé pour être le père de toute une race. Il est loué, non pas à cause de la noblesse de sa naissance, mais à raison du mérite de sa justice et de sa sainteté. Ce qui fait la race de l'homme de bien, c'est la noblesse de ses vertus. Les familles humaines sont ennoblies par la noblesse de leur race, celle des âmes leur vient de leurs vertus. Une famille est illustre par la splendeur de sa race ; c'est l'éclat des vertus qui, de sa grâce, illustre les âmes.",
+   "page": "163",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "e372d343ef75",
+   "la": "℟. Per memetípsum jurávi, dicit Dóminus, non adíciam ultra aquas dilúvii super terram: pacti mei recordábor,",
+   "heure": "matines",
+   "fr": "℟. Par moi-même je l'ai juré, dit le Seigneur ; je n'amènerai plus les eaux du déluge sur la terre ; je me souviendrai de mon alliance,",
+   "page": "164",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "e8161d4c3be5",
+   "la": "* Ut non perdam aquis dilúvii omnem carnem.",
+   "heure": "matines",
+   "fr": "* Pour ne plus perdre toute chair par les eaux du déluge.",
+   "page": "164",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "c0f9c02c0405",
+   "la": "℣. Arcum meum ponam in núbibus, et erit signum fœ́deris inter me et inter terram.",
+   "heure": "matines",
+   "fr": "℣. Je mettrai mon arc dans les nuées et il sera le signe de mon alliance entre moi et la terre.",
+   "page": "164",
+   "source": "t4",
+   "lecture": "p. 166 : « il sera signe de l'alliance »"
+  },
+  {
+   "la_sha1": "1aebeeb65a9b",
+   "la": "℟. Ut non perdam aquis dilúvii omnem carnem.",
+   "heure": "matines",
+   "fr": "℟. Pour ne plus perdre toute chair par les eaux du déluge.",
+   "page": "164",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "f80a9132842c",
+   "la": "In illo témpore: Cum autem turba plúrima convenírent, et de civitátibus properárent ad Jesum, dixit per similitúdinem: Exiit qui séminat, semináre semen suum. Et réliqua.",
+   "heure": "matines",
+   "fr": "En ce temps-là, comme une grande foule accourait et se hâtait des villes vers Jésus, il dit en parabole : Un semeur sortit semer son grain. Et le reste.",
+   "page": "164",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "4dd973e1f838",
+   "la": "Léctio sancti Evangélii, quam modo, fratres caríssimi, audístis, expositióne non índiget, sed admonitióne. Quam enim per semetípsam Véritas expósuit, hanc discútere humána fragílitas non præsúmat. Sed est quod sollícite in hac ipsa expositióne Domínica pensáre debeámus: quia si nos vobis semen verbum, agrum mundum, vólucres dæmónia, spinas divítias significáre dicerémus ad credéndum nobis mens fórsitan vestra dubitáret. Unde et idem Dóminus per semetípsum dignátus est expónere quod dicébat, ut sciátis rerum significatiónes quǽrere in iis étiam, quæ per semetípsum nóluit explanáre.",
+   "heure": "matines",
+   "fr": "La lecture du saint Évangile que vous avez entendue tout à l'heure, frères bien-aimés, n'a pas besoin d'être expliquée, mais d'être signalée à votre attention. Ce que la Vérité elle-même a exposé, la faiblesse humaine ne doit pas avoir la présomption de le discuter. Mais il y a dans l'explication que le Seigneur nous a donnée, une chose que nous devons considérer attentivement. Si nous vous disions que la semence signifie la parole de Dieu ; le champ, le monde ; les oiseaux, les démons ; les épines, les richesses ; votre esprit hésiterait peut-être à nous croire. C'est pourquoi le Seigneur a daigné expliquer lui-même ce qu'il disait, afin que vous appreniez à chercher ce que signifient les choses qu'il n'a pas voulu éclaircir lui-même.",
+   "page": "164",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "f16232edf093",
+   "la": "℟. Benedíxit Deus Noë, et fíliis ejus, et dixit ad eos:",
+   "heure": "matines",
+   "fr": "℟. Dieu bénit Noé et ses fils et leur dit :",
+   "page": "165",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "52c7bc887452",
+   "la": "Exponéndo ergo quod dixit, figuráte se loqui innótuit: quátenus certos nos rédderet, cum vobis nostra fragílitas verbórum illíus figúras aperíret. Quis enim mihi umquam créderet, si spinas divítias interpretári voluíssem? máxime cum illæ pugnant, istæ deléctent. Et tamen spinæ sunt, quia cogitatiónum suárum punctiónibus mentem lácerant: et cum usque ad peccátum pértrahunt, quasi inflícto vúlnere cruéntant. Quas bene hoc in loco, álio Evangelísta testánte, nequáquam Dóminus divítias, sed falláces divítias appéllat.",
+   "heure": "matines",
+   "fr": "En expliquant ce qu'il venait de dire, Jésus-Christ nous a fait connaître qu'il avait parlé dans un sens figuré, de manière à nous donner pleine assurance, quand notre faiblesse nous découvrirait les figures que renferment ses paroles. Qui, en effet, m'eût jamais cru, si j'eusse dit de moi-même que les épines signifient les richesses ; d'autant que celles-là piquent tandis que celles-ci délectent ? Et néanmoins les richesses sont des épines, car elles déchirent l'esprit par les piqûres des soucis qu'elles donnent ; et lorsqu'elles nous entraînent jusqu'au péché, elles nous font pour ainsi dire une blessure sanglante. Aussi est-ce justement qu'en cet endroit, selon le témoignage d'un autre Évangéliste, le Seigneur ne les appelle pas simplement richesses, mais richesses fallacieuses.",
+   "page": "165",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "8a2703dcac19",
+   "la": "℟. Ecce ego státuam pactum meum vobíscum, et cum sémine vestro post vos:",
+   "heure": "matines",
+   "fr": "℟. Voici que j'établirai mon alliance avec vous et avec votre race après vous ;",
+   "page": "166",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "4cafd95bdd3a",
+   "la": "* Neque erit deínceps dilúvium díssipans terram.",
+   "heure": "matines",
+   "fr": "* Et il n'y aura plus de déluge ravageant la terre.",
+   "page": "166",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "143be5cd8895",
+   "la": "℟. Neque erit deínceps dilúvium díssipans terram.",
+   "heure": "matines",
+   "fr": "℟. Et il n'y aura plus de déluge ravageant la terre.",
+   "page": "166",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "68a4c603e5cb",
+   "la": "Falláces enim sunt, quæ nobíscum diu permanére non possunt: falláces sunt, quæ mentis nostræ inópiam non expéllunt. Solæ autem divítiæ veræ sunt, quæ nos dívites virtútibus fáciunt. Si ergo, fratres caríssimi, esse dívites cúpitis, veras divítias amáte. Si culmen veri honóris quæritis, ad cæléste regnum téndite. Si glóriam dignitátum dilígitis, in illa supérna Angelórum cúria adscríbi festináte. Verba Dómini, quæ aure percípitis, mente retinéte. Cibus enim mentis est sermo Dei: et quasi accéptus cibus stómacho languénte rejícitur, quando audítus sermo in ventre memóriæ non tenétur. Sed quisquis aliménta non rétinet, hujus profécto vita desperátur.",
+   "heure": "matines",
+   "fr": "Elles sont fallacieuses, puisqu'elles ne peuvent demeurer longtemps ; elles sont fallacieuses, puisqu'elles ne délivrent pas notre âme de son indigence. Or, il n'y a de véritables, parmi les richesses, que celles qui nous rendent riches de vertus. Si donc, mes très chers frères, vous désirez être riches, aimez les vraies richesses. Si vous cherchez à parvenir au faîte du véritable bonheur, tendez au royaume céleste. Si vous aimez la gloire et les dignités, travaillez sans délai à être admis dans la suprême assemblée des Anges. Gravez en votre esprit les paroles du Seigneur que vous entendez. Car la parole de Dieu est la nourriture de l'âme. Si elle ne demeure pas dans notre mémoire, quand nous l'avons entendue, c'est comme l'aliment que rejette un estomac malade ; et certes l'on désespère de voir durer la vie de celui qui ne peut conserver aucune nourriture.",
+   "page": "166",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "3544cef11615",
+   "la": "℟. Cum turba plúrima convenírent ad Jesum, et de civitátibus properárent ad eum, dixit per similitúdinem:",
+   "heure": "matines",
+   "fr": "℟. Comme une foule nombreuse accourait à Jésus et, des villes, se hâtait vers lui, il dit en parabole :",
+   "page": "167",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "e0fc9a3f8b14",
+   "la": "* Exiit qui séminat, semináre semen suum.",
+   "heure": "matines",
+   "fr": "* Un semeur sortit pour semer sa semence.",
+   "page": "167",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "695e1e93bf5b",
+   "la": "℣. Et dum séminat, áliud cécidit in terram bonam, et ortum fecit fructum céntuplum.",
+   "heure": "matines",
+   "fr": "℣. Et tandis qu'il semait, une partie tomba en bonne terre et, ayant levé, fructifia au centuple.",
+   "page": "167",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "044f593d69a1",
+   "la": "℟. Exiit qui séminat, semináre semen suum.",
+   "heure": "matines",
+   "fr": "℟. Un semeur sortit pour semer sa semence.",
+   "page": "167",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "a5371a79bf7e",
+   "la": "[r]Ant.[/r] Secúndum magnam misericórdiam.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Selon votre grande miséricorde.",
+   "page": "168",
+   "source": "t4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "693a109371d6",
+   "la": "[r]Ant.[/r] Secúndum magnam misericórdiam tuam miserére mei, Deus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Selon votre grande miséricorde, ayez pitié de moi, ô Dieu.",
+   "page": "168",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "89bfe75bc373",
+   "la": "[r]Ant.[/r] Si mihi Dóminus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Si le Seigneur.",
+   "page": "168",
+   "source": "t4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "a3d220d88578",
+   "la": "[r]Ant.[/r] Si mihi Dóminus salvátor fúerit, non timébo, quid fáciat mihi homo.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Si le Seigneur m'est un sauveur, je ne craindrai pas ce que peut me faire l'homme.",
+   "page": "168",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "78dffe38f0f8",
+   "la": "[r]Ant.[/r] In velaménto clamávi valde dilúculo: Deus, Deus meus, ad te de luce vígilo.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Sous le voile protecteur, j'ai crié de grand matin ; ô Dieu, ô mon Dieu, pour vous dès l'aube, je m'éveille.",
+   "page": "168",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "b9c1db290a12",
+   "la": "[r]Ant.[/r] Hymnum dicámus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Disons un hymne.",
+   "page": "168",
+   "source": "t4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "cf02ddf008b5",
+   "la": "[r]Ant.[/r] Hymnum dicámus Dómino Deo nostro.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Disons un hymne au Seigneur notre Dieu.",
+   "page": "168",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "92a17ba20826",
+   "la": "[r]Ant.[/r] In excélsis.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Au plus haut des cieux.",
+   "page": "168",
+   "source": "t4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "9dbe6de42e52",
+   "la": "[r]Ant.[/r] In excélsis, laudáte Deum.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Au plus haut des cieux louez Dieu.",
+   "page": "168",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "320632f5a847",
+   "la": "[r]Ant.[/r] Cum turba.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Comme une foule.",
+   "page": "170",
+   "source": "t4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "e641077e3ade",
+   "la": "[r]Ant.[/r] Cum turba plúrima convenírent ad Jesum, et de civitátibus properárent ad eum, dixit per similitúdinem: Exiit qui séminat, semináre semen suum.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Comme une foule nombreuse accourait à Jésus et se hâtait des villes vers lui, il dit en parabole : Un semeur sortit pour semer sa semence.",
+   "page": "170",
+   "source": "t4",
+   "lecture": "p. 167, au répons : « accourait à Jésus et, des villes, se hâtait vers lui »"
+  },
+  {
+   "la_sha1": "3dc93deb4e9e",
+   "la": "[r]Ant.[/r] Semen cécidit.",
+   "heure": "prime, sexte",
+   "fr": "[r]Ant.[/r] La semence.",
+   "page": "170",
+   "source": "t4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "9b5db5e929ed",
+   "la": "[r]Ant.[/r] Semen cécidit in terram bonam, et áttulit fructum in patiéntia.",
+   "heure": "prime",
+   "fr": "[r]Ant.[/r] La semence tomba dans une bonne terre et porta du fruit dans la patience.",
+   "page": "170",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "d7ea55fcc934",
+   "la": "[r]Ant.[/r] Qui verbum Dei.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Ceux qui.",
+   "page": "170",
+   "source": "t4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "84ff2be38e1a",
+   "la": "[r]Ant.[/r] Qui verbum Dei rétinent corde perfécto et óptimo, fructum áfferunt in patiéntia.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Ceux qui retiennent la parole de Dieu dans un cœur parfait et excellent, portent du fruit dans la patience.",
+   "page": "170",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "f69586081829",
+   "la": "[r]Ant.[/r] Semen cécidit in terram bonam, et áttulit fructum, áliud centésimum, et áliud sexagésimum.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] La semence est tombée dans la bonne terre et a rapporté l'une cent, l'autre soixante pour un.",
+   "page": "171",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "dc6535e58a8d",
+   "la": "Ter virgis cæsus sum, semel lapidátus sum: ter naufrágium feci, nocte et die in profúndo maris fui.",
+   "heure": "sexte",
+   "fr": "Trois fois j'ai été battu de verges, une fois lapidé, trois fois j'ai fait naufrage, j'ai passé un jour et une nuit en détresse sur la mer.",
+   "page": "171",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "4901fc1af122",
+   "la": "[r]Ant.[/r] Si vere, fratres.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Si vraiment.",
+   "page": "172",
+   "source": "t4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "e89e481a3b94",
+   "la": "[r]Ant.[/r] Si vere, fratres, dívites esse cúpitis, veras divítias amáte.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Si vraiment, frères, vous désirez êtres riches, aimez les vraies richesses.",
+   "page": "172",
+   "source": "t4",
+   "lecture": "« êtres riches » : ainsi imprimé"
+  },
+  {
+   "la_sha1": "82d84a088d71",
+   "la": "Libénter ígitur gloriábor in infirmitátibus meis, ut inhábitet in me virtus Christi.",
+   "heure": "none",
+   "fr": "Volontiers donc je me glorifierai dans mes infirmités, pour qu'habite en moi la force du Christ.",
+   "page": "172",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "2a02b60b5170",
+   "la": "[r]Ant.[/r] Vobis datum est.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] A vous.",
+   "page": "174",
+   "source": "t4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "455681ac0f73",
+   "la": "[r]Ant.[/r] Vobis datum est nosse mystérium regni Dei, céteris autem in parábolis, dixit Jesus discípulis suis.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] A vous il a été donné de connaître le mystère du royaume de Dieu, mais aux autres, en paraboles, dit Jésus à ses disciples.",
+   "page": "174",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "7164a44b67eb",
+   "la": "Dixítque Dóminus ad eum: Ingrédere tu et omnis domus tua in arcam: te enim vidi justum coram me in generatióne hac.",
+   "heure": "matines",
+   "fr": "Le Seigneur dit à Noé : Entre, toi et ta famille, dans l'arche ; car je t'ai trouvé juste devant moi, au milieu de cette génération.",
+   "page": "174",
+   "source": "t4",
+   "lecture": "le livre imprime « Dixit Dóminus ad Noë », et le français suit ce latin"
+  },
+  {
+   "la_sha1": "eb76be3bc757",
+   "la": "Ex ómnibus animántibus mundis tolle septéna et septéna, másculum et féminam: de animántibus vero immúndis duo et duo, másculum et féminam.",
+   "heure": "matines",
+   "fr": "De tous les animaux purs, prends sept couples, mâle et femelle ; mais des animaux impurs, deux couples, mâle et femelle.",
+   "page": "174",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "1e57dcd43c48",
+   "la": "Sed et de volatílibus cæli septéna et septéna, másculum et féminam: ut salvétur semen super fáciem univérsæ terræ.",
+   "heure": "matines",
+   "fr": "Et des volatiles du ciel, pareillement sept couples, mâle et femelle, afin qu'en soit conservée la race sur la face de toute la terre.",
+   "page": "174",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "1d1416ae52c0",
+   "la": "Adhuc enim, et post dies septem ego pluam super terram quadragínta diébus et quadragínta nóctibus: et delébo omnem substántiam, quam feci, de superfície terræ.",
+   "heure": "matines",
+   "fr": "Car encore sept jours, et ensuite je ferai pleuvoir sur la terre durant quarante jours et quarante nuits et j'exterminerai toutes les créatures que j'ai faites, de la surface de la terre.",
+   "page": "175",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "f1b868747374",
+   "la": "℟. In artículo diéi illíus ingréssus est Noë in arcam et fílii ejus,",
+   "heure": "matines",
+   "fr": "℟. Dès que ce jour parut, Noé entra dans l'arche ainsi que ses fils,",
+   "page": "175",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "9724bebf3bcb",
+   "la": "* Uxor illíus et uxóres filiórum ejus.",
+   "heure": "matines",
+   "fr": "* Son épouse et les épouses de ses fils.",
+   "page": "175",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "fe920423b16d",
+   "la": "℣. Deléta sunt univérsa de terra, remánsit autem solus Noë, et qui cum eo erant in arca.",
+   "heure": "matines",
+   "fr": "℣. De la terre, tout fut détruit ; il ne resta que Noé et ceux qui étaient avec lui dans l'arche.",
+   "page": "175",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "c1c4408ddd3a",
+   "la": "℟. Uxor illíus et uxóres filiórum ejus.",
+   "heure": "matines",
+   "fr": "℟. Son épouse et les épouses de ses fils.",
+   "page": "175",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "4b4fb5b72ece",
+   "la": "Fecit ergo Noë ómnia quæ mandáverat ei Dóminus.",
+   "heure": "matines",
+   "fr": "Noé fit donc tout ce que lui avait ordonné le Seigneur.",
+   "page": "175",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "5041f9dfbf2e",
+   "la": "Cumque transíssent septem dies, aquæ dilúvii inundavérunt super terram.",
+   "heure": "matines",
+   "fr": "Et lorsque les sept jours furent passés, les eaux du déluge inondèrent la terre.",
+   "page": "175",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "9b08ad720b09",
+   "la": "Anno sexcentésimo vitæ Noë, mense secúndo, séptimo décimo die mensis, rupti sunt omnes fontes abýssi magnæ, et cataráctæ cæli apértæ sunt:",
+   "heure": "matines",
+   "fr": "L'an six cent de la vie de Noé, au second mois, le six-septième jour du mois, toutes les sources du grand abîme jaillirent, et les cataractes du ciel furent ouvertes ;",
+   "page": "175",
+   "source": "t4",
+   "lecture": "« six-septième » : ainsi imprimé"
+  },
+  {
+   "la_sha1": "1313777f7306",
+   "la": "Et facta est plúvia super terram quadragínta diébus et quadragínta nóctibus.",
+   "heure": "matines",
+   "fr": "et la pluie tomba sur la terre durant quarante jours et quarante nuits.",
+   "page": "175",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "e6d890b96367",
+   "la": "℟. Recordátus Dóminus Noë, addúxit spíritum super terram, et imminútæ sunt aquæ:",
+   "heure": "matines",
+   "fr": "℟. Le Seigneur se souvint de Noé, amena du vent sur la terre et les eaux diminuèrent :",
+   "page": "175",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "d77ee1a64d6b",
+   "la": "* Et prohíbitæ sunt plúviæ de cælis.",
+   "heure": "matines",
+   "fr": "* Et les pluies furent arrêtées du ciel.",
+   "page": "175",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "4c612809a393",
+   "la": "℣. Reversǽque sunt aquæ de terra eúntes et redeúntes, et cœpérunt mínui post centum quinquagínta dies.",
+   "heure": "matines",
+   "fr": "℣. Les eaux se retirèrent de la terre, allant et revenant, et elles commencèrent à baisser, après cent cinquante jours.",
+   "page": "176",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "9d103fbb1752",
+   "la": "℟. Et prohíbitæ sunt plúviæ de cælis.",
+   "heure": "matines",
+   "fr": "℟. Et les pluies furent arrêtées du ciel.",
+   "page": "175",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "7d299b024dbf",
+   "la": "In artículo diéi illíus ingréssus est Noë, et Sem, et Cham, et Japheth fílii ejus; uxor illíus, et tres uxóres filiórum ejus cum eis in arcam:",
+   "heure": "matines",
+   "fr": "Ce jour-là même, Noé, Cham, Sem, et Japhet, ses fils, sa femme et les trois femmes de ses fils, entrèrent dans l'arche ;",
+   "page": "176",
+   "source": "t4",
+   "lecture": "« Cham, Sem » : ainsi imprimé, dans un autre ordre que le latin"
+  },
+  {
+   "la_sha1": "31bcc0eb5a30",
+   "la": "Ipsi et omne ánimal secúndum genus suum, universáque juménta in génere suo, et omne quod movétur super terram in génere suo, cunctúmque volátile secúndum genus suum.",
+   "heure": "matines",
+   "fr": "ainsi, eux et tout animal selon son espèce, tous les animaux domestiques selon leur espèce, et tout ce qui se meut sur la terre selon son espèce, et tout ce qui vole, selon son espèce.",
+   "page": "176",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "8bbb2a3345fc",
+   "la": "Factúmque est dilúvium quadragínta diébus super terram: et multiplicátæ sunt aquæ, et elevavérunt arcam in sublíme a terra.",
+   "heure": "matines",
+   "fr": "Et il y eut un déluge durant quarante jours sur la terre ; et les eaux s'accrurent et élevèrent l'arche de la terre vers les hauteurs.",
+   "page": "176",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "bf8b9cfb4b9e",
+   "la": "Locútus est autem Deus ad Noë, dicens:",
+   "heure": "matines",
+   "fr": "Alors Dieu parla à Noé, disant :",
+   "page": "180",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "e83549d30048",
+   "la": "Egrédere de arca, tu et uxor tua, fílii tui et uxóres filiórum tuórum tecum.",
+   "heure": "matines",
+   "fr": "« Sors de l'Arche, toi et ton épouse, tes fils et les épouses de tes fils.",
+   "page": "180",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "50c9db519014",
+   "la": "Cuncta animántia, quæ sunt apud te, ex omni carne, tam in volatílibus quam in béstiis et univérsis reptílibus, quæ reptant super terram, educ tecum, et ingredímini super terram: créscite et multiplicámini super eam.",
+   "heure": "matines",
+   "fr": "Tous les animaux qui sont auprès de toi, et toute chair, tant parmi les volatiles que parmi les quadrupèdes, et tous les reptiles qui rampent sur la terre, fais-les sortir avec toi et entrer sur la terre ; croissez et multipliez-vous. »",
+   "page": "180",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "93a5ba478a7d",
+   "la": "Egréssus est ergo Noë, et fílii ejus: uxor illíus, et uxóres filiórum ejus cum eo.",
+   "heure": "matines",
+   "fr": "Noé sortit donc, et ses fils, et son épouse, et les épouses de ses fils avec lui.",
+   "page": "180",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "a4344c8e7717",
+   "la": "Sed et ómnia animántia, juménta, et reptília quæ reptant super terram, secúndum genus suum, egréssa sunt de arca.",
+   "heure": "matines",
+   "fr": "Et tous les animaux aussi, les quadrupèdes et les reptiles qui rampent sur la terre, chacun selon son espèce, sortirent de l'arche.",
+   "page": "180",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "2b5b425676db",
+   "la": "Ædificávit autem Noë altáre Dómino: et tollens de cunctis pecóribus et volúcribus mundis, óbtulit holocáusta super altáre.",
+   "heure": "matines",
+   "fr": "Noé édifia un autel au Seigneur, et prenant de tous les quadrupèdes et de tous les oiseaux purs, il les offrit en holocauste sur l'autel.",
+   "page": "181",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "8815ce37a18d",
+   "la": "Odoratúsque est Dóminus odórem suavitátis, et ait: Nequáquam ultra maledícam terræ propter hómines: sensus enim et cogitátio humáni cordis in malum prona sunt ab adolescéntia sua: non ígitur ultra percútiam omnem ánimam vivéntem sicut feci.",
+   "heure": "matines",
+   "fr": "Et son odeur fut agréable au Seigneur, qui dit : « Je ne maudirai plus la terre à cause des hommes : car les sentiments et les pensées du cœur de l'homme sont inclinés au mal dès sa jeunesse ; je ne frapperai donc plus toute âme vivante, comme j'ai fait.",
+   "page": "181",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "25e35c40be4f",
+   "la": "Cunctis diébus terræ, seméntis et messis, frigus et æstus, æstas et hiems, nox et dies non requiéscent.",
+   "heure": "matines",
+   "fr": "Durant tous les jours de la terre, des semailles et de la moisson, le froid et la chaleur, l'été et l'hiver, le jour et la nuit ne cesseront point. »",
+   "page": "181",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "4306281a9ab8",
+   "la": "Dixítque Deus: Hoc signum fœ́deris quod do inter me et vos, et ad omnem ánimam vivéntem, quæ est vobíscum in generatiónes sempitérnas:",
+   "heure": "matines",
+   "fr": "Dieu dit ensuite : « Voici le signe de l'alliance que j'établis entre moi et vous, et toute âme vivante qui est avec vous, pour des générations éternelles.",
+   "page": "183",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "a374ba5e4feb",
+   "la": "Arcum meum ponam in núbibus, et erit signum fœ́deris inter me et inter terram.",
+   "heure": "matines",
+   "fr": "Je placerai mon arc dans les nuées, et il sera un signe d'alliance entre moi et la terre.",
+   "page": "183",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "e88d035cbbde",
+   "la": "Cumque obdúxero núbibus cælum, apparébit arcus meus in núbibus:",
+   "heure": "matines",
+   "fr": "Et quand j'aurai couvert le ciel de nuées, mon arc paraîtra dans les nuées ;",
+   "page": "183",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "f1d3a32985f5",
+   "la": "Et recordábor fœ́deris mei vobíscum, et cum omni ánima vivénte quæ carnem végetat: et non erunt ultra aquæ dilúvii ad deléndum univérsam carnem.",
+   "heure": "matines",
+   "fr": "et je me souviendrai de mon alliance avec vous et avec toute âme vivante qui anime la chair ; et il n'y aura plus d'eaux de déluge pour détruire toute chair. »",
+   "page": "183",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "cb2808413d42",
+   "la": "Cœpítque Noë vir agrícola exercére terram, et plantávit víneam.",
+   "heure": "matines",
+   "fr": "Noé, agriculteur, commença de cultiver la terre et planta une vigne.",
+   "page": "184",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "9e8b98eead9a",
+   "la": "Bibénsque vinum inebriátus est, et nudátus in tabernáculo suo.",
+   "heure": "matines",
+   "fr": "Et ayant bu du vin, il s'enivra et se trouva nu dans sa tente.",
+   "page": "184",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "d5814624429d",
+   "la": "Quod cum vidísset Cham, pater Chánaan, verénda scílicet patris sui esse nudáta, nuntiávit duóbus frátribus suis foras.",
+   "heure": "matines",
+   "fr": "Lorsque Cham, père de Chanaan, eut vu que la nudité de son père était découverte, il alla dehors l'annoncer à ses deux frères.",
+   "page": "184",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "322b7d6cacde",
+   "la": "At vero Sem et Japheth pállium imposuérunt húmeris suis, et incedéntes retrórsum, operuérunt verénda patris sui: faciésque eórum avérsæ erant, et patris virília non vidérunt.",
+   "heure": "matines",
+   "fr": "Mais Sem et Japhet mirent un manteau sur leurs épaules, et marchant à reculons, il couvrirent la nudité de leur père; ainsi, leurs visages étant détournés, ils ne virent pas la nudité de leur père.",
+   "page": "184",
+   "source": "t4",
+   "lecture": "« il couvrirent » : ainsi imprimé"
+  },
+  {
+   "la_sha1": "9f3f05475bc7",
+   "la": "Evígilans autem Noë ex vino, cum didicísset quæ fécerat ei fílius suus minor,",
+   "heure": "matines",
+   "fr": "Mais Noé, s'éveillant de son ivresse, ayant appris ce qu'avait fait son second fils,",
+   "page": "185",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "a456f73472cc",
+   "la": "Ait: Maledíctus Chánaan, servus servórum erit frátribus suis.",
+   "heure": "matines",
+   "fr": "dit : « Maudit soit Chanaan ! Il sera l'esclave des esclaves de ses frères. »",
+   "page": "185",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "1f74ee3a9030",
+   "la": "Dixítque: Benedíctus Dóminus Deus Sem, sit Chánaan servus ejus.",
+   "heure": "matines",
+   "fr": "Mais il ajouta : « Béni soit le Seigneur, le Dieu de Sem ! que Chanaan soit son esclave.",
+   "page": "185",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "668604255e3c",
+   "la": "Dilátet Deus Japheth, et hábitet in tabernáculis Sem, sitque Chánaan servus ejus.",
+   "heure": "matines",
+   "fr": "Que Dieu donne de l'espace à Japhet, et qu'il habite dans les tentes de Sem, et que Chanaan soit son esclave. »",
+   "page": "185",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "709e3293bc99",
+   "la": "Vixit autem Noë post dilúvium trecéntis quinquagínta annis.",
+   "heure": "matines",
+   "fr": "Or Noé vécut après le déluge, trois cent cinquante ans.",
+   "page": "185",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "24bdc908514a",
+   "la": "Et impléti sunt omnes dies ejus nongentórum quinquagínta annórum: et mórtuus est.",
+   "heure": "matines",
+   "fr": "Et la somme de tous ses jours fut de neuf cent cinquante ans et il mourut.",
+   "page": "185",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "29ca0abb3e1e",
+   "la": "Hæ sunt generatiónes Sem: Sem erat centum annórum quando génuit Arpháxad, biénnio post dilúvium.",
+   "heure": "matines",
+   "fr": "Voici les générations de Sem : Sem avait cent ans quand il engendra Arphaxad, deux ans après le déluge.",
+   "page": "188",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "93e8b73387c2",
+   "la": "Vixítque Sem, postquam génuit Arpháxad, quingéntis annis: et génuit fílios et fílias.",
+   "heure": "matines",
+   "fr": "Sem vécut cinq cents ans après qu'il eut engendré Arphaxad, et il engendra des fils et des filles.",
+   "page": "188",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "1b1ae55e1ed0",
+   "la": "Porro Arpháxad vixit trigínta quinque annis, et génuit Sale.",
+   "heure": "matines",
+   "fr": "Arphaxad vécut trente-cinq ans, et il engendra Salé.",
+   "page": "189",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "350d5f233a3d",
+   "la": "Vixítque Arpháxad, postquam génuit Sale, trecéntis tribus annis: et génuit fílios et fílias.",
+   "heure": "matines",
+   "fr": "Et Arphaxad vécut, après qu'il eut engendré Salé, trois cent trois ans, et il engendra des fils et des filles.",
+   "page": "189",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "13d6b97ab509",
+   "la": "Sale quoque vixit trigínta annis, et génuit Heber.",
+   "heure": "matines",
+   "fr": "Or Salé vécut trente ans, et engendra Heber.",
+   "page": "189",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "8b20fd6d8b19",
+   "la": "Vixítque Sale, postquam génuit Heber, quadringéntis tribus annis: et génuit fílios et fílias.",
+   "heure": "matines",
+   "fr": "Et Salé vécut, après qu'il eut engendré Heber, quatre cent trois ans et il engendra des fils et des filles.",
+   "page": "189",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "46c89f05e76e",
+   "la": "Vixit autem Heber trigínta quátuor annis, et génuit Phaleg.",
+   "heure": "matines",
+   "fr": "Or Héber vécut trente-quatre ans et il engendra Phaleg.",
+   "page": "189",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "7dbca308dbd9",
+   "la": "Et vixit Heber postquam génuit Phaleg, quadringéntis trigínta annis: et génuit fílios et fílias.",
+   "heure": "matines",
+   "fr": "Et Héber vécut, après qu'il eut engendré Phaleg, quatre cent trente ans, et il engendra des fils et des filles.",
+   "page": "189",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "acf106f49698",
+   "la": "Vixit quoque Phaleg trigínta annis, et génuit Reu.",
+   "heure": "matines",
+   "fr": "Phaleg aussi vécut trente ans et engendra Rehu.",
+   "page": "189",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "5dbb5b038bd1",
+   "la": "Vixítque Phaleg, postquam génuit Reu, ducéntis novem annis: et génuit fílios et fílias.",
+   "heure": "matines",
+   "fr": "Et Phaleg vécut, après qu'il eut engendré Rehu, deux cent neuf ans, et il engendra des fils et des filles.",
+   "page": "189",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "176edf1cc11b",
+   "la": "Vixit autem Reu trigínta duóbus annis, et génuit Sarug.",
+   "heure": "matines",
+   "fr": "Or Rehu vécut trente-deux ans et il engendra Sarug.",
+   "page": "189",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "8c38fa4436ae",
+   "la": "Vixit quoque Reu, postquam génuit Sarug, ducéntis septem annis: et génuit fílios et fílias.",
+   "heure": "matines",
+   "fr": "Rehu vécut aussi, après qu'il eut engendré Sarug, deux cent sept ans, et il engendra des fils et des filles.",
+   "page": "190",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "2320eebfcfd7",
+   "la": "Vixit vero Sarug trigínta annis, et génuit Nachor.",
+   "heure": "matines",
+   "fr": "Mais Sarug vécut trente ans et engendra Nachor.",
+   "page": "190",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "0cdb69a0d4cf",
+   "la": "Vixítque Sarug, postquam génuit Nachor, ducéntis annis: et génuit fílios et fílias.",
+   "heure": "matines",
+   "fr": "Et Sarug vécut, après qu'il eut engendré Nachor, deux cents ans, et il engendra des fils et des filles.",
+   "page": "190",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "6bdbd716b9cb",
+   "la": "Vixit autem Nachor vigínti novem annis, et génuit Thare.",
+   "heure": "matines",
+   "fr": "Or Nachor vécut vingt-neuf ans et engendra Tharé.",
+   "page": "190",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "b9ed0400503b",
+   "la": "Vixítque Nachor, postquam génuit Thare, centum decem et novem annis: et génuit fílios et fílias.",
+   "heure": "matines",
+   "fr": "Et Nachor vécut, après qu'il eut engendré Tharé, cent dix-neuf ans, et il engendra des fils et des filles.",
+   "page": "190",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "63697d85fdf7",
+   "la": "Vixítque Thare septuagínta annis, et génuit Abram, et Nachor, et Aran.",
+   "heure": "matines",
+   "fr": "Et Tharé vécut soixante-dix ans et il engendra Abram, Nachor et Aran.",
+   "page": "190",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "ae3e290f6dee",
+   "la": "Hæ sunt autem generatiónes Thare: Thare génuit Abram, Nachor et Aran. Porro Aran génuit Lot.",
+   "heure": "matines",
+   "fr": "Voici les générations de Tharé : Tharé engendra Abram, Nachor et Aran. Ensuite Aran engendra Lot.",
+   "page": "190",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "a34dada5f3b0",
+   "la": "Mortuúsque est Aran ante Thare patrem suum, in terra nativitátis suæ, in Ur Chaldæórum.",
+   "heure": "matines",
+   "fr": "Et Aran mourut avant Tharé son père dans son pays natal, à Ur des Chaldéens.",
+   "page": "191",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "c4500ea23c9d",
+   "la": "Duxérunt autem Abram et Nachor uxóres: nomen uxóris Abram, Sárai: et nomen uxóris Nachor, Melcha fília Aran, patris Melchæ, et patris Jeschæ.",
+   "heure": "matines",
+   "fr": "Quant à Abram et Nachor, ils se marièrent, Abram avec une femme du nom de Saraï, Nachor avec une femme nommée Melcha, fille d'Aran, père de Melcha et de Jescha.",
+   "page": "191",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "c162ed706673",
+   "la": "Erat autem Sárai stérilis, nec habébat líberos.",
+   "heure": "matines",
+   "fr": "Or Saraï était stérile, et n'avait pas d'enfants.",
+   "page": "191",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "80fea1fc2df9",
+   "la": "Fratres: Si linguis hóminum loquar, et Angelórum, caritátem autem non hábeam, factus sum velut æs sonans, aut cýmbalum tínniens.",
+   "heure": "laudes, tierce, vêpres",
+   "fr": "Frères, quand je parlerais les langues des hommes et des Anges, si je n'ai pas la charité, je ne suis qu'un airain sonnant ou une cymbale retentissante.",
+   "page": "191",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "7be688ae8b9b",
+   "la": "[r]Ant.[/r] Pater fídei nostræ.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Père de notre foi.",
+   "page": "192",
+   "source": "t4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "1da7519ddb4a",
+   "la": "[r]Ant.[/r] Pater fídei nostræ Abraham summus, óbtulit holocáustum super altáre pro fílio.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Père de notre foi, Abraham, vénérable entre tous, a offert un holocauste sur l'autel pour son fils.",
+   "page": "192",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "2f0a5feb8369",
+   "la": "Preces nostras, quǽsumus, Dómine, cleménter exáudi: atque, a peccatórum vínculis absolútos, ab omni nos adversitáte custódi.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "Soyez assez bon, Seigneur, pour exaucer nos prières, et nous ayant absous des liens de nos péchés, gardez-nous de toute adversité.",
+   "page": "192",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "1590b97cbcbb",
+   "la": "Dixit autem Dóminus ad Abram: Egrédere de terra tua, et de cognatióne tua, et de domo patris tui, et veni in terram quam monstrábo tibi.",
+   "heure": "matines",
+   "fr": "Dieu dit à Abram : « Sors de ton pays et de ta parenté et de la maison de ton père, et viens dans la terre que je te montrerai.",
+   "page": "4",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "816c6460f1f9",
+   "la": "Faciámque te in gentem magnam, et benedícam tibi, et magnificábo nomen tuum, erísque benedíctus.",
+   "heure": "matines",
+   "fr": "Et je te ferai père d'une grande nation, et je te bénirai, et je magnifierai ton nom, et tu seras béni.",
+   "page": "4",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "8f30dbaed594",
+   "la": "Benedícam benedicéntibus tibi, et maledícam maledicéntibus tibi, atque in te benedicéntur univérsæ cognatiónes terræ.",
+   "heure": "matines",
+   "fr": "Je bénirai ceux qui te béniront et je maudirai ceux qui te maudiront, et en toi seront bénies toutes les familles de la terre. »",
+   "page": "4",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "8a311fc0941e",
+   "la": "Egréssus est ítaque Abram sicut præcéperat ei Dóminus, et ivit cum eo Lot: septuagínta quinque annórum erat Abram cum egrederétur de Haran.",
+   "heure": "matines",
+   "fr": "Abram s'en alla donc, comme le Seigneur le lui avait commandé, et Lot partit avec lui. Abram avait soixante-quinze ans, quand il partit de Haran.",
+   "page": "4",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "260edc506915",
+   "la": "Tulítque Sárai uxórem suam, et Lot fílium fratris sui, universámque substántiam quam posséderant, et ánimas quas fécerant in Haran: et egréssi sunt ut irent in terram Chánaan. Cumque veníssent in eam,",
+   "heure": "matines",
+   "fr": "Et il prit avec lui Saraï son épouse et Lot le fils de son frère, et tout ce qu'ils possédaient, et les serviteurs qu'ils avaient acquis à Haran, et ils s'en allèrent au pays de Chanaan. Quand ils y furent arrivés,",
+   "page": "4",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "a433a813342f",
+   "la": "Pertransívit Abram terram usque ad locum Sichem, usque ad convállem illústrem: Chananǽus autem tunc erat in terra.",
+   "heure": "matines",
+   "fr": "Abram parcourut le pays jusqu'à Sichem et jusqu'aux chênes de Moré. Les Chananéens étaient alors dans le pays.",
+   "page": "5",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "6809f6739a92",
+   "la": "℟. Locútus est Dóminus ad Abram, dicens: Egrédere de terra tua, et de cognatióne tua, et veni in terram quam monstrávero tibi:",
+   "heure": "matines",
+   "fr": "℟. Le Seigneur parla à Abram, disant : Sors de ta terre et de ta parenté et viens dans la terre que je te montrerai ;",
+   "page": "5",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "525594e9bc88",
+   "la": "* Et fáciam te in gentem magnam.",
+   "heure": "matines",
+   "fr": "* Et je ferai de toi une grande nation.",
+   "page": "5",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "6df142cc8f23",
+   "la": "℣. Benedícens benedícam tibi, et magnificábo nomen tuum, erísque benedíctus.",
+   "heure": "matines",
+   "fr": "℣. Ma bénédiction te bénira et je magnifierai ton nom et tu seras béni.",
+   "page": "5",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "39d01fce70fc",
+   "la": "℟. Et fáciam te in gentem magnam.",
+   "heure": "matines",
+   "fr": "℟. Et je ferai de toi une grande nation.",
+   "page": "5",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "ac2ea4879842",
+   "la": "Appáruit autem Dóminus Abram, et dixit ei: Sémini tuo dabo terram hanc. Qui ædificávit ibi altáre Dómino, qui apparúerat ei.",
+   "heure": "matines",
+   "fr": "Or le Seigneur apparut à Abram et lui dit : « Je donnerai cette terre à ta postérité. » Là, il éleva un autel au Seigneur, qui lui était apparu.",
+   "page": "5",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "90dfe456045c",
+   "la": "Et inde transgrédiens ad montem, qui erat contra oriéntem Bethel, teténdit ibi tabernáculum suum, ab occidénte habens Bethel, et ab oriénte Hai: ædificávit quoque ibi altáre Dómino, et invocávit nomen ejus.",
+   "heure": "matines",
+   "fr": "Puis passant de là à la montagne qui était à l'Orient de Béthel, il y dressa sa tente entre Béthel à l'Occident et Haï à l'Orient, et il y éleva aussi un autel au Seigneur et invoqua son nom.",
+   "page": "5",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "d03f21a45598",
+   "la": "Perrexítque Abram vadens, et ultra progrédiens ad merídiem.",
+   "heure": "matines",
+   "fr": "Abram continua sa marche en avançant vers le midi.",
+   "page": "6",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "a845a621d160",
+   "la": "Facta est autem fames in terra: descendítque Abram in Ægýptum, ut peregrinarétur ibi: prævalúerat enim fames in terra.",
+   "heure": "matines",
+   "fr": "Or il y eut, en ce pays, de la famine et Abram descendit en Égypte pour y séjourner, car la famine était grande dans le pays.",
+   "page": "6",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "062a8d11104b",
+   "la": "Cumque prope esset ut ingrederétur Ægýptum, dixit Sárai uxóri suæ: Novi quod pulchra sis múlier:",
+   "heure": "matines",
+   "fr": "Et au moment où il allait entrer en Égypte il dit à Saraï son épouse : « Je sais que tu es une belle femme,",
+   "page": "6",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "9af492f12d5e",
+   "la": "Et quod cum víderint te Ægýptii, dictúri sunt: Uxor ipsíus est: et interfícient me, et te reservábunt.",
+   "heure": "matines",
+   "fr": "et qu'après t'avoir vue, les Égyptiens vont dire : C'est son épouse. Et ils me tueront pour te garder.",
+   "page": "6",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "e7322cd6ea64",
+   "la": "Dic ergo, óbsecro te, quod soror mea sis: ut bene sit mihi propter te, et vivat ánima mea ob grátiam tui.",
+   "heure": "matines",
+   "fr": "Dis donc, je t'en prie, que tu es ma sœur, pour que je sois bien traité à cause de toi et que mon âme vive, grâce à toi ».",
+   "page": "6",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "28773f959b39",
+   "la": "℟. Dum staret Abraham ad ílicem Mambre, vidit tres viros ascendéntes per viam:",
+   "heure": "matines",
+   "fr": "℟. Tandis qu'Abraham se tenait près du chêne de Mambré, il vit trois hommes montant par le chemin ;",
+   "page": "6",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "a5322540b6d5",
+   "la": "* Tres vidit, et unum adorávit.",
+   "heure": "matines",
+   "fr": "* Il en vit trois et adora un.",
+   "page": "6",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "8c052b4df3d0",
+   "la": "℣. Ecce Sara uxor tua páriet tibi fílium, et vocábis nomen ejus Isaac.",
+   "heure": "matines",
+   "fr": "℣. Voici que Sara ton épouse t'enfantera un fils et tu l'appelleras du nom d'Isaac.",
+   "page": "6",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "79bcc1c337e1",
+   "la": "℟. Tres vidit, et unum adorávit.",
+   "heure": "matines",
+   "fr": "℟. Il en vit trois et adora un.",
+   "page": "6",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "cb9d5de61ac8",
+   "la": "Cum ítaque ingréssus esset Abram Ægýptum, vidérunt Ægýptii mulíerem quod esset pulchra nimis.",
+   "heure": "matines",
+   "fr": "Quand donc Abram fut entré en Égypte, les Égyptiens virent que sa femme était extraordinairement belle ;",
+   "page": "6",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "0f20d335597a",
+   "la": "Et nuntiavérunt príncipes Pharaóni, et laudavérunt eam apud illum: et subláta est múlier in domum Pharaónis.",
+   "heure": "matines",
+   "fr": "et les princes l'ayant dit au Pharaon et ayant loué sa beauté auprès de lui, la femme fut enlevée pour la maison du Pharaon.",
+   "page": "7",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "e87ec7b4251f",
+   "la": "Abram vero bene usi sunt propter illam: fuerúntque ei oves et boves et ásini, et servi et fámulæ, et ásinæ et caméli.",
+   "heure": "matines",
+   "fr": "Quant à Abram, on le traita bien à cause d'elle, et il eut des brebis et des bœufs, et des ânes, et des serviteurs, et des servantes, et des ânesses et des chameaux ;",
+   "page": "7",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "9b1f8345b71b",
+   "la": "Flagellávit autem Dóminus Pharaónem plagis máximis, et domum ejus, propter Sárai uxórem Abram.",
+   "heure": "matines",
+   "fr": "mais le Seigneur frappa le Pharaon ainsi que sa maison, de très grands maux, à cause de Saraï, l'épouse d'Abram.",
+   "page": "7",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "72a073286790",
+   "la": "Vocavítque Phárao Abram, et dixit ei: Quidnam est hoc quod fecísti mihi? quare non indicásti quod uxor tua esset?",
+   "heure": "matines",
+   "fr": "Alors le Pharaon appela Abram et lui dit : « Qu'est-ce que tu m'as fait ? Pourquoi ne m'as-tu pas dit que c'était ton épouse ?",
+   "page": "7",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "119ec20452b3",
+   "la": "Quam ob causam dixísti esse sorórem tuam, ut tóllerem eam mihi in uxórem? Nunc ígitur ecce conjux tua, áccipe eam, et vade.",
+   "heure": "matines",
+   "fr": "Pour quel motif as-tu dit qu'elle était ta sœur, en sorte que je l'enlève pour m'en faire une épouse ? Maintenant donc, voici ton épouse ; prends-la et va-t'en. »",
+   "page": "7",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "3c2272a35d20",
+   "la": "℟. Tentávit Dóminus Abraham, et dixit ad eum:",
+   "heure": "matines",
+   "fr": "℟. Le Seigneur éprouva Abraham et lui dit :",
+   "page": "7",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "9221fcaf38b6",
+   "la": "* Tolle fílium tuum, quem díligis, Isaac, et offer illum ibi in holocáustum super unum móntium, quem díxero tibi.",
+   "heure": "matines",
+   "fr": "* Prends ton fils, que tu aimes, Isaac, et offre-le en holocauste, là-bas, sur une des montagnes que je te dirai.",
+   "page": "7",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "c6c3c78f48f5",
+   "la": "℣. Vocátus quoque a Dómino, respóndit, Adsum: et ait ei Dóminus.",
+   "heure": "matines",
+   "fr": "℣. Appelé par le Seigneur, Abraham répondit : Me voici ; et le Seigneur lui dit.",
+   "page": "8",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "a4c392248517",
+   "la": "℟. Tolle fílium tuum, quem díligis, Isaac, et offer illum ibi in holocáustum super unum móntium, quem díxero tibi.",
+   "heure": "matines",
+   "fr": "℟. Prends ton fils, que tu aimes, Isaac, et offre-le en holocauste, là-bas, sur une des montagnes que je te dirai.",
+   "page": "7",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "ee13ee24cfef",
+   "la": "Ex libro sancti Ambrósii Epíscopi de Abraham Patriárcha",
+   "heure": "matines",
+   "fr": "Du livre de saint Ambroise Évêque sur le Patriarche Abraham",
+   "page": "8",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "0414bea7f60d",
+   "la": "Magnus plane vir Abraham, et multárum virtútum clarus insígnibus, quem votis suis philosophía non pótuit æquare. Dénique minus est quod illa finxit, quam quod iste gessit: majórque ambitióso eloquéntiæ mendácio simplex veritátis fides. Itaque cujúsmodi fúerit in eo viro devótio, considerémus. Ea enim virtus órdine prima est, quæ est fundaméntum ceterárum: meritóque hanc ab eo primam exégit Deus, dicens: Exi de terra tua, et de cognatióne tua, et de domo patris tui. Satis fúerat dixísse: De terra tua. Ibi enim erat exíre de cognatióne, exíre de patérna domo.",
+   "heure": "matines",
+   "fr": "C'est un homme vraiment grand qu'Abraham, glorieux par la parure de beaucoup de vertus, et que la philosophie n'a jamais pu égaler, même par ses aspirations ; car en somme l'idéal de ses rêves est au-dessous de ce que cet homme a fait, et la foi en la simple vérité est plus grande que l'ambitieux mensonge de l'éloquence. Considérons donc ce que fut la dévotion dans cet homme. Car cette vertu tient le premier rang, en tant que fondement des autres, et c'est à bon droit que Dieu l'a exigée de lui tout d'abord en disant : Sors de ton pays et de ta parenté et de la maison de ton père. Il eût suffi de dire : De ton pays. Car c'était sortir en même temps de la parenté, sortir de la maison paternelle.",
+   "page": "8",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "8774532a64eb",
+   "la": "℟. Angelus Dómini vocávit Abraham, dicens:",
+   "heure": "matines",
+   "fr": "℟. L'Ange du Seigneur appela Abraham, disant :",
+   "page": "9",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "0cd9d8022807",
+   "la": "* Ne exténdas manum tuam super púerum, eo quod tímeas Dóminum.",
+   "heure": "matines",
+   "fr": "* N'étends pas la main sur l'enfant, puisque tu crains le Seigneur.",
+   "page": "9",
+   "source": "t5",
+   "lecture": "imprimé sans étoile"
+  },
+  {
+   "la_sha1": "253de1072773",
+   "la": "℣. Cumque extendísset manum ut immoláret fílium, ecce Angelus Dómini de cælo clamávit, dicens.",
+   "heure": "matines",
+   "fr": "℣. Et comme il étendait la main pour immoler son fils, voici que l'Ange du Seigneur cria du ciel, disant.",
+   "page": "9",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "1c1562243a8c",
+   "la": "℟. Ne exténdas manum tuam super púerum, eo quod tímeas Dóminum.",
+   "heure": "matines",
+   "fr": "℟. N'étends pas la main sur l'enfant, puisque tu crains le Seigneur.",
+   "page": "9",
+   "source": "t5",
+   "lecture": "imprimé sans étoile"
+  },
+  {
+   "la_sha1": "26a187c46d7f",
+   "la": "Sed ideo áddidit síngula, ut ejus afféctum probáret: ne forte aut imprudénter cœpísse viderétur, aut fraus áliqua mandátis cæléstibus pararétur. Sed sicut coacervánda fuérunt præcépta, ne quid latéret: ita étiam proponénda præmia, ne forte desperáret. Tentátur ut fortis, incitátur ut fidélis, provocátur ut justus: meritóque exívit, quemádmodum locútus est illi Dóminus. Et exívit cum eo Lot. Hoc autem, quod pro magno inter septem sapiéntum dicta celebrátur: Séquere Deum; perfécit Abraham, factóque sapiéntum dicta prævénit, et secútus Deum exívit de terra sua.",
+   "heure": "matines",
+   "fr": "Mais si ces détails sont ajoutés, c'est pour prouver l'affection d'Abram : pour qu'il ne paraisse pas s'être engagé imprudemment ou qu'il n'y ait aucune surprise à redouter dans les ordres du ciel. D'autre part, de même qu'il convenait de charger les formules du précepte, pour que rien n'en fût ignoré, ainsi fallait-il proposer les récompenses, de façon à prévenir tout désespoir. Il est tenté en tant que fort, attiré en tant que croyant, appelé en tant que juste. Et Lot partit avec lui. Cela même qui est célébré comme grand, dans les aphorismes des sept sages : Suivre Dieu, Abraham l'a réalisé, il a fait d'avance ce qu'on dit les sages, il a suivi Dieu, en sortant de son pays.",
+   "page": "9",
+   "source": "t5",
+   "lecture": "« ce qu'on dit les sages » : ainsi imprimé ; le français ne rend pas « meritóque exívit, quemádmodum locútus est illi Dóminus »"
+  },
+  {
+   "la_sha1": "00d8d459b66f",
+   "la": "℟. Vocávit Angelus Dómini Abraham de cælo, secúndo, dicens: Benedícam tibi,",
+   "heure": "matines",
+   "fr": "℟. L'Ange du Seigneur appela Abraham, du ciel, une seconde fois, disant : Je te bénirai,",
+   "page": "10",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "209ae8ef9025",
+   "la": "* Et multiplicábo te sicut stellas cæli.",
+   "heure": "matines",
+   "fr": "* Et je multiplierai ta postérité comme les étoiles du ciel.",
+   "page": "10",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "2b275e5d5b53",
+   "la": "℣. Possidébit semen tuum portas inimicórum tuórum, et benedicéntur in sémine tuo omnes tribus terræ.",
+   "heure": "matines",
+   "fr": "℣. Ta postérité possédera les portes de tes ennemis, et en ta postérité seront bénies toutes les nations de la terre.",
+   "page": "10",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "9769ce76e0f7",
+   "la": "℟. Et multiplicábo te sicut stellas cæli.",
+   "heure": "matines",
+   "fr": "℟. Et je multiplierai ta postérité comme les étoiles du ciel.",
+   "page": "10",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "1fe48203ad64",
+   "la": "Sed quia ante terra ei fúerat ália, hoc est, régio Chaldæórum, de qua exívit Thare pater Abrahæ, et in Charran demigrávit: et quia secum edúxit nepótem suum, cui dictum fúerat, Exi de cognatióne tua: considerémus, ne forte hoc sit exíre de terra sua, de hujus terræ, hoc est, de córporis nostri quadam commemoratióne égredi, de qua exívit Paulus, qui dixit: Nostra autem conversátio in cælis est.",
+   "heure": "matines",
+   "fr": "Mais parce qu'auparavant, il avait eu un autre pays, le pays des Chaldéens, d'où était sorti Tharé, le père d'Abraham, pour émigrer à Haran, et parce qu'il a emmené avec lui son neveu, alors qu'il lui avait été dit : Sors de ta parenté, examinons si sortir de son pays ne voudrait pas dire sortir d'une certaine manière de la demeure de cette terre et de notre corps, dont Paul est sorti, lui qui a dit : Mais notre société, à nous, est dans les cieux.",
+   "page": "10",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "079e13c3434e",
+   "la": "℟. Deus dómini mei Abraham, dírige viam meam:",
+   "heure": "matines",
+   "fr": "℟. Dieu de mon seigneur Abraham, dirigez ma voie ;",
+   "page": "10",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "18b39198591a",
+   "la": "* Ut cum salúte revértar in domum dómini mei.",
+   "heure": "matines",
+   "fr": "* Pour que je rentre en santé dans la maison de mon seigneur.",
+   "page": "10",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "d06998b8dfd8",
+   "la": "℣. Obsecro, Dómine, fac misericórdiam cum servo tuo.",
+   "heure": "matines",
+   "fr": "℣. Je vous en prie, Seigneur, faites miséricorde à votre serviteur.",
+   "page": "11",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "579cc014e28b",
+   "la": "℟. Ut cum salúte revértar in domum dómini mei.",
+   "heure": "matines",
+   "fr": "℟. Pour que je rentre en santé dans la maison de mon seigneur.",
+   "page": "10",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "257c5715ac56",
+   "la": "In illo témpore: Assúmpsit autem Jesus duódecim, et ait illis: Ecce ascéndimus Jerosólymam, et consummabúntur ómnia quæ scripta sunt per Prophétas de Fílio hóminis. Et réliqua.",
+   "heure": "matines",
+   "fr": "En ce temps-là, Jésus prit avec lui les douze et leur dit : Voici que nous montons à Jérusalem et que s'accomplira tout ce que les Prophètes ont écrit du Fils de l'homme. Et le reste.",
+   "page": "11",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "68e145214a25",
+   "la": "Redémptor noster, prǽvidens ex passióne sua discipulórum ánimos perturbándos, eis longe ante et ejúsdem passiónis pœnam, et resurrectiónis suæ glóriam prædíxit: ut cum eum moriéntem, sicut prædíctum est, cérnerent; étiam resurrectúrum non dubitárent. Sed quia carnáles adhuc discípuli nullo modo valébant cápere verba mystérii, venítur ad miráculum. Ante eórum óculos cæcus lumen recépit: ut qui cæléstis mystérii verba non cáperent, eos ad fidem cæléstia facta solidárent.",
+   "heure": "matines",
+   "fr": "Notre Rédempteur, prévoyant que sa Passion troublerait les cœurs de ses disciples, leur prédit longtemps d'avance la peine de cette passion et la gloire de sa résurrection, pour qu'en le voyant mourir comme il l'avait prédit, ils ne doutassent pas qu'il ressusciterait. Mais comme les disciples encore charnels ne pouvaient pas comprendre les paroles de cette annonce mystérieuse, il en vient à un miracle. Sous leurs yeux, un aveugle recouvra la lumière, pour que ceux qui ne comprenaient pas les paroles du mystère céleste fussent confirmés dans leur foi par des faits célestes.",
+   "page": "11",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "6cb281b2983c",
+   "la": "Sed mirácula Dómini et Salvatóris nostri sic accipiénda sunt, fratres caríssimi, ut et in veritáte credántur facta, et tamen per significatiónem nobis aliquid ínnuant. Opera quippe ejus et per poténtiam áliud osténdunt, et per mystérium áliud loquúntur. Ecce enim, quis juxta históriam cæcus iste fúerit, ignorámus: sed tamen quid per mystérium signíficet, nóvimus. Cæcum quippe est genus humánum, quod in parénte primo a paradísi gáudiis expúlsum, claritátem supérnæ lucis ignórans, damnatiónis suæ ténebras pátitur. Sed tamen per Redemptóris sui præséntiam illuminátur: ut intérnæ lucis gáudia jam per desidérium vídeat, atque in via vitæ boni óperis gressus ponat.",
+   "heure": "matines",
+   "fr": "Mais il faut recevoir les miracles de notre Seigneur et Sauveur, frères bien-aimés, de telle façon qu'en étant crus quant à la vérité du fait, ils nous apprennent quelque chose par leur signification. Car les œuvres du Seigneur, tout en instruisant par la puissance qui s'y déploie, nous disent encore autre chose, par leur signification mystique. En effet, ce qu'était historiquement cet aveugle, nous l'ignorons; mais ce qu'il représente mystiquement, nous le savons. Cet aveugle, en vérité, c'est le genre humain expulsé des joies du paradis, avec notre premier père, ignorant les clartés de la lumière d'en haut et souffrant des ténèbres de sa damnation. Mais voici que, par la présence de son Rédempteur, il est illuminé, pour que déjà par le désir, il voie les joies de la lumière intérieure et que, dans la voie de la vie, il marche par les bonnes œuvres.",
+   "page": "12",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "219469a32372",
+   "la": "Notándum vero est, quod cum Jesus Jéricho appropinquáre dícitur, cæcus illuminátur. Jéricho quippe luna interpretátur: luna autem in sacro elóquio pro deféctu carnis pónitur: quia dum ménstruis moméntis decréscit, deféctum nostræ mortalitátis desígnat. Dum ígitur Cónditor noster appropínquat Jéricho, cæcus ad lumen redit: quia dum divínitas deféctum nostræ carnis suscépit, humánum genus lumen, quod amíserat, recépit. Unde enim Deus humána pátitur, inde homo ad divína sublevátur. Qui vidélicet cæcus recte et juxta viam sedére, et mendícans esse descríbitur. Ipsa enim Véritas dicit: Ego sum via.",
+   "heure": "matines",
+   "fr": "Il est à noter que l'aveugle est illuminé, quand on dit que Jésus approche de Jéricho. Or Jéricho signifie lune ; mais dans le langage de la Sainte Écriture, la lune représente la déficience de la chair, car en décroissant chaque mois, elle indique la vie défaillante de notre corps mortel. Ainsi donc, quand notre Créateur approche de Jéricho, l'aveugle revient à la lumière, parce qu'au jour où la divinité a pris avec elle notre chair défaillante, le genre humain a reçu la lumière qu'il avait perdue. Car, du fait que Dieu accepte de souffrir l'humain, l'homme est élevé jusqu'au divin. C'est à bon droit que l'aveugle nous est représenté assis le long du chemin et mendiant, car la Vérité nous dit elle-même : Je suis la voie.",
+   "page": "13",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "9d38faea9dd1",
+   "la": "℟. Cæcus sedébat secus viam, transeúnte Dómino, et clamávit ad eum: et ait illi Dóminus:",
+   "heure": "matines",
+   "fr": "℟. Un aveugle était assis le long du chemin, au passage du Seigneur ; il cria vers lui et le Seigneur lui dit :",
+   "page": "14",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "21d24396c3c9",
+   "la": "* Quid vis ut fáciam tibi?",
+   "heure": "matines",
+   "fr": "* Que veux-tu que je te fasse ?",
+   "page": "14",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "63add57dee8d",
+   "la": "* Dómine, ut vídeam lumen.",
+   "heure": "matines",
+   "fr": "* Seigneur, que je voie la lumière.",
+   "page": "14",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "0b27ce2c4c07",
+   "la": "℣. Stans autem Jesus, jussit illum duci ad se, et cum appropinquásset, interrogávit eum, dicens.",
+   "heure": "matines",
+   "fr": "℣. Et Jésus s'arrêtant ordonna qu'on le lui amenât, et comme l'aveugle approchait, il l'interrogea disant.",
+   "page": "14",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "a608fda19780",
+   "la": "℟. Quid vis ut fáciam tibi?",
+   "heure": "matines",
+   "fr": "℟. Que veux-tu que je te fasse ?",
+   "page": "14",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "364e629ff585",
+   "la": "℟. Dómine, ut vídeam lumen.",
+   "heure": "matines",
+   "fr": "℟. Seigneur, que je voie la lumière.",
+   "page": "14",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "1e2c51efc131",
+   "la": "[r]Ant.[/r] Secúndum multitúdinem.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Selon l'abondance.",
+   "page": "14",
+   "source": "t5",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "edf108a2a1d0",
+   "la": "[r]Ant.[/r] Secúndum multitúdinem miseratiónum tuárum, Dómine, dele iniquitátem meam.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Selon l'abondance de vos miséricordes, Seigneur, effacez mon iniquité.",
+   "page": "14",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "34a3b01921b5",
+   "la": "[r]Ant.[/r] Deus meus es tu.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Mon Dieu, c'est vous.",
+   "page": "15",
+   "source": "t5",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "ee55bb1aa7ab",
+   "la": "[r]Ant.[/r] Deus meus es tu, et confitébor tibi: Deus meus es tu, et exaltábo te.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Mon Dieu, c'est vous, et je vous louerai ; mon Dieu, c'est vous, et je vous exalterai.",
+   "page": "15",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "0051b6b270fb",
+   "la": "[r]Ant.[/r] Ad te de luce.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] C'est vers vous.",
+   "page": "15",
+   "source": "t5",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "f121aa70d56f",
+   "la": "[r]Ant.[/r] Ad te de luce vígilo, Deus, ut vídeam virtútem tuam.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] C'est vers vous que dès l'aurore je veille, mon Dieu, pour voir votre puissance.",
+   "page": "15",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "896515ed9a35",
+   "la": "[r]Ant.[/r] Hymnum dícite.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Dites un hymne.",
+   "page": "15",
+   "source": "t5",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "06c101486d07",
+   "la": "[r]Ant.[/r] Hymnum dícite, et superexaltáte eum in sǽcula.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Dites un hymne et exaltez-le à jamais.",
+   "page": "15",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "6ac7be80f956",
+   "la": "[r]Ant.[/r] Omnes Angeli.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Vous tous, ses Anges.",
+   "page": "15",
+   "source": "t5",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "c137e0d938de",
+   "la": "[r]Ant.[/r] Omnes Angeli ejus laudáte Dóminum de cælis.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Vous tous, ses Anges, louez, du haut des cieux, le Seigneur.",
+   "page": "15",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "c68077a4f296",
+   "la": "[r]Ant.[/r] Ecce ascéndimus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Voici que nous montons.",
+   "page": "17",
+   "source": "t5",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "6f307adedfe6",
+   "la": "[r]Ant.[/r] Ecce ascéndimus Jerosólymam, et consummabúntur ómnia quæ scripta sunt de Fílio hóminis: tradétur enim géntibus, et illudétur, et conspuétur: et postquam flagelláverint, occídent eum, et tértia die resúrget.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Voici que nous montons à Jérusalem et que s'accomplira tout ce qui a été écrit du Fils de l'homme ; car il sera livré aux Gentils, tourné en dérision, conspué et, après qu'on l'aura flagellé, on le mettra à mort et le troisième jour il ressuscitera.",
+   "page": "17",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "7af52dc09004",
+   "la": "[r]Ant.[/r] Iter faciénte.",
+   "heure": "prime",
+   "fr": "[r]Ant.[/r] Comme Jésus.",
+   "page": "17",
+   "source": "t5",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "40f9eac34e47",
+   "la": "[r]Ant.[/r] Iter faciénte Jesu, dum appropinquáret Jericho, cæcus clamábat ad eum, ut lumen recípere mererétur.",
+   "heure": "prime",
+   "fr": "[r]Ant.[/r] Comme Jésus était en route à l'approche de Jéricho, un aveugle criait vers lui, pour obtenir de recouvrer la lumière.",
+   "page": "17",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "e54b7e9016d4",
+   "la": "[r]Ant.[/r] Transeúnte.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Au passage.",
+   "page": "17",
+   "source": "t5",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "f8195fb7a600",
+   "la": "[r]Ant.[/r] Transeúnte Dómino, clamábat cæcus ad eum: Miserére mei, Fili David.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Au passage du Seigneur, l'aveugle lui criait : Ayez pitié de moi, Fils de David.",
+   "page": "17",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "a60d74ccfeb0",
+   "la": "[r]Ant.[/r] Et qui præíbant.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Et ceux qui.",
+   "page": "18",
+   "source": "t5",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "9bcc1e532803",
+   "la": "[r]Ant.[/r] Et qui præíbant, increpábant eum ut tacéret: ipse vero multo magis clamábat: Miserére mei, Fili David.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Et ceux qui allaient devant grondaient l'aveugle pour qu'il se tût ; mais lui criait beaucoup plus fort : Ayez pitié de moi, Fils de David.",
+   "page": "18",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "c576fcf28c26",
+   "la": "Cáritas nunquam éxcidit: sive prophetíæ evacuabúntur, sive linguæ cessábunt, sive sciéntia destruétur. Ex parte enim cognóscimus, et ex parte prophetámus.",
+   "heure": "sexte",
+   "fr": "La charité ne passera jamais ; les prophéties n'auront plus d'utilité ; les langues cesseront ; la science disparaîtra ; car partielles sont nos connaissances, partielles nos prophéties.",
+   "page": "18",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "73964a4b3e11",
+   "la": "[r]Ant.[/r] Cæcus magis.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] L'aveugle.",
+   "page": "19",
+   "source": "t5",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "e6525247b4e5",
+   "la": "[r]Ant.[/r] Cæcus magis ac magis clamábat, ut eum Dóminus illumináret.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] L'aveugle criait de plus en plus fort, pour que le Seigneur lui rendît la lumière.",
+   "page": "19",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "2cfed169b3e4",
+   "la": "Nunc autem manent fides, spes, cáritas, tria hæc: major autem horum est cáritas.",
+   "heure": "none",
+   "fr": "Maintenant demeurent la foi, l'espérance et la charité, ces trois choses ; mais la plus grande des trois, c'est la charité.",
+   "page": "19",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "edf4fa9b77a9",
+   "la": "[r]Ant.[/r] Stans autem Jesus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Or Jésus.",
+   "page": "20",
+   "source": "t5",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "5ec992a7fe36",
+   "la": "[r]Ant.[/r] Stans autem Jesus, jussit cæcum addúci ad se, et ait illi: Quid vis ut fáciam tibi? Dómine, ut vídeam. Et Jesus ait illi: Réspice, fides tua te salvum fecit. Et conféstim vidit, et sequebátur illum, magníficans Deum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Or Jésus s'arrêtant, ordonna qu'on lui amenât l'aveugle et lui dit : « Que veux-tu que je te fasse ? — Seigneur, faites que je voie. » Et Jésus lui dit : « Regarde, ta foi t'a sauvé. » Et aussitôt il vit et il suivait Jésus, en magnifiant Dieu.",
+   "page": "20",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "4726fc0e40c3",
+   "la": "Ascéndit ergo Abram de Ægýpto, ipse et uxor ejus, et ómnia quæ habébat, et Lot cum eo, ad austrálem plagam.",
+   "heure": "matines",
+   "fr": "Abram monta donc d'Égypte, emmenant son épouse et tout ce qu'il avait, et Lot avec lui, vers la région du midi.",
+   "page": "21",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "b018c2917557",
+   "la": "Erat autem dives valde in possessióne auri et argénti.",
+   "heure": "matines",
+   "fr": "Or il était très riche en possessions d'or et d'argent.",
+   "page": "21",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "18192253d8a5",
+   "la": "Reversúsque est per iter, quo vénerat, a merídie in Bethel, usque ad locum ubi prius fíxerat tabernáculum inter Bethel et Hai,",
+   "heure": "matines",
+   "fr": "Et reprenant le chemin par oû il était descendu, il revint du Midi à Béthel, jusqu'au lieu où il avait d'abord fixé sa tente entre Béthel et Haï,",
+   "page": "21",
+   "source": "t5",
+   "lecture": "« par oû » : ainsi imprimé"
+  },
+  {
+   "la_sha1": "6fb4630e47b0",
+   "la": "In loco altáris quod fécerat prius: et invocávit ibi nomen Dómini.",
+   "heure": "matines",
+   "fr": "au lieu où il avait tout d'abord dressé un autel, et là, il invoqua le nom du Seigneur.",
+   "page": "21",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "83e994e5e064",
+   "la": "Sed et Lot qui erat cum Abram, fuérunt greges óvium, et arménta, et tabernácula.",
+   "heure": "matines",
+   "fr": "Mais Lot, qui était avec Abram, avait, lui aussi, des troupeaux de brebis et de gros bétail, et des tentes ;",
+   "page": "21",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "d5859a9b6714",
+   "la": "Nec póterat eos cápere terra, ut habitárent simul: erat quippe substántia eórum multa, et nequíbant habitáre commúniter.",
+   "heure": "matines",
+   "fr": "et le pays ne pouvait pas les contenir habitant ensemble ; car leur bien était considérable et ils ne pouvaient pas habiter en commun.",
+   "page": "21",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "910070391e9f",
+   "la": "Unde et facta est rixa inter pastóres gregum Abram et Lot. Eo autem témpore Chananǽus et Pherezǽus habitábant in terra illa.",
+   "heure": "matines",
+   "fr": "De là vint qu'il y eut rixe entre les pasteurs d'Abram et ceux de Lot. Or en ce temps-là, le Chananéen et le Phéréséen habitaient en ce pays.",
+   "page": "22",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "e14da977970e",
+   "la": "Dixit ergo Abram ad Lot: Ne quæso sit iúrgium inter me et te, et inter pastóres meos et pastóres tuos: fratres enim sumus.",
+   "heure": "matines",
+   "fr": "Abram dit donc à Lot : « Qu'il n'y ait point, je t'en prie, de querelle entre moi et toi, entre mes pasteurs et les tiens, car nous sommes frères.",
+   "page": "22",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "007e6b3b756a",
+   "la": "Ecce univérsa terra coram te est: recéde a me, óbsecro: si ad sinístram íeris, ego déxteram tenébo: si tu déxteram elégeris, ego ad sinístram pergam.",
+   "heure": "matines",
+   "fr": "Voici tout le pays devant toi, écarte-toi de moi, je t'en prie. Si tu vas à gauche, je garderai la droite. Si tu choisis la droite, j'irai à gauche. »",
+   "page": "22",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "be8b277d4d6c",
+   "la": "Elevátis ítaque Lot óculis, vidit omnem circa regiónem Jordánis, quæ univérsa irrigabátur ántequam subvérteret Dóminus Sódomam et Gomórrham, sicut paradísus Dómini, et sicut Ægýptus veniéntibus in Segor.",
+   "heure": "matines",
+   "fr": "Lot ayant donc levé les yeux vit toute la région du Jourdain, qui était tout entière bien arrosée, avant que le Seigneur ruinât Sodome et Gomorrhe, comme le jardin du Seigneur, et comme l'Égypte pour ceux qui viennent à Ségor.",
+   "page": "22",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "785f305b0d67",
+   "la": "Elegítque sibi Lot regiónem circa Jordánem, et recéssit ab oriénte.",
+   "heure": "matines",
+   "fr": "Lot choisit donc la région du Jourdain et se retira de l'Orient.",
+   "page": "23",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "8bf0e7da46aa",
+   "la": "℟. Crédidit Abram Deo, et reputátum est ei ad justítiam:",
+   "heure": "matines",
+   "fr": "℟. Abram crut à Dieu et cela lui fut imputé à justice.",
+   "page": "23",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "d7bb612208eb",
+   "la": "* Et ídeo amícus Dei factus est.",
+   "heure": "matines",
+   "fr": "* Et c'est pourquoi il devint l'ami de Dieu.",
+   "page": "23",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "f33bf2348800",
+   "la": "℣. Fuit autem justus coram Dómino, et ambulávit in viis ejus.",
+   "heure": "matines",
+   "fr": "℣. Il fut en effet juste aux yeux du Seigneur et il marcha dans ses voies.",
+   "page": "23",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "4f8c0bad0081",
+   "la": "℟. Et ídeo amícus Dei factus est.",
+   "heure": "matines",
+   "fr": "℟. Et c'est pourquoi il devint l'ami de Dieu.",
+   "page": "23",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "4a0f8eaa542f",
+   "la": "Divisíque sunt altérutrum a fratre suo.",
+   "heure": "matines",
+   "fr": "Les deux frères se séparèrent.",
+   "page": "23",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "7b7ed9a78581",
+   "la": "Abram habitávit in terra Chánaan; Lot vero morátus est in óppidis, quæ erant circa Jordánem, et habitávit in Sódomis.",
+   "heure": "matines",
+   "fr": "Abram habita dans la terre de Chanaan; quant à Lot, il demeura dans les bourgs qui sont dans la région du Jourdain et il habita à Sodome.",
+   "page": "23",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "f36d3e42a64e",
+   "la": "Hómines autem Sodomítæ péssimi erant, et peccatóres coram Dómino nimis.",
+   "heure": "matines",
+   "fr": "Or les hommes de Sodome étaient très mauvais et pécheurs à l'excès devant le Seigneur.",
+   "page": "23",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "e2c7d45ba79b",
+   "la": "Dixítque Dóminus ad Abram, postquam divísus est ab eo Lot: Leva óculos tuos et vide a loco, in quo nunc es, ad aquilónem et merídiem, ad oriéntem et occidéntem.",
+   "heure": "matines",
+   "fr": "Et le Seigneur dit à Abram, après que Lot se fut séparé de lui : « Lève les yeux et, de ce lieu où tu es maintenant, regarde vers l'Aquilon et le Midi ; vers l'Orient et l'Occident.",
+   "page": "23",
+   "source": "t5",
+   "lecture": "le guillemet ouvert devant « Lève les yeux » n'est pas fermé"
+  },
+  {
+   "la_sha1": "586c2a3fd510",
+   "la": "Omnem terram, quam cónspicis, tibi dabo, et sémini tuo usque in sempitérnum.",
+   "heure": "matines",
+   "fr": "Toute la terre que tu vois, je te la donnerai ainsi qu'à ta postérité, pour toujours.",
+   "page": "23",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "24873f14b831",
+   "la": "Faciámque semen tuum sicut púlverem terræ.",
+   "heure": "matines",
+   "fr": "Et je ferai ta postérité nombreuse comme la poussière de la terre.",
+   "page": "23",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "85c872431e2d",
+   "la": "Et egréssi sunt rex Sodomórum, et rex Gomórrhæ, rexque Adamæ, et rex Séboim, necnon et rex Balæ, quæ est Segor: et direxérunt áciem contra eos in valle Silvéstri:",
+   "heure": "matines",
+   "fr": "Et voici que partirent en guerre le roi de Sodome et le roi de Gomorrhe, et le roi d'Adama et le roi de Seboïm, et aussi le roi de Bala, qui est Ségor, et ils dirigèrent leur armée dans la vallée des Bois, contre leurs adversaires,",
+   "page": "24",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "95a94ca79245",
+   "la": "Scílicet advérsus Chodorláhomor regem Elamitárum, et Thadal regem Géntium, et Amraphel regem Sénnaar, et Arioch regem Ponti: quátuor reges advérsus quinque.",
+   "heure": "matines",
+   "fr": "c'est-à-dire contre Chodorlahomor roi des Élamites, et Thadal roi de Gojim, et Amraphel roi de Sennaar, et Arioch roi d'Ellasor ; quatre rois contre cinq.",
+   "page": "25",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "2698ecd83e79",
+   "la": "Vallis autem Silvéstris habébat púteos multos bitúminis. Itaque rex Sodomórum, et Gomórrhæ, terga vertérunt, ceciderúntque ibi: et qui remánserant, fugérunt ad montem.",
+   "heure": "matines",
+   "fr": "Or la vallée des Bois avait beaucoup de puits de bitume. C'est là que furent mis en fuite le roi de Sodome et le roi de Gomorrhe et qu'ils tombèrent ; et les survivants s'enfuirent à la montagne.",
+   "page": "25",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "b6cfe0754f1d",
+   "la": "Tulérunt autem omnem substántiam Sodomórum et Gomórrhæ, et univérsa quæ ad cibum pértinent, et abiérunt:",
+   "heure": "matines",
+   "fr": "Mais les vainqueurs prirent tout le bien de Sodome et de Gomorrhe, et tout ce qu'il y avait de vivres et ils s'en allèrent",
+   "page": "25",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "49ec9c03db74",
+   "la": "Necnon et Lot, et substántiam ejus, fílium fratris Abram, qui habitábat in Sódomis.",
+   "heure": "matines",
+   "fr": "emmenant aussi Lot et ses biens, le fils du frère d'Abram, qui habitait dans Sodome.",
+   "page": "25",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "398f1f230984",
+   "la": "Et ecce unus, qui eváserat, nuntiávit Abram Hebrǽo, qui habitábat in conválle Mambre Amorrhǽi, fratris Escol, et fratris Aner: hi enim pepígerant fœdus cum Abram.",
+   "heure": "matines",
+   "fr": "Un fuyard vint l'annoncer à Abram l'Hébreu, qui habitait dans la vallée de Mambré l'Amorrhéen, frère d'Eschol et frère d'Aner, tous trois liés par une alliance avec Abram.",
+   "page": "25",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "6a95fbffb432",
+   "la": "Quod cum audísset Abram, captum vidélicet Lot fratrem suum, numerávit expedítos vernáculos suos trecéntos decem et octo: et persecútus est usque Dan.",
+   "heure": "matines",
+   "fr": "A la nouvelle que Lot son frère était captif, Abram réunit les plus braves de ses serviteurs au nombre de trois cent dix-huit et poursuivit les ravisseurs jusqu'à Dan.",
+   "page": "26",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "ff9fd74e6b26",
+   "la": "Et divísis sóciis, írruit super eos nocte: percussítque eos, et persecútus est eos usque Hoba, quæ est ad lævam Damásci.",
+   "heure": "matines",
+   "fr": "Là, ayant fait de ses compagnons plusieurs groupes, il se précipita sur les ennemis pendant la nuit, les battit et les poursuivit jusqu'à Hoba, à gauche de Damas.",
+   "page": "26",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "b625148beaee",
+   "la": "Reduxítque omnem substántiam, et Lot fratrem suum cum substántia illíus, mulíeres quoque et pópulum.",
+   "heure": "matines",
+   "fr": "Et il ramena tout le butin, et Lot son frère avec son bien, et aussi les femmes et les gens.",
+   "page": "26",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "8a6401b6f3f4",
+   "la": "Egréssus est autem rex Sodomórum in occúrsum ejus postquam revérsus est a cæde Chodorláhomor, et regum qui cum eo erant in valle Save, quæ est vallis regis.",
+   "heure": "matines",
+   "fr": "Le roi de Sodome sortit alors à la rencontre d'Abram revenant de sa victoire sur Chodorlahomor et les rois qui étaient avec lui dans la vallée de Savé ou vallée du roi.",
+   "page": "26",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "16cac16a2be9",
+   "la": "At vero Melchísedech rex Salem, próferens panem et vinum, erat enim sacérdos Dei altíssimi,",
+   "heure": "matines",
+   "fr": "C'est alors que Melchisédech, qui était roi de Salem, offrant le pain et le vin, car il était prêtre du Très-Haut,",
+   "page": "27",
+   "source": "t5"
+  },
+  {
+   "la_sha1": "3a5121524e77",
+   "la": "Benedíxit ei, et ait: Benedíctus Abram Deo excélso, qui creávit cælum et terram:",
+   "heure": "matines",
+   "fr": "bénit Abram et dit : « Béni soit Abram par le Dieu très haut,",
+   "page": "27",
+   "source": "t5",
+   "lecture": "le français imprimé ne rend pas « qui creávit cælum et terram »"
+  },
+  {
+   "la_sha1": "6eb09cb1fd4a",
+   "la": "Et benedíctus Deus excélsus, quo protegénte, hostes in mánibus tuis sunt. Et dedit ei décimas ex ómnibus.",
+   "heure": "matines",
+   "fr": "et béni soit le Dieu très haut dont la protection a mis les ennemis en tes mains .» Et Abram lui donna la dîme de tout.",
+   "page": "27",
+   "source": "t5",
+   "lecture": "« en tes mains .» » : ainsi imprimé"
+  },
+  {
+   "la_sha1": "fd04e8685b82",
+   "la": "Incipit liber Génesis",
+   "heure": "matines",
+   "fr": "Commencement du livre de la Genèse",
+   "page": "118",
+   "source": "t4"
+  },
+  {
+   "la_sha1": "de1b8110fe45",
+   "la": "Dixit quoque Deus: Fiat firmaméntum in médio aquárum: et dívidat aquas ab aquis.",
+   "heure": "matines",
+   "fr": "Dieu dit encore : « Qu'un firmament soit fait entre les eaux, et qu'il sépare les eaux d'avec les eaux. »",
+   "page": "118",
+   "source": "t4"
+  }
+ ]
+}
