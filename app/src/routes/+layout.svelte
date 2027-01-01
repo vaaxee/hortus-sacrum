@@ -27,7 +27,7 @@
 	import { suivreRappels } from '#lib/rappels.ts';
 	import { reprendreBrouillons } from '#lib/brouillons.ts';
 	import { memoirePleine, surveillerLaPlace } from '#lib/place.ts';
-	import { leverLAttente } from '#lib/attente.ts';
+	import { leverLAttente, premierEcran } from '#lib/attente.ts';
 	import { installerHorsLigne } from '#lib/hors-ligne.ts';
 
 	let { children } = $props();
@@ -146,6 +146,8 @@
 		if (page.url.pathname !== '/' || erreur) leverLAttente();
 		else setTimeout(leverLAttente, 5000);
 		// les prières avant l'app hors ligne : elles se partageraient la ligne
+		// et pas avant le premier écran : leur écriture ferait attendre ce qu'il lit encore dans la base
+		await premierEcran;
 		await demanderLaSuite();
 		ouvrir();
 	});

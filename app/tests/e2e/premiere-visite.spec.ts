@@ -53,6 +53,18 @@ test('la journée s’ouvre sans attendre toutes les prières ; leur liste, elle
 	await expect(page.getByRole('heading', { level: 1, name: 'Prières' })).toBeVisible();
 });
 
+test('la suite des prières ne part qu’une fois l’accueil à l’écran : elle ne retient pas l’attente', async ({ page }) => {
+	await sansAccueil(page);
+	const enAttente: boolean[] = [];
+	await page.route('**/data/prieres/textes/suite-*.json', async (r) => {
+		enAttente.push(await page.evaluate(() => !!document.getElementById('attente')));
+		await r.continue();
+	});
+	await page.goto('/');
+	await expect.poll(() => enAttente.length, { timeout: 60_000 }).toBeGreaterThan(0);
+	expect(enAttente).not.toContain(true);
+});
+
 test('livret coupé au premier lancement : l’app le dit, et « Réessayer » reprend tout du début', async ({ page }) => {
 	await sansAccueil(page);
 	let coupe = true;
