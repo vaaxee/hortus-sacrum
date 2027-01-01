@@ -90,6 +90,7 @@ def recoller(a, b):
 
 
 def typo(s):
+    s = re.sub(r'\.\s*\(\d\)\.', '.', s)  # « etc. (1). » : l'appel ôté, un seul point reste
     s = re.sub(r'\s*\((\d)\)', '', s)  # appels de notes
     s = re.sub(r'\s+', ' ', s).strip()
     s = re.sub(r'\s+([,.;?!)])', r'\1', s)
