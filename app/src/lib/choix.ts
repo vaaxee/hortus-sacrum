@@ -224,6 +224,8 @@ export const DEMANDEES: Record<string, [cle: string, valeur: string] | null> = {
 	'prog:examen-particulier': null,
 	// jamais une ligne : un bouton dans la dévotion du jeudi, qu'il suit
 	'prog:heure-sainte': null,
+	// s'allume par son propre réglage, sur la page du chapelet
+	'prog:meditations-du-chapelet': null,
 	'prog:reine-du-carmel': null,
 	'prog:flos-carmeli': null,
 	'prog:saint-michel-du-soir': null
