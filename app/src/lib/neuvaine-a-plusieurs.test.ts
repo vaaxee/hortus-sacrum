@@ -40,12 +40,22 @@ describe('neuvaine à plusieurs', () => {
 	});
 	it('suivie avant, neuf jours ; rejointe en chemin, les jours qui restent, sans manque ; finie, rien', () => {
 		const n = envoi(P)!;
-		expect(pratiqueDe(n, 'Prière', '2027-03-01')!.regle).toMatchObject({ debut: '2027-03-10', nombre: 9 });
-		const tard = pratiqueDe(n, 'Prière', '2027-03-13')!;
+		expect(pratiqueDe(n, T, '2027-03-01')!.regle).toMatchObject({ debut: '2027-03-10', nombre: 9 });
+		const tard = pratiqueDe(n, T, '2027-03-13')!;
 		expect(tard.regle).toMatchObject({ debut: '2027-03-13', nombre: 6 });
 		expect(etat(tard as Pratique, '2027-03-13', new Set()).manquees).toEqual([]);
 		expect(tard.id).toBe(identifiant(n));
-		expect(pratiqueDe(n, 'Prière', '2027-03-18')!.regle).toMatchObject({ nombre: 1 });
-		expect(pratiqueDe(n, 'Prière', '2027-03-19')).toBeNull();
+		expect(pratiqueDe(n, T, '2027-03-18')!.regle).toMatchObject({ nombre: 1 });
+		expect(pratiqueDe(n, T, '2027-03-19')).toBeNull();
+	});
+	it('un lien mêlant une vraie prière, une inconnue et une personnelle : seule la vraie est gardée, sans trace des autres', () => {
+		const n = lireLien('#j=2027-03-10&p=mots%20secrets&p=perso&p=a%3Ab')!;
+		const p = pratiqueDe(n, T, '2027-03-01')!;
+		expect(p.textes).toEqual(['a:b']);
+		expect(p.titre).toBe('Neuvaine : Prière');
+		expect(JSON.stringify(p)).not.toMatch(/secrets|perso"|Mes mots/);
+		expect(pratiqueDe(lireLien('#j=2027-03-10&p=mots%20secrets&p=perso&p=a%3Ab')!, T, '2027-03-12')!.id).toBe(p.id);
+		expect(identifiant(envoi(P)!)).not.toBe(p.id);
+		expect(pratiqueDe(n, [T[1]], '2027-03-01')).toBeNull();
 	});
 });
