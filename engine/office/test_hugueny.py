@@ -4,7 +4,7 @@
 
 Échoue si une pièce n'a ni page ni français, si son latin (ou son empreinte) n'existe pas dans le Bréviaire livré, si
 deux pièces se disputent la même place, ou si le français paraît tronqué (trop court pour son latin, ou phrase latine sans
-vis-à-vis) sans être dans COURTES, la liste des cas vérifiés sur l'image. Donne ensuite la part de chaque heure couverte sur l'année ; « --manques »
+vis-à-vis) sans être dans COURTES, la liste des cas vérifiés sur l'image, ou si une hymne a le français d'une autre doxologie. Donne ensuite la part de chaque heure couverte sur l'année ; « --manques »
 liste les lignes sans français, les plus fréquentes d'abord.
 """
 from __future__ import annotations
@@ -13,6 +13,7 @@ import hashlib
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter
 from functools import lru_cache
 from pathlib import Path
@@ -45,6 +46,40 @@ COURTES = {
     "0eec5e8388ea": "p. [224] : entier, tour plus bref",
     "44b0b45bfa49": "p. [74] : entier, phrases liées autrement",
 }
+
+# Doxologies propres : ce que dit le latin, et ce que le français de la même strophe doit donc dire.
+DOXOLOGIES = {
+    r"a mórtuis\s+surréxit": r"ressuscit",
+    r"natus es de Vírgine": r"Vierge",
+    r"victor in cælum redis": r"ciel|cieux",
+    r"te revélas párvulis": r"petits|enfants",
+    r"apparuísti géntibus": r"nations|Gentils|peuples",
+}
+
+
+def strophe_finale(t: str) -> str:
+    """La dernière strophe, sans ponctuation ni casse, l'« Amen » mis à part."""
+    strophes = [x for x in t.split("\n\n") if x.strip() and x.strip(" .") not in ("Amen", "Ainsi soit-il")]
+    return " ".join(re.findall(r"\w+", strophes[-1].lower())) if strophes and "\n" in strophes[-1] else ""
+
+
+def doxologies_fausses(pieces: list[dict]) -> list[str]:
+    """Hymnes dont la doxologie latine est propre (ou autre), mais dont le français est celui d'une autre."""
+    fautes = []
+    vues: dict[str, tuple[str, str]] = {}
+    for p in pieces:
+        la, fr = strophe_finale(p["la"]), strophe_finale(p.get("fr", ""))
+        if not (la and fr):
+            continue
+        ou = f"{p.get('page')}, {p['la_sha1']}"
+        for latin, francais in DOXOLOGIES.items():
+            if re.search(latin, la, re.I) and not re.search(francais, fr, re.I):
+                fautes.append(f"{ou} : doxologie propre non rendue ({latin})")
+        nu = re.sub(r"[\u0300-\u036f]", "", unicodedata.normalize("NFD", la))  # l'accent varie d'un jour à l'autre
+        autre = vues.setdefault(fr, (nu, ou))
+        if autre[0] != nu:
+            fautes.append(f"{ou} : même strophe finale française que {autre[1]}, pour un autre latin")
+    return fautes
 
 
 def lettres(t: str) -> str:
@@ -118,7 +153,7 @@ def heures(p: dict) -> list[str]:
 
 
 def main() -> int:
-    echecs: list[str] = []
+    echecs: list[str] = doxologies_fausses(PIECES)
     propres = [t for f in ANNEE.glob("[01]*.json") for t in json.loads(f.read_text(encoding="utf-8"))["propres"]]
     livre = "\n\n".join(COMMUNS + propres) + "\n"
     places: dict[tuple[str, str, str], dict] = {}

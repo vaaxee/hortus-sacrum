@@ -17,7 +17,7 @@
  "droits": "Hugueny mort en 1942 ; date de mort de l’abbé Obert non trouvée, droits non établis. L’utilisateur a décidé le 31 décembre 2026 de transcrire quand même.",
  "non_branche": "Données seulement : ni chargeur, ni affichage.",
  "methode": "Français lu sur l'image par deux lectures de machine (Tesseract sur l'image à 300 points par pouce, et texte du PDF), comparées mot à mot ; désaccords, lettrines et raccords de page tranchés sur l'image. Lignes de vers rendues par un saut de ligne ; coupures de fin de ligne recollées ; espace avant ; : ? ! uniformisée ; numéros de verset, appels de note, notes et rubriques non repris.",
- "abreges": "La dernière strophe d'une hymne est donnée seule, et une autre fois avec la doxologie qui la suit dans le livre, car la doxologie change avec le temps. L'« Ainsi soit-il » qui la suit est la pièce « Amen » de l'Ordinaire. Antiennes abrégées de la récitation : premiers mots extraits de l'antienne entière, comme en latin (« note »). La réclame d'un répons, abrégée dans le livre (« Soyez. »), est rendue par la partie entière après l'étoile, comme en latin.",
+ "abreges": "La dernière strophe d'une hymne est donnée seule, et une autre fois avec la doxologie qui la suit dans le livre, car la doxologie change avec le temps. L'« Ainsi soit-il » qui la suit est la pièce « Amen » de l'Ordinaire. Antiennes abrégées de la récitation : premiers mots extraits de l'antienne entière, comme en latin (« note »). La réclame d'un répons, abrégée dans le livre (« Soyez. »), est rendue par la partie entière après l'étoile, comme en latin. L'étoile des répons brefs vient du latin livré : le français du livre ne la porte pas toujours (Tierce, p. [73]).",
  "alignement": "« la » : ligne, ou suite de lignes, telle que la portent les paragraphes de data/office/breviaire/<année>/communs.json ; « la_sha1 » : 12 premiers caractères de son SHA-1. « heure » : heure où le livre donne ce français ; le même latin peut en avoir un autre à l’autre heure. « apres » : la pièce vaut seulement quand la ligne latine précédente est celle-là, et l’emporte alors sur la pièce sans « apres ». « page » : page imprimée du volume « corps », sauf « source ». « lecture » : point douteux ou coquille. « heure » nomme ici toutes les heures où le Bréviaire livré dit cette ligne, le Commun la donnant une fois pour toutes. « page » entre crochets : pagination propre du Commun des saints.",
  "pieces": [
   {
@@ -966,8 +966,9 @@
    "la_sha1": "506ebea098b5",
    "la": "Solúta sunt jam víncula\nTui sacráti córporis:\nNos solve vinclis sǽculi,\nDono supérni Núminis.\n\nDeo Patri sit glória,\nEt Fílio, qui a mórtuis\nSurréxit, ac Paráclito,\nIn sempitérna sǽcula.",
    "heure": "laudes",
-   "fr": "Ils sont maintenant brisés, les liens\nDe ton corps sacré.\nDélie-nous des liens du siècle,\nPar le don de l'Esprit d'en-Haut.\n\nGloire soit au Dieu Père,\nEt à son Fils unique,\nAvec l'Esprit Paraclet,\nMaintenant et dans tous les siècles.",
-   "page": "[73]"
+   "fr": "Ils sont maintenant brisés, les liens\nDe ton corps sacré.\nDélie-nous des liens du siècle,\nPar le don de l'Esprit d'en-Haut.\n\nQu'à Dieu le Père soit la gloire,\net au Fils qui, d'entre les morts,\nest ressuscité, ainsi qu'au Paraclet,\ndans les siècles éternels.",
+   "page": "[73]",
+   "note": "strophe p. [73] ; doxologie du temps pascal tirée de la p. XX (« Ainsi se terminent toutes les Hymnes de même mètre, jusqu'à la Vigile de l'Ascension inclusivement »), le Commun n'imprimant ici que la doxologie ordinaire"
   },
   {
    "la_sha1": "d0fef1aaa453",
@@ -2023,8 +2024,9 @@
    "la_sha1": "dc91dc3c389d",
    "la": "Tu vincis inter Mártyres\nParcísque Confessóribus:\nTu vince nostra crímina,\nLargítor indulgéntiæ.\n\nDeo Patri sit glória,\nEt Fílio, qui a mórtuis\nSurréxit, ac Paráclito,\nIn sempitérna sǽcula.",
    "heure": "laudes",
-   "fr": "Ton triomphe éclate dans les Martyrs,\nEt ta clémence, parmi les Confesseurs.\nTriomphe aussi de nos crimes,\nPar tes largesses d'indulgence.\n\nGloire soit au Dieu Père\nEt à son Fils unique,\nAvec l'Esprit Paraclet\nMaintenant et dans tous les siècles.",
-   "page": "[99]"
+   "fr": "Ton triomphe éclate dans les Martyrs,\nEt ta clémence, parmi les Confesseurs.\nTriomphe aussi de nos crimes,\nPar tes largesses d'indulgence.\n\nQu'à Dieu le Père soit la gloire,\net au Fils qui, d'entre les morts,\nest ressuscité, ainsi qu'au Paraclet,\ndans les siècles éternels.",
+   "page": "[99]",
+   "note": "strophe p. [99] ; doxologie du temps pascal tirée de la p. XX (« Ainsi se terminent toutes les Hymnes de même mètre, jusqu'à la Vigile de l'Ascension inclusivement »), le Commun n'imprimant ici que la doxologie ordinaire"
   },
   {
    "la_sha1": "5f5d40da45f1",

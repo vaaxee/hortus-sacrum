@@ -149,6 +149,8 @@ Un fichier par morceau, `data/office/breviaire-fr/hugueny/commun-*.json`. Pages 
 - Garde-fou de `test_hugueny.py` contre un français tronqué : rapport de longueur français/latin, et membres de phrase latins sans
   vis-à-vis ; les cas courts mais conformes au livre sont dans `COURTES`, chacun vu sur l'image. Un français partiel dans le livre
   même est dit dans `note` (un mot omis) ou mis dans `manquent` (un membre de phrase omis).
+- Hymnes : la doxologie varie avec le temps, et le Commun n'imprime que l'ordinaire. Au temps pascal, celle de la p. XX, selon sa
+  rubrique. L'essai refuse une hymne qui porte le français d'une autre doxologie que celle de son latin.
 - Coquilles du livre gardées telles quelles (« prémisse », « régles »… ; liste dans l'audit) : au branchement, décider avec
   l'utilisateur de leur affichage.
 - Le Commun donne une ligne une fois pour toutes : `heure` nomme toutes les heures où le Bréviaire livré la dit.
