@@ -669,6 +669,12 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
   `engine/recueils/relecture/berlioux/monter.py` depuis `texte/Bnn.txt` (corriger là, puis relancer). Audit : `docs/audits/RELECTURE_MOIS_BERLIOUX_2026-12-30.md`.
 - Les cinq mois sont ainsi contrôlés (Précieux Sang : `docs/audits/CONTROLE_PRECIEUX_SANG_2026-12-30.md`, une faute sur 37 pages).
 
+## Profil en trois portes, « Mon année de prière » (1er janv. 2027, branche `claude/profil-statistiques`)
+
+- `/profil` : trois arches (Moi, Mes prières, L'application), une page par réglage ; les anciens liens y mènent. `/historique` devient
+  « Mon année de prière », calculée d'après les seules coches, de l'Avent à l'Avent. Ni note, ni pourcentage, ni jour manqué ;
+  les chiffres de l'examen particulier n'y entrent pas. Conception : `docs/conception/PROFIL_2027-01.md`.
+
 ## Audit à l'usage : un vrai niveau intermédiaire (31 déc., branche `claude/audit-usage`)
 
 Petite couronne, chapelet de saint Michel et oraisons de sainte Brigitte sont livrés au rang **optionnel** (décision de

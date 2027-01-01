@@ -399,14 +399,14 @@
 			ouvrir: () => {
 				fermerLInvite();
 				entrer();
-				goto('/profil#reponses');
+				goto('/profil/moi/reponses');
 			},
 			fermer: fermerLInvite
 		};
 	});
 	function retrouver() {
 		entrer();
-		goto('/profil?compte=connexion#compte');
+		goto('/profil/application/compte?compte=connexion');
 	}
 	// cartes de communion : les intentions du jour affiché, plein écran
 	// (l'état est dans l'historique : le bouton retour du téléphone ferme la carte, et ne quitte pas l'app)
@@ -756,7 +756,7 @@
 						</p>
 						<button class="discret" onclick={() => regler('supererogatoria')}>Tout afficher</button>
 						<p>
-							<a href="/profil#reponses">Mon temps de chaque jour</a> ·
+							<a href="/profil/moi/reponses?temps">Mon temps de chaque jour</a> ·
 							<a href="/programme#rangs">Choisir ce qui est optionnel</a>
 						</p>
 					</div>

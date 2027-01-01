@@ -5,7 +5,7 @@ import { expect, test, type Page } from '@playwright/test';
 async function semer(page: Page) {
 	await page.clock.setFixedTime(new Date('2026-12-24T10:00:00+01:00'));
 	await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
-	await page.goto('/profil');
+	await page.goto('/profil/prieres/couronnes');
 	await expect(page.locator('#couronnes')).toBeVisible({ timeout: 60_000 });
 	await expect
 		.poll(() => page.evaluate(async () => (await indexedDB.databases()).some((d) => d.name === 'hebdomada')), { timeout: 60_000 })
@@ -92,7 +92,7 @@ test('mouvement réduit : la couronne est là tout de suite', async ({ page }) =
 	expect(await feuille.evaluate((f) => getComputedStyle(f).animationName)).toBe('none');
 });
 
-test('Profil : une couronne par quête, celles en cours au trait avec leur compte, sans débord à 150 %', async ({ page }) => {
+test('Mes couronnes : une couronne par quête, celles en cours au trait avec leur compte, sans débord à 150 %', async ({ page }) => {
 	await semer(page);
 	for (const grecque of [false, true]) {
 		await page.evaluate((g) => localStorage.setItem('hs-da', g ? 'grecque' : 'latine'), grecque);
@@ -102,7 +102,10 @@ test('Profil : une couronne par quête, celles en cours au trait avec leur compt
 		await expect(noel).toBeVisible({ timeout: 60_000 });
 		await expect(noel).toContainText('Neuvaine de Noël, 9 sur 9');
 		await expect(noel.locator('.hs-couronne:not(.esquisse)')).toHaveCount(1);
+		// ce qui est en chemin ne se montre qu'à qui l'ouvre
 		const enCours = liste.locator('li', { hasText: 'Neuvaine en cours' });
+		await expect(enCours).toBeHidden();
+		await liste.getByText('En chemin').click();
 		await expect(enCours).toContainText('3 sur 9');
 		await expect(enCours.locator('.hs-couronne.esquisse')).toHaveCount(1);
 		await noel.click();

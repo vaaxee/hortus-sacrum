@@ -26,7 +26,7 @@
 	}
 	async function creer() {
 		await fermer();
-		await goto('/profil?compte=creer#compte');
+		await goto('/profil/application/compte?compte=creer');
 	}
 </script>
 
@@ -41,7 +41,7 @@
 		</div>
 	</div>
 {:else if garde}
-	<div class="avis" role="status"><p>Copie enregistrée. Elle se remet depuis le Profil, à « Sauvegarde ».</p></div>
+	<div class="avis" role="status"><p>Copie enregistrée. Elle se remet depuis le Profil, à « Compte et sauvegarde ».</p></div>
 {/if}
 
 <style>
