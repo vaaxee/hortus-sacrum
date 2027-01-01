@@ -14,6 +14,20 @@ const questionsDeLaSomme = (page: Page) =>
 		return compte;
 	});
 
+const nombreDeLivres = readdirSync(new URL('../../build/data/ecriture/', import.meta.url)).length;
+/** Les livres de la Bible installés avec l'app, et ceux gardés avec les données. */
+const livresDeLaBible = (page: Page) =>
+	page.evaluate(async () => {
+		const ou: { app: string[]; donnees: string[] } = { app: [], donnees: [] };
+		for (const nom of await caches.keys())
+			for (const r of await (await caches.open(nom)).keys()) {
+				const livre = /\/data\/ecriture\/(\w+)\.json$/.exec(r.url)?.[1];
+				if (livre) ou[nom === 'hortus-donnees' ? 'donnees' : 'app'].push(livre);
+			}
+		ou.app.sort();
+		return ou;
+	});
+
 /** Attend que le service worker contrôle la page et ait gardé la page unique de l'app. */
 async function attendreLeCache(page: Page) {
 	await page.evaluate(async () => {
@@ -42,6 +56,7 @@ test('sans réseau, l’app s’ouvre et chaque onglet se lit', async ({ page, c
 	await expect
 		.poll(() => page.evaluate(async () => (await (await caches.open('hortus-donnees')).keys()).length), { timeout: 90_000 })
 		.toBeGreaterThan(619);
+	await expect.poll(() => livresDeLaBible(page).then((b) => b.donnees.length), { timeout: 30_000 }).toBe(nombreDeLivres - 6);
 	await expect.poll(() => questionsDeLaSomme(page).then((q) => q.gardees), { timeout: 30_000 }).toBe(nombreDeQuestions);
 
 	await context.setOffline(true);
@@ -62,6 +77,12 @@ test('sans réseau, l’app s’ouvre et chaque onglet se lit', async ({ page, c
 		await expect(page.locator('body')).not.toContainText('n’ont pas pu être chargées');
 		expect(new URL(page.url()).pathname).toBe(chemin);
 	}
+	// l'Écriture : un livre pris d'avance après l'installation, jamais ouvert
+	const bible = await livresDeLaBible(page);
+	expect(bible.app).toEqual(['jn', 'lc', 'mc', 'mt', 'ps', 'source']);
+	expect(bible.donnees.length).toBe(nombreDeLivres - 6);
+	await page.goto('/ecriture?ref=' + encodeURIComponent('Gn 1'));
+	await expect(page.locator('.verset').first()).toBeVisible();
 	// la Somme, prise d'avance après l'installation : toutes ses questions, et un article jamais ouvert
 	expect(await questionsDeLaSomme(page)).toEqual({ gardees: nombreDeQuestions, dansLApp: 0 });
 	await page.goto('/lecture/doctrine?ref=' + encodeURIComponent('Iª q. 2 a. 3'));
@@ -81,5 +102,33 @@ test('la Somme ouverte sans réseau avant d’être prise : l’app le dit, et l
 	await context.unroute('**/data/somme/I*');
 	await context.setOffline(false);
 	await expect(page.locator('.texte .titre-article')).toBeVisible({ timeout: 20_000 });
+	await expect(page.locator('.pas-encore')).toHaveCount(0);
+});
+
+test('les autres livres de la Bible, avant d’être pris : l’app le dit ; les Évangiles et les psaumes se lisent déjà', async ({
+	page,
+	context
+}) => {
+	test.setTimeout(120_000);
+	const AUTRES = /\/data\/ecriture\/(?!(mt|mc|lc|jn|ps|source)\.)/;
+	await context.route(AUTRES, (r) => r.abort());
+	await page.goto('/');
+	await attendreLeCache(page);
+	await page.waitForLoadState('networkidle');
+	await context.setOffline(true);
+	for (const ref of ['Mt 5', 'Mc 1', 'Lc 1', 'Jn 1', 'Ps 51 | 50']) {
+		await page.goto('/ecriture?ref=' + encodeURIComponent(ref));
+		await expect(page.locator('.verset').first(), ref).toBeVisible();
+	}
+	// la messe : l'évangile se lit, l'épître qui manque se dit
+	await page.goto('/messe?date=2026-11-28');
+	await expect(page.locator('#t-messe-evangile')).toBeVisible();
+	await expect(page.locator('#t-messe-epitre')).toHaveCount(0);
+	await expect(page.locator('.pas-encore')).toContainText('Une des lectures de cette messe n’est pas encore sur cet appareil');
+	await page.goto('/ecriture?ref=' + encodeURIComponent('Gn 1'));
+	await expect(page.locator('.pas-encore')).toContainText('Ce livre de la Bible n’est pas encore sur cet appareil');
+	await context.unroute(AUTRES);
+	await context.setOffline(false);
+	await expect(page.locator('.verset').first()).toBeVisible({ timeout: 20_000 });
 	await expect(page.locator('.pas-encore')).toHaveCount(0);
 });
