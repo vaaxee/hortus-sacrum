@@ -63,6 +63,8 @@
 		recitations,
 		texteDeLaJournee
 	} from '#lib/programme/bilan.ts';
+	import { avancee } from '#lib/avancee.svelte.ts';
+	import { empreinte } from '#lib/programme/avancee.ts';
 	import { compterLesCoches, decompte, lignesAuRang, recitationsFaites } from '#lib/programme/compte.ts';
 	import { etatDesLectures } from '#lib/programme/lectures.ts';
 	import { cocher, direJaculatoire } from '#lib/programme/suivi.ts';
@@ -186,6 +188,10 @@
 		return cocher(l, date, fait, idsPratiques);
 	}
 	const faits = $derived(avance.faits);
+	// les perles de la barre du bas suivent ce compte (lib/avancee.svelte.ts)
+	$effect(() => {
+		if (estAujourdhui && jr && jour) avancee.poser(date, empreinte(cochesDuJour.v, faitsDuJour.v), avance);
+	});
 
 	// durées d'après les pages composées
 	const minutes = $derived.by(() => {
