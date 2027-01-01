@@ -10,6 +10,7 @@
 	import { oeuvresDesRayons, rayons, sousTitre, titreCourt, type Ligne } from '#lib/galerie-devotions.ts';
 	import { chargerIllustrations, selonDirection, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import { vivant } from '#lib/live.ts';
+	import { vivantSelon } from '#lib/vivant.svelte.ts';
 	import { etat, regleEnClair, type Etat } from '#lib/pratiques.ts';
 	import { motsDe, normaliser } from '#lib/recherche.ts';
 	import { importerPlan } from '#lib/seed.ts';
@@ -25,7 +26,6 @@
 	// les roues symboliques ont leur page (/roue)
 	const pratiques = vivant(async () => (await lirePratiques()).filter((p) => p.type !== 'roue'), [] as Pratique[]);
 	const faits = vivant(() => db.faits.toArray(), [] as Fait[]);
-	const textes = vivant(() => db.textes.toArray(), [] as Texte[]);
 	const aujourdhui = $derived(jourCourant.date);
 
 	/** Jours de maladie ou de voyage : jamais dits manqués. */
@@ -51,9 +51,16 @@
 		const d = aujourdhui;
 		jourDu(d).then((j) => d === aujourdhui && (jour = j));
 	});
-	// la première prière décide seulement une fois la bibliothèque lue : l'œuvre ne change pas sous les yeux
+	/** Ces prières-là seulement, et non toute la bibliothèque (6 Mo) : la page s'ouvre sans l'attendre. */
+	const lireTextes = async (ids: string[]) => (await db.textes.bulkGet(ids)).filter((t): t is Texte => !!t);
+	const idsDesPrieres = $derived([...new Set(montrees.flatMap((l) => l.p.textes))].join('\n'));
+	const prieres = vivantSelon<Texte[] | undefined>(() => {
+		const ids = idsDesPrieres.split('\n').filter(Boolean);
+		return () => lireTextes(ids);
+	}, undefined);
+	// la première prière décide seulement une fois lue : l'œuvre ne change pas sous les yeux
 	const oeuvres = $derived(
-		livrees && jour && $textes.length ? oeuvresDesRayons(selonDirection(livrees, $direction), jour, montrees, $textes) : undefined
+		livrees && jour && prieres.v ? oeuvresDesRayons(selonDirection(livrees, $direction), jour, montrees, prieres.v) : undefined
 	);
 	const pieces = (l: Ligne[]): Piece[] =>
 		l.map((x) => ({
@@ -96,11 +103,11 @@
 		'jardin:douze-samedis-avant-l-immaculee-conception',
 		'jardin:quinze-samedis-du-rosaire'
 	];
-	const explicatives = $derived.by(() => {
+	const pagesLues = vivantSelon(() => {
 		const ids = [...new Set([...(programme?.entrees.flatMap((e) => e.explication ?? []) ?? []), ...EXPLICATIVES])];
-		const par = new Map($textes.filter((t) => !t.supprimeLe).map((t) => [t.id, t]));
-		return ids.flatMap((id) => (par.get(id) ? [par.get(id)!] : []));
-	});
+		return () => lireTextes(ids);
+	}, [] as Texte[]);
+	const explicatives = $derived(pagesLues.v.filter((t) => !t.supprimeLe));
 	const terminees = $derived(lignes.filter((l) => l.e.phase === 'terminee'));
 	const masquees = $derived($pratiques.filter((p) => !p.supprimeLe && !p.active));
 	const corbeille = $derived($pratiques.filter((p) => p.supprimeLe));
