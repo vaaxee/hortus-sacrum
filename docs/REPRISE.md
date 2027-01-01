@@ -448,9 +448,13 @@ l'autre (`app/src/lib/intentions.ts`, `MesIntentions.svelte`).
 - **Aucun second mécanisme** : c'est la liste `communion-intentions` (table `meta`), déjà dans le compte, la sauvegarde et la réunion
   de deux appareils. Elle remplace à l'écran le champ « Intentions particulières du jour » ; `programme.json` ne change pas.
 - **Aucune reprise automatique** : les notes `intentions:<date>` et `note:<date>` restent telles quelles. Elles se lisent sous la liste,
-  repliées (« Écrites les autres jours »), et une ligne touchée entre dans la liste sans quitter sa note.
+  repliées (« Écrites dans vos notes »), et une ligne touchée entre dans la liste sans quitter sa note.
+- **Écarter** : × retire une ligne de ce bloc, avec « Annuler » ; la note ne change pas. Les lignes écartées sont une liste à part
+  (`intentions-ecartees`), réunie entre appareils et sauvegardée. Une ligne reprise puis retirée de la liste y entre aussi.
 - La note du jour garde son champ ; son invite ne parle plus d'intention.
-- Ce qui est tapé et pas encore ajouté attend dans l'appareil (`intention-attente`).
+- Ce qui est tapé et pas encore ajouté attend dans l'appareil (`intention-attente`, `brouillons.ts`). Au changement de compte, il part
+  avec l'ancien (`sync-intention:<compte>`) et revient avec lui.
+- Qui n'écrit que des intentions a servi l'app : `appNeuve()`, `dejaServi()` et l'avis « sans compte » en tiennent compte.
 - Tests : `intentions.test.ts`, `sync.test.ts` (réunion de la liste), `e2e/intentions.spec.ts`, `e2e/carte-communion.spec.ts`.
 
 ## Examen particulier (11 déc., branche `claude/examen-particulier`, PR #161)

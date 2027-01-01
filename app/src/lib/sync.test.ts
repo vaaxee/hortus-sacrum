@@ -1187,6 +1187,43 @@ describe('rien ne se perd', () => {
 		await a.fini();
 		expect(await corps(a)).toBe('De Marthe.');
 	});
+	it('une intention tapée et pas ajoutée ne passe pas à un autre compte ; elle revient avec le sien', async () => {
+		const a = await (await neuf()).connecter(U);
+		const { intentionEnAttente, poserIntentionEnAttente } = await import('./brouillons.ts');
+		const ouvrir = async (uid: string) => {
+			await a.sync.deconnecter();
+			await a.connecter(uid);
+			await a.sync.choisir('ouvrir');
+			await a.fini();
+		};
+		poserIntentionEnAttente('Tapé par Marthe');
+		await ouvrir('marie');
+		expect(get(intentionEnAttente)).toBe('');
+		expect(a.stockage.getItem('intention-attente')).toBeNull();
+		poserIntentionEnAttente('Tapé par Marie');
+		await ouvrir(U);
+		expect(get(intentionEnAttente)).toBe('Tapé par Marthe');
+		await ouvrir('marie');
+		expect(a.stockage.getItem('intention-attente')).toBe('Tapé par Marie');
+		expect(JSON.stringify([...serveur.docs.values()])).not.toContain('Tapé par');
+		expect(JSON.stringify(await a.base.exporter())).not.toContain('Tapé par Marthe');
+	});
+	it('une ligne écartée l’est sur les deux appareils, et ce que chacun écarte se réunit', async () => {
+		const [a, b] = await deux();
+		const cle = 'intentions-ecartees';
+		await a.poser().db.meta.put({ cle, valeur: ['De A'] });
+		await b.poser().db.meta.put({ cle, valeur: ['De B'] });
+		for (const x of [a, b, a]) await x.fini();
+		for (const x of [a, b]) expect(((await x.db.meta.get(cle))!.valeur as string[]).sort()).toEqual(['De A', 'De B']);
+	});
+	it('n’avoir écrit que des intentions suffit : l’app n’est plus neuve', async () => {
+		const a = await neuf();
+		expect(await a.sync.appNeuve()).toBe(true);
+		await a.db.meta.put({ cle: 'communion-intentions', valeur: [] });
+		expect(await a.sync.appNeuve()).toBe(true);
+		await a.db.meta.put({ cle: 'communion-intentions', valeur: ['Une intention'] });
+		expect(await a.sync.appNeuve()).toBe(false);
+	});
 	it('horloge en avance ailleurs : une coche remise après avoir été ôtée là-bas reste', async () => {
 		const [a, b] = await deux();
 		await b.poser().cocher('x');
