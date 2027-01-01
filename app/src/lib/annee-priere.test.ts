@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
 	anneeDuJour,
+	avecLesPriees,
 	FAMILLES,
 	gestesParJour,
 	joursParMois,
@@ -12,6 +13,7 @@ import {
 	surDix,
 	type Connaissances
 } from './annee-priere.ts';
+import { cleDuChoix, ECARTES } from './choix.ts';
 import { ancienneAdresse } from './profil/adresses.ts';
 import { minutesDeLaLigne, recitations } from './programme/bilan.ts';
 import { CALENDRIER, corps, dimensions, PLAN, PROGRAMME, TEXTES, VOCABULAIRE } from './programme/donnees-de-test.ts';
@@ -56,6 +58,25 @@ describe('ce qui a été prié', () => {
 		const [sans] = lire([coche('prog:chapelet')], { ...savoir, reglages: rallumes(eteint) });
 		expect(sans).toEqual(avec);
 		expect(sans[0].personnes.length).toBeGreaterThan(0);
+	});
+	it('une prière dite, puis décochée le même jour dans « Choisir mes prières », garde son détail', () => {
+		// la veille de Noël : la neuvaine de Noël est du plan
+		const d = '2026-12-24';
+		const neuvaine = lignesDuJour(savoir, { jour: jourDe(d) }).lignes.find((l) => l.id.startsWith('plan:'))!;
+		const ids = ['prog:petite-couronne', 'prog:chapelet', neuvaine.id];
+		const g = gestesParJour(
+			ids.map((id) => coche(id, d)),
+			[],
+			PROGRAMME
+		).get(d)!;
+		const sansRien = prieresDuJour(g, lignesDuJour(savoir, { jour: jourDe(d), reponses: ECARTES.essentiel }), savoir);
+		const r = avecLesPriees({ reglages: [], reponses: { ...ECARTES.essentiel, [cleDuChoix('petite-couronne')]: 'non' } }, g);
+		const dites = prieresDuJour(g, lignesDuJour({ ...savoir, reglages: r.reglages }, { jour: jourDe(d), reponses: r.reponses }), savoir);
+		expect(dites).toHaveLength(3);
+		for (const p of dites) expect(Object.keys(p.minutes).length, p.titre).toBeGreaterThan(0);
+		// le chapelet, lui, ne reçoit pas les petites prières laissées
+		const chapelet = (x: typeof dites) => x.find((p) => p.id === 'prog:chapelet');
+		expect(chapelet(dites)).toEqual(chapelet(sansRien));
 	});
 	it('une récitation sur trois ne compte que sa part ; les minutes viennent du texte', () => {
 		const [une] = lire([coche('prog:angelus')]);
@@ -144,6 +165,7 @@ describe('anciennes adresses du Profil', () => {
 		expect(ancienneAdresse('', '#reponses')).toBe('/profil/moi/reponses');
 		expect(ancienneAdresse('', '#temperament')).toBe('/profil/moi/temperament');
 		expect(ancienneAdresse('', '#reglages')).toBe('/profil/application');
+		expect(ancienneAdresse('', '#prieres')).toBe('/profil/prieres/choisir');
 		expect(ancienneAdresse('', '#couronnes')).toBe('/profil/prieres/couronnes');
 		expect(ancienneAdresse('?compte=connexion', '#compte')).toBe('/profil/application/compte?compte=connexion');
 	});
