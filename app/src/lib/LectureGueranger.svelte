@@ -1,6 +1,6 @@
 <script lang="ts">
 	import type { Jour } from './calendrier.ts';
-	import { rendreLecture } from './markup.ts';
+	import { lecturePliee } from './langues.ts';
 	import { lecturesDuJour, type EntreeRecueil, type Recueil } from './meditations.ts';
 
 	/** Lecture du jour tirée de Dom Guéranger, L'Année liturgique (repliée : les chapitres sont longs). */
@@ -20,7 +20,7 @@
 		{#each res.entrees as e, i (i)}
 			<details>
 				<summary><span class="t">{e.titre || 'Lecture du jour'}</span> <span class="petit">t. {e.tome}</span></summary>
-				<div class="lecture">{@html rendreLecture(e.corps)}</div>
+				<div class="lecture">{@html lecturePliee(e.corps, 'gueranger')}</div>
 				<p class="source">
 					{res.recueil.auteur}, <em>{res.recueil.titre}</em>, {res.recueil.editions[String(e.tome)]}. {res.recueil.provenance}.
 				</p>

@@ -1,7 +1,8 @@
 // Copie les données générées (../data) dans static/data pour l'app, en JSON compact.
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { decouper, textesCites } from './lots.mjs';
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const cible = join(racine, 'app', 'static', 'data');
@@ -9,13 +10,15 @@ const compact = (de, vers) => writeFileSync(vers, JSON.stringify(JSON.parse(read
 mkdirSync(join(cible, 'prieres'), { recursive: true });
 mkdirSync(join(cible, 'calendar'), { recursive: true });
 compact(join(racine, 'data', 'prieres', 'jardin.json'), join(cible, 'prieres', 'jardin.json'));
-compact(join(racine, 'data', 'prieres', 'sources.json'), join(cible, 'prieres', 'sources.json'));
-// manifeste des textes livrés (identifiant → révision) : l'app ne relit sources.json (7 Mo) que s'il annonce du nouveau
+// textes sourcés, en lots (scripts/lots.mjs), et leur manifeste (identifiant → révision et lot) : l'app ne lit que les lots
+// où il annonce du nouveau. Les lots d'une construction précédente, et l'ancien fichier entier, ne restent pas.
 const { pieces } = JSON.parse(readFileSync(join(racine, 'data', 'prieres', 'sources.json'), 'utf-8'));
-writeFileSync(
-	join(cible, 'prieres', 'sources-manifeste.json'),
-	JSON.stringify({ pieces: Object.fromEntries(pieces.map((p) => [p.id, p.revision ?? 0])) })
-);
+const { manifeste, lots } = decouper(pieces, textesCites(racine));
+rmSync(join(cible, 'prieres', 'sources.json'), { force: true });
+rmSync(join(cible, 'prieres', 'textes'), { recursive: true, force: true });
+mkdirSync(join(cible, 'prieres', 'textes'), { recursive: true });
+for (const [nom, l] of Object.entries(lots)) writeFileSync(join(cible, 'prieres', 'textes', `${nom}.json`), JSON.stringify({ pieces: l }));
+writeFileSync(join(cible, 'prieres', 'sources-manifeste.json'), JSON.stringify(manifeste));
 compact(join(racine, 'data', 'prieres', 'indulgences.json'), join(cible, 'prieres', 'indulgences.json'));
 // roues symboliques (engine/roues/construire.py)
 compact(join(racine, 'data', 'roues.json'), join(cible, 'roues.json'));
@@ -25,6 +28,9 @@ compact(join(racine, 'data', 'programme', 'programme.json'), join(cible, 'progra
 // examens particuliers de Tronson (engine/recueils/tronson1857/construire.py ; app/src/lib/examen)
 mkdirSync(join(cible, 'examens'), { recursive: true });
 compact(join(racine, 'data', 'examens', 'tronson.json'), join(cible, 'examens', 'tronson.json'));
+// épître et évangile des messes du dimanche : références seules (engine/messe/lectures.py ; app/src/lib/messe.ts)
+mkdirSync(join(cible, 'messe'), { recursive: true });
+compact(join(racine, 'data', 'messe', 'lectures.json'), join(cible, 'messe', 'lectures.json'));
 // dimensions (lot « Dimensions ») : vocabulaire fermé et classement des textes
 compact(join(racine, 'data', 'programme', 'dimensions.json'), join(cible, 'programme', 'dimensions.json'));
 compact(join(racine, 'data', 'programme', 'cycles.json'), join(cible, 'programme', 'cycles.json'));

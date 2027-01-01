@@ -8,7 +8,8 @@
 	import Ouverture from '#lib/design/Ouverture.svelte';
 	import { oeuvreDeLecture } from '#lib/illustrations.ts';
 	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
-	import { rendre, rendreLecture } from '#lib/markup.ts';
+	import { lecturePliee } from '#lib/langues.ts';
+	import { rendre } from '#lib/markup.ts';
 	import type { Texte } from '#lib/types.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
 	import {
@@ -67,7 +68,8 @@
 	$effect(() => {
 		if (livresDemandes || !methode.v.length || methode.v.every(Boolean)) return;
 		livresDemandes = true;
-		fetch('/data/prieres/sources.json')
+		// nommés ici, ils sont du lot du jour (scripts/lots.mjs)
+		fetch('/data/prieres/textes/jour.json')
 			.then((r) => (r.ok ? (r.json() as Promise<{ pieces: Texte[] }>) : { pieces: [] }))
 			.then((d) => (livresMethode = d.pieces.filter((t) => METHODE.includes(t.id))))
 			.catch(() => {});
@@ -398,7 +400,7 @@
 				{#each pagesDeLaMethode as { texte: t, enBase } (t.id)}
 					<details class="methode">
 						<summary>{t.titre}</summary>
-						<div class="lecture">{@html rendreLecture(t.corps)}</div>
+						<div class="lecture">{@html lecturePliee(t.corps, t.id)}</div>
 						{#if enBase}<p class="seule petit"><a href="/prieres/{encodeURIComponent(t.id)}">sa source</a></p>{/if}
 					</details>
 				{/each}

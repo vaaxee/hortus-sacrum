@@ -24,6 +24,7 @@ export const META_LIVRAISON = [
 	'amorce',
 	'sources',
 	'revisions',
+	'sources-rangs',
 	'roues',
 	'roues-champs',
 	'roues-litanies',
@@ -52,6 +53,8 @@ export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 	'hs-eglise': 'non',
 	/** Habit des grandes fêtes (habits.ts) : allumé d'office. */
 	'hs-habits': 'oui',
+	/** Le samedi, une ligne d'Aujourd'hui vers la messe du lendemain (messe.ts) : éteinte d'office. */
+	'messe-samedi': 'non',
 	'accueil-image': 'jour',
 	'somme-latin': '0',
 	'breviaire-francais': '1',
@@ -68,7 +71,15 @@ export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 	seuil: null
 };
 /** Clés de `localStorage` sans intérêt au-delà de l'appareil. */
-export const LOCAL_APPAREIL = ['jour-leve', 'jaculatoire-derniere', 'invite-reponses', 'hs-grandes-images'] as const;
+export const LOCAL_APPAREIL = [
+	'jour-leve',
+	'jaculatoire-derniere',
+	'invite-reponses',
+	'hs-grandes-images',
+	'langues-depliees',
+	'sync-a-noter',
+	'note-attente:'
+] as const;
 
 /** Valeur actuelle d'un réglage local, ou ce que vaut son absence. */
 export function lireLocal(cle: string, aujourdhui: string): string | null {

@@ -8,7 +8,7 @@ test.use({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true
 const ligne = (page: Page, id: string) => page.locator(`a[href*="${encodeURIComponent(id)}"]`).first();
 const deborde = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
 const COURONNE = 'prog:petite-couronne';
-const TRIPLE = 'prog:triple-couronne';
+const BRIGITTE = 'prog:brigitte';
 const CHAPELET = 'prog:chapelet';
 const LE_27 = '/?date=2027-02-27';
 
@@ -49,27 +49,27 @@ test('le rang d’une ligne se règle, la fait quitter ou rejoindre Aujourd’hu
 	// le rang livré est montré ; la phrase d'aide dit le lien avec Aujourd'hui
 	await programme();
 	await expect(page.getByText('Le rang de chaque ligne dit quand elle paraît sur Aujourd’hui', { exact: false })).toBeVisible();
-	await expect(choix(COUR, 'Ordinaire')).toHaveAttribute('aria-pressed', 'true');
+	await expect(choix(COUR, 'Optionnelle')).toHaveAttribute('aria-pressed', 'true');
 	await expect(choix('Chapelet', 'Principale')).toHaveAttribute('aria-pressed', 'true');
 	await expect(article(COUR).getByText('Rang par défaut.')).toBeVisible();
 	await capture('programme-tete');
 
-	// rendue optionnelle : elle reste avec « Omnia », part avec « Sine supererogatoriis »
-	await choix(COUR, 'Optionnelle').click();
-	await expect(choix(COUR, 'Optionnelle')).toHaveAttribute('aria-pressed', 'true');
-	await expect(article(COUR).getByText('Par défaut : ordinaire.')).toBeVisible();
+	// rendue ordinaire : elle reste avec « Sine supererogatoriis », où les deux autres longues prières sont laissées
+	await choix(COUR, 'Ordinaire').click();
+	await expect(choix(COUR, 'Ordinaire')).toHaveAttribute('aria-pressed', 'true');
+	await expect(article(COUR).getByText('Par défaut : optionnelle.')).toBeVisible();
 	await expect(article(COUR).getByRole('button', { name: 'Revenir au défaut' })).toBeVisible();
 	expect(await deborde(page)).toBeLessThanOrEqual(0);
 	await article(COUR).scrollIntoViewIfNeeded();
-	await capture('programme-optionnelle');
+	await capture('programme-ordinaire');
 
 	await aujourdhui();
 	await expect(ligne(page, COURONNE)).toBeVisible();
 	await niveau('Sine supererogatoriis');
-	await expect(ligne(page, COURONNE)).toHaveCount(0);
-	await expect(ligne(page, TRIPLE)).toBeVisible();
+	await expect(ligne(page, COURONNE)).toBeVisible();
+	await expect(ligne(page, BRIGITTE)).toHaveCount(0);
 	const laissees = page.locator('.laissees');
-	await expect(laissees).toContainText('1 dévotion laissée de côté aujourd’hui');
+	await expect(laissees).toContainText('2 dévotions laissées de côté aujourd’hui');
 	expect(await deborde(page)).toBeLessThanOrEqual(0);
 	await laissees.scrollIntoViewIfNeeded();
 	await capture('aujourdhui-laissee');
@@ -77,19 +77,19 @@ test('le rang d’une ligne se règle, la fait quitter ou rejoindre Aujourd’hu
 	// l'accès direct mène au réglage ; il a tenu au rechargement
 	await laissees.getByRole('link', { name: 'Choisir ce qui est optionnel' }).click();
 	await expect(page).toHaveURL(/\/programme#rangs$/);
-	await expect(choix(COUR, 'Optionnelle')).toHaveAttribute('aria-pressed', 'true', { timeout: 60_000 });
+	await expect(choix(COUR, 'Ordinaire')).toHaveAttribute('aria-pressed', 'true', { timeout: 60_000 });
 	await page.reload();
-	await expect(choix(COUR, 'Optionnelle')).toHaveAttribute('aria-pressed', 'true', { timeout: 60_000 });
+	await expect(choix(COUR, 'Ordinaire')).toHaveAttribute('aria-pressed', 'true', { timeout: 60_000 });
 
-	// retour au défaut : la ligne rejoint la liste, au même niveau
+	// retour au défaut : la ligne quitte la liste, au même niveau
 	await article(COUR).getByRole('button', { name: 'Revenir au défaut' }).click();
-	await expect(choix(COUR, 'Ordinaire')).toHaveAttribute('aria-pressed', 'true');
+	await expect(choix(COUR, 'Optionnelle')).toHaveAttribute('aria-pressed', 'true');
 	await expect(article(COUR).getByText('Rang par défaut.')).toBeVisible();
 	await aujourdhui();
 	// le choix du jour est gardé (le bilan est replié : le bouton n'est pas à l'écran)
 	await expect(page.locator('.seuils button', { hasText: 'Sine supererogatoriis' })).toHaveAttribute('aria-pressed', 'true');
-	await expect(ligne(page, COURONNE)).toBeVisible();
-	await expect(laissees).toHaveCount(0);
+	await expect(ligne(page, COURONNE)).toHaveCount(0);
+	await expect(laissees).toContainText('3 dévotions laissées de côté aujourd’hui');
 
 	// une prière principale se rétrograde, et l'écran le dit
 	await programme();
@@ -124,7 +124,7 @@ test('« Vos réponses » et « Régler le programme » montrent le même rang',
 	const rang = (titre: string) => page.getByRole('group', { name: `Rang de « ${titre} »` });
 	const choix = (titre: string, nom: string) => rang(titre).getByRole('button', { name: nom, exact: true });
 	const article = (titre: string) => page.locator('li').filter({ has: rang(titre) });
-	const TR = "Triple Couronne d'or du Sacré-Cœur";
+	const BR = 'Quinze oraisons de sainte Brigitte';
 	const programme = async () => {
 		await page.goto('/programme');
 		await expect(rang('Chapelet')).toBeVisible({ timeout: 60_000 });
@@ -138,24 +138,24 @@ test('« Vos réponses » et « Régler le programme » montrent le même rang',
 
 	// rendue principale dans « Régler le programme » : « Vos réponses » la montre gardée avec l'essentiel
 	await programme();
-	await choix(TR, 'Principale').click();
-	await expect(choix(TR, 'Principale')).toHaveAttribute('aria-pressed', 'true');
+	await choix(BR, 'Principale').click();
+	await expect(choix(BR, 'Principale')).toHaveAttribute('aria-pressed', 'true');
 	await page.goto('/profil');
 	await expect(section.getByLabel(TEMPS)).toHaveValue('choisi', { timeout: 60_000 });
-	await expect(section.getByLabel(/Triple Couronne/)).toBeChecked();
+	await expect(section.getByLabel(/sainte Brigitte/)).toBeChecked();
 	await expect(section.getByLabel(/Petite couronne de la sainte Vierge/)).not.toBeChecked();
 	await page.goto(LE_27);
-	await expect(ligne(page, TRIPLE)).toBeVisible({ timeout: 60_000 });
+	await expect(ligne(page, BRIGITTE)).toBeVisible({ timeout: 60_000 });
 	await expect(ligne(page, COURONNE)).toHaveCount(0);
 
 	// décochée dans « Vos réponses » : « Régler le programme » la montre à son rang livré
 	await page.goto('/profil');
 	// un toucher, et non uncheck() : plus rien n'étant gardé, la case s'en va avec son groupe
-	await section.getByLabel(/Triple Couronne/).click();
+	await section.getByLabel(/sainte Brigitte/).click();
 	await expect(section.getByLabel(TEMPS)).toHaveValue('essentiel');
 	await programme();
-	await expect(choix(TR, 'Ordinaire')).toHaveAttribute('aria-pressed', 'true');
-	await expect(article(TR).getByText('Rang par défaut.')).toBeVisible();
+	await expect(choix(BR, 'Optionnelle')).toHaveAttribute('aria-pressed', 'true');
+	await expect(article(BR).getByText('Rang par défaut.')).toBeVisible();
 
 	// cochée dans « Vos réponses », puis rendue à son défaut dans « Régler le programme »
 	await page.goto('/profil');
@@ -165,7 +165,7 @@ test('« Vos réponses » et « Régler le programme » montrent le même rang',
 	await programme();
 	await expect(choix('Petite couronne de la sainte Vierge', 'Principale')).toHaveAttribute('aria-pressed', 'true');
 	await article('Petite couronne de la sainte Vierge').getByRole('button', { name: 'Revenir au défaut' }).click();
-	await expect(choix('Petite couronne de la sainte Vierge', 'Ordinaire')).toHaveAttribute('aria-pressed', 'true');
+	await expect(choix('Petite couronne de la sainte Vierge', 'Optionnelle')).toHaveAttribute('aria-pressed', 'true');
 	await page.goto('/profil');
 	await expect(section.getByLabel(TEMPS)).toHaveValue('essentiel', { timeout: 60_000 });
 });

@@ -1,6 +1,92 @@
 {
   "description": "Classement des textes du programme selon les cinq dimensions (docs/conception/LOT_DIMENSIONS.md, § 3.2). Brouillon déduit par app/scripts/dimensions.mjs : « devinee » liste les dimensions encore à relire ; « releve » date la relecture humaine, après quoi le classement n’est plus réécrit.",
   "textes": {
+    "eudes1905:elevation-mystere-enfance": {
+      "fin": ["adoration", "action-de-graces", "demande"],
+      "objet": ["jesus-christ"],
+      "grace": ["vertus", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2026-12-31"
+    },
+    "mechtilde1921:cinq-joies-de-la-resurrection": {
+      "fin": ["louange", "adoration", "demande"],
+      "objet": ["jesus-christ"],
+      "grace": ["salut", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2026-12-31"
+    },
+    "olier1856:resurrection-au-reveil": {
+      "fin": ["adoration", "action-de-graces", "demande"],
+      "objet": ["trinite", "jesus-christ"],
+      "grace": ["sanctification", "preservation-du-peche"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "releve": "2026-12-31"
+    },
+    "anselme1848:t2-meditation-14-au-saint-esprit": {
+      "fin": ["demande"],
+      "objet": ["saint-esprit"],
+      "grace": ["sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2026-12-31"
+    },
+    "liguori1841:litanies-saint-esprit": {
+      "fin": ["demande"],
+      "objet": ["saint-esprit"],
+      "grace": ["salut", "sanctification", "charite"],
+      "personne": ["soi-meme"],
+      "forme": ["litanie"],
+      "releve": "2026-12-31"
+    },
+    "liguori1841:litanies-saints-anges": {
+      "fin": ["demande"],
+      "objet": ["anges"],
+      "grace": ["protection-et-sante"],
+      "personne": ["soi-meme"],
+      "forme": ["litanie"],
+      "releve": "2026-12-31"
+    },
+    "alcantara1867:litanies-de-la-bienheureuse-vierge": {
+      "fin": ["demande", "louange"],
+      "objet": ["sainte-vierge"],
+      "grace": ["salut"],
+      "personne": ["soi-meme"],
+      "forme": ["litanie"],
+      "releve": "2026-12-31"
+    },
+    "precieuxsang1890:sept-allegresses-de-marie": {
+      "fin": ["louange"],
+      "objet": ["sainte-vierge", "precieux-sang"],
+      "forme": ["jaculatoire"],
+      "releve": "2026-12-31"
+    },
+    "gautier1897:annee-noel": {
+      "fin": ["louange", "demande"],
+      "objet": ["sainte-vierge", "jesus-christ"],
+      "grace": ["salut"],
+      "personne": ["soi-meme", "pecheurs"],
+      "forme": ["oraison"],
+      "releve": "2026-12-31"
+    },
+    "gautier1897:annee-paques-pentecote": {
+      "fin": ["louange", "demande"],
+      "objet": ["sainte-vierge", "saint-esprit"],
+      "grace": ["salut"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2026-12-31"
+    },
+    "beringer:don-crainte": {
+      "fin": ["demande"],
+      "objet": ["passion", "sainte-vierge", "coeur-immacule"],
+      "grace": ["vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2026-12-31"
+    },
     "beringer:chapelet-des-morts": {
       "fin": ["intercession"],
       "objet": ["coeur-immacule", "ames-du-purgatoire"],
@@ -1394,6 +1480,22 @@
       "forme": ["neuvaine", "oraison", "hymne"],
       "devinee": ["fin", "objet", "grace", "personne", "forme"]
     },
+    "precieuxsang1890:heure-sainte-colloques": {
+      "fin": ["intercession", "propitiation", "demande"],
+      "objet": ["jesus-christ", "passion", "precieux-sang"],
+      "grace": ["salut", "charite", "vertus"],
+      "personne": ["soi-meme", "pecheurs", "mourants"],
+      "forme": ["meditation"],
+      "releve": "2026-12-31"
+    },
+    "precieuxsang1890:litanies-de-jesus-agonisant": {
+      "fin": ["intercession"],
+      "objet": ["passion", "precieux-sang"],
+      "grace": ["salut"],
+      "personne": ["mourants"],
+      "forme": ["litanie", "oraison"],
+      "releve": "2026-12-31"
+    },
     "precieuxsang1890:priere-trente-jours": {
       "fin": ["demande"],
       "objet": ["sainte-vierge", "passion"],
@@ -1576,6 +1678,14 @@
       "personne": ["soi-meme", "famille", "amis", "ennemis", "eglise-et-pretres"],
       "forme": ["oraison"],
       "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "thesaurisons:jac-85": {
+      "fin": ["demande"],
+      "objet": ["sacre-coeur"],
+      "grace": ["vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["jaculatoire"],
+      "releve": "2027-01-01"
     },
     "thesaurisons:oraison-de-prime": {
       "fin": ["demande"],

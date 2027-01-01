@@ -210,8 +210,13 @@ test('une prière latine : le latin à gauche, le français à droite, verset co
 	for (const f of FENETRES) {
 		await page.setViewportSize(f);
 		await page.goto(TE_DEUM);
-		// le latin porte l'indulgence : la page l'ouvre d'elle-même, sans qu'on touche au bouton
-		await expect(page.getByRole('button', { name: 'Masquer le latin' })).toBeVisible();
+		// le latin porte l'indulgence : il vient d'abord ; le français est sous le bouton, et le choix se garde
+		const francais = page.getByRole('button', { name: 'Français', exact: true });
+		await expect(francais).toBeVisible();
+		if ((await francais.getAttribute('aria-expanded')) === 'false') {
+			await expect(page.locator('.strophe .fr')).toHaveCount(0);
+			await francais.click();
+		}
 		await expect(page.locator('main.regard .strophe .la').first()).toBeVisible();
 		const ecarts = await page.locator('.strophe').evaluateAll((s) =>
 			s.map((e) => {
@@ -254,6 +259,6 @@ test('le Bréviaire romain avec les psaumes en français : le latin à gauche, l
 		.first()
 		.evaluate((e) => e.querySelector('.la')!.getBoundingClientRect().right < e.querySelector('.fr')!.getBoundingClientRect().left);
 	expect(cote).toBe(true);
-	await page.getByRole('button', { name: 'Latin seul' }).click();
+	await page.getByRole('button', { name: 'Français', exact: true }).click();
 	await expect(page.locator('main.livre > .page-droite .heures')).toBeVisible();
 });

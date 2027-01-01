@@ -757,10 +757,23 @@
     "prog:sainte-famille": ["famille"],
     "prog:fleche-d-or": ["face"],
     "prog:saint-nom-de-jesus": ["sauveur", "circoncision"],
-    "prog:triple-couronne": ["sacre-coeur"],
+    "prog:heure-sainte": ["agonie"],
     "prog:salut-plaies": ["crucifixion"],
     "prog:cinq-dimanches-berchmans": ["toussaint"],
     "prog:dix-dimanches-stanislas": ["toussaint"]
+  },
+  "titres_de_fete": {
+    "Dévotion du lundi : l’Enfant Jésus": ["nativite"],
+    "Dévotion du lundi : Jésus ressuscité": ["resurrection"],
+    "Dévotion du lundi : le Saint-Esprit": ["pentecote"],
+    "Dévotion du lundi : la sainte Vierge": ["vierge"],
+    "Dévotion du lundi : tous les saints": ["toussaint"],
+    "Dévotion du lundi : le Précieux Sang": ["precieux-sang"],
+    "Dévotion du vendredi : l’Enfant Jésus": ["nativite"],
+    "Dévotion du vendredi : Jésus ressuscité": ["resurrection"],
+    "Dévotion du vendredi : le Saint-Esprit": ["pentecote"],
+    "Dévotion du vendredi : la sainte Vierge": ["vierge"],
+    "Dévotion du vendredi : tous les saints": ["toussaint"]
   },
   "heures": {
     "description": "Office → heure → sujets, comme dans les livres d’heures. Officium parvum : cycle de l’enfance (Heures de la Vierge). Petit bréviaire du Sacré-Cœur : cycle de la Passion (son texte, qui change chaque jour, ne nomme pas de scène). Cycles : McGill University Library, « Typical Structure of a Book of Hours », d’après B. Dunn-Lardeau et R. Virr, 2018 (docs/notes_sources/illustrations.md). Le Bréviaire romain suit le jour ou le saint.",

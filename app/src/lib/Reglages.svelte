@@ -10,7 +10,9 @@
 	import { habitsActifs, reglerHabits } from '#lib/habits.ts';
 	import { basculeHoraire, choisirTheme, choixEnVigueur, direction, reglerBascule, type Direction, type Theme } from '#lib/apparence.ts';
 	import Badge from '#lib/Badge.svelte';
-	import { etatSync } from '#lib/sync.ts';
+	import { enregistrerUneCopie } from '#lib/copie.ts';
+	import { estPleine } from '#lib/place.ts';
+	import { etatSync, refleterTout } from '#lib/sync.ts';
 	import { db, exporter, importer, sortirDeLaCorbeille, supprimerDefinitivement, type Sauvegarde } from '#lib/db.ts';
 	import { vivant } from '#lib/live.ts';
 	import type { Texte } from '#lib/types.ts';
@@ -104,18 +106,17 @@
 	let aSupprimer: string | undefined = $state();
 
 	async function sauvegarder() {
-		const s = await exporter();
-		const url = URL.createObjectURL(new Blob([JSON.stringify(s, null, 1)], { type: 'application/json' }));
-		const a = document.createElement('a');
-		a.href = url;
-		a.download = `hebdomada-${s.date.slice(0, 10)}.json`;
-		a.click();
-		URL.revokeObjectURL(url);
-		message = 'Sauvegarde téléchargée.';
+		try {
+			message = (await enregistrerUneCopie()) ? 'Copie enregistrée.' : '';
+		} catch (e) {
+			console.error('copie', e);
+			message = 'La copie n’a pas pu être faite. Recommencez.';
+		}
 	}
 
 	async function choisir(e: Event) {
-		const f = (e.currentTarget as HTMLInputElement).files?.[0];
+		const champ = e.currentTarget as HTMLInputElement;
+		const f = champ.files?.[0];
 		message = '';
 		attente = undefined;
 		if (!f) return;
@@ -125,14 +126,44 @@
 			attente = s;
 		} catch {
 			message = 'Ce fichier n’est pas une sauvegarde Hebdomada.';
+		} finally {
+			// le même fichier pourra être choisi de nouveau
+			champ.value = '';
 		}
 	}
 
+	/** L'état d'avant un « Tout remplacer », gardé le temps de cette page : un geste de trop se rattrape. */
+	let avant: Sauvegarde | undefined = $state.raw();
+	let importe = $state(false);
+	async function importerIci(s: Sauvegarde, mode: 'remplacer' | 'fusionner', retour = false): Promise<number | null> {
+		importe = true;
+		try {
+			const n = await importer(s, mode, retour);
+			refleterTout();
+			return n;
+		} catch (e) {
+			console.error('import', e);
+			message = estPleine(e)
+				? 'La mémoire de cet appareil est pleine : rien n’a été changé. Libérez de la place, puis recommencez.'
+				: 'Ce fichier n’a pas pu être lu en entier. Rien n’a été changé.';
+			return null;
+		} finally {
+			importe = false;
+		}
+	}
 	async function lancer(mode: 'remplacer' | 'fusionner') {
 		if (!attente) return;
-		const n = await importer(attente, mode);
+		const precedent = mode === 'remplacer' ? await exporter() : undefined;
+		const n = await importerIci($state.snapshot(attente) as Sauvegarde, mode);
+		if (n === null) return;
+		avant = precedent;
 		message = `Import terminé : ${n} élément${n > 1 ? 's' : ''} ${mode === 'remplacer' ? 'restaurés' : 'ajoutés ou mis à jour'}.`;
 		attente = undefined;
+	}
+	async function revenir() {
+		if (!avant || (await importerIci(avant, 'remplacer', true)) === null) return;
+		avant = undefined;
+		message = 'Tout est revenu comme avant l’import.';
 	}
 </script>
 
@@ -307,7 +338,7 @@
 				: ' et dans votre compte'}. Une sauvegarde est un fichier que vous gardez vous-même.
 		</p>
 		<div class="rangee">
-			<button class="principal" onclick={sauvegarder}>Exporter tout (JSON)</button>
+			<button class="principal" onclick={sauvegarder}>Enregistrer une copie</button>
 			<label class="bouton fichier">
 				Importer une sauvegarde
 				<input type="file" accept="application/json,.json" onchange={choisir} />
@@ -317,14 +348,18 @@
 			<div class="choix">
 				<p>Sauvegarde du {new Date(attente.date).toLocaleDateString('fr-FR', { dateStyle: 'long' })}. Que faire ?</p>
 				<div class="rangee">
-					<button onclick={() => lancer('fusionner')}>Fusionner (garde le plus récent)</button>
-					<button onclick={() => lancer('remplacer')}>Tout remplacer</button>
+					<button disabled={importe} onclick={() => lancer('fusionner')}>Fusionner</button>
+					<button disabled={importe} onclick={() => lancer('remplacer')}>Tout remplacer</button>
 					<button class="discret" onclick={() => (attente = undefined)}>Annuler</button>
 				</div>
-				<p class="petit">«&nbsp;Tout remplacer&nbsp;» efface ce qui est sur cet appareil et le remplace par la sauvegarde.</p>
+				<p class="petit">
+					«&nbsp;Fusionner&nbsp;» n’efface rien. «&nbsp;Tout remplacer&nbsp;» efface ce qui est sur cet appareil et le remplace par la
+					sauvegarde{$etatSync.genre === 'deconnecte' ? '' : ' ; votre compte et vos autres appareils suivront'}.
+				</p>
 			</div>
 		{/if}
 		{#if message}<p role="status">{message}</p>{/if}
+		{#if avant}<button disabled={importe} onclick={revenir}>Revenir à l’état d’avant</button>{/if}
 	</section>
 
 	<hr class="filet" />

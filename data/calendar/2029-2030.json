@@ -835,23 +835,23 @@
   "est_fete_sanctorale": true,
   "propre": null,
   "fichier_divinum_officium": "Sancti/12-11",
-  "introit_incipit": "Státuit ei Dóminus testaméntum pacis",
+  "introit_incipit": "Si díligis me",
   "introit": {
    "la": [
-    "!Eccli 45:30",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)",
-    "!Ps 131:1.",
-    "Meménto, Dómine, David: et omnis mansuetúdinis ejus.",
+    "!Joann 21:15-17",
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)",
+    "!Ps 29:2",
+    "Exaltábo te, Dómine, quóniam suscepísti me, nec delectásti inimícos meos super me.",
     "&Gloria",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)"
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)"
    ],
    "fr": [
-    "!Joann 21:15; 21:16; 21:17",
-    "v. Si tu m’aimes, Simon Pierre, conduis mes agneaux, conduis mes brebis.",
+    "!Joannes 21:15-17",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)",
     "!Ps 29:2",
-    "Je vous exalterai, Seigneur, parce que vous m’avez relevé, et que vous n’avez pas réjoui mes ennemis à mes dépens.",
+    "Je vous exalterai, Seigneur, parce que vous m’avez relevé et que vous n’avez pas réjoui mes ennemis à mon sujet.",
     "&Gloria",
-    "v. Si tu m’aimes, Simon Pierre, conduis mes agneaux, conduis mes brebis."
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)"
    ]
   },
   "station": null,
@@ -2466,17 +2466,24 @@
   "est_fete_sanctorale": true,
   "propre": null,
   "fichier_divinum_officium": "Sancti/12-31",
-  "introit_incipit": "Státuit ei Dóminus testaméntum pacis",
+  "introit_incipit": "Si díligis me",
   "introit": {
    "la": [
-    "!Eccli 45:30",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)",
-    "!Ps 131:1.",
-    "Meménto, Dómine, David: et omnis mansuetúdinis ejus.",
+    "!Joann 21:15-17",
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)",
+    "!Ps 29:2",
+    "Exaltábo te, Dómine, quóniam suscepísti me, nec delectásti inimícos meos super me.",
     "&Gloria",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)"
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)"
    ],
-   "fr": null
+   "fr": [
+    "!Joannes 21:15-17",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)",
+    "!Ps 29:2",
+    "Je vous exalterai, Seigneur, parce que vous m’avez relevé et que vous n’avez pas réjoui mes ennemis à mon sujet.",
+    "&Gloria",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)"
+   ]
   },
   "station": null,
   "notice_martyrologe": null,
@@ -3436,17 +3443,24 @@
   "est_fete_sanctorale": true,
   "propre": null,
   "fichier_divinum_officium": "Sancti/01-11",
-  "introit_incipit": "Státuit ei Dóminus testaméntum pacis",
+  "introit_incipit": "Ecce, advénit dominátor Dóminus",
   "introit": {
    "la": [
-    "!Eccli 45:30",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)",
-    "!Ps 131:1.",
-    "Meménto, Dómine, David: et omnis mansuetúdinis ejus.",
+    "!Malach 3:1; 1 Par 29:12",
+    "v. Ecce, advénit dominátor Dóminus: et regnum in manu ejus et potéstas et impérium.",
+    "!Ps 71:1",
+    "Deus, judícium tuum Regi da: et justítiam tuam Fílio Regis.",
     "&Gloria",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)"
+    "v. Ecce, advénit dominátor Dóminus: et regnum in manu ejus et potéstas et impérium."
    ],
-   "fr": null
+   "fr": [
+    "!Malach 3:1; 1 Par 29:12",
+    "v. Voilà que vient le Seigneur Maître ; le pouvoir est dans sa main, la puissance et l’empire.",
+    "!Ps 71:1",
+    "Ô Dieu, donnez au roi votre jugement et au fils du roi votre justice.",
+    "&Gloria",
+    "v. Voilà que vient le Seigneur Maître ; le pouvoir est dans sa main, la puissance et l’empire."
+   ]
   },
   "station": null,
   "notice_martyrologe": null,
@@ -3902,23 +3916,23 @@
   "est_fete_sanctorale": true,
   "propre": null,
   "fichier_divinum_officium": "Sancti/01-16",
-  "introit_incipit": "Státuit ei Dóminus testaméntum pacis",
+  "introit_incipit": "Si díligis me",
   "introit": {
    "la": [
-    "!Eccli 45:30",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)",
-    "!Ps 131:1.",
-    "Meménto, Dómine, David: et omnis mansuetúdinis ejus.",
+    "!Joann 21:15-17",
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)",
+    "!Ps 29:2",
+    "Exaltábo te, Dómine, quóniam suscepísti me, nec delectásti inimícos meos super me.",
     "&Gloria",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)"
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)"
    ],
    "fr": [
-    "!Eccli 45:30.",
-    "v. Le Seigneur a fait avec lui une alliance de paix et l’a établi prince, aﬁn qu’il possède à jamais la dignité du sacerdoce. (Alléluia, alléluia.)",
-    "!Ps 131:1.",
-    "Souvenez-vous, ô Seigneur, de David et de toute sa douceur.",
+    "!Joannes 21:15-17",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)",
+    "!Ps 29:2",
+    "Je vous exalterai, Seigneur, parce que vous m’avez relevé et que vous n’avez pas réjoui mes ennemis à mon sujet.",
     "&Gloria",
-    "v. Le Seigneur a fait avec lui une alliance de paix et l’a établi prince, aﬁn qu’il possède à jamais la dignité du sacerdoce. (Alléluia, alléluia.)"
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)"
    ]
   },
   "station": null,
@@ -4149,8 +4163,25 @@
   "est_fete_sanctorale": false,
   "propre": null,
   "fichier_divinum_officium": "Tempora/Epi1-6",
-  "introit_incipit": "Salve, sancta Parens",
-  "introit": null,
+  "introit_incipit": "Vultum tuum deprecabúntur omnes dívites…",
+  "introit": {
+   "la": [
+    "!Ps 44:13; 44:15-16",
+    "v. Vultum tuum deprecabúntur omnes dívites plebis: adducéntur Regi Vírgines post eam: próximæ ejus adducéntur tibi in lætítia et exsultatióne.",
+    "!Ps 44:2",
+    "Eructávit cor meum verbum bonum: dico ego ópera mea Regi.",
+    "&Gloria",
+    "v. Vultum tuum deprecabúntur omnes dívites plebis: adducéntur Regi Vírgines post eam: próximæ ejus adducéntur tibi in lætítia et exsultatióne."
+   ],
+   "fr": [
+    "!Ps 44:13; 44:15-16",
+    "v. Tous les puissants de la terre imploreront votre regard. A votre suite viendront des chœurs de vierges, vos compagnes ; elles seront présentées au Roi dans la joie et l’allégresse.",
+    "!Ps 44:2",
+    "Mon cœur éclate en un cantique excellent ; c’est à la gloire du Roi que je consacre mon œuvre.",
+    "&Gloria",
+    "v. Tous les puissants de la terre imploreront votre regard. A votre suite viendront des chœurs de vierges, vos compagnes ; elles seront présentées au Roi dans la joie et l’allégresse."
+   ]
+  },
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -7682,7 +7713,24 @@
   "propre": null,
   "fichier_divinum_officium": "Tempora/Quadp2-6",
   "introit_incipit": "Salve, sancta Parens",
-  "introit": null,
+  "introit": {
+   "la": [
+    "!Sedulius",
+    "v. Salve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum.",
+    "!Ps 44:2",
+    "Eructávit cor meum verbum bonum: dico ego ópera mea Regi.",
+    "&Gloria",
+    "v. Salve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum."
+   ],
+   "fr": [
+    "!Sedulius",
+    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre dans les siècles des siècles.",
+    "!Ps 44:2",
+    "Mon cœur a proféré une parole excellente ; c’est au Roi que je dédie mes chants.",
+    "&Gloria",
+    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre dans les siècles des siècles."
+   ]
+  },
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -8580,17 +8628,24 @@
   "est_fete_sanctorale": true,
   "propre": null,
   "fichier_divinum_officium": "Sancti/03-12",
-  "introit_incipit": "Státuit ei Dóminus testaméntum pacis",
+  "introit_incipit": "Si díligis me",
   "introit": {
    "la": [
-    "!Eccli 45:30",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)",
-    "!Ps 131:1.",
-    "Meménto, Dómine, David: et omnis mansuetúdinis ejus.",
+    "!Joann 21:15-17",
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)",
+    "!Ps 29:2",
+    "Exaltábo te, Dómine, quóniam suscepísti me, nec delectásti inimícos meos super me.",
     "&Gloria",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)"
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)"
    ],
-   "fr": null
+   "fr": [
+    "!Joannes 21:15-17",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)",
+    "!Ps 29:2",
+    "Je vous exalterai, Seigneur, parce que vous m’avez relevé et que vous n’avez pas réjoui mes ennemis à mon sujet.",
+    "&Gloria",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)"
+   ]
   },
   "station": "Statio ad S. Anastasiam",
   "notice_martyrologe": null,
@@ -11308,17 +11363,24 @@
   "est_fete_sanctorale": true,
   "propre": null,
   "fichier_divinum_officium": "Sancti/04-11",
-  "introit_incipit": "In médio Ecclésiæ apéruit os…",
+  "introit_incipit": "Si díligis me",
   "introit": {
    "la": [
-    "!Eccli 15:5",
-    "v. In médio Ecclésiæ apéruit os ejus: et implévit eum Dóminus spíritu sapiéntiæ et intelléctus: stolam glóriæ índuit eum. (Allelúja, allelúja.)",
-    "!Ps 91:2",
-    "Bonum est confitéri Dómino: et psállere nómini tuo, Altíssime.",
+    "!Joann 21:15-17",
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)",
+    "!Ps 29:2",
+    "Exaltábo te, Dómine, quóniam suscepísti me, nec delectásti inimícos meos super me.",
     "&Gloria",
-    "v. In médio Ecclésiæ apéruit os ejus: et implévit eum Dóminus spíritu sapiéntiæ et intelléctus: stolam glóriæ índuit eum. (Allelúja, allelúja.)"
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)"
    ],
-   "fr": null
+   "fr": [
+    "!Joannes 21:15-17",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)",
+    "!Ps 29:2",
+    "Je vous exalterai, Seigneur, parce que vous m’avez relevé et que vous n’avez pas réjoui mes ennemis à mon sujet.",
+    "&Gloria",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)"
+   ]
   },
   "station": "Statio ad S. Apollinarem",
   "notice_martyrologe": null,
@@ -15217,17 +15279,24 @@
   "est_fete_sanctorale": true,
   "propre": null,
   "fichier_divinum_officium": "Sancti/05-25",
-  "introit_incipit": "Státuit ei Dóminus testaméntum pacis",
+  "introit_incipit": "Si díligis me",
   "introit": {
    "la": [
-    "!Eccli 45:30",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)",
-    "!Ps 131:1.",
-    "Meménto, Dómine, David: et omnis mansuetúdinis ejus.",
+    "!Joann 21:15-17",
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)",
+    "!Ps 29:2",
+    "Exaltábo te, Dómine, quóniam suscepísti me, nec delectásti inimícos meos super me.",
     "&Gloria",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)"
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)"
    ],
-   "fr": null
+   "fr": [
+    "!Joannes 21:15-17",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)",
+    "!Ps 29:2",
+    "Je vous exalterai, Seigneur, parce que vous m’avez relevé et que vous n’avez pas réjoui mes ennemis à mon sujet.",
+    "&Gloria",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)"
+   ]
   },
   "station": null,
   "notice_martyrologe": null,
@@ -18743,17 +18812,24 @@
   "est_fete_sanctorale": true,
   "propre": null,
   "fichier_divinum_officium": "Sancti/07-03",
-  "introit_incipit": "Státuit ei Dóminus testaméntum pacis",
+  "introit_incipit": "Si díligis me",
   "introit": {
    "la": [
-    "!Eccli 45:30",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)",
-    "!Ps 131:1.",
-    "Meménto, Dómine, David: et omnis mansuetúdinis ejus.",
+    "!Joann 21:15-17",
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)",
+    "!Ps 29:2",
+    "Exaltábo te, Dómine, quóniam suscepísti me, nec delectásti inimícos meos super me.",
     "&Gloria",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)"
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)"
    ],
-   "fr": null
+   "fr": [
+    "!Joannes 21:15-17",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)",
+    "!Ps 29:2",
+    "Je vous exalterai, Seigneur, parce que vous m’avez relevé et que vous n’avez pas réjoui mes ennemis à mon sujet.",
+    "&Gloria",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)"
+   ]
   },
   "station": null,
   "notice_martyrologe": null,
@@ -19461,23 +19537,23 @@
   "est_fete_sanctorale": true,
   "propre": null,
   "fichier_divinum_officium": "Sancti/07-11",
-  "introit_incipit": "Státuit ei Dóminus testaméntum pacis",
+  "introit_incipit": "Si díligis me",
   "introit": {
    "la": [
-    "!Eccli 45:30",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)",
-    "!Ps 131:1.",
-    "Meménto, Dómine, David: et omnis mansuetúdinis ejus.",
+    "!Joann 21:15-17",
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)",
+    "!Ps 29:2",
+    "Exaltábo te, Dómine, quóniam suscepísti me, nec delectásti inimícos meos super me.",
     "&Gloria",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)"
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)"
    ],
    "fr": [
-    "!Eccli 45:30.",
-    "v. Le Seigneur a fait avec lui une alliance de paix et l’a établi prince, aﬁn qu’il possède à jamais la dignité du sacerdoce. (Alléluia, alléluia.)",
-    "!Ps 131:1.",
-    "Souvenez-vous, ô Seigneur, de David et de toute sa douceur.",
+    "!Joannes 21:15-17",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)",
+    "!Ps 29:2",
+    "Je vous exalterai, Seigneur, parce que vous m’avez relevé et que vous n’avez pas réjoui mes ennemis à mon sujet.",
     "&Gloria",
-    "v. Le Seigneur a fait avec lui une alliance de paix et l’a établi prince, aﬁn qu’il possède à jamais la dignité du sacerdoce. (Alléluia, alléluia.)"
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)"
    ]
   },
   "station": null,
@@ -19639,17 +19715,24 @@
   "est_fete_sanctorale": true,
   "propre": null,
   "fichier_divinum_officium": "Sancti/07-13",
-  "introit_incipit": "Sacerdótes tui",
+  "introit_incipit": "Si díligis me",
   "introit": {
    "la": [
-    "!Ps 131,9-10.",
-    "v. Sacerdótes tui, Dómine, índuant justítiam, et sancti tui exsúltent: propter David servum tuum, non avértas fáciem Christi tui. (Allelúja, allelúja.)",
-    "!Ps 131:1",
-    "Meménto, Dómine, David: et omnis mansuetúdinis ejus.",
+    "!Joann 21:15-17",
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)",
+    "!Ps 29:2",
+    "Exaltábo te, Dómine, quóniam suscepísti me, nec delectásti inimícos meos super me.",
     "&Gloria",
-    "v. Sacerdótes tui, Dómine, índuant justítiam, et sancti tui exsúltent: propter David servum tuum, non avértas fáciem Christi tui. (Allelúja, allelúja.)"
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)"
    ],
-   "fr": null
+   "fr": [
+    "!Joannes 21:15-17",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)",
+    "!Ps 29:2",
+    "Je vous exalterai, Seigneur, parce que vous m’avez relevé et que vous n’avez pas réjoui mes ennemis à mon sujet.",
+    "&Gloria",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)"
+   ]
   },
   "station": null,
   "notice_martyrologe": null,
@@ -20896,7 +20979,24 @@
   "propre": null,
   "fichier_divinum_officium": "Tempora/Pent06-6",
   "introit_incipit": "Salve, sancta Parens",
-  "introit": null,
+  "introit": {
+   "la": [
+    "!Sedulius",
+    "v. Salve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum.",
+    "!Ps 44:2",
+    "Eructávit cor meum verbum bonum: dico ego ópera mea Regi.",
+    "&Gloria",
+    "v. Salve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum."
+   ],
+   "fr": [
+    "!Sedulius",
+    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre dans les siècles des siècles.",
+    "!Ps 44:2",
+    "Mon cœur a proféré une parole excellente ; c’est au Roi que je dédie mes chants.",
+    "&Gloria",
+    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre dans les siècles des siècles."
+   ]
+  },
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -23713,23 +23813,23 @@
   "est_fete_sanctorale": true,
   "propre": null,
   "fichier_divinum_officium": "Sancti/08-26",
-  "introit_incipit": "Sacerdótes Dei",
+  "introit_incipit": "Si díligis me",
   "introit": {
    "la": [
-    "!Dan 3:84; 3:87",
-    "v. Sacerdótes Dei, benedícite Dóminum: sancti et húmiles corde, laudáte Deum.",
-    "!Dan 3:57",
-    "Benedícite, ómnia ópera Dómini, Dómino: laudáte et superexaltáte eum in sǽcula.",
+    "!Joann 21:15-17",
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)",
+    "!Ps 29:2",
+    "Exaltábo te, Dómine, quóniam suscepísti me, nec delectásti inimícos meos super me.",
     "&Gloria",
-    "v. Sacerdótes Dei, benedícite Dóminum: sancti et húmiles corde, laudáte Deum."
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)"
    ],
    "fr": [
-    "!Dan 3:84; 3:87",
-    "v. Prêtres de Dieu, bénissez le Seigneur ; saints et hum­bles de cœur, louez Dieu.",
-    "!Dan 3:57",
-    "Bénissez le Seigneur, toutes les œu­vres du Seigneur ; louez-le et exaltez-le à jamais.",
+    "!Joannes 21:15-17",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)",
+    "!Ps 29:2",
+    "Je vous exalterai, Seigneur, parce que vous m’avez relevé et que vous n’avez pas réjoui mes ennemis à mon sujet.",
     "&Gloria",
-    "v. Prêtres de Dieu, bénissez le Seigneur ; saints et hum­bles de cœur, louez Dieu."
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)"
    ]
   },
   "station": null,
@@ -24968,7 +25068,24 @@
   "propre": null,
   "fichier_divinum_officium": "Tempora/Pent12-6",
   "introit_incipit": "Salve, sancta Parens",
-  "introit": null,
+  "introit": {
+   "la": [
+    "!Sedulius",
+    "v. Salve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum.",
+    "!Ps 44:2",
+    "Eructávit cor meum verbum bonum: dico ego ópera mea Regi.",
+    "&Gloria",
+    "v. Salve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum."
+   ],
+   "fr": [
+    "!Sedulius",
+    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre dans les siècles des siècles.",
+    "!Ps 44:2",
+    "Mon cœur a proféré une parole excellente ; c’est au Roi que je dédie mes chants.",
+    "&Gloria",
+    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre dans les siècles des siècles."
+   ]
+  },
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -26486,17 +26603,24 @@
   "est_fete_sanctorale": true,
   "propre": null,
   "fichier_divinum_officium": "Sancti/09-23",
-  "introit_incipit": "Sacerdótes Dei",
+  "introit_incipit": "Si díligis me",
   "introit": {
    "la": [
-    "!Dan 3:84; 3:87",
-    "v. Sacerdótes Dei, benedícite Dóminum: sancti et húmiles corde, laudáte Deum.",
-    "!Dan 3:57",
-    "Benedícite, ómnia ópera Dómini, Dómino: laudáte et superexaltáte eum in sǽcula.",
+    "!Joann 21:15-17",
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)",
+    "!Ps 29:2",
+    "Exaltábo te, Dómine, quóniam suscepísti me, nec delectásti inimícos meos super me.",
     "&Gloria",
-    "v. Sacerdótes Dei, benedícite Dóminum: sancti et húmiles corde, laudáte Deum."
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)"
    ],
-   "fr": null
+   "fr": [
+    "!Joannes 21:15-17",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)",
+    "!Ps 29:2",
+    "Je vous exalterai, Seigneur, parce que vous m’avez relevé et que vous n’avez pas réjoui mes ennemis à mon sujet.",
+    "&Gloria",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)"
+   ]
   },
   "station": null,
   "notice_martyrologe": null,
@@ -27590,7 +27714,24 @@
   "propre": null,
   "fichier_divinum_officium": "Tempora/Pent16-6",
   "introit_incipit": "Salve, sancta Parens",
-  "introit": null,
+  "introit": {
+   "la": [
+    "!Sedulius",
+    "v. Salve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum.",
+    "!Ps 44:2",
+    "Eructávit cor meum verbum bonum: dico ego ópera mea Regi.",
+    "&Gloria",
+    "v. Salve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum."
+   ],
+   "fr": [
+    "!Sedulius",
+    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre dans les siècles des siècles.",
+    "!Ps 44:2",
+    "Mon cœur a proféré une parole excellente ; c’est au Roi que je dédie mes chants.",
+    "&Gloria",
+    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre dans les siècles des siècles."
+   ]
+  },
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -28236,7 +28377,24 @@
   "propre": null,
   "fichier_divinum_officium": "Tempora/Pent17-6",
   "introit_incipit": "Salve, sancta Parens",
-  "introit": null,
+  "introit": {
+   "la": [
+    "!Sedulius",
+    "v. Salve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum.",
+    "!Ps 44:2",
+    "Eructávit cor meum verbum bonum: dico ego ópera mea Regi.",
+    "&Gloria",
+    "v. Salve, sancta parens, eníxa puérpera Regem: qui cælum terrámque regit in sǽcula sæculórum."
+   ],
+   "fr": [
+    "!Sedulius",
+    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre dans les siècles des siècles.",
+    "!Ps 44:2",
+    "Mon cœur a proféré une parole excellente ; c’est au Roi que je dédie mes chants.",
+    "&Gloria",
+    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre dans les siècles des siècles."
+   ]
+  },
   "station": null,
   "notice_martyrologe": null,
   "jeune_abstinence": null,
@@ -28402,23 +28560,23 @@
   "est_fete_sanctorale": true,
   "propre": null,
   "fichier_divinum_officium": "Sancti/10-14",
-  "introit_incipit": "Státuit ei Dóminus testaméntum pacis",
+  "introit_incipit": "Si díligis me",
   "introit": {
    "la": [
-    "!Eccli 45:30",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)",
-    "!Ps 131:1.",
-    "Meménto, Dómine, David: et omnis mansuetúdinis ejus.",
+    "!Joann 21:15-17",
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)",
+    "!Ps 29:2",
+    "Exaltábo te, Dómine, quóniam suscepísti me, nec delectásti inimícos meos super me.",
     "&Gloria",
-    "v. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)"
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)"
    ],
    "fr": [
-    "!Eccli 45:30.",
-    "v. Le Seigneur a fait avec lui une alliance de paix et l’a établi prince, aﬁn qu’il possède à jamais la dignité du sacerdoce. (Alléluia, alléluia.)",
-    "!Ps 131:1.",
-    "Souvenez-vous, ô Seigneur, de David et de toute sa douceur.",
+    "!Joannes 21:15-17",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)",
+    "!Ps 29:2",
+    "Je vous exalterai, Seigneur, parce que vous m’avez relevé et que vous n’avez pas réjoui mes ennemis à mon sujet.",
     "&Gloria",
-    "v. Le Seigneur a fait avec lui une alliance de paix et l’a établi prince, aﬁn qu’il possède à jamais la dignité du sacerdoce. (Alléluia, alléluia.)"
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)"
    ]
   },
   "station": null,
@@ -31077,17 +31235,24 @@
   "est_fete_sanctorale": true,
   "propre": null,
   "fichier_divinum_officium": "Sancti/11-12",
-  "introit_incipit": "Sacerdótes Dei",
+  "introit_incipit": "Si díligis me",
   "introit": {
    "la": [
-    "!Dan 3:84; 3:87",
-    "v. Sacerdótes Dei, benedícite Dóminum: sancti et húmiles corde, laudáte Deum.",
-    "!Dan 3:57",
-    "Benedícite, ómnia ópera Dómini, Dómino: laudáte et superexaltáte eum in sǽcula.",
+    "!Joann 21:15-17",
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)",
+    "!Ps 29:2",
+    "Exaltábo te, Dómine, quóniam suscepísti me, nec delectásti inimícos meos super me.",
     "&Gloria",
-    "v. Sacerdótes Dei, benedícite Dóminum: sancti et húmiles corde, laudáte Deum."
+    "v. Si díligis me, Simon Petre, pasce agnos meos, pasce oves meas. (Allelúja, allelúja.)"
    ],
-   "fr": null
+   "fr": [
+    "!Joannes 21:15-17",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)",
+    "!Ps 29:2",
+    "Je vous exalterai, Seigneur, parce que vous m’avez relevé et que vous n’avez pas réjoui mes ennemis à mon sujet.",
+    "&Gloria",
+    "v. Si tu m’aimes, Simon-Pierre, pais mes agneaux, pais mes brebis. (Alléluia, alléluia.)"
+   ]
   },
   "station": null,
   "notice_martyrologe": null,

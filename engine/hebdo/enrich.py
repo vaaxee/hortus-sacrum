@@ -1,6 +1,7 @@
 """Introït (incipit), notice du Martyrologe et entrées du martyrologe du jour (données DO)."""
 from __future__ import annotations
 
+import datetime as dt
 import re
 import unicodedata
 
@@ -11,6 +12,11 @@ MOIS = {'janvier': 1, 'février': 2, 'mars': 3, 'avril': 4, 'mai': 5, 'juin': 6,
 
 
 def _vide(path: str) -> str | None:
+    # un office tiré d'une autre fête (« ex Sancti/01-06 » au rang) en a la messe : le 11 janvier, dans l'octave de l'Épiphanie,
+    # [Rule] ne renvoie au commun des papes que pour la mémoire de S. Hygin
+    for l in do.missa("Latin", path, "Rank") or []:
+        if m := re.search(r";;ex ((?:Sancti|Tempora)/[\w-]+)", l):
+            return m.group(1)
     for sec in ("Rule", "Rank"):
         for l in do.missa("Latin", path, sec) or []:
             m = re.search(r"\b(?:vide|ex)\s+([A-Za-z0-9/\-]+)", l)
@@ -62,9 +68,56 @@ def sans_introit(path: str) -> bool:
     return "Full text" in (do.missa("Latin", path, "Rule") or [])
 
 
-def office_incipit(office_name: str, path: str) -> str | None:
-    if office_name.startswith("Office de la Sainte Vierge"):
-        return "Salve, sancta Parens"
+SAMEDI_BVM = "Office de la Sainte Vierge"
+
+# Introït de la messe de la Sainte Vierge le samedi, qui change avec le temps : Missale Romanum, Ratisbonne, Pustet, 1939,
+# p. [49]-[54] (messes II à V) ; mêmes temps au Graduel vatican de 1908, p. [84]-[88]. Le latin est lu dans DO.
+# L'office du samedi ne se fait pas pendant l'Avent : la messe I (« Rorate ») n'est pas ici.
+# Français : dom Guéranger, L'Année liturgique (Oudin), t. XIV, p. 194 (Salve) ; t. V, p. 602-603 (Vultum). Au t. V les deux
+# lettrines voisines sont interverties (« Tultum… », « Vous les puissants ») ; la reprise porte bien « Tous les puissants ».
+INTROITS_SAMEDI_FR = {
+    "Commune/C10": ("!Sedulius",
+                    "v. Salut, Mère sainte, ô vous dont l’enfantement a mis au monde le Roi qui gouverne le ciel et la terre "
+                    "dans les siècles des siècles.",
+                    "!Ps 44:2",
+                    "Mon cœur a proféré une parole excellente ; c’est au Roi que je dédie mes chants."),
+    "Commune/C10b": ("!Ps 44:13; 44:15-16",
+                     "v. Tous les puissants de la terre imploreront votre regard. A votre suite viendront des chœurs de "
+                     "vierges, vos compagnes ; elles seront présentées au Roi dans la joie et l’allégresse.",
+                     "!Ps 44:2",
+                     "Mon cœur éclate en un cantique excellent ; c’est à la gloire du Roi que je consacre mon œuvre."),
+}
+
+# Coquilles de DO dans l'Introït. « fasssent » : français du « Rorate », déjà corrigé dans le livret imprimé
+# (engine/legacy/gen.py). « tácitis » : 8 mai ; « qui fácitis verbum ejus » au Missel de 1939, p. 584.
+COQUILLES_INTROIT = {"fasssent": "fassent", "qui tácitis verbum": "qui fácitis verbum"}
+
+
+# Commun des Souverains Pontifes, « Si díligis me » (1942).
+PAPES = "Commune/C4b"
+
+
+def messe_du_samedi(d: dt.date) -> str:
+    """Fichier DO de la messe de la Sainte Vierge le samedi : « Vultum tuum » de Noël à la Purification, sinon « Salve »."""
+    return "Commune/C10b" if (d.month, d.day) >= (12, 25) or (d.month, d.day) < (2, 2) else "Commune/C10"
+
+
+def introit_du_samedi(d: dt.date, tempora: str | None) -> dict:
+    path = messe_du_samedi(d)
+    # « (Allelúja, allelúja.) » : temps pascal seulement, et « Vultum tuum » ne se dit pas alors le samedi
+    la = [l.replace(" (Allelúja, allelúja.)", "") for l in introit_lines(path)]
+    ref, antienne, ref_ps, psaume = INTROITS_SAMEDI_FR[path]
+    fr = [ref, antienne, ref_ps, psaume, "&Gloria", antienne]
+    if tempora and tempora.startswith("Pasc"):          # Missel de 1939, p. [52] : « sæculórum, allelúja, allelúja » ;
+        # Guéranger ne les imprime pas : le français reste tel quel
+        la = [re.sub(r"\.$", ", allelúja, allelúja.", l) if l.startswith("v. ") else l for l in la]
+    return {"la": la, "fr": fr}
+
+
+def office_incipit(office_name: str, path: str, d: dt.date) -> str | None:
+    if office_name.startswith(SAMEDI_BVM):
+        path = messe_du_samedi(d)
+        return "Salve, sancta Parens" if path == "Commune/C10" else incipit(path)
     if path and sans_introit(path):
         return None
     inc = incipit(path) if path else None
@@ -73,18 +126,29 @@ def office_incipit(office_name: str, path: str) -> str | None:
     return inc
 
 
-def office_introit(office_name: str, path: str) -> dict | None:
-    """Introït complet (latin, et français s'il existe dans DO), lignes brutes de DO :
+def corrige_introit(l: str) -> str:
+    for faux, juste in COQUILLES_INTROIT.items():
+        l = l.replace(faux, juste)
+    return l
+
+
+def office_introit(office_name: str, path: str, d: dt.date, tempora: str | None) -> dict | None:
+    """Introït complet (latin, et français s'il existe), lignes brutes de DO :
     « !Ps 24:1 » = référence, « v. … » = antienne, « &Gloria » = Gloria Patri."""
-    if not path or office_name.startswith("Office de la Sainte Vierge") or sans_introit(path):
+    if office_name.startswith(SAMEDI_BVM):
+        return introit_du_samedi(d, tempora)
+    if not path or sans_introit(path):
         return None
     out = {}
+    papes = introit_lines(PAPES)
     for cle, lang in (("la", "Latin"), ("fr", "Francais")):
         b = introit_lines(path, lang)
         if not b and path.startswith("Tempora/"):
             b = introit_lines(path.rsplit("-", 1)[0] + "-0", lang)
-        # coquille de DO dans le français du « Rorate », déjà corrigée dans le livret imprimé (engine/legacy/gen.py)
-        out[cle] = [l.replace("fasssent", "fassent") for l in b] if b else None
+        # les communs français des papes martyrs n'ont pas suivi celui de 1942 : on le lit là où le latin est écrit
+        if cle == "fr" and out["la"] == papes:
+            b = introit_lines(PAPES, lang)
+        out[cle] = [corrige_introit(l) for l in b] if b else None
     return out if out["la"] else None
 
 

@@ -62,14 +62,11 @@ test('mode église : les rubriques à déplier s’effacent aussi', async ({ pag
 
 test('Office : le bouton dit ce qu’il fait, il ne paraît jamais enfoncé', async ({ page }) => {
 	await page.goto('/lecture/office?breviaire=romain&date=2026-12-18');
-	const latin = page.getByRole('button', { name: 'Latin seul' });
-	const francais = page.getByRole('button', { name: 'Psaumes en français' });
-	await expect(latin.or(francais)).toBeVisible({ timeout: 60_000 });
-	if (await francais.isVisible()) await francais.click();
-	await expect(latin).toBeVisible();
-	expect(await latin.getAttribute('aria-pressed')).toBeNull();
-	await latin.click();
-	await expect(francais).toBeVisible();
+	const francais = page.getByRole('button', { name: 'Français', exact: true });
+	await expect(francais).toHaveAttribute('aria-expanded', 'true', { timeout: 60_000 });
+	expect(await francais.getAttribute('aria-pressed')).toBeNull();
+	await francais.click();
+	await expect(francais).toHaveAttribute('aria-expanded', 'false');
 	expect(await francais.getAttribute('aria-pressed')).toBeNull();
 });
 

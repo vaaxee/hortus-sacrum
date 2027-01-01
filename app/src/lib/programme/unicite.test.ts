@@ -4,6 +4,7 @@
  * son texte.
  */
 import { describe, expect, it } from 'vitest';
+import { texteDeLaJournee } from './bilan.ts';
 import { journee, repetee } from './journee.ts';
 import { couper, extraire, fragments, normaliser, partIncluse } from './texte.ts';
 import { candidats, sectionsDuProgramme } from './inventaire.ts';
@@ -121,7 +122,8 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 			for (const a of sections)
 				for (const b of sections) {
 					if (a === b || a.origine === b.origine) continue;
-					if (a.texte === b.texte && repetee(PROGRAMME, a.texte!, a.origine, b.origine)) continue;
+					// répétition déclarée : le même texte, ou une invocation que l'autre entrée porte dans une plus longue prière
+					if (repetee(PROGRAMME, a.texte!, a.origine, b.origine)) continue;
 					const fa = frag(a);
 					if (fa.size < 2) continue;
 					const part = partIncluse(fa, frag(b));
@@ -132,6 +134,14 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 	};
 	it('aucun texte du jour n’est contenu dans un autre texte du même jour', () => {
 		expect(inclusions(JOURS)).toEqual([]);
+	}, 30_000);
+
+	it('l’heure sainte, chaque jeudi : aucun de ses textes n’est déjà dans la journée, ni contenu dans un autre', () => {
+		const avecElle = JOURS.map((j) => ({ ...j, lignes: [...j.lignes, ...j.proposees] }));
+		for (const j of avecElle)
+			for (const l of j.proposees)
+				for (const s of l.sections) if (s.genre === 'texte') expect(j.textes.has(s.texte!), `${j.date} ${s.texte}`).toBe(false);
+		expect(inclusions(avecElle)).toEqual([]);
 	}, 30_000);
 
 	// cérémonies du baptême suppléées (décision du 26 déc.) : chaque jour de l'année pris tour à tour pour l'anniversaire, puis
@@ -236,14 +246,17 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 			expect(j.textes.get(litanies[0]), j.date).toEqual(['prog:chapelet']);
 			expect(j.textes.get(LORETTE), j.date).toEqual(['prog:petite-couronne']);
 			expect(ids.indexOf('prog:petite-couronne'), j.date).toBe(ids.indexOf('prog:chapelet') + 1);
-			// samedi : toujours Notre-Dame des Sept Douleurs
-			if (new Date(j.date + 'T12:00:00').getDay() === 6)
+			// samedi : Notre-Dame des Sept Douleurs (26 déc.), sauf au temps pascal et dans l'octave de Noël (31 déc., « la fête
+			// l'emporte, le temps donne le ton » : coherence.test.ts)
+			const j1 = CALENDRIER.find((x) => x.date === j.date)!;
+			const joie = j1.temps === 'Temps pascal' || ['12-26', '01-01'].includes(j.date.slice(5)) || j1.rang === '1re cl.';
+			if (new Date(j.date + 'T12:00:00').getDay() === 6 && (!joie || j1.office === 'Samedi saint'))
 				expect(litanies, j.date).toEqual(['jardin:litanies-de-notre-dame-des-sept-douleurs']);
 		}
 	});
 
-	it('trois Ave de saint Alphonse matin et soir : seule répétition déclarée, justifiée (décision du 2 déc.)', () => {
-		expect(PROGRAMME.repetitions?.map((r) => r.texte)).toEqual(['beringer:trois-ave-immaculee-conception']);
+	it('répétitions déclarées, justifiées : trois Ave de saint Alphonse (2 déc.), l’invocation du soir le jeudi (31 déc.)', () => {
+		expect(PROGRAMME.repetitions?.map((r) => r.texte)).toEqual(['beringer:trois-ave-immaculee-conception', 'thesaurisons:jac-85']);
 		for (const r of PROGRAMME.repetitions ?? []) {
 			expect(TEXTES.has(r.texte), r.texte).toBe(true);
 			expect(r.entrees.length).toBeGreaterThan(1);
@@ -257,6 +270,19 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 		for (const j of JOURS)
 			expect(j.textes.get('beringer:trois-ave-immaculee-conception'), j.date).toEqual(['prog:priere-du-matin', 'prog:priere-du-soir']);
 	});
+
+	it('« Jésus, doux et humble de cœur » : une fois chaque soir, avant le Sub tuum ; ailleurs, seulement dans l’heure sainte', () => {
+		const JESU = 'thesaurisons:jac-85';
+		const dite = / jesus doux et humble de coeur rendez mon coeur semblable au votre /g;
+		for (const j of JOURS) {
+			expect(j.textes.get(JESU), j.date).toEqual(['prog:jesus-doux-et-humble']);
+			const soir = j.lignes.find((l) => l.id === 'prog:priere-du-soir')!.sections.filter((s) => s.texte);
+			expect(soir.at(-2)?.texte, j.date).toBe(JESU);
+			expect(texteDeLaJournee([...j.lignes, ...j.lectures], corps).match(dite)?.length, j.date).toBe(1);
+			// le jeudi, à chacun des mystères dits dans l'heure sainte : c'est la répétition déclarée
+			for (const p of j.proposees) expect(texteDeLaJournee([p], corps).match(dite), j.date).not.toBeNull();
+		}
+	}, 30_000);
 
 	it('renvois déclarés : la prière visée existe ; le soir, « psaume De profundis » renvoie au De profundis (décision du 2 déc.)', () => {
 		for (const r of PROGRAMME.renvois ?? []) {
