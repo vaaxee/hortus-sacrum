@@ -4,7 +4,8 @@
 
 Échoue si une pièce n'a ni page ni français, si son latin (ou son empreinte) n'existe pas dans le Bréviaire livré, si
 deux pièces se disputent la même place, ou si le français paraît tronqué (trop court pour son latin, ou phrase latine sans
-vis-à-vis) sans être dans COURTES, la liste des cas vérifiés sur l'image. Donne ensuite la part de chaque heure couverte sur l'année ; « --manques »
+vis-à-vis) sans être dans COURTES, la liste des cas vérifiés sur l'image, ou si un latin porte
+le français d'un autre (doxologie propre, variante). Donne ensuite la part de chaque heure couverte sur l'année ; « --manques »
 liste les lignes sans français, les plus fréquentes d'abord.
 """
 from __future__ import annotations
@@ -13,6 +14,7 @@ import hashlib
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter
 from functools import lru_cache
 from pathlib import Path
@@ -45,6 +47,64 @@ COURTES = {
     "0eec5e8388ea": "p. [224] : entier, tour plus bref",
     "44b0b45bfa49": "p. [74] : entier, phrases liées autrement",
 }
+
+# Doxologies propres : ce que dit le latin, et ce que le français de la même strophe doit donc dire.
+DOXOLOGIES = {
+    r"a mórtuis\s+surréxit": r"ressuscit",
+    r"natus es de Vírgine": r"Vierge",
+    r"victor in cælum redis": r"ciel|cieux",
+    r"te revélas párvulis": r"petits|enfants",
+    r"apparuísti géntibus": r"nations|Gentils|peuples",
+}
+
+
+# Même français pour deux latins un peu différents : c'est bien ce que porte le livre (empreinte du latin : différence).
+MEMES = {
+    "7d3e712ff292": "p. 285, « exaltáre » ; p. 9, « exsúrge »",
+    "93eadc94e55c": "p. 48, « autem » non rendu",
+    "e61c140aa1b4": "p. 294, « tacúeris » ; p. 229, « táceas »",
+    "bb1a24f8614f": "p. LXIV, « et » en moins",
+    "2ab9b9e7ff7b": "p. 158, même sens, autre cas",
+    "39f59e5e98ab": "p. LVI, « nostri » ; p. XLIX, « nobis »",
+    "48e1e2a50687": "p. 296, « Dóminus » en plus",
+    "2b77a80a6dc5": "p. [17], « cæli » et « cælum »",
+    "378a96466736": "p. [176], « deprecátus » et « deprecáta »",
+    "1867ecfc0fd4": "p. [221], « María » en moins",
+}
+
+
+def mots(t: str) -> list[str]:
+    """Les mots, sans accents, ponctuation ni balises : deux graphies d'un même latin y sont égales."""
+    t = re.sub(r"\[/?r\]|Ant\.|\bbr\.", "", t).lower()
+    t = re.sub(r"[\u0300-\u036f]", "", unicodedata.normalize("NFD", t))
+    return re.findall(r"[a-z]+", t.replace("æ", "ae").replace("œ", "oe").replace("j", "i"))
+
+
+def mal_apparies(pieces: list[dict]) -> list[str]:
+    """Français donné à un latin dont il n'est pas la traduction : doxologie propre non rendue, ou même français pour deux
+    latins qui diffèrent (strophe par strophe), hors noms propres signalés par « note » et cas de MEMES."""
+    fautes = []
+    vus: dict[str, tuple[list[str], str]] = {}
+    for p in pieces:
+        ou = f"{p.get('page')}, {p['la_sha1']}"
+        las, frs = p["la"].split("\n\n"), p.get("fr", "").split("\n\n")
+        if len(las) != len(frs):
+            las, frs = [p["la"]], [p.get("fr", "")]
+        for la, fr in zip(las, frs):
+            for latin, francais in DOXOLOGIES.items():
+                if "\n" in la and re.search(latin, la, re.I) and not re.search(francais, fr, re.I):
+                    fautes.append(f"{ou} : doxologie propre non rendue ({latin})")
+            a = mots(la)
+            b, autre = vus.setdefault(" ".join(mots(fr)), (a, ou))
+            if a == b or p["la_sha1"] in MEMES or autre[-12:] in MEMES:
+                continue
+            ecart = max(
+                sum((Counter(a) - Counter(b)).values()),
+                sum((Counter(b) - Counter(a)).values()),
+            )
+            if "note" not in p or ecart > 4:
+                fautes.append(f"{ou} : même français que {autre}, pour un autre latin ({ecart} mots)")
+    return fautes
 
 
 def lettres(t: str) -> str:
@@ -118,7 +178,7 @@ def heures(p: dict) -> list[str]:
 
 
 def main() -> int:
-    echecs: list[str] = []
+    echecs: list[str] = mal_apparies(PIECES)
     propres = [t for f in ANNEE.glob("[01]*.json") for t in json.loads(f.read_text(encoding="utf-8"))["propres"]]
     livre = "\n\n".join(COMMUNS + propres) + "\n"
     places: dict[tuple[str, str, str], dict] = {}
