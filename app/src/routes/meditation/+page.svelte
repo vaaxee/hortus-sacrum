@@ -201,7 +201,7 @@
 					{#if recueil?.id === 'hamon'}
 						<label class="case preparer"
 							><input type="checkbox" checked={preparee} onchange={(e) => preparer(e.currentTarget.checked)} />
-							<span>Me donner ce sommaire la veille, à la prière du soir, et le bouquet spirituel à l’Angélus</span></label
+							<span>Sommaire la veille au soir, bouquet à l’Angélus</span></label
 						>
 					{/if}
 					{#if m.corrige}<p class="petit corrige">Texte corrigé par vous (Méditations › recueil › «&nbsp;Corriger&nbsp;»).</p>{/if}

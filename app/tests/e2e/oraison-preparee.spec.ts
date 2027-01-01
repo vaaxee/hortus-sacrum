@@ -32,7 +32,7 @@ test('sommaire du dimanche le samedi soir, bouquet à l’Angélus', async ({ pa
 	await page.waitForTimeout(1500);
 	await expect(oraison).toHaveCount(0);
 	await page.goto('/meditation?date=2027-01-10');
-	const demande = page.getByRole('checkbox', { name: /Me donner ce sommaire la veille/ });
+	const demande = page.getByRole('checkbox', { name: /Sommaire la veille au soir/ });
 	await expect(demande).not.toBeChecked({ timeout: 60_000 });
 	await demande.check();
 	if (process.env.CAPTURES) {
