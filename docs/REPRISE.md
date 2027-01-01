@@ -827,6 +827,12 @@ Deuxième livre (branche `claude/introduction-vie-devote`) : l'Introduction à l
 1909). « Un passage par jour » y donne le chapitre entier. Doutes et fautes gardées :
 `docs/audits/INTRODUCTION_VIE_DEVOTE_2027-01-01.md`.
 
+## Lecture en galerie (1er janv. 2027, branche `claude/lecture-devotions`)
+
+Direction choisie par l'utilisateur sur captures : l'Évangile seul dans une grande arche, les autres lectures du jour derrière une
+ligne, puis des rayons d'arches (livres, office, saint et messe). Plus de compte « n / N » sur cette page. Conception et liste de ce
+qui est gardé : `docs/conception/LECTURE_ET_DEVOTIONS_2027-01-01.md`. Composants : `Rayon.svelte`, `OeuvresDeLaPage.svelte`.
+
 ## Pensée du jour (1er janv. 2027, branche `claude/lecture-devotions`)
 
 Dans Lecture, un seul élément de la roue par jour, accordé au temps, avec son verset ; ni case ni compte. Calendrier et séries
