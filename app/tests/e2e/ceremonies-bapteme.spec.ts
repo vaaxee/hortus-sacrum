@@ -24,7 +24,8 @@ test('la date au profil ouvre la page du mois, et la page solennelle à l’anni
 	await expect(page.locator(`a[href*="${encodeURIComponent('prog:chapelet')}"]`).first()).toBeVisible({ timeout: 60_000 });
 	await expect(page.getByText('Souvenir des cérémonies du baptême')).toHaveCount(0);
 
-	await page.goto('/profil');
+	await page.goto('/profil/moi/sacrements');
+	await page.getByRole('button', { name: 'Ajouter une date' }).click({ timeout: 60_000 });
 	const champ = page.getByLabel('Cérémonies du baptême suppléées');
 	await champ.fill('2020-03-14');
 	await champ.blur();

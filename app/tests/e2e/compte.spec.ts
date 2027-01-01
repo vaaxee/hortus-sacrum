@@ -22,6 +22,16 @@ function surveiller(page: Page) {
 		expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
 	};
 }
+const COMPTE = '/profil/application/compte';
+/** « Mes sacrements » : aucune date donnée, les champs attendent derrière « Ajouter une date ». */
+async function donnerLeBapteme(page: Page) {
+	await page.goto('/profil/moi/sacrements');
+	await page.getByRole('button', { name: 'Ajouter une date' }).click({ timeout: 60_000 });
+	const champ = page.getByLabel('Baptême', { exact: true });
+	await champ.fill('2001-03-19');
+	await champ.blur();
+	await expect(page.getByText(/^il y a \d+ ans$/)).toBeVisible();
+}
 async function connecter(page: Page, courriel = COURRIEL, mdp = MDP) {
 	await bloc(page).getByLabel('Adresse de courriel').fill(courriel);
 	await bloc(page).getByLabel('Mot de passe', { exact: true }).fill(mdp);
@@ -36,10 +46,9 @@ test('créer un compte, perdre l’app, tout retrouver', async ({ browser }) => 
 	const a = await premier.newPage();
 	const sain = surveiller(a);
 	await a.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
-	await a.goto('/profil');
-	await a.getByLabel('Baptême', { exact: true }).fill('2001-03-19');
-	await a.getByLabel('Baptême', { exact: true }).blur();
-	await a.getByRole('button', { name: 'Grecque, outremer et cobalt' }).click();
+	await a.goto('/profil/application/apparence');
+	await a.getByRole('button', { name: 'Grecque, outremer et cobalt' }).click({ timeout: 60_000 });
+	await donnerLeBapteme(a);
 
 	// sans compte : le rappel, puis le formulaire
 	const avis = a.getByRole('note').filter({ hasText: 'Si vous supprimez l’icône' });
@@ -61,6 +70,8 @@ test('créer un compte, perdre l’app, tout retrouver', async ({ browser }) => 
 	await sain();
 	await mdp.press('Enter');
 	await garde(a);
+	await a.goto('/profil/moi/sacrements');
+	await expect(a.getByLabel('Baptême', { exact: true })).toHaveValue('2001-03-19');
 	await expect(avis).toHaveCount(0);
 	// seulement ce qui a été changé : une date et un réglage
 	expect([...serveur.docs.values()].map((d) => d.collection).sort()).toEqual(['fetes', 'reglages']);
@@ -79,6 +90,7 @@ test('créer un compte, perdre l’app, tout retrouver', async ({ browser }) => 
 	await expect(bloc(b).getByRole('alert')).toContainText('Adresse ou mot de passe incorrect');
 	await connecter(b);
 	await garde(b);
+	await b.goto('/profil/moi/sacrements');
 	await expect(b.getByLabel('Baptême', { exact: true })).toHaveValue('2001-03-19');
 	await expect(b.locator('html')).toHaveAttribute('data-da', 'grecque');
 	// la date, l'apparence, et les questions de la première ouverture remises à plus tard sur cet appareil
@@ -86,10 +98,11 @@ test('créer un compte, perdre l’app, tout retrouver', async ({ browser }) => 
 	expect([...serveur.docs.keys()].filter((k) => k.endsWith(':profil-reponses'))).toHaveLength(1);
 
 	// au lancement suivant sans réseau : toujours connecté ; puis déconnexion, tout reste
-	await b.reload();
+	await b.goto(COMPTE);
 	await garde(b);
 	await bloc(b).getByRole('button', { name: 'Se déconnecter' }).click();
 	await expect(bloc(b).getByText('Vos données restent sur cet appareil.')).toBeVisible();
+	await b.goto('/profil/moi/sacrements');
 	await expect(b.getByLabel('Baptême', { exact: true })).toHaveValue('2001-03-19');
 	await second.close();
 });
@@ -127,14 +140,14 @@ test('connexion de secours par code ; adresse inconnue refusée ; avis fermé po
 	const serveur = new Serveur();
 	serveur.comptes.set(COURRIEL, { id: 'ancien' });
 	await serveur.brancher(context);
-	await page.goto('/profil');
-	await page.getByLabel('Baptême', { exact: true }).fill('2001-03-19');
+	await donnerLeBapteme(page);
 	await page.getByRole('button', { name: 'J’ai compris' }).click();
 	await expect(page.getByRole('note').filter({ hasText: 'l’icône' })).toHaveCount(0);
 	await page.reload();
 	await expect(page.getByLabel('Baptême', { exact: true })).toHaveValue('2001-03-19');
 	await expect(page.getByRole('note').filter({ hasText: 'l’icône' })).toHaveCount(0);
 
+	await page.goto(COMPTE);
 	await bloc(page).getByRole('button', { name: 'Se connecter' }).click();
 	await bloc(page).getByRole('button', { name: 'Se connecter avec un code' }).click();
 	const adresse = bloc(page).getByLabel('Adresse de courriel');
@@ -157,8 +170,9 @@ test('autre compte sur le même appareil : rien ne se mélange sans qu’on l’
 	await page.goto('/profil?compte=connexion');
 	await connecter(page);
 	await garde(page);
-	await page.getByLabel('Baptême', { exact: true }).fill('2001-03-19');
+	await donnerLeBapteme(page);
 	await expect.poll(() => serveur.docs.size, { timeout: 30_000 }).toBe(1);
+	await page.goto(COMPTE);
 	await bloc(page).getByRole('button', { name: 'Se déconnecter' }).click();
 	await bloc(page).getByRole('button', { name: 'Se connecter' }).click();
 	await connecter(page, 'autre@exemple.invalid');
@@ -166,6 +180,8 @@ test('autre compte sur le même appareil : rien ne se mélange sans qu’on l’
 	expect(serveur.docs.size).toBe(1);
 	await bloc(page).getByRole('button', { name: 'Ouvrir seulement ce compte' }).click();
 	await garde(page);
+	await page.goto('/profil/moi/sacrements');
+	await page.getByRole('button', { name: 'Ajouter une date' }).click({ timeout: 60_000 });
 	await expect(page.getByLabel('Baptême', { exact: true })).toHaveValue('');
 	expect([...serveur.docs.keys()].map((k) => k.split(':')[0])).toEqual(['u-un/fetes']);
 });

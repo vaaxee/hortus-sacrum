@@ -111,7 +111,7 @@ test('le tempérament du Profil propose d’abord ses examens', async ({ page })
 	await expect(proposes.first()).toContainText('pente : jugements hâtifs');
 	await expect(page.locator('ul.proposes').getByText("De l'amour des ennemis.")).toBeVisible();
 	// flegmatique : la paresse et la tiédeur d'abord, le choix restant libre
-	await page.goto('/profil#temperament');
+	await page.goto('/profil/moi/temperament');
 	await page.getByLabel('Dominante').selectOption({ label: 'Flegmatique' });
 	await page.getByLabel('Composante').selectOption({ label: 'Aucune' });
 	await expect.poll(() => temperamentEnBase(page)).toBe('{"dominante":"P"}');
