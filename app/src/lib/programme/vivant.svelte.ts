@@ -89,7 +89,8 @@ export function journeeVivante(date: () => string, autreDate: () => string | nul
 	const jr = $derived(calculer(date(), jour.v));
 	const jrAutre = $derived.by(() => {
 		const d = autreDate();
-		return d ? calculer(d, autreJour.v) : null;
+		// les réponses du jour qu'on prie, même si l'on montre les mystères d'un autre jour
+		return d ? calculer(d, autreJour.v, reponsesDuJour(reponses.v, date())) : null;
 	});
 	return {
 		get jr() {
