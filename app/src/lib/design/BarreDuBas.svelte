@@ -452,7 +452,7 @@
 	}
 	@media (prefers-reduced-motion: no-preference) {
 		.actif .soleil {
-			animation: lever 900ms var(--hs-courbe);
+			animation: lever var(--hs-duree-lente) var(--hs-courbe);
 		}
 		.raccourcis {
 			animation: deplier var(--hs-duree-vive) var(--hs-courbe);
