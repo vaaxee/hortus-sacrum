@@ -1,13 +1,14 @@
-# Somme théologique, Iª q. 14-18 : relecture (1er janvier 2027)
+# Somme théologique, Iª q. 14-26 : relecture (1er janvier 2027)
 
-Lachat, Vivès, 4e éd., 1880, t. I, p. 268-377 (scan `sommetheologique01thom`, n271-n380). 35 articles, 110 pages.
+Lachat, Vivès, 4e éd., 1880, t. I, p. 268-539 (scan `sommetheologique01thom`, n271-n542). 80 articles, 272 pages, en deux lots
+(q. 14-18, puis q. 19-26).
 
 ## Méthode
 
 1. Chaque page transcrite en entier à l'œil sur l'image, sans voir aucune lecture de machine.
 2. Comparaison mot à mot à quatre lectures de machine : Tesseract et ABBYY, sur l'exemplaire de 1880 et sur celui de
    1855 (`sommetheologique0001thom`, même composition, plus net). Alinéas et lignes sautées contrôlés aussi.
-3. Chaque désaccord revu sur l'image des deux exemplaires. Environ 45 signalements : deux corrections (« non être »
+3. Chaque désaccord revu sur l'image des deux exemplaires. Environ 150 signalements : deux corrections (« non être »
    p. 338, un blanc p. 344) ; le reste vient des machines ou de fautes réellement imprimées.
 4. Objections, *Sed contra*, corps et réponses alignés sur le latin, article par article.
 5. Essai `somme.test.ts` : chaque paragraphe livré est mot pour mot celui des pages transcrites.
@@ -25,6 +26,9 @@ Le texte de 1880 fait foi, même fautif (« ctete », « dor », « rompés »).
   Lachat le numérote « 4° », à la suite des objections : numéro gardé, dit dans la note.
 - q. 16 a. 2 : « Ces réflexions donnent la réponse aux arguments » tient lieu de réponses, comme en latin.
 
+- q. 19 a. 12 : Lachat omet le « 3° » de l'objection 3 (note de l'article). Pas de *Sed contra*, ni en latin ni en français.
+- q. 24 a. 1 : la réponse à l'argument contraire, sans numéro chez Lachat, fait face à l'*Ad quartum*.
+
 ## Corrigé aux q. 10-13
 
 L'exemplaire de 1855 donne les deux endroits effacés : p. 241 « à l'égard des êtres inférieurs », p. 244 « dépendance ».
@@ -32,6 +36,8 @@ Il confirme quatre mots complétés par le contexte (q. 10 « seulement », « t
 
 ## Limites
 
+- Les fautes de 1880 relevées par le lecteur n'ont pas toutes été revues une seconde fois : environ cent lignes sur l'image,
+  toutes confirmées.
 - Une faute commune au lecteur et aux machines, dans une phrase qui a du sens, peut rester.
 - Le latin n'a pas été relu en entier sur l'image : Corpus Thomisticum aligné sur le scan de 1888 ; seuls les
   intitulés sont relus sur l'image. Ponctuation du Corpus Thomisticum.

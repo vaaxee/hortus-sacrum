@@ -64,7 +64,7 @@ describe('Somme : données', () => {
 						a.notes?.some((n) => n.includes('numérote les raisons')) ? /^\d° / : /^(Mais,?|D’une autre part,) /
 					);
 				expect(a.reponses[0].fr, a.ref).toMatch(
-					/^(Je réponds aux |Je réponds arguments |Ces observations|Ces réflexions donnent la réponse)/
+					/^(Je réponds? aux |Je réponds arguments |Ces observations|Ces réflexions donnent la réponse)/
 				);
 				expect(a.objections.length, a.ref).toBe(a.objections.filter((o) => o.la).length);
 				expect(a.pages.fr[0]).toBeLessThanOrEqual(a.pages.fr[1]);
