@@ -877,6 +877,32 @@ describe('déconnexion et autre compte', () => {
 		expect(serveur.doc('marie', 'fetes:f')).toBeTruthy();
 		expect(serveur.doc('marie', 'textes:a')?.contenu.corps).toBe('De Marthe.');
 	});
+	it.each(['ouvrir', 'emporter'] as const)(
+		'le carnet de grâces : jamais au compte, jamais à l’autre, mais dans la sauvegarde (%s)',
+		async (choix) => {
+			const carnet = JSON.stringify([{ date: '2027-01-14', texte: 'Grâce de Marthe' }]);
+			const a = await (await neuf()).connecter(U);
+			a.stockage.setItem('graces', carnet);
+			await a.fini();
+			const fichier = await a.base.exporter();
+			expect(JSON.stringify(fichier)).toContain('Grâce de Marthe');
+			await a.sync.deconnecter();
+			await a.connecter('marie');
+			expect(a.stockage.getItem('graces')).toBeNull();
+			await a.sync.choisir(choix);
+			await a.fini();
+			expect(JSON.stringify(await a.base.exporter())).not.toContain('Grâce de Marthe');
+			await a.sync.deconnecter();
+			await a.connecter(U);
+			await a.sync.choisir('ouvrir');
+			await a.fini();
+			expect(a.stockage.getItem('graces')).toBe(carnet);
+			expect(JSON.stringify([...serveur.de(U), ...serveur.de('marie')])).not.toContain('Grâce');
+			a.stockage.removeItem('graces');
+			await a.base.importer(fichier, 'fusionner');
+			expect(a.stockage.getItem('graces')).toBe(carnet);
+		}
+	);
 	it.each(['ouvrir', 'emporter'] as const)('« Malade » reste sur l’appareil, et ne se montre pas à l’autre compte (%s)', async (choix) => {
 		const treves = JSON.stringify([{ genre: 'malade', de: '2027-01-10' }]);
 		const a = await (await neuf()).connecter(U);

@@ -87,6 +87,7 @@ export const LOCAL_APPAREIL = [
 	'sync-a-noter',
 	'note-attente:',
 	'treves',
+	'graces',
 	'intime-de-cote:',
 	'intention-attente'
 ] as const;

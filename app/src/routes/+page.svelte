@@ -48,6 +48,7 @@
 	import SaintDuJour from '#lib/SaintDuJour.svelte';
 	import { actif, avancement, type CombatExamen } from '#lib/examen/carnet.ts';
 	import { chargerExamens } from '#lib/examen/donnees.ts';
+	import { gracesIlYAUnAn } from '#lib/graces.ts';
 	import { actionsDeGraces } from '#lib/anniversaires.ts';
 	import Accueil from '#lib/design/Accueil.svelte';
 	import CarteCouronne from '#lib/design/CarteCouronne.svelte';
@@ -295,6 +296,7 @@
 		const md = [d.getMonth() + 1, d.getDate()];
 		return () => db.fetes.where('[mois+jour]').equals(md).toArray();
 	}, [] as FetePerso[]);
+	const graceDUnAn = $derived(gracesIlYAUnAn(date).length > 0);
 	const fetesDuJour = $derived(fetes.v.filter((f) => !f.supprimeLe));
 	const elogesDuJour = $derived(eloges(jour?.martyrologe ?? []));
 
@@ -550,6 +552,13 @@
 					</p>
 				{/if}
 			{/each}
+
+			{#if graceDUnAn}
+				<p class="perso">
+					<span class="signe-perso" aria-hidden="true">✦</span> Il y a un an, vous avez noté une grâce.
+					<a href="/profil/moi/graces">La relire</a>
+				</p>
+			{/if}
 
 			{#if jour.introit_incipit}
 				<details class="introit" ontoggle={(e) => (introitOuvert ||= e.currentTarget.open)}>

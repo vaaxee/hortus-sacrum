@@ -1,6 +1,6 @@
 /**
  * Ce que l'app garde de trop intime pour quitter l'appareil (`localStorage` ; clés de LOCAL_APPAREIL) : ni dans le compte, ni dans la
- * sauvegarde, et jamais montré à un autre compte ouvert sur le même appareil.
+ * sauvegarde (sauf le carnet de grâces, qui doit durer), et jamais montré à un autre compte ouvert sur le même appareil.
  */
 type Reunir = (la: string, ici: string) => string;
 /** Deux listes JSON : celle mise de côté, et ce qui s'y est ajouté depuis. */
@@ -10,7 +10,9 @@ const listes: Reunir = (la, ici) =>
 /** Chaque clé, et comment réunir la valeur mise de côté avec celle écrite ici entre-temps. */
 const INTIMES: Record<string, Reunir> = {
 	/** « Malade ou en voyage » (treve.ts). */
-	treves: listes
+	treves: listes,
+	/** Carnet de grâces (graces.ts). */
+	graces: listes
 };
 const DE_COTE = 'intime-de-cote:';
 const adresse = (compte: string, cle: string) => `${DE_COTE}${compte}:${cle}`;
