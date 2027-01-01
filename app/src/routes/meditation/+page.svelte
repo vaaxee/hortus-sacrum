@@ -79,7 +79,7 @@
 		const id = livreDuMois(d);
 		return id ? livre(id, meds, masques) : Promise.resolve(null);
 	};
-	const joursDuParcours = async (d: string): Promise<Jour[]> => {
+	const joursDuParcours = async (d: string): Promise<JourDeLAnnee[]> => {
 		for (const a of anneesPossibles(d)) {
 			if (!(await anneeLiturgique(a))?.some((x) => x.date === d)) continue;
 			const lues = await Promise.all(anneesDuParcours(a).map((x) => anneeLiturgique(x)));
