@@ -8,6 +8,8 @@
 
 <style>
 	span {
-		white-space: nowrap;
+		/* d'un seul tenant tant qu'il tient sur la ligne ; sur un écran très étroit, il se coupe plutôt que de déborder */
+		display: inline-block;
+		max-width: 100%;
 	}
 </style>

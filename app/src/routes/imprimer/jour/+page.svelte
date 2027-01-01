@@ -70,7 +70,7 @@
 		<header>
 			<p class="date pc">{dateLongue}</p>
 			<p class="temps">{jour.temps}</p>
-			<h1><span class="pastille" style="--p: {teinte(jour)}"></span><TitreLie texte={jour.office} /></h1>
+			<h1><span class="pastille" style="--p: {teinte(jour)}"></span><span><TitreLie texte={jour.office} /></span></h1>
 			<p class="rang">
 				{rangLisible(jour)}{#if jour.commemoraisons.length}
 					{` — comm. ${jour.commemoraisons.join(' ; ')}`}{/if}
