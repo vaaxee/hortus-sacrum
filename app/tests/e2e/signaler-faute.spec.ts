@@ -42,8 +42,7 @@ test('ni une prière personnelle, ni un texte que l’on a modifié, ne se signa
 						const s = tx.objectStore('textes');
 						const g = s.get('alcantara1867:pour-un-malade');
 						g.onsuccess = () => {
-							const { original: _, ...livre } = g.result;
-							s.put({ ...livre, original: livre, ...champs });
+							s.put({ ...g.result, ...champs });
 						};
 						tx.oncomplete = () => (d.result.close(), fini());
 						tx.onerror = () => rate(tx.error);
