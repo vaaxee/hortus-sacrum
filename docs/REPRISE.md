@@ -794,3 +794,5 @@ en attente dans `docs/audits/USAGE_2026-12-31.md`.
       reviennent à l'essentiel (`seuilDu` : le choix fait pour un jour passe devant, le choix habituel derrière), et un jour sans coche n'est
       pas dit manqué dans Dévotions (`etat(…, excuse)`). Réglage `treves` (`treve.ts`), suivi par le compte ; les trêves passées restent notées.
       Ni `journee()` ni une seule ligne du programme ne change.
+    - **Prière en famille.** La page de saint Jean Eudes (`eudes1906:priere-en-famille`) porte « Le lecteur » et « Tous » là où la voix change,
+      selon la rubrique du livre (l'italique au lecteur, les actes à tous) : `reperes.ts`, au rendu seulement, le texte ne bouge pas.
