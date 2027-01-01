@@ -156,5 +156,163 @@
    "11": "Utrum hoc nomen Qui est sit maxime nomen Dei proprium",
    "12": "Utrum propositiones affirmativae possint formari de Deo"
   }
+ },
+ "14": {
+  "titre": "De scientia Dei",
+  "page_scan": 183,
+  "articles": {
+   "1": "Utrum in Deo sit scientia",
+   "2": "Utrum Deus intelligat se",
+   "3": "Utrum Deus comprehendat seipsum",
+   "4": "Utrum ipsum intelligere Dei sit eius substantia",
+   "5": "Utrum Deus cognoscat alia a se",
+   "6": "Utrum Deus cognoscat alia a se propria cognitione",
+   "7": "Utrum scientia Dei sit discursiva",
+   "8": "Utrum scientia Dei sit causa rerum",
+   "9": "Utrum Deus habeat scientiam non entium",
+   "10": "Utrum Deus cognoscat mala",
+   "11": "Utrum Deus cognoscat singularia",
+   "12": "Utrum Deus possit cognoscere infinita",
+   "13": "Utrum scientia Dei sit futurorum contingentium",
+   "14": "Utrum Deus cognoscat enuntiabilia",
+   "15": "Utrum scientia Dei sit variabilis",
+   "16": "Utrum Deus de rebus habeat scientiam speculativam"
+  }
+ },
+ "15": {
+  "titre": "De ideis",
+  "page_scan": 216,
+  "articles": {
+   "1": "Utrum ideae sint",
+   "2": "Utrum sint plures ideae",
+   "3": "Utrum omnium quae cognoscit Deus, sint ideae"
+  }
+ },
+ "16": {
+  "titre": "De veritate",
+  "page_scan": 223,
+  "articles": {
+   "1": "Utrum veritas sit tantum in intellectu",
+   "2": "Utrum veritas sit in intellectu componente et dividente",
+   "3": "Utrum verum et ens convertantur",
+   "4": "Utrum bonum secundum rationem sit prius quam verum",
+   "5": "Utrum Deus sit veritas",
+   "6": "Utrum sit una sola veritas, secundum quam omnia sunt vera",
+   "7": "Utrum veritas creata sit aeterna",
+   "8": "Utrum veritas sit immutabilis"
+  }
+ },
+ "17": {
+  "titre": "De falsitate",
+  "page_scan": 235,
+  "articles": {
+   "1": "Utrum falsitas sit in rebus",
+   "2": "Utrum in sensu sit falsitas",
+   "3": "Utrum falsitas sit in intellectu",
+   "4": "Utrum verum et falsum sint contraria"
+  }
+ },
+ "18": {
+  "titre": "De vita Dei",
+  "page_scan": 242,
+  "articles": {
+   "1": "Utrum omnium naturalium rerum sit vivere",
+   "2": "Utrum vita sit quaedam operatio",
+   "3": "Utrum Deo conveniat vita",
+   "4": "Utrum omnia sint vita in Deo"
+  }
+ },
+ "19": {
+  "titre": "De voluntate Dei",
+  "page_scan": 248,
+  "articles": {
+   "1": "Utrum in Deo sit voluntas",
+   "2": "Utrum Deus velit alia a se",
+   "3": "Utrum quidquid Deus vult, ex necessitate velit",
+   "4": "Utrum voluntas Dei sit causa rerum",
+   "5": "Utrum voluntatis divinae sit assignare aliquam causam",
+   "6": "Utrum voluntas Dei semper impleatur",
+   "7": "Utrum voluntas Dei sit mutabilis",
+   "8": "Utrum voluntas Dei necessitatem rebus volitis imponat",
+   "9": "Utrum voluntas Dei sit malorum",
+   "10": "Utrum Deus habeat liberum arbitrium",
+   "11": "Utrum sit distinguenda in Deo voluntas signi",
+   "12": "Utrum convenienter circa divinam voluntatem ponantur quinque signa"
+  }
+ },
+ "20": {
+  "titre": "De amore Dei",
+  "page_scan": 269,
+  "articles": {
+   "1": "Utrum amor sit in Deo",
+   "2": "Utrum Deus omnia amet",
+   "3": "Utrum Deus aequaliter diligat omnia",
+   "4": "An Deus semper magis diligat meliora"
+  }
+ },
+ "21": {
+  "titre": "De iustitia et misericordia Dei",
+  "page_scan": 275,
+  "articles": {
+   "1": "Utrum in Deo sit iustitia",
+   "2": "Utrum iustitia Dei sit veritas",
+   "3": "Utrum misericordia competat Deo",
+   "4": "Utrum in omnibus operibus Dei sit misericordia et iustitia"
+  }
+ },
+ "22": {
+  "titre": "De providentia Dei",
+  "page_scan": 280,
+  "articles": {
+   "1": "Utrum providentia Deo conveniat",
+   "2": "Utrum omnia sint subiecta divinae providentiae",
+   "3": "Utrum Deus immediate omnibus provideat",
+   "4": "Utrum providentia rebus provisis necessitatem imponat"
+  }
+ },
+ "23": {
+  "titre": "De praedestinatione",
+  "page_scan": 288,
+  "articles": {
+   "1": "Utrum homines praedestinentur a Deo",
+   "2": "Utrum praedestinatio aliquid ponat in praedestinato",
+   "3": "Utrum Deus aliquem hominem reprobet",
+   "4": "Utrum praedestinati eligantur a Deo",
+   "5": "Utrum praescientia meritorum sit causa praedestinationis",
+   "6": "Utrum praedestinatio sit certa",
+   "7": "Utrum numerus praedestinatorum sit certus",
+   "8": "Utrum praedestinatio possit iuvari precibus sanctorum"
+  }
+ },
+ "24": {
+  "titre": "De libro vitae",
+  "page_scan": 303,
+  "articles": {
+   "1": "Utrum liber vitae sit idem quod praedestinatio",
+   "2": "Utrum liber vitae sit solum respectu vitae gloriae praedestinatorum",
+   "3": "Utrum aliquis deleatur de libro vitae"
+  }
+ },
+ "25": {
+  "titre": "De divina potentia",
+  "page_scan": 307,
+  "articles": {
+   "1": "Utrum in Deo sit potentia",
+   "2": "Utrum potentia Dei sit infinita",
+   "3": "Utrum Deus sit omnipotens",
+   "4": "Utrum Deus possit facere quod praeterita non fuerint",
+   "5": "Utrum Deus possit facere quae non facit",
+   "6": "Utrum Deus possit meliora facere ea quae facit"
+  }
+ },
+ "26": {
+  "titre": "De divina beatitudine",
+  "page_scan": 318,
+  "articles": {
+   "1": "Utrum beatitudo Deo competat",
+   "2": "Utrum Deus dicatur beatus secundum intellectum",
+   "3": "Utrum Deus sit beatitudo cuiuslibet beati",
+   "4": "Utrum in Dei beatitudine omnis beatitudo includatur"
+  }
  }
 }

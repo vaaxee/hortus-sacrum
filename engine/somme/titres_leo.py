@@ -15,13 +15,13 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from abbyy import dechiffrer, pages  # noqa: E402
 
 ORDS = ['PRIMUS', 'SECUNDUS', 'TERTIUS', 'QUARTUS', 'QUINTUS', 'SEXTUS', 'SEPTIMUS', 'OCTAVUS', 'NONUS', 'DECIMUS',
-        'UNDECIMUS', 'DUODECIMUS', 'DECIMUSTERTIUS']
+        'UNDECIMUS', 'DUODECIMUS', 'DECIMUSTERTIUS', 'DECIMUSQUARTUS', 'DECIMUSQUINTUS', 'DECIMUSSEXTUS']
 
 
 def main():
     P = pages(sys.argv[1])
     out = []
-    for n, p in enumerate(P[:330]):
+    for n, p in enumerate(P):
         L = p['lines']
         for i, l in enumerate(L):
             t = dechiffrer(l['t']).strip()

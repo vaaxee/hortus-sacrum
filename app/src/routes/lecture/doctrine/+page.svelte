@@ -15,6 +15,7 @@
 		chargerQuestion,
 		lireMarque,
 		marquerLu,
+		romain,
 		voisins,
 		type Article,
 		type IndexSomme,
@@ -80,8 +81,6 @@
 		marque = await lireMarque();
 	}
 	const lien = (ref: string) => `/lecture/doctrine?ref=${encodeURIComponent(ref)}`;
-	const romain = (n: number) =>
-		['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV'][n] ?? String(n);
 </script>
 
 <svelte:head><title>{entree?.ref ?? 'Somme théologique'} — Hortus Sacrum</title></svelte:head>

@@ -12,7 +12,8 @@ retirés (les notes de Lachat ne sont pas reprises) ; espaces normalisées autou
 « (Conclusion. — …) », résumé ajouté par les éditeurs modernes et absent du latin léonin, n'est pas repris.
 
 Usage : python3 -I construire.py <R.json> <corrections_fr.txt> <LA.json> <titres_la.json> <pages.json> <dossier data/somme>
-pages.json : {"1": [6, 36], "2": [37, 50]} : pages du scan de chaque question. Un fichier qui ne contient que
+pages.json : {"1": [6, 36], "2": [37, 50]} : pages du scan de chaque question. Depuis la q. 14, chaque page est
+prise entière dans texte/NNN.txt (une ligne par ligne imprimée), sans corrections_fr.txt ; R.json peut être « - ». Un fichier qui ne contient que
 quelques questions ne reconstruit qu'elles ; les autres entrées de index.json sont gardées.
 """
 
@@ -34,6 +35,12 @@ def charger_corrections(path):
         p, n, t = (ligne.rstrip('\n').split('\t') + [''])[:3]
         cor[int(p)][n] = t
     return cor
+
+
+def page_entiere(n):
+    """texte/NNN.txt : la page transcrite sur l'image, une ligne par ligne imprimée."""
+    chemin = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'texte', f'{n}.txt')
+    return [dict(t=t.strip(), page=n) for t in open(chemin, encoding='utf-8') if t.strip()]
 
 
 def lignes_corrigees(page, cor):
@@ -77,18 +84,19 @@ def typo(s):
     return s.strip()
 
 
-INTITULE = re.compile(r'(ARTICLE|QUESTION)\b')
+INTITULE = re.compile(r'(ARTICLES?|QUESTION)\b')
 MARQUE = re.compile(r'(\d+°|Il paro[iî]t|Mais |\(Conclusion|Il faut dire|Je réponds|Ces observations|Disons donc|'
                     r'(Premi|Deuxi|Secon|Troisi|Quatri|Cinqui|Sixi)[eè]m?e?ment\b)')
 FIN = re.compile(r'[.?!:»)]$')
 FORT = re.compile(r'[.»)]$')  # « 2° » après « : » ou « ? » : suite d'une énumération (prologues)
 
 
-def paragraphes(lignes):
+def paragraphes(lignes, marques=False):
     """Paragraphes d'après la mise en page : intitulés ; « ¶ » en tête d'une ligne corrigée (alinéa relu sur l'image) ;
     sinon, après une ligne plus courte que la justification finie par une ponctuation (fin d'alinéa), ou après une
     ligne finie par « . », « » » ou « ) » : une marque de la structure de l'article (« 2° », « Mais », « Je réponds », « Deuxièmement »…) ou un retrait de
-    première ligne (30 à 120 pixels à droite de la marge de la page, d'après la lecture Tesseract)."""
+    première ligne (30 à 120 pixels à droite de la marge de la page, d'après la lecture Tesseract).
+    marques (q. 14 et suivantes) : tous les alinéas sont relevés sur l'image (« ¶ »), rien n'est déduit."""
     longueurs = sorted(len(l['t']) for l in lignes) or [0]
     pleine = longueurs[len(longueurs) // 2]
     paras = []
@@ -102,6 +110,9 @@ def paragraphes(lignes):
                 or (prec is not None and FORT.search(prec) and (MARQUE.match(t) or l.get('alinea'))))
         if not neuf and len(paras) >= 2 and INTITULE.match(paras[-2]) and FIN.search(prec or ''):
             neuf = True  # après le titre (une ligne ou deux) d'une question ou d'un article
+        if marques:
+            # un titre tient parfois sur deux lignes ; le texte qui le suit commence par un alinéa
+            neuf = (force or not paras or INTITULE.match(t) or INTITULE.match(paras[-1]))
         if neuf:
             paras.append(t)
         else:
@@ -110,7 +121,7 @@ def paragraphes(lignes):
     return [typo(p) for p in paras]
 
 
-NUM = re.compile(r'^\d+(°|\. )')  # « 2. » : faute d'impression pour « 2° » (Iª q. 3 a. 4)
+NUM = re.compile(r'^\d+(°|\. | (?=[A-ZÀ-Ý]))')  # « 2. » (q. 3 a. 4), « 3 » sans « ° » (q. 20 a. 2) : fautes d'impression
 
 
 def decouper_article(ps, ref, sans_numero=None):
@@ -121,8 +132,13 @@ def decouper_article(ps, ref, sans_numero=None):
     etat = 'obj'
     for p in ps:
         if p.startswith('¤'):  # raison du « Sed contra » que Lachat numérote à la suite des objections (q. 13 a. 10)
-            etat = 'sc'
-            sc.append(p[1:])
+            # ou « Sed contra » qui ne commence pas par « Mais » (q. 14 a. 16) ; parmi les réponses : celle, sans numéro
+            # dans le latin non plus, à l'argument contraire
+            if etat == 'rep':
+                rep.append(p[1:])
+            else:
+                etat = 'sc'
+                sc.append(p[1:])
             continue
         if p.startswith('§'):
             p = p[1:]
@@ -141,7 +157,8 @@ def decouper_article(ps, ref, sans_numero=None):
             # un seul alinéa, fermé d'ordinaire par « .) » (une fois par « » » : Iª q. 3 a. 1, faute d'impression)
             etat = 'apres-concl'
             continue
-        if p.startswith(('Je réponds aux', 'Je réponds arguments', 'Ces observations renferment la réponse')):
+        if p.startswith(('Je réponds aux', 'Je répond aux', 'Je réponds arguments', 'Ces observations renferment la réponse',
+                         'Ces réflexions donnent la réponse')):
             etat = 'rep'
             rep.append(p)
             continue
@@ -192,7 +209,7 @@ def corriger_latin(LA, path):
 
 
 def main():
-    R = {p['page']: p for p in json.load(open(sys.argv[1]))}
+    R = {p['page']: p for p in json.load(open(sys.argv[1]))} if sys.argv[1] != '-' else {}
     cor = charger_corrections(sys.argv[2])
     LA = json.load(open(sys.argv[3]))
     corriger_latin(LA, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'corrections_la.txt'))
@@ -218,11 +235,22 @@ def main():
                             'isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation '
                             'du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image'},
     }
+    # depuis la q. 14 : pages entières lues à l'œil, l'exemplaire de 1855 (même composition) en contrôle
+    SOURCE_1855 = dict(source['fr'], edition='Paris, Louis Vivès, 4e édition, 1880, tome premier (même composition que '
+                                             'l’édition de 1855)',
+                       controle='https://archive.org/details/sommetheologique0001thom',
+                       relecture='chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis '
+                                 'comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et '
+                                 'de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes '
+                                 'de Lachat et « (Conclusion. — …) » des éditeurs non repris')
     for q in sorted(PAGES, key=int):
         p0, p1 = PAGES[q]
         lignes = []
         for n in range(p0, p1 + 1):
-            # q. 12 et suivantes : la page entière est dans corrections_fr.txt, R.json n'est plus nécessaire
+            if int(q) >= 14:
+                lignes += page_entiere(n)
+                continue
+            # q. 12-13 : la page entière est dans corrections_fr.txt, R.json n'est plus nécessaire
             page = R.get(n) or {'page': n, 'lignes': [{'t': ''}] * (1 + max(int(k.rstrip('+')) for k in cor[n]))}
             lignes += [dict(l, page=n) for l in lignes_corrigees(page, cor)]
         # une question commence sur sa page, une autre peut finir avant : on coupe aux intitulés
@@ -231,11 +259,11 @@ def main():
         fin = next((i for i, l in enumerate(lignes) if i > 0 and re.match(r'QUESTION\b', l['t'])), len(lignes))
         lignes = lignes[:fin]
         pages_art = collections.OrderedDict()
-        ps = paragraphes(lignes)
+        ps = paragraphes(lignes, marques=int(q) >= 14)
         # pages : première page de chaque article (pour la référence)
         cur = None
         for l in lignes:
-            if re.match(r'ARTICLE\b', l['t']):
+            if re.match(r'ARTICLES?\b', l['t']):
                 cur = len(pages_art) + 1
                 pages_art[cur] = [l['page'] - 3, l['page'] - 3]
             elif cur:
@@ -310,7 +338,7 @@ def main():
             'titre': {'la': tq['titre'], 'fr': titre_fr},
             'prooemium': {'la': Q['pr'], 'fr': '\n\n'.join(pro)},
             'articles': articles,
-            'source': dict(source, pages_fr=[p0 - 3, p1 - 3]),
+            'source': dict(source, **({'fr': SOURCE_1855} if int(q) >= 14 else {}), pages_fr=[p0 - 3, p1 - 3]),
             'revision': 1,
         }
         json.dump(doc, open(f'{dest}/Ia-{int(q):02d}.json', 'w'), ensure_ascii=False, indent=1)

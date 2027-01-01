@@ -1,6 +1,6 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { articleDuJour, voisins, type IndexSomme, type Question } from './somme.ts';
+import { articleDuJour, romain, voisins, type IndexSomme, type Question } from './somme.ts';
 
 /** Somme théologique (lot 10) : structure des fichiers livrés, ordre de lecture, latin et français alignés. */
 const dossier = new URL('../../../data/somme/', import.meta.url);
@@ -60,8 +60,12 @@ describe('Somme : données', () => {
 				});
 				expect(a.objections[0].fr, a.ref).toMatch(/^Il paro[iî]t/);
 				if (a.sed_contra.fr)
-					expect(a.sed_contra.fr, a.ref).toMatch(a.notes?.some((n) => n.includes('numérote les raisons')) ? /^\d° / : /^Mais /);
-				expect(a.reponses[0].fr, a.ref).toMatch(/^(Je réponds aux |Je réponds arguments |Ces observations)/);
+					expect(a.sed_contra.fr, a.ref).toMatch(
+						a.notes?.some((n) => n.includes('numérote les raisons')) ? /^\d° / : /^(Mais|D’une autre part,) /
+					);
+				expect(a.reponses[0].fr, a.ref).toMatch(
+					/^(Je réponds aux |Je réponds arguments |Ces observations|Ces réflexions donnent la réponse)/
+				);
 				expect(a.objections.length, a.ref).toBe(a.objections.filter((o) => o.la).length);
 				expect(a.pages.fr[0]).toBeLessThanOrEqual(a.pages.fr[1]);
 			}
@@ -73,6 +77,22 @@ describe('Somme : données', () => {
 			const t = JSON.stringify([q.titre, q.prooemium, q.articles]);
 			expect(t).not.toMatch(/[⟦⟧⁞¶§]/);
 			expect(t).not.toMatch(/\(Conclusion/);
+		}
+	});
+
+	it('depuis la q. 14 : chaque paragraphe est mot pour mot celui des pages transcrites', () => {
+		const pages = new URL('../../../engine/somme/texte/', import.meta.url);
+		// tout sauf les espaces, les traits d'union (coupures de fin de ligne) et les appels de notes « (1) »
+		const nu = (s: string) => s.replace(/\(\d\)|[\s\-¶§¤]/g, '').replaceAll('’', "'");
+		for (const q of questions.filter((x) => x.question >= 14)) {
+			const [p0, p1] = q.source.pages_fr;
+			const decalage = 3;
+			let livre = '';
+			for (let n = p0 + decalage; n <= p1 + decalage; n++) livre += readFileSync(new URL(`${n}.txt`, pages), 'utf8');
+			livre = nu(livre);
+			for (const a of q.articles)
+				for (const p of [a.titre, ...a.objections, a.sed_contra, a.respondeo, ...a.reponses])
+					for (const alinea of p.fr.split('\n\n')) expect(livre.includes(nu(alinea)), `${a.ref} : ${alinea.slice(0, 60)}`).toBe(true);
 		}
 	});
 
@@ -112,6 +132,9 @@ describe('Somme : article du jour', () => {
 	});
 	it('marque-page inconnu (données changées) : on reprend au début', () => {
 		expect(articleDuJour(ix, { ref: 'IIª q. 9 a. 9', date: '2026-11-01' }, '2026-11-22').entree.ref).toBe('Iª q. 1 a. 1');
+	});
+	it('numéros romains', () => {
+		expect([1, 4, 9, 14, 16, 19, 23, 40, 43].map(romain)).toEqual(['I', 'IV', 'IX', 'XIV', 'XVI', 'XIX', 'XXIII', 'XL', 'XLIII']);
 	});
 	it('voisins', () => {
 		expect(voisins(ix, 'Iª q. 1 a. 2')).toEqual({ avant: ix.articles[0], apres: ix.articles[2] });
