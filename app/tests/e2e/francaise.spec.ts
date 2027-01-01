@@ -35,7 +35,7 @@ const pseudo = (page: Page, sel: string, quoi: string, prop: string) =>
 
 test('choisie dans les réglages, elle s’applique sans recharger et se garde ; la latine reste celle d’office', async ({ page }) => {
 	await ouvrir(page, null, 'jour');
-	await page.goto('/profil#temperament');
+	await page.goto('/profil/application/apparence');
 	const racine = page.locator('html');
 	await expect(racine).toHaveAttribute('data-da', 'latine', { timeout: 60_000 });
 	const choix = page.getByText('Française', { exact: true });
