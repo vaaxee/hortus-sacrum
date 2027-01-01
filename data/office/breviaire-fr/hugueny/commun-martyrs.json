@@ -812,7 +812,13 @@
    "heure": "matines",
    "fr": "℣. Le Seigneur l'a nourri du pain de vie et d'intelligence, et c'est de l'eau de la sagesse du salut qu'il l'a abreuvée.",
    "page": "[67]",
-   "lecture": "« abreuvée » : ainsi dans le livre ; lire sans doute « abreuvé »"
+   "lecture": "« abreuvée » : ainsi dans le livre ; lire sans doute « abreuvé »",
+   "a_l_ecran": [
+    [
+     "abreuvée",
+     "abreuvé"
+    ]
+   ]
   },
   {
    "la_sha1": "104dab8a826d",

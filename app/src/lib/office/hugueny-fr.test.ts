@@ -88,6 +88,51 @@ describe('Hugueny, mot pour mot', () => {
 	});
 });
 
+describe('coquilles du livre : vingt-deux corrigées à l’écran (accord du 1er janvier 2027), gardées dans la donnée', () => {
+	/** [imprimé, montré, pages] ; liste et raisons : docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md. */
+	const COQUILLES: [string, string, string][] = [
+		['notre puissance', 'votre puissance', '245'],
+		['bienheureuse Claire votre Martyre', 'bienheureuse Claire votre Vierge', '[172]'],
+		['prémisse', 'prémices', 'LXXIV'],
+		['revêtues', 'revêtus', 'LXXXIX'],
+		['abreuvée', 'abreuvé', '[67]'],
+		['Régnant de tous', 'Régnant dans tous', '94'],
+		['régles', 'règles', 'LXIX'],
+		['Règnant', 'Régnant', '55'],
+		['rengaîne', 'rengaine', '21'],
+		['convoîté', 'convoité', '[157]'],
+		['célèbrerai', 'célébrerai', '[188]'],
+		['croyez-en la', 'croyez en la', '[12]'],
+		['toute entière', 'tout entière', '[17],[140],[230]'],
+		['o très simple', 'ô très simple', 'LXXXVI'],
+		['Fais nous', 'Fais-nous', '55'],
+		['délivrez nous', 'délivrez-nous', 'XCIII'],
+		['Seigneur gardez sauf, le roi', 'Seigneur, gardez sauf le roi', 'XCIV'],
+		['Gardez, saufs, mon Dieu', 'Gardez saufs, mon Dieu', 'XCV'],
+		['Seigneur..', 'Seigneur...', 'XL'],
+		['« Par nos péchés', 'Par nos péchés', 'XV'],
+		['roi de gloire', 'roi de gloire.', 'XXVII'],
+		['nous te bénissons', 'nous te bénissons.', 'XXVIII']
+	];
+	const montre = JSON.stringify(heures);
+	const imprime = pieces.map((p) => p.fr).join('\n');
+	it.each(COQUILLES)('« %s » → « %s » (p. %s)', (a, b) => {
+		expect(montre).toContain(b);
+		expect(imprime).toContain(a.replace('Claire', 'N.'));
+		if (!b.startsWith(a)) expect(montre).not.toContain(a);
+	});
+
+	it('elles seules : hors des noms de saints, rien d’autre n’est changé à l’écran', () => {
+		const changees = pieces.filter((p) =>
+			p.a_l_ecran?.some(([a]) => COQUILLES.some(([c]) => a.includes(c.replace(/.*(?=votre Martyre)/, ''))))
+		);
+		expect(changees).toHaveLength(27);
+		for (const p of pieces.filter((x) => !changees.includes(x) && x.a_l_ecran)) expect(p.fr).toMatch(/N\.|\(/);
+	});
+
+	it('sainte Sabine reste martyre, comme en latin', () => expect(montre).toContain('bienheureuse Sabine votre Martyre'));
+});
+
 describe('toute l’année 2026-2027', () => {
 	const NOMS = ['matines', 'laudes', 'prime', 'tierce', 'sexte', 'none', 'vêpres', 'complies'];
 	const ecarts: string[] = [];

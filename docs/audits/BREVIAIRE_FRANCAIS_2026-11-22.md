@@ -330,3 +330,32 @@ toujours non établis, date de mort inconnue : la session principale dit l'avoir
 calendrier écrit « Remi », « Sabba », « Menne », « Apollonie » et « Lucien Ier » ; l'affichage suit le Martyrologe (« Rémi »,
 « Sabbas », « Mennas », « Apolline », « Lucius »). « Lucien Ier » (pape, 4 mars) paraît une faute du calendrier : non corrigée, à
 trancher à part. Le double alléluia du *Benedicámus* pascal n'est pas dans la règle de la p. [3] : il reste en latin.
+
+**Coquilles du livre corrigées à l'écran** (1er janvier 2027). Accord de l'utilisateur, rapporté par la session principale : « 22 coquilles :
+tout corriger. » Ces vingt-deux et elles seules, soit 27 pièces. La forme imprimée reste dans `fr` et dans `lecture` ; la forme montrée est dans
+`a_l_ecran`. Pages du corps du Bréviaire.
+
+| N° | Imprimé | Montré | Page | Raison |
+|---|---|---|---|---|
+| 1 | notre puissance | votre puissance | 245 | latin *poténtiam tuam* |
+| 2 | votre Martyre | votre Vierge | [172] | latin *Vírginis tuæ* ; cinq saintes vierges non martyres (Praxède, Marthe, Claire, Pudentienne, Pétronille). Sainte Sabine, p. [190], reste « Martyre », comme en latin |
+| 3 | prémisse | prémices | LXXIV | latin *primítiæ* |
+| 4 | revêtues | revêtus | LXXXIX | latin *amícti* |
+| 5 | abreuvée | abreuvé | [67] | latin *illum* |
+| 6 | Régnant de tous | Régnant dans tous | 94 | « dans » partout ailleurs |
+| 7 | régles | règles | LXIX | orthographe |
+| 8 | Règnant | Régnant | 55 | « Régnant » aux autres jours |
+| 9 | rengaîne | rengaine | 21 | orthographe |
+| 10 | convoîté | convoité | [157] | orthographe |
+| 11 | célèbrerai | célébrerai | [188] | deux fois dans le capitule |
+| 12 | croyez-en la | croyez en la | [12] | latin *crédite in lucem* |
+| 13 | toute entière | tout entière | [17], [140], [230] | orthographe |
+| 14 | o très simple | ô très simple | LXXXVI | orthographe |
+| 15 | Fais nous | Fais-nous | 55 | trait d'union partout ailleurs |
+| 16 | délivrez nous | délivrez-nous | XCIII | orthographe |
+| 17 | Seigneur gardez sauf, le roi | Seigneur, gardez sauf le roi | XCIV | ponctuation |
+| 18 | Gardez, saufs, mon Dieu | Gardez saufs, mon Dieu | XCV | ponctuation |
+| 19 | Seigneur.. | Seigneur... | XL | deux points de suite |
+| 20 | « Par nos péchés | Par nos péchés | XV | guillemet jamais refermé |
+| 21 | roi de gloire | roi de gloire. | XXVII | point final absent |
+| 22 | nous te bénissons | nous te bénissons. | XXVIII | point final absent |
