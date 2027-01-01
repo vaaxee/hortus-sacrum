@@ -21,6 +21,7 @@ import type { Jour } from './calendrier.ts';
 import type { Recueil } from './meditations.ts';
 import { CALENDRIER, corps, CYCLES, dimensions, PLAN, PROGRAMME, TEXTES, VOCABULAIRE } from './programme/donnees-de-test.ts';
 import { journee } from './programme/journee.ts';
+import { themeDeLaSemaine } from './programme/contexte.ts';
 import { vaut } from './programme/quand.ts';
 import { normaliser } from './programme/texte.ts';
 
@@ -205,12 +206,16 @@ describe('motifs du jour', () => {
 		const m = motifs('2027-03-29', false).find((x) => x.genre === 'Neuvaine' && /Annonciation/.test(x.texte));
 		expect(m?.detail).toBe('3e jour');
 	});
-	it('toute l’année : au moins le temps, la semaine et le mois, sans doublon', () => {
+	it('toute l’année : au moins le temps et le mois, et la semaine hors des fêtes, sans doublon', () => {
 		for (const j of CALENDRIER) {
 			const m = motifs(j.date);
-			for (const g of ['Temps', 'Semaine', 'Mois']) expect(m.filter((x) => x.genre === g).length, `${j.date} ${g}`).toBe(1);
+			for (const g of ['Temps', 'Mois']) expect(m.filter((x) => x.genre === g).length, `${j.date} ${g}`).toBe(1);
+			// le thème de la semaine se tait quand la fête l'emporte
+			const semaine = themeDeLaSemaine(j, CYCLES) ? 1 : 0;
+			expect(m.filter((x) => x.genre === 'Semaine').length, `${j.date} Semaine`).toBe(semaine);
 			expect(new Set(m.map((x) => x.texte)).size, `${j.date} : ${m.map((x) => x.texte).join(' | ')}`).toBe(m.length);
 		}
+		expect(motifs('2027-03-29').some((x) => x.genre === 'Semaine')).toBe(false);
 	});
 });
 
