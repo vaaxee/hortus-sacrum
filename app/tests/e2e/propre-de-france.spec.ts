@@ -67,3 +67,43 @@ test('le réglage : une case, et le calendrier universel revient, puis la France
 	await expect(page.locator('.ordo')).toContainText(JEANNE, { timeout: 45_000 });
 	expect(erreurs).toEqual([]);
 });
+
+test('une fête déjà ajoutée à la main : une seule ligne avec la France, et elle est gardée', async ({ page }) => {
+	test.setTimeout(90_000);
+	const erreurs = ecouter(page);
+	const MIENNE = 'Sainte Jeanne d’Arc, ma patronne';
+	await page.goto('/?date=2028-05-30');
+	await expect(titre(page)).toHaveText(JEANNE, { timeout: 45_000 });
+	await page.evaluate(async (titre) => {
+		const db = await new Promise<IDBDatabase>((ok) => {
+			const r = indexedDB.open('hebdomada');
+			r.onsuccess = () => ok(r.result);
+		});
+		const tx = db.transaction(['fetes'], 'readwrite');
+		const d = '2027-01-02T00:00:00.000Z';
+		tx.objectStore('fetes').put({ id: 'essai', genre: 'saint', titre, mois: 5, jour: 30, creeLe: d, modifieLe: d });
+		await new Promise((ok) => (tx.oncomplete = ok));
+		db.close();
+	}, MIENNE);
+	// chaque écran, avec la France puis sans elle : la fête personnelle se tait, puis revient
+	const ECRANS: [string, string][] = [
+		['/?date=2028-05-30', 'h1'],
+		['/calendrier/semaine?d=2028-05-30', '.ordo'],
+		['/calendrier?m=2028-05', '.ordo'],
+		['/calendrier/annee?a=2027', '.deuxieme']
+	];
+	for (const france of ['oui', 'non']) {
+		await page.evaluate((v) => localStorage.setItem('calendrier-france', v), france);
+		for (const [chemin, repere] of ECRANS) {
+			await page.goto(chemin);
+			await expect(page.locator(repere).first()).toBeVisible({ timeout: 45_000 });
+			if (france === 'oui') await expect(page.getByText(JEANNE).first(), chemin).toBeVisible({ timeout: 45_000 });
+			if (france === 'oui') await expect(page.getByText(MIENNE), chemin).toHaveCount(0);
+			// la vue Année la nomme sous son mois et dans la liste des dates personnelles
+			else await expect(page.getByText(MIENNE).first(), chemin).toBeVisible();
+		}
+		await page.goto('/fetes');
+		await expect(page.getByText(MIENNE).first()).toBeVisible({ timeout: 45_000 });
+	}
+	expect(erreurs).toEqual([]);
+});
