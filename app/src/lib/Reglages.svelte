@@ -310,6 +310,12 @@
 				<button aria-pressed={$direction === v} onclick={() => direction.set(v)}>{nom}</button>
 			{/each}
 		</div>
+		{#if $direction === 'francaise'}
+			<p class="aide">
+				En sombre, les décors peints de la Sainte-Chapelle (Decloux et Doury, 1857) ; en clair, les moulures de la chapelle royale de
+				Versailles (Nolhac, 1912), photographiées en noir et blanc et teintées en or.
+			</p>
+		{/if}
 		<label class="case"
 			><input type="checkbox" checked={$habitsActifs} onchange={(e) => reglerHabits(e.currentTarget.checked)} /> Habit des grandes fêtes</label
 		>
