@@ -27,3 +27,35 @@ test('carnet de grâces : gardé ici, rappelé un an après sans être redit, ja
 	await expect(page.getByText('Merci secret')).toHaveCount(0);
 	expect(sorties.filter((s) => /secret/.test(s))).toEqual([]);
 });
+
+test('import : un fichier au carnet vide se rattrape ; un appareil plein le dit et garde le carnet', async ({ page }) => {
+	await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
+	const graces = () => page.evaluate(() => localStorage.getItem('graces') ?? '');
+	const fichier = (liste: unknown[]) => ({
+		name: 'x.json',
+		mimeType: 'application/json',
+		buffer: Buffer.from(JSON.stringify({ format: 'hebdomada', version: 1, date: '2026-12-31', tables: { notes: [] }, graces: liste }))
+	});
+	await page.goto('/profil/application/compte');
+	await page.evaluate(() => localStorage.setItem('graces', JSON.stringify([{ date: '2026-02-20', texte: 'Grâce gardée' }])));
+	const choisir = (l: unknown[]) => page.locator('input[type=file]').setInputFiles(fichier(l), { timeout: 60_000 });
+	await choisir([]);
+	await page.getByRole('button', { name: 'Tout remplacer' }).click();
+	await expect(page.getByText('Import terminé')).toBeVisible({ timeout: 60_000 });
+	expect(await graces()).toBe('');
+	await page.getByRole('button', { name: 'Revenir à l’état d’avant' }).click();
+	await expect(page.getByText('Tout est revenu comme avant l’import.')).toBeVisible({ timeout: 60_000 });
+	expect(await graces()).toContain('Grâce gardée');
+
+	await page.evaluate(() => {
+		const ecrire = Storage.prototype.setItem;
+		Storage.prototype.setItem = function (k: string, v: string) {
+			if (k === 'graces') throw new DOMException('plein', 'QuotaExceededError');
+			ecrire.call(this, k, v);
+		};
+	});
+	await choisir([{ date: '2026-03-01', texte: 'Du fichier' }]);
+	await page.getByRole('button', { name: 'Tout remplacer' }).click();
+	await expect(page.getByText('le carnet de grâces du fichier n’a pas pu être gardé')).toBeVisible({ timeout: 60_000 });
+	expect(await graces()).toContain('Grâce gardée');
+});

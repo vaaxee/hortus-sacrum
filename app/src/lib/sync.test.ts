@@ -1008,6 +1008,18 @@ describe('déconnexion et autre compte', () => {
 			expect(a.stockage.getItem('graces')).toBe(carnet);
 		}
 	);
+	it('« Tout remplacer » par un fichier au carnet vide : l’état d’avant contient le carnet, et le rend', async () => {
+		const carnet = JSON.stringify([{ date: '2027-01-14', texte: 'La paix.' }]);
+		const a = await neuf();
+		const vide = await a.base.exporter();
+		expect(vide.graces).toEqual([]);
+		a.stockage.setItem('graces', carnet);
+		const avant = await a.base.exporter();
+		await a.base.importer(vide, 'remplacer');
+		expect(a.stockage.getItem('graces')).toBeNull();
+		await a.base.importer(avant, 'remplacer', true);
+		expect(a.stockage.getItem('graces')).toBe(carnet);
+	});
 	it.each(['ouvrir', 'emporter'] as const)('les notes de confession ne passent jamais à l’autre compte (%s)', async (choix) => {
 		const a = await (await neuf()).connecter(U);
 		await a.fini();

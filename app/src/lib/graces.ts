@@ -47,6 +47,12 @@ export function importerGraces(duFichier: unknown, remplacer: boolean): void {
 	const ici = remplacer ? [] : lireGraces();
 	ecrire([...ici, ...l.filter((g) => !ici.some((x) => pareille(x, g)))]);
 }
+/** Faux si l'appareil a refusé d'écrire le carnet du fichier : il en manque ici, et l'import le dit. */
+export function gracesRecues(duFichier: unknown): boolean {
+	if (!Array.isArray(duFichier)) return true;
+	const ici = lireGraces();
+	return duFichier.filter(estGrace).every((g) => ici.some((x) => pareille(x, g)));
+}
 
 /** Celles d'il y a un an, jour pour jour ; celles d'un 29 février reviennent le 28. */
 export function gracesIlYAUnAn(date: string, l: Grace[] = lireGraces()): Grace[] {

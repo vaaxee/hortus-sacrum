@@ -1,5 +1,5 @@
 import { beforeEach, expect, it, vi } from 'vitest';
-import { gracesIlYAUnAn, importerGraces, lireGraces, noterGrace, oterGrace } from './graces.ts';
+import { gracesIlYAUnAn, gracesRecues, importerGraces, lireGraces, noterGrace, oterGrace } from './graces.ts';
 
 let garde: Map<string, string>;
 let plein = false;
@@ -50,4 +50,15 @@ it('sauvegarde : fusionner ajoute, remplacer remplace, un vieux fichier ou un fi
 	expect(lireGraces()).toEqual([B, A]);
 	importerGraces([B], true);
 	expect(lireGraces()).toEqual([B]);
+});
+it.each([true, false])('sauvegarde sur un appareil plein : ce qui était là reste, et l’import le sait (remplacer : %s)', (remplacer) => {
+	noterGrace(A);
+	plein = true;
+	importerGraces([B], remplacer);
+	expect(lireGraces()).toEqual([A]);
+	expect(gracesRecues([B])).toBe(false);
+	plein = false;
+	importerGraces([B], remplacer);
+	expect(gracesRecues([B, null])).toBe(true);
+	expect(gracesRecues(undefined)).toBe(true);
 });
