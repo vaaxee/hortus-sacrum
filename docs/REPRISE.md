@@ -56,6 +56,8 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   EB Garamond romain écrivait tous les u latins en v (forme locale `locl` de `lang="la"`) : la règle est retirée des trois
   fichiers `ebgaramond-*-normal.woff2` (26 déc., décision de l'utilisateur ; système « LAT » de la table GSUB). Si la police est
   reprise de Google Fonts, refaire ce retrait : `latin-et-texte-agrandi.spec.ts` le vérifie.
+- **Barre du bas** (téléphone, modèle choisi le 31 déc.) : Aujourd'hui au milieu dans un médaillon à douze perles, raccourcis à
+  l'appui long, barre effacée en descendant : `docs/conception/BARRE_DU_BAS_2026-12-31.md`.
 - Texte agrandi à 150 % au téléphone (26 déc.) : les titres (`--hs-t3` à `--hs-t6`) et les noms des onglets ne grandissent que de la
   place disponible, le reste suit le réglage ; à 100 %, rien ne change. Même test.
 - `data/recueils/breviaire.json` se régénère par `python3 engine/recueils/breviaire.py` : les conditions et renvois de Divinum
@@ -304,6 +306,17 @@ passe oublié par code reçu par courriel et saisi dans l'app. La connexion par 
   compte ne fait pas reculer une révision livrée ; ce qui a été saisi avant la connexion est ajouté au compte, et la version perdante va
   dans l'historique. Autre compte sur le même appareil : rien n'est mêlé sans un choix.
 - Tests : `sync.test.ts` (faux serveur), `sync-reglages.test.ts`, `compte.test.ts`, `e2e/compte.spec.ts` (Supabase intercepté).
+- **Rien ne se perd (31 déc., branche `claude/securite-donnees`)**, sans changement de base ni de serveur. Audit :
+  `docs/audits/SECURITE_DONNEES_2026-12-31.md`.
+  - *Deux appareils* (choix 1A de l'utilisateur) : deux versions d'une note libre (jour, intentions) se gardent l'une sous l'autre
+    (`notes-libres.ts`) ; pour une prière, la plus récente s'affiche et l'autre va dans l'historique ; examens et listes se réunissent.
+    Chaque attente de `sortie` retient dans `connues` les versions dont elle descend : c'est ce qui distingue un conflit d'une suite.
+  - *App fermée trop tôt, mémoire pleine* : les clés pas encore en file attendent dans `sync-a-noter` ; l'app dit que la mémoire est
+    pleine (`place.ts`) ; la note tapée reste à l'écran (`NoteLibre.svelte`).
+  - *Sauvegarde* : le fichier porte aussi les réglages locaux ; il est vérifié avant tout changement ; une table absente du fichier
+    n'est plus vidée ; « Fusionner » garde tout ; « Revenir à l'état d'avant ».
+  - *Sans compte* (choix 2A) : un seul avis dans Aujourd'hui après une semaine, fermé une fois pour toutes (`sans-compte.ts`).
+  - *Mot de passe oublié* (choix 3A) : dit « pas encore disponible » tant que `static/secours.json` porte `courriel: false`.
 
 ## Clair ou sombre selon l'heure (28 déc., branche `claude/theme-selon-heure`)
 
@@ -513,7 +526,11 @@ chaque jour, le matin.
 - **Choix de mise en page** : l'ouverture de la Triple Couronne est dite une fois, avec la première couronne, et ses prières
   finales une fois, avec la troisième ; les indications de jours de la semaine n'y sont plus. L'acte d'abandon du manuel
   (p. 374-376), « pour les religieuses », n'y est pas.
-- **Conséquence** : *Jesu mitis* (Ench. 1952, n° 227) n'est plus dit chaque jour : la plénière d'un mois n'est plus acquise d'office.
+- **« Jésus, doux et humble de cœur », une fois chaque soir** (décision du 31 déc., branche `claude/invocation-du-soir`) : la
+  Triple Couronne n'étant plus dite chaque jour, `prog:jesus-doux-et-humble` place l'invocation à la fin de la prière du soir.
+  Ench. 1952, n° 227, p. 146, relu sur l'image : 500 jours ; plénière aux conditions ordinaires, dite chaque jour pendant un mois
+  entier (signalée, non comptée). Le livret donnait le n° 221 : corrigé. Le jeudi, elle est aussi dans l'heure sainte : répétition
+  déclarée dans `repetitions`.
 - **Reprise des réglages** : `liste:16` n'a plus de cible ; les prières que l'utilisateur y avait changées sont gardées ; les
   couronnes de constance déjà gagnées pour la Triple Couronne restent.
 - **Petite couronne grain à grain** : forme `PETITE_COURONNE` (`chapelet.ts`), trois Notre Père et douze Je vous salue dessinés en

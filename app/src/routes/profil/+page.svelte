@@ -22,7 +22,7 @@
 	 * Chaque ligne est une fête personnelle (même table que /fetes) : anniversaire rappelé, saint rappelé la veille.
 	 */
 	// « Retrouver mes données », sur l'écran d'accueil d'une app neuve, mène droit à la connexion
-	let compte = $state<Etape>(page.url.searchParams.get('compte') === 'connexion' ? 'connexion' : 'repos');
+	let compte = $state<Etape>((['connexion', 'creer'] as const).find((x) => x === page.url.searchParams.get('compte')) ?? 'repos');
 	function creerCompte() {
 		compte = 'creer';
 		document.getElementById('compte')?.scrollIntoView({ block: 'start' });
