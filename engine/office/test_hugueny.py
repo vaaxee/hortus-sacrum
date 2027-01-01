@@ -55,6 +55,12 @@ COURTES = {
     "ab463c3eba46": "Carême, p. 146 : entier, tour plus bref",
     "e1bedc6eac55": "Carême, p. 61 : entier, tour plus bref",
     "59b4d1b23581": "Carême, p. 89 : entier, tour plus bref",
+    "03b8b9872a7b": "Passion, p. 64 : entier, « appropinquavérunt et stetérunt » en un verbe",
+    "acb971f06ebe": "Passion, p. 75 : entier, tour plus bref",
+    "089ec6b88090": "Passion, p. 127 : « profíciunt et fáciunt fructum » non rendu par le livre (note)",
+    "b3b2ecaab39c": "Passion, p. 129 : entier, tour plus bref",
+    "1c285f504744": "Passion, p. 129 : « super me » non rendu par le livre",
+    "ee288167aee1": "Passion, p. 130 : entier, tour plus bref",
 }
 
 # Doxologies propres : ce que dit le latin, et ce que le français de la même strophe doit donc dire.

@@ -389,3 +389,21 @@ les rend certaines ; les treize le sont. Après accord : `a_l_ecran`, `fr` incha
 | 11 | vêtu de pourpre de byssus | pourpre et de byssus | V, 127 | latin *púrpura et bysso* ; bien imprimé p. 126 |
 | 12 | Voici ce dit le Seigneur | Voici ce que dit le Seigneur | VI, 8 | le même répons est bien imprimé p. 39 |
 | 13 | dans les ténètres | ténèbres | VI, 47 | latin *in ténebris* |
+
+**Propre du temps, Passion** (1er janvier 2027), `hugueny/passion-temps.json`, 358 pièces. Contre-lecture à part de **toutes** les pages,
+en deux moitiés : aucun mot à changer. Parce que c'était peu, chaque texte a été recomparé signe à signe à la lecture de machine : aucun mot
+ne diffère, et les ponctuations divergentes ont été revues sur l'image (elles y sont comme transcrites). Un verset que le livre traduit
+autrement le dimanche des Rameaux (p. 108) a été ajouté. Lu autrement qu'imprimé : p. 105, « ℟. » pour « ℣. » devant « Souvenez-vous »
+(dit dans la `lecture`). Guillemets sans vis-à-vis pp. 102-105 : gardés. Non rendus par le livre, dits dans la `lecture` : *éripe me* (p. 65), *profíciunt et fáciunt
+fructum* (p. 127).
+
+**Coquilles de la Passion, à soumettre** (relevé du 1er janvier 2027, **rien de corrigé**). Après accord : `a_l_ecran`, `fr` inchangé.
+
+| N° | Imprimé | Proposé | Fasc., page | Raison |
+|---|---|---|---|---|
+| 1 | à l'Église toute entière | tout entière | VI, 60 | usage ; déjà corrigé ailleurs (n° 13 des vingt-deux) |
+| 2 | Notre Seigneur Jésus Christ | Jésus-Christ | VI, 78 | trait d'union partout ailleurs |
+| 3 | toux ceux qui croient | tous ceux | VI, 98 | usage |
+| 4 | qui espérent en lui | espèrent | VI, 98 | usage |
+| 5 | celui auquel frappe ceux qui entrent | frappent | VI, 112 | sujet « ceux qui entrent » ; latin *pulsátur ab ingrediéntibus* |
+| 6 | ce bois […] avaient été aussi la chaire | avait été | VI, 176 | sujet « ce bois » ; latin *lignum illud… cáthedra fúerit* |
