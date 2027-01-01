@@ -524,11 +524,11 @@ describe('données faites avant de se connecter', () => {
 			expect((await x.db.meta.get('rappels'))?.valeur).toMatchObject({ matin: '05:45', soir: '20:00' });
 		}
 	});
-	it('les réponses du profil se réunissent une à une, la plus récente l’emporte', async () => {
+	it.each(['profil-reponses', 'jardin'])('%s : se réunit clé par clé, la plus récente l’emporte', async (cle) => {
 		const rep = (reponses: Record<string, [string, string]>) => {
 			const r = Object.fromEntries(Object.entries(reponses).map(([k, [v, le]]) => [k, { v, le }]));
 			return {
-				cle: 'profil-reponses',
+				cle,
 				valeur: {
 					date: Object.values(r)
 						.map((x) => x.le)
@@ -540,9 +540,10 @@ describe('données faites avant de se connecter', () => {
 		};
 		const lire = async (x: Appareil) =>
 			Object.fromEntries(
-				Object.entries(((await x.db.meta.get('profil-reponses'))?.valeur as { reponses: Record<string, { v: string }> }).reponses).map(
-					([k, r]) => [k, r.v]
-				)
+				Object.entries(((await x.db.meta.get(cle))?.valeur as { reponses: Record<string, { v: string }> }).reponses).map(([k, r]) => [
+					k,
+					r.v
+				])
 			);
 		const a = await (await neuf()).connecter(U);
 		await a.db.meta.put(rep({ cordon: ['non', '2026-01-02T10:00:00.000Z'], medaille: ['oui', '2026-01-02T10:00:00.000Z'] }));
@@ -556,14 +557,14 @@ describe('données faites avant de se connecter', () => {
 		for (const x of [a, b]) expect(await lire(x)).toEqual({ cordon: 'oui', medaille: 'oui', carmel: 'porte' });
 		// plus tard, chacun répond à une question avant de synchroniser : aucune des deux réponses ne se perd
 		const maintenant = () => new Date().toISOString();
-		const garde = (await a.db.meta.get('profil-reponses'))!.valeur as { reponses: Record<string, unknown> };
+		const garde = (await a.db.meta.get(cle))!.valeur as { reponses: Record<string, unknown> };
 		await a.db.meta.put({
-			cle: 'profil-reponses',
+			cle,
 			valeur: { date: maintenant(), reponses: { ...garde.reponses, michel: { v: 'oui', le: maintenant() } } }
 		});
 		await plusTard();
 		await b.db.meta.put({
-			cle: 'profil-reponses',
+			cle,
 			valeur: { date: maintenant(), reponses: { ...garde.reponses, medaille: { v: 'non', le: maintenant() } } }
 		});
 		await a.fini();
@@ -1296,6 +1297,24 @@ describe('sauvegarde', () => {
 		expect(await b.db.faits.count()).toBe(1);
 		expect(((await b.db.meta.get('communion-intentions'))!.valeur as string[]).sort()).toEqual(['Du fichier', 'D’ici']);
 		expect(b.stockage.getItem('hs-da')).toBe('francaise');
+	});
+	it('fusionner une copie réunit les gestes du jardin, sans en perdre d’un côté ni de l’autre', async () => {
+		const carnet = (r: Record<string, [string, string]>) => ({
+			cle: 'jardin',
+			valeur: { date: '2026-01-05', reponses: Object.fromEntries(Object.entries(r).map(([k, [v, le]]) => [k, { v, le }])) }
+		});
+		const a = await neuf();
+		await a.db.meta.put(carnet({ date: ['2024-08-15', '2026-01-01'], 'renouvelee:2025': ['oui', '2026-01-01'] }));
+		const s = await a.base.exporter();
+		const b = await neuf();
+		await b.db.meta.put(carnet({ date: ['2024-09-08', '2026-01-02'], 'renouvelee:2026': ['oui', '2026-01-02'] }));
+		await b.base.importer(s, 'fusionner');
+		const { reponses } = (await b.db.meta.get('jardin'))!.valeur as { reponses: Record<string, { v: string }> };
+		expect(Object.fromEntries(Object.entries(reponses).map(([k, r]) => [k, r.v]))).toEqual({
+			date: '2024-09-08',
+			'renouvelee:2025': 'oui',
+			'renouvelee:2026': 'oui'
+		});
 	});
 	it('fusionner une note qui diffère garde les deux textes', async () => {
 		const { s } = await pleine();

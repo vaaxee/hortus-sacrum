@@ -1,0 +1,48 @@
+{
+  "_": "Lectures de « Mon jardin », une par mois du premier tour (docs/conception/JARDIN_SPIRALE_2026-12-31.md § 5). Renvois vers data/recueils/hamon.json : tome, page et titre ; aucun texte recopié. Choix de l’app.",
+  "recueil": "hamon",
+  "lectures": [
+    [
+      {"tome": 3, "page": 42, "titre": "Qu'est-ce que l'humilité ?", "minutes": 4},
+      {"tome": 3, "page": 45, "titre": "Première raison d'être bien humble : nihil sumus", "minutes": 4},
+      {"tome": 3, "page": 56, "titre": "Cinquième raison : peccavimus", "minutes": 4},
+      {"tome": 3, "page": 117, "titre": "Premier moyen de devenir humble : prendre à cœur de le devenir", "minutes": 4},
+      {"tome": 3, "page": 147, "titre": "Nécessité de la pénitence", "minutes": 4},
+      {"tome": 3, "page": 152, "titre": "L'esprit de pénitence", "minutes": 4},
+      {"tome": 3, "page": 155, "titre": "La haine du péché", "minutes": 4},
+      {"tome": 3, "page": 167, "titre": "Mortification des passions", "minutes": 5},
+      {"tome": 3, "page": 170, "titre": "Mortification de la volonté", "minutes": 5},
+      {"tome": 3, "page": 176, "titre": "Mortification de la langue", "minutes": 5},
+      {"tome": 3, "page": 208, "titre": "Bonheur que donne la mortification", "minutes": 3},
+      {"tome": 3, "page": 323, "titre": "Estime et amour de la pureté", "minutes": 3}
+    ],
+    [
+      {"tome": 3, "page": 5, "titre": "Excellence de l'oraison et préparation qu'elle demande", "minutes": 4},
+      {"tome": 1, "page": 45, "titre": "Étudier le mystère du Verbe incarné", "minutes": 5},
+      {"tome": 1, "page": 51, "titre": "Imiter le Verbe incarné", "minutes": 4},
+      {"tome": 1, "page": 48, "titre": "Aimer le Verbe incarné", "minutes": 4},
+      {"tome": 2, "page": 299, "titre": "Du progrès dans les vertus", "minutes": 5},
+      {"tome": 2, "page": 321, "titre": "Caractères de la vraie et solide vertu", "minutes": 4},
+      {"tome": 2, "page": 334, "titre": "Désir de la vie parfaite", "minutes": 5},
+      {"tome": 2, "page": 353, "titre": "La perfection des actions ordinaires", "minutes": 4},
+      {"tome": 2, "page": 358, "titre": "La pureté d'intention", "minutes": 5},
+      {"tome": 3, "page": 127, "titre": "Troisième moyen de devenir humble : la vie cachée", "minutes": 5},
+      {"tome": 3, "page": 287, "titre": "Excellence de la douceur", "minutes": 5},
+      {"tome": 3, "page": 316, "titre": "Modestie chrétienne", "minutes": 5}
+    ],
+    [
+      {"tome": 3, "page": 186, "titre": "L'amour de Dieu", "minutes": 4},
+      {"tome": 3, "page": 214, "titre": "De l'amour de complaisance", "minutes": 4},
+      {"tome": 3, "page": 217, "titre": "De l'amour de bienveillance", "minutes": 4},
+      {"tome": 3, "page": 220, "titre": "Conformité à la volonté de Dieu", "minutes": 4},
+      {"tome": 3, "page": 233, "titre": "La présence de Dieu", "minutes": 4},
+      {"tome": 2, "page": 343, "titre": "L'abandon à la Providence", "minutes": 4},
+      {"tome": 2, "page": 181, "titre": "Solitude intérieure", "minutes": 5},
+      {"tome": 1, "page": 79, "titre": "Vie de Marie unie à Jésus", "minutes": 7},
+      {"tome": 2, "page": 268, "titre": "Amour dû à l'Eucharistie", "minutes": 4},
+      {"tome": 2, "page": 262, "titre": "L'Eucharistie, force et consolation du chrétien", "minutes": 4},
+      {"tome": 3, "page": 262, "titre": "Jésus aimable", "minutes": 5},
+      {"tome": 3, "page": 265, "titre": "Jésus aimant", "minutes": 5}
+    ]
+  ]
+}

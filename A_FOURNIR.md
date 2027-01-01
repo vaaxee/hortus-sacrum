@@ -583,6 +583,11 @@ la p. 148, dont la marge droite est coupée, servirait aussi de contrôle.
   25 septembre, 3 octobre, 23 octobre, 14 novembre, 27 novembre, 26 décembre (noms dans `docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`).
   Dire si l'éloge y est lu ce jour-là, et son texte.
 
+## Mon jardin : lectures des tours 2 et 3 (1er janv. 2027)
+
+À choisir : soixante-douze lectures anciennes, une par mois, selon la voie de l'année (`docs/conception/JARDIN_SPIRALE_2026-12-31.md` § 5).
+En attendant, la page n'en affiche pas pour ces années et garde celles du premier tour.
+
 ## Chapelet de chaque jour : méditations manquantes (31 déc. 2026)
 
 Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1955) cherchés, non trouvés ; en attendant, ces jours-là prennent *La Rose mystique effeuillée*, 1862 (choix 2 B de l'utilisateur).
@@ -592,5 +597,4 @@ Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1
 - **Joyeux de l'Avent** : rien sur la Présentation et le Recouvrement. **Glorieux de Noël** : rien.
 - **Douloureux avec les saints Anges** (mardi) : rien sur la Flagellation et le Portement de croix ; la Sainte Face est proposée le mardi.
 - **Août** (Cœur immaculé) et **septembre** (Sept Douleurs) : aucun livre du Rosaire propre.
-- **Rose mystique effeuillée**, 4e mystère joyeux, 2e considération, p. 25 : transcrite mais laissée hors de l'app, passage douteux (Marie nommée « le véritable Prêtre ») ; **décision de l'utilisateur à donner** (A : la laisser dehors, conseil ; B : la remettre telle quelle).
 - Tesnière et Monsabré sur le Rosaire : trouvés en anglais seulement ; l'original français est à fournir. Gallica n'a pas pu être consulté (accès refusé).

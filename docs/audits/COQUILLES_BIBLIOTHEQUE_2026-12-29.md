@@ -577,6 +577,93 @@ Onction », « vraiement », « il vous assistent », « tout ces exercices », 
 se voit sous la ligne. Trois autres lecteurs ont revu la table sur l'image et signalé les cinq dernières lignes, contrôlées ensuite. Le livre
 imprime « Christi uget nos » (vue 372, note) ; le texte livré portait déjà « urget ».
 
+## Saint Alphonse, les 79 autres pièces (1er janvier 2027)
+
+Seconde lecture indépendante (Tesseract) des 766 vues, comparée mot à mot aux pièces ; 184 écarts de ponctuation retenus sur leur vraisemblance,
+les autres lus sans image, puis les cas sérieux vus sur l'image. 75 fautes de lecture : deux-points perdus surtout, guillemets, tirets, « œ » sans ligature, taches
+prises pour des points. Décisions : `decisions_tranche7.tsv`. Un écart que les deux lectures auraient en commun échappe à cette méthode.
+
+| Pièce (`liguori1841:`) | Vue | Avant | Après |
+|---|---|---|---|
+| enfant-jesus-degres | 336 | des Rites priant selon | des Rites : priant selon |
+| paques-jour | 406 | vie présente Elles finiront | vie présente ! Elles finiront |
+| paques-jour | 406 | l'aiment² L'œil | l'aiment². L'œil |
+| paques-lundi | 409 | en purgatoire elle embrasse | en purgatoire : elle embrasse |
+| paques-lundi | 409 | douces, paroles | douces paroles |
+| paques-lundi | 410 | divin Père qui l | divin Père, qui l |
+| paques-lundi | 410 | baiser" ses | baiser ses |
+| paques-mardi | 413 | 0 mon amour | O mon amour |
+| eucharistie-dimanche | 440 | étant venue Jésus sachant | étant venue : Jésus sachant |
+| eucharistie-dimanche | 442 | l'avenir je veux | l'avenir : je veux |
+| eucharistie-lundi | 444 | choeur | chœur |
+| eucharistie-lundi | 445 | tout entier puis donc | tout entier : puis donc |
+| eucharistie-mardi | 448 | mon âme Venez, car | mon âme : Venez, car |
+| eucharistie-mercredi | 450 | Saint -Sacrement | Saint-Sacrement |
+| eucharistie-mercredi | 451 | pour vous comme vous | pour vous, comme vous |
+| eucharistie-vendredi | 457 | si ignominieuse pour mon | si ignominieuse : pour mon |
+| sacre-coeur-1 | 471 | avec larmes L'amour | avec larmes : L'amour |
+| sacre-coeur-4 | 482 | Le Coeur | Le Cœur |
+| sacre-coeur-5 | 485 | ont offensé où pourrait | ont offensé : où pourrait |
+| sacre-coeur-5 | 485 | vôtre ?" | vôtre ? |
+| sacre-coeur-6 | 488 | au Coeur | au Cœur |
+| sacre-coeur-6 | 488 | combien le Coeur | combien le Cœur |
+| sacre-coeur-6 | 489 | David disait Seigneur, vous | David disait : Seigneur, vous |
+| sacre-coeur-7 | 491 | notre égard chacune de | notre égard : chacune de |
+| sacre-coeur-7 | 491 | un Coeur | un Cœur |
+| sacre-coeur-8 | 494 | montrent-ils. reconnaissants | montrent-ils reconnaissants |
+| sacre-coeur-9 | 497 | a promis Tout ce | a promis : Tout ce |
+| litanies-notre-dame-1 | 504 | exaucée⁷ » Auguste | exaucée⁷ : » Auguste |
+| litanies-notre-dame-4 | 510 | dit : " Marie | dit : « Marie |
+| litanies-notre-dame-5 | 515 | de Marie « Votre naissance | de Marie : « Votre naissance |
+| litanies-notre-dame-5 | 515 | dit-il⁹ » 9 ceux | dit-il⁹ », ceux |
+| litanies-notre-dame-8 | 524 | pour nous et sauvez | pour nous, et sauvez |
+| litanies-notre-dame-9 | 525 | vous¹ ? --Non | vous¹ ? — Non |
+| litanies-notre-dame-9 | 525 | Marie².- Comme | Marie².— Comme |
+| litanies-notre-dame-9 | 525 | des affligés.\n\n" Après | des affligés. »\n\n« Après |
+| litanies-notre-dame-9 | 525 | invocetur. - | invocetur. |
+| fete-vierge-annonciation | 531 | retardez plus. le | retardez plus le |
+| fete-vierge-visitation | 534 | pire encore je suis | pire encore : je suis |
+| fete-vierge-immaculee-conception | 543 | sans tache or il | sans tache : or il |
+| saint-joseph-1-bethleem | 556 | dès maintenant Mon Dieu | dès maintenant : Mon Dieu |
+| saint-joseph-3-perte-de-jesus | 562 | cette disparition ce qui | cette disparition : ce qui |
+| saint-joseph-6-mort | 573 | votre patronage je ne | votre patronage : je ne |
+| saint-joseph-7-gloire | 575 | la terre pour avoir | la terre : pour avoir |
+| therese-petite-couronne | 582 | beau coeur | beau cœur |
+| therese-1 | 584 | la foi étant plus | la foi : étant plus |
+| therese-1 | 584 | donnant. la sainte | donnant la sainte |
+| therese-1 | 585 | disait : " Et | disait : « Et |
+| therese-1 | 588 | transport : " Voilà | transport : « Voilà |
+| therese-2 | 596 | l'Évangile Seigneur, si | l'Évangile : Seigneur, si |
+| therese-2 | 597 | seulement miséricordieux vous êtes | seulement miséricordieux, vous êtes |
+| therese-2 | 597 | sauvez-moi, Mon | sauvez-moi. Mon |
+| therese-3 | 600 | bon cœur Seigneur, je | bon cœur : Seigneur, je |
+| therese-3 | 604 | toujours. avec | toujours avec |
+| therese-4 | 610 | craindre.- Le | craindre.— Le |
+| therese-5 | 614 | qu'elle. ne | qu'elle ne |
+| therese-5 | 615 | du monde tous portent | du monde : tous portent |
+| therese-5 | 619 | Marie -Madeleine | Marie-Madeleine |
+| therese-5 | 620 | le coeur de Dieu | le cœur de Dieu |
+| therese-6 | 622 | Marie -Madeleine | Marie-Madeleine |
+| therese-6 | 625 | a délivrée. Les autres | a délivrée. — Les autres |
+| therese-6 | 625 | demande. - Je | demande. — Je |
+| therese-6 | 628 | votre gloire faites-moi | votre gloire : faites-moi |
+| therese-6 | 628 | votre amant je mets | votre amant : je mets |
+| therese-7 | 630 | concerne " au | concerne, au |
+| therese-7 | 631 | cette faveur « Le serviteur | cette faveur : « Le serviteur |
+| therese-7 | 635 | s'envole ainsi l | s'envole : ainsi l |
+| therese-8 | 642 | paroles : : « | paroles : « |
+| therese-8 | 645 | vous aime et punissez | vous aime, et punissez |
+| therese-8 | 645 | vous voudrez je veux | vous voudrez : je veux |
+| therese-9 | 646 | Sainte, venez votre Epoux | Sainte, venez : votre Epoux |
+| therese-9 | 647 | filles, comme je | filles ; comme je |
+| therese-9 | 649 | ardemment, » | ardemment. » |
+| therese-fete | 654 | elle disait « Mon Dieu | elle disait : « Mon Dieu |
+| therese-fete | 654 | point. de dire | point de dire |
+| therese-fete | 656 | la vie mon âme | la vie : mon âme |
+
+**Gardé, car imprimé ainsi** : « l'aimer éternellement Très-sainte Vierge » (vue 573), « Notre Père.. » (vue 403).
+**Douteux, gardé** : « elle l'appelle Bénie » (vue 533, un point seul à mi-hauteur) et « reçus de Dieu ; comme » (vue 688, signe taché).
+
 ## Sans image : Petit bréviaire du Sacré-Cœur
 
 Le PDF n'est plus accessible (`A_FOURNIR.md`). Rien n'est corrigé ; fautes de lecture très probables, à voir sur l'image :
