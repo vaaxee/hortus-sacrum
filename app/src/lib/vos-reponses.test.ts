@@ -42,3 +42,23 @@ describe('rang réglé par l’utilisateur', () => {
 		expect(r && 'rang' in r).toBe(false);
 	});
 });
+
+describe('une réponse écrite', () => {
+	it('inchangée, garde sa date ; changée, la récollection garde ce qui valait avant', async () => {
+		const { lireReponses, repondre } = await import('./reponses.ts');
+		const dite = async (cle: string) => (await lireReponses())?.reponses[cle];
+		const le = (j: string) => new Date(`${j}T10:00:00.000Z`);
+		for (const cle of ['recollection-jour', 'scapulaire-carmel']) {
+			await repondre(cle, '15', le('2027-01-02'));
+			await repondre(cle, '15', le('2027-04-20'));
+			expect(await dite(cle), cle).toEqual({ v: '15', le: '2027-01-02T10:00:00.000Z' });
+			await repondre(cle, null, le('2027-05-20'));
+		}
+		expect(await dite('recollection-jour')).toEqual({
+			v: '',
+			le: '2027-05-20T10:00:00.000Z',
+			avant: [{ v: '15', le: '2027-01-02T10:00:00.000Z' }]
+		});
+		expect(await dite('scapulaire-carmel')).toEqual({ v: '', le: '2027-05-20T10:00:00.000Z' });
+	});
+});

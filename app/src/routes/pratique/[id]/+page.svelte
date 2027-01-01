@@ -57,7 +57,7 @@
 	import { contenuDe, minutesDUneRecitation, recitations } from '#lib/programme/bilan.ts';
 	import { cocher } from '#lib/programme/suivi.ts';
 	import { rubriqueDeTete } from '#lib/programme/texte.ts';
-	import type { ClassementTexte, Ligne, SectionResolue } from '#lib/programme/types.ts';
+	import { AUJOURDHUI, type ClassementTexte, type Ligne, type SectionResolue } from '#lib/programme/types.ts';
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
 	import type { Coche, Fait } from '#lib/types.ts';
 	import { lireReponses } from '#lib/reponses.ts';
@@ -80,6 +80,8 @@
 	/** Page facultative (heure sainte) : ouverte depuis la page d'une autre ligne, où l'on revient ensuite. */
 	const facultative = $derived(vie.jr?.proposees.find((l) => l.id === id));
 	const ligne = $derived(vie.jr?.lignes.find((l) => l.id === id) ?? facultative);
+	/** L'exercice de saint Jean Eudes qui a aussi sa page en heures (recollection-heures.ts). */
+	const ANNEES_DE_LA_VIE = 'eudes1905:reparer-manquements-chapelet-gloire-de-jesus';
 	/** Celles que cette page-ci propose. */
 	const proposees = $derived(vie.jr?.proposees.filter((l) => l.dans === id) ?? []);
 	const lienDe = (x: string) => `/pratique/${encodeURIComponent(x)}${laDate.suffixe}`;
@@ -375,7 +377,8 @@
 		muet = true;
 		await cocher(l, date, f, idsPratiques);
 		// décocher laisse sur la page
-		if (f < n && f + 1 >= n) await goto(facultative ? lienDe(facultative.dans) : `/${suffixe}#ligne-${l.id}`);
+		if (f < n && f + 1 >= n)
+			await goto(facultative && facultative.dans !== AUJOURDHUI ? lienDe(facultative.dans) : `/${suffixe}#ligne-${l.id}`);
 	}
 
 	// Reprendre (reprise.ts) : la place se garde en lisant, par section et paragraphe. À une nouvelle ouverture, la page la
@@ -455,7 +458,7 @@
 				{ligne.fois} fois par jour
 			</p>{/if}
 		{#if ligne && minutesDUneRecitation(ligne, vie.corps) > 0}<p class="petit">
-				≈ {enMinutes(minutesDUneRecitation(ligne, vie.corps))}
+				≈ {enMinutes(minutesDUneRecitation(ligne, vie.corps))}{facultative?.dans === AUJOURDHUI ? ' de lecture' : ''}
 			</p>{/if}
 		{#if !voir}<Pourquoi phrases={[id, ...(ligne?.annotations ?? []).map((a) => a.source)].map((x) => vie.jr?.pourquoi[x])} />{/if}
 		<Ornement nom="fleuron" />
@@ -658,6 +661,13 @@
 						{/each}
 					</ul>
 				</div>
+			{/if}
+
+			{#if facultative?.dans === AUJOURDHUI}
+				<p class="seule">
+					{#if sections.some((s) => s.texte === ANNEES_DE_LA_VIE)}<a href="/recollection/heures">Faire cet exercice en heures</a> ·
+					{/if}<a href="/recollection">Régler la récollection</a>
+				</p>
 			{/if}
 
 			{#each proposees as x (x.id)}

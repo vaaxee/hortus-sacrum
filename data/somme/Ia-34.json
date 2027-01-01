@@ -1,0 +1,223 @@
+{
+ "ref": "Iª q. 34",
+ "partie": "Ia",
+ "question": 34,
+ "titre": {
+  "la": "De Persona Filii",
+  "fr": "De la personne du Fils."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de persona filii. Attribuuntur autem tria nomina filio, scilicet filius, verbum et imago. Sed ratio filii ex ratione patris consideratur. Unde restat considerandum de verbo et imagine. Circa verbum quaeruntur tria. Primo, utrum verbum dicatur essentialiter in divinis, vel personaliter. Secundo, utrum sit proprium nomen filii. Tertio, utrum in nomine verbi importetur respectus ad creaturas.",
+  "fr": "Nous devons parler maintenant de la deuxième personne de la sainte Trinité. Cette personne adorable a trois noms : elle s’appelle Fils, Verbe et Image. Le sens du mot Fils se tire, par opposition, du sens du mot Père; puis donc que nous avons expliqué ce dernier terme, il ne nous reste à étudier que ceux de verbe et d’image.\n\nOn demande trois choses sur le mot verbe : 1° Ce mot est-il un nom personnel ou essentiel? 2° Forme-t-il un nom propre du Fils? 3° Implique-t-il quelque rapport aux créatures?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 34 a. 1",
+   "titre": {
+    "la": "Utrum Verbum in divinis sit nomen personale",
+    "fr": "Le mot verbe est-il en Dieu un nom propre du Fils?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod verbum in divinis non sit nomen personale. Nomina enim personalia proprie dicuntur in divinis, ut pater et filius. Sed verbum metaphorice dicitur in divinis, ut Origenes dicit, super Ioannem. Ergo verbum non est personale in divinis.",
+     "fr": "Il paroît que le mot verbe n’est pas un nom propre du Fils? 1° Les noms personnels, comme père, fils, s’appliquent à Dieu dans le sens propre. Or le mot verbe s’applique à Dieu, comme le remarque Origène, dans le sens figuré. Donc il n’est pas un nom personnel."
+    },
+    {
+     "la": "Praeterea, secundum Augustinum, in libro de Trin., verbum est notitia cum amore. Et secundum Anselmum, in Monol., *dicere summo spiritui nihil aliud est quam cogitando intueri*. Sed notitia et cogitatio et intuitus in divinis essentialiter dicuntur. Ergo verbum non dicitur personaliter in divinis.",
+     "fr": "2° Selon saint Augustin, le mot verbe, quand on l’applique à Dieu, signifie connoissance; et d’après saint Anselme, il veut dire intuition par la pensée. Or la connoissance, l’intuition et la pensée se rapportent dans la Trinité, non pas à la personne, mais à l’essence : donc le mot verbe n’est pas un nom personnel dans la Trinité."
+    },
+    {
+     "la": "Praeterea, de ratione verbi est quod dicatur. Sed, secundum Anselmum, sicut pater est intelligens, et filius est intelligens, et spiritus sanctus est intelligens; ita pater est dicens, filius est dicens, et spiritus sanctus est dicens. Et similiter quilibet eorum dicitur. Ergo nomen verbi essentialiter dicitur in divinis, et non personaliter.",
+     "fr": "3° Il est de la nature du verbe d’être parlé. Or, comme le Père, le Fils et le Saint-Esprit sont intelligents, ils se parlent l’un l’autre et sont par conséquent parlés. Donc le mot verbe se dit de l’essence divine, et non des personnes."
+    },
+    {
+     "la": "Praeterea, nulla persona divina est facta. Sed verbum Dei est aliquid factum, dicitur enim in Psalmo CXLVIII, *ignis, grando, nix, glacies, spiritus procellarum, quae faciunt verbum eius*. Ergo verbum non est nomen personale in divinis.",
+     "fr": "4° Les personnes éternelles ne sont point faites. Or le verbe est fait; car le Prophète dit, Ps. CXLVIII, 8 : « Feu, grêle, neige, glace, vents des tempêtes, vous tous qui faites le verbe de Dieu..... » Donc le mot verbe n’est pas un nom personnel en Dieu."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Augustinus, in VII de Trin., *sicut filius refertur ad patrem, ita et verbum ad id cuius est verbum*. Sed filius est nomen personale, quia relative dicitur. Ergo et verbum.",
+    "fr": "Mais nous lisons dans saint Augustin, De Trin., VII, 1 : « Comme fils se rapporte à père, ainsi verbe se rapporte à celui qui le parle. » Or le mot fils se dit de la personne, parce qu’il est relatif; donc aussi le mot verbe."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod nomen verbi in divinis, si proprie sumatur, est nomen personale, et nullo modo essentiale. Ad cuius evidentiam, sciendum est quod verbum tripliciter quidem in nobis proprie dicitur, quarto autem modo, dicitur improprie sive figurative. Manifestius autem et communius in nobis dicitur verbum quod voce profertur. Quod quidem ab interiori procedit quantum ad duo quae in verbo exteriori inveniuntur, scilicet vox ipsa, et significatio vocis. Vox enim significat intellectus conceptum, secundum philosophum, in libro I Periherm., et iterum vox ex imaginatione procedit, ut in libro de anima dicitur. Vox autem quae non est significativa, verbum dici non potest. Ex hoc ergo dicitur verbum vox exterior, quia significat interiorem mentis conceptum. Sic igitur primo et principaliter interior mentis conceptus verbum dicitur, secundario vero, ipsa vox interioris conceptus significativa, tertio vero, ipsa imaginatio vocis verbum dicitur. Et hos tres modos verbi ponit Damascenus, in I libro, cap. XIII, dicens quod verbum dicitur naturalis intellectus motus, secundum quem movetur et intelligit et cogitat, velut lux et splendor, quantum ad primum, rursus verbum est quod non verbo profertur, sed in corde pronuntiatur, quantum ad tertium, rursus etiam verbum est Angelus, idest nuntius, intelligentiae, quantum ad secundum. Dicitur autem figurative quarto modo verbum, id quod verbo significatur vel efficitur, sicut consuevimus dicere, hoc est verbum quod dixi tibi, vel quod mandavit rex, demonstrato aliquo facto quod verbo significatum est vel simpliciter enuntiantis, vel etiam imperantis. Dicitur autem proprie verbum in Deo, secundum quod verbum significat conceptum intellectus. Unde Augustinus dicit, in XV de Trin., *quisquis potest intelligere verbum, non solum antequam sonet, verum etiam antequam sonorum eius imagines cogitatione involvantur, iam potest videre aliquam verbi illius similitudinem, de quo dictum est, in principio erat verbum*. Ipse autem conceptus cordis de ratione sua habet quod ab alio procedat, scilicet a notitia concipientis. Unde verbum, secundum quod proprie dicitur in divinis, significat aliquid ab alio procedens, quod pertinet ad rationem nominum personalium in divinis, eo quod personae divinae distinguuntur secundum originem, ut dictum est. Unde oportet quod nomen verbi, secundum quod proprie in divinis accipitur, non sumatur essentialiter, sed personaliter tantum.",
+    "fr": "Il faut dire ceci : quand on applique à Dieu le mot verbe dans le sens propre, il forme un nom de personne, et non pas un nom d’essence; il suffit, pour s’en convaincre, de considérer ce qui suit.\n\nNotre substantif présente, relativement à l’homme, trois sens propres et un sens figuré. Dans son acception la plus claire, comme on l’entend ordinairement, il exprime la parole proférée par la voix. Mais la parole renferme elle-même deux choses, le mot et la signification; car, suivant le Philosophe, elle révèle d’une manière sensible, au dehors, la pensée de l’intelligence par les mots et par la signification qu’y attache l’imagination. Le mot verbe veut donc dire parole extérieure, parce qu’il énonce extérieurement le concept intérieur de l’esprit. En conséquence ce terme signifie, d’abord la conception intime de l’entendement, ensuite le mot qui donne pour ainsi dire un corps à la pensée, enfin le sens qu’on attache aux mots. Saint Jean Damascène reconnoît ces trois sens dans notre substantif; il dit, De Fide orthod., I, 18 : « Le verbe est l’acte par lequel l’esprit connoît et pense, c’est la lumière et la splendeur qui l’éclaire, » première signification; puis : « Le verbe est comme le messager qui annonce les opérations de l’intelligence, » deuxième signification; puis enfin : « Le verbe n’est pas ce que la voix profère, mais ce que l’esprit prononce, » troisième signification. Maintenant, dans le quatrième sens qui est métaphorique, verbe se dit pour les choses qui le représentent comme signe ou comme effet : ainsi, après avoir rapporté un fait qui rappelle un mot remarquable ou qu’un ordre a fait exécuter, nous pouvons dire : « Voilà quelle fut la parole du roi. »\n\nCela posé, disons que verbe, quand on l’applique à Dieu dans le sens propre, désigne le concept de l’intelligence. Saint Augustin le prend ainsi dans ces paroles, De Trin., XV, 10 : « Celui qui perçoit sa parole non-seulement avant qu’elle retentisse dans la voix, mais avant que la pensée l’ait revêtue de termes et d’images sensibles, celui-là voit une image de la splendeur ineffable dont il a été dit : « Au commencement étoit le Verbe. » Or la conception intérieure est tellement faite de sa nature, qu’elle émane d’un principe, à savoir de l’intelligence. Lors donc que le mot verbe s’énonce proprement de Dieu, il exprime une idée relative à la procession; fonction commune à tous les noms personnels qui se donnent au souverain Etre, puisque les hypostases divines se distinguent par l’origine. Nous devons donc conclure que le mot verbe, dit proprement de Dieu, s’applique à la personne, non pas à l’essence."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Ariani, quorum fons Origenes invenitur, posuerunt filium alium a patre esse in diversitate substantiae. Unde conati sunt, cum filius Dei verbum dicitur, astruere non esse proprie dictum; ne, sub ratione verbi procedentis, cogerentur fateri filium Dei non esse extra substantiam patris; nam verbum interius sic a dicente procedit, quod in ipso manet. Sed necesse est, si ponitur verbum Dei metaphorice dictum, quod ponatur verbum Dei proprie dictum. Non enim potest aliquid metaphorice verbum dici, nisi ratione manifestationis, quia vel manifestat sicut verbum, vel est verbo manifestatum. Si autem est manifestatum verbo, oportet ponere verbum quo manifestetur. Si autem dicitur verbum quia exterius manifestat, ea quae exterius manifestant, non dicuntur verba nisi inquantum significant interiorem mentis conceptum, quem aliquis etiam per exteriora signa manifestat. Etsi ergo verbum aliquando dicatur metaphorice in divinis, tamen oportet ponere verbum proprie dictum, quod personaliter dicatur.",
+     "fr": "Je réponds aux arguments : 1° Les ariens, qui trouvèrent la source de leurs erreurs dans Origène, disoient que le Fils n’a pas la même substance que le Père; et comme ils voyoient ce divin Fils appelé Verbe dans l’Ecriture sainte, ils soutenoient que ce nom ne lui est pas donné dans le sens propre; car, autrement, ils auroient été contraints de reconnoître qu’il n’est pas hors de la substance du Père, puisque le verbe procède sans sortir de celui qui le parle. Mais s’il y a dans la nature divine un verbe métaphorique, il faut nécessairement y reconnoître aussi un verbe proprement dit. En effet, d’où pourroit venir en Dieu le verbe métaphorique, sinon d’une manifestation? et dès lors nous devons dire qu’il manifeste, ou qu’il est manifesté. Eh bien, s’il est manifesté, le verbe qui le révèle existe véritablement; s’il manifeste, il produit au dehors la conception intime de l’intelligence, et partant un verbe réel. Nous reconnoissons donc que verbe se dit quelquefois de Dieu figurément; mais cela prouve qu’il s’applique aussi dans le sens propre au souverain Etre."
+    },
+    {
+     "la": "Ad secundum dicendum quod nihil eorum quae ad intellectum pertinent, personaliter dicitur in divinis, nisi solum verbum, solum enim verbum significat aliquid ab alio emanans. Id enim quod intellectus in concipiendo format, est verbum. Intellectus autem ipse, secundum quod est per speciem intelligibilem in actu, consideratur absolute. Et similiter intelligere, quod ita se habet ad intellectum in actu, sicut esse ad ens in actu, non enim intelligere significat actionem ab intelligente exeuntem, sed in intelligente manentem. Cum ergo dicitur quod verbum est notitia, non accipitur notitia pro actu intellectus cognoscentis, vel pro aliquo eius habitu, sed pro eo quod intellectus concipit cognoscendo. Unde et Augustinus dicit quod verbum est sapientia genita, quod nihil aliud est quam ipsa conceptio sapientis, quae etiam pari modo notitia genita dici potest. Et per eundem modum potest intelligi quod dicere Deo sit cogitando intueri, inquantum scilicet intuitu cogitationis divinae concipitur verbum Dei. Cogitationis tamen nomen Dei verbo proprie non convenit, dicit enim Augustinus, XV de Trin., *ita dicitur illud verbum Dei, ut cogitatio non dicatur; ne aliquid esse quasi volubile credatur in Deo, quod nunc accipiat formam ut verbum sit, eamque dimittere possit, atque informiter quodammodo volutari*. Cogitatio enim proprie in inquisitione veritatis consistit, quae in Deo locum non habet. Cum vero intellectus iam ad formam veritatis pertingit, non cogitat, sed perfecte veritatem contemplatur. Unde Anselmus improprie accipit cogitationem pro contemplatione.",
+     "fr": "2° De toutes les choses relatives à l’intelligence, le verbe se prend seul comme un nom personnel dans la nature divine; car seul il émane d’un principe, car ce que l’intelligence produit par la conception c’est le verbe. L’intelligence offre, dans ses opérations par les espèces intelligibles, une idée absolue; et nous devons en dire autant de l’intellection, qui est à l’intelligence agissant ce que l’existence est à l’être actuel. En effet, l’intellection n’est pas une action extérieure, mais une action qui reste dans l’esprit. Quand donc saint Augustin dit que le verbe est la connoissance, il ne faut pas voir sous ce dernier mot l’acte ou l’état de l’intelligence, mais l’entité qu’elle produit en connoissant. C’est dans ce sens que le même évêque d’Hippone écrit cette parole, De Trin., VII, 2 : « Le Verbe est la sagesse engendrée, » c’est-à-dire la conception de la sagesse, ce que rendroit aussi bien l’expression de connoissance enfantée. Le mot de saint Anselme que le Verbe est, en Dieu, l’intuition de la pensée, doit s’entendre de la même manière; car c’est le regard de la pensée divine qui produit le Verbe. Cependant le mot pensée ne convient pas proprement à la Sagesse éternelle, immuable : « On l’appelle Verbe et non pensée, dit saint Augustin, De Trin., XV, 16; car ce dernier mot pourroit faire soupçonner en Dieu quelque chose de vague et de mobile qui, revêtant aujourd’hui la nature du Verbe pour la dépouiller demain, flotteroit à travers mille vicissitudes sans forme déterminée. » La pensée, rigoureusement parlant, consiste dans la recherche de la vérité; elle n’est donc pas en Dieu. Quand l’esprit a trouvé le vrai, il ne pense plus, il contemple. Saint Anselme emploie abusivement le mot pensée pour contemplation."
+    },
+    {
+     "la": "Ad tertium dicendum quod, sicut, proprie loquendo, verbum dicitur personaliter in divinis et non essentialiter, ita et dicere. Unde, sicut verbum non est commune patri et filio et spiritui sancto, ita non est verum quod pater et filius et spiritus sanctus sint unus dicens. Unde Augustinus dicit, VII de Trin., *dicens illo coaeterno verbo non singulus intelligitur in divinis*. Sed dici convenit cuilibet personae, dicitur enim non solum verbum sed res quae verbo intelligitur vel significatur. Sic ergo uni soli personae in divinis convenit dici eo modo quo dicitur verbum, eo vero modo quo dicitur res in verbo intellecta, cuilibet personae convenit dici. Pater enim, intelligendo se et filium et spiritum sanctum, et omnia alia quae eius scientia continentur, concipit verbum, ut sic tota Trinitas verbo dicatur, et etiam omnis creatura; sicut intellectus hominis verbo quod concipit intelligendo lapidem, lapidem dicit. Anselmus vero improprie accepit dicere pro intelligere. Quae tamen differunt. Nam intelligere importat solam habitudinem intelligentis ad rem intellectam; in qua nulla ratio originis importatur, sed solum informatio quaedam in intellectu nostro, prout intellectus noster fit in actu per formam rei intellectae. In Deo autem importat omnimodam identitatem, quia in Deo est omnino idem intellectus et intellectum, ut supra ostensum est. Sed dicere importat principaliter habitudinem ad verbum conceptum nihil enim est aliud dicere quam proferre verbum. Sed mediante verbo importat habitudinem ad rem intellectam, quae in verbo prolato manifestatur intelligenti. Et sic sola persona quae profert verbum, est dicens in divinis, cum tamen singula personarum sit intelligens et intellecta, et per consequens verbo dicta.",
+     "fr": "3° Si verbe s’applique à Dieu dans le sens propre comme nom personnel, parole offre le même caractère et remplit la même fonction. De là, comme le nom de verbe ne peut se donner également au Père, au Fils et au Saint-Esprit, de même on ne peut dire que le Père, le Fils et le Saint-Esprit sont une seule parole. C’est ce qu’enseigne saint Augustin : « Toutes les personnes ne parlent pas seules, dit-il, De Trin., VII, 1, mais avec le Verbe, sans lequel il n’y a pas de parole. » Pour le terme d’être parlé (dici), quand on l’entend dans le sens d’être conçu par l’intelligence, il ne convient qu’à une personne; mais quand on le prend pour être exprimé par la parole, il convient à toutes : car les choses que le Verbe comprend ou signifie sont parlées, tout aussi bien que le Verbe lui-même. Le Père a conçu le Verbe en se connoissant lui-même, et le Fils, et l’Esprit saint et tout ce que renferme sa science infinie; il a donc parlé dans le Verbe, comme l’homme prononce la pierre qu’il conçoit, toute la Trinité et toutes les créatures. Au reste, saint Anselme prend improprement le mot parler pour connoître. Ces deux mots diffèrent l’un de l’autre. Connoître n’emporte qu’un seul rapport, qui se consomme entre le connoissant et le connu : et ce rapport n’entraìne pas l’idée d’origine; mais il implique, dans l’homme l’assimilation de l’intelligence à la forme de l’objet qui la met en acte, dans Dieu l’identité parfaite entre ces deux termes, car en lui le connoissant et le connu ne sont qu’un. Parler, au contraire, emporte deux rapports : l’un immédiat avec le verbe conçu, puisqu’il a pour but de le proférer; l’autre médiat avec la conception, puisqu’il la révèle à l’intelligence. Ainsi, quoique toutes les personnes soient connues et par conséquent parlées dans la nature divine, celle-là seule parle qui profère le verbe."
+    },
+    {
+     "la": "Ad quartum dicendum quod verbum sumitur ibi figurative, prout significatum vel effectus verbi dicitur verbum. Sic enim creaturae dicuntur facere verbum Dei, inquantum exequuntur effectum aliquem, ad quem ordinantur ex verbo concepto divinae sapientiae, sicut aliquis dicitur facere verbum regis, dum facit opus ad quod ex verbo regis instigatur.",
+     "fr": "4° Verbe est pris, dans le passage objecté, figurément, pour signe ou effet du verbe : ainsi nous disons que l’homme accomplit la parole de Dieu quand il fait ce qu’elle prescrit, et que le magistrat exécute la parole du roi quand il accomplit ses ordres."
+    }
+   ],
+   "pages": {
+    "fr": [
+     136,
+     143
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 34 a. 2",
+   "titre": {
+    "la": "Utrum Verbum sit proprium nomen Filii",
+    "fr": "Le mot verbe est-il un nom propre du Fils?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod verbum non sit proprium nomen filii. Filius enim est persona subsistens in divinis. Sed verbum non significat rem subsistentem, ut in nobis patet. Ergo verbum non potest esse proprium nomen personae filii.",
+     "fr": "Il paroît que le mot verbe n’est pas un nom propre du Fils. 1° Le Fils est une personne subsistante dans la nature divine. Or le mot verbe ne désigne pas une personne subsistante, comme nous le voyons en nous-mêmes : donc ce mot n’est pas un nom propre du Fils."
+    },
+    {
+     "la": "Praeterea, verbum prolatione quadam procedit a dicente. Si ergo filius est proprie verbum, non procedit a patre nisi per modum prolationis. Quod est haeresis Valentini, ut patet per Augustinum, in libro de haeresibus.",
+     "fr": "2° Le verbe procède de l’esprit en sortant pour ainsi dire à la lumière, par prolation. Si donc le Fils est proprement verbe, il procède du Père par prolation. Or qu’est-ce que cela, sinon l’hérésie de Valentin?"
+    },
+    {
+     "la": "Praeterea, omne nomen proprium alicuius personae significat proprietatem aliquam eius. Si igitur verbum sit proprium nomen filii, significabit aliquam proprietatem eius. Et sic erunt plures proprietates in divinis quam supra enumeratae sunt.",
+     "fr": "3° Tout nom propre exprime une propriété. Si donc le mot verbe est un nom propre du Fils, il doit exprimer une propriété, et dès lors il y aura dans Dieu plus d’attributs propres que nous n’en avons assigné précédemment."
+    },
+    {
+     "la": "Praeterea, quicumque intelligit, intelligendo concipit verbum. Sed filius intelligit. Ergo filii est aliquod verbum. Et sic non est proprium filii esse verbum.",
+     "fr": "4° Quiconque entend d’une manière intellectuelle, conçoit un verbe. Or le Fils entend : donc il a aussi un verbe, donc ce mot n’est pas son nom propre."
+    },
+    {
+     "la": "Praeterea, Hebr. I dicitur de filio, portans omnia verbo virtutis suae, ex quo Basilius accipit quod spiritus sanctus sit verbum filii. Non est ergo proprium filii esse verbum.",
+     "fr": "5° Il est écrit du Fils, Hébr., I, 3 : « Portant tout par le verbe de sa puissance. » Or saint Basile entend ces dernières paroles du Saint-Esprit : donc le Fils n’a pas seul le nom de verbe."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, VI de Trin., *verbum solus filius accipitur*.",
+    "fr": "Mais saint Augustin dit, De Trin., VI, 2 : « On ne peut donner qu’au Fils le nom de verbe. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod verbum proprie dictum in divinis personaliter accipitur, et est proprium nomen personae filii. Significat enim quandam emanationem intellectus, persona autem quae procedit in divinis secundum emanationem intellectus, dicitur filius, et huiusmodi processio dicitur generatio, ut supra ostensum est. Unde relinquitur quod solus filius proprie dicatur verbum in divinis.",
+    "fr": "Il faut dire ceci : le mot verbe, énoncé du souverain Etre sans métaphore, présente un sens personnel et forme un nom propre du Fils. Ce substantif implique émanation intellectuelle; or la personne qui procède par émanation intellectuelle est le Fils, et sa procession s’appelle génération : donc le Fils peut seul prendre proprement le nom de verbe."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod in nobis non est idem esse et intelligere, unde illud quod habet in nobis esse intelligibile, non pertinet ad naturam nostram. Sed esse Dei est ipsum eius intelligere, unde verbum Dei non est aliquod accidens in ipso, vel aliquis effectus eius; sed pertinet ad ipsam naturam eius. Et ideo oportet quod sit aliquid subsistens, quia quidquid est in natura Dei, subsistit. Et ideo Damascenus dicit quod *verbum Dei est substantiale, et in hypostasi ens, reliqua vero verba*, scilicet nostra, *virtutes sunt animae*.",
+     "fr": "Je réponds aux arguments : 1° L’être et la conception sont deux choses différentes dans l’homme; d’où il suit que le verbe n’appartient pas à sa nature : mais, en Dieu, l’être et la conception sont la même chose; de sorte que le verbe en lui n’est pas un accident, un effet, mais une forme qui appartient à sa nature. Le Verbe de Dieu constitue donc une réalité subsistante, parce que tout subsiste dans la nature de Dieu. Aussi lisonsnous dans saint Jean Damascène, De Fide orth., I, 18 : « Le Verbe de Dieu est une substance personnelle, mais les autres verbes sont des accidents dans l’essence. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod non propter hoc error Valentini est damnatus, quia filium dixit prolatione natum, ut Ariani calumniabantur, sicut Hilarius refert, VI de Trin., sed propter varium modum prolationis quem posuit, sicut patet per Augustinum in libro de haeresibus.",
+     "fr": "2° Valentin n’a pas été condamné, comme le prétendoient les ariens, parce qu’il enseignoit que le Fils est né par prolation; mais il a été condamné, comme on le voit dans saint Augustin, parce qu’il cachoit sous ce mot les plus grandes erreurs."
+    },
+    {
+     "la": "Ad tertium dicendum quod in nomine verbi eadem proprietas importatur quae in nomine filii, unde dicit Augustinus, *eo dicitur verbum, quo filius*. Ipsa enim nativitas filii, quae est proprietas personalis eius, diversis nominibus significatur, quae filio attribuuntur ad exprimendum diversimode perfectionem eius. Nam ut ostendatur connaturalis patri, dicitur filius; ut ostendatur coaeternus, dicitur splendor; ut ostendatur omnino similis, dicitur imago; ut ostendatur immaterialiter genitus, dicitur verbum. Non autem potuit unum nomen inveniri, per quod omnia ista designarentur.",
+     "fr": "3° Le mot Verbe exprime en Dieu la même propriété que le mot Fils; d’où saint Augustin dit, De Trin., VII, 11 : « La deuxième personne est Verbe par cela qu’elle est Fils. » Nous dénotons sa propriété personnelle, c’est-à-dire sa génération, sa naissance, par des noms divers qui font ressortir la diversité de ses perfections : nous l’appelons Fils, pour marquer qu’il possède la même nature que le Père; splendeur, pour faire entendre qu’il lui est coéternel; Image, pour notifier qu’il lui ressemble; enfin Verbe, pour désigner sa génération spirituelle. On n’a pu rendre tout cela d’un seul mot."
+    },
+    {
+     "la": "Ad quartum dicendum quod eo modo convenit filio esse intelligentem, quo convenit ei esse Deum, cum intelligere essentialiter dicatur in divinis, ut dictum est. Est autem filius Deus genitus, non autem generans Deus. Unde est quidem intelligens, non ut producens verbum, sed ut verbum procedens; prout scilicet in Deo verbum procedens secundum rem non differt ab intellectu divino, sed relatione sola distinguitur a principio verbi.",
+     "fr": "4° Le Fils est intelligent comme il est Dieu, puisque l’intelligence appartient à l’essence divine. Or le Fils est Dieu engendré, et non Dieu engendrant : donc il est intelligent, non comme produisant le Verbe, mais comme Verbe procédant. Ce Verbe ne diffère pas réellement de l’intelligence suprême, mais il s’en distingue par la relation."
+    },
+    {
+     "la": "Ad quintum dicendum quod, cum de filio dicitur, portans omnia verbo virtutis suae, verbum figurate accipitur pro effectu verbi. Unde Glossa ibi dicit quod verbum sumitur pro imperio; inquantum scilicet ex effectu virtutis verbi est quod res conserventur in esse, sicut ex effectu virtutis verbi est quod res producantur in esse. Quod vero Basilius interpretatur verbum pro spiritu sancto, improprie et figurate locutus est, prout verbum alicuius dici potest omne illud quod est manifestativum eius, ut sic ea ratione dicatur spiritus sanctus verbum filii, quia manifestat filium.",
+     "fr": "5° Dans la parole de l’Apôtre : « Portant tout par le verbe de sa puissance, » l’avant-dernier mot, verbe est pris figurément pour effet du verbe. Aussi la Glose l’interprète-t-elle par commandement; et tout le passage signifie que les créatures conservent l’être, comme elles l’ont reçu, par l’effet de la puissance du verbe. Quant à saint Basile, il entend le même terme, aussi figurément, dans le sens de signe du verbe, bien qu’il appelle le Saint-Esprit Verbe du Fils parce qu’il le manifeste."
+    }
+   ],
+   "pages": {
+    "fr": [
+     143,
+     147
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 34 a. 3",
+   "titre": {
+    "la": "Utrum in nomine Verbi importetur respectus ad creaturam",
+    "fr": "Le mot verbe emporte-t-il quelque rapport avec les créatures?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod in nomine verbi non importetur respectus ad creaturam. Omne enim nomen connotans effectum in creatura, essentialiter in divinis dicitur. Sed verbum non dicitur essentialiter, sed personaliter, ut dictum est. Ergo verbum non importat respectum ad creaturam.",
+     "fr": "Il paroît que le mot verbe n’emporte aucun rapport avec les créatures.\n\n1° Les noms qui expriment, en désignant un acte extérieur, quelque rapport avec les créatures, se disent en Dieu, non de la personne, mais de l’essence. Or nous venons de voir que le mot verbe ne se dit pas de l’essence, mais de la personne : donc il n’exprime aucun rapport avec les créatures."
+    },
+    {
+     "la": "Praeterea, quae important respectum ad creaturas, dicuntur de Deo ex tempore, ut dominus et creator. Sed verbum dicitur de Deo ab aeterno. Ergo non importat respectum ad creaturam.",
+     "fr": "2° Les mots qui marquent des rapports avec les créatures, comme Seigneur, provident, se disent de Dieu temporellement. Or verbe se dit éternellement de Dieu : donc ce mot ne marque aucun rapport avec les créatures."
+    },
+    {
+     "la": "Praeterea, verbum importat respectum ad id a quo procedit. Si ergo importat respectum ad creaturam, sequitur quod procedat a creatura.",
+     "fr": "3° Le verbe implique rapport avec le principe qui le produit. Si donc il exprimoit des rapports avec les créatures, il seroit produit par elles."
+    },
+    {
+     "la": "Praeterea, ideae sunt plures secundum diversos respectus ad creaturas. Si igitur verbum importat respectum ad creaturas, sequitur quod in Deo non sit unum verbum tantum, sed plura.",
+     "fr": "4° Les idées de Dieu se multiplient par ses rapports avec les créatures. Si donc le verbe entraînoit des rapports avec les créatures, il y auroit en Dieu, non pas un seul verbe, mais plusieurs."
+    },
+    {
+     "la": "Praeterea, si verbum importat respectum ad creaturam, hoc non est nisi inquantum creaturae cognoscuntur a Deo. Sed Deus non solum cognoscit entia, sed etiam non entia. Ergo in verbo importabitur respectus ad non entia, quod videtur falsum.",
+     "fr": "5° Le verbe ne pourroit se rapporter aux créatures que parce que Dieu les connoît. Or Dieu connoît non-seulement les êtres, mais les non-êtres. Donc le verbe devroit, dans l’hypothèse que nous combattons, se rapporter aux non-êtres; ce qui n’est pas."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Augustinus, in libro octoginta trium quaest., quod *in nomine verbi significatur non solum respectus ad patrem, sed etiam ad illa quae per verbum facta sunt operativa potentia*.",
+    "fr": "Mais nous lisons dans saint Augustin, Quæstion. LXXXIII, que le mot verbe dit rapport non-seulement au Père, mais à tout ce que la puissance opérative fait par le Verbe."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod in verbo importatur respectus ad creaturam. Deus enim, cognoscendo se, cognoscit omnem creaturam. Verbum autem in mente conceptum, est repraesentativum omnis eius quod actu intelligitur. Unde in nobis sunt diversa verba, secundum diversa quae intelligimus. Sed quia Deus uno actu et se et omnia intelligit, unicum verbum eius est expressivum non solum patris, sed etiam creaturarum. Et sicut Dei scientia Dei quidem est cognoscitiva tantum, creaturarum autem cognoscitiva et factiva; ita verbum Dei eius quod in Deo patre est, est expressivum tantum, creaturarum vero est expressivum et operativum. Et propter hoc dicitur in Psalmo XXXII, *dixit, et facta sunt*; quia in verbo importatur ratio factiva eorum quae Deus facit.",
+    "fr": "Il faut dire ceci : le Verbe exprime des rapports avec les créatures; car Dieu les connoît en se connoissant lui-même. Le verbe représente tout ce que l’intelligence conçoit dans l’acte qui le produit; aussi l’homme a-t-il des verbes divers selon la diversité des choses qu’il conçoit : puis donc que Dieu se connoît lui-même et toute chose par un seul acte, son Verbe unique représente et le Père et toutes les créatures. Et comme la science de Dieu n’est qu’intuitive pour lui, tandis qu’elle est intuitive et efficiente pour les créatures : ainsi le Verbe est la simple expression du Père, mais il est l’expression tout ensemble et la cause efficiente des créatures. C’est pour cela que le prophète royal écrit cette parole, Ps. XXXII, 9 : « Il dit, et tout fut fait, » car le Verbe est la raison productrice des œuvres de Dieu."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod in nomine personae includitur etiam natura oblique, nam persona est rationalis naturae individua substantia. In nomine igitur personae divinae, quantum ad relationem personalem, non importatur respectus ad creaturam, sed importatur in eo quod pertinet ad naturam. Nihil tamen prohibet, inquantum includitur in significatione eius essentia, quod importetur respectus ad creaturam, sicut enim proprium est filio quod sit filius, ita proprium est ei quod sit genitus Deus, vel genitus creator. Et per hunc modum importatur relatio ad creaturam in nomine verbi.",
+     "fr": "Je réponds aux arguments : 1° les noms de personne impliquent la nature indirectement, car ils désignent une substance de nature raisonnable. Nous dirons donc, si l’on veut, que le nom de la deuxième personne divine n’exprime aucun rapport avec les créatures dans sa signification personnelle; on n’en sera pas moins contraint de reconnoître qu’il est relatif aux êtres créés comme supposant la nature suprême. En effet, de même qu’il est propre au Fils d’être Fils, de même il lui est propre d’être Dieu engendré ou Créateur engendré; le mot verbe emporte donc un rapport avec les créatures."
+    },
+    {
+     "la": "Ad secundum dicendum quod, cum relationes consequantur actiones, quaedam nomina important relationem Dei ad creaturam, quae consequitur actionem Dei in exteriorem effectum transeuntem, sicut creare et gubernare, et talia dicuntur de Deo ex tempore. Quaedam vero relationem quae consequitur actionem non transeuntem in exteriorem effectum, sed manentem in agente, ut scire et velle, et talia non dicuntur de Deo ex tempore. Et huiusmodi relatio ad creaturam importatur in nomine verbi. Nec est verum quod nomina importantia relationem Dei ad creaturas, omnia dicantur ex tempore, sed sola illa nomina quae important relationem consequentem actionem Dei in exteriorem effectum transeuntem, ex tempore dicuntur.",
+     "fr": "2° Parmi les relations, les unes prennent leur source dans des actions transitives, qui passent à un effet extérieur, comme créer, gouverner, et les noms qui les expriment se disent de Dieu temporellement; les autres naissent d’actions immanentes, qui restent dans l’agent, comme savoir, vouloir, et les noms qui les désignent conviennent à Dieu éternellement. Eh bien, tout le monde le voit, les relations révélées par le mot Verbe rentrent dans la dernière catégorie. Ainsi tous les noms relatifs aux créatures ne s’affirment pas de Dieu temporellement, mais ceux-là seuls qui dénoncent une relation déterminée par un acte transitif extérieur."
+    },
+    {
+     "la": "Ad tertium dicendum quod creaturae non cognoscuntur a Deo per scientiam a creaturis acceptam, sed per essentiam suam. Unde non oportet quod a creaturis procedat verbum, licet verbum sit expressivum creaturarum.",
+     "fr": "3° Dieu ne connoît pas les créatures par les créatures, mais par son essence : le Verbe peut donc exprimer les choses créées sans en procéder."
+    },
+    {
+     "la": "Ad quartum dicendum quod nomen ideae principaliter est impositum ad significandum respectum ad creaturam, et ideo pluraliter dicitur in divinis, neque est personale. Sed nomen verbi principaliter impositum est ad significandam relationem ad dicentem, et ex consequenti ad creaturas, inquantum Deus, intelligendo se, intelligit omnem creaturam. Et propter hoc in divinis est unicum tantum verbum, et personaliter dictum.",
+     "fr": "4° Le terme idée, quand il s’applique à Dieu, dit principalement rapport aux créatures, et c’est pour cela qu’il ne forme pas un nom personnel et qu’il se décline au pluriel; mais le mot verbe se rapporte d’abord à l’entendement suprême, puis aux créatures, parce que Dieu connoît toute chose en se connoissant lui-même."
+    },
+    {
+     "la": "Ad quintum dicendum quod eo modo quo scientia Dei est non entium, et verbum Dei est non entium, quia non est aliquid minus in verbo Dei quam in scientia Dei, ut Augustinus dicit. Sed tamen verbum est entium ut expressivum et factivum, non entium autem, ut expressivum et manifestativum.",
+     "fr": "5° Ce que la science de Dieu est aux non-êtres, le Verbe de Dieu l’est à ces entités rationnelles; car, saint Augustin le dit avec justesse, il n’y a pas moins dans le Verbe de Dieu que dans la science de Dieu. Cependant le Verbe est la ressemblance et la cause productrice des êtres; mais il est la ressemblance et la manifestation des non-êtres."
+    }
+   ],
+   "pages": {
+    "fr": [
+     147,
+     151
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   135,
+   151
+  ]
+ },
+ "revision": 1
+}
