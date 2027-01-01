@@ -141,11 +141,17 @@ Un fichier par morceau, `data/office/breviaire-fr/hugueny/commun-*.json`. Pages 
 
 - **Premier morceau** (pp. [1]-[54]), `commun-apotres.json` : vigiles, Apôtres, Évangélistes, Apôtres et Martyrs au temps pascal,
   avec les leçons et les répons.
+- **Deuxième morceau** (pp. [55]-[106]), `commun-martyrs.json` : un martyr, plusieurs martyrs (pontifes ou non), 324 pièces.
+- **Troisième morceau** (pp. [107]-[161]), `commun-confesseurs.json` : confesseurs pontifes, docteurs, confesseurs non pontifes, abbés,
+  368 pièces. Le livre a une page [140a] entre [140] et [141].
 - Méthode : deux lectures de machine comparées mot à mot, écarts et lettrines tranchés sur l'image, puis relecture à part d'une
   partie des pages. Le français d'une pièce est toujours extrait du texte lu, jamais retapé.
 - Garde-fou de `test_hugueny.py` contre un français tronqué : rapport de longueur français/latin, et membres de phrase latins sans
   vis-à-vis ; les cas courts mais conformes au livre sont dans `COURTES`, chacun vu sur l'image. Un français partiel dans le livre
   même est dit dans `note` (un mot omis) ou mis dans `manquent` (un membre de phrase omis).
+- Hymnes : la doxologie varie avec le temps, et le Commun n'imprime que l'ordinaire. Au temps pascal, celle de la p. XX, selon sa
+  rubrique. L'essai refuse un français donné à un autre latin que le sien (doxologie propre, ou même
+  français pour deux latins) ; les cas voulus par le livre sont dans `MEMES`.
 - Coquilles du livre gardées telles quelles (« prémisse », « régles »… ; liste dans l'audit) : au branchement, décider avec
   l'utilisateur de leur affichage.
 - Le Commun donne une ligne une fois pour toutes : `heure` nomme toutes les heures où le Bréviaire livré la dit.
@@ -153,5 +159,6 @@ Un fichier par morceau, `data/office/breviaire-fr/hugueny/commun-*.json`. Pages 
 - Oraisons : le livre met « N. » là où le latin livré a déjà le nom du saint. « N. » est gardé dans `fr` et signalé dans `note` ; au
   branchement, il faudra décider s'il est remplacé par le nom.
 - Temps pascal : l'« alléluia » que le livre fait ajouter par une règle (p. [3]) sans l'imprimer n'est pas ajouté.
-- Suite : martyrs, confesseurs, vierges et saintes femmes, Dédicace, Sainte Vierge ; puis nouveau point avec l'utilisateur avant
-  les propres.
+- **Quatrième et dernier morceau** (pp. [162]-[232] et [289]-[291]), `commun-vierges.json` : vierges, saintes femmes, octave de la
+  Dédicace, fêtes et samedi de la Sainte Vierge, souverains pontifes, 463 pièces.
+- **Lot 2 fini.** Avant les propres : nouveau point avec l'utilisateur. Rien n'est branché.

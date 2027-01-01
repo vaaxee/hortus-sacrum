@@ -218,7 +218,7 @@ l'utilisateur, format et suite : `docs/conception/plans/BREVIAIRE_HUGUENY_2026-1
 `hugueny/ordinaire-jour.json`, même essai, non branché (plan, § 9). **Deuxième morceau** (branche
 `claude/breviaire-hugueny-psautier`) : Psautier de ces heures, `hugueny/psautier-jour.json` (plan, § 10). **Troisième morceau**
 (branche `claude/breviaire-hugueny-matines`) : Matines, `hugueny/matines.json` (plan, § 11). **Lot 2** (branche `claude/breviaire-hugueny-commun`) : Commun des saints, un
-fichier par morceau, `hugueny/commun-*.json` (plan, § 12) ; ensuite, nouveau point avec l'utilisateur avant les propres.
+fichier par morceau, `hugueny/commun-*.json` (plan, § 12 ; les quatre morceaux sont faits : Apôtres et Évangélistes, martyrs, confesseurs, vierges à souverains pontifes). **Lot 2 fini : nouveau point à faire avec l'utilisateur avant les propres.**
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
@@ -794,3 +794,11 @@ en attente dans `docs/audits/USAGE_2026-12-31.md`.
     vendredi à la Passion. 57 jours changés en 2026-2027 ; le 2 novembre, le chapelet dit les litanies des défunts ; l'heure sainte reste proposée chaque
     jeudi ; M. Olier est gardé, l'approbation du volume n'ayant pas été vue. Garde : `coherence.test.ts` ; liste à suivre pour chaque prière ajoutée :
     skill `hortus-ordo` ; tableaux et sources : `docs/audits/COHERENCE_DES_JOURS_2026-12-31.md`.
+21. **Huit petites idées (mission 10) : accord de l'utilisateur du 1er janv. 2027, branche `claude/petites-idees`, une PR par idée.** Tout est
+    facultatif, rien n'entre seul dans Aujourd'hui, rien de facultatif n'est montré comme manqué.
+    - **La messe du dimanche.** Page `/messe` (par Lecture) : Introït du calendrier, épître et évangile. `engine/messe/lectures.py` écrit
+      `data/messe/lectures.json` : les **références** du missel (Divinum Officium, 1954), une messe par fichier d'office qui tombe un
+      dimanche de 2025 à 2031 (89), chacune contrôlée sur un missel imprimé (Benziger 1942-1944 : `SOURCES_UTILISEES.md`). Un renvoi vers un
+      fichier absent, ou une condition de Divinum Officium que le script ne sait pas lire, arrête le script : jamais un autre commun à la place ; le texte est celui de la Bible livrée. Ecclésiastique 24 et
+      Actes 7 : numéros de Crampon et de la Vulgate donnés à part. Une ligne d'Aujourd'hui le samedi, seulement si l'on coche la case
+      au bas de la page (`messe-samedi`, éteinte d'office). À relancer quand une année du calendrier s'ajoute (`messe.test.ts` le dit).
