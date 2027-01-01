@@ -981,10 +981,10 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
       pas dit manqué dans Dévotions (`etat(…, excuse)`). Réglage `treves` (`treve.ts`), sur l'appareil seulement, ni compte
       ni sauvegarde, mis de côté si un autre compte s'ouvre ici (`intime.ts`) ; les trêves passées restent notées.
       Ni `journee()` ni une seule ligne du programme ne change.
+      Prière du voyage : l'Itinéraire (`heuresnoailles1762:itineraire`), latin et français de 1762, choix de l'utilisateur (1er janv. 2027).
     - **Mes défunts.** Page `/profil/moi/defunts` (Profil › Moi), vide et facultative : une ligne de `db.fetes`, rubrique `defunt`, titre précédé
       de « † », donc sur l'appareil et dans le compte comme les anniversaires (choix 2 A). Le jour de la mort, Aujourd'hui montre le nom, le temps
       passé et deux prières (`anniversaires.ts`) ; rien les autres jours. Les rappels ne disent jamais le nom (`rappels.ts`).
-      Prière du voyage : l'Itinéraire (`heuresnoailles1762:itineraire`), latin et français de 1762, choix de l'utilisateur (1er janv. 2027).
     - **Prière en famille.** La page de saint Jean Eudes (`eudes1906:priere-en-famille`) porte « Le lecteur » et « Tous » là où la voix change,
       selon la rubrique du livre (l'italique au lecteur, les actes à tous) : `reperes.ts`, au rendu seulement, le texte ne bouge pas.
     - **Préparer sa confession.** Page `/examen/confession` (lien dans l'Examen particulier) : le combat du carnet depuis la dernière
