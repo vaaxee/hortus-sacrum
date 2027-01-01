@@ -211,8 +211,16 @@ class Occurrences(unittest.TestCase):
             else:
                 vus.add(j["fichier_divinum_officium"])
                 self.assertEqual(j["introit_incipit"], "Si díligis me", d)
-                self.assertIn("Si tu m’aimes, Simon-Pierre", j["introit"]["fr"][1], d)
+                self.assertRegex(j["introit"]["fr"][1], "Si tu m’aimes, Simon[- ]Pierre", d)
         self.assertEqual(len(vus), 21)
+
+    def test_introit_francais_du_latin(self):
+        """Le français est celui de l'Introït latin, jamais celui d'une autre messe (docs/audits/INTROITS_DEUX_LANGUES_2027-01-01.md)."""
+        for date, fr in (("2026-03-07", "Au milieu de l’assemblée"), ("2026-07-21", "Je parlerai de vos prescriptions"),
+                         ("2026-10-27", "Que les gémissements des captifs"), ("2025-12-13", "Vous avez aimé la justice"),
+                         ("2026-05-22", "Écoutez, Seigneur, ma voix"), ("2026-05-23", "Quand j'aurai fait éclater ma sainteté"),
+                         ("2029-01-08", "Sur un trône élevé"), ("2030-12-29", "Tandis qu'un profond silence")):
+            self.assertIn(fr, self.jours[date]["introit"]["fr"][1], date)
 
     def test_introit_du_11_janvier(self):
         """Dans l'octave de l'Épiphanie, la messe de la fête ; S. Hygin, pape, n'a qu'une mémoire."""
