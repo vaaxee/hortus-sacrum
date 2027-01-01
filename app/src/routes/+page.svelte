@@ -51,6 +51,7 @@
 	import CarteCommunion from '#lib/design/CarteCommunion.svelte';
 	import { cartesDuJour, type GenreDeCarte } from '#lib/communion.ts';
 	import { couronnesDeLaBase, marquerVue, vues, type Couronne } from '#lib/couronnes.ts';
+	import { estSamedi, rappelDuSamedi } from '#lib/messe.ts';
 	import { enMinutes } from '#lib/durees.ts';
 	import { chargerIndulgences, enClair, enJours, type Indulgences } from '#lib/indulgences.ts';
 	import {
@@ -311,6 +312,8 @@
 		return iso(x);
 	};
 	const suffixe = $derived(laDate.suffixe);
+	// facultatif (messe.ts) : rien tant qu'on ne l'a pas demandé au bas de la page de la messe
+	const messeDemain = $derived(estSamedi(date) && rappelDuSamedi());
 	const estAujourdhui = $derived(date === jourCourant.date);
 
 	// accès direct à l'examen particulier : l'examen en cours, ou l'invitation à en choisir un
@@ -764,6 +767,7 @@
 						</p>
 					</div>
 				{/if}
+				{#if messeDemain}<p class="acces-examen"><a href="/messe{suffixe}">Lire la messe de demain</a></p>{/if}
 				<p class="acces-examen">
 					<a href="/examen"
 						>{examenEnCours
