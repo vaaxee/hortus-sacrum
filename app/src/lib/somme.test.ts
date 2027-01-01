@@ -93,7 +93,7 @@ describe('Somme : données', () => {
 					else if (note) expect(o.fr, a.ref).toMatch(/^\d+° /);
 					else expect(o.fr, a.ref).toMatch(new RegExp(`^${k + 2}(°|\\. )`));
 				});
-				expect(a.objections[0].fr, a.ref).toMatch(/^Il paro[iî]t/);
+				expect(a.objections[0].fr, a.ref).toMatch(/^Il par[oa][iî]t/);
 				if (a.sed_contra.fr)
 					expect(a.sed_contra.fr, a.ref).toMatch(
 						a.notes?.some((n) => n.includes('numérote les raisons')) ? /^\d° / : /^(Mais,?|D’une autre part,) /
@@ -136,7 +136,7 @@ describe('Somme : données', () => {
 	});
 
 	it("fautes d'impression : chaque correction est faite une fois, à sa page, et la forme de 1880 n'est plus dans le texte", () => {
-		expect(coquilles).toHaveLength(278);
+		expect(coquilles).toHaveLength(286);
 		for (const c of coquilles) {
 			const q = questions[c.question - 1];
 			const ou = `t. ${c.tome}, p. ${c.page} : ${c.f1880}`;
@@ -147,7 +147,8 @@ describe('Somme : données', () => {
 			const imprimee = c.page - (c.tome === 2 ? 9 : 3);
 			expect(c.tome, ou).toBe(c.question >= 27 ? 2 : 1);
 			expect(imprimee >= p0 && imprimee <= p1, ou).toBe(true);
-			expect(q.revision, ou).toBeGreaterThanOrEqual(2);
+			// corrigées après leur première livraison ; depuis la q. 44, la question arrive déjà corrigée
+			if (c.question <= 43) expect(q.revision, ou).toBeGreaterThanOrEqual(2);
 			expect(q.source.fr.relecture, ou).toContain('coquilles_1855.tsv');
 		}
 	});
