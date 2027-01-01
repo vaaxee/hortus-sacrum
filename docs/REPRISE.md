@@ -776,3 +776,10 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
     sont pas les paroles du livre. Aucune indulgence ne leur est attribuée. Données : `offrandes` sur la section du psaume
     (`programme.json`) ; la k-ième se montre quand k − 1 Angélus sont cochés, quelle que soit l'heure ; au-delà de trois, la dernière
     reste. À l'impression, les trois. Seule exception à la règle « aucun texte composé », décidée par l'utilisateur : ne pas l'étendre.
+20. **Huit petites idées (mission 10) : accord de l'utilisateur du 1er janv. 2027, branche `claude/petites-idees`, une PR par idée.** Tout est
+    facultatif, rien n'entre seul dans Aujourd'hui, rien de facultatif n'est montré comme manqué.
+    - **La messe du dimanche.** Page `/messe` (par Lecture) : Introït du calendrier, épître et évangile. `engine/messe/lectures.py` écrit
+      `data/messe/lectures.json` : les **références** du missel (Divinum Officium, 1954), une messe par fichier d'office qui tombe un
+      dimanche de 2025 à 2031 (89), chacune contrôlée sur le latin du missel ; le texte est celui de la Bible livrée. Ecclésiastique 24 et
+      Actes 7 : numéros de Crampon et de la Vulgate donnés à part. Une ligne d'Aujourd'hui le samedi, seulement si l'on coche la case
+      au bas de la page (`messe-samedi`, éteinte d'office). À relancer quand une année du calendrier s'ajoute (`messe.test.ts` le dit).
