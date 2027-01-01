@@ -1,6 +1,7 @@
 /** Le bouquet spirituel de Hamon : toujours les mots du livre, une phrase entière, la fin du sommaire. */
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { tableDe } from '../../scripts/table-recueil.mjs';
 import type { Recueil } from './meditations.ts';
 import { bouquetDe, lendemainDe } from './oraison.ts';
 
@@ -27,7 +28,8 @@ describe('bouquet spirituel', () => {
 	});
 	it('la table du livre suit le livre, rang par rang', () => {
 		const cle = (r: Recueil) => r.entrees.map((e) => [e.cle, e.titre]);
-		expect(cle(lire('index/hamon'))).toEqual(cle(HAMON));
+		expect(cle(tableDe(HAMON) as Recueil)).toEqual(cle(HAMON));
+		expect(JSON.stringify(tableDe(HAMON)).length).toBeLessThan(JSON.stringify(HAMON).length / 10);
 	});
 	it('le lendemain passe le mois et l’année', () => {
 		expect(lendemainDe('2026-12-31')).toBe('2027-01-01');
