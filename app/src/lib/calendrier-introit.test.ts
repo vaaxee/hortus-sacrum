@@ -15,4 +15,13 @@ describe('Introït du jour (data/calendar)', () => {
 			expect([j.date, !!j.introit_incipit, !!j.introit]).toEqual([j.date, !sans, !sans]);
 		}
 	});
+
+	it.each(annees)('%s : tout autre jour a son Introït, avec son texte', (f) => {
+		const jours = JSON.parse(readFileSync(new URL(f, dossier), 'utf-8')) as Jour[];
+		const sansTexte = jours
+			.filter((j) => j.tempora !== 'Quad6-5' && j.tempora !== 'Quad6-6')
+			.filter((j) => !j.introit_incipit || !j.introit?.la.some((l) => l.startsWith('v. ')))
+			.map((j) => `${j.date} ${j.office}`);
+		expect(sansTexte).toEqual([]);
+	});
 });

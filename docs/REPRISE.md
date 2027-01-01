@@ -160,6 +160,13 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
 - **Sainte Face** (abbé Janvier, *Manuel de l'Archiconfrérie de la Sainte-Face*, 3e éd., Tours 1895, revue d'après les décrets du Saint-Office ; `vendor/sources/face/janvier.pdf`) : Flèche d'or, amende honorable, consécration, promesses, petite couronne (`janvier:*` dans `data/prieres/sources.json`) ; prière de sainte Thérèse à la sainte Face (Thésaurisons n° 235, 500 jours). Neuvaine, petit chemin de croix, rosaire et petit office faits ensuite ; le 22 nov., dix pièces de plus (litanies de l'Écriture, consécration des membres, actes, louanges, couronnes) avec les manuels du Cœur de Marie (Desgenettes 1852) et de la Garde d'honneur (Bourg 1886) : `docs/audits/ARCHICONFRERIES_FR_2026-11-22.md` (proposition d'intégration à trancher, rien de branché).
 - **S. Alphonse, Visites au Saint-Sacrement et à la sainte Vierge** (Lyon, Perisse, 1862, trad. revue par le P. Baudrant) : recueil `data/recueils/liguori-visites.json` (I:0 introduction et prières de chaque visite, J:1…J:31), construit par `engine/recueils/liguori/visites.py` (couche texte Google, traits d'union perdus retrouvés grâce à la seconde lecture Tesseract, mots collés ou coupés d'après le dictionnaire, corrections relues `visites_corrections.json`, décisions `liguori/relecture/`). Lisible dans Méditations → bibliothèque.
 
+## Le latin sous un bouton (31 déc., branche `claude/bouton-latin`)
+
+Une seule langue à l'écran, l'autre sous un bouton, le même partout (`app/src/lib/langues.ts`, `BoutonLangue.svelte`). Le français
+d'abord ; le latin d'abord pour la liturgie (`LATIN_DABORD`) et les prières dont l'indulgence demande le latin. Le choix se garde
+par prière sur l'appareil (`langues-depliees`). Pour montrer une prière qui a du latin : `rendrePriere()` ; une lecture :
+`lecturePliee()`. Listes : `docs/audits/LATIN_SOUS_UN_BOUTON_2026-12-31.md`.
+
 ## Chantiers ouverts au 26 novembre (pour la session suivante)
 
 **Lire d'abord `docs/CONSIGNES_SESSION_SUIVANTE.md`** : la fiche de passation. Elle contient l'état de `main`, les décisions
@@ -200,6 +207,17 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
 - **L'essentiel d'abord pour les nouveaux (30 déc., décision de l'utilisateur)** : une installation nouvelle sans réponse à la
   question du temps commence par « L'essentiel » (`seuil-depart`, `seuil.ts`) ; qui utilisait déjà l'app ne voit rien changer.
   Règles et cas : `docs/conception/PREMIERE_OUVERTURE.md` › Lot 4.
+
+## Bréviaire en français, Hugueny : lot 0 (31 déc., branche `claude/breviaire-hugueny`)
+
+Prime et Complies de l'Ordinaire, *Quicumque* et antiennes de ces heures au Psautier :
+`data/office/breviaire-fr/hugueny/ordinaire.json`, non branché, contrôlé par `engine/office/test_hugueny.py`. Décisions de
+l'utilisateur, format et suite : `docs/conception/plans/BREVIAIRE_HUGUENY_2026-12-29.md`, § 7 et 8.
+
+**Lot 1, premier morceau** (31 déc., branche `claude/breviaire-hugueny-lot1`) : Ordinaire de Laudes, Tierce, Sexte, None et Vêpres,
+`hugueny/ordinaire-jour.json`, même essai, non branché (plan, § 9). **Deuxième morceau** (branche
+`claude/breviaire-hugueny-psautier`) : Psautier de ces heures, `hugueny/psautier-jour.json` (plan, § 10). **Troisième morceau**
+(branche `claude/breviaire-hugueny-matines`) : Matines, `hugueny/matines.json` (plan, § 11). Suite : Commun des saints (lot 2) ; ensuite, nouveau point avec l'utilisateur avant les propres.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
@@ -464,8 +482,8 @@ chaque jour, le matin.
   matin et le cordon de saint Joseph : la première promesse regarde la communion). Retirée de `prog:devotion-mardi` ; la
   neuvaine du plan (`neuvaine-a-s-michel`) demande le même texte et annote la ligne. `prog:devotion-lundi` : le chapelet des
   Morts seul est retiré (pièce `beringer:chapelet-des-morts` gardée dans Prières) ; le *De profundis*, sous son titre, et la
-  prière de sainte Gertrude restent. **La répartition des autres couronnes (petite couronne, Triple Couronne, chapelet)
-  n'est pas décidée : rien n'y est changé.**
+  prière de sainte Gertrude restent. La répartition des autres couronnes a été décidée le 31 décembre (section
+  suivante).
 - **Indulgences** : celles de Pie IX (8 août 1851) sont absentes de l'Enchiridion de 1952 : `sans_compte`, comme avant. Le
   n° 445 (quelques prières à saint Michel neuf jours de suite, en tout temps : 5 ans par jour, plénière à la fin) n'est pas
   propre à cette couronne : signalé ici, non compté.
@@ -477,6 +495,28 @@ chaque jour, le matin.
 - **Formule commune** : le verset « O Dieu, venez à mon aide. Hâtez-vous, Seigneur, de me secourir. » (*Deus, in adiutorium*),
   qui ouvre aussi les couronnes des Sept-Douleurs, entre dans `programme.json › formules` : il ne compte pas comme doublon.
 - Durée de la journée de semaine : environ 2 h 23 (borne de `bilan.test.ts` portée à 2 h 30).
+
+## Heure sainte du jeudi, petite couronne grain à grain (31 déc., branche `claude/heure-sainte-jeudi`)
+
+- **Décisions de l'utilisateur** : trois chapelets par jour (petite couronne, chapelet, saint Michel) ; la Triple Couronne quitte
+  Aujourd'hui et passe dans l'heure sainte de **chaque jeudi**, facultative (« si j'ai pas envie de le faire, je le fais pas ») ;
+  les trois couronnes n'y sont pas dites à la suite, mais entrecoupées des autres prières ; on y entre par un bouton de la
+  dévotion du jeudi.
+- **`page.propose_dans`** (`types.ts`) : une page facultative n'est jamais dans `Journee.lignes` ; `journee()` la donne dans
+  `Journee.proposees`, avec sa page hôte. Donc ni rappel, ni avancement, ni jour manqué. Cochée, ses indulgences sont gagnées
+  (`bilan.ts`) ; elles ne sont pas comptées parmi les possibles. « Régler le programme » permet de la masquer.
+- **`prog:heure-sainte`**, 72 min : notice de sainte Marguerite-Marie ; *Le Calice* ; litanies de Jésus agonisant ; première
+  couronne ; *Fiat* ; *La sueur de Sang* ; deuxième couronne ; *L'Ange* ; *La plainte et le conseil de Jésus* ; troisième
+  couronne ; acte de réparation. Colloques et litanies : *Nouveau manuel du Très-Précieux Sang*, Saint-Hyacinthe, 1890,
+  p. 369-374 et 376-380, revus sur les images le 31 décembre (aucun écart ; « pêser » et « d'avantage » sont imprimés ainsi).
+- **Choix de mise en page** : l'ouverture de la Triple Couronne est dite une fois, avec la première couronne, et ses prières
+  finales une fois, avec la troisième ; les indications de jours de la semaine n'y sont plus. L'acte d'abandon du manuel
+  (p. 374-376), « pour les religieuses », n'y est pas.
+- **Conséquence** : *Jesu mitis* (Ench. 1952, n° 227) n'est plus dit chaque jour : la plénière d'un mois n'est plus acquise d'office.
+- **Reprise des réglages** : `liste:16` n'a plus de cible ; les prières que l'utilisateur y avait changées sont gardées ; les
+  couronnes de constance déjà gagnées pour la Triple Couronne restent.
+- **Petite couronne grain à grain** : forme `PETITE_COURONNE` (`chapelet.ts`), trois Notre Père et douze Je vous salue dessinés en
+  étoiles ; la louange de chaque Je vous salue paraît sur son grain.
 
 ## Oraison du saint fondue dans la prière de sainte Gertrude (26 déc., branche `claude/oraison-fondue`)
 
