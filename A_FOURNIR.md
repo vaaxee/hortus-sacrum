@@ -214,13 +214,13 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   (`data/office/breviaire-fr/oraisons-hugueny.json`). **Manquent deux oraisons**, affichées en latin : S. Pie X
   (3 sept., canonisé en 1954, après le livre) et S. Jean Léonardi (9 oct., absent du fascicule 12) ; recherche du
   26 déc. plus bas. Reste d'Hugueny : **Prime et Complies de l'Ordinaire, *Quicumque*
-  compris, transcrits** (31 déc., `data/office/breviaire-fr/hugueny/ordinaire.json`, non branché). **Manque** le *Misereátur nostri* de la
+  compris, transcrits** (31 déc., `data/office/breviaire-fr/hugueny/ordinaire.json`). **Manque** le *Misereátur nostri* de la
   récitation privée : le livre n'en imprime que la forme « vous » du chœur (p. LV). **Ordinaire de Laudes, Tierce, Sexte,
   None et Vêpres transcrit** (`hugueny/ordinaire-jour.json`) ; **manquent** les conclusions « Per eúmdem », « Qui vivis »
   et « Qui tecum vivit » en entier (le livre les abrège toujours). **Psautier des heures du jour transcrit**
   (`hugueny/psautier-jour.json`). **Matines de l'Ordinaire et du Psautier transcrites** (`hugueny/matines.json`), sauf le
   psaume 94 de l'invitatoire (celui d'Hugueny suit l'hébreu). **Commun des saints commencé** (`hugueny/commun-apotres.json` : Apôtres,
-  Évangélistes, Temps pascal ; `commun-martyrs.json` : un et plusieurs martyrs ; `commun-confesseurs.json` : confesseurs, docteurs, abbés ; `commun-vierges.json` : vierges, saintes femmes, octave de la Dédicace, Sainte Vierge, samedi, souverains pontifes). Le Commun est fini ; les propres ne sont pas transcrits. **Oraison incomplète dans le livre même** : mémoire d'un second souverain pontife, « O Dieu qui avez fondé votre Église… » (p. [289]), coupée après « Souverain Pontife, » ; une autre édition la donnerait ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du
+  Évangélistes, Temps pascal ; `commun-martyrs.json` : un et plusieurs martyrs ; `commun-confesseurs.json` : confesseurs, docteurs, abbés ; `commun-vierges.json` : vierges, saintes femmes, octave de la Dédicace, Sainte Vierge, samedi, souverains pontifes). Le Commun est fini ; les propres ne sont pas transcrits. Tout ce qui est transcrit est affiché depuis le 1er janvier 2027 ; ce qui manque reste en latin seul. **Oraison incomplète dans le livre même** : mémoire d'un second souverain pontife, « O Dieu qui avez fondé votre Église… » (p. [289]), coupée après « Souverain Pontife, » ; une autre édition la donnerait ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du
   dimanche in albis au
   samedi avant le IVe dimanche après Pâques) manque sur archive.org**, mais il est sur canadienfrancais.org (trouvé le 29 déc.). Crampon 1923 écarté pour le psautier liturgique (hébreu, numérotation décalée).
 - **Oraisons du saint encore en latin** (recherche du 26 déc. : deux trouvées, deux manquantes) :
@@ -582,3 +582,15 @@ la p. 148, dont la marge droite est coupée, servirait aussi de contrôle.
   et dont la section est vide, en latin comme en français : 18 avril, 27 avril, 16 mai, 29 mai, 15 juin, 17 juin, 9 juillet, 9 septembre,
   25 septembre, 3 octobre, 23 octobre, 14 novembre, 27 novembre, 26 décembre (noms dans `docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`).
   Dire si l'éloge y est lu ce jour-là, et son texte.
+
+## Chapelet de chaque jour : méditations manquantes (31 déc. 2026)
+
+Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1955) cherchés, non trouvés ; en attendant, ces jours-là prennent *La Rose mystique effeuillée*, 1862 (choix 2 B de l'utilisateur).
+
+- **Glorieux avec saint Joseph** (mercredi, mars) : rien sur l'Ascension, la Pentecôte et l'Assomption. Hamon n'a que la Résurrection et le Couronnement.
+- **Joyeux avec les âmes du purgatoire** (lundi) : rien.
+- **Joyeux de l'Avent** : rien sur la Présentation et le Recouvrement. **Glorieux de Noël** : rien.
+- **Douloureux avec les saints Anges** (mardi) : rien sur la Flagellation et le Portement de croix ; la Sainte Face est proposée le mardi.
+- **Août** (Cœur immaculé) et **septembre** (Sept Douleurs) : aucun livre du Rosaire propre.
+- **Rose mystique effeuillée**, 4e mystère joyeux, 2e considération, p. 25 : transcrite mais laissée hors de l'app, passage douteux (Marie nommée « le véritable Prêtre ») ; **décision de l'utilisateur à donner** (A : la laisser dehors, conseil ; B : la remettre telle quelle).
+- Tesnière et Monsabré sur le Rosaire : trouvés en anglais seulement ; l'original français est à fournir. Gallica n'a pas pu être consulté (accès refusé).

@@ -475,8 +475,7 @@
           {"quand": {"jours_semaine": [4], "sauf": {"ou": [{"mois": [1]}, {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, {"office": "^Très Sainte Trinité$"}, {"office": "^Fête-Dieu"}, {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, {"office": "^Le Très Précieux Sang"}, {"office": "^Commémoraison de tous les fidèles défunts$", "jours_semaine": [2, 3, 4, 5, 6]}, {"office": "^Dédicace de S\\. Michel Archange$"}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, {"tempora": ["Temps pascal"], "jours_semaine": [5]}, {"tempora": ["Temps pascal"], "jours_semaine": [6]}]}]}}, "dit": ["fervent:litanies-saint-sacrement"], "ajout": true, "texte": "À la fin, cette semaine, les litanies du Saint-Sacrement : le jeudi lui est donné.", "source": "litanies : à tour de rôle, programme de l’app"},
           {"quand": {"jours_semaine": [5], "sauf": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, {"office": "^Très Sainte Trinité$"}, {"office": "^Fête-Dieu"}, {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, {"office": "^Le Très Précieux Sang"}, {"office": "^Commémoraison de tous les fidèles défunts$", "jours_semaine": [2, 3, 4, 5, 6]}, {"office": "^Dédicace de S\\. Michel Archange$"}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, {"tempora": ["Temps pascal"], "jours_semaine": [5]}, {"tempora": ["Temps pascal"], "jours_semaine": [6]}]}}, "dit": ["beringer:litanies-sacre-coeur"], "ajout": true, "texte": "À la fin, cette semaine, les litanies du Sacré-Cœur.", "source": "litanies : à tour de rôle, programme de l’app"},
           {"quand": {"jours_semaine": [5], "sauf": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, {"office": "^Très Sainte Trinité$"}, {"office": "^Fête-Dieu"}, {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, {"office": "^Le Très Précieux Sang"}, {"office": "^Commémoraison de tous les fidèles défunts$", "jours_semaine": [2, 3, 4, 5, 6]}, {"office": "^Dédicace de S\\. Michel Archange$"}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, {"tempora": ["Temps pascal"], "jours_semaine": [5]}, {"tempora": ["Temps pascal"], "jours_semaine": [6]}]}}, "dit": ["lefebvre1870:litanies-de-la-passion"], "ajout": true, "texte": "À la fin, cette semaine, les litanies de la Passion.", "source": "litanies : à tour de rôle, programme de l’app"},
-          {"quand": {"jours_semaine": [5], "sauf": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, {"office": "^Très Sainte Trinité$"}, {"office": "^Fête-Dieu"}, {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, {"office": "^Le Très Précieux Sang"}, {"office": "^Commémoraison de tous les fidèles défunts$", "jours_semaine": [2, 3, 4, 5, 6]}, {"office": "^Dédicace de S\\. Michel Archange$"}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, {"tempora": ["Temps pascal"], "jours_semaine": [5]}, {"tempora": ["Temps pascal"], "jours_semaine": [6]}]}}, "dit": ["jardin:litanies-de-notre-dame-des-sept-douleurs", "lefebvre1870:litanies-notre-dame-des-sept-douleurs"], "ajout": true, "texte": "À la fin, cette semaine, les litanies de Notre-Dame des Sept Douleurs.", "source": "litanies : à tour de rôle, programme de l’app"},
-          {"quand": {"jours_semaine": [6], "sauf": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, {"office": "^Très Sainte Trinité$"}, {"office": "^Fête-Dieu"}, {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, {"office": "^Le Très Précieux Sang"}, {"office": "^Commémoraison de tous les fidèles défunts$", "jours_semaine": [2, 3, 4, 5, 6]}, {"office": "^Dédicace de S\\. Michel Archange$"}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, {"tempora": ["Temps pascal"], "jours_semaine": [5]}, {"tempora": ["Temps pascal"], "jours_semaine": [6]}]}}, "dit": ["jardin:litanies-de-notre-dame-des-sept-douleurs"], "ajout": true, "texte": "À la fin, les litanies de Notre-Dame des Sept Douleurs ; celles de la sainte Vierge se disent à la petite couronne.", "source": "litanies du jour : choix de l’app"},
+          {"quand": {"jours_semaine": [6], "sauf": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, {"office": "^Très Sainte Trinité$"}, {"office": "^Fête-Dieu"}, {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, {"office": "^Le Très Précieux Sang"}, {"office": "^Commémoraison de tous les fidèles défunts$", "jours_semaine": [2, 3, 4, 5, 6]}, {"office": "^Dédicace de S\\. Michel Archange$"}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, {"tempora": ["Temps pascal"], "jours_semaine": [5]}, {"tempora": ["Temps pascal"], "jours_semaine": [6]}]}}, "dit": ["jardin:litanies-de-notre-dame-des-sept-douleurs", "lefebvre1870:litanies-notre-dame-des-sept-douleurs"], "ajout": true, "texte": "À la fin, les litanies de Notre-Dame des Sept Douleurs ; celles de la sainte Vierge se disent à la petite couronne.", "source": "litanies : à tour de rôle, programme de l’app"},
           {"quand": {"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, "dit": ["paroissien:litanies-saint-nom"], "ajout": true, "texte": "À la fin, pour la fête, les litanies du saint Nom de Jésus.", "source": "litanies : choix de l’app"},
           {"quand": {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, "dit": ["paroissien:litanies-saint-nom"], "ajout": true, "texte": "À la fin, pour la fête, les litanies du saint Nom de Jésus.", "source": "litanies : choix de l’app"},
           {"quand": {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, "dit": ["liguori1841:litanies-saint-esprit"], "ajout": true, "texte": "À la fin, pour la fête, les litanies du Saint-Esprit.", "source": "litanies : choix de l’app"},
@@ -492,10 +491,10 @@
           {"quand": {"tempora": ["Temps pascal"], "jours_semaine": [5]}, "dit": ["beringer:litanies-sacre-coeur"], "ajout": true, "texte": "À la fin, au temps pascal, les litanies du Sacré-Cœur.", "source": "litanies : choix de l’app"},
           {"quand": {"tempora": ["Temps pascal"], "jours_semaine": [6]}, "dit": ["alcantara1867:litanies-de-la-bienheureuse-vierge"], "ajout": true, "texte": "À la fin, au temps pascal, les litanies de la bienheureuse Vierge.", "source": "litanies : choix de l’app"}
         ]},
-      "revision": 9,
+      "revision": 10,
       "rang": "praecipua",
       "duree": 24,
-      "source": "décision de l'utilisateur du 31 déc. 2026 (docs/audits/COHERENCE_DES_JOURS_2026-12-31.md) : la fête l'emporte sur le jour de la semaine, le temps pascal a son ton ; le 2 novembre, les litanies des fidèles défunts ; SPEC § 10 : le chapelet du jour (joyeux lun. jeu., douloureux mar. ven., glorieux mer. sam. dim.) ; lot 6 : page composée à l’affichage (Sambucy, Montfort, trois Ave de sainte Mechtilde), identique à l’ancienne page hortus:chapelet-* ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : le Pater, le premier Ave et le Gloria de l’ouverture aux intentions du Souverain Pontife (S. Pén. Ap., 20 sept. 1933 ; Thésaurisons, p. 17) ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet, et la page se suit partie par partie (la méthode et les notices repliées, le texte inchangé) ; durée : 20 min, et 4 min de litanies en moyenne",
+      "source": "décision de l'utilisateur du 31 déc. 2026 (docs/audits/COHERENCE_DES_JOURS_2026-12-31.md) : la fête l'emporte sur le jour de la semaine, le temps pascal a son ton ; le 2 novembre, les litanies des fidèles défunts ; SPEC § 10 : le chapelet du jour (joyeux lun. jeu., douloureux mar. ven., glorieux mer. sam. dim.) ; lot 6 : page composée à l’affichage (Sambucy, Montfort, trois Ave de sainte Mechtilde), identique à l’ancienne page hortus:chapelet-* ; décision du 26 nov. (docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md) : le Pater, le premier Ave et le Gloria de l’ouverture aux intentions du Souverain Pontife (S. Pén. Ap., 20 sept. 1933 ; Thésaurisons, p. 17) ; décision de l'utilisateur du 26 déc. 2026 (LISTE_DU_JOUR, « Petite couronne ») : les litanies du jour se disent à la fin du chapelet, et la page se suit partie par partie (la méthode et les notices repliées, le texte inchangé) ; durée : 20 min, et 4 min de litanies en moyenne ; décision de l'utilisateur du 31 déc. 2026 (docs/audits/USAGE_2026-12-31.md, choix 1) : le vendredi, litanies du Sacré-Cœur et de la Passion en alternance ; le samedi, les deux litanies des Sept Douleurs en alternance ; les règles des fêtes et du temps pascal passent avant",
       "page": {
         "moment": "journee",
         "ordre": 40,
@@ -520,7 +519,7 @@
           {"texte": "montfort:methode-rosaire", "extrait": {"de": "Je vous salue, Marie, Fille très aimable du Père éternel", "alineas": ["Je vous salue, Souveraine Princesse", "Je vous salue, Refuge assuré", "Je me consacre tout à vous", "Écoutez, ma Princesse", "Ô mon espérance !"]}, "suite": true},
           {"point": "fin"},
           {"partie": "Litanies du jour", "titres": true},
-          {"texte": {"selon": "quand", "cas": [{"quand": {"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, "texte": "paroissien:litanies-saint-nom"}, {"quand": {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, "texte": "paroissien:litanies-saint-nom"}, {"quand": {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, "texte": "liguori1841:litanies-saint-esprit"}, {"quand": {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, "texte": "alcantara1867:litanies-de-la-bienheureuse-vierge"}, {"quand": {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, "texte": "beringer:litanies-saint-joseph"}, {"quand": {"office": "^Très Sainte Trinité$"}, "texte": "fervent:litanies-sainte-trinite"}, {"quand": {"office": "^Fête-Dieu"}, "texte": "fervent:litanies-saint-sacrement"}, {"quand": {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, "texte": "beringer:litanies-sacre-coeur"}, {"quand": {"office": "^Le Très Précieux Sang"}, "texte": "lefebvre1870:litanies-de-la-passion"}, {"quand": {"office": "^Commémoraison de tous les fidèles défunts$", "jours_semaine": [2, 3, 4, 5, 6]}, "texte": "salve-regina:litanies-fideles-defunts"}, {"quand": {"office": "^Dédicace de S\\. Michel Archange$"}, "texte": "liguori1841:litanies-saints-anges"}, {"quand": {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, "texte": "paroissien:litanies-des-saints"}, {"quand": {"tempora": ["Temps pascal"], "jours_semaine": [5]}, "texte": "beringer:litanies-sacre-coeur"}, {"quand": {"tempora": ["Temps pascal"], "jours_semaine": [6]}, "texte": "alcantara1867:litanies-de-la-bienheureuse-vierge"}, {"quand": {"jours_semaine": [0]}, "texte": {"selon": "quand", "cas": [{"quand": {"mois": [1]}, "texte": "paroissien:litanies-saint-nom"}, {"quand": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}, "texte": "fervent:litanies-sainte-trinite"}], "sinon": {"selon": "rotation", "roue": "roue:litanies-0", "unite": "semaine", "parmi": ["fervent:litanies-sainte-trinite", "paroissien:litanies-saint-nom", "paroissien:litanies-des-saints"]}}}, {"quand": {"jours_semaine": [1]}, "texte": {"selon": "rotation", "roue": "roue:litanies-1", "unite": "semaine", "parmi": ["fsspx:litanies-delivrance-ames-purgatoire", "salve-regina:litanies-fideles-defunts"]}}, {"quand": {"jours_semaine": [2]}, "texte": {"selon": "rotation", "roue": "roue:litanies-2", "unite": "semaine", "parmi": ["fervent:litanies-ange-gardien", "jardin:litanies-de-la-sainte-face", "janvier:litanies-sainte-face-ecriture"]}}, {"quand": {"jours_semaine": [3]}, "texte": "beringer:litanies-saint-joseph"}, {"quand": {"jours_semaine": [4]}, "texte": {"selon": "quand", "cas": [{"quand": {"mois": [1]}, "texte": "paroissien:litanies-saint-nom"}], "sinon": {"selon": "rotation", "roue": "roue:litanies-4", "unite": "semaine", "parmi": ["fervent:litanies-saint-sacrement", "paroissien:litanies-saint-nom"]}}}, {"quand": {"jours_semaine": [5]}, "texte": {"selon": "rotation", "roue": "roue:litanies-5", "unite": "semaine", "parmi": ["beringer:litanies-sacre-coeur", "jardin:litanies-de-notre-dame-des-sept-douleurs", "lefebvre1870:litanies-de-la-passion", "lefebvre1870:litanies-notre-dame-des-sept-douleurs"]}}, {"quand": {"jours_semaine": [6]}, "texte": "jardin:litanies-de-notre-dame-des-sept-douleurs"}]}}
+          {"texte": {"selon": "quand", "cas": [{"quand": {"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"], "ou": [{"dates": ["12-25"]}, {"jours_semaine": [1, 2, 5, 6]}]}, "texte": "paroissien:litanies-saint-nom"}, {"quand": {"ou": [{"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^Ascension de Notre-Seigneur$"}, {"code_tempora": ["Pasc0-0"]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"], "jours_semaine": [1, 2, 5, 6]}]}, "texte": "paroissien:litanies-saint-nom"}, {"quand": {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"], "ou": [{"code_tempora": ["Pasc7-0"]}, {"jours_semaine": [1, 2, 5, 6]}]}, "texte": "liguori1841:litanies-saint-esprit"}, {"quand": {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$"}, "texte": "alcantara1867:litanies-de-la-bienheureuse-vierge"}, {"quand": {"office": "^(S\\. Joseph, Époux|Patronage de S\\. Joseph)"}, "texte": "beringer:litanies-saint-joseph"}, {"quand": {"office": "^Très Sainte Trinité$"}, "texte": "fervent:litanies-sainte-trinite"}, {"quand": {"office": "^Fête-Dieu"}, "texte": "fervent:litanies-saint-sacrement"}, {"quand": {"office": "^(Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi)$"}, "texte": "beringer:litanies-sacre-coeur"}, {"quand": {"office": "^Le Très Précieux Sang"}, "texte": "lefebvre1870:litanies-de-la-passion"}, {"quand": {"office": "^Commémoraison de tous les fidèles défunts$", "jours_semaine": [2, 3, 4, 5, 6]}, "texte": "salve-regina:litanies-fideles-defunts"}, {"quand": {"office": "^Dédicace de S\\. Michel Archange$"}, "texte": "liguori1841:litanies-saints-anges"}, {"quand": {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Toussaint)$", "sauf": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}}, "texte": "paroissien:litanies-des-saints"}, {"quand": {"tempora": ["Temps pascal"], "jours_semaine": [5]}, "texte": "beringer:litanies-sacre-coeur"}, {"quand": {"tempora": ["Temps pascal"], "jours_semaine": [6]}, "texte": "alcantara1867:litanies-de-la-bienheureuse-vierge"}, {"quand": {"jours_semaine": [0]}, "texte": {"selon": "quand", "cas": [{"quand": {"mois": [1]}, "texte": "paroissien:litanies-saint-nom"}, {"quand": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}}, "texte": "fervent:litanies-sainte-trinite"}], "sinon": {"selon": "rotation", "roue": "roue:litanies-0", "unite": "semaine", "parmi": ["fervent:litanies-sainte-trinite", "paroissien:litanies-saint-nom", "paroissien:litanies-des-saints"]}}}, {"quand": {"jours_semaine": [1]}, "texte": {"selon": "rotation", "roue": "roue:litanies-1", "unite": "semaine", "parmi": ["fsspx:litanies-delivrance-ames-purgatoire", "salve-regina:litanies-fideles-defunts"]}}, {"quand": {"jours_semaine": [2]}, "texte": {"selon": "rotation", "roue": "roue:litanies-2", "unite": "semaine", "parmi": ["fervent:litanies-ange-gardien", "jardin:litanies-de-la-sainte-face", "janvier:litanies-sainte-face-ecriture"]}}, {"quand": {"jours_semaine": [3]}, "texte": "beringer:litanies-saint-joseph"}, {"quand": {"jours_semaine": [4]}, "texte": {"selon": "quand", "cas": [{"quand": {"mois": [1]}, "texte": "paroissien:litanies-saint-nom"}], "sinon": {"selon": "rotation", "roue": "roue:litanies-4", "unite": "semaine", "parmi": ["fervent:litanies-saint-sacrement", "paroissien:litanies-saint-nom"]}}}, {"quand": {"jours_semaine": [5]}, "texte": {"selon": "rotation", "roue": "roue:litanies-5", "unite": "semaine", "parmi": ["beringer:litanies-sacre-coeur", "lefebvre1870:litanies-de-la-passion"]}}, {"quand": {"jours_semaine": [6]}, "texte": {"selon": "rotation", "roue": "roue:litanies-samedi", "unite": "semaine", "parmi": ["jardin:litanies-de-notre-dame-des-sept-douleurs", "lefebvre1870:litanies-notre-dame-des-sept-douleurs"]}}]}}
         ],
         "sous_titre": {"selon": "jour_semaine", "valeurs": ["Mystères glorieux", "Mystères joyeux", "Mystères douloureux", "Mystères glorieux", "Mystères joyeux", "Mystères douloureux", "Mystères glorieux"]}
       }
@@ -617,13 +616,14 @@
           {"texte": "Après chaque dizaine, vous demandez le fruit du mystère médité.", "source": "Livre ancien : Petit manuel du Rosaire-Vivant, Montréal, 1841 ; après la dizaine : choix de l’app"}
         ]
       },
-      "revision": 3,
-      "source": "Décision de l'utilisateur du 26 nov. : après chaque dizaine du chapelet (audit ARCHICONFRERIES_LOT_B) ; correction du 3 déc. (signalement : « les mystères sont en double ») : l’extrait commence au « Fruit du Mystère », sans le titre ni l’intitulé du mystère du manuel, le mystère étant déjà annoncé par Montfort avant la dizaine ; décision du 26 déc. : la page montre le fruit sous le titre du mystère, sa prière reste après la dizaine (fruitDe, chapelet.ts)",
+      "revision": 4,
+      "source": "Décision de l'utilisateur du 26 nov. : après chaque dizaine du chapelet (audit ARCHICONFRERIES_LOT_B) ; correction du 3 déc. (signalement : « les mystères sont en double ») : l’extrait commence au « Fruit du Mystère », sans le titre ni l’intitulé du mystère du manuel, le mystère étant déjà annoncé par Montfort avant la dizaine ; décision du 26 déc. : la page montre le fruit sous le titre du mystère, sa prière reste après la dizaine (fruitDe, chapelet.ts) ; réglage « chapelet-selon-le-temps » allumé : ces fruits cèdent la place au livre du jour",
       "insertions": [
         {
           "hote": "prog:chapelet",
           "point": "fin-dizaine",
           "repartir": true,
+          "quand": {"sauf": {"reponses": {"chapelet-selon-le-temps": "oui"}}},
           "sections": [
             {
               "texte": "rosairevivant1841:fruits-des-quinze-mysteres",
@@ -835,6 +835,1038 @@
                   6
                 ]
               },
+              "suite": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prog:meditations-du-chapelet",
+      "titre": "Méditation de chaque mystère, selon le temps et le jour",
+      "motif": {
+        "fins": ["demande", "adoration"],
+        "objets": ["jesus-christ", "sainte-vierge"],
+        "note": "le temps donne le ton, le jour ajoute une touche : un seul livre ancien pour les cinq dizaines, lu avant chaque dizaine ; seulement si l’utilisateur allume le réglage",
+        "pourquoi": [
+          {
+            "quand": {"jours_semaine": [2, 5], "autour": {"ancre": "12-25", "de": 0, "a": 19}},
+            "texte": "Au temps de Noël, vous voyez dans l’Enfant Jésus celui qui s’offre déjà pour la Passion.",
+            "source": "Livre ancien : S. Alphonse de Liguori, Le divin Sauveur, 1897 ; choix de l’app pour le chapelet"
+          },
+          {
+            "quand": {"jours_semaine": [1], "autour": {"ancre": "12-25", "de": 0, "a": 19}},
+            "texte": "Au temps de Noël, les mystères joyeux se méditent avec les fêtes que l’Église célèbre.",
+            "source": "Livre ancien : Dom Guéranger, L’Année liturgique ; choix de l’app pour le chapelet"
+          },
+          {
+            "quand": {"jours_semaine": [5], "tempora": ["Temps du Carême", "Temps de la Passion"]},
+            "texte": "Au Carême, le vendredi, vous suivez la Passion pas à pas.",
+            "source": "Livre ancien : Dom Guéranger, L’Année liturgique ; choix de l’app pour le chapelet"
+          },
+          {
+            "quand": {"jours_semaine": [2, 5], "tempora": ["Temps pascal"]},
+            "texte": "Au temps pascal, vous regardez les plaies du Seigneur dans leur gloire.",
+            "source": "Livre ancien : Dom Guéranger, L’Année liturgique ; choix de l’app pour le chapelet"
+          },
+          {
+            "quand": {"jours_semaine": [0, 3, 6], "tempora": ["Temps pascal"]},
+            "texte": "Au temps pascal, les mystères glorieux se méditent avec les fêtes que l’Église célèbre.",
+            "source": "Livre ancien : Dom Guéranger, L’Année liturgique ; choix de l’app pour le chapelet"
+          },
+          {
+            "quand": {"jours_semaine": [2], "sauf": {"ou": [{"autour": {"ancre": "12-25", "de": 0, "a": 19}}, {"tempora": ["Temps pascal"]}]}},
+            "texte": "Le mardi, vous méditez chaque mystère devant la sainte Face.",
+            "source": "Livre ancien : Janvier, Manuel de l’Archiconfrérie de la Sainte-Face, Tours, 1895 ; le mardi : choix de l’app"
+          },
+          {
+            "quand": {"jours_semaine": [4]},
+            "texte": "Le jeudi, vous méditez chaque mystère devant la sainte Eucharistie.",
+            "source": "Livre ancien : Lalieu, Le Rosaire médité, 1894 ; le jeudi : choix de l’app"
+          },
+          {
+            "quand": {
+              "ou": [
+                {"jours_semaine": [1], "ou": [{"tempora": ["Temps du Carême", "Temps de la Passion"]}, {"mois": [7]}]},
+                {"jours_semaine": [5], "mois": [7]},
+                {"jours_semaine": [0, 3, 6], "ou": [{"tempora": ["Temps du Carême", "Temps de la Passion"]}, {"mois": [7]}]}
+              ]
+            },
+            "texte": "Au Carême et en juillet, vous dites le chapelet en l’honneur du Précieux Sang.",
+            "source": "Livre ancien : Le saint Rosaire médité et récité, Montréal, 1884 ; les jours : choix de l’app"
+          },
+          {
+            "quand": {
+              "ou": [
+                {"jours_semaine": [1], "mois": [6], "sauf": {"tempora": ["Temps pascal"]}},
+                {
+                  "jours_semaine": [5],
+                  "ou": [{"mois": [6]}, {"semaines_du_mois": [1]}],
+                  "sauf": {
+                    "ou": [
+                      {"autour": {"ancre": "12-25", "de": 0, "a": 19}},
+                      {"tempora": ["Temps pascal"]},
+                      {"tempora": ["Temps du Carême", "Temps de la Passion"]},
+                      {"mois": [7]}
+                    ]
+                  }
+                },
+                {"jours_semaine": [0, 3, 6], "mois": [6], "sauf": {"tempora": ["Temps pascal"]}}
+              ]
+            },
+            "texte": "En juin et le premier vendredi du mois, vous dites le chapelet en l’honneur du Sacré-Cœur.",
+            "source": "Livre ancien : Le saint Rosaire médité et récité, Montréal, 1884 ; les jours : choix de l’app"
+          },
+          {
+            "quand": {
+              "jours_semaine": [5],
+              "sauf": {
+                "ou": [
+                  {"autour": {"ancre": "12-25", "de": 0, "a": 19}},
+                  {"tempora": ["Temps pascal"]},
+                  {"tempora": ["Temps du Carême", "Temps de la Passion"]},
+                  {"mois": [6, 7]},
+                  {"semaines_du_mois": [1]}
+                ]
+              }
+            },
+            "texte": "Le vendredi, vous méditez la Passion avec saint Alphonse.",
+            "source": "Livre ancien : S. Alphonse de Liguori, Livre de prières et de méditations, 1841 ; le vendredi : choix de l’app"
+          },
+          {
+            "quand": {"jours_semaine": [0, 3, 6], "mois": [11], "sauf": {"tempora": ["Temps de l’Avent"]}},
+            "texte": "En novembre, vous méditez chaque mystère en pensant aux âmes du Purgatoire.",
+            "source": "Livre ancien : Lalieu, Le Rosaire médité, « Jour des Morts », 1894 ; tout le mois : choix de l’app"
+          },
+          {
+            "quand": {
+              "ou": [
+                {
+                  "jours_semaine": [1],
+                  "sauf": {
+                    "ou": [
+                      {"autour": {"ancre": "12-25", "de": 0, "a": 19}},
+                      {"tempora": ["Temps du Carême", "Temps de la Passion"]},
+                      {"mois": [7]},
+                      {"mois": [6], "sauf": {"tempora": ["Temps pascal"]}}
+                    ]
+                  }
+                },
+                {
+                  "jours_semaine": [0, 3, 6],
+                  "sauf": {
+                    "ou": [
+                      {"tempora": ["Temps pascal"]},
+                      {"tempora": ["Temps du Carême", "Temps de la Passion"]},
+                      {"mois": [6, 7]},
+                      {"mois": [11], "sauf": {"tempora": ["Temps de l’Avent"]}}
+                    ]
+                  }
+                }
+              ]
+            },
+            "texte": "Avant chaque dizaine, vous lisez le mystère et vous en demandez le fruit.",
+            "source": "Livre ancien : Marie-Augustin, La Rose mystique effeuillée, Lyon, 1862 ; les jours : choix de l’app"
+          }
+        ]
+      },
+      "revision": 1,
+      "source": "docs/conception/CHAPELET_DU_JOUR_2026-12-31.md ; accord écrit de l’utilisateur (décembre 2026) : un seul livre pour les cinq dizaines, une ou deux phrases visibles, l’offrande de Montfort cède quand le livre a la sienne (choix 1 B), la Rose mystique effeuillée les jours sans livre propre (choix 2 B). Éteint au départ : réponse « chapelet-selon-le-temps ».",
+      "insertions": [
+        {
+          "hote": "prog:chapelet",
+          "point": "fin-dizaine",
+          "repartir": true,
+          "quand": {"reponses": {"chapelet-selon-le-temps": "oui"}, "jours_semaine": [2, 5], "autour": {"ancre": "12-25", "de": 0, "a": 19}},
+          "sections": [
+            {
+              "texte": "liguori:meditations-neuvaine-noel",
+              "extrait": {"phrase": "C'est ainsi que Jésus endura, même dès le sein de sa Mère, la tristesse mortelle du jardin des Olives."},
+              "meditation": {"livre": "S. Alphonse de Liguori, *Le divin Sauveur*, 1897, p. 56-82", "hors_chapelet": true}
+            },
+            {
+              "texte": "liguori:meditations-neuvaine-noel",
+              "extrait": {"phrase": "Pour votre salut, âmes bien chères, j'ai tout accepté : les fouets, les clous et la mort."},
+              "meditation": {"livre": "S. Alphonse de Liguori, *Le divin Sauveur*, 1897, p. 56-82", "hors_chapelet": true},
+              "suite": true
+            },
+            {
+              "texte": "liguori:meditations-neuvaine-noel",
+              "extrait": {
+                "phrase": "En même temps lui fut mis devant les yeux le spectacle effrayant de toutes les peines qu'il devait endurer jusqu'à sa mort pour le salut des hommes : humiliations et pauvreté de sa vie cachée à Bethléem, en Égypte, à Nazareth ; les douleurs et les ignominies de sa passion : fouets, épines, clous, croix, instruments de ses souffrances ; toutes les peines intérieures, dégoûts, agonies et même le cruel abandon dans lequel il devait finir sa vie sur le Calvaire."
+              },
+              "meditation": {"livre": "S. Alphonse de Liguori, *Le divin Sauveur*, 1897, p. 56-82", "hors_chapelet": true},
+              "suite": true
+            },
+            {
+              "texte": "liguori:meditations-neuvaine-noel",
+              "extrait": {"phrase": "Dès lors aussi, et à chaque instant, il sentit peser sur ses épaules cette lourde croix qu'il devait porter au Calvaire."},
+              "meditation": {"livre": "S. Alphonse de Liguori, *Le divin Sauveur*, 1897, p. 56-82", "hors_chapelet": true},
+              "suite": true
+            },
+            {
+              "texte": "liguori:meditations-neuvaine-noel",
+              "extrait": {
+                "phrase": "Dès le premier instant de mon incarnation, mon Père m'a fait connaître sa volonté de me voir embrasser une vie de souffrances et de la terminer par la mort de la croix."
+              },
+              "meditation": {"livre": "S. Alphonse de Liguori, *Le divin Sauveur*, 1897, p. 56-82", "hors_chapelet": true},
+              "suite": true
+            }
+          ]
+        },
+        {
+          "hote": "prog:chapelet",
+          "point": "fin-dizaine",
+          "repartir": true,
+          "quand": {"reponses": {"chapelet-selon-le-temps": "oui"}, "jours_semaine": [1], "autour": {"ancre": "12-25", "de": 0, "a": 19}},
+          "sections": [
+            {
+              "texte": "gueranger:passages-sur-les-mysteres",
+              "extrait": {
+                "phrase": "Comme ce Verbe éternel prononça sur le chaos ce mot FIAT, et la création sortit du néant pour lui répondre, ainsi, Dieu étant attentif, Marie prononça aussi ce mot FIAT, *qu'il me soit fait selon votre parole*, et le propre Fils de Dieu descendit dans son chaste sein."
+              },
+              "meditation": {"livre": "Dom Guéranger, *L’Année liturgique*, t. II, p. 501", "hors_chapelet": true}
+            },
+            {
+              "texte": "gueranger:passages-sur-les-mysteres",
+              "extrait": {
+                "phrase": "Considérons la très pure Marie, dans la maison de sainte Elisabeth, rendant avec une ineffable charité toute sorte de service à sa bienheureuse cousine, la favorisant de ses doux entretiens, assistant à la glorieuse Nativité de saint Jean-Baptiste, et enfin retournant, après son ministère rempli, dans son humble demeure de Nazareth."
+              },
+              "meditation": {"livre": "Dom Guéranger, *L’Année liturgique*, t. I, p. 542", "hors_chapelet": true},
+              "suite": true
+            },
+            {
+              "texte": "gueranger:passages-sur-les-mysteres",
+              "extrait": {"phrase": "Il naît à Bethléhem, la *maison du pain*, afin d'être la nourriture de nos âmes."},
+              "meditation": {"livre": "Dom Guéranger, *L’Année liturgique*, t. III, p. 585", "hors_chapelet": true},
+              "suite": true
+            },
+            {
+              "texte": "gueranger:passages-sur-les-mysteres",
+              "extrait": {
+                "phrase": "Sans doute, l'Enfant Jésus est offert aujourd'hui dans le Temple et racheté ; mais c'est à l'occasion de la Purification de Marie, dont cette offrande et ce rachat sont comme la conséquence."
+              },
+              "meditation": {"livre": "Dom Guéranger, *L’Année liturgique*, t. III, p. 590", "hors_chapelet": true},
+              "suite": true
+            },
+            {
+              "texte": "gueranger:passages-sur-les-mysteres",
+              "extrait": {
+                "phrase": "Et il arriva que, après trois jours, ils le trouvèrent dans le temple, assis au milieu des docteurs, les écoutant et les interrogeant."
+              },
+              "meditation": {"livre": "Dom Guéranger, *L’Année liturgique*, t. III, p. 134", "hors_chapelet": true},
+              "suite": true
+            }
+          ]
+        },
+        {
+          "hote": "prog:chapelet",
+          "point": "fin-dizaine",
+          "repartir": true,
+          "quand": {"reponses": {"chapelet-selon-le-temps": "oui"}, "jours_semaine": [5], "tempora": ["Temps du Carême", "Temps de la Passion"]},
+          "sections": [
+            {
+              "texte": "gueranger:passages-sur-les-mysteres",
+              "extrait": {"phrase": "Ce n'était plus un abattement, un saisissement ; c'était une agonie."},
+              "meditation": {"livre": "Dom Guéranger, *L’Année liturgique*, t. VI, p. 489", "hors_chapelet": true}
+            },
+            {
+              "texte": "gueranger:passages-sur-les-mysteres",
+              "extrait": {"phrase": "Les fouets les plus cruels sillonnent son corps tout entier, et le sang coule par ruisseaux le long de ses membres divins."},
+              "meditation": {"livre": "Dom Guéranger, *L’Année liturgique*, t. VI, p. 544", "hors_chapelet": true},
+              "suite": true
+            },
+            {
+              "texte": "gueranger:passages-sur-les-mysteres",
+              "extrait": {
+                "phrase": "Et cet hommage insultant est accompagné de soufflets sur le visage de l'Homme-Dieu, et d'infâmes crachats ; et de temps en temps on lui arrache le roseau des mains pour l'en frapper sur la tête, afin d'enfoncer toujours davantage les cruelles épines dont elle est ceinte."
+              },
+              "meditation": {"livre": "Dom Guéranger, *L’Année liturgique*, t. VI, p. 545", "hors_chapelet": true},
+              "suite": true
+            },
+            {
+              "texte": "gueranger:passages-sur-les-mysteres",
+              "extrait": {
+                "phrase": "Jésus s'avance sous le fardeau de sa Croix ; mais bientôt, épuisé par le sang qu'il a perdu et par les souffrances de tout genre, il ne peut plus se soutenir, et tombant sous le faix, il marque par sa chute la troisième Station."
+              },
+              "meditation": {"livre": "Dom Guéranger, *L’Année liturgique*, t. VI, p. 550", "hors_chapelet": true},
+              "suite": true
+            },
+            {
+              "texte": "gueranger:passages-sur-les-mysteres",
+              "extrait": {
+                "phrase": "Et, portant sa Croix, il vint au lieu nommé Calvaire, et en hébreu Golgotha, où ils le crucifièrent, et deux autres avec lui, un de chaque côté, et Jésus au milieu."
+              },
+              "meditation": {"livre": "Dom Guéranger, *L’Année liturgique*, t. VI, p. 568", "hors_chapelet": true},
+              "suite": true
+            }
+          ]
+        },
+        {
+          "hote": "prog:chapelet",
+          "point": "fin-dizaine",
+          "repartir": true,
+          "quand": {"reponses": {"chapelet-selon-le-temps": "oui"}, "jours_semaine": [2, 5], "tempora": ["Temps pascal"]},
+          "sections": [
+            {
+              "texte": "gueranger:passages-sur-les-mysteres",
+              "extrait": {
+                "phrase": "On laisse sur la gauche le jardin qui fut témoin de la plus terrible des agonies, cette grotte où le calice de toutes les expiations du monde fut présenté à Jésus et accepté par lui."
+              },
+              "meditation": {"livre": "Dom Guéranger, *L’Année liturgique*, t. IX, p. 147", "hors_chapelet": true}
+            },
+            {
+              "texte": "gueranger:passages-sur-les-mysteres",
+              "extrait": {
+                "phrase": "Les meurtrissures ont disparu, le sang est revenu dans les veines ; et de ces membres lacérés par les fouets, de cette tête déchirée par les épines, de ces pieds et de ces mains percés par les clous, s'échappe une lumière éclatante qui remplit la caverne."
+              },
+              "meditation": {"livre": "Dom Guéranger, *L’Année liturgique*, t. VII, p. 155", "hors_chapelet": true},
+              "suite": true
+            },
+            {
+              "texte": "gueranger:passages-sur-les-mysteres",
+              "extrait": {"phrase": "La couronne d'épines qu'il a portée ici-bas est remplacée par le diadème d'honneur."},
+              "meditation": {"livre": "Dom Guéranger, *L’Année liturgique*, t. IX, p. 196", "hors_chapelet": true},
+              "suite": true
+            },
+            {
+              "texte": "gueranger:passages-sur-les-mysteres",
+              "extrait": {
+                "phrase": "Naguère la Croix s'offrait à nous comme un objet d'humiliation pour notre Emmanuel, comme le lit de douleur sur lequel il expirait ; mais depuis, n'a-t-il pas vaincu la mort ? et cette Croix, qu'est-elle devenue sinon le trophée de sa victoire ?"
+              },
+              "meditation": {"livre": "Dom Guéranger, *L’Année liturgique*, t. VIII, p. 500", "hors_chapelet": true},
+              "suite": true
+            },
+            {
+              "texte": "gueranger:passages-sur-les-mysteres",
+              "extrait": {"phrase": "Les plaies que les clous et la lance ont imprimées sur son corps resplendissent comme des soleils."},
+              "meditation": {"livre": "Dom Guéranger, *L’Année liturgique*, t. IX, p. 196", "hors_chapelet": true},
+              "suite": true
+            }
+          ]
+        },
+        {
+          "hote": "prog:chapelet",
+          "point": "fin-dizaine",
+          "repartir": true,
+          "quand": {"reponses": {"chapelet-selon-le-temps": "oui"}, "jours_semaine": [0, 3, 6], "tempora": ["Temps pascal"]},
+          "sections": [
+            {
+              "texte": "gueranger:passages-sur-les-mysteres",
+              "extrait": {
+                "phrase": "Cependant Jésus ressuscité, et dont nulle créature mortelle n'a encore contemplé la gloire, a franchi l'espace, et en un moment il s'est réuni à sa très sainte Mère."
+              },
+              "meditation": {"livre": "Dom Guéranger, *L’Année liturgique*, t. VII, p. 157", "hors_chapelet": true}
+            },
+            {
+              "texte": "gueranger:passages-sur-les-mysteres",
+              "extrait": {
+                "phrase": "Mais l'allégresse de la terre est montée jusqu'aux cieux ; les hiérarchies angéliques s'apprêtent à recevoir le divin chef qui leur fut promis, et leurs princes sont attentifs aux portes, prêts à les lever quand le signal de l'arrivée du triomphateur va retentir."
+              },
+              "meditation": {"livre": "Dom Guéranger, *L’Année liturgique*, t. IX, p. 142", "hors_chapelet": true},
+              "suite": true
+            },
+            {
+              "texte": "gueranger:passages-sur-les-mysteres",
+              "extrait": {"phrase": "Jean a baptisé dans l'eau ; mais vous, sous peu de jours, vous serez baptisés dans le Saint-Esprit."},
+              "meditation": {"livre": "Dom Guéranger, *L’Année liturgique*, t. IX, p. 145", "hors_chapelet": true},
+              "suite": true
+            },
+            {
+              "texte": "gueranger:passages-sur-les-mysteres",
+              "extrait": {
+                "phrase": "Cependant, ici-bas, le Liban, Amana, Sanir et Hermon, toutes les montagnes du Cantique sacré, semblent se disputer l'honneur de l'avoir vue s'élever de leurs sommets vers les cieux ; et véritablement la terre entière n'est plus que le piédestal de sa gloire, comme la lune est son marchepied, le soleil son vêtement, comme les astres des cieux forment sa couronne brillante."
+              },
+              "meditation": {"livre": "Dom Guéranger, *L’Année liturgique*, t. XIII, p. 491", "hors_chapelet": true},
+              "suite": true
+            },
+            {
+              "texte": "gueranger:passages-sur-les-mysteres",
+              "extrait": {"phrase": "Ineffable union, fondement des grandeurs dont le triomphe de ce jour est le couronnement pour Marie."},
+              "meditation": {"livre": "Dom Guéranger, *L’Année liturgique*, t. XIII, p. 494", "hors_chapelet": true},
+              "suite": true
+            }
+          ]
+        },
+        {
+          "hote": "prog:chapelet",
+          "point": "fin-dizaine",
+          "repartir": true,
+          "quand": {
+            "reponses": {"chapelet-selon-le-temps": "oui"},
+            "jours_semaine": [2],
+            "sauf": {"ou": [{"autour": {"ancre": "12-25", "de": 0, "a": 19}}, {"tempora": ["Temps pascal"]}]}
+          },
+          "sections": [
+            {
+              "texte": "janvier:rosaire-sainte-face",
+              "extrait": {
+                "section": "## Mystères douloureux",
+                "de": "Je vous salue, Face adorable de mon Sauveur, inclinée jusqu'à terre sous le poids des péchés du monde qui vous couvrent de confusion. Enlevez de nos fronts tout respect humain, toute honte coupable.",
+                "a": "### 2e Mystère. Flagellation."
+              },
+              "meditation": {"livre": "Abbé Janvier, *Manuel de l’Archiconfrérie de la Sainte-Face*, Tours, 1895, p. 239-243"}
+            },
+            {
+              "texte": "janvier:rosaire-sainte-face",
+              "extrait": {
+                "section": "## Mystères douloureux",
+                "de": "Je vous salue, Face adorable de mon Sauveur, défigurée sous les fouets des bourreaux, acharnés contre leur innocente victime. Réparez en mon âme les dégâts du péché, lèpre hideuse qui la défigure et la flétrit.",
+                "a": "### 3e Mystère. Couronnement d'épines."
+              },
+              "meditation": {"livre": "Abbé Janvier, *Manuel de l’Archiconfrérie de la Sainte-Face*, Tours, 1895, p. 239-243"},
+              "suite": true
+            },
+            {
+              "texte": "janvier:rosaire-sainte-face",
+              "extrait": {
+                "section": "## Mystères douloureux",
+                "de": "Je vous salue, Face adorable de mon Sauveur, ignominieusement voilée, couverte de crachats, couronnée d'épines, meurtrie par les soufflets. Effacez au milieu de nous les traces du fléau dévastateur : l'orgueil impie et satanique de notre époque.",
+                "a": "### 4e Mystère. Portement de la croix."
+              },
+              "meditation": {"livre": "Abbé Janvier, *Manuel de l’Archiconfrérie de la Sainte-Face*, Tours, 1895, p. 239-243"},
+              "suite": true
+            },
+            {
+              "texte": "janvier:rosaire-sainte-face",
+              "extrait": {
+                "section": "## Mystères douloureux",
+                "de": "Je vous salue, Face adorable de mon Sauveur, miraculeusement imprimée sur le voile de Véronique. Puisse mon âme porter vos traits humiliés pour revêtir un jour votre gloire !",
+                "a": "### 5e Mystère. Crucifiement."
+              },
+              "meditation": {"livre": "Abbé Janvier, *Manuel de l’Archiconfrérie de la Sainte-Face*, Tours, 1895, p. 239-243"},
+              "suite": true
+            },
+            {
+              "texte": "janvier:rosaire-sainte-face",
+              "extrait": {
+                "section": "## Mystères douloureux",
+                "de": "Je vous salue, Face adorable de mon Sauveur en croix. Devant vous le soleil se voile, la terre émue se couvre de ténèbres, la nature entière prend le deuil. O traits de Jésus mourant, traits de l'amour crucifié, votre ineffable expression a ravi tous les saints : imprimez-vous au fond de mon cœur."
+              },
+              "meditation": {"livre": "Abbé Janvier, *Manuel de l’Archiconfrérie de la Sainte-Face*, Tours, 1895, p. 239-243"},
+              "suite": true
+            }
+          ]
+        },
+        {
+          "hote": "prog:chapelet",
+          "point": "fin-dizaine",
+          "repartir": true,
+          "quand": {"reponses": {"chapelet-selon-le-temps": "oui"}, "jours_semaine": [4]},
+          "sections": [
+            {
+              "texte": "lalieu1894:mysteres-joyeux-eucharistie",
+              "extrait": {"section": "## 1er mystère joyeux. L'Annonciation.", "de": "*Le Verbe s'est fait chair, et il est venu habiter parmi nous !*"},
+              "meditation": {"livre": "Abbé Lalieu, *Le Rosaire médité*, 1894, p. 382-386"}
+            },
+            {
+              "texte": "lalieu1894:mysteres-joyeux-eucharistie",
+              "extrait": {
+                "section": "## 2e mystère joyeux. La Visitation.",
+                "de": "*Marie s'en alla saluer sa cousine Elisabeth, et elle resta chez elle, presque trois mois.*"
+              },
+              "meditation": {"livre": "Abbé Lalieu, *Le Rosaire médité*, 1894, p. 382-386"},
+              "suite": true
+            },
+            {
+              "texte": "lalieu1894:mysteres-joyeux-eucharistie",
+              "extrait": {
+                "section": "## 3e mystère joyeux. La Naissance du Sauveur.",
+                "de": "*Marie mit au monde son Fils. Elle l'enveloppa de langes et le coucha dans la crèche.*"
+              },
+              "meditation": {"livre": "Abbé Lalieu, *Le Rosaire médité*, 1894, p. 382-386"},
+              "suite": true
+            },
+            {
+              "texte": "lalieu1894:mysteres-joyeux-eucharistie",
+              "extrait": {
+                "section": "## 4e mystère joyeux. La Présentation.",
+                "de": "*Marie et Joseph portèrent l'Enfant au temple de Jérusalem, pour le présenter au Seigneur.*"
+              },
+              "meditation": {"livre": "Abbé Lalieu, *Le Rosaire médité*, 1894, p. 382-386"},
+              "suite": true
+            },
+            {
+              "texte": "lalieu1894:mysteres-joyeux-eucharistie",
+              "extrait": {
+                "section": "## 5e mystère joyeux. Jésus au temple et à Nazareth.",
+                "de": "*Marie et Joseph trouvèrent Jésus dans le temple, et il descendit avec eux à Nazareth et il leur était soumis.*"
+              },
+              "meditation": {"livre": "Abbé Lalieu, *Le Rosaire médité*, 1894, p. 382-386"},
+              "suite": true
+            }
+          ]
+        },
+        {
+          "hote": "prog:chapelet",
+          "point": "fin-dizaine",
+          "repartir": true,
+          "quand": {
+            "reponses": {"chapelet-selon-le-temps": "oui"},
+            "jours_semaine": [1],
+            "ou": [{"tempora": ["Temps du Carême", "Temps de la Passion"]}, {"mois": [7]}]
+          },
+          "sections": [
+            {
+              "texte": "palatin1884:rosaire-precieux-sang",
+              "extrait": {
+                "section": "## Premier mystère joyeux. L'Annonciation.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette première dizaine, en l'honneur de votre miséricordieuse Incarnation, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, une profonde humilité."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true}
+            },
+            {
+              "texte": "palatin1884:rosaire-precieux-sang",
+              "extrait": {
+                "section": "## Deuxième mystère joyeux. La Visitation.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette deuxième dizaine en l'honneur de la Visitation de Marie à Ste-Elizabeth, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, l'amour du prochain."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            },
+            {
+              "texte": "palatin1884:rosaire-precieux-sang",
+              "extrait": {
+                "section": "## Troisième mystère joyeux. La Naissance de Jésus.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette troisième dizaine en l'honneur de votre sainte naissance, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, l'esprit de pauvreté."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            },
+            {
+              "texte": "palatin1884:rosaire-precieux-sang",
+              "extrait": {
+                "section": "## Quatrième mystère joyeux. La Présentation de N.-S. au Temple.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette quatrième dizaine en l'honneur de la Purification de Marie et de votre Présentation au Temple, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, une grande pureté de corps et d'esprit."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            },
+            {
+              "texte": "palatin1884:rosaire-precieux-sang",
+              "extrait": {
+                "section": "## Cinquième mystère joyeux. Le Recouvrement de N.-S. au Temple.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette cinquième dizaine en l'honneur de votre recouvrement au Temple, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, de vous retrouver par la grâce et de ne plus jamais nous séparer de vous par le péché."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            }
+          ]
+        },
+        {
+          "hote": "prog:chapelet",
+          "point": "fin-dizaine",
+          "repartir": true,
+          "quand": {"reponses": {"chapelet-selon-le-temps": "oui"}, "jours_semaine": [5], "mois": [7]},
+          "sections": [
+            {
+              "texte": "palatin1884:rosaire-precieux-sang",
+              "extrait": {
+                "section": "## Premier mystère douloureux. L'Agonie de Notre-Seigneur.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette première dizaine en l'honneur de votre Agonie mortelle au Jardin des Oliviers, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, la contrition de nos péchés."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true}
+            },
+            {
+              "texte": "palatin1884:rosaire-precieux-sang",
+              "extrait": {
+                "section": "## Deuxième mystère douloureux. Flagellation de Notre-Seigneur.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette seconde dizaine en l'honneur de votre sanglante Flagellation, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, l'esprit de pénitence et de mortification."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            },
+            {
+              "texte": "palatin1884:rosaire-precieux-sang",
+              "extrait": {
+                "section": "## Troisième mystère douloureux. Notre-Seigneur couronné d'épines.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette troisième dizaine en l'honneur de votre Couronnement d'épines, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, de nous délivrer de l'orgueil et de l'amour propre."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            },
+            {
+              "texte": "palatin1884:rosaire-precieux-sang",
+              "extrait": {
+                "section": "## Quatrième mystère douloureux. Notre-Seigneur porte la croix.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette quatrième dizaine en l'honneur de votre portement de la Croix et la rencontre de votre très sainte Mère, et nous vous demandons par ce mystère et par l'intercession de Marie la patience."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            },
+            {
+              "texte": "palatin1884:rosaire-precieux-sang",
+              "extrait": {
+                "section": "## Cinquième mystère douloureux. Notre-Seigneur est crucifié.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette cinquième dizaine en l'honneur de votre mort sur la Croix, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, la mort à nous-même et la douceur envers nos ennemis."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            }
+          ]
+        },
+        {
+          "hote": "prog:chapelet",
+          "point": "fin-dizaine",
+          "repartir": true,
+          "quand": {
+            "reponses": {"chapelet-selon-le-temps": "oui"},
+            "jours_semaine": [0, 3, 6],
+            "ou": [{"tempora": ["Temps du Carême", "Temps de la Passion"]}, {"mois": [7]}]
+          },
+          "sections": [
+            {
+              "texte": "palatin1884:rosaire-precieux-sang",
+              "extrait": {
+                "section": "## Premier mystère glorieux. La Résurrection de Notre-Seigneur.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette première dizaine en l'honneur de votre glorieuse Résurrection, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, la grâce d'une véritable conversion et la persévérance."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true}
+            },
+            {
+              "texte": "palatin1884:rosaire-precieux-sang",
+              "extrait": {
+                "section": "## Deuxième mystère glorieux. L'Ascension de Notre-Seigneur.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette seconde dizaine en l'honneur de votre triomphante Ascension, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, un désir ardent du ciel, notre chère patrie."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            },
+            {
+              "texte": "palatin1884:rosaire-precieux-sang",
+              "extrait": {
+                "section": "## Troisième mystère glorieux. La Descente du Saint-Esprit.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette troisième dizaine en l'honneur de la descente du Saint-Esprit, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, la descente du St-Esprit dans nos âmes."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            },
+            {
+              "texte": "palatin1884:rosaire-precieux-sang",
+              "extrait": {
+                "section": "## Quatrième mystère glorieux. L'Assomption de Marie.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette quatrième dizaine en l'honneur de l'Assomption de la très sainte Vierge au Ciel, nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, la grâce d'une bonne mort."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            },
+            {
+              "texte": "palatin1884:rosaire-precieux-sang",
+              "extrait": {
+                "section": "## Cinquième mystère glorieux. Le Couronnement de Marie au Ciel.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette cinquième dizaine en l'honneur du Couronnement de la Ste Vierge, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, la conversion des pécheurs, la persévérance des justes et la délivrance des âmes du purgatoire."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            }
+          ]
+        },
+        {
+          "hote": "prog:chapelet",
+          "point": "fin-dizaine",
+          "repartir": true,
+          "quand": {"reponses": {"chapelet-selon-le-temps": "oui"}, "jours_semaine": [1], "mois": [6], "sauf": {"tempora": ["Temps pascal"]}},
+          "sections": [
+            {
+              "texte": "palatin1884:rosaire-sacre-coeur",
+              "extrait": {
+                "section": "## Premier mystère joyeux. L'Annonciation.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette première dizaine, en l'honneur de votre miséricordieuse Incarnation, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, une profonde humilité."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true}
+            },
+            {
+              "texte": "palatin1884:rosaire-sacre-coeur",
+              "extrait": {
+                "section": "## Deuxième mystère joyeux. La Visitation.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette deuxième dizaine en l'honneur de la Visitation de Marie à Ste-Elizabeth, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, l'amour du prochain."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            },
+            {
+              "texte": "palatin1884:rosaire-sacre-coeur",
+              "extrait": {
+                "section": "## Troisième mystère joyeux. La Naissance de Jésus.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette troisième dizaine en l'honneur de votre sainte naissance, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, l'esprit de pauvreté."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            },
+            {
+              "texte": "palatin1884:rosaire-sacre-coeur",
+              "extrait": {
+                "section": "## Quatrième mystère joyeux. La Présentation de N.-S. au Temple.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette quatrième dizaine en l'honneur de la Purification de Marie et de votre Présentation au Temple, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, une grande pureté de corps et d'esprit."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            },
+            {
+              "texte": "palatin1884:rosaire-sacre-coeur",
+              "extrait": {
+                "section": "## Cinquième mystère joyeux. Le Recouvrement de N.-S. au Temple.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette cinquième dizaine en l'honneur de votre recouvrement au Temple, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, de vous retrouver par la grâce et de ne plus jamais nous séparer de vous par le péché."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            }
+          ]
+        },
+        {
+          "hote": "prog:chapelet",
+          "point": "fin-dizaine",
+          "repartir": true,
+          "quand": {
+            "reponses": {"chapelet-selon-le-temps": "oui"},
+            "jours_semaine": [5],
+            "ou": [{"mois": [6]}, {"semaines_du_mois": [1]}],
+            "sauf": {
+              "ou": [
+                {"autour": {"ancre": "12-25", "de": 0, "a": 19}},
+                {"tempora": ["Temps pascal"]},
+                {"tempora": ["Temps du Carême", "Temps de la Passion"]},
+                {"mois": [7]}
+              ]
+            }
+          },
+          "sections": [
+            {
+              "texte": "palatin1884:rosaire-sacre-coeur",
+              "extrait": {
+                "section": "## Premier mystère douloureux. L'Agonie de Notre-Seigneur.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette première dizaine en l'honneur de votre Agonie mortelle au Jardin des Oliviers, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, la contrition de nos péchés."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true}
+            },
+            {
+              "texte": "palatin1884:rosaire-sacre-coeur",
+              "extrait": {
+                "section": "## Deuxième mystère douloureux. Flagellation de Notre-Seigneur.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette seconde dizaine en l'honneur de votre sanglante Flagellation, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, l'esprit de pénitence et de mortification."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            },
+            {
+              "texte": "palatin1884:rosaire-sacre-coeur",
+              "extrait": {
+                "section": "## Troisième mystère douloureux. Notre-Seigneur couronné d'épines.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette troisième dizaine en l'honneur de votre Couronnement d'épines, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, de nous délivrer de l'orgueil et de l'amour propre."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            },
+            {
+              "texte": "palatin1884:rosaire-sacre-coeur",
+              "extrait": {
+                "section": "## Quatrième mystère douloureux. Notre-Seigneur porte la croix.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette quatrième dizaine en l'honneur de votre portement de la Croix et la rencontre de votre très sainte Mère, et nous vous demandons par ce mystère et par l'intercession de Marie la patience."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            },
+            {
+              "texte": "palatin1884:rosaire-sacre-coeur",
+              "extrait": {
+                "section": "## Cinquième mystère douloureux. Notre-Seigneur est crucifié.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette cinquième dizaine en l'honneur de votre mort sur la Croix, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, la mort à nous-même et la douceur envers nos ennemis."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            }
+          ]
+        },
+        {
+          "hote": "prog:chapelet",
+          "point": "fin-dizaine",
+          "repartir": true,
+          "quand": {"reponses": {"chapelet-selon-le-temps": "oui"}, "jours_semaine": [0, 3, 6], "mois": [6], "sauf": {"tempora": ["Temps pascal"]}},
+          "sections": [
+            {
+              "texte": "palatin1884:rosaire-sacre-coeur",
+              "extrait": {
+                "section": "## Premier mystère glorieux. La Résurrection de Notre-Seigneur.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette première dizaine en l'honneur de votre glorieuse Résurrection, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, la grâce d'une véritable conversion et la persévérance."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true}
+            },
+            {
+              "texte": "palatin1884:rosaire-sacre-coeur",
+              "extrait": {
+                "section": "## Deuxième mystère glorieux. L'Ascension de Notre-Seigneur.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette seconde dizaine en l'honneur de votre triomphante Ascension, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, un désir ardent du ciel, notre chère patrie."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            },
+            {
+              "texte": "palatin1884:rosaire-sacre-coeur",
+              "extrait": {
+                "section": "## Troisième mystère glorieux. La Descente du Saint-Esprit.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette troisième dizaine en l'honneur de la descente du Saint-Esprit, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, la descente du St-Esprit dans nos âmes."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            },
+            {
+              "texte": "palatin1884:rosaire-sacre-coeur",
+              "extrait": {
+                "section": "## Quatrième mystère glorieux. L'Assomption de Marie.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette quatrième dizaine en l'honneur de l'Assomption de la très sainte Vierge au Ciel, nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, la grâce d'une bonne mort."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            },
+            {
+              "texte": "palatin1884:rosaire-sacre-coeur",
+              "extrait": {
+                "section": "## Cinquième mystère glorieux. Le Couronnement de Marie au Ciel.",
+                "de": "Nous vous offrons, Seigneur Jésus, cette cinquième dizaine en l'honneur du Couronnement de la Ste Vierge, et nous vous demandons par ce mystère et par l'intercession de votre très sainte Mère, la conversion des pécheurs, la persévérance des justes et la délivrance des âmes du purgatoire."
+              },
+              "meditation": {"livre": "*Le saint Rosaire médité et récité*, publié par J. Palatin, Montréal, 1884", "offrande": true},
+              "suite": true
+            }
+          ]
+        },
+        {
+          "hote": "prog:chapelet",
+          "point": "fin-dizaine",
+          "repartir": true,
+          "quand": {
+            "reponses": {"chapelet-selon-le-temps": "oui"},
+            "jours_semaine": [5],
+            "sauf": {
+              "ou": [
+                {"autour": {"ancre": "12-25", "de": 0, "a": 19}},
+                {"tempora": ["Temps pascal"]},
+                {"tempora": ["Temps du Carême", "Temps de la Passion"]},
+                {"mois": [6, 7]},
+                {"semaines_du_mois": [1]}
+              ]
+            }
+          },
+          "sections": [
+            {
+              "texte": "liguori1841:quinze-mysteres-rosaire",
+              "extrait": {
+                "de": "Considérez comment notre Rédempteur, étant entré dans le jardin, fut accablé d'une si grande tristesse qu'il dit qu'elle suffisait pour lui ôter la vie : *Mon âme est triste jusqu'à la mort*¹ !",
+                "a": "*Dans le deuxième Mystère douloureux (la flagellation) on considère comment Jésus fut cruellement flagellé dans la maison de Pilate, où, suivant la révélation de sainte Brigitte, on lui donna 6666 coups de fouet.*"
+              },
+              "meditation": {"livre": "S. Alphonse de Liguori, *Livre de prières et de méditations*, Paris, 1841, p. 223-232"}
+            },
+            {
+              "texte": "liguori1841:quinze-mysteres-rosaire",
+              "extrait": {
+                "de": "Considérez que cette flagellation de Jésus-Christ fut si cruelle que son corps sacré devint comme celui d'un lépreux, c'est-à-dire une seule plaie de la tête aux pieds, selon ce qu'avait prédit Isaïe : *Nous l'avons pris pour un lépreux*².",
+                "a": "*Dans le troisième mystère douloureux (le couronnement d'épines) on considère comment Jésus-Christ fut couronné d'épines et traité en roi de théâtre.*"
+              },
+              "meditation": {"livre": "S. Alphonse de Liguori, *Livre de prières et de méditations*, Paris, 1841, p. 223-232"},
+              "suite": true
+            },
+            {
+              "texte": "liguori1841:quinze-mysteres-rosaire",
+              "extrait": {
+                "de": "Considérez comment, après avoir flagellé Jésus-Christ, on le fit asseoir sur une pierre, on lui mit en main un roseau en guise de sceptre, un lambeau sur les épaules en guise de manteau royal, et sur la tête, en guise de couronne, un faisceau d'épines, qu'on frappait avec des bâtons pour les y faire entrer. Puis on se moquait de lui en disant : « Je vous salue, roi des Juifs, et on lui donnait des soufflets³.",
+                "a": "*Dans le quatrième Mystère douloureux (Jésus porte sa croix) on considère comment Jésus-Christ, ayant été condamné à mort par Pilate, on lui mit sur les épaules, pour surcroît de honte et de douleur, le bois de la croix.*"
+              },
+              "meditation": {"livre": "S. Alphonse de Liguori, *Livre de prières et de méditations*, Paris, 1841, p. 223-232"},
+              "suite": true
+            },
+            {
+              "texte": "liguori1841:quinze-mysteres-rosaire",
+              "extrait": {
+                "de": "Considérez avec quel amour Jésus embrassa cette croix afin de satisfaire pour nos péchés.",
+                "a": "*Dans le cinquième Mystère douloureux (le crucifiement de Jésus) on considère comment Jésus-Christ, arrivé sur le Mont-Calvaire, fut dépouillé de ses vêtements et cloué sur la croix, où il mourut, pour l'amour de nous, en présence de Marie, sa mère affligée.*"
+              },
+              "meditation": {"livre": "S. Alphonse de Liguori, *Livre de prières et de méditations*, Paris, 1841, p. 223-232"},
+              "suite": true
+            },
+            {
+              "texte": "liguori1841:quinze-mysteres-rosaire",
+              "extrait": {
+                "de": "Considérez la mort amère que subit notre Rédempteur pour acheter notre amour.",
+                "a": "*Dans le premier Mystère glorieux (la résurrection de Jésus-Christ) on considère comment Jésus-Christ, le troisième jour après sa mort, ressuscita triomphant et glorieux, pour ne plus mourir jamais.*"
+              },
+              "meditation": {"livre": "S. Alphonse de Liguori, *Livre de prières et de méditations*, Paris, 1841, p. 223-232"},
+              "suite": true
+            }
+          ]
+        },
+        {
+          "hote": "prog:chapelet",
+          "point": "fin-dizaine",
+          "repartir": true,
+          "quand": {"reponses": {"chapelet-selon-le-temps": "oui"}, "jours_semaine": [0, 3, 6], "mois": [11], "sauf": {"tempora": ["Temps de l’Avent"]}},
+          "sections": [
+            {
+              "texte": "lalieu1894:mysteres-glorieux-jour-des-morts",
+              "extrait": {
+                "section": "## 1er mystère glorieux. La Résurrection du Sauveur.",
+                "de": "*Je le sais, mon Rédempteur est vivant, et, au dernier jour, je me lèverai de terre et ressusciterai pour la gloire. Je serai de nouveau revêtu de cette peau qui me couvre, et c'est dans ma propre chair que je verrai mon Dieu.* (Job, XIX.)"
+              },
+              "meditation": {"livre": "Abbé Lalieu, *Le Rosaire médité*, 1894, p. 346-355"}
+            },
+            {
+              "texte": "lalieu1894:mysteres-glorieux-jour-des-morts",
+              "extrait": {
+                "section": "## 2e mystère glorieux. L'Ascension du Sauveur.",
+                "de": "*Je vais vous préparer une place. Je vous prendrai près de moi, et, là où je serai vous serez vous aussi.* (S. Jean, XIV.)"
+              },
+              "meditation": {"livre": "Abbé Lalieu, *Le Rosaire médité*, 1894, p. 346-355"},
+              "suite": true
+            },
+            {
+              "texte": "lalieu1894:mysteres-glorieux-jour-des-morts",
+              "extrait": {
+                "section": "## 3e mystère glorieux. La Descente du St-Esprit.",
+                "de": "*Le Seigneur nous a sauvés, par le bain salutaire de la régénération et de la rénovation dans le Saint-Esprit. Il a daigné répandre abondamment son divin Esprit dans nos âmes, par Jésus-Christ notre Sauveur.* (Tit., III.)"
+              },
+              "meditation": {"livre": "Abbé Lalieu, *Le Rosaire médité*, 1894, p. 346-355"},
+              "suite": true
+            },
+            {
+              "texte": "lalieu1894:mysteres-glorieux-jour-des-morts",
+              "extrait": {
+                "section": "## 4e mystère glorieux. L'Assomption de Marie.",
+                "de": "*Quelle est celle qui s'avance, brillante comme l'aurore à son lever, resplendissante comme la lune, éclatante comme le soleil ?* (Cant., VI.)"
+              },
+              "meditation": {"livre": "Abbé Lalieu, *Le Rosaire médité*, 1894, p. 346-355"},
+              "suite": true
+            },
+            {
+              "texte": "lalieu1894:mysteres-glorieux-jour-des-morts",
+              "extrait": {
+                "section": "## 5e mystère glorieux. Le Couronnement de Marie.",
+                "de": "*La Reine s'est assise à la droite du Seigneur. Elle porte un vêtement d'or et elle est parée de toute sorte d'ornements précieux.* (Ps., XLIV.)"
+              },
+              "meditation": {"livre": "Abbé Lalieu, *Le Rosaire médité*, 1894, p. 346-355"},
+              "suite": true
+            }
+          ]
+        },
+        {
+          "hote": "prog:chapelet",
+          "point": "fin-dizaine",
+          "repartir": true,
+          "quand": {
+            "reponses": {"chapelet-selon-le-temps": "oui"},
+            "jours_semaine": [1],
+            "sauf": {
+              "ou": [
+                {"autour": {"ancre": "12-25", "de": 0, "a": 19}},
+                {"tempora": ["Temps du Carême", "Temps de la Passion"]},
+                {"mois": [7]},
+                {"mois": [6], "sauf": {"tempora": ["Temps pascal"]}}
+              ]
+            }
+          },
+          "sections": [
+            {
+              "texte": "rosemystique1862:quinze-mysteres",
+              "extrait": {
+                "section": "## Premier mystère joyeux. L'Annonciation de la sainte Vierge.",
+                "de": "Les temps sont accomplis ; Dieu va faire miséricorde au monde, et commencer l'œuvre du salut des hommes par l'incarnation de son Fils."
+              },
+              "meditation": {"livre": "R. P. Marie-Augustin, *La Rose mystique effeuillée*, Lyon, 1862"}
+            },
+            {
+              "texte": "rosemystique1862:quinze-mysteres",
+              "extrait": {
+                "section": "## Deuxième mystère joyeux. La Visitation de la sainte Vierge.",
+                "de": "A peine l'archange Gabriel fut-il remonté vers le ciel, que Marie se levant traversa en toute hâte les montagnes de la Judée pour visiter sainte Elisabeth. — Pourquoi en *toute hâte ?* Ah ! c'est que Marie porte en elle le salut du monde ; ou plutôt c'est le salut du monde qui l'emporte par ses inspirations au-delà des montagnes pour aller se communiquer aux hommes en la personne de saint Jean-Baptiste."
+              },
+              "meditation": {"livre": "R. P. Marie-Augustin, *La Rose mystique effeuillée*, Lyon, 1862"},
+              "suite": true
+            },
+            {
+              "texte": "rosemystique1862:quinze-mysteres",
+              "extrait": {
+                "section": "## Troisième mystère joyeux. Nativité de notre Seigneur Jésus.",
+                "de": "Pourquoi cette lumière éclatante qui resplendit dans les airs ? Pourquoi ces cantiques joyeux qui se font entendre : *Gloire à Dieu au plus haut des cieux, et sur la terre, paix aux hommes de bonne volonté !* Ah ! c'est que le Fils de l'Eternel vient de prendre naissance au milieu de nous."
+              },
+              "meditation": {"livre": "R. P. Marie-Augustin, *La Rose mystique effeuillée*, Lyon, 1862"},
+              "suite": true
+            },
+            {
+              "texte": "rosemystique1862:quinze-mysteres",
+              "extrait": {
+                "section": "## Quatrième mystère joyeux. Purification de la sainte Vierge.",
+                "de": "A peine, depuis la Nativité de Jésus, quarante jours s'étaient-ils écoulés, que Marie, se ressouvenant des obligations que lui imposait la loi, sort de son repos, et prenant entre ses bras l'enfant Jésus, elle se rend à Jérusalem pour subir la loi de la Purification. Elle avait aussi à offrir son Fils à Dieu par les mains du Grand-Prêtre, comme la victime qui devait être immolée pour le salut du monde. Saint Joseph l'accompagne. Arrivés dans le temple, ils rencontrent le vieillard Siméon qui, prenant entre ses bras le divin Enfant, s'écrie par inspiration prophétique : *Maintenant, ô mon Dieu ! vous pouvez laisser aller votre serviteur en paix, selon votre parole, puisque mes yeux ont vu le salut que vous avez préparé devant la face de tous les peuples, pour être la lumière des nations et la gloire d'Israël.* Puis, se retournant vers la sainte Vierge, il ajouta : *Cet enfant sera en butte à la contradiction des méchants, il sera une cause de ruine et de résurrection pour plusieurs. Et vous, ô Marie ! un glaive de douleur transpercera votre âme.*"
+              },
+              "meditation": {"livre": "R. P. Marie-Augustin, *La Rose mystique effeuillée*, Lyon, 1862"},
+              "suite": true
+            },
+            {
+              "texte": "rosemystique1862:quinze-mysteres",
+              "extrait": {
+                "section": "## Cinquième mystère joyeux. Recouvrement de Jésus dans le temple.",
+                "de": "Marie et saint Joseph se rendaient chaque année à Jérusalem pour sacrifier au Très-Haut. A l'âge de douze ans, Jésus les ayant accompagnés pour accomplir la loi, resta, à leur insu, dans le Temple au lieu de revenir avec eux. Marie s'étant aperçue de son absence, le cherchait de toutes parts, au milieu des angoisses les plus mortelles. « Anges du ciel, s'écriait-elle, nous dit saint Bonaventure, qu'est devenu mon fils ? où est-il ? Mon Dieu qu'en avez-vous fait ? L'avez-vous retiré de ce monde ? Me l'avez-vous enlevé ? Me serais-je rendue coupable vis-à-vis de vous et à son égard ? Punissez-moi, mon Dieu, mais rendez-moi mon Jésus ! » Telle était la douleur de Marie pendant les trois jours qui précédèrent son recouvrement. Combien dut être grande sa joie lorsqu'elle le rencontra au Temple, assis au milieu des docteurs, écoutant, interrogeant, et se faisant admirer par la sagesse de sa parole. Le reconduisant à Nazareth, il lui fut donné de le posséder pendant de longues années, et de jouir de la douceur de ses entretiens."
+              },
+              "meditation": {"livre": "R. P. Marie-Augustin, *La Rose mystique effeuillée*, Lyon, 1862"},
+              "suite": true
+            }
+          ]
+        },
+        {
+          "hote": "prog:chapelet",
+          "point": "fin-dizaine",
+          "repartir": true,
+          "quand": {
+            "reponses": {"chapelet-selon-le-temps": "oui"},
+            "jours_semaine": [0, 3, 6],
+            "sauf": {
+              "ou": [
+                {"tempora": ["Temps pascal"]},
+                {"tempora": ["Temps du Carême", "Temps de la Passion"]},
+                {"mois": [6, 7]},
+                {"mois": [11], "sauf": {"tempora": ["Temps de l’Avent"]}}
+              ]
+            }
+          },
+          "sections": [
+            {
+              "texte": "rosemystique1862:quinze-mysteres",
+              "extrait": {
+                "section": "## Premier mystère glorieux. La Résurrection de Notre-Seigneur.",
+                "de": "Réjouissez-vous, Reine des cieux, réjouissez-vous ! Séchez vos larmes, celui que vous pleuriez n'est plus dans le tombeau, il est ressuscité... Sous son pied victorieux il a écrasé l'enfer et la mort."
+              },
+              "meditation": {"livre": "R. P. Marie-Augustin, *La Rose mystique effeuillée*, Lyon, 1862"}
+            },
+            {
+              "texte": "rosemystique1862:quinze-mysteres",
+              "extrait": {
+                "section": "## Deuxième mystère glorieux. L'Ascension de Notre-Seigneur.",
+                "de": "Le moment de quitter la terre était venu pour le Sauveur, il l'annonce à ses disciples et les conduit au mont des Oliviers. Marie était avec eux, elle pleurait l'éloignement de son Fils, mais se réjouissait de sa gloire. Jésus, s'adressant à ses apôtres, leur dit : *Je vous donne tout pouvoir comme il m'a été donné : allez enseigner toutes les nations, les baptisant, au nom du Père, du Fils et du Saint-Esprit.* Levant alors ses mains divines, il leur donna sa bénédiction, et en les bénissant, il s'éleva dans les airs... Bientôt une nuée le dérobe à leurs yeux, et il monte au plus haut des cieux où il est assis à la droite de son Père, pour y régner éternellement. Les apôtres regardaient encore en haut, quand deux Anges vinrent les tirer de leur extase en disant : « *Hommes de Galilée, que faites-vous là, les yeux fixés au ciel ? Ce Jésus qui vient de disparaître reviendra un jour dans le même appareil pour juger les vivants et les morts.* » Et les apôtres, et Marie, et les saintes femmes se retirèrent avec joie, pour se préparer dans le Cénacle à la venue du Saint-Esprit. Ayons toujours nos regards tournés vers le ciel pour contempler notre patrie où Jésus nous attend, et retirons-nous dans la solitude du cœur avec Marie pour attirer en nous l'Esprit saint qui nous fera avancer vers la béatitude éternelle."
+              },
+              "meditation": {"livre": "R. P. Marie-Augustin, *La Rose mystique effeuillée*, Lyon, 1862"},
+              "suite": true
+            },
+            {
+              "texte": "rosemystique1862:quinze-mysteres",
+              "extrait": {
+                "section": "## Troisième mystère glorieux. Descente du Saint-Esprit sur les Apôtres.",
+                "de": "Transportons-nous en esprit dans le Cénacle. Tous les apôtres sont réunis ; au milieu d'eux est Marie. Depuis neuf jours, ils persévéraient dans la solitude, la prière et la pénitence, pour attendre l'effet des promesses de Jésus montant au ciel. Au jour de la Pentecôte, Marie, élevant ses mains virginales vers son Fils, lui fit entendre ces mots : *Emitte Spiritum tuum et creabuntur* : *Envoyez votre divin Esprit et il se fera une nouvelle création.* Alors un grand bruit semblable à celui d'un vent impétueux remplit le Cénacle, et l'on vit paraître des langues de feu qui, s'étant partagées, allèrent se reposer sur la tête de chacun des apôtres et des disciples. Tous remplis du Saint-Esprit et de ses dons, ils se dispersent dans Jérusalem et le monde entier, annonçant partout la bonne nouvelle du Sauveur ressuscité. Ils convertirent une multitude infinie d'âmes, fondèrent un grand nombre d'églises dans toutes les parties de l'univers, et scellèrent de leur sang la foi divine qu'ils prêchaient. Oh ! qu'il vienne aussi se reposer en nous ce divin Esprit ! qu'il vienne renouveler la face de notre âme, en chasser à tout jamais l'esprit du monde, pour faire de nous des apôtres et des saints !"
+              },
+              "meditation": {"livre": "R. P. Marie-Augustin, *La Rose mystique effeuillée*, Lyon, 1862"},
+              "suite": true
+            },
+            {
+              "texte": "rosemystique1862:quinze-mysteres",
+              "extrait": {
+                "section": "## Quatrième mystère glorieux. L'Assomption de la sainte Vierge.",
+                "de": "Le moment de quitter la terre était venu pour Marie. Jésus, du haut du ciel, lui avait fait entendre ces paroles : *Venez des montagnes du Liban, ô mon épouse, venez des montagnes du Liban, venez, et vous serez couronnée.*"
+              },
+              "meditation": {"livre": "R. P. Marie-Augustin, *La Rose mystique effeuillée*, Lyon, 1862"},
+              "suite": true
+            },
+            {
+              "texte": "rosemystique1862:quinze-mysteres",
+              "extrait": {
+                "section": "## Cinquième mystère glorieux. Le couronnement de la sainte Vierge.",
+                "de": "Arrivée au plus haut des cieux, Marie reçoit des mains de son Fils le diadème immortel de la royauté céleste. Les trois adorables Personnes divines plaçant son trône à la droite de Jésus, la proclament solennellement Reine universelle du ciel et de la terre, et veulent que toute créature lui soit soumise. Alors toute l'assemblée des Elus vient se jeter à ses pieds pour lui rendre hommage. Oh ! qui jamais pourra comprendre la glorieuse dignité de Marie dans le ciel ? Elevée au-dessus des Chérubins et des Séraphins, assise sur un trône tout resplendissant de lumière, elle domine tout ce qui n'est pas Dieu. Des légions d'Anges tenant en main des *harpes* et des *cithares*, des légions de vierges tenant en main des *lis*, des légions de martyrs tenant en main des *palmes*, entourent son trône, et mêlant leur voix aux accords mélodieux des lyres, chantent avec amour les gloires de leur souveraine bien-aimée ; tous jetant à ses pieds des fleurs et des couronnes, s'écrient avec exaltation : *Ave gratia plena*. Oui, vous êtes pleine de grâce, de majesté et de beauté, ô Marie ! Régnez sur nous tous, pour toujours et pour jamais... Quelles belles scènes nous représente le ciel ! Quand nous sera-t-il donné d'en être les heureux témoins ? Pouvons-nous espérer de mêler un jour nos voix à celles des Elus pour chanter les gloires de Marie ? Oui, si nous sommes fidèles au Rosaire ; parce que le Rosaire est la chaîne mystérieuse qui relie la terre au ciel, et les mystères en sont les anneaux. O Notre-Dame-du-Saint-Rosaire, captivez donc notre âme et conduisez-la bien près de votre trône dans le séjour des Elus."
+              },
+              "meditation": {"livre": "R. P. Marie-Augustin, *La Rose mystique effeuillée*, Lyon, 1862"},
               "suite": true
             }
           ]

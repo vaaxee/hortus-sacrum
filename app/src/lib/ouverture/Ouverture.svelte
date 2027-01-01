@@ -147,11 +147,19 @@
 		poserDepart(true);
 		await suiteDesReponses();
 	}
-	async function commencer() {
-		await partirDeLEssentiel();
-		await noterParcours({ vu: true });
-		aller(premierEcran($profil));
+	// la base peut se faire attendre (les textes s'y écrivent encore) : un second toucher vaudrait pour le même écran
+	let occupe = $state(false);
+	async function unSeul(faire: () => Promise<void>) {
+		if (occupe) return;
+		occupe = true;
+		await faire().finally(() => (occupe = false));
 	}
+	const commencer = () =>
+		unSeul(async () => {
+			await partirDeLEssentiel();
+			await noterParcours({ vu: true });
+			aller(premierEcran($profil));
+		});
 	async function remettre() {
 		// « Plus tard » au milieu des questions : le départ est déjà posé, ou le compte retrouvé n'en veut pas
 		if (ecran === 'bienvenue') await partirDeLEssentiel();
@@ -160,16 +168,16 @@
 		plusTard();
 	}
 	/** Question suivante ; passée ou répondue, son rang est noté : c'est là qu'on reprendra. */
-	async function suivant() {
-		if (!question) return;
-		const apres = questionsPosees(await lireReponses());
-		const suite = apres[apres.findIndex((q) => q.id === question.id) + 1];
-		if (!suite || suite.numero > question.numero) await noterParcours({ vu: true, etape: question.numero });
-		aller(suite ? `q:${suite.id}` : 'journee');
-	}
+	const suivant = () =>
+		unSeul(async () => {
+			if (!question) return;
+			const apres = questionsPosees(await lireReponses());
+			const suite = apres[apres.findIndex((q) => q.id === question.id) + 1];
+			if (!suite || suite.numero > question.numero) await noterParcours({ vu: true, etape: question.numero });
+			aller(suite ? `q:${suite.id}` : 'journee');
+		});
 
 	// ---- réponses
-	let occupe = $state(false);
 	async function choisir(cle: string, v: string) {
 		occupe = true;
 		await choisirReponse(cle, v).finally(() => (occupe = false));
@@ -336,7 +344,7 @@
 						{/if}
 						<p class="aide">Vos réponses restent sur cet appareil. Si vous créez un compte, elles y sont gardées aussi.</p>
 						<div class="actions premier">
-							<button class="principal" onclick={commencer}>{iphone ? 'Continuer quand même' : 'Commencer'}</button>
+							<button class="principal" disabled={occupe} onclick={commencer}>{iphone ? 'Continuer quand même' : 'Commencer'}</button>
 						</div>
 						<div class="actions colonne">
 							<button onclick={() => aller('compte')}>J’ai déjà un compte</button>

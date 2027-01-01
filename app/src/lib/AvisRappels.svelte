@@ -87,7 +87,7 @@
 	</div>
 {:else if merci}
 	<div class="avis" role="status">
-		<p>Les rappels sont actifs. Leurs heures se règlent dans <a href="/profil#reglages">Réglages</a>.</p>
+		<p>Les rappels sont actifs. Leurs heures se règlent dans <a href="/profil/application/rappels">Réglages</a>.</p>
 	</div>
 {:else if su}
 	<AvisSansCompte />

@@ -15,7 +15,6 @@
   }
  },
  "droits": "Hugueny mort en 1942 ; date de mort de l’abbé Obert non trouvée, droits non établis. L’utilisateur a décidé le 31 décembre 2026 de transcrire quand même.",
- "non_branche": "Données seulement : ni chargeur, ni affichage.",
  "methode": "Français lu sur l'image par deux lectures de machine (Tesseract sur l'image à 300 points par pouce, et texte du PDF), comparées mot à mot ; désaccords, lettrines et raccords de page tranchés sur l'image. Lignes de vers rendues par un saut de ligne ; coupures de fin de ligne recollées ; espace avant ; : ? ! uniformisée ; numéros de verset, appels de note, notes et rubriques non repris.",
  "abreges": "La dernière strophe d'une hymne est donnée seule, et une autre fois avec la doxologie qui la suit dans le livre, car la doxologie change avec le temps. L'« Ainsi soit-il » qui la suit est la pièce « Amen » de l'Ordinaire. Antiennes abrégées de la récitation : premiers mots extraits de l'antienne entière, comme en latin (« note »). La réclame d'un répons, abrégée dans le livre (« Soyez. »), est rendue par la partie entière après l'étoile, comme en latin.",
  "alignement": "« la » : ligne, ou suite de lignes, telle que la portent les paragraphes de data/office/breviaire/<année>/communs.json ; « la_sha1 » : 12 premiers caractères de son SHA-1. « heure » : heure où le livre donne ce français ; le même latin peut en avoir un autre à l’autre heure. « apres » : la pièce vaut seulement quand la ligne latine précédente est celle-là, et l’emporte alors sur la pièce sans « apres ». « page » : page imprimée du volume « corps », sauf « source ». « lecture » : point douteux ou coquille. « heure » nomme ici toutes les heures où le Bréviaire livré dit cette ligne, le Commun la donnant une fois pour toutes. « page » entre crochets : pagination propre du Commun des saints.",
@@ -110,7 +109,13 @@
    "heure": "matines, laudes, tierce, sexte, none",
    "fr": "Faites, nous vous en prions, Dieu tout-puissant, que la vénérable solennité anticipée du bienheureux N., votre Apôtre, augmente en nous la dévotion et l'assurance de notre salut.",
    "page": "[5]",
-   "note": "le livre met « N. » à la place du nom"
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Jacques"
+    ]
+   ]
   },
   {
    "la_sha1": "041c034d6739",
@@ -2046,7 +2051,13 @@
    "heure": "laudes",
    "fr": "Faites, nous vous en prions, Dieu tout-puissant, que la vénérable solennité anticipée du bienheureux N., votre Apôtre, augmente en nous la dévotion et l'assurance de notre salut.",
    "page": "[5]",
-   "note": "le livre met « N. » à la place du nom"
+   "note": "le livre met « N. » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N.",
+     "Barthélemy"
+    ]
+   ]
   },
   {
    "la_sha1": "8cc6fd3b7ed3",
@@ -2242,7 +2253,7 @@
  "manquent": [
   {
    "la": "℟.br. Constítues eos príncipes super omnem terram, * Allelúja, allelúja.",
-   "raison": "formes du Temps pascal des versets, antiennes et répons brefs du reste de l'année : le livre ne les imprime pas, il donne la règle et un exemple (p. [3]) ; l'« alléluia » n'est pas ajouté ici"
+   "raison": "formes du Temps pascal des versets, antiennes et répons brefs du reste de l'année : le livre ne les imprime pas, il donne la règle et un exemple (p. [3]) ; quand le Commun donne le texte sans alléluia, temps-pascal.json l'ajoute"
   },
   {
    "la": "℣. Sancti per fidem vicérunt regna: operáti sunt justítiam.",
