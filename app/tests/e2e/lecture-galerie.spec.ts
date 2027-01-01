@@ -39,6 +39,8 @@ test('une seule lecture devant ; les autres derrière une ligne, chacune sa case
 test('tout ce qu’ouvrait la page s’ouvre encore, au même jour', async ({ page }) => {
 	await ouvrir(page);
 	await autres(page).click();
+	// repliées, elles n'existent pas encore dans la page : elles s'y posent un instant après le clic
+	for (const chemin of ['/meditation', '/lecture/doctrine']) await expect(page.locator(`.autres a[href^="${chemin}"]`)).toBeVisible();
 	const liens = await page.locator('main a').evaluateAll((l) => l.map((a) => a.getAttribute('href')!));
 	const d = 'date=2027-01-01';
 	for (const attendu of [

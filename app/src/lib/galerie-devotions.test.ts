@@ -2,7 +2,9 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { oeuvresDesRayons, rayons, sousTitre, titreCourt, type Ligne } from './galerie-devotions.ts';
 import { selonDirection, type DonneesIllustrations } from './illustrations.ts';
+import { PREPARATION } from './jardin.ts';
 import { etat } from './pratiques.ts';
+import { cleDuPlan } from './programme/journee.ts';
 import { CALENDRIER, PLAN, TEXTES } from './programme/donnees-de-test.ts';
 import type { Pratique } from './types.ts';
 
@@ -46,8 +48,35 @@ describe('rayons des dévotions', () => {
 		const j = '2027-01-01';
 		expect(sousTitre(ligne('a', j), j)).toBe('aujourd’hui');
 		expect(sousTitre(ligne('a', '2027-02-01', { serie } as never), j)).toBe('1er février');
-		expect(sousTitre(ligne('a', '2027-02-05', { serie, faites: 2, manquees: [{}] } as never), j)).toBe('5 février · 2 sur 9');
+		expect(sousTitre(ligne('a', '2027-02-05', { serie, faites: 2 } as never), j)).toBe('5 février · 2 sur 9');
+		const enRoute = { serie, faites: 2, manquees: [{}] } as never;
+		expect(sousTitre(ligne('a', '2027-02-05', enRoute), j)).toBe('5 février · 2 sur 9, à recommencer si vous voulez');
+		expect(sousTitre(ligne(PREPARATION, '2027-02-05', enRoute), j)).toBe('5 février · 2 sur 9');
 		expect(sousTitre(ligne('a', '2027-02-05', { serie, phase: 'non_commencee' } as never), j)).toBe('5 février');
+	});
+	it('le premier vendredi et le premier samedi : chacun son arche, à sa prochaine date, tant que sa série court', () => {
+		const ids = ['plan:2026:premier-vendredi-du-mois', 'plan:2026:premier-samedi-du-mois'];
+		for (const { date } of CALENDRIER) {
+			const ls = PLAN.map((x) => ({ p: x, e: etat(x, date, new Set()) }))
+				.filter((l) => l.e.prochaine)
+				.sort((a, b) => a.e.prochaine!.date.localeCompare(b.e.prochaine!.date));
+			const r = rayons(ls, date);
+			const montrees = [...r.moment, ...r.mois.flatMap(([, l]) => l)];
+			for (const id of ids) {
+				const court = ls.find((l) => cleDuPlan(l.p.id) === cleDuPlan(id));
+				expect(
+					montrees.some((l) => cleDuPlan(l.p.id) === cleDuPlan(id)),
+					`${date} ${id}`
+				).toBe(!!court);
+			}
+		}
+		const le = (id: string) =>
+			etat(
+				PLAN.find((x) => x.id === id)!,
+				'2027-01-02',
+				new Set()
+			).prochaine?.date;
+		expect(ids.map(le)).toEqual(['2027-02-05', '2027-01-02']);
 	});
 	it('le plan livré : chaque titre sans abréviation ; chaque rayon a ses œuvres, sans reprise, dans les trois directions', () => {
 		for (const x of PLAN) expect(titreCourt(x.titre), x.titre).not.toMatch(/\bS\.|Ste\b|N\.-D|[(;:]/);

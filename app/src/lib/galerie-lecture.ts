@@ -4,6 +4,7 @@
  */
 import type { Ref } from './ecriture.ts';
 import {
+	gravureDuJour,
 	illustrationDuJour,
 	illustrationDuSaint,
 	oeuvreDeLHeure,
@@ -47,7 +48,8 @@ export function galerieDeLecture(d: DonneesIllustrations, j: JourIllustre, s: Su
 	};
 	const lecture = (id: string, sujets: string[][]) => poser(id, (r) => oeuvreDeLecture(r, sujets, j));
 
-	lecture('evangile', s.evangile ? sujetsDuPassage(d, s.evangile) : []);
+	// cinq jours par an, une gravure de Doré tient la grande arche
+	poser('evangile', (r) => gravureDuJour(r, j) ?? oeuvreDeLecture(r, s.evangile ? sujetsDuPassage(d, s.evangile) : [], j));
 	// le saint passe tôt : il n'a souvent qu'une image à lui, et la garde même si Aujourd'hui la montre
 	poser('saint', (r) => illustrationDuSaint(r, j) ?? illustrationDuSaint(d, j) ?? oeuvreDeLecture(r, [], j));
 	lecture('meditation', s.meditation ? sujetsDuRecueil(d, s.meditation.recueil, s.meditation.cle) : []);

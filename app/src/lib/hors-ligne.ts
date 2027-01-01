@@ -1,3 +1,5 @@
+import { iso } from './calendrier.ts';
+
 /**
  * Ce que l'appareil garde pour lire sans réseau : quand le service worker s'installe, et où en est le téléchargement.
  */
@@ -24,7 +26,8 @@ export function grandesImagesVoulues(): boolean {
 	}
 }
 
-const dire = (message: string) => navigator.serviceWorker.ready.then((r) => r.active?.postMessage(message)).catch(() => undefined);
+const dire = (message: string | { quoi: 'tout-garder'; premiers: string[] }) =>
+	navigator.serviceWorker.ready.then((r) => r.active?.postMessage(message)).catch(() => undefined);
 
 export function reglerGrandesImages(oui: boolean): void {
 	try {
@@ -47,9 +50,12 @@ export async function installerHorsLigne(ouverte: Promise<unknown>): Promise<voi
 	if (!('serviceWorker' in navigator)) return;
 	if (!navigator.serviceWorker.controller) await ouverte;
 	await navigator.serviceWorker.register('/service-worker.js', { type: 'module' });
-	const garder = () => {
+	const garder = async () => {
 		if (!navigator.onLine) return;
-		dire('tout-garder');
+		await navigator.serviceWorker.ready;
+		// d'abord les livres des messes qui viennent ; le calcul manqué ne retient pas le reste
+		const premiers = await import('./messe.ts').then((m) => m.livresAVenir(iso(new Date()))).catch(() => []);
+		await dire({ quoi: 'tout-garder', premiers });
 		if (grandesImagesVoulues()) reprendreGrandesImages();
 	};
 	garder();

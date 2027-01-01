@@ -6,7 +6,8 @@ de choses à faire, et garder tout sous la main.
 
 ## Lecture (`/lecture`)
 
-1. **Pour aujourd'hui** : l'Évangile du jour, seul, dans une grande arche, avec sa case « Lu ».
+1. **Pour aujourd'hui** : l'Évangile du jour, seul, dans une grande arche, avec sa case « Lu ». Cinq jours par an, une gravure de
+   Doré y prend la place de l'œuvre habituelle (`ILLUSTRATIONS_2026-12-24.md`).
 2. **Autres lectures du jour**, derrière une ligne : méditation (titre et livre), lectures spirituelles du programme, Somme,
    chacune avec sa case. Ouverte d'office au niveau « Tout » ; au niveau « L'essentiel », le titre devient « Si vous voulez lire ».
 3. **La pensée du jour** (`PENSEE_DU_JOUR_2027-01-01.md`).
@@ -31,9 +32,12 @@ Rien d'autre n'est retiré : mêmes liens, mêmes cases, mêmes coches en base, 
 6. **Les œuvres de cette page**.
 
 Sous une arche : le prochain jour, et « 2 sur 9 » dès que la série est commencée. Une série ouverte que l'on n'a pas commencée est
-dite « à commencer si vous voulez », dans la liste seulement. Une série interrompue ne se dit plus sur cette page : sa fiche le dit,
-et propose de la reprendre. Les titres y perdent leurs abréviations (« S. Joseph » → « saint Joseph ») ; les données et la fiche
-gardent les leurs. La roue a quitté cette page : on y va par la pensée du jour, et par l'appui long sur Lecture.
+dite « à commencer si vous voulez », dans la liste seulement. Une série interrompue garde son compte, suivi de « à recommencer si
+vous voulez », sous son arche et dans la liste ; les jours sans coche ne se disent que sur sa fiche, avec « Recommencer aujourd'hui ».
+
+Le premier vendredi et le premier samedi du mois sont toujours dans les arches, avec leur prochaine date, tant que leur série court.
+Les titres perdent leurs abréviations (« S. Joseph » → « saint Joseph ») ; les données et la fiche gardent les leurs. La roue a
+quitté cette page : on y va par la pensée du jour, et par l'appui long sur Lecture.
 
 `lib/galerie-devotions.ts` range et nomme ; `etat()` et les règles du plan ne changent pas.
 

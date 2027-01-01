@@ -13,7 +13,8 @@ Sorties (data/office/breviaire/<AAAA-AAAA>/) :
 - `communs.json`  : { source, heures, paragraphes: [texte…] } — paragraphes présents au moins deux jours ;
 - `MM-JJ.json`    : { date, office, heures: [[réf…] ×8], propres: [texte…] } — réf. >= 0 : paragraphe commun ;
                     réf. < 0 : propres[-réf - 1].
-Garde-fous : la version choisie par DO est relue dans chaque page ; une heure vide, un renvoi DO non résolu
+Le latin de DO est gardé tel quel, sauf aux endroits de `corrections_latin.json` (bréviaire imprimé, vu sur l'image).
+Garde-fous : une correction qui ne trouve plus son passage arrête la génération d'une année entière ; la version choisie par DO est relue dans chaque page ; une heure vide, un renvoi DO non résolu
 (« &psalm », « $Pater », « @Commune ») ou une page d'erreur arrête la génération.
 """
 from __future__ import annotations
@@ -43,6 +44,15 @@ HEURES = [
     ("vepres", "Vêpres", "Ad Vesperas", "Vesperae"),
     ("complies", "Complies", "Ad Completorium", "Completorium"),
 ]
+
+CORRECTIONS = json.loads((Path(__file__).parent / "corrections_latin.json").read_text(encoding="utf-8"))["corrections"]
+
+
+def corriger(texte: str) -> str:
+    """Le latin du bréviaire imprimé à la place de celui de DO, dans les seuls passages de la table."""
+    for c in CORRECTIONS:
+        texte = texte.replace(c["do"], c["livre"])
+    return texte
 
 
 def rendre_do(date: dt.date, heure: str) -> str:
@@ -142,7 +152,7 @@ def heure(date: dt.date, cle_do: str) -> tuple[list[str], str]:
     office = re.sub(r"\s+", " ", office)
     ps: list[str] = []
     for c in cellules(page):
-        ps.extend(paragraphes(en_balisage(c)))
+        ps.extend(paragraphes(corriger(en_balisage(c))))
     if not ps:
         raise SystemExit(f"{date} {cle_do} : heure vide")
     for p in ps:
@@ -192,6 +202,12 @@ def main() -> None:
         dates = dates[: a.jours]
     with cf.ProcessPoolExecutor(a.processus) as ex:
         jours = list(ex.map(jour, dates, chunksize=4))
+
+    if not a.jours:
+        tout = "\n".join(p for j in jours for h in j["heures"] for p in h)
+        perdues = [c["jour"] for c in CORRECTIONS if c["livre"] not in tout]
+        if perdues:
+            raise SystemExit(f"corrections_latin.json : passage introuvable, {perdues}")
 
     # paragraphes communs : présents au moins deux jours
     vus: dict[str, set[str]] = {}

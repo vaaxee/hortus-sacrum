@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { galerieDeLecture } from './galerie-lecture.ts';
-import { illustrationDuJour, selonDirection, type DonneesIllustrations } from './illustrations.ts';
+import { gravureDuJour, illustrationDuJour, selonDirection, type DonneesIllustrations } from './illustrations.ts';
 import { CALENDRIER } from './programme/donnees-de-test.ts';
 
 const DONNEES = JSON.parse(
@@ -25,6 +25,8 @@ describe('galerie de Lecture', () => {
 			expect(new Set(o.map((x) => x!.id)).size, j.date).toBe(o.length);
 			// jamais un autre auteur sur le livre de saint François de Sales
 			expect(g['introduction-vie-devote']!.sujets, j.date).toContain('visitation');
+			expect(g.evangile!.genre === 'gravure', j.date).toBe(!!gravureDuJour(d, j));
+			expect(o.filter((x) => x!.genre === 'gravure').length, j.date).toBeLessThanOrEqual(1);
 			const { saint, ...autres } = g;
 			expect(saint, j.date).toBeTruthy();
 			expect(Object.values(autres), j.date).not.toContain(illustrationDuJour(d, j));

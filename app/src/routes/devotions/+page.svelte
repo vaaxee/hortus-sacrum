@@ -7,7 +7,7 @@
 	import Icone from '#lib/design/Icone.svelte';
 	import OeuvresDeLaPage from '#lib/design/OeuvresDeLaPage.svelte';
 	import Rayon, { type Piece } from '#lib/design/Rayon.svelte';
-	import { oeuvresDesRayons, rayons, sousTitre, titreCourt, type Ligne } from '#lib/galerie-devotions.ts';
+	import { laissee, oeuvresDesRayons, rayons, sousTitre, titreCourt, type Ligne } from '#lib/galerie-devotions.ts';
 	import { chargerIllustrations, selonDirection, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import { vivant } from '#lib/live.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
@@ -21,7 +21,7 @@
 
 	/**
 	 * Dévotions en galerie (docs/conception/LECTURE_ET_DEVOTIONS_2027-01-01.md) : les trois plus proches, puis un rayon par mois ;
-	 * toutes les autres, avec leur règle, derrière une ligne. Une série laissée ne se dit que sur sa fiche.
+	 * toutes les autres, avec leur règle, derrière une ligne. Une série laissée y est « à recommencer », sans reproche.
 	 */
 	// les roues symboliques ont leur page (/roue)
 	const pratiques = vivant(async () => (await lirePratiques()).filter((p) => p.type !== 'roue'), [] as Pratique[]);
@@ -158,7 +158,9 @@
 						{#if l.e.phase === 'non_commencee'}
 							<span class="detail">à commencer si vous voulez</span>
 						{:else if l.e.faites}
-							<span class="detail chiffres-alignes">{l.e.faites} sur {l.e.serie.length}</span>
+							<span class="detail chiffres-alignes"
+								>{l.e.faites} sur {l.e.serie.length}{laissee(l) ? ', à recommencer si vous voulez' : ''}</span
+							>
 						{/if}
 					</a>
 				</li>

@@ -46,7 +46,7 @@ test('toutes les dévotions : leur règle, et une recherche sans accents', async
 	await expect(page.getByText('Aucune dévotion à ce nom.')).toBeVisible();
 });
 
-test('une série commencée dit son compte, et rien d’autre', async ({ page }) => {
+test('une série commencée dit son compte ; laissée, elle invite à recommencer', async ({ page }) => {
 	await ouvrir(page);
 	const id = decodeURIComponent((await page.locator('.grand a').first().getAttribute('href'))!.split('/').pop()!);
 	await page.evaluate(
@@ -65,6 +65,15 @@ test('une série commencée dit son compte, et rien d’autre', async ({ page })
 	);
 	await page.reload();
 	await expect(page.locator('.grand li').first()).toContainText(/1 sur 9/);
+	await expect(page.locator('main')).not.toContainText('à recommencer');
+	// laissée en mars : l'arche y invite, la fiche la recommence
+	await page.clock.setFixedTime(new Date('2027-03-06T18:00:00+01:00'));
+	await ouvrir(page);
+	const arche = page.locator(`.rayon a[href="/devotions/${encodeURIComponent(id)}"]`);
+	await expect(arche).toContainText('1 sur 9, à recommencer si vous voulez');
+	await arche.click();
+	await page.getByRole('button', { name: 'Recommencer aujourd’hui' }).click();
+	await expect(page.getByText('Série interrompue.')).toHaveCount(0);
 });
 
 test('tout ce que la page ouvrait s’ouvre encore', async ({ page }) => {

@@ -88,7 +88,7 @@ describe('Hugueny, mot pour mot', () => {
 	});
 });
 
-describe('coquilles du livre : soixante et onze corrigées à l’écran (accords du 1er janvier 2027), gardées dans la donnée', () => {
+describe('coquilles du livre : quatre-vingt-cinq corrigées à l’écran (accords du 1er janvier 2027), gardées dans la donnée', () => {
 	/** [imprimé, montré, pages] ; liste et raisons : docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md. */
 	const COQUILLES: [string, string, string][] = [
 		['notre puissance', 'votre puissance', '245'],
@@ -163,9 +163,31 @@ describe('coquilles du livre : soixante et onze corrigées à l’écran (accord
 		['Un Ange du Seigneur, descendit', 'Un Ange du Seigneur descendit', 'VII, 133'],
 		['vos concitoyens ?', 'vos concitoyens ? »', 'VII, 136'],
 		["qu'ils aient revêtus", "qu'ils soient revêtus", 'VII, 157'],
-		['fêtes pascales nous méritions', 'fêtes pascales, nous méritions', 'VII, 175']
+		['fêtes pascales nous méritions', 'fêtes pascales, nous méritions', 'VII, 175'],
+		// Septuagésime : fascicule, page
+		['la vicacité', 'la vivacité', 'IV, 125'],
+		['maître a ses serviteurs', 'maître à ses serviteurs', 'IV, 126'],
+		['sur la terre. qui a ouvert', 'sur la terre, qui a ouvert', 'IV, 148'],
+		['Cain sera vengé', 'Caïn sera vengé', 'IV, 151'],
+		['trois cent coudées', 'trois cents coudées', 'IV, 160'],
+		['êtres riches', 'être riches', 'IV, 172'],
+		['six-septième', 'dix-septième', 'IV, 175'],
+		['il couvrirent', 'ils couvrirent', 'IV, 184'],
+		['Heber', 'Héber', 'IV, 189'],
+		["ce qu'on dit les sages", "ce qu'ont dit les sages", 'V, 10'],
+		['par oû', 'par où', 'V, 21'],
+		['la poussière de la terre.', 'la poussière de la terre. »', 'V, 23'],
+		['Ellasor', 'Ellasar', 'V, 25'],
+		['en tes mains .»', 'en tes mains. »', 'V, 27']
 	];
-	const montre = JSON.stringify(heures);
+	/** Le français seul : les clés sont le latin (« Cain », « Heber », « non despérent »). */
+	const montre = Object.values(heures)
+		.flatMap((h) => [
+			...Object.values(h.lignes),
+			...Object.values(h.apres).flatMap((x) => Object.values(x)),
+			...h.strophes.map((x) => x.at(-1))
+		])
+		.join('\n');
 	const imprime = pieces.map((p) => p.fr).join('\n');
 	it.each(COQUILLES)('« %s » → « %s » (p. %s)', (a, b) => {
 		expect(montre).toContain(b);
@@ -177,7 +199,7 @@ describe('coquilles du livre : soixante et onze corrigées à l’écran (accord
 		const changees = pieces.filter((p) =>
 			p.a_l_ecran?.some(([a]) => COQUILLES.some(([c]) => a.includes(c.replace(/.*(?=votre Martyre)/, ''))))
 		);
-		expect(changees).toHaveLength(86);
+		expect(changees).toHaveLength(101);
 		const sansAlleluia = (p: (typeof pieces)[number]) =>
 			!/allel/i.test(p.la) && p.a_l_ecran!.every(([a, b]) => a.replace(', alléluia', '') === b && a !== b);
 		const reste = pieces.filter((x) => !changees.includes(x) && x.a_l_ecran);
@@ -187,6 +209,19 @@ describe('coquilles du livre : soixante et onze corrigées à l’écran (accord
 
 	it('« roi de gloire », au Te Deum, reste sans signe final : celui qui est tombé n’est pas certain', () => {
 		expect(pieces.find((p) => p.la.startsWith('Tu Rex glóriæ'))?.a_l_ecran).toBeUndefined();
+	});
+
+	it('IV, 167, « véritable bonheur » pour *veri honóris* : laissé tel quel, peut être une traduction libre', () =>
+		expect(montre).toContain('véritable bonheur'));
+
+	it('trois mots du latin suivent le bréviaire imprimé (engine/office/corrections_latin.json), et leur français est en regard', () => {
+		const { corrections } = lire<{ corrections: { do: string; livre: string }[] }>('../../engine/office/corrections_latin.json');
+		const matines = ['01-24', '01-31', '02-07'].flatMap((d) => couples(d, 'Matines'));
+		expect(corrections).toHaveLength(3);
+		for (const c of corrections) {
+			expect(matines.filter(([la, fr]) => la.includes(c.livre) && fr)).toHaveLength(1);
+			expect(matines.some(([la]) => la.includes(c.do))).toBe(false);
+		}
 	});
 
 	it('sainte Sabine reste martyre, comme en latin', () => expect(montre).toContain('bienheureuse Sabine votre Martyre'));

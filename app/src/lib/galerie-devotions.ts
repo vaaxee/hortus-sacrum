@@ -2,6 +2,7 @@
  * Les dévotions en galerie (docs/conception/LECTURE_ET_DEVOTIONS_2027-01-01.md) : les trois plus proches d'abord, puis un rayon par
  * mois pour ce mois-ci et les deux suivants. Le reste est dans « Toutes les dévotions ». Rien n'y est dit en retard.
  */
+import { suitLeJardin } from './choix.ts';
 import { oeuvreDePriere, sujetsDeLaDevotion, type DonneesIllustrations, type JourIllustre, type Oeuvre } from './illustrations.ts';
 import type { Etat } from './pratiques.ts';
 import { cleDuPlan } from './programme/journee.ts';
@@ -49,15 +50,19 @@ export const titreCourt = (t: string) =>
 		.replace(/\bN\.-D\.\s*/g, 'Notre-Dame ')
 		.trim();
 
+/** Une série laissée en route : on y invite, sans compter les jours manqués. Les dates du jardin ne se recommencent pas. */
+export const laissee = ({ p, e }: Ligne) => e.faites > 0 && e.manquees.length > 0 && !suitLeJardin(p.id);
+
 /** Ce qu'on lit dessous : le prochain jour, et le compte d'une série dès qu'elle est commencée. */
-export function sousTitre({ e }: Ligne, aujourdhui: string): string {
+export function sousTitre(l: Ligne, aujourdhui: string): string {
+	const { e } = l;
 	const d = e.prochaine?.date;
 	const jour = !d
 		? ''
 		: d === aujourdhui
 			? 'aujourd’hui'
 			: new Date(d + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' }).replace(/^1 /, '1er ');
-	return e.faites ? `${jour} · ${e.faites} sur ${e.serie.length}` : jour;
+	return e.faites ? `${jour} · ${e.faites} sur ${e.serie.length}${laissee(l) ? ', à recommencer si vous voulez' : ''}` : jour;
 }
 
 /** Une œuvre par dévotion, d'après ses sujets comme sur sa fiche, sans reprendre celles déjà montrées au-dessus. */
