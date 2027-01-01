@@ -143,7 +143,7 @@
 									{/if}
 								</p>
 							{/if}
-							{#if selonReponses(e)}<p class="aide">Selon <a href="/profil#reponses">vos réponses</a></p>{/if}
+							{#if selonReponses(e)}<p class="aide">Selon <a href="/profil/moi/reponses">vos réponses</a></p>{/if}
 							{#if actif(e)}
 								<div class="reglages interface">
 									{#if e.page}

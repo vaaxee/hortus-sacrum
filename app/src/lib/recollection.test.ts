@@ -92,8 +92,23 @@ describe('les textes', () => {
 		expect(new Set(morceaux).size).toBe(morceaux.length);
 	});
 
-	it('litanies de la bonne mort : pas les jours où la prière du matin en dit une part', () => {
-		for (const jour of CALENDRIER.slice(0, 7)) {
+	it('novembre : la préparation à la mort de saint Jean Eudes remplace celle de Chaignon', () => {
+		const parties = (cle: string) => {
+			const jour = CALENDRIER.find((j) => j.date === '2027-07-14')!;
+			const reponses = { recollection: 'seul', 'recollection-exercice': cle };
+			return journee(PROGRAMME, { jour, pratiques: PLAN, corps, reponses })
+				.proposees.find((l) => l.id === 'prog:recollection')!
+				.sections.filter((s) => s.extrait?.de === '## Exercice de la préparation à la mort.').length;
+		};
+		expect([parties('mort'), parties('louange')]).toEqual([0, 1]);
+	});
+	it('aucune exception « sauf » hors de « quand », où rien ne la lirait', () => {
+		for (const e of PROGRAMME.entrees)
+			for (const s of [...(e.page?.sections ?? []), ...(e.lecture?.sections ?? [])]) expect(s, e.id).not.toHaveProperty('sauf');
+	});
+
+	it('litanies de la bonne mort : toujours, sauf les jours où la prière du matin en dit une part', () => {
+		for (const jour of CALENDRIER) {
 			const reponses = { recollection: 'seul', 'recollection-exercice': 'vertus' };
 			const jr = journee(PROGRAMME, { jour, pratiques: PLAN, corps, reponses });
 			const matin = jr.textes.has('beringer:pour-une-bonne-mort');

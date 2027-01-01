@@ -375,6 +375,7 @@ body {
 .hs input[type='number'],
 .hs input[type='time'],
 .hs input[type='date'],
+.hs input[type='datetime-local'],
 .hs input[type='month'],
 .hs textarea,
 .hs select {
@@ -410,6 +411,7 @@ body {
 }
 /* dates : le calendrier du navigateur suit le jour et la nuit */
 .hs input[type='date'],
+.hs input[type='datetime-local'],
 .hs input[type='month'],
 .hs input[type='time'] {
 	min-height: 44px;
@@ -936,13 +938,17 @@ body {
 	:root:not([data-eglise]) .hs .regard .office .strophe:has(+ .strophe)::after {
 		bottom: calc(-1 * var(--hs-e2));
 	}
-	/* l'office : les psaumes sur les deux pages, le latin seul au milieu */
+	/* l'office : les deux langues sur les deux pages, les titres au milieu */
 	:root:not([data-eglise]) .hs .regard .office .lecture {
 		max-width: none;
 	}
 	:root:not([data-eglise]) .hs .regard .office .lecture > :not(.psaume, .strophe) {
 		max-width: var(--hs-mesure);
 		margin-inline: auto;
+	}
+	/* un passage que le livre français n'a pas : le latin seul, au même bord que le latin d'avant et d'après */
+	:root:not([data-eglise]) .hs .regard .office .lecture > p:not(.psaume) {
+		margin-inline: 0;
 	}
 	:root:not([data-eglise]) .hs .regard .strophe :is(.la, .la p) {
 		color: var(--hs-encre);

@@ -187,6 +187,8 @@ export interface Insertion {
 export interface EntreeProgramme {
 	id: string;
 	titre: string;
+	/** Titre de la ligne certains jours (« Dévotion du lundi : Jésus ressuscité ») : le premier cas qui vaut ; sinon `titre`. */
+	titres?: { quand: Quand; titre: string }[];
 	/** Révision de la donnée : une correction livrée incrémente ce nombre. */
 	revision: number;
 	quand?: Quand;
@@ -305,7 +307,8 @@ export interface RenvoiDeclare extends Renvoi {
 
 /**
  * Exception déclarée à l'unicité (SPEC § 11, principe 1) : le même texte, porté par chacune de ces entrées, est gardé
- * dans chacune le même jour (ex. les trois Ave de saint Alphonse, matin et soir, décision du 2 déc. 2026).
+ * dans chacune le même jour (ex. les trois Ave de saint Alphonse, matin et soir, décision du 2 déc. 2026). L'une d'elles
+ * peut le porter à l'intérieur d'une prière plus longue (l'invocation du soir, dans l'heure sainte).
  */
 export interface Repetition {
 	texte: string;
@@ -459,6 +462,8 @@ export interface Qualification {
 /** Cycles dévotionnels (data/programme/cycles.json) : ils qualifient le jour, sans rien ajouter ni retirer. */
 export interface Cycles {
 	jour_semaine: Record<string, Qualification>;
+	/** Jours où la fête l'emporte : le thème du jour de la semaine se tait (décision du 31 déc. 2026). */
+	fete_sur_semaine?: Quand;
 	mois: Record<string, Qualification>;
 	/** Thème de la semaine du mois : vide tant qu'il n'est pas adopté (question 1). */
 	semaine_du_mois: Record<string, Qualification>;

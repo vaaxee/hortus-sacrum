@@ -26,6 +26,7 @@ Références (texte latin dans vendor/do, web/www/horas/Help/Rubrics) :
   commemoratio » (Rubriques générales, tit. VIII, n. 1).
 """
 import datetime as dt
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -33,7 +34,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "engine"))
 
-from hebdo import build, liturgy  # noqa: E402
+from hebdo import build, do, liturgy  # noqa: E402
 
 IC2 = "2e jour dans l’octave de l’Immaculée Conception"
 NOEL6 = "6e jour dans l’octave de Noël"
@@ -195,6 +196,47 @@ class Occurrences(unittest.TestCase):
                 self.assertIn("poténtes virtúte, qui fácitis verbum ejus", j["introit"]["la"][1], d)
             self.assertNotIn("tácitis", " ".join((j["introit"] or {"la": []})["la"]), d)
         self.assertEqual(n, 5)
+
+    def test_introit_des_papes(self):
+        """« Si díligis me » (commun de 1942) à chaque fête de pape, avec le français du même Introït ; missel de 1942-1944."""
+        # papes joints à d'autres martyrs (28 juillet, 16 septembre) : « Intret » ; messes propres de S. Pie X et de S. Clément
+        autres = {"Sancti/07-28": "Intret in conspéctu tuo", "Sancti/09-16": "Intret in conspéctu tuo",
+                  "Sancti/09-03": "Éxtuli eléctum de pópulo", "Sancti/11-23": "Dicit Dóminus"}
+        vus = set()
+        for d, j in self.jours.items():
+            if not re.search(r"\bPapes?\b", j["office"]):
+                continue
+            if autre := autres.get(j["fichier_divinum_officium"]):
+                self.assertEqual(j["introit_incipit"], autre, d)
+            else:
+                vus.add(j["fichier_divinum_officium"])
+                self.assertEqual(j["introit_incipit"], "Si díligis me", d)
+                self.assertRegex(j["introit"]["fr"][1], "Si tu m’aimes, Simon[- ]Pierre", d)
+        self.assertEqual(len(vus), 21)
+
+    def test_introit_francais_du_latin(self):
+        """Le français est celui de l'Introït latin, jamais celui d'une autre messe (docs/audits/INTROITS_DEUX_LANGUES_2027-01-01.md)."""
+        for date, fr in (("2026-03-07", "Au milieu de l’assemblée"), ("2026-07-21", "Je parlerai de vos prescriptions"),
+                         ("2026-10-27", "Que les gémissements des captifs"), ("2025-12-13", "Vous avez aimé la justice"),
+                         ("2026-05-22", "Écoutez, Seigneur, ma voix"), ("2026-05-23", "Quand j'aurai fait éclater ma sainteté"),
+                         ("2029-01-08", "Sur un trône élevé"), ("2030-12-29", "Tandis qu'un profond silence")):
+            self.assertIn(fr, self.jours[date]["introit"]["fr"][1], date)
+
+    def test_docteurs_de_1954(self):
+        """Tout office dont le titre latin de 1954 porte « Ecclésiæ Doctóris » est nommé Docteur en français."""
+        vus = set()
+        for d, j in self.jours.items():
+            f = j["fichier_divinum_officium"] or ""
+            if f.startswith("Sancti/") and "Doctoris" in (do.title(f)[1] or ""):
+                vus.add(f)
+                self.assertIn("Docteur", j["office"], d)
+        self.assertGreater(len(vus), 25)
+        self.assertIn("Sancti/06-13", vus)
+
+    def test_introit_du_11_janvier(self):
+        """Dans l'octave de l'Épiphanie, la messe de la fête ; S. Hygin, pape, n'a qu'une mémoire."""
+        for an in range(2027, 2032):
+            self.attendu(f"{an}-01-11", introit_incipit="Ecce, advénit dominátor Dóminus")
 
     def test_samedi_d_octave_simple(self):
         """L'octave simple l'emporte sur l'office du samedi (Tabellæ)."""

@@ -1,6 +1,6 @@
 # Récollection du mois (31 déc. 2026)
 
-**État : plan proposé, rien de codé.** L'utilisateur doit approuver le tableau (§ 2) et les choix du § 7.
+**État : codé** (branche `claude/recollection-du-mois`, 1er janv. 2027). Choix du § 7 approuvés : 1A, 2A, 3A.
 
 ## 1. Décidé par l'utilisateur
 
@@ -9,21 +9,21 @@
 - Saint Jean Eudes en heures : les heures de sommeil comptent, offertes ensemble avant de dormir ; pause possible.
 - Facultatif : rien dans Aujourd'hui sans demande ; rien n'est montré comme manqué. L'âge reste sur l'appareil.
 
-## 2. Tableau proposé
+## 2. Tableau
 
 Durée : mots / 120 (`durees.ts`) ; saint Ignace : une heure par exercice (annotations de son livre).
 
 | Mois | Exercice | Textes | Durée | État |
 |---|---|---|---|---|
 | 1 | Renouveler son baptême | `eudes1905:exercice-pour-le-bapteme`, `:renouveler-la-profession-du-bapteme` | 30 min | présent |
-| 2 | Fondement, 1er et 2e exercices | saint Ignace, p. 22 et 60-71 | 2 h | à transcrire |
+| 2 | Fondement, 1er et 2e exercices | saint Ignace, p. 22 et 60-71 | 2 h | recopié le 1er janv. 2027 |
 | 3 | Jésus souffrant, Chemin de la Croix | `liguori1841:jesus-souffrant-*` (7), `:chemin-de-croix` | 1 h 25 | présent |
-| 4 | Contemplation pour obtenir l'amour divin | saint Ignace, à partir de la p. 244 | 1 h | à transcrire |
+| 4 | Contemplation pour obtenir l'amour divin | saint Ignace, à partir de la p. 244 | 1 h | recopié le 1er janv. 2027 |
 | 5 | Honorer la Mère de Dieu | `bonaventure1846:exercice-du-culte-de-la-sainte-vierge`, `eudes1905:elevations-mysteres-de-la-vierge`, `olier1856:chapelet-grandeurs-de-la-sainte-vierge` | 20 min | présent |
-| 6 | Le Cœur de Jésus, vie d'adoration | Gautrelet, p. 29-41 | 20 min | à transcrire |
+| 6 | Le Cœur de Jésus, vie d'adoration | Gautrelet, p. 29-41 | 20 min | recopié le 1er janv. 2027 |
 | 7 | Foi, espérance, amour, adoration, soumission, amour de Jésus-Christ | `bonaventure1846:exercice-*` (6) | 1 h | présent |
 | 8 | Chaque année de sa vie unie à celle de Jésus | `eudes1905:reparer-manquements-chapelet-gloire-de-jesus` | 1 h par année | présent |
-| 9 | Deux étendards, trois classes | saint Ignace, p. 182-196 | 2 h | à transcrire |
+| 9 | Deux étendards, trois classes | saint Ignace, p. 182-197 | 2 h | recopié le 1er janv. 2027 |
 | 10 | Trente-quatre actes d'amour | `eudes1905:exercice-d-amour` | 1 h | présent |
 | 11 | Préparation à la mort | `eudes1905:preparation-a-la-mort-01` à `-10` | 1 h 40 | présent |
 | 12 | Louange, fin de l'année | `eudes1905:exercice-de-louange`, `:elevations-fin-annee` | 35 min | présent |
@@ -37,30 +37,31 @@ Durée : mots / 120 (`durees.ts`) ; saint Ignace : une heure par exercice (annot
 - Gautrelet, *Le premier vendredi de chaque mois*, Lyon et Paris, Périsse, 1855 (bibliotheque-catholique.com,
   `piete/sacre-coeur/`) : douze méditations, une par mois, et la « Pratique de la retraite du mois ».
 
-## 4. Modèle (le plus petit prolongement)
+## 4. Ce qui est fait
 
-- Une entrée `prog:recollection`, absente sans réponse (`Quand.reponses`, `profil-reponses`) ; `journee()` reste seule.
-- Textes du mois : `Choix` « quand » par mois, déjà existant. Changer d'exercice : une réponse valable pour ce mois.
-- Jour choisi : le type `autour` sait déjà lire une date ou un rang du mois. À ajouter : une ancre dont la valeur vient des
-  réponses, avec un ou deux jours, et la veille.
-- `L:140` est dans un recueil, non dans `sources.json` : l'entrée doit pouvoir le citer sans recopier le texte.
-- Date de naissance : champ facultatif, clé rangée dans `META_APPAREIL` (jamais dans le compte).
-- Exercice en heures : page à part (début, nuit, pause) ; l'heure qu'il est n'entre pas dans `journee()`.
+- `app/src/lib/recollection.ts` : le jour (`recollection-jour` : « 15 », ou « 1-6 » pour le premier samedi ; le 31 passe au dernier jour
+  du mois), la durée (`recollection-jours`), l'exercice changé pour un seul mois (`recollection-AAAA-MM`). `reponsesDu` en déduit, pour le
+  jour, deux réponses : `recollection` (`veille`, `seul`, `premier`, `second`) et `recollection-exercice`. Le programme les lit par
+  `Quand.reponses` : ni `journee()`, ni `Quand` n'ont changé ; pas d'ancre nouvelle dans `autour`.
+- `programme.json` : `prog:recollection-veille` et `prog:recollection`, `propose_dans: "aujourdhui"` : un encadré en haut d'Aujourd'hui,
+  jamais une ligne ; ni rappel, ni avancement, ni jour manqué.
+- Cadre : `chaignon:retraite-du-mois`, copie de `L:140` ; `recollection.test.ts` vérifie que les deux textes sont identiques.
+- `/recollection` (Profil, « Mes prières ») : jour, un ou deux jours, prochaine date, tableau des douze mois.
+- `/recollection/heures` (`recollection-heures.ts`) : une heure par année. Naissance et exercice dans `META_APPAREIL` : ni compte, ni
+  copie de sauvegarde. Enfance : sept ans, choix de l'app, le livre ne donnant pas de nombre.
 
 ## 5. Unicité
 
+- Éprouvée pour chaque exercice, chaque jour de 2026-2027 (`unicite-recollection-*.test.ts`).
+- Litanies de la bonne mort : la prière du matin en dit une part le lundi, le mercredi et le vendredi, dans une autre traduction. Ces
+  jours-là la récollection s'arrête avant elles et le dit ; aux fêtes et au temps pascal, où le matin ne les dit pas, elles restent.
 - Novembre : la préparation à la mort de Chaignon cède la place à celle de saint Jean Eudes.
-- `programme.json` donne déjà un texte de préparation à la mort le premier vendredi (Lefebvre) : à éprouver sur toute l'année,
-  pour chaque jour possible du mois.
-- Mars : le Chemin de la Croix, si le jour choisi est un vendredi.
 
-## 6. Ordre du travail, après accord
+## 6. À savoir
 
-1. Transcrire les neuf textes, contrôle sur l'image. 2. Modèle et essais. 3. Page et réglages. 4. Exercice en heures.
-`programme.json` : après les missions 4, 19 et 3.
+- Au temps pascal et aux fêtes, le programme ne dit pas de prière pour la bonne mort. La récollection garde la sienne : Chaignon la demande
+  chaque mois, et l'utilisateur a voulu ce cadre chaque mois. Chaque partie peut se passer.
 
-## 7. Choix ouverts
+## 7. Choix approuvés par l'utilisateur
 
-1. Saint Ignace : **A** trois mois (conseil) ; B un seul mois de deux jours.
-2. Novembre : **A** les dix jours du livre réunis en un ou deux jours, dit comme adaptation (conseil) ; B un jour du livre par an.
-3. Le tableau : **A** approuvé (conseil) ; B un mois à changer.
+1. Saint Ignace sur trois mois. 2. Novembre : les dix jours du livre réunis en un ou deux jours, dit comme adaptation. 3. Le tableau.

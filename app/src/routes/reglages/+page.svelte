@@ -1,18 +1,19 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
 	import { onMount } from 'svelte';
+	import { ancienneAdresse } from '#lib/profil/adresses.ts';
 
 	/**
-	 * Ancienne adresse : les réglages sont maintenant en bas du Profil (REFONTE § 4.1, un seul profil).
-	 * La requête et le fragment sont gardés (lien de connexion par courriel, qui revient ici).
+	 * Ancienne adresse : les réglages sont dans « L'application », une porte du Profil. Le lien de connexion par courriel
+	 * revient ici (compte.ts) : sa requête et son fragment sont gardés.
 	 */
 	onMount(() => {
-		goto(`/profil${location.search}${location.hash || '#reglages'}`, { replaceState: true });
+		goto(ancienneAdresse(location.search, location.hash) ?? '/profil/application', { replaceState: true });
 	});
 </script>
 
-<svelte:head><title>Profil — Hortus Sacrum</title></svelte:head>
+<svelte:head><title>Réglages — Hortus Sacrum</title></svelte:head>
 
 <main class="page entree">
-	<p class="petit">Les réglages sont maintenant dans <a href="/profil#reglages">le Profil</a>.</p>
+	<p class="petit">Les réglages sont maintenant dans <a href="/profil/application">le Profil</a>.</p>
 </main>

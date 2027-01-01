@@ -90,12 +90,14 @@ export function blocsVersCorps(blocs: Bloc[]): { corps: string; latin: string } 
 }
 
 /** Corrections du livret à appliquer aux textes déjà livrés (seed.ts, reviser) : seulement les champs du texte et son usage. */
-export function revisionsDuLivret(pieces: Piece[]): (Pick<Texte, 'id' | 'corps' | 'latin' | 'source' | 'usage'> & { revision: number })[] {
+export function revisionsDuLivret(
+	pieces: Piece[]
+): (Pick<Texte, 'id' | 'corps' | 'latin' | 'source' | 'usage' | 'indulgence'> & { revision: number })[] {
 	return pieces
 		.filter((p) => p.revision)
 		.map((p) => {
-			const { id, corps, latin, source, usage } = pieceVersTexte(p);
-			return { id, corps, latin, source, usage, revision: p.revision as number };
+			const { id, corps, latin, source, usage, indulgence } = pieceVersTexte(p);
+			return { id, corps, latin, source, usage, indulgence, revision: p.revision as number };
 		});
 }
 

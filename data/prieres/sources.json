@@ -1897,11 +1897,11 @@
   },
   {
    "id": "thesaurisons:jac-85",
-   "titre": "Jésus, doux et humble de cœur, rendez mon cœur semblable au vôtre",
+   "titre": "Jésus, doux et humble de cœur",
    "partie": "Jaculatoires indulgenciées",
    "categorie": "",
    "usage": "",
-   "indulgence": "",
+   "indulgence": "Ench. 1952, n° 227 : 500 jours ; plénière aux conditions ordinaires, dite chaque jour pendant un mois entier (S. Pén. Ap., 10 mars 1933), p. 146.",
    "latin": "",
    "corps": "Jésus, doux et humble de cœur, rendez mon cœur semblable au vôtre.",
    "source": {
@@ -1910,8 +1910,8 @@
     "url": "http://www.liberius.net/livres/Thesaurisons_pour_le_Ciel_000001335.pdf",
     "page": "n° 85 (Preces 1938, n° 196)"
    },
-   "note_interne": "Rang 27 pour le rapport indulgence / longueur.",
-   "revision": 1
+   "note_interne": "Rang 27 pour le rapport indulgence / longueur. Formule de l’Ench. 1952, n° 227, p. 146, vue sur l’image : « Iesu, mitis et humilis corde, fac cor nostrum secundum Cor tuum (ex Brev. Rom.). » Pas de latin sur la pièce : un latin nouveau à l’écran demande une décision.",
+   "revision": 2
   },
   {
    "id": "thesaurisons:jac-7",

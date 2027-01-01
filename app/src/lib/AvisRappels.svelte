@@ -3,6 +3,7 @@
 	 * Rappels, sur Aujourd'hui seulement (jamais pendant une prière) : un avis discret quand ils n'arrivent plus, avec le
 	 * geste pour les réparer ; et, une seule fois sur une app neuve ou réinstallée, la proposition de les recevoir.
 	 */
+	import AvisSansCompte from './AvisSansCompte.svelte';
 	import { vivant } from './live.ts';
 	import { activer, aProposer, avisDe, ecarterAvis, lireEtat, lireReglages, noterProposition, reparer } from './rappels.ts';
 
@@ -13,7 +14,11 @@
 		return x && $etat.e.ecarte !== x.cause ? x : null;
 	});
 	let proposer = $state(false);
-	aProposer().then((oui) => (proposer = oui));
+	/** On sait s'il y a quelque chose à proposer : un seul avis à la fois, celui du compte passe en dernier. */
+	let su = $state(false);
+	aProposer()
+		.then((oui) => (proposer = oui))
+		.finally(() => (su = true));
 	/**
 	 * Notée une fois vraiment montrée, une seconde à l'écran : ni sous la bienvenue ou l'écran d'accueil (qui la couvrent),
 	 * ni dans un onglet caché, ni quand un avis prend sa place. Notée, elle ne reviendra pas à la prochaine ouverture.
@@ -82,8 +87,10 @@
 	</div>
 {:else if merci}
 	<div class="avis" role="status">
-		<p>Les rappels sont actifs. Leurs heures se règlent dans <a href="/profil#reglages">Réglages</a>.</p>
+		<p>Les rappels sont actifs. Leurs heures se règlent dans <a href="/profil/application/rappels">Réglages</a>.</p>
 	</div>
+{:else if su}
+	<AvisSansCompte />
 {/if}
 
 <style>

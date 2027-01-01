@@ -162,7 +162,7 @@
 					{:else if duJour}<a class="petit" href="/lecture/doctrine">Article du jour : {duJour.entree.ref}</a>{/if}
 				</p>
 				{#if duJour?.fin && estDuJour}<p class="petit centre">Les articles suivants ne sont pas encore dans l’app.</p>{/if}
-				<div class="cul"><Ornement nom="cherubin" taille={30} /></div>
+				<div class="cul"><Ornement nom="pampre" taille={30} /></div>
 				<p class="source petit">
 					Traduction : <a href={question.source.fr.url} rel="noopener" target="_blank">{question.source.fr.ouvrage}</a>, {question.source.fr
 						.edition}, p. {article.pages.fr[0]}{article.pages.fr[1] !== article.pages.fr[0] ? `-${article.pages.fr[1]}` : ''}.
@@ -244,7 +244,6 @@
 		color: var(--hs-or-texte);
 	}
 	.cul {
-		max-width: 90px;
 		margin: var(--hs-e5) auto var(--hs-e3);
 		text-align: center;
 	}

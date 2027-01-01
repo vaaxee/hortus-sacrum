@@ -6,7 +6,8 @@
 	import { page } from '$app/state';
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { iso } from '#lib/calendrier.ts';
-	import { creer, db, enregistrer } from '#lib/db.ts';
+	import { db } from '#lib/db.ts';
+	import NoteLibre from '#lib/NoteLibre.svelte';
 	import {
 		ANGELIQUE,
 		couronneDe,
@@ -53,8 +54,9 @@
 	import { rubriqueDeTete } from '#lib/programme/texte.ts';
 	import { AUJOURDHUI, type ClassementTexte, type Ligne, type SectionResolue } from '#lib/programme/types.ts';
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
-	import type { Coche, Fait, NoteJour } from '#lib/types.ts';
+	import type { Coche, Fait } from '#lib/types.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
+	import TitreLie from '#lib/design/TitreLie.svelte';
 
 	/**
 	 * Page d'une pratique du jour (SPEC § 11, principe 4) : ses prières à la suite, composées à l'affichage à partir des
@@ -100,7 +102,9 @@
 	let illustrationsLivrees = $state.raw<DonneesIllustrations | null>(null);
 	chargerIllustrations().then((d) => (illustrationsLivrees = d));
 	const illustrations = $derived(illustrationsLivrees && selonDirection(illustrationsLivrees, $direction));
-	const oeuvre = $derived(illustrations && vie.jour ? illustrationDePage(illustrations, id, ligneVue?.sousTitre, vie.jour) : null);
+	const oeuvre = $derived(
+		illustrations && vie.jour ? illustrationDePage(illustrations, id, ligneVue?.sousTitre, vie.jour, ligneVue?.titre) : null
+	);
 	const titre = $derived(ligne?.titre ?? lecture?.titre ?? '');
 
 	/** Avant la première lecture de la base : aucune récitation n'est encore connue. */
@@ -321,21 +325,6 @@
 			: new Map<number, never>()
 	);
 
-	// champ libre (intentions particulières) : une note du jour à part
-	const intentions = vivantSelon(
-		() => {
-			const k = `intentions:${date}`;
-			return () => db.notes.get(k);
-		},
-		undefined as NoteJour | undefined
-	);
-	async function noterIntentions(corps: string) {
-		const jour = date;
-		const k = `intentions:${jour}`;
-		const existante = await db.notes.get(k);
-		if (existante) await enregistrer('notes', { ...existante, corps });
-		else if (corps.trim()) await creer<NoteJour>('notes', { id: k, origine: 'personnel', date: jour, corps });
-	}
 	/** « Fait » : la ligne cochée, puis retour à la liste du jour, à cette ligne (décision du 22 nov.). */
 	async function faire(l: Ligne, f: number, n: number) {
 		const suffixe = laDate.suffixe;
@@ -346,7 +335,8 @@
 		muet = true;
 		await cocher(l, date, f, idsPratiques);
 		// décocher laisse sur la page
-		if (f < n && f + 1 >= n) await goto(facultative && facultative.dans !== AUJOURDHUI ? lienDe(facultative.dans) : `/${suffixe}#ligne-${l.id}`);
+		if (f < n && f + 1 >= n)
+			await goto(facultative && facultative.dans !== AUJOURDHUI ? lienDe(facultative.dans) : `/${suffixe}#ligne-${l.id}`);
 	}
 
 	// Reprendre (reprise.ts) : la place se garde en lisant, par section et paragraphe. À une nouvelle ouverture, la page la
@@ -420,13 +410,13 @@
 {#snippet tete()}
 	<div class="tete-page">
 		<p class="etiquette">{dateFr}</p>
-		<h1>{titre}</h1>
+		<h1><TitreLie texte={titre.replaceAll(' :', '\u00a0:')} /></h1>
 		{#if ligneVue?.sousTitre}<p class="sous-titre">{ligneVue.sousTitre}</p>{/if}
 		{#if ligne?.heures?.length}<p class="petit">{ligne.heures.join(' · ')}</p>{:else if ligne?.fois}<p class="petit">
 				{ligne.fois} fois par jour
 			</p>{/if}
 		{#if ligne && minutesDUneRecitation(ligne, vie.corps) > 0}<p class="petit">
-				≈ {enMinutes(minutesDUneRecitation(ligne, vie.corps))}
+				≈ {enMinutes(minutesDUneRecitation(ligne, vie.corps))}{facultative?.dans === AUJOURDHUI ? ' de lecture' : ''}
 			</p>{/if}
 		{#if !voir}<Pourquoi phrases={[id, ...(ligne?.annotations ?? []).map((a) => a.source)].map((x) => vie.jr?.pourquoi[x])} />{/if}
 		<Ornement nom="fleuron" />
@@ -476,12 +466,8 @@
 				{#if s.genre === 'champ'}
 					<section class="champ" data-section={cleDe(k)}>
 						<h2 class="pc">{s.champ}</h2>
-						<textarea
-							rows="3"
-							aria-label={s.champ}
-							value={intentions.v?.corps ?? ''}
-							onblur={(ev) => noterIntentions(ev.currentTarget.value)}
-						></textarea>
+						<!-- champ libre (intentions particulières) : une note du jour à part -->
+						{#key date}<NoteLibre id="intentions:{date}" {date} nom={s.champ ?? ''} />{/key}
 					</section>
 				{:else if s.genre === 'examen' && s.examen}
 					<div data-section={cleDe(k)}>
@@ -626,8 +612,15 @@
 				{@const n = recitations(ligne)}
 				{@const f = faites(ligne)}
 				<div class="fait">
-					<Case libelle="{ligne.titre} : fait" bind:cochee={() => f >= n, () => faire(ligne, f, n)} />
-					<span>{n > 1 ? `Récitations faites : ${f} sur ${n}` : f ? 'Fait' : 'Marquer comme fait'}</span>
+					<!-- toute la ligne répond au doigt : le texte est l'étiquette de la case -->
+					<label class="toucher">
+						<Case libelle="{ligne.titre} : fait" bind:cochee={() => f >= n, () => faire(ligne, f, n)} />
+						<span>{n > 1 ? `Récitations faites : ${f} sur ${n}` : f ? 'Fait' : 'Marquer comme fait'}</span>
+					</label>
+					{#if f && f < n && ligne.heures?.[f]}
+						<!-- la case reste vide jusqu'à la dernière récitation : dire que celle-ci est notée -->
+						<span class="notee" role="status">C’est noté. La suivante : {ligne.heures[f]}</span>
+					{/if}
 				</div>
 			{/if}
 		{/if}
@@ -961,11 +954,29 @@
 		color: var(--hs-encre-douce);
 	}
 	.fait {
-		display: flex;
-		align-items: center;
-		gap: 14px;
 		margin: var(--hs-e7) 0 var(--hs-e5);
 		padding-top: var(--hs-e4);
 		border-top: var(--hs-cheveu) solid var(--hs-or-trait);
+	}
+	.toucher {
+		display: flex;
+		align-items: center;
+		gap: 14px;
+		min-height: 48px;
+		cursor: pointer;
+		-webkit-tap-highlight-color: transparent;
+	}
+	/* le texte courant, non les petites capitales des étiquettes de formulaire (app.css) */
+	.toucher > span {
+		margin: 0;
+		font: inherit;
+		letter-spacing: normal;
+		text-transform: none;
+		color: inherit;
+	}
+	.notee {
+		display: block;
+		color: var(--hs-encre-douce);
+		font-style: italic;
 	}
 </style>

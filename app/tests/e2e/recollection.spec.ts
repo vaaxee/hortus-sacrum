@@ -19,7 +19,7 @@ const capture = async (page: Page, projet: string, nom: string, fullPage = false
 test('récollection : choisir son jour, la trouver dans Aujourd’hui, changer l’exercice', async ({ page }, info) => {
 	const erreurs = surveiller(page);
 	// un mercredi d'août, hors du jour choisi puis ce jour-là
-	await page.clock.setFixedTime(new Date('2027-08-02T09:00:00'));
+	await page.clock.setFixedTime(new Date('2027-08-02T09:00:00+02:00'));
 	await page.goto('/?date=2027-08-18');
 	await expect(page.locator('[id^="ligne-prog:"]').first()).toBeVisible({ timeout: 60_000 });
 	await expect(page.locator('aside.proposee')).toHaveCount(0);
@@ -38,6 +38,7 @@ test('récollection : choisir son jour, la trouver dans Aujourd’hui, changer l
 	await page.goto('/?date=2027-08-18');
 	const encadre = page.locator('aside.proposee');
 	await expect(encadre.locator('h2')).toHaveText('Récollection du mois', { timeout: 60_000 });
+	// lignes du jour : les mêmes qu'avant le choix
 	expect(await lignes(page)).toEqual(avant);
 	await encadre.scrollIntoViewIfNeeded();
 	await capture(page, info.project.name, 'aujourdhui');
@@ -53,6 +54,7 @@ test('récollection : choisir son jour, la trouver dans Aujourd’hui, changer l
 	// un autre exercice pour ce mois seulement
 	await page.goto('/recollection');
 	await page.getByLabel('août 2027').selectOption('louange');
+	await expect(page.locator('li', { has: page.getByLabel('août 2027') })).toContainText('35 min');
 	await page.goto('/?date=2027-08-18');
 	await page.getByRole('link', { name: 'Ouvrir : Récollection du mois' }).click();
 	await expect(page.locator('main')).toContainText('Louange, et fin de l’année', { timeout: 60_000 });
@@ -71,7 +73,7 @@ test('récollection : choisir son jour, la trouver dans Aujourd’hui, changer l
 
 test('une heure par année : commencer, s’arrêter, reprendre, finir', async ({ page }, info) => {
 	const erreurs = surveiller(page);
-	await page.clock.setFixedTime(new Date('2027-08-18T09:10:00'));
+	await page.clock.setFixedTime(new Date('2027-08-18T09:10:00+02:00'));
 	await page.goto('/recollection/heures');
 	await expect(page.getByRole('button', { name: 'Commencer' })).toBeDisabled();
 	await page.getByLabel('Votre date de naissance').fill('1950-08-15');
@@ -88,7 +90,7 @@ test('une heure par année : commencer, s’arrêter, reprendre, finir', async (
 	await page.getByRole('button', { name: 'Faire une pause' }).click();
 	await expect(page.getByText('En pause')).toBeVisible();
 	// quarante heures plus tard, rien n'a avancé
-	await page.clock.setFixedTime(new Date('2027-08-20T01:10:00'));
+	await page.clock.setFixedTime(new Date('2027-08-20T01:10:00+02:00'));
 	await page.reload();
 	await expect(page.getByText('En pause')).toBeVisible();
 	await expect(page.getByRole('heading', { name: '2e année de votre vie' })).toBeVisible();

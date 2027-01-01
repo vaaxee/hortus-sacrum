@@ -1,7 +1,5 @@
 <script lang="ts">
 	import { db } from '#lib/db.ts';
-	import Icone from '#lib/design/Icone.svelte';
-	import Ornement from '#lib/design/Ornement.svelte';
 	import { rendre } from '#lib/markup.ts';
 	import {
 		anneeDeJesus,
@@ -19,6 +17,7 @@
 		nuits,
 		type Exercice
 	} from '#lib/recollection-heures.ts';
+	import PageProfil from '#lib/profil/PageProfil.svelte';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
 	import { jourCourant } from '#lib/jour.svelte.ts';
 
@@ -92,18 +91,11 @@
 	}
 </script>
 
-<svelte:head><title>Une heure par année — Hortus Sacrum</title></svelte:head>
-
-<main class="page entree">
-	<a class="retour" href="/recollection"><Icone nom="retour" taille={16} /> Récollection du mois</a>
-	<div class="tete-page">
-		<h1>Une heure par année</h1>
-		<Ornement nom="fleuron" />
-		<p class="petit">
-			Saint Jean Eudes donne un jour à chaque année de la vie. C’est une adaptation : ici, une heure. Le texte du livre ne change pas.
-		</p>
-	</div>
-
+<PageProfil
+	titre="Une heure par année"
+	note="Saint Jean Eudes donne un jour à chaque année de la vie. C’est une adaptation : ici, une heure. Le texte du livre ne change pas."
+	retour={['/recollection', 'Récollection du mois']}
+>
 	{#if !e}
 		<section class="reglages">
 			<label>
@@ -175,7 +167,7 @@
 			</section>
 		{/if}
 	{/if}
-</main>
+</PageProfil>
 
 <style>
 	.reglages {

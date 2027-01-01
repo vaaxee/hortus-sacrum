@@ -134,6 +134,10 @@ déclarés à part, dans `data/programme/cycles.json`, et ne font que **qualifie
 
 **Les valeurs de `semaine_du_mois` ci-dessus sont un exemple, pas une décision** : question 1 (§ 8).
 
+**La fête l'emporte** (1er janv. 2027) : `fete_sur_semaine` est une condition `Quand` ; les jours où elle vaut (octaves de Noël, de
+Pâques et de la Pentecôte, fêtes de première classe hors du Carême), `themeDeLaSemaine()` tait le thème de `jour_semaine`. Le mois,
+le temps et les fêtes qualifient toujours le jour. `coherence.test.ts` compare ces jours au rang du calendrier, sur toutes les années.
+
 ### 4.1 Contexte du jour
 
 `journee()` reçoit déjà le jour liturgique. Il calcule en plus un `contexte` lisible :
@@ -222,6 +226,8 @@ Chaque lot se termine comme les autres : lint, `check`, tests, build, revue crit
   pour autrui, non le recours à un saint. Détail, changements notables et cas à arbitrer (motifs `angelus`, `chapelet`,
   `devotion-mardi`, `priere-du-soir`, `cordon-gloria` ; motif `Pentecôte` de `cycles.json` trop large ; personne
   « pauvres, affligés » absente du vocabulaire) : `docs/audits/D2_RELECTURE_2026-11-22.md`.
+- Suite de D2, 1er janvier 2027 : les 43 textes de la récollection du mois relus en entier par l'agent, selon la même décision et la même
+  méthode (`releve: 2027-01-01`). `ignace1913:fondement` reste sans fin ni grâce : c'est une considération, rien n'y est demandé.
 - **D4** : fait. Chaque entrée de `programme.json` porte un `motif` (`fins`, `objets`, `note` qui cite la décision ou la
   source) ; type `Motif` dans `types.ts` ; test « chaque entrée dit son motif, avec des valeurs du vocabulaire » et
   test 5 (au moins une fin commune avec les textes de l'entrée) dans `matrice.test.ts`.

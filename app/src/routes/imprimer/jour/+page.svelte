@@ -9,6 +9,7 @@
 	import type { FetePerso, Pratique } from '#lib/types.ts';
 	import type { Ligne, Moment } from '#lib/programme/types.ts';
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
+	import TitreLie from '#lib/design/TitreLie.svelte';
 
 	/** Fiche du jour (A5) : propre, liste à cocher, roue, saints du martyrologe, place pour une note. */
 	const laDate = dateDeLaPage();
@@ -38,10 +39,12 @@
 		['journee', 'Au fil du jour'],
 		['soir', 'Soir']
 	];
+	/** Le titre sans la référence de l'ouvrage entre parenthèses (« (auteur, livre, page) ») : la fiche tient sur une feuille. */
+	const court = (t = '') => t.replace(/ \([^()]*, [^()]*\)$/, '');
 	/** Sous-titre : la prière du jour quand elle varie, et les pratiques du plan qui qualifient la ligne. */
 	function sous(l: Ligne): string {
 		const v = l.sections.find((x) => x.genre === 'texte' && x.origine === l.id && x.variante);
-		return [v?.texte ? titres[v.texte] : '', ...l.annotations.map((a) => a.texte)].filter(Boolean).join(' · ');
+		return [v?.texte ? court(titres[v.texte]) : '', ...l.annotations.map((a) => a.texte)].filter(Boolean).join(' · ');
 	}
 	const lectures = $derived((vie.jr?.lectures ?? []).filter((l) => l.compte));
 	const roue = $derived(
@@ -67,7 +70,7 @@
 		<header>
 			<p class="date pc">{dateLongue}</p>
 			<p class="temps">{jour.temps}</p>
-			<h1><span class="pastille" style="--p: {teinte(jour)}"></span>{jour.office}</h1>
+			<h1><span class="pastille" style="--p: {teinte(jour)}"></span><span><TitreLie texte={jour.office} /></span></h1>
 			<p class="rang">
 				{rangLisible(jour)}{#if jour.commemoraisons.length}
 					{` — comm. ${jour.commemoraisons.join(' ; ')}`}{/if}

@@ -1,5 +1,4 @@
 <script lang="ts">
-	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { enMinutes } from '#lib/durees.ts';
 	import { jourCourant } from '#lib/jour.svelte.ts';
@@ -15,6 +14,7 @@
 	} from '#lib/recollection.ts';
 	import { lireReponses, type ProfilReponses } from '#lib/reponses.ts';
 	import { choisirReponse } from '#lib/vos-reponses.ts';
+	import PageProfil from '#lib/profil/PageProfil.svelte';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
 
 	/** Récollection du mois : le jour, la durée et l'exercice de chaque mois. Facultative ; sans jour choisi, rien ne paraît. */
@@ -39,16 +39,11 @@
 	const changer = (m: string, cle: string) => choisirReponse(cleDuMoisChoisi(m), cle === habituel(m) ? '' : cle);
 </script>
 
-<svelte:head><title>Récollection du mois — Hortus Sacrum</title></svelte:head>
-
-<main class="page entree">
-	<a class="retour" href="/profil"><Icone nom="retour" taille={16} /> Profil</a>
-	<div class="tete-page">
-		<h1>Récollection du mois</h1>
-		<Ornement nom="fleuron" />
-		<p class="petit">Un ou deux jours par mois, si vous le souhaitez. Chaque partie peut se passer.</p>
-	</div>
-
+<PageProfil
+	titre="Récollection du mois"
+	note="Un ou deux jours par mois, si vous le souhaitez. Chaque partie peut se passer."
+	retour={['/profil/prieres', 'Mes prières']}
+>
 	<section class="reglages">
 		<label>
 			<span>Votre jour</span>
@@ -91,7 +86,7 @@
 		<ul class="reglee">
 			{#each mois as m (m)}
 				{@const e = exerciceDuMois(m, reponses)}
-				<li>
+				<li class="mois">
 					<label>
 						<span>{nomDuMois(m)}</span>
 						<select value={e.cle} onchange={(x) => changer(m, x.currentTarget.value)}>
@@ -106,7 +101,7 @@
 			{/each}
 		</ul>
 	</section>
-</main>
+</PageProfil>
 
 <style>
 	.reglages {
@@ -116,9 +111,12 @@
 	.suite {
 		margin: 0;
 	}
-	.reglee li {
+	ul.reglee li.mois {
 		display: block;
 		padding: var(--hs-e3) 0;
+	}
+	.mois select {
+		text-overflow: ellipsis;
 	}
 	.reglee .aide {
 		margin: var(--hs-e1, 4px) 0 0;
