@@ -180,10 +180,9 @@ test('« Choisir mes prières » et « Régler le programme » montrent le même
 	const rang = (titre: string) => page.getByRole('group', { name: `Rang de « ${titre} »` });
 	const choix = (titre: string, nom: string) => rang(titre).getByRole('button', { name: nom, exact: true });
 	const BR = 'Quinze oraisons de sainte Brigitte';
-	const programme = async () => {
+	const programme = async (titre: string) => {
 		await page.goto('/programme');
-		await ouvrirLigne(page, BR);
-		await ouvrirLigne(page, COUR);
+		await ouvrirLigne(page, titre);
 	};
 	const prieres = page.locator('#prieres');
 	const profil = async () => {
@@ -201,7 +200,7 @@ test('« Choisir mes prières » et « Régler le programme » montrent le même
 	await expect.poll(() => reponseEcrite(page, 'choix:temps')).toBe('essentiel');
 
 	// rendue principale dans « Régler le programme » : la case est cochée
-	await programme();
+	await programme(BR);
 	await choix(BR, 'Principale').click();
 	await expect(choix(BR, 'Principale')).toHaveAttribute('aria-pressed', 'true');
 	await expect.poll(() => rangEcrit(page, BRIGITTE)).toBe('praecipua');
@@ -216,9 +215,10 @@ test('« Choisir mes prières » et « Régler le programme » montrent le même
 	await profil();
 	await brigitte.uncheck();
 	await expect.poll(() => reponseEcrite(page, 'choix:brigitte')).toBe('non');
-	await programme();
-	await expect(choix(BR, 'Principale')).toHaveAttribute('aria-pressed', 'true');
+	expect(await rangEcrit(page, BRIGITTE)).toBe('praecipua');
+	await programme(COUR);
 	await expect(page.getByRole('checkbox', { name: BR, exact: true })).not.toBeChecked();
+	await expect(page.locator(`[aria-label="Rang de «\u00a0${BR}\u00a0»"]`)).toHaveCount(0);
 	await page.goto(LE_27);
 	await expect(ligne(page, CHAPELET)).toBeVisible({ timeout: 60_000 });
 	await expect(ligne(page, BRIGITTE)).toHaveCount(0);
@@ -227,7 +227,7 @@ test('« Choisir mes prières » et « Régler le programme » montrent le même
 	await profil();
 	await couronne.check();
 	await expect.poll(() => reponseEcrite(page, 'choix:petite-couronne')).toBe('oui');
-	await programme();
+	await programme(COUR);
 	await expect(choix(COUR, 'Principale')).toHaveAttribute('aria-pressed', 'true');
 	await choix(COUR, 'Optionnelle').click();
 	await expect(choix(COUR, 'Optionnelle')).toHaveAttribute('aria-pressed', 'true');

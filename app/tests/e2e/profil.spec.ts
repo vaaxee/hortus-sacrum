@@ -44,7 +44,8 @@ const PORTES: Record<string, [string, RegExp][]> = {
 		['Mon tempérament', /\/temperament$/]
 	],
 	'Mes prières': [
-		['Choisir et ordonner', /\/programme$/],
+		['Choisir mes prières', /\/prieres\/choisir$/],
+		['Régler le programme', /\/programme$/],
 		['Mon année de prière', /\/historique$/],
 		['Mes couronnes', /\/couronnes$/],
 		['Imprimer', /\/imprimer$/]
