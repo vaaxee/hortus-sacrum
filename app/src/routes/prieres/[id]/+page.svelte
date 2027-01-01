@@ -23,6 +23,8 @@
 	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
 	import { chargerClassements } from '#lib/programme/dimensions.ts';
 	import { vivant } from '#lib/live.ts';
+	import BoutonLangue from '#lib/BoutonLangue.svelte';
+	import { depliees, plierMorceaux, premiereLangue } from '#lib/langues.ts';
 	import { langueDuLatin, lierSignes, rendre, type Renvoi } from '#lib/markup.ts';
 	import { apparier, genreDe, paragraphes, type Bloc } from '#lib/regard.ts';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
@@ -47,14 +49,15 @@
 		},
 		undefined as Texte | undefined
 	);
-	let latin = $state(false);
-	let latinChoisi = false; // l'utilisateur a basculé lui-même : on ne le contredit plus
 	// indulgence (partielle) d'aujourd'hui, annoncée avant la prière, avec son intention éventuelle
 	let ind = $state<Indulgences | null>(null);
 	let tempora = $state<string | null>(null);
 	const laDate = dateDeLaPage({ priere: true });
 	const aujourdhui = $derived(laDate.date);
-	chargerIndulgences().then((x) => (ind = x));
+	let fichesLues = $state(false); // elles disent quelle langue vient d'abord
+	chargerIndulgences()
+		.then((x) => (ind = x))
+		.finally(() => (fichesLues = true));
 	// renvois déclarés (programme.json › renvois) : liens vers une autre prière, jamais vers celle-ci
 	let tousRenvois = $state<Renvoi[]>([]);
 	chargerProgramme().then((p) => (tousRenvois = p?.renvois ?? []));
@@ -64,9 +67,8 @@
 	});
 	const fiche = $derived(ind?.fiches[id]);
 	const latinIndulgencie = $derived(latinEnPremier(fiche));
-	$effect(() => {
-		if (latinIndulgencie && !latinChoisi) latin = true;
-	});
+	const premiere = $derived(premiereLangue(id, fiche));
+	const ouvert = $derived($depliees.has(id));
 	const sansCompte = $derived(ind?.sans_compte[id]);
 	const marge = $derived(texte.v ? mentionDuTexte(texte.v) : null);
 	// l'œuvre de cette prière ; un objet seulement deviné ne choisit pas d'image
@@ -123,6 +125,15 @@
 	const paires = $derived(texte.v ? apparier(texte.v.corps, texte.v.latin) : null);
 	const blocs = $derived<Bloc[]>(paires ?? (texte.v ? paragraphes(texte.v.corps).map((p) => ({ genre: genreDe(p), fr: p })) : []));
 	const aDuLatin = $derived(!!texte.v?.latin.trim());
+	const montreLatin = $derived(aDuLatin && (premiere === 'la' || ouvert));
+	const montreFrancais = $derived(!aDuLatin || premiere === 'fr' || ouvert);
+	/** Le texte paragraphe par paragraphe ; quand le latin est mêlé au français, la seconde langue y est pliée. */
+	const morceaux = $derived.by(() => {
+		const rendus = blocs.map((b) =>
+			b.genre === 'rubrique' ? rendre(b.fr.slice(3, -4)).replace(/^<p>|<\/p>$/g, '') : langueDuLatin(rendre(b.fr, renvois))
+		);
+		return aDuLatin ? rendus.map((html, k) => ({ k, html })) : plierMorceaux(rendus, id, premiere);
+	});
 	const vers = $derived(blocs.some((b) => b.la && b.fr.includes('\n')));
 	const ORIGINE = {
 		livret: ['livret', 'Livret'],
@@ -163,7 +174,7 @@
 {:else}
 	{@const t = texte.v}
 	{@const usageCourt = !!t.usage && t.usage.length <= 90}
-	{@const enRegard = latin && !!paires}
+	{@const enRegard = ouvert && aDuLatin && !!paires}
 	<!-- le latin en regard : l'en-tête, puis le latin à gauche et le français à droite ; sinon le livre ouvert -->
 	<main class="ecran entree" class:regard={enRegard} class:livre={!enRegard}>
 		<div class="page-gauche">
@@ -216,37 +227,42 @@
 
 		<div class="page-droite">
 			<div class="page">
-				<article class="texte" class:vers class:bilingue={latin && paires}>
+				<article class="texte" class:vers class:bilingue={enRegard} class:latine={premiere === 'la'}>
 					{#if aDuLatin}
 						<div class="bascule">
-							<button
-								class="bouton"
-								onclick={() => {
-									latinChoisi = true;
-									latin = !latin;
-								}}>{latin ? 'Masquer le latin' : 'Latin'}</button
-							>
-							{#if latinIndulgencie}<p class="note-latin">
-									Le latin porte l’indulgence ; le français {paires ? 'est en regard' : 'le suit'}.
-								</p>{/if}
+							<BoutonLangue cle={id} nom={premiere === 'la' ? 'Français' : 'Latin'} />
+							{#if latinIndulgencie}<p class="note-latin">Le latin porte l’indulgence.</p>{/if}
 						</div>
 					{/if}
-					{#if latin && aDuLatin && !paires}
+					{#if fichesLues && montreLatin && !paires}
 						<!-- les deux langues ne se répondent pas partout : le latin entier, puis le français -->
-						<div class="lecture latin-entier" lang="la">{@html rendre(t.latin)}</div>
+						<div class="lecture latin-entier" class:seul={!montreFrancais} lang="la">{@html rendre(t.latin)}</div>
 					{/if}
-					{#each blocs as b, i (i)}
+					{#snippet bloc(k: number, html: string)}
+						{@const b = blocs[k]}
 						{#if b.genre === 'rubrique'}
-							<p class="rubrique rub">{@html rendre(b.fr.slice(3, -4)).replace(/^<p>|<\/p>$/g, '')}</p>
+							<p class="rubrique rub">{@html html}</p>
 						{:else if b.la}
 							<div class="strophe">
-								{#if latin}<div class="la lecture" lang="la">{@html rendre(b.la)}</div>{/if}
-								<div class="fr lecture">{@html langueDuLatin(rendre(b.fr, renvois))}</div>
+								{#if montreLatin}<div class="la lecture" lang="la">{@html rendre(b.la)}</div>{/if}
+								{#if montreFrancais}<div class="fr lecture">{@html html}</div>{/if}
 							</div>
-						{:else}
-							<div class="lecture {b.genre}">{@html langueDuLatin(rendre(b.fr, renvois))}</div>
+						{:else if paires || montreFrancais}
+							<div class="lecture {b.genre}">{@html html}</div>
 						{/if}
-					{/each}
+					{/snippet}
+					{#if fichesLues || !aDuLatin}
+						{#each morceaux as m, i (i)}
+							{#if 'html' in m}
+								{@render bloc(m.k, m.html)}
+							{:else}
+								{#if m.nom}<BoutonLangue cle={m.cle} nom={m.nom} />{/if}
+								<div class="autre-langue" data-autre={m.cle} lang={m.langue} hidden={!$depliees.has(m.cle)}>
+									{#each m.dedans as d (d.k)}{@render bloc(d.k, d.html)}{/each}
+								</div>
+							{/if}
+						{/each}
+					{/if}
 				</article>
 
 				<aside class="marge" aria-label="Indulgence et source">
@@ -410,9 +426,6 @@
 		color: var(--hs-encre-douce);
 		text-align: center;
 	}
-	.bascule .bouton {
-		min-height: 36px;
-	}
 	.strophe {
 		margin-bottom: var(--hs-ligne);
 		display: grid;
@@ -427,7 +440,11 @@
 	.texte .strophe :global(p + p) {
 		margin-top: var(--hs-e2);
 	}
-	.latin-entier {
+	.latin-entier.seul {
+		border-bottom: 0;
+		padding-bottom: 0;
+	}
+	.latin-entier:not(.seul) {
 		margin-bottom: var(--hs-e6);
 		padding-bottom: var(--hs-e5);
 		border-bottom: var(--hs-cheveu) solid var(--hs-or-trait);
@@ -441,6 +458,20 @@
 		padding-left: var(--hs-e4);
 		border-left: var(--hs-cheveu) solid var(--hs-or-trait);
 		order: 2;
+	}
+	/* le latin d'abord : c'est lui le texte, et le français l'accompagne */
+	.latine .strophe .la {
+		color: inherit;
+		font-size: inherit;
+		padding-left: 0;
+		border-left: 0;
+		order: 0;
+	}
+	.latine .strophe .la + .fr {
+		color: var(--hs-encre-douce);
+		font-size: 1.0625rem;
+		padding-left: var(--hs-e4);
+		border-left: var(--hs-cheveu) solid var(--hs-or-trait);
 	}
 	.lecture.verset,
 	.lecture.traduction {

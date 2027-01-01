@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { mentionDuTexte } from '#lib/indulgences.ts';
+	import { chargerIndulgences, mentionDuTexte, type Indulgences } from '#lib/indulgences.ts';
 	import { page } from '$app/state';
 	import { db } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
-	import { rendre } from '#lib/markup.ts';
+	import { avecSonBouton, rendrePriere } from '#lib/langues.ts';
 	import { pages } from '#lib/sources.ts';
 	import type { Texte } from '#lib/types.ts';
 
@@ -15,6 +15,10 @@
 		const liste = ids;
 		db.textes.bulkGet(liste).then((t) => (textes = t.filter((x): x is Texte => !!x)));
 	});
+	// la première langue s'imprime ; l'autre aussi, pour les prières où on l'a dépliée à l'écran
+	let ind = $state.raw<Indulgences | null>(null);
+	chargerIndulgences().then((x) => (ind = x));
+	const piece = (t: Texte) => avecSonBouton(rendrePriere(t, t.corps, ind?.fiches[t.id]), t.id);
 	const ref = (t: Texte) => [t.source.ouvrage, t.source.edition, t.source.page ? pages(t.source.page) : ''].filter(Boolean).join(', ');
 </script>
 
@@ -47,8 +51,7 @@
 		<section class="piece">
 			<h2>{t.titre}</h2>
 			{#if t.usage}<p class="usage">{t.usage}</p>{/if}
-			<div class="lecture">{@html rendre(t.corps)}</div>
-			{#if t.latin}<div class="lecture latin" lang="la">{@html rendre(t.latin)}</div>{/if}
+			<div class="lecture">{@html piece(t)}</div>
 			{#if mentionDuTexte(t)}<p class="note"><span class="pc">Indulgence.</span> {mentionDuTexte(t)}</p>{/if}
 			{#if ref(t)}<p class="note source">{ref(t)}</p>{/if}
 		</section>
@@ -126,10 +129,9 @@
 		color: var(--hs-encre-douce);
 		text-align: center;
 	}
-	.latin {
-		margin-top: 8pt;
+	.piece :global(.autre-langue) {
+		margin: 0 0 5pt;
 		font-style: italic;
-		color: var(--hs-encre-douce);
 	}
 	.note {
 		font-size: 8.5pt;

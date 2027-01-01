@@ -55,6 +55,7 @@ Règle d'arbitrage donnée par l'utilisateur : **piété, cohérence, praticité
 |---|---|---|---|
 | Examen de conscience | ordinaire | inclus dans la prière du soir du Paroissien 1890 | à recopier |
 | Prière du soir | ordinaire | *Paroissien romain*, Tours, Mame, 1890 | à recopier (A_FOURNIR n° 2) |
+| « Jésus, doux et humble de cœur, rendez mon cœur semblable au vôtre », une fois, avant le *Sub tuum* (décision du 31 déc.) | ordinaire | Ench. 1952, n° 227, p. 146 ; français : *Thésaurisons*, n° 85 | `thesaurisons:jac-85` ✔ |
 | Sub tuum **avec les mêmes versets**, « le soir » | ordinaire | Beringer 1925, t. I, n° 429 | source trouvée ✔ |
 | Litanies du jour : **à la fin du chapelet** (décision du 26 déc.) | propre | tableau ci-dessous | ✔ |
 | Demande des dons du Saint-Esprit : **un don par jour** (dim. sagesse, lun. intelligence, mar. conseil, mer. force, jeu. science, ven. piété, sam. crainte de Dieu) | ordinaire | Beringer 1925, n° 450, « En l'honneur du Cœur affligé de Marie » (une invocation par don) | ✔ |

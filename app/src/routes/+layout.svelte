@@ -7,7 +7,8 @@
 	import '#lib/design/grecque.css';
 	import '#lib/design/francaise.css';
 	import '#lib/design/habits.css';
-	import { onMount } from 'svelte';
+	import { onMount, tick } from 'svelte';
+	import { suivreLesBoutons } from '#lib/langues.ts';
 	import { beforeNavigate, onNavigate } from '$app/navigation';
 	import { page } from '$app/state';
 	import { couleurDeLApp, initialiserApparence, direction } from '#lib/apparence.ts';
@@ -71,6 +72,7 @@
 	});
 	onNavigate(deployer);
 	onMount(() => jourCourant.suivre());
+	onMount(() => suivreLesBoutons(tick));
 	// habit des grandes fêtes : celui du jour montré, d'après la table livrée ; « ?habit= » en montre un autre (lib/habits.ts)
 	$effect(() => {
 		const demande = apercuDemande(page.url);
