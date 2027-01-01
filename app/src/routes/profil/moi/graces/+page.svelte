@@ -38,7 +38,7 @@
 			<h2>Il y a un an</h2>
 			{#each unAn as g (g.date + g.texte)}<p class="texte">{g.texte}</p>{/each}
 			<p class="petit">
-				{#each ACTIONS_DE_GRACES.defaut as [id, nom], i (id)}{#if i}{' · '}{/if}<a href="/prieres/{encodeURIComponent(id)}">{nom}</a>{/each}
+				{#each ACTIONS_DE_GRACES.defaut as [id, nom], i (id)}{i ? ' · ' : ''}<a href="/prieres/{encodeURIComponent(id)}">{nom}</a>{/each}
 			</p>
 		</section>
 	{/if}
