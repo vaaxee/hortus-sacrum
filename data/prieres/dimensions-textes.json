@@ -672,6 +672,14 @@
       "forme": ["chapelet", "meditation"],
       "releve": "2026-11-22"
     },
+    "jardin:premiers-samedis-du-mois": {
+      "fin": ["reparation"],
+      "objet": ["sainte-vierge", "coeur-immacule"],
+      "grace": ["salut", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "releve": "2027-01-01"
+    },
     "jardin:premiers-vendredis-du-mois": {
       "fin": ["reparation", "propitiation", "demande"],
       "objet": ["eucharistie", "sacre-coeur"],
