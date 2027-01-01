@@ -14,6 +14,7 @@ Règle d'arbitrage donnée par l'utilisateur : **piété, cohérence, praticité
 | Offrande du matin : depuis le 24 déc., l'offrande pour gagner les indulgences chaque jour, une autre intention et un devoir par jour de la semaine (`docs/audits/PRIERE_DU_MATIN_2026-12-24.md`) | ordinaire | *Jardin*, p. 1-6 | livret ✔ |
 | Litanies de l'humilité, dimanche, mardi, jeudi et samedi | ordinaire | *Le petit livre des novices*, Avignon, 1873, p. 105-106 | ✔ |
 | Litanies de la bonne mort, en trois parties, lundi, mercredi et vendredi | ordinaire | Beringer 1925, t. I, n° 582, p. 310-312 | ✔ |
+| Au temps pascal, lundi, mercredi et vendredi : actes en l'honneur de la Résurrection, à la place de la bonne mort ; aux fêtes de première classe hors du Carême et dans les octaves de Noël et de la Pentecôte : litanies de l'humilité (décision du 31 déc.) | propre | M. Olier, *Œuvres complètes*, 1856, col. 229-230 | ✔ |
 | Prière du matin | ordinaire | *Paroissien romain*, Tours, Mame, 1890 | à recopier (A_FOURNIR n° 2) |
 | Salve Regina **avec ses versets**, « le matin » | ordinaire | Beringer 1925, t. I, n° 429 (Pie VI, 5 avril 1786) | source trouvée ✔ |
 | Intentions particulières du jour | ordinaire | champ libre | — |
@@ -54,6 +55,7 @@ Règle d'arbitrage donnée par l'utilisateur : **piété, cohérence, praticité
 |---|---|---|---|
 | Examen de conscience | ordinaire | inclus dans la prière du soir du Paroissien 1890 | à recopier |
 | Prière du soir | ordinaire | *Paroissien romain*, Tours, Mame, 1890 | à recopier (A_FOURNIR n° 2) |
+| « Jésus, doux et humble de cœur, rendez mon cœur semblable au vôtre », une fois, avant le *Sub tuum* (décision du 31 déc.) | ordinaire | Ench. 1952, n° 227, p. 146 ; français : *Thésaurisons*, n° 85 | `thesaurisons:jac-85` ✔ |
 | Sub tuum **avec les mêmes versets**, « le soir » | ordinaire | Beringer 1925, t. I, n° 429 | source trouvée ✔ |
 | Litanies du jour : **à la fin du chapelet** (décision du 26 déc.) | propre | tableau ci-dessous | ✔ |
 | Demande des dons du Saint-Esprit : **un don par jour** (dim. sagesse, lun. intelligence, mar. conseil, mer. force, jeu. science, ven. piété, sam. crainte de Dieu) | ordinaire | Beringer 1925, n° 450, « En l'honneur du Cœur affligé de Marie » (une invocation par don) | ✔ |
@@ -73,7 +75,13 @@ les litanies de la sainte Vierge chaque jour à la fin de la petite couronne. Ro
 | Mercredi | saint Joseph |
 | Jeudi | en janvier, saint Nom ; sinon Saint-Sacrement, saint Nom |
 | Vendredi | Sacré-Cœur, Sept Douleurs, Passion, Sept Douleurs (Lefebvre) |
-| Samedi | toujours Notre-Dame des Sept Douleurs |
+| Samedi | Notre-Dame des Sept Douleurs |
+
+**La fête l'emporte sur la semaine, le temps donne le ton** (décision du 31 déc., tableaux et sources :
+`docs/audits/COHERENCE_DES_JOURS_2026-12-31.md`) : chaque fête de première classe a ses litanies ; au temps pascal, le vendredi dit
+celles du Sacré-Cœur, le samedi celles de la bienheureuse Vierge (sainte Gertrude) ; à la commémoraison des morts, celles des
+fidèles défunts. Aux fêtes, la dévotion du lundi, du vendredi et
+du samedi est celle de la fête, et la bonne mort se tait le matin.
 
 Le mercredi, les sept Gloria du cordon retrouvent leurs sept invocations : on les avait ôtées parce que les litanies de saint
 Joseph les disaient sur la même page.
