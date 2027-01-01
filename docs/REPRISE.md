@@ -296,7 +296,7 @@ table de Hamon (`engine/recueils/relecture/cour_29dec/corriger.py`). Reste celui
 Décision : une coquille évidente du livre est corrigée (forme imprimée gardée dans `note_interne`), une orthographe ancienne est gardée,
 un cas sans image reste tel quel. Outils et décisions : `engine/recueils/relecture/bibliotheque/` ; test : `coquilles.test.ts` ; audit :
 `docs/audits/COQUILLES_BIBLIOTHEQUE_2026-12-29.md`. **Fait** : les prières de la journée ; saint Anselme, t. I
-et II, entier ; saint Alphonse (1841), « Jésus souffrant » relu une seconde fois le 1er janv. 2027 ; les petits recueils. **Reste** : le Petit bréviaire du Sacré-Cœur (image à fournir), et les
+et II, entier ; saint Alphonse (1841), relu une seconde fois en entier le 1er janv. 2027 ; les petits recueils. **Reste** : le Petit bréviaire du Sacré-Cœur (image à fournir), et les
 recueils de lecture et l'office français, en liste seulement (`liste_lectures.tsv`, triée dans
 `liste_lectures_triee.tsv` : 1 567 fautes probables hors Chaignon).
 
