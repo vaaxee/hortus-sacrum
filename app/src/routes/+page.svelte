@@ -51,6 +51,7 @@
 	import CarteCommunion from '#lib/design/CarteCommunion.svelte';
 	import { cartesDuJour, type GenreDeCarte } from '#lib/communion.ts';
 	import { couronnesDeLaBase, marquerVue, vues, type Couronne } from '#lib/couronnes.ts';
+	import { estSamedi, rappelDuSamedi } from '#lib/messe.ts';
 	import { enMinutes } from '#lib/durees.ts';
 	import { chargerIndulgences, enClair, enJours, type Indulgences } from '#lib/indulgences.ts';
 	import {
@@ -62,6 +63,8 @@
 		recitations,
 		texteDeLaJournee
 	} from '#lib/programme/bilan.ts';
+	import { avancee } from '#lib/avancee.svelte.ts';
+	import { empreinte } from '#lib/programme/avancee.ts';
 	import { compterLesCoches, decompte, lignesAuRang, recitationsFaites } from '#lib/programme/compte.ts';
 	import { etatDesLectures } from '#lib/programme/lectures.ts';
 	import { cocher, direJaculatoire } from '#lib/programme/suivi.ts';
@@ -185,6 +188,10 @@
 		return cocher(l, date, fait, idsPratiques);
 	}
 	const faits = $derived(avance.faits);
+	// les perles de la barre du bas suivent ce compte (lib/avancee.svelte.ts)
+	$effect(() => {
+		if (estAujourdhui && jr && jour) avancee.poser(date, empreinte(cochesDuJour.v, faitsDuJour.v), avance);
+	});
 
 	// durées d'après les pages composées
 	const minutes = $derived.by(() => {
@@ -304,6 +311,8 @@
 		return iso(x);
 	};
 	const suffixe = $derived(laDate.suffixe);
+	// facultatif (messe.ts) : rien tant qu'on ne l'a pas demandé au bas de la page de la messe
+	const messeDemain = $derived(estSamedi(date) && rappelDuSamedi());
 	const estAujourdhui = $derived(date === jourCourant.date);
 
 	// accès direct à l'examen particulier : l'examen en cours, ou l'invitation à en choisir un
@@ -750,6 +759,7 @@
 						</p>
 					</div>
 				{/if}
+				{#if messeDemain}<p class="acces-examen"><a href="/messe{suffixe}">Lire la messe de demain</a></p>{/if}
 				<p class="acces-examen">
 					<a href="/examen"
 						>{examenEnCours
