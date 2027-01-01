@@ -34,7 +34,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "engine"))
 
-from hebdo import build, do, liturgy  # noqa: E402
+from hebdo import build, do, enrich, liturgy  # noqa: E402
 
 IC2 = "2e jour dans l’octave de l’Immaculée Conception"
 NOEL6 = "6e jour dans l’octave de Noël"
