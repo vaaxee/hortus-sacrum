@@ -437,3 +437,28 @@ corriger. », rapporté par la session principale). Forme juste dans `a_l_ecran`
 | 15 | saint Athanase, Evêque | Évêque | III, 99 | usage |
 | 16 | de toute le terre d'Égypte | la terre | III, 107 | latin *terræ* |
 | 17 | Notre Seigneur Jésus Christ | Jésus-Christ | Ordinaire, CVIII, CX et 33 ; Psautier, 50 | trait d'union ailleurs ; même cas que la n° 2 de la Passion |
+
+**Triduum et octave de Pâques** (1er janvier 2027), `hugueny/paques-temps.json`, 497 pièces (fascicule VII, pp. 4-175). Première lecture sur
+l'image, comparée mot à mot à deux lectures de machine ; écarts tranchés sur l'image. Contre-lecture à part de **toutes** les
+pages où un texte est pris : aucun écart. Puis chaque
+français revu en entier, ou au début et à la fin pour les longues leçons, face à son latin. Le livre glisse « ne discernant pas le corps du
+Seigneur » un verset trop tôt (p. 40, I Cor. 11, 27) et le redit à sa place : gardé, dit dans la `lecture`.
+
+**Coquilles du Triduum et de Pâques : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+
+| N° | Imprimé | Proposé | Fasc., page | Raison |
+|---|---|---|---|---|
+| 1 | il a alourdi ma chaine | chaîne | VII, 68 | usage |
+| 2 | s'ils ne les avait pas fortifiés | s'il ne les avait | VII, 77 | sujet « le Seigneur » |
+| 3 | Hatons-nous d'entrer | Hâtons-nous | VII, 89 | petites capitales sans accent |
+| 4 | par ce qu'ils a souffert | qu'il a souffert | VII, 92 | latin *passus est* |
+| 5 | à la mort de la Croix (sans point) | Croix. | VII, 94 | point à la reprise |
+| 6 | ces desseins mèmes | mêmes | VII, 109 | usage |
+| 7 | toi qui […] en es arrivé à cette défaite | arrivée | VII, 112 | s'adresse à « ô malheureuse astuce » ; « tu t'es endormie » juste avant |
+| 8 | et du jugement. il a été enlevé | jugement, il | VII, 112 | point pour une virgule |
+| 9 | Moise, en effet | Moïse | VII, 119 | petites capitales sans tréma |
+| 10 | lorsqu'il s'agit d'un testament ; il est nécessaire | testament, il | VII, 119 | ponctuation |
+| 11 | Un Ange du Seigneur, descendit du ciel | du Seigneur descendit | VII, 133 | ponctuation ; deux pièces |
+| 12 | vos concitoyens ? (guillemet ouvert à « Qu'ils s'effraient », jamais fermé) | vos concitoyens ? » | VII, 136 | fin des paroles de l'Ange ; l'endroit est à confirmer |
+| 13 | jusqu'à ce qu'ils aient revêtus de la force d'en haut | soient revêtus | VII, 157 | latin *induántur* |
+| 14 | les fêtes pascales nous méritions | pascales, nous | VII, 175 | ponctuation |

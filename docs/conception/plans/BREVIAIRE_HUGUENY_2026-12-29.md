@@ -217,4 +217,18 @@ pp. 89-129, `s2` ; III, pp. 5-120, `s3` ; IV, pp. 4-25, `s4`). Mêmes règles qu
   Le reste : leçons et répons de la Septuagésime, psaume 94, conclusions abrégées par le livre.
 - Restent en latin : titre des leçons de S. Augustin sur le psaume 86 (S. Matthias) ; *Stabant juxta crucem*, mémoire des Sept Douleurs le
   19 mars.
-- Suite : Triduum et Pâques (fascicule VII, à télécharger), Septuagésime, puis le reste de l'année.
+- Suite : Triduum et Pâques (§ 17), Septuagésime, puis le reste de l'année.
+
+## 17. Propres : Triduum et octave de Pâques (1er janvier 2027)
+
+`data/office/breviaire-fr/hugueny/paques-temps.json`, 497 pièces : du Jeudi saint au samedi dans l'octave de Pâques (fascicule VII du
+Propre du temps, pp. 4-175, `t7`). Rien à changer dans l'application. Mêmes règles qu'au § 14.
+
+- **Lamentations** : tirets longs du livre rendus par un saut de ligne, comme les leçons de Jérémie (§ 15).
+- Une antienne ou un répons redit avec une ponctuation ou un mot différent : la première impression du livre, l'autre dite dans `lecture`.
+- Part des lignes du 25 mars au 3 avril qui ont leur français : Matines 97 % (59 avant), Laudes 99 % (64), Prime 100 % (98), petites
+  heures 99 % (91), Vêpres 98 % (67), Complies 97 % (94).
+- Restent en latin : psaume 94 ; conclusions abrégées par le livre ; les quatre alléluias de l'octave à Complies, sans français en regard ;
+  *Misereátur nostri* (A_FOURNIR) ; l'oraison de S. François de Paule (2 avril) et l'antienne de S. Isidore (Vêpres du 3 avril), qui
+  viendront avec les saints d'avril ; les premières Vêpres du dimanche in albis (3 avril), qui sont au fascicule VIII.
+- Suite : Septuagésime (fascicules IV et V), puis le reste de l'année.
