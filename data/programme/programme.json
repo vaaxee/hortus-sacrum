@@ -543,9 +543,10 @@
         "pourquoi": [
           {"texte": "Chaque jour, en l’honneur des douze privilèges de la sainte Vierge : saint Louis-Marie de Montfort conseille cette couronne à ceux qui se consacrent à Jésus par Marie. Ses litanies s’y ajoutent.", "source": "Livre ancien : Montfort, Traité de la vraie dévotion, Gaume, 1843, p. 204 ; chaque jour, avec les litanies : choix de l’app"}
         ]},
-      "revision": 1,
+      "revision": 2,
+      "rang": "supererogatoria",
       "duree": 16,
-      "source": "Décision de l'utilisateur du 26 déc. 2026 : la petite couronne chaque jour, sur sa propre ligne juste après le chapelet, et les litanies de la sainte Vierge chaque jour à la fin ; texte français et latin de Quérard, 1898 (approuvé), rubrique du Traité, Gaume, 1843, p. 204 ; le Sub tuum n'est que nommé, car il est dit en entier à la prière du soir ; durée : textes 9 min 30, et les trois Pater, douze Ave, trois Gloria, le Credo et le Sub tuum 6 min 30",
+      "source": "Décision de l'utilisateur du 26 déc. 2026 : la petite couronne chaque jour, sur sa propre ligne juste après le chapelet, et les litanies de la sainte Vierge chaque jour à la fin ; texte français et latin de Quérard, 1898 (approuvé), rubrique du Traité, Gaume, 1843, p. 204 ; le Sub tuum n'est que nommé, car il est dit en entier à la prière du soir ; durée : textes 9 min 30, et les trois Pater, douze Ave, trois Gloria, le Credo et le Sub tuum 6 min 30 ; au rang optionnel (décision de l'utilisateur du 31 déc. 2026, niveau intermédiaire) : chaque jour avec « Omnia », laissée avec « Sine supererogatoriis »",
       "page": {
         "moment": "journee",
         "ordre": 41,
@@ -889,9 +890,10 @@
         "pourquoi": [
           {"texte": "Chaque matin, en l’honneur de saint Michel et des neuf chœurs des anges.", "source": "Révélation privée : Le Précieux Sang et les saints Anges, ou Nouveau mois de saint Michel, Saint-Hyacinthe, 1893, p. 40-41 ; texte de la couronne : Beringer, Les Indulgences, 1925, t. I, n° 913, p. 478-479 ; chaque jour, le matin : programme de l’app"}
         ]},
-      "revision": 1,
+      "revision": 2,
+      "rang": "supererogatoria",
       "duree": 16,
-      "source": "Décisions de l'utilisateur du 28 déc. 2026 : le chapelet de saint Michel chaque jour, le matin, sur sa propre ligne, au rang ordinaire (après la prière du matin et le cordon de saint Joseph ; la première promesse regarde la communion) ; le texte du livret (« Raccolta, 1910 », français sans édition ancienne identifiée) est remplacé par celui de Beringer 1925, t. I, n° 913, p. 478-479, relu sur l'image ; les promesses (Nouveau mois de saint Michel, 1893, p. 40-41, révélation privée) en notice repliée ; la prière de Léon XIII qui suit le chapelet dans le livret reste à sa place ; indulgences de Pie IX absentes de l'Enchiridion de 1952 : non comptées ; durée : textes 2 min 30, treize Pater et vingt-sept Ave 13 min 30",
+      "source": "Décisions de l'utilisateur du 28 déc. 2026 : le chapelet de saint Michel chaque jour, le matin, sur sa propre ligne, au rang ordinaire, alors (après la prière du matin et le cordon de saint Joseph ; la première promesse regarde la communion) ; le texte du livret (« Raccolta, 1910 », français sans édition ancienne identifiée) est remplacé par celui de Beringer 1925, t. I, n° 913, p. 478-479, relu sur l'image ; les promesses (Nouveau mois de saint Michel, 1893, p. 40-41, révélation privée) en notice repliée ; la prière de Léon XIII qui suit le chapelet dans le livret reste à sa place ; indulgences de Pie IX absentes de l'Enchiridion de 1952 : non comptées ; durée : textes 2 min 30, treize Pater et vingt-sept Ave 13 min 30 ; au rang optionnel (décision de l'utilisateur du 31 déc. 2026, niveau intermédiaire) : chaque jour avec « Omnia », laissée avec « Sine supererogatoriis »",
       "page": {
         "moment": "matin",
         "ordre": 25,
@@ -908,9 +910,10 @@
         "pourquoi": [
           {"texte": "Chaque jour, pour méditer la Passion avec sainte Brigitte.", "source": "Livret Le Jardin de l’âme, p. 43 (Les trois dévotions des prédestinés, 1888) ; sans terme : choix de l’app"}
         ]},
-      "revision": 4,
+      "revision": 5,
+      "rang": "supererogatoria",
       "duree": 20,
-      "source": "Audit des dévotions, § 2.2 ; SPEC § 11 : elles tiennent lieu de méditation de la Passion ; chaque jour, sans terme (décision de l'utilisateur du 25 déc. 2026)",
+      "source": "Audit des dévotions, § 2.2 ; SPEC § 11 : elles tiennent lieu de méditation de la Passion ; chaque jour, sans terme (décision de l'utilisateur du 25 déc. 2026) ; au rang optionnel (décision de l'utilisateur du 31 déc. 2026, niveau intermédiaire) : chaque jour avec « Omnia », laissées avec « Sine supererogatoriis »",
       "page": {
         "moment": "journee",
         "ordre": 60,
@@ -3447,8 +3450,8 @@
       }
     },
     {
-      "quoi": "Somme théologique, traduction Lachat, latin en regard : la suite, après la question 5 de la Ire partie",
-      "note_interne": "Iª q. 1-5 livrées, lot 10",
+      "quoi": "Somme théologique, traduction Lachat, latin en regard : la suite, après la question 13 de la Ire partie",
+      "note_interne": "Iª q. 1-13 livrées, lot 10",
       "ou": "lec:doctrine"
     }
   ]
