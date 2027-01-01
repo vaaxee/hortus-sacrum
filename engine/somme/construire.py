@@ -27,7 +27,10 @@ GARDE_TRAIT = {'elle', 'elles', 'il', 'ils', 'on', 'même', 'mêmes', 'dessus', 
                'Christ', 'Esprit', 'Saint', 'dire'}
 
 # mots composés coupés à leur trait d'union : « non-/seulement », « tout-/puissant »
-COMPOSES = {('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'simple')}
+COMPOSES = {('non', 'engendr'), ('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'simple')}
+
+# page imprimée = page du scan de 1880 moins le décalage ; tome II depuis la q. 27
+DECALAGE = {1: 3, 2: 9}
 
 
 def charger_corrections(path):
@@ -40,9 +43,9 @@ def charger_corrections(path):
     return cor
 
 
-def page_entiere(n):
-    """texte/NNN.txt : la page transcrite sur l'image, une ligne par ligne imprimée."""
-    chemin = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'texte', f'{n}.txt')
+def page_entiere(n, tome=1):
+    """texte/NNN.txt (tome II : texte/t2/NNN.txt) : la page transcrite sur l'image, une ligne par ligne imprimée."""
+    chemin = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'texte', *(['t2'] if tome == 2 else []), f'{n}.txt')
     return [dict(t=t.strip(), page=n) for t in open(chemin, encoding='utf-8') if t.strip()]
 
 
@@ -90,7 +93,7 @@ def typo(s):
     return s.strip()
 
 
-INTITULE = re.compile(r'(ARTICLES?|QUESTION)\b')
+INTITULE = re.compile(r'(A[RC]TICLES?|QUESTION)\b')
 MARQUE = re.compile(r'(\d+°|Il paro[iî]t|Mais |\(Conclusion|Il faut dire|Je réponds|Ces observations|Disons donc|'
                     r'(Premi|Deuxi|Secon|Troisi|Quatri|Cinqui|Sixi)[eè]m?e?ment\b)')
 FIN = re.compile(r'[.?!:»)]$')
@@ -139,8 +142,10 @@ def decouper_article(ps, ref, sans_numero=None):
     for p in ps:
         if p.startswith('¤'):  # raison du « Sed contra » que Lachat numérote à la suite des objections (q. 13 a. 10)
             # ou « Sed contra » qui ne commence pas par « Mais » (q. 14 a. 16) ; parmi les réponses : celle, sans numéro
-            # dans le latin non plus, à l'argument contraire
-            if etat == 'rep':
+            # dans le latin non plus, à l'argument contraire ; après le corps de l'article : la réponse unique qui le suit
+            # sans formule (q. 39 a. 8)
+            if etat in ('co', 'rep'):
+                etat = 'rep'
                 rep.append(p[1:])
             else:
                 etat = 'sc'
@@ -164,7 +169,7 @@ def decouper_article(ps, ref, sans_numero=None):
             etat = 'apres-concl'
             continue
         if p.startswith(('Je réponds aux', 'Je répond aux', 'Je réponds arguments', 'Ces observations renferment la réponse',
-                         'Ces réflexions donnent la réponse')):
+                         'Ces réflexions donnent la réponse', 'Ces réflexions renferment la réponse')):
             etat = 'rep'
             rep.append(p)
             continue
@@ -249,12 +254,18 @@ def main():
                                  'comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et '
                                  'de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes '
                                  'de Lachat et « (Conclusion. — …) » des éditeurs non repris')
+    SOURCES_1855 = {1: SOURCE_1855, 2: dict(
+        SOURCE_1855, edition=SOURCE_1855['edition'].replace('premier', 'deuxième'),
+        url='https://archive.org/details/sommetheologique02thom',
+        controle='https://archive.org/details/sommetheologique0002thom')}
     for q in sorted(PAGES, key=int):
         p0, p1 = PAGES[q]
+        tome = 2 if int(q) >= 27 else 1
+        decalage = DECALAGE[tome]
         lignes = []
         for n in range(p0, p1 + 1):
             if int(q) >= 14:
-                lignes += page_entiere(n)
+                lignes += page_entiere(n, tome)
                 continue
             # q. 12-13 : la page entière est dans corrections_fr.txt, R.json n'est plus nécessaire
             page = R.get(n) or {'page': n, 'lignes': [{'t': ''}] * (1 + max(int(k.rstrip('+')) for k in cor[n]))}
@@ -269,21 +280,21 @@ def main():
         # pages : première page de chaque article (pour la référence)
         cur = None
         for l in lignes:
-            if re.match(r'ARTICLES?\b', l['t']):
+            if re.match(r'A[RC]TICLES?\b', l['t']):
                 cur = len(pages_art) + 1
-                pages_art[cur] = [l['page'] - 3, l['page'] - 3]
+                pages_art[cur] = [l['page'] - decalage, l['page'] - decalage]
             elif cur:
-                pages_art[cur][1] = l['page'] - 3
+                pages_art[cur][1] = l['page'] - decalage
         titre_fr = ps[1]
         i = 2
         pro = []
-        while not ps[i].startswith('ARTICLE'):
+        while not INTITULE.match(ps[i]):
             pro.append(ps[i])
             i += 1
         arts = []
         bloc = None
         for p in ps[i:]:
-            if p.startswith('ARTICLE'):
+            if INTITULE.match(p):
                 bloc = []
                 arts.append(bloc)
             else:
@@ -307,6 +318,7 @@ def main():
             if len(rep) != len(la['ad']) and not (len(rep) == 1 and len(la['ad']) <= 1):
                 print(f'{ref} : {len(rep)} réponses en français, {len(la["ad"])} en latin', file=sys.stderr)
             n = max(len(rep), len(la['ad']))
+            non_traduites = list(range(len(rep) + 1, len(la['ad']) + 1))
             reponses = [{'la': la['ad'][j] if j < len(la['ad']) else '', 'fr': rep[j] if j < len(rep) else ''}
                         for j in range(n)]
             notes = []
@@ -314,10 +326,14 @@ def main():
                 notes.append('Cet article n’a pas de « Sed contra », ni dans l’édition léonine ni chez Lachat.')
             elif not sc:
                 notes.append('Le « Sed contra » n’est pas traduit dans l’édition de Lachat : le latin est donné seul.')
+            elif not la['sc']:
+                notes.append('L’édition léonine n’a pas de « Sed contra » dans cet article ; Lachat en donne un : le français est donné seul.')
             if re.match(r'\d°', sc):
                 notes.append('Lachat numérote les raisons du « Sed contra » à la suite des objections ; les numéros sont rendus tels quels.')
             if joint:
                 notes.append(f'Lachat rend en une seule réponse, la {len(rep)}e, la dernière réponse du latin et la remarque qui la suit.')
+            for j in non_traduites:
+                notes.append(f'La réponse {j} n’est pas traduite dans l’édition de Lachat : le latin est donné seul.')
             for s_ in sans_numero:
                 notes.append(f'Lachat n’imprime pas le numéro {s_} ; le paragraphe est rendu tel quel.')
             for j, o in enumerate(obj[1:], 2):
@@ -344,7 +360,7 @@ def main():
             'titre': {'la': tq['titre'], 'fr': titre_fr},
             'prooemium': {'la': Q['pr'], 'fr': '\n\n'.join(pro)},
             'articles': articles,
-            'source': dict(source, **({'fr': SOURCE_1855} if int(q) >= 14 else {}), pages_fr=[p0 - 3, p1 - 3]),
+            'source': dict(source, **({'fr': SOURCES_1855[tome]} if int(q) >= 14 else {}), pages_fr=[p0 - decalage, p1 - decalage]),
             'revision': 1,
         }
         json.dump(doc, open(f'{dest}/Ia-{int(q):02d}.json', 'w'), ensure_ascii=False, indent=1)

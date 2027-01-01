@@ -314,5 +314,181 @@
    "3": "Utrum Deus sit beatitudo cuiuslibet beati",
    "4": "Utrum in Dei beatitudine omnis beatitudo includatur"
   }
+ },
+ "27": {
+  "titre": "De processione divinarum Personarum",
+  "page_scan": 322,
+  "articles": {
+   "1": "Utrum processio sit in divinis",
+   "2": "Utrum aliqua processio in divinis generatio dici possit",
+   "3": "Utrum sit in divinis alia processio a generatione Verbi",
+   "4": "Utrum processio amoris in divinis sit generatio",
+   "5": "Utrum sint plures processiones in divinis quam duae"
+  }
+ },
+ "28": {
+  "titre": "De relationibus divinis",
+  "page_scan": 335,
+  "articles": {
+   "1": "Utrum in Deo sint aliquae relationes reales",
+   "2": "Utrum relatio in Deo sit idem quod sua essentia",
+   "3": "Utrum relationes quae sunt in Deo, realiter ab invicem distinguantur",
+   "4": "Utrum in Deo sint tantum quatuor relationes reales, scilicet paternitas, filiatio, spiratio et processio"
+  }
+ },
+ "29": {
+  "titre": "De Personis divinis",
+  "page_scan": 344,
+  "articles": {
+   "1": "De definitione personae",
+   "2": "Utrum persona sit idem quod hypostasis, subsistentia et essentia",
+   "3": "Utrum nomen personae sit ponendum in divinis",
+   "4": "Utrum hoc nomen persona significet relationem"
+  }
+ },
+ "30": {
+  "titre": "De pluralitate Personarum in divinis",
+  "page_scan": 353,
+  "articles": {
+   "1": "Utrum sit ponere plures Personas in divinis",
+   "2": "Utrum in Deo sint plures Personae quam tres",
+   "3": "Utrum termini numerales ponant aliquid in divinis",
+   "4": "Utrum hoc nomen persona possit esse commune tribus Personis"
+  }
+ },
+ "31": {
+  "titre": "De his quae ad unitatem vel pluralitatem pertinent in divinis",
+  "page_scan": 360,
+  "articles": {
+   "1": "Utrum sit trinitas in divinis",
+   "2": "Utrum Filius sit alius a Patre",
+   "3": "Utrum dictio exclusiva solus sit addenda termino essentiali in divinis",
+   "4": "Utrum dictio exclusiva possit adiungi termino personali"
+  }
+ },
+ "32": {
+  "titre": "De divinarum Personarum cognitione",
+  "page_scan": 366,
+  "articles": {
+   "1": "Utrum Trinitas divinarum Personarum possit per naturalem rationem cognosci",
+   "2": "Utrum sint ponendae notiones in divinis",
+   "3": "Utrum sint quinque notiones",
+   "4": "Utrum liceat contrarie opinari de notionibus"
+  }
+ },
+ "33": {
+  "titre": "De Persona Patris",
+  "page_scan": 375,
+  "articles": {
+   "1": "Utrum competat Patri esse principium",
+   "2": "Utrum hoc nomen Pater sit nomen proprie divinae Personae",
+   "3": "Utrum hoc nomen Pater dicatur in divinis per prius secundum quod personaliter sumitur",
+   "4": "Utrum esse ingenitum sit Patri proprium"
+  }
+ },
+ "34": {
+  "titre": "De Persona Filii",
+  "page_scan": 382,
+  "articles": {
+   "1": "Utrum Verbum in divinis sit nomen personale",
+   "2": "Utrum Verbum sit proprium nomen Filii",
+   "3": "Utrum in nomine Verbi importetur respectus ad creaturam"
+  }
+ },
+ "35": {
+  "titre": "De Imagine",
+  "page_scan": 389,
+  "articles": {
+   "1": "Utrum Imago in divinis dicatur personaliter",
+   "2": "Utrum nomen Imaginis sit proprium Filii"
+  }
+ },
+ "36": {
+  "titre": "De Persona Spiritus Sancti",
+  "page_scan": 392,
+  "articles": {
+   "1": "Utrum hoc nomen Spiritus Sanctus sit proprium nomen alicuius divinae Personae",
+   "2": "Utrum Spiritus Sanctus procedat a Filio",
+   "3": "Utrum Spiritus Sanctus procedat a Patre per Filium",
+   "4": "Utrum Pater et Filius sint unum principium Spiritus Sancti"
+  }
+ },
+ "37": {
+  "titre": "De nomine Spiritus Sancti quod est Amor",
+  "page_scan": 404,
+  "articles": {
+   "1": "Utrum Amor sit proprium nomen Spiritus Sancti",
+   "2": "Utrum Pater et Filius diligant se Spiritu Sancto"
+  }
+ },
+ "38": {
+  "titre": "De nomine Spiritus Sancti quod est Donum",
+  "page_scan": 409,
+  "articles": {
+   "1": "Utrum Donum sit nomen personale",
+   "2": "Utrum Donum sit proprium nomen Spiritus Sancti"
+  }
+ },
+ "39": {
+  "titre": "De Personis ad essentiam relatis",
+  "page_scan": 413,
+  "articles": {
+   "1": "Utrum in divinis essentia sit idem quod Persona",
+   "2": "Utrum sit dicendum tres Personas esse unius essentiae",
+   "3": "Utrum nomina essentialia praedicentur singulariter de tribus Personis",
+   "4": "Utrum nomina essentialia concreta possint supponere pro Persona",
+   "5": "Utrum nomina essentialia in abstracto significata possint supponere pro Persona",
+   "6": "Utrum Personae possint praedicari de nominibus essentialibus",
+   "7": "Utrum nomina essentialia sint approprianda Personis",
+   "8": "Utrum convenienter a sacris doctoribus sint essentialia Personis attributa"
+  }
+ },
+ "40": {
+  "titre": "De Personis in comparatione ad relationes sive proprietates",
+  "page_scan": 428,
+  "articles": {
+   "1": "Utrum relatio sit idem quod Persona",
+   "2": "Utrum Personae distinguantur per relationes",
+   "3": "Utrum, abstractis per intellectum relationibus a Personis, adhuc remaneant hypostases",
+   "4": "Utrum actus notionales praeintelligantur proprietatibus"
+  }
+ },
+ "41": {
+  "titre": "De Personis in comparatione ad actus notionales",
+  "page_scan": 438,
+  "articles": {
+   "1": "Utrum actus notionales sint attribuendi Personis",
+   "2": "Utrum actus notionales sint voluntarii",
+   "3": "Utrum actus notionales sint de aliquo",
+   "4": "Utrum in divinis sit potentia respectu actuum notionalium",
+   "5": "Utrum potentia generandi significet relationem, et non essentiam",
+   "6": "Utrum actus notionalis ad plures Personas terminari possit"
+  }
+ },
+ "42": {
+  "titre": "De aequalitate et similitudine divinarum Personarum ad invicem",
+  "page_scan": 452,
+  "articles": {
+   "1": "Utrum aequalitas locum habeat in divinis",
+   "2": "Utrum Persona procedens sit coaeterna suo principio, ut Filius Patri",
+   "3": "Utrum in divinis Personis sit ordo naturae",
+   "4": "Utrum Filius sit aequalis Patri secundum magnitudinem",
+   "5": "Utrum Filius sit in Patre, et e converso",
+   "6": "Utrum Filius sit aequalis Patri secundum potentiam"
+  }
+ },
+ "43": {
+  "titre": "De missione divinarum Personarum",
+  "page_scan": 462,
+  "articles": {
+   "1": "Utrum alicui Personae divinae conveniat mitti",
+   "2": "Utrum missio sit aeterna, vel temporalis tantum",
+   "3": "Utrum missio invisibilis divinae Personae sit solum secundum donum gratiae gratum facientis",
+   "4": "Utrum Patri conveniat mitti",
+   "5": "Utrum Filio conveniat invisibiliter mitti",
+   "6": "Utrum missio invisibilis fiat ad omnes qui sunt participes gratiae",
+   "7": "Utrum Spiritui Sancto conveniat visibiliter mitti",
+   "8": "Utrum nulla Persona divina mittatur nisi ab ea a qua procedit aeternaliter"
+  }
  }
 }

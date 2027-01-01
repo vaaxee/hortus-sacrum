@@ -140,7 +140,9 @@
 				{#if article.sed_contra.fr || article.sed_contra.la}
 					<section class="bloc">
 						{#if article.sed_contra.fr}<div class="fr">{@html rendre(article.sed_contra.fr)}</div>{/if}
-						{#if latin || !article.sed_contra.fr}<div class="la" lang="la">{@html rendre(article.sed_contra.la)}</div>{/if}
+						{#if article.sed_contra.la && (latin || !article.sed_contra.fr)}<div class="la" lang="la">
+								{@html rendre(article.sed_contra.la)}
+							</div>{/if}
 					</section>
 				{/if}
 				<section class="bloc corps">
@@ -149,8 +151,8 @@
 				</section>
 				{#each article.reponses as r, i (i)}
 					<section class="bloc">
-						<div class="fr">{@html rendre(r.fr)}</div>
-						{#if latin}<div class="la" lang="la">{@html rendre(r.la)}</div>{/if}
+						{#if r.fr}<div class="fr">{@html rendre(r.fr)}</div>{/if}
+						{#if latin || !r.fr}<div class="la" lang="la">{@html rendre(r.la)}</div>{/if}
 					</section>
 				{/each}
 				{#each article.notes ?? [] as n (n)}<p class="note petit">{n}</p>{/each}

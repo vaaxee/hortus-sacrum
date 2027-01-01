@@ -39,3 +39,16 @@ absents ; 482 guillemet inversé, « répouve » ; 485 « drenier », guillemets
 Écarts de mots avec 1855 (1880 gardé) : 393 « elle produit » / « il les produit » ; 397 « les causes » / « des causes » ; 428 « qu'on aime » / « qu'on n'aime » ;
 431-432 « toujours », absent de 1855 (q. 20 a. 4) ; 461 « accomplir une loi » / « remplir un but » ; 485 « pas dans notre être » / « pas, dans » ; 491 « leurs ruines » /
 « leur ruine » ; 506 « les faits » / « les hauts faits » ; 517 « moment » / « instant ».
+
+TOME II (scan sommetheologique02thom ; page imprimée = page du scan moins 9 ; pages dans texte/t2/ ; contrôle : 0002thom).
+Le contrôle de 1855 est de la même composition ; jusque vers la page 105 il diffère par quelques mots, ensuite les deux tirages sont identiques.
+
+Iª q. 27-32, pages 10 à 127. Rien d'illisible. Bords de page abîmés en 1880 lus sur 1855 (59, 90, 92, 95, 99, 101, 103, 105, 122).
+Trait d'union de coupure rétabli : 110 puis-.
+Fautes d'impression gardées : 10 « processionem Dieu » (1855 : procession en) ; 11 « appeller » ; 12 guillemet non ouvert ; 18 « i faut » ; 19 « 'acte » ; 26 « divines Voilà » ;
+29 « De Trin, » ; 34, 135 « ACTICLE » ; 37 « opposé Il » ; 42 « 2° » absent, « 4° Légalité » ; 43 « s'avoir » ; 49 « l ne falloit », « précédement » ; 52 « est-telle » ;
+53 « géréral » ; 54 « toute substances » ; 61 « il n'y point » ; 65, 66 « Quest-ce » ; 69 guillemets, « qn'elles », « distingnent » ; 81 « l'aplique », « quantité Cette »,
+« suffisament » ; 82 « Saint-Esprit 1° », « en Dieu. tandis » ; 86 « Il paroît… ? » ; 88 « divine Donc », « pluralité de personne » ; 89 « social Or », « n y a » ; 95 « mêmr »,
+« Oe » (Or) ; 99 « ces remplacer » ; 100 « un aute » ; 109 « I Cor., 7 et 8 » ; 117 « propriétes » ; 119 guillemet non fermé ; 125 « direc eci » ; 126 « s'en suivroit ».
+Écarts de mots avec 1855 (1880 gardé) : 12 « il n'a pas » / « il n'y a pas » ; 18 « la barbe, les » / « la barbe et les » ; 19 « excipe la » / « excipe de la » ; 22 « XVI » / « XIV » ;
+24 « autrement » / « car, autrement » ; 25 « de Dieu » / « en Dieu », « mais on trouvera » / « on le trouvera » ; 53 « donc ces » / « donc tous ces » ; 80 « la qualité » / « la quantité ».

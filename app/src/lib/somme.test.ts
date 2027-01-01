@@ -43,10 +43,17 @@ describe('Somme : données', () => {
 				expect(a.objections.length, a.ref).toBeGreaterThan(0);
 				// Iª q. 10 a. 1 n'a pas de « Sed contra » dans la léonine : les deux langues sont vides, et la note le dit
 				if (!a.sed_contra.la && !a.sed_contra.fr) expect(a.notes?.join(' '), a.ref).toMatch(/n’a pas de « Sed contra »/);
+				// Iª q. 29 a. 1 : Lachat en traduit un que la léonine n'a pas
+				if (!a.sed_contra.la && a.sed_contra.fr) expect(a.notes?.join(' '), a.ref).toMatch(/léonine n’a pas de « Sed contra »/);
 				for (const p of [...a.objections, ...(a.sed_contra.la ? [a.sed_contra] : []), a.respondeo, ...a.reponses]) {
 					expect(p.la.trim(), a.ref).not.toBe('');
 					// Lachat omet parfois le « Sed contra » (Iª q. 1 a. 5) : le manque est dit dans les notes de l'article
 					if (p === a.sed_contra && !p.fr) expect(a.notes?.join(' '), a.ref).toMatch(/Sed contra/);
+					// Iª q. 33 a. 3 : Lachat ne traduit pas la dernière réponse
+					else if (!p.fr && a.reponses.includes(p))
+						expect(a.notes, a.ref).toContain(
+							`La réponse ${a.reponses.indexOf(p) + 1} n’est pas traduite dans l’édition de Lachat : le latin est donné seul.`
+						);
 					else expect(p.fr.trim(), a.ref).not.toBe('');
 				}
 				// objections numérotées comme dans Lachat : « Il paroît … 1° », puis « 2° », « 3° »… ; quand Lachat
@@ -64,7 +71,7 @@ describe('Somme : données', () => {
 						a.notes?.some((n) => n.includes('numérote les raisons')) ? /^\d° / : /^(Mais,?|D’une autre part,) /
 					);
 				expect(a.reponses[0].fr, a.ref).toMatch(
-					/^(Je réponds? aux |Je réponds arguments |Ces observations|Ces réflexions donnent la réponse)/
+					/^(Je réponds? aux |Je réponds arguments |Ces observations|Restent quelques appropriations|Ces réflexions (donnent|renferment) la réponse)/
 				);
 				expect(a.objections.length, a.ref).toBe(a.objections.filter((o) => o.la).length);
 				expect(a.pages.fr[0]).toBeLessThanOrEqual(a.pages.fr[1]);
@@ -88,9 +95,10 @@ describe('Somme : données', () => {
 		const nu = (s: string) => s.replace(/\(\d\)|[\s\-¶§¤]/g, '').replaceAll('’', "'");
 		for (const q of questions.filter((x) => x.question >= 14)) {
 			const [p0, p1] = q.source.pages_fr;
-			const decalage = 3;
+			// tome II depuis la q. 27 : pages dans texte/t2/, page imprimée = page du scan moins 9 (tome I : moins 3)
+			const [decalage, tome] = q.question >= 27 ? [9, 't2/'] : [3, ''];
 			let livre = '';
-			for (let n = p0 + decalage; n <= p1 + decalage; n++) livre += readFileSync(new URL(`${n}.txt`, pages), 'utf8');
+			for (let n = p0 + decalage; n <= p1 + decalage; n++) livre += readFileSync(new URL(`${tome}${n}.txt`, pages), 'utf8');
 			livre = nu(livre);
 			for (const a of q.articles)
 				for (const p of [a.titre, ...a.objections, a.sed_contra, a.respondeo, ...a.reponses])

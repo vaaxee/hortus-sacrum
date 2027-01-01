@@ -1,7 +1,8 @@
-# Somme théologique, Iª q. 14-26 : relecture (1er janvier 2027)
+# Somme théologique, Iª q. 14-32 : relecture (1er janvier 2027)
 
 Lachat, Vivès, 4e éd., 1880, t. I, p. 268-539 (scan `sommetheologique01thom`, n271-n542). 80 articles, 272 pages, en deux lots
 (q. 14-18, puis q. 19-26).
+Tome II (`sommetheologique02thom`, page du scan moins 9) : q. 27-32, p. 1-118, 25 articles.
 
 ## Méthode
 
@@ -28,6 +29,9 @@ Le texte de 1880 fait foi, même fautif (« ctete », « dor », « rompés »).
 
 - q. 19 a. 12 : Lachat omet le « 3° » de l'objection 3 (note de l'article). Pas de *Sed contra*, ni en latin ni en français.
 - q. 24 a. 1 : la réponse à l'argument contraire, sans numéro chez Lachat, fait face à l'*Ad quartum*.
+
+- q. 28 a. 4, q. 29 a. 2, q. 32 a. 3 : Lachat numérote les raisons du *Sed contra* à la suite des objections (note de l'article).
+- q. 29 a. 1 : Lachat traduit un *Sed contra* que la léonine n'a pas : le français est donné seul, et la note le dit.
 
 ## Corrigé aux q. 10-13
 
