@@ -1,6 +1,6 @@
 # Le jardin en spirale (mission 2)
 
-**État : plan accepté ; premier tour codé (§ 6). Restent les lectures des tours 2 et 3.**
+**État : plan accepté ; codé (§ 6), lectures des trois tours choisies (§ 5).**
 
 ## 1. Décidé par l'utilisateur
 
@@ -64,7 +64,19 @@ Douze par an, une par mois, 4 à 7 minutes, à ouvrir soi-même. Premier tour : 
 - S'éclairer : 289, 14, 15, 437, 239, 246, 250, 256, 258, 329, 383, 392.
 - S'unir : 349, 359, 360, 361, 365, 253, 204, 24, 229, 227, 375, 376.
 
-Tours 2 et 3 : à choisir (Chaignon, *Traité*). Tant qu'ils manquent, la page n'affiche pas de lecture pour ces années.
+Tour 2 (Hamon, 3 à 6 minutes) :
+
+- Se purifier : 108, 109, 120, 121, 122, 127, 128, 129, 130, 105, 345, 347.
+- S'éclairer : 46, 47, 45, 50, 51, 180, 182, 57, 78, 79, 80, 96.
+- S'unir : 49, 52, 185, 170, 188, 189, 366, 368, 371, 257, 264, 378.
+
+Tour 3 (Chaignon, 5 à 10 minutes). Son « parcours » passe lui-même du péché à l'imitation de Jésus-Christ, puis au ciel :
+
+- Se purifier : 19, 21, 22, 24, 25, 31, 229, 42, 43, 44, 45, 47.
+- S'éclairer : 49, 55, 56, 57, 59, 60, 62, 74, 75, 76, 77, 79.
+- S'unir : 7, 8, 234, 52, 53, 69, 70, 91, 95, 238, 239, 92.
+
+Écartés : textes liés à une fête ou à l'évangile d'un jour, renvois à la méditation de la veille, pages mal numérotées.
 
 ## 6. Réalisé (1er janvier 2027)
 
@@ -82,7 +94,7 @@ Tours 2 et 3 : à choisir (Chaignon, *Traité*). Tant qu'ils manquent, la page n
   l'on montre des pratiques. Gardent leurs jours : une pratique modifiée ou masquée, une série passée ou déjà cochée. Une case de
   la page retire la préparation d'Aujourd'hui.
 - **Dessin** : `app/src/lib/design/jardin-dessin.ts` et `jardin.css`, immobile, jour et nuit. Il sait déjà dessiner les neuf ans.
-- **Lectures** : `data/programme/jardin.json`, renvois vers Hamon (tome, page, titre) ; aucun texte recopié.
+- **Lectures** : `data/programme/jardin.json`, renvois vers Hamon et Chaignon (tome, page, titre) ; aucun texte recopié.
 - **Tests** : `jardin.test.ts`, `tests/e2e/jardin.spec.ts`.
 
 ## 7. Ce que cela ajoute et enlève
@@ -91,7 +103,3 @@ Tours 2 et 3 : à choisir (Chaignon, *Traité*). Tant qu'ils manquent, la page n
 - Dévotions et Profil : une entrée « Mon jardin ».
 - Environ 5 minutes par mois, facultatives ; un geste par an.
 - Enlève : les 33 jours à date fixe, seulement pour qui a donné sa date.
-
-## 8. Ensuite
-
-Lectures des tours 2 et 3, à choisir et à relire, dans une autre PR.

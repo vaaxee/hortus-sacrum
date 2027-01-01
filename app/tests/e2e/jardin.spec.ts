@@ -184,3 +184,37 @@ test('« Mon année de prière » garde le nom des jours cochés à la date du j
 	await page.goto('/historique');
 	await expect(dite).toContainText('1 fois', { timeout: 30_000 });
 });
+
+test('lectures des deuxième et troisième tours : celle du mois ouvre son texte, et chaque tour garde sa liste', async ({ page }) => {
+	test.setTimeout(90_000);
+	const sain = surveiller(page);
+	await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
+	await aller(page, '2027-07-01');
+	await expect(page.getByText('L’arbre est déjà là, tout petit.')).toBeVisible();
+	for (const [renouvellements, titre, source] of [
+		[3, 'L’Examen de conscience', 'Hamon, Méditations, t. I, p. 331'],
+		[6, 'Les péchés propres et personnels', 'Chaignon, La Méditation, t. I, p. 142']
+	] as const) {
+		// une consécration du 15 août 2010, renouvelée tant de fois ; on regarde quelques jours après l'anniversaire
+		await page.evaluate(async (n) => {
+			const db = await new Promise<IDBDatabase>((ok) => {
+				const r = indexedDB.open('hebdomada');
+				r.onsuccess = () => ok(r.result);
+			});
+			const le = '2020-01-01T00:00:00.000Z';
+			const ans = Array.from({ length: n }, (_, i) => [`renouvelee:${2027 - i}`, { v: 'oui', le }]);
+			const tx = db.transaction('meta', 'readwrite');
+			const valeur = { date: le, reponses: { date: { v: '2010-08-15', le }, ...Object.fromEntries(ans) } };
+			tx.objectStore('meta').put({ cle: 'jardin', valeur });
+			await new Promise((ok) => (tx.oncomplete = ok));
+			db.close();
+		}, renouvellements);
+		await aller(page, '2027-08-20');
+		await expect(page.getByText(source)).toBeVisible();
+		await expect(page.getByText(/^Les lectures du/)).toHaveCount(renouvellements / 3 + 1);
+		await sain();
+		await page.locator('a.lecture-du-mois', { hasText: titre }).click();
+		await expect(page.getByRole('heading', { level: 1 })).toContainText(titre.slice(2, 12));
+		await page.goto('/jardin');
+	}
+});
