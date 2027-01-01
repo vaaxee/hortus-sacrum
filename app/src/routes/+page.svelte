@@ -549,8 +549,7 @@
 					</p>
 					<p class="graces petit">
 						<span class="pc rub">Pour son âme :</span>
-						{#each prieresPour(f.profil) as [id, nom], i (id)}{#if i}{' · '}{/if}<a href="/prieres/{encodeURIComponent(id)}">{nom}</a
-							>{/each}
+						{#each prieresPour(f.profil) as [id, nom], i (id)}{i ? ' · ' : ''}<a href="/prieres/{encodeURIComponent(id)}">{nom}</a>{/each}
 					</p>
 				{:else}
 					<p class="perso"><span class="signe-perso" aria-hidden="true">✦</span> {f.titre}{quantieme(f, d.getFullYear())}</p>
@@ -558,7 +557,7 @@
 				{#if actionsDeGraces(f.profil, jr?.textes).length}
 					<p class="graces petit">
 						<span class="pc rub">En action de grâces :</span>
-						{#each actionsDeGraces(f.profil, jr?.textes) as [id, nom], i (id)}{#if i}{' · '}{/if}<a href="/prieres/{encodeURIComponent(id)}"
+						{#each actionsDeGraces(f.profil, jr?.textes) as [id, nom], i (id)}{i ? ' · ' : ''}<a href="/prieres/{encodeURIComponent(id)}"
 								>{nom}</a
 							>{/each}
 					</p>
