@@ -407,3 +407,30 @@ fructum* (p. 127).
 | 4 | qui espérent en lui | espèrent | VI, 98 | usage |
 | 5 | celui auquel frappe ceux qui entrent | frappent | VI, 112 | sujet « ceux qui entrent » ; latin *pulsátur ab ingrediéntibus* |
 | 6 | ce bois […] avaient été aussi la chaire | avait été | VI, 176 | sujet « ce bois » ; latin *lignum illud… cáthedra fúerit* |
+
+**Propre des saints, février et mars** (1er janvier 2027), `hugueny/saints-fevrier-mars.json`, 633 pièces. Première lecture sur l'image, comparée
+mot à mot à deux lectures de machine ; écarts tranchés sur l'image (une virgule, p. 9). Contre-lecture à part de **toutes** les pages : un écart,
+corrigé, le verset *Accípiens Símeon* de la Purification, que le livre traduit de deux façons (pp. 95 et 100). Puis chaque français revu face au
+début et à la fin de son latin. Non rendus par le livre, dits dans la `lecture` : l'année et l'âge de la mort de S. Gabriel (p. 62), *a Galilǽa*
+(p. 111).
+
+**Coquilles des saints de février et mars, à soumettre** (relevé du 1er janvier 2027, **rien de corrigé**). Après accord : `a_l_ecran`, `fr` inchangé.
+
+| N° | Imprimé | Proposé | Fasc., page | Raison |
+|---|---|---|---|---|
+| 1 | aux enfants d'Israel ; joie d'Israel | d'Israël | II, 97 ; III, 13 | tréma partout ailleurs |
+| 2 | de remèdit humain | remède | II, 115 | bien imprimé p. 114 |
+| 3 | Jésus-Christ que d'une seule parole | qui, d'une seule parole, | II, 115 | latin *qui* ; bien imprimé p. 114 |
+| 4 | la Vierge immaculée (sans point) | immaculée. | III, 17 | point à la reprise |
+| 5 | Qu'elle est celle-ci | Quelle | III, 27 | latin *Quæ est ista* ; bien imprimé p. 19 ; deux pièces |
+| 6 | Fréderic II | Frédéric | III, 32 | usage |
+| 7 | Bonajuneta Manetto | Bonajuncta | III, 32 | bien imprimé p. 34 |
+| 8 | mont Senar | Sénar | III, 33 | bien imprimé pp. 31 et 37 |
+| 9 | pendant quelques temps | quelque temps | III, 53 | usage |
+| 10 | la prison destinée aux aux fous | aux fous | III, 79 | mot répété d'une ligne à l'autre |
+| 11 | jusqu'à ce qu'il eut arraché | eût | III, 79 | usage |
+| 12 | Gregoire le Grand | Grégoire | III, 90 | petites capitales sans accent |
+| 13 | tant que vécut Constantin | Constance | III, 98 | latin *Constántio* ; « l'empereur Constance » à la leçon suivante. Erreur du livre plutôt que coquille |
+| 14 | Léon XIII1 | Léon XIII | III, 99 | signe parasite |
+| 15 | saint Athanase, Evêque | Évêque | III, 99 | usage |
+| 16 | de toute le terre d'Égypte | la terre | III, 107 | latin *terræ* |

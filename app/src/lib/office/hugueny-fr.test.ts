@@ -125,12 +125,16 @@ describe('coquilles du livre : vingt et une corrigées à l’écran (accord du 
 		if (!b.startsWith(a)) expect(montre).not.toContain(a);
 	});
 
-	it('elles seules : hors des noms de saints, rien d’autre n’est changé à l’écran', () => {
+	it('elles seules : hors des noms de saints et de l’alléluia omis depuis la Septuagésime, rien d’autre n’est changé à l’écran', () => {
 		const changees = pieces.filter((p) =>
 			p.a_l_ecran?.some(([a]) => COQUILLES.some(([c]) => a.includes(c.replace(/.*(?=votre Martyre)/, ''))))
 		);
 		expect(changees).toHaveLength(26);
-		for (const p of pieces.filter((x) => !changees.includes(x) && x.a_l_ecran)) expect(p.fr).toMatch(/N\.|\(/);
+		const sansAlleluia = (p: (typeof pieces)[number]) =>
+			!/allel/i.test(p.la) && p.a_l_ecran!.every(([a, b]) => a.replace(', alléluia', '') === b && a !== b);
+		const reste = pieces.filter((x) => !changees.includes(x) && x.a_l_ecran);
+		for (const p of reste.filter((x) => !sansAlleluia(x))) expect(p.fr).toMatch(/N\.|\(/);
+		expect(reste.filter(sansAlleluia)).toHaveLength(14);
 	});
 
 	it('« roi de gloire », au Te Deum, reste sans signe final : celui qui est tombé n’est pas certain', () => {

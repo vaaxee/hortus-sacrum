@@ -169,7 +169,14 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] Voici que Marie nous a enfanté le Sauveur, à la vue duquel Jean s'est écrié : Voici l'Agneau de Dieu, voici celui qui enlève les péchés du monde, alléluia.",
    "page": "94",
-   "source": "s2"
+   "source": "s2",
+   "a_l_ecran": [
+    [
+     "monde, alléluia.",
+     "monde."
+    ]
+   ],
+   "note": "imprimé avec « alléluia », que le latin omet depuis la Septuagésime : ôté à l'écran seulement"
   },
   {
    "la_sha1": "a22e20952745",
@@ -177,7 +184,14 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] Voici que Marie nous a enfanté le Sauveur, à la vue duquel Jean s'est écrié : Voici l'Agneau de Dieu, voici celui qui enlève les péchés du monde, alléluia.",
    "page": "94",
-   "source": "s2"
+   "source": "s2",
+   "a_l_ecran": [
+    [
+     "monde, alléluia.",
+     "monde."
+    ]
+   ],
+   "note": "imprimé avec « alléluia », que le latin omet depuis la Septuagésime : ôté à l'écran seulement"
   },
   {
    "la_sha1": "511574a680bd",
@@ -640,8 +654,8 @@
    "la_sha1": "4297aac0c62b",
    "la": "℣. Accípiens Símeon Púerum in mánibus, grátias agens benedíxit Dóminum.",
    "heure": "matines",
-   "fr": "℣. Recevant l'enfant dans ses bras, Siméon, avec actions de grâces, bénit le Seigneur.",
-   "page": "95",
+   "fr": "℣. Siméon, prenant l'Enfant dans ses mains, bénit le Seigneur en rendant grâces.",
+   "page": "100",
    "source": "s2"
   },
   {
@@ -2531,7 +2545,14 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] Aujourd'hui, la glorieuse Reine du ciel est apparue sur la terre ; aujourd'hui, elle a apporté à son peuple des paroles de salut et des gages de paix ; aujourd'hui les chœurs des Anges et des fidèles, célébrant l'Immaculée Conception, exultent de joie, alléluia.",
    "page": "29",
-   "source": "s3"
+   "source": "s3",
+   "a_l_ecran": [
+    [
+     "joie, alléluia.",
+     "joie."
+    ]
+   ],
+   "note": "imprimé avec « alléluia », que le latin omet depuis la Septuagésime : ôté à l'écran seulement"
   },
   {
    "la_sha1": "2787f7f01090",
@@ -2539,7 +2560,14 @@
    "heure": "vêpres",
    "fr": "[r]Ant.[/r] Aujourd'hui, la glorieuse Reine du ciel est apparue sur la terre ; aujourd'hui, elle a apporté à son peuple des paroles de salut et des gages de paix ; aujourd'hui les chœurs des Anges et des fidèles, célébrant l'Immaculée Conception, exultent de joie, alléluia.",
    "page": "29",
-   "source": "s3"
+   "source": "s3",
+   "a_l_ecran": [
+    [
+     "joie, alléluia.",
+     "joie."
+    ]
+   ],
+   "note": "imprimé avec « alléluia », que le latin omet depuis la Septuagésime : ôté à l'écran seulement"
   },
   {
    "la_sha1": "13f0ddbfc72c",
@@ -2644,7 +2672,8 @@
    "heure": "matines",
    "fr": "Dans la suite, ces saints hommes, après s'être adjoint de nombreux compagnons, commencèrent à parcourir les cités et les bourgs de l'Italie, notamment de l'Étrurie, prêchant partout le Christ crucifié, apaisant les discordes civiles et rappelant une foule presque innombrable au sentier de la vertu. C'est non seulement en Italie, mais aussi en France, en Allemagne et en Pologne, qu'ils s'appliquèrent à leurs travaux évangéliques. Enfin, après avoir répandu au loin et abondamment la bonne odeur du Christ, devenus célèbres par de glorieux prodiges, ils quittèrent cette terre pour aller au Seigneur. Mais ceux qu'un même amour avait associés pendant la vie, par les liens de la religion et d'une vraie fraternité n'eurent, après leur mort, qu'un seul et même tombeau et devinrent ensemble, pour le peuple, l'objet d'une seule et même vénération. C'est pourquoi les Papes Clément XI et Benoît XIII confirmèrent le culte qui, depuis plusieurs siècles, les honorait d'une seule et même invocation, et Léon XIII, après avoir approuvé les miracles obtenus par cette invocation collective, au titre de Vénérables, leur décerna les honneurs des Saints, en la cinquantième année de son sacerdoce, et régla, qu'en leur mémoire, un Office et une Messe seraient célébrés chaque année dans toute l'Église.",
    "page": "33",
-   "source": "s3"
+   "source": "s3",
+   "lecture": "« Senar » : ainsi imprimé ; p. 31 et 37, « Sénar »"
   },
   {
    "la_sha1": "b69c6c894d73",
@@ -3657,7 +3686,8 @@
    "heure": "matines",
    "fr": "A ces pauvres malades qu'il rapportait chez lui, parfois sur ses propres épaules, rien ne manquait d'utile à la santé de l'âme et du corps. Sa charité se répandait encore hors de l'hôpital ; il procurait secrètement des aliments à des femmes veuves indigentes et surtout à des jeunes filles dont la vertu était en péril ; et il apportait un soin infatigable à détruire la concupiscence de la chair, chez ceux de ses proches qui s'étaient souillés de ce vice. Lors d'un très grand incendie qui s'était déclaré dans l'hôpital royal de Grenade, Jean se jeta intrépide au milieu du feu, courant çà et là, jusqu'à ce qu'il eut arraché au feu, tant les malades transportés sur ses épaules, que les lits jetés par les fenêtres. Après être resté pendant une demi-heure au milieu des flammes qui s'étendaient indéfiniment, il en sortit sain et sauf, divinement protégé, à l'admiration de tous les citoyens, montrant par cette leçon de charité, que pour lui le feu qui brûlait au dehors avait été moins ardent que la flamme allumée dans son cœur.",
    "page": "79",
-   "source": "s3"
+   "source": "s3",
+   "lecture": "« jusqu'à ce qu'il eut arraché » : ainsi imprimé"
   },
   {
    "la_sha1": "4fe725e1af68",
@@ -5054,6 +5084,164 @@
    "page": "13",
    "source": "s3",
    "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "ee500211ee20",
+   "la": "[r]Ant.[/r] Exaltabúntur * córnua justi.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Elles seront exaltées, les forces des justes, alléluia.",
+   "page": "[19]",
+   "source": "corps",
+   "a_l_ecran": [
+    [
+     "justes, alléluia.",
+     "justes."
+    ]
+   ],
+   "note": "imprimé avec « alléluia », que le latin omet depuis la Septuagésime : ôté à l'écran seulement"
+  },
+  {
+   "la_sha1": "c91755884757",
+   "la": "[r]Ant.[/r] Exaltabúntur córnua justi.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Elles seront exaltées, les forces des justes, alléluia.",
+   "page": "[19]",
+   "source": "corps",
+   "a_l_ecran": [
+    [
+     "justes, alléluia.",
+     "justes."
+    ]
+   ],
+   "note": "imprimé avec « alléluia », que le latin omet depuis la Septuagésime : ôté à l'écran seulement"
+  },
+  {
+   "la_sha1": "fa70ccd5e4e3",
+   "la": "[r]Ant.[/r] Lux orta est * justo, rectis corde lætítia.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] La lumière s'est levée pour le juste, alléluia, et pour les cœurs droits, la joie, alléluia.",
+   "page": "[20]",
+   "source": "corps",
+   "a_l_ecran": [
+    [
+     "juste, alléluia,",
+     "juste,"
+    ],
+    [
+     "joie, alléluia.",
+     "joie."
+    ]
+   ],
+   "note": "imprimé avec « alléluia », que le latin omet depuis la Septuagésime : ôté à l'écran seulement"
+  },
+  {
+   "la_sha1": "5c0f2fc96c52",
+   "la": "[r]Ant.[/r] Lux orta est justo, rectis corde lætítia.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] La lumière s'est levée pour le juste, alléluia, et pour les cœurs droits, la joie, alléluia.",
+   "page": "[20]",
+   "source": "corps",
+   "a_l_ecran": [
+    [
+     "juste, alléluia,",
+     "juste,"
+    ],
+    [
+     "joie, alléluia.",
+     "joie."
+    ]
+   ],
+   "note": "imprimé avec « alléluia », que le latin omet depuis la Septuagésime : ôté à l'écran seulement"
+  },
+  {
+   "la_sha1": "0e58e5f12aea",
+   "la": "[r]Ant.[/r] Custodiébant * testimónia ejus, et præcépta ejus.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Ils observaient ses témoignages et ses préceptes, alléluia.",
+   "page": "[20]",
+   "source": "corps",
+   "a_l_ecran": [
+    [
+     "préceptes, alléluia.",
+     "préceptes."
+    ]
+   ],
+   "note": "imprimé avec « alléluia », que le latin omet depuis la Septuagésime : ôté à l'écran seulement"
+  },
+  {
+   "la_sha1": "424c3cf8f861",
+   "la": "[r]Ant.[/r] Custodiébant testimónia ejus, et præcépta ejus.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Ils observaient ses témoignages et ses préceptes, alléluia.",
+   "page": "[20]",
+   "source": "corps",
+   "a_l_ecran": [
+    [
+     "préceptes, alléluia.",
+     "préceptes."
+    ]
+   ],
+   "note": "imprimé avec « alléluia », que le latin omet depuis la Septuagésime : ôté à l'écran seulement"
+  },
+  {
+   "la_sha1": "721c68199b6c",
+   "la": "[r]Ant.[/r] Sacerdótes Dei, * benedícite Dóminum: servi Dómini, hymnum dícite Deo.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Prêtres de Dieu, bénissez le Seigneur : serviteurs du Seigneur, dites une hymne à Dieu, alléluia.",
+   "page": "[124]",
+   "source": "corps",
+   "a_l_ecran": [
+    [
+     "Dieu, alléluia.",
+     "Dieu."
+    ]
+   ],
+   "note": "imprimé avec « alléluia », que le latin omet depuis la Septuagésime : ôté à l'écran seulement"
+  },
+  {
+   "la_sha1": "e2fda6ee5f3f",
+   "la": "[r]Ant.[/r] Sacerdótes Dei, benedícite Dóminum: servi Dómini, hymnum dícite Deo.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Prêtres de Dieu, bénissez le Seigneur : serviteurs du Seigneur, dites une hymne à Dieu, alléluia.",
+   "page": "[124]",
+   "source": "corps",
+   "a_l_ecran": [
+    [
+     "Dieu, alléluia.",
+     "Dieu."
+    ]
+   ],
+   "note": "imprimé avec « alléluia », que le latin omet depuis la Septuagésime : ôté à l'écran seulement"
+  },
+  {
+   "la_sha1": "31adb38d2067",
+   "la": "[r]Ant.[/r] Estóte fortes * in bello, et pugnáte cum antíquo serpénte: et accipiétis regnum ætérnum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Soyez courageux dans la guerre, et combattez avec l'antique serpent : et vous recevrez le royaume éternel, alléluia.",
+   "page": "[30]",
+   "source": "corps",
+   "a_l_ecran": [
+    [
+     "éternel, alléluia.",
+     "éternel."
+    ]
+   ],
+   "note": "imprimé avec « alléluia », que le latin omet depuis la Septuagésime : ôté à l'écran seulement"
+  },
+  {
+   "la_sha1": "33647e586c27",
+   "la": "[r]Ant.[/r] Estóte fortes in bello, et pugnáte cum antíquo serpénte: et accipiétis regnum ætérnum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Soyez courageux dans la guerre, et combattez avec l'antique serpent : et vous recevrez le royaume éternel, alléluia.",
+   "page": "[30]",
+   "source": "corps",
+   "a_l_ecran": [
+    [
+     "éternel, alléluia.",
+     "éternel."
+    ]
+   ],
+   "note": "imprimé avec « alléluia », que le latin omet depuis la Septuagésime : ôté à l'écran seulement"
   }
  ]
 }
