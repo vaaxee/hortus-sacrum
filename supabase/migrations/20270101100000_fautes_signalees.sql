@@ -1,4 +1,5 @@
--- Hortus Sacrum : « Signaler une faute » dans un texte. PRÉPARÉE, NON APPLIQUÉE : attend l'accord écrit de l'utilisateur.
+-- Hortus Sacrum : « Signaler une faute » dans un texte. APPLIQUÉE le 1er janvier 2027, accord écrit de l'utilisateur.
+-- Le numéro du nom de fichier est celui de la préparation ; la version inscrite sur le serveur peut différer (non relevée).
 -- L'app n'y fait qu'ajouter une ligne, quand la personne touche « Envoyer » : la prière, le passage, la remarque. Ni nom, ni
 -- courriel, ni compte, ni identifiant d'appareil. Personne ne peut lire, changer ou effacer par l'app : la liste ne se lit que dans
 -- le tableau de bord du projet.
