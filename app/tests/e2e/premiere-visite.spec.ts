@@ -132,7 +132,7 @@ test('le Profil dit quand tout est téléchargé', async ({ page }) => {
 	test.setTimeout(150_000);
 	const erreurs = surveiller(page);
 	await sansAccueil(page);
-	await page.goto('/profil');
+	await page.goto('/profil/application/sans-reseau');
 	const etat = page.locator('[data-test="hors-ligne"]');
 	await expect(etat).toBeVisible({ timeout: 60_000 });
 	await expect(etat).toHaveText(/Tout est sur cet appareil/, { timeout: 120_000 });

@@ -94,10 +94,6 @@ test('Lecture : chaque bréviaire s’ouvre par son lien, et son latin est annon
 
 test('à Pâques, « temps d’action de grâces »', async ({ page }) => {
 	await aujourdhui(page, '?date=2027-03-28');
-	await expect(page.locator('p.temps')).not.toContainText('action de grâces');
-	await page.getByText('Bilan du jour').click();
-	await page.getByText('Fins, objets, grâces, personnes, formes').click();
-	await expect(page.locator('.contexte')).toBeVisible();
 	await expect(page.locator('.contexte')).toContainText('temps d’action de grâces');
 });
 

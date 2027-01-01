@@ -97,7 +97,7 @@ export function etiquettesDeLaPartie(labs: string[], de?: string, a?: string): s
 }
 
 /** Index des pièces : psaumes par numéro, cantiques par fichier de Divinum Officium. */
-export function indexer(p: PsautierFr): { psaumes: Map<number, PieceFr>; cantiques: Map<string, PieceFr> } {
+export function indexer(p: Pick<PsautierFr, 'psaumes' | 'cantiques'>): { psaumes: Map<number, PieceFr>; cantiques: Map<string, PieceFr> } {
 	return {
 		psaumes: new Map(p.psaumes.map((x) => [x.numero!, x])),
 		cantiques: new Map(p.cantiques.map((x) => [x.do!, x]))
@@ -158,17 +158,28 @@ function strophe(b: Bloc): string {
 	return `<div class="strophe"><div class="la" lang="la"><p>${html(b.la.join('\n'))}</p></div>${fr}</div>`;
 }
 
+/** Des blocs latins et leur français, côte à côte au grand écran, l'un sous l'autre au téléphone. */
+export const rendreRegard = (blocs: Bloc[]): string => `<div class="psaume bilingue">${blocs.map(strophe).join('')}</div>`;
+
 function blocFrancais(piece: PieceFr): string {
 	const tete = piece.reference ? `${piece.titre}. ${piece.reference}` : piece.titre;
 	const vs = piece.versets.map((v) => html(v.fr)).join('<br>');
 	return `<div class="fr-bloc" lang="fr"><p class="rub">${html(tete)}</p><p>${vs}</p></div>`;
 }
 
-/** Un paragraphe du Bréviaire en HTML, le français de Fillion en regard s'il porte un psaume ou un cantique. */
-export function rendreParagraphe(p: string, idx: ReturnType<typeof indexer>): string {
+/**
+ * Un paragraphe du Bréviaire en HTML, le français de Fillion en regard s'il porte un psaume ou un cantique. `autres` rend les
+ * lignes qui ne sont pas du psaume (antiennes, Gloria), de la ligne `de` à la ligne `a` : en latin seul par défaut.
+ */
+export function rendreParagraphe(
+	p: string,
+	idx: ReturnType<typeof indexer>,
+	autres: (de: number, a: number) => string = (de, a) => rendre(p.split('\n').slice(de, a).join('\n'))
+): string {
 	const lignes = p.split('\n');
+	const tout = () => autres(0, lignes.length);
 	const t = lignes.findIndex((l) => TETE_PSAUME.test(l.trim()) || TETE_CANTIQUE.test(l.trim()));
-	if (t < 0) return rendre(p);
+	if (t < 0) return tout();
 	let piece: PieceFr | undefined;
 	let de: string | undefined;
 	let a: string | undefined;
@@ -182,30 +193,15 @@ export function rendreParagraphe(p: string, idx: ReturnType<typeof indexer>): st
 		piece = ref ? idx.cantiques.get(CANTIQUES[ref[1]] ?? '') : undefined;
 		corps = t + 2;
 	}
-	if (!piece) return rendre(p);
+	if (!piece) return tout();
 	// le texte chanté : lignes suivies jusqu'à la première ligne hors texte (Gloria, rubrique)
 	let fin = corps;
 	while (fin < lignes.length && !horsTexte(lignes[fin])) fin++;
 	const latin = lignes.slice(corps, fin);
-	const tete = lignes.slice(0, corps).join('\n');
-	const queue = lignes.slice(fin).join('\n');
 	const blocs = aligner(piece, latin, de, a);
 	// sans alignement : le paragraphe latin entier (antiennes intercalées comprises), puis le français en un bloc
-	if (!blocs) return `${rendre(p)}${blocFrancais(piece)}`;
-	const milieu = `<div class="psaume bilingue">${blocs.map(strophe).join('')}</div>`;
-	return `${rendre(tete)}${milieu}${queue.trim() ? rendre(queue) : ''}`;
-}
-
-/** Le corps d'une heure en HTML (comme `rendre`), le français de Fillion en regard des psaumes et cantiques. */
-export function rendreAvecFillion(corps: string, p: PsautierFr): string {
-	const idx = indexer(p);
-	return corps
-		.replace(/\r\n?/g, '\n')
-		.split(/\n{2,}/)
-		.map((x) => x.trim())
-		.filter(Boolean)
-		.map((x) => rendreParagraphe(x, idx))
-		.join('\n');
+	if (!blocs) return `${tout()}${blocFrancais(piece)}`;
+	return `${autres(0, corps)}${rendreRegard(blocs)}${autres(fin, lignes.length)}`;
 }
 
 let chargement: Promise<PsautierFr | null> | undefined;

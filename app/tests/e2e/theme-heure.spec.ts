@@ -15,7 +15,7 @@ function surveiller(page: Page) {
 	});
 	return erreurs;
 }
-async function ouvrir(page: Page, quand: string, garde: Record<string, string> = {}, chemin = '/reglages') {
+async function ouvrir(page: Page, quand: string, garde: Record<string, string> = {}, chemin = '/profil/application/apparence') {
 	await page.addInitScript((g) => {
 		sessionStorage.setItem('accueil-vu', '1');
 		// une seule fois : un rechargement garde ce que la page a réglé
@@ -27,7 +27,7 @@ async function ouvrir(page: Page, quand: string, garde: Record<string, string> =
 	await pret(page, chemin);
 }
 /** L'app a démarré (première ouverture : elle sème d'abord sa base). */
-const pret = (page: Page, chemin = '/reglages') =>
+const pret = (page: Page, chemin = '/profil/application/apparence') =>
 	expect(chemin === '/' ? page.locator('li[id^="ligne-"]').first() : page.getByRole('group', { name: 'Thème' })).toBeVisible({
 		timeout: 60_000
 	});

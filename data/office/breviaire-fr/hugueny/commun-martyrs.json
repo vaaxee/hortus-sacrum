@@ -15,7 +15,6 @@
   }
  },
  "droits": "Hugueny mort en 1942 ; date de mort de l’abbé Obert non trouvée, droits non établis. L’utilisateur a décidé le 31 décembre 2026 de transcrire quand même.",
- "non_branche": "Données seulement : ni chargeur, ni affichage.",
  "methode": "Français lu sur l'image par deux lectures de machine (Tesseract sur l'image à 300 points par pouce, et texte du PDF), comparées mot à mot ; désaccords, lettrines et raccords de page tranchés sur l'image. Lignes de vers rendues par un saut de ligne ; coupures de fin de ligne recollées ; espace avant ; : ? ! uniformisée ; numéros de verset, appels de note, notes et rubriques non repris.",
  "abreges": "La dernière strophe d'une hymne est donnée seule, et une autre fois avec la doxologie qui la suit dans le livre, car la doxologie change avec le temps. L'« Ainsi soit-il » qui la suit est la pièce « Amen » de l'Ordinaire. Antiennes abrégées de la récitation : premiers mots extraits de l'antienne entière, comme en latin (« note »). La réclame d'un répons, abrégée dans le livre (« Soyez. »), est rendue par la partie entière après l'étoile, comme en latin. L'étoile des répons brefs vient du latin livré : le français du livre ne la porte pas toujours (Tierce, p. [73]).",
  "alignement": "« la » : ligne, ou suite de lignes, telle que la portent les paragraphes de data/office/breviaire/<année>/communs.json ; « la_sha1 » : 12 premiers caractères de son SHA-1. « heure » : heure où le livre donne ce français ; le même latin peut en avoir un autre à l’autre heure. « apres » : la pièce vaut seulement quand la ligne latine précédente est celle-là, et l’emporte alors sur la pièce sans « apres ». « page » : page imprimée du volume « corps », sauf « source ». « lecture » : point douteux ou coquille. « heure » nomme ici toutes les heures où le Bréviaire livré dit cette ligne, le Commun la donnant une fois pour toutes. « page » entre crochets : pagination propre du Commun des saints.",
@@ -168,7 +167,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "Voyez notre infirmité, Dieu tout-puissant : et qu'à cause du poids de l'effort personnel qui nous alourdit, la glorieuse intercession de votre bienheureux N... Martyr et Pontife, nous protège.",
    "page": "[56]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Ignace"
+    ]
+   ]
   },
   {
    "la_sha1": "aacf7523ea72",
@@ -176,7 +181,13 @@
    "heure": "laudes, vêpres",
    "fr": "Voyez notre infirmité, Dieu tout-puissant : et qu'à cause du poids de l'effort personnel qui nous alourdit, la glorieuse intercession de votre bienheureux N... Martyr et Pontife, nous protège.",
    "page": "[56]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Timothée"
+    ]
+   ]
   },
   {
    "la_sha1": "98ec5e919572",
@@ -184,7 +195,13 @@
    "heure": "laudes, vêpres",
    "fr": "Voyez notre infirmité, Dieu tout-puissant : et qu'à cause du poids de l'effort personnel qui nous alourdit, la glorieuse intercession de votre bienheureux N... Martyr et Pontife, nous protège.",
    "page": "[56]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Siméon"
+    ]
+   ]
   },
   {
    "la_sha1": "50721b4ec303",
@@ -192,7 +209,13 @@
    "heure": "laudes, vêpres",
    "fr": "Voyez notre infirmité, Dieu tout-puissant : et qu'à cause du poids de l'effort personnel qui nous alourdit, la glorieuse intercession de votre bienheureux N... Martyr et Pontife, nous protège.",
    "page": "[56]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Pierre"
+    ]
+   ]
   },
   {
    "la_sha1": "14d8b3cc1f88",
@@ -200,7 +223,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "O Dieu, qui nous réjouissez par la fête annuelle de votre bienheureux N..., Martyr et Pontife, faites-nous cette faveur que, célébrant sa naissance céleste, nous nous réjouissions aussi de sa protection.",
    "page": "[57]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Polycarpe"
+    ]
+   ]
   },
   {
    "la_sha1": "54aa4b7c80f5",
@@ -208,7 +237,13 @@
    "heure": "matines, laudes, tierce, sexte, none",
    "fr": "O Dieu, qui nous réjouissez par la fête annuelle de votre bienheureux N..., Martyr et Pontife, faites-nous cette faveur que, célébrant sa naissance céleste, nous nous réjouissions aussi de sa protection.",
    "page": "[57]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Blaise"
+    ]
+   ]
   },
   {
    "la_sha1": "5f3d3f270d75",
@@ -216,7 +251,13 @@
    "heure": "matines, laudes, tierce, sexte, none, vêpres",
    "fr": "O Dieu, qui nous réjouissez par la fête annuelle de votre bienheureux N..., Martyr et Pontife, faites-nous cette faveur que, célébrant sa naissance céleste, nous nous réjouissions aussi de sa protection.",
    "page": "[57]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Eusèbe"
+    ]
+   ]
   },
   {
    "la_sha1": "7a2fe7c15b4e",
@@ -224,7 +265,13 @@
    "heure": "laudes, vêpres",
    "fr": "Accordez à notre demande, ô Dieu tout-puissant, que célébrant la naissance céleste de votre bienheureux Martyr N..., nous soyons par son intercession fortifiés dans l'amour de votre nom.",
    "page": "[57]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Vital"
+    ]
+   ]
   },
   {
    "la_sha1": "e10ae8f0519d",
@@ -232,7 +279,13 @@
    "heure": "laudes",
    "fr": "Accordez à notre demande, ô Dieu tout-puissant, que célébrant la naissance céleste de votre bienheureux Martyr N..., nous soyons par son intercession fortifiés dans l'amour de votre nom.",
    "page": "[57]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Christophe"
+    ]
+   ]
   },
   {
    "la_sha1": "f37350cb62ff",
@@ -240,7 +293,13 @@
    "heure": "laudes",
    "fr": "Accordez à notre demande, ô Dieu tout-puissant, que célébrant la naissance céleste de votre bienheureux Martyr N..., nous soyons par son intercession fortifiés dans l'amour de votre nom.",
    "page": "[57]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Adrien"
+    ]
+   ]
   },
   {
    "la_sha1": "440375beeeb8",
@@ -248,7 +307,13 @@
    "heure": "laudes, vêpres",
    "fr": "Accordez à notre demande, ô Dieu tout-puissant, que célébrant la naissance céleste de votre bienheureux Martyr N..., nous soyons par son intercession fortifiés dans l'amour de votre nom.",
    "page": "[57]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Mennas"
+    ]
+   ]
   },
   {
    "la_sha1": "7037f8fa4579",
@@ -256,7 +321,13 @@
    "heure": "matines, laudes, tierce, sexte, none",
    "fr": "Accordez à notre demande, Dieu tout-puissant, que par l'intercession de votre bienheureux Martyr N... nous soyons délivrés de toute adversité corporelle, et purifiés, en notre esprit, de toute mauvaise pensée.",
    "page": "[57]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Pantaléon"
+    ]
+   ]
   },
   {
    "la_sha1": "6830fc6c4a8d",
@@ -264,7 +335,13 @@
    "heure": "laudes, vêpres",
    "fr": "Accordez à notre demande, Dieu tout-puissant, que par l'intercession de votre bienheureux Martyr N... nous soyons délivrés de toute adversité corporelle, et purifiés, en notre esprit, de toute mauvaise pensée.",
    "page": "[57]",
-   "note": "le livre met « N… » à la place du nom"
+   "note": "le livre met « N… » à la place du nom",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Romain"
+    ]
+   ]
   },
   {
    "la_sha1": "2e89f64579e3",
@@ -1356,7 +1433,13 @@
    "heure": "vêpres",
    "fr": "Seigneur, nous vous demandons, que des Bienheureux N... et N..., à la fois Martyrs et Pontifes, les fêtes nous protègent et que leur vénérable intercession nous soit recommandation.",
    "page": "[83]",
-   "note": "le livre met « N… » à la place des noms"
+   "note": "le livre met « N… » à la place des noms",
+   "a_l_ecran": [
+    [
+     "N... et N...",
+     "Corneille et Cyprien"
+    ]
+   ]
   },
   {
    "la_sha1": "f3f903483f74",
@@ -1364,7 +1447,13 @@
    "heure": "vêpres",
    "fr": "O Dieu, qui nous faites la grâce de célébrer la naissance au ciel de vos saints Martyrs N... et N..., accordez-nous de jouir dans l'éternelle béatitude, de leur société.",
    "page": "[83]",
-   "note": "le livre met « N… » à la place des noms"
+   "note": "le livre met « N… » à la place des noms",
+   "a_l_ecran": [
+    [
+     "N... et N...",
+     "Eustache et ses Compagnons"
+    ]
+   ]
   },
   {
    "la_sha1": "1fbcffa10082",
@@ -1372,7 +1461,13 @@
    "heure": "vêpres",
    "fr": "O Dieu, qui nous faites la grâce de célébrer la naissance au ciel de vos saints Martyrs N... et N..., accordez-nous de jouir dans l'éternelle béatitude, de leur société.",
    "page": "[83]",
-   "note": "le livre met « N… » à la place des noms"
+   "note": "le livre met « N… » à la place des noms",
+   "a_l_ecran": [
+    [
+     "N... et N...",
+     "Placide et ses Compagnons"
+    ]
+   ]
   },
   {
    "la_sha1": "e007f0dbecd9",
@@ -1380,7 +1475,13 @@
    "heure": "vêpres",
    "fr": "O Dieu, qui nous faites la grâce de célébrer la naissance au ciel de vos saints Martyrs N... et N..., accordez-nous de jouir dans l'éternelle béatitude, de leur société.",
    "page": "[83]",
-   "note": "le livre met « N… » à la place des noms"
+   "note": "le livre met « N… » à la place des noms",
+   "a_l_ecran": [
+    [
+     "N... et N...",
+     "Symphorose et ses Fils"
+    ]
+   ]
   },
   {
    "la_sha1": "07e5adb1e9f9",
@@ -2070,7 +2171,13 @@
    "heure": "matines, laudes, tierce, sexte, none",
    "fr": "Seigneur, nous vous demandons que les fêtes des bienheureux N... et N..., à la fois Martyrs et Pontifes, nous protègent et que leur vénérable prière nous soit recommandation.",
    "page": "[99]",
-   "note": "le livre met « N… » à la place des noms"
+   "note": "le livre met « N… » à la place des noms",
+   "a_l_ecran": [
+    [
+     "N... et N...",
+     "Corneille et Cyprien"
+    ]
+   ]
   },
   {
    "la_sha1": "f3f903483f74",
@@ -2078,7 +2185,13 @@
    "heure": "matines, laudes, tierce, sexte, none",
    "fr": "O Dieu qui nous accordez de célébrer la naissance au ciel, de vos Martyrs N... et N..., donnez-nous de jouir de leur société, dans la béatitude éternelle.",
    "page": "[99]",
-   "note": "le livre met « N… » à la place des noms"
+   "note": "le livre met « N… » à la place des noms",
+   "a_l_ecran": [
+    [
+     "N... et N...",
+     "Eustache et ses Compagnons"
+    ]
+   ]
   },
   {
    "la_sha1": "1fbcffa10082",
@@ -2086,7 +2199,13 @@
    "heure": "matines, laudes, tierce, sexte, none",
    "fr": "O Dieu qui nous accordez de célébrer la naissance au ciel, de vos Martyrs N... et N..., donnez-nous de jouir de leur société, dans la béatitude éternelle.",
    "page": "[99]",
-   "note": "le livre met « N… » à la place des noms"
+   "note": "le livre met « N… » à la place des noms",
+   "a_l_ecran": [
+    [
+     "N... et N...",
+     "Placide et ses Compagnons"
+    ]
+   ]
   },
   {
    "la_sha1": "e007f0dbecd9",
@@ -2094,7 +2213,13 @@
    "heure": "laudes",
    "fr": "O Dieu qui nous accordez de célébrer la naissance au ciel, de vos Martyrs N... et N..., donnez-nous de jouir de leur société, dans la béatitude éternelle.",
    "page": "[99]",
-   "note": "le livre met « N… » à la place des noms"
+   "note": "le livre met « N… » à la place des noms",
+   "a_l_ecran": [
+    [
+     "N... et N...",
+     "Symphorose et ses Fils"
+    ]
+   ]
   },
   {
    "la_sha1": "ffbf436245d9",
@@ -2102,7 +2227,13 @@
    "heure": "laudes",
    "fr": "O Dieu qui nous accordez de célébrer la naissance au ciel, de vos Martyrs N... et N..., donnez-nous de jouir de leur société, dans la béatitude éternelle.",
    "page": "[99]",
-   "note": "le livre met « N… » à la place des noms"
+   "note": "le livre met « N… » à la place des noms",
+   "a_l_ecran": [
+    [
+     "N... et N...",
+     "Sixte, Félicissime et Agapit"
+    ]
+   ]
   },
   {
    "la_sha1": "5197e5475505",
@@ -2347,7 +2478,7 @@
  "manquent": [
   {
    "la": "℟.br. Constítues eos príncipes super omnem terram, * Allelúja, allelúja.",
-   "raison": "formes du Temps pascal des versets, antiennes et répons brefs du reste de l'année : le livre ne les imprime pas, il donne la règle et un exemple (p. [3]) ; l'« alléluia » n'est pas ajouté ici"
+   "raison": "formes du Temps pascal des versets, antiennes et répons brefs du reste de l'année : le livre ne les imprime pas, il donne la règle et un exemple (p. [3]) ; quand le Commun donne le texte sans alléluia, temps-pascal.json l'ajoute"
   }
  ]
 }
