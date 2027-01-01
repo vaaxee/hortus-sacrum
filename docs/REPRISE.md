@@ -873,3 +873,6 @@ calendrier (`rangParcours`, `anneesDuParcours`), il n'est pas enregistré.
       fichier absent, ou une condition de Divinum Officium que le script ne sait pas lire, arrête le script : jamais un autre commun à la place ; le texte est celui de la Bible livrée. Ecclésiastique 24 et
       Actes 7 : numéros de Crampon et de la Vulgate donnés à part. Une ligne d'Aujourd'hui le samedi, seulement si l'on coche la case
       au bas de la page (`messe-samedi`, éteinte d'office). À relancer quand une année du calendrier s'ajoute (`messe.test.ts` le dit).
+    - **Signaler une faute.** Bouton au bas de chaque prière livrée et non modifiée (`SignalerFaute.svelte`, `fautes.ts`) : partent, au seul
+      toucher sur « Envoyer la remarque », la prière, le passage et la remarque ; ni nom, ni courriel, ni compte. Table `fautes_signalees` en
+      ajout seul, lue par l'utilisateur dans le tableau de bord. Son accord écrit : 1er janv. 2027. **Pas de fusion avant que la table existe.**
