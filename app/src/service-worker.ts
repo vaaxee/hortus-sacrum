@@ -27,6 +27,8 @@ const A_GARDER = [PAGE, ...[...immutable, ...assets].map((f) => '/' + String(f.p
 		!f.includes('/essai/') &&
 		!f.startsWith('/data/recueils/') &&
 		!f.startsWith('/data/office/breviaire/') &&
+		// la grande bibliothèque : l'index seul ; chaque livre se télécharge quand on le demande (lib/livres.ts)
+		(!f.startsWith('/data/livres/') || f === '/data/livres/index.json') &&
 		!f.startsWith('/illustrations/') &&
 		!f.startsWith('/oeuvres/')
 );

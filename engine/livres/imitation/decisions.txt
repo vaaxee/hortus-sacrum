@@ -1,0 +1,29 @@
+# Passages tranchés sur l'image après le contrôle mot à mot (texte.txt les porte déjà).
+# image | lu d'abord | retenu | raison
+# A = scan limitationdejs00dass (1837) ; B = scan limitationdejsu00unkngoog (même édition, 1836), pour les caractères que A n'a pas imprimés.
+031 | nos craintes, l'adoucissement | nos craintes ; l'adoucissement | A
+038 | Celui-la est vain | Celui-là est vain | petites capitales sans accent
+038 | mais etablissez | mais établissez | B (accent usé sur A)
+065 | sa joie en lui-même, mais | sa joie en lui-même ; mais | A
+087 | parfaitement dégage | parfaitement dégagé | B
+134 | Qui dèserait[?] | Qui pèserait | B
+135 | aurait été éleve | aurait été élevé | B
+135 | et tremblez | et tremblez. | B
+170 | On se[?] fait | On se fait | B
+181 | par la consolation : | par la consolation ; | A
+197 | Persécute, maltraité | Persécuté, maltraité | B
+236 | Qu'il faut, a l'exemple | Qu'il faut, à l'exemple | petites capitales sans accent
+272 | d'acquerir | d'acquérir | B
+277 | Père bien-aime ? | Père bien-aimé ? | accent usé sur A
+291 | me dire . Tu | me dire : Tu | B
+302 | qu'il se fît tout | qu'il se fit tout | A
+323 | de paraitre | de paraître | B
+324 | renoncement a tout | renoncement à tout | B
+332 | le combat[?] un tel | le combat : un tel | B
+383 | rien de fàcheux | rien de fâcheux | accent empâté
+409 | se célebrait | se célébrait | B
+455 | et invinçible | et invincible | A
+467 | que Jesus lui | que Jésus lui | B
+472 | plongé,quelles | plongé, quelles | espace manquante
+# Gardé tel qu'imprimé, sur A et sur B : « ne regardant pas a portée » et « ne point l'élever » (199), « comme il plaît a Dieu » (215),
+# « seul-très noble » (247), « (II, Cor, 54.) » (95), « Je ne le sais. » (366), « (Matth., ix, ix) » (379), « Jésus Christ » (459).

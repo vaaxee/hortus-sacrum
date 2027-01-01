@@ -298,7 +298,9 @@ describe('réinstallation', () => {
 			{ cle: 'couronnes-vues', valeur: ['k1'] },
 			{ cle: 'communion-intentions', valeur: ['Une intention'] },
 			{ cle: 'recueils-masques', valeur: ['z'] },
-			{ cle: 'marque-somme', valeur: { ref: 'I, 1', date: '2027-01-10' } }
+			{ cle: 'marque-somme', valeur: { ref: 'I, 1', date: '2027-01-10' } },
+			{ cle: 'marque-livres', valeur: { imitation: { cle: 'I-2', le: '2027-01-10T08:00:00.000Z' } } },
+			{ cle: 'passage-livre', valeur: { livre: 'imitation', depuis: '2027-01-10' } }
 		]);
 		a.stockage.setItem('hs-theme', 'nuit');
 		a.stockage.setItem('hs-da', 'grecque');
@@ -329,7 +331,7 @@ describe('réinstallation', () => {
 			).toEqual((await a.db.table(t).toArray()).map((o) => ({ ...o, ...(typeof o.id === 'number' ? { id: 0 } : {}) })));
 		// les rappels sont à réactiver sur cet appareil, avec les mêmes heures
 		expect((await b.db.meta.get('rappels'))?.valeur).toEqual({ matin: '05:45' });
-		for (const k of ['couronnes-vues', 'communion-intentions', 'recueils-masques', 'marque-somme'])
+		for (const k of ['couronnes-vues', 'communion-intentions', 'recueils-masques', 'marque-somme', 'marque-livres', 'passage-livre'])
 			expect(await b.db.meta.get(k)).toEqual(await a.db.meta.get(k));
 		expect(b.stockage.getItem('hs-theme')).toBe('nuit');
 		expect(b.stockage.getItem('hs-da')).toBe('grecque');
@@ -570,6 +572,21 @@ describe('données faites avant de se connecter', () => {
 		await b.fini();
 		await a.fini();
 		for (const x of [a, b]) expect(await lire(x)).toEqual({ cordon: 'oui', medaille: 'non', carmel: 'porte', michel: 'oui' });
+	});
+	it('les marque-pages de la bibliothèque se réunissent livre par livre', async () => {
+		const marque = (cle: string) => ({ cle, le: new Date().toISOString() });
+		const poser = async (x: Appareil, m: Record<string, { cle: string; le: string }>) => {
+			const avant = ((await x.db.meta.get('marque-livres'))?.valeur ?? {}) as object;
+			await x.db.meta.put({ cle: 'marque-livres', valeur: { ...avant, ...m } });
+		};
+		const a = await (await neuf()).connecter(U);
+		const b = await (await neuf()).connecter(U);
+		await poser(a, { imitation: marque('I-4') });
+		await plusTard();
+		await poser(b, { combat: marque('3') });
+		for (const x of [a, b, a]) await x.fini();
+		for (const x of [a, b])
+			expect((await x.db.meta.get('marque-livres'))?.valeur).toMatchObject({ imitation: { cle: 'I-4' }, combat: { cle: '3' } });
 	});
 });
 

@@ -15,7 +15,8 @@
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
 
 	/**
-	 * Lecture (SPEC § 11) : ce qui se lit sort de la liste du jour. Quatre sections : Office, Écriture, Doctrine, Spirituel.
+	 * Lecture (SPEC § 11) : ce qui se lit sort de la liste du jour. Quatre sections : Office, Écriture, Doctrine, Spirituel ;
+	 * puis la Bibliothèque, hors du compte du jour.
 	 * « Lectures du jour (n/N) » se calcule ici comme sur Aujourd'hui (programme/lectures.ts) ; chaque lecture se coche,
 	 * l'office heure par heure.
 	 */
@@ -162,6 +163,15 @@
 				<li class="sans-case">
 					<a href="/lecture/spirituel{q}"><strong>Tout le spirituel du jour</strong><span>office et vie du saint, Guéranger, roues</span></a
 					>
+				</li>
+			</ul>
+		</section>
+
+		<section aria-labelledby="t-bibliotheque">
+			<h2 id="t-bibliotheque" class="pc rub">Bibliothèque</h2>
+			<ul class="lectures">
+				<li class="sans-case">
+					<a href="/lecture/bibliotheque"><strong>Livres spirituels</strong><span>à lire en entier, à votre pas</span></a>
 				</li>
 			</ul>
 		</section>

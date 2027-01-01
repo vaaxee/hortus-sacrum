@@ -11,6 +11,9 @@ export const META_DU_COMPTE = [
 	'communion-intentions',
 	'recueils-masques',
 	'marque-somme',
+	/** Marque-pages de la grande bibliothèque (livres.ts) : réunis livre par livre, le plus récent l'emporte. */
+	'marque-livres',
+	'passage-livre',
 	'programme-v1',
 	/** « Vos réponses » (reponses.ts) : réunies réponse par réponse, la plus récente l'emporte. */
 	'profil-reponses',

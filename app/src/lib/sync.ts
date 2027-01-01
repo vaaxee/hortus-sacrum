@@ -28,6 +28,7 @@ import { planifier as planifierRappels, REGLAGES_DEFAUT } from './rappels.ts';
 import { amorcer, DEPART } from './seed.ts';
 import { adopter, dateDe, estDepart, fetesEnDouble, fusionner, instant, livre, touche, type Ligne } from './sync-fusion.ts';
 import { commenceParLEssentiel, poserDepart } from './seuil.ts';
+import { fusionnerMarques, META_MARQUES, type MarquesLivres } from './livres.ts';
 import { fusionnerReponses, META_REPONSES, type ProfilReponses } from './reponses.ts';
 import { LOCAL_DU_COMPTE, META_DU_COMPTE, META_LISTES, lireLocal, poserLocal, propreALAppareil } from './sync-reglages.ts';
 import { TABLES } from './types.ts';
@@ -677,6 +678,7 @@ function fusionnerReglage(id: string, local: unknown, distant: unknown, localPlu
 	// un compte qui a déjà renoncé à « l'essentiel d'abord » ne le reprend pas d'un appareil neuf
 	if (id === DEPART_ESSENTIEL) return distant;
 	if (k === META_REPONSES) return fusionnerReponses(local as ProfilReponses, distant as ProfilReponses);
+	if (k === META_MARQUES) return fusionnerMarques(distant as MarquesLivres, local as MarquesLivres);
 	return localPlusRecent ? local : distant;
 }
 
@@ -692,8 +694,9 @@ function appliquer(lignes: Distant[], premiere: boolean): Promise<Distant[]> {
 
 			if (r.collection === REGLAGES) {
 				const distant = r.efface ? undefined : r.contenu.valeur;
-				// les réponses du profil se réunissent toujours une à une : deux appareils répondent chacun à leur question
-				if ((premiere || r.id === `meta:${META_REPONSES}`) && a && !a.efface && distant !== undefined) {
+				// les réponses du profil se réunissent toujours une à une (deux appareils répondent chacun à leur question), et les
+				// marque-pages livre par livre
+				if ((premiere || r.id === `meta:${META_REPONSES}` || r.id === `meta:${META_MARQUES}`) && a && !a.efface && distant !== undefined) {
 					const v = fusionnerReglage(r.id, (a.contenu as Ligne).valeur, distant, plusRecent);
 					await poserReglage(r.id, v);
 					if (pareil(v, distant)) await db.sortie.delete(k);
