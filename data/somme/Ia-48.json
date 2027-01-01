@@ -1,0 +1,358 @@
+{
+ "ref": "Iª q. 48",
+ "partie": "Ia",
+ "question": 48,
+ "titre": {
+  "la": "De distinctione rerum in speciali",
+  "fr": "De la distinction des choses en particulier."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de distinctione rerum in speciali. Et primo, de distinctione boni et mali; deinde de distinctione spiritualis et corporalis creaturae. Circa primum, quaerendum est de malo; et de causa mali. Circa malum quaeruntur sex. Primo, utrum malum sit natura aliqua. Secundo, utrum malum inveniatur in rebus. Tertio, utrum bonum sit subiectum mali. Quarto, utrum malum totaliter corrumpat bonum. Quinto, de divisione mali per poenam et culpam. Sexto, quid habeat plus de ratione mali, utrum poena vel culpa.",
+  "fr": "Nous devons parler maintenant de la distinction des choses en particulier, d’abord de la distinction du bien et du mal, puis de la distinction des créatures spirituelles et des créatures corporelles.\n\nEn étudiant le premier point, nous rechercherons quelle est la nature et quelle est la cause du mal.\n\nAu sujet de la nature du mal, on demande : 1° Le mal est-il une essence? 2° Existe-t-il dans les choses? 3° Existe-t-il dans le bien comme dans son sujet? 4° Détruit-il le bien totalement? 5° La faute et la peine sont-elles une distinction suffisante du mal? 6° Enfin la peine participe-t-elle plus de la nature du mal que la faute?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 48 a. 1",
+   "titre": {
+    "la": "Utrum malum sit natura quaedam",
+    "fr": "Le mal est-il une essence?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod malum sit natura quaedam. Quia omne genus est natura quaedam. Sed malum est quoddam genus, dicitur enim in praedicamentis, quod *bonum et malum non sunt in genere, sed sunt genera aliorum*. Ergo malum est natura quaedam.",
+     "fr": "Il paroît que le mal est une essence? 1° Tout genre est une essence. Or le mal est un genre; car le Philosophe dit : « Le bien et le mal ne sont pas dans un genre, mais ils forment deux genres qui renferment les autres choses. » Donc le mal est une essence?"
+    },
+    {
+     "la": "Praeterea, omnis differentia constitutiva alicuius speciei est natura quaedam. Malum autem est differentia constitutiva in moralibus, differt enim specie malus habitus a bono, ut liberalitas ab illiberalitate. Ergo malum significat naturam quandam.",
+     "fr": "2° Toute différence constituant une espèce forme une essence. Or le mal est une différence qui constitue une espèce dans les choses morales; car la mauvaise habitude diffère spécifiquement de la bonne, soit pour exemple l’avarice et la libéralité. Donc le mal est une essence."
+    },
+    {
+     "la": "Praeterea, utrumque contrariorum est natura quaedam. Sed malum et bonum non opponuntur ut privatio et habitus, sed ut contraria, ut probat philosophus, in praedicamentis, per hoc quod inter bonum et malum est aliquid medium, et a malo potest fieri reditus ad bonum. Ergo malum significat naturam quandam.",
+     "fr": "3° Deux contraires forment deux essences. Or le bien et le mal ne sont point opposés comme la possession et la privation, mais comme deux contraires; le Philosophe le prouve par la considération que le bien et le mal ont un intermédiaire, et qu’on peut aller de l’un à l’autre. Donc le mal est une essence."
+    },
+    {
+     "la": "Praeterea, quod non est, non agit. Sed malum agit, quia corrumpit bonum. Ergo malum est quoddam ens, et natura quaedam.",
+     "fr": "4° Ce qui n’est pas une essence ne peut agir. Or le mal agit, puisqu’il détruit le bien. Donc le mal est une essence, un être, une entité positive."
+    },
+    {
+     "la": "Praeterea, ad perfectionem universitatis rerum non pertinet nisi quod est ens et natura quaedam. Sed malum pertinet ad perfectionem universitatis rerum, dicit enim Augustinus, in Enchirid., quod *ex omnibus consistit universitatis admirabilis pulchritudo; in qua etiam illud quod malum dicitur, bene ordinatum, et suo loco positum, eminentius commendat bona*. Ergo malum est natura quaedam.",
+     "fr": "5° Rien ne peut concourir à la perfection de l’univers que ce qui est être ou essence. Or le mal concourt à la perfection de l’univers; car saint Augustin dit, Enchir., X : « Il résulte de toutes les choses une admirable beauté de l’univers, où le mal bien ordonné, mis à sa place, fait ressortir le bien dans une plus vive lumière. » Donc le mal est une nature, une essence."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Dionysius dicit, IV cap. de Div. Nom., *malum non est existens neque bonum*.",
+    "fr": "Mais saint Denis dit, De div. Nom., IV, 4 : « Le mal n’est ni existant, ni bon. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod unum oppositorum cognoscitur per alterum, sicut per lucem tenebra. Unde et quid sit malum, oportet ex ratione boni accipere. Diximus autem supra quod bonum est omne id quod est appetibile, et sic, cum omnis natura appetat suum esse et suam perfectionem, necesse est dicere quod esse et perfectio cuiuscumque naturae rationem habeat bonitatis. Unde non potest esse quod malum significet quoddam esse, aut quandam formam seu naturam. Relinquitur ergo quod nomine mali significetur quaedam absentia boni. Et pro tanto dicitur quod malum neque est existens nec bonum, quia cum ens, inquantum huiusmodi, sit bonum, eadem est remotio utrorumque.",
+    "fr": "Il faut dire ceci : les contraires se connoissent par les contraires : c’est ainsi que les ténèbres nous sont pour ainsi dire manifestées par la lumière; nous devons donc chercher la nature du mal dans la nature du bien. Or le bien est, nous le savons, tout ce qui est appété; et comme les choses appètent leur être et leur perfection, il suit que l’être et la perfection constitue la nature du bien. Le mal n’est donc pas un être, une forme, une nature; mais il est l’absence du bien. On comprendra maintenant les paroles de l’Aréopagite, que « le mal n’est ni existant ni bon; » puisque l’idée de l’être et celle du bien s’impliquent l’une l’autre, le mal doit exclure à la fois ces deux idées."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Aristoteles ibi loquitur secundum opinionem Pythagoricorum, qui malum existimabant esse naturam quandam, et ideo ponebant bonum et malum genera. Consuevit enim Aristoteles, et praecipue in libris logicalibus, ponere exempla quae probabilia erant suo tempore, secundum opinionem aliquorum philosophorum. Vel dicendum, sicut dicit philosophus in X Metaphys., quod *prima contrarietas est habitus et privatio*, quia scilicet in omnibus contrariis salvatur, cum semper unum contrariorum sit imperfectum respectu alterius, ut nigrum respectu albi, et amarum respectu dulcis. Et pro tanto bonum et malum dicuntur genera, non simpliciter, sed contrariorum, quia sicut omnis forma habet rationem boni, ita omnis privatio, inquantum huiusmodi, habet rationem mali.",
+     "fr": "Je réponds aux arguments : 1° Les pythagoriciens faisoient deux genres du bien et du mal, parce qu’ils voyoient une substance dans cette dernière entité. C’est d’après cela que Aristote a prononcé la parole objectée; car il a coutume d’apporter, surtout dans ses livres sur la logique, des exemples fondés sur l’autorité des philosophes. On peut donner encore une autre réponse. Le chef des péripatéticiens dit, dans la Métaphysique, que la première contrariété est celle de la possession et de la privation; car elle se retrouve dans tous les cas, puisque de deux contraires l’un est toujours imparfait à l’égard de l’autre, comme le blanc à l’égard du noir et l’amer à l’égard du doux. Sous ce rapport, le bien et le mal forment deux genres, non point absolus, mais relatifs aux contraires; car de même que toute forme renferme l’idée du bien, ainsi toute privation implique comme telle l’idée du mal."
+    },
+    {
+     "la": "Ad secundum dicendum quod bonum et malum non sunt differentiae constitutivae nisi in moralibus, quae recipiunt speciem ex fine, qui est obiectum voluntatis, a qua moralia dependent. Et quia bonum habet rationem finis, ideo bonum et malum sunt differentiae specificae in moralibus; bonum per se, sed malum inquantum est remotio debiti finis. Nec tamen remotio debiti finis constituit speciem in moralibus, nisi secundum quod adiungitur fini indebito, sicut neque in naturalibus invenitur privatio formae substantialis, nisi adiuncta alteri formae. Sic igitur malum quod est differentia constitutiva in moralibus, est quoddam bonum adiunctum privationi alterius boni, sicut finis intemperati est, non quidem carere bono rationis, sed delectabile sensus absque ordine rationis. Unde malum, inquantum malum, non est differentia constitutiva; sed ratione boni adiuncti.",
+     "fr": "2° Le bien et le mal ne sont des différences constitutives que dans les choses morales. Ces choses se spécifient par la fin, objet de la volonté d’où dépend la moralité ou l’immoralité des actes humains. Et comme le bien implique l’idée de fin, le bien et le mal constituent des différences spécifiques en morale; le bien par lui-même, le mal accessoirement en écartant la fin légitime. Toutefois l’éloignement de cette fin ne constitue une espèce dans la morale qu’en s’unissant à une fin illégitime, de même que la privation de la forme substantielle se joint toujours dans la nature à une autre forme. En conséquence le mal, qui forme une différence constitutive dans la morale, est un certain bien joint à la privation d’un autre bien : ainsi l’intempérant ne se propose pas pour fin la privation du bien de la raison, mais la jouissance des sens hors de l’ordre exigé par la raison. Le mal ne forme donc pas une différence constitutive par sa nature, mais par le bien qui l’accompagne."
+    },
+    {
+     "la": "Et per hoc etiam patet responsio ad tertium. Nam ibi philosophus loquitur de bono et malo, secundum quod inveniuntur in moralibus. Sic enim inter bonum et malum invenitur medium, prout bonum dicitur quod est ordinatum; malum autem, quod non solum est deordinatum, sed etiam nocivum alteri. Unde dicit philosophus in IV Ethic., quod prodigus vanus quidem est, sed non malus. Ab hoc etiam malo quod est secundum morem, contingit fieri reditum ad bonum; non autem ex quocumque malo. Non enim ex caecitate fit reditus ad visionem, cum tamen caecitas sit malum quoddam.",
+     "fr": "3° Ces réflexions renferment la réponse au troisième argument. Le Philosophe parle, dans l’endroit cité, du bien et du mal moral. Or ce bien et ce mal-là trouvent entre eux comme un milieu; car l’un est ce qui est ordonné, l’autre ce qui est non-seulement désordonné, mais nuisible à un autre. C’est pourquoi le Stagyrite dit, Eth., IV, 1 : « Le prodigue est vain, mais n’est pas mauvais. » On peut revenir au bien du mal moral, mais non des autres maux : ainsi l’aveugle ne peut revenir à l’usage de la vue, bien que la cécité soit un mal."
+    },
+    {
+     "la": "Ad quartum dicendum quod aliquid agere dicitur tripliciter. Uno modo, formaliter, eo modo loquendi quo dicitur albedo facere album. Et sic malum, etiam ratione ipsius privationis, dicitur corrumpere bonum, quia est ipsa corruptio vel privatio boni. Alio modo dicitur aliquid agere effective, sicut pictor dicitur facere album parietem. Tertio modo, per modum causae finalis, sicut finis dicitur efficere, movendo efficientem. His autem duobus modis malum non agit aliquid per se, idest secundum quod est privatio quaedam, sed secundum quod ei bonum adiungitur, nam omnis actio est ab aliqua forma, et omne quod desideratur ut finis, est perfectio aliqua. Et ideo, ut Dionysius dicit, IV cap. de Div. Nom., malum non agit neque desideratur nisi virtute boni adiuncti; per se autem est infinitum, et praeter voluntatem et intentionem.",
+     "fr": "4° On peut agir de trois manières. D’abord formellement, comme la blancheur rend un objet blanc : ainsi le mal corrompt le bien par son caractère privatif, car il en est lui-même la privation et la corruption. Ensuite on agit effectivement, comme le peintre qui blanchit la muraille; puis par l’énergie de la cause finale, en déterminant à l’action. Or le mal n’agit point de ces deux manières par sa nature, comme privation, mais en vertu du bien qu’il renferme; car tout acte effectif procède d’une forme, et tout ce qu’on désire comme fin est une perfection. C’est ce qui fait dire à l’Aréopagite, De div. Nom., IV, 4 : « Le mal n’agit ni ne fait agir que par le bien qui l’accompagne; il ne renferme en lui-même rien qui appelle les désirs de la volonté. »"
+    },
+    {
+     "la": "Ad quintum dicendum quod, sicut supra dictum est, partes universi habent ordinem ad invicem, secundum quod una agit in alteram, et est finis alterius et exemplar. Haec autem, ut dictum est, non possunt convenire malo, nisi ratione boni adiuncti. Unde malum neque ad perfectionem universi pertinet, neque sub ordine universi concluditur, nisi per accidens, idest ratione boni adiuncti.",
+     "fr": "5° Déjà nous l’avons remarqué, les diverses parties du monde sont coordonnées de telle sorte qu’elles se servent d’exemplaire, de fin, de support et de contrepoids. Or le mal ne peut remplir aucune de ces fonctions par lui-même; il n’entre donc dans l’ordre de l’univers, il ne concourt à sa perfection que d’une manière accidentelle, en vertu du bien qui l’accompagne."
+    }
+   ],
+   "pages": {
+    "fr": [
+     394,
+     398
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 48 a. 2",
+   "titre": {
+    "la": "Utrum malum inveniatur in rebus",
+    "fr": "Le mal existe-t-il dans les choses?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod malum non inveniatur in rebus. Quidquid enim invenitur in rebus, vel est ens aliquod, vel privatio entis alicuius, quod est non ens. Sed Dionysius dicit, IV cap. de Div. Nom., quod malum distat ab existente, et adhuc plus distat a non existente. Ergo malum nullo modo invenitur in rebus.",
+     "fr": "Il paroît que le mal n’existe pas dans les choses. 1° Tout ce qui existe dans les choses est être on non-être. Or l’Aréopagite dit, De div. Nom., IV, 4 : « Le mal diffère de l’être, et plus encore du non-être. » Donc le mal n’existe pas dans les choses."
+    },
+    {
+     "la": "Praeterea, ens et res convertuntur. Si ergo malum est ens in rebus, sequitur quod malum sit res quaedam. Quod est contra praedicta.",
+     "fr": "2° Etre et chose se traduisent l’un par l’autre. Si donc le mal existe comme être dans le monde, il est une chose; conséquence réfutée dans l’article précédent."
+    },
+    {
+     "la": "*Praeterea, albius est quod est nigro impermixtius*, ut dicitur in III libro Topic. Aristotelis. Ergo et melius est quod est malo impermixtius. Sed Deus facit semper quod melius est, multo magis quam natura. Ergo in rebus a Deo conditis nihil malum invenitur.",
+     "fr": "3° Plus blanc exclut le noir, comme le remarque Aristote : donc meilleur nie le mal. Or Dieu fait toujours, bien plus que la nature, ce qu’il y a de meilleur. Donc le mal n’existe pas dans les choses faites par Dieu."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod secundum hoc removerentur omnes prohibitiones et poenae, quae non sunt nisi malorum.",
+    "fr": "Mais si le mal n’existoit pas, nous devrions supprimer les peines et les défenses, car elles ont le mal pour objet."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra dictum est, perfectio universi requirit inaequalitatem esse in rebus, ut omnes bonitatis gradus impleantur. Est autem unus gradus bonitatis ut aliquid ita bonum sit, quod nunquam deficere possit. Alius autem gradus bonitatis est, ut sic aliquid bonum sit, quod a bono deficere possit. Qui etiam gradus in ipso esse inveniuntur, quaedam enim sunt, quae suum esse amittere non possunt, ut incorporalia; quaedam vero sunt, quae amittere possunt, ut corporalia. Sicut igitur perfectio universitatis rerum requirit ut non solum sint entia incorruptibilia, sed etiam corruptibilia; ita perfectio universi requirit ut sint quaedam quae a bonitate deficere possint; ad quod sequitur ea interdum deficere. In hoc autem consistit ratio mali, ut scilicet aliquid deficiat a bono. Unde manifestum est quod in rebus malum invenitur, sicut et corruptio, nam et ipsa corruptio malum quoddam est.",
+    "fr": "Il faut dire ceci : la perfection de l’univers exige, comme nous l’avons vu, l’inégalité des choses, afin que tous les degrés de bontés soient représentés dans le monde. Or il est des degrés de bonté tels qu’ils établissent sans retour les créatures dans le bien; mais il en est aussi qui permettent aux créatures de déchoir du bien. Et tous ces degrés de bonté se trouvent réalisés dans l’ordre universel; car nous voyons des choses qui ne peuvent perdre leur être, tandis que d’autres choses le perdent souvent : ce sont les choses incorruptibles et les choses corruptibles. Si donc la perfection de l’univers demande qu’il y ait des êtres incorruptibles, elle veut aussi qu’il existe des êtres corruptibles qui puissent cesser, et qui cessent par conséquent d’être bons. Or l’idée du mal consiste précisément dans la déchéance d’un être qui perd la bonté de sa nature : il est donc manifeste que le mal existe dans le monde, ainsi que la corruption; car la corruption même est un mal."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod malum distat et ab ente simpliciter, et non ente simpliciter, quia neque est sicut habitus, neque sicut pura negatio, sed sicut privatio.",
+     "fr": "Je réponds aux arguments : 1° Le mal diffère de l’être et du non-être; car il n’est la possession ni la négation pure et simple, mais il forme une privation."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut dicitur in V Metaphys., ens dupliciter dicitur. Uno modo, secundum quod significat entitatem rei, prout dividitur per decem praedicamenta, et sic convertitur cum re. Et hoc modo, nulla privatio est ens, unde nec malum. Alio modo dicitur ens, quod significat veritatem propositionis, quae in compositione consistit, cuius nota est hoc verbum est, et hoc est ens quo respondetur ad quaestionem an est. Et sic caecitatem dicimus esse in oculo, vel quamcumque aliam privationem. Et hoc modo etiam malum dicitur ens. Propter huius autem distinctionis ignorantiam, aliqui, considerantes quod aliquae res dicuntur malae, vel quod malum dicitur esse in rebus, crediderunt quod malum esset res quaedam.",
+     "fr": "2° Le mot être présente deux significations. D’abord il désigne, comme synonyme de chose, toute réalité existant dans les dix prédicaments : en ce sens, aucune privation n’est être, ni mal par conséquent. Ensuite il exprime la vérité de la proposition, dont il unit les termes sous la forme du verbe est; c’est l’affirmation qui pose l’existence dans le discours, et qui nous fait dire que la cécité est dans l’œil ou toute privation dans tel ou tel sujet : en ce sens le mal est être. L’ignorance de cette distinction a donné le jour à une grande erreur : comme on dit que certaines choses sont mauvaises, ou que le mal existe dans les choses, plusieurs ont pensé que cette privation forme une réalité."
+    },
+    {
+     "la": "Ad tertium dicendum quod Deus et natura, et quodcumque agens, facit quod melius est in toto; sed non quod melius est in unaquaque parte, nisi per ordinem ad totum, ut supra dictum est. Ipsum autem totum quod est universitas creaturarum, melius et perfectius est, si in eo sint quaedam quae a bono deficere possunt, quae interdum deficiunt, Deo hoc non impediente. Tum quia providentiae non est naturam destruere, sed salvare, ut Dionysius dicit, IV cap. de Div. Nom., ipsa autem natura rerum hoc habet, ut quae deficere possunt, quandoque deficiant. Tum quia, ut dicit Augustinus in Enchirid., Deus est adeo potens, quod etiam potest bene facere de malis. Unde multa bona tollerentur, si Deus nullum malum permitteret esse. Non enim generaretur ignis, nisi corrumperetur aer; neque conservaretur vita leonis, nisi occideretur asinus; neque etiam laudaretur iustitia vindicans, et patientia sufferens, si non esset iniquitas.",
+     "fr": "3° Dieu, comme la nature, comme tout agent, fait ce qu’il y a de meilleur, quand on envisage son ouvrage dans son ensemble; mais il ne fait pas toutes les créatures les meilleures possibles, lorsqu’on les considère en elles-mêmes : voilà ce que nous avons vu précédemment. Or la plus haute perfection de l’œuvre divine, le plus grand bien de l’univers, c’est que certains êtres puissent sortir et sortent réellement, Dieu ne l’empêchant pas, de leurs conditions d’ordre et de bonté. La Providence a pour but, non de détruire la nature des choses, mais de la conserver : eh bien, la nature des choses veut, comme l’Aréopagite le fait observer, que certaines créatures puissent perdre et perdent quelquefois leur bonté native. D’ailleurs saint Augustin dit, Enchir., XI : « Dieu est assez puissant pour tirer le bien du mal. » Si donc il enlevoit tous les maux de la création, il détruiroit beaucoup de biens; car point de feu sans la destruction de l’air, point de lion sans la perte d’une foule d’animaux, point de patience ni de répression du crime sans l’injustice et la violence."
+    }
+   ],
+   "pages": {
+    "fr": [
+     398,
+     401
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 48 a. 3",
+   "titre": {
+    "la": "Utrum malum sit in bono sicut in subiecto",
+    "fr": "Le mal existe-t-il dans le bien comme dans son sujet?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod malum non sit in bono sicut in subiecto. Omnia enim bona sunt existentia. Sed Dionysius dicit, IV cap. de Div. Nom., quod malum non est existens, neque in existentibus. Ergo malum non est in bono sicut in subiecto.",
+     "fr": "Il paroît que le mal n’existe pas dans le bien comme dans son sujet. 1° Toutes les choses bonnes sont existantes. Or saint Denis dit, De div. Nom., IV, 4 : « Le mal n’est ni existant, ni dans les choses existantes. » Donc le mal n’est pas dans le bien comme dans son sujet."
+    },
+    {
+     "la": "Praeterea, malum non est ens, bonum vero est ens. Sed non ens non requirit ens, in quo sit sicut in subiecto. Ergo nec malum requirit bonum, in quo sit sicut in subiecto.",
+     "fr": "2° Le mal n’est pas un être, mais le bien en est un. Or le non-être n’a pas besoin d’avoir l’être pour sujet d’adhésion. Donc rien n’exige que le mal existe dans le bien comme dans son sujet."
+    },
+    {
+     "la": "Praeterea, unum contrariorum non est subiectum alterius. Sed bonum et malum sunt contraria. Ergo malum non est in bono sicut in subiecto.",
+     "fr": "3° Deux contraires ne peuvent être sujet l’un de l’autre. Or le bien et le mal sont deux contraires. Donc le mal n’est pas dans le bien comme dans son support."
+    },
+    {
+     "la": "Praeterea, id in quo est albedo sicut in subiecto, dicitur esse album. Ergo et id in quo est malum sicut in subiecto, est malum. Si ergo malum sit in bono sicut in subiecto, sequitur quod bonum sit malum, contra id quod dicitur Isai. V, *vae, qui dicitis malum bonum, et bonum malum*.",
+     "fr": "4° Ce qui sert de sujet à la blancheur est blanc : donc ce qui forme le sujet du mal est mauvais. Si donc le mal existoit dans le bien comme dans son sujet, le bien seroit mauvais; conséquence qui heurte de front cette parole, Is., V, 20 : « Malheur à vous, qui appelez mal le bien et bien le mal. »"
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, in Enchirid., quod malum non est nisi in bono.",
+    "fr": "Mais saint Augustin dit, Enchir., XIV : « Le mal n’existe que dans le bien. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut dictum est, malum importat remotionem boni. Non autem quaelibet remotio boni malum dicitur. Potest enim accipi remotio boni et privative, et negative. Remotio igitur boni negative accepta, mali rationem non habet, alioquin sequeretur quod ea quae nullo modo sunt, mala essent; et iterum quod quaelibet res esset mala, ex hoc quod non habet bonum alterius rei, utpote quod homo esset malus, quia non habet velocitatem capreae, vel fortitudinem leonis. Sed remotio boni privative accepta, malum dicitur, sicut privatio visus caecitas dicitur. Subiectum autem privationis et formae est unum et idem, scilicet ens in potentia, sive sit ens in potentia simpliciter, sicut materia prima, quae est subiectum formae substantialis et privationis oppositae; sive sit ens in potentia secundum quid et in actu simpliciter, ut corpus diaphanum, quod est subiectum tenebrarum et lucis. Manifestum est autem quod forma per quam aliquid est actu, perfectio quaedam est, et bonum quoddam, et sic omne ens in actu, bonum quoddam est. Et similiter omne ens in potentia, inquantum huiusmodi, bonum quoddam est, secundum quod habet ordinem ad bonum, sicut enim est ens in potentia, ita et bonum in potentia. Relinquitur ergo quod subiectum mali sit bonum.",
+    "fr": "Il faut dire ceci : le mal emporte, comme nous l’avons vu, l’absence du bien. Néanmoins toute absence du bien ne renferme pas l’idée du mal. En effet, cette absence peut être privative et négative. Quand elle est négative, elle n’offre pas le caractère du mal : car, autrement, les choses qui n’existent pas seroient mauvaises; puis les choses qui existent le seroient pareillement à raison du bien qu’elles ne possèdent pas; l’homme, par exemple, le seroit parce qu’il n’a ni la vitesse de la biche ni la force du lion. Mais, au contraire, l’absence privative du bien forme le mal, de même que la privation de la vue constitue la cécité. Or le sujet de la privation est le même que celui de la forme; c’est l’être potentiel, que cet être soit seulement possible, comme la matière première sujet de la forme substantielle et de la privation contraire; qu’il soit actuellement existant, comme le corps transparent sujet de la lumière et des ténèbres. Eh bien, la forme de l’existence, et partant l’être existant lui-même est un certain bien; puis l’être purement possible est aussi, comme tel, un certain bien, car il y tend par des rapports naturels, puisqu’il est un bien possible de la même manière qu’il est un être possible. Reste donc à conclure que le bien est le sujet du mal."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Dionysius intelligit malum non esse in existentibus sicut partem, aut sicut proprietatem naturalem alicuius existentis.",
+     "fr": "Je réponds aux arguments : 1° Saint Denis veut dire que le mal n’est pas dans les choses comme en faisant partie, ou comme formant une de leurs propriétés naturelles. Voilà tout."
+    },
+    {
+     "la": "Ad secundum dicendum quod non ens negative acceptum non requirit subiectum. Sed privatio est negatio in subiecto, ut dicitur in IV Metaphys., et tale non ens est malum.",
+     "fr": "2. Le non-être, pris négativement, n’a pas besoin de sujet, rien de plus clair; mais la privation devient une négation dans le sujet, comme le remarque le Philosophe, et nous savons que le non-être négatif n’a pas la nature du mal."
+    },
+    {
+     "la": "Ad tertium dicendum quod malum non est sicut in subiecto in bono quod ei opponitur, sed in quodam alio bono, subiectum enim caecitatis non est visus, sed animal. Videtur tamen, ut Augustinus dicit, hic fallere dialecticorum regula, quae dicit contraria simul esse non posse. Hoc tamen intelligendum est secundum communem acceptionem boni et mali, non autem secundum quod specialiter accipitur hoc bonum et hoc malum. Album autem et nigrum, dulce et amarum, et huiusmodi contraria, non accipiuntur nisi specialiter, quia sunt in quibusdam generibus determinatis. Sed bonum circuit omnia genera, unde unum bonum potest simul esse cum privatione alterius boni.",
+     "fr": "3° Le mal n’a point pour sujet le bien qui lui est opposé, mais un autre bien; car ce n’est pas la vue, c’est l’animal qui est le sujet de la cécité. Mais ne violons-nous pas, comme le demande saint Augustin, cette règle dialectique, que les contraires ne peuvent exister en même temps dans le même sujet? Non : car nous parlons du bien et du mal en général, et non de tel bien et de tel mal en particulier. Le blanc et le noir, le doux et l’amer et les choses pareilles sont des contraires spéciaux, parce qu’ils n’existent que dans certaines catégories des êtres; mais la bonté s’étend dans tous les prédicaments : un bien peut donc exister en même temps que la privation d’un autre bien."
+    },
+    {
+     "la": "Ad quartum dicendum quod propheta imprecatur vae illis qui dicunt id quod est bonum, secundum quod est bonum, esse malum. Hoc autem non sequitur ex praemissis, ut per praedicta patet.",
+     "fr": "4° Le prophète s’élève, dans le texte objecté, contre ceux qui disent que le bien, considéré comme tel, est le mal. Notre doctrine implique-t-elle cette erreur monstrueuse? On peut en juger par ce qu’on vient de lire."
+    }
+   ],
+   "pages": {
+    "fr": [
+     401,
+     404
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 48 a. 4",
+   "titre": {
+    "la": "Utrum malum corrumpat totum bonum",
+    "fr": "Le mal détruit-il le bien totalement?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod malum corrumpat totum bonum. Unum enim contrariorum totaliter corrumpitur per alterum. Sed bonum et malum sunt contraria. Ergo malum potest corrumpere totum bonum.",
+     "fr": "Il paroît que le mal détruit le bien totalement. 1° Le contraire détruit entièrement le contraire opposé. Or le mal est le contraire du bien : donc le mal détruit le bien radicalement."
+    },
+    {
+     "la": "Praeterea, Augustinus dicit, in Enchirid., quod malum nocet inquantum adimit bonum. Sed bonum est sibi simile et uniforme. Ergo totaliter tollitur per malum.",
+     "fr": "2° Saint Augustin dit, Enchir., XII : « Le mal nuit en ce qu’il enlève le bien. » Or le bien est un, simple, indivisible. Donc le mal le détruit entièrement."
+    },
+    {
+     "la": "Praeterea, malum, quandiu est, nocet et aufert bonum. Sed illud a quo semper aliquid aufertur, quandoque consumitur, nisi sit infinitum; quod non potest dici de aliquo bono creato. Ergo malum consumit totaliter bonum.",
+     "fr": "3° Tant que le mal existe, il continue de nuire et d’enlever le bien. Or une chose à laquelle on enlève toujours finit par être détruite, à moins qu’elle ne soit infinie, et le bien créé ne l’est pas. Donc le mal détruit le bien jusqu’à ses derniers vestiges."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, in Enchirid., quod malum non potest totaliter consumere bonum.",
+    "fr": "Mais saint Augustin dit, Enchir., XII : « Le mal ne peut détruire entièrement le bien. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod malum non potest totaliter consumere bonum. Ad cuius evidentiam, considerandum est quod est triplex bonum. Quoddam, quod per malum totaliter tollitur, et hoc est bonum oppositum malo; sicut lumen totaliter per tenebras tollitur, et visus per caecitatem. Quoddam vero bonum est, quod nec totaliter tollitur per malum, nec diminuitur, scilicet bonum quod est subiectum mali; non enim per tenebras aliquid de substantia aeris diminuitur. Quoddam vero bonum est, quod diminuitur quidem per malum, sed non totaliter tollitur, et hoc bonum est habilitas subiecti ad actum. Diminutio autem huius boni non est accipienda per subtractionem, sicut est diminutio in quantitatibus, sed per remissionem, sicut est diminutio in qualitatibus et formis. Remissio autem huius habilitatis est accipienda e contrario intensioni ipsius. Intenditur enim huiusmodi habilitas per dispositiones quibus materia praeparatur ad actum; quae quanto magis multiplicantur in subiecto, tanto habilius est ad recipiendum perfectionem et formam. Et e contrario remittitur per dispositiones contrarias; quae quanto magis multiplicatae sunt in materia, et magis intensae, tanto magis remittitur potentia ad actum. Si igitur contrariae dispositiones in infinitum multiplicari et intendi non possunt, sed usque ad certum terminum, neque habilitas praedicta in infinitum diminuitur vel remittitur. Sicut patet in qualitatibus activis et passivis elementorum, frigiditas enim et humiditas, per quae diminuitur sive remittitur habilitas materiae ad formam ignis, non possunt multiplicari in infinitum. Si vero dispositiones contrariae in infinitum multiplicari possunt, et habilitas praedicta in infinitum diminuitur vel remittitur. Non tamen totaliter tollitur, quia semper manet in sua radice, quae est substantia subiecti. Sicut si in infinitum interponantur corpora opaca inter solem et aerem, in infinitum diminuetur habilitas aeris ad lumen, nunquam tamen totaliter tollitur, manente aere, qui secundum naturam suam est diaphanus. Similiter in infinitum potest fieri additio in peccatis, per quae semper magis ac magis minuitur habilitas animae ad gratiam, quae quidem peccata sunt quasi obstacula interposita inter nos et Deum secundum illud Isaiae LIX, *peccata nostra diviserunt inter nos et Deum*. Neque tamen tollitur totaliter ab anima praedicta habilitas, quia consequitur naturam ipsius.",
+    "fr": "Il faut dire ceci : le mal ne peut détruire le bien de fond en comble; il suffit, pour comprendre cette proposition, de considérer qu’il y a des biens de trois sortes. Le premier est totalement détruit par la corruption, de même que la lumière l’est par les ténèbres, et la vue par la cécité : c’est le bien de la forme, qui est opposé au mal. Le deuxième n’est ni totalement détruit ni diminué par la corruption, pas plus que la substance de l’air ne l’est par les ténèbres : c’est le bien du sujet, dans lequel existe le mal. Enfin le troisième n’est pas totalement détruit, mais diminué par la corruption : c’est le bien qui consiste dans l’aptitude du sujet à recevoir la forme. Cette aptitude est diminuée, non par la soustraction comme les quantités, mais par le relâchement comme les qualités et les formes. Or toute aptitude se relâche par les causes contraires à celles qui en produisent l’intensité. Puis donc que l’aptitude à la forme résulte des dispositions qui préparent la matière à recevoir l’acte, puisqu’elle va s’élargissant et se fortifiant en raison directe de ces sortes d’agents : elle se relâche par les dispositions contraires, elle se rétrécit et s’affoiblit à proportion qu’elle est envahie par des forces plus nombreuses et plus rebelles. Mais si ces forces ne peuvent se multiplier ni s’affermir toujours, sans cesse, outre toute mesure, l’aptitude à la forme ne peut non plus s’amoindrir et se relâcher indéfiniment; cela se voit dans les qualités, soit actives, soit passives, des éléments : le froid et l’humidité, qui combattent dans la matière l’acte du feu, ne vont point à jamais, sans terme, au-delà de toute proportion. Et si les obstacles, les contrariétés, la résistance augmentoient à l’infini, la capacité diminueroit dans la même proportion; mais elle ne seroit pas détruite, car elle existeroit toujours dans sa racine et dans son principe, c’est-à-dire dans la substance du sujet : mettez, par exemple, entre l’air et le soleil un nombre innombrable de corps opaques, vous diminuerez au-delà de toute appréciation possible la matière lumineuse dans notre atmosphère; mais tant que l’air aura l’existence, il conservera la capacité de recevoir la lumière, attendu qu’il est diaphane par sa nature. De même si l’on augmente le mal indéfiniment; si l’on va toujours multipliant les fautes qui sont comme des obstacles entre le pécheur et l’Etre souverainement juste, puisque le prophète dit, Is., LIX, 2 : « Vos péchés ont fait une séparation entre vous et votre Dieu, » on diminue l’aptitude que l’homme a de recevoir la grace; mais on ne la détruit pas radicalement, car elle tient à la nature de l’ame."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod bonum quod opponitur malo, totaliter tollitur, sed alia bona non totaliter tolluntur, ut dictum est.",
+     "fr": "Je réponds aux arguments : 1° Le mal détruit entièrement le bien qui lui est opposé, mais il ne détruit pas de même les autres biens : voilà ce que nous avons prouvé tout à l’heure."
+    },
+    {
+     "la": "Ad secundum dicendum quod habilitas praedicta est media inter subiectum et actum. Unde ex ea parte qua attingit actum, diminuitur per malum, sed ex ea parte qua tenet se cum subiecto, remanet. Ergo, licet bonum in se sit simile, tamen, propter comparationem eius ad diversa, non totaliter tollitur, sed in parte.",
+     "fr": "2° La capacité dont nous avons parlé, l’aptitude à la forme touche, comme intermédiaire, l’acte et le sujet : tenant à l’acte, elle est diminuée par le mal; confinant au sujet, elle est épargnée par la corruption. Ainsi le bien, quoiqu’il soit un, simple, indivisible, n’est pas détruit totalement, mais en partie, selon ses divers rapports avec des choses diverses."
+    },
+    {
+     "la": "Ad tertium dicendum quod quidam, imaginantes diminutionem boni praedicti ad similitudinem diminutionis quantitatis, dixerunt quod, sicut continuum dividitur in infinitum, facta divisione secundum eandem proportionem (ut puta quod accipiatur medium medii, vel tertium tertii), sic in proposito accidit. Sed haec ratio hic locum non habet. Quia in divisione in qua semper servatur eadem proportio, semper subtrahitur minus et minus, minus enim est medium medii quam medium totius. Sed secundum peccatum non de necessitate minus diminuit de habilitate praedicta, quam praecedens, sed forte aut aequaliter, aut magis. Dicendum est ergo quod, licet ista habilitas sit quoddam finitum, diminuitur tamen in infinitum, non per se, sed per accidens, secundum quod contrariae dispositiones etiam in infinitum augentur, ut dictum est.",
+     "fr": "3° Quelques philosophes, assimilant la diminution des choses morales à celle des choses physiques, ont dit que le bien se divise à l’infini, comme la matière, d’après une proportion uniforme, par la moitié de la moitié ou par le tiers du tiers. Cette théorie est fausse. Dans la division qui suit une marche régulière, la soustraction postérieure retranche moins que la précédente, car la moitié de la moitié est moindre que la moitié du tout; mais le deuxième péché ne diminue pas nécessairement la capacité du bien moins que le précédent, il peut la diminuer également ou davantage. Bien donc que l’aptitude à la grace soit une chose finie, elle peut diminuer à l’infini, d’une manière accidentelle, par la multiplication toujours croissante des dispositions contraires."
+    }
+   ],
+   "pages": {
+    "fr": [
+     404,
+     407
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 48 a. 5",
+   "titre": {
+    "la": "Utrum malum sufficienter dividatur per poenam et culpam",
+    "fr": "La faute et la peine sont-elles une division suffisante du mal."
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod malum insufficienter dividatur per poenam et culpam. Omnis enim defectus malum quoddam esse videtur. Sed in omnibus creaturis est quidam defectus, quod se in esse conservare non possunt, qui tamen nec poena nec culpa est. Non ergo sufficienter malum dividitur per poenam et culpam.",
+     "fr": "Il paroît que la faute et la peine ne sont pas une division suffisante du mal. 1° Tout défaut est un mal. Or, que les créatures ne puissent elles-mêmes pourvoir à leur conservation, c’est un défaut qui n’est ni une peine ni une faute. Donc la faute et la peine ne forment pas une division suffisante du mal."
+    },
+    {
+     "la": "Praeterea, in rebus irrationalibus non invenitur culpa nec poena. Invenitur tamen in eis corruptio et defectus, quae ad rationem mali pertinent. Ergo non omne malum est poena vel culpa.",
+     "fr": "2° On ne trouve dans les créatures privées de raison ni la faute ni la peine; mais on voit en elles la corruption et le défaut, qui sont un mal. Donc tout mal n’est pas une peine ou une faute."
+    },
+    {
+     "la": "Praeterea, tentatio quoddam malum est. Nec tamen est culpa, quia tentatio cui non consentitur, *non est peccatum, sed materia exercendae virtutis*, ut dicitur in Glossa II Cor. XII. Nec etiam poena, quia tentatio praecedit culpam, poena autem subsequitur. Insufficienter ergo malum dividitur per poenam et culpam.",
+     "fr": "3° La tentation est un mal. Or la tentation n’est ni une faute ni une peine. D’abord elle n’est pas une faute, car la Glose dit sur un passage de saint Paul : « Quand on ne consent pas à la tentation, elle n’est pas un péché, mais une occasion de s’exercer dans la vertu; » ensuite elle n’est pas une peine, car la tentation précède la faute et la peine la suit. Donc il y a des maux qui ne sont ni une faute ni une peine."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, videtur quod divisio sit superflua. Ut enim Augustinus dicit, in Enchirid., malum dicitur quia nocet. Quod autem nocet, poenale est. Omne ergo malum sub poena continetur.",
+    "fr": "Mais, d’une autre part, il paroît que cette distinction est plus que suffisante. En effet, saint Augustin dit, Enchir., XII : « Le mal est ce qui nuit. » Or ce qui nuit est une peine : donc il suffit de dire que tout mal est une peine."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod malum, sicut supra dictum est, est privatio boni, quod in perfectione et actu consistit principaliter et per se. Actus autem est duplex, primus, et secundus. Actus quidem primus est forma et integritas rei, actus autem secundus est operatio. Contingit ergo malum esse dupliciter. Uno modo, per subtractionem formae, aut alicuius partis, quae requiritur ad integritatem rei; sicut caecitas malum est, et carere membro. Alio modo, per subtractionem debitae operationis; vel quia omnino non est; vel quia debitum modum et ordinem non habet. Quia vero bonum simpliciter est obiectum voluntatis, malum, quod est privatio boni, secundum specialem rationem invenitur in creaturis rationalibus habentibus voluntatem. Malum igitur quod est per subtractionem formae vel integritatis rei, habet rationem poenae; et praecipue supposito quod omnia divinae providentiae et iustitiae subdantur, ut supra ostensum est, de ratione enim poenae est, quod sit contraria voluntati. Malum autem quod consistit in subtractione debitae operationis in rebus voluntariis, habet rationem culpae. Hoc enim imputatur alicui in culpam, cum deficit a perfecta actione, cuius dominus est secundum voluntatem. Sic igitur omne malum in rebus voluntariis consideratum vel est poena vel culpa.",
+    "fr": "Il faut dire ceci : le mal est la privation proprement dite et non la simple négation du bien, qui consiste essentiellement dans l’acte et la perfection. On distingue deux sortes d’actes : l’acte premier et l’acte second. L’acte premier est la forme et l’intégrité des êtres; l’acte second est leur opération. De là des maux qui ont une double nature : d’abord le mal qui enlève la forme ou une partie intégrante des êtres, comme la cécité et la privation d’un membre; ensuite le mal qui enlève l’opération convenable, soit en la détruisant totalement, soit en lui ôtant l’ordre et la rectitude. Mais puisque le bien forme l’objet exclusif de la volonté, son contraire, le mal existe d’une manière particulière dans les créatures raisonnables, qui ont le volontaire et le libre. En effet, le mal qui enlève la forme et l’intégrité de l’être implique l’idée de peine, d’autant plus que toutes les choses sont soumises à la Providence et à la justice divine, et que le châtiment a pour caractère propre d’être contre la volonté; puis le mal qui enlève l’opération convenable dans les choses volontaires, emporte l’idée de faute, car l’être raisonnable devient coupable du moment où il est hors de l’action droite, qu’il domine par sa volonté. Voilà comment, dans les choses volontaires, tout mal est peine ou faute."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, quia malum privatio est boni, et non negatio pura, ut dictum est supra; non omnis defectus boni est malum, sed defectus boni quod natum est et debet haberi. Defectus enim visionis non est malum in lapide, sed in animali, quia contra rationem lapidis est, quod visum habeat. Similiter etiam contra rationem creaturae est, quod in esse conservetur a seipsa, quia idem dat esse et conservat. Unde iste defectus non est malum creaturae.",
+     "fr": "Je réponds aux arguments : 1° Puisque le mal est la privation proprement dite et non la simple négation du bien, tout défaut du bien n’est pas un mal, mais seulement le défaut du bien que les êtres doivent avoir; car le défaut de la vue, pour être un mal dans l’homme, n’en est pas un dans la pierre, parce qu’il est contre la nature de la matière brute qu’elle jouisse de la vue. Semblablement, que les créatures pourvoient elles-mêmes à leur conservation, cela n’est pas conforme à la nature des choses, car celui-là seul conserve l’existence qui la donne : le défaut de conservation propre, personnelle, n’est donc pas un mal dans les êtres créés."
+    },
+    {
+     "la": "Ad secundum dicendum quod poena et culpa non dividunt malum simpliciter; sed malum in rebus voluntariis.",
+     "fr": "2° La peine et la faute ne divisent pas le mal en général, mais le mal qui réside dans les choses volontaires."
+    },
+    {
+     "la": "Ad tertium dicendum quod tentatio, prout importat provocationem ad malum, semper malum culpae est in tentante. Sed in eo qui tentatur, non est proprie, nisi secundum quod aliqualiter immutatur, sic enim actio agentis est in patiente. Secundum autem quod tentatus immutatur ad malum a tentante, incidit in culpam.",
+     "fr": "3° La tentation, prise activement, comme provocation au mal, est toujours une faute dans le tentateur; mais considérée passivement, dans celui qui est tenté, elle n’est point une faute proprement dite, à moins qu’elle ne produise un effet analogue à la cause; car alors l’action de l’agent est dans le patient. En consentant à la tentation, la volonté tombe dans le péché."
+    },
+    {
+     "la": "Ad quartum dicendum quod de ratione poenae est, quod noceat agenti in seipso. Sed de ratione culpae est, quod noceat agenti in sua actione. Et sic utrumque sub malo continetur, secundum quod habet rationem nocumenti.",
+     "fr": "Pour répondre à l’argument contraire, il faut considérer que la peine nuit à l’agent dans son être, mais que la faute lui nuit dans son action. La peine et la faute rentrent donc dans l’idée du mal en tant qu’il est une chose nuisible."
+    }
+   ],
+   "pages": {
+    "fr": [
+     407,
+     410
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 48 a. 6",
+   "titre": {
+    "la": "Utrum habeat plus de ratione mali poena quam culpa",
+    "fr": "La peine participe-t-elle plus à la nature du mal que la faute?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod habeat plus de ratione mali poena quam culpa. Culpa enim se habet ad poenam, ut meritum ad praemium. Sed praemium habet plus de ratione boni quam meritum, cum sit finis eius. Ergo poena plus habet de ratione mali quam culpa.",
+     "fr": "Il paroît que la peine participe plus à la nature du mal que la faute. 1° La faute est à la peine ce que le mérite est à la récompense. Or la récompense participe plus à la nature du bien que le mérite, puisqu’elle en est la fin. Donc la peine participe plus à la nature du mal que la faute."
+    },
+    {
+     "la": "Praeterea, illud est maius malum, quod opponitur maiori bono. Sed poena, sicut dictum est, opponitur bono agentis, culpa autem bono actionis. Cum ergo melius sit agens quam actio, videtur quod peius sit poena quam culpa.",
+     "fr": "2° Le plus grand mal est celui qui est opposé au plus grand bien. Or la peine est opposée au bien de l’agent, et la faute l’est au bien de l’action. Puis donc que l’agent est meilleur que l’action, la peine est un plus grand mal que la faute."
+    },
+    {
+     "la": "Praeterea, ipsa privatio finis poena quaedam est, quae dicitur carentia visionis divinae. Malum autem culpae est per privationem ordinis ad finem. Ergo poena est maius malum quam culpa.",
+     "fr": "3° La peine nous prive de notre fin dernière, de la vision béatifique; mais la faute détruit seulement nos rapports avec cette fin. Donc la peine est un plus grand mal que la faute."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, sapiens artifex inducit minus malum ad vitandum maius; sicut medicus praecidit membrum, ne corrumpatur corpus. Sed Dei sapientia infert poenam ad vitandam culpam. Ergo culpa est maius malum quam poena.",
+    "fr": "Mais le sage choisit un moindre mal pour en éviter un plus grand : ainsi le médecin coupe le membre plutôt que de laisser tout le corps se corrompre. Or Dieu a établi la peine pour prévenir la faute. Donc la faute est un plus grand mal que la peine."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod culpa habet plus de ratione mali quam poena, et non solum quam poena sensibilis, quae consistit in privatione corporalium bonorum, cuiusmodi poenas plures intelligunt; sed etiam universaliter accipiendo poenam, secundum quod privatio gratiae vel gloriae poenae quaedam sunt. Cuius est duplex ratio. Prima quidem est, quia ex malo culpae fit aliquis malus, non autem ex malo poenae; secundum illud Dionysii, IV cap. de Div. Nom., *puniri non est malum, sed fieri poena dignum*. Et hoc ideo est quia, cum bonum simpliciter consistat in actu, et non in potentia, ultimus autem actus est operatio, vel usus quarumcumque rerum habitarum; bonum hominis simpliciter consideratur in bona operatione, vel bono usu rerum habitarum. Utimur autem rebus omnibus per voluntatem. Unde ex bona voluntate, qua homo bene utitur rebus habitis, dicitur homo bonus; et ex mala, malus. Potest enim qui habet malam voluntatem, etiam bono quod habet, male uti; sicut si grammaticus voluntarie incongrue loquatur. Quia ergo culpa consistit in deordinato actu voluntatis, poena vero in privatione alicuius eorum quibus utitur voluntas; perfectius habet rationem mali culpa quam poena. Secunda ratio sumi potest ex hoc, quod Deus est auctor mali poenae, non autem mali culpae. Cuius ratio est, quia malum poenae privat bonum creaturae, sive accipiatur bonum creaturae aliquid creatum, sicut caecitas privat visum; sive sit bonum increatum, sicut per carentiam visionis divinae tollitur creaturae bonum increatum. Malum vero culpae opponitur proprie ipsi bono increato, contrariatur enim impletioni divinae voluntatis, et divino amori quo bonum divinum in seipso amatur; et non solum secundum quod participatur a creatura. Sic igitur patet quod culpa habet plus de ratione mali quam poena.",
+    "fr": "Il faut dire ceci : la faute l’emporte dans la nature du mal sur la peine, non-seulement sur la peine sensible qui consiste dans la privation des biens corporels, mais sur la peine prise en général, même sur la perte de la grace et du bonheur éternel. On peut apporter deux preuves à l’appui de cette vérité. D’abord la faute rend l’homme mauvais, mais non la peine : car « ce n’est pas un mal, dit l’Aréopagite, De div. Nom., IV, d’être puni, mais de mériter la peine. » Comme, d’une part, le bien consiste dans l’acte et non dans la puissance; comme, d’une autre part, le dernier acte est l’opération ou l’usage, le bien de l’homme résulte des bonnes actions ou du bon usage. Or qu’est-ce qui donne à l’usage un caractère de bonté ou de malice, si ce n’est la volonté? En dernière analyse donc, c’est la volonté qui rend l’homme bon ou mauvais; car celui qui a une mauvaise volonté peut tourner à mal le bien qu’il possède, comme le grammairien qui pécheroit volontairement contre les règles de la langue. Puis donc que la faute consiste dans l’acte désordonné de la volonté, tandis que la peine est la privation des choses dont use cette faculté morale, il suit que le premier de ces maux est plus grand que le dernier. Ensuite Dieu est l’auteur de la peine, mais il ne l’est pas de la faute. Tout le monde voit la raison de cette différence : c’est que la peine détruit le bien, soit temporel, soit éternel de la créature; mais la faute s’attaque directement au bien incréé, elle s’oppose à l’accomplissement de la volonté suprême, elle est contraire à l’amour divin par lequel on aime le souverain bien dans lui-même, non pas seulement dans la participation qui en est faite aux êtres finis. Seconde raison qui montre pourquoi le péché est un plus grand mal que la privation de tous les biens."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, licet culpa terminetur ad poenam, sicut meritum ad praemium, tamen culpa non intenditur propter poenam, sicut meritum propter praemium, sed potius e converso poena inducitur ut vitetur culpa. Et sic culpa est peius quam poena.",
+     "fr": "Je réponds aux arguments : 1° Bien que la faute conduise à la peine, comme le mérite mène à la récompense, cependant on n’établit pas la peine en vue de provoquer la faute, ainsi qu’on décerne la récompense dans le but d’obtenir le mérite; au contraire, on porte la peine pour faire éviter la faute. Nous devons donc le répéter, ce dernier mal est plus grand que le premier."
+    },
+    {
+     "la": "Ad secundum dicendum quod ordo actionis, qui tollitur per culpam, est perfectius bonum agentis, cum sit perfectio secunda, quam bonum quod tollitur per poenam, quod est perfectio prima.",
+     "fr": "2° Le bien que détruit la faute, l’ordre de l’action est plus parfait que le bien que détruit la peine; car l’un est la perfection seconde et l’autre la perfection première."
+    },
+    {
+     "la": "Ad tertium dicendum quod non est comparatio culpae ad poenam sicut finis et ordinis ad finem, quia utrumque potest privari aliquo modo et per culpam, et per poenam. Sed per poenam quidem, secundum quod ipse homo removetur a fine, et ab ordine ad finem, per culpam vero, secundum quod ista privatio pertinet ad actionem, quae non ordinatur ad finem debitum.",
+     "fr": "3° La peine n’est pas à la faute ce que la fin est à l’ordre. En effet, ces deux maux détruisent également, à certain égard, notre fin dernière et l’ordre qui nous y rattache : l’un, en nous écartant de cette fin et de l’ordre où elle se trouve; l’autre, en produisant un acte coordonné à une fin mauvaise."
+    }
+   ],
+   "pages": {
+    "fr": [
+     410,
+     413
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   394,
+   413
+  ]
+ },
+ "revision": 1
+}
