@@ -19,7 +19,7 @@ import { reunirCombats, type CombatExamen } from './examen/carnet.ts';
 import { commenceParLEssentiel, departGarde, poserDepart, poserSeuilHabituel, seuilHabituel } from './seuil.ts';
 import { TABLES } from './types';
 import { fondre, noteLibre } from './notes-libres.ts';
-import { fusionnerReponses, META_REPONSES, type ProfilReponses } from './reponses.ts';
+import { fusionnerReponses, REPONSES_REUNIES, type ProfilReponses } from './reponses.ts';
 import { LOCAL_DU_COMPTE, lireLocal, META_LISTES, poserLocal, propreALAppareil } from './sync-reglages.ts';
 
 /** Base locale (IndexedDB) ; la synchronisation avec le compte s'y branche (sync.ts). */
@@ -306,7 +306,7 @@ async function fusionnerLigne(nom: string, l: Record<string, unknown>, duFichier
 		const [a, b] = [ici.valeur, l.valeur];
 		let valeur: unknown = a;
 		if (META_LISTES.includes(l.cle as string) && Array.isArray(a) && Array.isArray(b)) valeur = [...new Set([...a, ...b])];
-		else if (l.cle === META_REPONSES) valeur = fusionnerReponses(a as ProfilReponses, b as ProfilReponses);
+		else if (REPONSES_REUNIES.includes(l.cle as string)) valeur = fusionnerReponses(a as ProfilReponses, b as ProfilReponses);
 		if (pareil(valeur, a)) return false;
 		return (await t.put({ ...ici, valeur }), true);
 	}

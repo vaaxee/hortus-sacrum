@@ -135,5 +135,7 @@ describe('une neuvaine que l’utilisateur n’a pas prise', () => {
 		expect(await avec('plan:2026:essai')).toBe(true);
 		expect(await avec('plan:2026:essai', 'non')).toBe(false);
 		expect(await avec('personnelle', 'non')).toBe(true);
+		// à la date choisie dans « Mon jardin », la consécration s'annonce toujours
+		expect(await avec('plan:consecration-a-jesus-par-marie-renouvellement', 'non')).toBe(true);
 	});
 });

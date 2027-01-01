@@ -2,6 +2,7 @@
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { jourDu, rangLisible, teinte, type Jour } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
+	import { lirePratiques } from '#lib/jardin.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import SansCalendrier from '#lib/SansCalendrier.svelte';
 	import { invocation } from '#lib/invocations.ts';
@@ -26,7 +27,7 @@
 		const dt = date,
 			dd = d;
 		jourDu(dt).then((j) => (jour = j));
-		db.pratiques.toArray().then((p) => (pratiques = p.filter((x) => !x.supprimeLe && (x.active || x.type === 'roue'))));
+		lirePratiques().then((p) => (pratiques = p.filter((x) => !x.supprimeLe && (x.active || x.type === 'roue'))));
 		db.fetes
 			.where('[mois+jour]')
 			.equals([dd.getMonth() + 1, dd.getDate()])
