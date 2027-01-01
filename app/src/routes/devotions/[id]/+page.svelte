@@ -294,6 +294,7 @@
 					<button onclick={inviter}>Prier à plusieurs</button>
 					<p class="petit">
 						Un lien à envoyer&nbsp;: il dit la prière et les jours, rien d’autre. Ni votre nom, ni votre titre, ni votre intention.
+						{#if liees.some((t) => t.origine === 'personnel')}Votre prière personnelle n’est pas envoyée.{/if}
 					</p>
 					<p class="petit" role="status">{suite === 'copie' ? 'Lien copié.' : ''}</p>
 					{#if suite === 'echec'}<label><span>Lien à copier</span><input type="text" readonly value={lien} /></label>{/if}

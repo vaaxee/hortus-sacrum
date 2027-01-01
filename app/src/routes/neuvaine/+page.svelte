@@ -5,7 +5,8 @@
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { jourCourant } from '#lib/jour.svelte.ts';
-	import { identifiant, joursRestants, lireLien, pratiqueDe } from '#lib/neuvaine-a-plusieurs.ts';
+	import { identifiant, joursRestants, lireLien, livrees, pratiqueDe } from '#lib/neuvaine-a-plusieurs.ts';
+	import { toutEstLa } from '#lib/seed.ts';
 	import type { Pratique, Texte } from '#lib/types.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
 
@@ -19,8 +20,10 @@
 			const n = neuvaine;
 			return async (): Promise<Lu> => {
 				if (!n) return { textes: [], pret: true };
-				const textes = (await db.textes.bulkGet(n.prieres)).filter((t): t is Texte => !!t);
-				return { textes, suivie: await db.pratiques.get(identifiant(n)), pret: (await db.textes.count()) > 0 };
+				const trouves = await db.textes.bulkGet(n.prieres);
+				// une prière du lien manque : elle est peut-être encore en route
+				const pret = trouves.every((t) => !!t) || (await toutEstLa());
+				return { textes: pret ? livrees(trouves) : [], suivie: await db.pratiques.get(identifiant(n)), pret };
 			};
 		},
 		{ textes: [], pret: false } as Lu
@@ -31,7 +34,7 @@
 	async function suivre() {
 		if (!neuvaine) return;
 		const deja = lu.v.suivie;
-		const p = pratiqueDe(neuvaine, lu.v.textes[0].titre, aujourdhui);
+		const p = pratiqueDe(neuvaine, $state.snapshot(lu.v.textes) as Texte[], aujourdhui);
 		if (!p) return;
 		if (!deja) await creer<Pratique>('pratiques', p);
 		else if (deja.supprimeLe || !deja.active) {

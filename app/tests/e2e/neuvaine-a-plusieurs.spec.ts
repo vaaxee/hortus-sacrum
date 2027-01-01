@@ -56,6 +56,13 @@ test('rejointe en chemin, finie, ou lien abîmé', async ({ page }) => {
 	await expect(page.getByText('0 sur 6')).toBeVisible({ timeout: 30_000 });
 	await expect(page.getByText('Série interrompue')).toHaveCount(0);
 
+	// une prière inconnue dans le lien n'est ni montrée, ni gardée
+	await page.goto(lien(iso(1)) + '&p=mots%20inconnus');
+	await expect(page.locator('main ul.reglee li')).toHaveCount(1, { timeout: 60_000 });
+	await page.getByRole('button', { name: 'La suivre' }).click();
+	await expect(page.getByText('0 sur 9')).toBeVisible({ timeout: 30_000 });
+	expect(decodeURIComponent(page.url())).not.toContain('inconnus');
+
 	await page.goto('/devotions');
 	await page.getByRole('link', { name: 'Rejoindre une neuvaine' }).click();
 	const champ = page.getByLabel('Collez ici le lien reçu');

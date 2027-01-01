@@ -45,7 +45,16 @@ export function lireLien(lien: string): Neuvaine | null {
 	return dateVraie(debut) && prieres.length ? { prieres, debut } : null;
 }
 
-export const identifiant = (n: Neuvaine) => `neuvaine:${n.debut}:${n.prieres.join('+')}`;
+/** Une empreinte du lien, et non ce qu'il porte : le même lien donne la même dévotion, et rien d'inconnu ne se garde par là. */
+export function identifiant(n: Neuvaine): string {
+	let [a, b] = [0x811c9dc5, 0x9e3779b9];
+	for (const c of n.prieres.join('\n')) {
+		a = Math.imul(a ^ c.codePointAt(0)!, 0x01000193);
+		b = Math.imul(b ^ c.codePointAt(0)!, 0x5bd1e995);
+		b ^= b >>> 15;
+	}
+	return `neuvaine:${n.debut}:${[a, b].map((x) => (x >>> 0).toString(36)).join('-')}`;
+}
 
 /** Les jours qui restent, celui-ci compris ; vide si elle est finie. */
 export const joursRestants = (n: Neuvaine, aujourdhui: string) =>
@@ -53,17 +62,21 @@ export const joursRestants = (n: Neuvaine, aujourdhui: string) =>
 		(o) => o.date >= aujourdhui
 	);
 
-/** La dévotion à garder ici. Rejointe en chemin, elle part d'aujourd'hui : les jours d'avant ne sont pas dits manqués. */
-export function pratiqueDe(n: Neuvaine, titre: string, aujourdhui: string): Omit<Pratique, 'creeLe' | 'modifieLe'> | null {
+/** Les prières livrées, parmi celles d'un lien trouvées ici : jamais un texte personnel, même si son identifiant est le même. */
+export const livrees = (textes: (Texte | undefined)[]): Texte[] => textes.filter((t): t is Texte => !!t && t.origine !== 'personnel');
+
+/** La dévotion à garder ici, avec les seules prières livrées trouvées dans la base. Rejointe en chemin, elle part d'aujourd'hui : les jours d'avant ne sont pas dits manqués. */
+export function pratiqueDe(n: Neuvaine, trouvees: Texte[], aujourdhui: string): Omit<Pratique, 'creeLe' | 'modifieLe'> | null {
 	const reste = joursRestants(n, aujourdhui);
-	if (!reste.length) return null;
+	const textes = livrees(trouvees);
+	if (!reste.length || !textes.length) return null;
 	return {
 		id: identifiant(n),
 		origine: 'personnel',
-		titre: `Neuvaine : ${titre}`,
+		titre: `Neuvaine : ${textes[0].titre}`,
 		type: 'neuvaine',
 		regle: { genre: 'consecutifs', nombre: reste.length, jourSemaine: null, debut: reste[0].date },
-		textes: n.prieres,
+		textes: textes.map((t) => t.id),
 		promesses: '',
 		indulgence: '',
 		source: { ...SOURCE_VIDE },
