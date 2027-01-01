@@ -357,6 +357,24 @@ Laissées, 1855 les porte aussi (page du scan) : 341 « tautôt » ; 344 « Il p
 398 « suprème » ; 403 et 404 « une essence? » ; 407 « être on non-être » ; 412 « 2. » pour « 2° » ; 416 et 423 point au lieu de « ? » ; 427 « Amos., » ;
 429 « 4° » après « 2° » ; 430 « 5° » pour « 4° ».
 
+### Français et latin ne disent pas la même chose (q. 44 à 49)
+
+Vu sur l'image : 1880 et 1855 portent le même texte. Gardé tel quel.
+
+| Endroit | Lachat | Latin |
+| --- | --- | --- |
+| q. 44 a. 2, corps | formes accidentelles pour « cette chose-ci », substantielles pour « telle » | l'inverse |
+| q. 45 a. 3, obj. 3 | « elle en seroit le sujet » | *accidens eius* |
+| q. 45 a. 6, rép. 2 | « la sagesse qui gouverne » (au Saint-Esprit) | *bonitas* |
+| q. 46 a. 1, rép. 8 | « avant le temps » | *prior mundo duratione* |
+| q. 46 a. 3, obj. 1 | « principalement dans le monde corporel, la durée successive pour mesure » | *non mensurat… praecipue incorporalium* |
+| q. 47 a. 3, corps | « l'ordre universel manifeste l'ordre du monde » | *unitatem mundi* |
+| q. 49 a. 2, rép. 3 | « la perte du navire » | *nautae* |
+
+Petites singularités, les mêmes dans les deux éditions : q. 45 a. 7 « le verbe conçu et l'amour procédants » ; q. 46 a. 2, obj. 7 « le Père… du Fils »
+(majuscules) ; q. 46 a. 3 « Ps. CIII, 14 » (pour 24) ; q. 47 a. 1 « l'ont attribué » ; q. 48 a. 1 « l'être et la perfection constitue » ; q. 48 a. 2
+« degrés de bontés ».
+
 ## Écarts de mots : 1880 gardé
 
 Déjà relevés pour les q. 14 à 43 dans `A_REPRENDRE.txt`. Vus en plus aux q. 1 à 11 (page du scan ; 1880 / 1855) : 48 « s'explique » / « s'exprime » ;
