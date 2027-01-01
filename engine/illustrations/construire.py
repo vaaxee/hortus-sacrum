@@ -7,7 +7,7 @@ l'original du musée le permet, jamais agrandie ; chargée seulement là où l'i
     python engine/illustrations/construire.py --tout     # tout refaire
 
 Des œuvres en couleur seulement : une image presque sans couleur est signalée ici et refusée par
-le test illustrations.test.ts. `grecques` et `francaises` : les fonds d’or et les œuvres françaises réservés à ces
+le test illustrations.test.ts. Seule exception, cinq gravures (`gravures`), que ce script ne refait pas. `grecques` et `francaises` : les fonds d’or et les œuvres françaises réservés à ces
 directions, préparés de même. Écrits dans le JSON : les dimensions (`l`, `h`, et `grand` : largeur et hauteur du grand
 fichier), la mesure de la couleur (`couleur`) et la teinte moyenne (`fond`), montrée pendant le chargement. Les fichiers qui ne sont plus dans le JSON sont retirés.
 
@@ -192,7 +192,8 @@ def main() -> None:
 
     with ThreadPoolExecutor(4) as ex:
         list(ex.map(une, oeuvres))
-    ids = {o["id"] for o in oeuvres}
+    # les gravures de Doré (`gravures`) viennent d'un PDF, redressées une à une : gardées telles que livrées
+    ids = {o["id"] for o in oeuvres + donnees["gravures"]}
     for f in [*CIBLE.glob("*.webp"), *GRANDES.glob("*.webp")]:
         if f.stem not in ids:
             f.unlink()
