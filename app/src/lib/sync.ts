@@ -24,7 +24,8 @@ import { direction, eglise, lireDirection, reglerBascule, revoirTheme, theme, ty
 import { iso } from './calendrier.ts';
 import { SUPABASE_CLE, SUPABASE_URL } from './config.ts';
 import { contenu, db, mettreALaCorbeille, pareil, sansEnvoi, textesDe, versions } from './db.ts';
-import { reprendreBrouillons } from './brouillons.ts';
+import { mettreIntentionDeCote, poserIntentionEnAttente, reprendreBrouillons, reprendreIntentionDeCote } from './brouillons.ts';
+import { lireIntentions } from './intentions.ts';
 import { habitsActifs } from './habits.ts';
 import { reunirCombats } from './examen/carnet.ts';
 import { fondre, noteLibre } from './notes-libres.ts';
@@ -33,7 +34,7 @@ import { planifier as planifierRappels, REGLAGES_DEFAUT } from './rappels.ts';
 import { amorcer, DEPART, livrerLaSuite, textesEnRoute, toutEstLa } from './seed.ts';
 import { adopter, dateDe, estDepart, fetesEnDouble, fusionner, instant, livre, touche, type Ligne } from './sync-fusion.ts';
 import { commenceParLEssentiel, poserDepart } from './seuil.ts';
-import { fusionnerReponses, META_REPONSES, type ProfilReponses } from './reponses.ts';
+import { fusionnerReponses, META_JARDIN, META_REPONSES, REPONSES_REUNIES, type ProfilReponses } from './reponses.ts';
 import { LOCAL_DU_COMPTE, META_DU_COMPTE, META_LISTES, lireLocal, poserLocal, propreALAppareil } from './sync-reglages.ts';
 import { TABLES } from './types.ts';
 
@@ -511,8 +512,10 @@ async function changerDeCompte(uid: string) {
 		await db.meta.bulkPut(gardees);
 		if (actif !== undefined) await db.meta.put({ cle: 'rappels', valeur: { actif } });
 		if (ancien && file.length) await db.meta.put({ cle: DE_COTE + ancien, valeur: file });
+		if (ancien) await mettreIntentionDeCote(ancien);
 		await db.meta.put({ cle: PROPRIETAIRE, valeur: uid });
 	});
+	poserIntentionEnAttente('');
 	for (const [k, v] of Object.entries(LOCAL_DU_COMPTE)) await recevoirLocal(k, v);
 	livraison = true;
 	try {
@@ -525,6 +528,7 @@ async function changerDeCompte(uid: string) {
 
 /** Remet en place ce qui avait été mis de côté pour ce compte. */
 async function reprendreDeCote(uid: string) {
+	await reprendreIntentionDeCote(uid);
 	const file = await lireMeta<Attente[]>(DE_COTE + uid);
 	if (!file) return;
 	await enSilence(async () => {
@@ -620,7 +624,14 @@ export const compteDejaServi = () => compteServait;
 
 /** Cet appareil a déjà servi : quelque chose y a été noté, coché ou répondu. */
 async function dejaServi(): Promise<boolean> {
-	return !!((await db.fetes.count()) || (await db.coches.count()) || (await db.notes.count()) || (await db.meta.get(META_REPONSES)));
+	return !!(
+		(await db.fetes.count()) ||
+		(await db.coches.count()) ||
+		(await db.notes.count()) ||
+		(await lireIntentions()).length ||
+		(await db.meta.get(META_REPONSES)) ||
+		(await db.meta.get(META_JARDIN))
+	);
 }
 
 const DEPART_ESSENTIEL = 'local:seuil-depart';
@@ -891,7 +902,7 @@ function fusionnerReglage(id: string, local: unknown, distant: unknown, localPlu
 	// un compte qui a déjà renoncé à « l'essentiel d'abord » ne le reprend pas d'un appareil neuf
 	// et qui avait commencé avant les quatre prières seules garde sa liste (seuil.ts)
 	if (id === DEPART_ESSENTIEL) return distant && local === 'praecipua' ? local : distant;
-	if (k === META_REPONSES) return fusionnerReponses(local as ProfilReponses, distant as ProfilReponses);
+	if (REPONSES_REUNIES.includes(k)) return fusionnerReponses(local as ProfilReponses, distant as ProfilReponses);
 	return localPlusRecent ? local : distant;
 }
 
@@ -918,8 +929,8 @@ function appliquer(lignes: Distant[], premiere: boolean): Promise<Distant[]> {
 
 			if (r.collection === REGLAGES) {
 				const distant = r.efface ? undefined : r.contenu.valeur;
-				// les réponses du profil se réunissent toujours une à une : deux appareils répondent chacun à leur question
-				if ((premiere || r.id === `meta:${META_REPONSES}`) && a && !a.efface && distant !== undefined) {
+				// les réponses du profil et les gestes du jardin se réunissent toujours un à un : deux appareils répondent chacun à leur question
+				if ((premiere || REPONSES_REUNIES.some((x) => r.id === `meta:${x}`)) && a && !a.efface && distant !== undefined) {
 					const v = fusionnerReglage(r.id, (a.contenu as Ligne).valeur, distant, plusRecent);
 					await poserReglage(r.id, v);
 					if (pareil(v, distant)) await db.sortie.delete(k);
@@ -1027,5 +1038,5 @@ async function garderVersion(c: Collection, perdante: Ligne) {
 /** Une donnée de l'utilisateur est-elle déjà ici ? Sert à proposer « Retrouver mes données » sur une app neuve. */
 export async function appNeuve(): Promise<boolean> {
 	if (get(etatSync).genre !== 'deconnecte' || (await lireMeta(PROPRIETAIRE))) return false;
-	return !(await db.fetes.count()) && !(await db.coches.count()) && !(await db.notes.count());
+	return !(await db.fetes.count()) && !(await db.coches.count()) && !(await db.notes.count()) && !(await lireIntentions()).length;
 }

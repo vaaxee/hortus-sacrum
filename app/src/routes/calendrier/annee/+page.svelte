@@ -19,6 +19,7 @@
 	} from '#lib/annee.ts';
 	import { abstinenceDeLAnnee, anneeLiturgique, classe, MOIS_DEVOTION, NOMS_MOIS, teinte, type JourDeLAnnee } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
+	import { lirePratiques } from '#lib/jardin.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { vivant } from '#lib/live.ts';
@@ -43,7 +44,7 @@
 			charge = true;
 		});
 	});
-	const pratiquesLues = vivant<Pratique[] | null>(() => db.pratiques.toArray(), null);
+	const pratiquesLues = vivant<Pratique[] | null>(() => lirePratiques(), null);
 	const fetesLues = vivant<FetePerso[] | null>(() => db.fetes.toArray(), null);
 	const pratiques = $derived($pratiquesLues ?? []);
 	const fetes = $derived($fetesLues ?? []);

@@ -7,7 +7,9 @@
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { iso } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
-	import NoteLibre from '#lib/NoteLibre.svelte';
+	import MesIntentions from '#lib/MesIntentions.svelte';
+	import OraisonPreparee from '#lib/OraisonPreparee.svelte';
+	import { oraisonPreparee } from '#lib/oraison.ts';
 	import {
 		ANGELIQUE,
 		couronneDe,
@@ -502,9 +504,9 @@
 				{#if souffle}<Souffle force={souffle.force} oeuvre={petitesOeuvres.get(k)} />{/if}
 				{#if s.genre === 'champ'}
 					<section class="champ" data-section={cleDe(k)}>
-						<h2 class="pc">{s.champ}</h2>
-						<!-- champ libre (intentions particulières) : une note du jour à part -->
-						{#key date}<NoteLibre id="intentions:{date}" {date} nom={s.champ ?? ''} />{/key}
+						<!-- « Intentions particulières du jour » : la liste qui reste d'un jour à l'autre, la même qu'à la communion -->
+						<h2 class="pc">Mes intentions</h2>
+						<MesIntentions />
 					</section>
 				{:else if s.genre === 'examen' && s.examen}
 					<div data-section={cleDe(k)}>
@@ -640,6 +642,12 @@
 					{@render membres(p.membres)}
 				{/if}
 			{/each}
+
+			{#if oraisonPreparee() && vie.jr?.lectures.some((l) => l.id === 'lec:meditation')}
+				<!-- l'oraison à ses heures, si on l'a demandé : annexe repliée, ni case ni durée ; rien quand la méditation n'est pas au programme -->
+				{#if id === 'prog:priere-du-soir'}<OraisonPreparee {date} moment="veille" />
+				{:else if id === 'prog:angelus'}<OraisonPreparee {date} moment="bouquet" />{/if}
+			{/if}
 
 			{#if petitesOeuvres.size}
 				<div class="colophon">

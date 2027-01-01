@@ -3006,11 +3006,11 @@
   "est_fete_sanctorale": false,
   "propre": null,
   "fichier_divinum_officium": "Tempora/Epi1-0g",
-  "introit_incipit": "Exsúltet gáudio pater Justi",
+  "introit_incipit": "Exsúltat gáudio pater Justi",
   "introit": {
    "la": [
     "!Prov 23:24; 23:25",
-    "v. Exsúltet gáudio pater Justi, gáudeat Pater tuus et Mater tua, et exsúltet quæ génuit te.",
+    "v. Exsúltat gáudio pater Justi, gáudeat Pater tuus et Mater tua, et exsúltet quæ génuit te.",
     "!Ps 83:2-3",
     "Quam dilécta tabernácula tua, Dómine virtútum! Concupíscit, et déficit ánima mea in átria Dómini.",
     "&Gloria",
@@ -3100,11 +3100,11 @@
   "introit_incipit": "In excélso throno vidi sedére…",
   "introit": {
    "la": [
-    "v. In excélso throno vidi sedére virum, quem adórat multitúdo Angelórum, psalléntes in unum: ecce, cujus impérii nomen est in ætérnum",
+    "v. In excélso throno vidi sedére virum, quem adórat multitúdo Angelórum, psalléntes in unum: ecce, cujus impérii nomen est in ætérnum.",
     "!Ps 99:1",
     "Jubiláte Deo, omnis terra: servíte Dómino in lætítia.",
     "&Gloria",
-    "v. In excélso throno vidi sedére virum, quem adórat multitúdo Angelórum, psalléntes in unum: ecce, cujus impérii nomen est in ætérnum"
+    "v. In excélso throno vidi sedére virum, quem adórat multitúdo Angelórum, psalléntes in unum: ecce, cujus impérii nomen est in ætérnum."
    ],
    "fr": [
     "! ",
@@ -9087,7 +9087,7 @@
     "!Ps 42:1-2.",
     "v. Júdica me, Deus, et discérne causam meam de gente non sancta: ab hómine iníquo et dolóso éripe me: quia tu es Deus meus et fortitúdo mea.",
     "!Ps 42:3",
-    "Emítte lucem tuam et veritátem tuam: ipsa me de duxérunt et adduxérunt in montem sanctum tuum et in tabernácula tua.",
+    "Emítte lucem tuam et veritátem tuam: ipsa me deduxérunt et adduxérunt in montem sanctum tuum et in tabernácula tua.",
     "v. Júdica me, Deus, et discérne causam meam de gente non sancta: ab hómine iníquo et dolóso éripe me: quia tu es Deus meus et fortitúdo mea."
    ],
    "fr": [
@@ -13184,7 +13184,8 @@
    "fr": [
     "!Gal 6:14.",
     "v. Pour nous, il faut nous glorifier dans la Croix de Notre-Seigneur Jésus-Christ : en lui, nous avons le salut, la vie et la résurrection : par lui nous sommes sauvés et libérés, alléluia, alléluia.",
-    "!Ps 66:2. Que Dieu ait pitié de nous, et nous bénisse, qu’il fasse briller son visage sur nous et qu’il ait pitié de nous.",
+    "!Ps 66:2.",
+    "Que Dieu ait pitié de nous, et nous bénisse, qu’il fasse briller son visage sur nous et qu’il ait pitié de nous.",
     "&Gloria",
     "v. Pour nous, il faut nous glorifier dans la Croix de Notre-Seigneur Jésus-Christ : en lui, nous avons le salut, la vie et la résurrection : par lui nous sommes sauvés et libérés, alléluia, alléluia."
    ]
@@ -16148,7 +16149,7 @@
     "!Ps 17:19-20",
     "v. Factus est Dóminus protéctor meus, et edúxit me in latitúdinem: salvum me fecit, quóniam vóluit me.",
     "!Ps 17:2-3",
-    "Díligam te. Dómine, virtus mea: Dóminus firmaméntum meum et refúgium meum et liberátor meus.",
+    "Díligam te, Dómine, virtus mea: Dóminus firmaméntum meum et refúgium meum et liberátor meus.",
     "&Gloria",
     "v. Factus est Dóminus protéctor meus, et edúxit me in latitúdinem: salvum me fecit, quóniam vóluit me."
    ],
@@ -19376,7 +19377,7 @@
     "!Ps 112:1; 112:9",
     "v. Laudáte, púeri, Dóminum, laudáte nomen Dómini: qui habitáre facit stérilem in domo, matrem filiórum lætántem.",
     "!Ps 112:2",
-    "Sit nomen Dómini benedíctum: ex hoc nunc, ei usque in sǽculum.",
+    "Sit nomen Dómini benedíctum: ex hoc nunc, et usque in sǽculum.",
     "&Gloria",
     "v. Laudáte, púeri, Dóminum, laudáte nomen Dómini: qui habitáre facit stérilem in domo, matrem filiórum lætántem."
    ],
@@ -19912,15 +19913,15 @@
   "est_fete_sanctorale": true,
   "propre": null,
   "fichier_divinum_officium": "Sancti/07-16",
-  "introit_incipit": "Gaudeamus omnes in Domino diem…",
+  "introit_incipit": "Gaudeámus omnes in Dómino",
   "introit": {
    "la": [
     "!Sedulius",
-    "v. Gaudeamus omnes in Domino diem festum celebrantes sub honore beatae Mariæ Virginis: de cujus assumptione gaudent, angeli, et collaudant Filium Dei.",
+    "v. Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Maríæ Vírginis: de cujus solemnitáte gaudent Angeli et colláudant Fílium Dei.",
     "!Ps 44:2",
     "Eructávit cor meum verbum bonum: dico ego ópera mea Regi.",
     "&Gloria",
-    "v. Gaudeamus omnes in Domino diem festum celebrantes sub honore beatae Mariæ Virginis: de cujus assumptione gaudent, angeli, et collaudant Filium Dei."
+    "v. Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Maríæ Vírginis: de cujus solemnitáte gaudent Angeli et colláudant Fílium Dei."
    ],
    "fr": [
     "!Sedulius.",
@@ -20110,7 +20111,7 @@
     "!Joann 15:13",
     "v. Majórem hac dilectiónem nemo habet, ut ánimam suam ponat quis pro amícis suis.",
     "!Ps 40:2",
-    "Beátus, qui intéllegit super egénum et páuperem: in dic mala liberábit eum Dóminus.",
+    "Beátus, qui intéllegit super egénum et páuperem: in die mala liberábit eum Dóminus.",
     "&Gloria",
     "v. Majórem hac dilectiónem nemo habet, ut ánimam suam ponat quis pro amícis suis."
    ],
@@ -23728,7 +23729,7 @@
     "!Ps 83:10-11",
     "v. Protéctor noster, áspice, Deus, et réspice in fáciem Christi tui: quia mélior est dies una in átriis tuis super mília.",
     "!Ps 83:2-3",
-    "V. Quam dilécta tabernácula tua, Dómine virtútum! Concupíscit, et déficit ánima mea in átria Dómini.",
+    "Quam dilécta tabernácula tua, Dómine virtútum! Concupíscit, et déficit ánima mea in átria Dómini.",
     "&Gloria",
     "v. Protéctor noster, áspice, Deus, et réspice in fáciem Christi tui: quia mélior est dies una in átriis tuis super mília"
    ],
@@ -30448,23 +30449,23 @@
   "est_fete_sanctorale": false,
   "propre": null,
   "fichier_divinum_officium": "Tempora/Epi4-0",
-  "introit_incipit": "Adoráte Deum",
+  "introit_incipit": "Dicit Dóminus",
   "introit": {
    "la": [
-    "!Ps 96:7-8",
-    "v. Adoráte Deum, omnes Angeli ejus: audívit, et lætáta est Sion: et exsultavérunt fíliæ Judæ.",
-    "!Ps 96:1",
-    "Dóminus regnávit, exsúltet terra: læténtur ínsulæ multæ.",
+    "!Jer 29:11; 29:12; 29:14",
+    "v. Dicit Dóminus: Ego cógito cogitatiónes pacis, et non afflictiónis: invocábitis me, et ego exáudiam vos: et redúcam captivitátem vestram de cunctis locis.",
+    "!Ps 84:2",
+    "Benedixísti, Dómine, terram tuam: avertísti captivitátem Jacob.",
     "&Gloria",
-    "v. Adoráte Deum, omnes Angeli ejus: audívit, et lætáta est Sion: et exsultavérunt fíliæ Judæ."
+    "v. Dicit Dóminus: Ego cógito cogitatiónes pacis, et non afflictiónis: invocábitis me, et ego exáudiam vos: et redúcam captivitátem vestram de cunctis locis."
    ],
    "fr": [
-    "!Ps 96:7-8",
-    "v. Adorez Dieu, tous ses anges ; Sion l'apprend et se réjouit, et les filles de Juda sont dans l'allégresse.",
-    "!Ps 96:1",
-    "Le Seigneur règne, exulte la terre ; que se réjouissent les îles nombreuses.",
+    "!Jer 29:11; 29:12; 29:14",
+    "v. Ainsi parle le Seigneur : J'ai des pensées de paix et non d'affliction ; vous m'invoquerez, et moi je vous exaucerai, et je ramènerai votre captivité de tous les lieux.",
+    "!Ps 84:2",
+    "Vous avez béni votre terre, Seigneur, vous avez détourné la captivité de Jacob.",
     "&Gloria",
-    "v. Adorez Dieu, tous ses anges ; Sion l'apprend et se réjouit, et les filles de Juda sont dans l'allégresse."
+    "v. Ainsi parle le Seigneur : J'ai des pensées de paix et non d'affliction ; vous m'invoquerez, et moi je vous exaucerai, et je ramènerai votre captivité de tous les lieux."
    ]
   },
   "station": null,
@@ -31081,23 +31082,23 @@
   "est_fete_sanctorale": false,
   "propre": null,
   "fichier_divinum_officium": "Tempora/Epi5-0",
-  "introit_incipit": "Adoráte Deum",
+  "introit_incipit": "Dicit Dóminus",
   "introit": {
    "la": [
-    "!Ps 96:7-8",
-    "v. Adoráte Deum, omnes Angeli ejus: audívit, et lætáta est Sion: et exsultavérunt fíliæ Judæ.",
-    "!Ps 96:1",
-    "Dóminus regnávit, exsúltet terra: læténtur ínsulæ multæ.",
+    "!Jer 29:11; 29:12; 29:14",
+    "v. Dicit Dóminus: Ego cógito cogitatiónes pacis, et non afflictiónis: invocábitis me, et ego exáudiam vos: et redúcam captivitátem vestram de cunctis locis.",
+    "!Ps 84:2",
+    "Benedixísti, Dómine, terram tuam: avertísti captivitátem Jacob.",
     "&Gloria",
-    "v. Adoráte Deum, omnes Angeli ejus: audívit, et lætáta est Sion: et exsultavérunt fíliæ Judæ."
+    "v. Dicit Dóminus: Ego cógito cogitatiónes pacis, et non afflictiónis: invocábitis me, et ego exáudiam vos: et redúcam captivitátem vestram de cunctis locis."
    ],
    "fr": [
-    "!Ps 96:7-8.",
-    "v. Adorez Dieu, tous ses anges ; Sion l'apprend et se réjouit, et les filles de Juda sont dans l'allégresse.",
-    "!Ps 96:1",
-    "Le Seigneur règne, exulte la terre ; que se réjouissent les îles nombreuses.",
+    "!Jer 29:11; 29:12; 29:14",
+    "v. Ainsi parle le Seigneur : J'ai des pensées de paix et non d'affliction ; vous m'invoquerez, et moi je vous exaucerai, et je ramènerai votre captivité de tous les lieux.",
+    "!Ps 84:2",
+    "Vous avez béni votre terre, Seigneur, vous avez détourné la captivité de Jacob.",
     "&Gloria",
-    "v. Adorez Dieu, tous ses anges ; Sion l'apprend et se réjouit, et les filles de Juda sont dans l'allégresse."
+    "v. Ainsi parle le Seigneur : J'ai des pensées de paix et non d'affliction ; vous m'invoquerez, et moi je vous exaucerai, et je ramènerai votre captivité de tous les lieux."
    ]
   },
   "station": null,
