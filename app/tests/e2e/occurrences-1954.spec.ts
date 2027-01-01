@@ -58,7 +58,7 @@ for (const [date, dite] of [
 	});
 }
 
-test('historique : la neuvaine de la fête transférée y est attendue', async ({ page }) => {
+test('mon année : la neuvaine de la fête transférée y garde son nom', async ({ page }) => {
 	await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
 	await page.clock.install({ time: new Date('2027-04-02T10:00:00+02:00') });
 	await page.goto('/');

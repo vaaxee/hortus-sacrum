@@ -61,7 +61,7 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	await expect(ligne(page, COURONNE)).toBeVisible();
 	await expect(ligne(page, PURETE)).toHaveCount(0);
 
-	await page.goto('/profil');
+	await page.goto('/profil/moi/reponses');
 	const section = page.locator('#reponses');
 	await expect(section.getByRole('heading', { name: 'Vos réponses' })).toBeVisible();
 	const questions = [
@@ -152,7 +152,7 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	// les réponses sont gardées ; « Régler le programme » dit ce qui en dépend
 	await page.goto('/programme');
 	await expect(page.getByRole('link', { name: 'vos réponses' }).first()).toBeVisible({ timeout: 60_000 });
-	await page.goto('/profil');
+	await page.goto('/profil/moi/reponses');
 	await expect(section.getByLabel(questions[3])).toHaveValue('non');
 	await expect(section.getByLabel(questions[0])).toHaveValue('impose');
 
@@ -163,7 +163,7 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	await expect(ligne(page, COURONNE)).toHaveCount(0);
 	await expect(ligne(page, PURETE)).toHaveCount(0);
 	await expect(ligne(page, 'prog:priere-du-soir')).toBeVisible();
-	await page.goto('/profil');
+	await page.goto('/profil/moi/reponses');
 	await expect(section.getByLabel(questions[4])).toHaveValue('essentiel');
 	await section.getByLabel(questions[4]).selectOption('choisi');
 	await section.getByLabel(/Petite couronne de la sainte Vierge/).check();
@@ -176,7 +176,7 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	await expect(ligne(page, BRIGITTE)).toHaveCount(0);
 
 	// tout effacer : la journée de tous revient
-	await page.goto('/profil');
+	await page.goto('/profil/moi/reponses');
 	await expect(section.getByLabel(questions[4])).toHaveValue('choisi');
 	await section.getByRole('button', { name: 'Effacer mes réponses' }).click();
 	await section.getByRole('button', { name: 'Effacer', exact: true }).click();
