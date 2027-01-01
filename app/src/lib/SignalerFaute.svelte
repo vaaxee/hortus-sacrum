@@ -48,8 +48,8 @@
 				<label>Le passage <textarea rows="3" maxlength={PASSAGE_MAX} required bind:value={passage}></textarea></label>
 				<label>Votre remarque (facultatif) <textarea rows="2" maxlength={REMARQUE_MAX} bind:value={remarque}></textarea></label>
 				<p class="petit">
-					Seront envoyés&nbsp;: le nom de cette prière («&nbsp;{titre}&nbsp;»), le passage et votre remarque. Rien d’autre&nbsp;: ni nom, ni
-					adresse. N’écrivez rien de personnel.
+					Seront envoyés&nbsp;: le nom de cette prière («&nbsp;{titre}&nbsp;»), le passage et votre remarque. Ni votre nom, ni votre
+					courriel n’y sont joints. N’écrivez rien de personnel.
 				</p>
 				<button class="principal" disabled={!passage.trim() || etat === 'envoi'}>Envoyer</button>
 				{#if etat === 'echec'}
