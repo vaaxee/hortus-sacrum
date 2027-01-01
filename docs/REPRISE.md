@@ -806,6 +806,13 @@ pascal passent avant. Le parcours de Chaignon attend pendant les mois consacrés
 continue d'une année à l'autre depuis l'Avent 2026 : les 106 passent en tête avant la fin d'août 2028. Le rang se compte sur le
 calendrier (`rangParcours`, `anneesDuParcours`), il n'est pas enregistré.
 
+## Grande bibliothèque (1er janv. 2027, branche `claude/grande-bibliotheque`)
+
+Lecture › Bibliothèque (`/lecture/bibliotheque`) : des livres entiers, téléchargés à la demande, avec marque-page ; rien dans Aujourd'hui.
+Premier livre : l'Imitation (abbé Dassance, Curmer, 1837). Données `data/livres/`, produites par `engine/livres/assembler.py` depuis
+`engine/livres/<id>/texte.txt` : corriger là, jamais dans `data/livres`. Ordre des livres suivants (une PR chacun), droits et
+méthode : `docs/conception/GRANDE_BIBLIOTHEQUE.md`.
+
 ## Chant grégorien (1er janv. 2027, branche `claude/chant-gregorien`)
 
 Choix de l'utilisateur : l'Introït du jour et les quatre antiennes à la Sainte Vierge, avec les signes de Solesmes, sans aucun son.

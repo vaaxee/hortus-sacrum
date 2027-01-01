@@ -18,6 +18,7 @@ import type { ReglageProgramme } from './programme/types.ts';
 import { reunirCombats, type CombatExamen } from './examen/carnet.ts';
 import { commenceParLEssentiel, departGarde, poserDepart, poserSeuilHabituel, seuilHabituel } from './seuil.ts';
 import { TABLES } from './types';
+import { fusionnerMarques, META_MARQUES, type MarquesLivres } from './marques-livres.ts';
 import { fondre, noteLibre } from './notes-libres.ts';
 import { fusionnerReponses, REPONSES_REUNIES, type ProfilReponses } from './reponses.ts';
 import { LOCAL_DU_COMPTE, lireLocal, META_LISTES, poserLocal, propreALAppareil } from './sync-reglages.ts';
@@ -319,6 +320,7 @@ async function fusionnerLigne(nom: string, l: Record<string, unknown>, duFichier
 		let valeur: unknown = a;
 		if (META_LISTES.includes(l.cle as string) && Array.isArray(a) && Array.isArray(b)) valeur = [...new Set([...a, ...b])];
 		else if (REPONSES_REUNIES.includes(l.cle as string)) valeur = fusionnerReponses(a as ProfilReponses, b as ProfilReponses);
+		else if (l.cle === META_MARQUES) valeur = fusionnerMarques(a as MarquesLivres, b as MarquesLivres);
 		if (pareil(valeur, a)) return false;
 		return (await t.put({ ...ici, valeur }), true);
 	}
