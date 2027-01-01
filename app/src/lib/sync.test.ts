@@ -2044,6 +2044,40 @@ describe('le carnet d’examen reste sur l’appareil', () => {
 		expect(serveur.envois.filter((d) => d.collection === 'examens')).toEqual([]);
 		expect(Object.keys((await comptes(a))!)).toEqual([LUNDI, JEUDI]);
 	});
+	it('une vieille sauvegarde restaurée, puis le retrait : la copie déjà reçue se réunit encore, et part', async () => {
+		const a = await neuf();
+		await mettre(a, combat({ [LUNDI]: { midi: 1, soir: null } }));
+		const vieille = structuredClone(await a.base.exporter());
+		await plusTard();
+		const copie = { [LUNDI]: { midi: 1, soir: 2 }, [MARDI]: { midi: 3, soir: null } };
+		serveur.poser(U, 'examens', combat(copie, { fin: '2027-01-08' }));
+		await a.connecter(U);
+		expect(await comptes(a)).toEqual(copie);
+		await a.base.importer(vieille, 'remplacer');
+		await a.fini();
+		expect(await comptes(a)).toEqual({ [LUNDI]: { midi: 1, soir: null } });
+		expect(auCompte()).toHaveLength(1);
+		expect(await a.sync.retirerCarnetDuServeur()).toBeNull();
+		expect(await a.db.examens.get('x')).toMatchObject({ comptes: copie, fin: '2027-01-08' });
+		expect(auCompte()).toEqual([]);
+	});
+	it('par un fichier de sauvegarde : « fusionner » réunit les jours, « remplacer » prend ceux du fichier', async () => {
+		const a = await neuf();
+		await mettre(a, combat({ [LUNDI]: { midi: null, soir: 2 }, [MARDI]: { midi: 0, soir: null } }));
+		const s = structuredClone(await a.base.exporter());
+		for (const mode of ['fusionner', 'remplacer'] as const) {
+			await plusTard();
+			const c = await neuf();
+			await mettre(c, combat({ [LUNDI]: { midi: 4, soir: null }, [JEUDI]: { midi: 5, soir: null } }));
+			await mettre(c, combat({ [JEUDI]: { midi: 6, soir: null } }, { id: 'y' }));
+			await c.base.importer(s, mode);
+			const fichier = { [LUNDI]: { midi: null, soir: 2 }, [MARDI]: { midi: 0, soir: null } };
+			expect(await comptes(c), mode).toEqual(
+				mode === 'remplacer' ? fichier : { ...fichier, [LUNDI]: { midi: 4, soir: 2 }, [JEUDI]: { midi: 5, soir: null } }
+			);
+			expect(await c.db.examens.count(), mode).toBe(mode === 'remplacer' ? 1 : 2);
+		}
+	});
 	it('appareil plein : ce qui vient du compte ne s’écrit pas, donc rien ne s’y efface', async () => {
 		const a = await (await neuf()).connecter(U);
 		serveur.poser(U, 'examens', combat({ [LUNDI]: { midi: 1, soir: 2 } }));

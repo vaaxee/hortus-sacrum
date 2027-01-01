@@ -1206,8 +1206,12 @@ export async function retirerCarnetDuServeur(): Promise<string | null> {
 		const pleins = lus.filter((r) => !r.efface).map((r) => ({ ...r.contenu, id: r.id }) as Ligne);
 		await enSilence(async () => {
 			for (const r of lus) await recevoirExamen(r);
-			// un combat ôté d'ici, que le compte a encore : il revient plutôt que de se perdre
-			for (const o of pleins) if (!(await db.examens.get(String(o.id)))) await db.examens.put(o as never);
+			// ôté d'ici, ou remis plus ancien par une vieille sauvegarde, alors que cette copie était déjà reçue : elle se réunit
+			// encore, sans version commune, plutôt que de se perdre
+			for (const o of pleins) {
+				const ici = (await db.examens.get(String(o.id))) as unknown as Ligne | undefined;
+				if (!ici || instant(ici.modifieLe) < instant(o.modifieLe) || !dejaIci(ici, o)) await reunirAuCarnet(o);
+			}
 		});
 		for (const o of pleins) if (!dejaIci((await db.examens.get(String(o.id))) as unknown as Ligne | undefined, o)) return rate;
 		for (const r of lus) {
