@@ -146,6 +146,11 @@ Un fichier par morceau, `data/office/breviaire-fr/hugueny/commun-*.json`. Pages 
   369 pièces. Le livre a une page [140a] entre [140] et [141].
 - Méthode : deux lectures de machine comparées mot à mot, écarts et lettrines tranchés sur l'image, puis relecture à part d'une
   partie des pages. Le français d'une pièce est toujours extrait du texte lu, jamais retapé.
+- Garde-fou de `test_hugueny.py` contre un français tronqué : rapport de longueur français/latin, et membres de phrase latins sans
+  vis-à-vis ; les cas courts mais conformes au livre sont dans `COURTES`, chacun vu sur l'image. Un français partiel dans le livre
+  même est dit dans `note` (un mot omis) ou mis dans `manquent` (un membre de phrase omis).
+- Coquilles du livre gardées telles quelles (« prémisse », « régles »… ; liste dans l'audit) : au branchement, décider avec
+  l'utilisateur de leur affichage.
 - Le Commun donne une ligne une fois pour toutes : `heure` nomme toutes les heures où le Bréviaire livré la dit.
 - Répons : la partie après l'étoile est redonnée entière, comme en latin ; le livre n'en imprime que le premier mot.
 - Oraisons : le livre met « N. » là où le latin livré a déjà le nom du saint. « N. » est gardé dans `fr` et signalé dans `note` ; au
