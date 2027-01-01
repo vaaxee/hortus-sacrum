@@ -148,7 +148,7 @@
 			id: 'somme',
 			href: `/lecture/doctrine${q}`,
 			titre: 'Somme théologique',
-			sous: somme.v ? `question ${somme.v.question}, article ${somme.v.article}` : 'un article par jour',
+			sous: somme.v ? somme.v.ref : 'un article par jour',
 			oeuvre: oeuvres.somme,
 			coche: coche('lec:doctrine', 'Somme théologique : article lu')
 		}

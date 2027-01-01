@@ -16,7 +16,7 @@ de choses à faire, et garder tout sous la main.
 7. **Les œuvres de cette page**, derrière une ligne : titre, auteur, date et source de chacune.
 
 Ce qui a changé exprès : le compte « n / N » a quitté la page (il reste sur Aujourd'hui) ; tout étant lu, elle dit seulement
-« Lectures du jour faites. ». Le titre de l'article de la Somme se lit sur sa page ; ici, sa question et son numéro.
+« Lectures du jour faites. ». Le titre de l'article de la Somme se lit sur sa page ; ici, son numéro seul (« Iª q. 1 a. 2 »).
 
 Rien d'autre n'est retiré : mêmes liens, mêmes cases, mêmes coches en base, même suffixe de date.
 
