@@ -292,3 +292,8 @@ Sainte Vierge. Toutes les pièces propres à Matines relues sur l'image ; contre
 13 pages sur l'image (95 textes) : aucun mot fautif, trois signes de ponctuation perdus ; la cause (un appel de note avalant le point, un
 signe en fin de vers) a été corrigée dans l'outil et tout le morceau revu, ce qui a fait trouver un mot tronqué (« le Midi », p. [32]) et une
 virgule. Formes surprenantes gardées telles qu'imprimées : « croyez-en la lumière » (p. [12]), « Trinité toute entière » (p. [17]).
+
+**Commun d'un martyr et de plusieurs martyrs** (31 décembre 2026), `hugueny/commun-martyrs.json`. Contre-lecture à part de 15 pages sur
+l'image (136 textes) : une faute, un mot coupé entre deux pages mal recollé (« maintenant », p. [79]) ; cause corrigée dans l'outil, seul
+cas du morceau. Douteux, gardés dans la donnée (`lecture`) : « abreuvée » pour « abreuvé » (p. [67]), « cnemin » pour « chemin » (p. [90]),
+peut-être « réssuscitons » (p. [79]). Deux répons sans étoile dans le livre (p. [97]) : la réclame en donne la place (`note`).
