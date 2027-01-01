@@ -1,0 +1,3 @@
+# Neuf coquilles du livre corrigées : accord de l'utilisateur du 1er janvier 2027 (docs/audits/FAUTES_HAMON_CHAIGNON_2027-01-01.md).
+hâter mes pas, Je veux	hâter mes pas. Je veux
+allant meme au-devant	allant même au-devant

@@ -27,6 +27,8 @@ const A_GARDER = [PAGE, ...[...immutable, ...assets].map((f) => '/' + String(f.p
 		!f.includes('/essai/') &&
 		!f.startsWith('/data/recueils/') &&
 		!f.startsWith('/data/office/breviaire/') &&
+		// la grande bibliothèque : l'index seul ; chaque livre se télécharge quand on le demande (lib/livres.ts)
+		(!f.startsWith('/data/livres/') || f === '/data/livres/index.json') &&
 		!f.startsWith('/data/office/breviaire-fr/hugueny/') &&
 		!f.startsWith('/illustrations/') &&
 		!f.startsWith('/oeuvres/')
@@ -41,6 +43,8 @@ const D_AVANCE = assets
 // Sauf sur demande (Profil › L'application › Sans réseau, « Garder aussi les grandes images ») : GRANDES, après tout le reste.
 const GRANDES = assets.map((f) => '/' + String(f.path).replace(/^\//, '')).filter((f) => f.startsWith('/oeuvres/'));
 const IMAGES = new Set(assets.map((f) => '/' + String(f.path).replace(/^\//, '')).filter((f) => /^\/(illustrations|oeuvres)\//.test(f)));
+/** Un livre de la grande bibliothèque : lib/livres.ts le garde et le retire ; ici on ne fait que le rafraîchir. */
+const LIVRE = (url: URL) => url.pathname.startsWith('/data/livres/');
 const A_LA_DEMANDE = (url: URL) => url.origin === sw.location.origin && url.pathname.startsWith('/data/');
 
 /** Le réseau, mais pas plus de `ms` : un réseau lent ou absent ne doit jamais bloquer la prière. */
@@ -261,9 +265,18 @@ sw.addEventListener('fetch', (e) => {
 			if (A_LA_DEMANDE(url)) {
 				const donnees = await caches.open(DONNEES);
 				const garde = await donnees.match(req);
+				const ranger = async (rep: Response) => {
+					if (LIVRE(url)) {
+						// retiré pendant le téléchargement : il ne revient pas (le corps est lu d'abord, pour ne rien attendre ensuite)
+						const corps = await rep.arrayBuffer();
+						if (!(await donnees.match(req))) return;
+						rep = new Response(corps, { status: rep.status, headers: rep.headers });
+					}
+					await donnees.put(req, rep);
+				};
 				const frais = fetch(req).then((rep) => {
 					// opaque : feuille de style des polices chargée sans CORS
-					if (rep.ok || rep.type === 'opaque') donnees.put(req, rep.clone());
+					if (rep.ok || rep.type === 'opaque') e.waitUntil(ranger(rep.clone()).catch(() => undefined));
 					return rep;
 				});
 				if (garde) {
