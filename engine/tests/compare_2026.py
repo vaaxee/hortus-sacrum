@@ -26,6 +26,8 @@ KNOWN = {("2027-02-22", "office"), ("2027-02-22", "notice_martyrologe"),
 # 23 janvier : le saint du samedi est commémoré sous le dimanche anticipé, comme dans DO (décision de l'utilisateur du
 # 25 décembre 2026, docs/cahier/DECISIONS_ET_LIMITES.md, « Occurrences rares ») ; le papier ne le faisait pas.
 DECIDES = {("2027-01-23", "commemoraisons"): ["S. Raymond de Peñafort, Confesseur", "Ste Émérentienne, Vierge et Martyre"]}
+# 13 juin : S. Antoine de Padoue est Docteur depuis 1946 ; le titre français de DO ne le disait pas.
+DECIDES["2027-06-13", "commemoraisons"] = ["S. Antoine de Padoue, Confesseur et Docteur de l’Église"]
 # Fêtes des papes : « Si díligis me », commun de 1942, que le papier ne connaissait pas ; contrôlées une à une sur un missel de
 # 1942-1944 (docs/cahier/DECISIONS_ET_LIMITES.md, « Introït du jour »).
 DECIDES |= {(j, "introit_incipit"): "Si díligis me" for j in (

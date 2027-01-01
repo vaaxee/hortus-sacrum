@@ -10,6 +10,7 @@
 	import Ornement from './Ornement.svelte';
 	import Illustration from './Illustration.svelte';
 	import { credit, type Oeuvre } from '../illustrations.ts';
+	import TitreLie from './TitreLie.svelte';
 	let {
 		date,
 		fete = '',
@@ -135,7 +136,7 @@
 			</div>
 			<div class="socle"><Ornement nom="perles" /></div>
 		</div>
-		{#if fete}<p class="fete">{fete}</p>{/if}
+		{#if fete}<p class="fete"><TitreLie texte={fete} /></p>{/if}
 		{#if introit}
 			<button class="brut introit" onclick={() => (traduction = !traduction)} aria-label="Introït du jour : afficher la traduction">
 				<span class="pc">Introït</span>

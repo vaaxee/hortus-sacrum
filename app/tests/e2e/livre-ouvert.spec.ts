@@ -253,6 +253,7 @@ test('au téléphone, une seule colonne', async ({ page }, info) => {
 test('le Bréviaire romain avec les psaumes en français : le latin à gauche, le français à droite', async ({ page }) => {
 	await page.setViewportSize({ width: 1180, height: 820 });
 	await page.goto('/lecture/office?date=2026-12-24&breviaire=romain');
+	await page.getByRole('button', { name: 'Français', exact: true }).click();
 	await expect(page.locator('main.regard .strophe .fr').first()).toBeVisible();
 	const cote = await page
 		.locator('main.regard .strophe')

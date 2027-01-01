@@ -258,7 +258,7 @@
 								{#if montreFrancais}<div class="fr lecture">{@html html}</div>{/if}
 							</div>
 						{:else if paires || montreFrancais}
-							<div class="lecture {b.genre}">{@html html}</div>
+							<div class="lecture {b.genre}" class:queue={/^<p>[JQ]/.test(html)}>{@html html}</div>
 						{/if}
 					{/snippet}
 					{#if fichesLues || !aDuLatin}
@@ -293,7 +293,7 @@
 				</aside>
 			</div>
 
-			<div class="cul"><Ornement nom="cherubin" taille={30} /></div>
+			<div class="cul"><Ornement nom="pampre" taille={30} /></div>
 			<div class="actions">
 				<button class="principal" onclick={modifier}>Modifier</button>
 				{#if envoi}<button onclick={envoyerLien}>Envoyer</button>{/if}

@@ -141,7 +141,7 @@
 									Facultative, jamais une ligne d’Aujourd’hui : un bouton dans «&nbsp;{titreDe(e.page.propose_dans)}&nbsp;»
 								</p>
 							{/if}
-							{#if selonReponses(e)}<p class="aide">Selon <a href="/profil#reponses">vos réponses</a></p>{/if}
+							{#if selonReponses(e)}<p class="aide">Selon <a href="/profil/moi/reponses">vos réponses</a></p>{/if}
 							{#if actif(e)}
 								{@const dit = e.page && !e.page.propose_dans ? `Régler · ${simple(rangDe(e)).toLowerCase()}` : 'Régler'}
 								<details class="plus interface">
