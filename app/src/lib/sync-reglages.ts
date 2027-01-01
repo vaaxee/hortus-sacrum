@@ -13,6 +13,9 @@ export const META_DU_COMPTE = [
 	'intentions-ecartees',
 	'recueils-masques',
 	'marque-somme',
+	/** Marque-pages de la grande bibliothèque (livres.ts) : réunis livre par livre, le plus récent l'emporte. */
+	'marque-livres',
+	'passage-livre',
 	'programme-v1',
 	/** « Vos réponses » (reponses.ts) : réunies réponse par réponse, la plus récente l'emporte. */
 	'profil-reponses',
@@ -77,14 +80,18 @@ export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 	/** Rangs affichés aujourd'hui : « AAAA-MM-JJ|rang » ; un par jour dans localStorage (`seuil:<date>`). */
 	seuil: null
 };
-/** Clés de `localStorage` sans intérêt au-delà de l'appareil. */
+/** Clés de `localStorage` sans intérêt au-delà de l'appareil, ou trop intimes pour le quitter (intime.ts). */
 export const LOCAL_APPAREIL = [
 	'jour-leve',
 	'jaculatoire-derniere',
 	'invite-reponses',
+	'hs-grandes-images',
 	'langues-depliees',
 	'sync-a-noter',
 	'note-attente:',
+	'marque-attente',
+	'treves',
+	'intime-de-cote:',
 	'intention-attente'
 ] as const;
 

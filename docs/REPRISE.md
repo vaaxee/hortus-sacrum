@@ -220,6 +220,9 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
 - **Ouverture** : elle n'attend plus la session Supabase, qui pouvait attendre jusqu'à 30 s sans réseau. La
   synchronisation ne part pas hors ligne. Le stockage persistant est demandé au navigateur.
 - **Test** : `tests/e2e/hors-ligne.spec.ts`.
+- **Grandes images (31 déc., décision de l'utilisateur)** : Profil › L'application › Sans réseau › « Garder aussi les grandes images » (éteint
+  d'office, propre à l'appareil, poids mesuré à la construction) prend `/oeuvres/` après tout le reste ; décocher arrête
+  sans rien effacer. Il laisse toujours 50 Mo libres, pour que les notes et les coches s'enregistrent encore. Test : `tests/e2e/grandes-images.spec.ts`.
 - **Attention** : `vite preview` ne sert pas `/index.html` (404). Ne jamais ajouter ce chemin au préchargement : un
   seul fichier en échec fait échouer toute l'installation du service worker.
 - **Première visite (30 déc., branche `claude/premiere-visite`)** : l'attente est écrite dans `app.html`, sans script ; à la
@@ -254,7 +257,8 @@ coquilles : tout corriger. ») ; `fr` garde la forme imprimée ; tableau dans l'
 **Propres, Carême du temps** (1er janvier 2027, branche `claude/hugueny-careme`) : `hugueny/careme-temps.json`, 630 pièces, des Cendres
 au samedi avant la Passion (fasc. V et VI ; plan, § 14). **Temps de la Passion** (même jour, branche `claude/hugueny-passion`) : `hugueny/passion-temps.json`,
 358 pièces, jusqu'au mercredi saint (fasc. VI ; plan, § 15). **Suite** : saints de février et mars (fasc. 3 des saints), Triduum et
-Pâques (fasc. VII), puis le reste de l'année, une PR par temps liturgique. Coquilles des deux lots en attente d'accord : audit.
+Pâques (fasc. VII), puis le reste de l'année, une PR par temps liturgique. Les 19 coquilles des deux lots
+sont corrigées à l'écran (accord du 1er janvier 2027) : audit.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
@@ -283,6 +287,13 @@ Les éloges du jour suivent la liste latine de 1954, dans son ordre et selon l'a
 de 1955 ou 1960 retirés, deux montrés en latin seul (6 et 29 juillet), février bissextile juste (vigile de S. Matthias le 24). Quatorze
 clés de la liste sont vides dans la source, en latin aussi : à voir sur un Martyrologe imprimé (`A_FOURNIR.md`). Années 2025-2031 régénérées ;
 le test compare l'ordre et le latin à Prime du Bréviaire livré.
+
+## Guéranger : latin et français remis à leur place (30 déc., branche `claude/gueranger-colonnes-melees`)
+
+Première tranche, tomes I à XI et XV (68 lectures, dont saint Alban au t. XII) : les colonnes mêlées par la lecture automatique sont relues sur
+l'image. Relues trois fois de plus le 1er janvier 2027 (2 311 corrections). Reste : environ 1 020 pages de ces lectures jamais relues en entier, les tomes XII
+à XIV, et les coquilles de la prose hors colonnes. À leur livraison, ajouter ces tomes à `RELUS` dans
+`app/src/lib/gueranger-colonnes.test.ts`. Liste, coquilles gardées, pages non relues : `docs/audits/GUERANGER_COLONNES_2026-12-30.md`.
 
 ## Oraison à saint Gabriel (29 déc., branche `claude/oraison-saint-gabriel`)
 
@@ -729,8 +740,8 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
 - **Second regard sur tout le parcours** (branche `claude/chaignon-second-regard`) : les 708 pages comparées en entier à l'image, 58 fautes corrigées (une
   pour douze pages) ; coquilles évidentes de l'imprimé corrigées, forme imprimée dans `note_interne`. De même pour l'année liturgique (30 déc., branche
   `claude/chaignon-annee-second-regard`) : 813 pages, 68 fautes de transcription et 36 coquilles du livre corrigées ; préambule ajouté (`L:141`).
-- **Hamon et Chaignon, passages de « Mon jardin »** (1er janv. 2027) : 19 fautes de transcription corrigées sur l'image ; 6 douteux et 16 formes
-  imprimées gardés et soumis (`docs/audits/FAUTES_HAMON_CHAIGNON_2027-01-01.md`).
+- **Hamon et Chaignon, passages de « Mon jardin »** (1er janv. 2027) : 19 fautes de transcription corrigées sur l'image ; 9 coquilles du livre corrigées avec
+  l'accord de l'utilisateur ; 6 douteux et 7 formes imprimées gardés (`docs/audits/FAUTES_HAMON_CHAIGNON_2027-01-01.md`).
 - Clés de jour : corrigées le 29 déc. (cinquante, d'après le titre imprimé ;
   essai sur 2026-2030 dans `meditations.test.ts`).
 
@@ -794,6 +805,13 @@ Passion, samedi, les deux litanies des Sept Douleurs, une semaine sur deux (`rou
 pascal passent avant. Le parcours de Chaignon attend pendant les mois consacrés et les jours de fête qui ont leur méditation, et
 continue d'une année à l'autre depuis l'Avent 2026 : les 106 passent en tête avant la fin d'août 2028. Le rang se compte sur le
 calendrier (`rangParcours`, `anneesDuParcours`), il n'est pas enregistré.
+
+## Grande bibliothèque (1er janv. 2027, branche `claude/grande-bibliotheque`)
+
+Lecture › Bibliothèque (`/lecture/bibliotheque`) : des livres entiers, téléchargés à la demande, avec marque-page ; rien dans Aujourd'hui.
+Premier livre : l'Imitation (abbé Dassance, Curmer, 1837). Données `data/livres/`, produites par `engine/livres/assembler.py` depuis
+`engine/livres/<id>/texte.txt` : corriger là, jamais dans `data/livres`. Ordre des livres suivants (une PR chacun), droits et
+méthode : `docs/conception/GRANDE_BIBLIOTHEQUE.md`.
 
 ## Chant grégorien (1er janv. 2027, branche `claude/chant-gregorien`)
 
@@ -961,6 +979,11 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
       fichier absent, ou une condition de Divinum Officium que le script ne sait pas lire, arrête le script : jamais un autre commun à la place ; le texte est celui de la Bible livrée. Ecclésiastique 24 et
       Actes 7 : numéros de Crampon et de la Vulgate donnés à part. Une ligne d'Aujourd'hui le samedi, seulement si l'on coche la case
       au bas de la page (`messe-samedi`, éteinte d'office). À relancer quand une année du calendrier s'ajoute (`messe.test.ts` le dit).
+    - **Malade ou en voyage.** Page `/treve` (par Profil › Mes prières) : du jour choisi à la fin, facultative, Aujourd'hui et les rappels
+      reviennent à l'essentiel (`seuilDu` : le choix fait pour un jour passe devant, le choix habituel derrière), et un jour sans coche n'est
+      pas dit manqué dans Dévotions (`etat(…, excuse)`). Réglage `treves` (`treve.ts`), sur l'appareil seulement, ni compte
+      ni sauvegarde, mis de côté si un autre compte s'ouvre ici (`intime.ts`) ; les trêves passées restent notées.
+      Ni `journee()` ni une seule ligne du programme ne change.
     - **Signaler une faute.** Bouton au bas de chaque prière livrée et non modifiée (`SignalerFaute.svelte`, `fautes.ts`) : partent, au seul
       toucher sur « Envoyer la remarque », la prière, le passage et la remarque ; ni nom, ni courriel, ni compte. Table `fautes_signalees` en
       ajout seul, lue par l'utilisateur dans le tableau de bord. Migration appliquée le 1er janv. 2027, avec son accord écrit.

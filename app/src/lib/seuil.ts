@@ -5,6 +5,7 @@
  * seuil pour Aujourd'hui, le rappel du soir et les rappels à heure fixe.
  */
 import { ORDRE_RANG } from './rangs.ts';
+import { treveDu } from './treve.ts';
 import type { Rang } from './types.ts';
 
 const SEUIL_HABITUEL = 'seuil-habituel';
@@ -82,5 +83,5 @@ export function accorderLeJour(date: string, r: Rang): void {
 	}
 }
 
-/** Le rang le plus bas affiché ce jour-là. */
-export const seuilDu = (date: string): Rang => seuilDuJourSeul(date) ?? seuilSansChoixDuJour();
+/** Le rang le plus bas affiché ce jour-là. Malade ou en voyage (treve.ts) : l'essentiel, sauf choix fait pour ce seul jour. */
+export const seuilDu = (date: string): Rang => seuilDuJourSeul(date) ?? (treveDu(date) ? 'praecipua' : seuilSansChoixDuJour());
