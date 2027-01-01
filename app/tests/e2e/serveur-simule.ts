@@ -53,7 +53,7 @@ export class Serveur {
 			}
 			for (const d of corps)
 				this.docs.set(`${uid}/${d.collection}:${d.id}`, { ...d, maj_serveur: new Date(Date.now() + this.n++).toISOString() });
-			return route.fulfill({ status: 201, headers: cors });
+			return dire(corps, 201);
 		}
 		this.demandes.push(chemin);
 		if (chemin === '/signup') {
