@@ -2,8 +2,9 @@
 
     python3 engine/office/test_hugueny.py [--manques]
 
-Échoue si une pièce n'a ni page ni français, si son latin (ou son empreinte) n'existe pas dans le Bréviaire livré, ou si
-deux pièces se disputent la même place. Donne ensuite la part de chaque heure couverte sur l'année ; « --manques »
+Échoue si une pièce n'a ni page ni français, si son latin (ou son empreinte) n'existe pas dans le Bréviaire livré, si
+deux pièces se disputent la même place, ou si le français paraît tronqué (trop court pour son latin, ou phrase latine sans
+vis-à-vis) sans être dans COURTES, la liste des cas vérifiés sur l'image. Donne ensuite la part de chaque heure couverte sur l'année ; « --manques »
 liste les lignes sans français, les plus fréquentes d'abord.
 """
 from __future__ import annotations
@@ -13,6 +14,7 @@ import json
 import re
 import sys
 from collections import Counter
+from functools import lru_cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -28,6 +30,72 @@ RUBRIQUE = re.compile(
     r"^(###|\[r\](?!Ant\.|Absolutio|Benedictio)|Extra Chorum|Deinde dicitur|Si post Completorium|secunda Domine|"
     r"(Pater Noster|Credo) dicitur|In hac oratione, ad litteram|Et si tunc terminetur|Reliqua omittuntur)"
 )
+
+# Français court pour son latin, mais conforme au livre : chaque cas a été vu sur l'image (empreinte du latin : raison).
+COURTES = {
+    "cadddca0a0e2": "« Deus, in adjutórium » : formule brève, entière",
+    "295034b7f9bf": "« Deus, in adjutórium » : formule brève, entière",
+    "4b5be98b1026": "« Pour nos frères absents. » : entier",
+    "811f588ab3f9": "p. CIV : « et gloriósus » non rendu par le livre (note)",
+    "d3c05f752228": "p. [85] : entier, tour plus bref",
+    "7baa87d8136d": "p. [62] : entier, tour plus bref",
+    "a04360d3f693": "p. [87] : « neque Virtútes » non rendu par le livre (note)",
+    "99c66a8ba1d4": "p. [147] : entier, tour plus bref",
+    "2a6ce004fa08": "p. [113] : entier, un seul verbe pour « ament » et « díligant »",
+    "0eec5e8388ea": "p. [224] : entier, tour plus bref",
+    "44b0b45bfa49": "p. [74] : entier, phrases liées autrement",
+}
+
+
+def lettres(t: str) -> str:
+    return re.sub(r"[\W\d]", "", re.sub(r"\[/?r\]|Ant\.|[℣℟]\.(br\.)?", "", t))
+
+
+def membres(t: str) -> list[str]:
+    """Le texte coupé à la ponctuation forte."""
+    t = re.sub(r"\[/?r\]|Ant\.|[℣℟]\.(br\.)?", "", re.sub(r"N(\.{1,3}|…)", "N", t))
+    return [x.strip() for x in re.split(r"[.:;?!—]+|\n\n", t) if lettres(x)]
+
+
+def sans_vis_a_vis(la: str, fr: str) -> list[str]:
+    """Membres du latin que l'alignement par longueurs (Gale et Church) laisse sans français."""
+    noms = membres(la)
+    a = [len(lettres(x)) for x in noms]
+    b = [len(lettres(x)) for x in membres(fr)]
+    r = max(sum(b) / max(1, sum(a)), 1.17)  # 1,17 : rapport médian du livre
+    pas = [(1, 1), (1, 2), (2, 1), (2, 2), (1, 3), (3, 1), (2, 3), (3, 2), (1, 4), (4, 1), (1, 0), (0, 1)]
+
+    @lru_cache(None)
+    def mieux(i: int, j: int) -> tuple[float, tuple[int, ...]]:
+        if i == len(a) and j == len(b):
+            return 0.0, ()
+        choix: tuple[float, tuple[int, ...]] = (float("inf"), ())
+        for di, dj in pas:
+            if i + di > len(a) or j + dj > len(b):
+                continue
+            x, y = sum(a[i : i + di]) * r, sum(b[j : j + dj])
+            if 0 in (di, dj):
+                cout = 4 + 0.02 * max(x, y)
+            else:
+                cout = (x - y) ** 2 / (6.8 * max(x, y)) + (di + dj if di + dj > 2 else 0)
+            suite, seuls = mieux(i + di, j + dj)
+            if cout + suite < choix[0]:
+                choix = (cout + suite, ((i,) if dj == 0 else ()) + seuls)
+        return choix
+
+    return [noms[i] for i in mieux(0, 0)[1] if a[i] >= 12]
+
+
+def tronquee(p: dict) -> str:
+    """Pourquoi le français semble incomplet, ou rien. Seuils : 0,85 dès 60 lettres de latin, 0,70 dès 25."""
+    n = len(lettres(p["la"]))
+    if n < 25 or p["la_sha1"] in COURTES:
+        return ""
+    r = len(lettres(p["fr"])) / n
+    if r < (0.85 if n >= 60 else 0.70):
+        return f"français court pour son latin ({r:.2f})"
+    seuls = sans_vis_a_vis(p["la"], p["fr"])
+    return f"latin sans vis-à-vis : {seuls[0][:60]!r}" if seuls else ""
 
 
 def paragraphes(heure: int):
@@ -64,6 +132,8 @@ def main() -> int:
             echecs.append(f"{nom} : latin absent du Bréviaire livré")
         if "source" in p and p["source"] not in VOLUMES:
             echecs.append(f"{nom} : volume inconnu")
+        if p.get("fr") and (raison := tronquee(p)):
+            echecs.append(f"{nom}, {p.get('page')}, {p['la_sha1']} : {raison}")
         for h in heures(p):
             if h not in HEURES.values():
                 echecs.append(f"{nom} : heure inconnue ({h})")
