@@ -4,6 +4,7 @@
 	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
 	import FicheTexte from '#lib/FicheTexte.svelte';
+	import SignalerFaute from '#lib/SignalerFaute.svelte';
 	import {
 		db,
 		dupliquer,
@@ -24,6 +25,8 @@
 	import { chargerClassements } from '#lib/programme/dimensions.ts';
 	import { vivant } from '#lib/live.ts';
 	import BoutonLangue from '#lib/BoutonLangue.svelte';
+	import { ANTIENNES } from '#lib/chant.ts';
+	import Partition from '#lib/Partition.svelte';
 	import { depliees, plierMorceaux, premiereLangue } from '#lib/langues.ts';
 	import { langueDuLatin, lierSignes, rendre, type Renvoi } from '#lib/markup.ts';
 	import { apparier, genreDe, paragraphes, type Bloc } from '#lib/regard.ts';
@@ -252,6 +255,7 @@
 							{#if latinIndulgencie}<p class="note-latin">Le latin porte l’indulgence.</p>{/if}
 						</div>
 					{/if}
+					{#if ANTIENNES[id]}{#key id}<Partition antienne={ANTIENNES[id]} />{/key}{/if}
 					{#if fichesLues && montreLatin && !paires}
 						<!-- les deux langues ne se répondent pas partout : le latin entier, puis le français -->
 						<div class="lecture latin-entier" class:seul={!montreFrancais} lang="la">{@html rendre(t.latin)}</div>
@@ -324,6 +328,7 @@
 					{#if estModifie(t)}<p class="petit">Le lien donne la prière d’origine, sans vos changements.</p>{/if}
 				</div>
 			{/if}
+			{#if t.origine !== 'personnel' && !estModifie(t) && !t.supprimeLe}<SignalerFaute {id} titre={t.titre} />{/if}
 			{#if voirHistorique}
 				<section class="historique">
 					<h3>Versions précédentes</h3>
