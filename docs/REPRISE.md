@@ -564,7 +564,7 @@ chaque jour, le matin.
 - **« Jésus, doux et humble de cœur », une fois chaque soir** (décision du 31 déc., branche `claude/invocation-du-soir`) : la
   Triple Couronne n'étant plus dite chaque jour, `prog:jesus-doux-et-humble` place l'invocation à la fin de la prière du soir.
   Ench. 1952, n° 227, p. 146, relu sur l'image : 500 jours ; plénière aux conditions ordinaires, dite chaque jour pendant un mois
-  entier (signalée, non comptée). Le livret donnait le n° 221 : corrigé. Le jeudi, elle est aussi dans l'heure sainte : répétition
+  entier (signalée, non comptée). Le livret donnait le n° 221 : corrigé. Le latin de l'Enchiridion est sous le bouton (décision du 1ᵉʳ janv. 2027). Le jeudi, elle est aussi dans l'heure sainte : répétition
   déclarée dans `repetitions`.
 - **Reprise des réglages** : `liste:16` n'a plus de cible ; les prières que l'utilisateur y avait changées sont gardées ; les
   couronnes de constance déjà gagnées pour la Triple Couronne restent.
