@@ -23,7 +23,8 @@ export function redites(exercice: string, temps = 'seul'): { redites: string[]; 
 	const vues = new Set<string>();
 	let [jours, comparaisons] = [0, 0];
 	for (const jour of CALENDRIER) {
-		const reponses = { recollection: temps, 'recollection-exercice': exercice };
+		// le chapelet selon le temps, facultatif, peut tomber le même jour : il ne fait qu'ajouter des textes
+		const reponses = { 'chapelet-selon-le-temps': 'oui', recollection: temps, 'recollection-exercice': exercice };
 		const j = journee(PROGRAMME, { jour, pratiques: PLAN, corps, reponses });
 		const textes = (ls: { sections: SectionResolue[] }[]) => ls.flatMap((l) => l.sections.filter((s) => s.texte && s.genre === 'texte'));
 		const ici = j.proposees.filter((l) => l.dans === 'aujourdhui');
