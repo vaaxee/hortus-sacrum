@@ -430,6 +430,15 @@ Choix de l'utilisateur sur les suggestions de la mission 14 (4 A et 5 A). Rien n
   partie) les ouvre. Les prières prises sont listées dans leur ordre, même quand leur partie est fermée.
 - Tests : `e2e/pages-repliees.spec.ts`, `e2e/regler-rang.spec.ts`.
 
+## Envoyer une prière (31 déc., branche `claude/suggestions`)
+
+Choix 9 A de la mission 14. Sur la page d'une prière, « Envoyer » ouvre la feuille de partage du téléphone ; sans elle, le lien est
+copié ; sinon il se montre, à copier à la main (`app/src/lib/envoyer.ts`).
+- Le lien ne porte que l'identifiant livré (`/prieres/<id>`) : ni date, ni réglage, ni rien de la personne. Il s'ouvre sans compte.
+- Un ajout personnel n'a pas de bouton : il n'existe que dans l'appareil. Une prière modifiée s'envoie dans sa version livrée, et
+  l'écran le dit.
+- Tests : `envoyer.test.ts`, `e2e/envoyer-priere.spec.ts`.
+
 ## Examen particulier (11 déc., branche `claude/examen-particulier`, PR #161)
 
 Conception validée par l'utilisateur (§ 9 de `docs/conception/EXAMEN_PARTICULIER_2026-12-11.md`). Lot 1 (inventaire de
