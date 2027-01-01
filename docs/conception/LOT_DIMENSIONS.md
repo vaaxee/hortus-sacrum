@@ -177,6 +177,9 @@ contexte: ContexteDevotionnel;
 
 Le bilan affiché sur Aujourd'hui lit `couverture` et `manques` ; `bilanDuJour` est retiré de l'écran.
 
+**31 déc. 2026** : le titre du volet « Fins, objets, grâces, personnes, formes » ne cite plus les manques, qui restent dedans.
+Rien ne change dans `journee()`.
+
 **Tests de matrice** (`app/src/lib/programme/matrice.test.ts`, même année que `unicite.test.ts`) :
 1. chaque texte du programme a des dimensions déclarées ; tant que `releve` manque, le test **avertit** sans bloquer ;
 2. chaque valeur citée existe dans `dimensions.json` ;

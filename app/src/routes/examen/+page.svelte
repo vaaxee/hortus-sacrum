@@ -417,7 +417,8 @@
 				{/if}
 				{#if !temperament.dominante}
 					<p class="petit">
-						Indiquez votre tempérament dans <a href="/profil#temperament">le Profil</a> pour voir d’abord les examens qui répondent à ses pentes.
+						Indiquez votre tempérament dans <a href="/profil/moi/temperament">le Profil</a> pour voir d’abord les examens qui répondent à ses
+						pentes.
 					</p>
 				{:else if livres.length}
 					<h3 class="groupe">Proposés pour un tempérament {nomDuTemperament}</h3>
