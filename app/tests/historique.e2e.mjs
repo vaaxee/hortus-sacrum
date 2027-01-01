@@ -91,7 +91,12 @@ async function attendreServeur() {
 	throw new Error('vite preview ne répond pas');
 }
 
-const serveur = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort'], { cwd: APP, stdio: 'ignore' });
+// vite lancé directement : par « npx », kill() n'arrêtait que npx, et le serveur resté ouvert sur l'ancienne construction
+// s'arrêtait net au passage suivant (ERR_EMPTY_RESPONSE)
+const serveur = spawn(process.execPath, ['node_modules/vite/bin/vite.js', 'preview', '--port', String(PORT), '--strictPort'], {
+	cwd: APP,
+	stdio: 'ignore'
+});
 let echecs = 0;
 try {
 	await attendreServeur();
