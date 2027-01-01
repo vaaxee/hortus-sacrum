@@ -32,6 +32,7 @@
 				titre: 'Mes consécrations',
 				note: nombre(consecrations, 'consécration', 'consécrations', 'à Jésus par Marie, cordon, scapulaire…')
 			},
+			{ href: '/profil/moi/graces', titre: 'Carnet de grâces', note: 'ce que vous avez reçu, sur cet appareil seulement' },
 			{
 				href: '/profil/moi/defunts',
 				titre: 'Mes défunts',
