@@ -71,7 +71,8 @@ export function journeeVivante(date: () => string, autreDate: () => string | nul
 		const t = parId.get(id);
 		return t ? dimensionsEffectives(t, classements?.[id]).valeurs : undefined;
 	};
-	const calculer = (d: string, j: Jour | undefined, avecReponses = true): Journee | null => {
+	/** `reponsesAu` : le jour dont valent les réponses (celui qu'on prie, même si l'on montre les mystères d'un autre jour). */
+	const calculer = (d: string, j: Jour | undefined, avecReponses = true, reponsesAu = d): Journee | null => {
 		if (!programme || !textes.v.length) return null;
 		const examenActif = !!combatDuJour(examens.v, d);
 		return journee(programme, {
@@ -84,7 +85,7 @@ export function journeeVivante(date: () => string, autreDate: () => string | nul
 			vocabulaire,
 			profil,
 			examenActif,
-			reponses: avecReponses ? reponsesDu(reponses.v, d) : undefined
+			reponses: avecReponses ? reponsesDu(reponses.v, reponsesAu) : undefined
 		});
 	};
 	const jr = $derived(calculer(date(), jour.v));
@@ -92,7 +93,7 @@ export function journeeVivante(date: () => string, autreDate: () => string | nul
 	const sansReponses = $derived(calculer(date(), jour.v, false));
 	const jrAutre = $derived.by(() => {
 		const d = autreDate();
-		return d ? calculer(d, autreJour.v) : null;
+		return d ? calculer(d, autreJour.v, true, date()) : null;
 	});
 	return {
 		get jr() {
