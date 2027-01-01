@@ -6,6 +6,8 @@
 |---|---|---|---|
 | **Divinum Officium** (données) | dépôt GitHub, version « Divino Afflatu - 1954 » ; tables `Kalendaria` 1570 → 1954, `Transfer`, rangs `[Rank]`, `horas/*/Martyrologium`, `missa/*` | calendrier, rangs, commémoraisons, Introït, Martyrologe (latin et français, dans l'état de 1954 : `docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`) | https://github.com/DivinumOfficium/divinum-officium (clone partiel dans `vendor/do`, non versionné) |
 | Introït de la messe de la Sainte Vierge le samedi (« Vultum tuum », « Salve, sancta Parens »), temps et latin ; Introït du 8 mai | *Missale Romanum*, Ratisbonne, Pustet, 22e éd. (approuvée le 6 janv. 1939), p. [49], [50], [52], [54] ; p. 584 ; mêmes temps au *Graduale* vatican de 1908, p. [84]-[88] ; pages vues sur l’image | `introit_du_samedi`, `COQUILLES_INTROIT` (`engine/hebdo/enrich.py`) | archive.org `bc.radom.pl.Missale_romanum_skaryszew` (n474, n475, n476, n477 ; n328) |
+| Introït des fêtes de papes (« Si díligis me ») et du 11 janvier : contrôle, sans copie de texte | *Missale Romanum*, New York, Benziger, 4e éd. d'après la typique vaticane, 1942-1944 ; conforme au décret de la S. C. des Rites du 9 janv. 1942 (attestation de l'archevêque de New York, 8 déc. 1942, p. iii) ; vues dans `docs/audits/INTROITS_PAPES_2027-01-01.md` | `_atom` (`engine/hebdo/do.py`) ; `docs/audits/INTROITS_DEUX_LANGUES_2027-01-01.md` | archive.org `missale-romanum-1947` |
+| Saint Antoine de Padoue, « Docteur de l’Église », messe « In médio » : contrôle, sans copie de texte | *Carmelite Daily Missal*, 1953, p. 1089, vue sur l’image ; titre latin de Divinum Officium (1954) | `engine/hebdo/names.py` | archive.org `carmelite-daily-missal-1953` (n1133) |
 | Les deux mêmes Introïts du samedi, français | dom Guéranger, *L’Année liturgique*, Oudin : t. XIV, p. 194 (Salve) ; t. V, *Le Carême*, 19e éd., 1911, p. 602-603 (Vultum ; « Vous les puissants » y est une lettrine intervertie avec sa voisine, la reprise porte « Tous les puissants ») ; vus sur l’image | samedis de la Sainte Vierge | archive.org `lanneliturgiqu14gu` (n199), `lanneliturgiqu05gu` (n617-n618) |
 | *Breviarium Romanum*, rubriques : *Rubricæ generales*, *Additiones ad normam Divino Afflatu*, tables d’occurrence | texte latin reproduit par Divinum Officium (commit `454a86ea`), `web/www/horas/Help/Rubrics` (`R07`, `R10`, `N3`, `N4`, `Tabellae`) ; l’édition imprimée n’y est pas dite | occurrences et translations (Annonciation 2029, 30 décembre, 2 novembre) | https://github.com/DivinumOfficium/divinum-officium |
 | ***Missale Romanum*** | édition typique, 1920 | stations romaines (relevé repris de `moteur/stations.py`) ; communion des Jeudi et Vendredi saints, p. 206 et 228 (vu sur l'image) | archive.org `000missaleromanum-1920` (recomposition moderne du texte de l'édition, non un scan du livre) |
@@ -550,3 +552,17 @@ Méthode : transcription sur l'image, puis comparaison mot à mot avec l'OCR d'a
 | Mystères joyeux devant l'Eucharistie, mystères glorieux au Jour des Morts (`lalieu1894:mysteres-joyeux-eucharistie`, `lalieu1894:mysteres-glorieux-jour-des-morts`), **nouvelles** | L.-J. Lalieu, docteur en théologie, *Le Rosaire médité d'après le texte de l'Évangile et les enseignements de Léon XIII*, Société de Saint-Augustin, Desclée, De Brouwer et Cie, 1894 ; approuvé par l'autorité ecclésiastique | 382-386 ; 346-355 | https://archive.org/details/lerosairemedited0000lali |
 | Vingt passages sur les mystères (`gueranger:passages-sur-les-mysteres`), **nouvelle** ; non écrits pour le chapelet, l'app le dit | Dom Guéranger, *L'Année liturgique*, t. I-III, VI-IX et XIII (éditions ci-dessus, Étape 9) | sous chaque passage | archive.org `lanneliturgiquNNgu` |
 | Déjà dans l'app, branchés ici : `janvier:rosaire-sainte-face`, `liguori1841:quinze-mysteres-rosaire`, `liguori:meditations-neuvaine-noel` | voir leurs lignes | | |
+
+## Décors de la direction française (1er janvier 2027)
+
+Images libres de droits (« NOT_IN_COPYRIGHT » sur archive.org), exemplaires du Getty Research Institute ; fabrication :
+`engine/illustrations/decors_francais.py`.
+
+| Décor | Livre et planche | Provenance |
+| --- | --- | --- |
+| Voûte d'azur (`voute.webp`) | Decloux et Doury, *Histoire archéologique, descriptive et graphique de la Sainte-Chapelle du Palais*, Paris, Félix Malteste, 1857, « petite voûte au-dessus du banc du roi » | archive.org `gri_33125008522274`, n148 |
+| Bandeau de la nuit (`bande-nuit.webp`) | même ouvrage, pl. 12, rinceaux | même exemplaire, n144 |
+| Cadre doré et bandeau du jour (`cadre.webp`, `bande-clair.webp`) | Pierre de Nolhac, *La chapelle royale de Versailles*, Versailles, Éditions artistiques et scientifiques, 1912, pl. 33, moulures du vestibule (1709-1710) | archive.org `gri_33125011529993`, n88 |
+| La vigne et le blé (`pampre.webp`) | même ouvrage, pl. 113, ancien autel du Saint-Sacrement | même exemplaire, n248 |
+
+Les planches de 1857 montrent le décor restauré au XIXe siècle. Les photographies de 1912 sont en noir : la couleur d'or est de nous.

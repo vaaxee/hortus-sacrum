@@ -74,6 +74,35 @@ export function ajouter(c: CombatExamen, date: string, moment: Moment, pas: 1 | 
 	return noter(c, date, moment, actuel + pas, quand);
 }
 
+/**
+ * Le même combat noté sur deux appareils : `recent` l'emporte, mais les comptes que l'autre est seul à avoir restent. `base`, la
+ * version commune si elle est connue, dit ce qui a été effacé et ne doit pas revenir.
+ */
+export function reunirCombats(recent: CombatExamen, ancien: CombatExamen, base?: CombatExamen): CombatExamen {
+	const comptes: Record<string, Compte> = {};
+	for (const jour of [...new Set([...Object.keys(ancien.comptes ?? {}), ...Object.keys(recent.comptes ?? {})])].sort()) {
+		const un = (m: Moment) => {
+			const [r, a, b] = [recent, ancien, base].map((c) => c?.comptes?.[jour]?.[m] ?? null);
+			if (base && r === b) return a;
+			if (base && a === b) return r;
+			return r ?? a;
+		};
+		comptes[jour] = { midi: un('midi'), soir: un('soir') };
+	}
+	const reste = { ...recent } as unknown as Record<string, unknown>;
+	if (base) {
+		// changé d'un seul côté (fin du combat, résolution, durée) : ce changement reste
+		const [r, a, b] = [recent, ancien, base] as unknown as Record<string, unknown>[];
+		const egal = (x: unknown, y: unknown) => JSON.stringify(x) === JSON.stringify(y);
+		for (const k of new Set([...Object.keys(r), ...Object.keys(a)])) {
+			if (k === 'modifieLe' || !egal(r[k], b[k])) continue;
+			if (a[k] === undefined) delete reste[k];
+			else reste[k] = a[k];
+		}
+	}
+	return { ...(reste as unknown as CombatExamen), comptes };
+}
+
 export interface Semaine {
 	/** 1 = première semaine du combat. */
 	rang: number;

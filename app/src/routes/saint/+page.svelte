@@ -96,7 +96,7 @@
 					</details>
 				</aside>
 			</div>
-			<div class="cul"><Ornement nom="cherubin" taille={30} /></div>
+			<div class="cul"><Ornement nom="pampre" taille={30} /></div>
 		{:else if charge && !breviaire}
 			<PasEncoreLa quoi="Le livre des leçons" reessayer={() => essai++} />
 		{:else if charge}
