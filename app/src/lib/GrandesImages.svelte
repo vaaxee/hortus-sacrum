@@ -60,7 +60,7 @@
 		{:else if etat}
 			Images gardées : {nombre(etat.gardees)} sur {nombre(etat.total)}.
 			{#if etat.placePleine}
-				La place manque : le téléchargement s’est arrêté.
+				La place manque sur l’appareil : le téléchargement s’est arrêté. Ce qui est déjà gardé reste.
 			{:else if enLigne}
 				Restez en wifi.
 			{:else}

@@ -38,7 +38,7 @@ const D_AVANCE = assets
 	.map((f) => '/' + String(f.path).replace(/^\//, ''))
 	.filter((f) => /^\/(data\/recueils|data\/office\/breviaire|data\/office\/breviaire-fr\/hugueny|illustrations)\//.test(f));
 // Les mêmes illustrations en grand ne sont pas prises d'avance : gardées une fois vues, et remplacées sans réseau par la petite.
-// Sauf sur demande (Profil › Réglages, « Garder aussi les grandes images ») : GRANDES, après tout le reste.
+// Sauf sur demande (Profil › L'application › Sans réseau, « Garder aussi les grandes images ») : GRANDES, après tout le reste.
 const GRANDES = assets.map((f) => '/' + String(f.path).replace(/^\//, '')).filter((f) => f.startsWith('/oeuvres/'));
 const IMAGES = new Set(assets.map((f) => '/' + String(f.path).replace(/^\//, '')).filter((f) => /^\/(illustrations|oeuvres)\//.test(f)));
 const A_LA_DEMANDE = (url: URL) => url.origin === sw.location.origin && url.pathname.startsWith('/data/');
