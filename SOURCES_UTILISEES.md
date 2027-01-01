@@ -67,13 +67,17 @@ et fascicules) pour le reste ; choix confirmé par l'utilisateur le 22 nov.
 | *Somme théologique*, Iª pars, q. 14 à 26 (80 articles ; fin du tome I), français et latin | Même édition (Lachat, Vivès 1880, t. I, p. 268-539, scan n271-n542), une page par fichier (`engine/somme/texte/NNN.txt`) ; chaque page transcrite en entier à l'œil sur l'image, puis comparée par machine à quatre lectures (Tesseract et ABBYY, exemplaires de 1880 et de 1855) ; chaque désaccord revu sur l'image (`comparer.py`, `bandes.py`) ; latin léonin du Corpus Thomisticum aligné sur le scan de 1888, intitulés relus sur l'image | archive.org `sommetheologique01thom` ; contrôle `sommetheologique0001thom` (Vivès, 1855, même composition) ; https://www.corpusthomisticum.org/sth1003.html et suiv. |
 | *Somme théologique*, Iª pars, q. 27 à 43 (74 articles ; tome II), français et latin | Même édition et même méthode qu'aux q. 14-26 : Lachat, Vivès 1880, **tome deuxième**, p. 1-320, scan n10-n329, une page par fichier (`engine/somme/texte/t2/NNN.txt` ; page imprimée = page du scan moins 9) ; contrôle par l'exemplaire de 1855, dont la fin du volume est du même tirage ou presque | archive.org `sommetheologique02thom` ; contrôle `sommetheologique0002thom` ; https://www.corpusthomisticum.org |
 
-Points laissés tels qu'imprimés (Lachat) : « Ici se présente dix questions » (q. 1), « 2. » pour « 2° » (q. 3 a. 4,
+**Depuis le 1er janvier 2027**, les fautes d'impression évidentes de 1880 sont corrigées d'après l'exemplaire de 1855 quand il porte le bon mot
+(décision de l'utilisateur) : tableau et fautes laissées dans `docs/audits/COQUILLES_SOMME_2027-01-01.md`, formes de 1880 dans
+`engine/somme/coquilles_1855.tsv`. Les listes qui suivent sont celles du livre ; ce qui n'est pas dans ce tableau reste tel qu'imprimé.
+
+Relevé dans l'édition de 1880 (Lachat) : « Ici se présente dix questions » (q. 1), « 2. » pour « 2° » (q. 3 a. 4,
 obj. 2), deux réponses numérotées « 3° » (q. 5 a. 3, la quatrième), « il y beaucoup de bien » (q. 5 a. 5, lettre tombée
 à l'impression, même chose sur les deux exemplaires), « impartaite » (q. 4 a. 3), « consiste-elle » (q. 5). Le *Sed
 contra* de la q. 1 a. 5 n'est pas traduit par Lachat : le latin est donné seul (note dans l'article). Le latin n'a pas été
 relu mot à mot sur l'image : seuls les écarts isolés de l'alignement automatique l'ont été.
 
-Iª q. 14-43 (1er janv.) : fautes de 1880 laissées telles qu'imprimées, page par page dans `engine/somme/texte/A_REPRENDRE.txt` (par exemple « ctete », « l'intelligenee », « rompés par les sens », « dor » pour « donc », « Vainenent ») ; l'exemplaire de 1855 ne les a pas.
+Iª q. 14-43 (1er janv.) : fautes de 1880, page par page dans `engine/somme/texte/A_REPRENDRE.txt` (par exemple « ctete », « l'intelligenee », « rompés par les sens », « dor » pour « donc », « Vainenent ») ; corrigées depuis quand l'exemplaire de 1855 porte le bon mot.
 
 Iª q. 6-11 (25 nov.) : laissés tels qu'imprimés « Dieu est il-le souverain bien? » et « Dieu seul est-il-bon par essence? » (q. 6), réponse 1 numérotée « 2° » (q. 7 a. 2), « 5° » pour « 3° » (q. 10 a. 2, obj. 3, note dans l'article), « 3. » (q. 10 a. 4, rép. 3), « l'éternié » (q. 10 a. 3), « non-seulemnt » (q. 11 a. 3), « opposé ou multiple » (q. 11 a. 2). Numéros absents chez Lachat (marque « § » dans `corrections_fr.txt`, note dans l'article) : q. 6 a. 1 obj. 2, q. 7 a. 3 rép. 4, q. 11 a. 3 rép. 2. La q. 10 a. 1 n'a pas de *Sed contra* (léonine et Lachat). Mots abîmés sur les deux exemplaires, complétés par le contexte : voir `A_FOURNIR.md`.
 

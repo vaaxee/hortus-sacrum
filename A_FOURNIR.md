@@ -195,7 +195,8 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   « dépendance » ; q. 10 « seulement », « toujours », « si l'on », q. 11 « par son » confirmés. **Suite** : en cours
   jusqu'à la q. 43 (décision de l'utilisateur, 1er janv. : traité de la Trinité compris), dans le
   t. II (`sommetheologique02thom`, 1880 ; `sommetheologique0002thom`, 1855). Latin : relecture intégrale sur l'image de l'édition léonine non faite (seulement les écarts
-  isolés de l'alignement et les intitulés).
+  isolés de l'alignement et les intitulés). Fautes d'impression que l'exemplaire de 1855 porte aussi (surtout t. II, q. 31 à 43) : laissées, liste dans
+  `docs/audits/COQUILLES_SOMME_2027-01-01.md` ; une troisième édition de Lachat, d'une autre composition, les trancherait.
 - **Bréviaire romain et Officium parvum en français (édition bilingue ancienne)** : recherche du 22 nov.,
   `docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md`. *Petit office* : retenu **Montréal 1905** (archive.org `cihm_98272`,
   permis d'imprimer de Mgr Racicot) ; **toutes les heures transcrites** (`data/office/parvum-fr.json`, 201 paragraphes
