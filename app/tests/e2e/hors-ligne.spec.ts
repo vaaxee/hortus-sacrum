@@ -1,7 +1,9 @@
 // Sans réseau (téléphone sans carte SIM, hors wifi) : une fois l'app ouverte une première fois, elle s'ouvre et
 // se lit entièrement depuis l'appareil. Ne vérifie aucun texte religieux : seulement que l'app tient debout.
 import { expect, test, type Page } from '@playwright/test';
-import { readdirSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
+import { iso } from '../../src/lib/calendrier.ts';
+import { livresAVenir } from '../../src/lib/messe.ts';
 
 const nombreDeQuestions = readdirSync(new URL('../../build/data/somme/', import.meta.url)).filter((f) => f !== 'index.json').length;
 /** Les questions de la Somme gardées avec les données, et celles installées avec l'app. */
@@ -103,6 +105,24 @@ test('la Somme ouverte sans réseau avant d’être prise : l’app le dit, et l
 	await context.setOffline(false);
 	await expect(page.locator('.texte .titre-article')).toBeVisible({ timeout: 20_000 });
 	await expect(page.locator('.pas-encore')).toHaveCount(0);
+});
+
+test('les livres des messes qui viennent sont pris avant tout le reste', async ({ page, context }) => {
+	test.setTimeout(120_000);
+	const demandes: string[] = [];
+	context.on('request', (r) => {
+		const f = new URL(r.url()).pathname;
+		if (r.serviceWorker() && /^\/(data\/(ecriture|recueils|somme|office\/breviaire)|illustrations)\//.test(f)) demandes.push(f);
+	});
+	await page.goto('/');
+	await attendreLeCache(page);
+	const attendus = (
+		await livresAVenir(iso(new Date()), (async (u: string) => new Response(readFileSync(`build${u}`))) as typeof fetch)
+	).filter((f) => !/\/(mt|mc|lc|jn|ps)\.json$/.test(f));
+	expect(attendus.length).toBeGreaterThan(2);
+	const prisDAvance = () => demandes.filter((f) => f !== '/data/somme/index.json' && !/ecriture\/(mt|mc|lc|jn|ps|source)\.json$/.test(f));
+	await expect.poll(() => prisDAvance().length, { timeout: 60_000 }).toBeGreaterThan(attendus.length + 5);
+	expect(prisDAvance().slice(0, attendus.length)).toEqual(attendus);
 });
 
 test('les autres livres de la Bible, avant d’être pris : l’app le dit ; les Évangiles et les psaumes se lisent déjà', async ({

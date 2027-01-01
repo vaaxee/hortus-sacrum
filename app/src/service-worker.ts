@@ -71,7 +71,7 @@ function reseau(req: Request, ms: number): Promise<Response> {
 type Fin = 'fini' | 'reseau' | 'place';
 /** Un seul téléchargement à la fois : l'ouverture de l'app et le retour du réseau peuvent le demander ensemble. */
 let enCours: Promise<Fin> | undefined;
-const garderTout = () => (enCours ??= toutGarder().finally(() => (enCours = undefined)));
+const garderTout = (premiers: string[] = []) => (enCours ??= toutGarder(premiers).finally(() => (enCours = undefined)));
 
 /** Combien de ces fichiers sont dans ce cache. */
 async function dans(nom: string, voulus: string[]) {
@@ -84,7 +84,8 @@ async function etatHorsLigne() {
 	return { gardes: (await dans(CACHE, A_GARDER)) + (await dans(DONNEES, D_AVANCE)), total: A_GARDER.length + D_AVANCE.length };
 }
 
-async function toutGarder(): Promise<Fin> {
+/** `premiers` : à prendre avant le reste (les livres des messes qui viennent, lib/messe.ts). */
+async function toutGarder(premiers: string[]): Promise<Fin> {
 	const donnees = await caches.open(DONNEES);
 	// les illustrations qui ne sont plus livrées, et les polices prises autrefois chez Google, sont effacées de l'appareil
 	for (const r of await donnees.keys()) {
@@ -92,7 +93,7 @@ async function toutGarder(): Promise<Fin> {
 		if (/^fonts\.g(oogleapis|static)\.com$/.test(hostname) || (/^\/(illustrations|oeuvres)\//.test(pathname) && !IMAGES.has(pathname)))
 			await donnees.delete(r);
 	}
-	return prendre(donnees, D_AVANCE);
+	return prendre(donnees, [...premiers.filter((f) => D_AVANCE.includes(f)), ...D_AVANCE]);
 }
 
 /**
@@ -144,6 +145,8 @@ async function etatGrandes() {
 }
 
 sw.addEventListener('message', (e) => {
+	if (e.data?.quoi === 'tout-garder') e.waitUntil(garderTout(e.data.premiers));
+	// une page de la version d'avant, encore ouverte
 	if (e.data === 'tout-garder') e.waitUntil(garderTout());
 	if (e.data === 'grandes-images') e.waitUntil(garderGrandes());
 	if (e.data === 'grandes-images-arret') arret?.abort();
