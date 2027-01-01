@@ -23,7 +23,7 @@ Passion et Sacré-Cœur, samedi Notre-Dame. Les mois, l'Avent et le Carême ne s
 
 La semaine passait avant la fête. En 2026-2027 : litanies des Sept Douleurs le jour de Noël, De profundis et litanies du purgatoire
 le lundi de Pâques, préparation à la mort le vendredi de Pâques, litanies du saint Nom à la Trinité et à la Fête-Dieu, litanies de la
-Passion au Sacré-Cœur, litanies du purgatoire à la Toussaint. **56 jours corrigés.**
+Passion au Sacré-Cœur, litanies du purgatoire à la Toussaint. **57 jours corrigés**, avec le 2 novembre 2027.
 
 ## Les remplacements
 
@@ -39,6 +39,7 @@ Passion au Sacré-Cœur, litanies du purgatoire à la Toussaint. **56 jours corr
 | Précieux Sang | Passion | Lefebvre, *La science de bien mourir*, p. 424-426 |
 | Immaculée Conception, Annonciation, Assomption, samedis du temps pascal | bienheureuse Vierge | *Prières de sainte Gertrude*, trad. d'Alcantara, 1867, p. 230-235 |
 | S. Joseph, Patronage de S. Joseph | saint Joseph | Beringer, t. I, n° 487 |
+| Commémoraison des fidèles défunts, hors du lundi (qui a déjà les siennes) | fidèles défunts | site Salve Regina, auteur inconnu, texte postérieur à 1925 ; déjà dites le lundi |
 | S. Michel | saints Anges | *Livre de prières* de S. Alphonse, 1841, p. 696-698 |
 | S. Jean-Baptiste, SS. Pierre et Paul, Toussaint | saints | *Paroissien romain*, 1890, p. 61-66 |
 
@@ -56,7 +57,7 @@ bien qu'elles soient plus longues que celles des Sept Douleurs.
 | Lundi, mercredi, vendredi, de Pâques à la vigile de la Pentecôte | actes en l'honneur de la Résurrection | M. Olier, *Œuvres complètes*, 1856, col. 229-230 |
 
 Les actes de M. Olier demandent environ une minute et demie de plus qu'un tiers des litanies de la bonne mort. Aucune
-approbation n'a été vue dans ce volume.
+approbation n'a été vue dans ce volume : l'utilisateur garde le texte en le sachant (31 déc. 2026).
 
 ### Dévotion du lundi et du vendredi, un jour de fête
 
@@ -71,7 +72,7 @@ approbation n'a été vue dans ce volume.
 
 Se taisent ce jour-là : le De profundis et la prière de sainte Gertrude pour les morts (lundi) ; la prière devant le Crucifix et celle
 de sainte Gertrude (vendredi). Le premier vendredi, la réparation reste ; la **préparation à la mort** se tait un premier vendredi de
-fête (en 2027 : 1er janvier et 2 avril). La Toussaint, un lundi, garde la prière pour les âmes : c'est la veille des morts.
+fête (en 2027 : 1er janvier et 2 avril ; accepté par l'utilisateur, 31 déc.). La Toussaint, un lundi, garde la prière pour les âmes : c'est la veille des morts.
 
 L'œuvre en tête de la page suit la prière (`illustrations.json › titres_de_fete`) : le lundi de Pâques, le Christ ressuscité et non
 plus la messe pour les âmes.
@@ -88,9 +89,8 @@ Le don de crainte, que le samedi demande dans la prière du Cœur affligé, pass
 
 ## Laissé tel quel, et pourquoi
 
-- **Heure sainte** (`prog:heure-sainte`, jeudi soir, facultative) : elle porte désormais la Triple Couronne, qui a quitté la liste du
-  jour. Elle médite l'agonie et reste proposée chaque jeudi, même dans les grandes octaves et à l'Ascension. À décider.
-- **2 novembre** : en 2027, un mardi ; le chapelet dit les litanies du mardi, non celles des défunts. À décider.
+- **Heure sainte** (`prog:heure-sainte`, jeudi soir, facultative) : elle médite l'agonie et reste proposée chaque jeudi, grandes
+  octaves et Ascension comprises (décision de l'utilisateur, 31 déc.).
 - **Sainte Face le mardi au temps pascal** : dévotion propre du mardi, gardée.
 - **Manques** déjà inscrits à fournir (`programme.json › a_fournir`) : *Miserere* et chemin de croix en Carême, *Adoro
   te* et *Lauda Sion* à la Fête-Dieu, *Ad te beate Ioseph* en octobre.

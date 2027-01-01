@@ -130,6 +130,12 @@ describe(`cohérence des prières et des jours (${ANNEES.length} années)`, () =
 		expect([...fautes]).toEqual([]);
 	});
 
+	it('le 2 novembre, quel que soit le jour, les litanies du chapelet sont pour les défunts', () => {
+		const morts = ANNEES.flatMap((cle) => calendrierDe(cle)).filter((j) => j.office === 'Commémoraison de tous les fidèles défunts');
+		expect(morts.length).toBe(ANNEES.length);
+		for (const j of morts) expect(dimensions(litanie(journee(PROGRAMME, { jour: j, corps })))?.personne, j.date).toContain('defunts');
+	});
+
 	it('au temps pascal : ni litanies de la bonne mort, ni litanies de la Passion ou des Sept Douleurs', () => {
 		const fautes: string[] = [];
 		for (const { j, r } of JOURS.filter((x) => x.j.temps === 'Temps pascal')) {

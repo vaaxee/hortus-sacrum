@@ -78,7 +78,8 @@ les litanies de la sainte Vierge chaque jour à la fin de la petite couronne. Ro
 
 **La fête l'emporte sur la semaine, le temps donne le ton** (décision du 31 déc., tableaux et sources :
 `docs/audits/COHERENCE_DES_JOURS_2026-12-31.md`) : chaque fête de première classe a ses litanies ; au temps pascal, le vendredi dit
-celles du Sacré-Cœur, le samedi celles de la bienheureuse Vierge (sainte Gertrude). Ces jours-là, la dévotion du lundi, du vendredi et
+celles du Sacré-Cœur, le samedi celles de la bienheureuse Vierge (sainte Gertrude) ; à la commémoraison des morts, celles des
+fidèles défunts. Aux fêtes, la dévotion du lundi, du vendredi et
 du samedi est celle de la fête, et la bonne mort se tait le matin.
 
 Le mercredi, les sept Gloria du cordon retrouvent leurs sept invocations : on les avait ôtées parce que les litanies de saint
