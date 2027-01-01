@@ -117,3 +117,81 @@ test('Mes couronnes : une couronne par quête, celles en cours au trait avec leu
 		expect(await liste.evaluate((s) => [...s.querySelectorAll('.mots')].every((m) => m.scrollWidth <= m.clientWidth + 1))).toBe(true);
 	}
 });
+
+/** Une ligne cochée chaque jour de `de` à `a` (compris), posée dans la base avant d'ouvrir Aujourd'hui. */
+async function semerLigne(page: Page, elementId: string, de: string, a: string) {
+	await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
+	await page.goto('/profil/prieres/couronnes');
+	await expect(page.locator('#couronnes')).toBeVisible({ timeout: 60_000 });
+	await page.evaluate(
+		([id, debut, fin]) =>
+			new Promise<void>((ok, ko) => {
+				const r = indexedDB.open('hebdomada');
+				r.onerror = () => ko(r.error);
+				r.onsuccess = () => {
+					const t = r.result.transaction('coches', 'readwrite');
+					t.onerror = () => ko(t.error);
+					t.oncomplete = () => (r.result.close(), ok());
+					for (let j = Date.parse(debut); j <= Date.parse(fin); j += 864e5)
+						t.objectStore('coches').add({ elementId: id, date: new Date(j).toISOString().slice(0, 10), rang: 0, horodatage: debut });
+				};
+			}),
+		[elementId, de, a]
+	);
+}
+const annonceDe = (page: Page) => page.getByRole('dialog', { name: /^Couronne achevée/ });
+
+test('le quarantième jour, coché ici ou dans un autre onglet, donne la couronne aussitôt ; ôté, il la reprend', async ({
+	page,
+	context
+}) => {
+	await page.clock.setFixedTime(new Date('2026-12-24T10:00:00+01:00'));
+	await semerLigne(page, 'prog:chapelet', '2026-11-15', '2026-12-23');
+	await page.goto('/');
+	const chapelet = (p: Page) => p.locator('#ligne-prog\\:chapelet').getByRole('checkbox').first();
+	await expect(chapelet(page)).toBeVisible({ timeout: 60_000 });
+	await page.waitForTimeout(1500);
+	await expect(annonceDe(page)).toHaveCount(0);
+
+	const autre = await context.newPage();
+	await autre.clock.setFixedTime(new Date('2026-12-24T10:00:00+01:00'));
+	await autre.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
+	await autre.goto('/');
+	await chapelet(autre).click();
+	await expect(annonceDe(autre)).toContainText('Compagnon du désert');
+	// l'autre onglet, resté ouvert, l'apprend sans être rechargé
+	await expect(annonceDe(page)).toContainText('Compagnon du désert');
+	await autre.close();
+	await annonceDe(page).getByRole('button', { name: 'Deo gratias' }).click();
+	await expect(annonceDe(page)).toHaveCount(0);
+
+	// décochée, puis recochée : la couronne se retire de la liste, et ne s'annonce pas une seconde fois
+	const mesCouronnes = async (n: number) => {
+		await page.goto('/profil/prieres/couronnes');
+		await expect(page.locator('#couronnes').getByRole('button', { name: /Compagnon du désert/ })).toHaveCount(n, { timeout: 60_000 });
+		await page.goto('/');
+		await expect(chapelet(page)).toBeVisible({ timeout: 60_000 });
+	};
+	await mesCouronnes(1);
+	await chapelet(page).click();
+	await expect(chapelet(page)).toHaveAttribute('aria-checked', 'false');
+	await mesCouronnes(0);
+	await chapelet(page).click();
+	await expect(chapelet(page)).toHaveAttribute('aria-checked', 'true');
+	await page.waitForTimeout(800);
+	await expect(annonceDe(page)).toHaveCount(0);
+	await mesCouronnes(1);
+});
+
+test('le mois s’achève à minuit, l’app étant ouverte : sa couronne vient avec le jour nouveau', async ({ page }) => {
+	await page.clock.install({ time: new Date('2026-11-30T23:58:00+01:00') });
+	await semerLigne(page, 'lec:meditation', '2026-11-01', '2026-11-30');
+	await page.goto('/');
+	await expect(page.locator('.jour .date')).toContainText('30 novembre', { timeout: 60_000 });
+	await page.clock.runFor(2_000);
+	await expect(annonceDe(page)).toHaveCount(0);
+	await page.clock.runFor(150_000);
+	await expect(page.locator('.jour .date')).toContainText('1 décembre');
+	await page.clock.runFor(1_000);
+	await expect(annonceDe(page)).toContainText('Ami des âmes du purgatoire');
+});

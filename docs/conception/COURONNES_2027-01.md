@@ -54,6 +54,11 @@ que la ligne cochée. Lire le seul index `[date+elementId]` prend trois fois moi
 quand le processeur est ralenti. L'essai couvre les totaux, les offices entiers et les jours de prière ; les règles du calendrier n'y sont pas
 encore et seront mesurées avec le code. Une synchronisation ou une restauration doit refaire la lecture entière.
 
+**Fait le 1er janvier** (`app/src/lib/couronnes-memoire.ts`), pour les couronnes actuelles : l'historique est lu une fois, après l'affichage de la
+liste, par lots de 1 000 lignes ; ensuite seules les lignes touchées sont relues. À chaque coche, 18 ms au lieu de 2,1 s (61 135 coches) et 18 ms
+au lieu de 4,5 s (133 045) ; 59 ms avec le processeur ralenti quatre fois. Mêmes 134 couronnes avant et après. La première lecture reste aussi
+longue, sans bloquer l'écran plus de 40 ms d'affilée. Toujours pas mesuré sur un vrai téléphone.
+
 ## 3. Cas délicats
 
 - **Sainte Brigitte.** Le monitum du Saint-Office du 28 janvier 1954 (*AAS* 46, 1954, p. 64) dit que l'origine surnaturelle des promesses
