@@ -88,7 +88,7 @@ describe('Hugueny, mot pour mot', () => {
 	});
 });
 
-describe('coquilles du livre : quarante corrigées à l’écran (accords du 1er janvier 2027), gardées dans la donnée', () => {
+describe('coquilles du livre : cinquante-sept corrigées à l’écran (accords du 1er janvier 2027), gardées dans la donnée', () => {
 	/** [imprimé, montré, pages] ; liste et raisons : docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md. */
 	const COQUILLES: [string, string, string][] = [
 		['notre puissance', 'votre puissance', '245'],
@@ -127,13 +127,29 @@ describe('coquilles du livre : quarante corrigées à l’écran (accords du 1er
 		['Voici ce dit', 'Voici ce que dit', 'VI, 8'],
 		['ténètres', 'ténèbres', 'VI, 47'],
 		['Église toute entière', 'Église tout entière', 'VI, 60'],
-		['Jésus Christ a particulièrement', 'Jésus-Christ a particulièrement', 'VI, 78'],
+		['Jésus Christ', 'Jésus-Christ', 'VI, 78 ; CVIII, CX, 33 et 50'],
 		['toux ceux', 'tous ceux', 'VI, 98'],
 		['espérent', 'espèrent', 'VI, 98'],
 		['frappe ceux qui entrent', 'frappent ceux qui entrent', 'VI, 112'],
-		['avaient été aussi la chaire', 'avait été aussi la chaire', 'VI, 176']
+		['avaient été aussi la chaire', 'avait été aussi la chaire', 'VI, 176'],
+		// Propre des saints, février et mars : fascicule, page
+		["d'Israel", "d'Israël", 'II, 97 ; III, 13'],
+		['remèdit humain', 'remède humain', 'II, 115'],
+		["Jésus-Christ que d'une seule parole", "Jésus-Christ qui, d'une seule parole", 'II, 115'],
+		['brille la Vierge immaculée', 'brille la Vierge immaculée.', 'III, 17'],
+		["Qu'elle est celle-ci", 'Quelle est celle-ci', 'III, 27'],
+		['Fréderic II', 'Frédéric II', 'III, 32'],
+		['Bonajuneta', 'Bonajuncta', 'III, 32'],
+		['mont Senar', 'mont Sénar', 'III, 33'],
+		['pendant quelques temps', 'pendant quelque temps', 'III, 53'],
+		['aux aux fous', 'aux fous', 'III, 79'],
+		["qu'il eut arraché", "qu'il eût arraché", 'III, 79'],
+		['Gregoire le Grand', 'Grégoire le Grand', 'III, 90'],
+		['vécut Constantin', 'vécut Constance', 'III, 98'],
+		['Léon XIII1', 'Léon XIII', 'III, 99'],
+		['Athanase, Evêque', 'Athanase, Évêque', 'III, 99'],
+		['toute le terre', 'toute la terre', 'III, 107']
 	];
-	/** Même coquille, trouvée depuis (Passion, p. 60) : montrée comme imprimée tant que l'accord n'est pas donné. */
 	const montre = JSON.stringify(heures);
 	const imprime = pieces.map((p) => p.fr).join('\n');
 	it.each(COQUILLES)('« %s » → « %s » (p. %s)', (a, b) => {
@@ -146,7 +162,7 @@ describe('coquilles du livre : quarante corrigées à l’écran (accords du 1er
 		const changees = pieces.filter((p) =>
 			p.a_l_ecran?.some(([a]) => COQUILLES.some(([c]) => a.includes(c.replace(/.*(?=votre Martyre)/, ''))))
 		);
-		expect(changees).toHaveLength(45);
+		expect(changees).toHaveLength(71);
 		const sansAlleluia = (p: (typeof pieces)[number]) =>
 			!/allel/i.test(p.la) && p.a_l_ecran!.every(([a, b]) => a.replace(', alléluia', '') === b && a !== b);
 		const reste = pieces.filter((x) => !changees.includes(x) && x.a_l_ecran);
