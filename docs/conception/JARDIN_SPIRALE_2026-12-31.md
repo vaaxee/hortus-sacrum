@@ -1,6 +1,6 @@
 # Le jardin en spirale (mission 2)
 
-**État : plan, en attente de l'accord de l'utilisateur. Rien n'est codé.**
+**État : plan accepté ; premier tour codé (§ 6). Restent les lectures des tours 2 et 3.**
 
 ## 1. Décidé par l'utilisateur
 
@@ -10,11 +10,11 @@
 - L'année du jardin commence à la date personnelle de consécration. Avant, on peut entrer : le jardin commence par la préparation.
 - Contenu : le dessin, les textes de la consécration, une lecture ancienne par mois, facultative. Rien de plus dans Aujourd'hui.
 
-## 2. Encore à choisir
+## 2. Choisi (réponse relayée par la session principale)
 
-1. Style : **A. cloître (conseillé)** ; B. jardin à la française.
-2. Noms des tours : **A. « planté », « croître et fleurir », « porter son fruit » (conseillé)**, mots de Montfort ; B. « recevoir, imiter, s'offrir », libellés de l'app.
-3. Accord pour coder.
+1. Style : le cloître. Le jardin à la française est écarté.
+2. Noms des tours : « planté », « croître et fleurir », « porter son fruit », mots de Montfort.
+3. Accord pour coder, le premier tour d'abord.
 
 ## 3. Règles du jardin
 
@@ -51,13 +51,14 @@ Ce qui n'est **pas** établi, à dire tel quel dans l'app :
 - aucun livre consulté ne fixe trois ans ni neuf ans ; l'union des voies, des années et de l'arbre est une composition de l'app ;
 - « recevoir, imiter, s'offrir » n'a pas été trouvé dans cet ordre ;
 - les fleurs de chaque voie sont un choix de l'app ;
-- l'édition du *Secret de Marie* n'est pas datée sur les pages vues : date et approbation à établir avant d'en livrer un texte.
+- l'édition du *Secret de Marie* n'est pas datée. Elle porte « Imprimatur, † Eduardus Car., Arch. Marianopolitanus » (lu sur
+  l'image) : Mgr Édouard-Charles Fabre, archevêque de Montréal. Montfort y est dit bienheureux : donc entre 1888 et 1896 (déduit).
 
 À vérifier au passage : `data/prieres/sources.json` donne `montfort:preparation-consecration` aux p. 200-204, alors que le renouvellement est imprimé p. 181.
 
 ## 5. Lectures
 
-Douze par an, une par mois, 4 à 7 minutes, à ouvrir soi-même. Premier tour : Hamon, déjà livré. Numéros = index dans `data/recueils/hamon.json` (`entrees`), à remplacer par un identifiant stable au moment de coder.
+Douze par an, une par mois, 4 à 7 minutes, à ouvrir soi-même. Premier tour : Hamon, déjà livré. Numéros = index dans `data/recueils/hamon.json` (`entrees`) ; l'app les retrouve par tome, page et titre (`data/programme/jardin.json`).
 
 - Se purifier : 302, 303, 307, 326, 336, 338, 339, 343, 344, 346, 357, 394.
 - S'éclairer : 289, 14, 15, 437, 239, 246, 250, 256, 258, 329, 383, 392.
@@ -65,26 +66,32 @@ Douze par an, une par mois, 4 à 7 minutes, à ouvrir soi-même. Premier tour : 
 
 Tours 2 et 3 : à choisir (Chaignon, *Traité*). Tant qu'ils manquent, la page n'affiche pas de lecture pour ces années.
 
-## 6. Conception technique (migration minimale)
+## 6. Réalisé (1er janvier 2027)
 
-- **Date** : une clé propre `montfort` dans le profil, distincte des autres consécrations, servie par `datesDuProfil`. Le `Quand` existant `autour: { profil: … }` accepte cette clé : aucun second système de règles.
-- **33 jours** : la préparation (3 mars au 4 avril 2027) et le renouvellement à date fixe cèdent à la date personnelle pour qui l'a donnée. Sans date, la journée reste identique.
-- **État** : `meta['jardin'] = { renouvellements: [...] }`, ajouté à `META_DU_COMPTE`, fusionné entre appareils sans perte, sur le modèle de `profil-reponses`. L'annulation doit survivre à la fusion.
-- **Calcul** : fonction pure `jardin(date, consécration, renouvellements)` → tour, voie, mois, attente. Hors de `journee()`, qui reste unique.
-- **Dessin** : SVG déterministe, en jetons de la charte, jour et nuit. Pas de `height: 100%` dans une boîte à `aspect-ratio` (Safari).
-- **Lectures** : une donnée livrée qui renvoie aux recueils existants, sans copier les textes.
-
-Tests : déterminisme ; année entière inchangée sans date ; préparation autour de la date (année bissextile, 29 février) ; année manquée ; annulation ; fusion de deux appareils ; unicité ; lectures existantes ; page à 360 px, clair et sombre.
+- **Page** `/jardin`, depuis Dévotions et le Profil (`app/src/routes/jardin/+page.svelte`). Trois états : le seuil, la
+  préparation, le jardin. Un jour choisi et passé ne consacre personne : l'app attend le geste.
+- **Carnet** `meta['jardin']` (`app/src/lib/jardin.ts`), de la même forme que « Vos réponses » et réuni par la même fonction
+  entre appareils : `date`, `prevue`, `renouvelee:AAAA`, `preparation`. Aucune table nouvelle, ni ici ni au serveur. Annuler
+  garde la date du geste, pour l'emporter sur un autre appareil.
+- **Écart avec le plan** : la date n'est pas une fête du Profil. Une fête personnelle s'affiche d'elle-même dans Aujourd'hui et
+  dans les rappels ; le jardin doit en rester absent. Une consécration à Marie déjà notée au Profil est proposée, jamais reprise d'office.
+- **Calcul** : `etatDuJardin(carnet, jour)`, pur, hors de `journee()`. Un renouvellement compte pour le dernier anniversaire : un
+  seul par an, même en retard. Le 29 février passe au 1er mars des années communes.
+- **33 jours** : `pratiquesDuJardin()` donne aux deux pratiques existantes la date de la personne, avec les règles existantes
+  (`consecutifs`, `avant_fete`, `fixe`) ; rien n'est écrit en base. `lirePratiques()` remplace `db.pratiques.toArray()` partout où
+  l'on montre des pratiques. Gardent leurs jours : une pratique modifiée ou masquée, une série passée ou déjà cochée. Une case de
+  la page retire la préparation d'Aujourd'hui.
+- **Dessin** : `app/src/lib/design/jardin-dessin.ts` et `jardin.css`, immobile, jour et nuit. Il sait déjà dessiner les neuf ans.
+- **Lectures** : `data/programme/jardin.json`, renvois vers Hamon (tome, page, titre) ; aucun texte recopié.
+- **Tests** : `jardin.test.ts`, `tests/e2e/jardin.spec.ts`.
 
 ## 7. Ce que cela ajoute et enlève
 
 - Accueil et Aujourd'hui : aucune ligne nouvelle, 0 minute par jour.
-- Dévotions : une entrée « Mon jardin ». Profil : une date.
+- Dévotions et Profil : une entrée « Mon jardin ».
 - Environ 5 minutes par mois, facultatives ; un geste par an.
 - Enlève : les 33 jours à date fixe, seulement pour qui a donné sa date.
 
-## 8. Étapes après accord
+## 8. Ensuite
 
-1. La date, le geste et leur fusion.
-2. Le dessin et la page.
-3. Les lectures du premier tour.
+Lectures des tours 2 et 3, à choisir et à relire, dans une autre PR.

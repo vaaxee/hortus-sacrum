@@ -13,6 +13,7 @@ import { chargerProgramme } from './programme/charger.ts';
 import { compterLesCoches, decompte, lignesAuRang, rangDeLaLigne, recitationsFaites } from './programme/compte.ts';
 import { journee } from './programme/journee.ts';
 import { etatDesLectures } from './programme/lectures.ts';
+import { lirePratiques } from './jardin.ts';
 import { datesDuProfil } from './programme/quand.ts';
 import type { Ligne, Programme, ReglageProgramme } from './programme/types.ts';
 import { garde } from './rangs.ts';
@@ -247,7 +248,7 @@ export async function contexte(): Promise<Contexte> {
 	const [programme, reglages, pratiques, fetes, textes, jour, examens, reponses] = await Promise.all([
 		chargerProgramme(),
 		db.programme.toArray(),
-		db.pratiques.toArray(),
+		lirePratiques(),
 		db.fetes.toArray(),
 		db.textes.toArray(),
 		jourDu(aujourdhui),

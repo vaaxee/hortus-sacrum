@@ -2,6 +2,7 @@
 	import { jourCourant } from '#lib/jour.svelte.ts';
 	import { fetesDes, iso, type FetesCelebrees } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
+	import { lirePratiques, suitLeJardin } from '#lib/jardin.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { vivant } from '#lib/live.ts';
 	import { occurrences } from '#lib/pratiques.ts';
@@ -19,7 +20,7 @@
 	/** Historique : régularité de chaque pratique du programme et grille de constance, depuis le premier jour coché. */
 	const coches = vivant(() => db.coches.toArray(), [] as Coche[]);
 	const faits = vivant(() => db.faits.toArray(), [] as Fait[]);
-	const pratiques = vivant(() => db.pratiques.toArray(), [] as Pratique[]);
+	const pratiques = vivant(() => lirePratiques(), [] as Pratique[]);
 
 	let semaines = $state(12);
 	const J = 86400000;
@@ -129,7 +130,8 @@
 				const f = occ.filter((o) => faitsSet.has(`${p.id}|${o.date}`)).length;
 				return { id: p.id, titre: p.titre, prevus: occ.length, faits: f, taux: occ.length ? f / occ.length : 0 };
 			})
-			.filter((x) => x.prevus > 0)
+			// les jours du jardin suivent une date donnée après coup : sans coche, ils ne sont pas montrés comme manqués
+			.filter((x) => x.prevus > 0 && (x.faits > 0 || !suitLeJardin(x.id)))
 	);
 	/** Jours de suite où toute la liste a été faite, jusqu'à hier (aujourd'hui n'est pas fini). */
 	const serie = $derived.by(() => {

@@ -1,0 +1,107 @@
+// « Mon jardin » (docs/conception/JARDIN_SPIRALE_2026-12-31.md) : choisir un jour, faire sa consécration, renouveler,
+// annuler. Dates fictives. Rien ne s'ajoute à Aujourd'hui sans date, et aucun geste ne se fait de lui-même.
+import { expect, test, type Page } from '@playwright/test';
+
+const aller = async (page: Page, date: string, chemin = '/jardin') => {
+	await page.clock.setFixedTime(new Date(`${date}T09:00:00+01:00`));
+	await page.goto(chemin);
+};
+function surveiller(page: Page) {
+	const fautes: string[] = [];
+	page.on('pageerror', (e) => fautes.push(String(e)));
+	page.on('console', (m) => m.type() === 'error' && fautes.push(m.text()));
+	return async () => {
+		expect(fautes).toEqual([]);
+		expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
+	};
+}
+const bouton = (page: Page, name: string) => page.getByRole('button', { name, exact: true });
+
+test('de la préparation au renouvellement, toujours par un geste', async ({ page }) => {
+	test.setTimeout(120_000);
+	const sain = surveiller(page);
+	await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
+	await aller(page, '2027-07-01', '/devotions');
+	await page.getByRole('link', { name: 'Mon jardin' }).click();
+	await expect(page.getByText('L’arbre est déjà là, tout petit.')).toBeVisible();
+	await sain();
+
+	// un jour choisi : les trente-trois jours se placent devant
+	const choisir = page.getByLabel('Le jour où je souhaite la faire');
+	await expect(bouton(page, 'Choisir ce jour')).toBeDisabled();
+	await choisir.fill('2027-08-15');
+	await bouton(page, 'Choisir ce jour').click();
+	await expect(page.getByText('Consécration le 15 août 2027.')).toBeVisible();
+	await aller(page, '2027-07-13');
+	await expect(page.getByText('Jour 1 sur 33 de la préparation')).toBeVisible();
+	await page.goto('/');
+	const ligne = page.locator('[id="ligne-plan:preparation-a-la-consecration-de-montfort"]');
+	await expect(ligne).toContainText('1/33', { timeout: 30_000 });
+	await page.goto('/devotions/' + encodeURIComponent('plan:preparation-a-la-consecration-de-montfort'));
+	await expect(page.getByText('Ces jours suivent la date de votre consécration.')).toBeVisible();
+	await expect(bouton(page, 'Modifier')).toHaveCount(0);
+
+	// la case les retire d'Aujourd'hui
+	await page.goto('/jardin');
+	await page.getByText('Régler', { exact: true }).click();
+	const montrer = page.getByRole('checkbox', { name: /^Montrer les trente-trois jours/ });
+	await montrer.uncheck();
+	await page.goto('/');
+	await expect(page.locator('[id="ligne-prog:priere-du-matin"]')).toBeVisible({ timeout: 30_000 });
+	await expect(ligne).toHaveCount(0);
+	await page.goto('/jardin');
+	await page.getByText('Régler', { exact: true }).click();
+	await expect(montrer).not.toBeChecked();
+	await montrer.check();
+
+	// le jour passé ne consacre pas de lui-même
+	await aller(page, '2027-08-20');
+	await expect(page.getByText('Votre jardin vous attend.')).toBeVisible();
+	await expect(page.getByText(/manqu|retard/i)).toHaveCount(0);
+	await bouton(page, 'J’ai fait ma consécration ce jour-là').click();
+	await expect(page.getByText('Se purifier', { exact: true }).first()).toBeVisible();
+	await expect(page.getByText('1re année, des lis au bord du chemin')).toBeVisible();
+	await sain();
+
+	// la lecture du mois ouvre le texte ancien
+	await aller(page, '2028-02-20');
+	await page.getByRole('link', { name: 'La haine du péché' }).first().click();
+	await expect(page.getByRole('heading', { level: 1, name: 'La haine du péché' })).toBeVisible();
+
+	// deux ans plus tard : le jardin attend, un seul geste ouvre une seule année
+	await aller(page, '2029-10-01');
+	await expect(page.getByText('1re année, des lis au bord du chemin')).toBeVisible();
+	await expect(page.getByText(/manqu|retard/i)).toHaveCount(0);
+	await bouton(page, 'J’ai renouvelé ma consécration').click();
+	await expect(page.getByText('2e année, des soucis au bord du chemin')).toBeVisible();
+	await expect(bouton(page, 'J’ai renouvelé ma consécration')).toHaveCount(0);
+	await expect(page.getByRole('heading', { level: 1 })).toBeFocused();
+	await page.reload();
+	await expect(page.getByText('2e année, des soucis au bord du chemin')).toBeVisible();
+
+	// et se reprend
+	await page.getByText('Régler', { exact: true }).click();
+	await bouton(page, 'Annuler le renouvellement de 2029').click();
+	await expect(page.getByText('1re année, des lis au bord du chemin')).toBeVisible();
+	await sain();
+});
+
+test('sans date, rien ne change : la préparation garde les jours du plan', async ({ page }) => {
+	await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
+	await page.goto('/?date=2027-03-03');
+	await expect(page.locator('[id="ligne-plan:2026:preparation-a-la-consecration-de-montfort"]')).toContainText('1/33', { timeout: 30_000 });
+});
+
+test('une consécration déjà notée au Profil est proposée, non reprise d’office', async ({ page }) => {
+	await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
+	await aller(page, '2027-07-01', '/profil');
+	const bloc = page.locator('section').filter({ has: page.getByRole('heading', { name: 'Consécrations' }) });
+	await bloc.getByRole('button', { name: 'Ajouter' }).click();
+	await bloc.getByLabel('Consécration', { exact: true }).fill('Consécration à Jésus par Marie');
+	await bloc.getByLabel('Date de la consécration').fill('2026-12-08');
+	await bloc.getByRole('button', { name: 'Ajouter' }).click();
+	await page.goto('/jardin');
+	await expect(page.getByText('L’arbre est déjà là, tout petit.')).toBeVisible();
+	await bouton(page, 'Prendre cette date').click();
+	await expect(page.getByText(/Faite le 8 décembre 2026\. Prochain renouvellement à partir du 8 décembre 2027\./)).toBeVisible();
+});

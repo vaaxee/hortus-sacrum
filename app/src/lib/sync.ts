@@ -28,6 +28,7 @@ import { planifier as planifierRappels, REGLAGES_DEFAUT } from './rappels.ts';
 import { amorcer, DEPART } from './seed.ts';
 import { adopter, dateDe, estDepart, fetesEnDouble, fusionner, instant, livre, touche, type Ligne } from './sync-fusion.ts';
 import { commenceParLEssentiel, poserDepart } from './seuil.ts';
+import { META_JARDIN } from './jardin.ts';
 import { fusionnerReponses, META_REPONSES, type ProfilReponses } from './reponses.ts';
 import { LOCAL_DU_COMPTE, META_DU_COMPTE, META_LISTES, lireLocal, poserLocal, propreALAppareil } from './sync-reglages.ts';
 import { TABLES } from './types.ts';
@@ -475,7 +476,13 @@ export const compteDejaServi = () => compteServait;
 
 /** Cet appareil a déjà servi : quelque chose y a été noté, coché ou répondu. */
 async function dejaServi(): Promise<boolean> {
-	return !!((await db.fetes.count()) || (await db.coches.count()) || (await db.notes.count()) || (await db.meta.get(META_REPONSES)));
+	return !!(
+		(await db.fetes.count()) ||
+		(await db.coches.count()) ||
+		(await db.notes.count()) ||
+		(await db.meta.get(META_REPONSES)) ||
+		(await db.meta.get(META_JARDIN))
+	);
 }
 
 const DEPART_ESSENTIEL = 'local:seuil-depart';
@@ -676,7 +683,7 @@ function fusionnerReglage(id: string, local: unknown, distant: unknown, localPlu
 		};
 	// un compte qui a déjà renoncé à « l'essentiel d'abord » ne le reprend pas d'un appareil neuf
 	if (id === DEPART_ESSENTIEL) return distant;
-	if (k === META_REPONSES) return fusionnerReponses(local as ProfilReponses, distant as ProfilReponses);
+	if (k === META_REPONSES || k === META_JARDIN) return fusionnerReponses(local as ProfilReponses, distant as ProfilReponses);
 	return localPlusRecent ? local : distant;
 }
 
