@@ -683,8 +683,13 @@ Les décisions restent dans les docs et dans la `source` des entrées de `progra
 
 Petite couronne, chapelet de saint Michel et oraisons de sainte Brigitte sont livrés au rang **optionnel** (décision de
 l'utilisateur) : « Omnia » les montre chaque jour, « Sine supererogatoriis » les laisse (1 h 12 au lieu de 2 h 04, en médiane).
-Un rang réglé par l'utilisateur l'emporte. **Aucune rotation n'est changée** (sa décision) ; chiffres sur cinq ans et quatre choix
-en attente dans `docs/audits/USAGE_2026-12-31.md`.
+Un rang réglé par l'utilisateur l'emporte. Chiffres sur cinq ans dans `docs/audits/USAGE_2026-12-31.md`.
+
+**Deux rotations changées ensuite** (décision du 31 déc., branche `claude/audit-usage`) : vendredi, litanies du Sacré-Cœur et de la
+Passion, samedi, les deux litanies des Sept Douleurs, une semaine sur deux (`roue:litanies-samedi`, nouvelle) ; les fêtes et le temps
+pascal passent avant. Le parcours de Chaignon attend pendant les mois consacrés et les jours de fête qui ont leur méditation, et
+continue d'une année à l'autre depuis l'Avent 2026 : les 106 passent en tête avant la fin d'août 2028. Le rang se compte sur le
+calendrier (`rangParcours`, `anneesDuParcours`), il n'est pas enregistré.
 
 ## Reste à faire
 
