@@ -583,6 +583,18 @@ la p. 148, dont la marge droite est coupée, servirait aussi de contrôle.
   25 septembre, 3 octobre, 23 octobre, 14 novembre, 27 novembre, 26 décembre (noms dans `docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`).
   Dire si l'éloge y est lu ce jour-là, et son texte.
 
+## Chant grégorien : Introïts sans partition (1er janv. 2027)
+
+- **Livre de chant d'avant 1955 à trouver** : Marie Reine, « Gaudeámus… Regínæ » (fête de 1954) ; saint Pie X, « Éxtuli eléctum »
+  (canonisé en 1954). Cherché : GregoBase, *Graduale* de 1908, *Liber usualis* vers 1949. Piste : feuillets Desclée de 1954-1955.
+- **Vigile de la Pentecôte**, « Cum sanctificátus fúero » : la messe de la vigile n'a pas de partition au *Graduale* de 1908 avec ce
+  texte entier ; à revoir sur un *Graduale* des années 1930-1950.
+- **Cœur Immaculé de Marie** (22 août), « Adeámus cum fidúcia » : l'antienne est au *Liber usualis* (Marie Médiatrice), mais avec
+  un autre psaume. Le verset « Eructávit » de la fête, noté, est à trouver dans un livre de 1945 à 1954.
+- **Signes de Solesmes** de douze Introïts (Christ-Roi, Maternité, Assomption, Sacré-Cœur, saints papes, patronage de S. Joseph…) : l'app montre les notes
+  seules, faute d'un livre dont les droits soient sûrs. Piste : feuillets Desclée datés, ou l'avis de l'éditeur.
+- Les jours sans partition (Marie Reine, S. Pie X, vigile de la Pentecôte, Cœur Immaculé : 23 sur 2 179 de 2025 à 2031), l'app ne montre pas le bouton « Partition ».
+
 ## Mon jardin : lectures des tours 2 et 3 (1er janv. 2027)
 
 À choisir : soixante-douze lectures anciennes, une par mois, selon la voie de l'année (`docs/conception/JARDIN_SPIRALE_2026-12-31.md` § 5).

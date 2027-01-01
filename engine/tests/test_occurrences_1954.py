@@ -34,7 +34,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "engine"))
 
-from hebdo import build, do, liturgy  # noqa: E402
+from hebdo import build, do, enrich, liturgy  # noqa: E402
 
 IC2 = "2e jour dans l’octave de l’Immaculée Conception"
 NOEL6 = "6e jour dans l’octave de Noël"
@@ -173,7 +173,7 @@ class Occurrences(unittest.TestCase):
         « Salve, sancta Parens » ensuite, avec deux alléluias au temps pascal (latin seul)."""
         vus = {"noel": 0, "pascal": 0, "autre": 0}
         for d, j in self.jours.items():
-            if j["office"] != liturgy.SATBVM:
+            if j["office"] != liturgy.SATBVM or d == "2030-01-19":       # ce jour-là, messe du dimanche remis
                 continue
             self.assertFalse((j["tempora"] or "").startswith("Adv"), d)      # la messe « Rorate » n'est pas prévue
             la, fr = j["introit"]["la"], j["introit"]["fr"]
@@ -185,7 +185,10 @@ class Occurrences(unittest.TestCase):
             self.assertEqual(la[1].endswith("sæculórum, allelúja, allelúja."), temps == "pascal", d)
             self.assertEqual("allel" in la[1].lower(), temps == "pascal", d)
             self.assertNotIn("allél", fr[1].lower(), d)      # Guéranger ne les imprime pas : rien n'est ajouté
-        self.assertEqual(vus, {"noel": 1, "pascal": 2, "autre": 26})
+        self.assertEqual(vus, {"noel": 0, "pascal": 2, "autre": 26})
+        # le seul samedi du temps de Noël, 19 janvier 2030, a la messe du dimanche remis : la règle se contrôle à part
+        noel = enrich.introit_du_samedi(dt.date(2030, 1, 26), "Epi2-6")
+        self.assertTrue(noel["la"][1].startswith("v. Vultum tuum"))
 
     def test_introit_du_8_mai(self):
         """« qui fácitis verbum ejus » (même Missel, p. 584) ; DO écrit « tácitis »."""
@@ -235,8 +238,30 @@ class Occurrences(unittest.TestCase):
 
     def test_introit_du_11_janvier(self):
         """Dans l'octave de l'Épiphanie, la messe de la fête ; S. Hygin, pape, n'a qu'une mémoire."""
-        for an in range(2027, 2032):
+        for an in range(2028, 2032):
             self.attendu(f"{an}-01-11", introit_incipit="Ecce, advénit dominátor Dóminus")
+
+    def test_introit_du_dimanche_dans_l_octave_de_l_epiphanie(self):
+        """Cédé à la Sainte Famille, il se remet au jour suivant de l'octave, ou au 19 janvier s'il tombe le 13 (Missel de
+        1939, p. 48)."""
+        remis = {"2026-01-12", "2027-01-11", "2028-01-10", "2029-01-08", "2030-01-19"}
+        for d in remis:
+            self.attendu(d, introit_incipit="In excélso throno vidi sedére…")
+        self.assertEqual({d for d, j in self.jours.items() if (j["introit_incipit"] or "").startswith("In excélso throno")}, remis)
+
+    def test_introit_des_dimanches_repris_apres_la_pentecote(self):
+        """5e et 6e dimanches après l'Épiphanie repris en novembre : « Dicit Dóminus » (Missel de 1939, p. 446)."""
+        repris = [d for d, j in self.jours.items() if "repris après la Pentecôte" in j["office"]]
+        self.assertEqual(repris, ["2026-11-08", "2026-11-15", "2027-11-07", "2027-11-14", "2028-11-19", "2029-11-04",
+                                  "2029-11-11", "2031-11-16"])
+        for d in repris:
+            self.attendu(d, introit_incipit="Dicit Dóminus")
+
+    def test_introit_des_feries_apres_la_trinite(self):
+        """Férie avant la Fête-Dieu : le 1er dimanche après la Pentecôte, non la Trinité (Graduel de 1908, p. 290)."""
+        for d in ("2026-06-03", "2027-05-24", "2030-06-17"):
+            self.attendu(d, introit_incipit="Dómine, in tua misericórdia sperávi")
+            self.assertTrue(self.jours[d]["introit"]["fr"])
 
     def test_samedi_d_octave_simple(self):
         """L'octave simple l'emporte sur l'office du samedi (Tabellæ)."""
