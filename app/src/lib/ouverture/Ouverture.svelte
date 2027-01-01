@@ -1,76 +1,66 @@
 <script lang="ts">
 	/**
-	 * Parcours de première ouverture (docs/conception/PREMIERE_OUVERTURE.md, lot 4) : bienvenue, sept questions (une par
-	 * écran), « Votre journée », « Garder vos réponses », puis « Entrer au jardin ». Il ne s'ouvre de lui-même que sur une
-	 * app neuve ; jamais bloquant : « Passer » n'écrit rien, « Plus tard » referme, le retour du téléphone recule d'une
-	 * question. Chaque réponse est gardée aussitôt, par les chemins de « Vos réponses » (vos-reponses.ts) et du Profil
-	 * (dates-profil.ts) : aucun autre stockage. Chargé à part (import()), seulement quand il s'ouvre.
+	 * Parcours de première ouverture (docs/conception/QUESTIONNAIRE_2027-01.md) : bienvenue, le temps, les prières à cocher
+	 * (une page par groupe), « Votre journée », puis l'entrée au jardin. « Me parler de vous » (scapulaires, baptême…) et le
+	 * compte se proposent à la fin, sans s'imposer. Il ne s'ouvre de lui-même que sur une app neuve ; « Plus tard » et
+	 * « Passer » donnent les quatre prières seules. Chaque geste est gardé aussitôt, par les mêmes chemins qu'au Profil
+	 * (choisir.ts, vos-reponses.ts, dates-profil.ts). Chargé à part (import()), seulement quand il s'ouvre.
 	 */
 	import { pushState } from '$app/navigation';
 	import { page } from '$app/state';
 	import { tick, untrack } from 'svelte';
-	import { cubicOut } from 'svelte/easing';
 	import { dateDuProfil, poserDate, type DateDuProfil } from '../dates-profil.ts';
+	import { CHOIX, estUnChoix, GROUPES, NIVEAUX, QUATRE, type Choix, type Niveau } from '../choix.ts';
+	import { choixVivants } from '../choix-vivants.svelte.ts';
 	import { db } from '../db.ts';
-	import Illustration from '../design/Illustration.svelte';
 	import { enMinutes } from '../durees.ts';
-	import { minutesDeLaLigne, type Corps } from '../programme/bilan.ts';
+	import { minutesDeLaLigne } from '../programme/bilan.ts';
 	import { fichier, type Oeuvre } from '../illustrations.ts';
 	import { iphoneSansInstall } from '../iphone.ts';
+	import ListeDesChoix from '../ListeDesChoix.svelte';
 	import { vivant } from '../live.ts';
 	import MonCompte, { type Etape } from '../MonCompte.svelte';
 	import { decompte, lignesAuRang } from '../programme/compte.ts';
 	import { etatDesLectures } from '../programme/lectures.ts';
-	import type { Journee, Programme, ReglageProgramme } from '../programme/types.ts';
+	import type { journeeVivante } from '../programme/vivant.svelte.ts';
 	import { lireReponses, noterParcours, type ProfilReponses } from '../reponses.ts';
-	import { commenceParLEssentiel, poserDepart, seuilDu, seuilHabituel } from '../seuil.ts';
+	import { poserDepart, seuilHabituel } from '../seuil.ts';
 	import { compteDejaServi, etatSync } from '../sync.ts';
-	import type { FetePerso, Pratique, Rang } from '../types.ts';
-	import {
-		CHOISIES,
-		choisirReponse,
-		choisirTemps,
-		garderAvecLEssentiel,
-		seuilDuTemps,
-		suiteDesReponses,
-		type Temps
-	} from '../vos-reponses.ts';
+	import type { FetePerso } from '../types.ts';
+	import { choisirReponse, suiteDesReponses } from '../vos-reponses.ts';
 	import ConsigneIphone from '../ConsigneIphone.svelte';
-	import ArcheAvancement from './ArcheAvancement.svelte';
+	import { decoupe, perce, type Forme } from './arche.ts';
+	import ArcheVivante from './ArcheVivante.svelte';
 	import ChampDate from './ChampDate.svelte';
-	import { jamaisVu, TOTAL } from './etat.ts';
-	import { changements, jourEtMois, neuvaineAvant, questionsPosees, reprise, type Question } from './parcours.ts';
+	import { FINI, jamaisVu } from './etat.ts';
+	import { changements, jourEtMois, neuvaineAvant, questionsPosees, type Question } from './parcours.ts';
 
 	let {
 		date,
 		depart,
 		profilAuDepart,
-		jr,
-		sans,
-		pratiques,
-		corps,
-		programme,
+		vie,
 		oeuvres,
+		paraitre,
 		entrer,
 		plusTard
 	}: {
 		date: string;
-		/** « bienvenue » : app neuve ; « reprise » : le parcours reprend où il s'était arrêté. */
+		/** « bienvenue » : app neuve ; « reprise » : on revient au temps et aux prières. */
 		depart: 'bienvenue' | 'reprise';
 		profilAuDepart: ProfilReponses | undefined;
-		/** La journée calculée avec les réponses, et la même sans elles. */
-		jr: Journee | null;
-		sans: Journee | null;
-		pratiques: Pratique[];
-		corps: Corps;
-		programme: Programme | null;
+		/** La journée calculée, celle d'Aujourd'hui. */
+		vie: ReturnType<typeof journeeVivante>;
 		oeuvres: Oeuvre[];
+		/** La liste du jour va se voir derrière l'arche : qu'elle suive déjà le temps choisi. */
+		paraitre: () => void;
 		/** Fin du parcours : on entre dans la liste du jour. */
 		entrer: () => void;
 		/** Remis à plus tard : l'app s'ouvre comme chaque jour. */
 		plusTard: () => void;
 	} = $props();
 
+	const choix = choixVivants(untrack(() => vie));
 	const profil = vivant(
 		lireReponses,
 		untrack(() => profilAuDepart)
@@ -82,28 +72,38 @@
 		return f && { jour: f.jour, mois: f.mois, ...(f.annee && { annee: f.annee }) };
 	};
 
-	// ---- écrans : l'état est dans l'historique, pour que le retour du téléphone recule d'une question sans quitter l'app
-	type Ecran = 'bienvenue' | 'compte' | 'journee' | 'garder' | 'fin' | `q:${string}`;
+	// ---- écrans : l'état est dans l'historique, pour que le retour du téléphone recule d'un écran sans quitter l'app
+	type Ecran = 'bienvenue' | 'compte' | 'temps' | 'journee' | 'garder' | `g:${string}` | `q:${string}`;
 	const posees = $derived(questionsPosees($profil));
-	const ORDRE = $derived<Ecran[]>(['bienvenue', 'compte', ...posees.map((q) => `q:${q.id}` as Ecran), 'journee', 'garder', 'fin']);
-	const premierEcran = (p: ProfilReponses | undefined): Ecran => {
-		const q = reprise(p);
-		return q ? `q:${q.id}` : 'journee';
-	};
-	let initial = $state<Ecran>(untrack(() => (depart === 'bienvenue' ? 'bienvenue' : premierEcran(profilAuDepart))));
-	const ecran = $derived<Ecran>((page.state.ouverture?.ecran as Ecran | undefined) ?? initial);
+	const ORDRE = $derived<Ecran[]>([
+		'bienvenue',
+		'compte',
+		'temps',
+		...GROUPES.map((g) => `g:${g.id}` as Ecran),
+		'journee',
+		...posees.map((q) => `q:${q.id}` as Ecran),
+		'garder'
+	]);
+	let initial = $state<Ecran>(untrack(() => (depart === 'bienvenue' ? 'bienvenue' : 'temps')));
+	/** L'écran gardé pendant la sortie : l'historique se vide, l'image ne bouge plus. */
+	let fige = $state<Ecran | null>(null);
+	const ecran = $derived<Ecran>(fige ?? (page.state.ouverture?.ecran as Ecran | undefined) ?? initial);
 	const question = $derived<Question | undefined>(posees.find((q) => `q:${q.id}` === ecran));
+	const groupe = $derived(GROUPES.find((g) => `g:${g.id}` === ecran));
 	let sens = $state(1);
+	/** Le premier écran est là d'emblée ; les suivants entrent. */
+	let bouge = $state(false);
 	function aller(e: Ecran) {
 		sens = ORDRE.indexOf(e) >= ORDRE.indexOf(ecran) ? 1 : -1;
+		bouge = true;
 		pushState('', { ...page.state, ouverture: { ecran: e, pas: (page.state.ouverture?.pas ?? 0) + 1 } });
 	}
 	function reculer() {
 		sens = -1;
+		bouge = true;
 		if (page.state.ouverture) return history.back();
-		// repris au milieu : rien derrière dans l'historique, on recule dans la liste
-		const i = ORDRE.indexOf(initial);
-		initial = i > 2 ? ORDRE[i - 1] : 'bienvenue';
+		// repris au temps : rien derrière dans l'historique
+		initial = 'bienvenue';
 	}
 	/** Les écrans empilés dans l'historique s'en vont avec le parcours. */
 	function vider() {
@@ -115,61 +115,122 @@
 		document.documentElement.classList.add('accueil-ouvert');
 		return () => document.documentElement.classList.remove('accueil-ouvert');
 	});
-	// chaque écran s'annonce par son titre, et commence en haut
-	let feuille = $state<HTMLElement>();
+	// chaque écran s'annonce par son titre
+	let scene = $state<HTMLElement>();
 	let premier = true;
 	$effect(() => {
 		void ecran;
 		if (premier) return void (premier = false);
-		tick().then(() => {
-			feuille?.parentElement?.scrollTo({ top: 0 });
-			feuille?.querySelector<HTMLElement>('.pas h1')?.focus({ preventScroll: true });
-		});
+		tick().then(() => scene?.querySelector<HTMLElement>('.pas:not([inert]) h1')?.focus({ preventScroll: true }));
 	});
 
-	// ---- avancement : un segment de l'arche par question passée
-	const faits = $derived(question ? question.numero - 1 : ecran === 'bienvenue' || ecran === 'compte' ? 0 : TOTAL);
+	// ---- l'arche : un seul objet, d'un bout à l'autre ; elle se réduit quand il y a beaucoup à lire ou à cocher
+	const iphone = iphoneSansInstall();
+	let hauteur = $state(typeof innerHeight === 'number' ? innerHeight : 800);
+	const HAUT = 236;
+	/** Petit écran (iPhone SE de 2016) : l'arche cède la place au conseil d'installer et aux quatre temps ; même seuil dans le style. */
+	const COURT = 619;
+	const echelle = $derived.by(() => {
+		let [plein, part] =
+			ecran === 'bienvenue' ? (iphone ? [1, 0.24] : [1.22, 0.36]) : ecran === 'temps' || ecran === 'journee' ? [0.86, 0.25] : [0.66, 0.2];
+		if (hauteur <= COURT && ecran === 'temps') part = 0.2;
+		if (hauteur <= COURT && ecran === 'bienvenue' && iphone) part = 0.1;
+		return Math.min(plein, (hauteur * part) / HAUT);
+	});
+	const tete = $derived(Math.round(52 + HAUT * echelle + 28));
+
+	const TOTAL = QUATRE.length + CHOIX.length;
+	const gardees = $derived(ecran === 'bienvenue' || ecran === 'compte' ? 0 : QUATRE.length + choix.pris.size);
+
+	// la prière qu'on vient de cocher montre son œuvre ; l'écran suivant reprend la sienne
+	let touchee = $state<{ ecran: Ecran; id: string } | null>(null);
 	const aConnu = (id: string) => oeuvres.find((o) => o.id === id) ?? null;
-	const oeuvre = $derived(aConnu(question?.oeuvre ?? 'vierge-memling'));
-	// l'image de la question suivante est décodée d'avance : on ne l'attend jamais pour répondre
+	const oeuvre = $derived(
+		aConnu(
+			(touchee?.ecran === ecran && touchee.id) ||
+				(question?.oeuvre ?? groupe?.oeuvre ?? (ecran === 'temps' ? 'jerome-cima' : 'vierge-memling'))
+		)
+	);
+	// les images de l'écran suivant sont prêtes d'avance : on ne les attend jamais
 	$effect(() => {
-		const suivante = posees[posees.findIndex((q) => q === question) + 1] ?? (ecran === 'bienvenue' ? posees[0] : undefined);
-		const o = suivante && aConnu(suivante.oeuvre);
-		if (!o) return;
-		const im = new Image();
-		im.src = fichier(o);
-		im.decode?.().catch(() => {});
+		const i = ORDRE.indexOf(ecran);
+		const suivants = ecran === 'bienvenue' ? ['temps'] : ORDRE.slice(i, i + 2);
+		const ids = suivants.flatMap((e) => [
+			...(e === 'temps' ? ['jerome-cima', GROUPES[0].oeuvre] : []),
+			...GROUPES.filter((g) => `g:${g.id}` === e).flatMap((g) => [
+				g.oeuvre,
+				...CHOIX.filter((c) => c.groupe === g.id).map((c) => c.oeuvre)
+			]),
+			...posees.filter((q) => `q:${q.id}` === e).map((q) => q.oeuvre)
+		]);
+		for (const id of new Set(ids)) {
+			const o = id && aConnu(id);
+			if (o) new Image().src = fichier(o);
+		}
 	});
 
-	/** Une app neuve commence par l'essentiel, tant que la question du temps n'a pas de réponse (seuil.ts). */
-	async function partirDeLEssentiel() {
+	// ---- le chemin
+	/** Une app neuve commence par les quatre seules, tant que le temps n'a pas de réponse (seuil.ts). */
+	async function partirDesQuatre() {
 		if (depart !== 'bienvenue' || seuilHabituel() !== null) return;
 		poserDepart(true);
 		await suiteDesReponses();
 	}
-	async function commencer() {
-		await partirDeLEssentiel();
-		await noterParcours({ vu: true });
-		aller(premierEcran($profil));
+	// la base peut se faire attendre (les textes s'y écrivent encore) : un second toucher vaudrait pour le même écran
+	let occupe = $state(false);
+	async function unSeul(faire: () => Promise<void>) {
+		if (occupe) return;
+		occupe = true;
+		await faire().finally(() => (occupe = false));
 	}
+	const commencer = () =>
+		unSeul(async () => {
+			await partirDesQuatre();
+			await noterParcours({ vu: true });
+			aller('temps');
+		});
 	async function remettre() {
-		// « Plus tard » au milieu des questions : le départ est déjà posé, ou le compte retrouvé n'en veut pas
-		if (ecran === 'bienvenue') await partirDeLEssentiel();
+		if (ecran === 'bienvenue') await partirDesQuatre();
 		await noterParcours({ vu: true });
+		fige = ecran;
 		vider();
 		plusTard();
 	}
-	/** Question suivante ; passée ou répondue, son rang est noté : c'est là qu'on reprendra. */
-	async function suivant() {
-		if (!question) return;
-		const apres = questionsPosees(await lireReponses());
-		const suite = apres[apres.findIndex((q) => q.id === question.id) + 1];
-		if (!suite || suite.numero > question.numero) await noterParcours({ vu: true, etape: question.numero });
-		aller(suite ? `q:${suite.id}` : 'journee');
+	const versLaJournee = () =>
+		unSeul(async () => {
+			await noterParcours({ vu: true, etape: FINI });
+			aller('journee');
+		});
+	function continuer() {
+		const suite = ORDRE[ORDRE.indexOf(ecran) + 1];
+		if (suite === 'journee') return versLaJournee();
+		aller(suite);
 	}
+	/** « Me parler de vous » : question suivante, relue après la réponse (une sous-question peut s'ajouter). */
+	const questionSuivante = () =>
+		unSeul(async () => {
+			const apres = questionsPosees(await lireReponses());
+			const suite = apres[apres.findIndex((q) => q.id === question?.id) + 1];
+			aller(suite ? `q:${suite.id}` : 'journee');
+		});
 
-	// ---- réponses
-	let occupe = $state(false);
+	// ---- le temps et les prières
+	const regler = (n: Niveau) => choix.choisirNiveau(n);
+	function cocher(c: Choix, oui: boolean) {
+		if (oui && c.oeuvre) touchee = { ecran, id: c.oeuvre };
+		choix.cocher(c, oui);
+	}
+	/** La durée défile : vers le haut quand elle monte. */
+	const duree = $derived(choix.journee ? enMinutes(choix.minutes) : '');
+	let avant = 0;
+	let monte = $state(true);
+	$effect.pre(() => {
+		const m = choix.minutes;
+		if (m !== avant) monte = m > avant;
+		avant = m;
+	});
+
+	// ---- « Me parler de vous »
 	async function choisir(cle: string, v: string) {
 		occupe = true;
 		await choisirReponse(cle, v).finally(() => (occupe = false));
@@ -183,57 +244,37 @@
 	}
 	const bapteme = $derived(dateDe('bapteme'));
 	const neuvaine = $derived(bapteme ? neuvaineAvant(bapteme.jour, bapteme.mois) : null);
-
-	// ---- temps de chaque jour
-	const reglages = vivant(() => db.programme.toArray(), [] as ReglageProgramme[]);
-	const gardees = $derived(new Set($reglages.filter((r) => r.rang === 'praecipua' && CHOISIES.includes(r.id)).map((r) => r.id)));
-	let seuil = $state(seuilHabituel());
-	let aChoisir = $state(false);
-	const temps = $derived<Temps>(
-		seuil === 'supererogatoria' ? 'tout' : seuil === 'praecipua' ? (aChoisir || gardees.size ? 'choisi' : 'essentiel') : ''
-	);
-	async function regler(v: Temps) {
-		aChoisir = v === 'choisi';
-		seuil = seuilDuTemps(v);
-		await choisirTemps(v);
-	}
-	async function basculer(id: string, oui: boolean) {
-		await garderAvecLEssentiel(id, oui);
-		await suiteDesReponses();
-	}
-	const minutesAu = (r: Rang) => lignesAuRang(jr, pratiques, r).reduce((n, l) => n + minutesDeLaLigne(l, corps), 0);
-	const dureeEssentiel = $derived(minutesAu('praecipua'));
-	const dureeTout = $derived(minutesAu('supererogatoria'));
-
 	const repondu = $derived.by(() => {
 		if (!question) return false;
 		if (question.genre === 'choix') return !!valeur(question.cle!);
 		if (question.genre === 'bapteme') return !!bapteme;
-		if (question.genre === 'sacrements') return ['communion', 'communion-solennelle', 'confirmation'].some((c) => dateDe(c));
-		return seuil !== null;
+		return ['communion', 'communion-solennelle', 'confirmation'].some((c) => dateDe(c));
 	});
 	const effet = $derived(question?.choix?.find((c) => c.v === valeur(question.cle!))?.effet);
 
 	// ---- « Votre journée » : tirée de la journée calculée
-	// `seuil` : la liste et sa durée suivent le temps choisi à l'instant
-	const duJour = $derived((void seuil, jr ? lignesAuRang(jr, pratiques, seuilDu(date)) : []));
+	const jr = $derived(choix.journee);
+	const duJour = $derived(lignesAuRang(jr, vie.pratiques, choix.seuil));
+	const MOMENTS = [
+		['matin', 'Matin'],
+		['journee', 'Journée'],
+		['soir', 'Soir']
+	] as const;
 	/** Le même compte que la liste du jour (« 0 / 12 ») : ses lignes, et « Lectures du jour » pour une. */
-	const compte = $derived(decompte(duJour, () => 0, jr && etatDesLectures(jr, {}, corps)));
-	const dureeDuJour = $derived(duJour.reduce((n, l) => n + minutesDeLaLigne(l, corps), 0));
-	/** La durée est celle des prières ; les lectures, dites à part, font la ligne de plus que la liste compte. */
-	const bilanDuJour = $derived(
-		`${duJour.length} prières` +
-			(dureeDuJour > 0 ? `, environ ${enMinutes(dureeDuJour)}` : '') +
-			(compte.total > duJour.length ? `, et les lectures du jour. La liste compte ${compte.total} lignes à cocher.` : '.')
-	);
+	const compte = $derived(decompte(duJour, () => 0, jr && etatDesLectures(jr, {}, vie.corps)));
+	const dateLongue = $derived(new Date(date + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }));
+	const nomsDe = (l: Choix[]) => l.map((c) => c.nom.replace(/^Les? /, (x) => x.toLowerCase())).join(', ');
+	const aLeurDate = $derived(CHOIX.filter((c) => c.quand && c.groupe === 'annee' && choix.pris.has(c.id)));
+	const aLire = $derived(CHOIX.filter((c) => c.lecture && choix.pris.has(c.id)));
+
+	/** Ce que les réponses sur soi changent aujourd'hui : la même journée, comparée avec les cases seules. */
 	const change = $derived.by(() => {
-		if (!jr || !sans) return [];
-		void seuil;
-		const rang = seuilDu(date);
-		const montrees = new Set([...lignesAuRang(jr, pratiques, rang), ...lignesAuRang(sans, pratiques, rang)].map((l) => l.id));
+		if (!jr || !Object.keys(choix.deSoi).length) return [];
+		const sans = vie.selon(Object.fromEntries(Object.entries(vie.reponses ?? {}).filter(([k]) => estUnChoix(k))));
+		if (!sans) return [];
+		const montrees = new Set([...duJour, ...lignesAuRang(sans, vie.pratiques, choix.seuil)].map((l) => l.id));
 		return changements(jr, sans, (l) => montrees.has(l.id));
 	});
-	const dateLongue = $derived(new Date(date + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }));
 	const ANNIVERSAIRES: [string, string][] = [
 		['bapteme', 'votre baptême'],
 		['ceremonies-bapteme', 'les cérémonies de votre baptême'],
@@ -247,8 +288,6 @@
 			return d ? [{ cle, nom, quand: jourEtMois(d.jour, d.mois) }] : [];
 		})
 	);
-	const lEssentiel = $derived((void seuil, seuilDu(date) === 'praecipua'));
-	const rienDit = $derived(!anniversaires.length && seuil === null && !Object.values($profil?.reponses ?? {}).some((r) => r.v));
 
 	// ---- compte : retrouvé à l'entrée, ou créé à la fin
 	const connecte = $derived($etatSync.genre !== 'deconnecte' && $etatSync.genre !== 'choix');
@@ -261,7 +300,7 @@
 		if (!compteDejaServi()) return commencer();
 		// un compte qui servait déjà, sans réponse : sa liste reste telle qu'elle est
 		await noterParcours({ vu: true });
-		aller(premierEcran($profil));
+		aller('temps');
 	}
 	let decide = false;
 	$effect(() => {
@@ -273,91 +312,120 @@
 	$effect(() => {
 		if (ecran !== 'garder' || garde || etapeGarder !== 'repos' || !connecte) return;
 		garde = true;
-		aller('fin');
+		aller('journee');
 	});
 
-	// ---- « Entrer au jardin » : la feuille avance et s'efface ; la liste, dessous, répond aussitôt
+	// ---- « Entrer au jardin » : on passe l'arche. L'embrasure s'ouvre jusqu'aux bords de l'écran sur la liste du jour, qui
+	// est dessous et répond déjà ; l'œuvre vient vers nous et s'efface. Une fois, 850 ms.
 	const reduit = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
-	let passe = $state(false);
-	function finir() {
+	let vitre = $state<HTMLElement>();
+	let feuille = $state<HTMLElement>();
+	let peinture = $state<HTMLElement>();
+	let passe = $state<{ style: string; src: string } | null>(null);
+	async function finir() {
+		fige = ecran;
 		vider();
-		if (reduit) return entrer();
-		passe = true;
+		if (reduit || !vitre || !feuille) return entrer();
+		paraitre();
+		document.documentElement.classList.remove('accueil-ouvert');
+		const b = vitre.getBoundingClientRect();
+		const { da } = document.documentElement.dataset;
+		const forme: Forme = da === 'grecque' ? 'portique' : 'cintre';
+		const plein = { l: innerWidth, h: innerHeight };
+		const trou = (e: number) => perce(forme, { x: b.left, y: b.top, l: b.width, h: b.height }, plein, e);
+		// assez grand pour que les épaules de l'arche sortent de l'écran
+		const loin = 2.6 * Math.max(plein.l / b.width, (2 * Math.max(b.bottom, plein.h - b.top)) / b.height);
+		passe = {
+			src: oeuvre ? fichier(oeuvre) : '',
+			style: `left:${b.left}px;top:${b.top}px;width:${b.width}px;height:${b.height}px;clip-path:${decoupe(forme)}`
+		};
+		const temps = { duration: 850, easing: 'cubic-bezier(.5,0,.3,1)', fill: 'both' } as const;
+		const a = feuille.animate([{ clipPath: trou(1) }, { clipPath: trou(loin) }], temps);
+		await tick();
+		// la peinture remplit l'embrasure d'un bout à l'autre : même agrandissement, même courbe
+		peinture?.animate({ transform: ['none', `scale(${loin})`] }, temps);
+		peinture?.animate({ opacity: [1, 0.9, 0] }, { duration: 560, easing: 'ease-in', fill: 'both' });
+		await a.finished.catch(() => {});
+		entrer();
 	}
 
-	// ---- passage d'un écran à l'autre : l'ancien s'efface (140 ms), le nouveau entre (260 ms, 16 px), opacité et transform
-	const venir = (_: Element, { sens }: { sens: number }) => ({
-		delay: reduit ? 0 : 140,
-		duration: reduit ? 0 : 260,
-		easing: cubicOut,
-		css: (t: number) => `opacity:${t};transform:translateX(${(1 - t) * 16 * sens}px)`
+	const partir = (_: Element) => ({
+		duration: reduit ? 0 : 160,
+		css: (t: number) => `opacity:${t};transform:translateX(${(1 - t) * -18 * sens}px)`
 	});
-	const partir = (_: Element) => ({ duration: reduit ? 0 : 140, css: (t: number) => `opacity:${t};pointer-events:none` });
-	const iphone = iphoneSansInstall();
 </script>
 
-<svelte:window onpopstate={() => (sens = -1)} />
+<svelte:window onpopstate={() => ((sens = -1), (bouge = true))} bind:innerHeight={hauteur} />
 
-<div
-	class="ouverture"
-	class:passe
-	role="dialog"
-	aria-modal="true"
-	aria-label="Première ouverture"
-	onanimationend={(ev) => ev.target === ev.currentTarget && passe && entrer()}
->
+{#snippet retour()}
+	<button class="dos brut" onclick={reculer} aria-label="Retour">
+		<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4.5L7.5 12l7.5 7.5" /></svg>
+	</button>
+{/snippet}
+{#snippet combien()}
+	<p class="duree" role="status">
+		{#key duree}<b class:monte class:descend={!monte}><span>{duree}</span></b>{/key}
+		<span class="interface">aujourd’hui</span>
+	</p>
+{/snippet}
+
+<div class="ouverture" class:passe role="dialog" aria-modal="true" aria-label="Première ouverture" inert={!!passe}>
 	<div class="feuille" bind:this={feuille}>
-		<header>
-			<p class="nom">Hortus Sacrum</p>
-			{#if question}<p class="compte interface" aria-live="polite">{question.numero} sur {TOTAL}</p>{/if}
-		</header>
+		<div class="colonne" class:fixe={!bouge} bind:this={scene} style="--tete: {tete}px; --sens: {sens}">
+			<header>
+				<p class="nom">Hortus Sacrum</p>
+				{#if groupe || ecran === 'temps'}
+					<p class="compte interface">{ORDRE.indexOf(ecran) - 1} sur {GROUPES.length + 1}</p>
+				{:else if question}
+					<p class="compte interface">{question.numero} sur {posees.at(-1)?.numero}</p>
+				{/if}
+			</header>
+			<div class="porte"><ArcheVivante total={TOTAL} {gardees} {oeuvre} {echelle} bind:vitre /></div>
 
-		<div class="porte">
-			<ArcheAvancement total={TOTAL} {faits}>
-				<Illustration {oeuvre} legende={false} taille="100%" attendre={false} contempler={false} />
-			</ArcheAvancement>
-			{#if oeuvre}
-				<p class="credit"><em>{oeuvre.titre}</em>, {oeuvre.auteur}, {oeuvre.date}. {oeuvre.musee}.</p>
-			{/if}
-		</div>
-
-		<div class="scene">
 			{#key ecran}
 				<!-- l'écran qui s'en va ne répond plus : ni toucher, ni clavier, ni lecteur d'écran -->
-				<section class="pas" in:venir={{ sens }} out:partir onoutrostart={(e) => ((e.currentTarget as HTMLElement).inert = true)}>
+				<section class="pas" out:partir onoutrostart={(e) => ((e.currentTarget as HTMLElement).inert = true)}>
+					<p class="credit">
+						{#if oeuvre}<em>{oeuvre.titre}</em>, {oeuvre.auteur}, {oeuvre.date}{/if}
+					</p>
 					{#if ecran === 'bienvenue'}
 						<h1 tabindex="-1">Bienvenue dans Hortus Sacrum</h1>
-						<p class="chapo">Quelques questions, et votre journée de prière sera faite pour vous.</p>
+						<p class="chapo">Dites le temps que vous voulez donner à la prière. Votre journée se compose sous vos yeux.</p>
 						{#if iphone}
 							<p class="epreuve iphone">
 								Sur iPhone, ajoutez d’abord l’app à l’écran d’accueil : Safari et l’app installée ne partagent pas vos réponses.
 								<ConsigneIphone /> Ouvrez ensuite Hortus Sacrum depuis l’écran d’accueil.
 							</p>
 						{/if}
-						<p class="aide">Vos réponses restent sur cet appareil. Si vous créez un compte, elles y sont gardées aussi.</p>
-						<div class="actions premier">
-							<button class="principal" onclick={commencer}>{iphone ? 'Continuer quand même' : 'Commencer'}</button>
-						</div>
-						<div class="actions colonne">
-							<button onclick={() => aller('compte')}>J’ai déjà un compte</button>
-							<button class="brut lien" onclick={remettre}>Plus tard</button>
-						</div>
+						<p class="aide">Tout se change ensuite, dans le Profil. Vos réponses restent sur cet appareil.</p>
 					{:else if ecran === 'compte'}
 						<h1 tabindex="-1">Retrouver vos données</h1>
 						<p class="aide">Si votre compte porte déjà vos réponses, vous entrez aussitôt, sans questions. Sinon, elles commencent ici.</p>
 						<div class="compte-existant"><MonCompte bind:etape={etapeCompte} /></div>
-						<div class="actions">
-							<button class="discret" onclick={reculer}>Retour</button>
-							{#if connecte && $etatSync.genre !== 'a_jour' && $etatSync.genre !== 'en_cours'}
-								<button onclick={apresConnexion}>Continuer</button>
-							{/if}
+					{:else if ecran === 'temps'}
+						<h1 tabindex="-1" id="ouverture-question">
+							Combien de temps <span class="ensemble">voulez-vous</span> donner à la prière&nbsp;?
+						</h1>
+						<div class="liste" role="radiogroup" aria-labelledby="ouverture-question">
+							{#each NIVEAUX as n, i (n.id)}
+								<label class="option rang" class:choisi={choix.niveau === n.id} style="--n: {i + 1}">
+									<input type="radio" name="temps" value={n.id} checked={choix.niveau === n.id} onchange={() => regler(n.id)} />
+									<span>{n.nom}</span>
+									{#if vie.jr}<small>{enMinutes(choix.minutesDuNiveau(n.id))}</small>{/if}
+								</label>
+							{/each}
 						</div>
+						<p class="toujours">Toujours là : la prière du matin, l’Angélus, le chapelet et la prière du soir.</p>
+						<p class="aide">Les durées sont celles d’aujourd’hui, sans les lectures. Rien n’est obligatoire.</p>
+					{:else if groupe}
+						<h1 tabindex="-1">{groupe.question}</h1>
+						<ListeDesChoix lignes={CHOIX.filter((c) => c.groupe === groupe.id)} pris={choix.pris} dit={choix.dit} {cocher} />
 					{:else if question}
 						<h1 tabindex="-1" id="ouverture-question">{question.titre}</h1>
 						{#if question.genre === 'choix'}
-							<div class="choix" role="radiogroup" aria-labelledby="ouverture-question">
-								{#each question.choix ?? [] as c (c.v)}
-									<label class="option" class:choisi={valeur(question.cle!) === c.v}>
+							<div class="liste" role="radiogroup" aria-labelledby="ouverture-question">
+								{#each question.choix ?? [] as c, i (c.v)}
+									<label class="option rang" class:choisi={valeur(question.cle!) === c.v} style="--n: {i + 1}">
 										<input
 											type="radio"
 											name={question.cle}
@@ -398,7 +466,7 @@
 									à ce jour, une autre à l’anniversaire.
 								</p>
 							{/if}
-						{:else if question.genre === 'sacrements'}
+						{:else}
 							<ChampDate nom="Première communion" valeur={dateDe('communion')} changer={(d) => dater('communion', d)} />
 							<ChampDate
 								nom="Communion solennelle"
@@ -406,41 +474,6 @@
 								changer={(d) => dater('communion-solennelle', d)}
 							/>
 							<ChampDate nom="Confirmation" valeur={dateDe('confirmation')} changer={(d) => dater('confirmation', d)} />
-						{:else}
-							<div class="choix" role="radiogroup" aria-labelledby="ouverture-question">
-								{#each [['essentiel', 'L’essentiel', dureeEssentiel], ['tout', 'Tout', dureeTout], ['choisi', 'L’essentiel et ce que je choisis', 0]] as const as [v, nom, minutes] (v)}
-									<label class="option" class:choisi={temps === v}>
-										<input type="radio" name="temps" value={v} checked={temps === v} onchange={() => regler(v)} />
-										<span
-											>{nom}{#if minutes > 0}<small>environ {enMinutes(minutes)} aujourd’hui</small>{/if}</span
-										>
-									</label>
-								{/each}
-							</div>
-							{#if temps === 'choisi'}
-								<div class="gardees" role="group" aria-label="Gardées avec l’essentiel">
-									{#each CHOISIES as id (id)}
-										{@const e = programme?.entrees.find((x) => x.id === id)}
-										{#if e}
-											<label class="option coche" class:choisi={gardees.has(id)}>
-												<input type="checkbox" checked={gardees.has(id)} onchange={(ev) => basculer(id, ev.currentTarget.checked)} />
-												<span
-													>{e.titre}{#if e.duree}<small>{e.duree} min</small>{/if}</span
-												>
-											</label>
-										{/if}
-									{/each}
-								</div>
-							{/if}
-							{#if temps === '' && commenceParLEssentiel()}
-								<p class="aide">Sans réponse, Aujourd’hui montre d’abord l’essentiel ; le reste s’ouvre sous la liste.</p>
-							{/if}
-							{#if temps === 'essentiel' || temps === 'choisi'}
-								<p class="effet" role="status">
-									Aujourd’hui ne montrera d’abord que l’essentiel{#if gardees.size}&nbsp;et ce que vous gardez{/if}. Les rappels à heure
-									fixe suivent le même choix.
-								</p>
-							{/if}
 						{/if}
 						<p class="aide">{question.aide}</p>
 						{#if question.source}
@@ -449,64 +482,55 @@
 								<p><cite>{question.source}</cite></p>
 							</details>
 						{/if}
-						<div class="actions">
-							<button class="discret" onclick={reculer}>Retour</button>
-							<button class="brut lien" onclick={remettre}>Plus tard</button>
-							<button class:principal={repondu} disabled={occupe} onclick={suivant}>{repondu ? 'Continuer' : 'Passer'}</button>
-						</div>
 					{:else if ecran === 'journee'}
 						<h1 tabindex="-1">Votre journée</h1>
 						{#if jr}
 							<p class="chapo">
-								Aujourd’hui, {dateLongue}&nbsp;: {bilanDuJour}
+								Aujourd’hui, {dateLongue}&nbsp;: {compte.total} lignes à cocher{#if aLire.length}, avec les lectures{/if}.
 							</p>
-						{/if}
-						{#if rienDit}
-							<p class="aide">
-								{#if lEssentiel}
-									Vous n’avez rien renseigné : Aujourd’hui montre d’abord l’essentiel. Le reste s’ouvre sous la liste, par «&nbsp;Tout
-									afficher&nbsp;». Tout se règle quand vous voudrez, dans le Profil, à «&nbsp;Vos réponses&nbsp;».
-								{:else}
-									Vous n’avez rien renseigné : votre journée est celle de tous. Tout se règle quand vous voudrez, dans le Profil, à
-									«&nbsp;Vos réponses&nbsp;».
+							{#each MOMENTS as [m, nom], k (m)}
+								{@const l = duJour.filter((x) => x.moment === m)}
+								{#if l.length}
+									<div style="--n: {k + 2}">
+										<h2>{nom}</h2>
+										<ul class="recap">
+											{#each l as x (x.id)}
+												<li>{x.titre}<span class="interface">{enMinutes(minutesDeLaLigne(x, vie.corps))}</span></li>
+											{/each}
+										</ul>
+									</div>
 								{/if}
-							</p>
-						{:else}
-							<ul class="recap">
-								{#each change as c, i (i)}
-									<li>
-										{#if c.genre === 'retrait'}
-											<strong>{c.titre}</strong> Ne vous est plus proposé.
-										{:else}
-											<strong>{c.titre}</strong>{c.pourquoi ?? ''}
-										{/if}
-									</li>
-								{/each}
-								{#each anniversaires as a (a.cle)}
-									<li>
-										<strong>Le {a.quand}</strong>
-										L’anniversaire de {a.nom}, rappelé la veille{#if a.cle === 'bapteme' && neuvaine && valeur('neuvaine-bapteme') !== 'non'}&nbsp;;
-											la neuvaine le précède, du {neuvaine.du} au {neuvaine.au}{/if}.
-									</li>
-								{/each}
-								{#if lEssentiel}
-									<li>
-										<strong>Chaque jour</strong>
-										Aujourd’hui montre d’abord l’essentiel{#if gardees.size}&nbsp;et ce que vous gardez{/if}. Le reste s’ouvre sous la
-										liste, par «&nbsp;Tout afficher&nbsp;».
-									</li>
-								{/if}
-							</ul>
-							<p class="aide">
-								Ce qui ne tombe pas aujourd’hui (le 27 du mois, le mercredi) paraîtra à son jour. Tout se modifie dans le Profil, à
-								«&nbsp;Vos réponses&nbsp;».
-							</p>
+							{/each}
+							{#if choix.pris.has('courtes')}<p class="toujours">Au milieu des quatre : les petites prières.</p>{/if}
+							{#if aLeurDate.length}<p class="toujours">À leur date : {nomsDe(aLeurDate)}.</p>{/if}
+							{#if aLire.length}<p class="toujours">À lire : {nomsDe(aLire)}.</p>{/if}
 						{/if}
-						<div class="actions">
-							<button class="discret" onclick={() => aller(`q:${posees[0].id}`)}>Modifier</button>
-							<button class="principal" onclick={() => aller(connecte ? 'fin' : 'garder')}>Continuer</button>
+						{#if change.length || anniversaires.length}
+							<div style="--n: 6">
+								<h2>Pour vous</h2>
+								<ul class="soi">
+									{#each change as c, i (i)}
+										<li>
+											<strong>{c.titre}</strong>
+											{c.genre === 'retrait' ? 'Ne vous est plus proposé.' : (c.pourquoi ?? '')}
+										</li>
+									{/each}
+									{#each anniversaires as a (a.cle)}
+										<li>
+											<strong>Le {a.quand}</strong>
+											L’anniversaire de {a.nom}, rappelé la veille{#if a.cle === 'bapteme' && neuvaine && valeur('neuvaine-bapteme') !== 'non'}&nbsp;;
+												la neuvaine le précède, du {neuvaine.du} au {neuvaine.au}{/if}.
+										</li>
+									{/each}
+								</ul>
+							</div>
+						{/if}
+						<div class="suites">
+							<button onclick={() => aller(`q:${posees[0].id}`)}>Me parler de vous (facultatif)</button>
+							{#if !connecte}<button class="discret" onclick={() => aller('garder')}>Garder mes choix dans un compte</button>{/if}
 						</div>
-					{:else if ecran === 'garder'}
+						<p class="aide">Tout se change dans le Profil, à «&nbsp;Choisir mes prières&nbsp;».</p>
+					{:else}
 						<h1 tabindex="-1">Garder vos réponses</h1>
 						<p class="chapo">Créez un compte pour ne rien perdre, même si vous supprimez l’icône de l’app.</p>
 						<p class="aide">
@@ -514,22 +538,48 @@
 							sont pas chiffrées de bout en bout.
 						</p>
 						<div class="compte-existant"><MonCompte bind:etape={etapeGarder} /></div>
-						<div class="actions">
-							<button class="discret" onclick={reculer}>Retour</button>
-							<button onclick={() => aller('fin')}>Continuer sans compte</button>
-						</div>
-					{:else}
-						<h1 tabindex="-1">Votre jardin est prêt</h1>
-						<p class="chapo">Vos réponses sont gardées. Vous les retrouverez dans le Profil, à «&nbsp;Vos réponses&nbsp;».</p>
-						<div class="actions colonne">
-							<button class="principal" onclick={finir}>Entrer au jardin</button>
-							<button class="discret" onclick={reculer}>Retour</button>
-						</div>
 					{/if}
 				</section>
 			{/key}
+
+			<!-- les gestes restent en bas, sous le pouce, d'un écran à l'autre -->
+			<div class="bas" class:seuilbas={ecran === 'bienvenue'}>
+				{#if ecran === 'bienvenue'}
+					<button class="principal" disabled={occupe} onclick={commencer}>{iphone ? 'Continuer quand même' : 'Commencer'}</button>
+					<button class="brut lien" onclick={() => aller('compte')}>J’ai déjà un compte</button>
+					<button class="brut lien" onclick={remettre}>Plus tard</button>
+				{:else if ecran === 'compte'}
+					{@render retour()}
+					{#if connecte && $etatSync.genre !== 'a_jour' && $etatSync.genre !== 'en_cours'}
+						<button onclick={apresConnexion}>Continuer</button>
+					{/if}
+				{:else if ecran === 'temps'}
+					{@render retour()}
+					{#if choix.niveau}
+						<button disabled={occupe} onclick={versLaJournee}>Garder ainsi</button>
+						<button class="principal" disabled={occupe} onclick={continuer}>Mes prières</button>
+					{:else}
+						<button disabled={occupe} onclick={versLaJournee}>Passer</button>
+					{/if}
+				{:else if groupe}
+					{@render retour()}
+					{@render combien()}
+					<button class="principal" disabled={occupe} onclick={continuer}>Continuer</button>
+				{:else if question}
+					{@render retour()}
+					<button class="brut lien" onclick={() => aller('journee')}>Terminer</button>
+					<button class:principal={repondu} disabled={occupe} onclick={questionSuivante}>{repondu ? 'Continuer' : 'Passer'}</button>
+				{:else if ecran === 'journee'}
+					{@render retour()}
+					{@render combien()}
+					<button class="principal" onclick={finir}>Entrer au jardin</button>
+				{:else}
+					{@render retour()}
+				{/if}
+			</div>
 		</div>
 	</div>
+	{#if passe?.src}<img class="seuil" bind:this={peinture} src={passe.src} alt="" style={passe.style} />{/if}
 </div>
 
 <style>
@@ -537,43 +587,52 @@
 		position: fixed;
 		inset: 0;
 		z-index: 20;
-		overflow-y: auto;
-		overscroll-behavior: contain;
-		background: var(--hs-fond);
+		overflow: hidden;
 	}
-	/* on passe l'arche : la feuille avance et s'efface, et ne retient plus aucun toucher */
+	/* on passe l'arche : plus rien ne retient le toucher */
 	.ouverture.passe {
 		pointer-events: none;
-		transform-origin: 50% 30%;
-		animation: passer 360ms var(--hs-courbe) both;
-	}
-	@keyframes passer {
-		to {
-			opacity: 0;
-			transform: scale(1.08);
-		}
 	}
 	.feuille {
-		min-height: 100%;
-		box-sizing: border-box;
+		height: 100%;
+		background: var(--hs-fond);
+	}
+	.passe .feuille {
+		will-change: clip-path;
+	}
+	.passe .pas,
+	.passe .bas,
+	.passe header {
+		animation: none;
+		opacity: 0;
+		transition: opacity 200ms;
+	}
+	.seuil {
+		position: absolute;
+		object-fit: cover;
+		will-change: transform, opacity;
+	}
+	.colonne {
+		--sur: env(safe-area-inset-top, 0px);
+		position: relative;
+		height: 100%;
 		max-width: 30rem;
 		margin-inline: auto;
-		display: flex;
-		flex-direction: column;
-		gap: var(--hs-e4);
-		padding: calc(var(--hs-e4) + env(safe-area-inset-top)) var(--hs-marge-mobile) 0;
 	}
 	header {
+		position: absolute;
+		z-index: 3;
+		inset: calc(14px + var(--sur)) var(--hs-marge-mobile) auto;
 		display: flex;
 		align-items: baseline;
 		justify-content: space-between;
 		gap: var(--hs-e3);
-		min-height: 1.5rem;
+		pointer-events: none;
 	}
 	.nom {
 		margin: 0;
 		font-family: var(--hs-titre);
-		font-size: 1.0625rem;
+		font-size: 1rem;
 		letter-spacing: 0.18em;
 		text-transform: uppercase;
 		color: var(--hs-or-texte);
@@ -583,49 +642,92 @@
 		color: var(--hs-encre-douce);
 		font-variant-numeric: lining-nums tabular-nums;
 	}
-	/* la hauteur compte aussi : la question et ses réponses restent à l'écran */
+	/* l'arche ne défile pas ; ce qu'on lit passe derrière elle, sous un voile du fond */
 	.porte {
-		display: grid;
-		justify-items: center;
-		gap: var(--hs-e2);
-		margin-top: var(--hs-e3);
+		position: absolute;
+		z-index: 2;
+		inset: calc(52px + var(--sur)) 0 auto;
+		pointer-events: none;
 	}
-	.porte > :global(.arche-avancement) {
-		width: min(50vw, 12.5rem, 25dvh);
-	}
-	.credit {
-		margin: 0;
-		max-width: 22rem;
-		font-size: 0.75rem;
-		line-height: 1.35;
-		text-align: center;
-		text-wrap: balance;
-		color: var(--hs-encre-douce);
-	}
-	/* l'écran qui part et celui qui vient occupent la même place : rien ne saute */
-	.scene {
-		flex: 1;
-		display: grid;
+	.colonne::before {
+		content: '';
+		position: absolute;
+		z-index: 1;
+		inset: 0 0 auto;
+		height: calc(var(--tete) - 22px + var(--sur));
+		background: linear-gradient(var(--hs-fond) calc(100% - 14px), transparent);
+		pointer-events: none;
 	}
 	.pas {
-		grid-area: 1 / 1;
+		position: absolute;
+		inset: 0;
+		box-sizing: border-box;
+		padding: calc(var(--tete) + var(--sur)) var(--hs-marge-mobile) calc(96px + env(safe-area-inset-bottom, 0px));
+		overflow-y: auto;
+		overscroll-behavior: contain;
+		scrollbar-width: none;
 		display: flex;
 		flex-direction: column;
 		gap: var(--hs-e3);
-		min-width: 0;
+	}
+	.pas::-webkit-scrollbar {
+		display: none;
+	}
+	.pas > :global(*) {
+		flex: none;
+	}
+	/* chaque écran se pose ligne à ligne, du côté où l'on va */
+	.pas > :global(*),
+	.rang,
+	.pas :global(.liste-choix > *) {
+		animation: venir 440ms var(--hs-courbe) both;
+		animation-delay: calc(var(--n, 0) * 38ms + 120ms);
+	}
+	.fixe .pas > :global(*),
+	.fixe .rang {
+		animation: none;
+	}
+	@keyframes venir {
+		from {
+			opacity: 0;
+			transform: translateX(calc(var(--sens) * 26px));
+		}
+	}
+	.credit {
+		margin: 0;
+		min-height: 1.3em;
+		font-size: 0.78125rem;
+		line-height: 1.3;
+		text-align: center;
+		text-wrap: balance;
+		color: var(--hs-encre-douce);
 	}
 	h1 {
 		margin: 0;
 		font-family: var(--hs-titre);
 		font-size: var(--hs-t3);
 		font-weight: 500;
-		line-height: 1.15;
+		line-height: 1.12;
 		letter-spacing: 0;
 		text-transform: none;
+		text-align: start;
 		text-wrap: balance;
+	}
+	.ensemble {
+		white-space: nowrap;
 	}
 	h1:focus {
 		outline: none;
+	}
+	h2 {
+		margin: var(--hs-e2) 0 4px;
+		font-family: var(--hs-lecture, inherit);
+		font-size: var(--hs-t1);
+		font-weight: 400;
+		font-variant-caps: all-small-caps;
+		letter-spacing: 0.06em;
+		text-align: start;
+		color: var(--hs-rubrique);
 	}
 	.chapo {
 		margin: 0;
@@ -642,24 +744,24 @@
 		font-size: 1rem;
 		line-height: 1.45;
 	}
-	.choix,
-	.gardees {
+	.liste {
 		display: grid;
 		gap: var(--hs-e2);
 	}
-	/* une réponse : une ligne entière à toucher, 48 px au moins */
+	/* une réponse : une ligne entière à toucher */
 	.option {
 		display: flex;
 		align-items: center;
 		gap: var(--hs-e3);
-		min-height: 48px;
+		min-height: 56px;
 		margin: 0;
-		padding: var(--hs-e2) var(--hs-e4);
+		padding: 7px 14px;
 		border: var(--hs-trait) solid var(--hs-filet);
 		cursor: pointer;
 		transition:
 			border-color var(--hs-duree-vive) var(--hs-courbe),
 			background-color var(--hs-duree-vive) var(--hs-courbe);
+		-webkit-tap-highlight-color: transparent;
 	}
 	.option:hover {
 		border-color: var(--hs-or);
@@ -673,22 +775,25 @@
 	}
 	.option:has(:focus-visible) {
 		outline: 2px solid var(--hs-or-texte);
-		outline-offset: 3px;
+		outline-offset: 2px;
 	}
 	.option > span {
-		display: block;
+		flex: 1;
 		margin: 0;
 		font: inherit;
 		font-size: 1.125rem;
 		font-variant-caps: normal;
 		letter-spacing: 0;
-		line-height: 1.3;
+		line-height: 1.25;
 		color: var(--hs-encre);
 	}
 	.option small {
-		display: block;
+		flex: none;
 		font-family: var(--hs-interface);
 		font-size: var(--hs-t0);
+		font-variant-caps: normal;
+		letter-spacing: var(--hs-chasse-interface);
+		font-variant-numeric: lining-nums tabular-nums;
 		color: var(--hs-encre-douce);
 	}
 	/* le losange du choix : au trait, plein quand il est pris */
@@ -697,11 +802,14 @@
 		flex: none;
 		width: 14px;
 		height: 14px;
-		margin: 0 3px;
+		margin: 0 4px;
 		border: var(--hs-trait-icone) solid var(--hs-encre-douce);
 		border-radius: 0;
 		transform: rotate(45deg);
 		background: transparent;
+		transition:
+			background-color var(--hs-duree-vive) var(--hs-courbe),
+			border-color var(--hs-duree-vive) var(--hs-courbe);
 	}
 	.option input[type='radio']:checked {
 		border-color: var(--hs-rubrique);
@@ -711,8 +819,12 @@
 	.option input:focus-visible {
 		outline: none;
 	}
-	.option input[type='checkbox'] {
-		flex: none;
+	.toujours {
+		margin: 0;
+		padding-top: var(--hs-e3);
+		border-top: var(--hs-trait) solid var(--hs-filet);
+		font-size: 1.0625rem;
+		line-height: 1.35;
 	}
 	.effet {
 		margin: 0;
@@ -739,67 +851,144 @@
 		font-size: 1rem;
 		color: var(--hs-encre-douce);
 	}
-	.recap {
+	.recap,
+	.soi {
 		margin: 0;
 		padding: 0;
 		list-style: none;
-		display: grid;
-		gap: var(--hs-e3);
 	}
 	.recap li {
-		padding-top: var(--hs-e3);
+		display: flex;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: var(--hs-e3);
+		padding: 7px 0;
+		border-top: var(--hs-cheveu) solid var(--hs-filet);
+		font-size: 1.125rem;
+		line-height: 1.25;
+	}
+	.recap span {
+		flex: none;
+		color: var(--hs-encre-douce);
+		font-variant-numeric: lining-nums tabular-nums;
+	}
+	.soi li {
+		padding: 7px 0;
 		border-top: var(--hs-cheveu) solid var(--hs-filet);
 		line-height: 1.4;
 	}
-	.recap strong {
+	.soi strong {
 		display: block;
 		font-weight: 600;
 	}
-	/* les gestes restent en bas, sous le pouce, quelle que soit la longueur de l'écran */
-	.actions {
-		position: sticky;
-		bottom: 0;
-		z-index: 1;
-		margin: auto calc(-1 * var(--hs-marge-mobile)) 0;
-		padding: var(--hs-e3) var(--hs-marge-mobile) calc(var(--hs-e4) + env(safe-area-inset-bottom));
-		display: flex;
-		justify-content: space-between;
-		align-items: center;
+	.suites {
+		display: grid;
 		gap: var(--hs-e2);
+		margin-top: var(--hs-e2);
+	}
+	.bas {
+		position: absolute;
+		z-index: 4;
+		inset: auto 0 0;
+		box-sizing: border-box;
+		min-height: 74px;
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		padding: 10px var(--hs-e4) calc(12px + env(safe-area-inset-bottom, 0px));
 		background: var(--hs-fond);
 		border-top: var(--hs-cheveu) solid var(--hs-filet);
 	}
-	/* la bienvenue : le geste principal est toujours à l'écran, même sous le conseil de l'iPhone ; les autres suivent */
-	.actions.premier {
-		margin-top: 0;
-		padding-block: var(--hs-e3);
-		border-top: 0;
+	/* l'entrée : un geste, et deux autres dessous, tous sous le pouce même sur un petit écran */
+	.seuilbas {
+		flex-wrap: wrap;
+		justify-content: space-between;
+		row-gap: 2px;
+		padding-bottom: calc(4px + env(safe-area-inset-bottom, 0px));
 	}
-	.actions.premier + .actions {
-		margin-top: 0;
-		padding-top: 0;
+	.bas.seuilbas > .principal {
+		flex: 0 0 100%;
 	}
-	/* la bienvenue et la fin : les gestes suivent le texte (sur un petit écran, on lit d'abord, on défile ensuite) */
-	.actions.colonne {
-		position: static;
-		flex-direction: column;
-		align-items: stretch;
-		gap: var(--hs-e3);
-		border-top: 0;
+	.seuilbas .lien {
+		min-height: 44px;
 	}
-	.actions > button:not(.discret):not(.lien) {
+	.pas:has(+ .seuilbas) {
+		padding-bottom: calc(132px + env(safe-area-inset-bottom, 0px));
+	}
+	.bas > button:not(.brut) {
 		flex: 1;
 		min-height: 48px;
+		padding-inline: var(--hs-e2);
 	}
-	.pas button.lien {
-		min-height: 44px;
-		padding: 0 var(--hs-e3);
+	.dos {
+		flex: none;
+		width: 44px;
+		height: 48px;
+		display: grid;
+		place-items: center;
+		color: var(--hs-encre-douce);
+		cursor: pointer;
+	}
+	.dos svg {
+		fill: none;
+		stroke: currentColor;
+		stroke-width: 1.5;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+	}
+	.lien {
+		flex: none;
+		min-height: 48px;
+		padding: 0 var(--hs-e2);
 		font-family: var(--hs-interface);
 		font-size: var(--hs-t0);
 		color: var(--hs-encre-douce);
 		text-decoration: underline;
 		text-underline-offset: 3px;
 		cursor: pointer;
+	}
+	.dos:focus-visible,
+	.lien:focus-visible {
+		outline: 2px solid var(--hs-or-texte);
+		outline-offset: 2px;
+	}
+	.duree {
+		flex: none;
+		width: 92px;
+		margin: 0;
+		line-height: 1.1;
+	}
+	.duree b {
+		display: block;
+		height: 24px;
+		overflow: hidden;
+		font-weight: 500;
+		font-size: 1.3125rem;
+		line-height: 24px;
+		white-space: nowrap;
+		font-variant-numeric: lining-nums tabular-nums;
+	}
+	.duree b span {
+		display: block;
+	}
+	.duree .interface {
+		color: var(--hs-encre-douce);
+	}
+	.monte span {
+		animation: monter var(--hs-duree) var(--hs-courbe);
+	}
+	.descend span {
+		animation: descendre var(--hs-duree) var(--hs-courbe);
+	}
+	@keyframes monter {
+		from {
+			transform: translateY(100%);
+		}
+	}
+	@keyframes descendre {
+		from {
+			transform: translateY(-100%);
+		}
 	}
 	/* « Mon compte », le même qu'au Profil, sans son titre ni sa marge de page */
 	.compte-existant :global(section) {
@@ -812,8 +1001,32 @@
 		overflow: hidden;
 		clip-path: inset(50%);
 	}
+	@media (max-height: 619px) {
+		.credit {
+			display: none;
+		}
+		.option {
+			min-height: 48px;
+			padding-block: 3px;
+		}
+		.iphone {
+			padding: 6px var(--hs-e3);
+			font-size: 0.9375rem;
+			line-height: 1.34;
+		}
+		/* le conseil d'installer passe devant : il se lit avant de toucher « Continuer quand même » */
+		.pas:has(> .iphone) > .chapo {
+			order: 1;
+		}
+		.pas:has(> .iphone) > .aide {
+			order: 2;
+		}
+	}
 	@media (prefers-reduced-motion: reduce) {
-		.ouverture.passe {
+		.pas > :global(*),
+		.rang,
+		.pas :global(.liste-choix > *),
+		.duree b span {
 			animation: none;
 		}
 	}

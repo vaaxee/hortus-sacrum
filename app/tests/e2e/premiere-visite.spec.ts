@@ -30,7 +30,7 @@ test('l’attente se montre avant tout script, puis laisse la place au premier �
 test('à la première visite, le téléchargement hors ligne attend que l’app soit ouverte', async ({ page }) => {
 	let laisser = () => {};
 	const barriere = new Promise<void>((r) => (laisser = r));
-	await page.route('**/data/prieres/sources.json', async (r) => (await barriere, r.continue()));
+	await page.route('**/data/prieres/textes/jour.json', async (r) => (await barriere, r.continue()));
 	await page.goto('/');
 	await expect(attente(page)).toBeVisible();
 	await page.waitForTimeout(1000);
@@ -38,6 +38,70 @@ test('à la première visite, le téléchargement hors ligne attend que l’app 
 	expect(await enregistres()).toBe(0);
 	laisser();
 	await expect.poll(enregistres, { timeout: 90_000 }).toBe(1);
+});
+
+test('la journée s’ouvre sans attendre toutes les prières ; leur liste, elle, ne se montre qu’entière', async ({ page }) => {
+	await sansAccueil(page);
+	let coupe = true;
+	await page.route('**/data/prieres/textes/suite-*.json', (r) => (coupe ? r.abort() : r.continue()));
+	await page.goto('/');
+	await expect(page.locator('li[id^="ligne-"]').first()).toBeVisible({ timeout: 60_000 });
+	await page.getByRole('link', { name: 'Prières', exact: true }).filter({ visible: true }).first().click();
+	await expect(page.getByText('Une partie des prières n’est pas encore sur cet appareil', { exact: false })).toBeVisible();
+	coupe = false;
+	await page.getByRole('button', { name: 'Réessayer' }).click();
+	await expect(page.getByRole('heading', { level: 1, name: 'Prières' })).toBeVisible();
+});
+
+test('la suite des prières ne part qu’une fois l’accueil à l’écran : elle ne retient pas l’attente', async ({ page }) => {
+	await sansAccueil(page);
+	const enAttente: boolean[] = [];
+	await page.route('**/data/prieres/textes/suite-*.json', async (r) => {
+		enAttente.push(await page.evaluate(() => !!document.getElementById('attente')));
+		await r.continue();
+	});
+	await page.goto('/');
+	await expect.poll(() => enAttente.length, { timeout: 60_000 }).toBeGreaterThan(0);
+	expect(enAttente).not.toContain(true);
+});
+
+test.describe('appareil déjà servi', () => {
+	test.use({ serviceWorkers: 'block' });
+	test('des prières nouvelles refusées par le serveur : toutes ses pages restent', async ({ page }) => {
+		await sansAccueil(page);
+		await page.goto('/prieres');
+		await expect(page.getByRole('heading', { level: 1, name: 'Prières' })).toBeVisible({ timeout: 60_000 });
+		// deux textes de plus dans la livraison suivante : l'un du jour, qui arrive, l'autre de la suite, refusé
+		await page.route('**/data/prieres/sources-manifeste.json', async (r) => {
+			const m = await (await r.fetch()).json();
+			for (const [id, lot] of Object.entries({ 'nouveau-du-jour': 'jour', nouveau: 'suite-0' })) [m.pieces[id], m.lot[id]] = [0, lot];
+			await r.fulfill({ json: m });
+		});
+		await page.route('**/data/prieres/textes/jour.json', async (r) => {
+			const l = await (await r.fetch()).json();
+			await r.fulfill({ json: { pieces: [...l.pieces, { ...l.pieces[0], id: 'nouveau-du-jour' }] } });
+		});
+		let refus = 0;
+		await page.route('**/data/prieres/textes/suite-0.json', (r) => (refus++, r.fulfill({ status: 503 })));
+		for (let fois = 1; fois <= 2; fois++) {
+			await page.reload();
+			await expect.poll(() => refus, { timeout: 30_000 }).toBeGreaterThanOrEqual(fois);
+			await expect(page.getByRole('heading', { level: 1, name: 'Prières' })).toBeVisible();
+			await expect(page.getByText('Une partie des prières n’est pas encore sur cet appareil', { exact: false })).toHaveCount(0);
+		}
+	});
+});
+
+test('livret coupé au premier lancement : l’app le dit, et « Réessayer » reprend tout du début', async ({ page }) => {
+	await sansAccueil(page);
+	let coupe = true;
+	await page.route('**/data/prieres/jardin.json', (r) => (coupe ? r.abort() : r.continue()));
+	await page.goto('/prieres');
+	await expect(page.getByText('Les prières du livret n’ont pas pu être chargées')).toBeVisible({ timeout: 60_000 });
+	coupe = false;
+	await page.getByRole('button', { name: 'Réessayer' }).click();
+	await expect(page.getByRole('heading', { level: 1, name: 'Prières' })).toBeVisible({ timeout: 60_000 });
+	await expect(page.getByText('Les prières du livret n’ont pas pu être chargées')).toHaveCount(0);
 });
 
 test('un fichier de l’app qui n’arrive pas : l’attente le dit, et propose de recharger', async ({ page }) => {
@@ -74,24 +138,20 @@ test.describe('iPhone', () => {
 			for (const nom of ['Continuer quand même', 'J’ai déjà un compte', 'Plus tard'])
 				await expect(page.getByRole('button', { name: nom })).toBeInViewport({ ratio: 1 });
 			await bouton.click();
-			await expect(page.getByText('1 sur 7', { exact: true })).toBeVisible();
+			await expect(page.getByText('1 sur 4', { exact: true })).toBeVisible();
 		});
 });
 
 test('« Votre journée » et la liste du jour donnent le même compte', async ({ page }) => {
 	await page.clock.setFixedTime(new Date('2027-02-25T09:00:00+01:00'));
 	await page.goto('/');
-	const ecran = page.getByRole('dialog', { name: 'Première ouverture' }).locator('.pas:not([inert])');
-	await ecran.getByRole('button', { name: 'Commencer' }).click({ timeout: 90_000 });
-	for (let i = 1; i <= 7; i++) {
-		await expect(page.getByText(`${i} sur 7`, { exact: true })).toBeVisible();
-		await ecran.getByRole('button', { name: 'Passer' }).click();
-	}
-	const phrase = await ecran.getByText('et les lectures du jour').innerText();
-	const annonce = /La liste compte (\d+) lignes à cocher/.exec(phrase)![1];
-	await ecran.getByRole('button', { name: 'Continuer' }).click();
-	await ecran.getByRole('button', { name: 'Continuer sans compte' }).click();
-	await ecran.getByRole('button', { name: 'Entrer au jardin' }).click();
+	const parcours = page.getByRole('dialog', { name: 'Première ouverture' });
+	await parcours.getByRole('button', { name: 'Commencer' }).click({ timeout: 90_000 });
+	await parcours.getByRole('radio', { name: /^Tout/ }).check();
+	await parcours.getByRole('button', { name: 'Garder ainsi' }).click();
+	const phrase = await parcours.getByText('avec les lectures').innerText();
+	const annonce = /(\d+) lignes à cocher/.exec(phrase)![1];
+	await parcours.getByRole('button', { name: 'Entrer au jardin' }).click();
 	await expect(page.locator('.bilan > summary')).toContainText(`0 / ${annonce}`);
 });
 
@@ -132,7 +192,7 @@ test('le Profil dit quand tout est téléchargé', async ({ page }) => {
 	test.setTimeout(150_000);
 	const erreurs = surveiller(page);
 	await sansAccueil(page);
-	await page.goto('/profil');
+	await page.goto('/profil/application/sans-reseau');
 	const etat = page.locator('[data-test="hors-ligne"]');
 	await expect(etat).toBeVisible({ timeout: 60_000 });
 	await expect(etat).toHaveText(/Tout est sur cet appareil/, { timeout: 120_000 });

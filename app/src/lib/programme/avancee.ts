@@ -5,7 +5,8 @@
 import { jourDu, type Jour } from '../calendrier.ts';
 import { db } from '../db.ts';
 import { combatDuJour, type CombatExamen } from '../examen/carnet.ts';
-import { lireReponses, reponsesDu, type ProfilReponses } from '../reponses.ts';
+import { lirePratiques } from '../jardin.ts';
+import { lireReponses, reponsesDuJour, type ProfilReponses } from '../reponses.ts';
 import { seuilDu } from '../seuil.ts';
 import type { Coche, Fait, FetePerso, Pratique, Texte } from '../types.ts';
 import { chargerProgramme } from './charger.ts';
@@ -47,7 +48,7 @@ export async function compterLaJournee(date: string, b: BaseDuJour): Promise<Ava
 		reglages: b.reglages,
 		profil: datesDuProfil(b.fetes),
 		examenActif: !!combatDuJour(b.examens, date),
-		reponses: reponsesDu(b.reponses, date)
+		reponses: reponsesDuJour(b.reponses, date)
 	});
 	const n = compterLesCoches(coches);
 	const plan = new Set(b.pratiques.map((p) => p.id));
@@ -64,7 +65,7 @@ export async function avanceeDuJour(date: string): Promise<Avancee | undefined> 
 	const [programme, jour, pratiques, reglages, fetes, textes, examens, reponses] = await Promise.all([
 		chargerProgramme(),
 		jourDu(date),
-		db.pratiques.toArray(),
+		lirePratiques(),
 		db.programme.toArray(),
 		db.fetes.toArray(),
 		db.textes.toArray(),

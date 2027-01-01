@@ -1,5 +1,6 @@
-// Parcours de première ouverture (docs/conception/PREMIERE_OUVERTURE.md, lot 4) : il ne s'ouvre que sur une app neuve,
-// une question par écran, « Passer » n'écrit rien, tout se reprend, et l'utilisateur actuel n'est pas dérangé.
+// Parcours de première ouverture (docs/conception/QUESTIONNAIRE_2027-01.md) : il ne s'ouvre que sur une app neuve ;
+// le temps, puis les prières à cocher ; « Passer » et « Plus tard » laissent les quatre prières seules ; l'utilisateur actuel
+// n'est pas dérangé.
 // Téléphone, en clair et en sombre selon le projet. Dates fictives.
 import { expect, test, type Page } from '@playwright/test';
 import { Serveur } from './serveur-simule.ts';
@@ -13,9 +14,13 @@ const parcours = (page: Page) => page.getByRole('dialog', { name: 'Première ouv
 const ecran = (page: Page) => parcours(page).locator('.pas:not([inert])');
 const accueil = (page: Page) => page.getByRole('dialog', { name: 'Accueil' });
 const titre = (page: Page, nom: string | RegExp) => ecran(page).getByRole('heading', { level: 1, name: nom });
-const bouton = (page: Page, nom: string) => ecran(page).getByRole('button', { name: nom, exact: true });
+/** Les gestes sont en bas, hors de l'écran qui change ; quelques-uns sont dans la page. */
+const bouton = (page: Page, nom: string) =>
+	parcours(page).locator('.bas, .pas:not([inert])').getByRole('button', { name: nom, exact: true });
 const deborde = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
-const segments = (page: Page) => parcours(page).locator('svg.da-latine .segment');
+const segments = (page: Page) => parcours(page).locator('svg.da-latine .rameau.la');
+const caseDe = (page: Page, nom: string | RegExp) => ecran(page).getByRole('checkbox', { name: nom });
+const duree = (page: Page) => parcours(page).locator('.bas .duree b');
 /** Ce que l'appareil garde : réponses, dates du profil, temps de chaque jour. */
 const garde = (page: Page) =>
 	page.evaluate(
@@ -61,22 +66,26 @@ async function rouvrir(page: Page) {
 const CHAPELET = 'prog:chapelet';
 const BRIGITTE = 'prog:brigitte';
 const ligne = (page: Page, id: string) => page.locator(`[id="ligne-${id}"]`);
+const TEMPS = 'Combien de temps voulez-vous donner à la prière ?';
+const GROUPES = ['Des prières de chaque jour ?', 'Et au fil de l’année ?', 'De petites prières, des lectures ?'];
 const QUESTIONS = [
 	'Portez-vous le scapulaire brun du Mont-Carmel ?',
 	'Portez-vous la médaille miraculeuse ?',
 	'Portez-vous le scapulaire de saint Michel ?',
 	'Portez-vous le cordon de saint Joseph ?',
 	'Quand avez-vous été baptisé ?',
-	'Et vos autres sacrements ?',
-	'Combien de temps voulez-vous prier chaque jour ?'
+	'Et vos autres sacrements ?'
 ];
+/** Les lignes de la liste du jour, sans leurs rotations. */
+const lignes = (page: Page) => page.locator('[id^="ligne-"]').evaluateAll((e) => e.map((x) => x.id.slice(6)));
+const LES_QUATRE = ['prog:priere-du-matin', 'prog:angelus', 'prog:chapelet', 'prog:priere-du-soir'];
 
 test('app neuve : la bienvenue ; « Plus tard » ouvre l’app comme chaque jour, et rien ne se rouvre seul', async ({ page }) => {
 	const erreurs = surveiller(page);
 	await ouvrir(page);
 	// l'arche est nue, l'œuvre est créditée, la barre d'onglets attend
 	await expect(segments(page)).toHaveCount(0);
-	await expect(parcours(page).locator('.illustration img')).toBeVisible();
+	await expect(parcours(page).locator('.vitre img')).toBeVisible();
 	await expect(parcours(page).locator('.credit')).toContainText('Hans Memling');
 	await expect(ecran(page).getByText('Vos réponses restent sur cet appareil.')).toBeVisible();
 	await expect(ecran(page).getByText('Sur iPhone')).toHaveCount(0);
@@ -88,7 +97,7 @@ test('app neuve : la bienvenue ; « Plus tard » ouvre l’app comme chaque jour
 	await expect(parcours(page)).toHaveCount(0);
 	// l'app s'ouvre comme chaque jour ; le parcours se propose en petit, sans s'imposer
 	await expect(accueil(page).getByRole('button', { name: 'Entrer au jardin' })).toBeVisible();
-	await expect(accueil(page).getByRole('button', { name: 'Répondre aux questions' })).toBeVisible();
+	await expect(accueil(page).getByRole('button', { name: 'Choisir mes prières' })).toBeVisible();
 	const g = await garde(page);
 	expect(g.profil?.vu).toBe(true);
 	expect(g.profil?.reponses).toEqual({});
@@ -100,51 +109,37 @@ test('app neuve : la bienvenue ; « Plus tard » ouvre l’app comme chaque jour
 	await expect(parcours(page)).toHaveCount(0);
 	// refermée, la proposition ne revient plus
 	await accueil(page).getByRole('button', { name: 'Ne plus proposer' }).click();
-	await expect(accueil(page).getByRole('button', { name: 'Répondre aux questions' })).toHaveCount(0);
+	await expect(accueil(page).getByRole('button', { name: 'Choisir mes prières' })).toHaveCount(0);
 	await rouvrir(page);
 	await expect(accueil(page).getByRole('button', { name: 'Entrer au jardin' })).toBeVisible({ timeout: 60_000 });
-	await expect(accueil(page).getByRole('button', { name: 'Répondre aux questions' })).toHaveCount(0);
+	await expect(accueil(page).getByRole('button', { name: 'Choisir mes prières' })).toHaveCount(0);
 	expect(erreurs, erreurs.join('\n')).toEqual([]);
 });
 
-test('tout passer : sept questions, une par écran ; aucune réponse n’est écrite, l’essentiel d’abord et le reste à un geste', async ({
-	page
-}) => {
+test('« Passer » au temps : les quatre prières seules ; aucune réponse n’est écrite, le reste à un geste', async ({ page }) => {
 	const erreurs = surveiller(page);
 	await ouvrir(page);
 	await bouton(page, 'Commencer').click();
-	for (const [i, q] of QUESTIONS.entries()) {
-		await expect(titre(page, q)).toBeVisible();
-		await expect(ecran(page).getByRole('heading', { level: 1 })).toHaveCount(1);
-		await expect(parcours(page).getByText(`${i + 1} sur 7`, { exact: true })).toBeVisible();
-		// l'arche : un segment par question passée
-		await expect(segments(page)).toHaveCount(i);
-		await expect(bouton(page, 'Passer')).toBeInViewport({ ratio: 1 });
-		expect(await deborde(page)).toBeLessThanOrEqual(0);
-		await bouton(page, 'Passer').click();
-	}
+	await expect(titre(page, TEMPS)).toBeVisible();
+	await expect(parcours(page).getByText('1 sur 4', { exact: true })).toBeVisible();
+	// les quatre prières sont déjà dans l'arche ; trois temps, chacun avec sa durée d'aujourd'hui
+	await expect(segments(page)).toHaveCount(4);
+	await expect(ecran(page).getByRole('radio')).toHaveCount(3);
+	await expect(ecran(page).locator('.option small')).toHaveText([/^\d+ min$/, /^\d h \d\d$/, /^\d h \d\d$/]);
+	await expect(ecran(page).getByText('Toujours là : la prière du matin, l’Angélus, le chapelet et la prière du soir.')).toBeVisible();
+	expect(await deborde(page)).toBeLessThanOrEqual(0);
+	await bouton(page, 'Passer').click();
 	await expect(titre(page, 'Votre journée')).toBeVisible();
-	await expect(segments(page)).toHaveCount(7);
-	await expect(parcours(page).locator('.cle')).toBeVisible();
-	await expect(ecran(page).getByText('Vous n’avez rien renseigné : Aujourd’hui montre d’abord l’essentiel.')).toBeVisible();
-	await bouton(page, 'Continuer').click();
-	await expect(titre(page, 'Garder vos réponses')).toBeVisible();
-	await expect(ecran(page).getByText('C’est facultatif.')).toBeVisible();
-	await bouton(page, 'Continuer sans compte').click();
-	await expect(titre(page, 'Votre jardin est prêt')).toBeVisible();
+	await expect(ecran(page).getByText(/Aujourd’hui, jeudi 25 février\s: 4 lignes à cocher\./)).toBeVisible();
+	await expect(ecran(page).locator('.recap li')).toHaveCount(4);
 	await bouton(page, 'Entrer au jardin').click();
 	await expect(parcours(page)).toHaveCount(0);
 	await expect(accueil(page)).toHaveCount(0);
-	await expect(page.locator('.liste a.titre').first()).toBeVisible();
 	await expect(page.locator('html')).not.toHaveClass(/accueil-ouvert/);
-	// l'essentiel d'abord ; le reste se dit sous la liste, et s'ouvre d'un geste, pour ce jour
-	await expect(ligne(page, CHAPELET)).toBeVisible();
-	await expect(ligne(page, BRIGITTE)).toHaveCount(0);
-	await expect(page.locator('.laissees')).toContainText('dévotions laissées de côté aujourd’hui');
-	await page.locator('.laissees').getByRole('button', { name: 'Tout afficher' }).click();
-	await expect(ligne(page, BRIGITTE)).toBeVisible();
-	await expect(page.locator('.laissees')).toHaveCount(0);
-
+	// quatre lignes, et rien d'autre ; le reste se propose sans être compté comme laissé
+	await expect.poll(() => lignes(page)).toEqual(LES_QUATRE);
+	await expect(page.locator('.laissees')).toContainText('D’autres prières se proposent aussi.');
+	await expect(page.locator('.laissees')).not.toContainText('laissée');
 	const g = await garde(page);
 	expect(g.profil).toMatchObject({ vu: true, etape: 7, reponses: {} });
 	expect(g.fetes).toEqual([]);
@@ -152,15 +147,109 @@ test('tout passer : sept questions, une par écran ; aucune réponse n’est éc
 	// le parcours fini ne se propose plus
 	await rouvrir(page);
 	await expect(accueil(page).getByRole('button', { name: 'Entrer au jardin' })).toBeVisible({ timeout: 60_000 });
-	await expect(accueil(page).getByRole('button', { name: /questions/ })).toHaveCount(0);
+	await expect(accueil(page).getByRole('button', { name: 'Choisir mes prières' })).toHaveCount(0);
+	// et les quatre pages sont seules, elles aussi : aucune petite prière au milieu
+	await page.goto('/pratique/prog%3Achapelet');
+	await expect(page.locator('main h1').first()).toBeVisible({ timeout: 60_000 });
 	expect(erreurs, erreurs.join('\n')).toEqual([]);
 });
 
-test('tout répondre : chaque réponse est gardée aussitôt, « Votre journée » dit ce qu’elles changent, la liste suit', async ({ page }) => {
+test('le temps coche, on ajoute et on retire : la durée, l’arche, « Votre journée » et la liste suivent ; le Profil dit de même', async ({
+	page
+}) => {
 	test.setTimeout(240_000);
 	const erreurs = surveiller(page);
 	await ouvrir(page);
 	await bouton(page, 'Commencer').click();
+	await ecran(page)
+		.getByRole('radio', { name: /^Un peu plus/ })
+		.check();
+	await expect.poll(async () => (await garde(page)).seuil).toBe('pia');
+	await bouton(page, 'Mes prières').click();
+	await expect(titre(page, GROUPES[0])).toBeVisible();
+	await expect(parcours(page).getByText('2 sur 4', { exact: true })).toBeVisible();
+	const avant = await duree(page).innerText();
+	const n = await segments(page).count();
+	// une case change la durée, l'arche et l'œuvre
+	const plaies = caseDe(page, /Salut à toutes les plaies/);
+	await expect(plaies).toBeChecked();
+	await plaies.uncheck();
+	await expect(duree(page)).not.toHaveText(avant);
+	await expect(segments(page)).toHaveCount(n - 1);
+	await plaies.check();
+	await expect(duree(page)).toHaveText(avant);
+	await expect(segments(page)).toHaveCount(n);
+	await expect(parcours(page).locator('.credit').last()).not.toContainText('Lochner');
+	await plaies.uncheck();
+	await bouton(page, 'Continuer').click();
+
+	await expect(titre(page, GROUPES[1])).toBeVisible();
+	await caseDe(page, /La dévotion du jour/).uncheck();
+	// le retour du téléphone recule d'un écran, sans quitter l'app ; les cases y sont
+	await page.goBack();
+	await expect(titre(page, GROUPES[0])).toBeVisible();
+	await expect(caseDe(page, /Salut à toutes les plaies/)).not.toBeChecked();
+	await bouton(page, 'Continuer').click();
+	await expect(caseDe(page, /La dévotion du jour/)).not.toBeChecked();
+	await bouton(page, 'Continuer').click();
+
+	await expect(titre(page, GROUPES[2])).toBeVisible();
+	await expect(caseDe(page, /Somme théologique/)).not.toBeChecked();
+	await caseDe(page, /Somme théologique/).check();
+	expect(await deborde(page)).toBeLessThanOrEqual(0);
+	const fin = await duree(page).innerText();
+	await bouton(page, 'Continuer').click();
+
+	await expect(titre(page, 'Votre journée')).toBeVisible();
+	await expect(duree(page)).toHaveText(fin);
+	await expect(ecran(page).getByText(/À lire : .*Somme théologique/)).toBeVisible();
+	await expect(ecran(page).locator('.recap')).not.toContainText(['plaies de Jésus']);
+	const lignesDites = Number((await ecran(page).locator('.chapo').innerText()).match(/: (\d+) lignes/)![1]);
+	await bouton(page, 'Entrer au jardin').click();
+	await expect(parcours(page)).toHaveCount(0);
+	await expect(ligne(page, CHAPELET)).toBeVisible();
+	expect(await lignes(page)).not.toContain('prog:salut-plaies');
+	await expect(page.getByText(new RegExp(`0 / ${lignesDites}(?!\\d)`)).first()).toBeAttached();
+	expect(await reponses(page)).toEqual({
+		'choix:plaies': 'non',
+		'choix:semaine': 'non',
+		'choix:saint': 'non',
+		'choix:breviaire': 'non',
+		'choix:temps': 'plus'
+	});
+
+	// le Profil : les mêmes cases ; un autre temps les remplace
+	await page.goto('/profil/prieres/choisir');
+	const prieres = page.locator('#prieres');
+	await expect(prieres.getByRole('radio', { name: /^Un peu plus/ })).toBeChecked({ timeout: 60_000 });
+	await expect(prieres.getByRole('checkbox', { name: /Salut à toutes les plaies/ })).not.toBeChecked();
+	await expect(prieres.getByRole('checkbox', { name: /Somme théologique/ })).toBeChecked();
+	await prieres.getByRole('radio', { name: /^Tout/ }).check();
+	for (const c of await prieres.getByRole('checkbox').all()) await expect(c).toBeChecked();
+	await expect.poll(() => reponses(page)).toEqual({ 'choix:temps': 'tout' });
+	expect(await deborde(page)).toBeLessThanOrEqual(0);
+	expect(erreurs, erreurs.join('\n')).toEqual([]);
+});
+
+test('« Me parler de vous » : chaque réponse est gardée aussitôt, « Votre journée » dit ce qu’elles changent, la liste suit', async ({
+	page
+}) => {
+	test.setTimeout(240_000);
+	const erreurs = surveiller(page);
+	await ouvrir(page);
+	await bouton(page, 'Commencer').click();
+
+	await ecran(page)
+		.getByRole('radio', { name: /^L’essentiel/ })
+		.check();
+	await bouton(page, 'Mes prières').click();
+	await caseDe(page, /Petite couronne/).check();
+	for (const g of GROUPES) {
+		await expect(titre(page, g)).toBeVisible();
+		await bouton(page, 'Continuer').click();
+	}
+	await expect(titre(page, 'Votre journée')).toBeVisible();
+	await bouton(page, 'Me parler de vous (facultatif)').click();
 
 	// 1 : scapulaire brun, imposé ; la sous-question de l'Office suit, sous le même rang
 	await ecran(page).getByText('Oui, un prêtre me l’a imposé').click();
@@ -169,13 +258,12 @@ test('tout répondre : chaque réponse est gardée aussitôt, « Votre journée 
 	await expect(ecran(page).getByRole('status')).toContainText(
 		'Le 16 juillet, la prière de saint Simon Stock, Flos Carmeli, s’ajoute à la prière du matin.'
 	);
-	await expect.poll(() => reponses(page)).toEqual({ 'scapulaire-carmel': 'impose' });
+	await expect.poll(() => reponses(page)).toMatchObject({ 'scapulaire-carmel': 'impose' });
 	await ecran(page).getByText('D’où cela vient').click();
 	await expect(ecran(page).getByText('Beringer, Les Indulgences, 1925, t. II, n° 239')).toBeVisible();
 	await bouton(page, 'Continuer').click();
 	await expect(titre(page, /Un prêtre a-t-il changé pour vous le petit Office/)).toBeVisible();
-	await expect(parcours(page).getByText('1 sur 7', { exact: true })).toBeVisible();
-	await expect(segments(page)).toHaveCount(0);
+	await expect(parcours(page).getByText('1 sur 6', { exact: true })).toBeVisible();
 	await ecran(page).getByText('Oui, en chapelet').click();
 	await bouton(page, 'Continuer').click();
 
@@ -188,7 +276,6 @@ test('tout répondre : chaque réponse est gardée aussitôt, « Votre journée 
 
 	// 2 : médaille ; 3 : saint Michel ; 4 : cordon
 	await expect(titre(page, QUESTIONS[1])).toBeVisible();
-	await expect(segments(page)).toHaveCount(1);
 	await ecran(page).getByRole('radio', { name: 'Oui' }).check();
 	await bouton(page, 'Continuer').click();
 	await expect(titre(page, QUESTIONS[2])).toBeVisible();
@@ -197,7 +284,9 @@ test('tout répondre : chaque réponse est gardée aussitôt, « Votre journée 
 	await bouton(page, 'Continuer').click();
 	await expect(titre(page, QUESTIONS[3])).toBeVisible();
 	await ecran(page).getByRole('radio', { name: 'Non' }).check();
-	await expect(ecran(page).getByRole('status')).toContainText('La prière à saint Joseph pour la pureté reste chaque jour.');
+	await expect(ecran(page).getByRole('status')).toContainText(
+		'Les sept Gloria Patri et le renouvellement du mercredi ne vous sont pas proposés.'
+	);
 	await bouton(page, 'Continuer').click();
 
 	// 5 : baptême, jour et mois seulement ; la neuvaine est proposée, à cocher
@@ -229,20 +318,9 @@ test('tout répondre : chaque réponse est gardée aussitôt, « Votre journée 
 	await expect(bouton(page, 'Continuer')).toBeVisible();
 	await bouton(page, 'Continuer').click();
 
-	// 7 : le temps, avec les durées du jour
-	await expect(titre(page, QUESTIONS[6])).toBeVisible();
-	await expect(segments(page)).toHaveCount(6);
-	await expect(ecran(page).getByText(/environ .+ aujourd’hui/)).toHaveCount(2);
-	await ecran(page).getByText('L’essentiel et ce que je choisis').click();
-	await parcours(page)
-		.getByRole('checkbox', { name: /Petite couronne de la sainte Vierge/ })
-		.check();
-	await bouton(page, 'Continuer').click();
-
 	// « Votre journée », d'après la journée calculée
 	await expect(titre(page, 'Votre journée')).toBeVisible();
-	const recap = parcours(page).locator('.recap');
-	await expect(ecran(page).getByText(/Aujourd’hui, jeudi 25 février\s: \d+ prières, environ/)).toBeVisible();
+	const recap = ecran(page).locator('.soi');
 	await expect(recap).toContainText('Vous portez le scapulaire brun : à la fin du chapelet, une fois, l’invocation à la Reine du Carmel.');
 	await expect(recap).toContainText('Vous portez le scapulaire de saint Michel : chaque soir, une courte prière à l’archange.');
 	// le temps choisi cache la ligne du cordon et celle qui la remplace : le récapitulatif n'annonce que ce qui se verra
@@ -250,16 +328,19 @@ test('tout répondre : chaque réponse est gardée aussitôt, « Votre journée 
 	await expect(recap).toContainText('Le 20 mai');
 	await expect(recap).toContainText('la neuvaine le précède, du 11 mai au 19 mai');
 	await expect(recap).toContainText('Le 7 juin');
-	await expect(recap).toContainText('Aujourd’hui montre d’abord l’essentiel et ce que vous gardez.');
 	expect(await deborde(page)).toBeLessThanOrEqual(0);
-	await bouton(page, 'Continuer').click();
-	await bouton(page, 'Continuer sans compte').click();
+	// le compte se propose, sans s'imposer
+	await bouton(page, 'Garder mes choix dans un compte').click();
+	await expect(titre(page, 'Garder vos réponses')).toBeVisible();
+	await expect(ecran(page).getByText('C’est facultatif.')).toBeVisible();
+	await bouton(page, 'Retour').click();
 	await bouton(page, 'Entrer au jardin').click();
 	await expect(parcours(page)).toHaveCount(0);
 
 	// ce que l'appareil garde : par les chemins de « Vos réponses » et du Profil, rien d'autre
 	const g = await garde(page);
-	expect(await reponses(page)).toEqual({
+	const dites = await reponses(page);
+	expect(Object.fromEntries(Object.entries(dites).filter(([k]) => !k.startsWith('choix:')))).toEqual({
 		'scapulaire-carmel': 'impose',
 		'carmel-office': 'chapelet',
 		'medaille-miraculeuse': 'oui',
@@ -268,6 +349,7 @@ test('tout répondre : chaque réponse est gardée aussitôt, « Votre journée 
 		'neuvaine-bapteme': 'oui'
 	});
 	expect(g.profil).toMatchObject({ vu: true, etape: 7 });
+	expect(dites['choix:petite-couronne']).toBe('oui');
 	expect(g.seuil).toBe('praecipua');
 	expect(g.fetes.map((f) => [f.profil, f.jour, f.mois, f.annee]).sort()).toEqual([
 		['bapteme', 20, 5, undefined],
@@ -284,65 +366,94 @@ test('tout répondre : chaque réponse est gardée aussitôt, « Votre journée 
 	await page.goto('/pratique/prog%3Achapelet');
 	await expect(page.getByText('Regina decor Carmeli, ora pro nobis.')).toBeVisible({ timeout: 60_000 });
 	// le Profil montre les mêmes réponses et les mêmes dates
-	await page.goto('/profil');
+	await page.goto('/profil/moi/reponses');
 	await expect(page.locator('#reponses').getByLabel('Portez-vous le scapulaire de saint Michel')).toHaveValue('oui');
 	await expect(page.locator('#reponses').getByLabel(/Voulez-vous la neuvaine avant l’anniversaire de votre baptême/)).toHaveValue('oui');
+	await page.goto('/profil/moi/sacrements');
 	await expect(page.getByLabel('Confirmation', { exact: true })).toHaveValue('1998-06-07');
 	await expect(page.getByText('le 20 mai (année non dite)')).toBeVisible();
 	expect(erreurs, erreurs.join('\n')).toEqual([]);
 });
 
-test('reprise : l’app fermée à la troisième question se rouvre comme chaque jour, et propose de reprendre', async ({ page }) => {
+test('reprise : l’app fermée au milieu se rouvre comme chaque jour, et propose de choisir ; les cases y sont', async ({ page }) => {
 	const erreurs = surveiller(page);
 	await ouvrir(page);
 	await bouton(page, 'Commencer').click();
-	await bouton(page, 'Passer').click();
-	await expect(titre(page, QUESTIONS[1])).toBeVisible();
-	await ecran(page).getByRole('radio', { name: 'Non' }).check();
-	await bouton(page, 'Continuer').click();
-	await expect(titre(page, QUESTIONS[2])).toBeVisible();
-	await expect.poll(async () => (await garde(page)).profil?.etape).toBe(2);
+	await ecran(page)
+		.getByRole('radio', { name: /^L’essentiel/ })
+		.check();
+	await bouton(page, 'Mes prières').click();
+	await caseDe(page, /Quinze oraisons/).check();
+	await expect.poll(async () => (await reponses(page))['choix:brigitte']).toBe('oui');
 
 	await rouvrir(page);
 	await expect(accueil(page)).toBeVisible({ timeout: 60_000 });
 	await expect(parcours(page)).toHaveCount(0);
-	await accueil(page).getByRole('button', { name: 'Reprendre mes questions (2 sur 7)' }).click();
-	await expect(titre(page, QUESTIONS[2])).toBeVisible();
-	await expect(parcours(page).getByText('3 sur 7', { exact: true })).toBeVisible();
+	await accueil(page).getByRole('button', { name: 'Choisir mes prières' }).click();
+	await expect(titre(page, TEMPS)).toBeVisible();
+	await expect(ecran(page).getByRole('radio', { name: /^L’essentiel/ })).toBeChecked();
 	// ce qui était poussé est là d'emblée, sans rejouer
-	await expect(segments(page)).toHaveCount(2);
+	await expect(segments(page)).toHaveCount(5);
 	expect(await parcours(page).evaluate((e) => e.getAnimations({ subtree: true }).length)).toBe(0);
-	// on peut revenir sur une réponse donnée
+	await bouton(page, 'Mes prières').click();
+	await expect(caseDe(page, /Quinze oraisons/)).toBeChecked();
+	// le temps, puis la bienvenue, puis « Plus tard » : l'accueil du jour, et la même proposition
 	await bouton(page, 'Retour').click();
-	await expect(titre(page, QUESTIONS[1])).toBeVisible();
-	await expect(ecran(page).getByRole('radio', { name: 'Non' })).toBeChecked();
-	await bouton(page, 'Continuer').click();
-	await expect(titre(page, QUESTIONS[2])).toBeVisible();
-	// « Plus tard » au milieu : l'accueil du jour, et la même proposition
+	await expect(titre(page, TEMPS)).toBeVisible();
+	await bouton(page, 'Retour').click();
+	await expect(titre(page, 'Bienvenue dans Hortus Sacrum')).toBeVisible();
 	await bouton(page, 'Plus tard').click();
-	await expect(accueil(page).getByRole('button', { name: 'Reprendre mes questions (2 sur 7)' })).toBeVisible();
+	await expect(accueil(page).getByRole('button', { name: 'Choisir mes prières' })).toBeVisible();
 	await accueil(page).getByRole('button', { name: 'Entrer au jardin' }).click();
-	await expect(page.locator('.liste a.titre').first()).toBeVisible();
+	await expect(ligne(page, BRIGITTE)).toBeVisible();
 	expect(erreurs, erreurs.join('\n')).toEqual([]);
 });
 
-test('« Plus tard » : l’essentiel, puis « Tout » dans « Vos réponses » tient', async ({ page }) => {
+test('« Plus tard » : les quatre prières, puis « Tout » dans le Profil tient', async ({ page }) => {
 	await ouvrir(page);
 	await bouton(page, 'Plus tard').click();
 	await accueil(page).getByRole('button', { name: 'Entrer au jardin' }).click();
 	await expect(ligne(page, CHAPELET)).toBeVisible();
-	await expect(ligne(page, BRIGITTE)).toHaveCount(0);
+	await expect.poll(() => lignes(page)).toEqual(LES_QUATRE);
 	expect(await deborde(page)).toBeLessThanOrEqual(0);
-	await page.locator('.laissees').getByRole('link', { name: 'Mon temps de chaque jour' }).click();
-	const section = page.locator('#reponses');
-	const temps = section.getByLabel('Combien de temps voulez-vous prier chaque jour');
-	await expect(temps).toHaveValue('');
-	await expect(section.getByText('Sans réponse, Aujourd’hui ne montre d’abord que l’essentiel.')).toBeVisible();
-	await temps.selectOption('tout');
+	await page.locator('.laissees').getByRole('link', { name: 'Choisir mes prières' }).click();
+	const prieres = page.locator('#prieres');
+	await expect(prieres.getByRole('checkbox', { name: /Chapelet de saint Michel/ })).toBeVisible({ timeout: 60_000 });
+	await expect(prieres.getByRole('radio', { checked: true })).toHaveCount(0);
+	await expect(prieres.getByRole('checkbox', { checked: true })).toHaveCount(0);
+	await prieres.getByRole('radio', { name: /^Tout/ }).check();
+	await expect.poll(async () => (await garde(page)).seuil).toBe('supererogatoria');
 	await rouvrir(page);
 	await accueil(page).getByRole('button', { name: 'Entrer au jardin' }).click({ timeout: 60_000 });
 	await expect(ligne(page, BRIGITTE)).toBeVisible();
 	await expect(page.locator('.laissees')).toHaveCount(0);
+});
+
+test('les quatre prières dites : « Mon année » les compte toutes, et rien de facultatif', async ({ page }) => {
+	test.setTimeout(120_000);
+	await ouvrir(page);
+	await bouton(page, 'Plus tard').click();
+	await accueil(page).getByRole('button', { name: 'Entrer au jardin' }).click();
+	await expect.poll(() => lignes(page)).toEqual(LES_QUATRE);
+	// les quatre, dites la veille et aujourd'hui (l'Angélus trois fois)
+	await page.evaluate(
+		(ids) =>
+			new Promise<void>((ok, non) => {
+				const o = indexedDB.open('hebdomada');
+				o.onsuccess = () => {
+					const tx = o.result.transaction('coches', 'readwrite');
+					for (const date of ['2027-02-24', '2027-02-25'])
+						for (const elementId of ids) tx.objectStore('coches').add({ date, elementId, heure: '09:00' });
+					tx.oncomplete = () => (o.result.close(), ok());
+					tx.onerror = () => non(tx.error);
+				};
+			}),
+		[...LES_QUATRE, 'prog:angelus', 'prog:angelus']
+	);
+	await page.goto('/historique');
+	await expect(page.locator('main')).toContainText('vous avez prié 2 jours', { timeout: 60_000 });
+	await expect(page.locator('.dites li')).toHaveCount(4, { timeout: 60_000 });
+	await expect(page.locator('main')).not.toContainText(/manqu/i);
 });
 
 test('utilisateur actuel : rien ne s’ouvre ; un lien discret vers « Vos réponses », qui se referme', async ({ page }) => {
@@ -383,7 +494,7 @@ test('utilisateur actuel : rien ne s’ouvre ; un lien discret vers « Vos répo
 	await expect(lien).toBeVisible();
 	expect(await deborde(autre)).toBeLessThanOrEqual(0);
 	await lien.click();
-	await expect(autre).toHaveURL(/\/profil#reponses$/);
+	await expect(autre).toHaveURL(/\/profil\/moi\/reponses$/);
 	await expect(autre.getByRole('heading', { name: 'Vos réponses' })).toBeVisible();
 	// ouvert une fois, le lien ne revient plus ; rien n'a été écrit
 	await autre.evaluate(() => sessionStorage.clear());
@@ -413,12 +524,13 @@ test('« J’ai déjà un compte » : les réponses reviennent, on entre sans qu
 	await serveur.brancher(premier);
 	const a = await premier.newPage();
 	await a.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
-	await a.goto('/profil');
+	await a.goto('/profil/application/compte');
 	await bloc(a).getByRole('button', { name: 'Créer mon compte' }).click();
 	await bloc(a).getByLabel('Adresse de courriel').fill(COURRIEL);
 	await bloc(a).getByLabel('Mot de passe', { exact: true }).fill(MDP);
 	await bloc(a).getByLabel('Mot de passe', { exact: true }).press('Enter');
 	await expect(bloc(a).getByText(/^Tout est gardé/)).toBeVisible({ timeout: 60_000 });
+	await a.goto('/profil/moi/reponses');
 	await a.locator('#reponses').getByLabel('Portez-vous le cordon de saint Joseph').selectOption('non');
 	await expect.poll(() => JSON.stringify([...serveur.docs.values()]), { timeout: 60_000 }).toContain('cordon-saint-joseph');
 	await premier.close();
@@ -453,11 +565,11 @@ test('« J’ai déjà un compte » : les réponses reviennent, on entre sans qu
 	await c.goto('/');
 	await bouton(c, 'J’ai déjà un compte').click({ timeout: 90_000 });
 	await connecter(c, 'autre@exemple.invalid');
-	await expect(titre(c, QUESTIONS[0])).toBeVisible({ timeout: 60_000 });
+	await expect(titre(c, TEMPS)).toBeVisible({ timeout: 60_000 });
 	// déjà connecté : à la fin, on ne redemande pas de compte
-	for (let i = 0; i < 7; i++) await bouton(c, 'Passer').click();
-	await bouton(c, 'Continuer').click();
-	await expect(titre(c, 'Votre jardin est prêt')).toBeVisible();
+	await bouton(c, 'Passer').click();
+	await expect(titre(c, 'Votre journée')).toBeVisible();
+	await expect(bouton(c, 'Garder mes choix dans un compte')).toHaveCount(0);
 	await troisieme.close();
 });
 
@@ -465,46 +577,61 @@ test('mouvement réduit : mêmes écrans, aucun déplacement', async ({ page }) 
 	await page.emulateMedia({ reducedMotion: 'reduce' });
 	await ouvrir(page);
 	await bouton(page, 'Commencer').click();
-	await expect(titre(page, QUESTIONS[0])).toBeVisible();
-	await bouton(page, 'Passer').click();
-	await expect(titre(page, QUESTIONS[1])).toBeVisible();
-	// le segment est là, sans glissement
-	await expect(segments(page)).toHaveCount(1);
+	await ecran(page).getByRole('radio', { name: /^Tout/ }).check();
+	// l'arche entière et sa croix sont là, sans glissement
+	await expect(segments(page)).toHaveCount(20);
+	await expect(parcours(page).locator('.cle')).toHaveCSS('opacity', '1');
+	await bouton(page, 'Mes prières').click();
+	await caseDe(page, /Quinze oraisons/).uncheck();
+	await expect(segments(page)).toHaveCount(18);
 	expect(await parcours(page).evaluate((e) => e.getAnimations({ subtree: true }).length)).toBe(0);
-	for (let i = 1; i < 7; i++) await bouton(page, 'Passer').click();
-	await bouton(page, 'Continuer').click();
-	await bouton(page, 'Continuer sans compte').click();
+	for (let i = 0; i < 3; i++) await bouton(page, 'Continuer').click();
 	await bouton(page, 'Entrer au jardin').click();
 	await expect(parcours(page)).toHaveCount(0, { timeout: 1000 });
 });
 
-test('le mouvement : un segment pousse, puis tout s’arrête ; « Entrer au jardin » laisse passer le toucher', async ({ page }) => {
+test('le mouvement : les rameaux poussent, puis tout s’arrête ; « Entrer au jardin » laisse passer le toucher', async ({ page }) => {
 	await ouvrir(page);
 	await bouton(page, 'Commencer').click();
-	await bouton(page, 'Passer').click();
-	await expect(titre(page, QUESTIONS[1])).toBeVisible();
-	// seules l'opacité et la transformation bougent
+	await ecran(page)
+		.getByRole('radio', { name: /^Un peu plus/ })
+		.check();
+	// rien qui fasse recalculer la page : opacité, transformation, découpe
 	const animees = await parcours(page).evaluate((e) =>
 		e
 			.getAnimations({ subtree: true })
-			// les transitions de survol des boutons sont celles de toute l'app ; ici, le mouvement du parcours
 			.filter((a) => !(a instanceof CSSTransition))
 			.flatMap((a) => (a.effect as KeyframeEffect).getKeyframes().flatMap((k) => Object.keys(k)))
 	);
 	expect(
-		animees.filter((p) => !['opacity', 'transform', 'offset', 'easing', 'composite', 'computedOffset', 'pointerEvents'].includes(p))
+		animees.filter(
+			(p) => !['opacity', 'transform', 'clipPath', 'strokeDashoffset', 'offset', 'easing', 'composite', 'computedOffset'].includes(p)
+		)
 	).toEqual([]);
 	await expect
 		.poll(() => parcours(page).evaluate((e) => e.getAnimations({ subtree: true }).filter((a) => a.playState === 'running').length))
 		.toBe(0);
-	for (let i = 1; i < 7; i++) await bouton(page, 'Passer').click();
-	await bouton(page, 'Continuer').click();
-	await bouton(page, 'Continuer sans compte').click();
+	await bouton(page, 'Garder ainsi').click();
+	// l'ouverture dure moins d'une seconde : relevée image par image dans la page, et non guettée d'ici, où elle peut se manquer
+	const pendant = parcours(page).evaluate(
+		(e) =>
+			new Promise<string[]>((ok) => {
+				const vus: string[] = [];
+				const voir = () => {
+					if (!e.isConnected) return ok(vus);
+					vus.push(getComputedStyle(e).pointerEvents);
+					requestAnimationFrame(voir);
+				};
+				voir();
+			})
+	);
 	await bouton(page, 'Entrer au jardin').click();
-	// pendant que la feuille s'efface, la liste répond déjà
-	await expect(parcours(page)).toHaveCSS('pointer-events', 'none');
+	// pendant que l'arche s'ouvre, la liste est dessous et répond déjà
+	expect((await pendant).at(-1)).toBe('none');
+	await expect(page.locator('html')).not.toHaveClass(/accueil-ouvert/);
 	await expect(parcours(page)).toHaveCount(0);
-	expect(await page.evaluate(() => document.getAnimations().filter((a) => a.playState === 'running').length)).toBe(0);
+	await expect(page).toHaveURL(/\/$/);
+	await expect(titre(page, 'Bienvenue dans Hortus Sacrum')).toHaveCount(0);
 });
 
 test.describe('iPhone, dans Safari', () => {
@@ -517,10 +644,34 @@ test.describe('iPhone, dans Safari', () => {
 		await ouvrir(page);
 		await expect(ecran(page).getByText('Sur iPhone, ajoutez d’abord l’app à l’écran d’accueil')).toBeVisible();
 		expect(await deborde(page)).toBeLessThanOrEqual(0);
+		const auDessusDeLaBarre = async (quoi: ReturnType<typeof ecran>) => {
+			const barre = () => parcours(page).locator('.bas').boundingBox();
+			await expect.poll(async () => (await barre())!.y - ((b) => b!.y + b!.height)(await quoi.boundingBox())).toBeGreaterThanOrEqual(0);
+		};
+		await auDessusDeLaBarre(ecran(page).locator('.iphone'));
 		await bouton(page, 'Continuer quand même').click();
-		await expect(titre(page, QUESTIONS[0])).toBeVisible();
+		await expect(titre(page, TEMPS)).toBeVisible();
+		await auDessusDeLaBarre(ecran(page).locator('.option').last());
 		await expect(bouton(page, 'Passer')).toBeInViewport({ ratio: 1 });
-		for (let i = 0; i < 4; i++) await bouton(page, 'Passer').click();
+		await ecran(page).getByRole('radio', { name: /^Tout/ }).check();
+		await expect(bouton(page, 'Mes prières')).toBeInViewport({ ratio: 1 });
+		expect(await deborde(page)).toBeLessThanOrEqual(0);
+		await bouton(page, 'Mes prières').click();
+		for (const g of GROUPES) {
+			await expect(titre(page, g)).toBeVisible();
+			expect(await deborde(page)).toBeLessThanOrEqual(0);
+			// la dernière case se touche au-dessus de la barre
+			const derniere = ecran(page).locator('.option').last();
+			await derniere.scrollIntoViewIfNeeded();
+			await derniere.click({ trial: true });
+			await expect(bouton(page, 'Continuer')).toBeInViewport({ ratio: 1 });
+			await bouton(page, 'Continuer').click();
+		}
+		await bouton(page, 'Me parler de vous (facultatif)').click();
+		for (let i = 0; i < 4; i++) {
+			await expect(titre(page, QUESTIONS[i])).toBeVisible();
+			await bouton(page, 'Passer').click();
+		}
 		await expect(titre(page, QUESTIONS[4])).toBeVisible();
 		// les champs de date : 16 px au moins, sinon Safari agrandit la page
 		const jour = ecran(page).getByRole('group', { name: 'Date de votre baptême' }).getByLabel('Jour');

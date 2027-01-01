@@ -1,10 +1,10 @@
 <script lang="ts">
 	import ConsigneIphone from './ConsigneIphone.svelte';
 	import EtatHorsLigne from './EtatHorsLigne.svelte';
+	import GrandesImages from './GrandesImages.svelte';
 	import { iphoneSansInstall as sansInstall } from './iphone.ts';
 	/**
-	 * Réglages techniques (rappels, apparence, sauvegarde, corbeille), affichés en bas du Profil
-	 * (REFONTE § 4.1 : un seul profil). L’ancienne adresse /reglages mène ici.
+	 * Réglages techniques : une partie à la fois, chacune sur sa page de « L’application » (Profil).
 	 */
 	import { habitsActifs, reglerHabits } from '#lib/habits.ts';
 	import { basculeHoraire, choisirTheme, choixEnVigueur, direction, reglerBascule, type Direction, type Theme } from '#lib/apparence.ts';
@@ -30,6 +30,7 @@
 	} from '#lib/rappels.ts';
 	import { longue } from '#lib/rappels-textes.ts';
 
+	let { partie }: { partie: 'rappels' | 'apparence' | 'sans-reseau' | 'sauvegarde' | 'corbeille' } = $props();
 	const corbeille = vivant(async () => (await db.textes.toArray()).filter((t) => t.supprimeLe), [] as Texte[]);
 	const compte = vivant(async () => ({ textes: await db.textes.count(), versions: await db.versions.count() }), {
 		textes: 0,
@@ -166,13 +167,12 @@
 	}
 </script>
 
-<div class="reglages">
+{#if partie === 'rappels'}
 	<section>
-		<h3>Rappels</h3>
 		{#if reglages}
 			<p class="petit">
-				Le matin, le soir, la veille des fêtes, des jeûnes et des neuvaines, et aux heures fixes des dévotions (réglées dans «&nbsp;Liste du
-				jour »). Les rappels arrivent même app fermée ; ils sont préparés un mois d’avance, chaque fois que vous ouvrez l’app.
+				Le matin, le soir, la veille des fêtes, des jeûnes et des neuvaines, et aux heures fixes des dévotions (réglées dans «&nbsp;Mes
+				prières »). Les rappels arrivent même app fermée&nbsp;; ils sont préparés un mois d’avance, chaque fois que vous ouvrez l’app.
 			</p>
 			{#if iphoneSansInstall}
 				<p class="epreuve">
@@ -239,19 +239,8 @@
 			{#if messageRappels}<p class="petit" role="status">{messageRappels}</p>{/if}
 		{/if}
 	</section>
-
-	<hr class="filet" />
-
-	<nav class="raccourcis" aria-label="Réglages">
-		<a href="/fetes">Fêtes, saints et anniversaires</a>
-		<a href="/liste">Liste du jour</a>
-		<a href="/devotions">Pratiques et dévotions</a>
-	</nav>
-
-	<hr class="filet" />
-
+{:else if partie === 'apparence'}
 	<section>
-		<h3>Apparence</h3>
 		<label
 			><span>Image de l’écran d’accueil</span>
 			<select
@@ -324,18 +313,14 @@
 			mêmes.
 		</p>
 	</section>
-
-	<hr class="filet" />
-
+{:else if partie === 'sans-reseau'}
 	<section>
-		<h3>Sans réseau</h3>
 		<EtatHorsLigne />
+		<GrandesImages />
 	</section>
-
-	<hr class="filet" />
-
+{:else if partie === 'sauvegarde'}
 	<section>
-		<h3>Sauvegarde</h3>
+		<h2>Sauvegarde</h2>
 		<p class="petit">
 			{$compte.textes} prières, {$compte.versions} versions en historique, gardées sur cet appareil{$etatSync.genre === 'deconnecte'
 				? ''
@@ -365,11 +350,8 @@
 		{#if message}<p role="status">{message}</p>{/if}
 		{#if avant}<button disabled={importe} onclick={revenir}>Revenir à l’état d’avant</button>{/if}
 	</section>
-
-	<hr class="filet" />
-
+{:else if partie === 'corbeille'}
 	<section>
-		<h3>Corbeille</h3>
 		{#each $corbeille as t (t.id)}
 			<div class="rangee ligne">
 				<a href="/prieres/{encodeURIComponent(t.id)}">{t.titre}</a>
@@ -386,27 +368,21 @@
 			<p class="petit">La corbeille est vide.</p>
 		{/each}
 	</section>
-</div>
+{/if}
 
 <style>
 	section {
 		margin-top: 1.4rem;
 	}
-	h3 {
+	h2 {
 		margin-bottom: var(--hs-e3);
 		font-size: var(--hs-t2);
 	}
-	.raccourcis {
-		display: grid;
-	}
-	.raccourcis a {
-		padding: 12px 0;
-		border-bottom: var(--hs-cheveu) solid var(--hs-filet);
-		text-decoration: none;
-		color: var(--hs-encre);
-	}
 	.aide {
 		margin: var(--hs-e4) 0 var(--hs-e2);
+	}
+	.rangee + .case {
+		margin-top: var(--hs-e3);
 	}
 	.fichier {
 		position: relative;

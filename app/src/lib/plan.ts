@@ -3,7 +3,7 @@
  * Lit les dévotions inscrites au calendrier (plan accepté ou proposé par le moteur)
  * et en fait des pratiques avec leur règle de dates, que l'utilisateur peut ensuite changer.
  */
-import type { Jour } from './calendrier.ts';
+import type { JourDeLAnnee } from './calendrier.ts';
 import type { Annees, Pratique, Regle, Texte, TypePratique } from './types.ts';
 import { SOURCE_VIDE } from './types.ts';
 
@@ -26,7 +26,7 @@ const mobile = (titre: string) => /Saint-Esprit|Sacré-Cœur/.test(titre);
  */
 const UNE_ANNEE_SUR_DEUX: Record<string, Annees> = { 'Neuvaine à S. Joseph': 'paires' };
 
-export function pratiquesDuPlan(annee: Jour[], textes: Texte[]): Brut[] {
+export function pratiquesDuPlan(annee: JourDeLAnnee[], textes: Texte[]): Brut[] {
 	// les séries datées portent l'année liturgique dans leur identifiant ; les règles qui reviennent chaque année, non
 	const an = annee.length ? annee[0].date.slice(0, 4) : '';
 	// regroupe les libellés « Titre — n/N » ou « Titre — 3e jour »

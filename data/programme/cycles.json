@@ -9,6 +9,17 @@
 		"5": { "objets": ["passion"], "note": "vendredi, la Passion" },
 		"6": { "objets": ["sainte-vierge"], "note": "samedi, la sainte Vierge" }
 	},
+	"fete_sur_semaine": {
+		"ou": [
+			{ "dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"] },
+			{ "code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6"] },
+			{ "code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"] },
+			{
+				"office": "^(Épiphanie de Notre-Seigneur|Ascension de Notre-Seigneur|(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie|S\\. Joseph, Époux.*|Patronage de S\\. Joseph.*|Très Sainte Trinité|Fête-Dieu.*|Sacré-Cœur de Jésus|Notre-Seigneur Jésus-Christ Roi|Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Le Très Précieux Sang.*|Dédicace de S\\. Michel Archange|Toussaint)$",
+				"sauf": { "tempora": ["Temps du Carême", "Temps de la Passion"] }
+			}
+		]
+	},
 	"mois": {
 		"1": { "objets": ["jesus-christ"], "note": "mois du saint Nom de Jésus" },
 		"2": { "objets": ["jesus-christ", "sainte-vierge", "saint-joseph"], "note": "mois de la Sainte Famille" },
@@ -37,6 +48,8 @@
 		{ "office": "Vierge|Notre-Dame|Marie", "objets": ["sainte-vierge"] },
 		{ "office": "\\bS\\. Joseph", "objets": ["saint-joseph"] },
 		{ "office": "Michel|Gabriel|Raphaël|Anges", "objets": ["anges"] },
+		{ "office": "^(Nativité|Circoncision|Épiphanie|Ascension) de Notre-Seigneur|^(Dimanche|Lundi|Mardi|Mercredi|Jeudi|Vendredi|Samedi) de Pâques$|Jésus-Christ Roi$", "objets": ["jesus-christ"] },
+		{ "office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul)$", "objets": ["saints"] },
 		{ "office": "Toussaint", "objets": ["saints"] },
 		{ "office": "Défunts|trépassés", "objets": ["ames-du-purgatoire"] },
 		{ "office": "Pentecôte", "objets": ["saint-esprit"] }

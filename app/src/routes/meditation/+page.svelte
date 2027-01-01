@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { direction } from '#lib/apparence.ts';
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
-	import { anneeLiturgique, iso, jourDu, type Jour } from '#lib/calendrier.ts';
+	import { anneeLiturgique, anneesPossibles, iso, jourDu, type Jour, type JourDeLAnnee } from '#lib/calendrier.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
 	import {
@@ -11,12 +11,14 @@
 		selonDirection,
 		type DonneesIllustrations
 	} from '#lib/illustrations.ts';
+	import { oraisonPreparee, reglerOraisonPreparee } from '#lib/oraison.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import Pourquoi from '#lib/design/Pourquoi.svelte';
 	import { lecturePliee } from '#lib/langues.ts';
 	import LectureGueranger from '#lib/LectureGueranger.svelte';
 	import PasEncoreLa from '#lib/PasEncoreLa.svelte';
 	import {
+		anneesDuParcours,
 		chargerRecueil,
 		choisirAvecMois,
 		moisDuLivre,
@@ -49,7 +51,8 @@
 	const illustrations = $derived(illustrationsLivrees && selonDirection(illustrationsLivrees, $direction));
 	let hamon: Recueil | null = $state(null);
 	let chaignon: Recueil | null = $state(null);
-	let annee: Jour[] = $state([]);
+	/** Tous les jours du parcours de Chaignon, de son origine à l'année de la page ; vide si une année manque. */
+	let annees: JourDeLAnnee[] = $state.raw([]);
 	let mois = $state<Recueil | null>(null);
 	let moisDemain = $state<Recueil | null>(null);
 	let charge = $state(false);
@@ -77,10 +80,17 @@
 		const id = livreDuMois(d);
 		return id ? livre(id, meds, masques) : Promise.resolve(null);
 	};
+	const joursDuParcours = async (d: string): Promise<JourDeLAnnee[]> => {
+		for (const a of anneesPossibles(d)) {
+			if (!(await anneeLiturgique(a))?.some((x) => x.date === d)) continue;
+			const lues = await Promise.all(anneesDuParcours(a).map((x) => anneeLiturgique(x)));
+			return lues.every((x) => x) ? lues.flatMap((x) => x!) : [];
+		}
+		return [];
+	};
 	$effect(() => {
 		const d = date,
-			l = lendemain,
-			y = Number(d.slice(0, 4));
+			l = lendemain;
 		void essai;
 		charge = false;
 		manque = false;
@@ -92,27 +102,26 @@
 					jourDu(l),
 					livre('hamon', meds, masques),
 					livre('chaignon', meds, masques),
-					anneeLiturgique(y - 1),
-					anneeLiturgique(y),
+					joursDuParcours(d),
 					recueilDuMois(d, perso, meds, masques),
 					recueilDuMois(l, perso, meds, masques)
 				]);
 			})
-			.then(([j, jd, h, c, a1, a2, m, md]) => {
+			.then(([j, jd, h, c, a, m, md]) => {
 				jour = j;
 				jourDemain = jd;
 				hamon = h;
 				chaignon = c;
 				mois = m;
 				moisDemain = md;
-				annee = [a1, a2].find((a) => a?.some((x) => x.date === d)) ?? [];
+				annees = a;
 				charge = true;
 			});
 	});
 
-	const entrees = $derived<Choix[]>([...choisirAvecMois(date, jour, annee, hamon, chaignon, mois), ...choixPerso(autres, date, jour)]);
+	const entrees = $derived<Choix[]>([...choisirAvecMois(date, jour, annees, hamon, chaignon, mois), ...choixPerso(autres, date, jour)]);
 	const demain = $derived<Choix[]>([
-		...choisirAvecMois(lendemain, jourDemain, annee, hamon, chaignon, moisDemain),
+		...choisirAvecMois(lendemain, jourDemain, annees, hamon, chaignon, moisDemain),
 		...choixPerso(autres, lendemain, jourDemain)
 	]);
 	let choix = $state(0);
@@ -131,6 +140,12 @@
 			: illustrationDeLEcran(illustrations, 'meditation', jour);
 	});
 	const dateLongue = $derived(new Date(date + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }));
+	// le sommaire de Hamon la veille au soir et le bouquet à l'Angélus, seulement si on le demande ici
+	let preparee = $state(oraisonPreparee());
+	function preparer(oui: boolean) {
+		preparee = oui;
+		reglerOraisonPreparee(oui);
+	}
 	const edition = (x: Choix) => x.recueil.editions[String(x.entree.tome)] ?? '';
 </script>
 
@@ -182,6 +197,12 @@
 					{#if m.pratique}
 						<h2 class="pc pratique">Pratique</h2>
 						<div class="lecture">{@html lecturePliee(m.pratique, recueil?.id ?? '')}</div>
+					{/if}
+					{#if recueil?.id === 'hamon'}
+						<label class="case preparer"
+							><input type="checkbox" checked={preparee} onchange={(e) => preparer(e.currentTarget.checked)} />
+							<span>Sommaire la veille au soir, bouquet à l’Angélus</span></label
+						>
 					{/if}
 					{#if m.corrige}<p class="petit corrige">Texte corrigé par vous (Méditations › recueil › «&nbsp;Corriger&nbsp;»).</p>{/if}
 				</article>
@@ -277,6 +298,11 @@
 	.sommaire {
 		border-block: var(--hs-cheveu) solid var(--hs-filet);
 		margin-bottom: var(--hs-e5);
+	}
+	.preparer {
+		display: flex;
+		align-items: center;
+		margin-top: var(--hs-e5);
 	}
 	.sommaire summary {
 		padding: 10px 0;

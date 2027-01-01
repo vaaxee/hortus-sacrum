@@ -14,8 +14,8 @@ export type Code = 'inscription' | 'connexion' | 'oubli';
 export type Resultat = { ok: true; code?: Code } | { ok: false; message: string };
 
 /**
- * Le serveur peut-il envoyer un courriel ? Tant que l'envoi (SMTP) n'est pas branché, static/secours.json dit non : l'app ne propose
- * pas un code qui n'arriverait jamais (supabase/README.md, point 3). Au doute, non.
+ * Le serveur peut-il envoyer un courriel ? Non : l'envoi a été abandonné (décision du 1er janv. 2027), static/secours.json le dit, et
+ * l'app ne propose pas un code qui n'arriverait jamais (supabase/README.md, point 3). Au doute, non.
  */
 export const courrielPret = writable(false);
 export async function lireSecours(): Promise<void> {

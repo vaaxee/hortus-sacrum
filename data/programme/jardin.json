@@ -1,0 +1,146 @@
+{
+  "_": "Lectures de « Mon jardin », une par mois, par tour puis par voie (docs/conception/JARDIN_SPIRALE_2026-12-31.md § 5). Renvois vers data/recueils/ : tome, page et titre ; aucun texte recopié. Choix de l’app.",
+  "tours": [
+    {
+      "recueil": "hamon",
+      "lectures": [
+        [
+          {"tome": 3, "page": 42, "titre": "Qu'est-ce que l'humilité ?", "minutes": 4},
+          {"tome": 3, "page": 45, "titre": "Première raison d'être bien humble : nihil sumus", "minutes": 4},
+          {"tome": 3, "page": 56, "titre": "Cinquième raison : peccavimus", "minutes": 4},
+          {"tome": 3, "page": 117, "titre": "Premier moyen de devenir humble : prendre à cœur de le devenir", "minutes": 4},
+          {"tome": 3, "page": 147, "titre": "Nécessité de la pénitence", "minutes": 4},
+          {"tome": 3, "page": 152, "titre": "L'esprit de pénitence", "minutes": 4},
+          {"tome": 3, "page": 155, "titre": "La haine du péché", "minutes": 4},
+          {"tome": 3, "page": 167, "titre": "Mortification des passions", "minutes": 5},
+          {"tome": 3, "page": 170, "titre": "Mortification de la volonté", "minutes": 4},
+          {"tome": 3, "page": 176, "titre": "Mortification de la langue", "minutes": 5},
+          {"tome": 3, "page": 208, "titre": "Bonheur que donne la mortification", "minutes": 3},
+          {"tome": 3, "page": 323, "titre": "Estime et amour de la pureté", "minutes": 3}
+        ],
+        [
+          {"tome": 3, "page": 5, "titre": "Excellence de l'oraison et préparation qu'elle demande", "minutes": 4},
+          {"tome": 1, "page": 45, "titre": "Étudier le mystère du Verbe incarné", "minutes": 5},
+          {"tome": 1, "page": 51, "titre": "Imiter le Verbe incarné", "minutes": 4},
+          {"tome": 1, "page": 48, "titre": "Aimer le Verbe incarné", "minutes": 4},
+          {"tome": 2, "page": 299, "titre": "Du progrès dans les vertus", "minutes": 5},
+          {"tome": 2, "page": 321, "titre": "Caractères de la vraie et solide vertu", "minutes": 4},
+          {"tome": 2, "page": 334, "titre": "Désir de la vie parfaite", "minutes": 5},
+          {"tome": 2, "page": 353, "titre": "La perfection des actions ordinaires", "minutes": 4},
+          {"tome": 2, "page": 358, "titre": "La pureté d'intention", "minutes": 4},
+          {"tome": 3, "page": 127, "titre": "Troisième moyen de devenir humble : la vie cachée", "minutes": 5},
+          {"tome": 3, "page": 287, "titre": "Excellence de la douceur", "minutes": 5},
+          {"tome": 3, "page": 316, "titre": "Modestie chrétienne", "minutes": 5}
+        ],
+        [
+          {"tome": 3, "page": 186, "titre": "L'amour de Dieu", "minutes": 4},
+          {"tome": 3, "page": 214, "titre": "De l'amour de complaisance", "minutes": 4},
+          {"tome": 3, "page": 217, "titre": "De l'amour de bienveillance", "minutes": 4},
+          {"tome": 3, "page": 220, "titre": "Conformité à la volonté de Dieu", "minutes": 4},
+          {"tome": 3, "page": 233, "titre": "La présence de Dieu", "minutes": 4},
+          {"tome": 2, "page": 343, "titre": "L'abandon à la Providence", "minutes": 4},
+          {"tome": 2, "page": 181, "titre": "Solitude intérieure", "minutes": 5},
+          {"tome": 1, "page": 79, "titre": "Vie de Marie unie à Jésus", "minutes": 7},
+          {"tome": 2, "page": 268, "titre": "Amour dû à l'Eucharistie", "minutes": 4},
+          {"tome": 2, "page": 262, "titre": "L'Eucharistie, force et consolation du chrétien", "minutes": 4},
+          {"tome": 3, "page": 262, "titre": "Jésus aimable", "minutes": 5},
+          {"tome": 3, "page": 265, "titre": "Jésus aimant", "minutes": 5}
+        ]
+      ]
+    },
+    {
+      "recueil": "hamon",
+      "lectures": [
+        [
+          {"tome": 1, "page": 331, "titre": "L'Examen de conscience", "minutes": 3},
+          {"tome": 1, "page": 333, "titre": "Manière de s'examiner", "minutes": 3},
+          {"tome": 1, "page": 365, "titre": "Contrition intérieure et universelle", "minutes": 4},
+          {"tome": 1, "page": 368, "titre": "Contrition souveraine et surnaturelle", "minutes": 4},
+          {"tome": 1, "page": 371, "titre": "De l'Offense que le péché fait à Dieu", "minutes": 5},
+          {"tome": 1, "page": 387, "titre": "Des Maux que le péché nous cause", "minutes": 4},
+          {"tome": 1, "page": 390, "titre": "Le Ferme Propos", "minutes": 4},
+          {"tome": 1, "page": 393, "titre": "La Confession", "minutes": 4},
+          {"tome": 1, "page": 396, "titre": "La Satisfaction", "minutes": 5},
+          {"tome": 1, "page": 322, "titre": "Les Tentations en général", "minutes": 5},
+          {"tome": 3, "page": 173, "titre": "Mortification du caractère", "minutes": 5},
+          {"tome": 3, "page": 179, "titre": "Mortification de l'esprit propre", "minutes": 5}
+        ],
+        [
+          {"tome": 1, "page": 149, "titre": "Jésus-Christ le maître qui nous enseigne", "minutes": 5},
+          {"tome": 1, "page": 152, "titre": "Jésus-Christ nous enseigne par ses actions comme par ses paroles", "minutes": 4},
+          {"tome": 1, "page": 146, "titre": "Jésus-Christ notre roi", "minutes": 5},
+          {"tome": 1, "page": 161, "titre": "Jésus-Christ nous enseigne à quoi attacher notre cœur", "minutes": 4},
+          {"tome": 1, "page": 163, "titre": "Jésus-Christ nous enseigne le principe divin qui doit nous diriger", "minutes": 4},
+          {"tome": 2, "page": 105, "titre": "Devoir de l'étudier et de le connaître", "minutes": 4},
+          {"tome": 2, "page": 112, "titre": "Devoir de lui parler et de l'écouter", "minutes": 4},
+          {"tome": 1, "page": 344, "titre": "Nécessité et méthode d'oraison", "minutes": 4},
+          {"tome": 1, "page": 242, "titre": "Vie pauvre de Jésus à Nazareth", "minutes": 4},
+          {"tome": 1, "page": 245, "titre": "Vie obéissante de Jésus à Nazareth", "minutes": 4},
+          {"tome": 1, "page": 248, "titre": "Vie cachée de Jésus à Nazareth", "minutes": 4},
+          {"tome": 1, "page": 296, "titre": "La Lecture de l'Écriture sainte", "minutes": 5}
+        ],
+        [
+          {"tome": 1, "page": 157, "titre": "Union de l'âme à Jésus et à Marie", "minutes": 4},
+          {"tome": 1, "page": 166, "titre": "Jésus est tout pour nous", "minutes": 4},
+          {"tome": 2, "page": 121, "titre": "Vie intérieure de Notre-Seigneur", "minutes": 4},
+          {"tome": 2, "page": 75, "titre": "Paix intérieure", "minutes": 5},
+          {"tome": 2, "page": 130, "titre": "Excellence de la vie intérieure", "minutes": 5},
+          {"tome": 2, "page": 133, "titre": "Bonheur de la vie intérieure", "minutes": 4},
+          {"tome": 3, "page": 236, "titre": "Respect dû à la présence de Dieu", "minutes": 4},
+          {"tome": 3, "page": 242, "titre": "Avantages de l'exercice de la présence de Dieu", "minutes": 4},
+          {"tome": 3, "page": 250, "titre": "Pratiques de l'exercice de la présence de Dieu", "minutes": 6},
+          {"tome": 2, "page": 356, "titre": "Manière de bien faire les actions ordinaires", "minutes": 3},
+          {"tome": 2, "page": 376, "titre": "Aimer, moyen de bien faire toutes choses", "minutes": 4},
+          {"tome": 3, "page": 272, "titre": "Jésus aimé des saints", "minutes": 5}
+        ]
+      ]
+    },
+    {
+      "recueil": "chaignon",
+      "lectures": [
+        [
+          {"tome": 1, "page": 154, "titre": "Sources de nos péchés. — Les passions", "minutes": 7},
+          {"tome": 1, "page": 161, "titre": "L’orgueil, commencement de tout péché", "minutes": 7},
+          {"tome": 1, "page": 174, "titre": "Passion de l’intérêt ou amour de l’argent. — Ses effets. — Exemple de Judas", "minutes": 6},
+          {"tome": 1, "page": 180, "titre": "L’amour du plaisir", "minutes": 6},
+          {"tome": 1, "page": 199, "titre": "L’abus des grâces", "minutes": 8},
+          {"tome": 1, "page": 218, "titre": "La tiédeur", "minutes": 7},
+          {"tome": 1, "page": 225, "titre": "La tiédeur. — Ses remèdes", "minutes": 5},
+          {"tome": 1, "page": 328, "titre": "Le sacrement de la pénitence. — Miséricorde que Dieu exerce dans l’absolution sacramentelle", "minutes": 6},
+          {"tome": 1, "page": 333, "titre": "Usage que je dois faire du sacrement de pénitence", "minutes": 6},
+          {"tome": 1, "page": 340, "titre": "Conversion de saint Pierre. — Motif d’espérance pour les plus grands pécheurs", "minutes": 6},
+          {"tome": 1, "page": 346, "titre": "Conversion de saint Pierre parfait modèle de pénitence", "minutes": 7},
+          {"tome": 1, "page": 361, "titre": "La confiance du bon chrétien", "minutes": 4}
+        ],
+        [
+          {"tome": 1, "page": 377, "titre": "L’esprit de foi", "minutes": 7},
+          {"tome": 1, "page": 384, "titre": "L’esprit de foi. Sa puissance", "minutes": 8},
+          {"tome": 1, "page": 423, "titre": "Le règne de Jésus-Christ dans l’âme fidèle", "minutes": 6},
+          {"tome": 1, "page": 429, "titre": "L’imitation de Jésus-Christ. — Sa nécessité", "minutes": 6},
+          {"tome": 1, "page": 435, "titre": "L’imitation de Jésus-Christ. — Ses avantages", "minutes": 7},
+          {"tome": 1, "page": 448, "titre": "L’imitation de Jésus-Christ. — Détachement qu’elle exige", "minutes": 6},
+          {"tome": 2, "page": 7, "titre": "Jésus-Christ modèle de la parfaite humilité", "minutes": 6},
+          {"tome": 2, "page": 13, "titre": "L’humilité. — Son excellence", "minutes": 7},
+          {"tome": 2, "page": 76, "titre": "Mystère de la vie cachée de Jésus-Christ à Nazareth", "minutes": 7},
+          {"tome": 2, "page": 83, "titre": "Jésus à Nazareth. — Son obéissance : Il leur était soumis (Luc. 2. 51.)", "minutes": 6},
+          {"tome": 2, "page": 96, "titre": "Bonne intention, première cause, après la grâce, de la sainteté de nos actions", "minutes": 7},
+          {"tome": 2, "page": 110, "titre": "La douceur. — Considérée en Jésus-Christ", "minutes": 8}
+        ],
+        [
+          {"tome": 1, "page": 45, "titre": "Moyens particuliers de sanctification. — Le recueillement", "minutes": 7},
+          {"tome": 1, "page": 51, "titre": "Heureux état du chrétien qui vit dans le recueillement", "minutes": 7},
+          {"tome": 1, "page": 398, "titre": "L’esprit de sacrifice. Sa nécessité", "minutes": 6},
+          {"tome": 1, "page": 409, "titre": "L’esprit de sacrifice. — Les sources où il se puise", "minutes": 7},
+          {"tome": 2, "page": 49, "titre": "Fuite en Égypte. — Beau modèle d’abandon à la Providence", "minutes": 6},
+          {"tome": 2, "page": 55, "titre": "Mes devoirs envers la Providence", "minutes": 6},
+          {"tome": 2, "page": 117, "titre": "Puissance de la douceur", "minutes": 6},
+          {"tome": 2, "page": 194, "titre": "Jésus-Christ sur la croix. — Contemplation", "minutes": 5},
+          {"tome": 2, "page": 200, "titre": "Les souffrances. — Le bon chrétien les aime", "minutes": 8},
+          {"tome": 2, "page": 244, "titre": "L’amour de Dieu. — Ses motifs", "minutes": 9},
+          {"tome": 2, "page": 213, "titre": "Ascension de Jésus-Christ. — Contemplation", "minutes": 6},
+          {"tome": 2, "page": 219, "titre": "Le chrétien dans le ciel", "minutes": 8}
+        ]
+      ]
+    }
+  ]
+}

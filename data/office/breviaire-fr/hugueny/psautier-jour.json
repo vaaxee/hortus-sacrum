@@ -15,7 +15,6 @@
   }
  },
  "droits": "Hugueny mort en 1942 ; date de mort de l’abbé Obert non trouvée, droits non établis. L’utilisateur a décidé le 31 décembre 2026 de transcrire quand même.",
- "non_branche": "Données seulement : ni chargeur, ni affichage.",
  "methode": "Français recopié mot pour mot sur l’image, puis comparé mot à mot à deux lectures de machine ; désaccords tranchés sur l’image. Tirets longs des hymnes et lignes de vers rendus par un saut de ligne ; coupures de fin de ligne recollées ; espace avant ; : ? ! uniformisée ; numéros de verset, appels de note, notes et rubriques non repris.",
  "abreges": "La dernière strophe d'une hymne et sa doxologie font une seule pièce, car la doxologie change de mots d'une férie à l'autre. L'« Ainsi soit-il » qui les suit est la pièce « Amen » de l'Ordinaire. Quand un même latin a plusieurs français selon la férie, une seule forme est gardée ; « note » donne les autres.",
  "alignement": "« la » : ligne, ou suite de lignes, telle que la portent les paragraphes de data/office/breviaire/<année>/communs.json ; « la_sha1 » : 12 premiers caractères de son SHA-1. « heure » : heure où le livre donne ce français ; le même latin peut en avoir un autre à l’autre heure. « apres » : la pièce vaut seulement quand la ligne latine précédente est celle-là, et l’emporte alors sur la pièce sans « apres ». « page » : page imprimée du volume « corps », sauf « source ». « lecture » : point douteux ou coquille.",
@@ -152,7 +151,14 @@
    "la": "Gallo canénte, spes redit,\nÆgris salus refúnditur,\nMucro latrónis cónditur,\nLapsis fides revértitur.",
    "heure": "laudes",
    "fr": "Au chant du coq, l'espoir renaît,\nAux malades, la santé revient.\nLe brigand rengaîne son glaive,\nLes tombés reprennent confiance.",
-   "page": "21"
+   "page": "21",
+   "lecture": "« rengaîne » à l'impression",
+   "a_l_ecran": [
+    [
+     "rengaîne",
+     "rengaine"
+    ]
+   ]
   },
   {
    "la_sha1": "8f8d0601b962",
@@ -757,7 +763,13 @@
    "heure": "vêpres",
    "fr": "Que la foi augmente sa lumière,\nPour que son éclat nous porte ;\nQu'elle méprise toute vanité\nEt que rien de faux ne l'arrête.\n\nFais-nous ce don, Père très bon,\nEt toi l'Unique égal au Père\nAvec l'Esprit Paraclet\nRégnant de tous les siècles.",
    "page": "94",
-   "lecture": "« Régnant de tous les siècles » à l'impression, « dans » partout ailleurs"
+   "lecture": "« Régnant de tous les siècles » à l'impression, « dans » partout ailleurs",
+   "a_l_ecran": [
+    [
+     "Régnant de tous",
+     "Régnant dans tous"
+    ]
+   ]
   },
   {
    "la_sha1": "08f1f2aadcac",
@@ -2207,7 +2219,13 @@
    "heure": "tierce",
    "fr": "[r]Ant.[/r] Réveillez, Seigneur, notre puissance, pour nous sauver.",
    "page": "245",
-   "lecture": "« notre puissance » à l'impression, pour « votre » (poténtiam tuam)"
+   "lecture": "« notre puissance » à l'impression, pour « votre » (poténtiam tuam)",
+   "a_l_ecran": [
+    [
+     "notre puissance",
+     "votre puissance"
+    ]
+   ]
   },
   {
    "la_sha1": "419d311eebfc",

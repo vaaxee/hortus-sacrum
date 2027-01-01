@@ -5,7 +5,8 @@
 Échoue si une pièce n'a ni page ni français, si son latin (ou son empreinte) n'existe pas dans le Bréviaire livré, si
 deux pièces se disputent la même place, ou si le français paraît tronqué (trop court pour son latin, ou phrase latine sans
 vis-à-vis) sans être dans COURTES, la liste des cas vérifiés sur l'image, ou si un latin porte
-le français d'un autre (doxologie propre, variante). Donne ensuite la part de chaque heure couverte sur l'année ; « --manques »
+le français d'un autre (doxologie propre, variante), si un « N. » n'a pas son nom pour l'écran (« a_l_ecran »), ou si
+temps-pascal.json n'est pas ce que calcule hugueny_pascal.py. Donne ensuite la part de chaque heure couverte sur l'année ; « --manques »
 liste les lignes sans français, les plus fréquentes d'abord.
 """
 from __future__ import annotations
@@ -18,6 +19,8 @@ import unicodedata
 from collections import Counter
 from functools import lru_cache
 from pathlib import Path
+
+import hugueny_pascal
 
 ROOT = Path(__file__).resolve().parents[2]
 OFFICE = ROOT / "data" / "office"
@@ -46,6 +49,18 @@ COURTES = {
     "2a6ce004fa08": "p. [113] : entier, un seul verbe pour « ament » et « díligant »",
     "0eec5e8388ea": "p. [224] : entier, tour plus bref",
     "44b0b45bfa49": "p. [74] : entier, phrases liées autrement",
+    "0a8a5968b7e4": "Carême, p. 79 : entier, tour plus bref",
+    "b525cf5f4577": "Carême, p. 99 : entier, phrases liées autrement",
+    "e51e5893e4f4": "Carême, p. 145 : entier, « mieux vaut le vendre »",
+    "ab463c3eba46": "Carême, p. 146 : entier, tour plus bref",
+    "e1bedc6eac55": "Carême, p. 61 : entier, tour plus bref",
+    "59b4d1b23581": "Carême, p. 89 : entier, tour plus bref",
+    "03b8b9872a7b": "Passion, p. 64 : entier, « appropinquavérunt et stetérunt » en un verbe",
+    "acb971f06ebe": "Passion, p. 75 : entier, tour plus bref",
+    "089ec6b88090": "Passion, p. 127 : « profíciunt et fáciunt fructum » non rendu par le livre (note)",
+    "b3b2ecaab39c": "Passion, p. 129 : entier, tour plus bref",
+    "1c285f504744": "Passion, p. 129 : « super me » non rendu par le livre",
+    "ee288167aee1": "Passion, p. 130 : entier, tour plus bref",
 }
 
 # Doxologies propres : ce que dit le latin, et ce que le français de la même strophe doit donc dire.
@@ -70,6 +85,7 @@ MEMES = {
     "2b77a80a6dc5": "p. [17], « cæli » et « cælum »",
     "378a96466736": "p. [176], « deprecátus » et « deprecáta »",
     "1867ecfc0fd4": "p. [221], « María » en moins",
+    "cd834809e8e9": "Carême, p. 42, mêmes mots dans un autre ordre",
 }
 
 
@@ -104,6 +120,21 @@ def mal_apparies(pieces: list[dict]) -> list[str]:
             )
             if "note" not in p or ecart > 4:
                 fautes.append(f"{ou} : même français que {autre}, pour un autre latin ({ecart} mots)")
+    return fautes
+
+
+def ecran(pieces: list[dict]) -> list[str]:
+    """« a_l_ecran » : [imprimé, montré], dans l'ordre du texte. Les mots remplacés sont dans le livre, et il ne reste aucun « N. »
+    là où le latin dit le nom."""
+    fautes = []
+    for p in pieces:
+        ou, fr = f"{p.get('page')}, {p['la_sha1']}", p.get("fr", "")
+        for imprime, montre in p.get("a_l_ecran", []):
+            if fr.count(imprime) != 1:
+                fautes.append(f"{ou} : {imprime!r} n'est pas une fois dans le français")
+            fr = fr.replace(imprime, montre, 1)
+        if re.search(r"(?<![\w'])N\.", fr) and not re.search(r"(?<!\w)N\.", p["la"]):
+            fautes.append(f"{ou} : « N. » sans nom à l'écran")
     return fautes
 
 
@@ -160,7 +191,7 @@ def tronquee(p: dict) -> str:
 
 def paragraphes(heure: int):
     """Les paragraphes de l'heure, jour après jour, sans le Martyrologe ; des psaumes et des
-    cantiques (Fillion), les seules antiennes."""
+    cantiques (Fillion), les seules antiennes et le Gloria Patri."""
     for f in sorted(ANNEE.glob("[01]*.json")):
         jour = json.loads(f.read_text(encoding="utf-8"))
         for x in jour["heures"][heure]:
@@ -169,7 +200,7 @@ def paragraphes(heure: int):
             if "Martyrolog" in debut:
                 continue
             if re.search(r"\[r\](Psalmus|Canticum (?!Quicumque))", debut):
-                t = "\n".join(x for x in t.split("\n") if x.startswith("[r]Ant."))
+                t = "\n".join(x for x in t.split("\n") if re.match(r"\[r\]Ant\.|℣\. Glória Patri|℟\. Sicut erat", x))
             yield t
 
 
@@ -178,7 +209,10 @@ def heures(p: dict) -> list[str]:
 
 
 def main() -> int:
-    echecs: list[str] = mal_apparies(PIECES)
+    echecs: list[str] = mal_apparies(PIECES) + ecran(PIECES)
+    livrees = json.loads(hugueny_pascal.SORTIE.read_text(encoding="utf-8"))["pieces"]
+    if livrees != hugueny_pascal.pieces()[0]:
+        echecs.append("temps-pascal.json : relancer engine/office/hugueny_pascal.py --ecrire")
     propres = [t for f in ANNEE.glob("[01]*.json") for t in json.loads(f.read_text(encoding="utf-8"))["propres"]]
     livre = "\n\n".join(COMMUNS + propres) + "\n"
     places: dict[tuple[str, str, str], dict] = {}

@@ -15,7 +15,6 @@
   }
  },
  "droits": "Hugueny mort en 1942 ; date de mort de l’abbé Obert non trouvée, droits non établis. L’utilisateur a décidé le 31 décembre 2026 de transcrire quand même.",
- "non_branche": "Données seulement : ni chargeur, ni affichage.",
  "methode": "Français recopié mot pour mot sur l’image, puis comparé mot à mot à deux lectures de machine ; désaccords tranchés sur l’image. Tirets longs des hymnes et lignes de vers rendus par un saut de ligne ; coupures de fin de ligne recollées ; espace avant ; : ? ! uniformisée ; numéros de verset, appels de note, notes et rubriques non repris.",
  "alignement": "« la » : ligne, ou suite de lignes, telle que la portent les paragraphes de data/office/breviaire/<année>/communs.json ; « la_sha1 » : 12 premiers caractères de son SHA-1. « heure » : heure où le livre donne ce français ; le même latin peut en avoir un autre à l’autre heure. « apres » : la pièce vaut seulement quand la ligne latine précédente est celle-là, et l’emporte alors sur la pièce sans « apres ». « page » : page imprimée du volume « corps », sauf « source ». « lecture » : point douteux ou coquille.",
  "pieces": [
@@ -224,7 +223,7 @@
    "la_sha1": "1a308b5a4344",
    "la": "℟.br. Christe, Fili Dei vivi, * Miserére nobis.",
    "heure": "prime",
-   "fr": "℟. br. Christ, Fils du Dieu vivant ; ayez pitié de nous.",
+   "fr": "℟.br. Christ, Fils du Dieu vivant ; ayez pitié de nous.",
    "page": "XLIX"
   },
   {
@@ -290,7 +289,7 @@
    "la_sha1": "98f2069e4f6e",
    "la": "℟.br. Christe, Fili Dei vivi, miserére nobis, * Allelúja, allelúja.",
    "heure": "prime",
-   "fr": "℟. br. Christ, Fils du Dieu vivant, ayez pitié de nous, Alléluia, alléluia.",
+   "fr": "℟.br. Christ, Fils du Dieu vivant, ayez pitié de nous, Alléluia, alléluia.",
    "page": "L"
   },
   {
@@ -964,7 +963,7 @@
    "la_sha1": "aa25cd480b02",
    "la": "℟.br. In manus tuas, Dómine, * Comméndo spíritum meum.",
    "heure": "complies",
-   "fr": "℟. br. En vos mains, Seigneur, je remets mon esprit.",
+   "fr": "℟.br. En vos mains, Seigneur, je remets mon esprit.",
    "page": "CI"
   },
   {
@@ -1007,7 +1006,7 @@
    "la_sha1": "b160b7444204",
    "la": "℟.br. In manus tuas, Dómine, comméndo spíritum meum, * Allelúja, allelúja.",
    "heure": "complies",
-   "fr": "℟. br. En vos mains, Seigneur je remets mon esprit, Alléluia, alléluia.",
+   "fr": "℟.br. En vos mains, Seigneur je remets mon esprit, Alléluia, alléluia.",
    "page": "CII"
   },
   {

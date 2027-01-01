@@ -12,6 +12,7 @@
 	import { chargerLectures, dimancheDe, estSamedi, lecturesDe, rappelDuSamedi, reglerRappelDuSamedi } from '#lib/messe.ts';
 	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
 	import SansCalendrier from '#lib/SansCalendrier.svelte';
+	import TitreLie from '#lib/design/TitreLie.svelte';
 
 	/**
 	 * La messe du dimanche, à lire la veille : l'Introït, l'épître et l'évangile. Facultative : on y vient par Lecture, ou par
@@ -80,7 +81,7 @@
 			<a class="retour interface" href="/lecture{laDate.suffixe}"><Icone nom="retour" taille={16} /> Lecture</a>
 			<div class="tete-page">
 				<p class="etiquette">{demain ? 'La messe de demain' : 'La messe du dimanche'}</p>
-				<h1>{jour.office}</h1>
+				<h1><TitreLie texte={jour.office} /></h1>
 				<p class="petit">{dateLongue} · {rangLisible(jour)} · {jour.couleur}</p>
 				<Ornement nom="fleuron" />
 			</div>

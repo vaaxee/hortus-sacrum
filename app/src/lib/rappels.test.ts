@@ -109,3 +109,33 @@ describe('rappels du jour', () => {
 		});
 	});
 });
+
+describe('une neuvaine que l’utilisateur n’a pas prise', () => {
+	const neuvaine = {
+		id: 'plan:2026:essai',
+		titre: 'Neuvaine d’essai',
+		type: 'neuvaine',
+		active: true,
+		regle: { genre: 'consecutifs', nombre: 9, jourSemaine: null, debut: '2026-12-08' }
+	};
+	const avec = async (id: string, v?: string) => {
+		const le = '2026-12-01T10:00:00.000Z';
+		const reponses = v ? { date: le, reponses: { 'choix:neuvaines': { v, le } } } : undefined;
+		const r = await rappelsDu('2026-12-07', { ...REGLAGES_DEFAUT, actif: true }, {
+			...ctx,
+			pratiques: [{ ...neuvaine, id }],
+			reponses
+		} as never);
+		return r
+			.map((x) => x.corps)
+			.join('\n')
+			.includes('Neuvaine d’essai');
+	};
+	it('ne s’annonce pas la veille ; prise, ou ajoutée à la main, elle s’annonce', async () => {
+		expect(await avec('plan:2026:essai')).toBe(true);
+		expect(await avec('plan:2026:essai', 'non')).toBe(false);
+		expect(await avec('personnelle', 'non')).toBe(true);
+		// à la date choisie dans « Mon jardin », la consécration s'annonce toujours
+		expect(await avec('plan:consecration-a-jesus-par-marie-renouvellement', 'non')).toBe(true);
+	});
+});
