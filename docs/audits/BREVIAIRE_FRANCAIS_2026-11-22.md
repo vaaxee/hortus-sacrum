@@ -336,8 +336,27 @@ calendrier écrit « Remi », « Sabba », « Menne » et « Apollonie » ; l'af
 l'image, en deux moitiés. Elle a trouvé deux fins de texte perdues (homélie de la p. 67 du fasc. V, oraison de la p. 82), un mot oublié
 (« il refuse », p. 161), une dizaine de signes et une quinzaine de pages mal données : chaque point revu sur l'image et corrigé. Gardés
 tels qu'imprimés : « hairas » et « hair » (pp. 37-38), « bienvaillance » (p. 41), « ariver » (p. 42),
-« ténebres » (p. 50), « S l'on peut » (p. 65), « cobombe » (p. 72), « les Tyriens » (p. 79), « biens-aimés » (p. 92), « semble-il »
+« ténebres » (p. 50), « S l'on peut » (p. 65), « cobombe » (p. 72), « gué- / les Tyriens » (p. 78), « biens-aimés » (pp. 52, 92), « semble-il »
 (p. 100), « pourpre de byssus » (p. 127), et au fasc. VI « Voici ce dit » (p. 8) et « ténètres » (p. 47). Un point ou une cédille mal
 venus au tirage (« souvenir. et », « facon », p. 102 ; « vigne. dont », p. 134) sont lus comme virgule et « ç ». Le répons *Líbera me* est
 pris p. 125 (« postérité ») et non p. 107, où le livre imprime « prospérité ». Syllabe répétée au bout d'une ligne
 (« re- / recommandons », p. 49) : non reprise, dite dans la `lecture` de la pièce.
+
+**Coquilles du Carême, à soumettre** (relevé du 1er janvier 2027, **rien de corrigé**). Retenues seulement si le latin du livre ou l'usage
+les rend certaines ; les treize le sont. Après accord : `a_l_ecran`, `fr` inchangé.
+
+| N° | Imprimé | Proposé | Fasc., page | Raison |
+|---|---|---|---|---|
+| 1 | tu hairas ton ennemi | haïras | V, 37 | usage |
+| 2 | ne pas hair les ennemis | haïr | V, 38 | usage |
+| 3 | votre bienvaillance | bienveillance | V, 41 | usage ; latin *benígno favóre* |
+| 4 | d'ariver au repos | d'arriver | V, 42 | usage ; latin *perveníre* |
+| 5 | les ténebres | ténèbres | V, 50 | usage |
+| 6 | Mes biens-aimés ; Or, mes biens-aimés | bien-aimés | V, 52 et 92 | usage, deux pièces |
+| 7 | S l'on peut parvenir | Si l'on | V, 65 | latin *Si* |
+| 8 | en forme de cobombe | colombe | V, 72 | latin *in colúmba* |
+| 9 | pour gué- / les Tyriens | pour guérir les Tyriens | V, 78 | latin *ut… curáret* ; fin du mot tombée à la ligne |
+| 10 | de manière, semble-il, | semble-t-il | V, 100 | usage |
+| 11 | vêtu de pourpre de byssus | pourpre et de byssus | V, 127 | latin *púrpura et bysso* ; bien imprimé p. 126 |
+| 12 | Voici ce dit le Seigneur | Voici ce que dit le Seigneur | VI, 8 | le même répons est bien imprimé p. 39 |
+| 13 | dans les ténètres | ténèbres | VI, 47 | latin *in ténebris* |
