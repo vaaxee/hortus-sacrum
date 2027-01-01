@@ -1,5 +1,8 @@
 # Direction « française » : « le vitrail et le missel »
 
+> **Remplacée le 1er janvier 2027** par `DIRECTION_FRANCAISE_2026-12-31.md`, à la demande de l'utilisateur. Gardée pour mémoire ;
+> le classement des œuvres faites en France, décrit ici, reste en vigueur.
+
 État au 29 décembre 2026 : **le parti A est choisi par l'utilisateur et livré** (branche
 `claude/direction-francaise-maquettes`), à côté de la latine et de la grecque, dans Profil › Apparence › « Française ».
 La latine reste la direction d'office ; le réglage de personne n'est changé. Les partis B et C, leurs polices, leurs
@@ -12,7 +15,7 @@ l'historique de la branche.
 | ------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
 | Jetons, titres, arche, lettrine, impression | `app/src/lib/design/francaise.css` ; motifs dans `app/src/lib/design/francais/*.svg`                     |
 | Choix, validation, thème résolu             | `app/src/lib/apparence.ts` (`DIRECTIONS`, `lireDirection`, `data-clarte`), `app/src/app.html`, `sync.ts` |
-| Motifs des composants                       | classes `da-francaise`, `fr-jour`, `fr-nuit` : `Ornement`, `Arche`, `Case`, `Souffle`, l'onglet actif    |
+| Motifs des composants                       | classes `da-francaise`, `fr-jour`, `fr-nuit` : `Ornement`, `Arche`, `Case`, `Souffle`                    |
 | Première ouverture                          | `ouverture/arche.ts` : troisième forme, l'arc brisé (sombre) ; les rameaux sur le plein cintre (clair)   |
 | Œuvres                                      | `illustrations.json` : clé `francaises` (50) et marque `fr` sur le fonds commun ; `selonDirection()`     |
 | Police                                      | `app/static/polices/pirataone-400-normal.woff2` (13 Ko), licence OFL jointe ; demandée en sombre seul    |

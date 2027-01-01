@@ -1,6 +1,6 @@
 // Compte : créer, se connecter, mot de passe oublié, code de secours, réinstallation, autre compte. Le serveur est simulé
 // dans la page : aucune requête ne part vers Supabase, aucun courriel n'est envoyé.
-import { expect, test, type Page } from '@playwright/test';
+import { expect, test, type BrowserContext, type Page } from '@playwright/test';
 import { Serveur } from './serveur-simule.ts';
 
 // L'app telle qu'elle est livrée : la bascule éteinte de playwright.config.ts serait un réglage changé, envoyé au compte.
@@ -31,6 +31,10 @@ async function donnerLeBapteme(page: Page) {
 	await champ.fill('2001-03-19');
 	await champ.blur();
 	await expect(page.getByText(/^il y a \d+ ans$/)).toBeVisible();
+}
+/** Comme si le serveur savait envoyer des courriels (static/secours.json) ; sans service worker, qui garde ce fichier. */
+async function avecCourriel(context: BrowserContext) {
+	await context.route('**/secours.json', (r) => r.fulfill({ json: { courriel: true } }));
 }
 async function connecter(page: Page, courriel = COURRIEL, mdp = MDP) {
 	await bloc(page).getByLabel('Adresse de courriel').fill(courriel);
@@ -107,59 +111,85 @@ test('créer un compte, perdre l’app, tout retrouver', async ({ browser }) => 
 	await second.close();
 });
 
-test('compte ouvert par code, sans mot de passe : oubli, code, nouveau mot de passe', async ({ page, context }) => {
-	const serveur = new Serveur();
-	serveur.comptes.set(COURRIEL, { id: 'ancien' });
-	await serveur.brancher(context);
-	const sain = surveiller(page);
-	await page.goto('/profil?compte=connexion');
-	await connecter(page);
-	await expect(bloc(page).getByRole('alert')).toContainText('Mot de passe oublié');
-	await bloc(page).getByRole('button', { name: 'Mot de passe oublié' }).click();
-	await bloc(page).getByRole('button', { name: 'Recevoir un code' }).click();
-	const code = bloc(page).getByLabel('Code reçu');
-	await expect(code).toHaveAttribute('autocomplete', 'one-time-code');
-	await code.fill('0000 0000');
-	await code.press('Enter');
-	await expect(bloc(page).getByRole('alert')).toContainText('expiré');
-	await code.fill('1234 5678');
-	await sain();
-	await code.press('Enter');
-	const nouveau = bloc(page).getByLabel('Nouveau mot de passe');
-	await expect(nouveau).toBeFocused();
-	await nouveau.fill(MDP);
-	await bloc(page).getByRole('button', { name: 'Enregistrer', exact: true }).click();
-	await expect(bloc(page).getByText('Votre mot de passe est enregistré.')).toBeVisible();
-	await garde(page);
-	expect(serveur.comptes.get(COURRIEL)?.mdp).toBe(MDP);
-	expect(serveur.demandes).toContain('/recover');
-	await sain();
+test.describe('quand le serveur envoie des courriels', () => {
+	test.use({ serviceWorkers: 'block' });
+
+	test('compte ouvert par code, sans mot de passe : oubli, code, nouveau mot de passe', async ({ page, context }) => {
+		const serveur = new Serveur();
+		serveur.comptes.set(COURRIEL, { id: 'ancien' });
+		await serveur.brancher(context);
+		await avecCourriel(context);
+		const sain = surveiller(page);
+		await page.goto('/profil?compte=connexion');
+		await connecter(page);
+		await expect(bloc(page).getByRole('alert')).toContainText('Mot de passe oublié');
+		await bloc(page).getByRole('button', { name: 'Mot de passe oublié' }).click();
+		await bloc(page).getByRole('button', { name: 'Recevoir un code' }).click();
+		const code = bloc(page).getByLabel('Code reçu');
+		await expect(code).toHaveAttribute('autocomplete', 'one-time-code');
+		await code.fill('0000 0000');
+		await code.press('Enter');
+		await expect(bloc(page).getByRole('alert')).toContainText('expiré');
+		await code.fill('1234 5678');
+		await sain();
+		await code.press('Enter');
+		const nouveau = bloc(page).getByLabel('Nouveau mot de passe');
+		await expect(nouveau).toBeFocused();
+		await nouveau.fill(MDP);
+		await bloc(page).getByRole('button', { name: 'Enregistrer', exact: true }).click();
+		await expect(bloc(page).getByText('Votre mot de passe est enregistré.')).toBeVisible();
+		await garde(page);
+		expect(serveur.comptes.get(COURRIEL)?.mdp).toBe(MDP);
+		expect(serveur.demandes).toContain('/recover');
+		await sain();
+	});
+
+	test('connexion de secours par code ; adresse inconnue refusée ; avis fermé pour de bon', async ({ page, context }) => {
+		const serveur = new Serveur();
+		serveur.comptes.set(COURRIEL, { id: 'ancien' });
+		await serveur.brancher(context);
+		await avecCourriel(context);
+		await donnerLeBapteme(page);
+		await page.getByRole('button', { name: 'J’ai compris' }).click();
+		await expect(page.getByRole('note').filter({ hasText: 'l’icône' })).toHaveCount(0);
+		await page.reload();
+		await expect(page.getByLabel('Baptême', { exact: true })).toHaveValue('2001-03-19');
+		await expect(page.getByRole('note').filter({ hasText: 'l’icône' })).toHaveCount(0);
+
+		await page.goto(COMPTE);
+		await bloc(page).getByRole('button', { name: 'Se connecter' }).click();
+		await bloc(page).getByRole('button', { name: 'Se connecter avec un code' }).click();
+		const adresse = bloc(page).getByLabel('Adresse de courriel');
+		await adresse.fill('inconnu@exemple.invalid');
+		await adresse.press('Enter');
+		await expect(bloc(page).getByRole('alert')).toContainText('Aucun compte n’existe');
+		await adresse.fill(COURRIEL);
+		await adresse.press('Enter');
+		await bloc(page).getByLabel('Code reçu').fill('12345678');
+		await bloc(page).getByRole('button', { name: 'Valider le code' }).click();
+		await bloc(page).getByRole('button', { name: 'Plus tard' }).click();
+		await garde(page);
+	});
 });
 
-test('connexion de secours par code ; adresse inconnue refusée ; avis fermé pour de bon', async ({ page, context }) => {
+test('sans envoi de courriel : l’app le dit, et ne propose aucun code', async ({ page, context }) => {
 	const serveur = new Serveur();
-	serveur.comptes.set(COURRIEL, { id: 'ancien' });
+	serveur.comptes.set(COURRIEL, { id: 'u', mdp: MDP });
 	await serveur.brancher(context);
-	await donnerLeBapteme(page);
-	await page.getByRole('button', { name: 'J’ai compris' }).click();
-	await expect(page.getByRole('note').filter({ hasText: 'l’icône' })).toHaveCount(0);
-	await page.reload();
-	await expect(page.getByLabel('Baptême', { exact: true })).toHaveValue('2001-03-19');
-	await expect(page.getByRole('note').filter({ hasText: 'l’icône' })).toHaveCount(0);
-
-	await page.goto(COMPTE);
-	await bloc(page).getByRole('button', { name: 'Se connecter' }).click();
-	await bloc(page).getByRole('button', { name: 'Se connecter avec un code' }).click();
-	const adresse = bloc(page).getByLabel('Adresse de courriel');
-	await adresse.fill('inconnu@exemple.invalid');
-	await adresse.press('Enter');
-	await expect(bloc(page).getByRole('alert')).toContainText('Aucun compte n’existe');
-	await adresse.fill(COURRIEL);
-	await adresse.press('Enter');
-	await bloc(page).getByLabel('Code reçu').fill('12345678');
-	await bloc(page).getByRole('button', { name: 'Valider le code' }).click();
-	await bloc(page).getByRole('button', { name: 'Plus tard' }).click();
+	const sain = surveiller(page);
+	await page.goto('/profil?compte=creer#compte');
+	await expect(bloc(page).getByText('l’app ne sait pas encore le remplacer')).toBeVisible();
+	await bloc(page).getByRole('button', { name: 'J’ai déjà un compte' }).click();
+	await expect(bloc(page).getByRole('button', { name: 'Se connecter avec un code' })).toHaveCount(0);
+	await connecter(page, COURRIEL, 'autre-chose');
+	await expect(bloc(page).getByRole('alert')).toHaveText('Adresse ou mot de passe incorrect. Vérifiez les deux, puis recommencez.');
+	await bloc(page).getByRole('button', { name: 'Mot de passe oublié' }).click();
+	await expect(bloc(page).getByText('Ce secours n’est pas encore disponible')).toBeVisible();
+	await sain();
+	await bloc(page).getByRole('button', { name: 'Revenir à la connexion' }).click();
+	await connecter(page);
 	await garde(page);
+	expect(serveur.demandes).not.toContain('/recover');
 });
 
 test('autre compte sur le même appareil : rien ne se mélange sans qu’on l’ait choisi', async ({ page, context }) => {

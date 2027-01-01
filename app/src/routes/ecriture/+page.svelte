@@ -124,7 +124,7 @@
 						{:else}<button onclick={marquerLu}>J’ai lu ce chapitre</button>{/if}
 					</p>
 				{/if}
-				<div class="cul"><Ornement nom="cherubin" taille={30} /></div>
+				<div class="cul"><Ornement nom="pampre" taille={30} /></div>
 				<p class="source petit">
 					Traduction : <a href={texte.source.fr.url} rel="noopener" target="_blank">{texte.source.fr.ouvrage}</a>, {texte.source.fr
 						.edition}.
@@ -216,7 +216,6 @@
 		color: var(--hs-or-texte);
 	}
 	.cul {
-		max-width: 90px;
 		margin: var(--hs-e5) auto var(--hs-e3);
 		text-align: center;
 	}

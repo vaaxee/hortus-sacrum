@@ -609,13 +609,13 @@ describe('branchement d’une ligne nouvelle (entrées fictives)', () => {
 describe('rang choisi par l’utilisateur (surcouche)', () => {
 	it('sans réglage de rang, rien ne change ; avec, la ligne prend ce rang', () => {
 		const e = PROGRAMME.entrees.find((x) => x.id === 'prog:petite-couronne')!;
-		expect(e.rang).toBeUndefined();
-		expect(appliquerReglages([e], [{ id: e.id, duree: 12, modifieLe: '' }])[0].rang).toBeUndefined();
+		expect(e.rang).toBe('supererogatoria');
+		expect(appliquerReglages([e], [{ id: e.id, duree: 12, modifieLe: '' }])[0].rang).toBe('supererogatoria');
 		expect(appliquerReglages([e], [{ id: e.id, rang: 'praecipua', modifieLe: '' }])[0].rang).toBe('praecipua');
 		const jour = CALENDRIER.find((x) => x.date === '2027-01-12')!;
 		const rang = (reglages: Contexte['reglages']) =>
 			journee(PROGRAMME, { jour, pratiques: PLAN, corps, reglages }).lignes.find((l) => l.id === e.id)!.rang;
-		expect(rang([])).toBeUndefined();
+		expect(rang([])).toBe('supererogatoria');
 		expect(rang([{ id: e.id, rang: 'praecipua', modifieLe: '' }])).toBe('praecipua');
 	});
 	it('la ligne quitte ou rejoint la liste selon le niveau choisi sur Aujourd’hui', () => {
@@ -624,20 +624,31 @@ describe('rang choisi par l’utilisateur (surcouche)', () => {
 			lignesAuRang(journee(PROGRAMME, { jour, pratiques: PLAN, corps, reglages }), PLAN, seuil).map((l) => l.id);
 		const COURONNE = 'prog:petite-couronne';
 		const CHAPELET = 'prog:chapelet';
-		// livrée : la couronne est ordinaire, le chapelet principal
-		expect(vue('pia')).toContain(COURONNE);
-		expect(vue('praecipua')).not.toContain(COURONNE);
+		// livrée : la couronne est optionnelle (elle ne paraît qu'avec « Omnia »), le chapelet principal
+		expect(vue('supererogatoria')).toContain(COURONNE);
+		expect(vue('pia')).not.toContain(COURONNE);
 		expect(vue('praecipua')).toContain(CHAPELET);
-		// rendue optionnelle : elle ne paraît plus qu'avec « Omnia »
-		const optionnelle = [{ id: COURONNE, rang: 'supererogatoria' as const, modifieLe: '' }];
-		expect(vue('supererogatoria', optionnelle)).toContain(COURONNE);
-		expect(vue('pia', optionnelle)).not.toContain(COURONNE);
+		// rendue ordinaire : elle rejoint le niveau intermédiaire, non l'essentiel
+		const ordinaire = [{ id: COURONNE, rang: 'pia' as const, modifieLe: '' }];
+		expect(vue('pia', ordinaire)).toContain(COURONNE);
+		expect(vue('praecipua', ordinaire)).not.toContain(COURONNE);
 		// une prière principale se rétrograde aussi : c'est le choix de l'utilisateur
 		const retrogradee = [{ id: CHAPELET, rang: 'pia' as const, modifieLe: '' }];
 		expect(vue('praecipua', retrogradee)).not.toContain(CHAPELET);
 		expect(vue('pia', retrogradee)).toContain(CHAPELET);
 		// sans réglage de rang (retour au défaut), la journée est celle de tous
 		expect(vue('praecipua', [{ id: COURONNE, duree: 12, modifieLe: '' }])).toEqual(vue('praecipua'));
+	});
+	it('niveau intermédiaire : chaque jour, tout sauf les trois longues prières optionnelles, que « Omnia » garde', () => {
+		const LONGUES = ['prog:petite-couronne', 'prog:couronne-angelique', 'prog:brigitte'];
+		for (const jour of CALENDRIER) {
+			const jr = journee(PROGRAMME, { jour, pratiques: PLAN, corps });
+			const vue = (seuil: Rang) => lignesAuRang(jr, PLAN, seuil).map((l) => l.id);
+			expect(vue('supererogatoria'), jour.date).toEqual(jr.lignes.map((l) => l.id));
+			expect(vue('supererogatoria'), jour.date).toEqual(expect.arrayContaining(LONGUES));
+			expect(vue('pia'), jour.date).toEqual(vue('supererogatoria').filter((id) => !LONGUES.includes(id)));
+			expect(vue('pia').length, jour.date).toBeGreaterThan(vue('praecipua').length);
+		}
 	});
 	it('un ajout personnel prend aussi le rang choisi, sans que son entrée soit réécrite', () => {
 		const entree: EntreeProgramme = {
@@ -653,10 +664,10 @@ describe('rang choisi par l’utilisateur (surcouche)', () => {
 	});
 	it('une correction livrée (revision) n’écrase pas le rang choisi', () => {
 		const e = PROGRAMME.entrees.find((x) => x.id === 'prog:petite-couronne')!;
-		const corrigee = { ...e, revision: e.revision + 1, rang: 'pia' as const };
-		expect(appliquerReglages([corrigee], [{ id: e.id, rang: 'supererogatoria', modifieLe: '' }])[0]).toMatchObject({
+		const corrigee = { ...e, revision: e.revision + 1, rang: 'supererogatoria' as const };
+		expect(appliquerReglages([corrigee], [{ id: e.id, rang: 'praecipua', modifieLe: '' }])[0]).toMatchObject({
 			revision: e.revision + 1,
-			rang: 'supererogatoria'
+			rang: 'praecipua'
 		});
 	});
 });
