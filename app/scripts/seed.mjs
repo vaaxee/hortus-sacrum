@@ -20,6 +20,9 @@ writeFileSync(
 compact(join(racine, 'data', 'prieres', 'indulgences.json'), join(cible, 'prieres', 'indulgences.json'));
 // roues symboliques (engine/roues/construire.py)
 compact(join(racine, 'data', 'roues.json'), join(cible, 'roues.json'));
+// partitions de chant grégorien (engine/chant/construire.py ; app/src/lib/chant.ts)
+mkdirSync(join(cible, 'chant'), { recursive: true });
+compact(join(racine, 'data', 'chant', 'chant.json'), join(cible, 'chant', 'chant.json'));
 // programme unique de la journée (SPEC § 11 ; app/src/lib/programme)
 mkdirSync(join(cible, 'programme'), { recursive: true });
 compact(join(racine, 'data', 'programme', 'programme.json'), join(cible, 'programme', 'programme.json'));
