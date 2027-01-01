@@ -82,6 +82,7 @@ export const LOCAL_APPAREIL = [
 	'jour-leve',
 	'jaculatoire-derniere',
 	'invite-reponses',
+	'hs-grandes-images',
 	'langues-depliees',
 	'sync-a-noter',
 	'note-attente:',
