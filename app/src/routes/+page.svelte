@@ -71,6 +71,7 @@
 	import { cocher, direJaculatoire } from '#lib/programme/suivi.ts';
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
 	import { DIMENSIONS, type Ligne, type Moment } from '#lib/programme/types.ts';
+	import TitreLie from '#lib/design/TitreLie.svelte';
 
 	/**
 	 * Aujourd'hui (SPEC § 11) : la journée calculée par le programme unique. Une page par pratique, une seule fois par
@@ -401,14 +402,14 @@
 			ouvrir: () => {
 				fermerLInvite();
 				entrer();
-				goto('/profil#reponses');
+				goto('/profil/moi/reponses');
 			},
 			fermer: fermerLInvite
 		};
 	});
 	function retrouver() {
 		entrer();
-		goto('/profil?compte=connexion#compte');
+		goto('/profil/application/compte?compte=connexion');
 	}
 	// cartes de communion : les intentions du jour affiché, plein écran
 	// (l'état est dans l'historique : le bouton retour du téléphone ferme la carte, et ne quitte pas l'app)
@@ -506,12 +507,12 @@
 			{#if !estAujourdhui}<p class="revenir"><a href="/">Revenir à aujourd’hui</a></p>{/if}
 			<p class="temps">
 				<span class="etiquette">{jour.temps}</span>
-				{#if ligneDeContexte}<span class="contexte" title={sourcesDuContexte}>{ligneDeContexte}</span>{/if}
+				{#if ligneDeContexte}<span class="contexte" title={sourcesDuContexte}><TitreLie texte={ligneDeContexte} /></span>{/if}
 			</p>
 
 			<Arche solennite={degre} couleur={jour.couleur}>
 				{#snippet tympan()}<Illustration {oeuvre} taille="min(100vw, 26rem)" attendre={false} grande pleine />{/snippet}
-				<h1 class:fete>{jour.office}</h1>
+				<h1 class:fete class:etendu={jour.office.length > 40}><TitreLie texte={jour.office} /></h1>
 				<p class="rang pc" title="Couleur liturgique : {jour.couleur}">{rangLisible(jour)} · {jour.couleur}</p>
 				<NoteDuReport {jour} />
 				{#if jour.commemoraisons.length}
@@ -759,7 +760,7 @@
 						</p>
 						<button class="discret" onclick={() => regler('supererogatoria')}>Tout afficher</button>
 						<p>
-							<a href="/profil#reponses">Mon temps de chaque jour</a> ·
+							<a href="/profil/moi/reponses?temps">Mon temps de chaque jour</a> ·
 							<a href="/programme#rangs">Choisir ce qui est optionnel</a>
 						</p>
 					</div>
@@ -891,6 +892,10 @@
 	}
 	h1 {
 		font-size: var(--hs-t3);
+	}
+	/* un long titre de fête : « Circoncision de » tient sur une ligne au téléphone */
+	:global(:root[data-da][data-clarte] .hs .arche.en-fete) h1.etendu {
+		font-size: min(var(--hs-t4), 8.6cqi);
 	}
 	h1.fete {
 		color: var(--hs-rubrique);

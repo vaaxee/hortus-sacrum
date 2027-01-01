@@ -324,3 +324,9 @@ manquant par rapport aux images. Elle a montré un autre défaut : un français 
 pascal portaient la doxologie ordinaire (pp. [73], [99], [189]) ; l'essai cherche maintenant ce défaut partout et en a trouvé cinq
 autres : deux évangiles du samedi de la Sainte Vierge (p. [215]), l'oraison de sainte Thérèse (p. [172]) et la strophe des Stigmates
 de saint François (p. [107]), passés dans `manquent` ; l'oraison de sainte Sabine, prise maintenant à la p. [190].
+
+**Affiché** (1er janvier 2027), sur la réponse « Aaaaa » aux cinq choix, rapportée par la session principale. Droits de l'abbé Obert
+toujours non établis, date de mort inconnue : la session principale dit l'avoir redit avant la réponse. Noms des saints : le
+calendrier écrit « Remi », « Sabba », « Menne », « Apollonie » et « Lucien Ier » ; l'affichage suit le Martyrologe (« Rémi »,
+« Sabbas », « Mennas », « Apolline », « Lucius »). « Lucien Ier » (pape, 4 mars) paraît une faute du calendrier : non corrigée, à
+trancher à part. Le double alléluia du *Benedicámus* pascal n'est pas dans la règle de la p. [3] : il reste en latin.
