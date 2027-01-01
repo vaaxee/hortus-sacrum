@@ -385,7 +385,6 @@
 							</p>
 						{/if}
 						<p class="aide">Tout se change ensuite, dans le Profil. Vos réponses restent sur cet appareil.</p>
-						<button class="discret compte-deja" onclick={() => aller('compte')}>J’ai déjà un compte</button>
 					{:else if ecran === 'compte'}
 						<h1 tabindex="-1">Retrouver vos données</h1>
 						<p class="aide">Si votre compte porte déjà vos réponses, vous entrez aussitôt, sans questions. Sinon, elles commencent ici.</p>
@@ -531,10 +530,11 @@
 			{/key}
 
 			<!-- les gestes restent en bas, sous le pouce, d'un écran à l'autre -->
-			<div class="bas">
+			<div class="bas" class:seuilbas={ecran === 'bienvenue'}>
 				{#if ecran === 'bienvenue'}
-					<button class="brut lien" onclick={remettre}>Plus tard</button>
 					<button class="principal" onclick={commencer}>{iphone ? 'Continuer quand même' : 'Commencer'}</button>
+					<button class="brut lien" onclick={() => aller('compte')}>J’ai déjà un compte</button>
+					<button class="brut lien" onclick={remettre}>Plus tard</button>
 				{:else if ecran === 'compte'}
 					{@render retour()}
 					{#if connecte && $etatSync.genre !== 'a_jour' && $etatSync.genre !== 'en_cours'}
@@ -731,10 +731,6 @@
 		font-size: 1rem;
 		line-height: 1.45;
 	}
-	.compte-deja {
-		align-self: flex-start;
-		margin-inline-start: calc(-1 * var(--hs-e2));
-	}
 	.liste {
 		display: grid;
 		gap: var(--hs-e2);
@@ -889,6 +885,22 @@
 		padding: 10px var(--hs-e4) calc(12px + env(safe-area-inset-bottom, 0px));
 		background: var(--hs-fond);
 		border-top: var(--hs-cheveu) solid var(--hs-filet);
+	}
+	/* l'entrée : un geste, et deux autres dessous, tous sous le pouce même sur un petit écran */
+	.seuilbas {
+		flex-wrap: wrap;
+		justify-content: space-between;
+		row-gap: 2px;
+		padding-bottom: calc(4px + env(safe-area-inset-bottom, 0px));
+	}
+	.bas.seuilbas > .principal {
+		flex: 0 0 100%;
+	}
+	.seuilbas .lien {
+		min-height: 44px;
+	}
+	.pas:has(+ .seuilbas) {
+		padding-bottom: calc(132px + env(safe-area-inset-bottom, 0px));
 	}
 	.bas > button:not(.brut) {
 		flex: 1;

@@ -162,6 +162,7 @@ export const CHOIX: Choix[] = [
 			'fin-dizaine-o-marie',
 			'fruits-des-mysteres',
 			'ames-du-soir',
+			'jesus-doux-et-humble',
 			'don-du-jour'
 		),
 		horsRang: true
