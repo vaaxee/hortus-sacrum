@@ -18,6 +18,7 @@ test('mes défunts : le nom et la prière au jour de la mort, rien les autres jo
 	await page.goto('/?date=2027-02-20');
 	await expect(page.getByText('Défunt d’essai : anniversaire de sa mort, il y a 6 ans')).toBeVisible({ timeout: 60_000 });
 	await expect(page.getByText('† Autre défunt : anniversaire de sa mort', { exact: true })).toBeVisible();
+	await expect(page.getByText('De profundis · Prière de sainte Gertrude')).toBeVisible();
 	await page.getByRole('link', { name: 'De profundis', exact: true }).first().click();
 	await expect(page.getByRole('heading', { level: 1, name: /De profundis/ })).toBeVisible({ timeout: 60_000 });
 
