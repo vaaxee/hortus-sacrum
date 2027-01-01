@@ -1,6 +1,6 @@
 /**
  * Ce que l'app garde de trop intime pour quitter l'appareil (`localStorage` ; clés de LOCAL_APPAREIL) : ni dans le compte, ni dans la
- * sauvegarde, et jamais montré à un autre compte ouvert sur le même appareil.
+ * sauvegarde (sauf le carnet de grâces, qui doit durer), et jamais montré à un autre compte ouvert sur le même appareil.
  */
 type Reunir = (la: string, ici: string) => string;
 /** Deux listes JSON : celle mise de côté, et ce qui s'y est ajouté depuis. */
@@ -11,6 +11,8 @@ const listes: Reunir = (la, ici) =>
 const INTIMES: Record<string, Reunir> = {
 	/** « Malade ou en voyage » (treve.ts). */
 	treves: listes,
+	/** Carnet de grâces (graces.ts). */
+	graces: listes,
 	/** Préparer sa confession (examen/confession.ts) : les deux notes l'une après l'autre, la date la plus récente. */
 	'confession-notes': (la, ici) => (la === ici ? la : `${la}\n\n${ici}`),
 	'confession-derniere': (la, ici) => (la > ici ? la : ici)

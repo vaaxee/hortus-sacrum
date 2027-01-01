@@ -144,7 +144,7 @@
 					<Case libelle="Somme théologique : article lu" bind:cochee={() => !!de('lec:doctrine')?.lu, () => lire('lec:doctrine')} />
 					<a href="/lecture/doctrine{q}">
 						<strong>Somme théologique</strong><span
-							>{somme ? `${somme.ref} · ${somme.titre}` : 'un article par jour, à la suite ; latin en regard'}</span
+							>{somme ? somme.ref + (somme.titre && ` · ${somme.titre}`) : 'un article par jour, à la suite ; latin en regard'}</span
 						>
 					</a>
 				</li>
