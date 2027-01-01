@@ -226,35 +226,16 @@ export function mesures(l: number, h: number, b: number) {
 	return { L, H, R: L / 2, rho: (L / 2) * 0.1716 };
 }
 
-/** Plein cintre, ou arc brisé (direction française, la nuit : la même courbe que francais/ogive.svg). */
-export type Arc = 'cintre' | 'brise';
-/**
- * L'arc du cadre : le centre de l'arc de gauche (cx, cy), le rayon du dedans et celui du dehors, l'angle parcouru jusqu'à la
- * clef, et le rayon de l'écoinçon. En plein cintre, le centre est au milieu ; en arc brisé, il passe l'axe, et le rayon vaut 0,8
- * de la largeur.
- */
-function courbe(arc: Arc, l: number, h: number, b: number) {
+/** L'arc du cadre : son centre (cx, cy), le rayon du dedans et celui du dehors, et le rayon de l'écoinçon. */
+function courbe(l: number, h: number, b: number) {
 	const { R, rho } = mesures(l, h, b);
-	if (arc === 'cintre') return { cx: R, cy: R, dedans: R - b, dehors: R, angle: Math.PI / 2, rho, haut: b, sommet: 0 };
-	const dedans = 0.8 * l;
-	const dehors = dedans + b;
-	const cx = b + dedans;
-	const cy = b + Math.sqrt(dedans ** 2 - (cx - R) ** 2);
-	// le cercle qui touche le haut, le côté et l'arc : dichotomie, la distance croît avec le rayon
-	let [petit, grand] = [0, R / 2];
-	for (let i = 0; i < 40; i++) {
-		const m = (petit + grand) / 2;
-		if (Math.hypot(cx - m, cy - m) > dehors + m) petit = m;
-		else grand = m;
-	}
-	const sommet = cy - Math.sqrt(dehors ** 2 - (cx - R) ** 2);
-	return { cx, cy, dedans, dehors, angle: Math.acos((cx - R) / (dedans + b / 2)), rho: petit, haut: b, sommet };
+	return { cx: R, cy: R, dedans: R - b, dehors: R, rho };
 }
 
 /** Le tracé du cadre, dans un SVG de `mesures(l, h, b)`. Les tons %a… restent à remplir (`remplir`). */
-export function tracer(d: DessinDuCadre, l: number, h: number, b: number, arc: Arc = 'cintre'): string {
+export function tracer(d: DessinDuCadre, l: number, h: number, b: number): string {
 	const { L, H, R } = mesures(l, h, b);
-	const c = courbe(arc, l, h, b);
+	const c = courbe(l, h, b);
 	const { rho } = c;
 	const Rm = (c.dedans + c.dehors) / 2;
 	const montant = Math.max(0, H - c.cy - b);
@@ -262,19 +243,15 @@ export function tracer(d: DessinDuCadre, l: number, h: number, b: number, arc: A
 	const v: Voie = {
 		b,
 		montant,
-		L: montant + Rm * c.angle - rClef * 1.12,
+		L: montant + (Rm * Math.PI) / 2 - rClef * 1.12,
 		en: (s, e = 0) => {
 			if (s <= montant) return { x: b / 2 - e, y: H - b - s, rot: 0 };
 			const a = (s - montant) / Rm;
 			return { x: c.cx - (Rm + e) * Math.cos(a), y: c.cy - (Rm + e) * Math.sin(a), rot: (a * 180) / Math.PI };
 		}
 	};
-	/** L'arc entier, de gauche à droite (ou l'inverse) : un seul demi-cercle, ou deux arcs qui se joignent à la clef. */
-	const tour = (x: number, y: number, r: number, sommet: number, sens: 0 | 1) => {
-		const bout = sens ? L - x : x;
-		const a = `A${n(r)} ${n(r)} 0 0 ${sens} `;
-		return arc === 'cintre' ? `${a}${n(bout)} ${n(y)}` : `${a}${n(R)} ${n(sommet)}${a}${n(bout)} ${n(y)}`;
-	};
+	/** L'arc entier, de gauche à droite (ou l'inverse). */
+	const tour = (x: number, y: number, r: number, sens: 0 | 1) => `A${n(r)} ${n(r)} 0 0 ${sens} ${n(sens ? L - x : x)} ${n(y)}`;
 	// les pointes de l'écoinçon : le petit motif y diminue avec la place
 	const pointes = [2.75, 3.75, 4.6]
 		.map((t) => {
@@ -289,10 +266,7 @@ export function tracer(d: DessinDuCadre, l: number, h: number, b: number, arc: A
 			return pointe(g, g / 2, y) + pointe(k, y, k / 2);
 		})
 		.join('');
-	const ecoin =
-		arc === 'cintre'
-			? `M0 0H${n(R)}A${n(R)} ${n(R)} 0 0 0 0 ${n(R)}Z`
-			: `M0 0H${n(R)}V${n(c.sommet)}A${n(c.dehors)} ${n(c.dehors)} 0 0 0 0 ${n(c.cy)}Z`;
+	const ecoin = `M0 0H${n(R)}A${n(R)} ${n(R)} 0 0 0 0 ${n(R)}Z`;
 	const eE = (rho * 0.86) / 10;
 	const or = 'fill="none" stroke="%a" stroke-width="1"';
 	const moitie =
@@ -315,7 +289,7 @@ export function tracer(d: DessinDuCadre, l: number, h: number, b: number, arc: A
 		poser(m, R, y, (r * f) / 10).replaceAll('%f', '%e');
 	return (
 		// la bande pleine, évidée de l'arche
-		`<path fill-rule="evenodd" fill="%f" d="M0 ${n(c.cy)}${tour(0, c.cy, c.dehors, c.sommet, 1)}V${n(H)}H0ZM${n(b)} ${n(c.cy)}V${n(H - b)}H${n(L - b)}V${n(c.cy)}${tour(b, c.cy, c.dedans, c.haut, 0)}Z"/>` +
+		`<path fill-rule="evenodd" fill="%f" d="M0 ${n(c.cy)}${tour(0, c.cy, c.dehors, 1)}V${n(H)}H0ZM${n(b)} ${n(c.cy)}V${n(H - b)}H${n(L - b)}V${n(c.cy)}${tour(b, c.cy, c.dedans, 0)}Z"/>` +
 		moitie +
 		`<g transform="translate(${n(L)} 0) scale(-1 1)">${moitie}</g>` +
 		gauche +
@@ -324,8 +298,8 @@ export function tracer(d: DessinDuCadre, l: number, h: number, b: number, arc: A
 		`<g transform="translate(${n(L)} 0) scale(-1 1)">${bas}</g>` +
 		// les filets d'or : le tour du retable, les deux bords de la bande
 		`<rect x=".5" y=".5" width="${n(L - 1)}" height="${n(H - 1)}" ${or}/>` +
-		`<path d="M.5 ${n(c.cy)}${tour(0.5, c.cy, c.dehors - 0.5, c.sommet + 0.5, 1)}" ${or}/>` +
-		`<path d="M${n(b)} ${n(H - b)}V${n(c.cy)}${tour(b, c.cy, c.dedans, c.haut, 1)}V${n(H - b)}Z" ${or}/>` +
+		`<path d="M.5 ${n(c.cy)}${tour(0.5, c.cy, c.dehors - 0.5, 1)}" ${or}/>` +
+		`<path d="M${n(b)} ${n(H - b)}V${n(c.cy)}${tour(b, c.cy, c.dedans, 1)}V${n(H - b)}Z" ${or}/>` +
 		medaillon(0.62 * b, rClef, d.clef, 0.68) +
 		medaillon(H - 0.55 * b, rClef, d.pied, 0.66)
 	);

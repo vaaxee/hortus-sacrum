@@ -520,3 +520,17 @@ Pages de chaque pièce, passages douteux et textes laissés : `docs/audits/MANUE
 | Notre-Dame du Très Saint-Sacrement, amende honorable au Cœur agonisant, adoration selon les quatre devoirs de la religion (`ndchemin1920:notre-dame-du-tres-saint-sacrement`, `ndchemin1920:amende-honorable-coeur-agonisant`, `ndchemin1920:adoration-quatre-devoirs-de-la-religion`), **nouvelles** | Petit manuel des adorateurs et des adoratrices du Très Saint Sacrement de Notre-Dame du Chemin (« Heure-sainte » en trois méthodes), compilé par la paroisse Notre-Dame du Chemin (Jésuites), dédicace de Joseph Waddel, S. J., Québec, Notre-Dame du Chemin, 1920 ; Imprimatur : Paul-Eugène, archevêque de Séleucie, 1er mai 1920 (microfiche CIHM n° 78894, exemplaire de la Bibliothèque nationale du Canada) | 3 ; 6-8 ; 31-47 | https://archive.org/details/cihm_78894 |
 | Hymne *Adoro te* (`lefebvre1870:hymne-adoro-te`), **nouvelle** | R. P. Al. Lefebvre, S. J., La science de bien mourir, manuel de l’Association de la Bonne Mort (établie dans l’église du Jésus, à Paris, et agrégée à la congrégation primaire de Rome), IIe partie, « Prières spéciales à l’usage des associés », 5e éd., Paris, Librairie Saint-Germain-des-Prés, 1870 (lettre d’approbation du cardinal Gousset, archevêque de Reims) | 422-423 | https://archive.org/details/lasciencedebienm00lefeuoft |
 | Prières de la journée, messes pour chaque jour de la semaine et leurs prières, hommages à la Passion, prières pour les agonisants et les pécheurs, cinq chemins de croix, rosaires, joies, douleurs et allégresses de Marie (`precieuxsang1890:*`, 126 pièces), **nouvelles** | [Sœurs adoratrices du Précieux-Sang], Nouveau manuel du Très-Précieux Sang de Notre Seigneur Jésus-Christ, ou le Livre des élus, Saint-Hyacinthe, Monastère du Précieux-Sang, 1890 ; approbation de L.-Z. Moreau, évêque de Saint-Hyacinthe, 18 déc. 1889 | 142-615 | https://archive.org/details/cihm_92923 |
+
+## Décors de la direction française (1er janvier 2027)
+
+Images libres de droits (« NOT_IN_COPYRIGHT » sur archive.org), exemplaires du Getty Research Institute ; fabrication :
+`engine/illustrations/decors_francais.py`.
+
+| Décor | Livre et planche | Provenance |
+| --- | --- | --- |
+| Voûte d'azur (`voute.webp`) | Decloux et Doury, *Histoire archéologique, descriptive et graphique de la Sainte-Chapelle du Palais*, Paris, Félix Malteste, 1857, « petite voûte au-dessus du banc du roi » | archive.org `gri_33125008522274`, n148 |
+| Bandeau de la nuit (`bande-nuit.webp`) | même ouvrage, pl. 12, rinceaux | même exemplaire, n144 |
+| Cadre doré et bandeau du jour (`cadre.webp`, `bande-clair.webp`) | Pierre de Nolhac, *La chapelle royale de Versailles*, Versailles, Éditions artistiques et scientifiques, 1912, pl. 33, moulures du vestibule (1709-1710) | archive.org `gri_33125011529993`, n88 |
+| La vigne et le blé (`pampre.webp`) | même ouvrage, pl. 113, ancien autel du Saint-Sacrement | même exemplaire, n248 |
+
+Les planches de 1857 montrent le décor restauré au XIXe siècle. Les photographies de 1912 sont en noir : la couleur d'or est de nous.
