@@ -488,7 +488,7 @@ En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux
   photographie sous licence et de biais ; atelier de Vicente López Portaña, allégorie ; tôle mexicaine abîmée) ; l'« Adoration des cinq plaies » de Simon Bening (le Cœur
   au centre) en tient lieu.
 - **Cœur immaculé de Marie** : même manque ; une Vierge à l'Enfant. **Anges gardiens** : trouvé (Murillo, cathédrale de Séville).
-- **Ascension** : L'Ascension de Gustave Doré (1879, Petit Palais, PDUT1438), domaine public, proposée à l'utilisateur ; pas encore livrée.
+- **Ascension** : trouvé (Gustave Doré, 1879, Petit Palais, accepté par l'utilisateur le 1er janvier 2027).
 - **S. Eustache** : sa gravure est retirée, pas de peinture en couleur trouvée.
 - **Saints sans image** (leur page n'en montre pas) : entre autres S. François de Sales, Ste Thérèse, S. Bruno,
   Ste Marguerite-Marie. À chercher dans d'autres musées à images libres.
