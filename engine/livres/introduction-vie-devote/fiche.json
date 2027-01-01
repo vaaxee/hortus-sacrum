@@ -1,0 +1,21 @@
+{
+	"revision": 1,
+	"passage": "chapitre",
+	"titre": "Introduction à la vie dévote",
+	"auteur": "Saint François de Sales",
+	"source": {
+		"ouvrage": "Introduction à la vie dévote de saint François de Sales, texte intégral publié d’après l’édition de 1619 par l’abbé Fernand Boulenger",
+		"edition": "Paris, Librairie Vve Ch. Poussielgue, 1909",
+		"url": "https://archive.org/details/introductionlavi00fran",
+		"approbation": "Imprimatur : Lille, 12 avril 1909 (A. Margerin). Permis d’imprimer : Paris, 30 avril 1909 (P. Fages, vicaire général).",
+		"relecture": "Recopiée page par page sur l’image, contrôlée mot à mot contre deux lectures automatiques et deux autres éditions du texte de 1619. L’éditeur n’a rajeuni que l’orthographe ; sa préface et ses notes ne sont pas reprises. Les fautes de l’imprimé sont gardées."
+	},
+	"parties": [
+		{ "code": "avant", "titre": "En tête du livre" },
+		{ "code": "I", "titre": "Première partie" },
+		{ "code": "II", "titre": "Seconde partie" },
+		{ "code": "III", "titre": "Troisième partie" },
+		{ "code": "IV", "titre": "Quatrième partie" },
+		{ "code": "V", "titre": "Cinquième partie" }
+	]
+}

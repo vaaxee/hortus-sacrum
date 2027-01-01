@@ -229,6 +229,8 @@ Chaque lot se termine comme les autres : lint, `check`, tests, build, revue crit
   pour autrui, non le recours à un saint. Détail, changements notables et cas à arbitrer (motifs `angelus`, `chapelet`,
   `devotion-mardi`, `priere-du-soir`, `cordon-gloria` ; motif `Pentecôte` de `cycles.json` trop large ; personne
   « pauvres, affligés » absente du vocabulaire) : `docs/audits/D2_RELECTURE_2026-11-22.md`.
+- Suite de D2, 1er janvier 2027 : les 43 textes de la récollection du mois relus en entier par l'agent, selon la même décision et la même
+  méthode (`releve: 2027-01-01`). `ignace1913:fondement` reste sans fin ni grâce : c'est une considération, rien n'y est demandé.
 - **D4** : fait. Chaque entrée de `programme.json` porte un `motif` (`fins`, `objets`, `note` qui cite la décision ou la
   source) ; type `Motif` dans `types.ts` ; test « chaque entrée dit son motif, avec des valeurs du vocabulaire » et
   test 5 (au moins une fin commune avec les textes de l'entrée) dans `matrice.test.ts`.

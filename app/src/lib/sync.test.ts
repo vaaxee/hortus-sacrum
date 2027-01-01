@@ -954,7 +954,10 @@ describe('déconnexion et autre compte', () => {
 	});
 	it('ouvrir seulement ce compte : l’autre reste entier, et retrouve ce qui n’était pas parti', async () => {
 		const a = await deuxComptes();
+		const personnelles = ['recollection-naissance', 'recollection-heures'];
+		for (const cle of personnelles) await a.db.meta.put({ cle, valeur: '1950-08-15' });
 		await a.sync.choisir('ouvrir');
+		for (const cle of personnelles) expect(await a.db.meta.get(cle), cle).toBeUndefined();
 		await a.fini();
 		expect((await a.db.fetes.toArray()).map((f) => f.id)).toEqual(['m']);
 		expect((await a.texte('a')).corps).toBe('Corps de a.');

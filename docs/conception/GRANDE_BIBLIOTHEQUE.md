@@ -11,8 +11,9 @@ Lire des livres entiers, à son pas, sans charger l'app ni la journée.
   « Lectures du jour », rien n'est montré comme manqué.
 - Un livre se télécharge quand on le demande, puis se lit sans réseau ; il se retire de l'appareil de même.
 - Le marque-page se pose seul sur le dernier chapitre ouvert, livre par livre, et suit le compte.
-- « Un passage par jour » : au choix, un seul livre, éteint d'office. Les passages sont les numéros imprimés du livre ; le rang vient du
-  nombre de jours depuis le choix (déterministe), et le livre recommence une fois fini.
+- « Un passage par jour » : au choix, un seul livre, éteint d'office. Les passages sont les numéros imprimés du livre, ou le chapitre
+  entier si sa fiche le demande (`"passage": "chapitre"`, quand les numéros sont les points d'une méditation) ; le rang vient
+  du nombre de jours depuis le choix (déterministe), et le livre recommence une fois fini.
 
 Ce n'est ni un recueil de méditations (`data/recueils`, découpé par jour, téléchargé d'avance) ni une pièce de la bibliothèque de
 prières : ces deux systèmes ne changent pas.
@@ -60,4 +61,4 @@ aujourd'hui limité au Pentateuque. Cette exception ne vaut que pour ce commenta
 Deux lectures automatiques du scan (celle d'archive.org, puis Tesseract), comparées ; chaque page recopiée en regardant l'image ; puis
 contrôle mot à mot de cette copie contre ces lectures et, s'il existe, celle d'un second exemplaire (`engine/livres/controler.py`),
 chaque écart tranché sur l'image (`decisions.txt`). Les fautes de l'imprimé sont gardées et listées dans l'audit du livre
-(`docs/audits/IMITATION_2027-01-01.md`) ; un caractère effacé sur un exemplaire et net sur l'autre est rétabli.
+(`docs/audits/IMITATION_2027-01-01.md`, `INTRODUCTION_VIE_DEVOTE_2027-01-01.md`) ; un caractère effacé sur un exemplaire et net sur l'autre est rétabli.

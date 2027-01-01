@@ -28,6 +28,8 @@ const PAGES = [
 	{ nom: 'Sans réseau', chemin: '/profil/application/sans-reseau' },
 	{ nom: 'Corbeille', chemin: '/profil/application/corbeille' },
 	{ nom: 'Mon année de prière', chemin: '/historique' },
+	{ nom: 'Récollection du mois', chemin: '/recollection' },
+	{ nom: 'Une heure par année', chemin: '/recollection/heures' },
 	{ nom: 'Programme', chemin: '/programme' }
 ];
 

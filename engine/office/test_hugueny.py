@@ -61,6 +61,8 @@ COURTES = {
     "b3b2ecaab39c": "Passion, p. 129 : entier, tour plus bref",
     "1c285f504744": "Passion, p. 129 : « super me » non rendu par le livre",
     "ee288167aee1": "Passion, p. 130 : entier, tour plus bref",
+    "49a997af4062": "Saints, fascicule 3, p. 23 : entier, tour plus bref",
+    "1439ff19d5bc": "Saints, fascicule 3, p. 23 : entier, tour plus bref",
 }
 
 # Doxologies propres : ce que dit le latin, et ce que le français de la même strophe doit donc dire.
@@ -86,6 +88,7 @@ MEMES = {
     "378a96466736": "p. [176], « deprecátus » et « deprecáta »",
     "1867ecfc0fd4": "p. [221], « María » en moins",
     "cd834809e8e9": "Carême, p. 42, mêmes mots dans un autre ordre",
+    "80073eaa8a06": "« S. » et « sancti » : même titre d'homélie",
 }
 
 
