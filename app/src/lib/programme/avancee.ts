@@ -5,6 +5,7 @@
 import { jourDu, type Jour } from '../calendrier.ts';
 import { db } from '../db.ts';
 import { combatDuJour, type CombatExamen } from '../examen/carnet.ts';
+import { lirePratiques } from '../jardin.ts';
 import { lireReponses, reponsesDuJour, type ProfilReponses } from '../reponses.ts';
 import { seuilDu } from '../seuil.ts';
 import type { Coche, Fait, FetePerso, Pratique, Texte } from '../types.ts';
@@ -64,7 +65,7 @@ export async function avanceeDuJour(date: string): Promise<Avancee | undefined> 
 	const [programme, jour, pratiques, reglages, fetes, textes, examens, reponses] = await Promise.all([
 		chargerProgramme(),
 		jourDu(date),
-		db.pratiques.toArray(),
+		lirePratiques(),
 		db.programme.toArray(),
 		db.fetes.toArray(),
 		db.textes.toArray(),
