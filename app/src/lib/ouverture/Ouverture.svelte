@@ -128,9 +128,13 @@
 	const iphone = iphoneSansInstall();
 	let hauteur = $state(typeof innerHeight === 'number' ? innerHeight : 800);
 	const HAUT = 236;
+	/** Petit écran (iPhone SE de 2016) : l'arche cède la place au conseil d'installer et aux quatre temps ; même seuil dans le style. */
+	const COURT = 619;
 	const echelle = $derived.by(() => {
-		const [plein, part] =
+		let [plein, part] =
 			ecran === 'bienvenue' ? (iphone ? [1, 0.24] : [1.22, 0.36]) : ecran === 'temps' || ecran === 'journee' ? [0.86, 0.25] : [0.66, 0.2];
+		if (hauteur <= COURT && ecran === 'temps') part = 0.2;
+		if (hauteur <= COURT && ecran === 'bienvenue' && iphone) part = 0.1;
 		return Math.min(plein, (hauteur * part) / HAUT);
 	});
 	const tete = $derived(Math.round(52 + HAUT * echelle + 28));
@@ -987,6 +991,27 @@
 		height: 1px;
 		overflow: hidden;
 		clip-path: inset(50%);
+	}
+	@media (max-height: 619px) {
+		.credit {
+			display: none;
+		}
+		.option {
+			min-height: 48px;
+			padding-block: 3px;
+		}
+		.iphone {
+			padding: 6px var(--hs-e3);
+			font-size: 0.9375rem;
+			line-height: 1.34;
+		}
+		/* le conseil d'installer passe devant : il se lit avant de toucher « Continuer quand même » */
+		.pas:has(> .iphone) > .chapo {
+			order: 1;
+		}
+		.pas:has(> .iphone) > .aide {
+			order: 2;
+		}
 	}
 	@media (prefers-reduced-motion: reduce) {
 		.pas > :global(*),
