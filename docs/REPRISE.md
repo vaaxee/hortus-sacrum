@@ -998,7 +998,7 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
       premier compte quand il se reconnecte. Aucune liste de péchés n'est proposée.
     - **Le carnet d'examen reste sur l'appareil** (1 A, 1er janv. 2027). `examens` n'est plus une collection synchronisée : rien ne part
       (remplace le lot 4 de l'examen particulier sur ce point). La copie que le compte avait se lit encore et se réunit ici (`recevoirExamen`,
-      `sync-carnet-recu`) ; un autre compte ouvert sur l'appareil ne voit pas le carnet du premier (`sync-carnet:<compte>`). Page `/examen`, « Où est
+      `sync-carnet-recu`) ; un autre compte ouvert sur l'appareil ne voit pas le carnet du premier (`sync-carnet:<compte>`), même avec « Emporter ». Page `/examen`, « Où est
       mon carnet » : le risque est dit (téléphone perdu, app supprimée), et la copie du compte se retire **à la demande seulement**
       (`retirerCarnetDuServeur`) : tout est réuni puis relu ici, sinon rien ne s'efface ; lignes de ce compte seul, dans la version lue ;
       effacement vrai, jamais `efface: true`, qui viderait les autres appareils. La sauvegarde en fichier garde le carnet. Aucun changement

@@ -398,8 +398,11 @@ async function enAttente(courriel: string) {
 export async function initialiserCompte() {
 	installerSuivi();
 	relireANoter();
-	preparerCarnet().catch((e) => console.error(e));
-	rattraper().catch((e) => console.error(e));
+	// le carnet d'abord : ce qui n'a pas pu entrer dans la file dit encore qu'il a changé ici
+	preparerCarnet()
+		.catch((e) => console.error(e))
+		.then(rattraper)
+		.catch((e) => console.error(e));
 	releverLocaux().catch((e) => console.error(e));
 	const garde = courrielGarde();
 	if (garde) await enAttente(garde);
@@ -487,7 +490,15 @@ export async function choisir(quoi: 'emporter' | 'ouvrir'): Promise<void> {
 	if (!uid) return;
 	try {
 		if (quoi === 'ouvrir') await changerDeCompte(uid);
-		else await db.meta.put({ cle: PROPRIETAIRE, valeur: uid });
+		else {
+			const ancien = await proprietaire(uid);
+			await preparerCarnet();
+			await enSilence(async () => {
+				// le reste est emporté ; le carnet, lui, n'appartient qu'au compte qui l'a écrit
+				if (ancien && ancien !== uid) await mettreCarnetDeCote(ancien);
+				await db.meta.put({ cle: PROPRIETAIRE, valeur: uid });
+			});
+		}
 	} catch (e) {
 		return echouer(e, session!.user.email ?? '');
 	}
@@ -512,10 +523,7 @@ async function changerDeCompte(uid: string) {
 	garderANoter();
 	await enSilence(async () => {
 		const file = await db.sortie.toArray();
-		const carnet: CarnetDeCote = {
-			combats: (await db.examens.toArray()) as unknown as Ligne[],
-			recus: (await lireMeta(CARNET_RECU)) ?? {}
-		};
+		if (ancien) await mettreCarnetDeCote(ancien);
 		const gardees = (await db.meta.toArray()).filter(
 			(m) =>
 				propreALAppareil(m.cle) &&
@@ -529,7 +537,6 @@ async function changerDeCompte(uid: string) {
 		if (actif !== undefined) await db.meta.put({ cle: 'rappels', valeur: { actif } });
 		if (ancien && file.length) await db.meta.put({ cle: DE_COTE + ancien, valeur: file });
 		if (ancien) await mettreIntentionDeCote(ancien);
-		if (ancien && carnet.combats.length) await db.meta.put({ cle: CARNET_DE_COTE + ancien, valeur: carnet });
 		await db.meta.put({ cle: CARNET_RECU, valeur: {} });
 		await db.meta.put({ cle: PROPRIETAIRE, valeur: uid });
 	});
@@ -1130,6 +1137,24 @@ async function recevoirExamen(r: Distant) {
 	await db.meta.put({ cle: CARNET_RECU, valeur: { ...recus, [r.id]: distant } });
 }
 
+/** Dans la transaction de l'appelant : mis de côté et ôté d'ici ensemble, ou rien ne change. */
+async function mettreCarnetDeCote(compte: string) {
+	const combats = (await db.examens.toArray()) as unknown as Ligne[];
+	const recus = (await lireMeta<CarnetDeCote['recus']>(CARNET_RECU)) ?? {};
+	const deja = await lireMeta<CarnetDeCote>(CARNET_DE_COTE + compte);
+	const ici = new Set(combats.map((o) => String(o.id)));
+	const tous = [
+		...combats.map((o) => {
+			const la = deja?.combats.find((x) => x.id === o.id);
+			return la ? reunis(o, la) : o;
+		}),
+		...(deja?.combats ?? []).filter((x) => !ici.has(String(x.id)))
+	];
+	if (tous.length) await db.meta.put({ cle: CARNET_DE_COTE + compte, valeur: { combats: tous, recus: { ...deja?.recus, ...recus } } });
+	await db.examens.clear();
+	await db.meta.put({ cle: CARNET_RECU, valeur: {} });
+}
+
 async function reprendreCarnet(uid: string) {
 	const cote = await lireMeta<CarnetDeCote>(CARNET_DE_COTE + uid);
 	if (!cote) return;
@@ -1166,7 +1191,7 @@ function dejaIci(ici: Ligne | undefined, distant: Ligne): boolean {
 export async function retirerCarnetDuServeur(): Promise<string | null> {
 	const uid = session?.user.id;
 	if (!uid) return 'Connectez-vous d’abord.';
-	const rate = 'Le retrait n’a pas pu se finir. Rien n’est perdu. Réessayez avec du réseau.';
+	const rate = 'Le retrait n’a pas pu se finir. Rien n’est perdu. Réessayez, avec du réseau et un peu de place sur l’appareil.';
 	try {
 		await synchroniser();
 		if (get(etatSync).genre !== 'a_jour' || (await proprietaire(uid)) !== uid || session?.user.id !== uid) return rate;

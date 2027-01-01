@@ -305,7 +305,9 @@
 			<button disabled={occupe} onclick={() => decider('ouvrir')}>Ouvrir seulement ce compte</button>
 			<p class="aide">Les données de l’autre compte quittent cet appareil. Elles reviendront quand vous vous y reconnecterez.</p>
 			<button disabled={occupe} onclick={() => decider('emporter')}>Emporter ces données dans ce compte</button>
-			<p class="aide">Tout ce qui est sur cet appareil est ajouté à ce compte.</p>
+			<p class="aide">
+				Ce qui est sur cet appareil est ajouté à ce compte, sauf ce qui est intime : le carnet d’examen attend l’autre compte.
+			</p>
 		</div>
 		<button class="discret" disabled={occupe} onclick={partir}>Se déconnecter</button>
 	{:else}
