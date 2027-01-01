@@ -78,6 +78,7 @@ const AVEC_REPONSES = CALENDRIER.map((jour) =>
 		corps,
 		dimensions,
 		reponses: {
+			'chapelet-selon-le-temps': 'oui',
 			'cordon-saint-joseph': 'non',
 			'medaille-miraculeuse': 'non',
 			'scapulaire-carmel': 'porte',

@@ -590,3 +590,15 @@ Pour la page « Malade ou en voyage ». Latin et français transcrits et relus s
 - français : *Heures imprimées par l'ordre de Mgr le cardinal de Noailles*, Paris, Hérissant, 1762, p. 305-307 (archive.org
   `bub_gb_80JRRY3bnkIC`) : livre du milieu janséniste, à l'utilisateur de dire s'il l'accepte ; sinon, le latin seul, ou une autre
   traduction à trouver (L. Veuillot, *Çà et là*, 1860, vers la p. 35, archive.org `bub_gb_4D7hnpwjoAgC`, vue en extrait seulement).
+
+## Chapelet de chaque jour : méditations manquantes (31 déc. 2026)
+
+Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1955) cherchés, non trouvés ; en attendant, ces jours-là prennent *La Rose mystique effeuillée*, 1862 (choix 2 B de l'utilisateur).
+
+- **Glorieux avec saint Joseph** (mercredi, mars) : rien sur l'Ascension, la Pentecôte et l'Assomption. Hamon n'a que la Résurrection et le Couronnement.
+- **Joyeux avec les âmes du purgatoire** (lundi) : rien.
+- **Joyeux de l'Avent** : rien sur la Présentation et le Recouvrement. **Glorieux de Noël** : rien.
+- **Douloureux avec les saints Anges** (mardi) : rien sur la Flagellation et le Portement de croix ; la Sainte Face est proposée le mardi.
+- **Août** (Cœur immaculé) et **septembre** (Sept Douleurs) : aucun livre du Rosaire propre.
+- **Rose mystique effeuillée**, 4e mystère joyeux, 2e considération, p. 25 : transcrite mais laissée hors de l'app, passage douteux (Marie nommée « le véritable Prêtre ») ; **décision de l'utilisateur à donner** (A : la laisser dehors, conseil ; B : la remettre telle quelle).
+- Tesnière et Monsabré sur le Rosaire : trouvés en anglais seulement ; l'original français est à fournir. Gallica n'a pas pu être consulté (accès refusé).

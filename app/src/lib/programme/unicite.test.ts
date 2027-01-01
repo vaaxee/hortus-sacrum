@@ -196,7 +196,8 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 			'porté sans imposition, le reste « non »',
 			{ 'scapulaire-carmel': 'porte', 'scapulaire-saint-michel': 'non', 'medaille-miraculeuse': 'non', 'cordon-saint-joseph': 'non' }
 		],
-		['scapulaire de saint Michel seul', { 'scapulaire-saint-michel': 'oui' }]
+		['scapulaire de saint Michel seul', { 'scapulaire-saint-michel': 'oui' }],
+		['chapelet selon le temps et le jour', { 'chapelet-selon-le-temps': 'oui' }]
 	])(
 		'avec les réponses, %s : ni doublon, ni texte contenu dans un autre',
 		(_nom, reponses) => {

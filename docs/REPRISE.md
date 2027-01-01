@@ -151,6 +151,10 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   anciennes fonctions (le soir, elle replanifie tout) ; après, l'ancienne app encore installée marche avec les nouvelles.
 - Charte : grecque (outremer `#0E0C52`, cobalt) et latine (nacre `#faf5ef` / rubis `#7a1f2b` le jour ; bordeaux `#22080f` / rubis vif `#f08593` la nuit) ; française, refaite le 1er janv. 2027 (blanc `#ffffff` / bleu de roi `#1f3c96` / or le jour ; azur `#0c1a4a` et or la nuit) ; motifs fleur de lys, croix pattée, rinceaux.
 - **Mode église** (décision du 22 nov.) : bouton-cierge (`app/src/lib/ModeEglise.svelte`) sur `/pratique/[id]` et `/lecture/office` ; pose `<html data-eglise>` (lecture ×1,3 par `--hs-echelle-eglise`, barre d'onglets, profil, ornements du bandeau et liens « la prière seule » masqués, dans `app.css`), garde l'écran allumé (Screen Wake Lock, repris à `visibilitychange`, relâché à la sortie du mode ou de la page ; sans l'API, le mode marche quand même). Choix gardé sur l'appareil (`hs-eglise`, `apparence.ts`), appliqué seulement sur ces pages. Test : `app/tests/e2e/mode-eglise.spec.ts`.
+- **Chapelet de chaque jour** (1er janv. 2027, branche `claude/chapelet-du-jour`) : réglage « Méditer selon le temps et le jour » sur la
+  page du chapelet, **éteint au départ** (réponse `chapelet-selon-le-temps`). Allumé : avant chaque dizaine, une ou deux phrases d'un seul livre
+  ancien pour les cinq dizaines, à la place du fruit du Rosaire-Vivant ; les mystères du jour restent. Règle, sources et essais :
+  `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Passage douteux de la *Rose mystique* (p. 25) laissé dehors, à décider (`A_FOURNIR.md`).
 - **Le chapelet grain à grain** (25 déc., branche `claude/anim-chapelet`) : une autre façon de dire les cinq dizaines de
   `prog:chapelet`, en plein écran (`design/ChapeletGrains.svelte`, étape de l'historique `page.state.grains`). Un toucher, un grain.
   Aucun texte propre : titres, offrandes et fins de dizaine sont lus dans les sections de la page (`mystereDe`, `chapelet.ts`), prières
@@ -402,6 +406,18 @@ Demande de l'utilisateur : « un truc pour régler ce qui est dans optionnel ».
   réglages mais **compte toutes les lignes prévues, quel que soit leur rang** (il n'a jamais filtré par le choix du jour) :
   inchangé, à décider.
 - Tests : `vos-reponses.test.ts`, `programme/reponses.test.ts`, `e2e/regler-rang.spec.ts`.
+
+## Moins de notes, pages repliées (31 déc., branche `claude/suggestions`)
+
+Choix de l'utilisateur sur les suggestions de la mission 14 (4 A et 5 A). Rien n'est supprimé des données ; `journee()` ne change pas.
+- **Bilan du jour** : le français paraît sous chaque bouton latin ; la phrase « Textes encore à trouver pour ce jour » est retirée
+  (`a_fournir` reste calculé, et `A_FOURNIR.md` tient la liste). Le titre du volet « Fins, objets, grâces, personnes,
+  formes » ne cite plus les manques, qui restent dedans. La ligne sous la date reste, telle que la PR #330 l'a corrigée. Le compte
+  de ce qui reste est gardé (choix 2 B).
+- **« Régler le programme »** : les réglages de chaque ligne sont fermés ; « Régler · ordinaire » dit le rang et les ouvre.
+- **« Imprimer »** : les parties du livret sont fermées ; la recherche (`recherche.ts`, sans accents, sur le titre, l'ouvrage et la
+  partie) les ouvre. Les prières prises sont listées dans leur ordre, même quand leur partie est fermée.
+- Tests : `e2e/pages-repliees.spec.ts`, `e2e/regler-rang.spec.ts`.
 
 ## Examen particulier (11 déc., branche `claude/examen-particulier`, PR #161)
 
