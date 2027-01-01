@@ -528,3 +528,9 @@ Pages de chaque pièce, passages douteux et textes laissés : `docs/audits/MANUE
   sont reprises (`data/messe/lectures.json`) ; le latin du missel a servi à les contrôler toutes.
 - Textes affichés : Bible de l'app (Crampon 1923, Vulgate clémentine : voir « Écriture sainte »). Les premiers et les derniers mots du
   missel (« In illo témpore… ») n'y sont pas : la page le dit.
+- **Contrôle sur un missel imprimé** : *Missale Romanum*, New York, Benziger, 1942-1944, 4e éd. d'après la typique vaticane de
+  1920, avec la messe de l'Assomption de 1951 en feuille ajoutée (archive.org `missale-romanum-1947`). Les 178 références (89 messes)
+  y sont imprimées telles quelles. Lues sur l'image : les 40 que Divinum Officium ne donne que par un renvoi (commun ou autre
+  messe), et 4 que le texte numérisé rendait mal ; les 134 autres sur le texte numérisé. Une faute trouvée et corrigée :
+  29 juin, évangile Mt 16, 13-19 (vue 703), et non Mt 25, 14-23. Saint Étienne : le missel imprime Act. 7, 54-60, notre Vulgate
+  compte 54-59 ; c'est le même texte.
