@@ -87,3 +87,14 @@ test('rien ne bouge quand l’œuvre arrive ; ni œuvre ni place en mode église
 	await page.evaluate(() => document.documentElement.setAttribute('data-eglise', ''));
 	await expect(page.locator('.illustration img')).toBeHidden();
 });
+
+test('le Vendredi saint, la gravure de Doré prend la place de l’image, sur la page Lecture du jour seulement', async ({ page }) => {
+	const VENDREDI = 'date=2027-03-26';
+	await ouvrir(page, `/lecture?${VENDREDI}`);
+	await expect(page.locator('.illustration')).toHaveCount(1);
+	await expect(page.locator('.illustration figcaption')).toContainText('Gustave Doré, 1866');
+	for (const url of ['/', '/lecture/spirituel', '/saint']) {
+		await ouvrir(page, `${url}?${VENDREDI}`);
+		expect(await oeuvre(page), url).not.toContain('mort-dore');
+	}
+});

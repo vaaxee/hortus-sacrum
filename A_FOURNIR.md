@@ -483,7 +483,7 @@ la carte cite une adoration de la Trinité. À trouver : une prière ancienne, a
 Olier, neuvaines de la Pentecôte).
 
 ### Illustrations (24 décembre 2026)
-En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux tons.
+En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux tons, hors les cinq gravures de Gustave Doré (1er janvier 2027).
 - **Sacré-Cœur** : pas de beau tableau du Sacré-Cœur libre de droits trouvé (cherché encore le 1er janvier 2027 : Papety à Marseille,
   photographie sous licence et de biais ; atelier de Vicente López Portaña, allégorie ; tôle mexicaine abîmée) ; l'« Adoration des cinq plaies » de Simon Bening (le Cœur
   au centre) en tient lieu.
