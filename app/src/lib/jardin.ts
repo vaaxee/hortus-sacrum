@@ -10,10 +10,9 @@
  */
 import { db, fidele } from './db.ts';
 import { versIso } from './pratiques.ts';
-import type { ProfilReponses, Reponse } from './reponses.ts';
+import { META_JARDIN, type ProfilReponses, type Reponse } from './reponses.ts';
 import type { Fait, Pratique } from './types.ts';
 
-export const META_JARDIN = 'jardin';
 export type CarnetDuJardin = ProfilReponses;
 export const JOURS_DE_PREPARATION = 33;
 

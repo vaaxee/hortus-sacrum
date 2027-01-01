@@ -105,3 +105,61 @@ test('une consécration déjà notée au Profil est proposée, non reprise d’o
 	await bouton(page, 'Prendre cette date').click();
 	await expect(page.getByText(/Faite le 8 décembre 2026\. Prochain renouvellement à partir du 8 décembre 2027\./)).toBeVisible();
 });
+
+/** Tout ce que l'appareil garde, hors du carnet du jardin et de ce que l'app note d'elle-même. */
+const toutLire = (page: Page) =>
+	page.evaluate(async () => {
+		const db = await new Promise<IDBDatabase>((ok, non) => {
+			const r = indexedDB.open('hebdomada');
+			r.onsuccess = () => ok(r.result);
+			r.onerror = () => non(r.error);
+		});
+		const tables = ['pratiques', 'faits', 'coches', 'notes', 'fetes', 'programme', 'versions'];
+		const tx = db.transaction(tables);
+		const lu = await Promise.all(
+			tables.map(
+				(t) =>
+					new Promise<string>((ok) => {
+						const r = tx.objectStore(t).getAll();
+						r.onsuccess = () => ok(JSON.stringify(r.result));
+					})
+			)
+		);
+		db.close();
+		return Object.fromEntries(tables.map((t, i) => [t, lu[i]]));
+	});
+
+test('données d’avant le jardin : rien n’est perdu ni changé, une série commencée garde ses jours', async ({ page }) => {
+	await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
+	await aller(page, '2027-03-05', '/');
+	const ligne = page.locator('[id="ligne-plan:2026:preparation-a-la-consecration-de-montfort"]');
+	await expect(ligne).toContainText('3/33', { timeout: 30_000 });
+	// un appareil d'avant : un jour de la préparation déjà coché, une neuvaine modifiée, une note, une fête
+	await page.evaluate(async () => {
+		const db = await new Promise<IDBDatabase>((ok) => {
+			const r = indexedDB.open('hebdomada');
+			r.onsuccess = () => ok(r.result);
+		});
+		const tx = db.transaction(['pratiques', 'faits', 'notes', 'fetes'], 'readwrite');
+		tx.objectStore('faits').add({ pratiqueId: 'plan:2026:preparation-a-la-consecration-de-montfort', date: '2027-03-03' });
+		const p = tx.objectStore('pratiques').get('plan:neuvaine-a-s-joseph');
+		p.onsuccess = () => tx.objectStore('pratiques').put({ ...p.result, titre: 'Ma neuvaine', modifieLe: '2027-01-02T00:00:00.000Z' });
+		const d = '2027-01-02T00:00:00.000Z';
+		tx.objectStore('notes').put({ id: 'note:2027-03-04', corps: 'Une note d’avant.', creeLe: d, modifieLe: d });
+		tx.objectStore('fetes').put({ id: 'essai', titre: 'Fête d’essai', mois: 6, jour: 2, creeLe: d, modifieLe: d });
+		await new Promise((ok) => (tx.oncomplete = ok));
+		db.close();
+	});
+	await page.reload();
+	await expect(ligne).toBeVisible({ timeout: 30_000 });
+	const avant = await toutLire(page);
+
+	await page.goto('/jardin');
+	await page.getByLabel('Le jour de ma consécration').fill('2025-08-15');
+	await bouton(page, 'Noter ce jour').click();
+	await bouton(page, 'J’ai renouvelé ma consécration').click();
+	await expect(page.getByText('2e année, des soucis au bord du chemin')).toBeVisible();
+	await page.goto('/');
+	await expect(ligne).toContainText('3/33', { timeout: 30_000 });
+	expect(await toutLire(page)).toEqual(avant);
+});

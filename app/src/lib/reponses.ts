@@ -8,6 +8,10 @@ import { iso } from './calendrier.ts';
 import { db } from './db.ts';
 
 export const META_REPONSES = 'profil-reponses';
+/** Carnet du jardin (jardin.ts), de la même forme. */
+export const META_JARDIN = 'jardin';
+/** Réglages réunis clé par clé (fusionnerReponses), à chaque rencontre de deux appareils ou d'une copie. */
+export const REPONSES_REUNIES: readonly string[] = [META_REPONSES, META_JARDIN];
 
 export interface Reponse {
 	/** Valeur : impose, porte, oui, non, inconnu… */

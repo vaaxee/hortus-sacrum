@@ -301,10 +301,11 @@ export const NOMS_MOIS = [
 /** Lignes d'Introït de DO → balisage de l'app (« !Ps 24:1 » = référence, « v. » = antienne, « &Gloria »). */
 export function introitVersCorps(lignes: string[]): string {
 	return lignes
+		.filter((l) => l.trim() !== '!') // référence laissée vide dans DO
 		.map((l) => {
 			if (l.startsWith('!')) return `[r]${l.slice(1).replace(/\.$/, '')}[/r]`;
 			if (l.startsWith('&Gloria')) return '[r]℣. Gloria Patri.[/r]';
-			return l.replace(/^v\.\s*/, '');
+			return l.replace(/^v\.\s*/i, '');
 		})
 		.join('\n\n');
 }
