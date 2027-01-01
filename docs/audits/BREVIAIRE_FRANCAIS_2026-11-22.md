@@ -327,6 +327,7 @@ de saint François (p. [107]), passés dans `manquent` ; l'oraison de sainte Sab
 
 **Affiché** (1er janvier 2027), sur la réponse « Aaaaa » aux cinq choix, rapportée par la session principale. Droits de l'abbé Obert
 toujours non établis, date de mort inconnue : la session principale dit l'avoir redit avant la réponse. Noms des saints : le
-calendrier écrit « Remi », « Sabba », « Menne », « Apollonie » et « Lucien Ier » ; l'affichage suit le Martyrologe (« Rémi »,
-« Sabbas », « Mennas », « Apolline », « Lucius »). « Lucien Ier » (pape, 4 mars) paraît une faute du calendrier : non corrigée, à
-trancher à part. Le double alléluia du *Benedicámus* pascal n'est pas dans la règle de la p. [3] : il reste en latin.
+calendrier écrit « Remi », « Sabba », « Menne » et « Apollonie » ; l'affichage suit le Martyrologe (« Rémi », « Sabbas »,
+« Mennas », « Apolline »). « Lucien Ier » (pape, 4 mars, *S. Lucii I*) n'est pas une faute du calendrier : Hugueny imprime
+« S. Lucien I, Pape et Martyr » (Propre des saints, fasc. 3, p. 67, vu sur l'image) ; l'affichage dit « Lucien », le Martyrologe
+« saint Lucius Ier ». Le double alléluia du *Benedicámus* pascal n'est pas dans la règle de la p. [3] : il reste en latin.

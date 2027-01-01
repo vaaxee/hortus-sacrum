@@ -178,3 +178,16 @@ Cinq choix soumis, réponse « Aaaaa » rapportée par la session principale le 
 
 Part des lignes qui ont leur français, sur l'année (antiennes comprises, versets des psaumes à part) : Matines 75 %, Laudes 85 %,
 Prime 98 %, Tierce 92 %, Sexte et None 93 %, Vêpres 81 %, Complies 98 %.
+
+## 14. Propres : Carême du temps (1er janvier 2027)
+
+`data/office/breviaire-fr/hugueny/careme-temps.json`, 630 pièces : du mercredi des Cendres au samedi avant le dimanche de la Passion
+(fascicule V, pp. 37-191, `t5` ; fascicule VI, pp. 1-54, `t6`). Rien à changer dans l'application : le fichier est pris par `seed.mjs`.
+
+- Seules sont prises les lignes que l'année 2026-2027 dit. Les propres qu'une fête de saint remplace cette année ne sont pas transcrits.
+- Une même pièce imprimée deux fois avec deux traductions : la première dans l'ordre du livre, sauf si une heure précise demande l'autre
+  (oraison *Concéde, quǽsumus*, fasc. VI p. 19 le jour, fasc. V p. 191 à Vêpres).
+- Une antienne abrégée en latin reçoit les premiers mots de l'antienne entière, avec une `note`.
+- Part des lignes du 11 février au 13 mars qui ont leur français : Matines 92 %, Laudes 96 %, petites heures 98 %, Vêpres 94 %,
+  Complies 99 %. Le reste : psaume 94, conclusions abrégées par le livre, et les saints de février et mars (fascicule 3 des saints).
+- Suite : temps de la Passion, puis les saints de février et mars, puis le reste de l'année ; une PR par temps liturgique.

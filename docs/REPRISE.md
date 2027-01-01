@@ -228,7 +228,11 @@ latin, sous le bouton « Français », **replié au départ** comme ailleurs (r�
 `app/src/lib/office/hugueny-fr.ts` pose chaque ligne en face de son latin, et laisse le latin seul quand le livre n'a rien.
 Dans la donnée, `fr` reste la forme imprimée ; `a_l_ecran` dit les mots remplacés à l'affichage (le nom du saint). `temps-pascal.json`
 est calculé (`engine/office/hugueny_pascal.py --ecrire`) : ne pas le corriger à la main. Détail : plan, § 13.
-**Restent** : les coquilles du livre (liste soumise à l'utilisateur, rien de corrigé avant son accord), puis les propres à partir du Carême.
+**Restent** : les coquilles du livre (liste soumise à l'utilisateur, rien de corrigé avant son accord), puis les propres.
+
+**Propres, Carême du temps** (1er janvier 2027, branche `claude/hugueny-careme`) : `hugueny/careme-temps.json`, 630 pièces, des Cendres
+au samedi avant la Passion (fasc. V et VI ; plan, § 14). **Suite** : temps de la Passion, saints de février et mars (fasc. 3 des
+saints), puis le reste de l'année, une PR par temps liturgique.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
