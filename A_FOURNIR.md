@@ -494,6 +494,10 @@ Notre-Dame des Sept Douleurs (D:09-15), commentaire : une bande de la page manqu
 n'a pas permis de les lire. Marqués « […] » dans l'app : « union sublime […] Père », « même Fils […] sa virginité », « bien
 aussi […] Marie ». À fournir : une photo de la page 270 du t. XIV (Paris et Poitiers, H. Oudin), ou une autre numérisation.
 
+### Guéranger, t. XI, p. 232-233 : deux pages absentes du scan (30 décembre 2026)
+Les deux pages manquent à la numérisation suivie : une oraison s'y arrête au milieu d'un mot (« … ubertatis suæ fruc- », « qu'elle ait »).
+Laissé tel quel. À fournir : une photo de ces deux pages, ou une autre numérisation du t. XI.
+
 ### Prière à saint Michel de l'Enchiridion, n° 446 (26 décembre 2026)
 Concédée en italien (« O principe gloriosissimo delle milizie celesti », 500 jours). À trouver : une **traduction française
 approuvée** qui rende cette formule. *Thésaurisons pour le ciel* (1941) ne l'a pas ; le français de Beringer (n° 477) suit un
@@ -583,13 +587,12 @@ la p. 148, dont la marge droite est coupée, servirait aussi de contrôle.
   25 septembre, 3 octobre, 23 octobre, 14 novembre, 27 novembre, 26 décembre (noms dans `docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`).
   Dire si l'éloge y est lu ce jour-là, et son texte.
 
-## Itinéraire (prière du départ en voyage) : trouvé, en attente d'une décision
+## Itinéraire (prière du départ en voyage) : livré, un passage sans français
 
-Pour la page « Malade ou en voyage ». Latin et français transcrits et relus sur l'image : `docs/notes_sources/itineraire.json`, **non livrés** :
-- latin : *Breviarium Romanum*, Pars hiemalis, Ratisbonne, Pustet, 1888, p. [197]-[198] (archive.org `p1breviariumroma00cathuoft`), sûr ;
-- français : *Heures imprimées par l'ordre de Mgr le cardinal de Noailles*, Paris, Hérissant, 1762, p. 305-307 (archive.org
-  `bub_gb_80JRRY3bnkIC`) : livre du milieu janséniste, à l'utilisateur de dire s'il l'accepte ; sinon, le latin seul, ou une autre
-  traduction à trouver (L. Veuillot, *Çà et là*, 1860, vers la p. 35, archive.org `bub_gb_4D7hnpwjoAgC`, vue en extrait seulement).
+Livré en latin (Bréviaire romain, 1888) et en français (Heures du cardinal de Noailles, 1762), choix de l'utilisateur. Le livre de 1762
+renvoie, pour le **Cantique de Zacharie**, à l'Office de la Vierge, que le volume numérisé n'a pas : ce français de 1762 manque (le latin est
+entier). Il ne donne pas non plus le *Kyrie*, *Dominus vobiscum* ni *Procedamus in pace*. Une édition des mêmes Heures avec l'Office de la
+Vierge est à trouver.
 
 ## Chant grégorien : Introïts sans partition (1er janv. 2027)
 

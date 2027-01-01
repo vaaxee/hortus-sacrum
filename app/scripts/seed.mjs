@@ -107,6 +107,11 @@ mkdirSync(join(cible, 'somme'), { recursive: true });
 for (const f of readdirSync(join(racine, 'data', 'somme'))) {
 	if (f.endsWith('.json')) compact(join(racine, 'data', 'somme', f), join(cible, 'somme', f));
 }
+// grande bibliothèque (engine/livres ; app/src/lib/livres.ts) : index et un fichier par livre, pris à la demande
+mkdirSync(join(cible, 'livres'), { recursive: true });
+for (const f of readdirSync(join(racine, 'data', 'livres'))) {
+	if (f.endsWith('.json')) compact(join(racine, 'data', 'livres', f), join(cible, 'livres', f));
+}
 // Bréviaire romain (engine/office/breviaire.py) : un dossier par année liturgique, un fichier par jour, chargés à la demande
 const breviaire = join(racine, 'data', 'office', 'breviaire');
 if (existsSync(breviaire)) {

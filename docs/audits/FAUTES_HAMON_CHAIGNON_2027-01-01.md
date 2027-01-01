@@ -8,7 +8,8 @@ recueil) ; Chaignon, archive.org `lamditationoulef01chai` et `…02chai`. Ce n'e
 | --- | --- |
 | Fautes de transcription corrigées | 19 |
 | Douteux, laissés tels quels | 6 |
-| Imprimés ainsi, laissés tels quels | 16 |
+| Coquilles du livre corrigées, avec l'accord de l'utilisateur | 9 |
+| Imprimés ainsi, laissés tels quels | 7 |
 
 Décisions rejouables : `engine/recueils/relecture/{hamon,chaignon}/decisions_jardin_1janv.txt` (`commun/remplacer.py`). Un recueil
 n'a pas de `revision` : il est relu à chaque lancement, et une correction faite par l'utilisateur garde sa place.
@@ -48,25 +49,33 @@ n'a pas de `revision` : il est relu à chaque lancement, et une correction faite
 | Hamon 371 | III, 252 | on le goutte | second « t » barré au crayon |
 | Chaignon 239 | II, 212 | Il monté au ciel | accent ou tache sur le « e » |
 
-## Imprimés ainsi dans le livre, non changés
+## Coquilles du livre corrigées : accord du 1er janvier 2027
 
-Ce ne sont pas des fautes de transcription. Une coquille nouvelle se soumet avant d'être corrigée (`docs/REPRISE.md`).
+Réponse de l'utilisateur : « 9 coquilles de Hamon et Chaignon : tout corriger. » La forme imprimée est gardée dans le
+`note_interne` de l'entrée, non affiché. Décisions : `engine/recueils/relecture/{hamon,chaignon}/coquilles_1janv.txt`.
 
-| Entrée | Tome, page | Imprimé | Forme attendue |
+| Entrée | Tome, page | Imprimé | Corrigé |
 | --- | --- | --- | --- |
 | Hamon 46 | I, 150 | dipose la volonté | dispose |
 | Hamon 57 | I, 181 | Jésus ans son berceau | dans |
 | Hamon 80 | I, 249 | cette divins société | divine |
-| Hamon 105 | I, 324 | en nous révélant fond mauvais | le fond |
 | Hamon 130 | I, 397 | la satisfation | satisfaction |
 | Hamon 170 | II, vue 104, note | oppertunitate | opportunitate |
 | Hamon 180 | II, vue 135 | jamais surtout ou n'aimera | on |
 | Hamon 189 | II, vue 162 | l'âme que ne vit pas | qui |
+| Chaignon 60 | I, 459 | hâter mes pas, Je veux | hâter mes pas. Je veux |
+| Chaignon 75 | II, 84 | allant meme | même |
+
+## Imprimés ainsi dans le livre, non changés
+
+Hors de cet accord : quatre renvois bibliques et trois tournures incertaines.
+
+| Entrée | Tome, page | Imprimé | Forme attendue |
+| --- | --- | --- | --- |
+| Hamon 105 | I, 324 | en nous révélant fond mauvais | le fond |
 | Chaignon 7 | I, 49 | Gen. 30. 9 | renvoi à vérifier (39. 9 ?) |
 | Chaignon 7 | I, 45, note | Is. 16. 8 | renvoi à vérifier (46. 8 ?) |
 | Chaignon 43 | I, 339, note | I. Cor. 2. 31 | renvoi à vérifier (11. 31 ?) |
 | Chaignon 50 | I, 385 | Marc. 21. 24 | renvoi à vérifier (11. 24 ?) |
 | Chaignon 49 | I, 381 | Sainteté dans nos actions | le plan, p. 379, dit « affections » |
 | Chaignon 57 | I, 438 | D'ailleurs, seul, un secours divin | ponctuation |
-| Chaignon 60 | I, 459 | hâter mes pas, Je veux | point |
-| Chaignon 75 | II, 84 | allant meme | même |

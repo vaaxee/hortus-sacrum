@@ -66,6 +66,9 @@ export async function ecrireReglages(r: ReglagesRappels): Promise<void> {
 	await db.meta.put({ cle: 'rappels', valeur: r });
 }
 
+/** Le nom d'un défunt ne part pas dans un rappel : ni au service d'envoi, ni sur l'écran verrouillé. */
+const DEFUNT_SANS_NOM = 'anniversaire d’un de vos défunts';
+
 export interface Rappel {
 	quand: Date;
 	titre: string;
@@ -180,7 +183,7 @@ export async function rappelsDu(date: string, r: ReglagesRappels, ctx: Contexte)
 		}
 		if (r.fetesPerso) {
 			for (const f of ctx.fetes.filter((f) => !f.supprimeLe && f.rappelVeille && f.mois === dd.getMonth() + 1 && f.jour === dd.getDate()))
-				veille.push(f.titre);
+				veille.push(f.profil === 'defunt' ? DEFUNT_SANS_NOM : f.titre);
 		}
 		if (veille.length)
 			out.push({
@@ -195,8 +198,8 @@ export async function rappelsDu(date: string, r: ReglagesRappels, ctx: Contexte)
 		for (const f of ctx.fetes.filter((f) => !f.supprimeLe && f.mois === d.getMonth() + 1 && f.jour === d.getDate())) {
 			out.push({
 				quand: a(date, r.matin),
-				titre: f.titre,
-				corps: f.genre === 'anniversaire' ? 'Anniversaire spirituel' : 'Fête',
+				titre: f.profil === 'defunt' ? majuscule(DEFUNT_SANS_NOM) : f.titre,
+				corps: f.profil === 'defunt' ? 'Une prière pour son âme' : f.genre === 'anniversaire' ? 'Anniversaire spirituel' : 'Fête',
 				url: `/?date=${date}&rappel=1`
 			});
 		}
