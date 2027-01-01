@@ -429,13 +429,22 @@
 	}
 	// couronnes : une quête achevée s'annonce une fois, par une carte (recalculée quand on coche)
 	let nouvelle = $state<Couronne | null>(null);
+	let tour = 0;
+	async function annoncer() {
+		const moi = ++tour;
+		const [cs, v] = await Promise.all([couronnesDeLaBase(date), vues()]);
+		// une demande plus récente est partie : elle seule répond, une carte déjà reçue ne revient pas
+		if (moi === tour) nouvelle = [...cs].reverse().find((c) => !v.has(c.id)) ?? null;
+	}
+	const listeAffichee = $derived(!!jr);
 	$effect(() => {
 		void cochesDuJour.v.length;
 		void faitsDuJour.v.length;
-		if (!estAujourdhui) return;
-		Promise.all([couronnesDeLaBase(date), vues()]).then(([cs, v]) => {
-			nouvelle = [...cs].reverse().find((c) => !v.has(c.id)) ?? null;
-		});
+		void date;
+		// l'historique se lit après l'affichage de la liste, sans la retarder
+		if (!estAujourdhui || !listeAffichee) return;
+		const attente = setTimeout(() => annoncer().catch((e) => console.error(e)), 50);
+		return () => clearTimeout(attente);
 	});
 	// la barre d'onglets se retire derrière la carte, comme pour l'écran d'accueil
 	$effect(() => {
@@ -445,8 +454,7 @@
 	});
 	async function rendreGrace() {
 		if (nouvelle) await marquerVue(nouvelle.id);
-		const [cs, v] = await Promise.all([couronnesDeLaBase(date), vues()]);
-		nouvelle = [...cs].reverse().find((c) => !v.has(c.id)) ?? null;
+		await annoncer();
 	}
 </script>
 

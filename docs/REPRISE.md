@@ -101,6 +101,8 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   l'emblème de la dévotion (`lib/design/Couronne.svelte`, `couronnes-dessin.ts`, `couronnes.css`). Profil › Couronnes montre aussi
   les quêtes « En cours » au trait (`quetesEnCours`, tout est déduit des coches : séries sans jour manqué, mois, Évangiles). La
   constance n'y paraît pas. L'or en surface n'est admis que là (DESIGN.md).
+  Depuis le 1er janvier 2027, l'historique n'est plus relu à chaque coche : lu une fois après l'affichage de la liste, puis tenu à
+  jour en mémoire ligne à ligne (`couronnes-memoire.ts`). Mesures : `docs/conception/COURONNES_2027-01.md`, § 2.
 - **Introït absent** (24 déc., branche `claude/introit-semaine-sainte`) : le Vendredi et le Samedi saints n'ont pas
   d'Introït (`introit` et `introit_incipit` à `null` dans `data/calendar`) ; l'app montre la station seule. Détail :
   `docs/cahier/DECISIONS_ET_LIMITES.md`, « Introït du jour ».
@@ -216,6 +218,8 @@ Demande de l'utilisateur : l'app doit marcher sur un téléphone **sans carte SI
     fichiers dans `/lecture/_app/` ;
   - un cache à part (`hortus-donnees`), gardé d'une version à l'autre, contient les recueils et les jours du
     Bréviaire. La page demande (`tout-garder`) de les télécharger d'avance, ~26 Mo, tant qu'il y a du réseau ;
+  - de l'Écriture (1ᵉʳ janv.), les quatre Évangiles et les psaumes s'installent avec l'app (la journée s'en sert sans réseau) ;
+    les autres livres suivent, comme la Somme, et d'abord ceux des messes des huit semaines à venir (`livresAVenir`) ;
   - la Somme (1ᵉʳ janv.) : son index s'installe avec l'app, ses questions sont prises d'avance ensuite, comme les recueils ; un
     appareil déjà installé garde les siennes (`reprendreDesAnciennes`, avant que l'ancienne version soit effacée) ;
   - pour le reste, le réseau est borné à 8 s.
@@ -264,8 +268,8 @@ plan, § 16). **Triduum et octave de Pâques** (même jour, branche `claude/hugu
 (fasc. VII du temps ; plan, § 17). **Septuagésime** (même jour, branche `claude/hugueny-septuagesime`) :
 `hugueny/septuagesime-temps.json`, 437 pièces, jusqu'au mardi de la Quinquagésime (fasc. IV et V du temps ; plan, § 18). **Suite** : le reste de l'année,
 une PR par temps liturgique.
-Les 50 coquilles des quatre premiers lots de propres sont corrigées à l'écran (accords du 1er janvier 2027) ; celles de la Septuagésime sont
-soumises, non corrigées : audit.
+Les 64 coquilles des cinq premiers lots de propres sont corrigées à l'écran (accords du 1er janvier 2027) : audit. Trois mots du latin de Divinum
+Officium suivent le bréviaire imprimé : table `engine/office/corrections_latin.json`, appliquée à la génération ; toute correction du latin passe par elle.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
@@ -1015,6 +1019,13 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
       seulement, ni compte ni sauvegarde (`LOCAL_APPAREIL`) ; « Confession faite » efface les notes. Si un
       autre compte s'ouvre sur l'appareil, elles sont mises de côté avant même le choix (`intime.ts`), jamais emportées, et reviennent au
       premier compte quand il se reconnecte. Aucune liste de péchés n'est proposée.
+    - **Le carnet d'examen reste sur l'appareil** (1 A, 1er janv. 2027). `examens` n'est plus une collection synchronisée : rien ne part
+      (remplace le lot 4 de l'examen particulier sur ce point). La copie que le compte avait se lit encore et se réunit ici (`recevoirExamen`,
+      `sync-carnet-recu`) ; un autre compte ouvert sur l'appareil ne voit pas le carnet du premier (`sync-carnet:<compte>`), même avec « Emporter ». Page `/examen`, « Où est
+      mon carnet » : le risque est dit (téléphone perdu, app supprimée), et la copie du compte se retire **à la demande seulement**
+      (`retirerCarnetDuServeur`) : tout est réuni puis relu ici, sinon rien ne s'efface ; lignes de ce compte seul, dans la version lue ;
+      effacement vrai, jamais `efface: true`, qui viderait les autres appareils. La sauvegarde en fichier garde le carnet. Aucun changement
+      au serveur : la règle « supprimer ses documents » existait.
     - **Mes défunts.** Page `/profil/moi/defunts` (Profil › Moi), vide et facultative : une ligne de `db.fetes`, rubrique `defunt`, titre précédé
       de « † », donc sur l'appareil et dans le compte comme les anniversaires (choix 2 A). Le jour de la mort, Aujourd'hui montre le nom, le temps
       passé et deux prières (`anniversaires.ts`) ; rien les autres jours. Les rappels ne disent jamais le nom (`rappels.ts`).
