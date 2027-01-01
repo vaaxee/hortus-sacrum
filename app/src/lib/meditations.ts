@@ -63,15 +63,6 @@ export function estOrdinaire(date: string, jour?: Pick<Jour, 'tempora'> | null):
 	return !!t && /^(Epi|Pent)\d+-[1-6]$/.test(t) && new Date(date + 'T12:00:00').getDay() !== 0;
 }
 
-/**
- * Rang du jour dans le parcours de Chaignon : on suit ses méditations dans l'ordre, un jour ordinaire après l'autre,
- * depuis le début de l'année liturgique (et l'on recommence au début quand le parcours est fini).
- */
-export function rangParcours(date: string, annee: Pick<Jour, 'date' | 'tempora'>[], taille: number): number {
-	const n = annee.filter((j) => j.date <= date && estOrdinaire(j.date, j)).length;
-	return taille ? ((Math.max(1, n) - 1) % taille) + 1 : 0;
-}
-
 export interface Choix {
 	recueil: Recueil;
 	entree: EntreeRecueil;
@@ -148,12 +139,12 @@ export const NOM_COURT: Record<string, string> = {
 export function choisirAvecMois(
 	date: string,
 	jour: JourOffice | undefined | null,
-	annee: Pick<Jour, 'date' | 'tempora'>[],
+	annees: (Pick<Jour, 'date'> & JourOffice)[],
 	hamon: Recueil | null,
 	chaignon: Recueil | null,
 	mois: Recueil | null
 ): Choix[] {
-	const base = choisir(date, jour, annee, hamon, chaignon);
+	const base = choisir(date, jour, annees, hamon, chaignon);
 	const e = mois?.entrees.find((x) => x.cle === cleDuMois(date, mois.id));
 	return mois && e ? [{ recueil: mois, entree: e }, ...base] : base;
 }
@@ -186,11 +177,13 @@ export function propresDuJour(r: Recueil, date: string, jour?: JourOffice | null
  * jour ; elle passe alors devant, et le parcours suit. Est propre à l'office : une fête mobile (F:), une date fixe (D:) dont
  * le jour fait l'office, et, chez Chaignon, qui n'en a qu'aux fêtes et aux octaves, un jour du temporal (T: : la Fête-Dieu
  * et son octave). Hamon en a une pour chaque férie : elle reste après le parcours.
+ * Mois consacrés : le parcours est en pause ; la méditation qui attend reste au choix, en dernier.
+ * `annees` vide (calendrier non lu) : le parcours ne peut pas se situer, il n'est pas proposé.
  */
 export function choisir(
 	date: string,
 	jour: JourOffice | undefined | null,
-	annee: Pick<Jour, 'date' | 'tempora'>[],
+	annees: (Pick<Jour, 'date'> & JourOffice)[],
 	hamon: Recueil | null,
 	chaignon: Recueil | null
 ): Choix[] {
@@ -198,15 +191,55 @@ export function choisir(
 	const propres = clesParOffice(date, jour).flatMap((c) =>
 		livres.flatMap((recueil) => recueil.entrees.filter((e) => e.cle === c).map((entree) => ({ recueil, entree })))
 	);
-	if (!chaignon || !estOrdinaire(date, jour)) return propres;
-	const parcours = chaignon.entrees.filter((e) => e.cle?.startsWith('S:'));
-	const cle = `S:${rangParcours(date, annee, parcours.length)}`;
-	const duParcours = parcours.filter((e) => e.cle === cle).map((entree) => ({ recueil: chaignon, entree }));
-	const deLOffice = ({ recueil, entree }: Choix) => {
-		const genre = entree.cle?.slice(0, 2);
-		return genre === 'F:' || (genre === 'D:' && jour?.est_fete_sanctorale !== false) || (genre === 'T:' && recueil === chaignon);
-	};
-	return [...propres.filter(deLOffice), ...duParcours, ...propres.filter((x) => !deLOffice(x))];
+	if (!chaignon || !annees.length || !estOrdinaire(date, jour)) return propres;
+	const cle = `S:${rangParcours(date, annees, hamon, chaignon)}`;
+	const duParcours = chaignon.entrees.filter((e) => e.cle === cle).map((entree) => ({ recueil: chaignon, entree }));
+	const devant = ({ recueil, entree }: Choix) => deLOffice(entree.cle, recueil === chaignon, jour);
+	const autres = propres.filter((x) => !devant(x));
+	return [...propres.filter(devant), ...(moisConsacre(date) ? [...autres, ...duParcours] : [...duParcours, ...autres])];
+}
+
+/** La méditation de cette clé est-elle propre à l'office du jour (voir `choisir`) ? */
+function deLOffice(cle: string | null, deChaignon: boolean, jour?: JourOffice | null): boolean {
+	const genre = cle?.slice(0, 2);
+	return genre === 'F:' || (genre === 'D:' && jour?.est_fete_sanctorale !== false) || (genre === 'T:' && deChaignon);
+}
+
+/** Un livre livré ouvre-t-il ce jour-là la méditation du mois (le 30 avril compris) ? */
+const moisConsacre = (date: string) => recueilDuMois(date) !== undefined;
+
+/** Premier jour du parcours continu : l'Avent 2026 (décision du 31 déc. 2026). Avant, l'année se compte seule. */
+export const ORIGINE_DU_PARCOURS = '2026-11-29';
+
+/** Années liturgiques (année de l'Avent) à lire pour situer dans le parcours une date de l'année `a`. */
+export function anneesDuParcours(a: number): number[] {
+	const origine = Number(ORIGINE_DU_PARCOURS.slice(0, 4));
+	return a < origine ? [a] : Array.from({ length: a - origine + 1 }, (_, i) => origine + i);
+}
+
+/**
+ * Rang, dans le parcours de Chaignon, de la méditation du jour, ou de celle qui attend. Le parcours avance d'une méditation
+ * chaque jour où la sienne passe en tête ; il attend pendant les mois consacrés, et quand une méditation est propre à
+ * l'office. Il continue d'une année à l'autre, et recommence quand il est fini (décision du 31 déc. 2026). Rien n'est
+ * enregistré : le rang se compte sur le calendrier, même date, même rang.
+ * `annees` : tous les jours des années que donne `anneesDuParcours`.
+ */
+export function rangParcours(
+	date: string,
+	annees: (Pick<Jour, 'date'> & JourOffice)[],
+	hamon: Pick<Recueil, 'entrees'> | null,
+	chaignon: Pick<Recueil, 'entrees'>
+): number {
+	const taille = chaignon.entrees.filter((e) => e.cle?.startsWith('S:')).length;
+	if (!taille) return 0;
+	const deHamon = new Set(hamon?.entrees.map((e) => e.cle));
+	const deChaignon = new Set(chaignon.entrees.map((e) => e.cle));
+	const avance = (j: Pick<Jour, 'date'> & JourOffice) =>
+		estOrdinaire(j.date, j) &&
+		!moisConsacre(j.date) &&
+		!clesDuJour(j.date, j).some((c) => (deHamon.has(c) && deLOffice(c, false, j)) || (deChaignon.has(c) && deLOffice(c, true, j)));
+	const debut = date < ORIGINE_DU_PARCOURS ? '' : ORIGINE_DU_PARCOURS;
+	return (annees.filter((j) => j.date >= debut && j.date < date && avance(j)).length % taille) + 1;
 }
 
 /** Guéranger, L'Année liturgique : un index (clé → volume, rang) et un fichier par volume, chargé à la demande. */
