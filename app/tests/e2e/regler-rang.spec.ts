@@ -173,7 +173,7 @@ test('« Vos réponses » et « Régler le programme » montrent le même rang',
 	};
 	const TEMPS = 'Combien de temps voulez-vous prier chaque jour';
 
-	await page.goto('/profil');
+	await page.goto('/profil/moi/reponses');
 	const section = page.locator('#reponses');
 	await expect(section.getByRole('heading', { name: 'Vos réponses' })).toBeVisible({ timeout: 60_000 });
 	await section.getByLabel(TEMPS).selectOption('essentiel');
@@ -183,7 +183,7 @@ test('« Vos réponses » et « Régler le programme » montrent le même rang',
 	await choix(BR, 'Principale').click();
 	await expect(choix(BR, 'Principale')).toHaveAttribute('aria-pressed', 'true');
 	await expect.poll(() => rangEcrit(page, BRIGITTE)).toBe('praecipua');
-	await page.goto('/profil');
+	await page.goto('/profil/moi/reponses');
 	await expect(section.getByLabel(TEMPS)).toHaveValue('choisi', { timeout: 60_000 });
 	await expect(section.getByLabel(/sainte Brigitte/)).toBeChecked();
 	await expect(section.getByLabel(/Petite couronne de la sainte Vierge/)).not.toBeChecked();
@@ -192,7 +192,7 @@ test('« Vos réponses » et « Régler le programme » montrent le même rang',
 	await expect(ligne(page, COURONNE)).toHaveCount(0);
 
 	// décochée dans « Vos réponses » : « Régler le programme » la montre à son rang livré
-	await page.goto('/profil');
+	await page.goto('/profil/moi/reponses');
 	// un toucher, et non uncheck() : plus rien n'étant gardé, la case s'en va avec son groupe
 	await section.getByLabel(/sainte Brigitte/).click();
 	await expect(section.getByLabel(TEMPS)).toHaveValue('essentiel');
@@ -202,7 +202,7 @@ test('« Vos réponses » et « Régler le programme » montrent le même rang',
 	await expect(article(BR).getByText('Rang par défaut.')).toBeVisible();
 
 	// cochée dans « Vos réponses », puis rendue à son défaut dans « Régler le programme »
-	await page.goto('/profil');
+	await page.goto('/profil/moi/reponses');
 	await section.getByLabel(TEMPS).selectOption('choisi');
 	await section.getByLabel(/Petite couronne de la sainte Vierge/).check();
 	await expect(section.getByText('et ce que vous gardez', { exact: false })).toBeVisible();
@@ -212,6 +212,6 @@ test('« Vos réponses » et « Régler le programme » montrent le même rang',
 	await article('Petite couronne de la sainte Vierge').getByRole('button', { name: 'Revenir au défaut' }).click();
 	await expect(choix('Petite couronne de la sainte Vierge', 'Optionnelle')).toHaveAttribute('aria-pressed', 'true');
 	await expect.poll(() => rangEcrit(page, COURONNE)).toBeNull();
-	await page.goto('/profil');
+	await page.goto('/profil/moi/reponses');
 	await expect(section.getByLabel(TEMPS)).toHaveValue('essentiel', { timeout: 60_000 });
 });

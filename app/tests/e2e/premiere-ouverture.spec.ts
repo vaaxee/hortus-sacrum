@@ -284,9 +284,10 @@ test('tout répondre : chaque réponse est gardée aussitôt, « Votre journée 
 	await page.goto('/pratique/prog%3Achapelet');
 	await expect(page.getByText('Regina decor Carmeli, ora pro nobis.')).toBeVisible({ timeout: 60_000 });
 	// le Profil montre les mêmes réponses et les mêmes dates
-	await page.goto('/profil');
+	await page.goto('/profil/moi/reponses');
 	await expect(page.locator('#reponses').getByLabel('Portez-vous le scapulaire de saint Michel')).toHaveValue('oui');
 	await expect(page.locator('#reponses').getByLabel(/Voulez-vous la neuvaine avant l’anniversaire de votre baptême/)).toHaveValue('oui');
+	await page.goto('/profil/moi/sacrements');
 	await expect(page.getByLabel('Confirmation', { exact: true })).toHaveValue('1998-06-07');
 	await expect(page.getByText('le 20 mai (année non dite)')).toBeVisible();
 	expect(erreurs, erreurs.join('\n')).toEqual([]);
@@ -383,7 +384,7 @@ test('utilisateur actuel : rien ne s’ouvre ; un lien discret vers « Vos répo
 	await expect(lien).toBeVisible();
 	expect(await deborde(autre)).toBeLessThanOrEqual(0);
 	await lien.click();
-	await expect(autre).toHaveURL(/\/profil#reponses$/);
+	await expect(autre).toHaveURL(/\/profil\/moi\/reponses$/);
 	await expect(autre.getByRole('heading', { name: 'Vos réponses' })).toBeVisible();
 	// ouvert une fois, le lien ne revient plus ; rien n'a été écrit
 	await autre.evaluate(() => sessionStorage.clear());
@@ -413,12 +414,13 @@ test('« J’ai déjà un compte » : les réponses reviennent, on entre sans qu
 	await serveur.brancher(premier);
 	const a = await premier.newPage();
 	await a.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
-	await a.goto('/profil');
+	await a.goto('/profil/application/compte');
 	await bloc(a).getByRole('button', { name: 'Créer mon compte' }).click();
 	await bloc(a).getByLabel('Adresse de courriel').fill(COURRIEL);
 	await bloc(a).getByLabel('Mot de passe', { exact: true }).fill(MDP);
 	await bloc(a).getByLabel('Mot de passe', { exact: true }).press('Enter');
 	await expect(bloc(a).getByText(/^Tout est gardé/)).toBeVisible({ timeout: 60_000 });
+	await a.goto('/profil/moi/reponses');
 	await a.locator('#reponses').getByLabel('Portez-vous le cordon de saint Joseph').selectOption('non');
 	await expect.poll(() => JSON.stringify([...serveur.docs.values()]), { timeout: 60_000 }).toContain('cordon-saint-joseph');
 	await premier.close();
