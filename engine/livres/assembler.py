@@ -7,7 +7,7 @@
 Entrée : engine/livres/<id>/texte.txt (texte relu sur l'image, page par page) et engine/livres/<id>/fiche.json (titre, auteur,
 source, noms des parties). Format du texte, aucune ligne n'étant récrite par le script :
 
-    @ 27 p. 7             image 27 du scan, page imprimée 7
+    @ 27 p. 7             image 27 du scan, page imprimée 7 (« p. XXX » avant la page 1, « p. ? » sans numéro)
     >> suite              l'alinéa commencé à la page d'avant (mot coupé : « péné- »)
     # LIVRE PREMIER       partie ; « #s » son sous-titre
     ## 3 | Titre          chapitre (« ## - | Titre » sans numéro)
@@ -34,7 +34,9 @@ def lire(dossier: Path) -> tuple[dict, dict]:
         l = brut.strip()
         if not l:
             continue
-        if m := re.fullmatch(r'@ \d+ p\. (\d+|\?)', l):
+        if m := re.fullmatch(r'@ \d+ p\. (\d+|[IVXLC]+|\?)', l):
+            if m[1].isalpha():  # pages romaines, avant la page 1 : 0
+                continue
             page = int(m[1]) if m[1] != '?' else page + 1
             continue
         if m := re.fullmatch(r'# (.+)', l):
@@ -87,7 +89,7 @@ def lire(dossier: Path) -> tuple[dict, dict]:
             c['titre'] = c['titre'].replace("'", '’')
         if 'sousTitre' in p:
             p['sousTitre'] = p['sousTitre'].replace("'", '’')
-    livre = {'id': dossier.name, 'revision': fiche['revision'], 'chapitres': chapitres}
+    livre = {'id': dossier.name, 'revision': fiche['revision'], **{k: fiche[k] for k in ('passage',) if k in fiche}, 'chapitres': chapitres}
     poids = len(gzip.compress(json.dumps(livre, ensure_ascii=False, separators=(',', ':')).encode(), mtime=0))
     entree = {k: fiche[k] for k in ('titre', 'auteur', 'traducteur', 'source') if k in fiche}
     return livre, {'id': dossier.name, **entree, 'ko': round(poids / 1000), 'parties': parties}

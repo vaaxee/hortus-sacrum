@@ -585,6 +585,7 @@ Les planches de 1857 montrent le décor restauré au XIXe siècle. Les photograp
 | Texte | Source | Pages | Accès |
 |---|---|---|---|
 | *L’Imitation de Jésus-Christ*, entière, avec une réflexion par chapitre (Bossuet, Fénelon, Massillon, Bourdaloue, Pères de l’Église) | traduction de l’abbé Dassance, Paris, L. Curmer, 1837, dédiée à Mgr de Quélen, archevêque de Paris ; relue page par page sur l’image, fautes de l’imprimé gardées : `docs/audits/IMITATION_2027-01-01.md` | 1-448 | archive.org `limitationdejs00dass` ; second exemplaire `limitationdejsu00unkngoog` |
+| *Introduction à la vie dévote* de saint François de Sales, entière, avec l’oraison dédicatoire et la préface du saint | texte de 1619 publié par l’abbé Fernand Boulenger, Paris, Vve Ch. Poussielgue, 1909 (imprimatur : Lille, 12 avril 1909) ; orthographe rajeunie par l’éditeur, ses notes et sa préface non reprises ; relue page par page sur l’image : `docs/audits/INTRODUCTION_VIE_DEVOTE_2027-01-01.md` | XXVII-XXXV, 1-362 | archive.org `introductionlavi00fran` ; texte de 1619 comparé dans `oeuvresdesaintfr03fran` (Annecy, 1893) et `introductionala00stacgoog` (Techener, 1860) |
 
 ## Chant grégorien : Introïts et antiennes à la Sainte Vierge (1er janvier 2027)
 
