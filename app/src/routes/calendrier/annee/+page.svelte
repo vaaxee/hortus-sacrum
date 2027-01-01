@@ -17,7 +17,7 @@
 		temps,
 		type GrandeFete
 	} from '#lib/annee.ts';
-	import { abstinenceDeLAnnee, anneeLiturgique, classe, MOIS_DEVOTION, NOMS_MOIS, teinte, type Jour } from '#lib/calendrier.ts';
+	import { abstinenceDeLAnnee, anneeLiturgique, classe, MOIS_DEVOTION, NOMS_MOIS, teinte, type JourDeLAnnee } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import { lirePratiques } from '#lib/jardin.ts';
 	import Icone from '#lib/design/Icone.svelte';
@@ -34,7 +34,7 @@
 	 */
 	const aujourdhui = $derived(jourCourant.date);
 	const an = $derived(Number(page.url.searchParams.get('a') ?? debutAnnee(aujourdhui).getFullYear()));
-	let jours = $state.raw<Jour[]>([]);
+	let jours = $state.raw<JourDeLAnnee[]>([]);
 	let charge = $state(false);
 	$effect(() => {
 		const a = an;
@@ -237,7 +237,7 @@
 		f.debut === f.fin
 			? `${quantieme(f.debut)}`
 			: `${quantieme(f.debut)}${f.debut.slice(5, 7) === f.fin.slice(5, 7) ? '' : ` ${moisCourt(f.debut)}`} – ${quantieme(f.fin)}`;
-	const libelle = (j: Jour, perso: string[]) =>
+	const libelle = (j: JourDeLAnnee, perso: string[]) =>
 		[
 			`${dateCourte(j.date)} : ${j.office}`,
 			j.couleur,

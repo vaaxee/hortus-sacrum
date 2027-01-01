@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import type { Recueil } from './meditations.ts';
 import { bouquetDe, lendemainDe } from './oraison.ts';
 
-const lire = (f: string) => JSON.parse(readFileSync(new URL(`../../static/data/recueils/${f}.json`, import.meta.url), 'utf8')) as Recueil;
+const lire = (f: string) => JSON.parse(readFileSync(new URL(`../../../data/recueils/${f}.json`, import.meta.url), 'utf8')) as Recueil;
 const HAMON = lire('hamon');
 
 describe('bouquet spirituel', () => {
