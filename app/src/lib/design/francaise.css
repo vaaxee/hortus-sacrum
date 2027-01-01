@@ -63,6 +63,13 @@
 		--fr-bande-h: 22px;
 		--fr-lettrine: #ecca74;
 	}
+	/* un motif du clair ou du sombre seulement, dans cette direction (« fr-jour », « fr-nuit », avec « da-francaise ») */
+	:root[data-da='francaise'][data-clarte='nuit'] .fr-jour {
+		display: none !important;
+	}
+}
+:root[data-da='francaise']:not([data-clarte='nuit']) .fr-nuit {
+	display: none !important;
 }
 
 /* artefacts au bleu de roi le jour, à l'or la nuit : cases et entrées actives */

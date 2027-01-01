@@ -65,6 +65,8 @@ for (const theme of CLARTES)
 			// le Triduum n'a ni moulure ni voûte
 			if (theme === 'jour') expect((await style(page, niche, 'border-image-source')).includes('cadre')).toBe(degre !== 'nue');
 			else expect((await pseudo(page, '.arche.pyle', '::before', 'display')) === 'block').toBe(degre !== 'nue');
+			// une seule frise sous le nom : celle du clair ou celle du sombre
+			if (degre === 'premiere') await expect(arche.locator('.rameau .bande').filter({ visible: true })).toHaveCount(1);
 			// rien ne déborde, l'image et le nom du jour sont dans l'axe
 			const m = await arche.evaluate((e) => {
 				const axe = (x: Element) => {
