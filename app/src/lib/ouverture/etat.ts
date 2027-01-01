@@ -4,11 +4,11 @@
  */
 import type { ProfilReponses } from '../reponses.ts';
 
-/** Nombre de questions comptées (« 4 sur 7 ») ; vérifié contre la liste des questions (parcours.test.ts). */
-export const TOTAL = 7;
+/** `etape` d'un parcours fini. Sept, comme les sept questions d'avant janvier 2027 : qui les avait finies n'est pas rappelé. */
+export const FINI = 7;
 
 /** Une app neuve où rien n'a encore été dit ni remis à plus tard : le parcours s'ouvre de lui-même, une seule fois. */
 export const jamaisVu = (p: ProfilReponses | undefined): boolean => !p?.vu && !Object.values(p?.reponses ?? {}).some((r) => r.v);
 
 /** Le parcours a été ouvert et n'est pas allé au bout : l'accueil propose de le reprendre, sans jamais le rouvrir seul. */
-export const aReprendre = (p: ProfilReponses | undefined): boolean => !!p?.vu && (p.etape ?? 0) < TOTAL;
+export const aReprendre = (p: ProfilReponses | undefined): boolean => !!p?.vu && (p.etape ?? 0) < FINI;

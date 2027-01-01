@@ -428,6 +428,14 @@
       "forme": ["acte"],
       "releve": "2026-11-22"
     },
+    "janvier:rosaire-sainte-face": {
+      "fin": ["adoration", "reparation", "demande"],
+      "objet": ["sainte-face", "passion"],
+      "grace": ["vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["chapelet"],
+      "releve": "2027-01-01"
+    },
     "jardin:a-saint-gabriel-archange": {
       "fin": ["demande"],
       "objet": ["anges"],
@@ -774,6 +782,22 @@
       "forme": ["neuvaine"],
       "releve": "2026-11-22"
     },
+    "palatin1884:rosaire-precieux-sang": {
+      "fin": ["adoration", "demande"],
+      "objet": ["precieux-sang"],
+      "grace": ["vertus", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["chapelet"],
+      "releve": "2027-01-01"
+    },
+    "palatin1884:rosaire-sacre-coeur": {
+      "fin": ["adoration", "louange", "demande"],
+      "objet": ["sacre-coeur"],
+      "grace": ["vertus", "charite"],
+      "personne": ["soi-meme"],
+      "forme": ["chapelet"],
+      "releve": "2027-01-01"
+    },
     "paroissien:angelus": {
       "fin": ["demande", "louange"],
       "objet": ["jesus-christ", "sainte-vierge"],
@@ -948,6 +972,22 @@
       "personne": ["soi-meme"],
       "forme": ["hymne"],
       "releve": "2026-12-27"
+    },
+    "lalieu1894:mysteres-glorieux-jour-des-morts": {
+      "fin": ["intercession", "demande"],
+      "objet": ["jesus-christ", "ames-du-purgatoire"],
+      "grace": ["salut"],
+      "personne": ["soi-meme", "defunts"],
+      "forme": ["chapelet", "meditation"],
+      "releve": "2027-01-01"
+    },
+    "lalieu1894:mysteres-joyeux-eucharistie": {
+      "fin": ["adoration", "demande"],
+      "objet": ["eucharistie"],
+      "grace": ["charite"],
+      "personne": ["soi-meme"],
+      "forme": ["chapelet", "meditation"],
+      "releve": "2027-01-01"
     },
     "laportelatine:courte-priere-saint-michel": {
       "fin": ["demande"],
@@ -1440,6 +1480,14 @@
       "forme": ["neuvaine", "meditation", "oraison"],
       "devinee": ["fin", "objet", "grace", "personne", "forme"]
     },
+    "liguori1841:quinze-mysteres-rosaire": {
+      "fin": ["demande"],
+      "objet": ["jesus-christ", "passion", "sainte-vierge"],
+      "grace": ["charite", "vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["chapelet", "meditation"],
+      "releve": "2027-01-01"
+    },
     "liguori:meditations-avent": {
       "fin": ["action-de-graces", "propitiation", "demande", "adoration"],
       "objet": ["jesus-christ", "sainte-vierge"],
@@ -1543,6 +1591,13 @@
       "personne": ["soi-meme"],
       "forme": ["neuvaine", "oraison"],
       "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "gueranger:passages-sur-les-mysteres": {
+      "fin": ["adoration", "louange"],
+      "objet": ["jesus-christ", "passion", "sainte-vierge"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation", "chapelet"],
+      "releve": "2027-01-01"
     },
     "hammer1909:neuvaine-chacun-des-auxiliaires": {
       "fin": ["demande", "intercession"],
@@ -1702,6 +1757,14 @@
       "personne": ["soi-meme"],
       "forme": ["acte"],
       "devinee": ["fin", "objet", "grace", "personne", "forme"]
+    },
+    "rosemystique1862:quinze-mysteres": {
+      "fin": ["demande", "louange"],
+      "objet": ["jesus-christ", "sainte-vierge"],
+      "grace": ["vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["chapelet", "meditation"],
+      "releve": "2027-01-01"
     },
     "saintnom1899:petit-office-saint-nom-de-jesus": {
       "fin": ["louange", "adoration", "demande"],
