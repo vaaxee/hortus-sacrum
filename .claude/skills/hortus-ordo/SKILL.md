@@ -43,6 +43,7 @@ second système de règles `Quand` ; tirage aléatoire dans la journée.
 - `Insertion` / `Coupure` : points d'insertion (`repartir` : une section par passage d'un point répété, fruit de chaque mystère) (fin de dizaine, Angélus, prières du matin et du soir, fin de l'office du saint).
 - `page.fois` : nombre de récitations (cases) quand le livre n'en donne pas les heures (salut des plaies : 5) ; `page.heures`
   l'emporte et sert aussi aux rappels.
+- `EntreeProgramme.titres` : `{ quand, titre }[]`, titre de la ligne certains jours (le premier cas valable ; sinon `titre`).
 - `page.propose_dans: 'prog:…'` : page **facultative** (heure sainte du jeudi). Jamais dans `Journee.lignes` : elle est dans
   `Journee.proposees` et s'ouvre par un bouton de sa page hôte. Ni rappel, ni avancement, ni jour manqué ; son unicité avec l'hôte
   est vérifiée par test (`unicite.test.ts`).
@@ -76,10 +77,25 @@ second système de règles `Quand` ; tirage aléatoire dans la journée.
    coupant l'hôte par ancres (`a` / `de`, morceaux suivants en `suite: true`) ; sans remplaçant, il reste. Tableau
    élément par élément : `docs/audits/PRIERES_OBLIGATOIRES_2026-11-26.md`.
 
+## Ajouter une prière : liste de cohérence (décision du 31 déc. 2026)
+
+`docs/audits/COHERENCE_DES_JOURS_2026-12-31.md` ; gardée par `coherence.test.ts`. Pour chaque prière ajoutée ou déplacée :
+
+1. **Pourquoi ce jour ?** La raison et sa source sont écrites dans `motif.pourquoi` (sinon « choix de l’app »).
+2. **Le jour de la semaine** : elle s'accorde à la dédicace (`cycles.json`) ou elle est de chaque jour.
+3. **Le temps** : au temps pascal, ni bonne mort, ni litanies de la Passion ou des Sept Douleurs. Le temps donne le ton, le jour ajoute une
+   touche.
+4. **La fête** : elle l'emporte à Noël, à Pâques, à la Pentecôte, dans leurs octaves et aux fêtes de première classe. Une prière grave s'y
+   tait (`sauf`) ; celle de la fête la **remplace**, sans s'ajouter.
+5. **Le mois** ne contredit rien de ce qui précède.
+6. **Une seule litanie** à la fin du chapelet, une seule supplique le matin, unicité du texte (règle 1).
+7. **Classement relu** dans `dimensions-textes.json` (`releve`) : jamais une dimension devinée.
+8. Une exception s'écrit dans `ADMIS` (`coherence.test.ts`) avec sa raison ; elle ne s'invente pas pour faire passer le test.
+
 ## Tests à faire passer (vitest, sur toute l'année 2026-2027)
 
 `journee.test.ts`, `unicite.test.ts`, `composees.test.ts` (pages composées mot pour mot contre
-`programme/references/pages-composees.json`), `migration.test.ts`, `heures.test.ts`, `matrice.test.ts`, `bilan.test.ts`.
+`programme/references/pages-composees.json`), `migration.test.ts`, `heures.test.ts`, `matrice.test.ts`, `bilan.test.ts`, `coherence.test.ts` (une prière ne contredit pas son jour).
 
 Avant une modification structurelle : `mcp__Graphify__graphify_impact` / `graphify_callers` sur le symbole touché
 (le graphe est à jour quand son `commitSha` = `git rev-parse HEAD`).

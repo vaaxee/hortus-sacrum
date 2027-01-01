@@ -169,14 +169,13 @@ const LITANIES_PAR_JOUR: string[][] = [
 	['fervent:litanies-ange-gardien', 'jardin:litanies-de-la-sainte-face', 'janvier:litanies-sainte-face-ecriture'], // mardi : saints Anges (et la sainte Face, décision du 22 nov.)
 	['beringer:litanies-saint-joseph'], // mercredi : saint Joseph
 	['fervent:litanies-saint-sacrement', 'paroissien:litanies-saint-nom'], // jeudi : Saint-Sacrement
-	[
-		'beringer:litanies-sacre-coeur',
-		'jardin:litanies-de-notre-dame-des-sept-douleurs',
-		'lefebvre1870:litanies-de-la-passion',
-		'lefebvre1870:litanies-notre-dame-des-sept-douleurs'
-	], // vendredi : Passion, Sacré-Cœur (et les litanies de Lefebvre, décision du 26 nov.)
-	['jardin:litanies-de-notre-dame-des-sept-douleurs'] // samedi : les Sept Douleurs ; celles de la sainte Vierge, chaque jour à la petite couronne (décision du 26 déc.)
+	['beringer:litanies-sacre-coeur', 'lefebvre1870:litanies-de-la-passion'], // vendredi : Sacré-Cœur et Passion (décision du 31 déc. ; les Sept Douleurs le samedi)
+	['jardin:litanies-de-notre-dame-des-sept-douleurs', 'lefebvre1870:litanies-notre-dame-des-sept-douleurs'] // samedi : les deux litanies des Sept Douleurs (31 déc.) ; celles de la sainte Vierge, chaque jour à la petite couronne (26 déc.)
 ];
+
+/** L'ancienne roue du samedi (`roue:litanies-6`), écartée le 26 déc., garde son nom : une roue retouchée ne doit pas revenir. */
+const ANCIENNE_ROUE_DU_SAMEDI = 'roue:litanies-6';
+const roueDesLitanies = (k: number) => (k === 6 ? 'roue:litanies-samedi' : `roue:litanies-${k}`);
 
 const JOURS_NOMS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
 
@@ -187,15 +186,13 @@ const JOURS_NOMS = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi
 async function rouesDesLitanies(): Promise<void> {
 	const livrees = new Set(((await db.meta.get('roues-litanies'))?.valeur as string[] | undefined) ?? []);
 	const avant = livrees.size;
+	// plus d'usage depuis le 26 déc. : livrée et jamais touchée, elle s'écarte
+	const ancienne = await db.pratiques.get(ANCIENNE_ROUE_DU_SAMEDI);
+	if (ancienne && !ancienne.supprimeLe && fidele(ancienne)) await db.pratiques.put({ ...ancienne, supprimeLe: new Date().toISOString() });
 	for (let k = 0; k < 7; k++) {
 		const ids = LITANIES_PAR_JOUR[k];
-		const id = `roue:litanies-${k}`;
-		if (ids.length < 2) {
-			// plus d'alternance ce jour-là (samedi, 26 déc.) : la roue livrée et jamais touchée s'écarte
-			const r = await db.pratiques.get(id);
-			if (r && !r.supprimeLe && fidele(r)) await db.pratiques.put({ ...r, supprimeLe: new Date().toISOString() });
-			continue;
-		}
+		const id = roueDesLitanies(k);
+		if (ids.length < 2) continue;
 		const textes = await Promise.all(ids.map((t) => db.textes.get(t)));
 		if (!textes.every(Boolean)) continue;
 		const existante = await db.pratiques.get(id);

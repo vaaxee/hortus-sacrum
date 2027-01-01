@@ -1,0 +1,965 @@
+{
+ "titre": "Bréviaire romain en français (Hugueny) : Commun des saints au Temps pascal, alléluias ajoutés par la règle du livre",
+ "source": {
+  "ouvrage": "Le Bréviaire romain, textes latins et français, par le P. Étienne Hugueny, O. P., avec la collaboration de l’abbé Obert",
+  "edition": "Paris, Labergerie, 1934 (nouvelle édition 1947) ; scan de la Bibliothèque Saint Libère sur archive.org",
+  "volumes": {
+   "corps": {
+    "titre": "Ordinaire, Psautier, Commun des saints",
+    "url": "https://archive.org/details/le-breviaire-romain-000001439"
+   }
+  }
+ },
+ "droits": "Hugueny mort en 1942 ; date de mort de l’abbé Obert non trouvée, droits non établis. L’utilisateur a décidé le 31 décembre 2026 de transcrire quand même.",
+ "methode": "Fichier calculé par engine/office/hugueny_pascal.py, à ne pas corriger à la main : le français du Commun, suivi de l'alléluia que prescrit la p. [3] (« on ajoute un seul Alleluia, à l'Invitatoire, aux Antiennes, aux Versets et à leurs Répons, ainsi qu'aux Répons après les Leçons » ; « les Répons brefs des Heures sont dits avec un double Alleluia »). « regle » marque ces pièces ; « page » et « d_apres » renvoient au texte imprimé sans alléluia.",
+ "pieces": [
+  {
+   "la_sha1": "7488a9a43084",
+   "la": "[r]Ant.[/r] Similábo eum viro sapiénti, qui ædificávit domum suam supra petram, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Je le comparerai à l'homme sage qui a bâti sa maison sur la pierre, alléluia.",
+   "page": "[142]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "9269cad5e2c3"
+  },
+  {
+   "la_sha1": "60a96e198565",
+   "la": "℣. Amávit eum Dóminus, et ornávit eum, allelúja.",
+   "heure": "vêpres",
+   "fr": "℣. Le Seigneur l'a aimé et l'a paré, alléluia.",
+   "page": "[108]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "cf1144eb91ee"
+  },
+  {
+   "la_sha1": "19dab0ae0212",
+   "la": "℟. Stolam glóriæ índuit eum, allelúja.",
+   "heure": "vêpres",
+   "fr": "℟. Il l'a revêtu de la robe de gloire, alléluia.",
+   "page": "[108]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "d9e64749c3a4"
+  },
+  {
+   "la_sha1": "af507a6af66b",
+   "la": "[r]Ant.[/r] Euge, serve bone et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui, allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Très bien, serviteur bon et fidèle, parce que tu as été fidèle pour peu de choses, je t'établirai sur beaucoup ; entre dans la joie de ton Seigneur, alléluia.",
+   "page": "[151]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "7f8997b982cc"
+  },
+  {
+   "la_sha1": "24634cacc4da",
+   "la": "℣. Justum dedúxit Dóminus per vias rectas, allelúja.",
+   "heure": "laudes, vêpres",
+   "fr": "℣. Le Seigneur a conduit le juste par des voies de droiture, alléluia.",
+   "page": "[125]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "f76c50b2d180"
+  },
+  {
+   "la_sha1": "f6dc0f94197a",
+   "la": "℟. Et osténdit illi regnum Dei, allelúja.",
+   "heure": "laudes, none, vêpres",
+   "fr": "℟. Et il lui a montré le royaume de Dieu, alléluia.",
+   "page": "[125]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "5578af46ba1a"
+  },
+  {
+   "la_sha1": "e2e7becef4f4",
+   "la": "[r]Ant.[/r] Hic vir despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Cet homme méprisant le monde et les choses de la terre, s'est assuré, triomphant, par sa parole et ses actes, des richesses dans le ciel, alléluia.",
+   "page": "[142]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "69518db1f194"
+  },
+  {
+   "la_sha1": "3c4bbe2571b3",
+   "la": "[r]Ant.[/r] Euge, serve bone et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus, allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Fort bien, serviteur, bon et fidèle ! Parce que tu as été fidèle pour peu de choses, je t'en confierai beaucoup, dit le Seigneur, alléluia.",
+   "page": "[125]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "72ec47a603fd"
+  },
+  {
+   "la_sha1": "b833f5a55fbf",
+   "la": "[r]Ant.[/r] Ave, María, grátia plena: * Dóminus tecum. Allelúja.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Salut Marie pleine de grâce ; * Le Seigneur est avec vous, alléluia.",
+   "page": "[223]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "f04e287feafd"
+  },
+  {
+   "la_sha1": "e22a16226b83",
+   "la": "℣. Spécie tua et pulchritúdine tua, allelúja.",
+   "heure": "matines, vêpres",
+   "fr": "℣. En ta beauté et tes charmes, alléluia.",
+   "page": "[162]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "9d8568c86559",
+   "note": "au Commun des saintes femmes (p. [180]) et de la Sainte Vierge (p. [204]) : « Dans ta beauté et tes charmes »"
+  },
+  {
+   "la_sha1": "27433bb269ba",
+   "la": "℟. Inténde, próspere procéde, et regna, allelúja.",
+   "heure": "matines, vêpres",
+   "fr": "℟. Va de l'avant, prospère et règne, alléluia.",
+   "page": "[162]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "5379d82a60f9"
+  },
+  {
+   "la_sha1": "cf56a009b2fa",
+   "la": "℣. Adjuvábit eam Deus vultu suo, allelúja.",
+   "heure": "matines",
+   "fr": "℣. Dieu l'aidera par la contemplation, alléluia.",
+   "page": "[166]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "663e5d64f9b5",
+   "note": "au Commun des saintes femmes (p. [183]) et de la Sainte Vierge (p. [210]) : « par sa contemplation »"
+  },
+  {
+   "la_sha1": "7dd9a38dbe4b",
+   "la": "℟. Deus in médio ejus, non commovébitur, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Dieu est en son cœur, elle ne sera pas ébranlée, alléluia.",
+   "page": "[166]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "fddb149fee05"
+  },
+  {
+   "la_sha1": "b073b4d019b0",
+   "la": "* Quia quem cæli cápere non póterant, tuo grémio contulísti. Allelúja.",
+   "heure": "matines",
+   "fr": "* Car celui que les cieux ne pouvaient contenir, vous l'avez porté en votre sein, alléluia.",
+   "page": "[205]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "92bc64f891cc"
+  },
+  {
+   "la_sha1": "4b3c8624e3cc",
+   "la": "℟. Quia quem cæli cápere non póterant, tuo grémio contulísti. Allelúja.",
+   "heure": "matines",
+   "fr": "℟. Car celui que les cieux ne pouvaient contenir, vous l'avez porté en votre sein, alléluia.",
+   "page": "[205]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "b36a80927c42"
+  },
+  {
+   "la_sha1": "4f1b7c68d01e",
+   "la": "℣. Elégit eam Deus, et præelégit eam, allelúja.",
+   "heure": "matines",
+   "fr": "℣. Dieu l'a aimée et l'a préférée, alléluia.",
+   "page": "[168]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "352d570373f2",
+   "note": "au Commun de la Sainte Vierge (p. [215]) : « Dieu l'a choisie et préférée. »"
+  },
+  {
+   "la_sha1": "eef177d065ce",
+   "la": "℟. In tabernáculo suo habitáre facit eam, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Il la fait habiter sous sa tente, alléluia.",
+   "page": "[168]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "287b31c3d218",
+   "note": "au Commun de la Sainte Vierge (p. [215]) : « C'est dans son tabernacle qu'il l'a fait habiter. »"
+  },
+  {
+   "la_sha1": "ac65808e6235",
+   "la": "* Et de meis viscéribus génui Deum et hóminem. Allelúja.",
+   "heure": "matines",
+   "fr": "* Et de mon sein j'ai engendré un Dieu homme, alléluia.",
+   "page": "[206]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "d5dea1c9fc76"
+  },
+  {
+   "la_sha1": "38faed739265",
+   "la": "℟. Et de meis viscéribus génui Deum et hóminem. Allelúja.",
+   "heure": "matines",
+   "fr": "℟. Et de mon sein j'ai engendré un Dieu homme, alléluia.",
+   "page": "[206]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "7ff8806ad6dc"
+  },
+  {
+   "la_sha1": "e99ab5389abe",
+   "la": "℟.br. Spécie tua et pulchritúdine tua, * Allelúja, allelúja.",
+   "heure": "tierce",
+   "fr": "℟.br. Dans ta beauté et tes charmes. * Alléluia, alléluia.",
+   "page": "[173]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "2648124c6579"
+  },
+  {
+   "la_sha1": "fdffb23f7289",
+   "la": "℟. Spécie tua et pulchritúdine tua, * Allelúja, allelúja.",
+   "heure": "tierce",
+   "fr": "℟. Dans ta beauté et tes charmes. * Alléluia, alléluia.",
+   "page": "[166]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "505cd10f8fdc"
+  },
+  {
+   "la_sha1": "cf56a009b2fa",
+   "la": "℣. Adjuvábit eam Deus vultu suo, allelúja.",
+   "heure": "tierce",
+   "fr": "℣. Dieu l'aidera par sa contemplation, alléluia.",
+   "page": "[188]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "663e5d64f9b5"
+  },
+  {
+   "la_sha1": "7dd9a38dbe4b",
+   "la": "℟. Deus in médio ejus, non commovébitur, allelúja.",
+   "heure": "tierce",
+   "fr": "℟. Dieu est dans son cœur, elle ne sera pas ébranlée, alléluia.",
+   "page": "[174]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "fddb149fee05"
+  },
+  {
+   "la_sha1": "0607cdd869c3",
+   "la": "℟.br. Adjuvábit eam Deus vultu suo, * Allelúja, allelúja.",
+   "heure": "sexte",
+   "fr": "℟.br. Dieu l'aidera par sa contemplation. * Alléluia, alléluia.",
+   "page": "[173]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "edfbc7bb604a"
+  },
+  {
+   "la_sha1": "8ae26f21b4ec",
+   "la": "℟. Adjuvábit eam Deus vultu suo, * Allelúja, allelúja.",
+   "heure": "sexte",
+   "fr": "℟. Dieu l'aidera par sa contemplation. * Alléluia, alléluia.",
+   "page": "[173]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "55e50e6188eb"
+  },
+  {
+   "la_sha1": "4f1b7c68d01e",
+   "la": "℣. Elégit eam Deus, et præelégit eam, allelúja.",
+   "heure": "sexte",
+   "fr": "℣. Dieu l'a choisie et préférée, alléluia.",
+   "page": "[174]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "352d570373f2"
+  },
+  {
+   "la_sha1": "eef177d065ce",
+   "la": "℟. In tabernáculo suo habitáre facit eam, allelúja.",
+   "heure": "sexte",
+   "fr": "℟. Dans son tabernacle, il la fait habiter, alléluia.",
+   "page": "[174]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "287b31c3d218"
+  },
+  {
+   "la_sha1": "c8a517ae3224",
+   "la": "℟.br. Elégit eam Deus, et præelégit eam, * Allelúja, allelúja.",
+   "heure": "none",
+   "fr": "℟.br. Dieu l'a choisie et il l'a préférée. * Alléluia, alléluia.",
+   "page": "[174]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "b813b25bcbe1"
+  },
+  {
+   "la_sha1": "a6402748695a",
+   "la": "℟. Elégit eam Deus, et præelégit eam, * Allelúja, allelúja.",
+   "heure": "none",
+   "fr": "℟. Dieu l'a choisie et il l'a préférée. * Alléluia, alléluia.",
+   "page": "[174]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "fcbdb200bac7"
+  },
+  {
+   "la_sha1": "9ec2a6185f8f",
+   "la": "℣. Diffúsa est grátia in lábiis tuis, allelúja.",
+   "heure": "laudes, none, vêpres",
+   "fr": "℣. Elle est répandue, la grâce, sur tes lèvres, alléluia.",
+   "page": "[172]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "0a9d76f12a23",
+   "note": "au Commun de la Sainte Vierge (p. [219]) : « sur vos lèvres »"
+  },
+  {
+   "la_sha1": "250725b8785b",
+   "la": "℟. Proptérea benedíxit te Deus in ætérnum, allelúja.",
+   "heure": "laudes, none, vêpres",
+   "fr": "℟. C'est pourquoi le Seigneur t'a bénie pour l'éternité, alléluia.",
+   "page": "[165]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "2b009d683bf5"
+  },
+  {
+   "la_sha1": "dcf90c429ff2",
+   "la": "[r]Ant.[/r] Ave María, grátia plena, * Dóminus tecum, allelúja.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Salut Marie pleine de grâce ; * Le Seigneur est avec vous, alléluia.",
+   "page": "[223]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "f04e287feafd"
+  },
+  {
+   "la_sha1": "49fc0787653f",
+   "la": "℣. Benedícta tu in muliéribus, allelúja.",
+   "heure": "laudes",
+   "fr": "℣. Bénie vous êtes entre les femmes, alléluia.",
+   "page": "[224]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "93db7cc40588"
+  },
+  {
+   "la_sha1": "04a3f66e99e1",
+   "la": "℟. Et benedíctus fructus ventris tui, allelúja.",
+   "heure": "laudes",
+   "fr": "℟. Et béni est le fruit de votre sein, alléluia.",
+   "page": "[224]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "a49caa426e6e"
+  },
+  {
+   "la_sha1": "1e275f56098a",
+   "la": "℟. Et florébit in ætérnum ante Dóminum, allelúja.",
+   "heure": "sexte",
+   "fr": "℟. Et il fleurira éternellement devant le Seigneur, alléluia.",
+   "page": "[61]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "34f81e775893"
+  },
+  {
+   "la_sha1": "f1fe4c63d231",
+   "la": "℟. Justus germinábit sicut lílium, * Allelúja, allelúja.",
+   "heure": "none",
+   "fr": "℟. Le juste sera fécond comme le lis. * Alléluia, alléluia.",
+   "page": "[61]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "905a224618fa"
+  },
+  {
+   "la_sha1": "965c084d2bba",
+   "la": "[r]Ant.[/r] O Doctor óptime, * Ecclésiæ sanctæ lumen, beáte Petre, divínæ legis amátor, deprecáre pro nobis Fílium Dei, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu, alléluia.",
+   "page": "[132]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "67f1b4ac0536",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Pierre"
+    ]
+   ],
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+  },
+  {
+   "la_sha1": "59b736da45ca",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Petre, divínæ legis amátor, deprecáre pro nobis Fílium Dei, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu, alléluia.",
+   "page": "[132]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "67f1b4ac0536",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Pierre"
+    ]
+   ],
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+  },
+  {
+   "la_sha1": "12153da91315",
+   "la": "[r]Ant.[/r] Regem Confessórum Dóminum, * Veníte, adorémus, allelúja.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Au Seigneur, Roi des Confesseurs, * Venez, offrons l'adoration, alléluia.",
+   "page": "[109]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "64cb1c2bb223"
+  },
+  {
+   "la_sha1": "d96c8df9aa5c",
+   "la": "* Et dedit illi claritátem ætérnam, allelúja.",
+   "heure": "matines",
+   "fr": "* Et il lui a donné une gloire éternelle, alléluia.",
+   "page": "[66]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "a3e0e4310ca8"
+  },
+  {
+   "la_sha1": "0981952131aa",
+   "la": "℟. Et dedit illi claritátem ætérnam, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Et il lui a donné une gloire éternelle, alléluia.",
+   "page": "[66]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "74dd37642cd6"
+  },
+  {
+   "la_sha1": "bf02624e8d82",
+   "la": "* Et ad portas paradísi coronávit eum, allelúja.",
+   "heure": "matines",
+   "fr": "* Et il l'a couronné aux portes du paradis, alléluia.",
+   "page": "[122]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "489bd808151e"
+  },
+  {
+   "la_sha1": "7be6c760b868",
+   "la": "℟. Et ad portas paradísi coronávit eum, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Et il l'a couronné aux portes du paradis, alléluia.",
+   "page": "[122]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "6dc2751d551c"
+  },
+  {
+   "la_sha1": "4393b2555a7b",
+   "la": "* Quia te vidi justum coram me ex ómnibus géntibus, allelúja.",
+   "heure": "matines",
+   "fr": "* Car je t'ai vu juste devant ma face, parmi les gens de toute la nation, alléluia.",
+   "page": "[147]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "c71a768a8cf6"
+  },
+  {
+   "la_sha1": "da6e838e9aba",
+   "la": "℟. Quia te vidi justum coram me ex ómnibus géntibus, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Car je t'ai vu juste devant ma face, parmi les gens de toute la nation, alléluia.",
+   "page": "[147]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "62b6bb4de279"
+  },
+  {
+   "la_sha1": "4e1e61b01d4a",
+   "la": "* Ipse intercédat pro peccátis ómnium populórum, allelúja.",
+   "heure": "matines",
+   "fr": "* Qu'il intercède lui-même pour les péchés de tous les peuples, alléluia.",
+   "page": "[118]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "b31846655df8"
+  },
+  {
+   "la_sha1": "d8dd40b5a933",
+   "la": "℟. Ipse intercédat pro peccátis ómnium populórum, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Qu'il intercède lui-même pour les péchés de tous les peuples, alléluia.",
+   "page": "[118]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "b2813e255e41"
+  },
+  {
+   "la_sha1": "41a92708038b",
+   "la": "* Et implévit eum Dóminus spíritu sapiéntiæ et intelléctus, allelúja.",
+   "heure": "matines",
+   "fr": "* Et le Seigneur l'a rempli de l'Esprit de Sagesse et d'intelligence, alléluia.",
+   "page": "[137]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "aa55732b0c3f"
+  },
+  {
+   "la_sha1": "c8de8f419350",
+   "la": "℟. Et implévit eum Dóminus spíritu sapiéntiæ et intelléctus, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Et le Seigneur l'a rempli de l'Esprit de Sagesse et d'intelligence, alléluia.",
+   "page": "[137]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "e932f83496ae"
+  },
+  {
+   "la_sha1": "0480f8c9af3f",
+   "la": "[r]Ant.[/r] Euge, serve bone * et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui, allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Très bien, serviteur bon et fidèle, parce que tu as été fidèle pour peu de choses, je t'établirai sur beaucoup ; entre dans la joie de ton Seigneur, alléluia.",
+   "page": "[151]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "7f8997b982cc"
+  },
+  {
+   "la_sha1": "052713adf868",
+   "la": "℣. Os justi meditábitur sapiéntiam, allelúja.",
+   "heure": "tierce",
+   "fr": "℣. La bouche du juste redira la sagesse, alléluia.",
+   "page": "[151]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "a381d2036a10"
+  },
+  {
+   "la_sha1": "0c666fd24233",
+   "la": "℟. Et lingua ejus loquétur judícium, allelúja.",
+   "heure": "tierce",
+   "fr": "℟. Et sa langue proclamera le droit, alléluia.",
+   "page": "[151]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "3c9d20402e72"
+  },
+  {
+   "la_sha1": "6275dff3b87f",
+   "la": "℟.br. Os justi meditábitur sapiéntiam, * Allelúja, allelúja.",
+   "heure": "sexte",
+   "fr": "℟.br. La bouche du juste redira la sagesse. * Alléluia, alléluia.",
+   "page": "[152]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "d72d3b8ef822"
+  },
+  {
+   "la_sha1": "6cc9bfdc095a",
+   "la": "℟. Os justi meditábitur sapiéntiam, * Allelúja, allelúja.",
+   "heure": "sexte",
+   "fr": "℟. La bouche du juste redira la sagesse. * Alléluia, alléluia.",
+   "page": "[152]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "8bc1747321fc"
+  },
+  {
+   "la_sha1": "dd0c0fee806a",
+   "la": "℣. Lex Dei ejus in corde ipsíus, allelúja.",
+   "heure": "sexte",
+   "fr": "℣. La loi de Dieu est dans son cœur, alléluia.",
+   "page": "[152]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "1fed2d42c790"
+  },
+  {
+   "la_sha1": "d1926a99c307",
+   "la": "℟. Et non supplantabúntur gressus ejus, allelúja.",
+   "heure": "sexte",
+   "fr": "℟. Et il ne fera pas de faux pas, alléluia.",
+   "page": "[152]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "e62389c136eb"
+  },
+  {
+   "la_sha1": "f087739f1818",
+   "la": "℟.br. Lex Dei ejus in corde ipsíus, * Allelúja, allelúja.",
+   "heure": "none",
+   "fr": "℟.br. La loi de Dieu est dans son cœur. * Alléluia, alléluia.",
+   "page": "[152]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "310ac1427709"
+  },
+  {
+   "la_sha1": "595e6950931f",
+   "la": "℟. Lex Dei ejus in corde ipsíus, * Allelúja, allelúja.",
+   "heure": "none",
+   "fr": "℟. La loi de Dieu est dans son cœur. * Alléluia, alléluia.",
+   "page": "[152]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "f8d3ebfe9d52"
+  },
+  {
+   "la_sha1": "24634cacc4da",
+   "la": "℣. Justum dedúxit Dóminus per vias rectas, allelúja.",
+   "heure": "none",
+   "fr": "℣. Le Seigneur a conduit le juste par des voies droites, alléluia.",
+   "page": "[126]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "f76c50b2d180"
+  },
+  {
+   "la_sha1": "66be8fcfd1c6",
+   "la": "[r]Ant.[/r] Similábo eum * viro sapiénti, qui ædificávit domum suam supra petram, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Je le comparerai à l'homme sage qui a bâti sa maison sur la pierre, alléluia.",
+   "page": "[142]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "9269cad5e2c3"
+  },
+  {
+   "la_sha1": "674aac34f5d5",
+   "la": "* Et vos símiles homínibus exspectántibus dóminum suum, quando revertátur a núptiis, allelúja.",
+   "heure": "matines",
+   "fr": "* Et vous, soyez semblables à des hommes qui attendent que leur maître revienne des noces, alléluia.",
+   "page": "[123]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "1731032c7e45"
+  },
+  {
+   "la_sha1": "42e0c62bb08d",
+   "la": "℟. Et vos símiles homínibus exspectántibus dóminum suum, quando revertátur a núptiis, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Et vous, soyez semblables à des hommes qui attendent que leur maître revienne des noces, alléluia.",
+   "page": "[123]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "d87391cdee05"
+  },
+  {
+   "la_sha1": "65817ead737f",
+   "la": "[r]Ant.[/r] Veni, Sponsa Christi, * áccipe corónam, quam tibi Dóminus præparávit in ætérnum, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Viens, épouse du Christ, reçois la couronne que le Seigneur t'a préparée pour l'éternité, alléluia.",
+   "page": "[162]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "01c6fc320ecb",
+   "note": "à Matines (p. [168]) : « Viens, Épouse du Christ, reçois cette couronne que le Seigneur t'a préparée dans l'éternité. » ; aux secondes Vêpres (p. [175]) : « que Dieu t'a préparée dans l'éternité »"
+  },
+  {
+   "la_sha1": "dc4a8b89b2d1",
+   "la": "[r]Ant.[/r] Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Viens, épouse du Christ, reçois la couronne que le Seigneur t'a préparée pour l'éternité, alléluia.",
+   "page": "[162]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "01c6fc320ecb",
+   "note": "à Matines (p. [168]) : « Viens, Épouse du Christ, reçois cette couronne que le Seigneur t'a préparée dans l'éternité. » ; aux secondes Vêpres (p. [175]) : « que Dieu t'a préparée dans l'éternité »"
+  },
+  {
+   "la_sha1": "a91e341bfc38",
+   "la": "[r]Ant.[/r] Regem Vírginum Dóminum, * Veníte, adorémus, allelúja.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Au Seigneur, Roi des Vierges, * venez, offrons l'adoration, alléluia.",
+   "page": "[162]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "0f53c097b866"
+  },
+  {
+   "la_sha1": "f330559f21c6",
+   "la": "* Et dedúcet te mirabíliter déxtera tua, allelúja.",
+   "heure": "matines",
+   "fr": "* Et elle te conduira merveilleusement, ta droite, alléluia.",
+   "page": "[167]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "65c781ff11ee"
+  },
+  {
+   "la_sha1": "49c94cb95cc8",
+   "la": "℟. Et dedúcet te mirabíliter déxtera tua, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Et elle te conduira merveilleusement, ta droite, alléluia.",
+   "page": "[167]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "360aea861db0"
+  },
+  {
+   "la_sha1": "5e8f9398fa1b",
+   "la": "* Proptérea unxit te Deus, Deus tuus, óleo lætítiæ, allelúja.",
+   "heure": "matines",
+   "fr": "* C'est pourquoi Dieu t'a oint d'un parfum de joie, alléluia.",
+   "page": "[167]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "24d24cc6fa9a"
+  },
+  {
+   "la_sha1": "9cd60bfbc3a8",
+   "la": "℟. Proptérea unxit te Deus, Deus tuus, óleo lætítiæ, allelúja.",
+   "heure": "matines",
+   "fr": "℟. C'est pourquoi Dieu t'a oint d'un parfum de joie, alléluia.",
+   "page": "[167]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "ff3f0a380b7d"
+  },
+  {
+   "la_sha1": "0a636e28b21f",
+   "la": "* Afferéntur tibi in lætítia et exsultatióne, allelúja.",
+   "heure": "matines",
+   "fr": "* Elles te sont présentées dans la joie et l'exultation, alléluia.",
+   "page": "[168]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "c99767c13c49"
+  },
+  {
+   "la_sha1": "ef0b523f42e4",
+   "la": "℟. Afferéntur tibi in lætítia et exsultatióne, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Elles te sont présentées dans la joie et l'exultation, alléluia.",
+   "page": "[168]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "e33e63012b90"
+  },
+  {
+   "la_sha1": "9cf27b27c61a",
+   "la": "* Et veniénte Dómino, introívit cum eo ad núptias, allelúja.",
+   "heure": "matines",
+   "fr": "* Et, à l'arrivée du Seigneur, est entrée avec lui au festin des noces, alléluia.",
+   "page": "[169]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "8cdc73660d0f"
+  },
+  {
+   "la_sha1": "87aed487ff9a",
+   "la": "℟. Et veniénte Dómino, introívit cum eo ad núptias, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Et, à l'arrivée du Seigneur, est entrée avec lui au festin des noces, alléluia.",
+   "page": "[169]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "b4d2f6e300e4"
+  },
+  {
+   "la_sha1": "968ff7dfdae6",
+   "la": "* Ecce sponsus venit, exíte óbviam ei, allelúja.",
+   "heure": "matines",
+   "fr": "* L'époux qui vient, sortez au devant de lui, alléluia.",
+   "page": "[170]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "cbd01ace2d7d",
+   "note": "au Commun des saintes femmes (p. [187]) : « Voici l'époux qui vient, sortez au-devant de lui »"
+  },
+  {
+   "la_sha1": "b7b4a91c607a",
+   "la": "℟. Ecce sponsus venit, exíte óbviam ei, allelúja.",
+   "heure": "matines",
+   "fr": "℟. L'époux qui vient, sortez au devant de lui, alléluia.",
+   "page": "[170]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "6fd229cd5836",
+   "note": "au Commun des saintes femmes (p. [187]) : « Voici l'époux qui vient, sortez au-devant de lui »"
+  },
+  {
+   "la_sha1": "d14828c531c4",
+   "la": "[r]Ant.[/r] Símile est regnum cælórum * hómini negotiatóri quærénti bonas margarítas: invénta una pretiósa, dedit ómnia sua, et comparávit eam, allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Semblable est le royaume des cieux à un commerçant qui cherche de bonnes perles. En ayant trouvé une précieuse, il donna tout ce qu'il avait pour l'acheter, alléluia.",
+   "page": "[172]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "7c1c937b1db9"
+  },
+  {
+   "la_sha1": "2f4a876c215c",
+   "la": "[r]Ant.[/r] Símile est regnum cælórum hómini negotiatóri quærénti bonas margarítas: invénta una pretiósa, dedit ómnia sua, et comparávit eam, allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Semblable est le royaume des cieux à un commerçant qui cherche de bonnes perles. En ayant trouvé une précieuse, il donna tout ce qu'il avait pour l'acheter, alléluia.",
+   "page": "[172]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "7c1c937b1db9"
+  },
+  {
+   "la_sha1": "2f4a876c215c",
+   "la": "[r]Ant.[/r] Símile est regnum cælórum hómini negotiatóri quærénti bonas margarítas: invénta una pretiósa, dedit ómnia sua, et comparávit eam, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le royaume des cieux est semblable à un négociant qui cherche de bonnes perles. En ayant trouvé une précieuse, il a donné tout ce qu'il avait pour l'acheter, alléluia.",
+   "page": "[180]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "7c1c937b1db9"
+  },
+  {
+   "la_sha1": "7250852819ac",
+   "la": "* Múlier timens Dóminum, ipsa laudábitur, allelúja.",
+   "heure": "matines",
+   "fr": "* La femme qui craint le Seigneur est celle qui sera louée, alléluia.",
+   "page": "[185]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "e3981c36baf0"
+  },
+  {
+   "la_sha1": "e28d04d6e903",
+   "la": "℟. Múlier timens Dóminum, ipsa laudábitur, allelúja.",
+   "heure": "matines",
+   "fr": "℟. La femme qui craint le Seigneur est celle qui sera louée, alléluia.",
+   "page": "[185]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "a9764876cdcb"
+  },
+  {
+   "la_sha1": "b6717f8359a6",
+   "la": "* Et panem otiósa non comédit, allelúja.",
+   "heure": "matines",
+   "fr": "* Et le pain elle ne l'a pas mangé dans l'oisiveté, alléluia.",
+   "page": "[186]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "8f7342e4d502"
+  },
+  {
+   "la_sha1": "0baae06c45dc",
+   "la": "℟. Et panem otiósa non comédit, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Et le pain elle ne l'a pas mangé dans l'oisiveté, alléluia.",
+   "page": "[186]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "8fa0d6a2260e"
+  },
+  {
+   "la_sha1": "ce0a0a010506",
+   "la": "* Quem vidi, quem amávi, in quem crédidi, quem diléxi, allelúja.",
+   "heure": "matines",
+   "fr": "* Que j'ai vu, que j'ai aimé, en qui j'ai cru, à qui je me suis attachée, alléluia.",
+   "page": "[187]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "49a9c3fabca5"
+  },
+  {
+   "la_sha1": "c8bf9669e756",
+   "la": "℟. Quem vidi, quem amávi, in quem crédidi, quem diléxi, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Que j'ai vu, que j'ai aimé, en qui j'ai cru, à qui je me suis attachée, alléluia.",
+   "page": "[187]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "087f5697e836"
+  },
+  {
+   "la_sha1": "526770fb61d8",
+   "la": "[r]Ant.[/r] Date ei * de fructu mánuum suárum, et laudent eam in portis ópera ejus, allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Donnez-lui du fruit de ses mains et que ses œuvres la louent aux portes (de la cité), alléluia.",
+   "page": "[189]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "bffb09e1d7d9"
+  },
+  {
+   "la_sha1": "adb7b10ab627",
+   "la": "[r]Ant.[/r] Date ei de fructu mánuum suárum, et laudent eam in portis ópera ejus, allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Donnez-lui du fruit de ses mains et que ses œuvres la louent aux portes (de la cité), alléluia.",
+   "page": "[189]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "bffb09e1d7d9"
+  },
+  {
+   "la_sha1": "aef7122a3451",
+   "la": "[r]Ant.[/r] Sacérdos et Póntifex, * et virtútum ópifex, pastor bone in pópulo, ora pro nobis Dóminum, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Prêtre et Pontife et ouvrier de vertus, bon pasteur au milieu du peuple, priez pour nous le Seigneur, alléluia.",
+   "page": "[108]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "8e9d71002944"
+  },
+  {
+   "la_sha1": "0eacf1a159db",
+   "la": "[r]Ant.[/r] Sacérdos et Póntifex, et virtútum ópifex, pastor bone in pópulo, ora pro nobis Dóminum, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Prêtre et Pontife et ouvrier de vertus, bon pasteur au milieu du peuple, priez pour nous le Seigneur, alléluia.",
+   "page": "[108]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "8e9d71002944"
+  },
+  {
+   "la_sha1": "94a16c53065a",
+   "la": "[r]Ant.[/r] Manum suam apéruit ínopi, et palmas suas exténdit ad páuperem, et panem otiósa non comédit, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Elle a ouvert sa main à l'indigent, et en a tendu les paumes au pauvre, et le pain elle ne l'a pas mangé dans l'oisiveté, alléluia.",
+   "page": "[192]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "c5d4caedfe53"
+  },
+  {
+   "la_sha1": "48966933936c",
+   "la": "* Manus enim mea auxiliábitur ei, allelúja.",
+   "heure": "matines",
+   "fr": "* Car ma main le secourra, alléluia.",
+   "page": "[117]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "4bbfcc9c25a3"
+  },
+  {
+   "la_sha1": "5fd9c7d1a808",
+   "la": "℟. Manus enim mea auxiliábitur ei, allelúja.",
+   "heure": "matines",
+   "fr": "℟. Car ma main le secourra, alléluia.",
+   "page": "[117]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "4114495b9d49"
+  },
+  {
+   "la_sha1": "c6ef862452ea",
+   "la": "[r]Ant.[/r] Euge, serve bone * et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus, allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Fort bien, serviteur, bon et fidèle ! Parce que tu as été fidèle pour peu de choses, je t'en confierai beaucoup, dit le Seigneur, alléluia.",
+   "page": "[125]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "72ec47a603fd"
+  },
+  {
+   "la_sha1": "23685844663f",
+   "la": "℟.br. Elégit eum Dóminus sacerdótem sibi, * Allelúja, allelúja.",
+   "heure": "sexte",
+   "fr": "℟.br. Le Seigneur l'a choisi pour être son prêtre. * Alléluia, alléluia.",
+   "page": "[126]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "47c697b76f0e"
+  },
+  {
+   "la_sha1": "380e66aaa46a",
+   "la": "℟. Elégit eum Dóminus sacerdótem sibi, * Allelúja, allelúja.",
+   "heure": "sexte",
+   "fr": "℟. Le Seigneur l'a choisi pour être son prêtre. * Alléluia, alléluia.",
+   "page": "[126]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "912fcc30163e"
+  },
+  {
+   "la_sha1": "bcb8c49bc9c7",
+   "la": "℣. Tu es sacérdos in ætérnum, allelúja.",
+   "heure": "sexte",
+   "fr": "℣. Tu es prêtre pour l'éternité, alléluia.",
+   "page": "[126]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "92c1236fafa2"
+  },
+  {
+   "la_sha1": "1b8ff831592d",
+   "la": "℟. Secúndum órdinem Melchísedech, allelúja.",
+   "heure": "sexte",
+   "fr": "℟. Selon l'ordre de Melchisédech, alléluia.",
+   "page": "[126]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "3b91f785d23a"
+  },
+  {
+   "la_sha1": "34cc23887f08",
+   "la": "℟.br. Tu es sacérdos in ætérnum, * Allelúja, allelúja.",
+   "heure": "none",
+   "fr": "℟.br. Tu es prêtre pour l'éternité. * Alléluia, alléluia.",
+   "page": "[126]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "ec9eec376e4a"
+  },
+  {
+   "la_sha1": "52845147e8a0",
+   "la": "℟. Tu es sacérdos in ætérnum, * Allelúja, allelúja.",
+   "heure": "none",
+   "fr": "℟. Tu es prêtre pour l'éternité. * Alléluia, alléluia.",
+   "page": "[126]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "b0c7dc972660"
+  },
+  {
+   "la_sha1": "85d99ebd88af",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Gregóri, divínæ legis amátor, deprecáre pro nobis Fílium Dei, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu, alléluia.",
+   "page": "[132]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "6adc59fcc55a",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Grégoire"
+    ]
+   ],
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. »"
+  },
+  {
+   "la_sha1": "d20ea3729393",
+   "la": "[r]Ant.[/r] Amávit eum Dóminus, * et ornávit eum: stolam glóriæ índuit eum, et ad portas paradísi coronávit eum, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur l'a aimé et l'a paré : il l'a revêtu d'une robe de gloire et l'a couronné aux portes du paradis, alléluia.",
+   "page": "[127]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "a9866b39b316"
+  },
+  {
+   "la_sha1": "dc3b777cbe80",
+   "la": "[r]Ant.[/r] Amávit eum Dóminus, et ornávit eum: stolam glóriæ índuit eum, et ad portas paradísi coronávit eum, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur l'a aimé et l'a paré : il l'a revêtu d'une robe de gloire et l'a couronné aux portes du paradis, alléluia.",
+   "page": "[127]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "a9866b39b316"
+  },
+  {
+   "la_sha1": "58a78f21f5df",
+   "la": "[r]Ant.[/r] Dum esset Summus Póntifex, terréna non métuit, sed ad cæléstia regna gloriósus migrávit, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Tandis qu'il était Souverain Pontife, il n'a pas craint les choses de la terre, mais il s'est dirigé, glorieux, vers le royaume céleste, alléluia.",
+   "page": "[127]",
+   "regle": "alléluia ajouté d'après la p. [3]",
+   "d_apres": "e8318047ce9a"
+  }
+ ]
+}

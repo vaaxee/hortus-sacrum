@@ -84,3 +84,19 @@ test('« Le 30 avril » ouvre le mois de Marie : en tête ce jour-là, et avant 
 	await page.getByRole('link', { name: 'précédente' }).click();
 	await expect(titre).toHaveText(/^Le 30 avril/);
 });
+
+test('méditation : le parcours de Chaignon continue d’une année à l’autre, en pause pendant un mois consacré', async ({ page }) => {
+	const choix = page.getByRole('group', { name: 'Méditations de ce jour' }).getByRole('button');
+	// en juillet, le Précieux Sang est en tête ; celle qui attend reste au choix, en dernier, et passe devant le 2 août
+	await page.goto('/meditation?date=2027-07-30');
+	await expect(choix.first()).toContainText('Précieux Sang', { timeout: 60_000 });
+	const attend = (await choix.last().textContent())!;
+	expect(attend).toContain('Chaignon');
+	await page.goto('/meditation?date=2027-08-02');
+	await expect(choix.first()).toHaveText(attend, { timeout: 60_000 });
+	// deux années à lire : la 70e en octobre 2027, la 71e en janvier 2028
+	await page.goto('/meditation?date=2027-10-30');
+	await expect(choix.first()).toHaveText('Chaignon · Jésus-Christ modèle de la parfaite humilité', { timeout: 60_000 });
+	await page.goto('/meditation?date=2028-01-14');
+	await expect(choix.first()).toHaveText('Chaignon · L’humilité. — Son excellence', { timeout: 60_000 });
+});
