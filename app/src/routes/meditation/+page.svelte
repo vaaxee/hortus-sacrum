@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { direction } from '#lib/apparence.ts';
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
-	import { anneeLiturgique, anneesPossibles, iso, jourDu, type Jour } from '#lib/calendrier.ts';
+	import { anneeLiturgique, anneesPossibles, iso, jourDu, type Jour, type JourDeLAnnee } from '#lib/calendrier.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
 	import {
@@ -52,7 +52,7 @@
 	let hamon: Recueil | null = $state(null);
 	let chaignon: Recueil | null = $state(null);
 	/** Tous les jours du parcours de Chaignon, de son origine à l'année de la page ; vide si une année manque. */
-	let annees: Jour[] = $state.raw([]);
+	let annees: JourDeLAnnee[] = $state.raw([]);
 	let mois = $state<Recueil | null>(null);
 	let moisDemain = $state<Recueil | null>(null);
 	let charge = $state(false);
@@ -80,7 +80,7 @@
 		const id = livreDuMois(d);
 		return id ? livre(id, meds, masques) : Promise.resolve(null);
 	};
-	const joursDuParcours = async (d: string): Promise<Jour[]> => {
+	const joursDuParcours = async (d: string): Promise<JourDeLAnnee[]> => {
 		for (const a of anneesPossibles(d)) {
 			if (!(await anneeLiturgique(a))?.some((x) => x.date === d)) continue;
 			const lues = await Promise.all(anneesDuParcours(a).map((x) => anneeLiturgique(x)));
