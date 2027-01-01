@@ -38,6 +38,8 @@ const D_AVANCE = assets
 	.map((f) => '/' + String(f.path).replace(/^\//, ''))
 	.filter((f) => /^\/(data\/recueils|data\/office\/breviaire|data\/office\/breviaire-fr\/hugueny|illustrations)\//.test(f));
 // Les mêmes illustrations en grand ne sont pas prises d'avance : gardées une fois vues, et remplacées sans réseau par la petite.
+// Sauf sur demande (Profil › Réglages, « Garder aussi les grandes images ») : GRANDES, après tout le reste.
+const GRANDES = assets.map((f) => '/' + String(f.path).replace(/^\//, '')).filter((f) => f.startsWith('/oeuvres/'));
 const IMAGES = new Set(assets.map((f) => '/' + String(f.path).replace(/^\//, '')).filter((f) => /^\/(illustrations|oeuvres)\//.test(f)));
 const A_LA_DEMANDE = (url: URL) => url.origin === sw.location.origin && url.pathname.startsWith('/data/');
 
@@ -52,20 +54,24 @@ function reseau(req: Request, ms: number): Promise<Response> {
 	});
 }
 
+/** Pourquoi un téléchargement s'arrête : fini, plus de réseau, plus de place sur l'appareil. */
+type Fin = 'fini' | 'reseau' | 'place';
 /** Un seul téléchargement à la fois : l'ouverture de l'app et le retour du réseau peuvent le demander ensemble. */
-let enCours: Promise<void> | undefined;
+let enCours: Promise<Fin> | undefined;
 const garderTout = () => (enCours ??= toutGarder().finally(() => (enCours = undefined)));
+
+/** Combien de ces fichiers sont dans ce cache. */
+async function dans(nom: string, voulus: string[]) {
+	const la = new Set((await (await caches.open(nom)).keys()).map((r) => decodeURI(new URL(r.url).pathname)));
+	return voulus.filter((f) => la.has(decodeURI(f))).length;
+}
 
 /** Combien de ces fichiers sont déjà sur l'appareil (lib/hors-ligne.ts). */
 async function etatHorsLigne() {
-	const dans = async (nom: string, voulus: string[]) => {
-		const la = new Set((await (await caches.open(nom)).keys()).map((r) => decodeURI(new URL(r.url).pathname)));
-		return voulus.filter((f) => la.has(decodeURI(f))).length;
-	};
 	return { gardes: (await dans(CACHE, A_GARDER)) + (await dans(DONNEES, D_AVANCE)), total: A_GARDER.length + D_AVANCE.length };
 }
 
-async function toutGarder() {
+async function toutGarder(): Promise<Fin> {
 	const donnees = await caches.open(DONNEES);
 	// les illustrations qui ne sont plus livrées, et les polices prises autrefois chez Google, sont effacées de l'appareil
 	for (const r of await donnees.keys()) {
@@ -73,20 +79,63 @@ async function toutGarder() {
 		if (/^fonts\.g(oogleapis|static)\.com$/.test(hostname) || (/^\/(illustrations|oeuvres)\//.test(pathname) && !IMAGES.has(pathname)))
 			await donnees.delete(r);
 	}
-	for (const f of D_AVANCE) {
-		if (await donnees.match(f)) continue;
+	return prendre(donnees, D_AVANCE);
+}
+
+/**
+ * Prendre un à un les fichiers qui manquent : une reprise repart de là où c'était coupé. Réseau perdu ou place épuisée : on
+ * s'arrête, sans rien effacer, et on reprendra à la prochaine ouverture.
+ */
+async function prendre(cache: Cache, fichiers: string[], signal?: AbortSignal, reserve = 0): Promise<Fin> {
+	for (const f of fichiers) {
+		if (signal?.aborted) break;
+		if (await cache.match(f)) continue;
+		if (reserve && (await placeLibre()) < reserve) return 'place';
 		try {
-			const rep = await fetch(f);
-			if (rep.ok) await donnees.put(f, rep);
-		} catch {
-			return; // plus de réseau : on reprendra à la prochaine ouverture
+			const rep = await fetch(f, { signal });
+			if (rep.ok) await cache.put(f, rep);
+		} catch (e) {
+			return (e as DOMException).name === 'QuotaExceededError' ? 'place' : 'reseau';
 		}
 	}
+	return 'fini';
+}
+
+/** Place que les grandes images laissent libre : l'appareil plein, une note ou une coche ne s'enregistrerait plus. */
+const RESERVE = 50e6;
+async function placeLibre() {
+	const { quota, usage } = (await navigator.storage?.estimate?.().catch(() => undefined)) ?? {};
+	return quota === undefined ? Infinity : quota - (usage ?? 0);
+}
+
+/** Les grandes images, quand l'utilisateur les a demandées ; `arret` les interrompt (case décochée). */
+let grandes: Promise<void> | undefined;
+let arret: AbortController | undefined;
+let placePleine = false;
+function garderGrandes() {
+	if (grandes && !arret?.signal.aborted) return grandes;
+	const { signal } = (arret = new AbortController());
+	placePleine = false;
+	const tache: Promise<void> = (async () => {
+		let fin = await garderTout(); // d'abord tout le reste
+		if (fin === 'fini' && !signal.aborted) fin = await prendre(await caches.open(DONNEES), GRANDES, signal, RESERVE);
+		if (!signal.aborted) placePleine = fin === 'place';
+	})().finally(() => {
+		if (grandes === tache) grandes = undefined;
+	});
+	return (grandes = tache);
+}
+
+async function etatGrandes() {
+	return { gardees: await dans(DONNEES, GRANDES), total: GRANDES.length, placePleine };
 }
 
 sw.addEventListener('message', (e) => {
 	if (e.data === 'tout-garder') e.waitUntil(garderTout());
+	if (e.data === 'grandes-images') e.waitUntil(garderGrandes());
+	if (e.data === 'grandes-images-arret') arret?.abort();
 	const port = e.ports[0];
+	if (e.data === 'etat-grandes-images' && port) e.waitUntil(etatGrandes().then((x) => port.postMessage(x)));
 	if (e.data === 'etat-hors-ligne' && port) e.waitUntil(etatHorsLigne().then((x) => port.postMessage(x)));
 });
 

@@ -1,4 +1,6 @@
 declare global {
+	/** Octets de static/oeuvres, mesurés à la construction (vite.config.ts). */
+	const __POIDS_GRANDES_IMAGES__: number;
 	namespace App {
 		interface PageState {
 			/** Carte de communion ouverte sur Aujourd'hui (`/`). */
