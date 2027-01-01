@@ -1,3 +1,6 @@
+Depuis le 1er janvier 2027, les fautes évidentes ci-dessous que l'exemplaire de 1855 permet de corriger le sont dans l'app : coquilles_1855.tsv,
+coquilles.py, docs/audits/COQUILLES_SOMME_2027-01-01.md. Les pages de ce dossier restent telles que 1880 les imprime ; « gardées » s'entend d'elles.
+
 Iª q. 12-13, pages 184 à 271 du scan de 1880 : relues sur l'image, une ligne par ligne imprimée. Reste : porter dans corrections_fr.txt, construire, second regard, tests, PR.
 Marquées ⟦?⟧ (absentes des deux exemplaires) : p. 244 dernière ligne ; p. 247 l. 1 « dépendanc⟦?⟧ ».
 Fautes d'impression gardées : 191 connoisance, veront ; 184 esence ; 192 dependant ; 203 « qui'l dit », « de même afin, que vous » ; 205 « cette lumière. » ;

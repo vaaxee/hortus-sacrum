@@ -88,7 +88,7 @@ describe('Hugueny, mot pour mot', () => {
 	});
 });
 
-describe('coquilles du livre : cinquante-sept corrigées à l’écran (accords du 1er janvier 2027), gardées dans la donnée', () => {
+describe('coquilles du livre : soixante et onze corrigées à l’écran (accords du 1er janvier 2027), gardées dans la donnée', () => {
 	/** [imprimé, montré, pages] ; liste et raisons : docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md. */
 	const COQUILLES: [string, string, string][] = [
 		['notre puissance', 'votre puissance', '245'],
@@ -148,7 +148,22 @@ describe('coquilles du livre : cinquante-sept corrigées à l’écran (accords 
 		['vécut Constantin', 'vécut Constance', 'III, 98'],
 		['Léon XIII1', 'Léon XIII', 'III, 99'],
 		['Athanase, Evêque', 'Athanase, Évêque', 'III, 99'],
-		['toute le terre', 'toute la terre', 'III, 107']
+		['toute le terre', 'toute la terre', 'III, 107'],
+		// Triduum et octave de Pâques : fascicule, page
+		['alourdi ma chaine', 'alourdi ma chaîne', 'VII, 68'],
+		["s'ils ne les avait", "s'il ne les avait", 'VII, 77'],
+		['Hatons-nous', 'Hâtons-nous', 'VII, 89'],
+		["par ce qu'ils a souffert", "par ce qu'il a souffert", 'VII, 92'],
+		['mort de la Croix', 'mort de la Croix.', 'VII, 94'],
+		['desseins mèmes', 'desseins mêmes', 'VII, 109'],
+		['en es arrivé à', 'en es arrivée à', 'VII, 112'],
+		['du jugement. il a', 'du jugement, il a', 'VII, 112'],
+		['Moise, en effet', 'Moïse, en effet', 'VII, 119'],
+		["d'un testament ; il", "d'un testament, il", 'VII, 119'],
+		['Un Ange du Seigneur, descendit', 'Un Ange du Seigneur descendit', 'VII, 133'],
+		['vos concitoyens ?', 'vos concitoyens ? »', 'VII, 136'],
+		["qu'ils aient revêtus", "qu'ils soient revêtus", 'VII, 157'],
+		['fêtes pascales nous méritions', 'fêtes pascales, nous méritions', 'VII, 175']
 	];
 	const montre = JSON.stringify(heures);
 	const imprime = pieces.map((p) => p.fr).join('\n');
@@ -162,7 +177,7 @@ describe('coquilles du livre : cinquante-sept corrigées à l’écran (accords 
 		const changees = pieces.filter((p) =>
 			p.a_l_ecran?.some(([a]) => COQUILLES.some(([c]) => a.includes(c.replace(/.*(?=votre Martyre)/, ''))))
 		);
-		expect(changees).toHaveLength(71);
+		expect(changees).toHaveLength(86);
 		const sansAlleluia = (p: (typeof pieces)[number]) =>
 			!/allel/i.test(p.la) && p.a_l_ecran!.every(([a, b]) => a.replace(', alléluia', '') === b && a !== b);
 		const reste = pieces.filter((x) => !changees.includes(x) && x.a_l_ecran);

@@ -16,7 +16,8 @@ Références : `README.md` (« Générer une année »), `docs/cahier/SPEC.md` �
 - Sortie : `data/calendar/AAAA-AAAA.json` (champ `tempora`), copié par `app/scripts/seed.mjs`.
 - `AAAA` = année du premier dimanche de l'Avent (`2026` → 2026-2027).
 - `engine/legacy/` : ancien moteur, référence seulement.
-- Pas de propre de France (décision du 12 nov.) ; calendrier romain universel.
+- Calendrier romain universel, et par-dessus le propre de France (décision du 1er janv. 2027, qui remplace celle du 12 nov.) :
+  `propres.py` → `data/calendar-france/` (différences seules), `tests/test_propre_france.py`, `docs/conception/PROPRE_DE_FRANCE.md`.
 
 ## Données Divinum Officium (non versionnées)
 
