@@ -85,6 +85,8 @@ test('communion spirituelle : formule d’un recueil, le lundi pour les âmes du
 	await carte.getByRole('button', { name: 'Prière', exact: true }).click();
 	await expect(carte.getByRole('heading', { name: 'Communion spirituelle pour les âmes du purgatoire' })).toBeVisible();
 	await expect(carte.getByRole('group', { name: 'Prière du jour' })).toContainText('Lundi, les âmes du purgatoire');
+	// la carte a fini de tourner : pendant le demi-tour, un toucher tombe à côté du bouton
+	await carte.locator('.carte').evaluate((e) => Promise.all(e.getAnimations().map((x) => x.finished)));
 	await carte.getByRole('button', { name: 'Indulgences' }).click();
 	await expect(carte.getByText('quelle qu’en soit la formule : 3 ans', { exact: false })).toBeVisible();
 	expect(erreurs).toEqual([]);
