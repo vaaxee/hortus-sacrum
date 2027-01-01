@@ -1,5 +1,5 @@
 {
- "_note": "Intitulés latins de l'édition léonine (t. IV, Rome 1888, archive.org operaomniaiussui04thom ; depuis la q. 50, t. V, Rome 1889, operaomniaiussu05thom), relus sur l'image (planche_leo.py). Imprimés en capitales ; transcrits ici en minuscules, majuscules aux noms propres (Deus, Scriptura) comme dans le corps du texte léonin. La mention « in … articulos divisa » n'est pas reprise.",
+ "_note": "Intitulés latins de l'édition léonine (t. IV, Rome 1888, archive.org operaomniaiussui04thom ; depuis la q. 50, t. V, Rome 1889, operaomniaiussu05thom), relus sur l'image (planche_leo.py). Imprimés en capitales ; transcrits ici en minuscules, majuscules aux noms propres (Deus, Scriptura) comme dans le corps du texte léonin. La mention « in … articulos divisa » n'est pas reprise. Questions d’un seul article (q. 71, 72 : « Articulus unicus ») : le titre de la question.",
  "1": {
   "titre": "De sacra doctrina, qualis sit, et ad quae se extendat",
   "page_scan": 23,
@@ -714,6 +714,95 @@
    "2": "Utrum voluntas Daemonum sit obstinata in malo",
    "3": "Utrum dolor sit in Daemonibus",
    "4": "Utrum aer iste sit locus poenalis Daemonum"
+  }
+ },
+ "65": {
+  "titre": "De opere creationis creaturae corporalis",
+  "page_scan": 157,
+  "articles": {
+   "1": "Utrum creatura corporalis sit a Deo",
+   "2": "Utrum creatura corporalis sit facta propter Dei bonitatem",
+   "3": "Utrum creatura corporalis sit producta a Deo mediantibus Angelis",
+   "4": "Utrum formae corporum sint ab Angelis"
+  }
+ },
+ "66": {
+  "titre": "De ordine creationis ad distinctionem",
+  "page_scan": 163,
+  "articles": {
+   "1": "Utrum informitas materiae tempore praecesserit formationem ipsius",
+   "2": "Utrum una sit materia informis omnium corporalium",
+   "3": "Utrum caelum empyreum sit concreatum materiae informi",
+   "4": "Utrum tempus sit concreatum materiae informi"
+  }
+ },
+ "67": {
+  "titre": "De opere distinctionis secundum se",
+  "page_scan": 172,
+  "articles": {
+   "1": "Utrum lux proprie in spiritualibus dicatur",
+   "2": "Utrum lux sit corpus",
+   "3": "Utrum lux sit qualitas",
+   "4": "Utrum convenienter lucis productio in prima die ponatur"
+  }
+ },
+ "68": {
+  "titre": "De opere secundae diei",
+  "page_scan": 177,
+  "articles": {
+   "1": "Utrum firmamentum sit factum secunda die",
+   "2": "Utrum aquae sint supra firmamentum",
+   "3": "Utrum firmamentum dividat aquas ab aquis",
+   "4": "Utrum sit unum caelum tantum"
+  }
+ },
+ "69": {
+  "titre": "De opere tertiae diei",
+  "page_scan": 183,
+  "articles": {
+   "1": "Utrum aquarum congregatio convenienter dicatur facta tertia die",
+   "2": "Utrum plantarum productio convenienter tertia die facta legatur"
+  }
+ },
+ "70": {
+  "titre": "De opere ornatus, quantum ad quartam diem",
+  "page_scan": 186,
+  "articles": {
+   "1": "Utrum luminaria debuerint produci quarta die",
+   "2": "Utrum convenienter causa productionis luminarium describatur",
+   "3": "Utrum luminaria caeli sint animata"
+  }
+ },
+ "71": {
+  "titre": "De opere quintae diei",
+  "page_scan": 191,
+  "articles": {
+   "1": "De opere quintae diei"
+  }
+ },
+ "72": {
+  "titre": "De opere sextae diei",
+  "page_scan": 193,
+  "articles": {
+   "1": "De opere sextae diei"
+  }
+ },
+ "73": {
+  "titre": "De iis quae pertinent ad septimum diem",
+  "page_scan": 195,
+  "articles": {
+   "1": "Utrum completio divinorum operum debeat septimo diei adscribi",
+   "2": "Utrum Deus septima die requievit ab omni opere suo",
+   "3": "Utrum benedictio et sanctificatio debeatur diei septimae"
+  }
+ },
+ "74": {
+  "titre": "De omnibus septem diebus in communi",
+  "page_scan": 198,
+  "articles": {
+   "1": "Utrum sufficienter isti dies enumerentur",
+   "2": "Utrum omnes isti dies sint unus dies",
+   "3": "Utrum Scriptura utatur convenientibus verbis ad exprimendum opera sex dierum"
   }
  }
 }

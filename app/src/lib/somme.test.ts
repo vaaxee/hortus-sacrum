@@ -73,7 +73,10 @@ describe('Somme : données', () => {
 				if (!a.sed_contra.la && !a.sed_contra.fr) expect(a.notes?.join(' '), a.ref).toMatch(/n’a pas de « Sed contra »/);
 				// Iª q. 29 a. 1 : Lachat en traduit un que la léonine n'a pas
 				if (!a.sed_contra.la && a.sed_contra.fr) expect(a.notes?.join(' '), a.ref).toMatch(/léonine n’a pas de « Sed contra »/);
-				for (const p of [...a.objections, ...(a.sed_contra.la ? [a.sed_contra] : []), a.respondeo, ...a.reponses]) {
+				// Iª q. 74 a. 3 : ni la léonine ni Lachat n'ont de corps d'article, et la note le dit
+				const corps = !!(a.respondeo.la || a.respondeo.fr);
+				if (!corps) expect(a.notes?.join(' '), a.ref).toMatch(/n’a pas de corps/);
+				for (const p of [...a.objections, ...(a.sed_contra.la ? [a.sed_contra] : []), ...(corps ? [a.respondeo] : []), ...a.reponses]) {
 					expect(p.la.trim(), a.ref).not.toBe('');
 					// Lachat omet parfois le « Sed contra » (Iª q. 1 a. 5) : le manque est dit dans les notes de l'article
 					if (p === a.sed_contra && !p.fr) expect(a.notes?.join(' '), a.ref).toMatch(/Sed contra/);
@@ -123,8 +126,8 @@ describe('Somme : données', () => {
 		const nu = (s: string) => s.replace(/\(\d\)|[\s\-¶§¤]/g, '').replaceAll('’', "'");
 		for (const q of questions.filter((x) => x.question >= 14)) {
 			const [p0, p1] = q.source.pages_fr;
-			// tome II depuis la q. 27 : pages dans texte/t2/, page imprimée = page du scan moins 9 (tome I : moins 3)
-			const [decalage, tome] = q.question >= 27 ? [9, 't2/'] : [3, ''];
+			// tome II depuis la q. 27, III depuis la q. 65 : pages dans texte/t2/ et t3/, page imprimée = page du scan moins 9 (tome I : moins 3)
+			const [decalage, tome] = q.question >= 65 ? [9, 't3/'] : q.question >= 27 ? [9, 't2/'] : [3, ''];
 			let livre = '';
 			for (let n = p0 + decalage; n <= p1 + decalage; n++) livre += readFileSync(new URL(`${tome}${n}.txt`, pages), 'utf8');
 			livre = nu(livre);
@@ -144,8 +147,8 @@ describe('Somme : données', () => {
 			expect(c.f1880, ou).not.toBe(c.f1855);
 			expect([combien(c.f1880), combien(c.f1855)], ou).toEqual([0, 1]);
 			const [p0, p1] = q.source.pages_fr;
-			const imprimee = c.page - (c.tome === 2 ? 9 : 3);
-			expect(c.tome, ou).toBe(c.question >= 27 ? 2 : 1);
+			const imprimee = c.page - (c.tome >= 2 ? 9 : 3);
+			expect(c.tome, ou).toBe(c.question >= 65 ? 3 : c.question >= 27 ? 2 : 1);
 			expect(imprimee >= p0 && imprimee <= p1, ou).toBe(true);
 			// corrigées après leur première livraison ; depuis la q. 44, la question arrive déjà corrigée
 			if (c.question <= 43) expect(q.revision, ou).toBeGreaterThanOrEqual(2);
