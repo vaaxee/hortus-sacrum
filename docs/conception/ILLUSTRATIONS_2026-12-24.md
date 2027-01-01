@@ -8,6 +8,7 @@ Demande de l'utilisateur : « ce serait bien d'avoir plus d'illustrations, sur l
   illustrations bichromiques, genre en noir et blanc ou en rouge et blanc, parce qu'on voit rien. Le but, c'est de mettre de la
   couleur ». Donc **des œuvres en couleur seulement**. Retirées : les 68 gravures, et 15 peintures ou enluminures presque sans couleur
   ou trop sombres en petit. Ajoutées : 182. Total : 231 (124 tableaux, 107 enluminures).
+  **Seule exception** (1er janvier 2027) : cinq gravures de Doré, cinq jours par an ; voir « Gustave Doré ».
 - **Où** : cartes de communion ; écran d'accueil et Aujourd'hui ; pages de prière et méditation ; saint, mois et calendrier.
 - **Discrétion** : une image par page, en tête, jamais au milieu du texte. **Deux exceptions : les pages d'Aujourd'hui qui réunissent
   plusieurs prières** (décision du 26 déc., voir « Pages aérées ») **et les trois bréviaires** (décision de
@@ -213,6 +214,20 @@ deux, avec ses autres œuvres : sinon le même tableau resterait huit jours. Le 
 Paris, le 25 janvier 1883 (BnF, *Les Essentiels*, « Gustave Doré, peintre religieux » et chronologie). Dans ce même propos, il
 met sa « véritable religion » dans la charité de saint Paul (1 Co 13), et se dit peu attaché aux rites (Jerrold, *Life of
 Gustave Doré*, 1891, ch. XVI). Les marques de pinceau, en haut à gauche, sont sur la toile : rien n'est retouché.
+
+### Gustave Doré : trois autres peintures et cinq gravures (1er janvier 2027)
+
+Réponse de l'utilisateur, sur planche : « Peintures de Doré : ajouter les trois. Gravures de Doré : oui, cinq jours par an. »
+
+- **Peintures** : *Le Christ quittant le prétoire* (Jésus devant Pilate), *Le Christ condamné* (flagellation et couronnement
+  d'épines), *La Vallée de larmes* (« Venez à moi », S. Matthieu, 11, 25-30, et six prières de confiance ou de peine). Le prétoire
+  et la Vallée sont très larges : leurs côtés sont rognés pour tenir dans les pages de lecture, et le titre dit « détail ».
+- **Gravures** : la règle « en couleur seulement » reçoit cette seule exception. Cinq planches de *La Sainte Bible* de 1866 :
+  Transfiguration (6 août), Jeudi saint, Vendredi saint, Pâques, lundi de Pâques. **Sur la page Lecture du jour seulement**, à la
+  place de son image, jamais en plus ; l'accueil, Aujourd'hui et toutes les autres pages gardent leur tableau en couleur.
+- **Code** : liste à part `gravures` (`quand` : l'office du jour), lue par `gravureDuJour`. Ces œuvres n'ont pas de sujet : aucune
+  autre règle ne peut les choisir. Les planches viennent du PDF de la BnF, redressées et rognées à la main, sans retouche :
+  `construire.py` les garde telles quelles.
 
 Sujets nouveaux : `carmel`, `emmaus`, `apparitions`, `bon-pasteur`, `saint-basile`, `saint-ignace`, `saint-louis`.
 

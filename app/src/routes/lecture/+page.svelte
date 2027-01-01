@@ -7,7 +7,7 @@
 	import { ecrireRef, enClair, lectureDu } from '#lib/ecriture.ts';
 	import { etatDesLectures } from '#lib/programme/lectures.ts';
 	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
-	import { oeuvreDeLecture } from '#lib/illustrations.ts';
+	import { gravureDuJour, oeuvreDeLecture } from '#lib/illustrations.ts';
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
 	import { elementDu } from '#lib/roues-calcul.ts';
 	import { articleDuJour, chargerIndex, chargerQuestion, lireMarque } from '#lib/somme.ts';
@@ -26,7 +26,7 @@
 	const vie = journeeVivante(() => date);
 	const vue = oeuvreDePage(
 		() => date,
-		(d, j) => oeuvreDeLecture(d, [], j)
+		(d, j) => gravureDuJour(d, j) ?? oeuvreDeLecture(d, [], j)
 	);
 
 	const cochesDuJour = vivantSelon(() => {
