@@ -3683,7 +3683,7 @@
   "est_fete_sanctorale": false,
   "propre": null,
   "fichier_divinum_officium": "Tempora/Epi1-0",
-  "introit_incipit": "Exsúltet gáudio pater Justi",
+  "introit_incipit": "Exsúltat gáudio pater Justi",
   "introit": {
    "la": [
     "!Prov 23:24; 23:25",
@@ -3759,23 +3759,22 @@
   "est_fete_sanctorale": true,
   "propre": null,
   "fichier_divinum_officium": "Sancti/01-10",
-  "introit_incipit": "Ecce, advénit dominátor Dóminus",
+  "introit_incipit": "In excélso throno vidi sedére…",
   "introit": {
    "la": [
-    "!Malach 3:1; 1 Par 29:12",
-    "v. Ecce, advénit dominátor Dóminus: et regnum in manu ejus et potéstas et impérium.",
-    "!Ps 71:1",
-    "Deus, judícium tuum Regi da: et justítiam tuam Fílio Regis.",
+    "v. In excélso throno vidi sedére virum, quem adórat multitúdo Angelórum, psalléntes in unum: ecce, cujus impérii nomen est in ætérnum.",
+    "!Ps 99:1",
+    "Jubiláte Deo, omnis terra: servíte Dómino in lætítia.",
     "&Gloria",
-    "v. Ecce, advénit dominátor Dóminus: et regnum in manu ejus et potéstas et impérium."
+    "v. In excélso throno vidi sedére virum, quem adórat multitúdo Angelórum, psalléntes in unum: ecce, cujus impérii nomen est in ætérnum."
    ],
    "fr": [
-    "!Malach 3:1; 1 Par 29:12",
-    "v. Voilà que vient le Seigneur Maître ; le pouvoir est dans sa main, la puissance et l’empire.",
-    "!Ps 71:1",
-    "Ô Dieu, donnez au roi votre jugement et au fils du roi votre justice.",
+    "! ",
+    "v. Sur un trône élevé, j’ai vu un homme que la multitude des Anges adore, chantant en chœur : Voici celui dont l’empire est éternel.",
+    "!Ps 99:1",
+    "Acclamez Dieu, toute la terre : servez le Seigneur avec joie.",
     "&Gloria",
-    "v. Voilà que vient le Seigneur Maître ; le pouvoir est dans sa main, la puissance et l’empire."
+    "v. Sur un trône élevé, j’ai vu un homme que la multitude des Anges adore, chantant en chœur : Voici celui dont l’empire est éternel."
    ]
   },
   "station": null,
@@ -32308,23 +32307,23 @@
   "est_fete_sanctorale": false,
   "propre": null,
   "fichier_divinum_officium": "Tempora/Epi6-0",
-  "introit_incipit": "Adoráte Deum",
+  "introit_incipit": "Dicit Dóminus",
   "introit": {
    "la": [
-    "!Ps 96:7-8",
-    "v. Adoráte Deum, omnes Angeli ejus: audívit, et lætáta est Sion: et exsultavérunt fíliæ Judæ.",
-    "!Ps 96:1",
-    "Dóminus regnávit, exsúltet terra: læténtur ínsulæ multæ.",
+    "!Jer 29:11; 29:12; 29:14",
+    "v. Dicit Dóminus: Ego cógito cogitatiónes pacis, et non afflictiónis: invocábitis me, et ego exáudiam vos: et redúcam captivitátem vestram de cunctis locis.",
+    "!Ps 84:2",
+    "Benedixísti, Dómine, terram tuam: avertísti captivitátem Jacob.",
     "&Gloria",
-    "v. Adoráte Deum, omnes Angeli ejus: audívit, et lætáta est Sion: et exsultavérunt fíliæ Judæ."
+    "v. Dicit Dóminus: Ego cógito cogitatiónes pacis, et non afflictiónis: invocábitis me, et ego exáudiam vos: et redúcam captivitátem vestram de cunctis locis."
    ],
    "fr": [
-    "!Ps 96:7-8",
-    "v. Adorez Dieu, tous ses anges ; Sion l'apprend et se réjouit, et les filles de Juda sont dans l'allégresse.",
-    "!Ps 96:1",
-    "Le Seigneur règne, exulte la terre ; que se réjouissent les îles nombreuses.",
+    "!Jer 29:11; 29:12; 29:14",
+    "v. Ainsi parle le Seigneur : J'ai des pensées de paix et non d'affliction ; vous m'invoquerez, et moi je vous exaucerai, et je ramènerai votre captivité de tous les lieux.",
+    "!Ps 84:2",
+    "Vous avez béni votre terre, Seigneur, vous avez détourné la captivité de Jacob.",
     "&Gloria",
-    "v. Adorez Dieu, tous ses anges ; Sion l'apprend et se réjouit, et les filles de Juda sont dans l'allégresse."
+    "v. Ainsi parle le Seigneur : J'ai des pensées de paix et non d'affliction ; vous m'invoquerez, et moi je vous exaucerai, et je ramènerai votre captivité de tous les lieux."
    ]
   },
   "station": null,

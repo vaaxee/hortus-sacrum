@@ -1,5 +1,5 @@
 // Partitions grégoriennes : l'Introït du jour et les antiennes à la Sainte Vierge, repliées sous « Partition ».
-// Rien ne se charge avant l'appui ; une fois l'app ouverte une première fois, la partition se lit sans réseau.
+// Les notes se chargent quand l'Introït se déplie, l'outil de dessin à l'appui ; une fois l'app ouverte une première fois, la partition se lit sans réseau.
 import { expect, test, type Page } from '@playwright/test';
 
 test.beforeEach(({ page }) => page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1')));
@@ -71,4 +71,31 @@ test('sans réseau, la partition se lit', async ({ page, context }) => {
 	await partition(page).click();
 	await expect(portees(page).locator('svg')).toBeVisible();
 	await context.setOffline(false);
+});
+
+test('notes non chargées : le bouton le dit, puis un nouvel essai réussit et le message s’en va', async ({ browser }) => {
+	const contexte = await browser.newContext({ serviceWorkers: 'block' });
+	const page = await contexte.newPage();
+	await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
+	await page.clock.setFixedTime(new Date('2027-01-06T10:00:00+01:00'));
+	await page.route('**/data/chant/chant.json', (r) => r.abort());
+	await page.goto('/');
+	await ouvrirIntroit(page);
+	await partition(page).click();
+	const echec = page.getByText('La partition ne s’est pas ouverte.');
+	await expect(echec).toBeVisible();
+	await page.unroute('**/data/chant/chant.json');
+	await partition(page).click();
+	await partition(page).click();
+	await expect(portees(page).locator('svg')).toBeVisible();
+	await expect(echec).toHaveCount(0);
+	await contexte.close();
+});
+
+test('11 janvier 2027 : l’Introït du dimanche remis, et sa partition', async ({ page }) => {
+	await page.clock.setFixedTime(new Date('2027-01-11T10:00:00+01:00'));
+	await page.goto('/');
+	await ouvrirIntroit(page);
+	await partition(page).click();
+	await expect(page.getByRole('img', { name: /^Partition : In excélso throno/ })).toBeVisible();
 });

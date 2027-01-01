@@ -27,7 +27,7 @@ export interface Chant {
 	livres: Record<string, string>;
 	pieces: Record<string, Piece>;
 	/** « antienne|verset », tels que le calendrier les donne. */
-	introits: Record<string, { piece: string; ecart?: [missel: string, chant: string][] }>;
+	introits: Record<string, { piece: string; page?: string; ecart?: [missel: string, chant: string][] }>;
 	antiennes: Record<Antienne, string>;
 }
 export interface Partition {
@@ -60,9 +60,10 @@ export function cleIntroit(la: string[]): string {
 	return `${la[i].slice(2).trim()}|${verset.join(' ')}`;
 }
 
-function composer(c: Chant, id: string, pascal: boolean, ecart: [string, string][] = []): Partition {
+function composer(c: Chant, id: string, pascal: boolean, ecart: [string, string][] = [], ailleurs?: string): Partition {
 	const piece = c.pieces[id];
-	const page = piece.page && `${piece.page.includes('-') ? 'pages' : 'page'} ${piece.page}`;
+	const n = ailleurs ?? piece.page;
+	const page = n && `${n.includes('-') ? 'pages' : 'page'} ${n}`;
 	return {
 		piece,
 		source: [c.livres[piece.livre], piece.ajout, page, piece.signes === false && 'notes seules, sans signes'].filter(Boolean).join(', '),
@@ -75,7 +76,7 @@ function composer(c: Chant, id: string, pascal: boolean, ecart: [string, string]
 export function partitionIntroit(c: Chant, introit: Introit, tempora?: string | null): Partition | undefined {
 	const x = c.introits[cleIntroit(introit.la)];
 	if (!x) return undefined;
-	const p = composer(c, x.piece, !!tempora?.startsWith('Pasc'), x.ecart);
+	const p = composer(c, x.piece, !!tempora?.startsWith('Pasc'), x.ecart, x.page);
 	// temps de la Passion : ni Gloria Patri, ni sa finale
 	return introit.la.some((l) => l.startsWith('&Gloria')) ? p : { ...p, gabc: p.gabc.replace(/\(::\) Gló.*$/, '(::)') };
 }

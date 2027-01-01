@@ -121,6 +121,11 @@
    "piece": "336"
   },
   {
+   "antienne": "In excélso throno vidi sedére virum, quem adórat multitúdo Angelórum, psalléntes in unum: ecce, cujus impérii nomen est in ætérnum.",
+   "verset": "Jubiláte Deo, omnis terra: servíte Dómino in lætítia.",
+   "piece": "20"
+  },
+  {
    "antienne": "Justus ut palma florébit: sicut cedrus Líbani multiplicábitur: plantátus in domo Dómini: in átriis domus Dei nostri. (Allelúja, allelúja.)",
    "verset": "Bonum est confitéri Dómino: et psállere nómini tuo, Altíssime.",
    "piece": "108"
@@ -348,7 +353,8 @@
   {
    "antienne": "Nos autem gloriári opórtet in Cruce Dómini nostri Jesu Christi: in quo est salus, vita et resurréctio nostra: per quem salváti et liberáti sumus.",
    "verset": "Deus misereátur nostri, et benedícat nobis: illúminet vultum suum super nos, et misereátur nostri.",
-   "piece": "359"
+   "piece": "359",
+   "page": "183"
   },
   {
    "antienne": "In nómine Jesu omne genu flectátur, cœléstium, terréstrium et infernórum: quia Dóminus factus est obœ́diens usque ad mortem, mortem autem crucis: ideo Dóminus Jesus Christus in glória est Dei Patris.",
@@ -488,7 +494,7 @@
   {
    "antienne": "Cibávit eos ex ádipe fruménti, allelúja: et de petra, melle saturávit eos, allelúja, allelúja.",
    "verset": "Exsultáte Deo, adjutóri nostro: jubiláte Deo Jacob. ",
-   "piece": "62"
+   "piece": "715"
   },
   {
    "antienne": "Accípite jucunditátem glóriæ vestræ, allelúja: grátias agéntes Deo, allelúja: qui vos ad cœléstia regna vocávit, allelúja, allelúja, allelúja.",
@@ -514,6 +520,11 @@
    "antienne": "Benedícta sit sancta Trínitas atque indivísa Unitas: confitébimur ei, quia fecit nobíscum misericórdiam suam.",
    "verset": "Dómine, Dóminus noster, quam admirábile est nomen tuum in univérsa terra!",
    "piece": "349"
+  },
+  {
+   "antienne": "Dómine, in tua misericórdia sperávi: exsultávit cor meum in salutári tuo: cantábo Dómino, qui bona tríbuit mihi.",
+   "verset": "Usquequo, Dómine, oblivísceris me in finem? usquequo avértis fáciem tuam a me?",
+   "piece": "146"
   },
   {
    "antienne": "Cibávit eos ex ádipe fruménti, allelúja: et de petra, melle saturávit eos, allelúja, allelúja, allelúja.",
@@ -806,6 +817,11 @@
    "piece": "766"
   },
   {
+   "antienne": "Dicit Dóminus: Ego cógito cogitatiónes pacis, et non afflictiónis: invocábitis me, et ego exáudiam vos: et redúcam captivitátem vestram de cunctis locis.",
+   "verset": "Benedixísti, Dómine, terram tuam: avertísti captivitátem Jacob.",
+   "piece": "735"
+  },
+  {
    "antienne": "Terríbilis est locus iste: hic domus Dei est et porta cœli: et vocábitur aula Dei. (Allelúja, allelúja.)",
    "verset": "Quam dilécta tabernácula tua, Dómine virtútum! Concupíscit, et déficit ánima mea in átria Dómini.",
    "piece": "923"
@@ -814,11 +830,6 @@
    "antienne": "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beáti Jósaphat Mártyris: de cujus passióne gaudent Angeli et colláudant Fílium Dei.",
    "verset": "Exsultáte, justi, in Dómino: rectos decet collaudátio.",
    "piece": "417"
-  },
-  {
-   "antienne": "Dicit Dóminus: Ego cógito cogitatiónes pacis, et non afflictiónis: invocábitis me, et ego exáudiam vos: et redúcam captivitátem vestram de cunctis locis.",
-   "verset": "Benedixísti, Dómine, terram tuam: avertísti captivitátem Jacob.",
-   "piece": "735"
   },
   {
    "antienne": "Dicit Dóminus: Sermónes mei, quos dedi in os tuum, non defícient de ore tuo: et múnera tua accépta erunt super altáre meum.",
@@ -951,11 +962,6 @@
    "piece": "585"
   },
   {
-   "antienne": "In excélso throno vidi sedére virum, quem adórat multitúdo Angelórum, psalléntes in unum: ecce, cujus impérii nomen est in ætérnum",
-   "verset": "Jubiláte Deo, omnis terra: servíte Dómino in lætítia.",
-   "piece": "20"
-  },
-  {
    "antienne": "Lex Dómini irreprehensíbilis, convértens ánimas: testimónium Dómini fidéle, sapiéntiam præstans párvulis.",
    "verset": "Cœli enárrant glóriam Dei: et ópera mánuum ejus annúntiat firmaméntum.",
    "piece": "1216"
@@ -964,11 +970,6 @@
    "antienne": "Exáudi, Deus, oratiónem meam, et ne despéxeris deprecatiónem meam: inténde in me et exáudi me.",
    "verset": "Contristátus sum in exercitatióne mea: et conturbátus sum a voce inimíci et a tribulatióne peccatóris.",
    "piece": "904"
-  },
-  {
-   "antienne": "Vultum tuum deprecabúntur omnes dívites plebis: adducéntur Regi Vírgines post eam: próximæ ejus adducéntur tibi in lætítia et exsultatióne.",
-   "verset": "Eructávit cor meum verbum bonum: dico ego ópera mea Regi.",
-   "piece": "124"
   },
   {
    "antienne": "Liberátor meus de géntibus iracúndis: ab insurgéntibus in me exaltábis me: a viro iníquo erípies me, Dómine.",

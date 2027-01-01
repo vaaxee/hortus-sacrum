@@ -591,7 +591,7 @@ la p. 148, dont la marge droite est coupée, servirait aussi de contrôle.
   texte entier ; à revoir sur un *Graduale* des années 1930-1950.
 - **Cœur Immaculé de Marie** (22 août), « Adeámus cum fidúcia » : l'antienne est au *Liber usualis* (Marie Médiatrice), mais avec
   un autre psaume. Le verset « Eructávit » de la fête, noté, est à trouver dans un livre de 1945 à 1954.
-- **Signes de Solesmes** de dix Introïts (Assomption, Sacré-Cœur, saints papes, patronage de S. Joseph…) : l'app montre les notes
+- **Signes de Solesmes** de douze Introïts (Christ-Roi, Maternité, Assomption, Sacré-Cœur, saints papes, patronage de S. Joseph…) : l'app montre les notes
   seules, faute d'un livre dont les droits soient sûrs. Piste : feuillets Desclée datés, ou l'avis de l'éditeur.
 - Les jours sans partition (Marie Reine, S. Pie X, vigile de la Pentecôte, Cœur Immaculé : 23 sur 2 179 de 2025 à 2031), l'app ne montre pas le bouton « Partition ».
 

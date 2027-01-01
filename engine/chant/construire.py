@@ -6,7 +6,7 @@ Entrées, versionnées ici :
 - gregobase.json : pièces prises à GregoBase (licence CC0), notation GABC telle quelle, avec transcripteur et adresse ;
 - releve.json : relecture de chaque pièce sur les pages d'un livre imprimé avant 1955 : livre, page, corrections
   (le livre fait foi), et les pièces absentes de ces livres ;
-- choix.json : texte de l'Introït dans l'app (antienne, verset) → pièce.
+- choix.json : texte de l'Introït dans l'app (antienne, verset) → pièce, et sa page quand le livre la redonne ailleurs.
 Le script n'écrit ni note ni parole : il applique le relevé et compare les paroles chantées à celles du Missel de l'app.
 """
 import difflib
@@ -65,6 +65,8 @@ def ecarts(missel: str, chant: str) -> list[list[str]]:
         colle = "".join(map(norme, a))
         while colle.count("".join(map(norme, a[i1:i2]))) > 1 and i2 < len(a) and j2 < len(b):
             i2, j2 = i2 + 1, j2 + 1  # un mot qui revient plus loin : avec le suivant, pour dire lequel
+        while colle.count("".join(map(norme, a[i1:i2]))) > 1 and i2 == len(a) and i1 and j1:
+            i1, j1 = i1 - 1, j1 - 1  # à la fin du texte : avec le précédent
         out.append([" ".join(a[i1:i2]), " ".join(b[j1:j2])])
     return out
 
@@ -128,7 +130,7 @@ def main() -> None:
             chant += " " + paroles(d["tp"])
         ecart = ecarts(missel, chant)
         ecart += ecarts(c["verset"], verset(d))
-        introits[c["antienne"] + "|" + c["verset"]] = {"piece": c["piece"], **({"ecart": ecart} if ecart else {})}
+        introits[c["antienne"] + "|" + c["verset"]] = {"piece": c["piece"], **({"page": c["page"]} if c.get("page") else {}), **({"ecart": ecart} if ecart else {})}
     SORTIE.parent.mkdir(exist_ok=True)
     SORTIE.write_text(json.dumps({"note": "engine/chant/construire.py ; sources : SOURCES_UTILISEES.md, « Chant grégorien ».",
                                   "livres": releve["livres"], "pieces": pieces, "introits": introits,

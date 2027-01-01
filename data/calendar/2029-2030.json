@@ -3550,7 +3550,7 @@
   "est_fete_sanctorale": false,
   "propre": null,
   "fichier_divinum_officium": "Tempora/Epi1-0",
-  "introit_incipit": "Exsúltet gáudio pater Justi",
+  "introit_incipit": "Exsúltat gáudio pater Justi",
   "introit": {
    "la": [
     "!Prov 23:24; 23:25",
@@ -4164,23 +4164,22 @@
   "est_fete_sanctorale": false,
   "propre": null,
   "fichier_divinum_officium": "Tempora/Epi1-6",
-  "introit_incipit": "Vultum tuum deprecabúntur omnes dívites…",
+  "introit_incipit": "In excélso throno vidi sedére…",
   "introit": {
    "la": [
-    "!Ps 44:13; 44:15-16",
-    "v. Vultum tuum deprecabúntur omnes dívites plebis: adducéntur Regi Vírgines post eam: próximæ ejus adducéntur tibi in lætítia et exsultatióne.",
-    "!Ps 44:2",
-    "Eructávit cor meum verbum bonum: dico ego ópera mea Regi.",
+    "v. In excélso throno vidi sedére virum, quem adórat multitúdo Angelórum, psalléntes in unum: ecce, cujus impérii nomen est in ætérnum.",
+    "!Ps 99:1",
+    "Jubiláte Deo, omnis terra: servíte Dómino in lætítia.",
     "&Gloria",
-    "v. Vultum tuum deprecabúntur omnes dívites plebis: adducéntur Regi Vírgines post eam: próximæ ejus adducéntur tibi in lætítia et exsultatióne."
+    "v. In excélso throno vidi sedére virum, quem adórat multitúdo Angelórum, psalléntes in unum: ecce, cujus impérii nomen est in ætérnum."
    ],
    "fr": [
-    "!Ps 44:13; 44:15-16",
-    "v. Tous les puissants de la terre imploreront votre regard. A votre suite viendront des chœurs de vierges, vos compagnes ; elles seront présentées au Roi dans la joie et l’allégresse.",
-    "!Ps 44:2",
-    "Mon cœur éclate en un cantique excellent ; c’est à la gloire du Roi que je consacre mon œuvre.",
+    "! ",
+    "v. Sur un trône élevé, j’ai vu un homme que la multitude des Anges adore, chantant en chœur : Voici celui dont l’empire est éternel.",
+    "!Ps 99:1",
+    "Acclamez Dieu, toute la terre : servez le Seigneur avec joie.",
     "&Gloria",
-    "v. Tous les puissants de la terre imploreront votre regard. A votre suite viendront des chœurs de vierges, vos compagnes ; elles seront présentées au Roi dans la joie et l’allégresse."
+    "v. Sur un trône élevé, j’ai vu un homme que la multitude des Anges adore, chantant en chœur : Voici celui dont l’empire est éternel."
    ]
   },
   "station": null,
@@ -17386,23 +17385,23 @@
   "est_fete_sanctorale": false,
   "propre": null,
   "fichier_divinum_officium": "Tempora/Pent01-1",
-  "introit_incipit": "Benedícta sit sancta Trínitas atque…",
+  "introit_incipit": "Dómine, in tua misericórdia sperávi",
   "introit": {
    "la": [
-    "!Tob 12:6",
-    "v. Benedícta sit sancta Trínitas atque indivísa Unitas: confitébimur ei, quia fecit nobíscum misericórdiam suam.",
-    "!Ps 8:2",
-    "Dómine, Dóminus noster, quam admirábile est nomen tuum in univérsa terra!",
+    "!Ps 12:6",
+    "v. Dómine, in tua misericórdia sperávi: exsultávit cor meum in salutári tuo: cantábo Dómino, qui bona tríbuit mihi.",
+    "!Ps 12:1",
+    "Usquequo, Dómine, oblivísceris me in finem? usquequo avértis fáciem tuam a me?",
     "&Gloria",
-    "v. Benedícta sit sancta Trínitas atque indivísa Unitas: confitébimur ei, quia fecit nobíscum misericórdiam suam."
+    "v. Dómine, in tua misericórdia sperávi: exsultávit cor meum in salutári tuo: cantábo Dómino, qui bona tríbuit mihi."
    ],
    "fr": [
-    "!Tob 12:6.",
-    "v. Bénie soit la Sainte Trinité, l'indivisible Unité ; louons-la, parce qu'elle nous a fait miséricorde.",
-    "!Ps 8:2",
-    "Seigneur, notre Dieu, que votre Nom est admirable sur toute la terre !",
+    "!Ps 12:6",
+    "v. Seigneur, j'espère en votre miséricorde. Mon cœur exulte en votre salut ; je chanterai pour le Seigneur qui m'a comblé de bienfaits.",
+    "!Ps 12:1",
+    "Jusques à quand, Seigneur, m'oublierez-vous toujours ? Jusques à quand détournerez-vous de moi votre face ?",
     "&Gloria",
-    "v. Bénie soit la Sainte Trinité, l'indivisible Unité ; louons-la, parce qu'elle nous a fait miséricorde."
+    "v. Seigneur, j'espère en votre miséricorde. Mon cœur exulte en votre salut ; je chanterai pour le Seigneur qui m'a comblé de bienfaits."
    ]
   },
   "station": null,
@@ -20021,7 +20020,7 @@
   "est_fete_sanctorale": true,
   "propre": null,
   "fichier_divinum_officium": "Sancti/07-16",
-  "introit_incipit": "Gaudeamus omnes in Domino diem…",
+  "introit_incipit": "Gaudeámus omnes in Dómino",
   "introit": {
    "la": [
     "!Sedulius",

@@ -43,8 +43,8 @@ describe('partitions (data/chant/chant.json)', () => {
 			expect(chant.livres).toHaveProperty(p.livre);
 			expect(p.page || p.ajout).toBeTruthy();
 			expect(p.gabc).toMatch(/^\((c|f)b?\d\) /);
-			// ce livre-là a des droits incertains : ses notes, jamais ses signes
-			expect([p.incipit, p.signes === false]).toEqual([p.incipit, p.livre === 'lu1949']);
+			// ce livre et les feuillets ajoutés (1926, 1932) ont des droits incertains : ses notes, jamais ses signes
+			expect([p.incipit, p.signes === false]).toEqual([p.incipit, p.livre === 'lu1949' || !!p.ajout]);
 			if (p.signes === false) expect([p.gabc, p.tp, p.suite].join(' ')).not.toMatch(/\([^)]*[._'][^)]*\)/);
 		}
 	});

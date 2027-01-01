@@ -1,5 +1,6 @@
 <script lang="ts">
-	/** Une partition grégorienne, repliée sous un bouton ; notes et outil de dessin ne se chargent qu'au premier appui. */
+	/** Une partition grégorienne, repliée sous un bouton. Les notes se chargent quand l'Introït est déplié (le bouton
+	 * ne paraît que s'il y a une partition), ou à l'appui pour une antienne ; l'outil de dessin, à l'appui. */
 	import BoutonLangue from './BoutonLangue.svelte';
 	import { chargerChant, dessiner, partitionAntienne, partitionIntroit, type Antienne, type Partition } from './chant.ts';
 	import type { Jour } from './calendrier.ts';
@@ -9,13 +10,15 @@
 	let ouvert = $state(false);
 	let p = $state.raw<Partition>();
 	let echec = $state(false);
+	let essai = $state(0);
 	let largeur = $state(0);
 	let cadre = $state<HTMLElement>();
 	let svg = $state('');
 
-	// l'Introït : le bouton ne paraît que si le livre de chant a la pièce ; une antienne l'a toujours
+	// l'Introït : le bouton ne paraît que si le livre de chant a la pièce, ou s'il faut réessayer ; une antienne l'a toujours
 	$effect(() => {
 		const [j, a] = [jour, antienne];
+		void essai; // un nouvel essai relit le fichier
 		if (!a && !j?.introit) return;
 		if (a && !ouvert) return;
 		let perime = false;
@@ -26,7 +29,12 @@
 		);
 		return () => (perime = true);
 	});
+	function basculer() {
+		ouvert = !ouvert;
+		if (ouvert && echec) essai++;
+	}
 	$effect(() => {
+		void essai;
 		if (!ouvert || !p || !cadre || !largeur) return;
 		const corps = parseFloat(getComputedStyle(cadre).fontSize);
 		let perime = false;
@@ -35,17 +43,21 @@
 			.catch(() => [])
 			.then(() => dessiner(p!.gabc, largeur, corps))
 			.then(
-				(s) => perime || (svg = s),
+				(s) => {
+					if (perime) return;
+					svg = s;
+					echec = false;
+				},
 				() => perime || (echec = true)
 			);
 		return () => (perime = true);
 	});
 </script>
 
-{#if antienne || p}
+{#if antienne || p || echec}
 	<div class="partition">
-		<BoutonLangue nom="Partition" {ouvert} basculer={() => (ouvert = !ouvert)} />
-		{#if ouvert}
+		<BoutonLangue nom="Partition" {ouvert} {basculer} />
+		{#if ouvert && (p || !echec)}
 			<figure>
 				<div
 					class="portees"
@@ -72,7 +84,7 @@
 				{/if}
 			</figure>
 		{/if}
-		{#if echec && ouvert}<p class="echec" role="status">La partition ne s’est pas ouverte. Réessayez avec le réseau.</p>{/if}
+		{#if echec && ouvert}<p class="echec" role="status">La partition ne s’est pas ouverte. Avec le réseau, refermez et rouvrez.</p>{/if}
 	</div>
 {/if}
 

@@ -684,7 +684,8 @@
    "genre": "introit",
    "livre": "gs1908",
    "page": "",
-   "ajout": "feuillet ajouté n° 2577",
+   "ajout": "feuillet ajouté n° 2577, 1926",
+   "signes": false,
    "edits": [
     {
      "ancien": "re(h') vir",
@@ -739,7 +740,8 @@
    "genre": "introit",
    "livre": "gs1908",
    "page": "",
-   "ajout": "feuillet ajouté n° 2720"
+   "ajout": "feuillet ajouté n° 2720, 1932",
+   "signes": false
   },
   "659": {
    "genre": "introit",
@@ -832,11 +834,6 @@
    "genre": "introit",
    "livre": "gs1908",
    "page": "456"
-  },
-  "62": {
-   "genre": "introit",
-   "livre": "gs1908",
-   "page": "[84]-[85]"
   },
   "1141": {
    "genre": "introit",
@@ -1214,6 +1211,18 @@
    "page": "1122¹",
    "signes": false,
    "note": "Commun des Souverains Pontifes (1942)."
+  },
+  "146": {
+   "genre": "introit",
+   "livre": "gs1908",
+   "page": "290",
+   "edits": [
+    {
+     "ancien": "bo(d')",
+     "nouveau": "bo(d)",
+     "quoi": "pas d'ictus imprimé sous « cantábo »"
+    }
+   ]
   },
   "1851": {
    "genre": "antienne",

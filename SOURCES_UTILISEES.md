@@ -576,14 +576,15 @@ Données : `data/chant/chant.json` (187 partitions en notation GABC : 183 Intro�
 | Quoi | Source | État des droits |
 | --- | --- | --- |
 | Notes et signes des Introïts | *Graduale Romanum*, « rhythmicis signis a Solesmensibus monachis diligenter ornatum », Rome-Tournai, Desclée, n° 696, 1908 ; exemplaire de l'abbaye de Talacre, images de Corpus Christi Watershed (`80291-Graduale-Romanum-Solesmes-1908-Reduc.pdf`) | livre de 1908 |
-| Fêtes plus récentes que le livre | feuillet de l'éditeur relié dans le même exemplaire : le Christ-Roi, n° 2577, et la Maternité de la Sainte Vierge, n° 2720, cités comme tels | feuillets non datés, postérieurs à 1925 et à 1931 (institution des deux fêtes) ; dates exactes à établir |
-| Notes seules de dix Introïts que le livre de 1908 n'a pas : Assomption (feuillet n° 2870), Sacré-Cœur, saints papes, S. Joseph en avril, S. Gabriel de l'Addolorata et autres | *Liber usualis*, édition anglaise des bénédictins de Solesmes, Desclée, permis d'imprimer du 3 octobre 1949 ; l'exemplaire a des ajouts postérieurs (Assomption : texte de 1950) | « Copyright 1934 by Desclée » ; **droits incertains** : ses signes ne sont pas repris |
+| Fêtes plus récentes que le livre | feuillet de l'éditeur relié dans le même exemplaire : le Christ-Roi, n° 2577, permis d'imprimer du 3 février 1926, et la Maternité de la Sainte Vierge, n° 2720, du 10 mai 1932, cités comme tels | l'éditeur y réserve ses droits sur les signes (« In universam nostram… rhythmi rationem omnia jura vindicabimus ») : **droits incertains**, notes seules |
+| Notes de dix Introïts que le livre de 1908 n'a pas : Assomption (feuillet n° 2870), Sacré-Cœur, saints papes, S. Joseph en avril, S. Gabriel de l'Addolorata et autres | *Liber usualis*, édition anglaise des bénédictins de Solesmes, Desclée, permis d'imprimer du 3 octobre 1949 ; l'exemplaire a des ajouts postérieurs (Assomption : texte de 1950) | « Copyright 1934 by Desclée » ; **droits incertains** : ses signes ne sont pas repris |
 | Notes et signes des quatre antiennes | *Antiphonale Romanum*, avec les signes de Solesmes, Desclée, n° 820, 1924, p. 213*-215* ; archive.org `antiphonalesacro00cath` | livre de 1924 |
 | Saisie informatique des notes | GregoBase (gregobase.selapa.net), export public ; aucune partition marquée sous droits n'a été prise | CC0 1.0 |
 | Outil de dessin | `exsurge-ts` 2.8.7, notice dans `app/static/licences/exsurge-ts.txt` | MIT |
 
 - **Signes de Solesmes** (point, trait, petit trait vertical) : le chant est ancien, mais ces signes sont l'œuvre de dom Mocquereau
-  (mort en 1930) et de son atelier. Ils sont pris dans les livres de 1908 et 1924, jamais dans une édition postérieure. Les dix Introïts lus dans le *Liber usualis* paraissent sans aucun signe, et l'app le dit sous la
+  (mort en 1930) et de son atelier. Ils sont pris dans les livres de 1908 et 1924, jamais dans une édition postérieure. Les douze Introïts lus dans le *Liber usualis* ou sur les deux
+  feuillets paraissent sans aucun signe, et l'app le dit sous la
   partition (`"signes": false` dans `releve.json` ; un essai le garde). Dans l'Union
   européenne, les droits de dom Mocquereau ont pris fin en 2001 ; ailleurs, la durée peut différer et nous ne l'avons pas
   vérifiée pays par pays.
