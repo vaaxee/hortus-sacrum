@@ -35,9 +35,8 @@
 		return rang > 0 && gagnes > 1 ? Math.round(rang * Math.min(45, 600 / gagnes)) : 0;
 	};
 	const FORMES = [
-		['da-latine da-francaise fr-jour', 'cintre', 40, 0.62],
-		['da-grecque', 'portique', 7.6, 0.25],
-		['da-francaise fr-nuit', 'ogive', 40, 0.62]
+		['da-latine da-francaise', 'cintre', 40, 0.62],
+		['da-grecque', 'portique', 7.6, 0.25]
 	] as const;
 
 	// l'œuvre suivante se lève par-dessus l'ancienne une fois décodée : jamais de vitre vide
@@ -81,11 +80,7 @@
 		</svg>
 	{/each}
 	<span class="cle"><Ornement nom="croix-pattee" taille={22} /></span>
-	<div
-		class="vitre"
-		bind:this={vitre}
-		style="--cintre: {decoupe('cintre')}; --portique: {decoupe('portique')}; --ogive: {decoupe('ogive')}"
-	>
+	<div class="vitre" bind:this={vitre} style="--cintre: {decoupe('cintre')}; --portique: {decoupe('portique')}">
 		{#each couches as { o, k } (k)}
 			{#if absente !== o.id}
 				<img
@@ -188,9 +183,6 @@
 	}
 	:global(:root[data-da='grecque']) .vitre {
 		clip-path: var(--portique);
-	}
-	:global(:root[data-da='francaise'][data-clarte='nuit']) .vitre {
-		clip-path: var(--ogive);
 	}
 	.vitre img {
 		position: absolute;

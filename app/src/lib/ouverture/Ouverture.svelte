@@ -316,8 +316,8 @@
 		paraitre();
 		document.documentElement.classList.remove('accueil-ouvert');
 		const b = vitre.getBoundingClientRect();
-		const { da, clarte } = document.documentElement.dataset;
-		const forme: Forme = da === 'grecque' ? 'portique' : da === 'francaise' && clarte === 'nuit' ? 'ogive' : 'cintre';
+		const { da } = document.documentElement.dataset;
+		const forme: Forme = da === 'grecque' ? 'portique' : 'cintre';
 		const plein = { l: innerWidth, h: innerHeight };
 		const trou = (e: number) => perce(forme, { x: b.left, y: b.top, l: b.width, h: b.height }, plein, e);
 		// assez grand pour que les épaules de l'arche sortent de l'écran

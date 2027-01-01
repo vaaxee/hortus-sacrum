@@ -44,11 +44,11 @@ lot 4 de `PREMIERE_OUVERTURE.md` et s'appuie sur le même socle (« Vos réponse
 
 Moyennes et médianes sur les 364 jours de 2026-2027, lectures non comptées (`minutesDeLaLigne`) :
 
-| Temps | Moyenne | Médiane | De … à |
-|---|---|---|---|
-| L'essentiel | 48 min | 48 min | 47 à 51 |
-| Un peu plus | 1 h 13 | 1 h 12 | 62 à 96 |
-| Tout | 2 h 05 | 2 h 04 | 1 h 54 à 2 h 28 |
+| Temps       | Moyenne | Médiane | De … à          |
+| ----------- | ------- | ------- | --------------- |
+| L'essentiel | 48 min  | 48 min  | 47 à 51         |
+| Un peu plus | 1 h 13  | 1 h 12  | 62 à 96         |
+| Tout        | 2 h 05  | 2 h 04  | 1 h 54 à 2 h 28 |
 
 Les durées montrées sont toujours celles du jour, calculées (`choix-vivants.svelte.ts`), jamais écrites.
 
@@ -57,7 +57,7 @@ Les durées montrées sont toujours celles du jour, calculées (`choix-vivants.s
 Bienvenue, temps, trois groupes (« 1 sur 4 » à « 4 sur 4 »), « Votre journée », entrée. L'arche (`ArcheVivante.svelte`) reste
 d'un bout à l'autre : un rameau par prière gardée, depuis les deux pieds ; la croix à la clef quand tout est pris ; une prière
 touchée y montre son œuvre. À la fin, l'embrasure s'ouvre sur la liste du jour, déjà là dessous (`clip-path`, 850 ms, une fois).
-Cintre, portique à tesselles (grecque), ogive (française, la nuit). Tout est immédiat avec `prefers-reduced-motion`. À regarder
+Plein cintre (latine, française), portique à tesselles (grecque). Tout est immédiat avec `prefers-reduced-motion`. À regarder
 sur un vrai iPhone : seul Chromium a servi aux essais.
 
 Au Profil : `ChoisirMesPrieres.svelte` (`#prieres`), les mêmes lignes (`ListeDesChoix.svelte`). « Effacer mes réponses » n'y

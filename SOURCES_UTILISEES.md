@@ -539,3 +539,17 @@ Pages de chaque pièce, passages douteux et textes laissés : `docs/audits/MANUE
   messe), et 4 que le texte numérisé rendait mal ; les 134 autres sur le texte numérisé. Une faute trouvée et corrigée :
   29 juin, évangile Mt 16, 13-19 (vue 703), et non Mt 25, 14-23. Saint Étienne : le missel imprime Act. 7, 54-60, notre Vulgate
   compte 54-59 ; c'est le même texte.
+
+## Décors de la direction française (1er janvier 2027)
+
+Images libres de droits (« NOT_IN_COPYRIGHT » sur archive.org), exemplaires du Getty Research Institute ; fabrication :
+`engine/illustrations/decors_francais.py`.
+
+| Décor | Livre et planche | Provenance |
+| --- | --- | --- |
+| Voûte d'azur (`voute.webp`) | Decloux et Doury, *Histoire archéologique, descriptive et graphique de la Sainte-Chapelle du Palais*, Paris, Félix Malteste, 1857, « petite voûte au-dessus du banc du roi » | archive.org `gri_33125008522274`, n148 |
+| Bandeau de la nuit (`bande-nuit.webp`) | même ouvrage, pl. 12, rinceaux | même exemplaire, n144 |
+| Cadre doré et bandeau du jour (`cadre.webp`, `bande-clair.webp`) | Pierre de Nolhac, *La chapelle royale de Versailles*, Versailles, Éditions artistiques et scientifiques, 1912, pl. 33, moulures du vestibule (1709-1710) | archive.org `gri_33125011529993`, n88 |
+| La vigne et le blé (`pampre.webp`) | même ouvrage, pl. 113, ancien autel du Saint-Sacrement | même exemplaire, n248 |
+
+Les planches de 1857 montrent le décor restauré au XIXe siècle. Les photographies de 1912 sont en noir : la couleur d'or est de nous.

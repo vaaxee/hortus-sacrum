@@ -153,7 +153,7 @@ describe('dates', () => {
 });
 
 describe('l’arche', () => {
-	const FORMES = ['cintre', 'portique', 'ogive'] as const;
+	const FORMES = ['cintre', 'portique'] as const;
 	it.each(FORMES)('%s : les rameaux montent des deux pieds et se rejoignent à la clef, toujours les mêmes', (forme) => {
 		const r = rameaux(forme, 19, 18);
 		// dix-neuf prières : un vingtième rameau vient avec la croix, les deux côtés se répondent
@@ -179,7 +179,7 @@ describe('l’arche', () => {
 		expect(decoupe(forme)).toMatch(/^polygon\(0% 100%,/);
 	});
 	it('l’ouverture garde le même nombre de points, d’une échelle à l’autre', () => {
-		const t = (e: number) => perce('ogive', { x: 100, y: 60, l: 160, h: 200 }, { l: 390, h: 844 }, e).split(',').length;
+		const t = (e: number) => perce('cintre', { x: 100, y: 60, l: 160, h: 200 }, { l: 390, h: 844 }, e).split(',').length;
 		expect(t(1)).toBe(t(9));
 	});
 });
