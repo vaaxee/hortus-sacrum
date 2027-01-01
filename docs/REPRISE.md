@@ -804,3 +804,6 @@ en attente dans `docs/audits/USAGE_2026-12-31.md`.
       Ni `journee()` ni une seule ligne du programme ne change.
     - **Prière en famille.** La page de saint Jean Eudes (`eudes1906:priere-en-famille`) porte « Le lecteur » et « Tous » là où la voix change,
       selon la rubrique du livre (l'italique au lecteur, les actes à tous) : `reperes.ts`, au rendu seulement, le texte ne bouge pas.
+    - **Signaler une faute.** Bouton au bas de chaque prière livrée (`SignalerFaute.svelte`, `fautes.ts`) : partent, au seul toucher sur
+      « Envoyer », la prière, le passage et la remarque ; ni nom, ni courriel, ni compte. Table `fautes_signalees` en ajout seul, lue par
+      l'utilisateur dans le tableau de bord. **Migration préparée, non appliquée : pas de fusion avant son accord écrit** (sans la table, l'envoi échoue).
