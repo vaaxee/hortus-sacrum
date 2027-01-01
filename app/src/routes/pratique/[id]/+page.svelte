@@ -8,6 +8,8 @@
 	import { iso } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import MesIntentions from '#lib/MesIntentions.svelte';
+	import OraisonPreparee from '#lib/OraisonPreparee.svelte';
+	import { oraisonPreparee } from '#lib/oraison.ts';
 	import {
 		ANGELIQUE,
 		couronneDe,
@@ -640,6 +642,12 @@
 					{@render membres(p.membres)}
 				{/if}
 			{/each}
+
+			{#if oraisonPreparee() && vie.jr?.lectures.some((l) => l.id === 'lec:meditation')}
+				<!-- l'oraison à ses heures, si on l'a demandé : annexe repliée, ni case ni durée ; rien quand la méditation n'est pas au programme -->
+				{#if id === 'prog:priere-du-soir'}<OraisonPreparee {date} moment="veille" />
+				{:else if id === 'prog:angelus'}<OraisonPreparee {date} moment="bouquet" />{/if}
+			{/if}
 
 			{#if petitesOeuvres.size}
 				<div class="colophon">
