@@ -305,7 +305,14 @@
    "la": "℣. Dum lucem habétis, crédite in lucem, ut fílii lucis sitis.",
    "heure": "matines",
    "fr": "℣. Pendant que vous avez la lumière, croyez-en la lumière, afin que vous soyez des enfants de lumière.",
-   "page": "[12]"
+   "page": "[12]",
+   "lecture": "« croyez-en la » à l'impression",
+   "a_l_ecran": [
+    [
+     "croyez-en la",
+     "croyez en la"
+    ]
+   ]
   },
   {
    "la_sha1": "8dcde2f1fcd8",
@@ -564,7 +571,14 @@
    "la": "Quot ergo sunt bona prædicántium, tot sunt ornaménta cælórum. Hinc rursus scriptum est: Verbo Dómini cæli firmáti sunt. Verbum enim Dómini Fílius est Patris. Sed eósdem cælos, vidélicet sanctos Apóstolos, ut tota simul sancta Trínitas ostendátur operáta, repénte de Sancti Spíritus divinitáte adjúngitur: Et Spíritu oris ejus omnis virtus eórum. Cælórum ergo virtus de Spíritu sumpta est: quia mundi hujus potestátibus contraíre non præsúmerent, nisi eos Sancti Spíritus fortitúdo solidásset. Quales namque doctóres sanctæ Ecclésiæ ante advéntum hujus Spíritus fúerint, scimus: et post advéntum illíus, cujus fortitúdinis facti sint, conspícimus.",
    "heure": "matines",
    "fr": "Tous ces biens des prédicateurs de l'Évangile sont donc autant d'ornements des cieux. Ensuite il est encore écrit : par le Verbe du Seigneur les cieux ont été affermis. Or le Verbe du Seigneur est le Fils du Père. Mais pour que ces mêmes cieux, c'est-à-dire les saints apôtres, nous apparaissent comme étant l'œuvre simultanée de la Trinité toute entière, on ajoute aussitôt au sujet de la divinité du Saint-Esprit. Et du Souffle de sa bouche émane tout leur pouvoir. Donc le pouvoir des cieux a été reçu de l'Esprit. C'est pourquoi les apôtres n'eussent point osé résister aux puissances de ce monde, si la force du Saint-Esprit ne les eût affermis. En effet, qu'étaient les docteurs de la sainte Église avant la venue de cet Esprit, nous le savons ; et après sa venue, quelle énergie ont-ils acquise, nous le voyons.",
-   "page": "[17]"
+   "page": "[17]",
+   "lecture": "« toute entière » à l'impression",
+   "a_l_ecran": [
+    [
+     "toute entière",
+     "tout entière"
+    ]
+   ]
   },
   {
    "la_sha1": "03e2a392cb22",

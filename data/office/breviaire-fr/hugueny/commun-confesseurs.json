@@ -2097,7 +2097,14 @@
    "la": "Atténdite quid díxerit, Vos estis sal terræ: per quod osténdit quam necessário ista præcípiat. Non enim de vestra, inquit, tantúmmodo vita, sed de univérso orbe vobis ratio reddénda est. Non ad duas quippe urbes, aut decem, aut vigínti, neque ad unam gentem vos mitto, sicut mittébam prophétas: sed ad omnem terram prorsus ac mare, totúmque mundum, et hunc váriis crimínibus oppréssum.",
    "heure": "matines",
    "fr": "Remarquez ces paroles : vous êtes le sel de la terre ; elles manifestent combien est nécessaire ce qu'il commande. Ce n'est pas, dit Jésus, de votre seule vie, mais du monde entier qu'il vous faut rendre compte. Ce n'est pas à deux villes, ou à dix, ou à vingt, ni à une nation que je vous envoie, comme j'envoyais les Prophètes, mais à la terre toute entière et à la mer et au monde entier, et à ce monde en tant qu'accablé de crimes divers.",
-   "page": "[140]"
+   "page": "[140]",
+   "lecture": "« toute entière » à l'impression",
+   "a_l_ecran": [
+    [
+     "toute entière",
+     "tout entière"
+    ]
+   ]
   },
   {
    "la_sha1": "41b69d7b3c09",
@@ -2874,7 +2881,14 @@
    "la": "Véndite quæ possidétis, et date eleemósynam. Nolíte, inquit, timére, ne propter regnum Dei militántibus, hujus vitæ necessária desint: quin étiam posséssa propter eleemósynam véndite. Quod tunc digne fit, quando quis semel pro Dómino suis ómnibus spretis, nihilóminus post hæc labóre mánuum, unde et victum transígere, et eleemósynam dare queat, operátur. Unde gloriátur Apóstolus, dicens: Argéntum, et aurum, aut vestem nullíus concupívi: ipsi scitis, quóniam ad ea quæ mihi opus erant, et his qui mecum sunt, ministravérunt manus istæ. Ómnia osténdi vobis, quóniam sic laborántes opórtet suscípere infírmos.",
    "heure": "matines",
    "fr": "Vendez ce que vous possédez et donnez-le en aumône. Ne craignez pas, dit-il, que ceux qui combattent pour le royaume de Dieu manquent des choses nécessaires à cette vie ; bien plus, vendez vos biens pour en faire l'aumône. C'est ce que fait dignement, celui qui, après avoir abandonné tous ses biens pour le Seigneur, travaille néanmoins de ses mains, afin de pouvoir acheter sa nourriture et faire l'aumône. D'où cette fierté de l'Apôtre disant : Je n'ai convoîté l'argent ou l'or, ou le vêtement de personne. Vous savez vous-mêmes que mes mains ont pourvu à tous mes besoins et à ceux de mes compagnons. En tout, je vous ai montré qu'il fallait travailler ainsi pour soutenir les faibles.",
-   "page": "[157]"
+   "page": "[157]",
+   "lecture": "« convoîté » à l'impression",
+   "a_l_ecran": [
+    [
+     "convoîté",
+     "convoité"
+    ]
+   ]
   },
   {
    "la_sha1": "1c7d77c2f27e",
