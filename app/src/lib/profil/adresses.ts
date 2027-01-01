@@ -5,6 +5,7 @@
 const ANCRES: Record<string, string> = {
 	'#reponses': '/profil/moi/reponses',
 	'#temperament': '/profil/moi/temperament',
+	'#prieres': '/profil/prieres/choisir',
 	'#couronnes': '/profil/prieres/couronnes',
 	'#reglages': '/profil/application',
 	'#compte': '/profil/application/compte'

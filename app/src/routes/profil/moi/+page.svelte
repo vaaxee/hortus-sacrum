@@ -31,7 +31,7 @@
 				titre: 'Mes consécrations',
 				note: nombre(consecrations, 'consécration', 'consécrations', 'à Jésus par Marie, cordon, scapulaire…')
 			},
-			{ href: '/profil/moi/reponses', titre: 'Vos réponses', note: 'ce que vous portez, le temps de chaque jour' },
+			{ href: '/profil/moi/reponses', titre: 'Vos réponses', note: 'ce que vous portez, ce que vous voulez' },
 			{ href: '/profil/moi/temperament', titre: 'Mon tempérament', note: dominante ? NOMS[dominante].toLowerCase() : 'non indiqué' }
 		]}
 	/>

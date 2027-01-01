@@ -1,19 +1,18 @@
 <script lang="ts">
-	import { afterNavigate } from '$app/navigation';
+	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
 	import Icone from '#lib/design/Icone.svelte';
 	import VosReponses from '#lib/VosReponses.svelte';
 
-	// « ?temps » : droit à la dernière question, le temps de chaque jour
-	let main: HTMLElement;
-	afterNavigate(() => {
-		if (page.url.searchParams.has('temps')) [...main.querySelectorAll('.question')].at(-1)?.scrollIntoView({ block: 'center' });
+	// ancien lien « ?temps » : le temps de chaque jour se choisit avec les prières
+	$effect(() => {
+		if (page.url.searchParams.has('temps')) goto('/profil/prieres/choisir', { replaceState: true });
 	});
 </script>
 
 <svelte:head><title>Vos réponses — Hortus Sacrum</title></svelte:head>
 
-<main class="page entree" bind:this={main}>
+<main class="page entree">
 	<a class="retour" href="/profil/moi"><Icone nom="retour" taille={16} /> Moi</a>
 	<VosReponses />
 </main>
