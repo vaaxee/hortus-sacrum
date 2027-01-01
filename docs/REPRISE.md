@@ -695,6 +695,21 @@ pascal passent avant. Le parcours de Chaignon attend pendant les mois consacrés
 continue d'une année à l'autre depuis l'Avent 2026 : les 106 passent en tête avant la fin d'août 2028. Le rang se compte sur le
 calendrier (`rangParcours`, `anneesDuParcours`), il n'est pas enregistré.
 
+## Chant grégorien (1er janv. 2027, branche `claude/chant-gregorien`)
+
+Choix de l'utilisateur : l'Introït du jour et les quatre antiennes à la Sainte Vierge, avec les signes de Solesmes, sans aucun son.
+- Un bouton « Partition », replié : sous l'Introït d'Aujourd'hui, sous les quatre antiennes des Prières, à la fin de Complies. Un
+  jour sans partition contrôlée n'a pas de bouton.
+- `engine/chant/construire.py` lit `gregobase.json` (saisies CC0), `releve.json` (livre, page, corrections vues sur l'image) et
+  `choix.json` (quel Introït, quelle pièce), et écrit `data/chant/chant.json`. L'app lit ce fichier par `app/src/lib/chant.ts` et le
+  dessine avec `exsurge-ts` (`app/src/lib/Partition.svelte`) ; rien ne se charge avant l'appui, tout est gardé pour le hors-ligne.
+- **Premier lot** : 105 Introïts et 4 antiennes, 850 jours sur 2 191 de 2025 à 2031, 288 dimanches sur 313 ; tous les dimanches du Temps y sont.
+  Les 25 autres sont des fêtes tombées un dimanche (Apôtres, Assomption, Toussaint, Maternité…).
+- **Second lot** : environ 88 Introïts (grandes fêtes de la Sainte Vierge et du Sacré-Cœur, Toussaint, Apôtres, communs des saints), voir `A_FOURNIR.md`. Ajouter une pièce : la comparer à l'image,
+  remplir `releve.json` et `choix.json`, relancer le script, puis `chant.test.ts`.
+- Huit coquilles de Divinum Officium trouvées en comparant les paroles sont corrigées dans `COQUILLES_INTROIT`.
+Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`, `app/tests/e2e/partition.spec.ts`.
+
 ## Reste à faire
 
 1. **Guéranger** : **fait en partie** (13 nov.) : 202 lectures sur 423 reprises du texte propre de domgueranger.net (Avent → temps pascal) et d'abbe-pivert.com (jours et saints choisis jusqu'au temps après la Pentecôte), appariées à l'OCR par recoupement de suites de mots (`engine/recueils/relecture/gueranger/`). Ces transcriptions omettent les pièces latines. Restent en OCR surtout les t. 8, 9, 12-15 (temps après la Pentecôte, sanctoral de juin à novembre) : à corriger sur scans comme Berlioux, ou à reprendre d'une autre transcription.

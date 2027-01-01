@@ -582,3 +582,13 @@ la p. 148, dont la marge droite est coupée, servirait aussi de contrôle.
   et dont la section est vide, en latin comme en français : 18 avril, 27 avril, 16 mai, 29 mai, 15 juin, 17 juin, 9 juillet, 9 septembre,
   25 septembre, 3 octobre, 23 octobre, 14 novembre, 27 novembre, 26 décembre (noms dans `docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`).
   Dire si l'éloge y est lu ce jour-là, et son texte.
+
+## Chant grégorien : Introïts sans partition (1er janv. 2027)
+
+- **Livre de chant d'avant 1955 à trouver** : Marie Reine, « Gaudeámus… Regínæ » (fête de 1954) ; saint Pie X, « Éxtuli eléctum »
+  (canonisé en 1954). Cherché : GregoBase, *Graduale* de 1908, *Liber usualis* vers 1949. Piste : feuillets Desclée de 1954-1955.
+- **Vigile de la Pentecôte**, « Cum sanctificátus fúero » : la messe de la vigile n'a pas de partition au *Graduale* de 1908 avec ce
+  texte entier ; à revoir sur un *Graduale* des années 1930-1950.
+- **Restent à relire sur le livre** (les notes existent) : environ 88 Introïts : l'Immaculée Conception, l'Annonciation, le Sacré-Cœur, le
+  Précieux Sang, l'Assomption (« Signum magnum », texte de 1950), le Cœur Immaculé de Marie, la Maternité, la Toussaint, les Apôtres,
+  et les communs des saints. Ces jours-là, l'app ne montre pas le bouton « Partition ».

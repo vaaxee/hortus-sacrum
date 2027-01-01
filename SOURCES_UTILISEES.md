@@ -555,3 +555,26 @@ Images libres de droits (« NOT_IN_COPYRIGHT » sur archive.org), exemplaires du
 | La vigne et le blé (`pampre.webp`) | même ouvrage, pl. 113, ancien autel du Saint-Sacrement | même exemplaire, n248 |
 
 Les planches de 1857 montrent le décor restauré au XIXe siècle. Les photographies de 1912 sont en noir : la couleur d'or est de nous.
+
+## Chant grégorien : Introïts et antiennes à la Sainte Vierge (1er janvier 2027)
+
+Données : `data/chant/chant.json` (109 partitions en notation GABC : 105 Introïts, 4 antiennes), produites par
+`engine/chant/construire.py`. Chaque partition nomme son livre et sa page, aussi dans l'app.
+
+| Quoi | Source | État des droits |
+| --- | --- | --- |
+| Notes et signes des Introïts | *Graduale Romanum*, « rhythmicis signis a Solesmensibus monachis diligenter ornatum », Rome-Tournai, Desclée, n° 696, 1908 ; exemplaire de l'abbaye de Talacre, images de Corpus Christi Watershed (`80291-Graduale-Romanum-Solesmes-1908-Reduc.pdf`) | livre de 1908 |
+| Fêtes plus récentes que le livre | feuillet de l'éditeur relié dans le même exemplaire : le Christ-Roi, n° 2577, cité comme tel | feuillet non daté, postérieur à 1925 (institution de la fête) ; date exacte à établir |
+| Notes et signes des quatre antiennes | *Antiphonale Romanum*, avec les signes de Solesmes, Desclée, n° 820, 1924, p. 213*-215* ; archive.org `antiphonalesacro00cath` | livre de 1924 |
+| Saisie informatique des notes | GregoBase (gregobase.selapa.net), export public ; aucune partition marquée sous droits n'a été prise | CC0 1.0 |
+| Outil de dessin | `exsurge-ts` 2.8.7, notice dans `app/static/licences/exsurge-ts.txt` | MIT |
+
+- **Signes de Solesmes** (point, trait, petit trait vertical) : le chant est ancien, mais ces signes sont l'œuvre de dom Mocquereau
+  (mort en 1930) et de son atelier. Ils sont pris dans les livres de 1908 et 1924, jamais dans une édition postérieure. Dans l'Union
+  européenne, les droits de dom Mocquereau ont pris fin en 2001 ; ailleurs, la durée peut différer et nous ne l'avons pas
+  vérifiée pays par pays.
+- **Contrôle** : chaque partition a été comparée à l'image de la page, note par note et signe par signe. Les écarts de la saisie
+  sont corrigés selon le livre ; la liste est dans `engine/chant/releve.json` (`edits`), pièce par pièce.
+- **Paroles** : comparées mot pour mot à l'Introït de l'app (`app/src/lib/chant.test.ts`). Vingt-huit Introïts diffèrent du
+  Missel dans le livre de chant lui-même (« sperávi » pour « sperábo »…) : rien n'est retouché, l'écart est dit sous la partition.
+- **Ce que l'app ne fait pas** : aucun son.

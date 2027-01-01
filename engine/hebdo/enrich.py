@@ -90,9 +90,27 @@ INTROITS_SAMEDI_FR = {
 }
 
 # Coquilles de DO dans l'Introït. « fasssent » : français du « Rorate », déjà corrigé dans le livret imprimé
-# (engine/legacy/gen.py). « tácitis » : 8 mai ; « qui fácitis verbum ejus » au Missel de 1939, p. 584.
-COQUILLES_INTROIT = {"fasssent": "fassent", "qui tácitis verbum": "qui fácitis verbum",
-                     "Quand j'aura fait": "Quand j'aurai fait", "ô Très-Haut..": "ô Très-Haut."}
+# (engine/legacy/gen.py). Les autres sont relues sur le Missale Romanum de 1939 (Ratisbonne, Pustet) : 8 mai, p. 584 ;
+# Sainte Famille, p. 46 ; S. Boniface (5 juin), p. 607 ; Notre-Dame du Mont-Carmel (16 juillet), p. 663 ; et, dans le
+# verset du psaume, dimanche de la Passion, p. 136 ; 2e dimanche après la Pentecôte, p. 400 ; les sept Frères martyrs
+# (10 juillet), p. 656 ; S. Camille (18 juillet), p. 664 ; 14e dimanche après la Pentecôte, p. 420 (un « V. » de trop).
+COQUILLES_INTROIT = {
+    "fasssent": "fassent",
+    "qui tácitis verbum": "qui fácitis verbum",
+    "Quand j'aura fait": "Quand j'aurai fait",
+    "ô Très-Haut..": "ô Très-Haut.",
+    "Exsúltet gáudio pater Justi": "Exsúltat gáudio pater Justi",
+    "ultra vos fletus": "ultra vox fletus",
+    "Gaudeamus omnes in Domino diem festum celebrantes sub honore beatae Mariæ Virginis: de cujus assumptione gaudent, "
+    "angeli, et collaudant Filium Dei.":
+    "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Maríæ Vírginis: de cujus solemnitáte gaudent "
+    "Angeli et colláudant Fílium Dei.",
+    "ipsa me de duxérunt": "ipsa me deduxérunt",
+    "Díligam te. Dómine, virtus": "Díligam te, Dómine, virtus",
+    "ex hoc nunc, ei usque": "ex hoc nunc, et usque",
+    "in dic mala": "in die mala",
+    "V. Quam dilécta tabernácula": "Quam dilécta tabernácula",
+}
 
 
 # Autres noms des livres de l'Écriture dans DO, d'une langue ou d'un fichier à l'autre.
