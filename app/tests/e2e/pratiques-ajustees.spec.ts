@@ -120,9 +120,17 @@ test('premiers vendredis et samedis : encore là après la série comptée (28 d
 	// premier lancement : la base se remplit et le plan s'importe avant que la ligne paraisse
 	await expect(ligne).toContainText('Neuf premiers vendredis du mois', { timeout: 20_000 });
 	await expect(ligne).not.toContainText('/9');
-	// 1er mai 2027 : sixième premier samedi, noté sous le Chapelet
+	// 1er mai 2027 : sixième premier samedi, sa ligne à lui, sans compteur
 	await page.goto('/?date=2027-05-01');
-	await expect(page.locator('[id="ligne-prog:chapelet"]')).toContainText('Cinq premiers samedis du mois');
+	const samedi = page.locator('[id="ligne-plan:2026:premier-samedi-du-mois"]');
+	await expect(samedi).toContainText('Cinq premiers samedis du mois');
+	await expect(samedi).not.toContainText('/5');
+	// 2 janvier 2027 : le deuxième, et sa page s'ouvre sur la demande de Notre-Dame
+	await page.goto('/?date=2027-01-02');
+	await expect(samedi).toContainText('Cinq premiers samedis du mois — 2/5');
+	await samedi.getByRole('link').first().click();
+	await expect(page.locator('main')).toContainText('un quart d’heure de méditation sur les mystères du Rosaire');
+	await expect(page.locator('main')).toContainText('Toi, du moins, tâche de me consoler');
 });
 
 /** Remet les roues de litanies d'avant le 31 déc. : quatre le vendredi ; celle du samedi retouchée, sans la roue nouvelle. */

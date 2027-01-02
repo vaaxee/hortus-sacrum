@@ -3987,7 +3987,13 @@
         {"rangs": [1, 5], "texte": "{rang} des cinq premiers samedis, en réparation envers le Cœur immaculé de Marie.", "source": "Livret Le Jardin de l’âme, p. 73 ; révélation privée : Pontevedra, 1925"},
         {"texte": "Premier samedi du mois, en l’honneur du Cœur immaculé de Marie.", "source": "Livret Le Jardin de l’âme, p. 73"}
       ],
-      "annote": "prog:chapelet"
+      "moment": "journee",
+      "ordre": 66,
+      "sections": [
+        {
+          "texte": "jardin:premiers-samedis-du-mois"
+        }
+      ]
     },
     "douze-samedis-avant-l-immaculee-conception": {
       "pourquoi": [

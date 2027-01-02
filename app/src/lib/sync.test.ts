@@ -50,6 +50,7 @@ const enUtc = (d: string) => new Date(d).toISOString().replace('Z', '+00:00');
 class Serveur {
 	docs = new Map<string, Doc>();
 	envois: Doc[] = [];
+	retraits: string[] = [];
 	collections: string[] = permises();
 	/** Fait échouer la prochaine requête. */
 	panne = false;
@@ -210,12 +211,23 @@ class Appareil {
 				gte: (_c: string, v: string) => ((depuis = v), q),
 				range: async (a: number, b: number) => serveur.lire(this.uid!, depuis, a, b),
 				upsert: (l: Doc[]) => ({ select: async () => serveur.upsert(this.uid!, l) }),
-				delete: () => ({
-					eq: async (_c: string, uid: string) => {
-						for (const d of serveur.de(uid)) serveur.docs.delete(`${uid}/${d.collection}:${d.id}`);
-						return { error: null };
-					}
-				})
+				// comme la règle du serveur : jamais que ses propres lignes, quoi que demande l'app
+				eq: (c: string, v: unknown) => filtrer([[c, v]]),
+				delete: () => filtrer([], true)
+			};
+			const filtrer = (filtres: [string, unknown][], ote = false) => {
+				const faire = async () => {
+					if (serveur.panne) return ((serveur.panne = false), { data: null, error: { message: 'coupure' } });
+					const data = serveur.de(this.uid!).filter((d) => filtres.every(([c, v]) => (d as never)[c] === v));
+					if (ote) serveur.retraits.push(...data.map((d) => `${d.user_id}/${d.collection}:${d.id}`));
+					if (ote) for (const d of data) serveur.docs.delete(`${d.user_id}/${d.collection}:${d.id}`);
+					return { data: structuredClone(data), error: null };
+				};
+				return {
+					eq: (c: string, v: unknown) => filtrer([...filtres, [c, v]], ote),
+					limit: (n: number) => faire().then((r) => ({ ...r, data: r.data?.slice(0, n) ?? null })),
+					then: (ok: (r: unknown) => unknown, non: (e: unknown) => unknown) => faire().then(ok, non)
+				};
 			};
 			return q;
 		}
@@ -350,11 +362,13 @@ describe('réinstallation', () => {
 		expect((await b.texte('b')).favori).toBe(true);
 		expect((await b.texte('c')).supprimeLe).toBeTruthy();
 		expect(await b.texte('d')).toBeUndefined();
-		for (const t of ['fetes', 'notes', 'coches', 'faits', 'programme', 'examens', 'recueils', 'meditations', 'versions'] as const)
+		for (const t of ['fetes', 'notes', 'coches', 'faits', 'programme', 'recueils', 'meditations', 'versions'] as const)
 			expect(
 				(await b.db.table(t).toArray()).map((o) => ({ ...o, ...(typeof o.id === 'number' ? { id: 0 } : {}) })),
 				t
 			).toEqual((await a.db.table(t).toArray()).map((o) => ({ ...o, ...(typeof o.id === 'number' ? { id: 0 } : {}) })));
+		// le carnet d'examen, lui, n'est pas dans le compte
+		expect(await b.db.examens.count()).toBe(0);
 		// les rappels sont à réactiver sur cet appareil, avec les mêmes heures
 		expect((await b.db.meta.get('rappels'))?.valeur).toEqual({ matin: '05:45' });
 		for (const k of ['couronnes-vues', 'communion-intentions', 'recueils-masques', 'marque-somme', 'marque-livres', 'passage-livre'])
@@ -1428,32 +1442,6 @@ describe('rien ne se perd', () => {
 			expect((await x.base.versions('textes', 'a')).map((v) => JSON.parse(v.contenu).corps)).toContain('De B.');
 		}
 	});
-	it('le carnet d’examen noté sur deux appareils garde les jours de chacun, par le compte et par le fichier', async () => {
-		const [a, b] = await deux();
-		const combat = (comptes: Ligne, creeLe = DEPART) =>
-			({ id: 'x', examenId: 'e', debut: '2027-01-01', comptes, creeLe, modifieLe: new Date().toISOString() }) as never;
-		const lundi = { midi: 1, soir: 2 };
-		await a.poser().db.examens.put(combat({ '2027-01-04': lundi }));
-		await a.fini();
-		await b.fini();
-		await b.db.examens.put(combat({ '2027-01-04': lundi, '2027-01-05': { midi: 3, soir: null } }));
-		await plusTard();
-		await a.poser().db.examens.put(combat({ '2027-01-04': { midi: null, soir: 2 }, '2027-01-06': { midi: 0, soir: null } }));
-		const s = structuredClone(await a.base.exporter());
-		const c = await neuf();
-		await c.db.examens.put(combat({ '2027-01-07': { midi: 5, soir: null } }));
-		await c.base.importer(s, 'fusionner');
-		expect(Object.keys((await c.db.examens.get('x'))!.comptes)).toEqual(['2027-01-04', '2027-01-06', '2027-01-07']);
-		await a.fini();
-		await b.fini();
-		await a.fini();
-		for (const x of [a, b])
-			expect((await x.db.examens.get('x'))!.comptes).toEqual({
-				'2027-01-04': { midi: null, soir: 2 },
-				'2027-01-05': { midi: 3, soir: null },
-				'2027-01-06': { midi: 0, soir: null }
-			});
-	});
 	it('un autre appareil écrit entre la lecture et l’envoi : rien n’est chassé en silence', async () => {
 		for (const dabord of ['ancien', 'recent'] as const) {
 			serveur = new Serveur();
@@ -1579,19 +1567,6 @@ describe('rien ne se perd', () => {
 		await a.fini();
 		expect(await corps(a)).toBe('Récrit.');
 		expect(serveur.doc(U, `notes:${JOUR}`)!.contenu.corps).toBe('Récrit.');
-	});
-	it('un combat terminé reste terminé quand l’autre appareil y note encore un compte', async () => {
-		const [a, b] = await deux();
-		const combat = { id: 'x', examenId: 'e', debut: '2027-01-01', comptes: {}, creeLe: DEPART };
-		await a.poser().db.examens.put({ ...combat, modifieLe: new Date().toISOString() } as never);
-		await a.fini();
-		await b.fini();
-		await a.db.examens.put({ ...combat, fin: '2027-01-08', modifieLe: new Date().toISOString() } as never);
-		await plusTard();
-		await b.db.examens.put({ ...combat, comptes: { '2027-01-07': { midi: 1, soir: null } }, modifieLe: new Date().toISOString() } as never);
-		for (const x of [a, b, a]) await x.fini();
-		for (const x of [a, b])
-			expect(await x.db.examens.get('x')).toMatchObject({ fin: '2027-01-08', comptes: { '2027-01-07': { midi: 1 } } });
 	});
 	it('changer de compte avec une écriture jamais mise en file : elle attend l’ancien compte, et n’efface rien dans le nouveau', async () => {
 		const a = await (await neuf()).connecter('marie');
@@ -1922,5 +1897,272 @@ describe('sauvegarde', () => {
 		}
 		expect(await a.db.notes.count()).toBe(1);
 		expect((await a.texte('a')).corps).toBe('Ma version.');
+	});
+});
+
+describe('le carnet d’examen reste sur l’appareil', () => {
+	const combat = (comptes: Ligne, plus: Ligne = {}) => ({
+		id: 'x',
+		examenId: 'e',
+		questions: [],
+		resolution: { livre: true },
+		debut: '2027-01-01',
+		comptes,
+		creeLe: DEPART,
+		modifieLe: new Date().toISOString(),
+		...plus
+	});
+	const mettre = (a: Appareil, c: Ligne) => a.poser().db.examens.put(c as never);
+	const comptes = async (a: Appareil, id = 'x') => (await a.db.examens.get(id))?.comptes;
+	const [LUNDI, MARDI, JEUDI] = ['2027-01-04', '2027-01-05', '2027-01-07'];
+	const auCompte = (uid = U) => serveur.de(uid).filter((d) => d.collection === 'examens');
+
+	it('rien ne part, ni à l’écriture, ni à la première connexion, ni à la relecture du compte', async () => {
+		const a = await neuf();
+		await mettre(a, combat({ [LUNDI]: { midi: 1, soir: 2 } }));
+		await a.connecter(U);
+		await mettre(a, combat({ [LUNDI]: { midi: 1, soir: 3 } }));
+		await a.fini();
+		await a.sync.deconnecter();
+		await a.connecter(U);
+		expect(serveur.envois.filter((d) => d.collection === 'examens')).toEqual([]);
+		expect(await a.attente()).toEqual([]);
+		expect(await comptes(a)).toEqual({ [LUNDI]: { midi: 1, soir: 3 } });
+	});
+	it('la copie que le compte avait se lit et se réunit ; un compte ôté ici ne revient pas', async () => {
+		serveur.poser(U, 'examens', combat({ [LUNDI]: { midi: 1, soir: 2 } }));
+		await plusTard();
+		const a = await neuf();
+		await mettre(a, combat({ [MARDI]: { midi: 3, soir: null } }));
+		await a.connecter(U);
+		expect(await comptes(a)).toEqual({ [LUNDI]: { midi: 1, soir: 2 }, [MARDI]: { midi: 3, soir: null } });
+		await plusTard();
+		await mettre(a, combat({ [LUNDI]: { midi: null, soir: 2 }, [MARDI]: { midi: 3, soir: null } }));
+		await a.sync.deconnecter();
+		await a.connecter(U);
+		expect((await comptes(a))![LUNDI]).toEqual({ midi: null, soir: 2 });
+		// un appareil pas encore à jour écrit un jour de plus
+		await plusTard();
+		serveur.poser(U, 'examens', combat({ [LUNDI]: { midi: 1, soir: 2 }, [JEUDI]: { midi: 0, soir: null } }));
+		await a.fini();
+		expect(await comptes(a)).toEqual({
+			[LUNDI]: { midi: null, soir: 2 },
+			[MARDI]: { midi: 3, soir: null },
+			[JEUDI]: { midi: 0, soir: null }
+		});
+		expect(auCompte()).toHaveLength(1);
+	});
+	it('en venant de la version d’avant : ce qui attendait dans la file en sort, et reste ici', async () => {
+		const a = await (await neuf()).connecter(U);
+		const avant = combat({ [LUNDI]: { midi: 1, soir: 2 } });
+		serveur.poser(U, 'examens', avant);
+		await plusTard();
+		const ici = combat({ [LUNDI]: { midi: null, soir: 2 }, [MARDI]: { midi: 4, soir: null } });
+		await mettre(a, ici);
+		await a.db.meta.delete('sync-carnet-recu');
+		await a.db.sortie.put({
+			cle: 'examens:x',
+			collection: 'examens',
+			id: 'x',
+			efface: false,
+			contenu: ici,
+			quand: ici.modifieLe,
+			connues: [avant]
+		} as never);
+		await a.ouvrir();
+		await a.fini();
+		expect(await a.attente()).toEqual([]);
+		expect(await comptes(a)).toEqual(ici.comptes);
+		expect(auCompte()[0].contenu.comptes).toEqual(avant.comptes);
+	});
+	it('le retrait, demandé : tout est ici d’abord, puis ce compte seul se vide ; les autres appareils gardent leur carnet', async () => {
+		serveur.poser(U, 'examens', combat({ [LUNDI]: { midi: 1, soir: 2 } }));
+		serveur.poser('marie', 'examens', combat({ [LUNDI]: { midi: 9, soir: 9 } }));
+		const a = await (await neuf()).connecter(U);
+		const b = await (await neuf()).connecter(U);
+		await b.fete('f');
+		await b.fini();
+		a.poser();
+		// un jour écrit par un appareil pas à jour, après la dernière lecture
+		await plusTard();
+		serveur.poser(U, 'examens', combat({ [LUNDI]: { midi: 1, soir: 2 }, [JEUDI]: { midi: 0, soir: null } }));
+		serveur.poser(U, 'examens', combat({ [MARDI]: { midi: 5, soir: null } }, { id: 'y' }));
+		expect(await a.sync.carnetAuServeur()).toBe(2);
+		expect(await a.sync.retirerCarnetDuServeur()).toBeNull();
+		expect(await a.sync.carnetAuServeur()).toBe(0);
+		expect(await comptes(a)).toEqual({ [LUNDI]: { midi: 1, soir: 2 }, [JEUDI]: { midi: 0, soir: null } });
+		expect(await comptes(a, 'y')).toEqual({ [MARDI]: { midi: 5, soir: null } });
+		// le reste du compte, et l'autre compte, n'ont pas bougé
+		expect(serveur.retraits.sort()).toEqual([`${U}/examens:x`, `${U}/examens:y`]);
+		expect(serveur.doc(U, 'fetes:f')).toBeTruthy();
+		expect(auCompte('marie')).toHaveLength(1);
+		await b.fini();
+		await b.sync.deconnecter();
+		await b.connecter(U);
+		expect(await comptes(b)).toEqual({ [LUNDI]: { midi: 1, soir: 2 } });
+		expect(auCompte()).toEqual([]);
+	});
+	it('rien ne s’efface si le réseau manque, si la base d’ici n’a pas tout, ou si un autre appareil écrit à cet instant', async () => {
+		serveur.poser(U, 'examens', combat({ [LUNDI]: { midi: 1, soir: 2 } }));
+		const a = await (await neuf()).connecter(U);
+		vi.spyOn(console, 'error').mockImplementation(() => undefined);
+		serveur.panne = true;
+		expect(await a.sync.retirerCarnetDuServeur()).toMatch(/Rien n’est perdu/);
+		expect(auCompte()).toHaveLength(1);
+		// la relecture ne trouve pas le combat
+		const vrai = a.db.examens.get.bind(a.db.examens);
+		const muet = vi.spyOn(a.db.examens, 'get').mockImplementation((async () => undefined) as never);
+		expect(await a.sync.retirerCarnetDuServeur()).toMatch(/Rien n’est perdu/);
+		muet.mockRestore();
+		expect(auCompte()).toHaveLength(1);
+		// entre la lecture et l'effacement, l'autre appareil note le jeudi
+		let fois = 0;
+		const guet = vi.spyOn(a.db.examens, 'get').mockImplementation(((id: string) => {
+			if (++fois === 1) serveur.poser(U, 'examens', combat({ [JEUDI]: { midi: 7, soir: null } }));
+			return vrai(id);
+		}) as never);
+		expect(await a.sync.retirerCarnetDuServeur()).toMatch(/autre appareil/);
+		guet.mockRestore();
+		expect(auCompte()[0].contenu.comptes).toEqual({ [JEUDI]: { midi: 7, soir: null } });
+	});
+	it('coupure entre la relecture et l’effacement, ou au milieu : tout est ici ; la reprise finit le retrait', async () => {
+		serveur.poser(U, 'examens', combat({ [LUNDI]: { midi: 1, soir: 2 } }));
+		serveur.poser(U, 'examens', combat({ [MARDI]: { midi: 5, soir: null } }, { id: 'y' }));
+		const a = await (await neuf()).connecter(U);
+		const tout = async () => [await comptes(a), await comptes(a, 'y')];
+		const avant = await tout();
+		vi.spyOn(console, 'error').mockImplementation(() => undefined);
+		const ote = vi.spyOn(serveur.docs, 'delete');
+		// la relecture est faite, le réseau tombe avant le premier effacement
+		const relue = vi.spyOn(a.db.examens, 'get').mockImplementation(((id: string) => {
+			if (id === 'y') serveur.panne = true;
+			return a.db.table('examens').where('id').equals(id).first();
+		}) as never);
+		expect(await a.sync.retirerCarnetDuServeur()).toMatch(/Rien n’est perdu/);
+		relue.mockRestore();
+		expect(ote).not.toHaveBeenCalled();
+		expect(auCompte()).toHaveLength(2);
+		// puis après le premier
+		ote.mockImplementationOnce((k) => ((serveur.panne = true), Map.prototype.delete.call(serveur.docs, k)));
+		expect(await a.sync.retirerCarnetDuServeur()).toMatch(/Rien n’est perdu/);
+		expect(auCompte()).toHaveLength(1);
+		expect(await tout()).toEqual(avant);
+		// l'app rouverte, la personne redemande
+		await a.ouvrir();
+		await a.fini();
+		expect(await tout()).toEqual(avant);
+		expect(await a.sync.retirerCarnetDuServeur()).toBeNull();
+		expect(auCompte()).toEqual([]);
+		expect(await tout()).toEqual(avant);
+	});
+	it('un autre compte ouvert ici ne voit pas le carnet du premier, qui le retrouve à son retour', async () => {
+		const a = await (await neuf()).connecter(U);
+		await mettre(a, combat({ [LUNDI]: { midi: 1, soir: 2 } }));
+		await a.fini();
+		await a.sync.deconnecter();
+		await a.connecter('marie');
+		expect(a.etat().genre).toBe('choix');
+		expect(await a.sync.carnetAuServeur()).toBe(0);
+		expect(await a.sync.retirerCarnetDuServeur()).not.toBeNull();
+		await a.sync.choisir('ouvrir');
+		await a.fini();
+		expect(await a.db.examens.count()).toBe(0);
+		expect(JSON.stringify((await a.base.exporter()).tables)).not.toContain('2027-01-04');
+		await a.sync.deconnecter();
+		await a.connecter(U);
+		await a.sync.choisir('ouvrir');
+		await a.fini();
+		expect(await comptes(a)).toEqual({ [LUNDI]: { midi: 1, soir: 2 } });
+		expect(serveur.envois.filter((d) => d.collection === 'examens')).toEqual([]);
+	});
+	it('« Emporter » : le carnet reste au premier compte, et l’autre ne retire que le sien', async () => {
+		serveur.poser(U, 'examens', combat({ [LUNDI]: { midi: 1, soir: 2 } }));
+		serveur.poser('marie', 'examens', combat({ [MARDI]: { midi: 9, soir: 9 } }));
+		const a = await (await neuf()).connecter(U);
+		await plusTard();
+		await mettre(a, combat({ [LUNDI]: { midi: 1, soir: 2 }, [JEUDI]: { midi: 4, soir: null } }));
+		await a.fini();
+		await a.sync.deconnecter();
+		await a.connecter('marie');
+		await a.sync.choisir('emporter');
+		await a.fini();
+		expect(await comptes(a)).toEqual({ [MARDI]: { midi: 9, soir: 9 } });
+		expect(await a.sync.retirerCarnetDuServeur()).toBeNull();
+		expect(auCompte('marie')).toEqual([]);
+		expect(auCompte()).toHaveLength(1);
+		await a.sync.deconnecter();
+		await a.connecter(U);
+		await a.sync.choisir('ouvrir');
+		await a.fini();
+		expect(await comptes(a)).toEqual({ [LUNDI]: { midi: 1, soir: 2 }, [JEUDI]: { midi: 4, soir: null } });
+		expect(serveur.envois.filter((d) => d.collection === 'examens')).toEqual([]);
+	});
+	it('mise à jour : un combat noté qui n’avait pas pu entrer dans la file ne part pas, ne la bloque pas, et reste', async () => {
+		serveur.poser(U, 'examens', combat({ [LUNDI]: { midi: 1, soir: 2 } }));
+		const a = await (await neuf()).connecter(U);
+		await plusTard();
+		const ici = combat({ [LUNDI]: { midi: 1, soir: 3 } });
+		await mettre(a, ici);
+		await a.fete('f');
+		await a.fini();
+		await a.db.meta.delete('sync-carnet-recu');
+		a.stockage.setItem('sync-a-noter', JSON.stringify({ 'examens:x': ici.modifieLe }));
+		await plusTard();
+		// pendant ce temps, l'ancienne version d'un autre appareil écrit un autre jour
+		serveur.poser(U, 'examens', combat({ [LUNDI]: { midi: 1, soir: 2 }, [JEUDI]: { midi: 0, soir: null } }));
+		await a.ouvrir();
+		await a.fete('g');
+		await a.fini();
+		expect(await a.attente()).toEqual([]);
+		expect(serveur.doc(U, 'fetes:g')).toBeTruthy();
+		expect(serveur.envois.filter((d) => d.collection === 'examens')).toEqual([]);
+		expect(Object.keys((await comptes(a))!)).toEqual([LUNDI, JEUDI]);
+	});
+	it('une vieille sauvegarde restaurée, puis le retrait : la copie déjà reçue se réunit encore, et part', async () => {
+		const a = await neuf();
+		await mettre(a, combat({ [LUNDI]: { midi: 1, soir: null } }));
+		const vieille = structuredClone(await a.base.exporter());
+		await plusTard();
+		const copie = { [LUNDI]: { midi: 1, soir: 2 }, [MARDI]: { midi: 3, soir: null } };
+		serveur.poser(U, 'examens', combat(copie, { fin: '2027-01-08' }));
+		await a.connecter(U);
+		expect(await comptes(a)).toEqual(copie);
+		await a.base.importer(vieille, 'remplacer');
+		await a.fini();
+		expect(await comptes(a)).toEqual({ [LUNDI]: { midi: 1, soir: null } });
+		expect(auCompte()).toHaveLength(1);
+		expect(await a.sync.retirerCarnetDuServeur()).toBeNull();
+		expect(await a.db.examens.get('x')).toMatchObject({ comptes: copie, fin: '2027-01-08' });
+		expect(auCompte()).toEqual([]);
+	});
+	it('par un fichier de sauvegarde : « fusionner » réunit les jours, « remplacer » prend ceux du fichier', async () => {
+		const a = await neuf();
+		await mettre(a, combat({ [LUNDI]: { midi: null, soir: 2 }, [MARDI]: { midi: 0, soir: null } }));
+		const s = structuredClone(await a.base.exporter());
+		for (const mode of ['fusionner', 'remplacer'] as const) {
+			await plusTard();
+			const c = await neuf();
+			await mettre(c, combat({ [LUNDI]: { midi: 4, soir: null }, [JEUDI]: { midi: 5, soir: null } }));
+			await mettre(c, combat({ [JEUDI]: { midi: 6, soir: null } }, { id: 'y' }));
+			await c.base.importer(s, mode);
+			const fichier = { [LUNDI]: { midi: null, soir: 2 }, [MARDI]: { midi: 0, soir: null } };
+			expect(await comptes(c), mode).toEqual(
+				mode === 'remplacer' ? fichier : { ...fichier, [LUNDI]: { midi: 4, soir: 2 }, [JEUDI]: { midi: 5, soir: null } }
+			);
+			expect(await c.db.examens.count(), mode).toBe(mode === 'remplacer' ? 1 : 2);
+		}
+	});
+	it('appareil plein : ce qui vient du compte ne s’écrit pas, donc rien ne s’y efface', async () => {
+		const a = await (await neuf()).connecter(U);
+		serveur.poser(U, 'examens', combat({ [LUNDI]: { midi: 1, soir: 2 } }));
+		vi.spyOn(console, 'error').mockImplementation(() => undefined);
+		const plein = vi.spyOn(a.db.examens, 'put').mockRejectedValue(new DOMException('plein', 'QuotaExceededError'));
+		expect(await a.sync.retirerCarnetDuServeur()).toMatch(/Rien n’est perdu.*place/);
+		expect(auCompte()).toHaveLength(1);
+		expect(serveur.retraits).toEqual([]);
+		plein.mockRestore();
+		expect(await a.sync.retirerCarnetDuServeur()).toBeNull();
+		expect(await comptes(a)).toEqual({ [LUNDI]: { midi: 1, soir: 2 } });
+		expect(auCompte()).toEqual([]);
 	});
 });

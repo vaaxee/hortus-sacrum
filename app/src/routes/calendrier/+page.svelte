@@ -23,6 +23,7 @@
 	import { chargerIllustrations, illustrationDuMois, selonDirection, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import { db } from '#lib/db.ts';
 	import { vivant } from '#lib/live.ts';
+	import { sansDoublon } from '#lib/propre-de-france.ts';
 	import type { FetePerso } from '#lib/types.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 
@@ -51,7 +52,19 @@
 	});
 
 	const fetes = vivant(() => db.fetes.toArray(), [] as FetePerso[]);
-	const mesFetes = $derived($fetes.filter((f) => !f.supprimeLe && f.mois === mois).sort((a, b) => a.jour - b.jour));
+	const mesFetes = $derived(
+		$fetes
+			.filter((f) => !f.supprimeLe && f.mois === mois)
+			// la fête de France déjà dans la liste des grandes fêtes ne revient pas ici
+			.filter(
+				(f) =>
+					sansDoublon(
+						[f],
+						principaux.find((j) => Number(j.date.slice(8)) === f.jour)
+					).length
+			)
+			.sort((a, b) => a.jour - b.jour)
+	);
 	/** Les dimanches, les fêtes de 1re et de 2e classe, les vigiles de 1re classe. */
 	const principaux = $derived(jours.filter((j) => j.rang.startsWith('dim.') || classe(j.rang) > 0 || j.rang === 'vigile 1re cl.'));
 	/** En exergue : l'Introït de la première fête de 1re classe du mois. */

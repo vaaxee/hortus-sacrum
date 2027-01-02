@@ -6,6 +6,7 @@
 	import { lirePratiques } from '#lib/jardin.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { occurrences } from '#lib/pratiques.ts';
+	import { sansDoublon } from '#lib/propre-de-france.ts';
 	import type { FetePerso, Pratique } from '#lib/types.ts';
 
 	/** Calendrier d'un mois (A4 en largeur) : office, couleur, jeûne, fêtes personnelles et pratiques de chaque jour. */
@@ -65,7 +66,7 @@
 					</p>
 					{#if jr}<p class="office">{jr.office}</p>{/if}
 					{#if jr?.jeune_abstinence}<p class="jeune">{jr.jeune_abstinence.libelle}</p>{/if}
-					{#each fetes.filter((f) => f.jour === n) as f, i (i)}<p class="perso">✦ {f.titre}</p>{/each}
+					{#each sansDoublon( fetes.filter((f) => f.jour === n), jr ) as f, i (i)}<p class="perso">✦ {f.titre}</p>{/each}
 					{#each pratiquesDu[cle(n)] ?? [] as p, i (i)}<p class="prat">{p}</p>{/each}
 				</div>
 			{/if}

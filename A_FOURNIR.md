@@ -15,7 +15,7 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
 | 4 | Couronne des 50 Requiem | Remplacée par le **chapelet des Morts** (Pie IX, bref du 13 juin 1873 ; Beringer 1925, t. II, archiconfrérie N.-D. du Suffrage, Nîmes). Le lundi. | **Fait** (13 nov.) : Beringer 1925, t. II, n° 306 a, p. 322-323, avec le *De profundis* du Paroissien 1890 (p. 26-27). Indulgences réservées aux associés et au chapelet spécial, mentionné dans la fiche. |
 | 5 | Litanies et dons du Saint-Esprit | La proposition est mise telle quelle ; l'utilisateur l'ajustera dans l'app, où tout sera modifiable. | **Litanies faites** (13 nov.) : saint Nom, sainte Vierge, Saints (Paroissien 1890) ; Sacré-Cœur (Beringer, n° 377). Une ligne « Litanies du jour » par jour de la semaine, en alternance selon la semaine du mois. **Restent** : litanies des défunts (lundi), des saints Anges (mardi), du Saint-Sacrement (jeudi) à trouver ; saint Joseph (mercredi) : **fait** (Beringer, n° 487). Dons : la *Neuvaine du Saint-Esprit* authentique de S. Alphonse (*Œuvres*, trad. française, 1876, t. XIV, p. 373-391, archive.org `07430208.1657.emory.edu`) est faite de dix méditations sur l'amour divin, **sans prière par don** ; les prières par don qui circulent sous son nom lui sont attribuées à tort. **Fait** (13 nov., choix de l'utilisateur) : une invocation par jour tirée de « En l'honneur du Cœur affligé de Marie » (Beringer 1925, n° 450), dont chacune demande un don. |
 | 6 | Mois | **Février : Sainte Famille**, par coutume. Mention dans l'app : aucune indulgence propre au mois dans l'*Enchiridion* 1952. **Avril : mois eucharistique** (Ench. 1952, n° 175). | Trouver un recueil ancien de « mois de la Sainte Famille » (étape méditations). |
-| 7 | Propre de France | **Oui, sans diocèse particulier** (décision du 1er janvier 2027, qui remplace l'abandon du 12 novembre). `docs/conception/PROPRE_DE_FRANCE.md`. | Calculé, pas encore montré. Textes manquants : voir « Propre de France », plus bas. |
+| 7 | Propre de France | **Oui, sans diocèse particulier** (décision du 1er janvier 2027, qui remplace l'abandon du 12 novembre). `docs/conception/PROPRE_DE_FRANCE.md`. | Montré dans l'app. Textes manquants : voir « Propre de France », plus bas. |
 
 ## Restent ouverts
 - **Hamon, huit notes de bas de page abîmées (26 déc.)** : le scan de Google Livres y est illisible ; l'app met « … ». À fournir : une
@@ -483,7 +483,7 @@ la carte cite une adoration de la Trinité. À trouver : une prière ancienne, a
 Olier, neuvaines de la Pentecôte).
 
 ### Illustrations (24 décembre 2026)
-En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux tons.
+En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux tons, hors les cinq gravures de Gustave Doré (1er janvier 2027).
 - **Sacré-Cœur** : pas de beau tableau du Sacré-Cœur libre de droits trouvé (cherché encore le 1er janvier 2027 : Papety à Marseille,
   photographie sous licence et de biais ; atelier de Vicente López Portaña, allégorie ; tôle mexicaine abîmée) ; l'« Adoration des cinq plaies » de Simon Bening (le Cœur
   au centre) en tient lieu.
