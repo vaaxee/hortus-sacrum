@@ -728,8 +728,8 @@ contre-lecture de toutes les pages : aucun écart.
 Douteux, **non proposés** : « et c'est témoignage de Jésus-Christ » (51 et 68), fautif, mais sans correction sûre ; « sans trève » (116) ; le répons IV de saint Michel (60)
 n'a pas d'*alléluia*, et le verset du VIe (62) en a un que le latin n'a pas.
 
-**Trinité et Fête-Dieu** (2 janvier 2027), `hugueny/trinite-temps.json`, 494 pièces (fascicule X du temps, pp. 60-216). Double lecture et contre-lecture de toutes les
-pages : @@CR@@.
+**Trinité et Fête-Dieu** (2 janvier 2027), `hugueny/trinite-temps.json`, 495 pièces (fascicule X du temps, pp. 60-216). Double lecture et contre-lecture de toutes les
+pages : une fin de leçon oubliée (Trinité, leçon III, p. 66-67), ajoutée ; aucun autre écart.
 
 **Coquilles du fascicule X, pp. 60-216, et du Psautier, p. 74 : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
 
@@ -739,7 +739,10 @@ pages : @@CR@@.
 | 2 | Voila | Voilà | 170 | accent ; capitales après la lettrine |
 | 3 | Il nous ont amené | Ils nous ont amené | 176 | pluriel |
 | 4 | Aussi, mes bien aimés, veillons | mes bien-aimés | 155 | même forme que celle déjà accordée (IX, 184) |
-| 5 | Pénètre nos sentiments | sentiments. | Psautier, 74 | point final manquant |
+| 5 | quelqu'autre vice | quelque autre vice | 155 | même élision que « quelqu'ami » (X, 24) |
+| 6 | pourra-t-il demeurer ? | demeurer ? » | 197 | guillemet non fermé |
+| 7 | au milieu du pays. | du pays. » | 67 | guillemet non fermé |
+| 8 | Pénètre nos sentiments | sentiments. | Psautier, 74 | point final manquant |
 
 Douteux, **non proposés** : « que tu sais être homme » (157) pour *quo constas ut homo sis* ; « fiat, fiat » non traduit (66) ; « et exaltons-le » absent du répons bref (84).
 

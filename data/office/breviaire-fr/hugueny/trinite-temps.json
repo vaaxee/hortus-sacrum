@@ -353,6 +353,15 @@
    "source": "t10"
   },
   {
+   "la_sha1": "4cd42d8b20e4",
+   "la": "Et longe fáciet Dóminus hómines, et multiplicábitur quæ derelícta fúerat in médio terræ.",
+   "heure": "matines",
+   "fr": "et que le Seigneur ait éloigné les hommes, et que le désert s'étende au milieu du pays.",
+   "page": "66-67",
+   "source": "t10",
+   "lecture": "guillemet jamais fermé : ainsi imprimé"
+  },
+  {
    "la_sha1": "3833b119741b",
    "la": "℟. Benedícat nos Deus, Deus noster, benedícat nos Deus:",
    "heure": "matines",
@@ -3724,7 +3733,8 @@
    "heure": "matines",
    "fr": "Alors les Bethsamites dirent : « Qui pourra subsister en la présence de ce Seigneur, de ce Dieu si saint ? Et chez lequel d'entre nous pourra-t-il demeurer ?",
    "page": "197",
-   "source": "t10"
+   "source": "t10",
+   "lecture": "guillemet jamais fermé : ainsi imprimé"
   },
   {
    "la_sha1": "a83c5ef1d84c",

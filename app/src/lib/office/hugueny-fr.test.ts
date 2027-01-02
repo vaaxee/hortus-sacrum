@@ -314,8 +314,7 @@ describe('coquilles du livre : cent soixante-huit endroits corrigés à l’écr
 		for (const c of mots) {
 			// une correction peut porter sur plusieurs lignes, rendues à part : seules comptent celles qui changent
 			const [avant, apres] = [c.do.split('\n'), c.livre.split('\n')];
-			for (const l of apres.filter((x) => !avant.includes(x)))
-				expect(places.filter(([la, fr]) => la.includes(l) && fr)).toHaveLength(1);
+			for (const l of apres.filter((x) => !avant.includes(x))) expect(places.filter(([la, fr]) => la.includes(l) && fr)).toHaveLength(1);
 			for (const l of avant.filter((x) => !apres.includes(x))) expect(places.some(([la]) => la.includes(l))).toBe(false);
 		}
 	});

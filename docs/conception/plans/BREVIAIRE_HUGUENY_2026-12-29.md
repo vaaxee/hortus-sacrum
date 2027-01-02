@@ -364,7 +364,7 @@ Vêpres de la Trinité comprises. Rien à changer dans l'application.
 
 ## 28. Propre du temps : Trinité et Fête-Dieu (2 janvier 2027)
 
-`data/office/breviaire-fr/hugueny/trinite-temps.json`, 494 pièces (Propre du temps, fascicule X, `t10`, pp. 60-216 : de la Trinité au jeudi octave du Saint-Sacrement).
+`data/office/breviaire-fr/hugueny/trinite-temps.json`, 495 pièces (Propre du temps, fascicule X, `t10`, pp. 60-216 : de la Trinité au jeudi octave du Saint-Sacrement).
 Rien à changer dans l'application.
 
 - Part des lignes du 22 mai au 3 juin qui ont leur français : Matines 98 % (62 avant), Laudes 99 % (68), Prime presque 100 % (97), Tierce, Sexte et None 99 % (85 à 86),
