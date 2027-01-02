@@ -790,6 +790,7 @@
     "prog:neuvaine-sept-douleurs-septembre": ["douleurs"],
     "prog:neuvaine-sept-douleurs-careme": ["douleurs"],
     "prog:trentaine-sainte-vierge": ["vierge"],
+    "plan:premier-samedi-du-mois": ["vierge"],
     "prog:neuvaine-saint-francois": ["saint-francois"],
     "prog:ames-du-soir": ["purgatoire"],
     "prog:sainte-famille": ["famille"],

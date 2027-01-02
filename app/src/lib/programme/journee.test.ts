@@ -28,6 +28,14 @@ const DEVOTIONS_DE_FETE = [
 	'precieuxsang1890:sept-allegresses-de-marie'
 ];
 
+/** La demande de Notre-Dame, puis ce qui se dit : réparation, consécration, le quart d'heure sur les quinze mystères. */
+const PREMIER_SAMEDI = [
+	'jardin:premiers-samedis-du-mois',
+	'thesaurisons:reparation-injures-sainte-vierge',
+	'desgenettes:oraison-consecration-coeur-de-marie',
+	'liguori1841:quinze-mysteres-rosaire'
+];
+
 describe('texte.ts', () => {
 	const t = '## A\n\nun\n\n### 1° x\n\ndeux\n\n### 2° y\n\ntrois\n\n## B\n\nquatre';
 	it('extrait une section jusqu’au titre de même niveau', () => {
@@ -279,11 +287,11 @@ describe('journee()', () => {
 		expect([...jr.textes.keys()].some((t) => t.startsWith('beringer:don-'))).toBe(false);
 	});
 
-	it('premier samedi : sa ligne, avec la demande de Notre-Dame ; le chapelet n’en parle plus', () => {
+	it('premier samedi : sa ligne, avec la demande de Notre-Dame et ses prières ; le chapelet n’en parle plus', () => {
 		const jr = calculer('2027-01-02');
 		const l = jr.lignes.find((x) => x.id.endsWith('premier-samedi-du-mois'))!;
 		expect(l.titre).toBe('Cinq premiers samedis du mois — 2/5');
-		expect(l.sections.map((s) => s.texte)).toEqual(['jardin:premiers-samedis-du-mois']);
+		expect(l.sections.flatMap((s) => s.texte ?? [])).toEqual(PREMIER_SAMEDI);
 		expect(ligne(jr, 'prog:chapelet')!.annotations.map((a) => a.texte)).not.toContainEqual(expect.stringMatching(/premiers samedis/i));
 	});
 
@@ -1578,7 +1586,7 @@ describe('premiers vendredis et samedis : chaque mois du plan, après la série 
 				).toHaveLength(lignes.length);
 			});
 		});
-		it(`${an} : chaque premier samedi a sa ligne, une seule fois, avec la demande de Notre-Dame`, () => {
+		it(`${an} : chaque premier samedi a sa ligne, une seule fois, avec la demande de Notre-Dame et ses prières`, () => {
 			const id = `plan:${an.slice(0, 4)}:premier-samedi-du-mois`;
 			const vus = jours('samedi1');
 			expect(vus.length).toBeGreaterThanOrEqual(12);
@@ -1588,9 +1596,9 @@ describe('premiers vendredis et samedis : chaque mois du plan, après la série 
 				expect(lignes, j.date).toHaveLength(1);
 				expect(lignes[0].titre, j.date).toBe(`Cinq premiers samedis du mois${i < 5 ? ` — ${i + 1}/5` : ''}`);
 				expect(
-					lignes[0].sections.map((s) => s.texte),
+					lignes[0].sections.flatMap((s) => s.texte ?? []),
 					j.date
-				).toEqual(['jardin:premiers-samedis-du-mois']);
+				).toEqual(PREMIER_SAMEDI);
 				expect(
 					r.lignes.flatMap((l) => l.annotations).filter((a) => a.source === id),
 					j.date

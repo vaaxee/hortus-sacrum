@@ -2419,6 +2419,14 @@
       "personne": ["eglise-et-pretres"],
       "forme": ["oraison"],
       "releve": "2027-01-02"
+    },
+    "thesaurisons:reparation-injures-sainte-vierge": {
+      "fin": ["reparation", "louange", "intercession"],
+      "objet": ["sainte-vierge"],
+      "grace": ["salut"],
+      "personne": ["soi-meme", "pecheurs"],
+      "forme": ["oraison"],
+      "releve": "2027-01-02"
     }
   }
 }

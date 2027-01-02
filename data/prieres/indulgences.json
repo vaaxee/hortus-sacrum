@@ -669,6 +669,18 @@
    "langue": "latin",
    "traduction": "Thésaurisons pour le ciel (1941), traduction certifiée fidèle selon le can. 934 § 2 (n° 492)"
   },
+  "thesaurisons:reparation-injures-sainte-vierge": {
+   "ref": "Ench. 1952, n° 329",
+   "frequence": "chaque fois",
+   "partielles": [
+    {
+     "jours": 500,
+     "texte": "500 jours"
+    }
+   ],
+   "langue": "italien",
+   "traduction": "Thésaurisons pour le ciel (1941), traduction certifiée fidèle selon le can. 934 § 2 (n° 281)"
+  },
   "weber:priere-tres-saint-coeur-de-marie": {
    "ref": "Ench. 1952, n° 393",
    "frequence": "chaque fois",

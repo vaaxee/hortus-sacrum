@@ -652,3 +652,9 @@ Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1
 
 - **Collecte « Súpplici, Dómine, humilitáte depóscimus »** (messe « Pro eligendo Summo Pontifice ») : latin seul à la carte de communion. Il
   manque un français d'un missel d'avant 1955. Pas encore cherché dans les missels des fidèles ; rien n'est traduit par nous.
+
+## Premiers samedis du mois : second acte de réparation (2 janv. 2027)
+
+- **« Gloriosissima Vergine, Madre di Dio e Madre nostra Maria »** (Enchiridion de 1952, n° 328, p. 209-210, « Actus reparationis contra
+  blasphemias in B. M. Virginem ») : italien seul. Absent de *Thésaurisons pour le ciel* (1941). Il manque un français d'un livre d'avant 1955.
+  En attendant, la page dit la prière voisine, n° 329. Rien n'est traduit par nous.

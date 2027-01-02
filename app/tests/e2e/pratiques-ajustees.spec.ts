@@ -131,6 +131,13 @@ test('premiers vendredis et samedis : encore là après la série comptée (28 d
 	await samedi.getByRole('link').first().click();
 	await expect(page.locator('main')).toContainText('un quart d’heure de méditation sur les mystères du Rosaire');
 	await expect(page.locator('main')).toContainText('Toi, du moins, tâche de me consoler');
+	// ses prières : réparation, consécration, et le quart d'heure replié sous son titre
+	await expect(page.getByText('tant de langues impies et blasphématrices')).toBeVisible();
+	await expect(page.getByText('Prosterné devant vous, Cœur sacré de la Mère de miséricorde')).toBeVisible();
+	const quart = page.getByText("on contemple comment la Sainte Vierge reçut de l'archange Gabriel");
+	await expect(quart).toBeHidden();
+	await page.locator('summary', { hasText: 'Le quart d’heure' }).click();
+	await expect(quart).toBeVisible();
 });
 
 /** Remet les roues de litanies d'avant le 31 déc. : quatre le vendredi ; celle du samedi retouchée, sans la roue nouvelle. */

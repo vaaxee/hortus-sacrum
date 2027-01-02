@@ -301,6 +301,7 @@ programme ; aucune fiche d'indulgence ajoutée (cinq verdicts « non comptée »
 | Prière au saint Patron (`beringer:priere-au-saint-patron`) | Beringer 1925, t. I, n° 533 ; Ench. 1952, n° 581 | 280-281 | `lesindulgences0001beri` (leaf 296-297) ; Ench. n469 |
 | Créateur, Esprit-Saint, … l'Église catholique (`thesaurisons:createur-esprit-saint-eglise`) | *Thésaurisons*, n° 264 ; Ench. 1952, n° 288 | 97-98 | PDF p. 98-99 ; Ench. n207 |
 | À saint Vincent de Paul (`thesaurisons:saint-vincent-de-paul`) | *Thésaurisons*, n° 164 ; Ench. 1952, n° 513 | 63-64 | PDF p. 64-65 ; Ench. n402 |
+| Prière en réparation des injures contre la sainte Vierge (`thesaurisons:reparation-injures-sainte-vierge`), premiers samedis du mois | *Thésaurisons*, n° 281 ; Ench. 1952, n° 329 (p. 210-211, n227-228) | 100 | archive.org `thesaurisons-pour-le-ciel-000001335` (n100), lu sur l'image ; Ench. `enchiridion_indulgentiarum_1952` |
 | Seigneur tout-puissant, qui permettez le mal… (`thesaurisons:fideles-jusqu-a-la-mort`) | *Thésaurisons*, n° 211 ; Ench. 1952, n° 51 | 86 | PDF p. 87 ; Ench. n36 |
 | Ô Bienheureuse Trinité, Dieu unique, je crois en vous (`thesaurisons:bienheureuse-trinite-je-crois-en-vous`) | *Thésaurisons*, n° 208 ; Ench. 1952, n° 40 | 85 | PDF p. 86 ; Ench. n28 |
 | Mon Dieu, je vous rends grâces de tout… (`thesaurisons:je-vous-rends-graces-de-tout`) | *Thésaurisons*, n° 200 ; Ench. 1952, n° 9 | 84 | PDF p. 85 ; Ench. n20 |

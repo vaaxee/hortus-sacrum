@@ -39,10 +39,10 @@ const livrees = lire<DonneesIllustrations>('programme', 'illustrations.json');
 const d = selonDirection(livrees, 'latine');
 const enCouleur = [...d.oeuvres, ...d.grecques, ...d.francaises];
 const toutes = [...enCouleur, ...d.gravures];
-const programme = lire<{ entrees: { id: string; titres?: { titre: string }[]; page?: { sous_titre?: { valeurs?: string[] } } }[] }>(
-	'programme',
-	'programme.json'
-);
+const programme = lire<{
+	plan: Record<string, unknown>;
+	entrees: { id: string; titres?: { titre: string }[]; page?: { sous_titre?: { valeurs?: string[] } } }[];
+}>('programme', 'programme.json');
 const jours = readdirSync(join(racine, 'data', 'calendar')).flatMap((f) => lire<Jour[]>('calendar', f));
 const joursDeFrance = readdirSync(join(racine, 'data', 'calendar-france')).flatMap((f) => lire<Jour[]>('calendar-france', f));
 const fichiers = join(racine, 'app', 'static', 'illustrations');
@@ -111,7 +111,7 @@ describe('œuvres', () => {
 	});
 	it('les pages illustrées existent au programme, et les mystères du chapelet portent les sous-titres du programme', () => {
 		const ids = new Set(programme.entrees.map((e) => e.id));
-		for (const id of Object.keys(d.pages)) expect(ids.has(id), id).toBe(true);
+		for (const id of Object.keys(d.pages)) expect(id.startsWith('plan:') ? id.slice(5) in programme.plan : ids.has(id), id).toBe(true);
 		const st = programme.entrees.find((e) => e.id === 'prog:chapelet')?.page?.sous_titre?.valeurs ?? [];
 		expect(new Set(Object.keys(d.pages['prog:chapelet']))).toEqual(new Set(st));
 	});
