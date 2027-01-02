@@ -983,5 +983,70 @@
    "7": "Utrum distantia localis impediat cognitionem animae separatae",
    "8": "Utrum animae separatae cognoscant ea quae hic aguntur"
   }
+ },
+ "90": {
+  "titre": "De prima hominis productione quantum ad animam",
+  "page_scan": 394,
+  "articles": {
+   "1": "Utrum anima sit facta, vel sit de substantia Dei",
+   "2": "Utrum anima sit producta in esse per creationem",
+   "3": "Utrum anima rationalis sit producta a Deo immediate",
+   "4": "Utrum anima humana fuerit producta ante corpus"
+  }
+ },
+ "91": {
+  "titre": "De productione corporis primi hominis",
+  "page_scan": 399,
+  "articles": {
+   "1": "Utrum corpus primi hominis sit factum de limo terrae",
+   "2": "Utrum corpus humanum sit immediate a Deo productum",
+   "3": "Utrum corpus hominis habuerit convenientem dispositionem",
+   "4": "Utrum convenienter corporis humani productio in Scriptura describatur"
+  }
+ },
+ "92": {
+  "titre": "De productione mulieris",
+  "page_scan": 405,
+  "articles": {
+   "1": "Utrum mulier debuerit produci in prima rerum productione",
+   "2": "Utrum mulier debuerit fieri ex viro",
+   "3": "Utrum mulier debuerit formari de costa viri",
+   "4": "Utrum mulier fuerit immediate formata a Deo"
+  }
+ },
+ "93": {
+  "titre": "De fine sive termino productionis hominis",
+  "page_scan": 410,
+  "articles": {
+   "1": "Utrum imago Dei sit in homine",
+   "2": "Utrum imago Dei inveniatur in irrationalibus creaturis",
+   "3": "Utrum angelus sit magis ad imaginem Dei quam homo",
+   "4": "Utrum imago Dei inveniatur in quolibet homine",
+   "5": "Utrum in homine sit imago Dei quantum ad Trinitatem Personarum",
+   "6": "Utrum imago Dei sit in homine solum secundum mentem",
+   "7": "Utrum imago Dei inveniatur in anima secundum actus",
+   "8": "Utrum imago divinae Trinitatis sit in anima solum per comparationem ad obiectum quod est Deus",
+   "9": "Utrum similitudo ab imagine convenienter distinguatur"
+  }
+ },
+ "94": {
+  "titre": "De statu et conditione primi hominis quantum ad intellectum",
+  "page_scan": 422,
+  "articles": {
+   "1": "Utrum primus homo per essentiam Deum viderit",
+   "2": "Utrum Adam in statu innocentiae angelos per essentiam viderit",
+   "3": "Utrum primus homo habuerit scientiam omnium",
+   "4": "Utrum homo in primo statu decipi potuisset"
+  }
+ },
+ "95": {
+  "titre": "De his quae attinent ad voluntatem primi hominis, gratia scilicet et iustitia",
+  "page_scan": 429,
+  "articles": {
+   "1": "Utrum primus homo fuerit creatus in gratia",
+   "2": "Utrum in primo homine fuerint animae passiones",
+   "3": "Utrum Adam habuerit omnes virtutes",
+   "4": "Utrum opera primi hominis fuerint minus efficacia ad merendum quam opera nostra"
+  }
  }
 }
