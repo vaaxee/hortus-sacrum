@@ -142,7 +142,12 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   [vers 1900], **imprimatur de Paul [Bruchési], archevêque de Montréal**, p. 16 ; neuf jours de prières, sans date fixe :
   à placer avant la Fête-Dieu sur décision) ; Ange gardien, `cihm_34852` (*Dévotion aux Saints-Anges gardiens*,
   Montréal, Fabre, 1832) : **aucune approbation** vue (titre, avis, ch. I) et **pas de neuvaine** (association pour la
-  bonne mort) : écarté. Restent introuvables : S. Raphaël, les âmes du purgatoire.
+  bonne mort) : écarté. Reste introuvable : S. Raphaël. **Âmes du purgatoire : trouvée** (2 janv. 2027), neuvaine de saint Alphonse déjà
+  dans l'app (`liguori1841:neuvaine-ames-du-purgatoire`), au calendrier du 2 au 10 novembre.
+- ~~**Neuvaine à l'Ange gardien**~~ : **faite** le 2 janv. 2027 (*Nouveau mois de saint Michel*, 1893, approuvé, `cihm_52301`). *Dévotion aux
+  saints anges gardiens* (1832, `dvotionauxsaints00unse`) : ouverte, pas de neuvaine. **Saint Raphaël** : rien (archive.org, 2 janv.).
+- **Sainte Philomène, prière de chaque jour de la neuvaine** (Darche, p. 254-255) : le bord gauche de la p. 255 manque sur le seul scan trouvé
+  (archive.org `vietrescomplet00darc`, le même que bibliotheque-catholique.com). Il faut un autre exemplaire ; la neuvaine est livrée sans elle.
 - **Neuvaines et dévotions à jours comptés (26 nov.)** — inventaire complet : `docs/audits/NEUVAINES_2026-11-26.md`.
   **À transcrire sur l'image** (scans repérés) : neuvaines de S. François d'Assise et de sainte Élisabeth (*Notice sur
   le Tiers-Ordre…*, Québec, 1867, p. 37-60, archive.org `cihm_29653`, PDF p. 43-71 ; OCR médiocre) ; neuvaines, mois
@@ -150,7 +155,7 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   p. 37-117). **Introuvables au corpus** (Beringer ne donne que la concession, prières au choix) :
   neuvaine « de la grâce » de S. François Xavier (4-12 mars), neuf mardis et neuvaine à sainte Anne, neuvaines à
   S. Raphaël et à l'Ange gardien, neuvaine avant la Fête-Dieu, neuvaine pour les âmes du purgatoire (chercher le
-  *Livre d'or des âmes du purgatoire*). Le *Livre d'or*, vu le 1er janv. 2027, n'a pas de neuvaine. Cherché : Beringer 1925, t. I (n° 639-786, texte d'archive.org), corpus
+  *Livre d'or des âmes du purgatoire*). Le *Livre d'or*, vu le 1er janv. 2027, n'a pas de neuvaine ; **faite** le 2 janv. 2027 avec saint Alphonse (Gaume, 1841). Cherché : Beringer 1925, t. I (n° 639-786, texte d'archive.org), corpus
   `sources.json`, `jardin.json`, recueils, audits des archiconfréries. **À trancher** : indulgence n° 250 de la neuvaine
   du premier vendredi (double compte avec S. Alphonse du 26 mai au 3 juin 2027) ; date de la neuvaine de la sainte
   Face ; date des Sept dimanches de S. Camille.

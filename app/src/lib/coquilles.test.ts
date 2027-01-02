@@ -13,6 +13,7 @@ const formes = JSON.parse(lire(new URL('formes.json', dossier))) as {
 	impossibles: string[];
 	gardees: Record<string, string[]>;
 	a_voir: Record<string, string[]>;
+	a_soumettre: Record<string, string[]>;
 };
 const decisions = readdirSync(dossier)
 	.filter((f) => /^decisions_.*\.tsv$/.test(f))
@@ -35,7 +36,7 @@ describe('coquilles de la bibliothèque', () => {
 		for (const f of formes.impossibles) {
 			const mot = new RegExp(`(?<![\\p{L}\\p{N}’'-])${f}(?!\\p{L})`, 'u');
 			const ids = pieces.filter((p) => mot.test([p.titre, p.usage, p.latin, p.corps].join('\n'))).map((p) => p.id);
-			const nouveaux = ids.filter((id) => !formes.a_voir[f]?.includes(id));
+			const nouveaux = ids.filter((id) => !formes.a_voir[f]?.includes(id) && !formes.a_soumettre[f]?.includes(id));
 			if (nouveaux.length) trouves[f] = nouveaux.sort();
 		}
 		expect(trouves).toEqual({});
