@@ -623,8 +623,8 @@ Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1
 
 ## Propre de France (1er janv. 2027)
 
-- **Textes propres** de Ste Geneviève, Ste Jeanne d'Arc et Ste Clotilde (messe et office) : pas encore transcrits, sauf la mémoire de
-  Ste Geneviève au Saint Nom de Jésus (latin, Rouen 1951). Latin repéré dans
+- **Textes propres** de Ste Geneviève, Ste Jeanne d'Arc et Ste Clotilde (messe et office) : pas encore transcrits, sauf les mémoires de 2027
+  (Ste Geneviève, Ste Clotilde). Manque le français de la IXe leçon abrégée de Ste Geneviève : le livre de 1936 n'a que les trois leçons entières. Latin repéré dans
   les propres de Lille 1950, Rouen 1951, Versailles 1945 et 1948, Paris 1953, Chartres et Strasbourg 1949 (archive.org). Le français
   d'un livre d'avant 1955 est à trouver. Rien n'est traduit par nous.
 - **Ordo français de 1954 à 1959** : pour vérifier l'ordre entre Marie Reine et Ste Jeanne d'Arc quand les deux sont remises (2027).

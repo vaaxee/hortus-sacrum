@@ -25,7 +25,9 @@ celle du 12 novembre 2026 (« pas de propre de France, calendrier romain univers
   (S. Remi), `breviaireDuJour` et `oraisonDuJour` ne rendent rien et la page le dit. Quand seuls le rang ou une mémoire changent, les
   heures restent, avec une ligne. La veille d'une fête changée, une ligne avertit que les vêpres suivent encore l'universel.
 - **Mémoires posées** (`breviaire-france.ts`, `data/office/breviaire-france/memoires.json`) : seulement quand un propre imprimé règle ce
-  cas précis. Ste Geneviève au Saint Nom de Jésus (2027) : Rouen 1951, p. 28-30 ; vêpres du 2 janvier, IXe leçon, Laudes, vêpres du 3.
+  cas précis, ou que le moteur de Divinum Officium montre la place d'un autre double le même jour. Ste Geneviève au Saint Nom de Jésus (2027) : Rouen 1951, p. 28-30 ; vêpres du 2 janvier, IXe leçon, Laudes, vêpres du 3.
+  Ste Clotilde au jour octave du Saint-Sacrement (2027) : Rouen 1951, été, p. 39-42 ; vêpres du 2 juin et Laudes seulement, comme
+  le moteur de Divinum Officium pour un autre double ce jour-là (S. Norbert, 6 juin 2024). Français de 1936 en regard.
 - **Messe et office absents** (Ste Geneviève, Ste Jeanne d'Arc, Ste Clotilde) : la page du jour et celle du saint le disent.
 - **Fêtes personnelles** : celle qui porte le nom du saint de France fêté ce jour ne fait pas une seconde ligne (`sansDoublon`) ; elle
   n'est jamais effacée, et les dates du profil restent.
