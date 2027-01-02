@@ -44,6 +44,7 @@ le latin entier puis le français en un bloc ; nombre de lignes différent → j
 ```bash
 python3 engine/office/test_parvum.py        # « 93 textes vérifiés, témoins des temps conformes »
 python3 engine/office/test_breviaire.py     # 0 faute, 0 écart d'oraison (calendrier ↔ moteur DO)
+python3 engine/office/breviaire_france.py 2026 --controle  # office propre à la France (Ste Jeanne d'Arc)
 python3 engine/office/test_psautier_fr.py   # psautier de Fillion : 150 psaumes, 17 cantiques, alignement
 cd app && npx vitest run src/lib/programme/heures.test.ts src/lib/office/
 ```

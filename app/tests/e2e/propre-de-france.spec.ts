@@ -25,21 +25,37 @@ for (const theme of ['jour', 'nuit'])
 			await page.goto(chemin);
 			await expect(titre(page)).toHaveText(JEANNE, { timeout: 45_000 });
 			await expect(page.getByText('cet ordre n’est pas certain')).toHaveCount(1);
-			await expect(page.getByText('ne sont pas encore dans l’app')).toHaveCount(1);
+			await expect(page.getByText('La messe de cette fête n’est pas encore dans l’app')).toHaveCount(1);
 			expect(await tient(page)).toBe(true);
 		}
 		expect(erreurs).toEqual([]);
 	});
 
-test('le Bréviaire romain : rien le jour de la fête, un mot la veille, les heures les autres jours', async ({ page }) => {
+test('le Bréviaire romain : sainte Jeanne d’Arc dès les vêpres du 6, en latin et en français, avec ses livres', async ({ page }) => {
 	const erreurs = ecouter(page);
-	await page.goto('/lecture/office?date=2027-06-07&breviaire=romain');
-	await expect(page.locator('[data-test="office-a-venir"]')).toContainText(JEANNE, {
-		timeout: 45_000
-	});
+	const livre = page.locator('[data-test="source-de-france"]');
+	await page.goto('/lecture/office?date=2027-06-06&breviaire=romain&heure=vepres');
+	await expect(page.getByText('Ecce Joánna').first()).toBeVisible({ timeout: 45_000 });
+	await expect(livre).toContainText('p. 28-39');
+	await page.goto('/lecture/office?date=2027-06-07&breviaire=romain&heure=laudes');
+	await expect(page.getByText('Hóstium victrix').first()).toBeVisible({ timeout: 45_000 });
+	await page.getByRole('button', { name: 'Français' }).click();
+	await expect(page.getByText('Victorieuse des ennemis, ô Jeanne')).toBeVisible();
+	await expect(livre).toContainText(/p\. 28-39\.\s+Français : .*19 septembre 1936/);
+	await expect(page.getByText('La traduction des leçons est sur')).toHaveCount(0);
+	await expect(page.locator('[data-test="manque-de-france"], [data-test="office-a-venir"]')).toHaveCount(0);
 	expect(await tient(page)).toBe(true);
-	await page.goto('/lecture/office?date=2027-06-06&breviaire=romain');
-	await expect(page.locator('[data-test="manque-de-france"]')).toContainText(`Demain, fête propre à la France : ${JEANNE}`, {
+	expect(erreurs).toEqual([]);
+});
+
+test('une fête dont l’office manque : rien ce jour-là, un mot la veille, les heures les autres jours', async ({ page }) => {
+	const erreurs = ecouter(page);
+	const denis = 'Ss. Denis, Évêque, Rustique';
+	await page.goto('/lecture/office?date=2027-10-09&breviaire=romain');
+	await expect(page.locator('[data-test="office-a-venir"]')).toContainText(denis, { timeout: 45_000 });
+	expect(await tient(page)).toBe(true);
+	await page.goto('/lecture/office?date=2027-10-08&breviaire=romain');
+	await expect(page.locator('[data-test="manque-de-france"]')).toContainText(`Demain, fête propre à la France : ${denis}`, {
 		timeout: 45_000
 	});
 	await page.goto('/lecture/office?date=2027-06-09&breviaire=romain');

@@ -119,9 +119,11 @@
 			/* stockage indisponible */
 		}
 	}
+	/** Ce que la France met dans ces heures : un office entier, des mémoires. */
+	const deFrance = $derived([romain?.officeDeFrance ?? [], romain?.deFrance ?? []].flat());
 	const enRegard = $derived(breviaire === 'romain' && francais && !!fillion && !!romain);
 	const renduRomain = $derived(
-		enRegard ? (t: string, h: string) => rendreEnFrancais(t, fillion, avecLeFrancais(hugueny[h], romain?.deFrance)) : undefined
+		enRegard ? (t: string, h: string) => rendreEnFrancais(t, fillion, avecLeFrancais(hugueny[h], deFrance, h)) : undefined
 	);
 	const renduDuTexte = $derived(texte && ((t: string) => avecSonBouton(rendrePriere(texte, t), texte.id)));
 	const jourParvum = $derived(parvum ? parvumDuJour(parvum, date) : undefined);
@@ -144,7 +146,7 @@
 			jour,
 			demain,
 			(r) => RANG[r] ?? r,
-			(romain?.deFrance ?? []).map((m) => m.nom)
+			deFrance.map((m) => m.nom)
 		)
 	);
 	const office = $derived(
@@ -218,22 +220,22 @@
 					bind:heureVue
 				/>
 				<p class="source">
-					Texte de <a href={sourceRomain}>Divinum Officium</a>, rubriques de 1954 (<em>Divino afflatu</em>).{#if enRegard && fillion}
-						Français : P. Hugueny, O. P., et abbé Obert, <a href="https://archive.org/details/le-breviaire-romain-000001439"
-							><em>Le Bréviaire romain, textes latins et français</em></a
-						>, Paris, Labergerie, 1934. Psaumes et cantiques : L.-Cl. Fillion,
+					Texte de <a href={sourceRomain}>Divinum Officium</a>, rubriques de 1954 (<em>Divino afflatu</em>).{#if enRegard && fillion}&#32;
+						Français : P. Hugueny, O. P., et abbé Obert,
+						<a href="https://archive.org/details/le-breviaire-romain-000001439"><em>Le Bréviaire romain, textes latins et français</em></a>,
+						Paris, Labergerie, 1934. Psaumes et cantiques : L.-Cl. Fillion,
 						<a href={fillion.source.url}><em>Le nouveau psautier du Bréviaire romain</em></a>, 7<sup>e</sup> éd., Paris, Lecoffre-Gabalda,
 						1917 (<em>imprimatur</em> Paris, 1912).{/if}
-					{#each romain.deFrance ?? [] as m (m.fete)}
+					{#each deFrance as m (m.fete)}
 						<span data-test="source-de-france"
-							>Mémoire de la France ({m.nom})&nbsp;: <a href={m.source.url}><em>{m.source.ouvrage}</em></a>, {m.source.edition}, p. {m
-								.source.page}.{#if enRegard && m.francais}
-								Français : <a href={m.francais.source.url}><em>{m.francais.source.ouvrage}</em></a>, {m.francais.source.edition}, p. {m
-									.francais.source.page}.{/if}</span
+							>{m === romain.officeDeFrance ? 'Office propre à la France' : 'Mémoire de la France'} ({m.nom})&nbsp;:
+							<a href={m.source.url}><em>{m.source.ouvrage}</em></a>, {m.source.edition}, p. {m.source
+								.page}.{#if enRegard && m.francais}&#32; Français : <a href={m.francais.source.url}><em>{m.francais.source.ouvrage}</em></a
+								>, {m.francais.source.edition}, p. {m.francais.source.page}.{/if}</span
 						>
 					{/each}
-					La traduction des leçons est sur
-					<a href="/saint{q}">la page du saint</a>.
+					{#if romain.officeDeFrance?.nom !== jour?.office}La traduction des leçons est sur
+						<a href="/saint{q}">la page du saint</a>.{/if}
 				</p>
 			{:else if romain === null && !horsCalcul && officeAVenir(jour)}
 				<p class="aide" data-test="office-a-venir">

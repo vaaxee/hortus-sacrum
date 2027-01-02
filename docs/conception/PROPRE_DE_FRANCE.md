@@ -28,7 +28,16 @@ celle du 12 novembre 2026 (« pas de propre de France, calendrier romain univers
   cas précis, ou que le moteur de Divinum Officium montre la place d'un autre double le même jour. Ste Geneviève au Saint Nom de Jésus (2027) : Rouen 1951, p. 28-30 ; vêpres du 2 janvier, IXe leçon, Laudes, vêpres du 3.
   Ste Clotilde au jour octave du Saint-Sacrement (2027) : Rouen 1951, été, p. 39-42 ; vêpres du 2 juin et Laudes seulement, comme
   le moteur de Divinum Officium pour un autre double ce jour-là (S. Norbert, 6 juin 2024). Français de 1936 en regard.
-- **Messe et office absents** (Ste Geneviève, Ste Jeanne d'Arc, Ste Clotilde) : la page du jour et celle du saint le disent.
+- **Office entier** (Ste Jeanne d'Arc, 2027) : la fiche `engine/office/france/05-30.txt`, au format de Divinum Officium, recopie le propre
+  de Rouen (1951, été, p. 28-39). `engine/office/breviaire_france.py` la pose au jour de la couche France dans une copie du moteur, qui
+  compose les vêpres du 6 juin et les heures du 7, avec les mémoires (dimanche, S. Norbert, octave du Sacré-Cœur). L'app lit ces
+  fichiers à la place de ceux de l'universel (`officeDeFrance`) ; le livre et le français de 1936 sont dans `offices.json`.
+  - IXe leçon : le moteur mettait l'évangile du jour dans l'octave du Sacré-Cœur, sous le titre « Commemoratio Dominica ». La fiche le lui
+    défend (`no93`) et garde la leçon imprimée : dans les autres octaves (Assomption, 20 et 21 août), le moteur ne prend pas non plus
+    de leçon au jour dans l'octave. Le même écart reste au 5 juin dans le Bréviaire universel : à examiner à part.
+  - Le livret de 1936 n'a pas la dernière phrase de la VIe leçon (patronne secondaire, 1922) : elle reste en latin.
+  - Le 7 juin (après Marie Reine) reste une interprétation : voir plus bas. Si la date change, relancer le script suffit.
+- **Messe et office absents** (Ste Geneviève, Ste Clotilde ; pour Ste Jeanne d'Arc, la messe seulement en 2027) : la page du jour et celle du saint le disent.
 - **Fêtes personnelles** : celle qui porte le nom du saint de France fêté ce jour ne fait pas une seconde ligne (`sansDoublon`) ; elle
   n'est jamais effacée, et les dates du profil restent.
 - **Gardes** : `propre-de-france.test.ts` essaie les 49 jours changés (journée de prière identique et sans conflit, Bréviaire, veilles,
