@@ -953,9 +953,27 @@ function fusionnerReglage(id: string, local: unknown, distant: unknown, localPlu
 	return localPlusRecent ? local : distant;
 }
 
-/** Applique une page. Renvoie les vieux textes livrés que la base n'a pas (rendreOrphelins). */
-function appliquer(lignes: Distant[], premiere: boolean): Promise<Distant[]> {
+/**
+ * Applique une page. Renvoie les vieux textes livrés que la base n'a pas (rendreOrphelins).
+ *
+ * Une écriture finie met un instant à entrer dans la file d'envoi. Jusque-là rien ne dit qu'un objet vient de changer ici, et la
+ * version reçue prendrait sa place sans que personne le sache : on attend donc que la file dise tout de cette page.
+ */
+async function appliquer(lignes: Distant[], premiere: boolean): Promise<Distant[]> {
+	for (;;) {
+		const orphelins = await appliquerSiNote(lignes, premiere);
+		if (orphelins) return orphelins;
+		await Promise.all(enVol);
+		await rattraper();
+	}
+}
+
+/** `null`, sans rien écrire : un objet de la page a changé ici et n'est pas encore dans la file. */
+function appliquerSiNote(lignes: Distant[], premiere: boolean): Promise<Distant[] | null> {
 	return enSilence(async () => {
+		// la première lecture n'aboutit qu'une fois finies les écritures commencées avant cette transaction ; les suivantes attendent
+		await db.sortie.count();
+		if (lignes.some((r) => [aNoter, manquees].some((m) => m.has(`${r.collection}:${r.id}`)))) return null;
 		const orphelins: Distant[] = [];
 		for (const r of lignes) {
 			const k = `${r.collection}:${r.id}`;
