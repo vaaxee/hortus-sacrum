@@ -62,6 +62,7 @@
 | Texte | Source | Accès |
 |---|---|---|
 | *Breviarium Romanum*, heures complètes (Matines à Complies), latin, chaque jour de l'année liturgique 2026-2027 | Divinum Officium, version « Divino Afflatu - 1954 » (rubriques de saint Pie X, 1911, avec les changements jusqu'en 1954, sans ceux de 1955 ni de 1960) ; texte produit par le moteur du site lui-même, exécuté hors ligne sur le dépôt épinglé (commit `454a86ea`) | https://github.com/DivinumOfficium/divinum-officium ; `engine/office/breviaire.py` → `data/office/breviaire/` |
+| Latin du Bréviaire, 18 et 29 janvier (Matines) : contrôle de cinq endroits où Divinum Officium est fautif | *Breviarium Romanum*, editio juxta typicam amplificata, *Pars hiemalis*, Desclée, 1942, p. 768-770, 821, 824, 829, vu sur l'image (archive.org, `breviarium-romanum-1942-pars-hiemalis`) ; Hugueny, Propre des saints, fasc. II, p. 22-25, 75 | `engine/office/corrections_latin.json` |
 
 Le français n'est pas donné : les fichiers français de DO ne disent pas leur édition (REFONTE § 5.5). Éditions bilingues
 anciennes identifiées le 22 nov. (`docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md`) : Fillion, *Le nouveau psautier du
