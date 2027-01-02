@@ -56,7 +56,7 @@ describe('couronnes', () => {
 			});
 		}
 		const c = couronnes({ pratiques: [], faits: [], liste: [mois], coches: jours, aujourdhui: '2027-07-01' });
-		expect(c.map((x) => x.titre).sort()).toEqual(['Compagnon du désert', 'Fleur du mois de Marie']);
+		expect(c.map((x) => x.titre).sort()).toEqual(['Fleur du mois de Marie', 'Quarantaine au désert']);
 	});
 	it('un Évangile lu en entier', () => {
 		const coches = Array.from({ length: 16 }, (_, i) => ({

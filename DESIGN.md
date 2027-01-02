@@ -253,8 +253,8 @@ Elle est entièrement recouverte par les deux directions, mais sert encore aux m
 ### Named Rules
 
 **La règle de l'or au trait.** L'or dessine (filets, ornements, focus), il ne remplit jamais une surface.
-Exceptions : (25 décembre 2026) : les couronnes des quêtes achevées, où le ruban, les baies et le cœur des fleurs sont dorés
-en plein ; leurs couleurs restent dans `couronnes.css`. De même, depuis le 1er janvier 2027, les petites perles du médaillon de la barre du bas.
+Exceptions : les couronnes et médailles reçues, orfèvrerie en images (`static/recompenses/`, janvier 2027) ; l'or du reste de
+la page y demeure au trait. De même, depuis le 1er janvier 2027, les petites perles du médaillon de la barre du bas.
 
 **La règle de la rubrique.** Le rouge de rubrique est réservé à ce que le livre imprimé mettrait en rouge : ℣, ℟,
 rubriques, lettrines, intitulés liturgiques, jeûne. L'accent interactif a sa propre variable. **En grec seulement**, le cinabre trace aussi les lignes de
@@ -413,8 +413,8 @@ Un seul système, d'après les livres d'église.
   court (208 × 52 px, palmettes aux angles et aux pieds) tient lieu de fleuron ; il est posé au-dessus du titre et n'encadre ni le
   titre ni l'image.
 - **Cartes de communion** : sous l'arche, côte à côte, une vignette en plein cintre (48 × 62 px) et le nom en petites capitales.
-- **Carte de couronne** (`CarteCouronne.svelte`) : carte enluminée à quatre coins, couronne dessinée, verset latin et
-  français en exergue, promesse sourcée.
+- **Carte de couronne** (`CarteCouronne.svelte`) : l'objet reçu dans sa forme, son titre, les jours, le verset français en exergue
+  (le latin s'ouvre), la promesse sourcée, le nom du tableau et de son peintre.
 
 ### Inputs / Fields
 
@@ -462,11 +462,15 @@ symboles chrétiens (le Profil est une fleur de lys).
 
 ### Couronnes des quêtes
 
-- `Couronne.svelte` : deux branches liées d'un ruban d'or, l'emblème de la dévotion au centre (lis, rose, Sacré-Cœur, étoile,
-  épi, flamme, rameau, colonne, livre, croix), d'après le titre d'honneur (`motifDe`). Dessin de l'app, jamais donné comme ancien.
-- **Achevée** : en couleurs, 156 px sur la carte, 64 px dans la liste du Profil. **En cours** : le même dessin au trait seul.
-- **Apparition**, sur l'annonce seulement : les feuilles se posent en montant, l'emblème en dernier, 1,1 s en tout ; rien si
-  l'appareil demande moins de mouvement.
+- **Cinq formes** (`Recompense.svelte`, règles dans `recompenses.ts`) : prière de chaque jour, **médaille** ; long effort,
+  **retable** ; neuvaine ou octave, **image** à dentelle ; lecture, **enluminure** ; mois entier, **couronne** de fleurs d'émail.
+- **Tableaux** : des peintures modelées de l'app (`illustrations.json`), jamais une miniature plate, un vitrail ni une statue.
+  Chaque tableau rond a son cadrage (`MEDAILLONS`, `DANS_LES_FLEURS`), vérifié à l'œil : aucune tête sous les fleurs ni la monture.
+- **Verset** : une phrase entière, mot pour mot, sans guillemet dépareillé (`recompenses.test.ts`).
+- Les objets sont les mêmes de jour, de nuit et dans les trois styles ; seuls le fond, les filets et les lettres changent.
+- **Page « Mes couronnes »** : jusqu'à cinq objets, une seule suite ; au-delà, une rangée par forme (les trois derniers, et le
+  nombre qui ouvre les autres). Rien n'annonce une forme encore vide.
+- **En chemin** : `Couronne.svelte`, deux branches au trait et l'emblème de la dévotion (`motifDe`).
 
 ## Do's and Don'ts
 
