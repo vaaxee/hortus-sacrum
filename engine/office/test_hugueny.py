@@ -38,6 +38,9 @@ RUBRIQUE = re.compile(
 
 # Français court pour son latin, mais conforme au livre : chaque cas a été vu sur l'image (empreinte du latin : raison).
 COURTES = {
+    "bba95ba99945": "propre du temps VIII, p. 42 : entier, tour plus bref",
+    "55bf64991f5a": "propre du temps VIII, p. 43 : entier, tour plus bref",
+    "0e22d1bbacb0": "propre du temps VIII, p. 77 : entier, tour plus bref",
     "99c253e85457": "propre du temps II, p. 192 : entier, tour plus bref (« On l'appela du nom de Jésus que lui avait donné l'Ange »)",
     "cadddca0a0e2": "« Deus, in adjutórium » : formule brève, entière",
     "295034b7f9bf": "« Deus, in adjutórium » : formule brève, entière",
@@ -93,6 +96,8 @@ DOXOLOGIES = {
 
 # Même français pour deux latins un peu différents : c'est bien ce que porte le livre (empreinte du latin : différence).
 MEMES = {
+    "0608d3e2005c": "« Homilía » et « De Homilía » : même titre d'homélie",
+    "dc7c4d165b45": "« Homilía » et « De Homilía » : même titre d'homélie",
     "769c440877e3": "propre du temps II, p. 207 : deux « alléluia » imprimés, un seul en latin (note de lecture)",
     "7d3e712ff292": "p. 285, « exaltáre » ; p. 9, « exsúrge »",
     "93eadc94e55c": "p. 48, « autem » non rendu",

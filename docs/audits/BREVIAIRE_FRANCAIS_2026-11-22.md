@@ -236,7 +236,7 @@ des saints 3). Toutes portent « LABERGERIE, PARIS » et la mention « © Biblio
 | `…-propre-du-temps-fascicule-5-000001184` | V : de la Quinquagésime au samedi avant le IVe dimanche de Carême |
 | `…-propre-du-temps-fascicule-6-000001185` | VI : du samedi avant le IVe dimanche de Carême au mercredi de la Semaine sainte |
 | `…-propre-du-temps-fascicule-7-000001186` | VII : du Jeudi saint au samedi de la semaine de Pâques |
-| — | **VIII : absent d'archive.org** (par déduction : du dimanche *in albis* au samedi avant le IVe dimanche après Pâques) |
+| — | **VIII : absent d'archive.org**, retrouvé le 29 déc. sur canadienfrancais.org (par déduction : du dimanche *in albis* au samedi avant le IVe dimanche après Pâques) |
 | `…-propre-du-temps-fascicule-9-000001188` | IX : du IVe dimanche après Pâques au samedi, vigile de la Pentecôte |
 | `…-propre-du-temps-fascicule-10-000001189` | X : du dimanche de la Pentecôte au jeudi, octave du Saint-Sacrement |
 | `…-propre-du-temps-fascicule-11-000001190` | XI : de la fête du Sacré-Cœur au samedi de la VIe semaine après la Pentecôte |
@@ -597,3 +597,37 @@ toutes les pages, sans écart de texte ; doutes tranchés sur l'image.
 12. P. 189 et 207, versets : « à jamais alléluia », « avec moi alléluia » → virgule avant « alléluia ».
 13. Pp. 194-195, discours de saint Pierre : guillemet ouvert, jamais refermé → le refermer à la fin.
 
+
+**Temps pascal, 1. De Quasimodo au samedi de la IIIe semaine après Pâques** (2 janvier 2027), `hugueny/quasimodo-temps.json`, 565 pièces (fascicule VIII du
+temps, pp. 5-193). Double lecture et contre-lecture de toutes les pages, sans écart de texte ; doutes tranchés sur l'image.
+
+**Coquilles du fascicule VIII : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+
+| n° | imprimé | proposé | page | raison |
+| --- | --- | --- | --- | --- |
+| 1 | en laquelle nous prégrinons | pérégrinons | 12-13 | lettre |
+| 2 | aux pieds des Apôtres Mais Pierre | Apôtres. Mais | 35 | point absent |
+| 3 | Saint Esprit | Saint-Esprit | 51 | trait d'union ailleurs |
+| 4 | non d'une fois chancelante | foi | 53-54 | lettre |
+| 5 | morts au péché ; nous vivions pour la justice | péché, nous | 59 | latin *ut peccátis mórtui, justítiæ vivámus* |
+| 6 | je fait paître mes brebis | je fais | 60 | lettre |
+| 7 | à tout égards | à tous égards | 64-65 | lettre |
+| 8 | votre Dieu règnera | régnera | 89 | accent ; « régnera » p. 104 |
+| 9 | tu es calomniée par ceux | calomnié | 102 | l'ange de Smyrne ; « tu es riche » |
+| 10 | Dieu tout puissant | tout-puissant | 113 | trait d'union |
+| 11 | des cheveaux blancs | chevaux | 119 | lettre |
+| 12 | le premier et le dernier. le commencement et la fin, Heureux | le dernier, le commencement et la fin. Heureux | 122 | point et virgule intervertis |
+| 13 | quelque condition élevé | élevée | 133 | accord |
+| 14 | la sainte Église toute entière | tout entière | 134 | accord |
+| 15 | Trés-Haute | Très-Haute | 142 | accent |
+| 16 | ayant la connaissance du mystère | avant | 158 | latin *ante notítiam* |
+| 17 | Jacob (…), fils de Nathan | Mathat | 178 | latin *fílium Mathat*, au livre aussi |
+| 18 | à la renvoyer, Pierre fut effrayé | renvoyer. Pierre | 181 | point en latin |
+| 19 | Voila donc pourquoi | Voilà | 182 | accent, sur des capitales |
+
+Douteux, **non proposés** : « nous serions bien aise » (81) ; « contre le Temple » pour *advérsus plebem* (80) ; *aut argénto* (66) et *quátuor animália* (110) non
+rendus ; « sans l'ouvrir, du sein de la Vierge. » (14), point pour un « ? » latin ; « là le Dieu de majesté (…) tandis qu'ici c'est Joseph » (193), à l'inverse
+de *hic* et *illic*.
+
+**Latin à vérifier** (rien de changé) : 14 avril, leçon IV, saint Bernardin. Le livre a *ad áliquam grátiam **singulárem, seu ad áliquem** sublímem statum* (p. 133) ;
+le latin livré n'a pas les mots en gras, et la phrase ne tient pas sans eux.

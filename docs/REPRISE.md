@@ -275,8 +275,9 @@ janvier** (même jour, branche `claude/hugueny-saints-janvier`) : `hugueny/saint
 samedi avant la Septuagésime (fasc. III et IV du temps ; plan, § 20).
 **1er-5 janvier** (2 janvier, branche `claude/hugueny-circoncision`) : `hugueny/circoncision-temps.json`, 344 pièces, Circoncision, Saint Nom de Jésus,
 octaves, vigile de l'Épiphanie (fasc. II du temps ; plan, § 21). Ses 13 coquilles sont soumises, non corrigées : audit. Janvier à l'octave de Pâques est fini.
-**Suite** : le reste de l'année,
-une PR par temps liturgique.
+**Temps pascal, 1** (2 janvier, branche `claude/hugueny-temps-pascal-1`) : `hugueny/quasimodo-temps.json`, 565 pièces, de Quasimodo au samedi de la IIIe
+semaine après Pâques, saint Joseph et son octave compris (fasc. VIII du temps ; plan, § 22). Ses 19 coquilles sont à soumettre, et un endroit du latin du
+14 avril à vérifier : audit. **Suite** : saints d'avril (fasc. IV des saints), fasc. IX du temps, puis le reste de l'année.
 Les 64 coquilles des cinq premiers lots de propres sont corrigées à l'écran (accords du 1er janvier 2027) : audit. Trois mots du latin de Divinum
 Officium suivent le bréviaire imprimé : table `engine/office/corrections_latin.json`, appliquée à la génération ; toute correction du latin passe par elle.
 Celles des saints de janvier (14, le n° 12 est laissé) et de l'Épiphanie (12) le sont aussi (accord du 2 janvier 2027).

@@ -284,4 +284,18 @@ qui vient de Noël ou des 26-28 décembre porte la page de ces jours (pp. 43-101
   98 % (86), Vêpres 99 % (61), Complies 99 % (99).
 - Restent en latin : le psaume 94, les conclusions abrégées par le livre, *Misereátur*, et deux paragraphes de la IXe leçon du 3 janvier (octave de
   saint Jean : *Huic tantæ sublimitáti*, *Aquila ipse est Joánnes*), que le fascicule n'imprime pas : il ne donne que le premier (pp. 215-216).
-- Suite : temps pascal, par lots.
+- Suite : temps pascal, par lots (§ 22).
+
+## 22. Propres : temps pascal, 1. de Quasimodo au samedi de la IIIe semaine après Pâques (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/quasimodo-temps.json`, 565 pièces : des premières Vêpres de Quasimodo (3 avril 2027 au soir) au samedi 24 avril, solennité
+de saint Joseph et son octave comprises (Propre du temps, fascicule VIII, pp. 5-193, `t8` ; PDF de canadienfrancais.org, § 2, le fascicule étant absent
+d'archive.org). Le texte d'archive.org manquant, la seconde lecture de machine est un autre réglage de Tesseract. Rien à changer dans
+l'application. Mêmes règles qu'au § 14.
+
+- Part des lignes du 3 au 24 avril qui ont leur français : Matines 96 % (77 avant), Laudes 97 % (84), Prime 100 % (99), petites heures
+  98 % (93), Vêpres 95 % (89), Complies 99 % (99).
+- Restent en latin : les saints d'avril (Annonciation le 5, S. Herménégilde, S. Justin, S. Anicet, S. Anselme, SS. Soter et Caius, S. Georges, S. Fidèle,
+  S. Marc aux Vêpres du 24) et « O Doctor óptime », au Propre des saints, fascicule IV ; deux abrégés du samedi de la Sainte Vierge (*Regína cæli.*,
+  *Dóminus tecum*) ; le psaume 94, les conclusions abrégées, *Misereátur*.
+- Suite : saints d'avril (Propre des saints, fascicule IV), puis fascicule IX du temps.
