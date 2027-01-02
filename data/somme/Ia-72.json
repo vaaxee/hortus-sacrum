@@ -1,0 +1,112 @@
+{
+ "ref": "Iª q. 72",
+ "partie": "Ia",
+ "question": 72,
+ "titre": {
+  "la": "De opere sextae diei",
+  "fr": "De l’œuvre du sixième jour."
+ },
+ "prooemium": {
+  "la": "Deinde quaeritur de opere sextae diei.",
+  "fr": "Vient ensuite l’œuvre du sixième jour."
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 72 a. 1",
+   "titre": {
+    "la": "De opere sextae diei",
+    "fr": "De l’œuvre du sixième jour."
+   },
+   "objections": [
+    {
+     "la": "Et videtur quod inconvenienter describatur. Sicut enim aves et pisces habent viventem animam, ita etiam et animalia terrestria; non autem terrestria animalia sunt ipsa anima vivens. Ergo inconvenienter dicitur, producat terra animam viventem; sed debuit dici, producat terra quadrupedia animae viventis.",
+     "fr": "Il semble qu’elle ne soit pas convenablement décrite. 1° Comme les poissons et les oiseaux, les animaux terrestres ont une ame vivante. Mais ils ne sont pas l’ame vivante elle-même. Donc, c’est à tort qu’il est dit : « que la terre produise l’ame vivante; » mais il auroit fallu dire : que la terre produise des quadrupèdes à l’ame vivante. »"
+    },
+    {
+     "la": "Praeterea, genus non debet dividi contra speciem. Sed iumenta et bestiae sub quadrupedibus computantur. Inconvenienter ergo quadrupedia connumerantur iumentis et bestiis.",
+     "fr": "2° Le genre ne doit pas, dans une division, être opposé à l’espèce. Mais les bêtes de somme et les autres bêtes terrestres sont rangées parmi les quadrupèdes. Donc, c’est à tort que les quadrupèdes sont comptés avec les bêtes de somme et les autres bêtes vivant sur la terre."
+    },
+    {
+     "la": "Praeterea, sicut alia animalia sunt in determinato genere et specie, ita et homo. Sed in factione hominis non fit mentio de suo genere vel specie. Ergo nec in productione aliorum animalium debuit fieri mentio de genere vel specie, cum dicitur, in genere suo, vel specie sua.",
+     "fr": "3° Comme les autres animaux, l’homme appartient à un genre et à une espèce déterminés. Or dans la formation de l’homme, il n’est pas fait mention du genre et de l’espèce auxquels il appartient. Donc, on n’auroit pas dû faire mention, dans la production des autres animaux, de leur genre et de leurs espèces, en disant : « Chacun selon son genre, ou, selon son espèce. »"
+    },
+    {
+     "la": "Praeterea, animalia terrestria magis sunt similia homini, qui a Deo dicitur benedici, quam aves et pisces. Cum igitur aves et pisces dicantur benedici, multo fortius hoc dici debuit de aliis animalibus.",
+     "fr": "4° Les animaux terrestres sont plus semblables à l’homme que Dieu bénit, que les oiseaux et les poissons. Donc, comme on rapporte que les poissons et les oiseaux furent bénis, la même chose devroit être rapportée des autres animaux."
+    },
+    {
+     "la": "Praeterea, quaedam animalia generantur ex putrefactione, quae est corruptio quaedam. Corruptio autem non convenit primae institutioni rerum. Non ergo animalia debuerunt in prima rerum institutione produci.",
+     "fr": "5° Certains animaux naissent de la putréfaction qui est une espèce de corruption. Or la corruption ne convient pas à la première institution des choses. Donc ces animaux n’ont pas dû être produits dans la première institution."
+    },
+    {
+     "la": "Praeterea, quaedam animalia sunt venenosa et homini noxia. Nihil autem debuit esse homini nocivum ante peccatum. Ergo huiusmodi animalia vel omnino fieri a Deo non debuerunt, qui est bonorum auctor, vel non debuerunt fieri ante peccatum.",
+     "fr": "6° Certains animaux sont venimeux et nuisibles à l’homme. Or rien n’a dû être nuisible à l’homme avant le péché. Donc, ces animaux n’ont pas dû être l’ouvrage de Dieu qui ne fait que le bien, ou du moins n’ont pas dû être faits avant le péché."
+    }
+   ],
+   "sed_contra": {
+    "la": "In contrarium sufficit auctoritas Scripturae.",
+    "fr": "Mais l’autorité de l’Ecriture établit suffisamment le contraire."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut in die quinto ornatur medium corpus, et respondet secundae diei ita in sexto die ornatur ultimum corpus, scilicet terra, per productionem animalium terrestrium, et respondet tertiae diei. Unde utrobique fit mentio de terra. Et hic etiam, secundum Augustinum animalia terrestria producuntur potentialiter, secundum vero alios sanctos, in actu.",
+    "fr": "De même qu’au cinquième jour, le corps intermédiaire reçoit son ornement et que ce jour correspond au second; de même, au sixième jour, le dernier corps est orné par la production des animaux terrestres, et ce jour répond au troisième. C’est pourquoi dans ces deux endroits, il est fait mention de la terre. Seulement, d’après saint Augustin, ces animaux sont produits en puissance; d’après les autres saints, en acte."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, sicut Basilius dicit, diversus gradus vitae qui in diversis viventibus invenitur, ex modo loquendi Scripturae colligi potest. Plantae enim habent imperfectissimam vitam et occultam. Unde in earum productione nulla mentio fit de vita, sed solum de generatione, quia secundum hanc solum invenitur actus vitae in eis; nutritiva enim et augmentativa generativae deserviunt, ut infra dicetur. Inter animalia vero, perfectiora sunt, communiter loquendo, terrestria avibus et piscibus, non quod pisces memoria careant, ut Basilius dicit, et Augustinus improbat; sed propter distinctionem membrorum, et perfectionem generationis (quantum autem ad aliquas sagacitates, etiam aliqua animalia imperfecta magis vigent, ut apes et formicae). Et ideo pisces vocat, non animam viventem, sed reptile animae viventis, sed terrena animalia vocat animam viventem, propter perfectionem vitae in eis, ac si pisces sint corpora habentia aliquid animae, terrestria vero animalia, propter perfectionem vitae, sint quasi animae dominantes corporibus. Perfectissimus autem gradus vitae est in homine. Et ideo vitam hominis non dicit produci a terra vel aqua, sicut ceterorum animalium, sed a Deo.",
+     "fr": "Je réponds aux arguments : 1° Comme le dit saint Basile, la diversité des degrés de la vie, tels qu’on les trouve dans les divers êtres vivants, peut se juger d’après les manières diverses dont s’exprime l’Ecriture. Les plantes ont une vie très-imparfaite et cachée : c’est pourquoi, dans leur production, il n’est fait aucune mention de la vie, mais seulement de la génération, parce qu’elles n’ont d’autre acte vital que celui-là, la force nutritive et augmentative se rapportant à la générative, comme on le verra plus bas. Parmi les animaux, les animaux terrestres sont, généralement parlant, plus parfaits que les oiseaux et les poissons, non que les poissons manquent de mémoire, comme le dit saint Basile désapprouvé par saint Augustin, mais à cause de la distinction de leurs membres et de la perfection de leur génération. Parmi ceux-là il y a des animaux très-imparfaits qui l’emportent en sagacité sur les autres, comme les abeilles et les fourmis. C’est pourquoi, l’Auteur sacré appelle les poissons, non, « ame vivante, » mais, « reptile à l’ame vivante; » et il appelle les animaux terrestres, ame vivante, à cause du degré de perfection auquel ils possèdent la vie; donnant à entendre que les poissons sont des corps participant de l’ame à quelque degré, tandis que les animaux terrestres, à cause du degré de perfection auquel ils possèdent la vie, sont des ames dominant sur les corps. Le degré le plus parfait de la vie se trouve dans l’homme : aussi sa vie n’est-elle point produite de la terre ou de l’eau, comme celle des autres animaux, mais elle vient de Dieu."
+    },
+    {
+     "la": "Ad secundum dicendum quod per iumenta, vel pecora, intelliguntur animalia domestica, quae homini serviunt qualitercumque. Per bestias autem intelliguntur animalia saeva, ut ursi et leones. Per reptilia vero, animalia quae vel non habent pedes quibus eleventur a terra, ut serpentes; vel habent breves, quibus parum elevantur, ut lacertae et tortucae et huiusmodi. Sed quia sunt quaedam animalia quae sub nullo horum comprehenduntur, ut cervi et capreae, ut etiam ista comprehenderentur, addidit quadrupedia. Vel quadrupedia praemisit quasi genus, et alia subiunxit quasi species, sunt enim etiam quaedam reptilia quadrupedia, ut lacertae et tortucae.",
+     "fr": "2° Par bêtes de somme et troupeaux, on entend les animaux domestiques qui servent l’homme d’une façon quelconque. Par bêtes, on entend les animaux féroces, les ours, les lions; par reptiles, les animaux qui n’ont pas de pieds pour se soulever de terre, comme les serpents, ou qui en ont de si courts qu’ils ne peuvent que foiblement se soulever, comme les lézards et les fourmis. Mais, parce qu’il y a des animaux qui ne sont compris sous aucune de ces dénominations, comme les cerfs et les chèvres, afin de les mentionner aussi, l’Ecrivain sacré a ajouté les quadrupèdes. Ou bien, il a mis les quadrupèdes comme genre et a donné les autres comme des espèces. Car il y a des reptiles quadrupèdes, comme les fourmis et les lézards."
+    },
+    {
+     "la": "Ad tertium dicendum quod in aliis animalibus et plantis mentionem fecit de genere et specie, ut designaret generationes similium ex similibus. In homine autem non fuit necessarium ut hoc diceretur, quia quod praemissum fuit de aliis, etiam de homine intelligi potest. Vel quia animalia et plantae producuntur secundum genus et speciem suam, quasi longe a similitudine divina remota, homo autem dicitur formatus ad imaginem et similitudinem Dei.",
+     "fr": "3° Dans les autres animaux et les plantes, il a fait mention du genre et de l’espèce pour montrer les semblables naissant des semblables. Il n’a pas été nécessaire de le dire de l’homme, parce que ce que l’on a déjà dit des autres, peut s’entendre aussi de lui; ou bien, c’est parce que les animaux et les plantes sont produits selon leurs genres et leurs espèces comme fort éloignés de la ressemblance divine; tandis que l’homme est dit formé à l’image et à la ressemblance de Dieu."
+    },
+    {
+     "la": "Ad quartum dicendum quod benedictio Dei dat virtutem multiplicandi per generationem. Et ideo quod positum est in avibus et piscibus, quae primo occurrunt, non fuit necessarium repeti in terrenis animalibus, sed intelligitur. In hominibus autem iteratur benedictio, quia in eis est quaedam specialis multiplicationis ratio, propter complendum numerum electorum, *et ne quisquam diceret in officio gignendi filios ullum esse peccatum. Plantae vero nullum habent propagandae prolis affectum, ac sine ullo sensu generant, unde indignae iudicatae sunt benedictionis verbis*.",
+     "fr": "4° La bénédiction de Dieu donne la vertu de se multiplier par la génération. Et parce qu’on l’a indiqué à l’article des oiseaux et des poissons qui se rencontrent les premiers, il n’a pas été nécessaire de le répéter pour les animaux terrestres, mais on le comprend. Pour les hommes, la bénédiction est réitérée, parce qu’il y a pour eux une raison particulière de se multiplier, afin de compléter le nombre des élus; et de peur que l’on prétendît que dans la charge d’engendrer des enfants, il y ait quelque péché. Les plantes n’ont aucun désir de propager leur race, et engendrent sans aucun sentiment : c’est pourquoi elles ont été jugées indignes des paroles de la bénédiction."
+    },
+    {
+     "la": "Ad quintum dicendum quod, cum generatio unius sit corruptio alterius, quod ex corruptione ignobiliorum generentur nobiliora, non repugnat primae rerum institutioni. Unde animalia quae generantur ex corruptione rerum inanimatarum vel plantarum, potuerunt tunc generari. Non autem quae generantur ex corruptione animalium, tunc potuerunt produci, nisi potentialiter tantum.",
+     "fr": "5° Comme la génération de l’un est la corruption de l’autre, il ne répugne pas à la première institution des choses que les plus nobles êtres soient engendrés de la corruption des moins nobles. C’est pourquoi, les animaux qui sont engendrés de la corruption des choses inanimées ou des plantes, ont pu être alors engendrés; mais ceux qui sont engendrés de la corruption des animaux, n’ont pu être produits alors, si ce n’est en puissance."
+    },
+    {
+     "la": "Ad sextum dicendum quod, sicut Augustinus dicit in I super Gen. contra Manichaeos, *si in alicuius opificis officinam imperitus intraverit, videt ibi multa instrumenta quorum causas ignorat, et si multum est insipiens, superflua putat. Iam vero si in fornacem incautus ceciderit, aut ferramento aliquo acuto se vulneraverit, noxia existimat ibi esse multa, quorum usum quia novit artifex, insipientiam eius irridet. Sic in hoc mundo quidam audent multa reprehendere, quorum causas non vident, multa enim, etsi domui nostrae non sunt necessaria, eis tamen completur universitatis integritas*. Homo autem ante peccatum ordinate fuisset usus rebus mundi. Unde animalia venenosa ei noxia non fuissent.",
+     "fr": "6° Saint Augustin dit, Super Gen. contr. Manich., I : « Si un ignorant entre dans l’atelier d’un ouvrier, il y voit plusieurs instruments dont il ignore l’objet. S’il est d’une ignorance excessive, il les croit superflus. Si par imprudence il tombe dans une fournaise ou se blesse avec quelque instrument tranchant, il s’imagine qu’il y a là beaucoup de choses nuisibles. Mais l’ouvrier, qui en connoît l’usage, rit de son ignorance. Ainsi, plusieurs, dans ce monde, blâment beaucoup de choses dont ils n’aperçoivent pas la cause. Quoique beaucoup de choses en effet ne soient pas nécessaires à notre maison, elles servent cependant à compléter l’univers. » Or, l’homme avant le péché auroit usé avec sagesse des choses du monde. Aussi les animaux vénimeux ne lui auroient-ils pas été nuisibles."
+    }
+   ],
+   "pages": {
+    "fr": [
+     89,
+     94
+    ]
+   },
+   "notes": [
+    "Cette question n’a qu’un article, sans intitulé propre : le titre est celui de la question."
+   ]
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome troisième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique03thom",
+   "controle": "https://archive.org/details/sommetheologique0003thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   89,
+   94
+  ]
+ },
+ "revision": 1
+}

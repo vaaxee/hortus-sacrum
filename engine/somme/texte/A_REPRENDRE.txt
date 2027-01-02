@@ -107,9 +107,14 @@ Fautes gardées (1855 les porte aussi) : 607 « beatification » ; 608 « créé
 637 « doiture » ; 639 « La mal » ; 642 « conçoît » ; 652 « dès le premier instant de sa volonté » (pour « création ») ; 686 « épouve » ; 690 « episcopal » ;
 691 guillemet avant « conjurent ». Conclusions, non reprises : 617 « Ils est » ; 649 virgule absente ; 668 « plusgrand ».
 
-Iª q. 65-74, pages 10 à 124 du tome III : PREMIÈRE LECTURE, pas encore comparée aux quatre lectures ni revue sur l'image. Relevé des lecteurs :
-Peut-être à corriger d'après 1855 (à voir) : 20 « uccessifs » ; 47 « Noms divins » sans point ; 78 « rappele » ; 85 « dessens » ; 101 « trouvedans » ; 110 « il ya » ; 94 « résultede ».
-Dites les mêmes en 1855 : 11 « au-dessus ; » (pour « au-dessous ») ; 20 « degrès » ; 22 « De Trin, » ; 25 « eté » ; 26 « de même. » ; 32 « représenté par le feu » ;
-35 « non pas rapport » ; 37 « un partie diaphane » ; 38 « le terre » ; 40 « du être », « permiers » ; 41 « a t-il », « 12,dit » ; 46 « fai » ; 65 « pissance » ;
-75 « autres,il » ; 79 « aparition », « parusent » ; 86 « était », « utilitédes », « et aisse » ; 88 « l'homme Et », « parfaitprécède », « cependan », « naturesur » ;
-89 « ile ne sont » ; 98 et 119 guillemets ; 103 « Gal., IV, 84 » ; 104 « siégeait » ; 106 « maintenanteng endrés » ; 107 « ui-même » ; 121 « puis qu'il » ; 122 « S. Jean., ».
+Iª q. 65-74, pages 10 à 124 du tome III (texte/t3/). Rien d'illisible. Lettres abîmées en 1880, lues sur 1855 : 52, 60, 62, 77, 81, 98, 99, 113, 117.
+Blancs rétablis : 64 « lune ,soit » ; 101 « trouved ans » ; 106 « maintenanteng endrés » ; 110 « il ya ».
+Fautes d'impression des pages, corrigées dans l'app d'après 1855 : 20 « uccessifs » ; 47 « Noms divins » sans point ; 78 « rappele » ; 85 « dessens ».
+Fautes gardées (1855 les porte aussi) : 11 « des eaux qui étoient au-dessus » (pour « au-dessous ») ; 20 « degrès » ; 22 « r » renversé dans « matériels » (transcrit « r »),
+« De Trin, » ; 25 « eté » ; 26 question finie par un point ; 32 « représenté par le feu » ; 35 « non pas rapport » ; 37 « un partie diaphane » ; 38 « le terre » ;
+40 « a du être », « permiers » ; 41 « a t-il », « 12,dit » ; 46 « fai » ; 65 « pissance » ; 68, 75 minuscule après « 1° » ; 75 « autres,il » ; 79 « aparition », « parusent » ;
+81 « inanimation » ; 86 « utilitédes », « et aisse pas » ; 88 « l'homme Et », « parfaitprécède », « cependan », « naturesur » ; 89 « ile ne sont » ; 94 « résultede » (1855 « résulted e ») ;
+98, 119 guillemet fermant seul ; 103 « Gal., IV, 84 » ; 104 « siégeait » ; 107 « ui-même » ; 121 « puis qu'il » ; 122 « S. Jean., ». Conclusion, non reprise : 86 « était ».
+Marque « ¤ » : 27 « 4° » et 112 « 4° », « 5° » (raisons du Sed contra, numérotées à la suite) ; 31 les deux réponses aux raisons contraires ; 46 « De là résulte » ;
+62 « La solution du deuxième » ; 104 « Mais, le contraire » ; 117 « 1° Le jour même » (réponses sans formule).
+Q. 71 et 72 : un seul article, sans intitulé. Q. 74 a. 3 : ni Sed contra ni corps (latin vu sur l'image, léonine t. V, scan n201).

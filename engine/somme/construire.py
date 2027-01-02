@@ -178,7 +178,8 @@ def decouper_article(ps, ref, sans_numero=None):
             etat = 'apres-concl'
             continue
         if p.startswith(('Je réponds aux', 'Je reponds aux', 'Je répond aux', 'Je réponds arguments', 'Ces observations renferment la réponse',
-                         'Ces réflexions donnent la réponse', 'Ces réflexions renferment la réponse')):
+                         'Ces réflexions donnent la réponse', 'Ces réflexions renferment la réponse',
+                         'A ces arguments, je réponds')):
             etat = 'rep'
             rep.append(p)
             continue
@@ -200,8 +201,6 @@ def decouper_article(ps, ref, sans_numero=None):
                 rep.append(p)
             else:
                 rep[-1] += '\n\n' + p
-    if not co:
-        raise SystemExit(f'{ref} : pas de corps de l’article')
     return obj, '\n\n'.join(sc), '\n\n'.join(co), rep
 
 
@@ -310,7 +309,7 @@ def main():
         # question d'un seul article, sans intitulé (q. 71, 72) : la phrase d'annonce, puis l'article, au titre de la question
         unique = not pages_art
         if unique:
-            annonce, p1_ = re.match(r'(.+?[.]) (Il paroît .*)$', ps[2], re.S).groups()
+            annonce, p1_ = re.match(r'(.+?[.]) ((?:Il paroît|Il semble) .*)$', ps[2], re.S).groups()
             ps[2:3] = [annonce, 'ARTICLE I.', titre_fr, p1_]
             pages_art[1] = [lignes[0]['page'] - decalage, lignes[-1]['page'] - decalage]
         pro = []
@@ -336,6 +335,8 @@ def main():
             titre = bloc[0]
             sans_numero = []
             obj, sc, co, rep = decouper_article(bloc[1:], ref, sans_numero)
+            if not co and la['co']:
+                raise SystemExit(f'{ref} : pas de corps de l’article')
             if len(obj) != len(la['arg']):
                 raise SystemExit(f'{ref} : {len(obj)} objections en français, {len(la["arg"])} en latin')
             joint = len(la['ad']) == len(rep) + 1 and la['ad'][-1].startswith('Ea vero quae sunt in contrarium')

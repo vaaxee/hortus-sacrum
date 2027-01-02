@@ -407,6 +407,27 @@ instant de sa volonté » (pour « création »).
 
 Écarts de mots entre 1880 et 1855, 1880 gardé : 526 « matérielles » / « immatérielles » ; 553 « reçu » / « perçu » ; 564 « est du soir » / « est du matin ».
 
+## Questions 65 à 74
+
+Lues le 1er et le 2 janvier 2027 (l'œuvre des six jours, début du tome III), avec la même règle.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 65 | III, 11 | par degrès uccessifs | par degrès successifs |
+| 67 | III, 38 | des Noms divins (sans point) | des Noms divins. |
+| 69 | III, 69 | dû être rappele | dû être rappelé |
+| 70 | III, 76 | rapport dessens | rapport des sens |
+
+Laissées, 1855 les porte aussi (page du scan) : 20 « degrès » ; 22 « De Trin, » ; 25 « eté » ; 26 question finie par un point ; 35 « non pas rapport » ;
+37 « un partie diaphane » ; 38 « le terre » ; 40 « a du être », « permiers » ; 41 « a t-il », « 12,dit » ; 46 « fai » ; 65 « pissance » ; 75 « autres,il » ;
+79 « aparition », « parusent » ; 86 « utilitédes », « et aisse pas » ; 88 « l'homme Et », « parfaitprécède », « cependan », « naturesur » ; 89 « ile ne sont » ;
+94 « résultede » ; 98 et 119 guillemet fermant seul ; 103 « Gal., IV, 84 » ; 104 « siégeait » ; 107 « ui-même » ; 121 « puis qu'il » ; 122 « S. Jean., ».
+
+Mots qui semblent pris l'un pour l'autre, les mêmes dans les deux éditions, gardés : 11 « des eaux qui étoient au-dessus » (pour « au-dessous ») ;
+32 « que le feu ait été représenté par le feu ».
+
+Aucun écart de mots entre 1880 et 1855 dans ces pages.
+
 ## Écarts de mots : 1880 gardé
 
 Déjà relevés pour les q. 14 à 43 dans `A_REPRENDRE.txt`. Vus en plus aux q. 1 à 11 (page du scan ; 1880 / 1855) : 48 « s'explique » / « s'exprime » ;
