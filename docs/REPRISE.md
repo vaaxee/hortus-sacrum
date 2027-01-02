@@ -283,7 +283,9 @@ semaine après Pâques, saint Joseph et son octave compris (fasc. VIII du temps 
 Pâques à la veille de l'Ascension** (2 janvier, branche `claude/hugueny-rogations`) : `hugueny/rogations-temps.json`, 203 pièces (fasc. IX, pp. 4-66 ; plan, § 24) ;
 quatre coquilles corrigées (PR à part) ; latin du 14 avril corrigé. **Ascension à la vigile de la
 Pentecôte** (2 janvier, branche `claude/hugueny-ascension`) : `hugueny/ascension-temps.json`, 311 pièces (fasc. IX, pp. 64-203 ; plan, § 25) ; six coquilles à
-soumettre ; latin des 13 et 14 mai corrigé. **Suite** : saints du 1er au 15 mai (fasc. V des saints), Pentecôte (fasc. X du temps), puis le reste de l'année.
+soumettre ; latin des 13 et 14 mai corrigé. **Pentecôte et son
+octave** (2 janvier, branche `claude/hugueny-pentecote`) : `hugueny/pentecote-temps.json`, 190 pièces (fasc. X, pp. 4-62 ; plan, § 26) ; quatre coquilles à soumettre ;
+latin du 19 mai corrigé. **Suite** : saints de mai (fasc. V des saints), Trinité et Fête-Dieu (fasc. X du temps), puis le reste de l'année.
 Les 64 coquilles des cinq premiers lots de propres sont corrigées à l'écran (accords du 1er janvier 2027) : audit. Trois mots du latin de Divinum
 Officium suivent le bréviaire imprimé : table `engine/office/corrections_latin.json`, appliquée à la génération ; toute correction du latin passe par elle.
 Celles des saints de janvier (14, le n° 12 est laissé) et de l'Épiphanie (12) le sont aussi (accord du 2 janvier 2027).

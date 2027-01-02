@@ -658,9 +658,6 @@ Douteux, **non proposés** : « l'héritage paternel » (103) et « par son pèr
 lecture et contre-lecture de toutes les pages : aucun écart. Les versets de saint Pierre et de saint Jacques déjà transcrits ailleurs gardent le français de leur
 première place.
 
-**Mêmes formes à d'autres endroits, hors de la liste accordée** (trouvées en corrigeant, **à soumettre, rien de corrigé**) : « par le Saint Esprit envoyé du Ciel » (IX, 38) ;
-« le Père et le Saint Esprit » (III, 5) ; « Dieu tout puissant » (Carême, 116). « Saint Esprit » dans les hymnes en vers (XIV et 3) n'est pas proposé.
-
 **Coquilles du fascicule IX, pp. 4-66 : n° 1 à 4 corrigées à l'écran** (même accord du 2 janvier 2027).
 
 | n° | imprimé | proposé | page | raison |
@@ -684,9 +681,29 @@ contre-lecture de toutes les pages : aucun écart de mot. Un répons pris p. 107
 | 5 | mes bien aimés | bien-aimés | 184 | trait d'union, comme ailleurs |
 | 6 | cent-vingt personnes | cent vingt | 188 | trait d'union |
 
+**Mêmes formes que celles déjà accordées, à d'autres endroits : à soumettre, rien de corrigé** : « par le Saint Esprit envoyé du Ciel » (IX, 38) ;
+« le Père et le Saint Esprit » (III, 5) ; « Dieu tout puissant » (Carême, 116). « Saint Esprit » dans les hymnes en vers (XIV et 3) n'est pas proposé.
+
 Douteux, **non proposés** : « il vous enverra » (84) pour *dabit* ; « du Père » (122), que le latin n'a pas à cet endroit. P. 97, « ℟. Vous qui montez » est un
 verset : le signe suit le latin.
 
 **Latin corrigé** : deux fautes de Divinum Officium, et non du livre, par `engine/office/corrections_latin.json`. Jour octave de l'Ascension, leçon V : *interúntur*
 pour *inferúntur* (Hugueny, p. 175 ; Pustet, 1927, p. 602). Le lendemain, leçon V : *In illo ítaque (…) impósuit* donné deux fois de suite (Hugueny, p. 185 ; Pustet,
 1927, p. 606). Les deux livres sont vus sur l'image.
+
+**Pentecôte et son octave** (2 janvier 2027), `hugueny/pentecote-temps.json`, 190 pièces (fascicule X du temps, pp. 4-62). Double lecture et contre-lecture de toutes
+les pages : aucun écart.
+
+**Coquilles du fascicule X, pp. 4-62 : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+
+| n° | imprimé | proposé | page | raison |
+| --- | --- | --- | --- | --- |
+| 1 | quelqu'ami | quelque ami | 24 | élision fautive |
+| 2 | le jour où l'esprit Paraclet | l'Esprit | 26 | majuscule, comme ailleurs |
+| 3 | nous les avons entendu célébrer | entendus | 29 | accord |
+| 4 | puisque le Christ lui-même attire. | attire ? | 42 | latin *trahat?* |
+
+Douteux, **non proposés** : « une multitude s'assembla, qui disaient » (23), accord selon le sens ; « mon Père vous enverra » (32) pour *Pater*.
+
+**Latin corrigé** : mercredi des Quatre-Temps de la Pentecôte, antienne du *Magnificat*. Divinum Officium y répète *dicit Dóminus*, qui n'est qu'à celle du *Benedictus*.
+Hugueny (fascicule X, p. 45) et Pustet (1927, p. 631) ne l'ont pas, vus sur l'image. Corrigé par `engine/office/corrections_latin.json`.

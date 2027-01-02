@@ -337,4 +337,16 @@ Commun (`corps`, antienne de saint Robert Bellarmin). Rien à changer dans l'app
 - Restent en latin : l'apparition de saint Michel (8 mai) et les autres saints de mai (Propre des saints, fascicule V) ; les premières Vêpres de la Pentecôte
   (fascicule X) ; le psaume 94, les conclusions abrégées.
 - Latin : deux fautes de Divinum Officium corrigées par `engine/office/corrections_latin.json` (13 et 14 mai, leçon V).
-- Suite : les saints du 1er au 15 mai (Propre des saints, fascicule V), puis la Pentecôte (Propre du temps, fascicule X).
+- Suite : § 26.
+
+## 26. Propre du temps : Pentecôte et son octave (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/pentecote-temps.json`, 190 pièces (Propre du temps, fascicule X, pp. 4-62, `t10`), du 15 mai au soir au 22 mai 2027, premières
+Vêpres de la Trinité comprises. Rien à changer dans l'application.
+
+- Part des lignes du 15 au 22 mai qui ont leur français : Matines 97 % (62 avant), Laudes 99 % (55), petites heures 100 % (Tierce 48, Sexte et None 74), Vêpres 99 % (47),
+  Complies 99 % (94).
+- Restent en latin : les oraisons des saints de mai, celle du Ier dimanche après la Pentecôte en mémoire, le psaume 94.
+- Latin : une faute de Divinum Officium corrigée (19 mai, antienne du *Magnificat*).
+- À soumettre : quatre coquilles du fascicule X, et trois formes déjà accordées ailleurs (audit).
+- Suite : les saints de mai (Propre des saints, fascicule V) ; puis la Trinité et la Fête-Dieu (même fascicule X, pp. 60-217).
