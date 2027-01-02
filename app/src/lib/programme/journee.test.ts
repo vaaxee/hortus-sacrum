@@ -279,14 +279,12 @@ describe('journee()', () => {
 		expect([...jr.textes.keys()].some((t) => t.startsWith('beringer:don-'))).toBe(false);
 	});
 
-	it('premier samedi : le chapelet est annoté, sans ligne de plus', () => {
-		const jr = calculer('2026-12-05');
-		expect(
-			ligne(jr, 'prog:chapelet')!
-				.annotations.map((a) => a.texte)
-				.join(' ')
-		).toMatch(/premiers samedis/i);
-		expect(jr.lignes.some((l) => l.id.startsWith('plan:') && /samedi/i.test(l.titre))).toBe(false);
+	it('premier samedi : sa ligne, avec la demande de Notre-Dame ; le chapelet n’en parle plus', () => {
+		const jr = calculer('2027-01-02');
+		const l = jr.lignes.find((x) => x.id.endsWith('premier-samedi-du-mois'))!;
+		expect(l.titre).toBe('Cinq premiers samedis du mois — 2/5');
+		expect(l.sections.map((s) => s.texte)).toEqual(['jardin:premiers-samedis-du-mois']);
+		expect(ligne(jr, 'prog:chapelet')!.annotations.map((a) => a.texte)).not.toContainEqual(expect.stringMatching(/premiers samedis/i));
 	});
 
 	it('neuvaine de Noël : la partie du jour seulement, avec le compteur', () => {
@@ -1580,19 +1578,21 @@ describe('premiers vendredis et samedis : chaque mois du plan, après la série 
 				).toHaveLength(lignes.length);
 			});
 		});
-		it(`${an} : chaque premier samedi est noté sous le Chapelet, une seule fois, sans ligne de plus`, () => {
+		it(`${an} : chaque premier samedi a sa ligne, une seule fois, avec la demande de Notre-Dame`, () => {
 			const id = `plan:${an.slice(0, 4)}:premier-samedi-du-mois`;
 			const vus = jours('samedi1');
 			expect(vus.length).toBeGreaterThanOrEqual(12);
 			vus.forEach((j, i) => {
 				const r = jr(j);
-				const mentions = r.lignes.flatMap((l) => l.annotations.map((a) => ({ ...a, hote: l.id }))).filter((a) => a.source === id);
-				expect(mentions, j.date).toHaveLength(1);
-				expect(mentions[0].hote, j.date).toBe('prog:chapelet');
-				expect(mentions[0].texte.startsWith(`Cinq premiers samedis du mois${i < 5 ? ` — ${i + 1}/5` : ''}`), j.date).toBe(true);
-				if (i >= 5) expect(mentions[0].texte, j.date).not.toMatch(/\d\/5/);
+				const lignes = r.lignes.filter((l) => l.id === id);
+				expect(lignes, j.date).toHaveLength(1);
+				expect(lignes[0].titre, j.date).toBe(`Cinq premiers samedis du mois${i < 5 ? ` — ${i + 1}/5` : ''}`);
 				expect(
-					r.lignes.filter((l) => l.id.includes('premier-samedi')),
+					lignes[0].sections.map((s) => s.texte),
+					j.date
+				).toEqual(['jardin:premiers-samedis-du-mois']);
+				expect(
+					r.lignes.flatMap((l) => l.annotations).filter((a) => a.source === id),
 					j.date
 				).toEqual([]);
 			});
