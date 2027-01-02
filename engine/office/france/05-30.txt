@@ -9,7 +9,6 @@ ex C6;
 9 lectiones
 Psalmi Dominica
 Antiphonas horas
-no93
 
 [Ant Vespera]
 Ecce Joánna, * virgo simplex et piíssima, quóniam timébat Dóminum valde, nec erat, qui loquerétur de illa verbum malum.;;109

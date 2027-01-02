@@ -32,9 +32,8 @@ celle du 12 novembre 2026 (« pas de propre de France, calendrier romain univers
   de Rouen (1951, été, p. 28-39). `engine/office/breviaire_france.py` la pose au jour de la couche France dans une copie du moteur, qui
   compose les vêpres du 6 juin et les heures du 7, avec les mémoires (dimanche, S. Norbert, octave du Sacré-Cœur). L'app lit ces
   fichiers à la place de ceux de l'universel (`officeDeFrance`) ; le livre et le français de 1936 sont dans `offices.json`.
-  - IXe leçon : le moteur mettait l'évangile du jour dans l'octave du Sacré-Cœur, sous le titre « Commemoratio Dominica ». La fiche le lui
-    défend (`no93`) et garde la leçon imprimée : dans les autres octaves (Assomption, 20 et 21 août), le moteur ne prend pas non plus
-    de leçon au jour dans l'octave. Le même écart reste au 5 juin dans le Bréviaire universel : à examiner à part.
+  - IXe leçon : celle du propre de Rouen. Un jour dans l'octave dont on fait mémoire n'en donne pas (Rubriques générales du Bréviaire,
+    tit. IX, n. 10) ; le moteur l'oubliait, `breviaire.py` le corrige pour tous les jours (REPRISE, « IXe leçon »).
   - Le livret de 1936 n'a pas la dernière phrase de la VIe leçon (patronne secondaire, 1922) : elle reste en latin.
   - Le 7 juin (après Marie Reine) reste une interprétation : voir plus bas. Si la date change, relancer le script suffit.
 - **Messe et office absents** (Ste Geneviève, Ste Clotilde ; pour Ste Jeanne d'Arc, la messe seulement en 2027) : la page du jour et celle du saint le disent.
