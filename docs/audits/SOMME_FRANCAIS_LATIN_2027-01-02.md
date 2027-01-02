@@ -16,7 +16,10 @@ Aucun texte décalé, aucune erreur de mot dans la recopie.
 
 ## Fautes du livre qui renversent ou changent le sens
 
-Les deux éditions les portent. Rien n'est corrigé : la décision revient à l'utilisateur.
+Les deux éditions les portent. Décision de l'utilisateur, 2 janvier 2027 : « Fautes de la Somme : garder, avec une note. »
+Le mot du livre reste ; sous le passage, une note encadrée donne les mots du livre, ceux du latin et le sens de la dernière colonne.
+Les notes sont dans `engine/somme/notes_latin.tsv` (une par ligne du tableau ; deux pour q. 84 a. 5, au titre et à l'objection 1).
+Une nouvelle ligne du tableau demande sa note : l'essai `somme.test.ts` le vérifie.
 
 | Article | Page du scan | Ce que porte le livre | Ce que dit le latin |
 | --- | --- | --- | --- |

@@ -170,7 +170,14 @@
     },
     {
      "la": "Praeterea, philosophus dicit, in libro de Generat. Animal., quod embryo prius est animal quam homo. Sed hoc esse non posset, si esset eadem essentia animae sensitivae et intellectivae, est enim animal per animam sensitivam, homo vero per animam intellectivam. Non ergo in homine est una essentia animae sensitivae et intellectivae.",
-     "fr": "3° Le Philosophe, dans son livre de la génération des animaux, dit expressément que « l’embryon est animal avant d’être homme. » Mais cela ne pourroit être si l’ame sensitive et l’ame intellective avoient la même essence; car on est animal par l’ame nutritive, et homme par l’ame intellective. Donc l’ame sensitive et l’ame intellective dans l’homme ne peuvent avoir une même essence."
+     "fr": "3° Le Philosophe, dans son livre de la génération des animaux, dit expressément que « l’embryon est animal avant d’être homme. » Mais cela ne pourroit être si l’ame sensitive et l’ame intellective avoient la même essence; car on est animal par l’ame nutritive, et homme par l’ame intellective. Donc l’ame sensitive et l’ame intellective dans l’homme ne peuvent avoir une même essence.",
+     "notes_latin": [
+      {
+       "livre": "on est animal par l’ame nutritive",
+       "latin": "est enim animal per animam sensitivam",
+       "sens": "par l’ame sensitive"
+      }
+     ]
     },
     {
      "la": "Praeterea, philosophus dicit, in VIII Metaphys., quod genus sumitur a materia, differentia vero a forma. Sed rationale, quod est differentia constitutiva hominis, sumitur ab anima intellectiva; animal vero dicitur ex hoc quod habet corpus animatum anima sensitiva. Anima ergo intellectiva comparatur ad corpus animatum anima sensitiva, sicut forma ad materiam. Non ergo anima intellectiva est eadem per essentiam cum anima sensitiva in homine; sed praesupponit eam sicut materiale suppositum.",
@@ -346,7 +353,14 @@
    ],
    "sed_contra": {
     "la": "Sed contra est quod accidens est posterius substantia et tempore et ratione, ut dicitur in VII Metaphys. Non ergo forma accidentalis aliqua potest intelligi in materia ante animam, quae est forma substantialis.",
-    "fr": "Mais c’est le contraire qu’il faut dire; car l’accident est postérieur à la puissance, soit par rapport au temps, soit par rapport à la raison, Metaph. VII. Nulle forme accidentelle ne peut donc être conçue dans la matière avant l’ame elle-même qui est sa forme substantielle."
+    "fr": "Mais c’est le contraire qu’il faut dire; car l’accident est postérieur à la puissance, soit par rapport au temps, soit par rapport à la raison, Metaph. VII. Nulle forme accidentelle ne peut donc être conçue dans la matière avant l’ame elle-même qui est sa forme substantielle.",
+    "notes_latin": [
+     {
+      "livre": "l’accident est postérieur à la puissance",
+      "latin": "accidens est posterius substantia",
+      "sens": "à la substance"
+     }
+    ]
    },
    "respondeo": {
     "la": "Respondeo dicendum quod, si anima uniretur corpori solum ut motor, nihil prohiberet, immo magis necessarium esset esse aliquas dispositiones medias inter animam et corpus, potentiam scilicet ex parte animae, per quam moveret corpus; et aliquam habilitatem ex parte corporis, per quam corpus esset ab anima mobile. Sed si anima intellectiva unitur corpori ut forma substantialis, sicut iam supra dictum est, impossibile est quod aliqua dispositio accidentalis cadat media inter corpus et animam, vel inter quamcumque formam substantialem et materiam suam. Et huius ratio est quia, cum materia sit in potentia ad omnes actus ordine quodam, oportet quod id quod est primum simpliciter in actibus, primo in materia intelligatur. Primum autem inter omnes actus est esse. Impossibile est ergo intelligere materiam prius esse calidam vel quantam, quam esse in actu. Esse autem in actu habet per formam substantialem, quae facit esse simpliciter, ut iam dictum est. Unde impossibile est quod quaecumque dispositiones accidentales praeexistant in materia ante formam substantialem; et per consequens neque ante animam.",
@@ -508,5 +522,5 @@
    180
   ]
  },
- "revision": 2
+ "revision": 3
 }

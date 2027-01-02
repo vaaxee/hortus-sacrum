@@ -8,7 +8,14 @@
  },
  "prooemium": {
   "la": "Post considerationem spiritualis creaturae, considerandum est de creatura corporali. In cuius productione tria opera Scriptura commemorat, scilicet opus creationis, cum dicitur, *in principio creavit Deus caelum et terram,* etc.; opus distinctionis, cum dicitur, *divisit lucem a tenebris, et aquas quae sunt supra firmamentum, ab aquis quae sunt sub firmamento*; et opus ornatus, cum dicitur, *fiant luminaria in firmamento* et cetera. Primo ergo considerandum est de opere creationis; secundo, de opere distinctionis; tertio, de opere ornatus. Circa primum quaeruntur quatuor. Primo, utrum creatura corporalis sit a Deo. Secundo, utrum sit facta propter bonitatem Dei. Tertio, utrum sit facta a Deo mediantibus Angelis. Quarto, utrum formae corporum sint ab Angelis, an immediate a Deo.",
-  "fr": "Après avoir étudié la création spirituelle, nous avons naturellement à étudier la création corporelle. Cette dernière création se présente dans l’Ecriture sous un triple aspect. Nous y voyons d’abord l’œuvre de création proprement dite, dans ces mots : « Au commencement Dieu créa le ciel et la terre, etc.; » puis l’œuvre de distinction ou de séparation, quand il est dit : « Dieu sépara la lumière des ténèbres et les eaux qui étoient au-dessus du firmament des eaux qui étoient au-dessus; » et enfin l’œuvre d’ornement; ainsi quand Dieu dit : « Que des luminaires soient au firmament etc. » Nous avons donc à considérer d’abord l’œuvre de création, puis l’œuvre de distinction et celle d’ornement.\n\nSur le premier point, il y a quatre choses à demander : 1° La créature corporelle vient-elle de Dieu? 2° Dieu l’a-t-il créée par sa bonté? 3° Dieu l’a-t-il créée par l’intermédiaire des anges? 4° Les formes des corps viennent-elles des anges ou viennent-elles immédiatement de Dieu?"
+  "fr": "Après avoir étudié la création spirituelle, nous avons naturellement à étudier la création corporelle. Cette dernière création se présente dans l’Ecriture sous un triple aspect. Nous y voyons d’abord l’œuvre de création proprement dite, dans ces mots : « Au commencement Dieu créa le ciel et la terre, etc.; » puis l’œuvre de distinction ou de séparation, quand il est dit : « Dieu sépara la lumière des ténèbres et les eaux qui étoient au-dessus du firmament des eaux qui étoient au-dessus; » et enfin l’œuvre d’ornement; ainsi quand Dieu dit : « Que des luminaires soient au firmament etc. » Nous avons donc à considérer d’abord l’œuvre de création, puis l’œuvre de distinction et celle d’ornement.\n\nSur le premier point, il y a quatre choses à demander : 1° La créature corporelle vient-elle de Dieu? 2° Dieu l’a-t-il créée par sa bonté? 3° Dieu l’a-t-il créée par l’intermédiaire des anges? 4° Les formes des corps viennent-elles des anges ou viennent-elles immédiatement de Dieu?",
+  "notes_latin": [
+   {
+    "livre": "des eaux qui étoient au-dessus;",
+    "latin": "ab aquis quae sunt sub firmamento",
+    "sens": "des eaux au-dessous"
+   }
+  ]
  },
  "articles": [
   {
@@ -228,5 +235,5 @@
    16
   ]
  },
- "revision": 1
+ "revision": 2
 }

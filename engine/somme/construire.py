@@ -27,6 +27,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import coquilles  # noqa: E402
+import notes_latin  # noqa: E402
 
 GARDE_TRAIT = {'elle', 'elles', 'il', 'ils', 'on', 'même', 'mêmes', 'dessus', 'dessous', 'ci', 'là', 'unes', 'uns',
                'Christ', 'Esprit', 'Saint', 'dire'}
@@ -409,6 +410,7 @@ def main():
             'revision': 1,
         }
         coquilles.corriger(doc, coquilles.table().get(int(q), []))
+        notes_latin.annoter(doc, notes_latin.table().get(int(q), []))
         sortie = f'{dest}/Ia-{int(q):02d}.json'
         if os.path.exists(sortie):  # la révision ne recule jamais ; elle avance si le contenu change
             ancien = json.load(open(sortie, encoding='utf-8'))
