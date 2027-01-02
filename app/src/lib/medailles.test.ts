@@ -118,6 +118,26 @@ describe('jours à tenir', () => {
 			expect(reperes['quatre-temps'][i]).toEqual(marques);
 		}
 	});
+	it('sainte Jeanne d’Arc : sa solennité, ou sa fête même remise ; une année compte une fois', () => {
+		expect(reperes.jeanne).toEqual([
+			['2026-05-10', '2026-06-02'],
+			['2027-05-09', '2027-06-07'],
+			['2028-05-14', '2028-05-30'],
+			['2029-05-13', '2029-05-30'],
+			['2030-05-12', '2030-06-01'],
+			['2031-05-11', '2031-05-30']
+		]);
+		const saint = (...d: string[]) => cocher('lec:saint', d);
+		expect(de(saint('2027-05-30'), 'jeanne')).toEqual([]);
+		expect(de(saint('2027-06-07'), 'jeanne')).toEqual([[1, '2027-06-07']]);
+		expect(de(saint('2027-05-09', '2027-06-07', '2028-05-30'), 'jeanne')).toEqual([[1, '2027-05-09']]);
+		expect(de(saint('2027-06-07', '2028-05-14', '2030-06-01'), 'jeanne')).toEqual([
+			[1, '2027-06-07'],
+			[2, '2030-06-01']
+		]);
+		// sans les fêtes propres à la France, rien à compter
+		expect(reperesDe([annees[1].map((j) => ({ ...j, fete_propre: undefined, mentions: undefined }))], conditions).jeanne).toBeUndefined();
+	});
 	it('chaque suite du programme est entière, une année après l’autre', () => {
 		const n = (id: string) => [...new Set(reperes[id].map((g) => g.length))];
 		for (const id of SUITES_DU_PROGRAMME) expect(reperes[id]?.length, id).toBeGreaterThanOrEqual(4);
