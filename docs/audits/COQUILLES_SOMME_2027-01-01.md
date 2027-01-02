@@ -435,6 +435,7 @@ Lues le 2 janvier 2027 (l'ame, son union avec le corps, ses puissances), avec la
 | Question | Tome, page | 1880 | Corrigé (1855) |
 | --- | --- | --- | --- |
 | 77 | III, 204 | De Dogm eccl. | De Dogm. eccl. |
+| 78 | III, 215 | du froid et du chaud de l'humide | du froid et du chaud, de l'humide |
 
 Laissées, 1855 les porte aussi (page du scan) : 130 « on exclut la l'idée » ; 137 « dans Arioste » (pour « Aristote ») ; 139 « comme est un l'acte
 premier », « ily a » ; 140 « De div. Nom, » ; 169 « cemme » ; 173 « ormes des éléments » ; 176 « De anima., » ; 178 « Volà » ; 181 « imposslble » ; 182 « regit » ;

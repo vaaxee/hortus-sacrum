@@ -125,3 +125,4 @@ Faute d'impression des pages, corrigée dans l'app d'après 1855 : 213 « De Dog
 Fautes gardées (1855 les porte aussi) et écarts de mots entre les deux éditions : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 75 à 78 ».
 Marque « ¤ » : 132 « A tout cela nous opposons », 135 « Saint Augustin, au contraire », 138 « Saint Augustin prouve au contraire » (Sed contra) ;
 156 « Et cette réponse fait disparoître » et 219 « Par cette démonstration » (une seule réponse pour deux objections, comme en latin).
+224 « du chaud de l'humide » : virgule absente en 1880, corrigée dans l'app d'après 1855.

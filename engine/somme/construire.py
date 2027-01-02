@@ -81,6 +81,9 @@ def recoller(a, b):
     avant = re.search(r'(\w+)-$', a)
     if avant and (avant.group(1).lower(), nu[:7]) in COMPOSES:
         return a + b
+    # « quel-/ques-uns » : le trait de coupure tombe, l'autre reste
+    if avant and avant.group(1).lower() == 'quel' and re.fullmatch(r'ques-unes?|ques-uns', nu):
+        return a[:-1] + b
     # verbe coupé devant son pronom (« con-/noissent-ils ») : le trait de coupure tombe
     if avant and re.fullmatch(r'[a-zà-ÿœæ]+-(t-)?(ils?|elles?|on|ce|je|tu|nous|vous)', nu) and not re.fullmatch(r'(ci|là|t)-.*', nu):
         return a[:-1] + b

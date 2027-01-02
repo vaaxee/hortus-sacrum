@@ -141,7 +141,7 @@ describe('Somme : données', () => {
 	});
 
 	it("fautes d'impression : chaque correction est faite une fois, à sa page, et la forme de 1880 n'est plus dans le texte", () => {
-		expect(coquilles).toHaveLength(302);
+		expect(coquilles).toHaveLength(303);
 		for (const c of coquilles) {
 			const q = questions[c.question - 1];
 			const ou = `t. ${c.tome}, p. ${c.page} : ${c.f1880}`;
@@ -172,7 +172,7 @@ describe('Somme : données', () => {
 			'10b21aff750ff063',
 			'c7e4078cccd808b0',
 			'f9feee1b6b89ce7c',
-			'6dae352822302699',
+			'bdec14f89a86e076', // « quel-ques-uns » recollé en « quelques-uns » le 2 janv. 2027
 			'021c0deba8c2bc8a'
 		];
 		empreintes.forEach((e, i) => {
