@@ -2396,6 +2396,13 @@
       "personne": ["soi-meme"],
       "forme": ["oraison"],
       "releve": "2027-01-02"
+    },
+    "missel1939:collecte-pour-l-election-d-un-pape": {
+      "fin": ["intercession"],
+      "objet": ["trinite"],
+      "personne": ["eglise-et-pretres"],
+      "forme": ["oraison"],
+      "releve": "2027-01-02"
     }
   }
 }
