@@ -872,11 +872,12 @@ Troisième livre (2 janv. 2027, branche `claude/combat-spirituel`) : le Combat s
 Sa couverture est toujours une peinture (`PEINTURE_SEULE`, `galerie-lecture.ts`). Doutes, et fautes de l'imprimé corrigées à la
 demande de l'utilisateur (`revision` 2) : `docs/audits/COMBAT_SPIRITUEL_2027-01-02.md`.
 
-## Dévotions en galerie (1er janv. 2027, branche `claude/lecture-devotions`)
+## Prières en galerie (2 janv. 2027, branche `claude/lecture-devotions`)
 
-Même direction : les trois dévotions les plus proches en grandes arches, un rayon par mois sur trois mois, et toutes les autres, avec
-leur règle et une recherche, derrière une ligne. Une série interrompue y est « à recommencer si vous voulez », sans reproche.
-Détail et raisons : `docs/conception/LECTURE_ET_DEVOTIONS_2027-01-01.md` ; code : `lib/galerie-devotions.ts`.
+Même direction, à la demande de l'utilisateur : la recherche seule, trois prières « Pour ce moment » choisies par une règle fixe et
+jamais au programme, « Vos prières », dix portes (`?porte=`), et toutes les prières derrière une ligne. Une nouvelle prière entre
+d'elle-même dans les portes par sa partie, ses dimensions relues, son type ou son titre ; une nouvelle partie dédiée à un objet
+s'ajoute à sa porte dans `RAYONS`. Détail : `docs/conception/LECTURE_ET_DEVOTIONS_2027-01-01.md` ; code : `lib/galerie-prieres.ts`.
 
 ## Dévotions en galerie (1er janv. 2027, branche `claude/lecture-devotions`)
 
