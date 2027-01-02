@@ -13,6 +13,8 @@ exports[`une seule langue à l’écran > les listes données par l’utilisateu
   "gautrelet1855:vie-d-adoration",
   "heuresnoailles1762:itineraire",
   "hortus:cordon-sept-gloria",
+  "huguet1863:neuvaine-saint-joseph",
+  "huguet1863:salutation-saint-joseph",
   "jahenny:scapulaire-benediction-protection",
   "janvier:litanies-sainte-face-ecriture",
   "jardin:a-marie-mediatrice-de-toutes-graces",
@@ -79,6 +81,8 @@ exports[`une seule langue à l’écran > les listes données par l’utilisateu
   "precieuxsang1890:invocations-tribulations-labre",
   "precieuxsang1890:rosaire-methode-plus-courte",
   "querard1898:petite-couronne",
+  "segur1863:le-veni-creator",
+  "segur1863:paroles-sur-l-eucharistie",
   "thesaurisons:action-de-graces",
   "thesaurisons:ange-de-dieu",
   "thesaurisons:bienheureuse-trinite-je-crois-en-vous",
@@ -101,6 +105,7 @@ exports[`une seule langue à l’écran > les listes données par l’utilisateu
   "thomas1921:obtenir-les-vertus",
   "thomas1921:pour-les-contemplatifs",
   "thomas1921:remission-des-peches",
+  "vincent1808:neuvaine",
   "weber:souvenez-vous",
   "xavier1880:litanies-saint-francois-xavier",
 ]
@@ -164,6 +169,11 @@ exports[`une seule langue à l’écran > les listes données par l’utilisateu
   "paroissien:confiteor",
   "paroissien:priere-du-matin",
   "precieuxsang1890:marie-anges-contre-accidents",
+  "segur1863:apres",
+  "segur1863:le-veni-creator",
+  "segur1863:passion",
   "tiersordre1867:neuvaine-saint-francois",
+  "vincent1808:litanies",
+  "vincent1808:neuvaine",
 ]
 `;
