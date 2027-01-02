@@ -1031,7 +1031,9 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
     facultatif, rien n'entre seul dans Aujourd'hui, rien de facultatif n'est montré comme manqué.
     - **La messe du dimanche.** Page `/messe` (par Lecture) : Introït du calendrier, épître et évangile. `engine/messe/lectures.py` écrit
       `data/messe/lectures.json` : les **références** du missel (Divinum Officium, 1954), une messe par fichier d'office qui tombe un
-      dimanche de 2025 à 2031 (89), chacune contrôlée sur un missel imprimé (Benziger 1942-1944 : `SOURCES_UTILISEES.md`). Un renvoi vers un
+      dimanche de 2025 à 2031 (90), chacune contrôlée sur un missel imprimé (Benziger 1942-1944 : `SOURCES_UTILISEES.md` ; Ste Thérèse,
+      dimanche en 2027 : Pustet 1939, p. 760). Le verset est donné entier, même quand le missel s'arrête avant sa fin (26 lectures, comme Is 66, 14 « servis ejus »
+      à Ste Thérèse) : la note au bas de la page le dit. Un renvoi vers un
       fichier absent, ou une condition de Divinum Officium que le script ne sait pas lire, arrête le script : jamais un autre commun à la place ; le texte est celui de la Bible livrée. Ecclésiastique 24 et
       Actes 7 : numéros de Crampon et de la Vulgate donnés à part. Une ligne d'Aujourd'hui le samedi, seulement si l'on coche la case
       au bas de la page (`messe-samedi`, éteinte d'office). À relancer quand une année du calendrier s'ajoute (`messe.test.ts` le dit).
@@ -1081,6 +1083,7 @@ Décision de l'utilisateur, qui remplace celle du 12 novembre : propre de France
 par-dessus le calendrier universel, resté intact ; l'app le montre d'office (Profil › L'application › Calendrier pour l'éteindre).
 Le Bréviaire romain a les mémoires de Ste Geneviève et de Ste Clotilde, les offices de Ste Jeanne d’Arc, de S. Remi, de Ste Thérèse et de S. Denis.
 L'Introït de Ste Geneviève, de Ste Jeanne d’Arc et de Ste Clotilde, absentes de Divinum Officium, vient de `engine/messe/france.json`.
+Le dimanche où l'indult de 1802 remet la solennité de l'Épiphanie, de la Fête-Dieu ou des saints Pierre et Paul, une ligne le dit ; l'office ne change pas.
 Si le fichier d’un office manque, l’app le dit et n’en montre pas un autre. Fêtes, preuves, choix
 confirmés et suite : `docs/conception/PROPRE_DE_FRANCE.md`.
 

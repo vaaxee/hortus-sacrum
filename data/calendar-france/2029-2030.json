@@ -93,6 +93,22 @@
     "source": "Missæ propriæ ad usum insignis Ecclesiæ Carnutensis, 1921, p. 34 ; français : Propre du diocèse de Strasbourg, 1949, p. 56-57."
    }
   },
+  "2030-06-23": {
+   "mentions": [
+    {
+     "fete": "France/solennite-fete-dieu",
+     "texte": "En France, solennité de la Fête-Dieu, remise à ce dimanche"
+    }
+   ]
+  },
+  "2030-06-30": {
+   "mentions": [
+    {
+     "fete": "France/solennite-pierre-et-paul",
+     "texte": "En France, solennité des saints Pierre et Paul, remise à ce dimanche"
+    }
+   ]
+  },
   "2030-07-19": {
    "rang": "dbl maj.",
    "propre": "France",

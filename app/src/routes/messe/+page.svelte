@@ -126,8 +126,9 @@
 			{:else if charge && !lectures.length}<p class="petit centre">L’épître et l’évangile ne sont pas encore sur cet appareil.</p>{/if}
 			<div class="cul"><Ornement nom="pampre" /></div>
 			<p class="source petit">
-				Introït et choix des lectures : Missel romain d’avant 1955, d’après Divinum Officium.{#if source}&#32;Texte suivi de la Bible : {source
-						.fr.ouvrage}, {source.fr.edition} ; latin : {source.la.ouvrage}. Au missel, les premiers mots diffèrent parfois.{/if}
+				Introït et choix des lectures : Missel romain d’avant 1955, d’après Divinum Officium.
+				{#if source}Texte suivi de la Bible : {source.fr.ouvrage}, {source.fr.edition} ; latin : {source.la.ouvrage}. Au missel, les
+					premiers ou les derniers mots diffèrent parfois.{/if}
 			</p>
 			<label class="case rappel"
 				><input type="checkbox" checked={rappel} onchange={(e) => regler(e.currentTarget.checked)} />

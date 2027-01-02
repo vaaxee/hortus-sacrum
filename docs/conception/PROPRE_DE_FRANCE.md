@@ -100,7 +100,7 @@ confirment les rangs, et la mention « pro Gallia » ou « in Proprio Galliæ »
 ## Choix confirmés par l'utilisateur (1er janvier 2027 ; chacun se change en un endroit de `propres.py` ou de `_libre`)
 
 1. **Dédicace du 6 novembre** : simple mention, car elle dépend de l'église où l'on est.
-2. **Solennités remises au dimanche** : une ligne qui le dit, dans une PR à part.
+2. **Solennités remises au dimanche** : une ligne qui le dit (voir plus bas).
 3. **S. Denis** : double.
 4. **Ste Jeanne d'Arc en 2027** : lundi 7 juin. Le 30 mai est dans l'octave du Saint-Sacrement ; le premier jour libre est le 5 juin,
    où Marie Reine (2e classe, instituée en 1954) est déjà remise ; le 6 est un dimanche. Choisi en sachant que le passage après Marie
@@ -121,6 +121,20 @@ le plus proche l'Épiphanie, la Fête-Dieu, les saints Pierre et Paul et les pat
 mémoire de tous les apôtres aux saints Pierre et Paul et de tous les martyrs à saint Étienne, et met la Dédicace de toutes les
 églises au dimanche après l'octave de la Toussaint. Les calendriers de 1949-1951 ont pour celle-ci le 6 novembre.
 
+## Solennités remises au dimanche
+
+Une ligne sous le titre du jour (`mentions`, calculée par `solennites()` dans `propres.py`), rien à cocher ; l'office du dimanche ne change pas.
+
+- **Lesquelles** : l'Épiphanie, la Fête-Dieu, les saints Pierre et Paul (indult ci-dessus). Les patrons de diocèse et de paroisse dépendent du lieu.
+- **Quel dimanche** : l'indult dit « dominica proxime occurrente », et son texte français « le dimanche le plus proche ». L'usage imprimé est le dimanche
+  qui suit : *Le Foyer paroissial*, Saint-Pierre, calendriers de 1936, vus sur l'image : Épiphanie, lundi 6 janvier, solennité le dimanche 12,
+  non le 5 ; Fête-Dieu le 14 juin ; saint Pierre le 5 juillet.
+- **Quand il n'y a pas de ligne** : la fête tombe un dimanche ; ou ce dimanche est de 1re classe, et la messe de la solennité y est empêchée (*Missale
+  Romanum*, Pustet, Ratisbonne, 1939, Additiones, tit. IV, n. 3, p. (28)). De 2026 à 2031 : le Précieux Sang, 1er juillet 2029.
+- **À décider : sainte Jeanne d'Arc.** Deux usages : le 2e dimanche de mai (Rouen, calendrier de 1951, p. 6 ; *Le Foyer paroissial*, 10 mai 1936
+  et 8 mai 1938, « Solennité nationale ») ; le dimanche dans l'octave de l'Ascension, permis par indult (Chartres, 1921, p. 3). Aucune ligne pour l'instant.
+- **Sainte Thérèse** : dernier dimanche de septembre, à Rouen seulement (p. 10, marqué propre au diocèse). Non retenu.
+
 ## S. Denis, 9 octobre (office de Lille, 1950, p. 44-49)
 
 Lille le fait double majeur, l'app double. En 2027, aux vêpres du 8, Ste Brigitte et S. Denis sont donc du même rang, et S. Denis
@@ -133,4 +147,4 @@ Un mot s'écarte de Divinum Officium : « instrúctus » (Lille, et Hugueny 1934
 1. Office du Bréviaire pour la France, calculé hors ligne : fait pour l'année 2026-2027. L'avertissement et la retenue de
    `propre-de-france.ts` restent pour une fête dont le fichier manquerait.
 2. Textes manquants : voir `A_FOURNIR.md`.
-3. Solennités du dimanche : la ligne.
+3. Solennité de sainte Jeanne d'Arc : le dimanche à choisir.

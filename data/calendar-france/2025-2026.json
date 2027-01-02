@@ -29,6 +29,14 @@
     "source": "Missæ propriæ ad usum insignis Ecclesiæ Carnutensis, 1921, p. 10 ; français : Propre du diocèse de Strasbourg, 1949, p. 19."
    }
   },
+  "2026-01-11": {
+   "mentions": [
+    {
+     "fete": "France/solennite-epiphanie",
+     "texte": "En France, solennité de l’Épiphanie, remise à ce dimanche"
+    }
+   ]
+  },
   "2026-05-15": {
    "propre": "France",
    "fete_propre": "France/05-15"
@@ -94,6 +102,22 @@
     ],
     "source": "Missæ propriæ ad usum insignis Ecclesiæ Carnutensis, 1921, p. 34 ; français : Propre du diocèse de Strasbourg, 1949, p. 56-57."
    }
+  },
+  "2026-06-07": {
+   "mentions": [
+    {
+     "fete": "France/solennite-fete-dieu",
+     "texte": "En France, solennité de la Fête-Dieu, remise à ce dimanche"
+    }
+   ]
+  },
+  "2026-07-05": {
+   "mentions": [
+    {
+     "fete": "France/solennite-pierre-et-paul",
+     "texte": "En France, solennité des saints Pierre et Paul, remise à ce dimanche"
+    }
+   ]
   },
   "2026-08-15": {
    "propre": "France",
