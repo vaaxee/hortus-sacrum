@@ -483,6 +483,20 @@ Laissées, 1855 les porte aussi (page du scan) : 322 « an-dessous » ; 337 « e
 
 Écart de ponctuation, 1880 gardé : 360 « réellement abstraites, » (1855 : point-virgule). Aucun écart de mots entre 1880 et 1855 dans ces pages.
 
+## Questions 87 à 89
+
+Lues le 2 janvier 2027 (l'ame se connoît, ce qui est au-dessus d'elle, l'ame séparée du corps), avec la même règle.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 87 | III, 399 | aussi bien que les puissances (sans point) | les puissances. |
+| 89 | III, 435 | il s'ensuit bue l'ame séparée | il s'ensuit que l'ame séparée |
+
+Laissées, 1855 les porte aussi (page du scan) : 405 « Un chose » ; 407, 414 « connoit » (titres) ; 408 « un habitude » ; 409 « l'odre des objets » ; 422 « Il paroît qne » ;
+434, 444 « acquièrt » ; 439 « particuler » ; 446 « separée », « agît » ; 451 « l'autoritédu livre ».
+
+Aucun écart de mots entre 1880 et 1855 dans ces pages.
+
 ## Écarts de mots : 1880 gardé
 
 Déjà relevés pour les q. 14 à 43 dans `A_REPRENDRE.txt`. Vus en plus aux q. 1 à 11 (page du scan ; 1880 / 1855) : 48 « s'explique » / « s'exprime » ;
