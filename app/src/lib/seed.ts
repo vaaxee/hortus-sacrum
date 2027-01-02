@@ -56,7 +56,18 @@ const TEXTES_DES_DEVOTIONS: Record<string, string | [string[], string]> = {
 		['sambucy:chapelet-saint-dominique', 'paroissien:litanies-sainte-vierge'],
 		'Chaque jour : le chapelet et les litanies de la sainte Vierge, avec le propos de prier ainsi neuf jours de suite. Toute prière en l’honneur de Notre-Dame du Rosaire faite ainsi : 5 ans une fois le jour ; plénière à la fin, aux conditions ordinaires (Ench. 1952, n° 396).'
 	],
-	'Neuvaine de la Toussaint': [['paroissien:litanies-des-saints'], 'Chaque jour : les litanies des saints (5 ans ; Ench. 1952, n° 687).']
+	'Neuvaine de la Toussaint': [
+		['fulconis1891:neuvaine-toussaint', 'fulconis1891:neuvaine-toussaint-prieres'],
+		'Chaque jour, du 23 au 31 octobre : la lecture du jour, puis les douze demandes (D. Fulconis, L’Âme sainte, 1891, p. 535-546).'
+	]
+};
+
+/** Ce que l'app avait posé elle-même sur une neuvaine avant d'en avoir le livre : remplacé s'il n'a pas été touché. */
+const ANCIENS: Record<string, { textes: string; note: string }> = {
+	'Neuvaine de la Toussaint': {
+		textes: 'paroissien:litanies-des-saints',
+		note: 'Chaque jour : les litanies des saints (5 ans ; Ench. 1952, n° 687).'
+	}
 };
 
 /** Relie chaque texte une seule fois (meta « devotions-textes ») aux dévotions de ce titre, vides et jamais modifiées. */
@@ -71,8 +82,10 @@ async function textesDesDevotions(): Promise<void> {
 		for (const t of ids) if (!(await db.textes.get(t))) manque = true;
 		if (manque) continue;
 		for (const p of await db.pratiques.toArray()) {
-			if (p.titre !== titre || p.supprimeLe || p.textes.length || !(p.modifieLe === DEPART || fidele(p))) continue;
-			const q = { ...p, textes: ids, ...(note && !p.notes ? { notes: note } : {}) } as Pratique;
+			const ancien = ANCIENS[titre];
+			const vide = !p.textes.length || p.textes.join() === ancien?.textes;
+			if (p.titre !== titre || p.supprimeLe || !vide || !(p.modifieLe === DEPART || fidele(p))) continue;
+			const q = { ...p, textes: ids, ...(note && (!p.notes || p.notes === ancien?.note) ? { notes: note } : {}) } as Pratique;
 			q.original = contenu(q);
 			await db.pratiques.put(q);
 		}

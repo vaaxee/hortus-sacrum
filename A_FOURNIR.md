@@ -30,10 +30,10 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   ou l'image d'où vient le texte ; y vérifier deux fautes possibles, non corrigées : « Faite, ô notre Mère » et « il vous plait ».
   L'heure de l'apparition (27 nov. 1830, cinq heures et demie du soir) a, elle, une source : Aladel, *La Médaille
   miraculeuse*, 1881, p. 74.
-- **Neuvaine du Rosaire et neuvaine de la Toussaint (25 déc.)** : aucun livre ancien dans l'app pour ces neuvaines ; dites
-  « programme de l’app ». **Piste trouvée le 2 janv. 2027** pour la Toussaint : *L'Âme sainte embrasée d'un ardent amour pour
-  Jésus et Marie*, imprimatur d'Arras 1891 (archive.org `DevotionEnversLeursCoeursSacres`), « Fervente neuvaine en l'honneur de
-  tous les Saints », du 23 au 31 octobre : à lire sur l'image. Rosaire : recherche en plein texte, sans résultat.
+- **Neuvaine du Rosaire (25 déc.)** : aucun livre ancien dans l'app ; dite « programme de l’app ». Cherché le 2 janv. 2027
+  (recherche en plein texte d'archive.org), sans résultat ; la table des neuvaines de *L'Âme sainte* (1891) n'en a pas.
+- ~~Neuvaine de la Toussaint~~ : *L'Âme sainte*, 1891, p. 535-546 (2 janv. 2027,
+  `docs/audits/NEUVAINE_TOUSSAINT_2027-01-02.md`).
 - **Promesses à récitation quotidienne (4 déc.)** — audit `docs/audits/PROMESSES_QUOTIDIENNES_2026-12-04.md`. À
   trouver dans une édition ancienne, mot pour mot, avant de compter la promesse ou d'étendre la pratique à chaque jour :
   les « sept grâces » promises à qui médite chaque jour les douleurs de Marie (notice de `jardin:les-sept-douleurs-de-marie`,

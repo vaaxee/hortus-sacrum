@@ -782,6 +782,22 @@
       "forme": ["neuvaine"],
       "releve": "2026-11-22"
     },
+    "fulconis1891:neuvaine-toussaint": {
+      "fin": ["demande"],
+      "objet": ["saints", "anges"],
+      "grace": ["salut", "vertus"],
+      "personne": ["soi-meme", "defunts"],
+      "forme": ["neuvaine", "meditation"],
+      "releve": "2027-01-02"
+    },
+    "fulconis1891:neuvaine-toussaint-prieres": {
+      "fin": ["demande"],
+      "objet": ["saints", "anges"],
+      "grace": ["salut", "vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine"],
+      "releve": "2027-01-02"
+    },
     "neuvaines-1886:nativite": {
       "fin": ["demande", "louange"],
       "objet": ["sainte-vierge"],

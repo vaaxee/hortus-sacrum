@@ -188,3 +188,18 @@ describe('série mensuelle suivie de mois sans compteur (« ensuite », 28 déc.
 		expect(recommencer(r, '2027-02-10')).toEqual({ ...r, debut: '2027-02-10' });
 	});
 });
+
+describe('occurrences et changement d’heure', () => {
+	// un téléphone en France : d'un côté à l'autre du changement d'heure, le jour est le même
+	it('la neuvaine de la Toussaint paraît chacun de ses neuf jours, à l’heure de Paris', () => {
+		const avant = process.env.TZ;
+		process.env.TZ = 'Europe/Paris';
+		try {
+			const toussaint: Regle = { genre: 'avant_fete', nombre: 9, jourSemaine: null, mois: 11, jour: 1 };
+			for (let j = 23; j <= 31; j++) expect(dates(toussaint, `2027-10-${j}`, `2027-10-${j}`)).toEqual([`2027-10-${j}`]);
+		} finally {
+			if (avant === undefined) delete process.env.TZ;
+			else process.env.TZ = avant;
+		}
+	});
+});

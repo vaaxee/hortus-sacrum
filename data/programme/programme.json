@@ -3015,7 +3015,7 @@
         ]},
       "revision": 1,
       "quand": {"autour": {"ancre": {"profil": "ceremonies-bapteme"}, "de": 0, "a": 0}},
-      "source": "Décision de l'utilisateur du 26 déc. 2026 : à l'anniversaire, la forme entière (eau bénite, Credo, Élévation de saint Jean Eudes, litanies des saints, Te Deum). Le Credo se dit déjà en entier matin et soir : ici, une rubrique. Unicité : ce jour-là, le chapelet du dimanche dit une autre litanie et la ligne du 31 décembre s'efface ; pendant la neuvaine de la Toussaint, les litanies des saints restent à la neuvaine",
+      "source": "Décision de l'utilisateur du 26 déc. 2026 : à l'anniversaire, la forme entière (eau bénite, Credo, Élévation de saint Jean Eudes, litanies des saints, Te Deum). Le Credo se dit déjà en entier matin et soir : ici, une rubrique. Unicité : ce jour-là, le chapelet du dimanche dit une autre litanie et la ligne du 31 décembre s'efface",
       "page": {
         "moment": "journee",
         "ordre": 74,
@@ -3027,8 +3027,7 @@
           {"partie": "Les promesses du Baptême"},
           {"texte": "eudes1906:elevation-promesses-du-bapteme"},
           {"partie": "Litanies des saints"},
-          {"texte": "paroissien:litanies-des-saints", "quand": {"sauf": {"dates": ["10-23", "10-24", "10-25", "10-26", "10-27", "10-28", "10-29", "10-30", "10-31"]}}},
-          {"editorial": "*On les dit ce soir, à la neuvaine de la Toussaint.*", "quand": {"dates": ["10-23", "10-24", "10-25", "10-26", "10-27", "10-28", "10-29", "10-30", "10-31"]}},
+          {"texte": "paroissien:litanies-des-saints"},
           {"partie": "Te Deum"},
           {"texte": "paroissien:te-deum"}
         ]
@@ -4763,13 +4762,17 @@
     },
     "neuvaine-de-la-toussaint": {
       "pourquoi": [
-        {"texte": "{rang} jour de la neuvaine de la Toussaint : les litanies des saints.", "source": "Litanies : Paroissien romain ; la neuvaine : programme de l’app"}
+        {"texte": "{rang} jour de la neuvaine de la Toussaint, avant la fête du 1er novembre.", "source": "Livre ancien : D. Fulconis, L’Âme sainte, 1891, p. 535-546"}
       ],
       "moment": "soir",
       "ordre": 81,
       "sections": [
         {
-          "texte": "paroissien:litanies-des-saints"
+          "texte": "fulconis1891:neuvaine-toussaint",
+          "extrait": {"rang_du_jour": {"niveau": 2}}
+        },
+        {
+          "texte": "fulconis1891:neuvaine-toussaint-prieres"
         }
       ]
     },
