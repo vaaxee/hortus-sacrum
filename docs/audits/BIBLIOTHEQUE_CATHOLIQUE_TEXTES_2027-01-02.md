@@ -48,42 +48,29 @@ Les deux se règlent dans « Les neuvaines et les fêtes » et restent facultati
   de grâce par jour. Une « Prière efficace » y est dite approuvée par Pie VII le 23 septembre 1802 (p. 70), non vérifié.
 - **Litanies** de saint Vincent et de saint Joseph (Huguet) : propres à ces livres, sans approbation indiquée ; prière privée.
 
-## Fautes des livres, gardées, à soumettre
+## Fautes des livres
 
-Page imprimée : ce qui est imprimé (ce qui était sans doute voulu).
+Décision de l'utilisateur, 2 janvier 2027, rapportée par la session qui dirige le projet : les fautes évidentes (accents, lettres,
+points, guillemets) sont corrigées sans être soumises. 44 le sont, avant toute livraison (pas de `revision`). La forme imprimée et la
+page sont dans `engine/recueils/bibliotheque_catholique/textes/coquilles.tsv` (appliquée par `corriger.py`), dans `note_interne` et dans
+les fichiers `.md`. Les lettres et points non venus à l'impression, d'abord entre crochets, sont dans la même table.
 
-**Saint Vincent, 1808.** 195 « quelqu'atteintes » (quelques atteintes) ; 199 « avoit éte » (été) ; 204 « S Math. 5. v. 3, »
-(S. Math. 5. v. 3.) ; 204 et 213 « parceque » ; 214 « pére » (père) ; 216 « espere » (espère) ; 225 « fréres » (frères) ; 228
-« sut unir. ces vertus » (sans point) et « de manière que, la simplicité » (sans virgule) ; 232 « On le combla ; tantôt d'éloges »
-(sans point-virgule) ; 248 « siécles » (siècles) ; litanies : « Kirie » (Kyrie), « Redempteur » (Rédempteur), « evangelisandum ».
+**Cas douteux, laissés tels quels** (page : ce qui est imprimé, ce qui était peut-être voulu) :
 
-**Huguet, 1863.** 5 « d'un chœurs des Anges » (d'un des chœurs) ; 9 « Daignez, ô grand Saint, réchauffez » (réchauffer) ; 12
-« gratià » (gratiâ) ; 19 « d'un mour » (d'un amour ; le *a* est peut-être caché par la lettrine) et « honheur » (honneur ; net sur l'image à 600 points) ; 20 une
-citation de M. Olier jamais fermée ; 21 « prédilection Elle » (point absent) ; 27 « tous les grâces » (toutes les grâces) ; 46
-« au plus haut degré que toutes les autres » ; 58 « du salut des hommes dont Jésus fut dévoré pour le salut des hommes »
-(répétition) ; 60 « et si sa demande doit » (« et » de trop).
+- Saint Vincent, 1808 : 195 « quelqu'atteintes » (quelques atteintes).
+- Huguet, 1863 : 5 « d'un chœurs des Anges » (d'un des chœurs) ; 20, une citation de M. Olier jamais fermée ; 46 « au plus haut degré
+  que toutes les autres » ; 58 « du salut des hommes dont Jésus fut dévoré pour le salut des hommes » ; 60 « et si sa demande doit »
+  (« et » de trop).
+- Weber : 343 « Luc, XXIII, 45 » (référence à vérifier).
+- Bon Conseil, 1887 : 270 « Etoile du chrétiens » (des chrétiens, ou du chrétien).
+- Ségur, 1863 : 42 « La méditation et la récitation … offre » (offrent) ; 48, phrase sans verbe principal (« L'esprit de sagesse… »).
 
-**Weber.** 336 « dit-il mais » (virgule) ; 340 « éprouvè-je » (éprouvé-je) ; 343 « Luc, XXIII, 45 » (référence à vérifier) ; 353 « elle me
-rendaient » (elles) et « dans ton ton cœur » (mot doublé) ; 361 « Jéruralem » (Jérusalem) ; 363 « Saint-Sacrement. (1). » ; 364
-« poux expier » (pour) et « ne fit de mon corps » (fît) ; 369 « que tu pourras. en réparation » (virgule).
-
-**Bon Conseil, 1887 (étape 2).** 259 un guillemet mal fermé ; 260 « obtenez nous ce » (obtenez-nous) ; 270 « Etoile du chrétiens » (des
-chrétiens, ou du chrétien).
-
-**Sainte Philomène, vers 1880 (étape 2).** 251 « des ses persécuteurs » (de ses).
-
-**Ségur, 1863.** 10 « important, » en fin d'alinéa (point) ; 42 « La méditation et la récitation … offre » (offrent) ; 48 phrase sans
-verbe principal (« L'esprit de sagesse… ») ; 51 « Là ou sera » (où) ; 54 « Mitte. Domine. quem » (virgules) ; 56 « seul. pour ne
-s'attacher » (virgule) ; 57 « Beati mites quoniam » (virgule) ; 63 « du grand saint, Ignace » (sans virgule) ; 85 « postest »
-(potest) ; 92 « ne sert de rien Les paroles » (point absent).
-
-**Ségur, six lettres non venues à l'impression**, restituées entre crochets dans le texte : 10 « fo[i] » ; 15 « Am[b]roise » ; 17
-« Av[e] » ; 33 « [s]ouvenez-vous » ; 61 « custo[d]iat » ; 102 (page non reprise).
+Orthographe du temps, gardée : « parceque », « evangelisandum ».
 
 ## Deux listes de tests touchées
 
-- `engine/recueils/relecture/bibliotheque/formes.json` : « honheur » est dans la liste des formes impossibles. Nouvelle clé `a_soumettre` : formes
-  vues sur l'image, gardées tant que l'utilisateur n'a pas tranché. Le test les admet pour cette seule pièce.
+- `engine/recueils/relecture/bibliotheque/formes.json` : nouvelle clé `a_soumettre`, formes vues sur l'image et gardées tant que l'utilisateur n'a
+  pas tranché ; vide depuis que « honheur » est corrigé.
 - Langues (`langues.test.ts`) : cinq pièces de plus dans la liste « français d'abord, latin sous le bouton » (règle générale du 31 décembre).
   Cinq ont du latin que le livre ne met pas en regard d'un français : il reste visible, comme le veut la même règle (Ségur : passion, *Veni
   Creator*, conclusion ; saint Vincent : litanies latines, suivies des françaises, et oraison latine du neuvième jour).

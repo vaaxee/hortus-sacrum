@@ -16,7 +16,7 @@
   "fichiers": [
    "vincent-neuvaine.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture. Orthographe de 1808 gardée. Fautes de l’imprimeur gardées, à soumettre : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture. Orthographe de 1808 gardée. Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "vincent1808:litanies",
@@ -35,7 +35,7 @@
   "fichiers": [
    "vincent-litanies.md"
   ],
-  "note_interne": "Litanies propres au livre ; le livre renvoie aux p. 246 et 248 pour l’oraison. « Kirie », « evangelisandum » : du livre. Aucune approbation vue dans le volume."
+  "note_interne": "Litanies propres au livre ; le livre renvoie aux p. 246 et 248 pour l’oraison. « evangelisandum » : du livre. Aucune approbation vue dans le volume."
  },
  {
   "id": "vincent1808:humilite",
@@ -73,7 +73,7 @@
   "fichiers": [
    "huguet-neuvaine.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture. Exemples et promesses du livre : piété privée, à lire comme tels. Fautes gardées, à soumettre : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture. Exemples et promesses du livre : piété privée, à lire comme tels. Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "huguet1863:prieres-de-chaque-jour",
@@ -112,7 +112,7 @@
   "fichiers": [
    "huguet-salutation.md"
   ],
-  "note_interne": "« gratià plene » : accent du livre. Aucune approbation vue dans le volume."
+  "note_interne": "Aucune approbation vue dans le volume."
  },
  {
   "id": "weber1898:chemin-de-croix-repentir",
@@ -169,7 +169,7 @@
   "fichiers": [
    "weber-reparation.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture. Révélations privées, références du livre mises à l’appel. Fautes du livre gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md."
+  "note_interne": "Recopié sur l’image, double lecture. Révélations privées, références du livre mises à l’appel. Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md."
  },
  {
   "id": "segur1863:commencer",
@@ -188,7 +188,7 @@
   "fichiers": [
    "segur-commencer.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "segur1863:passion",
@@ -207,7 +207,7 @@
   "fichiers": [
    "segur-passion.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "segur1863:les-sept-paroles",
@@ -226,7 +226,7 @@
   "fichiers": [
    "segur-les-sept-paroles.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "segur1863:le-pater-devant-le-saint-sacrement",
@@ -245,7 +245,7 @@
   "fichiers": [
    "segur-le-pater-devant-le-saint-sacrement.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "segur1863:le-veni-creator",
@@ -264,7 +264,7 @@
   "fichiers": [
    "segur-le-veni-creator.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "segur1863:le-chapelet-medite",
@@ -283,7 +283,7 @@
   "fichiers": [
    "segur-le-chapelet-medite.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "segur1863:ardor",
@@ -302,7 +302,7 @@
   "fichiers": [
    "segur-ardor.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "segur1863:les-sept-dons-du-saint-esprit",
@@ -321,7 +321,7 @@
   "fichiers": [
    "segur-les-sept-dons-du-saint-esprit.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "segur1863:les-sept-sacrements",
@@ -340,7 +340,7 @@
   "fichiers": [
    "segur-les-sept-sacrements.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "segur1863:les-huit-beatitudes",
@@ -359,7 +359,7 @@
   "fichiers": [
    "segur-les-huit-beatitudes.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "segur1863:prier-pour-l-eglise",
@@ -378,7 +378,7 @@
   "fichiers": [
    "segur-prier-pour-l-eglise.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "segur1863:les-sept-peches-capitaux",
@@ -397,7 +397,7 @@
   "fichiers": [
    "segur-les-sept-peches-capitaux.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "segur1863:reparations",
@@ -416,7 +416,7 @@
   "fichiers": [
    "segur-reparations.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "segur1863:jesus-roi-de-l-eglise",
@@ -435,7 +435,7 @@
   "fichiers": [
    "segur-jesus-roi-de-l-eglise.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "segur1863:les-ames-du-purgatoire",
@@ -454,7 +454,7 @@
   "fichiers": [
    "segur-les-ames-du-purgatoire.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "segur1863:les-fins-dernieres",
@@ -473,7 +473,7 @@
   "fichiers": [
    "segur-les-fins-dernieres.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "segur1863:les-mysteres-du-rosaire",
@@ -492,7 +492,7 @@
   "fichiers": [
    "segur-les-mysteres-du-rosaire.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "segur1863:intentions-particulieres",
@@ -511,7 +511,7 @@
   "fichiers": [
    "segur-intentions-particulieres.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "segur1863:paroles-sur-l-eucharistie",
@@ -530,7 +530,7 @@
   "fichiers": [
    "segur-paroles-sur-l-eucharistie.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "segur1863:la-sainte-messe-et-la-communion",
@@ -549,7 +549,7 @@
   "fichiers": [
    "segur-la-sainte-messe-et-la-communion.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "segur1863:apres",
@@ -568,7 +568,7 @@
   "fichiers": [
    "segur-apres.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées (liste dans l’audit). Cas douteux laissés tels quels : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
  },
  {
   "id": "bonconseil1887:neuvaine",
@@ -587,7 +587,7 @@
   "fichiers": [
    "conseil-neuvaine.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture. Faute gardée : « obtenez nous ce zèle » ; guillemets du 9e jour mal fermés. Signe non imprimé, entre crochets : « considérable[.] »."
+  "note_interne": "Recopié sur l’image, double lecture."
  },
  {
   "id": "bonconseil1887:petite-couronne",
@@ -606,7 +606,7 @@
   "fichiers": [
    "conseil-couronne.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture. Le livre la dit « recommandée par saint Alphonse ». Non imprimés, entre crochets : « [R]ecommandée », « Saint-Esprit[.] »."
+  "note_interne": "Recopié sur l’image, double lecture. Le livre la dit « recommandée par saint Alphonse »."
  },
  {
   "id": "bonconseil1887:litanie",
@@ -644,7 +644,7 @@
   "fichiers": [
    "philomene-neuvaine.md"
   ],
-  "note_interne": "Recopié sur l’image, double lecture. Aucune approbation vue dans le livre. Faute gardée : « des ses persécuteurs » (7e jour). P. 253 : bord gauche rogné, lettres en partie visibles, toutes lisibles. Oraison de la p. 245. Prière de chaque jour (p. 254-255) non livrée : lignes coupées."
+  "note_interne": "Recopié sur l’image, double lecture. Aucune approbation vue dans le livre. P. 253 : bord gauche rogné, lettres en partie visibles, toutes lisibles. Oraison de la p. 245. Prière de chaque jour (p. 254-255) non livrée : lignes coupées."
  },
  {
   "id": "moissaintmichel1893:neuvaine-saints-anges",
