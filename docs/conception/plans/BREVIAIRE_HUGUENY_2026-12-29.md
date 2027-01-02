@@ -338,3 +338,12 @@ Commun (`corps`, antienne de saint Robert Bellarmin). Rien à changer dans l'app
   (fascicule X) ; le psaume 94, les conclusions abrégées.
 - Latin : deux fautes de Divinum Officium corrigées par `engine/office/corrections_latin.json` (13 et 14 mai, leçon V).
 - Suite : les saints du 1er au 15 mai (Propre des saints, fascicule V), puis la Pentecôte (Propre du temps, fascicule X).
+
+## 26. Pentecôte et son octave : état du travail (2 janvier 2027, 9 h)
+
+- PR 444 (§ 25) et 447 (43 coquilles à l'écran) ouvertes, relues, en attente de fusion. Branche de ce lot : `claude/hugueny-pentecote`, partie de celle de la 444.
+- Source : Propre du temps, fascicule X, archive.org `le-breviaire-romain-propre-du-temps-fascicule-10-000001189`. Jours : du 15 mai au soir au 22 mai 2027, à borner sur le livre.
+- À faire dans la même PR : trois coquilles de forme déjà accordée, par `a_l_ecran` : « Saint Esprit » (IX, 38 ; III, 5), « Dieu tout puissant » (Carême, 116), et
+  les ranger à l'audit avec celles de la 444. Les six de la 444 attendent la réponse de l'utilisateur.
+- Méthode : comme aux §§ 24 et 25 (deux lectures de machine, lecture sur l'image, contre-lecture à part). Deux lecteurs au plus à la fois.
+- Ensuite : saints de mai (Propre des saints, fascicule V), une PR.
