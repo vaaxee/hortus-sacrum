@@ -325,4 +325,16 @@ l'application.
 - Restent en latin : les litanies du 25 avril ; les saints des 1er au 5 mai (Propre des saints, fascicule V) ; *Gregem tuum* pour deux papes ; le psaume 94, les
   conclusions abrégées.
 - Latin : les mots sautés par Divinum Officium le 14 avril (leçon IV) sont rétablis, par `engine/office/corrections_latin.json`.
-- Suite : de l'Ascension à la vigile de la Pentecôte (même fascicule, pp. 67-203), puis les saints de mai.
+- Suite : § 25.
+
+## 25. Propre du temps : de l'Ascension à la vigile de la Pentecôte (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/ascension-temps.json`, 311 pièces (Propre du temps, fascicule IX, pp. 64-203, `t9`), du 6 au 15 mai 2027. Une pièce vient du
+Commun (`corps`, antienne de saint Robert Bellarmin). Rien à changer dans l'application.
+
+- Part des lignes de ces dix jours qui ont leur français : Matines 93 % (62 avant), Laudes 94 % (66), petites heures 97 % (85), Vêpres 87 % (81), Prime 100 % (97),
+  Complies 98 %. Le texte du temps est complet.
+- Restent en latin : l'apparition de saint Michel (8 mai) et les autres saints de mai (Propre des saints, fascicule V) ; les premières Vêpres de la Pentecôte
+  (fascicule X) ; le psaume 94, les conclusions abrégées.
+- Latin : deux fautes de Divinum Officium corrigées par `engine/office/corrections_latin.json` (13 et 14 mai, leçon V).
+- Suite : les saints du 1er au 15 mai (Propre des saints, fascicule V), puis la Pentecôte (Propre du temps, fascicule X).
