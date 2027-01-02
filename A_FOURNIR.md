@@ -18,9 +18,10 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
 | 7 | Propre de France | **Oui, sans diocèse particulier** (décision du 1er janvier 2027, qui remplace l'abandon du 12 novembre). `docs/conception/PROPRE_DE_FRANCE.md`. | Montré dans l'app. Textes manquants : voir « Propre de France », plus bas. |
 
 ## Restent ouverts
-- **Hamon, huit notes de bas de page abîmées (26 déc.)** : le scan de Google Livres y est illisible ; l'app met « … ». À fournir : une
-  autre copie ou une photo de ces pages (numéro de l'image dans le PDF) : t. 1, p. 197 et 377 ; t. 2, p. 28, 215, 350 et 398 ; t. 3,
-  p. 35 et 436. Détail : `docs/audits/NOTES_HAMON_2026-12-26.md`.
+- **Hamon, quatre notes de bas de page abîmées (26 déc. ; il y en avait huit)** : le scan de Google Livres y est illisible ; l'app met « … ». À fournir : une
+  autre copie ou une photo de ces pages (numéro de l'image dans le PDF) : t. 2, p. 350 et 398 ; t. 3, p. 35 et 436. Les quatre
+  autres (t. 1, p. 197 et 377 ; t. 2, p. 28 et 215) ont été lues le 2 janv. 2027 dans l'édition Lecoffre de 1883, t. I et II ; il faudrait ses
+  tomes III et IV, absents de bibliotheque-catholique.com. Détail : `docs/audits/NOTES_HAMON_2026-12-26.md`.
 - **Supplique de la Médaille miraculeuse (25 déc.)** : aucune édition d'avant 1955 trouvée pour
   `utilisateur:supplique-medaille-miraculeuse`, ni pour l'usage du 27 de chaque mois. Cherché : plein texte d'archive.org en
   français, italien, espagnol et anglais ; pages modernes (le texte y circule en italien, sans source ni date). **Non
@@ -89,8 +90,8 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   établi par la largeur et les traces (`docs/audits/MANUELS_SUITE_2026-12-29.md`). À chercher : la même prière dans un autre
   livre ou un autre exemplaire, pour le confirmer.
 - **Olier, *La Journée chrétienne* (Œuvres, Paris, Migne, 1856), col. 215-218 (29 déc.)** — ces deux pages manquent dans le scan
-  d'archive.org `uvrescompltesru00oliegoog` : le chapelet sur Notre-Seigneur, qui y commence, n'est pas repris. À fournir :
-  un autre exemplaire, ou une autre édition ancienne de *La Journée chrétienne*.
+  d'archive.org `uvrescompltesru00oliegoog` : le chapelet sur Notre-Seigneur, qui y commence, n'était pas repris. **Réglé le
+  2 janv. 2027** : autre exemplaire du même volume sur bibliotheque-catholique.com (vues 113-115), `olier1856:chapelet-grandeurs-de-notre-seigneur`.
 - **Gautier, *Prières à la Vierge* (Tours, Mame, 1897), p. 229 (9 déc.)** — dans le scan Numelyo (PDF de
   bibliotheque-catholique.com, vue 239), la marge gauche des six premières lignes est rognée : quelques lettres
   perdues, marquées […] dans `gautier1897:mai-15` (« […]inuait », « l'en[…]t », « […] famille », « […]nstituée »,
@@ -479,8 +480,8 @@ Script rejouable : `engine/indulgences/beringer1925.py` (après `composer.py`, `
 
 ### Carte de communion : adoration du Saint-Esprit (24 décembre 2026)
 Aucune phrase d'adoration adressée au Saint-Esprit seul dans la bibliothèque (cherché dans `sources.json`). À la Pentecôte,
-la carte cite une adoration de la Trinité. À trouver : une prière ancienne, adoration du Saint-Esprit (saint Jean Eudes,
-Olier, neuvaines de la Pentecôte).
+la carte citait une adoration de la Trinité. **Réglé le 2 janv. 2027** : saint Alphonse, *Neuvaine du Saint-Esprit*, trad. Dujardin, 1862,
+p. 43-44 (`liguori1862:adoration-saint-esprit`) ; la carte de la Pentecôte en cite la première phrase.
 
 ### Illustrations (24 décembre 2026)
 En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux tons, hors les cinq gravures de Gustave Doré (1er janvier 2027).

@@ -610,6 +610,23 @@
   "revision": 1
  },
  {
+  "id": "olier1856:chapelet-grandeurs-de-notre-seigneur",
+  "titre": "Le chapelet sur les grandeurs de Notre-Seigneur Jésus-Christ",
+  "partie": "Prières de M. Olier (La Journée chrétienne, 1856)",
+  "categorie": "",
+  "usage": "Chapelet de trois dizaines, dites avec des Pater : ce qu’il faut honorer à chaque grain.",
+  "indulgence": "",
+  "latin": "",
+  "source": {
+   "ouvrage": "Œuvres complètes de M. Olier, La Journée chrétienne, première partie, « Occupation intérieure sur les grandeurs de Notre-Seigneur Jésus-Christ, en récitant sa couronne »",
+   "edition": "Réunies pour la première fois en collection par l'abbé Migne, Paris, J.-P. Migne, 1856, tome unique ; approbation non vue dans le volume ; exemplaire de l'université Stanford numérisé par Google, sur bibliotheque-catholique.com (domaine public)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/Monsieur%20Jean-Jacques%20Olier%20-%20%c5%92uvres%20compl%c3%a8tes%20de%20M.%20Olier.pdf",
+   "page": "col. 216-219 (vues 113-115)"
+  },
+  "note_interne": "Col. 217 : virgule sans queue après « justitia », lue comme une virgule. Gardé tel qu'imprimé : « lesquels elle est tout occupée » (col. 217), « L’humanité de Jésus-Christ anéanti » (col. 218), « Psal. cxix, 50 » pour le verset 5 (col. 219).",
+  "fichier": "chapelet-grandeurs-de-notre-seigneur.md"
+ },
+ {
   "id": "olier1856:chapelet-grandeurs-de-la-sainte-vierge",
   "titre": "Le chapelet sur les grandeurs de la très-sainte Vierge",
   "partie": "Prières de M. Olier (La Journée chrétienne, 1856)",
