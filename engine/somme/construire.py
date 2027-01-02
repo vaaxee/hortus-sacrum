@@ -32,7 +32,7 @@ GARDE_TRAIT = {'elle', 'elles', 'il', 'ils', 'on', 'même', 'mêmes', 'dessus', 
                'Christ', 'Esprit', 'Saint', 'dire'}
 
 # mots composés coupés à leur trait d'union : « non-/seulement », « tout-/puissant »
-COMPOSES = {('non', 'être'), ('non', 'êtres'), ('non', 'engendr'), ('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'simple')}
+COMPOSES = {('non', 'être'), ('non', 'êtres'), ('non', 'engendr'), ('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'simple'), ('soixante', 'quinziè')}
 
 # page imprimée = page du scan de 1880 moins le décalage ; tome II depuis la q. 27, tome III depuis la q. 65
 DECALAGE = {1: 3, 2: 9, 3: 9}

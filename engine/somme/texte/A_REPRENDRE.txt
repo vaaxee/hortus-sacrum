@@ -126,3 +126,9 @@ Fautes gardées (1855 les porte aussi) et écarts de mots entre les deux éditio
 Marque « ¤ » : 132 « A tout cela nous opposons », 135 « Saint Augustin, au contraire », 138 « Saint Augustin prouve au contraire » (Sed contra) ;
 156 « Et cette réponse fait disparoître » et 219 « Par cette démonstration » (une seule réponse pour deux objections, comme en latin).
 224 « du chaud de l'humide » : virgule absente en 1880, corrigée dans l'app d'après 1855.
+
+Iª q. 79-83, pages 235 à 321 du tome III (texte/t3/). Rien d'illisible. Lettres abîmées en 1880, lues sur 1855 : 245, 247, 248, 253, 292, 293, 298, 299, 313, 316, 319.
+Blancs rétablis : 295 « rationnelle,puisque » ; 301 « bien,dont » ; 303, 310, 319 traits d'union sans espaces ; 314 « selonles » ; 318 « faitde », « choseet ».
+Trait d'union de fin de ligne absent, rétabli : 302 « con / siste ».
+Fautes corrigées dans l'app d'après 1855 : 268, 276, 279, 311. Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 79 à 83 ».
+Marques : « § » 273 (numéro omis) ; « ¤ » 309 « De ce que nous venons de dire » (réponse sans numéro).

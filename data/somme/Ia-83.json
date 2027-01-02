@@ -1,0 +1,248 @@
+{
+ "ref": "Iª q. 83",
+ "partie": "Ia",
+ "question": 83,
+ "titre": {
+  "la": "De libero arbitrio",
+  "fr": "Du libre arbitre."
+ },
+ "prooemium": {
+  "la": "Deinde quaeritur de libero arbitrio. Et circa hoc quaeruntur quatuor. Primo, utrum homo sit liberi arbitrii. Secundo, quid sit liberum arbitrium, utrum sit potentia, vel actus, vel habitus. Tertio si est potentia, utrum sit appetitiva, vel cognitiva. Quarto, si est appetitiva, utrum sit eadem potentia cum voluntate, vel alia.",
+  "fr": "Nous avons maintenant à traiter du libre arbitre; et sur ce sujet quatre questions se présentent : 1° L’homme possède-t-il le libre arbitre? 2° Qu’est-ce que le libre arbitre? est-il une puissance, un acte ou une habitude? 3° Si c’est une puissance, est-elle appétitive ou intellective? 4° Si elle est appétitive, est-elle la même puissance que la volonté, ou bien une autre puissance?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 83 a. 1",
+   "titre": {
+    "la": "Utrum homo sit liberi arbitrii",
+    "fr": "L’homme possède-t-il le libre arbitre?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod homo non sit liberi arbitrii. Quicumque enim est liberi arbitrii, facit quod vult. Sed homo non facit quod vult, dicitur enim Rom. VII, *non enim quod volo bonum, hoc ago; sed quod odi malum, illud facio*. Ergo homo non est liberi arbitrii.",
+     "fr": "Il paroît que l’homme ne possède pas le libre arbitre. 1° Quiconque possède le libre arbitre fait ce qu’il veut. Mais l’homme ne fait pas ce qu’il veut, puisqu’il est dit dans l’Epître aux Romains : « Le bien que je veux, je ne le fais pas; et le mal que je déteste, je le fais. » Donc l’homme n’a pas le libre arbitre."
+    },
+    {
+     "la": "Praeterea, quicumque est liberi arbitrii, eius est velle et non velle, operari et non operari. Sed hoc non est hominis, dicitur enim ad Rom. IX, non est volentis, scilicet velle, neque currentis, scilicet currere. Ergo homo non est liberi arbitrii.",
+     "fr": "2° Il appartient à celui qui possède le libre arbitre de vouloir ou de ne pas vouloir, d’agir ou de ne pas agir. Or, cela n’appartient pas à l’homme, car il est dit dans la même Epître aux Romains, que ce n’est pas le partage « de celui qui veut ni de celui qui court. » Donc l’homme n’a pas le libre arbitre."
+    },
+    {
+     "la": "*Praeterea, liberum est quod sui causa est*, ut dicitur in I Metaphys. Quod ergo movetur ab alio, non est liberum. Sed Deus movet voluntatem, dicitur enim Prov. XXI, *cor regis in manu Dei, et quocumque voluerit vertet illud*; et Philipp. II, *Deus est qui operatur in nobis velle et perficere*. Ergo homo non est liberi arbitrii.",
+     "fr": "3° On appelle libre ce qui renferme en soi sa propre cause, suivant ce qui est dit, Métaph., I. Ce qui est mû par un autre n’est donc pas libre. Or, Dieu meut notre volonté, d’après ce qui est dit, Prov., XXI : « Le cœur du roi est dans la main de Dieu, Dieu le pousse où il veut. » Philip., II, il est dit encore : « C’est Dieu qui opère en nous le vouloir et l’action. » Donc l’homme n’a pas le libre arbitre."
+    },
+    {
+     "la": "Praeterea, quicumque est liberi arbitrii, est dominus suorum actuum. Sed homo non est dominus suorum actuum, quia, ut dicitur Ierem. X, *non est in homine via eius, nec viri est ut dirigat gressus suos*. Ergo homo non est liberi arbitrii.",
+     "fr": "4° Celui qui possède le libre arbitre est maître de ses actions. Or, l’homme n’est pas maître de ses actions, puisqu’il est dit, Jérém., X : « La voie de l’homme n’est pas en son pouvoir, ce n’est pas à lui à diriger ses pas. » Donc l’homme n’a pas le libre arbitre."
+    },
+    {
+     "la": "Praeterea, philosophus dicit, in III Ethic., *qualis unusquisque est, talis finis videtur ei*. Sed non est in potestate nostra aliquales esse, sed hoc nobis est a natura. Ergo naturale est nobis quod aliquem finem sequamur. Non ergo ex libero arbitrio.",
+     "fr": "5° Le Philosophe dit, Ethic., III : « Tel un être est, telle doit être sa fin. » Mais il n’est pas en notre pouvoir d’être de telle ou telle manière, nous tenons cela de la nature. Donc il nous est également naturel de poursuivre telle fin, et cela ne vient nullement du libre arbitre."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Eccli. XV, *Deus ab initio constituit hominem, et reliquit eum in manu consilii sui*. Glossa, idest in libertate arbitrii.",
+    "fr": "Mais le contraire nous est dit, Eccles., XV : « Dieu a constitué l’homme dès le commencement et l’a laissé entre les mains de son propre conseil, » ou, comme l’explique la Glose, « au pouvoir de son libre arbitre. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod homo est liberi arbitrii, alioquin frustra essent consilia, exhortationes, praecepta, prohibitiones, praemia et poenae. Ad cuius evidentiam, considerandum est quod quaedam agunt absque iudicio, sicut lapis movetur deorsum; et similiter omnia cognitione carentia. Quaedam autem agunt iudicio, sed non libero; sicut animalia bruta. Iudicat enim ovis videns lupum, eum esse fugiendum, naturali iudicio, et non libero, quia non ex collatione, sed ex naturali instinctu hoc iudicat. Et simile est de quolibet iudicio brutorum animalium. Sed homo agit iudicio, quia per vim cognoscitivam iudicat aliquid esse fugiendum vel prosequendum. Sed quia iudicium istud non est ex naturali instinctu in particulari operabili, sed ex collatione quadam rationis; ideo agit libero iudicio, potens in diversa ferri. Ratio enim circa contingentia habet viam ad opposita; ut patet in dialecticis syllogismis, et rhetoricis persuasionibus. Particularia autem operabilia sunt quaedam contingentia, et ideo circa ea iudicium rationis ad diversa se habet, et non est determinatum ad unum. Et pro tanto necesse est quod homo sit liberi arbitrii, ex hoc ipso quod rationalis est.",
+    "fr": "Ma réponse est que l’homme possède le libre arbitre; car s’il en étoit autrement, les conseils, les exhortations, les préceptes, les défenses, les récompenses et les châtiments seroient des choses tout-à-fait inutiles. Pour mettre cette proposition dans tout son jour, il faut considérer d’abord qu’il y a des êtres dont l’action n’est accompagnée d’aucun jugement; ainsi une pierre qui tombe, et de même tous les êtres privés de raison. Il est des êtres qui agissent avec jugement, mais non avec liberté, comme, par exemple, les brutes; ainsi la brebis voyant venir le loup juge aussitôt qu’elle doit le fuir; mais c’est là une sorte de jugement naturel et non libre, puisqu’il provient, non d’une comparaison quelconque, mais de l’instinct même de l’animal. Il faut en dire de même de tout ce qu’on appelle jugement chez les bêtes. Mais l’homme agit par une autre sorte de jugement, il agit parce que son intelligence lui montre qu’une chose doit être évitée ou poursuivie. Ce jugement, en effet, ne provenant pas de l’instinct naturel qui s’applique à certaines actions en particulier, mais provenant d’une comparaison faite par la raison, ce jugement emporte l’idée de liberté et le pouvoir de choisir entre les contraires; car la raison à l’égard des êtres contingents peut se porter d’un côté ou d’un autre, comme cela se voit clairement dans les syllogismes de la dialectique et dans les moyens de persuasion qui sont l’objet de la rhétorique. Or chaque action particulière est une sorte d’être contingent; le jugement qui provient de la raison peut donc choisir entre différents objets et n’est pas nécessairement déterminé pour un. D’où il suit évidemment que l’homme possède le libre arbitre par cela même qu’il possède la raison."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, sicut supra dictum est, appetitus sensitivus, etsi obediat rationi, tamen potest in aliquo repugnare, concupiscendo contra illud quod ratio dictat. Hoc ergo est bonum quod homo non facit cum vult, scilicet non concupiscere contra rationem, ut Glossa Augustini ibidem dicit.",
+     "fr": "Je réponds aux arguments : 1° L’appétit sensitif, quoique soumis à la raison, ainsi que nous l’avons dit, peut néanmoins quelquefois lui résister en se portant vers des objets que la raison lui défend. Mais le bien consiste précisément en ce que l’homme résiste à la concupiscence dans ce qu’elle a de contraire à la raison, comme le dit saint Augustin dans l’endroit déjà cité."
+    },
+    {
+     "la": "Ad secundum dicendum quod verbum illud apostoli non sic est intelligendum quasi homo non velit et non currat libero arbitrio, sed quia liberum arbitrium ad hoc non est sufficiens, nisi moveatur et iuvetur a Deo.",
+     "fr": "2° La parole de l’Apôtre ne doit pas être entendue dans ce sens que l’homme ne soit pas libre de vouloir et de courir, mais bien dans ce sens que le libre arbitre ne suffit pas seul pour cela, qu’il doit être mû et secondé par Dieu."
+    },
+    {
+     "la": "Ad tertium dicendum quod liberum arbitrium est causa sui motus, quia homo per liberum arbitrium seipsum movet ad agendum. Non tamen hoc est de necessitate libertatis, quod sit prima causa sui id quod liberum est, sicut nec ad hoc quod aliquid sit causa alterius, requiritur quod sit prima causa eius. Deus igitur est prima causa movens et naturales causas et voluntarias. Et sicut naturalibus causis, movendo eas, non aufert quin actus earum sint naturales; ita movendo causas voluntarias, non aufert quin actiones earum sint voluntariae, sed potius hoc in eis facit, operatur enim in unoquoque secundum eius proprietatem.",
+     "fr": "3° Le libre arbitre est la cause de son propre mouvement, parce que l’homme, par le libre arbitre, se porte lui-même à l’action. Et toutefois il n’est pas de l’essence de la liberté que ce qui est libre soit lui-même sa propre cause, pas plus que pour qu’une chose soit la cause d’une autre il n’est nécessaire qu’elle en soit la première cause. Dieu est sans doute la première cause qui meut, soit dans les causes naturelles, soit dans les causes volontaires; et de même que dans les causes naturelles il n’empêche pas, en leur donnant le mouvement, que leurs actes ne soient naturels; de même en donnant le mouvement aux causes volontaires, il n’empêche pas que leurs actions ne soient volontaires aussi; c’est lui, au contraire, qui les rend telles; car il agit dans chaque être selon ses propriétés."
+    },
+    {
+     "la": "Ad quartum dicendum quod dicitur non esse in homine via eius, quantum ad executiones electionum, in quibus homo impediri potest, velit nolit. Electiones autem ipsae sunt in nobis, supposito tamen divino auxilio.",
+     "fr": "4° Cette parole, « la voie de l’homme ne lui appartient pas, » doit être entendue de l’exécution de ses desseins, exécution dans laquelle l’homme peut être empêché, qu’il le veuille ou ne le veuille pas; mais la liberté du choix est toujours en notre pouvoir, en supposant sans doute le secours divin."
+    },
+    {
+     "la": "Ad quintum dicendum quod qualitas hominis est duplex, una naturalis, et alia superveniens. Naturalis autem qualitas accipi potest vel circa partem intellectivam; vel circa corpus et virtutes corpori annexas. Ex eo igitur quod homo est aliqualis qualitate naturali quae attenditur secundum intellectivam partem, naturaliter homo appetit ultimum finem, scilicet beatitudinem. Qui quidem appetitus naturalis est, et non subiacet libero arbitrio, ut ex supradictis patet. Ex parte vero corporis et virtutum corpori annexarum, potest esse homo aliqualis naturali qualitate, secundum quod est talis complexionis, vel talis dispositionis, ex quacumque impressione corporearum causarum, quae non possunt in intellectivam partem imprimere, eo quod non est alicuius corporis actus. Sic igitur qualis unusquisque est secundum corpoream qualitatem, talis finis videtur ei, quia ex huiusmodi dispositione homo inclinatur ad eligendum aliquid vel repudiandum. Sed istae inclinationes subiacent iudicio rationis, cui obedit inferior appetitus, ut dictum est. Unde per hoc libertati arbitrii non praeiudicatur. Qualitates autem supervenientes sunt sicut habitus et passiones, secundum quae aliquis magis inclinatur in unum quam in alterum. Tamen istae etiam inclinationes subiacent iudicio rationis. Et huiusmodi etiam qualitates ei subiacent, inquantum in nobis est tales qualitates acquirere, vel causaliter vel dispositive, vel a nobis excludere. Et sic nihil est quod libertati arbitrii repugnet.",
+     "fr": "5° L’homme possède deux qualités, l’une naturelle et l’autre adventice. La qualité naturelle peut être envisagée ou dans l’intelligence, ou dans le corps, et les propriétés annexées à ce dernier. Or, du moment où l’homme est un être distinct par sa qualité naturelle considérée par rapport à l’intelligence, l’homme se porte naturellement vers sa dernière fin qui est la béatitude. Or c’est là ce que nous avons appelé appétit naturel, appétit qui n’est pas soumis au libre arbitre. Par rapport au corps et aux propriétés qui lui sont annexées, l’homme peut être tel également par sa qualité naturelle, en tant qu’il a telle complexion, qu’il est dans une telle disposition, ce qui résulte d’une impression quelconque des causes naturelles, lesquelles ne peuvent agir sur la partie intellective, puisque celle-ci n’est pas l’acte d’un corps. Ainsi donc « tel que chaque homme est, suivant sa qualité corporelle, telle doit être la fin qu’il se propose; » car selon les dispositions où il se trouve sous ce rapport, l’homme est incliné à choisir ou à repousser une chose. Ces inclinations toutefois sont soumises aux lumières de la raison, à laquelle obéit l’appétit inférieur, comme nous l’avons déjà dit. Le libre arbitre ne peut donc en éprouver aucune atteinte. Les qualités adventices sont comme les habitudes et les passions; par elles l’homme est incliné vers une chose plutôt que vers une autre. Ces mêmes inclinations, néanmoins, sont soumises aux lumières de la raison, aussi bien que les qualités qui en sont la cause, dans ce sens qu’il dépend de nous de les acquérir ou de nous en dépouiller par nos dispositions et notre volonté. Il n’y a donc rien qui restreigne notre libre arbitre."
+    }
+   ],
+   "pages": {
+    "fr": [
+     301,
+     305
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 83 a. 2",
+   "titre": {
+    "la": "Utrum liberum arbitrium sit potentia",
+    "fr": "Le libre arbitre est-il une puissance?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod liberum arbitrium non sit potentia. Arbitrium enim liberum nihil est aliud quam liberum iudicium. Iudicium autem non nominat potentiam, sed actum. Ergo liberum arbitrium non est potentia.",
+     "fr": "Il paroît que le libre arbitre n’est pas une puissance. 1° Le libre arbitre n’est autre chose, en effet, qu’un jugement libre. Or, un jugement désigne un acte et non une puissance. Donc le libre arbitre n’est pas une puissance."
+    },
+    {
+     "la": "Praeterea, liberum arbitrium dicitur esse facultas voluntatis et rationis. Facultas autem nominat facilitatem potestatis, quae quidem est per habitum. Ergo liberum arbitrium est habitus. Bernardus etiam dicit quod liberum arbitrium est habitus animae liber sui. Non ergo est potentia.",
+     "fr": "2° Le libre arbitre est appelé une faculté de la volonté et de la raison. Or, le mot faculté désigne la disposition d’une puissance, ce qui est le résultat d’une habitude. Donc le libre arbitre est une habitude. Nous voyons que saint Bernard nomme le libre arbitre « une habitude par laquelle l’ame jouit de sa liberté. » Ce n’est donc pas une puissance."
+    },
+    {
+     "la": "Praeterea, nulla potentia naturalis tollitur per peccatum. Sed liberum arbitrium tollitur per peccatum, Augustinus enim dicit quod *homo male utens libero arbitrio, et se perdit et ipsum*. Ergo liberum arbitrium non est potentia.",
+     "fr": "3° Aucune puissance naturelle ne nous est ravie par le péché. Or, le péché nous ravit le libre arbitre; car saint Augustin dit : « L’homme, par le mauvais usage qu’il a fait du libre arbitre, a perdu ce libre arbitre et s’est perdu lui-même. » Donc le libre arbitre n’est pas une puissance."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod nihil est subiectum habitus, ut videtur, nisi potentia. Sed liberum arbitrium est subiectum gratiae; qua sibi assistente, bonum eligit. Ergo liberum arbitrium est potentia.",
+    "fr": "Mais c’est le contraire qu’il faut dire, par la raison bien claire que le sujet d’une habitude est toujours une puissance. Or, le libre arbitre est le sujet de la grace, puisque c’est avec le secours de la grace qu’il se détermine pour le bien. Donc le libre arbitre est une puissance."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, quamvis liberum arbitrium nominet quendam actum secundum propriam significationem vocabuli; secundum tamen communem usum loquendi, liberum arbitrium dicimus id quod est huius actus principium, scilicet quo homo libere iudicat. Principium autem actus in nobis est et potentia et habitus, dicimur enim aliquid cognoscere et per scientiam, et per intellectivam potentiam. Oportet ergo quod liberum arbitrium vel sit potentia, vel sit habitus, vel sit potentia cum aliquo habitu. Quod autem non sit habitus, neque potentia cum habitu, manifeste apparet ex duobus. Primo quidem, quia si est habitus, oportet quod sit habitus naturalis, hoc enim est naturale homini, quod sit liberi arbitrii. Nullus autem habitus naturalis adest nobis ad ea quae subsunt libero arbitrio, quia ad ea respectu quorum habemus habitus naturales, naturaliter inclinamur, sicut ad assentiendum primis principiis; ea autem ad quae naturaliter inclinamur, non subsunt libero arbitrio, sicut dictum est de appetitu beatitudinis. Unde contra propriam rationem liberi arbitrii est, quod sit habitus naturalis. Contra naturalitatem autem eius est, quod sit habitus non naturalis. Et sic relinquitur quod nullo modo sit habitus. Secundo hoc apparet, quia habitus dicuntur secundum quos *nos habemus ad passiones vel ad actus bene vel male*, ut dicitur in II Ethic., nam per temperantiam bene nos habemus ad concupiscentias, per intemperantiam autem male; per scientiam etiam bene nos habemus ad actum intellectus, dum verum cognoscimus per habitum autem contrarium male. Liberum autem arbitrium indifferenter se habet ad bene eligendum vel male. Unde impossibile est quod liberum arbitrium sit habitus. Relinquitur ergo quod sit potentia.",
+    "fr": "Quoique le libre arbitre semble désigner un acte, dans le sens propre du mot, il faut néanmoins reconnoître que d’après l’usage commun du langage, on nomme libre arbitre le principe même de cet acte, c’est-à-dire la puissance par laquelle l’homme juge avec liberté. Le principe d’un acte, en effet, est toujours en nous une puissance ou une habitude : nous disons que nous connoissons une chose ou par notre science, ou par notre puissance intellective; il faut donc que le libre arbitre soit ou bien une puissance, ou bien une habitude, ou bien une puissance liée à l’habitude. Or, que le libre arbitre ne soit ni une habitude, ni une puissance liée à l’habitude, c’est ce qu’on peut clairement démontrer de deux manières. Et d’abord s’il étoit une habitude, il faudroit qu’il fût une habitude naturelle, puisqu’il est naturel à l’homme de posséder le libre arbitre. Mais il n’existe en nous aucune habitude naturelle pour les choses soumises au libre arbitre; car nous sommes naturellement inclinés vers les choses pour lesquelles nous avons une habitude naturelle, comme, par exemple, pour adhérer aux premiers principes; et les choses vers lesquelles nous sommes naturellement inclinés ne sont pas soumises au libre arbitre, comme nous l’avons dit en parlant du désir de la béatitude. Il répugne donc à la notion même du libre arbitre d’en faire une habitude naturelle; et ce seroit aller contre sa nature que d’en faire une habitude non naturelle. Reste donc qu’il n’est une habitude en aucune sorte. Cela se prouve secondement en ce que les habitudes prennent leur nom de ce que nous sommes disposés (habemur) à certaines passions ou à certains actes, légitimes ou non, comme il est dit, Ethic. II. Par la tempérance, en effet, nous sommes bien disposés par rapport aux concupiscences, et par l’intempérance nous sommes mal disposés. Par la science également nous sommes bien disposés à l’acte intellectuel qui a pour objet la connoissance de la vérité, et par l’habitude contraire nous sommes mal disposés. Mais le libre arbitre peut se porter indifféremment vers le bien ou vers le mal. Il est donc impossible que le libre arbitre soit une habitude, et par conséquent il ne peut être qu’une puissance."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod consuetum est potentiam significari nomine actus. Et sic per hunc actum qui est liberum iudicium, nominatur potentia quae est huius actus principium. Alioquin, si liberum arbitrium nominaret actum, non semper maneret in homine.",
+     "fr": "Je réponds aux arguments : 1° L’usage est de désigner la puissance par le nom de l’acte. Et voilà pourquoi le nom de l’acte appelé libre jugement désigne la puissance qui est le principe de cet acte; car si le libre arbitre ne signifioit que l’acte lui-même, il s’ensuivroit que le libre arbitre ne seroit pas toujours dans l’homme."
+    },
+    {
+     "la": "Ad secundum dicendum quod facultas nominat quandoque potestatem expeditam ad operandum. Et sic facultas ponitur in definitione liberi arbitrii. Bernardus autem accipit habitum non secundum quod dividitur contra potentiam, sed secundum quod significat habitudinem quandam, qua aliquo modo se aliquis habet ad actum. Quod quidem est tam per potentiam quam per habitum, nam per potentiam homo se habet ut potens operari, per habitum autem ut aptus ad operandum bene vel male.",
+     "fr": "2° Le mot facultédé signe quelquefois la puissance disposée à l’acte; et c’est pour cela que le mot faculté rentre dans la définition du libre arbitre. Quant à saint Bernard, il prend l’habitude, non en tant qu’elle est distincte de la puissance, mais en tant qu’elle représente une certaine disposition que l’homme peut avoir pour un acte, ce qui dépend de la puissance autant que de l’habitude; car par la puissance l’homme est capable d’opérer, et par l’habitude il est actuellement apte à cette opération, bonne ou mauvaise."
+    },
+    {
+     "la": "Ad tertium dicendum quod homo peccando liberum arbitrium dicitur perdidisse, non quantum ad libertatem naturalem, quae est a coactione; sed quantum ad libertatem quae est a culpa et a miseria. De qua infra in tractatu moralium dicetur, in secunda parte huius operis.",
+     "fr": "3° L’homme par le péché est dit avoir perdu le libre arbitre, non quant à la liberté naturelle qui le met à l’abri de toute coaction, mais quant à la liberté qui le délivre de la faute et de la douleur. Nous aurons à parler de cette dernière liberté dans le traité de la morale qui formera la seconde partie de cet ouvrage."
+    }
+   ],
+   "pages": {
+    "fr": [
+     305,
+     308
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 83 a. 3",
+   "titre": {
+    "la": "Utrum liberum arbitrium sit potentia appetitiva",
+    "fr": "Le libre arbitre est-il une puissance appétitive?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod liberum arbitrium non sit potentia appetitiva, sed cognitiva. Dicit enim Damascenus quod *cum rationali confestim comitatur liberum arbitrium*. Sed ratio est potentia cognitiva. Ergo liberum arbitrium est potentia cognitiva.",
+     "fr": "Il paroît que le libre arbitre n’est pas une puissance appétitive, mais bien une puissance intellective. 1° Saint Jean Damascène dit en effet, De fide orth., II, 27 : « A la raison se joint immédiatement le libre arbitre. » Or, la raison est une puissance intellective. Donc le libre arbitre l’est de même."
+    },
+    {
+     "la": "Praeterea, liberum arbitrium dicitur quasi liberum iudicium. Sed iudicare est actus cognitivae virtutis. Ergo liberum arbitrium est cognitiva potentia.",
+     "fr": "2° On dit libre arbitre comme on diroit libre jugement. Or, juger est un acte de l’intelligence. Donc le libre arbitre est une puissance intellective."
+    },
+    {
+     "la": "Praeterea, ad liberum arbitrium praecipue pertinet electio. Sed electio videtur ad cognitionem pertinere, quia electio importat quandam comparationem unius ad alterum, quod est proprium cognitivae virtutis. Ergo liberum arbitrium est potentia cognitiva.",
+     "fr": "3° Ce qui caractérise éminemment le libre arbitre, c’est le choix. Or le choix semble appartenir à l’intelligence, par la raison que le choix implique la comparaison d’un objet avec un autre, ce qui est le propre de l’intelligence. Donc le libre arbitre est une puissance intellective."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, in III Ethic., quod *electio est desiderium eorum quae sunt in nobis*. Sed desiderium est actus appetitivae virtutis. Ergo et electio. Liberum autem arbitrium est secundum quod eligimus. Ergo liberum arbitrium est virtus appetitiva.",
+    "fr": "Mais c’est le contraire qu’il faut établir, d’après ce que dit le Philosophe, Ethic. III : « Le choix est le désir des choses qui sont en nous. » Or, le désir est un acte de la puissance appétitive. Donc le choix l’est également. Mais le libre arbitre n’existe que dans le choix; le libre arbitre est donc une puissance appétitive."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod proprium liberi arbitrii est electio, ex hoc enim liberi arbitrii esse dicimur, quod possumus unum recipere, alio recusato, quod est eligere. Et ideo naturam liberi arbitrii ex electione considerare oportet. Ad electionem autem concurrit aliquid ex parte cognitivae virtutis, et aliquid ex parte appetitivae, ex parte quidem cognitivae, requiritur consilium, per quod diiudicatur quid sit alteri praeferendum; ex parte autem appetitivae, requiritur quod appetendo acceptetur id quod per consilium diiudicatur. Et ideo Aristoteles in VI Ethic. sub dubio derelinquit utrum principalius pertineat electio ad vim appetitivam, vel ad vim cognitivam, dicit enim quod electio vel est intellectus appetitivus, vel appetitus intellectivus. Sed in III Ethic. in hoc magis declinat quod sit appetitus intellectivus, nominans electionem desiderium consiliabile. Et huius ratio est, quia proprium obiectum electionis est illud quod est ad finem, hoc autem, inquantum huiusmodi, habet rationem boni quod dicitur utile, unde cum bonum, inquantum huiusmodi, sit obiectum appetitus, sequitur quod electio sit principaliter actus appetitivae virtutis. Et sic liberum arbitrium est appetitiva potentia.",
+    "fr": "Ma réponse est donc que le choix est ce qui caractérise le libre arbitre. Ce qui fait de nous des êtres possédant le libre arbitre, c’est que nous pouvons prendre une chose et en repousser une autre, ce qui est réellement choisir; on peut donc déterminer la nature du libre arbitre par cette faculté de choisir qui est en nous. Or, le choix ou élection tient en même temps de la puissance intellective et de la puissance appétitive. Dans la première se trouve le conseil ou délibération qui nous fait juger une chose préférable à une autre; et dans la seconde se trouve l’appétit qui nous fait désirer ce que nous avons jugé meilleur. Et voilà pourquoi le Philosophe, Ethic. VI, laisse en doute la question de savoir si le choix tient principalement à la puissance intellective ou à la puissance appétitive; et il finit par dire que « le choix est un acte ou bien de l’intellect appétitif ou bien de l’appétit intellectif. Mais dans le livre troisième du même traité, il incline à l’attribuer à l’appétit intellectif, et il nomme le choix un désir délibéré. La raison en est que l’objet propre du choix est ce qui conduit à un but, et que toute chose de cette nature présente le caractère du bien appelé utile. D’où il suit que le bien, considéré comme utile, étant l’objet de l’appétit, le choix doit nécessairement être attribué d’une manière plus essentielle à l’appétit. Donc le libre arbitre est une puissance appétitive."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod potentiae appetitivae concomitantur apprehensivas. Et secundum hoc dicit Damascenus quod *cum rationali confestim comitatur liberum arbitrium*.",
+     "fr": "Je réponds aux arguments : 1° Les puissances appétitives suivent ou accompagnent les puissances compréhensives. Et c’est pour cela que saint Jean Damascène dit que « à la suite de la raison marche immédiatement le libre arbitre. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod iudicium est quasi conclusio et determinatio consilii. Determinatur autem consilium, primo quidem per sententiam rationis, et secundo per acceptationem appetitus, unde philosophus dicit, in III Ethic., quod *ex consiliari iudicantes desideramus secundum consilium*. Et hoc modo ipsa electio dicitur quoddam iudicium, a quo nominatur liberum arbitrium.",
+     "fr": "2° Le jugement est comme la conclusion ou détermination qui suit le conseil. Or, cette conclusion tient, ou bien le conseil aboutit à une décision, par les lumières de la raison d’abord, et par l’acceptation de l’appétit ensuite. « Nous jugeons d’après la délibération de notre esprit, dit le Philosophe, et nous désirons d’après notre jugement. » Et c’est ainsi que le choix lui-même est appelé une sorte de jugement; d’où lui vient le nom de libre arbitre."
+    },
+    {
+     "la": "Ad tertium dicendum quod ista collatio quae importatur in nomine electionis, pertinet ad consilium praecedens, quod est rationis. Appetitus enim, quamvis non sit collativus, tamen inquantum a vi cognitiva conferente movetur, habet quandam collationis similitudinem, dum unum alteri praeoptat.",
+     "fr": "3° Cette sorte de comparaison que le choix suppose toujours, appartient à la délibération préalable, qui est elle-même du ressort de la raison, quoique l’appétit ne puisse par lui-même faire aucune comparaison; en tant néanmoins qu’il est mû par la puissance intellective capable de comparer, il porte en lui comme un reflet de ce pouvoir, puisqu’il choisit une chose de préférence à une autre."
+    }
+   ],
+   "pages": {
+    "fr": [
+     308,
+     310
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 83 a. 4",
+   "titre": {
+    "la": "Utrum liberum arbitrium sit alia potentia a voluntate",
+    "fr": "Le libre arbitre est-il une puissance différente de la volonté?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod liberum arbitrium sit alia potentia a voluntate. Dicit enim Damascenus, in libro II, quod aliud est thelesis, aliud vero bulesis, thelesis autem est voluntas; bulesis autem videtur arbitrium liberum, quia bulesis, secundum ipsum, est voluntas quae est circa aliquid quasi unius per comparationem ad alterum. Ergo videtur quod liberum arbitrium sit alia potentia a voluntate.",
+     "fr": "Il paroît que le libre arbitre est une puissance autre que la volonté. 1° D’après saint Jean Damascène, De fide orth., II, 22, « le sens du mot θέλησις est autre que celui du mot βούλησις. » Le premier signifie volonté, et le second paroît signifier libre arbitre; et la raison qu’il en donne, c’est que ce dernier mot désigne la volonté en tant qu’elle s’applique à un objet, par comparaison et de préférence à un autre. Donc le libre arbitre n’est pas la même puissance que la volonté."
+    },
+    {
+     "la": "Praeterea, potentiae cognoscuntur per actus. Sed electio, quae est actus liberi arbitrii, est aliud a voluntate, ut dicitur in III Ethic., *quia voluntas est de fine, electio autem de iis quae sunt ad finem*. Ergo liberum arbitrium est alia potentia a voluntate.",
+     "fr": "2° Les puissances se distinguent par les actes. Or, le choix qui est l’acte du libre arbitre diffère de la volonté; car, selon ce qui est dit, Ethic. III, « la volonté se rapporte à la fin, tandis que le choix tombe sur les choses qui conduisent à la fin. » Donc le libre arbitre est une puissance différente de la volonté."
+    },
+    {
+     "la": "Praeterea, voluntas est appetitus intellectivus. Sed ex parte intellectus sunt duae potentiae, scilicet agens et possibilis. Ergo etiam ex parte appetitus intellectivi debet esse alia potentia praeter voluntatem. Et haec non videtur esse nisi liberum arbitrium. Ergo liberum arbitrium est alia potentia praeter voluntatem.",
+     "fr": "3° La volonté est l’appétit intellectif. Or, dans l’intellect il y a deux sortes de puissance : la puissance active et celle que nous avons nommée possible. Il faut donc aussi que dans l’appétit intellectif il ait une autre puissance que la volonté, et cette puissance ne sauroît être que le libre arbitre. Donc le libre arbitre est une autre puissance que la volonté."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Damascenus dicit, in III libro, quod liberum arbitrium nihil aliud est quam voluntas.",
+    "fr": "Mais saint Jean Damascène établit le contraire dans le livre troisième de l’ouvrage cité plus haut, où il dit formellement que « le libre arbitre n’est autre chose que la volonté. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod potentias appetitivas oportet esse proportionatas potentiis apprehensivis, ut supra dictum est. Sicut autem ex parte apprehensionis intellectivae se habent intellectus et ratio, ita ex parte appetitus intellectivi se habent voluntas et liberum arbitrium, quod nihil aliud est quam vis electiva. Et hoc patet ex habitudine obiectorum et actuum. Nam intelligere importat simplicem acceptionem alicuius rei, unde intelligi dicuntur proprie principia, quae sine collatione per seipsa cognoscuntur. Ratiocinari autem proprie est devenire ex uno in cognitionem alterius, unde proprie de conclusionibus ratiocinamur, quae ex principiis innotescunt. Similiter ex parte appetitus, velle importat simplicem appetitum alicuius rei, unde voluntas dicitur esse de fine, qui propter se appetitur. Eligere autem est appetere aliquid propter alterum consequendum, unde proprie est eorum quae sunt ad finem. Sicut autem se habet in cognitivis principium ad conclusionem, cui propter principia assentimus; ita in appetitivis se habet finis ad ea quae sunt ad finem, quae propter finem appetuntur. Unde manifestum est quod sicut se habet intellectus ad rationem, ita se habet voluntas ad vim electivam, idest ad liberum arbitrium. Ostensum est autem supra quod eiusdem potentiae est intelligere et ratiocinari, sicut eiusdem virtutis est quiescere et moveri. Unde etiam eiusdem potentiae est velle et eligere. Et propter hoc voluntas et liberum arbitrium non sunt duae potentiae, sed una.",
+    "fr": "Selon un principe déjà posé, les puissances appétitives doivent nécessairement être en rapport avec les puissances intellectives. Le rapport qui existe entre l’intellect et la raison dans la partie compréhensive ou intellective de l’ame, doit également exister dans l’appétit intellectif entre la volonté et le libre arbitre, ce dernier n’étant que la faculté de choisir, comme cela ressort de sa nature, de ses objets et de ses actes. Connoître, en effet, signifie une simple acceptation d’une chose quelconque par notre esprit; aussi dit-on proprement que les principes connus par eux-mêmes et sans comparaison préalable, sont simplement connus. Raisonner c’est à proprement parler procéder de la connoissance d’une chose à la connoissance d’une autre; aussi notre raisonnement ne tombe-t-il que sur des conclusions qui nous sont manifestées en vertu des principes. De même, en parlant de l’appétit, vouloir indique seulement le désir d’une chose, et c’est pour cela qu’on dit que la volonté s’applique à la fin, laquelle est désirée pour elle-même. Mais choisir, c’est désirer une chose pour en obtenir une autre, et voilà pourquoi le choix ne tombe réellement que sur les moyens qui conduisent à la fin. Or, comme dans les choses intellectives la conclusion dépend du principe, puisque c’est en vertu du principe que nous admettons la conclusion; dans les choses appétitives les moyens sont également subordonnés à la fin, puisque c’est à cause d’elle que nous les désirons. Il suit donc évidemment de là que la volonté est, par rapport à la force élective, appelée libre arbitre, comme l’intellect par rapport à la raison. Mais nous avons déjà démontré que comprendre et raisonner sont du ressort de la même puissance, comme, par exemple, se reposer et se mouvoir. Donc vouloir et choisir sont également du ressort de la même puissance. Donc ultérieurement la volonté et le libre arbitre ne forment pas deux puissances, mais une seule."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod bulesis distinguitur a thelesi, non propter diversitatem potentiarum, sed propter differentiam actuum.",
+     "fr": "Je réponds aux arguments : 1° Le mot βούλησις se distingue du mot θέλησις, non par la diversité des puissances, mais par la différence des actes."
+    },
+    {
+     "la": "Ad secundum dicendum quod electio et voluntas, idest ipsum velle, sunt diversi actus, sed tamen pertinent ad unam potentiam, sicut etiam intelligere et ratiocinari, ut dictum est.",
+     "fr": "2° Le choix et la volonté, cette dernière étant prise pour le vouloir même, sont des actes différents, mais appartenant à une même puissance, de même que connoître et raisonner, comme nous venons de le dire."
+    },
+    {
+     "la": "Ad tertium dicendum quod intellectus comparatur ad voluntatem ut movens. Et ideo non oportet in voluntate distinguere agens et possibile.",
+     "fr": "3° L’intellect doit être considéré comme moteur, par rapport à la volonté; et voilà pourquoi il ne faut pas distinguer dans la volonté l’agent et le possible."
+    }
+   ],
+   "pages": {
+    "fr": [
+     310,
+     312
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome troisième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique03thom",
+   "controle": "https://archive.org/details/sommetheologique0003thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   301,
+   312
+  ]
+ },
+ "revision": 1
+}
