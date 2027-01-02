@@ -275,6 +275,7 @@ janvier** (même jour, branche `claude/hugueny-saints-janvier`) : `hugueny/saint
 une PR par temps liturgique.
 Les 64 coquilles des cinq premiers lots de propres sont corrigées à l'écran (accords du 1er janvier 2027) : audit. Trois mots du latin de Divinum
 Officium suivent le bréviaire imprimé : table `engine/office/corrections_latin.json`, appliquée à la génération ; toute correction du latin passe par elle.
+Proposée le 2 janvier 2027 : « S. Hieronymi Presbyteri » pour « Presbyteris », titre de S. Jérôme, d'après le bréviaire de Tournai, 1942.
 Celles des saints de janvier (15) et sept différences de latin sont soumises, non corrigées : audit.
 
 ## IXe leçon et jours dans l'octave (2 janv. 2027, branche `claude/propre-de-france`)
