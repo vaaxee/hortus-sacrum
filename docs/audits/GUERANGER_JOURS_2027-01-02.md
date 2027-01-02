@@ -37,4 +37,4 @@ Le samedi avant la Septuagésime (« Suspension de l'Alleluia ») n'a pas de cod
 ## Ce qui reste
 - Textes absents (Noël, semaine de Pâques, Quasimodo, Fête-Dieu, Sacré-Cœur, 2e et 9e dimanches après la Pentecôte), début du samedi de la première
   semaine de l'Avent, Dédicace des églises : **faits** le même jour, voir `GUERANGER_ABSENTS_2027-01-02.md`.
-- Saint Laurent et saint Louis gardent des mots abîmés par la lecture automatique (voir `GUERANGER_COLONNES_2026-12-30.md`).
+- Mots abîmés des tomes XII à XIV, et vigile de la Toussaint : **faits** le même jour, voir `GUERANGER_MOTS_2027-01-02.md`.
