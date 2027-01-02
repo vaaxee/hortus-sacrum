@@ -1125,8 +1125,20 @@
 				"roulement": true
 			},
 			{
+				"id": "l-election-d-un-pape",
+				"libelle": "pour l’élection d’un pape",
+				"siege": "vacant",
+				"quand": {
+					"office": "Chaire de S|Ss\\. Apôtres Pierre et Paul"
+				},
+				"texte": "missel1939:collecte-pour-l-election-d-un-pape",
+				"phrase": "ut sacrosánctæ Románæ Ecclésiæ concédat Pontíficem illum tua imménsa píetas",
+				"roulement": true
+			},
+			{
 				"id": "le-pape",
 				"libelle": "pour le Pape",
+				"siege": "occupe",
 				"quand": {
 					"office": "Chaire de S|Ss\\. Apôtres Pierre et Paul"
 				},

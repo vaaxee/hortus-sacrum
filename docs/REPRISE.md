@@ -1101,9 +1101,17 @@ et le compte de la série ne changent pas ; la ligne se coche à part du Chapele
 Décision de l'utilisateur, le 1er janvier 2027 : « considère le siège vacant oui ». Le Bréviaire romain omet donc d'office, aux prières
 fériales de Laudes et de Vêpres, « Orémus pro beatíssimo Papa nostro N. » et son répons, latin et français (Hugueny, pp. XLI et XCIV : « En
 cas de vacance du Siège Apostolique ou du siège épiscopal, on omet le verset et le répons correspondants. »). Règle et réglage :
-`app/src/lib/siege-vacant.ts` ; Profil › L'application › Calendrier pour le remettre. Aucun texte effacé. Le verset de l'évêque n'est pas
-touché. Reste à décider : « Orémus pro Pontífice nostro N. » des litanies des Saints (25 avril et Rogations, à Laudes), et les autres prières
-de l'app qui nomment le pape.
+`app/src/lib/siege-vacant.ts` ; Profil › L'application › Calendrier pour le remettre. Aucun texte effacé.
+
+Suite, décidée par l'utilisateur le 2 janvier 2027 (branche `claude/siege-vacant-suite`), sous la même case :
+- **évêque** (« l'omettre aussi ») : « Orémus et pro Antístite nostro N. » et son répons, même règle du livre ;
+- **litanies des saints** (« suivre le rituel ») : Laudes du 25 avril et des Rogations, « Ut omnes ecclesiásticos órdines… », sans « Orémus pro
+  Pontífice nostro N. », son répons ni l'oraison (*Rituale Romanum*, tit. V, ch. 3, p. 107) ; en français, sans « le Souverain Pontife et » ;
+- **communion** (« mettre la collecte ») : l'intention « pour le Pape » cède sa place à « pour l'élection d'un pape » (`siege` dans
+  `communion.json`), avec la collecte du Missel, en latin seul (français ancien : A_FOURNIR) ;
+- **neuvaines de 1886** : le renvoi à l'oraison pour le pape est omis ; **indulgences** « aux intentions du Souverain Pontife » : rien ne
+  change, une note (`NoteDesIntentions.svelte`) dit pourquoi (Mahoney, 1949, q. 485). Tout le reste (Guéranger, Précieux-Sang, Sainte Face…)
+  demeure. Les mots omis sont écrits dans `siege-vacant.ts`, jamais retirés des données.
 
 ## Le questionnaire pour tous (2 janv. 2027, branche `claude/questions-pour-tous`)
 
