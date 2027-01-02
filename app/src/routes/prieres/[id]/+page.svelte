@@ -22,6 +22,7 @@
 	import { dimensionsEffectives } from '#lib/dimensions.ts';
 	import { oeuvreDePriere, sujetsDeLaPriere } from '#lib/illustrations.ts';
 	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
+	import { noterOuverte } from '#lib/prieres-vues.ts';
 	import { chargerClassements } from '#lib/programme/dimensions.ts';
 	import { vivant } from '#lib/live.ts';
 	import BoutonLangue from '#lib/BoutonLangue.svelte';
@@ -56,6 +57,10 @@
 		},
 		undefined as Texte | undefined
 	);
+	const ouverte = $derived(texte.v && !texte.v.supprimeLe ? texte.v.id : null);
+	$effect(() => {
+		if (ouverte) noterOuverte(ouverte);
+	});
 	// indulgence (partielle) d'aujourd'hui, annoncée avant la prière, avec son intention éventuelle
 	let ind = $state<Indulgences | null>(null);
 	let tempora = $state<string | null>(null);

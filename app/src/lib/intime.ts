@@ -13,6 +13,8 @@ const INTIMES: Record<string, Reunir> = {
 	treves: listes,
 	/** Carnet de grâces (graces.ts). */
 	graces: listes,
+	/** Dernières prières ouvertes (prieres-vues.ts). */
+	'prieres-ouvertes': listes,
 	/** Préparer sa confession (examen/confession.ts) : les deux notes l'une après l'autre, la date la plus récente. */
 	'confession-notes': (la, ici) => (la === ici ? la : `${la}\n\n${ici}`),
 	'confession-derniere': (la, ici) => (la > ici ? la : ici)
