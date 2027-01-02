@@ -177,3 +177,7 @@ Prologue général : 4.txt et 5.txt, tome I (1880), p. 1-2 du livre ; rien d'ill
 Iª-IIæ q. 6-10, pages 323 à 392 du tome IV (texte/t4/). Rien d'illisible. Lettres abîmées en 1880, lues sur 1855 : 343 (« péché »), 371 (« contraire »), 375 (« prochaine ; mais elle »).
 Faute corrigée dans l'app d'après 1855 : 341. Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Prologue de la Somme ; Iª-IIæ, questions 6 à 10 ».
 Marques : « ¤ » 346, 365 (réponse sans numéro), 347, 350, 355, 363, 371, 373, 376, 382 (Sed contra). La q. 11 commence au milieu de la page 392.
+
+Iª-IIæ q. 11-17, pages 393 à 478 du tome IV (texte/t4/). Rien d'illisible. Lettres tachées ou rognées en 1880, lues sur 1855 : 398 (« dans », « repos »), 418, 419, 454, 456 (bord de page).
+Fautes corrigées dans l'app d'après 1855 : 412, 415 (deux), 470. Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Iª-IIæ, questions 11 à 17 ».
+Marques : « ¤ » 400, 405, 406, 409, 411, 420, 424, 431, 433, 437, 442, 458, 463, 466, 468, 469 (Sed contra ; 469 : réponse sans numéro). La q. 18 commence page 478.

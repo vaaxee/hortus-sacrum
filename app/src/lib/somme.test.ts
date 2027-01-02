@@ -198,7 +198,7 @@ describe('Somme : données', () => {
 	});
 
 	it("fautes d'impression : chaque correction est faite une fois, à sa page, et la forme de 1880 n'est plus dans le texte", () => {
-		expect(coquilles).toHaveLength(327);
+		expect(coquilles).toHaveLength(331);
 		for (const c of coquilles) {
 			const q = questions.find((x) => cle(x) === c.question)!;
 			const ou = `t. ${c.tome}, p. ${c.page} : ${c.f1880}`;
@@ -329,7 +329,14 @@ describe('Somme : données', () => {
 			'Ia-IIae 7': '89d7ed03d3fed492',
 			'Ia-IIae 8': '10ac45b0300d4ae6',
 			'Ia-IIae 9': '1337484aa68c2a74',
-			'Ia-IIae 10': '2230d3052d7970dd'
+			'Ia-IIae 10': '2230d3052d7970dd',
+			'Ia-IIae 11': '0ad8a66df062f645',
+			'Ia-IIae 12': 'd2332ebd85571390',
+			'Ia-IIae 13': '232c131645da961e',
+			'Ia-IIae 14': '56e027600ddcb141',
+			'Ia-IIae 15': 'ff0240529b13fc8b',
+			'Ia-IIae 16': 'ef1eef2fe22ffb62',
+			'Ia-IIae 17': 'ec0682c3c68a626e'
 		};
 		for (const q of questions.filter((x) => parties(x).some((p) => p.notes_latin))) {
 			const t = parties(q)
