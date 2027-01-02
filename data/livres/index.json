@@ -1267,6 +1267,455 @@
 					"sousTitre": "Contenant des exercices et avis pour renouveler l’âme et la confirmer en la dévotion"
 				}
 			]
+		},
+		{
+			"id": "combat-spirituel",
+			"titre": "Le Combat spirituel",
+			"auteur": "Laurent Scupoli, traduit par le P. Jean Brignon, S. J.",
+			"source": {
+				"ouvrage": "Le Combat spirituel, par le R. P. D. Laurent Scupoli, traduit par le P. J. Brignon",
+				"edition": "Montréal, Librairie Notre-Dame, 1912",
+				"url": "https://archive.org/details/cihm_81034",
+				"approbation": "Imprimatur : Tournai, 18 avril 1912 (V. Cantineau, chanoine, censeur des livres).",
+				"relecture": "Recopié page par page sur l’image, contrôlé mot à mot contre trois lectures automatiques ; deux éditions anciennes de la même traduction (1774 et 1818) ont servi pour les lettres effacées. La préface de l’éditeur n’est pas reprise. Les notes de bas de page, qui sont des renvois, sont mises entre parenthèses dans le texte. Les fautes évidentes de l’imprimé sont corrigées."
+			},
+			"ko": 111,
+			"parties": [
+				{
+					"titre": "En tête du livre",
+					"chapitres": [
+						{
+							"cle": "avant-a1",
+							"titre": "Avertissement du traducteur"
+						}
+					]
+				},
+				{
+					"titre": "Le Combat spirituel",
+					"chapitres": [
+						{
+							"cle": "I-1",
+							"titre": "En quoi consiste la perfection chrétienne ; pour l’acquérir, il faut combattre, et pour sortir victorieux de ce combat, quatre choses sont nécessaires",
+							"numero": 1
+						},
+						{
+							"cle": "I-2",
+							"titre": "De la défiance de soi-même",
+							"numero": 2
+						},
+						{
+							"cle": "I-3",
+							"titre": "De la confiance en Dieu",
+							"numero": 3
+						},
+						{
+							"cle": "I-4",
+							"titre": "Comment on peut juger si l’on a véritablement la défiance de soi-même et la confiance en Dieu",
+							"numero": 4
+						},
+						{
+							"cle": "I-5",
+							"titre": "De l’erreur d’un grand nombre de personnes qui prennent la pusillanimité pour une vertu",
+							"numero": 5
+						},
+						{
+							"cle": "I-6",
+							"titre": "De quelques autres avis très utiles pour acquérir la défiance de soi-même et la confiance en Dieu",
+							"numero": 6
+						},
+						{
+							"cle": "I-7",
+							"titre": "Du bon usage des puissances, et premièrement de la nécessité de rendre l’entendement libre de l’ignorance et de la curiosité",
+							"numero": 7
+						},
+						{
+							"cle": "I-8",
+							"titre": "De ce qui peut nous empêcher de juger sainement des choses, et de ce qui peut nous aider à les bien connaître",
+							"numero": 8
+						},
+						{
+							"cle": "I-9",
+							"titre": "D’une autre chose nécessaire à l’entendement pour bien connaître ce qui est le plus utile",
+							"numero": 9
+						},
+						{
+							"cle": "I-10",
+							"titre": "De l’exercice de la volonté, et de la fin vers laquelle nous devons diriger toutes nos actions intérieures et extérieures",
+							"numero": 10
+						},
+						{
+							"cle": "I-11",
+							"titre": "De quelques considérations qui peuvent porter la volonté à ne vouloir que ce que Dieu veut",
+							"numero": 11
+						},
+						{
+							"cle": "I-12",
+							"titre": "Il y a dans l’homme plusieurs volontés qui se font sans cesse la guerre",
+							"numero": 12
+						},
+						{
+							"cle": "I-13",
+							"titre": "De quelle manière il faut combattre la sensualité. Quels actes la volonté doit produire pour acquérir l’habitude des vertus",
+							"numero": 13
+						},
+						{
+							"cle": "I-14",
+							"titre": "De ce qu’il faut faire lorsque la volonté semble être vaincue, et hors d’état de résister à l’appétit sensitif",
+							"numero": 14
+						},
+						{
+							"cle": "I-15",
+							"titre": "De quelques avis fort utiles pour savoir quelle est la manière de bien combattre, quels ennemis on doit attaquer, et par quelle vertu on peut les vaincre",
+							"numero": 15
+						},
+						{
+							"cle": "I-16",
+							"titre": "Dès le matin le soldat chrétien doit se préparer au combat",
+							"numero": 16
+						},
+						{
+							"cle": "I-17",
+							"titre": "De l’ordre qu’il faut garder dans le combat contre les passions et les vices",
+							"numero": 17
+						},
+						{
+							"cle": "I-18",
+							"titre": "De quelle manière on doit réprimer les mouvements subits des passions",
+							"numero": 18
+						},
+						{
+							"cle": "I-19",
+							"titre": "Comment il faut combattre le vice de l’impureté",
+							"numero": 19
+						},
+						{
+							"cle": "I-20",
+							"titre": "De la manière de combattre le vice de la paresse",
+							"numero": 20
+						},
+						{
+							"cle": "I-21",
+							"titre": "Du bon usage des sens extérieurs, et comme on peut les faire servir à la contemplation des choses divines",
+							"numero": 21
+						},
+						{
+							"cle": "I-22",
+							"titre": "Comment les choses sensibles nous aident à méditer sur les mystères de la vie et de la Passion de Notre Seigneur",
+							"numero": 22
+						},
+						{
+							"cle": "I-23",
+							"titre": "De quelques autres moyens de faire, en diverses occasions, un bon usage des sens extérieurs",
+							"numero": 23
+						},
+						{
+							"cle": "I-24",
+							"titre": "De la manière de bien régler sa langue",
+							"numero": 24
+						},
+						{
+							"cle": "I-25",
+							"titre": "Le soldat de Jésus-Christ qui a résolu de combattre et de vaincre ses ennemis doit éviter autant qu’il est possible ce qui peut troubler la paix de son cœur",
+							"numero": 25
+						},
+						{
+							"cle": "I-26",
+							"titre": "Ce qu’il faut faire lorsqu’on a reçu quelque blessure dans le combat spirituel",
+							"numero": 26
+						},
+						{
+							"cle": "I-27",
+							"titre": "Comment le démon a coutume de tenter et de séduire ceux qui veulent s’adonner à la vertu, et qui sont encore plongés dans le vice",
+							"numero": 27
+						},
+						{
+							"cle": "I-28",
+							"titre": "Des artifices qu’emploie le démon pour achever de perdre ceux qu’il a fait tomber dans le péché",
+							"numero": 28
+						},
+						{
+							"cle": "I-29",
+							"titre": "Des artifices dont se sert le malin esprit pour empêcher l’entière conversion de ceux qui, convaincus du mauvais état de leur conscience, ont quelque envie de se corriger ; et d’où vient que leurs bons désirs sont souvent sans effet",
+							"numero": 29
+						},
+						{
+							"cle": "I-30",
+							"titre": "De l’erreur de quelques personnes qui s’imaginent marcher dans la voie de la perfection",
+							"numero": 30
+						},
+						{
+							"cle": "I-31",
+							"titre": "Des artifices dont se sert le malin esprit pour nous faire quitter le chemin de la vertu",
+							"numero": 31
+						},
+						{
+							"cle": "I-32",
+							"titre": "De la dernière ruse du démon pour faire que les vertus mêmes nous deviennent des occasions de péché",
+							"numero": 32
+						},
+						{
+							"cle": "I-33",
+							"titre": "Quelques avis importants pour ceux qui veulent mortifier leurs passions et acquérir les vertus qui leur manquent",
+							"numero": 33
+						},
+						{
+							"cle": "I-34",
+							"titre": "Les vertus ne s’acquièrent que peu à peu et par degrés, les unes après les autres",
+							"numero": 34
+						},
+						{
+							"cle": "I-35",
+							"titre": "Des moyens les plus utiles pour acquérir les vertus, et de quelle manière on doit s’attacher à une vertu durant quelque temps",
+							"numero": 35
+						},
+						{
+							"cle": "I-36",
+							"titre": "L’exercice de la vertu demande une application continuelle",
+							"numero": 36
+						},
+						{
+							"cle": "I-37",
+							"titre": "Puisqu’il faut toujours continuer à pratiquer les vertus, on ne doit omettre aucune occasion de s’y éprouver",
+							"numero": 37
+						},
+						{
+							"cle": "I-38",
+							"titre": "On doit se réjouir de toutes les occasions qu’on a de combattre pour acquérir les vertus, principalement de celles qui offrent le plus de difficultés",
+							"numero": 38
+						},
+						{
+							"cle": "I-39",
+							"titre": "Comment on peut en diverses occasions pratiquer la même vertu",
+							"numero": 39
+						},
+						{
+							"cle": "I-40",
+							"titre": "Du temps que nous devons employer à acquérir chaque vertu, et des marques du progrès que nous y faisons",
+							"numero": 40
+						},
+						{
+							"cle": "I-41",
+							"titre": "On ne doit pas trop souhaiter d’être délivré des afflictions qu’on endure patiemment, et de quelle manière il faut régler ses désirs",
+							"numero": 41
+						},
+						{
+							"cle": "I-42",
+							"titre": "Comment on peut se défendre des artifices du démon lorsqu’il suggère des dévotions indiscrètes",
+							"numero": 42
+						},
+						{
+							"cle": "I-43",
+							"titre": "Notre mauvaise inclination, jointe aux suggestions du démon, nous porte à juger témérairement le prochain ; de quelle manière nous devons y résister",
+							"numero": 43
+						},
+						{
+							"cle": "I-44",
+							"titre": "De l’oraison",
+							"numero": 44
+						},
+						{
+							"cle": "I-45",
+							"titre": "Ce que c’est que l’oraison mentale",
+							"numero": 45
+						},
+						{
+							"cle": "I-46",
+							"titre": "De la méditation",
+							"numero": 46
+						},
+						{
+							"cle": "I-47",
+							"titre": "D’une autre manière de prier par la voie de la méditation",
+							"numero": 47
+						},
+						{
+							"cle": "I-48",
+							"titre": "D’une manière de prier fondée sur l’intercession de la Ste Vierge",
+							"numero": 48
+						},
+						{
+							"cle": "I-49",
+							"titre": "De quelques considérations qui peuvent porter les pécheurs à recourir avec confiance à la sainte Vierge",
+							"numero": 49
+						},
+						{
+							"cle": "I-50",
+							"titre": "De la manière de méditer et de prier par l’entremise des saints Anges et de tous les bienheureux",
+							"numero": 50
+						},
+						{
+							"cle": "I-51",
+							"titre": "De la méditation des souffrances de J.-C., et de divers sentiments affectueux qu’on en peut tirer",
+							"numero": 51
+						},
+						{
+							"cle": "I-52",
+							"titre": "Des fruits que l’on peut tirer de la méditation de la croix et de l’imitation des vertus de Jésus souffrant",
+							"numero": 52
+						},
+						{
+							"cle": "I-53",
+							"titre": "Du sacrement de l’Eucharistie",
+							"numero": 53
+						},
+						{
+							"cle": "I-54",
+							"titre": "Comment il faut recevoir le sacrement de l’Eucharistie",
+							"numero": 54
+						},
+						{
+							"cle": "I-55",
+							"titre": "Quelle préparation il faut apporter à la communion, et manière de s’exciter à l’amour de Dieu",
+							"numero": 55
+						},
+						{
+							"cle": "I-56",
+							"titre": "De la communion spirituelle",
+							"numero": 56
+						},
+						{
+							"cle": "I-57",
+							"titre": "Des actions de grâces qu’on doit rendre à Dieu",
+							"numero": 57
+						},
+						{
+							"cle": "I-58",
+							"titre": "De l’oblation qu’il faut faire de soi-même à Dieu",
+							"numero": 58
+						},
+						{
+							"cle": "I-59",
+							"titre": "De la dévotion sensible et des peines de l’aridité",
+							"numero": 59
+						},
+						{
+							"cle": "I-60",
+							"titre": "De l’examen de conscience",
+							"numero": 60
+						},
+						{
+							"cle": "I-61",
+							"titre": "Comment nous devons persévérer dans le combat spirituel jusqu’à la mort",
+							"numero": 61
+						},
+						{
+							"cle": "I-62",
+							"titre": "Comment il faut se préparer au combat contre les ennemis qui nous attaquent à l’article de la mort",
+							"numero": 62
+						},
+						{
+							"cle": "I-63",
+							"titre": "De quatre sortes de tentations qui arrivent au moment de la mort, et premièrement de la tentation contre la foi, et de la manière d’y résister",
+							"numero": 63
+						},
+						{
+							"cle": "I-64",
+							"titre": "De la tentation de désespoir, et comment on peut s’en défendre",
+							"numero": 64
+						},
+						{
+							"cle": "I-65",
+							"titre": "De la tentation de la vaine gloire",
+							"numero": 65
+						},
+						{
+							"cle": "I-66",
+							"titre": "De diverses illusions du démon qui arrivent à l’article de la mort",
+							"numero": 66
+						}
+					],
+					"sousTitre": "Nul ne sera couronné s’il n’a bien combattu. (II. Tim., II, 5.)"
+				},
+				{
+					"titre": "De la paix de l’âme",
+					"chapitres": [
+						{
+							"cle": "II-1",
+							"titre": "De quelle nature est le cœur humain et de la manière de le diriger",
+							"numero": 1
+						},
+						{
+							"cle": "II-2",
+							"titre": "Du soin que l’âme doit avoir d’acquérir une parfaite tranquillité",
+							"numero": 2
+						},
+						{
+							"cle": "II-3",
+							"titre": "Cette demeure pacifique doit s’édifier peu à peu",
+							"numero": 3
+						},
+						{
+							"cle": "II-4",
+							"titre": "Pour parvenir à cette paix, l’âme doit négliger toute consolation humaine",
+							"numero": 4
+						},
+						{
+							"cle": "II-5",
+							"titre": "L’âme doit demeurer seule et détachée de tout, afin que Dieu opère en elle ce qui lui est agréable",
+							"numero": 5
+						},
+						{
+							"cle": "II-6",
+							"titre": "Il faut user de prudence dans l’amour du prochain, pour ne pas troubler la paix de l’âme",
+							"numero": 6
+						},
+						{
+							"cle": "II-7",
+							"titre": "L’âme doit être dépouillée de sa propre volonté pour se présenter à Dieu",
+							"numero": 7
+						},
+						{
+							"cle": "II-8",
+							"titre": "De la foi qu’on doit avoir au Saint-Sacrement de l’autel, et comment nous devons nous offrir à Dieu",
+							"numero": 8
+						},
+						{
+							"cle": "II-9",
+							"titre": "L’âme ne doit chercher de repos et de plaisir qu’en Dieu",
+							"numero": 9
+						},
+						{
+							"cle": "II-10",
+							"titre": "Les obstacles et les répugnances que nous trouverons à cette paix intérieure ne doivent point nous contrister",
+							"numero": 10
+						},
+						{
+							"cle": "II-11",
+							"titre": "Des artifices dont le démon se sert pour troubler la paix de notre âme, et comment nous pouvons nous en garantir",
+							"numero": 11
+						},
+						{
+							"cle": "II-12",
+							"titre": "L’âme ne doit point s’attrister à cause de ses tentations intérieures",
+							"numero": 12
+						},
+						{
+							"cle": "II-13",
+							"titre": "Dieu nous envoie ces tentations pour notre bien",
+							"numero": 13
+						},
+						{
+							"cle": "II-14",
+							"titre": "Ce qu’il faut faire pour ne point se décourager à la vue de ses fautes",
+							"numero": 14
+						},
+						{
+							"cle": "II-15",
+							"titre": "L’âme doit se calmer sans perdre de temps à chaque inquiétude qu’elle éprouve",
+							"numero": 15
+						},
+						{
+							"cle": "II-a1",
+							"titre": "Prière à Jésus-Christ pour lui demander la paix intérieure de l’âme"
+						},
+						{
+							"cle": "II-a2",
+							"titre": "Exercices de soumission et de conformité à la volonté de Dieu"
+						}
+					],
+					"sousTitre": "Et du bonheur d’un cœur qui meurt à lui-même pour vivre à Dieu"
+				}
+			]
 		}
 	]
 }

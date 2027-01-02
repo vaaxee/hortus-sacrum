@@ -98,11 +98,14 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   (`text-align: var(--hs-appui)`, jamais `justify` dans une page) ; un texte de recueil se rend par `rendreLecture()`, qui
   marque ses paragraphes latins. Mesures : `docs/audits/LECTURE_TELEPHONE_2026-12-25.md`.
 - **Couronnes des quêtes** (25 déc., branche `claude/couronnes-quetes`) : couronne de feuillage choisie par l'utilisateur, avec
-  l'emblème de la dévotion (`lib/design/Couronne.svelte`, `couronnes-dessin.ts`, `couronnes.css`). Profil › Couronnes montre aussi
+  l'emblème de la dévotion (`lib/design/Couronne.svelte`, `couronnes-dessin.ts`, qui ne servent plus qu'à « En chemin »). Profil › Couronnes montre aussi
   les quêtes « En cours » au trait (`quetesEnCours`, tout est déduit des coches : séries sans jour manqué, mois, Évangiles). La
   constance n'y paraît pas. L'or en surface n'est admis que là (DESIGN.md).
   Depuis le 1er janvier 2027, l'historique n'est plus relu à chaque coche : lu une fois après l'affichage de la liste, puis tenu à
   jour en mémoire ligne à ligne (`couronnes-memoire.ts`). Mesures : `docs/conception/COURONNES_2027-01.md`, § 2.
+  Depuis le 2 janvier 2027, chaque couronne a l'une de cinq formes, avec un tableau (`Recompense.svelte`, `recompenses.ts`) ; la page est
+  refaite, une carte s'ouvre et se ferme par le retour du téléphone. Les titres conviennent à tous ; une couronne achevée avant
+  le 4 janvier garde le sien. Restent à venir : les médailles nouvelles et cachées, puis les réceptions animées.
 - **Introït absent** (24 déc., branche `claude/introit-semaine-sainte`) : le Vendredi et le Samedi saints n'ont pas
   d'Introït (`introit` et `introit_incipit` à `null` dans `data/calendar`) ; l'app montre la station seule. Détail :
   `docs/cahier/DECISIONS_ET_LIMITES.md`, « Introït du jour ».
@@ -266,10 +269,42 @@ au samedi avant la Passion (fasc. V et VI ; plan, § 14). **Temps de la Passion*
 `claude/hugueny-saints-fevrier-mars`) : `hugueny/saints-fevrier-mars.json`, 633 pièces, du 1er février au 24 mars (fasc. II à IV des saints ;
 plan, § 16). **Triduum et octave de Pâques** (même jour, branche `claude/hugueny-triduum-paques`) : `hugueny/paques-temps.json`, 497 pièces
 (fasc. VII du temps ; plan, § 17). **Septuagésime** (même jour, branche `claude/hugueny-septuagesime`) :
-`hugueny/septuagesime-temps.json`, 437 pièces, jusqu'au mardi de la Quinquagésime (fasc. IV et V du temps ; plan, § 18). **Suite** : le reste de l'année,
-une PR par temps liturgique.
+`hugueny/septuagesime-temps.json`, 437 pièces, jusqu'au mardi de la Quinquagésime (fasc. IV et V du temps ; plan, § 18). **Saints du 14 au 31
+janvier** (même jour, branche `claude/hugueny-saints-janvier`) : `hugueny/saints-janvier.json`, 235 pièces (fasc. II des saints ; plan, § 19).
+**Épiphanie et temps après l'Épiphanie** (2 janvier, branche `claude/hugueny-epiphanie`) : `hugueny/epiphanie-temps.json`, 637 pièces, du 5 janvier au soir au
+samedi avant la Septuagésime (fasc. III et IV du temps ; plan, § 20).
+**1er-5 janvier** (2 janvier, branche `claude/hugueny-circoncision`) : `hugueny/circoncision-temps.json`, 344 pièces, Circoncision, Saint Nom de Jésus,
+octaves, vigile de l'Épiphanie (fasc. II du temps ; plan, § 21). Ses 13 coquilles sont corrigées à l'écran (accord du 2 janvier 2027). Janvier à l'octave de Pâques est fini.
+**Temps pascal, 1** (2 janvier, branche `claude/hugueny-temps-pascal-1`) : `hugueny/quasimodo-temps.json`, 565 pièces, de Quasimodo au samedi de la IIIe
+semaine après Pâques, saint Joseph et son octave compris (fasc. VIII du temps ; plan, § 22). Ses 19 coquilles sont corrigées à l'écran (même accord), et un endroit du latin du
+14 avril à vérifier : audit. **Saints d'avril** (2 janvier, branche
+`claude/hugueny-saints-avril`) : `hugueny/saints-avril.json`, 149 pièces, Annonciation comprise (fasc. IV des saints ; plan, § 23). Ses neuf coquilles sont corrigées à l'écran (même accord).
+**IVe dimanche après
+Pâques à la veille de l'Ascension** (2 janvier, branche `claude/hugueny-rogations`) : `hugueny/rogations-temps.json`, 203 pièces (fasc. IX, pp. 4-66 ; plan, § 24) ;
+quatre coquilles corrigées (PR à part) ; latin du 14 avril corrigé. **Ascension à la vigile de la
+Pentecôte** (2 janvier, branche `claude/hugueny-ascension`) : `hugueny/ascension-temps.json`, 311 pièces (fasc. IX, pp. 64-203 ; plan, § 25) ; six coquilles à
+soumettre ; latin des 13 et 14 mai corrigé. **Pentecôte et son
+octave** (2 janvier, branche `claude/hugueny-pentecote`) : `hugueny/pentecote-temps.json`, 190 pièces (fasc. X, pp. 4-62 ; plan, § 26) ; coquilles des fascicules IX et X corrigées à l'écran (2 janvier) ;
+latin du 19 mai corrigé. **Saints de mai** (2 janvier, branche
+`claude/hugueny-saints-mai`) : `hugueny/saints-mai.json`, 286 pièces (fasc. V des saints, pp. 8-123 ; plan, § 27) ; huit coquilles à soumettre. **Trinité et Fête-Dieu** (2 janvier, branche
+`claude/hugueny-trinite`) : `hugueny/trinite-temps.json`, 495 pièces (fasc. X, pp. 60-216 ; plan, § 28) ; huit coquilles à soumettre ; dix fautes du latin corrigées. **Suite** : Sacré-Cœur (fasc. XI du temps),
+saints de la fin de mai et de juin (fasc. VI des saints), puis le reste de l'année.
 Les 64 coquilles des cinq premiers lots de propres sont corrigées à l'écran (accords du 1er janvier 2027) : audit. Trois mots du latin de Divinum
 Officium suivent le bréviaire imprimé : table `engine/office/corrections_latin.json`, appliquée à la génération ; toute correction du latin passe par elle.
+Celles des saints de janvier (14, le n° 12 est laissé) et de l'Épiphanie (12) le sont aussi (accord du 2 janvier 2027).
+Latin des 18 et 29 janvier : cinq endroits de plus dans la table
+(accord du 2 janvier 2027, branche `claude/latin-janvier`), contrôlés sur un bréviaire de 1942 ; 28 et 30 janvier laissés, le latin livré est bon.
+Accord du 2 janvier 2027 : « S. Hieronymi Presbyteri » pour « Presbyteris », titre de S. Jérôme, d'après le bréviaire de Tournai, 1942.
+
+## IXe leçon et jours dans l'octave (2 janv. 2027, branche `claude/propre-de-france`)
+
+Le moteur de Divinum Officium donnait, le 5 juin 2027 (Marie Reine), une IXe leçon tirée du jour dans l'octave du Sacré-Cœur. Les Rubriques
+générales du Bréviaire l'interdisent (tit. IX, n. 10) : « nec etiam nona Lectio legitur de die infra Octavam, quando de ea fit commemoratio […]
+licet habeat Evangelium proprium et Homiliam ». `engine/office/breviaire.py` corrige la condition dans une copie du moteur (`moteur_corrige`) ;
+la IXe leçon est celle de S. Boniface, « pro hoc Festo simplificato » (bréviaire de 1942, p. 598-599). Seul jour touché en 2026-2027 ; neuf
+autres de 2028 à 2031 : 31 mai, 24 et 29 juin 2028 ; 9 juin 2029 ; 31 mai, 24 et 29 juin, 2 juillet 2030 ; 24 juin 2031. Les fichiers sont renumérotés (paragraphes
+communs), sans autre changement de texte. `test_breviaire.py` s'arrête si le dépôt de Divinum Officium manque : il passait alors sans
+comparer une seule oraison.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
@@ -287,7 +322,7 @@ déplacés, aucun mot changé. Ne pas corriger ces champs à la main : relancer 
 
 ## Impression : les encres du jour, le nom à l'aise sous l'arc (29 déc., branche `claude/impression-grandes-fetes`)
 
-Les jetons de nuit (`tokens.css`, `habits.css`, `couronnes.css`, `grecque.css`) ne valent plus que pour l'écran (`@media screen`), comme
+Les jetons de nuit (`tokens.css`, `habits.css`, `grecque.css`) ne valent plus que pour l'écran (`@media screen`), comme
 la direction française l'écrivait déjà : **le papier prend toujours le jour**, dans les trois directions. Toute nouvelle règle de nuit
 s'écrit de même. Sur papier, pas de transition (l'encre de nuit y paraissait encore), et le nom de la fête se mesure à la largeur de
 l'arche (`Arche.svelte`), avec ou sans habit. Essai : `tests/e2e/impression-fetes.spec.ts`.
@@ -303,8 +338,15 @@ le test compare l'ordre et le latin à Prime du Bréviaire livré.
 
 Première tranche, tomes I à XI et XV (68 lectures, dont saint Alban au t. XII) : les colonnes mêlées par la lecture automatique sont relues sur
 l'image. Relues trois fois de plus le 1er janvier 2027 (2 311 corrections), puis les 1 030 dernières pages, en entier (branche
-`claude/gueranger-pages-restantes`, 275 mots et 30 suites d'alinéas). Reste : neuf pages du t. XV et les tomes XII à XIV. À leur livraison, ajouter ces tomes à `RELUS` dans
-`app/src/lib/gueranger-colonnes.test.ts`. Liste, coquilles gardées, pages non relues : `docs/audits/GUERANGER_COLONNES_2026-12-30.md`.
+`claude/gueranger-pages-restantes`, 275 mots et 30 suites d'alinéas). Tomes XII à XIV et fin du t. XV : faits le 2 janvier 2027
+(branche `claude/gueranger-tomes-12-14`, 49 lectures, 810 pages). `app/src/lib/gueranger-colonnes.test.ts` garde les quinze tomes. Liste, coquilles gardées, pages non relues : `docs/audits/GUERANGER_COLONNES_2026-12-30.md`.
+
+## Guéranger : chaque jour sa lecture (2 janv. 2027, branche `claude/gueranger-jours-propres`)
+
+Le découpage d'origine avait laissé 113 jours à la suite d'un autre : la Chandeleur sous saint Pierre Nolasque, saint Martin sous le 9 novembre,
+presque tout le temps pascal sous le 2e dimanche après Pâques. Chaque jour a maintenant sa lecture (`jours_separes.tsv`), **ajoutée en fin de
+tome** : aucun rang ne change, les corrections de l'utilisateur restent à leur place. Fêtes de dimanche mises à leur date de 1954. Essai :
+`app/src/lib/gueranger-jours.test.ts`. Détail et textes encore absents : `docs/audits/GUERANGER_JOURS_2027-01-02.md`.
 
 ## Oraison à saint Gabriel (29 déc., branche `claude/oraison-saint-gabriel`)
 
@@ -826,6 +868,15 @@ méthode : `docs/conception/GRANDE_BIBLIOTHEQUE.md`.
 Deuxième livre (branche `claude/introduction-vie-devote`) : l'Introduction à la vie dévote, texte de 1619 (abbé Boulenger, Poussielgue,
 1909). « Un passage par jour » y donne le chapitre entier. Doutes et fautes gardées :
 `docs/audits/INTRODUCTION_VIE_DEVOTE_2027-01-01.md`.
+Troisième livre (2 janv. 2027, branche `claude/combat-spirituel`) : le Combat spirituel, traduction du P. Brignon (Montréal, 1912).
+Sa couverture est toujours une peinture (`PEINTURE_SEULE`, `galerie-lecture.ts`). Doutes, et fautes de l'imprimé corrigées à la
+demande de l'utilisateur (`revision` 2) : `docs/audits/COMBAT_SPIRITUEL_2027-01-02.md`.
+
+## Dévotions en galerie (1er janv. 2027, branche `claude/lecture-devotions`)
+
+Même direction : les trois dévotions les plus proches en grandes arches, un rayon par mois sur trois mois, et toutes les autres, avec
+leur règle et une recherche, derrière une ligne. Une série interrompue y est « à recommencer si vous voulez », sans reproche.
+Détail et raisons : `docs/conception/LECTURE_ET_DEVOTIONS_2027-01-01.md` ; code : `lib/galerie-devotions.ts`.
 
 ## Dévotions en galerie (1er janv. 2027, branche `claude/lecture-devotions`)
 
@@ -908,7 +959,7 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
     data/somme`. Les fichiers intermédiaires (R.json, V.json, LA.json, TL.json, Dsel.json, scans) sont hors dépôt : à
     régénérer avec les scripts s'ils sont perdus. App : `app/src/lib/somme.ts` (article du jour d'après le marque-page
     de l'appareil, meta `marque-somme`), `/lecture/doctrine` (latin en regard comme l'Évangile), `lec:doctrine` comptée
-    dans « Lectures du jour » (programme, révision 2). **Suite** : q. 6-11 faites (25 nov., branche `claude/somme-suite`, « § » en tête d'une ligne corrigée = numéro qu'omet Lachat) ; q. 12-13 faites (29 déc., branche `claude/somme-q12-13` : pages entières dans `engine/somme/texte/`, portées dans `corrections_fr.txt` ; `R.json` n'est plus nécessaire pour elles ; « ¤ » en tête d'une ligne = raison du *Sed contra* que Lachat numérote avec les objections) ; q. 14-26 faites, tome I complet (1er janv. 2027, branches `claude/somme-q14`, `claude/somme-q19` ; q. 27-43, tome II, pages dans `texte/t2/`, branches `claude/somme-q39`, `claude/somme-q33`, `claude/somme-q27` : pages entières prises directement par `construire.py`, exemplaire de 1855 en contrôle, outils `comparer.py` et `bandes.py`, audit `docs/audits/RELECTURE_SOMME_2027-01-01.md`) ; fautes d'impression de 1880 corrigées d'après 1855, q. 1-43 (1er janv., branche `claude/somme-coquilles` : `engine/somme/coquilles_1855.tsv`, `coquilles.py`, audit `docs/audits/COQUILLES_SOMME_2027-01-01.md` ; les écarts de mots entre les deux tirages restent ceux de 1880) ; q. 44-49 faites (1er janv., branche `claude/somme-q44`, même règle dès le départ ; fin du t. IV de la léonine : depuis la q. 50, latin au t. V) ; suite : q. 50 et suivantes (les anges). Points douteux : `SOURCES_UTILISEES.md` (Somme).
+    dans « Lectures du jour » (programme, révision 2). **Suite** : q. 6-11 faites (25 nov., branche `claude/somme-suite`, « § » en tête d'une ligne corrigée = numéro qu'omet Lachat) ; q. 12-13 faites (29 déc., branche `claude/somme-q12-13` : pages entières dans `engine/somme/texte/`, portées dans `corrections_fr.txt` ; `R.json` n'est plus nécessaire pour elles ; « ¤ » en tête d'une ligne = raison du *Sed contra* que Lachat numérote avec les objections) ; q. 14-26 faites, tome I complet (1er janv. 2027, branches `claude/somme-q14`, `claude/somme-q19` ; q. 27-43, tome II, pages dans `texte/t2/`, branches `claude/somme-q39`, `claude/somme-q33`, `claude/somme-q27` : pages entières prises directement par `construire.py`, exemplaire de 1855 en contrôle, outils `comparer.py` et `bandes.py`, audit `docs/audits/RELECTURE_SOMME_2027-01-01.md`) ; fautes d'impression de 1880 corrigées d'après 1855, q. 1-43 (1er janv., branche `claude/somme-coquilles` : `engine/somme/coquilles_1855.tsv`, `coquilles.py`, audit `docs/audits/COQUILLES_SOMME_2027-01-01.md` ; les écarts de mots entre les deux tirages restent ceux de 1880) ; q. 44-49 faites (1er janv., branche `claude/somme-q44`, même règle dès le départ ; fin du t. IV de la léonine : depuis la q. 50, latin au t. V) ; q. 50-64 faites (1er janv., branche `claude/somme-q50` : le traité des anges, fin du tome II) ; q. 65-74 faites (2 janv., branche `claude/somme-q65` : l'œuvre des six jours ; tome III, pages dans `texte/t3/`, page imprimée = scan moins 9 ; exemplaire de 1855 : scan moins 2) ; q. 75-78 faites (2 janv., branche `claude/somme-q75` : l'ame, son union au corps, ses puissances ; q. 50-78 relues face au latin, `docs/audits/SOMME_FRANCAIS_LATIN_2027-01-02.md`, à refaire à chaque lot) ; q. 79-83 faites (2 janv., branche `claude/somme-q79` : l'intelligence, la volonté, le libre arbitre) ; q. 84-86 faites (branche `claude/somme-q84` : comment l'ame connoît les choses matérielles) ; q. 87-89 faites (branche `claude/somme-q87` : l'ame se connoît, ce qui est au-dessus d'elle, l'ame séparée du corps) ; q. 90-95 faites (branche `claude/somme-q90` : la création de l'homme et de la femme, l'image de Dieu, l'état du premier homme) ; q. 96-102 faites (branche `claude/somme-q96` : l'état d'innocence, le paradis) ; q. 103-110 faites (branche `claude/somme-q103` : le gouvernement du monde, la conservation, les anges entre eux et sur les corps ; tome III complet, tome IV commencé, pages dans `texte/t4/`) ; q. 111-119 faites (branche `claude/somme-q111`) : **la première partie est complète** ; q. 119 a. 2, que Lachat laisse en latin, est donné en latin seul, sa raison en note avant le texte ; fautes du livre qui changent le sens : gardées, avec une note sous le passage (`engine/somme/notes_latin.tsv`, décision du 2 janv. 2027) ; **Iª-IIæ ouverte** : prologue et q. 1-5 faits (branche `claude/somme-ia-iiae-q1` ; `engine/somme/parties.py` : clé « Ia-IIae 1 », fichiers `data/somme/Ia-IIae-NN.json`, références « Iª-IIæ q. 1 a. 1 », à la suite de la première partie, qui ne change pas) ; **q. 6-10 faites** (branche `claude/somme-ia-iiae-q6`), avec le **prologue général** de la Somme (t. I, p. 1-2), montré avant la Iª q. 1 a. 1 (`engine/somme/prologue.py`) ; **q. 11-17 faites** (branche `claude/somme-ia-iiae-q11`) : le traité des actes humains est complet jusqu'à la moralité ; suite : q. 18 (t. IV, scan n478), un lot à la fois, sur ordre seulement ; latin : t. V de la léonine jusqu'à la q. 119. Points douteux : `SOURCES_UTILISEES.md` (Somme).
 14. **Cartes de communion et de communion spirituelle : faites (24 déc., branche `claude/carte-communion`).** Deux boutons sur
     Aujourd'hui ; conception et décisions dans `docs/conception/CARTE_COMMUNION_2026-12-24.md`.
     **Motif du jour pour chaque fin : fait (24 déc., branche `claude/carte-communion-motifs`)** : tableau approuvé dans
@@ -1008,7 +1059,9 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
     facultatif, rien n'entre seul dans Aujourd'hui, rien de facultatif n'est montré comme manqué.
     - **La messe du dimanche.** Page `/messe` (par Lecture) : Introït du calendrier, épître et évangile. `engine/messe/lectures.py` écrit
       `data/messe/lectures.json` : les **références** du missel (Divinum Officium, 1954), une messe par fichier d'office qui tombe un
-      dimanche de 2025 à 2031 (89), chacune contrôlée sur un missel imprimé (Benziger 1942-1944 : `SOURCES_UTILISEES.md`). Un renvoi vers un
+      dimanche de 2025 à 2031 (90), chacune contrôlée sur un missel imprimé (Benziger 1942-1944 : `SOURCES_UTILISEES.md` ; Ste Thérèse,
+      dimanche en 2027 : Pustet 1939, p. 760). Le verset est donné entier, même quand le missel s'arrête avant sa fin (26 lectures, comme Is 66, 14 « servis ejus »
+      à Ste Thérèse) : la note au bas de la page le dit. Un renvoi vers un
       fichier absent, ou une condition de Divinum Officium que le script ne sait pas lire, arrête le script : jamais un autre commun à la place ; le texte est celui de la Bible livrée. Ecclésiastique 24 et
       Actes 7 : numéros de Crampon et de la Vulgate donnés à part. Une ligne d'Aujourd'hui le samedi, seulement si l'on coche la case
       au bas de la page (`messe-samedi`, éteinte d'office). À relancer quand une année du calendrier s'ajoute (`messe.test.ts` le dit).
@@ -1056,7 +1109,10 @@ la date de naissance reste sur l'appareil. Décisions, modèle et points à savo
 
 Décision de l'utilisateur, qui remplace celle du 12 novembre : propre de France, sans diocèse particulier. Le moteur le calcule
 par-dessus le calendrier universel, resté intact ; l'app le montre d'office (Profil › L'application › Calendrier pour l'éteindre).
-Les heures du Bréviaire romain n'y sont pas encore : ces jours-là, l'app le dit et ne montre pas un autre office. Fêtes, preuves, choix
+Le Bréviaire romain a les mémoires de Ste Geneviève et de Ste Clotilde, les offices de Ste Jeanne d’Arc, de S. Remi, de Ste Thérèse et de S. Denis.
+L'Introït de Ste Geneviève, de Ste Jeanne d’Arc et de Ste Clotilde, absentes de Divinum Officium, vient de `engine/messe/france.json`.
+Le dimanche où l'indult de 1802 remet la solennité de l'Épiphanie, de la Fête-Dieu ou des saints Pierre et Paul, une ligne le dit, et de même la solennité de Ste Jeanne d'Arc au 2e dimanche de mai ; l'office ne change pas.
+Si le fichier d’un office manque, l’app le dit et n’en montre pas un autre. Fêtes, preuves, choix
 confirmés et suite : `docs/conception/PROPRE_DE_FRANCE.md`.
 
 ## Premier samedi du mois : sa ligne (1er janv. 2027, branche `claude/premier-samedi`)
@@ -1065,3 +1121,47 @@ Remarque de l'utilisateur : la dévotion des premiers samedis ne se voyait pas d
 sous le Chapelet. Elle a maintenant sa ligne, comme le premier vendredi (`programme.json › plan › premier-samedi-du-mois`),
 avec `jardin:premiers-samedis-du-mois` : la demande de Notre-Dame à Pontevedra, les quatre exercices, la promesse. Le texte
 et le compte de la série ne changent pas ; la ligne se coche à part du Chapelet.
+
+**Ses prières** (2 janv., branche `claude/premiers-samedis-prieres`). Remarque de l'utilisateur : la page expliquait la dévotion sans rien
+donner à prier. Suivent maintenant, sous la demande de Notre-Dame : la prière en réparation des injures contre la sainte Vierge
+(`thesaurisons:reparation-injures-sainte-vierge`, *Thésaurisons* n° 281 ; Ench. 1952, n° 329, 500 jours), la consécration au Cœur de Marie
+(Desgenettes, 1852), et, repliée, l'explication des quinze mystères de saint Alphonse (1841) pour le quart d'heure de méditation. Confession,
+communion et chapelet gardent leurs propres lignes. L'explication de saint Alphonse ne sert au Chapelet que le vendredi : rien n'est dit deux fois.
+L'autre acte de réparation (Ench. 1952, n° 328) n'a pas de français ancien trouvé : `A_FOURNIR.md`.
+
+## Siège apostolique vacant (2 janv. 2027, branche `claude/siege-vacant`)
+
+Décision de l'utilisateur, le 1er janvier 2027 : « considère le siège vacant oui ». Le Bréviaire romain omet donc d'office, aux prières
+fériales de Laudes et de Vêpres, « Orémus pro beatíssimo Papa nostro N. » et son répons, latin et français (Hugueny, pp. XLI et XCIV : « En
+cas de vacance du Siège Apostolique ou du siège épiscopal, on omet le verset et le répons correspondants. »). Règle et réglage :
+`app/src/lib/siege-vacant.ts` ; Profil › L'application › Calendrier pour le remettre. Aucun texte effacé.
+
+Suite, décidée par l'utilisateur le 2 janvier 2027 (branche `claude/siege-vacant-suite`), sous la même case :
+- **évêque** (« l'omettre aussi ») : « Orémus et pro Antístite nostro N. » et son répons, même règle du livre ;
+- **litanies des saints** (« suivre le rituel ») : Laudes du 25 avril et des Rogations, « Ut omnes ecclesiásticos órdines… », sans « Orémus pro
+  Pontífice nostro N. », son répons ni l'oraison (*Rituale Romanum*, tit. V, ch. 3, p. 107) ; en français, sans « le Souverain Pontife et » ;
+- **communion** (« mettre la collecte ») : l'intention « pour le Pape » cède sa place à « pour l'élection d'un pape » (`siege` dans
+  `communion.json`), avec la collecte du Missel, en latin seul (français ancien : A_FOURNIR) ;
+- **neuvaines de 1886** : le renvoi à l'oraison pour le pape est omis ; **indulgences** « aux intentions du Souverain Pontife » : rien ne
+  change, une note (`NoteDesIntentions.svelte`) dit pourquoi (Mahoney, 1949, q. 485). Tout le reste (Guéranger, Précieux-Sang, Sainte Face…)
+  demeure. Les mots omis sont écrits dans `siege-vacant.ts`, jamais retirés des données.
+
+## Le questionnaire pour tous (2 janv. 2027, branche `claude/questions-pour-tous`)
+
+Les cases de goût ne se cochent plus chez un nouveau ; « Les petites prières » sont deux cases ; les prières plus particulières attendent
+derrière « En voir d'autres » ; une seule question sur ce que l'on porte. Rien ne change pour qui a déjà l'app, même après reprise ou
+synchronisation. Détail et mécanisme : `docs/conception/QUESTIONNAIRE_2027-01.md`, § 6. Douze prières et quatre appartenances (confréries,
+tiers-ordre) s'ajoutent à la demande, jamais cochées d'avance : § 7. Une case `ajoutee` n'appartient à aucun temps ; sans « oui », son
+entrée n'existe ni dans la journée ni dans « Régler le programme ».
+
+## Guéranger : mots abîmés des tomes XII à XIV (2 janv. 2027, branche `claude/gueranger-mots-abimes`)
+884 passages rendus d'après l'image, 49 notes non lues ; la vigile de la Toussaint a son jour (et la veille quand elle est anticipée).
+Détail : `docs/audits/GUERANGER_MOTS_2027-01-02.md`.
+
+## Guéranger : Noël, Pâques, la Fête-Dieu, le Sacré-Cœur (2 janv. 2027, branche `claude/gueranger-textes-absents`)
+22 lectures absentes ajoutées en fin de tome, comparées mot à mot au livre (74 corrections vues sur l'image) ; messe et vêpres du Sacré-Cœur recopiées
+des images. Dédicace des églises : sa lecture, au 9 novembre. Détail : `docs/audits/GUERANGER_ABSENTS_2027-01-02.md`.
+
+## Fêtes reportées : leur lecture les suit (2 janv. 2027, branche `claude/fetes-transferees`)
+Le 5 avril 2027, l'office est de l'Annonciation, mais Guéranger, Hamon et Chaignon ouvraient saint Vincent Ferrier. `clesDuJour` (`meditations.ts`) met
+la date propre de la fête reportée devant celle du jour, d'après `fichier_divinum_officium`. Exception : la Vierge Reine (31 mai), absente des livres.

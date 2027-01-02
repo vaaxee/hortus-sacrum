@@ -1,0 +1,314 @@
+[Officium]
+S. Teresiæ a Jesu Infante Virginis
+
+[Rank]
+;;Duplex II classis;;5;;ex C6
+
+[Rule]
+ex C6;
+9 lectiones
+Psalmi Dominica
+Antiphonas horas
+
+[Name]
+Terésiæ
+
+[Ant Vespera]
+Benedícta tu * a Deo tuo, quóniam in omni gente, quæ audíerit nomen tuum, magnificábitur super te Deus Israël.;;109
+Dóminus elégit te, * ut sis ei: et fáciat te in laudem, et nomen, et glóriam suam.;;112
+Eris coróna glóriæ * in manu Dómini, et diadéma regni in manu Dei tui: quia complácuit Dómino in te.;;121
+Dóminus fáciet tecum * misericórdiam, et veritátem, quia ostendísti grátiam et fidem.;;126
+Erúmpet quasi mane * lumen tuum, et anteíbit fáciem tuam justítia tua et glória Dómini cólliget te.;;147
+
+[Hymnus Vespera]
+v. Nomen decúsque cóncinant
+Terésiæ almæ Vírginis
+Qui sancta divi párvuli
+Credunt amántque múnera.
+_
+Carméli summos vértices
+Patróna Mater déligit:
+Terésia illuc ádvolat,
+Sponsi premens vestígia.
+_
+Affláta Jesu númine
+Secréta pandit grátiæ;
+Magístra mundo símplices
+Infántium docet vias.
+_
+Virtútis ipsa flósculos
+Olent sacráta límina,
+Quæ casta virgo, ut ángelus
+Immíssus e cælo, colit.
+_
+At júbilum non éxprimit
+Omnes amóris ímpetus;
+Non septa magnos cláudere
+Ejus valent anhélitus.
+_
+Jesu, tibi sit glória,
+Qui te revélas párvulis,
+Cum Patre, et almo Spíritu,
+In sempitérna sǽcula.
+Amen.
+
+[Versum 1]
+V. Ego autem in Dómino gaudébo.
+R. Et exsultábo in Deo Jesu meo.
+
+[Ant 1]
+Ego Dóminus * sponsábo te mihi in sempitérnum: et sponsábo te mihi in justítia et judício, et in misericórdia et in miseratiónibus: et sponsábo te mihi in fide.
+
+[Oratio]
+Dómine, qui dixísti: Nisi efficiámini sicut párvuli, non intrábitis in regnum cælórum: da nobis, quǽsumus; ita sanctæ Terésiæ Vírginis in humilitáte et simplicitáte cordis vestígia sectári, ut prǽmia consequámur ætérna:
+$Qui vivis
+
+[Invit]
+Regem Vírginum Dóminum, * Veníte, adorémus.
+
+[Hymnus Matutinum]
+@:Hymnus Vespera
+
+[Ant Matutinum]
+Plácuit Deo, * qui me vocávit per grátiam suam, ut reveláret Fílium suum in me.;;8
+Ipse vero * scit viam meam, et probávit me quasi aurum, quod per ignem transit.;;18
+Vestígia ejus * secútus est pes meus, viam ejus custodívi, et non declinávi ex ea.;;23
+Jurávi tibi, * et ingréssus sum pactum tecum, ait Dóminus Deus, et facta es mihi.;;44
+Ego Dóminus, * Deus tuus, docens te utília, gubérnans te in via qua ámbulas.;;45
+Egréssum est * nomen tuum in gentes propter spéciem tuam, quia perfécta eras in decóre meo.;;47
+Signa et mirabília * fecit apud me Deus excélsus: et Altíssimo benedíxi, et vivéntem in sempitérnum laudávi et glorificávi.;;95
+Absit autem a me, * ut cessem oráre pro vobis; et docébo vos viam bonam et rectam.;;96
+Ego deprecábor Dóminum, * et ad Deum ponam elóquium meum: qui facit magna et inscrutabília, et mirabília absque número.;;97
+
+[Nocturn 1 Versum]
+V. Exsultábo et lætábor, Dómine, in misericórdia tua.
+R. Quóniam respexísti humilitátem meam.
+
+[Nocturn 2 Versum]
+V. Anima mea exsultábit in Dómino.
+R. Et delectábitur super salutári suo.
+
+[Nocturn 3 Versum]
+V. Laudáte Dóminum, quia bonus Dóminus.
+R. Psállite nómini ejus, quóniam suáve.
+
+[Lectio1]
+De Cánticis Canticórum
+!Cant 2:1-6
+Ego flos campi, et lílium convállium. Sicut lílium inter spinas, sic amíca mea inter fílias. Sicut malus inter ligna silvárum, sic diléctus meus inter fílios. Sub umbra illíus, quem desideráveram, sedi: et fructus ejus dulcis gútturi meo. Introdúxit me in cellam vináriam, ordinávit in me caritátem. Fulcíte me flóribus, stipáte me malis: quia amóre lángueo. Læva ejus sub cápite meo, et déxtera illíus amplexábitur me.
+
+[Responsory1]
+R. Exsultábit cor meum, Deus, in salutári tuo:
+* Cantábo Dómino, qui bona tríbuit mihi, et psallam nómini Dómini Altíssimi.
+V. Veníte, audíte, et narrábo, omnes qui timétis Deum, quanta fecit ánimæ meæ.
+R. Cantábo Dómino, qui bona tríbuit mihi, et psallam nómini Dómini Altíssimi.
+
+[Lectio2]
+!Cant 2:10-14
+En diléctus meus lóquitur mihi: Surge, própera, amíca mea, colúmba mea, formósa mea, et veni. Jam enim hiems tránsiit, imber ábiit, et recéssit. Flores apparuérunt in terra nostra, tempus putatiónis advénit: vox túrturis audíta est in terra nostra: ficus prótulit grossos suos: víneæ floréntes dedérunt odórem suum. Surge, amíca mea, speciósa mea, et veni: colúmba mea, in foramínibus petræ, in cavérna macériæ, osténde mihi fáciem tuam, sonet vox tua in áuribus meis: vox enim tua dulcis, et fácies tua decóra.
+
+[Responsory2]
+R. Gaudens gaudébo in Dómino, et exsultábit ánima mea in Deo meo:
+* Quia índuit me vestiméntis salútis: et induménto justítiæ circúmdedit me quasi sponsam ornátam monílibus suis.
+V. In Deo salutáre meum, et glória mea: Deus auxílii mei, et spes mea in Deo est.
+R. Quia índuit me vestiméntis salútis: et induménto justítiæ circúmdedit me quasi sponsam ornátam monílibus suis.
+
+[Lectio3]
+!Cant 5:1; 6:1-3
+Véniat diléctus meus in hortum suum, et cómedat fructum pomórum suórum. Veni in hortum meum, soror mea sponsa: méssui myrrham meam cum aromátibus meis: comédi favum cum melle meo: bibi vinum meum cum lacte meo: comédite, amíci, et bíbite, et inebriámini, caríssimi. Diléctus meus descéndit in hortum suum ad aréolam arómatum, ut pascátur in hortis, et lília cólligat. Ego dilécto meo, et diléctus meus mihi, qui páscitur inter lília. Pulchra es, amíca mea, suávis et decóra sicut Jerúsalem: terríbilis ut castrórum ácies ordináta.
+
+[Responsory3]
+R. Delectáre in Dómino, et dabit tibi petitiónes cordis tui:
+* Et edúcet quasi lumen justítiam tuam: et judícium tuum tamquam merídiem.
+V. Acquiésce ígitur ei, et habéto pacem, et per hæc habébis fructus óptimos.
+R. Et edúcet quasi lumen justítiam tuam: et judícium tuum tamquam merídiem.
+&Gloria
+R. Et edúcet quasi lumen justítiam tuam: et judícium tuum tamquam merídiem.
+
+[Lectio4]
+Terésia a Jesu Infánte, Alensónii in Gállia, honéstis paréntibus, singulári et assídua erga Deum pietáte conspícuis, orta est. Inde a prima ætáte, divíno Spíritu prævénta, religiósam vitam ágere cupiébat. Sério autem promísit, se nihil Deo denegatúram, quod ipse ab ea pétere viderétur, quam promissiónem fidéliter usque ad mortem serváre satégit. Quinto ætátis anno, matre amíssa, Dei providéntiæ se totam commísit sub vigilánti custódia amantíssimi patris, sororúmque natu majórum: quibus magístris, Terésia ad curréndam perfectiónis viam, ut gigas exsultávit. Novénnis virgínibus ex órdine sancti Benedícti Lexóviis excolénda tráditur, ibíque in rerum divinárum cognitióne excéllere visa est. Décimo ætátis anno, arcánus et gravis morbus eam diu cruciávit, a quo, prout ipsa enárrat, ope beatíssimæ Vírginis, quæ eídem subrídens appáruit, et quam sub título Dóminæ Nostræ a Victória per novendiália invocáre stúduit, divínitus fuit liberáta. Tunc, angélico fervóre repléta, ad sacrum convívium, in quo Christus súmitur, se diligentíssime præparáre curávit.
+
+[Responsory4]
+R. Factus est Dóminus firmaméntum meum: et edúxit me in latitúdinem:
+* Liberávit me, quia complácui ei.
+V. Deus, qui accínxit me fortitúdine, et complanávit perféctam viam meam.
+R. Liberávit me, quia complácui ei.
+
+[Lectio5]
+Ut prímitus eucharístico pane fuit refécta, insatiábilem cæléstis hujus cibi famem hauríre visa est: unde, velut inspiráta, Jesum rogábat, ut omnem mundánam consolatiónem in amaritúdinem sibi vérteret. Inde, tenérrimo in Christum Dóminum et in Ecclésiam amóre exǽstuans, nihil antíquius hábuit quam Carmelitárum Excalceatórum órdinem íngredi, ut, sui abnegatióne suísque sacrifíciis, sacerdótibus, missionáriis, totíque Ecclésiæ opem afférret et innúmeras ánimas Jesu Christo lucrifáceret: quod jam morti próxima, apud Deum se factúram pollícita est. Propter ætátis deféctum, multas ad religiósam vitam amplecténdam nacta est difficultátes, quibus tamen incredíbili ánimi fortitúdine superátis, quíndecim annos nata, Lexoviénsem Carmélum felíciter ingréssa est. Ibi mirábiles Deus in Terésiæ corde ascensiónes dispósuit, quæ, Maríæ Vírginis vitam abscónditam imitáta, quasi hortus irríguus, flores ómnium virtútum germinávit, præcípue vero exímiæ in Deum et in próximum caritátis.
+
+[Responsory5]
+R. Audi, fília, et vide, et inclína aurem tuam: et oblivíscere pópulum tuum et domum patris tui:
+* Et concupíscet Rex decórem tuum, quóniam ipse est Dóminus Deus tuus.
+V. Dabit cápiti tuo augménta gratiárum, et coróna ínclyta próteget te.
+R. Et concupíscet Rex decórem tuum, quóniam ipse est Dóminus Deus tuus.
+
+[Lectio6]
+Quo magis Altíssimo placéret, cum in sacris Scriptúris mónitum illud legísset: Si quis est párvulus, véniat ad me: párvula in spíritu esse vóluit, et inde, filiáli fidúcia, Deo, tamquam patri amantíssimo, se perpétuo trádidit. Hanc spirituális infántiæ viam, secúndum Evangélii doctrínam, álios edócuit, speciátim novítias, quas ex obediéntia ad religiosárum virtútum stúdium informándas suscépit, atque ita, apostólico zelo repléta, mundo supérbia infláto et vanitátes diligénti, evangélicæ simplicitátis iter patefécit. Sponsus autem Jesus eam patiéndi desidério, tam in ánima, quam in córpore, pénitus inflammávit. Insuper, Dei caritátem undequáque negléctam animadvértens, summo dolóre affécta, duóbus ante óbitum annis, Dei miseréntis amóri se víctimam óbtulit. Tunc, ut ipsa refert, cæléstis ignis flamma vulneráta est: unde, caritáte consúmpta, in éxtasim rapta, ferventíssime ingéminans: Deus meus, te díligo, vigínti quátuor annos nata, die trigésima Septémbris, anno millésimo octingentésimo nonagésimo séptimo, ad Sponsum evolávit. Quod autem móriens promíserat, se perénnem rosárum plúviam in terram demissúram, hoc, in cælum recépta, innúmeris miráculis reápse adimplévit et in dies adímplet. Quam Pius undécimus, Póntifex máximus, beátis Virgínibus adscríptam, et, biénnio post, jubilǽo máximo recurrénte, inter sanctas relátam, peculiárem ómnium Missiónum Patrónam constítuit ac declarávit.
+
+[Responsory6]
+R. Dómine, quid mihi est in cælo? et a te quid vólui super terram? Defécit caro mea et cor meum:
+* Deus cordis mei, et pars mea Deus in ætérnum.
+V. Díligam te, Dómine, fortitúdo mea: quóniam dedísti mihi protectiónem salútis tuæ, et déxtera tua suscépit me.
+R. Deus cordis mei, et pars mea Deus in ætérnum.
+&Gloria
+R. Deus cordis mei, et pars mea Deus in ætérnum.
+
+[Lectio7]
+Léctio sancti Evangélii secúndum Matthǽum
+!Matt 18:1-4
+In illo témpore: Accessérunt discípuli ad Jesum, dicéntes: Quis, putas, major est in regno cælórum? Et réliqua.
+_
+Homilía sancti Leónis Papæ
+!Sermo 37, alias 36, in Epiph. solemn., 7, cap. 3-4
+Tota, dilectíssimi, christiánæ sapiéntiæ disciplína, non in abundántia verbi, non in astútia disputándi, neque in appetítu laudis et glóriæ, sed in vera et voluntária humilitáte consístit, quam Dóminus Jesus Christus ab útero matris usque ad supplícium crucis pro omni fortitúdine et elégit et dócuit. Nam, cum discípuli ejus inter se, ut ait Evangelísta, disquírerent quis eórum major esset in regno cælórum, vocávit párvulum, et státuit eum in médio eórum, et dixit: Amen dico vobis, nisi convérsi fuéritis et efficiámini sicut párvuli, non intrábitis in regnum cælórum. Quicúmque ergo humiliáverit se sicut puer iste, hic major erit in regno cælórum. Amat Christus infántiam, quam primum et ánimo suscépit et córpore. Amat Christus infántiam, humilitátis magístram, innocéntiæ régulam, mansuetúdinis formam. Amat Christus infántiam, ad quam majórum dírigit mores, ad quam senum redúcit ætátes; et eos ad suum inclínat exémplum, quos ad regnum sublímat ætérnum.
+
+[Responsory7]
+R. Dómine, super senes intelléxi: quia lucérna pédibus meis verbum tuum, et lumen sémitis meis:
+* Declarátio sermónum tuórum illúminat, et intelléctum dat párvulis.
+V. Scio, Deus meus, quod probes corda, et simplicitátem díligas.
+R. Declarátio sermónum tuórum illúminat, et intelléctum dat párvulis.
+
+[Lectio8]
+Ut autem plene valeámus agnóscere quómodo apprehéndi possit tam mira convérsio et in puerílem gradum qua nobis mutatióne redeúndum sit, dóceat nos beátus Paulus, et dicat: Nolíte púeri éffici sénsibus, sed malítia párvuli estóte. Non ergo ad lúdicra infántiæ et imperfécta nobis primórdia reverténdum est, sed áliquid, quod étiam graves annos déceat, inde suméndum, ut velox sit commotiónum tránsitus, citus ad pacem recúrsus: nulla sit memória offensiónis, nulla cupíditas dignitátis; amor sóciæ communiónis, æquálitas naturális. Magnum enim bonum est nocére non nosse et malígna non sápere; quia inférre ac reférre injúriam, mundi hujus prudéntia est; némini autem malum pro malo réddere, christiánæ est æquanimitátis infántia.
+
+[Responsory8]
+R. Suscípiat ánima vestra disciplínam, in próximo est enim inveníre eam:
+* Vidéte óculis vestris, quia módicum laborávi, et invéni mihi multam réquiem.
+V. Operámini opus vestrum ante tempus, et dabit vobis mercédem vestram in témpore suo.
+R. Vidéte óculis vestris, quia módicum laborávi, et invéni mihi multam réquiem.
+&Gloria
+R. Vidéte óculis vestris, quia módicum laborávi, et invéni mihi multam réquiem.
+
+[Lectio9]
+Ad hanc vos, dilectíssimi, similitúdinem parvulórum mystérium hodiérnæ festivitátis invítat; et hanc vobis humilitátis formam adorátus a Magis puer Salvátor insínuat: qui, ut imitatóribus suis quid glóriæ paráret, osténderet, ortus sui témpore éditos martýrio consecrávit; ut in Béthlehem, ubi Christus natus est, géniti, per communiónem ætátis consórtes fíerent passiónis. Amétur ígitur humílitas, et omnis a fidélibus vitétur elátio. Alter álterum sibi prǽferat, et nemo quod suum est quærat, sed quod altérius; ut, cum in ómnibus abundáverit afféctus benevoléntiæ, in nullo virus inveniátur invídiæ; quóniam qui se exáltat, humiliábitur, et qui se humíliat, exaltábitur, eódem ipso testánte Dómino nostro Jesu Christo, qui cum Patre et Spíritu Sancto vivit et regnat Deus in sǽcula sæculórum. Amen.
+&teDeum
+
+[Ant Laudes]
+Benedícta tu * a Deo tuo, quóniam in omni gente, quæ audíerit nomen tuum, magnificábitur super te Deus Israël.
+Dóminus elégit te, * ut sis ei: et fáciat te in laudem, et nomen, et glóriam suam.
+Eris coróna glóriæ * in manu Dómini, et diadéma regni in manu Dei tui: quia complácuit Dómino in te.
+Dóminus fáciet tecum * misericórdiam, et veritátem, quia ostendísti grátiam et fidem.
+Erúmpet quasi mane * lumen tuum, et anteíbit fáciem tuam justítia tua, et glória Dómini cólliget te.
+
+[Capitulum Laudes]
+!Is 66:12
+v. Hæc dicit Dóminus: Ecce ego declinábo super eam quasi flúvium pacis, et quasi torréntem inundántem, glóriam géntium, quam sugétis: ad úbera portabímini, et super génua blandiéntur vobis.
+$Deo gratias
+
+[Hymnus Laudes]
+v. Imménsa Christi cáritas
+Majóra cogit ággredi
+Apostolórum et Mártyrum
+Auctam coróna vírginem.
+_
+Optans amóris víctima
+Ex igne adúri mýstico,
+Sponsum precátur últimas
+Flammas vorántes éxcitet.
+_
+Æternitátis núntia
+Optáta mors jam pérvenit:
+Hæc íngemens: Te díligo!
+Terésia ad Christum émigrat.
+_
+Cæléstibus nunc gáudiis
+Fruens, ab arce síderum,
+Quas lárgiter promíseras,
+Rosas meménto spárgere.
+_
+Tu corde Rex mitíssime,
+Qui párvulis regnum paras,
+Nos hanc secútos íngredi
+Præsta beáta límina.
+_
+Jesu, tibi sit glória,
+Qui te revélas párvulis,
+Cum Patre, et almo Spíritu,
+In sempitérna sǽcula.
+Amen.
+
+[Versum 2]
+V. Erit tibi Dóminus in lucem sempitérnam.
+R. Et Deus tuus in glóriam tuam.
+
+[Ant 2]
+Réquiem tibi dabit * Dóminus semper, et implébit splendóribus ánimam tuam; et eris quasi hortus irríguus, et sicut fons aquárum, cujus non defícient aquæ.
+
+[Lectio Prima]
+!Is 66:14
+v. Vidébitis, et gaudébit cor vestrum, et ossa vestra quasi herba germinábunt; et cognoscétur manus Dómini servis ejus.
+
+[Responsory Breve Tertia]
+R.br. Exsultábo et lætábor, Dómine, * In misericórdia tua.
+R. Exsultábo et lætábor, Dómine, * In misericórdia tua.
+V. Quóniam respexísti humilitátem meam.
+R. In misericórdia tua.
+&Gloria
+R. Exsultábo et lætábor, Dómine, * In misericórdia tua.
+
+[Versum Tertia]
+V. Anima mea exsultábit in Dómino.
+R. Et delectábitur super salutári suo.
+
+[Capitulum Sexta]
+!Is 66:13
+v. Quómodo si cui mater blandiátur, ita ego consolábor vos, et in Jerúsalem consolabímini.
+$Deo gratias
+
+[Responsory Breve Sexta]
+R.br. Anima mea * Exsultábit in Dómino.
+R. Anima mea * Exsultábit in Dómino.
+V. Et delectábitur super salutári suo.
+R. Exsultábit in Dómino.
+&Gloria
+R. Anima mea * Exsultábit in Dómino.
+
+[Versum Sexta]
+V. Laudáte Dóminum, quia bonus Dóminus.
+R. Psállite nómini ejus, quóniam suáve.
+
+[Capitulum Nona]
+@:Lectio Prima
+$Deo gratias
+
+[Responsory Breve Nona]
+R.br. Laudáte Dóminum, * Quia bonus Dóminus.
+R. Laudáte Dóminum, * Quia bonus Dóminus.
+V. Psállite nómini ejus, quóniam suáve.
+R. Quia bonus Dóminus.
+&Gloria
+R. Laudáte Dóminum, * Quia bonus Dóminus.
+
+[Versum Nona]
+V. Dóminus facit mirabília magna solus.
+R. Quóniam in ætérnum misericórdia ejus.
+
+[Hymnus Vespera 3]
+v. Luce divína rutilántis aulæ
+Sédibus, Virgo, frúeris, secúndans
+Vota, promísso réfoves precántes
+Imbre rosárum.
+_
+Sint rosæ nobis fídei supérnæ
+Lumen affúlgens, columénque rebus
+Spes in advérsis, et amóris almi
+Vívida virtus.
+_
+Sint rosæ nobis tuus ille fidens
+Candor infántis Dómino, patérno
+Grata qui præbet vel acérba nostræ
+Númine vitæ.
+_
+Præstet hoc nobis Déitas beáta
+Patris, ac Nati paritérque Sancti
+Spíritus, cujus résonat per omnem
+Glória mundum.
+Amen.
+
+[Versum 3]
+V. Manus Dómini confortávit te.
+R. Et ídeo eris benedícta in ætérnum.
+
+[Ant 3]
+Benedíctus Dóminus, * quia hódie nomen tuum ita magnificávit, ut non recédat laus tua de ore hóminum, qui mémores fúerint virtútis Dómini in ætérnum.

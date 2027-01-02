@@ -101,6 +101,24 @@ class PropreDeFrance(unittest.TestCase):
         for y in range(2026, 2032):
             self.assertEqual(list(self.diff[f"{y}-11-06"]), ["mentions"])
 
+    def test_solennites_remises_au_dimanche(self):
+        # indult du 9 avril 1802 ; « Le Foyer paroissial », Saint-Pierre, 1936 : 12 janvier, 10 mai, 14 juin et 5 juillet
+        # Ste Jeanne d'Arc : [R] p. 6, « Dom. II Maji. — Solemnitas S. Joannæ de Arc Virg., dupl. II cl. » ; en 2035, Pentecôte : rien
+        self.assertNotIn("2035-05-13", propres.solennites(2035))
+        self.assertEqual(list(propres.solennites(1936)), ["1936-01-12", "1936-06-14", "1936-07-05", "1936-05-10"])
+        lues = {d: [m["texte"] for m in x["mentions"]] for d, x in self.diff.items() if "mentions" in x and d[5:] != "11-06"}
+        self.assertEqual({d: t for d, t in lues.items() if d.startswith("2027")}, {
+            "2027-01-10": ["En France, solennité de l’Épiphanie, remise à ce dimanche"],
+            "2027-05-09": ["En France, solennité de sainte Jeanne d’Arc, célébrée ce dimanche"],
+            "2027-05-30": ["En France, solennité de la Fête-Dieu, remise à ce dimanche"],
+            "2027-07-04": ["En France, solennité des saints Pierre et Paul, remise à ce dimanche"]})
+        self.assertTrue(all(dt.date.fromisoformat(d).weekday() == 6 for d in lues))
+        # la fête tombe un dimanche (Épiphanie 2030) ; le dimanche est de 1re classe (Précieux Sang, 1er juillet 2029) : rien
+        self.assertEqual([d for d in lues if d.startswith("2030-01") or d.startswith("2029-07")], [])
+        # une ligne, et l'office du dimanche ne change pas
+        for d in lues:
+            self.assertEqual(self.jours[d]["office"], self.universel[d]["office"], d)
+
     def test_martin_11_novembre_double_majeur(self):
         # [L] « 11 S. Martini Ep. et Conf., dupl. maj. Com. S. Mennæ Mart. » ; [A] de même
         self.attendu("2027-11-11", rang="dbl maj.", propre="France", commemoraisons=["S. Menne, Martyr"])
@@ -141,6 +159,26 @@ class PropreDeFrance(unittest.TestCase):
         for d, j in self.jours.items():
             noms = [j["office"], *j["commemoraisons"]]
             self.assertEqual(len(noms), len(set(noms)), d)
+
+    def test_introits_des_fetes_absentes_de_do(self):
+        # lus sur l'image (engine/messe/france.json) ; le même latin se lit au propre de Strasbourg, p. 19, 50 et 56-57
+        debuts = {"France/01-03": ("Venerémur omnes in Dómino voce", "p. 10 ;", "p. 19."),
+                  "France/05-30": ("Cantémus Dómino", "p. 31 ;", "p. 50."),
+                  "France/06-03": ("Vivit Dóminus", "p. 34 ;", "p. 56-57.")}
+        vus = set()
+        for d, j in self.jours.items():
+            if not j.get("fete_propre") or j["fichier_divinum_officium"]:
+                continue
+            debut, la, fr = debuts[j["fete_propre"]]
+            vus.add(j["fete_propre"])
+            self.assertEqual(j["introit_incipit"], debut, d)
+            self.assertIn(la, j["introit"]["source"], d)
+            self.assertTrue(j["introit"]["source"].endswith(fr), d)
+            for langue in ("la", "fr"):
+                lignes = j["introit"][langue]
+                antiennes = [x for x in lignes if x.startswith("v. ")]
+                self.assertEqual((len(antiennes), len(set(antiennes)), lignes.count("&Gloria")), (2, 1, 1), d)
+        self.assertEqual(vus, set(debuts))
 
     def test_rien_d_autre_ne_change(self):
         permis = {"office", "rang", "couleur", "commemoraisons", "est_fete_sanctorale", "propre", "fete_propre", "titre_propre",

@@ -709,6 +709,38 @@ ou à la page du fichier sur Wikimedia Commons quand le musée ne donne pas l'im
 | `cecile-raphael` | L’Extase de sainte Cécile | Raphaël, v. 1514 | [Pinacothèque nationale, Bologne, 577](https://commons.wikimedia.org/wiki/File:Bologna%20Pinacoteca%20Nazionale%20-%20Rafa%C3%ABl%20Santi%20%281483-1520%29%20-%20Heilige%20Cecilia%20in%20extase%20met%20Paulus%2C%20Johannes%20%28evangelist%29%2C%20Augustinus%20en%20Maria%20Magdalena%20-%2026-04-2012%209-13-18.jpg) | domaine public |
 | `andre-batoni` | Saint André | Pompeo Batoni, 1740-1743 | [Art Institute of Chicago, 1960.50](https://www.artic.edu/artworks/11575) | CC0 |
 
+## Saints en peinture réaliste (2 janvier 2027)
+
+Acceptées une à une par l'utilisateur. Règle et usage : `docs/conception/ILLUSTRATIONS_2026-12-24.md`.
+
+| Fichier | Œuvre | Auteur, date | Musée, inventaire | Droits |
+|---|---|---|---|---|
+| `matthieu-dolci` | Saint Matthieu écrit son Évangile | Carlo Dolci, XVIIe siècle | [J. Paul Getty Museum, Los Angeles, 69.PA.29](https://www.getty.edu/art/collection/object/103RA9) | CC0 |
+| `matthieu-cantarini` | Saint Matthieu et l’Ange | Simone Cantarini, v. 1645-1648 | [National Gallery of Art, Washington, 1972.44.1](https://www.nga.gov/artworks/53376) | CC0 |
+| `marc-vasari` | Saint Marc | Giorgio Vasari, 1570-1571 | [National Gallery of Art, Washington, 2012.79.1](https://www.nga.gov/artworks/159063) | CC0 |
+| `luc-vasari` | Saint Luc | Giorgio Vasari, 1570-1571 | [National Gallery of Art, Washington, 2012.79.2](https://www.nga.gov/artworks/159064) | CC0 |
+| `luc-carpi` | Saint Luc dessine la Vierge et l’Enfant | Girolamo da Carpi, v. 1535 | [Art Institute of Chicago, 2007.246](https://www.artic.edu/artworks/190405) | CC0 |
+| `jean-maratta` | Saint Jean à Patmos (détail) | Entourage de Carlo Maratta, v. 1680-1720 | [Rijksmuseum, Amsterdam, SK-A-727](https://id.rijksmuseum.nl/20028245) | CC0 |
+| `jean-ingres` | Tête de saint Jean l’Évangéliste | Jean-Auguste-Dominique Ingres, v. 1818-1820 | [Metropolitan Museum of Art, New York, 1985.118](https://www.metmuseum.org/art/collection/search/436705) | domaine public |
+| `circoncision-amsterdam` | La Circoncision (détail d’un volet d’autel) | Pays-Bas du Nord, v. 1570 | [Rijksmuseum, Amsterdam, SK-A-1599-1](https://id.rijksmuseum.nl/20025870) | CC0 |
+| `louis-champaigne` | Saint Louis, sous les traits de Vincent Voiture | Philippe de Champaigne, milieu du XVIIe siècle | [Saint Louis Art Museum, 719:1961](https://www.slam.org/collection/objects/4830) | domaine public |
+| `remi-helart` | Le Baptême de Clovis | Jean Hélart, 1676 | [Musée des Beaux-Arts, Reims, 943.3.1](https://musees-reims.fr/oeuvre/le-bapteme-de-clovis) | domaine public, photographie de Christian Devleeschauwer |
+| `vincent-de-paul-delaroche` | Saint Vincent de Paul prêchant à la cour de Louis XIII pour les enfants abandonnés | Paul Delaroche, 1823 | [Yale University Art Gallery, New Haven, 2017.65.1](https://artgallery.yale.edu/collections/objects/220005) | CC0 |
+| `bruno-mola` | La Vision de saint Bruno | Pier Francesco Mola, v. 1660 | [J. Paul Getty Museum, Los Angeles, 89.PA.4](https://www.getty.edu/art/collection/object/103RJF) | CC0 |
+| `bruno-marchesi` | Saint Bruno | Girolamo Marchesi, v. 1525 | [Walters Art Museum, Baltimore, 37.423](https://art.thewalters.org/object/37.423/) | CC0 |
+| `hilaire-gueniot` | Saint Lienne assistant saint Hilaire mourant | Arthur Guéniot, 1897 | [Musée des Beaux-Arts, Reims, 973.1.52](https://musees-reims.fr/oeuvre/saint-lienne-assistant-saint-hilaire-mourant) | domaine public, photographie de Corentin Le Goff |
+| `claire-coda` | Sainte Claire d’Assise | Benedetto Coda, 1515-1520 | [Walters Art Museum, Baltimore, 37.1084](https://art.thewalters.org/object/37.1084/) | CC0 |
+| `nicolas-poindre` | Saint Nicolas | Jacques de Poindre, 1563 | [Walters Art Museum, Baltimore, 37.2615](https://art.thewalters.org/object/37.2615/) | CC0 |
+| `bernard-puligo` | La Vision de saint Bernard | Domenico Puligo, v. 1520 | [Walters Art Museum, Baltimore, 37.652](https://art.thewalters.org/object/37.652/) | CC0 |
+| `barthelemy-ribera` | Le Martyre de saint Barthélemy | Jusepe de Ribera, 1634 | [National Gallery of Art, Washington, 1990.137.1](https://www.nga.gov/artworks/72037) | CC0 |
+| `jacques-coypel` | Les Miracles de saint Jacques le Majeur (détail) | Noël-Nicolas Coypel, 1726 | [Cleveland Museum of Art, 1929.96](https://clevelandart.org/art/1929.96) | CC0 |
+| `catherine-lotto` | Sainte Catherine | Lorenzo Lotto, 1522 | [National Gallery of Art, Washington, 1939.1.117](https://www.nga.gov/artworks/258) | CC0 |
+| `sebastien-tanzio` | Saint Sébastien (détail) | Tanzio da Varallo, v. 1620-1630 | [National Gallery of Art, Washington, 1939.1.191](https://www.nga.gov/artworks/332) | CC0 |
+| `agathe-turchi` | Sainte Agathe visitée en prison par saint Pierre et un ange (détail) | Alessandro Turchi, v. 1640-1645 | [Walters Art Museum, Baltimore, 37.552](https://art.thewalters.org/object/37.552/) | CC0 |
+| `raphael-strozzi` | Tobie guérit son père, avec l’archange Raphaël (détail) | Bernardo Strozzi, 1630-1635 | [Metropolitan Museum of Art, New York, 57.23](https://www.metmuseum.org/art/collection/search/437763) | domaine public |
+| `salomon-francken` | Salomon reçoit la reine de Saba | Frans Francken le Jeune, 1620-1629 | [Walters Art Museum, Baltimore, 37.2746](https://art.thewalters.org/object/37.2746/) | CC0 |
+| `jeanne-matejko` | Jeanne d’Arc entre à Reims (détail d’une esquisse) | Jan Matejko, 1883 | [Musée national, Cracovie, MNK II-a-383](https://zbiory.mnk.pl/en/search-result/advance/catalog/360437) | CC0 |
+
 ## Gravures de Gustave Doré (1er janvier 2027)
 
 Seule exception à la couleur, décidée par l'utilisateur : cinq jours par an, sur la page Lecture du jour seulement. *La Sainte Bible selon la

@@ -10,7 +10,7 @@
 	import { page } from '$app/state';
 	import { tick, untrack } from 'svelte';
 	import { dateDuProfil, poserDate, type DateDuProfil } from '../dates-profil.ts';
-	import { CHOIX, estUnChoix, GROUPES, NIVEAUX, QUATRE, type Choix, type Niveau } from '../choix.ts';
+	import { CHOIX, ECARTES_NEUF, estUnChoix, GROUPES, NIVEAUX, QUATRE, type Choix, type Niveau } from '../choix.ts';
 	import { choixVivants } from '../choix-vivants.svelte.ts';
 	import { db } from '../db.ts';
 	import { enMinutes } from '../durees.ts';
@@ -24,7 +24,7 @@
 	import { etatDesLectures } from '../programme/lectures.ts';
 	import type { journeeVivante } from '../programme/vivant.svelte.ts';
 	import { lireReponses, noterParcours, type ProfilReponses } from '../reponses.ts';
-	import { poserDepart, seuilHabituel } from '../seuil.ts';
+	import { departDesQuatre, poserDepart, seuilHabituel } from '../seuil.ts';
 	import { compteDejaServi, etatSync } from '../sync.ts';
 	import type { FetePerso } from '../types.ts';
 	import { choisirReponse, suiteDesReponses } from '../vos-reponses.ts';
@@ -32,8 +32,19 @@
 	import { decoupe, perce, type Forme } from './arche.ts';
 	import ArcheVivante from './ArcheVivante.svelte';
 	import ChampDate from './ChampDate.svelte';
-	import { FINI, jamaisVu } from './etat.ts';
-	import { changements, jourEtMois, neuvaineAvant, questionsPosees, type Question } from './parcours.ts';
+	import { COMMENCE, enCours, FINI, jamaisVu } from './etat.ts';
+	import {
+		APPARTENANCES,
+		changements,
+		jourEtMois,
+		neuvaineAvant,
+		OBJETS,
+		porte,
+		questionsPosees,
+		reponseObjet,
+		type Objet,
+		type Question
+	} from './parcours.ts';
 
 	let {
 		date,
@@ -60,7 +71,12 @@
 		plusTard: () => void;
 	} = $props();
 
-	const choix = choixVivants(untrack(() => vie));
+	/** Première ouverture, même reprise après une interruption : un temps coche moins (choix.ts). Jamais pour qui avait déjà l'app. */
+	let neuf = $state(untrack(() => depart === 'bienvenue' || (departDesQuatre() && enCours(profilAuDepart))));
+	const choix = choixVivants(
+		untrack(() => vie),
+		() => neuf
+	);
 	const profil = vivant(
 		lireReponses,
 		untrack(() => profilAuDepart)
@@ -139,7 +155,8 @@
 	});
 	const tete = $derived(Math.round(52 + HAUT * echelle + 28));
 
-	const TOTAL = QUATRE.length + CHOIX.length;
+	/** La croix se pose à la clef quand tout ce que « Tout » coche est là. */
+	const TOTAL = $derived(QUATRE.length + CHOIX.filter((c) => !c.ajoutee).length - (neuf ? Object.keys(ECARTES_NEUF.tout).length : 0));
 	const gardees = $derived(ecran === 'bienvenue' || ecran === 'compte' ? 0 : QUATRE.length + choix.pris.size);
 
 	// la prière qu'on vient de cocher montre son œuvre ; l'écran suivant reprend la sienne
@@ -186,12 +203,12 @@
 	const commencer = () =>
 		unSeul(async () => {
 			await partirDesQuatre();
-			await noterParcours({ vu: true });
+			await noterParcours({ vu: true, ...(neuf && { etape: COMMENCE }) });
 			aller('temps');
 		});
 	async function remettre() {
 		if (ecran === 'bienvenue') await partirDesQuatre();
-		await noterParcours({ vu: true });
+		await noterParcours({ vu: true, ...(neuf && { etape: COMMENCE }) });
 		fige = ecran;
 		vider();
 		plusTard();
@@ -235,6 +252,13 @@
 		occupe = true;
 		await choisirReponse(cle, v).finally(() => (occupe = false));
 	}
+	/** Ce qui était dit en arrivant : une case touchée par erreur le retrouve. */
+	const ditAvant = untrack(() => profilAuDepart)?.reponses ?? {};
+	const portes = $derived(new Set([...OBJETS, ...APPARTENANCES].filter((o) => porte(valeur(o.id))).map((o) => o.id)));
+	function porter(o: Objet, oui: boolean) {
+		if (oui) touchee = { ecran, id: o.oeuvre };
+		return choisir(o.id, reponseObjet(o, oui, ditAvant[o.id]?.v ?? ''));
+	}
 	async function dater(cle: string, d: DateDuProfil | null) {
 		const neuf = cle === 'bapteme' && d && !(await dateDuProfil('bapteme'));
 		await poserDate(cle, d);
@@ -246,6 +270,7 @@
 	const neuvaine = $derived(bapteme ? neuvaineAvant(bapteme.jour, bapteme.mois) : null);
 	const repondu = $derived.by(() => {
 		if (!question) return false;
+		if (question.genre === 'objets') return !!question.objets?.some((o) => portes.has(o.id));
 		if (question.genre === 'choix') return !!valeur(question.cle!);
 		if (question.genre === 'bapteme') return !!bapteme;
 		return ['communion', 'communion-solennelle', 'confirmation'].some((c) => dateDe(c));
@@ -265,6 +290,11 @@
 	const dateLongue = $derived(new Date(date + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }));
 	const nomsDe = (l: Choix[]) => l.map((c) => c.nom.replace(/^Les? /, (x) => x.toLowerCase())).join(', ');
 	const aLeurDate = $derived(CHOIX.filter((c) => c.quand && c.groupe === 'annee' && choix.pris.has(c.id)));
+	/** Ce qui se dit dans les quatre prières, sans ligne à soi. */
+	const auMilieu = $derived([
+		...CHOIX.filter((c) => c.ajoutee && c.horsRang && choix.pris.has(c.id)).map((c) => (c.quand ? `${c.nom} (${c.quand})` : c.nom)),
+		...(choix.pris.has('courtes') || choix.pris.has('particulieres') ? ['les petites prières'] : [])
+	]);
 	const aLire = $derived(CHOIX.filter((c) => c.lecture && choix.pris.has(c.id)));
 
 	/** Ce que les réponses sur soi changent aujourd'hui : la même journée, comparée avec les cases seules. */
@@ -299,6 +329,7 @@
 		if (!jamaisVu(p)) return finir();
 		if (!compteDejaServi()) return commencer();
 		// un compte qui servait déjà, sans réponse : sa liste reste telle qu'elle est
+		neuf = false;
 		await noterParcours({ vu: true });
 		aller('temps');
 	}
@@ -422,7 +453,32 @@
 						<ListeDesChoix lignes={CHOIX.filter((c) => c.groupe === groupe.id)} pris={choix.pris} dit={choix.dit} {cocher} />
 					{:else if question}
 						<h1 tabindex="-1" id="ouverture-question">{question.titre}</h1>
-						{#if question.genre === 'choix'}
+						{#if question.genre === 'objets'}
+							<p class="aide">{question.aide}</p>
+							<ListeDesChoix lignes={question.objets ?? []} pris={portes} cocher={porter}>
+								{#snippet suite(o)}
+									<div class="precision">
+										{#if o.imposition}
+											<label class="imposition">
+												<input
+													type="checkbox"
+													checked={valeur(o.id) === 'impose'}
+													onchange={(ev) => choisir(o.id, ev.currentTarget.checked ? 'impose' : 'porte')}
+												/>
+												<span>Un prêtre me l’a imposé</span>
+											</label>
+										{/if}
+										<p class="effet" role="status">
+											{o.effet}{#if valeur(o.id) === 'porte'}&nbsp;Demandez l’imposition à un prêtre.{/if}
+										</p>
+									</div>
+								{/snippet}
+							</ListeDesChoix>
+							<details class="source">
+								<summary>Ce que c’est, et d’où cela vient</summary>
+								{#each question.objets ?? [] as o (o.id)}<p><strong>{o.nom}.</strong> {o.quoi} <cite>{o.source}</cite></p>{/each}
+							</details>
+						{:else if question.genre === 'choix'}
 							<div class="liste" role="radiogroup" aria-labelledby="ouverture-question">
 								{#each question.choix ?? [] as c, i (c.v)}
 									<label class="option rang" class:choisi={valeur(question.cle!) === c.v} style="--n: {i + 1}">
@@ -475,7 +531,7 @@
 							/>
 							<ChampDate nom="Confirmation" valeur={dateDe('confirmation')} changer={(d) => dater('confirmation', d)} />
 						{/if}
-						<p class="aide">{question.aide}</p>
+						{#if question.genre !== 'objets'}<p class="aide">{question.aide}</p>{/if}
 						{#if question.source}
 							<details class="source">
 								<summary>D’où cela vient</summary>
@@ -501,7 +557,7 @@
 									</div>
 								{/if}
 							{/each}
-							{#if choix.pris.has('courtes')}<p class="toujours">Au milieu des quatre : les petites prières.</p>{/if}
+							{#if auMilieu.length}<p class="toujours">Au milieu des quatre : {auMilieu.join(', ')}.</p>{/if}
 							{#if aLeurDate.length}<p class="toujours">À leur date : {nomsDe(aLeurDate)}.</p>{/if}
 							{#if aLire.length}<p class="toujours">À lire : {nomsDe(aLire)}.</p>{/if}
 						{/if}
@@ -830,6 +886,39 @@
 		margin: 0;
 		font-style: italic;
 		line-height: 1.4;
+	}
+	.precision {
+		display: grid;
+		gap: 4px;
+		margin: 0 0 var(--hs-e2) 14px;
+		padding-inline-start: var(--hs-e3);
+		border-inline-start: var(--hs-trait) solid var(--hs-or);
+	}
+	.imposition {
+		display: flex;
+		align-items: center;
+		gap: var(--hs-e3);
+		min-height: 44px;
+		margin: 0;
+		cursor: pointer;
+	}
+	.imposition span {
+		margin: 0;
+		font: inherit;
+		font-size: 1.0625rem;
+		font-variant-caps: normal;
+		letter-spacing: 0;
+		color: var(--hs-encre);
+	}
+	.imposition input {
+		flex: none;
+		width: 20px;
+		height: 20px;
+		margin: 0;
+		accent-color: var(--hs-vert);
+	}
+	.source p + p {
+		margin-top: var(--hs-e2);
 	}
 	.source summary {
 		min-height: 44px;

@@ -1,6 +1,7 @@
 # Couronnes et médailles : étude et maquettes (janvier 2027)
 
-État : **conception arrêtée, dessin à valider**. Aucun code de l'app n'est écrit.
+État : **étape 1 faite** (2 janvier 2027) : les cinq formes et la page commune, avec les couronnes déjà dans l'app. Étape 2 : médailles
+nouvelles et cachées. Étape 3 : réceptions animées. Ce qui a changé en route est au § 8.
 
 Décisions de l'utilisateur (1er janvier 2027) : « un type d'affichage par type de succès » ; jour manqué : « on compte le total » ; médailles
 cachées : « rien ne les annonce ». Décisions de la session directrice : une seule carte pour ce qui est déjà gagné, puis une par jour au plus.
@@ -275,7 +276,7 @@ Les **titres nouveaux sont des mots de mise en page**, à relire par l'utilisate
 
 | Dévotion | Titre | Forme | Clé | Ce qui se compte | Paliers | Verset | Tableau | Cachée | Calculable |
 |---|---|---|---|---|---|---|---|---|---|
-| Fête de sainte Jeanne d’Arc, patronne secondaire de la France | Sous la bannière de sainte Jeanne d’Arc | image | lec:saint le jour de la fête, avec le calendrier | années différentes | 1 · 3 · 7 | 1 Co 1, 27 | `(à trouver, session 8)` |  | oui, avec le calendrier |
+| Fête de sainte Jeanne d’Arc, patronne secondaire de la France | Sous la bannière de sainte Jeanne d’Arc | image | lec:saint le jour de la fête ou de la solennité, avec le calendrier | années différentes | 1 · 3 · 7 | Ps 20, 6 \| 19, 6-7 | `jeanne-matejko` |  | oui, avec le calendrier |
 | Fête de saint Martin, évêque de Tours | La moitié du manteau | image | lec:saint le 11 novembre | années différentes | 1 · 3 · 7 | Mt 25, 40 | `martin-van-dyck` | cachée | oui |
 | Les saints de France, une même année | Heureuse la nation | retable | lec:saint à chaque fête retenue au propre de France, avec le calendrier | fêtes de l’année | une année | Ps 33, 12 \| 32, 12 | `louis-signol` |  | oui, avec le calendrier |
 
@@ -302,3 +303,54 @@ suffit à trancher, sans rien stocker. Les autres (Enfant, Esclave, Disciple, Ro
 | Ami des âmes du purgatoire | Secours des âmes du purgatoire |
 | Compagnon du désert | Quarantaine au désert |
 | Héraut de l’Évangile | L’annonce de l’Évangile |
+
+## 8. Ce que l'étape 1 a changé
+
+- **Goût de l'utilisateur** : ni enluminure plate, ni vitrail, ni statue. Les tableaux sont des peintures modelées : saint Matthieu et
+  saint Jean, Caravage ; saint Marc, *L'Ascension* de Doré ; saint Luc, *L'Annonciation* de Gentileschi ; les quatre Évangiles, *La
+  Transfiguration* de Raphaël ; juin, *Le Bon Pasteur* de Murillo. Le reste de la liste (§ 6) est à revoir de même à l'étape 2.
+- **Versets** : toujours une phrase entière, aucun mot ajouté. Passages étendus ou changés : 2 M 12, 45-46 ; Ep 2, 19-20 ; janvier, Ph 2,
+  9-11 ; mai, Ct 2, 11-13 ; juillet, Ep 2, 13 ; septembre, Lc 2, 34-35 ; saint Luc, Lc 21, 33. Un essai contrôle tous les versets de l'app.
+- **Titres** (§ 7) : le nouveau titre vaut pour toute couronne achevée à partir du 4 janvier 2027.
+- **Séries** : dix jours au plus, d'un jour à l'autre, font une image ; les samedis, les dimanches et les longues préparations, un retable.
+- **Médailles** : la page écrit la prière et ses jours sous le titre, car plusieurs médailles portent le même.
+- **Pas encore faits** : volets et sceau du retable, marge qui se remplit, rayons et pierres, années au dos de l'image.
+
+## 9. Ce que l'étape 2 a changé
+
+Le catalogue est dans `app/src/lib/medailles.ts` : chaque médaille y dit ce qu'elle compte, ses paliers, son verset et son tableau.
+Il remplace la liste du § 6 là où les deux diffèrent.
+
+- **Compter** : les longues durées se comptent au total ; un jour sans prière n'enlève rien. Une neuvaine, un mois, le Carême se mènent
+  entiers, et se reprennent l'année d'après. Les jours à tenir viennent du calendrier et des règles du programme (`reperesDe`).
+- **Couronnes de 40 et 365 jours « de suite »** : elles valent jusqu'au 10 janvier 2027 et restent gagnées. Ensuite ces paliers se
+  comptent au total, et seulement pour une prière qui n'a pas sa médaille.
+- **Un objet par dévotion** : il s'enrichit de palier en palier (perles, laurier, rayons, pierres ; marge qui se remplit). La carte
+  garde la date de chaque étape.
+- **Cachées** : rien ne les annonce, ni nombre, ni place vide, ni « En chemin ». Une fois reçues, leur dentelle est dorée.
+- **Annonce** : ce que l'historique donnait déjà tient en une seule carte ; ensuite, une carte par jour au plus. Un réglage de « Comment
+  on les reçoit » les éteint ; les couronnes restent dans la page.
+- **Rien** pour la messe, la communion ni la confession. Sainte Brigitte : ni promesse, ni palier d'un an.
+- **Une seule promesse** nouvelle : celle des 5 466 saluts, mot pour mot du texte `gertrude:salut-plaies` déjà dans l'app.
+- **Tableaux** : des peintures modelées déjà dans l'app. L'image de saint François-Xavier est *L'Ascension* de Doré, car son tableau n'est
+  pas dans la liste approuvée.
+- **Sainte Jeanne d'Arc** : l'étendard de Matejko, choisi par l'utilisateur. On compte la lecture du saint à sa fête, même remise, ou à sa
+  solennité, le deuxième dimanche de mai ; une année compte une fois. Le verset (Ps 20, 6) parle de l'étendard ; 1 Co 1, 27, prévu au § 6,
+  s'arrêtait au milieu d'une phrase.
+- **Titres** : des mots de mise en page, à relire par l'utilisateur.
+- **Limite** : « Heureuse la nation » et sainte Jeanne d'Arc ne comptent que si le réglage « Fêtes propres à la France » est allumé.
+
+## 10. Ce que l'étape 3 a changé
+
+Sur la carte d'annonce seulement, l'objet arrive par un mouvement propre à sa forme, une fois, en moins de deux secondes
+(`Recompense.svelte`, `recue`). Images fixes : `couronnes-receptions.webp`. Ensuite, il est exactement celui de « Mes couronnes ».
+
+- **Médaille** : elle descend, se balance à peine, un éclat la traverse.
+- **Retable** : les deux volets s'ouvrent, et chacun emporte la moitié du sceau.
+- **Image** : elle sort de derrière son carton.
+- **Enluminure** : la marge se peint côté après côté, puis la peinture paraît.
+- **Couronne** : les fleurs se tressent du pied au sommet, par les deux côtés.
+
+Rien que des déplacements et de l'opacité ; le mouvement attend les images, une seconde au plus. Le texte et les boutons sont là tout de
+suite, et aucun calque ne prend le toucher. Quand le téléphone demande moins de mouvement, l'objet est posé d'emblée. Mesuré dans Chromium
+avec un processeur ralenti quatre fois : environ 50 images par seconde ; un vrai iPhone reste à essayer.

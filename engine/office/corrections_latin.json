@@ -21,6 +21,146 @@
    "livre": "de córporis nostri quadam commoratióne égredi",
    "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule V, p. 10",
    "accord": "2027-01-01"
+  },
+  {
+   "jour": "18 janvier, Chaire de S. Pierre à Rome, Matines, leçon V (S. Léon, sermon 1)",
+   "do": "et turbullentíssimæ profunditátis",
+   "livre": "et turbulentíssimæ profunditátis",
+   "source": "Breviarium Romanum, éd. juxta typicam, Pars hiemalis, Rome-Tournai-Paris, Desclée, 1942, p. 768 ; Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre des saints, fascicule II, p. 22",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "18 janvier, Matines, leçon VII (S. Hilaire, sur S. Matthieu, can. 16)",
+   "do": "esse dícerent; ut adjécit, hóminis fílium",
+   "livre": "esse dícerent; et adjécit, hóminis fílium",
+   "source": "Breviarium Romanum, éd. juxta typicam, Pars hiemalis, Rome-Tournai-Paris, Desclée, 1942, p. 769 ; Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre des saints, fascicule II, p. 24",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "18 janvier, Matines, leçon VII (S. Hilaire, sur S. Matthieu, can. 16)",
+   "do": "quid de se ipse séntiant quærit",
+   "livre": "quid de se ipsi séntiant quærit",
+   "source": "Breviarium Romanum, éd. juxta typicam, Pars hiemalis, Rome-Tournai-Paris, Desclée, 1942, p. 769 ; Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre des saints, fascicule II, p. 24",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "18 janvier, Matines, leçon VIII (S. Hilaire, sur S. Matthieu, can. 16) : fin de la phrase, absente de Divinum Officium",
+   "do": "præjudicáta auctóritas sit in cælo!",
+   "livre": "præjudicáta auctóritas sit in cælo; ut quæ in terris aut ligáta sint aut solúta, statúti ejúsdem conditiónem obtíneant et in cælo.",
+   "source": "Breviarium Romanum, éd. juxta typicam, Pars hiemalis, Rome-Tournai-Paris, Desclée, 1942, p. 769-770 ; Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre des saints, fascicule II, p. 25",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "29 janvier, S. François de Sales, Matines, leçon VI",
+   "do": "cœpitque statis miraculis claréscere",
+   "livre": "cœpitque statim miraculis claréscere",
+   "source": "Breviarium Romanum, éd. juxta typicam, Pars hiemalis, Rome-Tournai-Paris, Desclée, 1942, p. 824 ; Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre des saints, fascicule II, p. 75",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "14 avril 2027, solennité de S. Joseph, Matines, leçon IV (S. Bernardin de Sienne, sermon 1 sur S. Joseph) : mots sautés",
+   "do": "éligit áliquem ad áliquam grátiam sublímem statum",
+   "livre": "éligit áliquem ad áliquam grátiam singulárem, seu ad áliquem sublímem statum",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule VIII, p. 133 ; Breviarium Romanum, Pars verna, Ratisbonne, Pustet, 1927, p. 835",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Jour octave de l'Ascension, Matines, leçon V (S. Augustin, sermon 176 du temps)",
+   "do": "Angelórum cœ́tibus interúntur",
+   "livre": "Angelórum cœ́tibus inferúntur",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule IX, p. 175 ; Breviarium Romanum, Pars verna, Ratisbonne, Pustet, 1927, p. 602",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Vendredi après l'octave de l'Ascension, Matines, leçon V (même sermon) : passage donné deux fois de suite",
+   "do": "nos resurréctio eréxit, nos ascénsio consecrávit. In illo nostræ oríginis córpore cæléstibus regnis arrham nostræ conditiónis impósuit. In illo ítaque nostri géneris córpore nos Christi mors vivificávit, nos resurréctio eréxit, nos ascénsio consecrávit. In illo nostræ oríginis córpore cæléstibus regnis arrham nostræ conditiónis impósuit.",
+   "livre": "nos resurréctio eréxit, nos ascénsio consecrávit. In illo nostræ oríginis córpore cæléstibus regnis arrham nostræ conditiónis impósuit.",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule IX, p. 185 ; Breviarium Romanum, Pars verna, Ratisbonne, Pustet, 1927, p. 606",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Mercredi des Quatre-Temps de la Pentecôte, antienne du Magnificat : deux mots de trop, pris à celle du Benedictus",
+   "do": "Ego sum panis vivus, dicit Dóminus, qui de cælo descéndi: si quis manducáverit ex hoc pane, vivet in ætérnum: et panis, quem ego dabo, caro mea est pro mundi vita, allelúja.",
+   "livre": "Ego sum panis vivus, qui de cælo descéndi: si quis manducáverit ex hoc pane, vivet in ætérnum: et panis, quem ego dabo, caro mea est pro mundi vita, allelúja.",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 45 ; Breviarium Romanum, Pars verna, Ratisbonne, Pustet, 1927, p. 631",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "S. Jérôme, 30 septembre, titre de l'office et de sa mémoire aux vêpres du 29",
+   "do": "S. Hieronymi Presbyteris Confessoris",
+   "livre": "S. Hieronymi Presbyteri Confessoris",
+   "source": "Breviarium Romanum, Pars autumnalis, Tournai, Desclée, 1942, Index festorum, p. [289] ; Hugueny, Propre des saints, fascicule 11, p. 71",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Fête de la Sainte Trinité, Matines, hymne",
+   "do": "Uníus et substántiæ,\nTrinúsque persónis Deus:\n\nDa déxteram surgéntibus,\nExsúrgat et mens sóbria,\nFlagrans et in laudem Dei\nGrates repéndet débitas.",
+   "livre": "Uníus et substántiæ,\nTrinúsque persónis Deus:\n\nDa déxteram surgéntibus,\nExsúrgat ut mens sóbria,\nFlagrans et in laudem Dei\nGrates repéndat débitas.",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 63 ; Breviarium Romanum, Pars æstiva, Tournai, Desclée, 1942, p. 276",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Fête de la Sainte Trinité, Matines, leçon I (Isaïe, 6)",
+   "do": "Dóminus exercítuum, plena est omnis terra glória ejus.\nEt commóta",
+   "livre": "Dóminus Deus exercítuum, plena est omnis terra glória ejus.\nEt commóta",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 64 ; Breviarium Romanum, Pars æstiva, Tournai, Desclée, 1942, p. 278",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Fête du Très Saint Sacrement, Matines, leçon IX (S. Augustin)",
+   "do": "Si autem ita dictus est",
+   "livre": "Si autem ita dictum est",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 132 ; Breviarium Romanum, Pars æstiva, Tournai, Desclée, 1942, p. 308",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Samedi dans l'octave du Très Saint Sacrement, Matines, leçon I (I Rois, 3)",
+   "do": "Factus est ergo in quadam die, Heli",
+   "livre": "Factum est ergo in die quadam, Heli",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 149 ; Breviarium Romanum, Pars æstiva, Tournai, Desclée, 1942, p. 314",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Samedi dans l'octave du Très Saint Sacrement, Matines, leçon I (I Rois, 3)",
+   "do": "nec póterant vidére",
+   "livre": "nec póterat vidére",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 149 ; Breviarium Romanum, Pars æstiva, Tournai, Desclée, 1942, p. 314",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Samedi dans l'octave du Très Saint Sacrement, Matines, leçon I (I Rois, 3)",
+   "do": "cucúrrit ad Heli et dixit: Non vocávi:",
+   "livre": "cucúrrit ad Heli et dixit: Ecce ego; vocásti enim me. Qui dixit: Non vocávi:",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 149 ; Breviarium Romanum, Pars æstiva, Tournai, Desclée, 1942, p. 314",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Samedi dans l'octave du Très Saint Sacrement, Matines, leçon VI (S. Jean Chrysostome)",
+   "do": "talíque cogitátio",
+   "livre": "talísque cogitátio",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 155 ; Breviarium Romanum, Pars æstiva, Tournai, Desclée, 1942, p. 316",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Mardi dans l'octave du Très Saint Sacrement, Matines, leçon II (I Rois, 6)",
+   "do": "quæ exsolvétis ei",
+   "livre": "quæ exsolvístis ei",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 187 ; Breviarium Romanum, Pars æstiva, Tournai, Desclée, 1942, p. 331",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Mardi dans l'octave du Très Saint Sacrement, Matines, leçon VI (S. Cyprien)",
+   "do": "per Melchísedech sacerdótem posset rite",
+   "livre": "per Melchísedech sacerdótem benedíctio circa Abraham posset rite",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 192 ; Breviarium Romanum, Pars æstiva, Tournai, Desclée, 1942, p. 333",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Mercredi dans l'octave du Très Saint Sacrement, Matines, leçon V (S. Ambroise)",
+   "do": "Cælum non erat, terra non erat",
+   "livre": "Cælum non erat, mare non erat, terra non erat",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 202 ; Breviarium Romanum, Pars æstiva, Tournai, Desclée, 1942, p. 337",
+   "accord": "2027-01-02"
   }
  ]
 }

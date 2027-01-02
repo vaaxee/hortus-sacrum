@@ -239,6 +239,60 @@ n'ont que 960 points de large, ce qui suffit au téléphone.
 **Poids** : téléchargement d'avance + 2,3 Mo (petites images, 31,6 → 33,8 Mo) ; grandes, prises une à une quand on les voit,
 109,9 → 117,6 Mo sur le serveur. Rien de plus avant l'accueil que dix kilo-octets de données.
 
+### Peinture réaliste seulement (2 janvier 2027)
+
+Réponse de l'utilisateur à la planche des saints de France : « non certaines images sont hideuses, en trouver d'autres dans
+les styles un peu réalistes ». Règle pour toute nouvelle image de saint, en latine et en française : une peinture réaliste,
+corps et visages modelés, lumière, profondeur (XVIe-XIXe siècle, à la manière de Doré, Champaigne ou Delaroche). Plus
+d'enluminure plate, de vitrail, de statue photographiée ni de dessin en aplats. Chaque image est regardée en grand : si elle
+ne donne pas envie de prier, elle n'entre pas ; mieux vaut un saint sans image. Le style grec garde ses icônes.
+
+Écartées : Geneviève (Boucicaut), Louis et Denis (Bourdichon), le vitrail de saint Louis, Jeanne d'Arc de Boutet de Monvel, la
+statue du curé d'Ars, la photographie de sainte Bernadette.
+
+Planche de vingt-cinq peintures montrée à l'utilisateur ; sa réponse : « Tableaux refusés : 11. » Le n° 11 est la Jeanne d'Arc
+de Bastien-Lepage : elle n'entre pas (sa remplaçante : plus bas). Les vingt-quatre autres sont dans l'app (liens et
+inventaires : `docs/notes_sources/illustrations.md`) :
+
+- `matthieu-dolci` : Saint Matthieu écrit son Évangile, Carlo Dolci, XVIIe siècle
+- `matthieu-cantarini` : Saint Matthieu et l’Ange, Simone Cantarini, v. 1645-1648
+- `marc-vasari` : Saint Marc, Giorgio Vasari, 1570-1571
+- `luc-vasari` : Saint Luc, Giorgio Vasari, 1570-1571
+- `luc-carpi` : Saint Luc dessine la Vierge et l’Enfant, Girolamo da Carpi, v. 1535
+- `jean-maratta` : Saint Jean à Patmos (détail), Entourage de Carlo Maratta, v. 1680-1720
+- `jean-ingres` : Tête de saint Jean l’Évangéliste, Jean-Auguste-Dominique Ingres, v. 1818-1820
+- `circoncision-amsterdam` : La Circoncision (détail d’un volet d’autel), Pays-Bas du Nord, v. 1570
+- `louis-champaigne` : Saint Louis, sous les traits de Vincent Voiture, Philippe de Champaigne, milieu du XVIIe siècle
+- `remi-helart` : Le Baptême de Clovis, Jean Hélart, 1676
+- `vincent-de-paul-delaroche` : Saint Vincent de Paul prêchant à la cour de Louis XIII pour les enfants abandonnés, Paul Delaroche, 1823
+- `bruno-mola` : La Vision de saint Bruno, Pier Francesco Mola, v. 1660
+- `bruno-marchesi` : Saint Bruno, Girolamo Marchesi, v. 1525
+- `hilaire-gueniot` : Saint Lienne assistant saint Hilaire mourant, Arthur Guéniot, 1897
+- `claire-coda` : Sainte Claire d’Assise, Benedetto Coda, 1515-1520
+- `nicolas-poindre` : Saint Nicolas, Jacques de Poindre, 1563
+- `bernard-puligo` : La Vision de saint Bernard, Domenico Puligo, v. 1520
+- `barthelemy-ribera` : Le Martyre de saint Barthélemy, Jusepe de Ribera, 1634
+- `jacques-coypel` : Les Miracles de saint Jacques le Majeur (détail), Noël-Nicolas Coypel, 1726
+- `catherine-lotto` : Sainte Catherine, Lorenzo Lotto, 1522
+- `sebastien-tanzio` : Saint Sébastien (détail), Tanzio da Varallo, v. 1620-1630
+- `agathe-turchi` : Sainte Agathe visitée en prison par saint Pierre et un ange (détail), Alessandro Turchi, v. 1640-1645
+- `raphael-strozzi` : Tobie guérit son père, avec l’archange Raphaël (détail), Bernardo Strozzi, 1630-1635
+- `salomon-francken` : Salomon reçoit la reine de Saba, Frans Francken le Jeune, 1620-1629
+
+Comment elles passent :
+
+- **`peints`** (`illustrations.json`) : les dix-sept sujets qui ont maintenant leur peinture. En latine et en française, leurs
+  images plates ne sortent plus, même un jour sur deux. En grecque, rien ne change pour eux : ces peintures n'y paraissent pas.
+  Les bréviaires gardent l'œuvre médiévale d'abord. Aucune image livrée n'est retirée.
+- **Saints nouveaux** : Vincent de Paul, Bruno, Hilaire, Remi ; Clotilde dans ses prières et les années où elle a son office
+  au propre de France (2026, 2030). Louis a une seconde peinture.
+- **À savoir** : le saint Louis de Champaigne a le visage du poète Vincent Voiture, et le titre le dit. Clotilde, à gauche du
+  Baptême de Clovis, est nommée par la notice de Reims. Les photographies de Reims n'existent, sans formulaire, qu'en 1024
+  points de haut : elles restent à cette taille.
+- **Jeanne d'Arc** : deux autres peintures montrées ; réponse de l'utilisateur : « Sainte Jeanne d'Arc : l'étendard. »
+  `jeanne-matejko`, détail d'une esquisse de Jan Matejko, 1883. Elle paraît le jour de son office et dans ses prières. Le
+  dimanche de sa solennité garde l'image de son propre office : le calendrier n'y met qu'une note.
+
 ## Hors ligne
 
 Les grandes images ne sont **pas** téléchargées d'avance : chacune est gardée une fois vue. Sans réseau, ou s'il est trop lent

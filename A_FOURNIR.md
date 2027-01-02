@@ -18,9 +18,10 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
 | 7 | Propre de France | **Oui, sans diocèse particulier** (décision du 1er janvier 2027, qui remplace l'abandon du 12 novembre). `docs/conception/PROPRE_DE_FRANCE.md`. | Montré dans l'app. Textes manquants : voir « Propre de France », plus bas. |
 
 ## Restent ouverts
-- **Hamon, huit notes de bas de page abîmées (26 déc.)** : le scan de Google Livres y est illisible ; l'app met « … ». À fournir : une
-  autre copie ou une photo de ces pages (numéro de l'image dans le PDF) : t. 1, p. 197 et 377 ; t. 2, p. 28, 215, 350 et 398 ; t. 3,
-  p. 35 et 436. Détail : `docs/audits/NOTES_HAMON_2026-12-26.md`.
+- **Hamon, quatre notes de bas de page abîmées (26 déc. ; il y en avait huit)** : le scan de Google Livres y est illisible ; l'app met « … ». À fournir : une
+  autre copie ou une photo de ces pages (numéro de l'image dans le PDF) : t. 2, p. 350 et 398 ; t. 3, p. 35 et 436. Les quatre
+  autres (t. 1, p. 197 et 377 ; t. 2, p. 28 et 215) ont été lues le 2 janv. 2027 dans l'édition Lecoffre de 1883, t. I et II ; il faudrait ses
+  tomes III et IV, absents de bibliotheque-catholique.com. Détail : `docs/audits/NOTES_HAMON_2026-12-26.md`.
 - **Supplique de la Médaille miraculeuse (25 déc.)** : aucune édition d'avant 1955 trouvée pour
   `utilisateur:supplique-medaille-miraculeuse`, ni pour l'usage du 27 de chaque mois. Cherché : plein texte d'archive.org en
   français, italien, espagnol et anglais ; pages modernes (le texte y circule en italien, sans source ni date). **Non
@@ -89,8 +90,8 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   établi par la largeur et les traces (`docs/audits/MANUELS_SUITE_2026-12-29.md`). À chercher : la même prière dans un autre
   livre ou un autre exemplaire, pour le confirmer.
 - **Olier, *La Journée chrétienne* (Œuvres, Paris, Migne, 1856), col. 215-218 (29 déc.)** — ces deux pages manquent dans le scan
-  d'archive.org `uvrescompltesru00oliegoog` : le chapelet sur Notre-Seigneur, qui y commence, n'est pas repris. À fournir :
-  un autre exemplaire, ou une autre édition ancienne de *La Journée chrétienne*.
+  d'archive.org `uvrescompltesru00oliegoog` : le chapelet sur Notre-Seigneur, qui y commence, n'était pas repris. **Réglé le
+  2 janv. 2027** : autre exemplaire du même volume sur bibliotheque-catholique.com (vues 113-115), `olier1856:chapelet-grandeurs-de-notre-seigneur`.
 - **Gautier, *Prières à la Vierge* (Tours, Mame, 1897), p. 229 (9 déc.)** — dans le scan Numelyo (PDF de
   bibliotheque-catholique.com, vue 239), la marge gauche des six premières lignes est rognée : quelques lettres
   perdues, marquées […] dans `gautier1897:mai-15` (« […]inuait », « l'en[…]t », « […] famille », « […]nstituée »,
@@ -148,7 +149,7 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   p. 37-117). **Introuvables au corpus** (Beringer ne donne que la concession, prières au choix) :
   neuvaine « de la grâce » de S. François Xavier (4-12 mars), neuf mardis et neuvaine à sainte Anne, neuvaines à
   S. Raphaël et à l'Ange gardien, neuvaine avant la Fête-Dieu, neuvaine pour les âmes du purgatoire (chercher le
-  *Livre d'or des âmes du purgatoire*). Cherché : Beringer 1925, t. I (n° 639-786, texte d'archive.org), corpus
+  *Livre d'or des âmes du purgatoire*). Le *Livre d'or*, vu le 1er janv. 2027, n'a pas de neuvaine. Cherché : Beringer 1925, t. I (n° 639-786, texte d'archive.org), corpus
   `sources.json`, `jardin.json`, recueils, audits des archiconfréries. **À trancher** : indulgence n° 250 de la neuvaine
   du premier vendredi (double compte avec S. Alphonse du 26 mai au 3 juin 2027) ; date de la neuvaine de la sainte
   Face ; date des Sept dimanches de S. Camille.
@@ -189,11 +190,12 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
     `cihm_04796`, et Beringer t. I-II) ; courtes prières du cordon (notice de Québec 1876, Beringer t. II n° 272).
 - **Indulgences à vérifier sur le scan de l'*Enchiridion* 1952** : n° 594 (prières pour chaque jour de la semaine
   pour les âmes) et n° 643 (*Fac nos, Domine Iesu*) : numéros et teneur lus sur l'OCR seulement.
-- **Somme théologique (lot 10)** : Iª q. 1-49 livrées (q. 1-5 le 22 nov., q. 6-11 le 25 nov., q. 12-13 le 29 déc., q. 14-26 le
-  1er janv. ; tome I complet ; q. 27-49, tome II). Endroits effacés en 1880 et 1874 : **tous lus** le 1er janv. sur un troisième exemplaire, celui de 1855
+- **Somme théologique (lot 10)** : Iª q. 1-119 livrées : la première partie est complète (q. 1-5 le 22 nov., q. 6-11 le 25 nov., q. 12-13 le 29 déc., q. 14-26 le
+  1er janv. ; tome I complet ; q. 27-64, tome II, complet ; q. 65-105, tome III, complet ; q. 106-119, tome IV). Endroits effacés en 1880 et 1874 : **tous lus** le 1er janv. sur un troisième exemplaire, celui de 1855
   (archive.org `sommetheologique0001thom`, même composition) : p. 241 « à l'égard des êtres inférieurs », p. 244
-  « dépendance » ; q. 10 « seulement », « toujours », « si l'on », q. 11 « par son » confirmés. **Suite** : q. 50 et
-  suivantes (décision de l'utilisateur, 1er janv.), dans le t. II (`sommetheologique02thom`, 1880 ; `sommetheologique0002thom`, 1855). Latin : relecture intégrale sur l'image de l'édition léonine non faite (seulement les écarts
+  « dépendance » ; q. 10 « seulement », « toujours », « si l'on », q. 11 « par son » confirmés. **Manque** : q. 119 a. 2,
+  que Lachat laisse en latin, à dessein ; il faudrait une autre traduction ancienne. **Iª-IIæ** : q. 1-17 livrées le
+  2 janv. 2027 (t. IV). **Suite** : q. 18 et suivantes, t. IV, scan n478 (`sommetheologique04thom`, 1880 ; `sommetheologique0004thom`, 1855), sur ordre seulement. Latin : relecture intégrale sur l'image de l'édition léonine non faite (seulement les écarts
   isolés de l'alignement et les intitulés). Fautes d'impression que l'exemplaire de 1855 porte aussi (surtout t. II, q. 31 à 43) : laissées, liste dans
   `docs/audits/COQUILLES_SOMME_2027-01-01.md` ; une troisième édition de Lachat, d'une autre composition, les trancherait.
 - **Bréviaire romain et Officium parvum en français (édition bilingue ancienne)** : recherche du 22 nov.,
@@ -222,7 +224,7 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   et « Qui tecum vivit » en entier (le livre les abrège toujours). **Psautier des heures du jour transcrit**
   (`hugueny/psautier-jour.json`). **Matines de l'Ordinaire et du Psautier transcrites** (`hugueny/matines.json`), sauf le
   psaume 94 de l'invitatoire (celui d'Hugueny suit l'hébreu). **Commun des saints commencé** (`hugueny/commun-apotres.json` : Apôtres,
-  Évangélistes, Temps pascal ; `commun-martyrs.json` : un et plusieurs martyrs ; `commun-confesseurs.json` : confesseurs, docteurs, abbés ; `commun-vierges.json` : vierges, saintes femmes, octave de la Dédicace, Sainte Vierge, samedi, souverains pontifes). Le Commun est fini. **Propres** : Carême du temps transcrit (`careme-temps.json`, des Cendres au samedi avant la Passion), temps de la Passion aussi, jusqu'au mercredi saint (`passion-temps.json`), saints du 1er février au 24 mars (`saints-fevrier-mars.json`), Triduum et octave de Pâques (`paques-temps.json`), Septuagésime (`septuagesime-temps.json`, du samedi qui la précède au mardi de la Quinquagésime) ; manquent les saints de janvier et le reste de l'année. **Omission du livre même** : « Dixit ergo Móyses : Vadam, et vidébo… » (IVe dimanche de Carême, fasc. VI, p. 6) n'est pas traduit. Tout ce qui est transcrit est affiché depuis le 1er janvier 2027 ; ce qui manque reste en latin seul. **Oraison incomplète dans le livre même** : mémoire d'un second souverain pontife, « O Dieu qui avez fondé votre Église… » (p. [289]), coupée après « Souverain Pontife, » ; une autre édition la donnerait ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du
+  Évangélistes, Temps pascal ; `commun-martyrs.json` : un et plusieurs martyrs ; `commun-confesseurs.json` : confesseurs, docteurs, abbés ; `commun-vierges.json` : vierges, saintes femmes, octave de la Dédicace, Sainte Vierge, samedi, souverains pontifes). Le Commun est fini. **Propres** : Carême du temps transcrit (`careme-temps.json`, des Cendres au samedi avant la Passion), temps de la Passion aussi, jusqu'au mercredi saint (`passion-temps.json`), saints du 1er février au 24 mars (`saints-fevrier-mars.json`), Triduum et octave de Pâques (`paques-temps.json`), Septuagésime (`septuagesime-temps.json`, du samedi qui la précède au mardi de la Quinquagésime), saints du 14 au 31 janvier (`saints-janvier.json`), Épiphanie et temps qui la suit (`epiphanie-temps.json`, du 5 janvier au soir au samedi avant la Septuagésime), 1er-5 janvier (`circoncision-temps.json`), temps pascal de Quasimodo au samedi de la IIIe semaine après Pâques (`quasimodo-temps.json`), saints d'avril (`saints-avril.json` ; l'oraison *Gregem tuum* pour deux papes ensemble, 22 et 26 avril, n'a pas de français au livre), du IVe dimanche après Pâques à la veille de l'Ascension (`rogations-temps.json`), de l'Ascension à la vigile de la Pentecôte (`ascension-temps.json`), Pentecôte et son octave (`pentecote-temps.json`), saints de mai (`saints-mai.json`), Trinité et Fête-Dieu (`trinite-temps.json`) ; manquent les semaines III à VI après l'Épiphanie (fascicule IV, inutiles en 2027) et le reste de l'année. **Omission du livre même** : « Dixit ergo Móyses : Vadam, et vidébo… » (IVe dimanche de Carême, fasc. VI, p. 6) n'est pas traduit. Tout ce qui est transcrit est affiché depuis le 1er janvier 2027 ; ce qui manque reste en latin seul. **Oraison incomplète dans le livre même** : mémoire d'un second souverain pontife, « O Dieu qui avez fondé votre Église… » (p. [289]), coupée après « Souverain Pontife, » ; une autre édition la donnerait ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du
   dimanche in albis au
   samedi avant le IVe dimanche après Pâques) manque sur archive.org**, mais il est sur canadienfrancais.org (trouvé le 29 déc.). Crampon 1923 écarté pour le psautier liturgique (hébreu, numérotation décalée).
 - **Oraisons du saint encore en latin** (recherche du 26 déc. : deux trouvées, deux manquantes) :
@@ -479,8 +481,8 @@ Script rejouable : `engine/indulgences/beringer1925.py` (après `composer.py`, `
 
 ### Carte de communion : adoration du Saint-Esprit (24 décembre 2026)
 Aucune phrase d'adoration adressée au Saint-Esprit seul dans la bibliothèque (cherché dans `sources.json`). À la Pentecôte,
-la carte cite une adoration de la Trinité. À trouver : une prière ancienne, adoration du Saint-Esprit (saint Jean Eudes,
-Olier, neuvaines de la Pentecôte).
+la carte citait une adoration de la Trinité. **Réglé le 2 janv. 2027** : saint Alphonse, *Neuvaine du Saint-Esprit*, trad. Dujardin, 1862,
+p. 43-44 (`liguori1862:adoration-saint-esprit`) ; la carte de la Pentecôte en cite la première phrase.
 
 ### Illustrations (24 décembre 2026)
 En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux tons, hors les cinq gravures de Gustave Doré (1er janvier 2027).
@@ -490,8 +492,11 @@ En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux
 - **Cœur immaculé de Marie** : même manque ; une Vierge à l'Enfant. **Anges gardiens** : trouvé (Murillo, cathédrale de Séville).
 - **Ascension** : trouvé (Gustave Doré, 1879, Petit Palais, accepté par l'utilisateur le 1er janvier 2027).
 - **S. Eustache** : sa gravure est retirée, pas de peinture en couleur trouvée.
-- **Saints sans image** (leur page n'en montre pas) : entre autres S. François de Sales, Ste Thérèse, S. Bruno,
-  Ste Marguerite-Marie. À chercher dans d'autres musées à images libres.
+- **Saints sans image** (leur page n'en montre pas) : entre autres Ste Geneviève, S. Denis, S. Irénée, S. François de Sales,
+  Ste Jeanne de Chantal, Ste Marguerite-Marie, S. Jean-Baptiste de La Salle, le curé d'Ars, Ste Bernadette, Ste Thérèse.
+  Il faut une peinture réaliste libre de droits ; trouvés le 2 janvier 2027 : Bruno, Vincent de Paul, Hilaire, Remi.
+- **Saints encore montrés par une image plate**, faute de peinture réaliste libre : Antoine abbé, Catherine de Sienne, Côme et
+  Damien, Simon et Jude, Jacques le Mineur, Matthias, Barnabé, Blaise, Clément, Vincent, Bernardin, Thomas Becket, la Toussaint.
 
 ### Guéranger, t. XIV, p. 270 : trois mots perdus (26 décembre 2026)
 Notre-Dame des Sept Douleurs (D:09-15), commentaire : une bande de la page manque au scan, et l'autre exemplaire consulté
@@ -620,13 +625,38 @@ Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1
 - **Douloureux avec les saints Anges** (mardi) : rien sur la Flagellation et le Portement de croix ; la Sainte Face est proposée le mardi.
 - **Août** (Cœur immaculé) et **septembre** (Sept Douleurs) : aucun livre du Rosaire propre.
 - Tesnière et Monsabré sur le Rosaire : trouvés en anglais seulement ; l'original français est à fournir. Gallica n'a pas pu être consulté (accès refusé).
+- **Pistes du 1er janv. 2027** (`docs/audits/BIBLIOTHEQUE_CATHOLIQUE_2027-01-01.md`) : *Livre d'or des âmes du purgatoire*, 1925, p. 31-40 (joyeux « lundi et jeudi ») ; Gay, *Entretiens sur les mystères du
+  Saint Rosaire*, 1887 (les quinze mystères). Rien pour saint Joseph ni pour les Anges.
 
 ## Propre de France (1er janv. 2027)
 
-- **Textes propres** de Ste Geneviève, Ste Jeanne d'Arc et Ste Clotilde (messe et office) : pas encore transcrits. Latin repéré dans
+- **Offices propres** de Ste Geneviève, Ste Jeanne d'Arc et Ste Clotilde : pas encore transcrits, sauf les mémoires de 2027
+  (Ste Geneviève, Ste Clotilde) et l'office de Ste Jeanne d'Arc en 2027, hors du temps pascal. L'Introït des trois messes est livré (2 janv.). Manque aussi le français
+  de la fin de sa VIe leçon (patronne secondaire) : le livre de 1936 ne l'a pas. Manque le français de la IXe leçon abrégée de Ste Geneviève : le livre de 1936 n'a que les trois leçons entières. Latin repéré dans
   les propres de Lille 1950, Rouen 1951, Versailles 1945 et 1948, Paris 1953, Chartres et Strasbourg 1949 (archive.org). Le français
   d'un livre d'avant 1955 est à trouver. Rien n'est traduit par nous.
+- **Office de Ste Thérèse de l'Enfant-Jésus en français** (3 octobre, propre à la France, 1944) : hymnes « Nomen decúsque cóncinant »,
+  « Imménsa Christi cáritas », « Luce divína rutilántis », antiennes, capitules, répons, leçons I-III. Cherché sur archive.org (texte
+  entier) et sur le web le 2 janv. 2027 : seulement le *Missel biblique* de 1957 (`misselbibleque0000tard`) et le propre de 1962
+  (`propre-de-belgique-de-suisse-de-france-et-du-canada-1962-breviaire`), trop récents. Piste : livrets du Carmel de Lisieux, 1925-1950.
 - **Ordo français de 1954 à 1959** : pour vérifier l'ordre entre Marie Reine et Ste Jeanne d'Arc quand les deux sont remises (2027).
 - **Parties de printemps et d'automne** des fascicules « Officia propria pro Gallia » (Mame, 1949) : absentes du volume d'Avignon.
 - **Pièce nationale d'avant 1955** donnant la liste entière : rescrit du 14 janvier 1914 et décret du 2 mai 1941, connus par
   *La Maison-Dieu* seulement.
+
+## Questionnaire pour tous : prières des époux et des parents (2 janv. 2027)
+
+- **Prière des époux** (Enchiridion de 1952, n° 769, p. 586-587) et **prière des parents pour leurs enfants** (n° 770-771, p. 588-589) :
+  latin seul. Il manque un français d'un livre d'avant 1955. Rien n'est traduit par nous ; aucune case ne les propose.
+- **Prière d'un père de famille** : rien trouvé dans les livres du projet. La prière d'une mère (Desgenettes, 1852) est proposée.
+
+## Siège apostolique vacant : français de la collecte (2 janv. 2027)
+
+- **Collecte « Súpplici, Dómine, humilitáte depóscimus »** (messe « Pro eligendo Summo Pontifice ») : latin seul à la carte de communion. Il
+  manque un français d'un missel d'avant 1955. Pas encore cherché dans les missels des fidèles ; rien n'est traduit par nous.
+
+## Premiers samedis du mois : second acte de réparation (2 janv. 2027)
+
+- **« Gloriosissima Vergine, Madre di Dio e Madre nostra Maria »** (Enchiridion de 1952, n° 328, p. 209-210, « Actus reparationis contra
+  blasphemias in B. M. Virginem ») : italien seul. Absent de *Thésaurisons pour le ciel* (1941). Il manque un français d'un livre d'avant 1955.
+  En attendant, la page dit la prière voisine, n° 329. Rien n'est traduit par nous.

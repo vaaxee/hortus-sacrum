@@ -105,6 +105,8 @@ export interface DonneesIllustrations {
 		livres: Record<string, string[]>;
 	};
 	oeuvres: Oeuvre[];
+	/** Sujets montrés seulement en peinture réaliste, hors des bréviaires, en latine et en française (2 janvier 2027). */
+	peints: string[];
 	/** Fonds d'or montrés seulement en direction grecque (selonDirection) : la direction latine les ignore. */
 	grecques: Oeuvre[];
 	/** Œuvres faites en France, montrées seulement en direction française, de même. */
@@ -199,16 +201,25 @@ export const sujetsDuTemps = (d: DonneesIllustrations, j: JourIllustre): string[
 export const sujetsDuJour = (d: DonneesIllustrations, j: JourIllustre): string[] =>
 	sujetsDeLaFete(d, j) ?? premiere(d.temps, j) ?? premiere(d.semaine, j) ?? [];
 
-/** Sujet → œuvres, par liste d'œuvres. */
-const parSujet = new WeakMap<Oeuvre[], Map<string, Oeuvre[]>>();
+/**
+ * L'œuvre montre ce sujet, et le style la garde : un sujet de `peints` ne sort que peint en latine et en française, jamais
+ * peint en grecque, qui garde ses icônes et ses enluminures ; les bréviaires gardent tout, dans leur ordre.
+ */
+function montre(d: DonneesIllustrations, o: Oeuvre, sujet: string): boolean {
+	if (!o.sujets.includes(sujet)) return false;
+	if (!d.dAbord || d.dAbord.startsWith('breviaire') || !d.peints.includes(sujet)) return true;
+	return (d.dAbord === 'grecque') !== !!o.classique;
+}
+/** Sujet → œuvres, par jeu de données. */
+const parSujet = new WeakMap<DonneesIllustrations, Map<string, Oeuvre[]>>();
 function avecSujets(d: DonneesIllustrations, sujets: string[]): Oeuvre[] {
-	if (!parSujet.has(d.oeuvres)) parSujet.set(d.oeuvres, new Map());
-	const connus = parSujet.get(d.oeuvres)!;
+	if (!parSujet.has(d)) parSujet.set(d, new Map());
+	const connus = parSujet.get(d)!;
 	const de = (s: string) => {
 		if (!connus.has(s))
 			connus.set(
 				s,
-				d.oeuvres.filter((x) => x.sujets.includes(s))
+				d.oeuvres.filter((x) => montre(d, x, s))
 			);
 		return connus.get(s)!;
 	};
@@ -306,7 +317,8 @@ export function illustrationDePage(
 	j: JourIllustre,
 	titre = ''
 ): Oeuvre | null {
-	const p = d.pages[id];
+	// une pratique du plan porte l'année (« plan:2026:… ») : son image vaut chaque année
+	const p = d.pages[id.replace(/^plan:\d{4}:/, 'plan:')];
 	const propres = d.titres_de_fete?.[titre] ?? (Array.isArray(p) ? p : p?.[sousTitre ?? '']);
 	if (propres) return choisirAPart(d, propres, j);
 	return PRATIQUES[id] ? illustrationDeLEcran(d, PRATIQUES[id], j) : choisirAPart(d, sujetsDuJour(d, j), j);
@@ -379,7 +391,7 @@ export function oeuvreDeLecture(
 			if (o) return o;
 			continue;
 		}
-		const possibles = d.oeuvres.filter((o) => o.sujets.some((x) => s.includes(x))).filter(convient(oeuvresDuJour(d, j)));
+		const possibles = d.oeuvres.filter((o) => s.some((x) => montre(d, o, x))).filter(convient(oeuvresDuJour(d, j)));
 		if (possibles.length) return possibles[rang % possibles.length];
 	}
 	const suite = autresDuJour(d, j);
@@ -398,9 +410,9 @@ export function sujetsDuPassage(d: DonneesIllustrations, r: Ref): string[][] {
 	return [...scenes.map(([, s]) => s), ...(d.lectures.livres[r.livre] ?? []).map((s) => [s])];
 }
 
-/** Une question de la Somme : son sujet s'il est clair, sinon saint Thomas. */
-export const sujetsDeLaSomme = (d: DonneesIllustrations, question: number): string[][] => [
-	d.lectures.somme.questions[question] ?? d.lectures.somme.defaut,
+/** Une question de la Somme : son sujet s'il est clair, sinon saint Thomas. Les sujets ne sont donnés que pour la première partie. */
+export const sujetsDeLaSomme = (d: DonneesIllustrations, question: number, partie?: string): string[][] => [
+	(partie ? undefined : d.lectures.somme.questions[question]) ?? d.lectures.somme.defaut,
 	d.lectures.somme.defaut
 ];
 

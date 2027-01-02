@@ -1,0 +1,136 @@
+# id|édition lue sur l'image de la page de titre|approbation lue sur l'image|dans l'app|rang (1 comble un manque, 2 très utile, 3 utile, 4 peu utile)|à quoi il servirait
+olier-oeuvres|Paris, Migne, 1856, tome unique||autre scan du même livre (`olier1856:*`)|1|Donne les col. 215-218 perdues sur l'autre scan (PDF p. 113-114) : chapelet de Notre-Seigneur (col. 216-219), puis de la sainte Vierge (col. 219-222)
+hamon-00-t1|Paris, V. Lecoffre, 1883, 15e éd., en quatre volumes, t. I||autre édition (`hamon.json`)|1|Lève une note illisible : t. 1, p. 197 de l'app = PDF p. 341 ici
+hamon-00-t2|Paris, V. Lecoffre, 1883, 15e éd., en quatre volumes, t. II||autre édition (`hamon.json`)|1|Lève trois notes illisibles : PDF p. 118, 205 et 477 ici
+liguori-neuvaine-saint-esprit|Trad. Dujardin ; Paris, Lethielleux ; Tournai, Casterman, 1862||non (autre neuvaine de S. Alphonse, éd. Tournois 1897)|1|Adoration adressée au Saint-Esprit seul, pour la carte de communion de la Pentecôte (p. 43-44, PDF p. 48-49) ; sept prières pour les sept dons ; litanies du Saint-Esprit
+gautrelet-premier-vendredi|Lyon-Paris, Périsse frères, 1855||non|1|Récollection du mois : méthode de la retraite du mois (PDF p. 33-39), 12 méditations, 12 considérations (une par mois), préparation à la mort (p. 256, PDF p. 269)
+livre-or-purgatoire|Montréal, E. Michaud, s. d., vingtième mille|Nihil obstat A. Huot et imprimatur du card. Bégin, 3 juillet 1925|non|1|Courtes méditations des quinze mystères du Rosaire ; les joyeux y sont pour « lundi et jeudi » (p. 31, PDF p. 34). Ni neuvaine ni octave. Droits de l'auteur à vérifier
+gay-rosaire-t1|Paris, H. Oudin, 1887, t. I||non|1|Méditations du Rosaire : joyeux (dont Présentation et Recouvrement, manquants en Avent), Agonie, Flagellation ; longs entretiens, extraits à choisir
+gay-rosaire-t2|Paris, H. Oudin, 1887, t. II||non|1|Suite : Couronnement d'épines, Portement, Crucifiement et mystères glorieux (dont Ascension, Pentecôte, Assomption)
+hugon-rosaire|Paris, Lethielleux ; Éditions du Lévrier, 1948|Approbation, Poitiers, 19 juillet 1900 ; imprimatur, Paris, 9 août 1900|non|2|Doctrine du Rosaire, mystère par mystère. Réimpression de 1948, numérisée par la Bibliothèque Saint-Libère
+mezard-moelle-t1|Paris, Lethielleux, 1930, t. I|Imprimatur, Paris, 27 octobre 1906 ; de la traduction, Paris, 17 janvier 1930|non|2|Une méditation tirée de saint Thomas pour chaque jour de l'année liturgique. Traduction de 1930, sans nom : droits à vérifier
+mezard-moelle-t2|Paris, Lethielleux, 1930, t. II||non|2|Suite du précédent
+vincent-maximes|Paris, veuve Nyon, 1808||non|2|Neuvaine de saint Vincent de Paul (19 juillet), jour par jour (PDF p. 166 et suivantes), ses litanies (p. 259), et une maxime pour chaque jour de l'année
+huguet-neuvaine-joseph|Paris, V. Palmé, 1863, nouvelle éd.||non|2|Neuvaine à saint Joseph, neuf jours, chacun uni à un chœur des anges
+weber-joseph|Paris-Lille, J. Lefort, A. Taffin-Lefort, 9e éd., s. d.||non (*Notre Mère*, du même auteur, y est)|2|Manuel de saint Joseph : sept dimanches, neuvaine, litanies, méditations
+weber-gethsemani|Paris-Lille, J. Lefort, A. Taffin-Lefort, 7e éd. ; imprimé en 1898||non|2|Passion : 24 méditations, messe méditée, trois chemins de croix, litanies de la Passion et du Précieux Sang
+liguori-oraison-retraite|Trad. Dujardin ; Paris, Lethielleux ; Tournai, Casterman, 1859||non|2|Retraite de huit jours, méthode d'oraison, actes de chaque jour, protestation pour la bonne mort
+piete-liguori-preparation-a-la-mort|Trad. Salet ; Lyon-Paris, Rusand, 1823||non|2|Considérations sur les fins dernières ; utile au jour de récollection
+huguet-sacre-coeur|Paris-Lyon, Périsse frères, 1862, 3e éd.||non|2|Mois du Sacré-Cœur, avec une méditation pour chaque premier vendredi du mois
+souvenir-sept-dons|Tours, Mame ; Paris, Poussielgue, 1873|Approbation de l'archevêque de Tours, 7 décembre 1868|non|2|Trente lectures sur les sept dons ; neuvaine préparatoire à la Pentecôte
+marechaux-neuvaine-saint-esprit|Paris, Gaume, X. Rondelet, 1898||non|2|Neuvaine au Saint-Esprit, neuf jours, d'après l'encyclique *Divinum illud munus*
+segur-prie-dieu|Paris, Douniol, 1863, 6e éd.||non|2|Adoration du Saint Sacrement : litanies, sept paroles, Pater, chapelet médités, réparations
+piete-gaume-bethleem-ou-l-ecole-de-l-enfant-jesus|Paris, Gaume frères et J. Duprey, 1860||non|2|Visites à la crèche pour le temps de Noël, d'après saint Alphonse
+gautrelet-sainte-enfance|Nancy, Société nancéienne de propagande, 1882||non|2|Mois de la Sainte Enfance (attente de la Nativité, puis Noël)
+piete-avrillo-conduite-pour-passer-saintement-le-careme|Paris, Méquignon junior, 1828||non|2|Pratique, méditation et sentiments pour chaque jour du Carême
+piete-liguori-horloge-de-la-passion|Trad. J. Gaume ; Paris, Gaume frères, 1833, 3e éd.||non|2|Méditations de la Passion, dont la Flagellation et le Portement
+piete-boissin-mois-de-marie-de-la-salette-ou-l-apparition-meditee|Nîmes, 1867|Permis d'imprimer de l'évêque de Nîmes, 15 avril 1867|non|2|Mois pour mai ou septembre (sept Douleurs) ; récits de guérisons à trier
+liguori-sept-douleurs|Dinan, J.-B. Huart, 1838 (1858 possible : chiffre empâté)||non|2|Une réflexion pour chacune des sept Douleurs (septembre, vendredi de la Passion)
+sept-douleurs-joseph|Québec, P.-G. Delisle, 1883||le texte du livret vient de *Thésaurisons*|3|Autre texte des sept Douleurs et Allégresses de saint Joseph
+ratisbonne-mere-chretienne|Paris, Olmer, 1860, 4e éd.||non|3|Prières des mères de famille ; litanies de sainte Monique
+ratisbonne-miettes|Paris, V. Palmé, 1878||non|3|Court sujet de méditation pour chaque jour de l'année
+ratisbonne-trois-retraites|Paris, Poussielgue frères, 1889||non|3|Retraites, écrites pour des religieuses
+exupere-joseph-evangile|Paris-Leipzig-Tournai, Casterman, s. d.|Imprimatur, Tournai, 15 août 1896|non|3|Mois de saint Joseph, 31 méditations
+philippe-joseph|Paris, Procure générale des Frères ; Mame ; Poussielgue, s. d.|« Approuvé par Mgr l'archevêque de Tours » (titre)|non|3|Méditations sur saint Joseph
+marechaux-joseph|Paris, Beauchesne, 1910, 2e éd.||non|3|Élévations sur les titres des litanies de saint Joseph
+huguet-annee-joseph|Tournai, veuve Casterman, 1880||non|3|Un trait de saint Joseph pour chaque jour de chaque mois
+liguori-joseph|Trad. Dujardin ; Tournai, Casterman, 1864, 2e éd.||non|3|Méditations à saint Joseph, grandes litanies, prières
+ricard-joseph|Paris-Bruxelles, Périsse, R. Ruffet, 1866||non|3|Mois de mars selon saint Alphonse
+berlioux-joseph|Paris, J. Vic, 1884, 9e éd.||non|3|Mois de saint Joseph
+piete-huguet-mois-de-saint-joseph-des-enfants-de-marie|Paris, Douniol, 1857, 5e éd.||non|3|Mois de saint Joseph
+cordon-joseph|Montréal, E. Senécal, 1871, nouvelle éd.||oui (`cordonjoseph1871:*`)|4|Même édition ; pas de formule de renouvellement trouvée
+berlioux-marie|Grenoble, Côte ; Paris, Sarlit, 1875, 3e éd.||non|3|Mois de Marie
+berlioux-sacre-coeur|Paris, Vic et Amat, 1891, 12e éd.||non|3|Mois du Sacré-Cœur
+ramiere-mois-sacre-coeur|Toulouse, Messager du Cœur de Jésus, 1890||non|3|Mois du Sacré-Cœur
+chesnel-sacre-coeur|Paris, veuve Poussielgue-Rusand, 1857|« Approuvées par Mgr l'évêque de Quimper et de Léon » (titre)|non|3|Petites méditations sur le Sacré-Cœur
+bonnardel-sacre-coeur|Lyon-Paris, Pélagaud et Roblot, 1870||non|3|Exercices de la confrérie, messe et office du Sacré-Cœur
+gautrelet-manuel-sacre-coeur|Nancy, Vagner, s. d.|Approbation de Mgr Menjaud, évêque de Nancy, 18 décembre 1848|non|3|Manuel du Sacré-Cœur, litanies et prières
+arnoudt-imitation|Einsiedeln, Benziger, 1864|« Approuvée par le R. P. Roothaan » (titre)|non|3|Lecture suivie sur le Sacré-Cœur
+chevalier-cantiques|Issoudun, pèlerinage de N.-D. du Sacré-Cœur, 40e éd.|« Avec approbation de Mgr l'archevêque de Bourges » (titre)|non|4|Cantiques
+montfort-cantiques|Angers, veuve Pavie, s. d.||non|3|Cantiques et offrandes des quinze dizaines du Rosaire
+montfort-secret|Paris-Poitiers, H. Oudin, 1875, 7e éd.||le livret en cite un passage|3|Petit traité entier ; offrandes des dizaines (PDF p. 65-69)
+montfort-consecration|Nantes, V. Forest, 1858||en partie (consécration)|3|Exercices préparatoires à la consécration
+montfort-amis-croix|Paris, A. Le Clere, 1845||non|3|Lecture pour le vendredi et le Carême
+liguori-amour-ames|Digne, Vial, 1832||non|3|Affections sur la Passion
+liguori-chemin-salut|Clermont-Ferrand, L. Bellet, 1895||non|3|Méditations courtes pour tous les temps de l'année
+liguori-gloires|Trad. Bernard ; Paris, Lethielleux, 1880||non|3|Méditations pour les fêtes de la sainte Vierge
+ludolphe-passion|Trad. M.-P. Augustin ; Paris, Dillet, 1865, t. VI||non|3|Passion et vie glorieuse
+bonaventure-vie-christ|Trad. H. de Riancey ; Paris, Poussielgue, 1880, 6e éd.||non|3|Méditations de la vie du Christ
+bona-phenix|Trad. J. Travers ; Caen, Chenel ; Paris, Vaton, 1858||non|3|Retraite et exercices spirituels
+dupont-abrege-1|Paris, veuve Poussielgue-Rusand, 1862, t. I||non|3|Méditations, de l'Avent aux Cendres
+dupont-abrege-2|Paris, veuve Poussielgue-Rusand, 1862, t. III (et non II)||non|3|Méditations, du 3e au 17e dimanche après la Pentecôte
+monteuuis-triduum|Lille, Desclée, De Brouwer, s. d. (prêché en juillet 1909)||non|3|Triduum sur l'Eucharistie
+segur-adoration|Paris, Douniol, 1857||non|3|Première forme, plus longue, du *Prie-Dieu*
+segur-mois-marie|Paris, Tolra et Haton, 1870||non|3|Mois de Marie pour les enfants
+segur-cordon-seraphique|Paris, Haton, 1874||non|4|Cordon de saint François ; indulgences d'alors, à ne pas reprendre
+segur-sainte-anne|Paris, Tolra, 1884, 6e éd.||non|4|Récits de Sainte-Anne d'Auray, sans prières propres
+segur-tous-les-huit-jours|Paris, Tolra, 1878, 7e éd.||non|4|Sur la confession et la communion fréquentes
+gros-sainte-anne|Paris, V. Sarlit, 1862||non (une neuvaine de 1878 y est)|4|Vie de sainte Anne d'après des révélations ; une prière ; pas de neuvaine
+sarda-mois-marie|Paris, Lethielleux, s. d.||non|3|Petit mois de Marie
+gratry-mois-marie|Paris, Laine, 1873, 4e éd.||non|3|Mois de Marie de l'Immaculée Conception
+pie-mois-marie|Poitiers-Paris, Oudin, 1881||non|3|Mois de Marie tiré du cardinal Pie
+rouville-imitation-vierge|Tours, Mame, 1853||non|3|Lecture suivie sur la sainte Vierge
+reine-du-ciel-salve|Paris, V. Palmé, s. d., 2e éd.|Approbation du card. Dechamps, Malines, 1er mars 1883|non|3|Mois de Marie sur le *Salve Regina*
+perdrau-dernieres-annees|Paris-Poitiers, Oudin, 1883||non|3|Pour l'Assomption
+gay-elevations-t1|Poitiers-Paris, Oudin, 1879, t. I||non|3|Élévations sur la vie de Notre-Seigneur
+gay-elevations-t2|Paris, Oudin, 1884, 2e éd., t. II||non|3|Suite
+beaudenom-messe-t1|Paris, Lethielleux ; Librairie Saint-Paul, 1904, t. I||non|3|Méthodes pour entendre la messe
+beaudenom-messe-t2|Paris, Lethielleux ; Librairie Saint-Paul, 6e éd., t. II||non|3|Suite
+beaudenom-evangile-t1|Paris, Librairie Saint-Paul ; Lethielleux, t. I|Imprimatur du card. Amette, Paris, 15 août 1912|non|3|Méditations sur l'Évangile
+cochem-messe|Trad. Boutry ; Paris, Vic et Amat, s. d., 12e éd.|Approuvé par Mgr Ferrata, nonce, et des évêques (titre)|non|3|Lecture sur la messe
+aubry-sacerdotales|Paris, Desclée ; Retaux, 1897, 2e éd.||non|4|Écrit pour les prêtres
+berthoumieu-fetes|Paris, V. Sarlit, 1873||non|3|Coutumes et patronages des saints, par mois
+olier-catechisme|Paris, Poussielgue frères, 1877||non|3|Lecture sur la vie intérieure
+jaud-vies|Tours, Mame, s. d., nouvelle éd.|« Approuvé par Mgr l'archevêque de Tours » (titre)|non|2|Vie courte et pratique pour chaque jour : contrôle ou complément des vies des saints
+lepicier-indulgences-t1|Paris, Lethielleux, t. I ; déposé en mars 1903|Imprimatur, Rome, 1902|non|4|Doctrine seulement ; l'*Enchiridion* de 1952 fait foi
+lepicier-indulgences-t2|Paris, Lethielleux, t. II ; déposé en mars 1903|Imprimatur, Rome, 1902|non|4|Suite
+augustin-t22|Paris, L. Vivès, 1870, t. XXII, latin et français||traduction de 1664 (`augustin1664:*`)|2|*Soliloques*, *Méditations* et *Manuel* attribués à saint Augustin : latin et français en regard
+augustin-t23|Paris, L. Vivès, 1873, t. XXIII, latin et français||non|3|Visite des malades, consolation des morts (attribués)
+hamon-t1|Paris-Lyon, Lecoffre, 1879, 10e éd., t. I||oui, même scan|4|Mêmes défauts que l'app
+hamon-t2|Paris, V. Lecoffre, 1894, 24e éd., t. II||oui, même scan|4|Mêmes défauts que l'app
+hamon-t3|Paris-Lyon, Lecoffre, 1880, 12e éd., t. III||oui, même scan|4|Mêmes défauts que l'app
+gueranger-t14|Page de titre absente du scan (« Le Temps après la Pentecôte »)||oui, même scan|4|Mêmes mots perdus (PDF p. 276)
+petit-office-bvm|Tournai, Desclée, Lefebvre et Cie, 1875||déjà écarté|4|Latin seul
+somme-thomas-t1|Trad. Drioux ; Paris, E. Belin, 1851, t. I||autre traduction (Lachat)|4|Ne peut pas combler les mots effacés de Lachat
+piete-barbier-l-exercice-du-chemin-de-la-croix|Paris-Lille, Desclée, De Brouwer, 1912||non|3|Un chemin de croix entier
+piete-chaffanjon-le-crucifix|Lyon, Josserand, 1879, 3e éd.||non|3|Dévotion au crucifix
+piete-hoppenot-le-crucifix-dans-la-tradition-dans-l-art-dans-l-ame|Paris, Maison de la Bonne Presse, 1899, 2e éd.|« Approuvé par S. É. le cardinal Langénieux » (titre)|non|4|Étude sur le crucifix
+piete-aladel-la-medaille-miraculeuse|Paris, Pillet et Dumoulin, 1878||non|3|Histoire de la médaille ; la supplique et l'usage du 27 n'y ont pas été trouvés
+piete-avrillon-meditations-et-sentiments-sur-la-sainte-communion|Lyon-Paris, Périsse frères, 1859||non|2|Préparation et action de grâces de la communion ; sentiments pour l'octave du Saint-Sacrement
+piete-berlioux-mois-des-ames-du-purgatoire-ou-meditations-pratique|Paris, Vic et Amat, 1888, 5e éd.||oui (`mois-purgatoire.json`)|4|Déjà dans l'app
+piete-huguet-mois-consolateur-des-ames-du-purgatoire-ou-meditation|Paris, Périsse frères, Bourguet, Calas et Cie, s. d., 5e éd.||non|3|Autre mois de novembre
+piete-rossignoli-les-merveilles-divines-dans-les-ames-du-purgatoir|Trad. Postel ; Tournai, Casterman, 1866, 5e éd.||non|4|Récits ; recueil de prières pour les morts à la fin
+piete-huguet-mois-de-marie-des-meres-chretiennes|Paris, V. Palmé ; Bruxelles, Lebrocquy, 1877, 4e éd.|« Approuvé par Son Éminence le cardinal de Bonald » (titre)|non|3|Mois de Marie des mères
+piete-huguet-devotion-a-la-sainte-eucharistie-en-exemples-ou-excel|Paris-Lyon, Périsse frères, 1862||non|4|Récits
+piete-huguet-la-perfection-chretienne-en-exemples|Paris-Bruxelles, Périsse, R. Ruffet, 1867||non|4|Récits
+piete-huguet-le-guide-de-la-vraie-piete-au-milieu-du-monde|Lyon, Girard et Josserand, 1859, 3e éd.||non|4|Conseils de vie
+piete-huguet-les-perles-de-s-francois-de-sales-ou-les-plus-belles|Paris, Périsse, R. Ruffet, 1869, 2e éd.||oui (`huguet1869:*`)|4|Déjà dans l'app
+liguori-neuvaine-sacre-coeur|Trad. A. Riche ; Paris, Bray et Retaux, 1884||oui (`liguori:*`, même édition)|4|Déjà dans l'app
+piete-denis-prieres-de-sainte-gertrude|Voir `gertrude:*` dans SOURCES_UTILISEES.md||oui (`gertrude:*`)|4|Déjà dans l'app
+piete-janvier-manuel-de-l-archiconfrerie-de-la-sainte-face-revue-e|Tours, Bureau de l'Oratoire, 1895, 3e éd.|« Approuvé par S. É. Mgr le cardinal Meignan » (titre)|oui (`janvier:*`)|4|Déjà dans l'app
+piete-janvier-le-culte-de-la-sainte-face-a-st-pierre-du-vatican-et|Tours, Oratoire de la Sainte-Face, 1886, 4e éd.||non|4|Histoire
+piete-labis-notices-et-instructions-sur-les-scapulaires-chapelets|Tournai, J. Casterman, 1856, 2e éd.||non|4|Renseignements ; indulgences d'alors, à ne pas reprendre
+piete-gautrelet-l-apostolat-de-la-priere|Lyon-Paris, Périsse frères, 1846||Ramière 1864 y est|3|Premier texte de l'Apostolat de la prière
+piete-gautrelet-les-pelerinages-et-de-leur-role-providentiel-dans|Lyon, E. Briday, 1874||non|4|Étude
+piete-pont-meditations-sur-les-mysteres-de-notre-sainte-foi-tome-1|Trad. Jennesseaux ; Desclée, De Brouwer, 1899, 2e éd., 1re partie||non|2|Grand recueil de méditations : fins dernières, péché
+piete-pont-meditations-sur-les-mysteres-de-notre-sainte-foi-tome-2|Trad. Jennesseaux ; Desclée, De Brouwer, 1899, 2e éd., 2e partie||non|2|Suite
+piete-pont-meditations-sur-les-mysteres-de-notre-sainte-foi-tome-3|Trad. Jennesseaux ; Desclée, De Brouwer, 1899, 2e éd., 3e partie||non|2|Suite
+piete-pont-meditations-sur-les-mysteres-de-notre-sainte-foi-tome-4|Trad. Jennesseaux ; Desclée, De Brouwer, 1899, 2e éd., 4e partie||non|2|Suite
+piete-pont-meditations-sur-les-mysteres-de-notre-sainte-foi-tome-5|Trad. Jennesseaux ; Desclée, De Brouwer, 1899, 2e éd., 5e partie||non|2|Suite
+piete-pont-meditations-sur-les-mysteres-de-notre-sainte-foi-tome-6|Trad. Jennesseaux ; Desclée, De Brouwer, 1900, 2e éd., 6e partie||non|2|Suite
+piete-fuentes-du-tresor-cache-dans-les-maladies-et-les-afflictions|Paris-Poitiers, H. Oudin, 1897||non|3|Lecture pour les malades
+piete-emmanuel-meditations-pour-tous-les-jours-de-l-annee-liturgiq|Mesnil-Saint-Loup ; Arras, Brunet, 5e éd.|Imprimatur, Troyes, 6 avril 1914 et 16 mai 1929|non|2|Courte méditation pour chaque jour de l'année liturgique. Numérisation de la Bibliothèque Saint-Libère
+piete-bossuet-elevations-a-dieu-sur-tous-les-mysteres-de-la-religi|Paris, Charpentier, 1845||non|3|Élévations sur les mystères
+piete-scupoli-le-combat-spirituel|Trad. Brignon ; Paris, Gauthier frère, 1835||non|3|Lecture ; suivi du *Nouveau Pensez-y-bien*
+piete-loyola-manrese-ou-les-exercices-spirituels-de-saint-ignace-m|Lyon-Paris, Pélagaud, 1866, 20e éd.||non|2|Retraite selon saint Ignace, à la portée de tous
+piete-lombez-traite-de-la-paix-interieure|Lyon-Paris, Périsse frères, 1838||non|3|Lecture ; prières de Nersès à la fin
+piete-tissot-l-art-d-utiliser-ses-fautes-d-apres-saint-francois-de|Paris-Poitiers, Oudin ; Annecy, Abry, 1894, 6e éd.|Recommandé par plusieurs évêques (titre)|non|3|Lecture sur l'examen et la confiance
+piete-xiii-la-pratique-de-l-humilite|Trad. de T'Serclaes ; Braine-le-Comte, Zech et fils|Permis d'imprimer, Malines, 31 décembre 1893|non|3|Conseils courts sur l'humilité
+piete-buathier-le-sacrifice-dans-le-dogme-catholique-et-dans-la-vi|Lyon-Paris, Delhomme et Briguet, 1892, 9e éd.||non|4|Doctrine
+piete-gerbet-considerations-sur-le-dogme-generateur-de-la-piete-ca|Paris-Lyon, Périsse frères, 1840, 3e éd.||non|4|Doctrine de l'Eucharistie
+piete-gabourd-les-pelerinages-de-paris|Paris-Lyon, Périsse, R. Ruffet, 1863||non|4|Histoire
+piete-garrigou-lagrange-les-trois-conversions-et-les-trois-voies|Juvisy, Éditions du Cerf, s. d.||non|4|Auteur mort en 1964 : protégé, à ne pas recopier
+piete-caperan-la-question-du-surnaturel|Paris-Tournai, Casterman|Imprimatur, Tournai, 29 septembre 1937|non|4|Auteur du XXe siècle : droits non établis, à ne pas recopier
+piete-touzard-comment-utiliser-l-argument-prophetique|Paris, Bloud et Cie, 1911||non|4|Étude, sans rapport avec la prière
+piete-bertrin-ce-que-repondent-les-adversaires-de-lourdes-replique|Metz-Paris, 1911, nouvelle éd.||non|4|Controverse
+piete-bertrin-histoire-critique-des-evenements-de-lourdes-appariti|Lourdes, Imprimerie de la Grotte, 1905||non|4|Histoire

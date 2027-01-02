@@ -1,0 +1,463 @@
+{
+ "ref": "Iª-IIæ q. 2",
+ "partie": "Ia-IIae",
+ "question": 2,
+ "titre": {
+  "la": "De his in quibus hominis beatitudo consistit",
+  "fr": "En quoi consiste la béatitude de l’homme."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de beatitudine, nam beatitudo nominat adeptionem ultimi finis. Primo quidem, in quibus sit; secundo, quid sit; tertio, qualiter eam consequi possimus. Circa primum quaeruntur octo. Primo, utrum beatitudo consistat in divitiis. Secundo, utrum in honoribus. Tertio, utrum in fama, sive in gloria. Quarto, utrum in potestate. Quinto, utrum in aliquo corporis bono. Sexto, utrum in voluptate. Septimo, utrum in aliquo bono animae. Octavo, utrum in aliquo bono creato.",
+  "fr": "La question qui se présente à traiter est celle de la béatitude. Voyons d’abord en quoi cette béatitude consiste; nous verrons ensuite ce qu’elle est; et enfin comment nous pouvons l’acquérir.\n\nSur le premier point huit questions à résoudre : 1° La béatitude consiste-t-elle dans les richesses? 2° Consiste-t-elle dans les honneurs? 3° Dans la renommée ou la gloire? 4° Dans la puissance? 5° Dans un bien du corps? 6° Dans la volupté? 7° Dans un bien de l’ame? 8° Dans un bien créé quelconque?"
+ },
+ "articles": [
+  {
+   "ref": "Iª-IIæ q. 2 a. 1",
+   "titre": {
+    "la": "Utrum beatitudo hominis consistat in divitiis",
+    "fr": "La béatitude de l’homme consiste-t-elle dans les richesses?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod beatitudo hominis in divitiis consistat. Cum enim beatitudo sit ultimus finis hominis, in eo consistit quod maxime in hominis affectu dominatur. Huiusmodi autem sunt divitiae, dicitur enim Eccle. X, *pecuniae obediunt omnia*. Ergo in divitiis beatitudo hominis consistit.",
+     "fr": "Il paroît que la béatitude de l’homme consiste dans les richesses. 1° Puisque la béatitude est la fin dernière de l’homme, il faut qu’elle consiste dans ce qui domine le plus les affections humaines. Or, c’est là le propre des richesses, selon cette parole des Livres saints, Eccli., X, 19 : « Tout obéit à l’argent. » Donc c’est dans les richesses que consiste la béatitude de l’homme."
+    },
+    {
+     "la": "Praeterea, secundum Boetium, in III de Consol., *beatitudo est status omnium bonorum aggregatione perfectus*. Sed in pecuniis omnia possideri videntur, quia, ut philosophus dicit in V Ethic., ad hoc nummus est inventus, ut sit quasi fideiussor habendi pro eo quodcumque homo voluerit. Ergo in divitiis beatitudo consistit.",
+     "fr": "2° D’après Boëce, De Consol., III, 2, « la béatitude est un état parfait où tous les biens se trouvent réunis. » Mais c’est par l’argent que l’on peut acquérir toutes choses, selon cette parole du Philosophe, Ethic., V, 9 : « Le numéraire a été inventé pour servir comme d’un fidei-commis par lequel l’homme pût acquérir tout ce qu’il désire avoir. » Donc la béatitude consiste dans les richesses.",
+     "notes_latin": [
+      {
+       "livre": "pour servir comme d’un fidei-commis",
+       "latin": "ut sit quasi fideiussor",
+       "sens": "pour servir comme de garant"
+      }
+     ]
+    },
+    {
+     "la": "Praeterea, desiderium summi boni, cum nunquam deficiat, videtur esse infinitum. Sed hoc maxime in divitiis invenitur, quia *avarus non implebitur pecunia*, ut dicitur Eccle. V. Ergo in divitiis beatitudo consistit.",
+     "fr": "3° Le désir du souverain bien est en quelque sorte infini, puisqu’il ne fait jamais défaut. Mais c’est là surtout le sentiment dont les richesses sont l’objet, puisque « l’avare, comme le dit encore l’Ecriture, Eccli., V, 9, ne sent jamais son cœur comblé par ses richesses. » Donc c’est dans les richesses que la béatitude consiste."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, bonum hominis in retinendo beatitudinem magis consistit quam in emittendo ipsam. Sed sicut Boetius in II de Consol. dicit, *divitiae effundendo, magis quam coacervando, melius nitent, siquidem avaritia semper odiosos, claros largitas facit*. Ergo in divitiis beatitudo non consistit.",
+    "fr": "Mais c’est le contraire qu’il faut dire. Le bien réel de l’homme est plutôt dans la possession que dans l’effusion de la béatitude. Or, comme le dit Boëce, De Consol., III, 5, « C’est en répandant les richesses, beaucoup plus qu’en les entassant, que l’homme en fait briller l’éclat; car l’avarice rend toujours odieux, et la gloire suit toujours la générosité. » Donc la béatitude ne consiste pas dans les richesses."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod impossibile est beatitudinem hominis in divitiis consistere. Sunt enim duplices divitiae, ut philosophus dicit in I Polit., scilicet naturales, et artificiales. Naturales quidem divitiae sunt, quibus homini subvenitur ad defectus naturales tollendos, sicut cibus, potus, vestimenta, vehicula et habitacula, et alia huiusmodi. Divitiae autem artificiales sunt, quibus secundum se natura non iuvatur, ut denarii; sed ars humana eos adinvenit propter facilitatem commutationis, ut sint quasi mensura quaedam rerum venalium. Manifestum est autem quod in divitiis naturalibus beatitudo hominis esse non potest. Quaeruntur enim huiusmodi divitiae propter aliud, scilicet ad sustentandam naturam hominis, et ideo non possunt esse ultimus finis hominis, sed magis ordinantur ad hominem sicut ad finem. Unde in ordine naturae omnia huiusmodi sunt infra hominem, et propter hominem facta; secundum illud Psalmi VIII, *omnia subiecisti sub pedibus eius*. Divitiae autem artificiales non quaeruntur nisi propter naturales, non enim quaererentur, nisi quia per eas emuntur res ad usum vitae necessariae. Unde multo minus habent rationem ultimi finis. Impossibile est igitur beatitudinem, quae est ultimus finis hominis, in divitiis esse.",
+    "fr": "Voici pourquoi il est impossible que la béatitude de l’homme consiste dans les richesses : il y a, comme le dit le Philosophe, deux sortes de richesses, les richesses naturelles et les richesses conventionnelles. Les richesses naturelles sont celles qui servent à l’homme pour subvenir aux besoins de sa nature, ainsi les aliments, les vêtements, les moyens de transport, les habitations, et autres choses du même genre. On appelle richesses conventionnelles ou artificielles certains objets qui ne servent pas directement aux besoins de la nature humaine, ainsi les derniers, par exemple; mais les hommes ont imaginé ces moyens pour faciliter les échanges, ils en ont fait une commune mesure pour toutes sortes d’objets. Or, il est manifeste que la béatitude de l’homme ne peut pas consister dans les richesses naturelles; car ces richesses ne sont désirées que pour les besoins de la nature humaine : elles ne sauroient donc être une fin dernière, puisqu’elles ont elles-mêmes pour fin le bien de l’homme. Aussi, dans l’ordre de la nature, tous les objets de ce genre sont-ils placés au-dessous de l’homme et ont-ils été faits pour lui, selon cette parole, Psalm. VIII, 8 : « Vous avez placé toutes choses sous ses pieds. » Mais les richesses conventionnelles ont rationnellement pour fin les richesses naturelles; car elles ne seroient pas désirées si, par elles, on ne pouvoit se procurer les choses nécessaires à la vie : bien moins donc peuvent-elles être regardées comme fin dernière. Donc il est impossible que la béatitude, fin dernière de l’homme, consiste dans les richesses.",
+    "notes_latin": [
+     {
+      "livre": "ainsi les derniers, par exemple",
+      "latin": "ut denarii",
+      "sens": "ainsi les deniers, la monnaie"
+     }
+    ]
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod omnia corporalia obediunt pecuniae, quantum ad multitudinem stultorum, qui sola corporalia bona cognoscunt, quae pecunia acquiri possunt. Iudicium autem de bonis humanis non debet sumi a stultis, sed a sapientibus, sicut et iudicium de saporibus ab his qui habent gustum bene dispositum.",
+     "fr": "Je réponds aux arguments : 1° Toutes les choses corporelles sont soumises au pouvoir de l’argent, à cause de la multitude des insensés, lesquels ne connoissent d’autres biens que les biens du corps, c’est-à-dire, ceux qu’on se procure avec de l’argent. Mais ce n’est pas à de tels esprits qu’il faut demander un jugement sain touchant les biens de l’homme; il faut plutôt le demander aux sages : c’est à ceux qui ont un goût pur et bien réglé à juger des différentes saveurs."
+    },
+    {
+     "la": "Ad secundum dicendum quod pecunia possunt haberi omnia venalia, non autem spiritualia, quae vendi non possunt. Unde dicitur Proverb. XVII, *quid prodest stulto divitias habere, cum sapientiam emere non possit?*",
+     "fr": "2° Par l’argent on peut se procurer tout ce qui peut être un objet de commerce; mais les biens spirituels ne sauroient le devenir, ce qui fait dire au Sage, Proverb., XVII, 16 : « Que sert à l’insensé de posséder des trésors, puisqu’il ne peut pas acheter la sagesse? »"
+    },
+    {
+     "la": "Ad tertium dicendum quod appetitus naturalium divitiarum non est infinitus, quia secundum certam mensuram naturae sufficiunt. Sed appetitus divitiarum artificialium est infinitus, quia deservit concupiscentiae inordinatae, quae non modificatur, ut patet per philosophum in I Polit. Aliter tamen est infinitum desiderium divitiarum, et desiderium summi boni. Nam summum bonum quanto perfectius possidetur, tanto ipsummet magis amatur, et alia contemnuntur, quia quanto magis habetur, magis cognoscitur. Et ideo dicitur Eccli. XXIV, *qui edunt me, adhuc esurient*. Sed in appetitu divitiarum, et quorumcumque temporalium bonorum, est e converso, nam quando iam habentur, ipsa contemnuntur, et alia appetuntur; secundum quod significatur Ioan. IV, cum dominus dicit, qui bibit *ex hac aqua*, per quam temporalia significantur, *sitiet iterum*. Et hoc ideo, quia eorum insufficientia magis cognoscitur cum habentur. Et ideo hoc ipsum ostendit eorum imperfectionem, et quod in eis summum bonum non consistit.",
+     "fr": "3° Le désir des richesses naturelles n’est pas infini, puisqu’une quantité déterminée suffit à la nature; mais le désir des richesses artificielles est en quelque sorte infini, par la raison que ces richesses servent à la concupiscence, laquelle est sans règle et sans mesure, suivant la pensée du Philosophe, Politic., I, 9. Autre est néanmoins le désir infini des richesses, autre celui du souverain bien. Plus, en effet, le souverain bien est possédé avec plénitude, plus il est aimé, et plus on dédaigne les autres; et cela parce qu’il est d’autant mieux connu qu’on le possède plus parfaitement, selon cette parole des Livres saints, Eccli., XXIV, 29 : « Ceux qui se nourrissent de moi en auront encore faim. » Quand il s’agit, au contraire, des richesses et de tous les autres biens temporels, à peine les a-t-on obtenus qu’on en sent le dégoût et qu’on en désire d’autres : c’est ce qu’entendoit le Sauveur, quand il disoit, Joan., VI, 13 : « Celui qui boit de cette eau sentira de nouveau la soif. » Cette eau étoit l’image des biens temporels, dont on ne connoît jamais mieux l’insuffisance que lorsqu’on les possède en réalité. Et cela montre combien ils sont imparfaits, et par là même éloignés de renfermer le bien suprême."
+    }
+   ],
+   "pages": {
+    "fr": [
+     219,
+     222
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 2 a. 2",
+   "titre": {
+    "la": "Utrum beatitudo hominis consistat in honoribus",
+    "fr": "La béatitude de l’homme consiste-t-elle dans les honneurs?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod beatitudo hominis in honoribus consistat. Beatitudo enim, sive felicitas, est praemium virtutis, ut philosophus dicit in I Ethic. Sed honor maxime videtur esse id quod est virtutis praemium, ut philosophus dicit in IV Ethic. Ergo in honore maxime consistit beatitudo.",
+     "fr": "Il paroît que la béatitude de l’homme consiste dans les honneurs. 1° La béatitude ou la félicité est la récompense de la vertu, comme le Philosophe lui-même le reconnoît. Mais c’est surtout dans l’honneur que paroît consister la récompense de la vertu, suivant le même auteur. Donc c’est dans l’honneur que se trouve la béatitude."
+    },
+    {
+     "la": "Praeterea, illud quod convenit Deo et excellentissimis, maxime videtur esse beatitudo, quae est bonum perfectum. Sed huiusmodi est honor, ut philosophus dicit in IV Ethic. Et etiam I Tim. I, dicit apostolus, *soli Deo honor et gloria*. Ergo in honore consistit beatitudo.",
+     "fr": "2° Ce qui convient à Dieu par excellence, et puis aux êtres les plus parfaits, c’est sans doute la béatitude, c’est-à-dire, le souverain bien. Or, ce n’est pas là autre chose que l’honneur, selon la pensée même du Philosophe, et comme le dit saint Paul, I. Timoth., I, 17 : « A Dieu seul l’honneur et la gloire. » Donc c’est dans l’honneur que consiste la béatitude."
+    },
+    {
+     "la": "Praeterea, illud quod est maxime desideratum ab hominibus, est beatitudo. Sed nihil videtur esse magis desiderabile ab hominibus quam honor, quia homines patiuntur iacturam in omnibus aliis rebus ne patiantur aliquod detrimentum sui honoris. Ergo in honore beatitudo consistit.",
+     "fr": "3° La béatitude est ce que les hommes désirent le plus. Mais il n’est rien que les hommes doivent plus désirer que l’honneur, puisqu’ils souffrent la perte de tous les autres biens, plutôt qu’une atteinte à leur honneur. Donc c’est dans l’honneur que la béatitude consiste."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, beatitudo est in beato. Honor autem non est in eo qui honoratur, sed magis in honorante, qui reverentiam exhibet honorato, ut philosophus dicit in I Ethic. Ergo in honore beatitudo non consistit.",
+    "fr": "Mais c’est le contraire qu’il faut dire; car la béatitude est dans l’être heureux, comme dans son sujet, tandis que « l’honneur n’est pas dans celui qui est honoré, il est plutôt dans celui qui le rend et qui offre le tribut de son respect, » selon l’expression du Philosophe. Donc la béatitude ne consiste pas dans l’honneur."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod impossibile est beatitudinem consistere in honore. Honor enim exhibetur alicui propter aliquam eius excellentiam; et ita est signum et testimonium quoddam illius excellentiae quae est in honorato. Excellentia autem hominis maxime attenditur secundum beatitudinem, quae est hominis bonum perfectum; et secundum partes eius, idest secundum illa bona quibus aliquid beatitudinis participatur. Et ideo honor potest quidem consequi beatitudinem, sed principaliter in eo beatitudo consistere non potest.",
+    "fr": "Il est impossible de faire consister la béatitude dans l’honneur. L’honneur est rendu à quelqu’un à raison de ses qualités éminentes; d’où il suit que l’honneur n’est qu’un signe, un témoignage des perfections qui se trouvent dans l’être honoré. Mais ces perfections n’existent dans l’homme que par ses rapports, plus ou moins grands, avec la béatitude, puisqu’elle est le bien parfait de l’homme, et que les autres biens possédés par l’homme sont une participation, plus ou moins grande, à la béatitude. D’où il suit que l’honneur peut bien être le résultat de la béatitude, mais non son principe et sa cause."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, sicut philosophus ibidem dicit, honor non est praemium virtutis propter quod virtuosi operantur, sed accipiunt honorem ab hominibus loco praemii, quasi a non habentibus aliquid maius ad dandum. Verum autem praemium virtutis est ipsa beatitudo, propter quam virtuosi operantur. Si autem propter honorem operarentur, iam non esset virtus, sed magis ambitio.",
+     "fr": "Je réponds aux arguments : 1° L’honneur n’est pas la récompense de la vertu, ce n’est pas pour l’honneur que les hommes vertueux travaillent; et s’ils le reçoivent comme une récompense de la part des autres hommes, c’est que ceux-ci n’ont rien de mieux à leur donner. Mais la véritable récompense de la vertu c’est la béatitude, c’est pour elle que les hommes vertueux travaillent; et s’ils travailloient pour l’honneur, ce n’est plus la vertu, c’est l’ambition qu’il faudroit voir en eux."
+    },
+    {
+     "la": "Ad secundum dicendum quod honor debetur Deo et excellentissimis, in signum vel testimonium excellentiae praeexistentis, non quod ipse honor faciat eos excellentes.",
+     "fr": "2° Il faut rendre l’honneur à Dieu et aux êtres les plus parfaits, comme signe ou témoignage d’une perfection antérieure à cet honneur, et que, par conséquent, cet honneur ne peut jamais constituer."
+    },
+    {
+     "la": "Ad tertium dicendum quod ex naturali desiderio beatitudinis, quam consequitur honor, ut dictum est, contingit quod homines maxime honorem desiderant. Unde quaerunt homines maxime honorari a sapientibus, quorum iudicio credunt se esse excellentes vel felices.",
+     "fr": "3° C’est parce que les hommes désirent naturellement la béatitude, dont l’honneur est la conséquence, comme nous venons de le dire, que les hommes désirent si vivement l’honneur : voilà pourquoi on désire surtout être honoré par les sages, dont le jugement est regardé comme un témoignage plus vrai de perfection ou de béatitude."
+    }
+   ],
+   "pages": {
+    "fr": [
+     223,
+     224
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 2 a. 3",
+   "titre": {
+    "la": "Utrum beatitudo hominis consistat in fama, sive gloria",
+    "fr": "La béatitude consiste-t-elle dans la renommée ou la gloire?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod beatitudo hominis consistat in gloria. In eo enim videtur beatitudo consistere, quod redditur sanctis pro tribulationibus quas in mundo patiuntur. Huiusmodi autem est gloria, dicit enim apostolus, Rom. VIII, *non sunt condignae passiones huius temporis ad futuram gloriam, quae revelabitur in nobis*. Ergo beatitudo consistit in gloria.",
+     "fr": "Il paroît que la béatitude de l’homme consiste dans la gloire. 1° La béatitude paroît telle, parce qu’elle est accordée aux saints, à cause des tribulations qu’ils ont souffertes dans le monde. Or, on peut dire la même chose de la gloire, d’après cette parole de saint Paul, Rom., VIII, 18 : « Les souffrances du temps présent ne peuvent être comparées à la gloire qui doit un jour se manifester à nous. » Donc la béatitude consiste dans la gloire.",
+     "notes_latin": [
+      {
+       "livre": "La béatitude paroît telle, parce qu’elle est accordée aux saints",
+       "latin": "In eo enim videtur beatitudo consistere, quod redditur sanctis",
+       "sens": "la béatitude paroît consister en ce qui est accordé aux saints"
+      }
+     ]
+    },
+    {
+     "la": "Praeterea, bonum est diffusivum sui, ut patet per Dionysium, IV cap. de Div. Nom. Sed per gloriam bonum hominis maxime diffunditur in notitiam aliorum, quia gloria, ut Ambrosius dicit, nihil aliud est quam clara cum laude notitia. Ergo beatitudo hominis consistit in gloria.",
+     "fr": "2° Il est dans la nature du bien de se répandre, comme nous l’avons plusieurs fois dit d’après saint Denis. Mais c’est principalement par la gloire que le bien de l’homme se répand et parvient à la connoissance des autres; car la gloire, selon la pensée de saint Ambroise, c’est une notoriété éclatante et accompagnée d’éloges. Donc la béatitude de l’homme consiste dans la gloire."
+    },
+    {
+     "la": "Praeterea, beatitudo est stabilissimum bonorum. Hoc autem videtur esse fama vel gloria, quia per hanc quodammodo homines aeternitatem sortiuntur. Unde Boetius dicit, in libro de Consol., *vos immortalitatem vobis propagare videmini, cum futuri famam temporis cogitatis*. Ergo beatitudo hominis consistit in fama seu gloria.",
+     "fr": "3° La béatitude est le plus stable de tous les biens. Mais cela paroît surtout convenir à la renommée ou à la gloire, puisque, par elle, les hommes obtiennent une sorte d’immortalité; c’est ce qui fait dire à Boëce : « Vous semblez vous faire à vous-même une immortalité, quand vos pensées se préoccupent des siècles à venir. » Donc la béatitude consiste dans la renommée ou la gloire."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, beatitudo est verum hominis bonum. Sed famam seu gloriam contingit esse falsam, ut enim dicit Boetius, in libro III de Consol., *plures magnum saepe nomen falsis vulgi opinionibus abstulerunt. Quo quid turpius excogitari potest? Nam qui falso praedicantur, suis ipsi necesse est laudibus erubescant*. Non ergo beatitudo hominis consistit in fama seu gloria.",
+    "fr": "Mais c’est le contraire qu’il faut dire. La béatitude, en effet, est le vrai bien de l’homme. Or, il arrive souvent que la gloire est fausse et la renommée trompeuse; car, comme le dit encore Boëce : « Plusieurs obtiennent un grand renom en trompant l’opinion du vulgaire; que peut-on concevoir de plus honteux? Car, enfin, ceux qui sont loués à tort doivent rougir eux-mêmes des louanges qui leur sont accordées. » Donc la béatitude de l’homme ne consiste pas dans la renommée ou la gloire."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod impossibile est beatitudinem hominis in fama seu gloria humana consistere. Nam gloria nihil aliud est quam clara notitia cum laude, ut Ambrosius dicit. Res autem cognita aliter comparatur ad cognitionem humanam, et aliter ad cognitionem divinam, humana enim cognitio a rebus cognitis causatur, sed divina cognitio est causa rerum cognitarum. Unde perfectio humani boni, quae beatitudo dicitur, non potest causari a notitia humana, sed magis notitia humana de beatitudine alicuius procedit et quodammodo causatur ab ipsa humana beatitudine, vel inchoata vel perfecta. Et ideo in fama vel in gloria non potest consistere hominis beatitudo. Sed bonum hominis dependet, sicut ex causa, ex cognitione Dei. Et ideo ex gloria quae est apud Deum, dependet beatitudo hominis sicut ex causa sua, secundum illud Psalmi XC, *eripiam eum, et glorificabo eum, longitudine dierum replebo eum, et ostendam illi salutare meum*. Est etiam aliud considerandum, quod humana notitia saepe fallitur, et praecipue in singularibus contingentibus, cuiusmodi sunt actus humani. Et ideo frequenter humana gloria fallax est. Sed quia Deus falli non potest, eius gloria semper vera est. Propter quod dicitur, II ad Cor. X, *ille probatus est, quem Deus commendat*.",
+    "fr": "On ne sauroit faire consister la béatitude de l’homme dans la renommée ou la gloire humaine; car la gloire n’est autre chose, comme il vient d’être dit, d’après saint Ambroise, qu’une notoriété éclatante et accompagnée d’éloges. Or, un objet connu n’est pas par rapport à la connoissance divine ce qu’il est par rapport à la connoissance humaine; car la connoissance humaine provient des choses connues, tandis que la connoissance divine est la cause première de ces mêmes choses. Voilà pourquoi le bien parfait de l’homme, c’est-à-dire la béatitude, ne peut pas avoir pour cause la connoissance humaine; c’est plutôt la connoissance humaine qui a elle-même pour cause la béatitude de l’homme, béatitude commencée ou parfaite. Donc ce n’est pas dans la renommée ou la gloire qu’on peut faire consister la béatitude. Le bien de l’homme dépend de la connoissance de Dieu comme de sa véritable cause, selon cette parole du Prophète, Psalm. XC, 15 et 16 : « Je le délivrerai et je le glorifierai, je le comblerai de jours et je lui montrerai le salut que je lui prépare. » Il faut encore remarquer que les opinions des hommes se trompent souvent, surtout dans les choses particulières et contingentes, comme sont les actes humains : aussi la gloire humaine est-elle souvent trompeuse. Comme Dieu, au contraire, ne sauroit se tromper, sa gloire est toujours vraie; et c’est là ce qui fait dire à l’Apôtre, II. Corinth., X, 18 : « Celui-là est éprouvé à qui Dieu rend témoignage. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod apostolus non loquitur ibi de gloria quae est ab hominibus, sed de gloria quae est a Deo coram Angelis eius. Unde dicitur Marc. VIII, *filius hominis confitebitur eum in gloria patris sui, coram Angelis eius*.",
+     "fr": "Je réponds aux arguments : 1° L’Apôtre ne parle pas là de la gloire qui vient des hommes, mais bien de celle que Dieu donne en présence de ses anges; ce qui fait qu’il est dit, Matth., VIII, 38 : « Le Fils de l’homme le confessera dans la gloire de son Père, en présence de ses anges. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod bonum alicuius hominis quod per famam vel gloriam est in cognitione multorum, si cognitio quidem vera sit, oportet quod derivetur a bono existente in ipso homine, et sic praesupponit beatitudinem perfectam vel inchoatam. Si autem cognitio falsa sit, non concordat rei, et sic bonum non invenitur in eo cuius fama celebris habetur. Unde patet quod fama nullo modo potest facere hominem beatum.",
+     "fr": "2° Quand la gloire ou la renommée proclament le bien d’un homme, la connoissance que les autres en obtiennent ainsi est vraie ou fausse : si elle est vraie, elle dérive nécessairement d’un bien qui existe dans cet homme même, et dès lors elle présuppose la béatitude parfaite ou commencée; si au contraire elle est fausse, elle n’est plus en rapport avec la réalité, et le bien qu’elle proclame n’existe pas dans l’homme entouré de cet éclat. D’où il faut conclure que la renommée ne peut, en aucune façon, rendre l’homme heureux."
+    },
+    {
+     "la": "Ad tertium dicendum quod fama non habet stabilitatem, immo falso rumore de facili perditur. Et si stabilis aliquando perseveret, hoc est per accidens. Sed beatitudo habet per se stabilitatem, et semper.",
+     "fr": "3° La renommée n’a pas de stabilité, une fausse rumeur peut aisément la détruire, et si parfois elle persévère, ce n’est que par accident; mais la béatitude est stable par elle-même, et stable à jamais."
+    }
+   ],
+   "pages": {
+    "fr": [
+     225,
+     227
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 2 a. 4",
+   "titre": {
+    "la": "Utrum beatitudo hominis consistat in potestate",
+    "fr": "La béatitude de l’homme consiste-t-elle dans la puissance?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod beatitudo consistat in potestate. Omnia enim appetunt assimilari Deo, tanquam ultimo fini et primo principio. Sed homines qui in potestatibus sunt, propter similitudinem potestatis, maxime videntur esse Deo conformes, unde et in Scriptura dii vocantur, ut patet Exod. XXII, *diis non detrahes*. Ergo in potestate beatitudo consistit.",
+     "fr": "Il paroît que la béatitude consiste dans la puissance. 1° Tous les êtres désirent ressembler à Dieu, puisqu’il est leur dernière fin et leur premier principe. Or, les hommes revêtus du pouvoir semblent porter dans ce pouvoir même un trait éminent de ressemblance avec Dieu; d’où vient que l’Ecriture les appelle des dieux, comme on le voit par ces mots, Exod., XXII, 28 : « Vous ne calomnierez pas les dieux. » Donc la béatitude consiste dans la puissance."
+    },
+    {
+     "la": "Praeterea, beatitudo est bonum perfectum. Sed perfectissimum est quod homo etiam alios regere possit, quod convenit his qui in potestatibus sunt constituti. Ergo beatitudo consistit in potestate.",
+     "fr": "2° La béatitude est le bien parfait. Mais ce qu’il y a de plus parfait pour l’homme, c’est d’avoir à diriger les autres vers le bien; et cela regarde ceux qui sont établis en puissance. Donc c’est dans la puissance que consiste la béatitude."
+    },
+    {
+     "la": "Praeterea, beatitudo, cum sit maxime appetibilis, opponitur ei quod maxime est fugiendum. Sed homines maxime fugiunt servitutem, cui contraponitur potestas. Ergo in potestate beatitudo consistit.",
+     "fr": "3° La béatitude étant ce qu’il y a de plus désirable doit être le contraire de ce que nous avons le plus à redouter. Mais ce que les hommes redoutent le plus c’est l’esclavage, et le contraire de l’esclavage c’est le pouvoir. Donc c’est dans le pouvoir que la béatitude consiste."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, beatitudo est perfectum bonum. Sed potestas est maxime imperfecta. Ut enim dicit Boetius, III de Consol., *potestas humana sollicitudinum morsus expellere, formidinum aculeos vitare nequit. Et postea, potentem censes cui satellites latus ambiunt qui quos terret, ipse plus metuit?* Non igitur beatitudo consistit in potestate.",
+    "fr": "Mais, au contraire, la béatitude est le bien parfait, et la puissance est une chose extrêmement imparfaite; car voici ce qu’en dit Boëce, De consol., III, 5 : « La puissance humaine ne peut éviter ni les cruelles atteintes des soucis, ni les angoisses de la terreur. » Et un peu plus bas il ajoute : « Appelez-vous donc puissant celui qui, étant environné de nombreux satellites, éprouve encore de plus vives craintes qu’il ne peut en inspirer? » La béatitude ne consiste donc pas dans la puissance."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod impossibile est beatitudinem in potestate consistere, propter duo. Primo quidem, quia potestas habet rationem principii, ut patet in V Metaphys. Beatitudo autem habet rationem ultimi finis. Secundo, quia potestas se habet ad bonum et ad malum. Beatitudo autem est proprium et perfectum hominis bonum. Unde magis posset consistere beatitudo aliqua in bono usu potestatis, qui est per virtutem, quam in ipsa potestate. Possunt autem quatuor generales rationes induci ad ostendendum quod in nullo praemissorum exteriorum bonorum beatitudo consistat. Quarum prima est quia, cum beatitudo sit summum hominis bonum, non compatitur secum aliquod malum. Omnia autem praedicta possunt inveniri et in bonis et in malis. Secunda ratio est quia, cum de ratione beatitudinis sit quod sit per se sufficiens, ut patet in I Ethic., necesse est quod, beatitudine adepta, nullum bonum homini necessarium desit. Adeptis autem singulis praemissorum, possunt adhuc multa bona homini necessaria deesse, puta sapientia, sanitas corporis, et huiusmodi. Tertia, quia, cum beatitudo sit bonum perfectum, ex beatitudine non potest aliquod malum alicui provenire. Quod non convenit praemissis, dicitur enim Eccle. V, quod divitiae interdum conservantur in malum domini sui; et simile patet in aliis tribus. Quarta ratio est quia ad beatitudinem homo ordinatur per principia interiora, cum ad ipsam naturaliter ordinetur. Praemissa autem quatuor bona magis sunt a causis exterioribus, et ut plurimum a fortuna, unde et bona fortunae dicuntur. Unde patet quod in praemissis nullo modo beatitudo consistit.",
+    "fr": "On ne sauroit faire consister la béatitude dans la puissance pour deux raisons : la première, c’est que la puissance a la valeur d’un principe, comme le dit le Philosophe, et que la béatitude, au contraire, emporte l’idée de dernière fin; la seconde, c’est que la puissance se rapporte indifféremment au bien et au mal, tandis que la béatitude est le propre et souverain bien de l’homme. Il faudroit donc dire plutôt qu’une certaine béatitude consiste dans le bon usage de la puissance, c’est-à-dire, dans la vertu, et non dans la puissance elle-même.\n\nOn peut, du reste, indiquer quatre raisons principales pour lesquelles aucun des biens extérieurs que nous venons de parcourir ne peut donner la béatitude. Et d’abord, comme la béatitude est le bien parfait de l’homme, elle ne sauroit comporter le mélange d’aucun mal; et cependant tous les biens énumérés plus haut peuvent également se rencontrer dans les bons et les méchants. En second lieu, comme il est de l’essence de la béatitude de suffire entièrement à un être, selon la pensée du Philosophe, il faut, de toute nécessité, qu’une fois la béatitude acquise, l’homme n’ait plus besoin d’aucun bien; tandis que la possession de chacun de ces biens extérieurs n’empêche pas que l’homme n’ait besoin de plusieurs autres biens, la sagesse, par exemple, la santé et autre chose du même genre. En troisième lieu, la béatitude étant le bien accompli, il ne peut résulter aucun mal de la béatitude; et c’est ce qu’on ne peut dire des différents biens que nous avons mentionnés, ce qui se voit clairement dans cette parole, Eccles., V, 12 : « Les richesses sont quelquefois conservées pour le malheur de celui qui les possède; » et cela s’applique d’une manière aussi claire aux trois autres sortes de biens. La quatrième raison est que l’homme est dirigé vers la béatitude par des principes inhérents à sa nature, puisqu’il est dans sa nature d’être ordonné par rapport à cette fin; tandis que les quatre biens dont il a été question proviennent de causes extrinsèques, et le plus souvent de la fortune, d’où leur vient même le nom qui leur a été donné. Concluons, de tout cela, que la béatitude ne consiste dans aucun de ces biens."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod divina potestas est sua bonitas, unde uti sua potestate non potest nisi bene. Sed hoc in hominibus non invenitur. Unde non sufficit ad beatitudinem hominis quod assimiletur Deo quantum ad potestatem, nisi etiam assimiletur ei quantum ad bonitatem.",
+     "fr": "Je réponds aux arguments : 1° En Dieu, la puissance est la bonté : d’où il suit que Dieu ne peut que bien user de sa puissance; mais il n’en est pas ainsi dans l’homme : il ne suffit donc pas, pour la béatitude de ce dernier, qu’il ressemble à Dieu sous le rapport de la puissance, il faut qu’il lui ressemble aussi sous le rapport de la bonté."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut optimum est quod aliquis utatur bene potestate in regimine multorum, ita pessimum est si male utatur. Et ita potestas se habet et ad bonum et ad malum.",
+     "fr": "2° De même que c’est une chose excellente qu’un homme use de son pouvoir pour la bonne direction de la multitude, la pire de toutes les choses est aussi qu’il en use pour le mal : la puissance peut donc conduire indifféremment au bien et au mal."
+    },
+    {
+     "la": "Ad tertium dicendum quod servitus est impedimentum boni usus potestatis, et ideo naturaliter homines eam fugiunt, et non quasi in potestate hominis sit summum bonum.",
+     "fr": "3° C’est parce que l’esclavage est un obstacle au bon usage du pouvoir, que les hommes le repoussent par l’impulsion même de la nature; mais ce n’est pas que dans le pouvoir même soit le bien suprême de l’homme."
+    }
+   ],
+   "pages": {
+    "fr": [
+     227,
+     230
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 2 a. 5",
+   "titre": {
+    "la": "Utrum beatitudo hominis consistat in aliquo corporis bono",
+    "fr": "La béatitude de l’homme consiste-t-elle dans quelque bien du corps?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod beatitudo hominis consistat in bonis corporis. Dicitur enim Eccli. XXX, *non est census supra censum salutis corporis*. Sed in eo quod est optimum, consistit beatitudo. Ergo consistit in corporis salute.",
+     "fr": "Il paroît que la béatitude de l’homme consiste dans les biens du corps. 1° L’Ecriture nous dit, Eccli., XXX, 16 : « Il n’y a pas de prix supérieur à celui de la santé. » Or, c’est dans ce qu’il y a de meilleur que la béatitude consiste. Donc elle consiste dans la santé du corps."
+    },
+    {
+     "la": "Praeterea, Dionysius dicit, V cap. de Div. Nom., quod esse est melius quam vivere, et vivere melius quam alia quae consequuntur. Sed ad esse et vivere hominis requiritur salus corporis. Cum ergo beatitudo sit summum bonum hominis, videtur quod salus corporis maxime pertineat ad beatitudinem.",
+     "fr": "2° L’Aréopagite dit, De div. Nom., V : « L’être vaut mieux que la vie, et la vie, à son tour, vaut mieux que les choses qui en sont la conséquence. » Or, pour l’être et la vie de l’homme, il faut la santé du corps. Donc la béatitude étant le souverain bien de l’homme, il paroît qu’elle est surtout constituée par la santé du corps."
+    },
+    {
+     "la": "Praeterea, quanto aliquid est communius, tanto ab altiori principio dependet quia quanto causa est superior, tanto eius virtus ad plura se extendit. Sed sicut causalitas causae efficientis consideratur secundum influentiam, ita causalitas finis attenditur secundum appetitum. Ergo sicut prima causa efficiens est quae in omnia influit, ita ultimus finis est quod ab omnibus desideratur. Sed ipsum esse est quod maxime desideratur ab omnibus. Ergo in his quae pertinent ad esse hominis, sicut est salus corporis, maxime consistit eius beatitudo.",
+     "fr": "3° Plus une chose est générale, plus est élevé le principe auquel elle se rattache; car la puissance d’une cause est toujours en raison de son élévation. Or, de même que la puissance de la cause efficiente se révèle par son influence, de même la puissance de la cause finale se révèle par son action sur notre appétit. Donc, comme on appelle première cause efficiente celle qui étend son influence à tous les êtres, on appelle également fin dernière, celle qui est l’objet du désir de tous les hommes. Mais l’être proprement dit, est ce que les hommes désirent par-dessus tout. Donc, c’est dans ce qui appartient à l’être de l’homme, et par conséquent dans sa santé corporelle, que la béatitude doit surtout consister."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, secundum beatitudinem homo excellit omnia alia animalia. Sed secundum bona corporis, a multis animalibus superatur, sicut ab elephante in diuturnitate vitae, a leone in fortitudine, a cervo in cursu. Ergo beatitudo hominis non consistit in bonis corporis.",
+    "fr": "Mais c’est le contraire qu’il faut dire. C’est par rapport à la béatitude, en effet, que l’homme est élevé au-dessus des autres animaux; tandis que, par rapport aux biens du corps, il est au-dessous de plusieurs d’entre eux, de l’éléphant, par exemple, quant à la durée de la vie; du lion, quant à la force; du cerf, quant à la vélocité. Donc la béatitude de l’homme ne consiste pas dans les biens du corps."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod impossibile est beatitudinem hominis in bonis corporis consistere, propter duo. Primo quidem, quia impossibile est quod illius rei quae ordinatur ad aliud sicut ad finem, ultimus finis sit eiusdem conservatio in esse. Unde gubernator non intendit, sicut ultimum finem, conservationem navis sibi commissae; eo quod navis ad aliud ordinatur sicut ad finem, scilicet ad navigandum. Sicut autem navis committitur gubernatori ad dirigendum, ita homo est suae voluntati et rationi commissus; secundum illud quod dicitur Eccli. XV, *Deus ab initio constituit hominem, et reliquit eum in manu consilii sui*. Manifestum est autem quod homo ordinatur ad aliquid sicut ad finem, non enim homo est summum bonum. Unde impossibile est quod ultimus finis rationis et voluntatis humanae sit conservatio humani esse. Secundo quia, dato quod finis rationis et voluntatis humanae esset conservatio humani esse, non tamen posset dici quod finis hominis esset aliquod corporis bonum. Esse enim hominis consistit in anima et corpore, et quamvis esse corporis dependeat ab anima, esse tamen humanae animae non dependet a corpore, ut supra ostensum est; ipsumque corpus est propter animam, sicut materia propter formam, et instrumenta propter motorem, ut per ea suas actiones exerceat. Unde omnia bona corporis ordinantur ad bona animae, sicut ad finem. Unde impossibile est quod in bonis corporis beatitudo consistat, quae est ultimus hominis finis.",
+    "fr": "Il est impossible que la béatitude de l’homme consiste dans les biens du corps, et cela pour deux raisons : d’abord, parce qu’il est impossible que la fin dernière d’une chose, qui est ordonnée vers une autre fin, soit la conservation même de cette chose. Ainsi le pilote n’a pas pour fin dernière la conservation du vaisseau qui lui est confié, parce que le vaisseau lui-même existe pour une autre fin, à savoir, la navigation. Or, de même que le vaisseau est confié au pilote pour être dirigé par ses soins, de même l’homme est confié à la garde de sa propre volonté et aux lumières de sa raison, conformément à cette parole de l’Ecriture, Eccli., XV, 14 : « Dieu a formé l’homme dès le commencement, et l’a remis à l’action de sa propre intelligence. » Mais il est évident que l’homme est ordonné vers une fin autre que lui-même, puisqu’il n’est pas à lui-même son souverain bien. Il est par conséquent impossible que la fin dernière de la raison et de la volonté humaines soit la conservation même de l’être humain. Voici la seconde raison : en supposant même que la fin de la raison et de la volonté humaines fût la conservation de l’être humain, on ne pourroit pas encore dire, pour cela, que la fin dernière de l’homme consistât dans un bien corporel quelconque. L’être humain comprend, en effet, l’ame et le corps; et si l’être du corps dépend de l’ame, on ne peut pas dire réciproquement que l’être de l’ame dépend du corps; c’est ce que nous avons démontré dans la première partie, questions 74 et 95 : le corps existe pour l’ame, comme la matière pour la forme, l’instrument pour le moteur, c’est-à-dire pour qu’elle puisse par lui exercer son action. Donc tous les biens du corps sont ordonnés par rapport aux biens de l’ame, comme par rapport à leur fin : il est donc impossible que dans les biens du corps réside la béatitude, qui est notre dernière fin."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, sicut corpus ordinatur ad animam sicut ad finem, ita bona exteriora ad ipsum corpus. Et ideo rationabiliter bonum corporis praefertur bonis exterioribus, quae per censum significantur, sicut et bonum animae praefertur omnibus bonis corporis.",
+     "fr": "Je réponds aux arguments : 1° De même que le corps est ordonné par rapport à l’ame, comme par rapport à sa fin; de même tous les biens extérieurs sont ordonnés par rapport au corps : aussi la raison veut-elle que le bien du corps soit préféré à tous les biens extérieurs, désignés sous le nom général de richesses, et que le bien de l’ame, à son tour, soit préféré à tous les biens du corps."
+    },
+    {
+     "la": "Ad secundum dicendum quod esse simpliciter acceptum, secundum quod includit in se omnem perfectionem essendi, praeeminet vitae et omnibus subsequentibus, sic enim ipsum esse praehabet in se omnia subsequentia. Et hoc modo Dionysius loquitur. Sed si consideretur ipsum esse prout participatur in hac re vel in illa, quae non capiunt totam perfectionem essendi, sed habent esse imperfectum, sicut est esse cuiuslibet creaturae; sic manifestum est quod ipsum esse cum perfectione superaddita est eminentius. Unde et Dionysius ibidem dicit quod viventia sunt meliora existentibus, et intelligentia viventibus.",
+     "fr": "2° L’être proprement dit ou compris d’une manière absolue, en tant qu’il embrasse toute la perfection de l’être, est sans doute supérieur à la vie et à chacune des perfections qu’il reçoit : dans ce sens, tous les biens qui suivent l’être préexistent en lui, et c’est là ce que dit l’Aréopagite. Mais si l’on considère l’être comme existant dans telle chose ou dans telle autre, dans des choses, par conséquent, qui n’embrassent pas la perfection de l’être, et ne possèdent qu’un être imparfait, comme il faut le dire d’une créature quelconque, il est évident alors que la perfection surajoutée rend l’être plus éminent; et l’Aréopagite lui-même l’entend ainsi, quand il dit : « Les êtres vivants sont supérieurs à ceux qui n’ont que l’existence, et les êtres intelligents, supérieurs à ceux qui n’ont que la vie. »"
+    },
+    {
+     "la": "Ad tertium dicendum quod, quia finis respondet principio, ex illa ratione probatur quod ultimus finis est primum principium essendi, in quo est omnis essendi perfectio, cuius similitudinem appetunt, secundum suam proportionem, quaedam quidem secundum esse tantum, quaedam secundum esse vivens, quaedam secundum esse vivens et intelligens et beatum. Et hoc paucorum est.",
+     "fr": "3° La fin répond au principe; et voilà pourquoi la fin dernière est le premier principe de l’être, principe où résident toutes les perfections : tous les êtres aspirent à lui ressembler, d’après le degré même de leur existence; les uns, quant à l’être seulement, les autres, quant à la vie, d’autres enfin, sous le triple rapport de la vie, de l’intelligence et du bonheur; c’est le plus petit nombre."
+    }
+   ],
+   "pages": {
+    "fr": [
+     230,
+     233
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 2 a. 6",
+   "titre": {
+    "la": "Utrum beatitudo hominis consistat in voluptate",
+    "fr": "La béatitude de l’homme consiste-t-elle dans la volupté?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod beatitudo hominis in voluptate consistat. Beatitudo enim, cum sit ultimus finis, non appetitur propter aliud, sed alia propter ipsam. Sed hoc maxime convenit delectationi, *ridiculum est enim ab aliquo quaerere propter quid velit delectari*, ut dicitur in X Ethic. Ergo beatitudo maxime in voluptate et delectatione consistit.",
+     "fr": "Il paroît que la béatitude de l’homme consiste dans la volupté. 1° La béatitude, à ce titre de fin dernière, n’est pas désirée pour un autre objet, ce sont les autres objets qui sont désirés à cause d’elle. Or, cela convient éminemment à la délectation; car, selon la pensée du Philosophe, il seroit ridicule de demander à quelqu’un pourquoi il recherche la délectation. Donc c’est surtout dans la délectation et la volupté que consiste la béatitude."
+    },
+    {
+     "la": "*Praeterea, causa prima vehementius imprimit quam secunda*, ut dicitur in libro de causis. Influentia autem finis attenditur secundum eius appetitum. Illud ergo videtur habere rationem finis ultimi, quod maxime movet appetitum. Hoc autem est voluptas, cuius signum est quod delectatio intantum absorbet hominis voluntatem et rationem, quod alia bona contemnere facit. Ergo videtur quod ultimus finis hominis, qui est beatitudo, maxime in voluptate consistat.",
+     "fr": "2° La cause première produit une plus forte impression que la seconde, comme le dit encore le Philosophe. Or, l’influence de la cause finale se mesure à l’appétit qu’elle excite. On doit donc regarder, comme fin dernière, ce qui agit le plus sur notre appétit. Mais cela convient à la volupté; et la preuve, c’est que la délectation absorbe à tel point la raison et la volonté de l’homme, qu’elle lui fait dédaigner tous les autres biens. Donc il semble que la dernière fin de l’homme, c’est-à-dire la béatitude, consiste surtout dans la volupté."
+    },
+    {
+     "la": "Praeterea, cum appetitus sit boni, illud quod omnia appetunt, videtur esse optimum. Sed delectationem omnia appetunt, et sapientes et insipientes, et etiam ratione carentia. Ergo delectatio est optimum. Consistit ergo in voluptate beatitudo, quae est summum bonum.",
+     "fr": "3° Comme l’appétit a le bien pour objet, ce que tous les êtres appètent, doit sans doute être le bien le plus parfait. Mais tous les êtres appètent la délectation, les sages comme les insensés, et même les êtres privés de raison. Donc la délectation est le bien parfait, et la béatitude consiste dans la volupté."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Boetius dicit, in III de Consol., *tristes exitus esse voluptatum, quisquis reminisci libidinum suarum volet, intelliget. Quae si beatos efficere possent, nihil causae est quin pecudes quoque beatae esse dicantur*.",
+    "fr": "Mais Boëce exprime ainsi le contraire, De consol., III, 7 : « Les voluptés ont toujours eu de tristes fins; c’est ce que comprendra quiconque voudra se souvenir de ses propres passions; s’il étoit au pouvoir de la volupté de donner le bonheur, il faudroit dire que le bonheur est le partage des brutes. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, *quia delectationes corporales pluribus notae sunt, assumpserunt sibi nomen voluptatum*, ut dicitur VII Ethic., cum tamen sint aliae delectationes potiores. In quibus tamen beatitudo principaliter non consistit. Quia in unaquaque re aliud est quod pertinet ad essentiam eius, aliud est proprium accidens ipsius, sicut in homine aliud est quod est animal rationale mortale, aliud quod est risibile. Est igitur considerandum quod omnis delectatio est quoddam proprium accidens quod consequitur beatitudinem, vel aliquam beatitudinis partem, ex hoc enim aliquis delectatur quod habet bonum aliquod sibi conveniens, vel in re, vel in spe, vel saltem in memoria. Bonum autem conveniens, si quidem sit perfectum, est ipsa hominis beatitudo si autem sit imperfectum est quaedam beatitudinis participatio, vel propinqua, vel remota, vel saltem apparens. Unde manifestum est quod nec ipsa delectatio quae consequitur bonum perfectum, est ipsa essentia beatitudinis; sed quoddam consequens ad ipsam sicut per se accidens. Voluptas autem corporalis non potest etiam modo praedicto sequi bonum perfectum. Nam sequitur bonum quod apprehendit sensus, qui est virtus animae corpore utens. Bonum autem quod pertinet ad corpus, quod apprehenditur secundum sensum, non potest esse perfectum hominis bonum. Cum enim anima rationalis excedat proportionem materiae corporalis, pars animae quae est ab organo corporeo absoluta, quandam habet infinitatem respectu ipsius corporis et partium animae corpori concretarum, sicut immaterialia sunt quodammodo infinita respectu materialium, eo quod forma per materiam quodammodo contrahitur et finitur, unde forma a materia absoluta est quodammodo infinita. Et ideo sensus, qui est vis corporalis, cognoscit singulare, quod est determinatum per materiam, intellectus vero, qui est vis a materia absoluta, cognoscit universale, quod est abstractum a materia, et continet sub se infinita singularia. Unde patet quod bonum conveniens corpori, quod per apprehensionem sensus delectationem corporalem causat, non est perfectum bonum hominis, sed est minimum quiddam in comparatione ad bonum animae. Unde Sap. VII, dicitur quod *omne aurum, in comparatione sapientiae, arena est exigua*. Sic igitur neque voluptas corporalis est ipsa beatitudo, nec est per se accidens beatitudinis.",
+    "fr": "Comme les délectations corporelles sont les plus généralement connues, elles ont pris, selon la remarque du Philosophe, d’une manière absolue, le nom de voluptés. Ce n’est pas là, néanmoins, que se trouve la béatitude; car, en toute chose, il faut distinguer ce qui tient à l’essence de ce qui en est l’accident propre : ainsi, dans un homme, autre chose est ce que nous entendons par un animal raisonnable et mortel; autre chose, ce que nous entendons en disant que c’est un être sujet au rire et aux larmes. Il faut donc considérer que toute délectation est une sorte d’accident propre, qui s’attache à la béatitude, ou qui en est comme la conséquence relative. En effet, un être éprouve la délectation, parce qu’il possède un bien quelconque, ou en réalité, ou en espérance, ou même en souvenir. Or, si ce bien que l’on goûte est le bien parfait, c’est la béatitude même de l’homme; si ce n’est là qu’un bien imparfait, c’est une simple participation à la béatitude, participation prochaine, ou éloignée, ou même apparente. D’où il suit évidemment que la délectation, alors même qu’elle est produite par le bien parfait, n’est pas l’essence même de la béatitude; elle en est seulement la conséquence et comme le propre accident. Et la volupté corporelle ne peut pas même être regardée comme une conséquence du bien parfait, dans le sens que nous venons de le dire; elle s’attache uniquement au bien qui peut être saisi par les sens, c’est-à-dire, par les facultés que l’ame exerce au moyen du corps. Or, un bien qui appartient au corps et qui est saisi par les sens, ne sauroit être le bien parfait de l’homme. Comme l’ame raisonnable, en effet, est incomparablement supérieure à la matière corporelle, la partie de l’ame qui est affranchie de toute dépendance des organes, possède en elle une sorte d’infinité par rapport au corps et aux parties de l’ame qui sont liées aux organes : c’est ainsi que les choses invisibles sont, en quelque sorte, infinies par rapport aux choses matérielles; car la forme est, dans un sens, restreinte et délimitée par la matière, : d’où il suit que la forme, dégagée de la matière, possède une sorte d’infinité. Voilà pourquoi le sens, puissance ou faculté corporelle, connoît seulement l’être individuel, l’être déterminé par la matière; tandis que l’intellect, puissance dégagée de la matière, connoît l’universel, c’est-à-dire, l’être qui fait abstraction de la matière, et qui renferme, dans sa notion, une infinité d’êtres individuels. Il suit évidemment de là que le bien qui convient au corps, et qui, par l’appréhension des sens, produit la délectation corporelle, n’est pas le bien parfait de l’homme; il est en quelque sorte imperceptible, quand on le compare au bien de l’ame : c’est ce qui fait dire au Sage, Sapient., VII, 9 : « Tout l’or n’est qu’un grain de sable, en comparaison de la sagesse. » Donc la volupté corporelle n’est ni la béatitude ni un accident propre de la béatitude.",
+    "notes_latin": [
+     {
+      "livre": "les choses invisibles sont, en quelque sorte, infinies",
+      "latin": "immaterialia sunt quodammodo infinita",
+      "sens": "les choses immatérielles"
+     }
+    ]
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod eiusdem rationis est quod appetatur bonum, et quod appetatur delectatio, quae nihil est aliud quam quietatio appetitus in bono, sicut ex eadem virtute naturae est quod grave feratur deorsum, et quod ibi quiescat. Unde sicut bonum propter seipsum appetitur, ita et delectatio propter se, et non propter aliud appetitur, si ly propter dicat causam finalem. Si vero dicat causam formalem, vel potius motivam, sic delectatio est appetibilis propter aliud, idest propter bonum, quod est delectationis obiectum, et per consequens est principium eius, et dat ei formam, ex hoc enim delectatio habet quod appetatur, quia est quies in bono desiderato.",
+     "fr": "Je réponds aux arguments : 1° C’est en vertu du même principe que le bien est désiré et la délectation aussi; car la délectation est le repos de l’appétit dans le bien : ainsi la même force de la nature fait qu’un corps grave se porte vers un point inférieur et s’y arrête. Par conséquent, comme le bien est désiré pour lui-même, et non pour un autre objet, la délectation l’est également, si, par la prépositive pour, on entend la cause finale; car, si l’on entendoit par là la cause formelle, ou plutôt la cause motrice, la délectation seroit alors désirée pour autre chose, à savoir, pour le bien qui est l’objet même de la délectation; et ce bien est par là même le principe de la délectation, elle lui doit sa forme; car la délectation n’a le pouvoir d’agir sur l’appétit, que comme étant le repos dans le bien désiré."
+    },
+    {
+     "la": "Ad secundum dicendum quod vehemens appetitus delectationis sensibilis contingit ex hoc quod operationes sensuum, quia sunt principia nostrae cognitionis, sunt magis perceptibiles. Unde etiam a pluribus delectationes sensibiles appetuntur.",
+     "fr": "2° Le vif désir de la délectation sensible provient de ce que l’impression des sens, principe de notre connoissance, est la chose qui frappe le plus notre esprit : et voilà pourquoi le désir des délectations sensibles est le plus généralement répandu."
+    },
+    {
+     "la": "Ad tertium dicendum quod eo modo omnes appetunt delectationem, sicut et appetunt bonum, et tamen delectationem appetunt ratione boni, et non e converso, ut dictum est. Unde non sequitur quod delectatio sit maximum et per se bonum, sed quod unaquaeque delectatio consequatur aliquod bonum, et quod aliqua delectatio consequatur id quod est per se et maximum bonum.",
+     "fr": "3° Si les hommes désirent la délectation, c’est parce qu’ils désirent le bien; la délectation est comprise sous l’idée même de bien, mais non réciproquement, ainsi que nous l’avons dit. Il suit de là que la délectation n’est ni le plus grand bien, ni même un bien de soi; il faut dire seulement que chaque délectation particulière est la suite d’un certain bien, et qu’il doit y avoir une délectation qui répond parfaitement au bien suprême."
+    }
+   ],
+   "pages": {
+    "fr": [
+     233,
+     237
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 2 a. 7",
+   "titre": {
+    "la": "Utrum beatitudo hominis consistat in aliquo bono animae",
+    "fr": "La béatitude de l’homme consiste-t-elle dans un bien quelconque de l’ame?"
+   },
+   "objections": [
+    {
+     "la": "Ad septimum sic proceditur. Videtur quod beatitudo consistat in aliquo bono animae. Beatitudo enim est quoddam hominis bonum. Hoc autem per tria dividitur, quae sunt bona exteriora, bona corporis, et bona animae. Sed beatitudo non consistit in bonis exterioribus, neque in bonis corporis, sicut supra ostensum est. Ergo consistit in bonis animae.",
+     "fr": "Il paroît que la béatitude de l’homme consiste dans un certain bien de l’ame. 1° La béatitude doit nécessairement être un bien appartenant à l’homme; et l’on ne peut distinguer que trois sortes de biens appartenant à l’homme, les biens extérieurs, les biens du corps et les biens de l’ame. Or, la béatitude ne consiste ni dans les biens extérieurs, ni dans les biens du corps, comme on vient de le dire. Donc elle consiste dans les biens de l’ame."
+    },
+    {
+     "la": "Praeterea, illud cui appetimus aliquod bonum, magis amamus quam bonum quod ei appetimus, sicut magis amamus amicum cui appetimus pecuniam, quam pecuniam. Sed unusquisque quodcumque bonum sibi appetit. Ergo seipsum amat magis quam omnia alia bona. Sed beatitudo est quod maxime amatur, quod patet ex hoc quod propter ipsam omnia alia amantur et desiderantur. Ergo beatitudo consistit in aliquo bono ipsius hominis. Sed non in bonis corporis. Ergo in bonis animae.",
+     "fr": "2° Nous aimons plus l’être auquel nous désirons un bien, que nous n’aimons le bien désiré : l’ami auquel nous souhaitons la richesse nous est plus cher que la richesse même. Mais c’est pour soi que l’on désire un bien quelconque; on s’aime donc soi-même plus que tous les autres biens. Or, la béatitude est ce que l’on aime par-dessus tout, puisque tout autre objet n’est aimé ou désiré que pour elle. Donc la béatitude consiste dans un bien appartenant à l’homme; et ce bien, n’étant pas celui du corps, il faut que ce soit un bien de l’ame."
+    },
+    {
+     "la": "Praeterea, perfectio est aliquid eius quod perficitur. Sed beatitudo est quaedam perfectio hominis. Ergo beatitudo est aliquid hominis. Sed non est aliquid corporis, ut ostensum est. Ergo beatitudo est aliquid animae. Et ita consistit in bonis animae.",
+     "fr": "3° La perfection est sans doute quelque chose d’inhérent à l’être perfectionné; mais la béatitude est une certaine perfection de l’homme, et, par là même, est quelque chose d’inhérent à l’homme. Or, ce n’est pas quelque chose d’appartenant au corps, comme il a été dit. Donc la béatitude est quelque chose de l’ame, et consiste, par conséquent, dans les biens de l’ame."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, sicut Augustinus dicit in libro de Doctr. Christ., *id in quo constituitur beata vita, propter se diligendum est*. Sed homo non est propter seipsum diligendus, sed quidquid est in homine, est diligendum propter Deum. Ergo in nullo bono animae beatitudo consistit.",
+    "fr": "Mais c’est le contraire qu’il faut dire, d’après cette parole de saint Augustin, De Doctrin. Christ., I, 3 : « L’objet qui constitue la vie heureuse doit être aimé pour lui-même. » Or, l’homme ne doit pas être aimé pour lui-même; tout ce qui est dans l’homme doit être aimé pour Dieu. Donc la béatitude ne consiste dans aucun des biens de l’ame."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra dictum est, finis dupliciter dicitur, scilicet ipsa res quam adipisci desideramus; et usus, seu adeptio aut possessio illius rei. Si ergo loquamur de ultimo fine hominis quantum ad ipsam rem quam appetimus sicut ultimum finem, impossibile est quod ultimus finis hominis sit ipsa anima, vel aliquid eius. Ipsa enim anima, in se considerata, est ut in potentia existens, fit enim de potentia sciente actu sciens, et de potentia virtuosa actu virtuosa. Cum autem potentia sit propter actum, sicut propter complementum, impossibile est quod id quod est secundum se in potentia existens, habeat rationem ultimi finis. Unde impossibile est quod ipsa anima sit ultimus finis sui ipsius. Similiter etiam neque aliquid eius, sive sit potentia, sive habitus, sive actus. Bonum enim quod est ultimus finis, est bonum perfectum complens appetitum. Appetitus autem humanus, qui est voluntas, est boni universalis. Quodlibet bonum autem inhaerens ipsi animae, est bonum participatum, et per consequens particulatum. Unde impossibile est quod aliquod eorum sit ultimus finis hominis. Sed si loquamur de ultimo fine hominis quantum ad ipsam adeptionem vel possessionem, seu quemcumque usum ipsius rei quae appetitur ut finis, sic ad ultimum finem pertinet aliquid hominis ex parte animae, quia homo per animam beatitudinem consequitur. Res ergo ipsa quae appetitur ut finis, est id in quo beatitudo consistit, et quod beatum facit, sed huius rei adeptio vocatur beatitudo. Unde dicendum est quod beatitudo est aliquid animae; sed id in quo consistit beatitudo, est aliquid extra animam.",
+    "fr": "Comme nous l’avons déjà remarqué plus haut, la fin peut être entendue de deux manières : on entend par là, ou bien l’objet que nous voulons acquérir, ou bien l’usage de cet objet et sa possession elle-même. Si donc, par dernière fin de l’homme, nous entendons l’objet même que nous désirons comme notre dernière fin, il est impossible que cette fin dernière soit notre ame elle-même, ou quelque chose de l’ame. L’ame, en effet, considérée en elle-même, est, à certains égards, comme un être en puissance; ainsi, pour l’instruction, elle va de la puissance à l’acte; il en est de même pour la vertu. Or, comme la puissance est par rapport à l’acte comme par rapport à son complément, il est impossible que ce qui de soi est en puissance, puisse être regardé comme fin dernière. Donc il est impossible que l’ame soit à elle-même sa dernière fin. Rien de ce qui est en elle ne peut l’être également, que ce soit puissance, acte ou habitude. Le bien où consiste la fin dernière, est un bien parfait et comblant entièrement l’appétit de l’homme. Or, l’appetit humain, c’est-à-dire la volonté, a pour objet le bien universel. Mais un bien inhérent à l’ame elle-même, n’est qu’un bien particulier, un bien par participation : il est donc impossible qu’un tel bien soit la fin dernière de l’homme. Si nous entendons, au contraire, par fin dernière de l’homme, l’acquisition, la possession ou un usage quelconque de l’objet désiré comme dernière fin, il faut admettre qu’il rentre quelque chose de l’ame dans cette dernière fin, puisque c’est par son ame que l’homme acquiert la béatitude. L’objet que nous désirons, comme fin, est donc celui dans lequel la béatitude consiste, ou qui rend l’homme heureux; mais c’est la possession même de cet objet qui doit porter le nom de béatitude. Par conséquent, il faut dire que la béatitude est quelque chose de l’ame, et que l’objet de la béatitude est quelque chose en dehors de l’ame."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, secundum quod sub illa divisione comprehenduntur omnia bona quae homini sunt appetibilia, sic bonum animae dicitur non solum potentia aut habitus aut actus, sed etiam obiectum, quod est extrinsecum. Et hoc modo nihil prohibet dicere id in quo beatitudo consistit, esse quoddam bonum animae.",
+     "fr": "Je réponds aux arguments : 1° Si, dans la division indiquée, on comprend tous les biens qui peuvent être désirés par l’homme, il faut alors appeler bien de l’ame, non-seulement ce qu’elle est en puissance, en habitude et en acte, mais encore l’objet même extérieur qu’elle désire; et, dans ce sens, on pourra dire aussi que la béatitude consiste dans un certain bien de l’ame."
+    },
+    {
+     "la": "Ad secundum dicendum, quantum ad propositum pertinet, quod beatitudo maxime amatur tanquam bonum concupitum, amicus autem amatur tanquam id cui concupiscitur bonum; et sic etiam homo amat seipsum. Unde non est eadem ratio amoris utrobique. Utrum autem amore amicitiae aliquid homo supra se amet, erit locus considerandi cum de caritate agetur.",
+     "fr": "2° En tant que l’objection touche à l’objet actuel, il faut dire que la béatitude est aimée par-dessus tout, comme un bien que l’on désire, tandis qu’un ami est aimé comme celui à qui on désire un bien; et c’est de la sorte que l’homme s’aime lui-même : il n’y a donc pas de parité entre ces deux sortes d’amour. A savoir maintenant si l’homme aime quelque chose plus que lui-même, d’un amour d’amitié, c’est ce que nous aurons à examiner plus loin, quand il sera question de la charité."
+    },
+    {
+     "la": "Ad tertium dicendum quod beatitudo ipsa, cum sit perfectio animae, est quoddam animae bonum inhaerens, sed id in quo beatitudo consistit, quod scilicet beatum facit, est aliquid extra animam, ut dictum est.",
+     "fr": "3° La béatitude elle-même, étant la perfection de l’ame, doit être considérée comme un bien qui lui est inhérent; mais l’objet dans lequel la béatitude consiste, c’est-à-dire, l’objet qui rend l’homme heureux, est quelque chose en dehors de l’ame, ainsi que nous l’avons déjà dit."
+    }
+   ],
+   "pages": {
+    "fr": [
+     237,
+     240
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 2 a. 8",
+   "titre": {
+    "la": "Utrum beatitudo hominis consistat in aliquo bono creato",
+    "fr": "La béatitude de l’homme consiste-t-elle dans un bien créé?"
+   },
+   "objections": [
+    {
+     "la": "Ad octavum sic proceditur. Videtur quod beatitudo hominis consistat in aliquo bono creato. Dicit enim Dionysius, VII cap. de Div. Nom., quod divina sapientia coniungit fines primorum principiis secundorum, ex quo potest accipi quod summum inferioris naturae sit attingere infimum naturae superioris. Sed summum hominis bonum est beatitudo. Cum ergo Angelus naturae ordine sit supra hominem, ut in primo habitum est; videtur quod beatitudo hominis consistat in hoc quod aliquo modo attingit ad Angelum.",
+     "fr": "Il paroît que la béatitude de l’homme consiste dans un bien créé. 1° L’Aréopagite dit, De div. Nom., IV : « La divine sagesse fait régner l’unité dans ses œuvres, en liant ce qu’il y a d’inférieur dans les unes, avec ce qu’il y a de plus élevé dans les autres. » D’où l’on peut conclure que la suprême élévation d’une nature inférieure est d’atteindre aux dernières limites d’une nature supérieure. Or, la suprême élévation ou le bien suprême de l’homme, c’est la béatitude. Par conséquent, comme l’ange est immédiatement placé au-dessus de l’homme dans l’ordre de la nature, ainsi que nous l’avons établi, première partie, question 108, il semble que la béatitude de l’homme consiste en ce qu’il touche à l’ange d’une certaine façon."
+    },
+    {
+     "la": "Praeterea, ultimus finis cuiuslibet rei est in suo perfecto, unde pars est propter totum, sicut propter finem. Sed tota universitas creaturarum, quae dicitur maior mundus, comparatur ad hominem, qui in VIII Physic. dicitur minor mundus, sicut perfectum ad imperfectum. Ergo beatitudo hominis consistit in tota universitate creaturarum.",
+     "fr": "2° La dernière fin de chaque chose consiste dans son action parfaite : ainsi la partie est pour le tout, comme pour sa fin. Mais l’universalité des créatures, ou ce qu’on nomme le grand monde, est, par rapport à l’homme, appelé le petit monde, comme le parfait, par rapport à l’imparfait. Donc la béatitude de l’homme consiste dans l’universalité des créatures.",
+     "notes_latin": [
+      {
+       "livre": "est, par rapport à l’homme, appelé le petit monde",
+       "latin": "comparatur ad hominem, qui in VIII Physic. dicitur minor mundus",
+       "sens": "est, par rapport à l’homme, qui est appelé le petit monde"
+      }
+     ]
+    },
+    {
+     "la": "Praeterea, per hoc homo efficitur beatus, quod eius naturale desiderium quietat. Sed naturale desiderium hominis non extenditur ad maius bonum quam quod ipse capere potest. Cum ergo homo non sit capax boni quod excedit limites totius creaturae, videtur quod per aliquod bonum creatum homo beatus fieri possit. Et ita beatitudo hominis in aliquo bono creato consistit.",
+     "fr": "3° Ce qui rend l’homme heureux, c’est l’objet où se repose son désir naturel. Or, le désir de l’homme ne sauroit s’étendre à un bien qui dépasse la capacité de son être. Donc, comme l’homme n’a pas une capacité qui dépasse les limites de la création, il semble que l’homme peut trouver son bonheur dans un objet créé; et, de la sorte, c’est dans un bien créé que consiste la béatitude de l’homme."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, XIX de Civ. Dei, *ut vita carnis anima est, ita beata vita hominis Deus est; de quo dicitur, beatus populus cuius dominus Deus eius*.",
+    "fr": "Mais saint Augustin exprime ainsi le contraire, De Civit. Dei, XIX, 26 : « De même que l’ame est la vie du corps, de même Dieu est la vie heureuse de l’homme; » et c’est là ce que dit aussi le Prophète, Ps. CXLIII, 15 : « Heureux le peuple qui a le Seigneur pour son Dieu. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod impossibile est beatitudinem hominis esse in aliquo bono creato. Beatitudo enim est bonum perfectum, quod totaliter quietat appetitum, alioquin non esset ultimus finis, si adhuc restaret aliquid appetendum. Obiectum autem voluntatis, quae est appetitus humanus, est universale bonum; sicut obiectum intellectus est universale verum. Ex quo patet quod nihil potest quietare voluntatem hominis, nisi bonum universale. Quod non invenitur in aliquo creato, sed solum in Deo, quia omnis creatura habet bonitatem participatam. Unde solus Deus voluntatem hominis implere potest; secundum quod dicitur in Psalmo CII, *qui replet in bonis desiderium tuum*. In solo igitur Deo beatitudo hominis consistit.",
+    "fr": "Il est impossible que la béatitude de l’homme se trouve dans un bien créé. La béatitude est le bien parfait, seul capable d’apaiser entièrement notre appétit; car elle ne seroit pas notre fin dernière, si, après l’avoir acquise, il nous restoit encore quelque chose à désirer. Or, l’objet de la volonté, c’est-à-dire, de l’appétit humain, c’est le bien universel, tout comme le vrai universel est l’objet de l’intellect. Il résulte évidemment de là que rien ne peut apaiser la volonté de l’homme, si ce n’est le bien universel; bien qui ne se trouve dans aucune chose créée, mais uniquement en Dieu, parce que la créature ne peut avoir qu’un bien participé. Dieu seul, par conséquent, peut satisfaire et remplir la volonté de l’homme, conformément à cette parole du Prophète, Ps. CII, 5 : « C’est lui qui remplit tous vos désirs, en vous comblant de ses biens. » Donc c’est en Dieu seul que consiste la béatitude de l’homme."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod superius hominis attingit quidem infimum angelicae naturae per quandam similitudinem; non tamen ibi sistit sicut in ultimo fine, sed procedit usque ad ipsum universalem fontem boni, qui est universale obiectum beatitudinis omnium beatorum, tanquam infinitum et perfectum bonum existens.",
+     "fr": "Je réponds aux arguments : 1° Sans doute, la partie supérieure de l’homme touche au dernier degré de la nature angélique, par une sorte de ressemblance; mais l’homme ne s’arrête pas là comme dans sa fin dernière, il remonte jusqu’à la source universelle du bien; car c’est là l’objet universel de la béatitude, pour tous les êtres qui doivent y participer; c’est là le bien infini et parfait."
+    },
+    {
+     "la": "Ad secundum dicendum quod, si totum aliquod non sit ultimus finis, sed ordinetur ad finem ulteriorem, ultimus finis partis non est ipsum totum, sed aliquid aliud. Universitas autem creaturarum, ad quam comparatur homo ut pars ad totum, non est ultimus finis, sed ordinatur in Deum sicut in ultimum finem. Unde bonum universi non est ultimus finis hominis, sed ipse Deus.",
+     "fr": "2° Lorsqu’un tout n’a pas la propriété de fin dernière, et qu’il est lui-même ordonné vers une fin supérieure, ce tout ne sauroit être la fin dernière de chaque partie; cette fin dernière est dans un autre objet. Or, l’universalité des créatures, à laquelle l’homme se rapporte comme la partie à son tout, n’a pas la propriété de fin dernière, elle trouve elle-même cette fin en Dieu. Donc le bien que constitue l’universalité des créatures n’est pas la fin dernière de l’homme, cette fin dernière est en Dieu."
+    },
+    {
+     "la": "Ad tertium dicendum quod bonum creatum non est minus quam bonum cuius homo est capax ut rei intrinsecae et inhaerentis, est tamen minus quam bonum cuius est capax ut obiecti, quod est infinitum. Bonum autem quod participatur ab Angelo, et a toto universo, est bonum finitum et contractum.",
+     "fr": "3° Le bien créé n’est pas inférieur à celui dont l’homme est capable, si l’on considère ce bien comme une chose intrinsèque et inhérente à l’homme; mais il lui est réellement inférieur, si l’on entend, par bien de l’homme, l’objet qui peut le rendre heureux, puisque c’est là un bien infini; tandis que le bien qui se trouve dans l’ange et dans tout l’univers, est un bien participé, et, par conséquent, restreint et fini."
+    }
+   ],
+   "pages": {
+    "fr": [
+     240,
+     242
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. VI : Prima Secundae Summae theologiae a quaestione I ad quaestionem LXX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1891",
+   "url": "https://archive.org/details/operaomniaiussui06thom",
+   "transcription": "https://www.corpusthomisticum.org/sth2001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1891 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   219,
+   242
+  ]
+ },
+ "revision": 1
+}

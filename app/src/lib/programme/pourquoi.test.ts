@@ -20,7 +20,28 @@ const REPONSES: Record<string, string>[] = [
 	{ 'scapulaire-carmel': 'porte', 'scapulaire-saint-michel': 'oui', 'chapelet-selon-le-temps': 'oui' },
 	{ recollection: 'veille', 'recollection-exercice': 'bapteme' },
 	{ recollection: 'premier', 'recollection-exercice': 'bapteme' },
-	{ recollection: 'second', 'recollection-exercice': 'bapteme' }
+	{ recollection: 'second', 'recollection-exercice': 'bapteme' },
+	{
+		...Object.fromEntries(
+			[
+				'communion-spirituelle',
+				'souvenez-vous',
+				'famille',
+				'defunts',
+				'lourdes',
+				'antoine',
+				'therese',
+				'malade',
+				'mere',
+				'pretres',
+				'france',
+				'chemin-de-croix'
+			].map((c) => [`choix:${c}`, 'oui'])
+		),
+		'apostolat-de-la-priere': 'oui',
+		'tiers-ordre-saint-francois': 'oui',
+		'garde-d-honneur': 'oui'
+	}
 ];
 const ANNEES = new Map<string, { annee: typeof CALENDRIER; plan: Pratique[] }>([['2026-2027', { annee: CALENDRIER, plan: PLAN }]]);
 const an = (cle: string) => {

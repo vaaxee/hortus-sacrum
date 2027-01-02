@@ -53,6 +53,8 @@
 	import BoutonLangue from '#lib/BoutonLangue.svelte';
 	import { chargerIndulgences, type Indulgences } from '#lib/indulgences.ts';
 	import { avecSonBouton, plier, rendrePriere, type PriereRendue } from '#lib/langues.ts';
+	import NoteDesIntentions from '#lib/NoteDesIntentions.svelte';
+	import { TEXTES_DES_INTENTIONS } from '#lib/siege-vacant.ts';
 	import { langueDuLatin, rendre } from '#lib/markup.ts';
 	import { contenuDe, minutesDUneRecitation, recitations } from '#lib/programme/bilan.ts';
 	import { cocher } from '#lib/programme/suivi.ts';
@@ -522,6 +524,7 @@
 					<details class="notice" data-section={cleDe(k)}>
 						<summary class="pc">{titreDe(s) || 'Notice'}</summary>
 						<div class="lecture">{@html html(s)}</div>
+						{#if s.texte && TEXTES_DES_INTENTIONS.includes(s.texte)}<NoteDesIntentions />{/if}
 					</details>
 				{:else if hs.length}
 					{#if avecTitre(k) && sections.length > 1}<h2 class="titre-office">{titreDe(s)}</h2>{/if}

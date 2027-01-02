@@ -83,13 +83,14 @@
           {
             "texte": "desgenettes:acte-d-offrande-pour-les-indulgences"
           },
+          {"point": "offrande"},
           {
             "editorial": "## Acte d’abandon à la volonté de Dieu",
-            "quand": {"jours_semaine": [0, 2, 5], "sauf": {"ou": [{"mois": [4]}, {"code_tempora": ["Pent01-4", "Pent01-5", "Pent01-6", "Pent02-0", "Pent02-1", "Pent02-2", "Pent02-3", "Pent02-4"]}]}}
+            "quand": {"jours_semaine": [0, 2, 5], "sauf": {"ou": [{"reponses": {"apostolat-de-la-priere": "oui"}}, {"mois": [4]}, {"code_tempora": ["Pent01-4", "Pent01-5", "Pent01-6", "Pent02-0", "Pent02-1", "Pent02-2", "Pent02-3", "Pent02-4"]}]}}
           },
           {
             "texte": "thesaurisons:suscipe",
-            "quand": {"jours_semaine": [0, 2, 5], "sauf": {"ou": [{"mois": [4]}, {"code_tempora": ["Pent01-4", "Pent01-5", "Pent01-6", "Pent02-0", "Pent02-1", "Pent02-2", "Pent02-3", "Pent02-4"]}]}}
+            "quand": {"jours_semaine": [0, 2, 5], "sauf": {"ou": [{"reponses": {"apostolat-de-la-priere": "oui"}}, {"mois": [4]}, {"code_tempora": ["Pent01-4", "Pent01-5", "Pent01-6", "Pent02-0", "Pent02-1", "Pent02-2", "Pent02-3", "Pent02-4"]}]}}
           },
           {
             "editorial": "## Acte d’intention de communion spirituelle perpétuelle",
@@ -104,11 +105,11 @@
           },
           {
             "editorial": "## Recommandation de la journée",
-            "quand": {"jours_semaine": [1, 3, 6], "sauf": {"ou": [{"mois": [4]}, {"code_tempora": ["Pent01-4", "Pent01-5", "Pent01-6", "Pent02-0", "Pent02-1", "Pent02-2", "Pent02-3", "Pent02-4"]}]}}
+            "quand": {"jours_semaine": [1, 3, 6], "sauf": {"ou": [{"reponses": {"apostolat-de-la-priere": "oui"}}, {"mois": [4]}, {"code_tempora": ["Pent01-4", "Pent01-5", "Pent01-6", "Pent02-0", "Pent02-1", "Pent02-2", "Pent02-3", "Pent02-4"]}]}}
           },
           {
             "texte": "ench1952:entre-vos-mains-saint-edmond",
-            "quand": {"jours_semaine": [1, 3, 6], "sauf": {"ou": [{"mois": [4]}, {"code_tempora": ["Pent01-4", "Pent01-5", "Pent01-6", "Pent02-0", "Pent02-1", "Pent02-2", "Pent02-3", "Pent02-4"]}]}}
+            "quand": {"jours_semaine": [1, 3, 6], "sauf": {"ou": [{"reponses": {"apostolat-de-la-priere": "oui"}}, {"mois": [4]}, {"code_tempora": ["Pent01-4", "Pent01-5", "Pent01-6", "Pent02-0", "Pent02-1", "Pent02-2", "Pent02-3", "Pent02-4"]}]}}
           },
           {
             "partie": "Devoir de charité du jour"
@@ -192,6 +193,32 @@
           }
         ]
       }
+    },
+    {
+      "id": "prog:communion-spirituelle",
+      "titre": "Communion spirituelle",
+      "motif": {"fins": ["adoration", "demande"], "objets": ["eucharistie"], "note": "désirer la communion quand on ne peut communier",
+        "pourquoi": [
+          {"texte": "Chaque matin, la communion spirituelle de saint Alphonse, que vous avez ajoutée.", "source": "Votre choix ; livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 314 ; le matin : choix de l’app"}
+        ]},
+      "revision": 1,
+      "source": "Questionnaire pour tous (docs/conception/QUESTIONNAIRE_2027-01.md, § 7 ; accord de l’utilisateur du 1er janv. 2027) : au choix, jamais coché d’avance ; Beringer 1925, t. I, n° 314, p. 159-160, relu sur l’image ; Ench. 1952, n° 164",
+      "insertions": [
+        {"hote": "prog:priere-du-matin", "point": "fin", "quand": {"reponses": {"choix:communion-spirituelle": "oui"}}, "sections": [{"partie": "Communion spirituelle"}, {"texte": "beringer:communion-spirituelle-saint-alphonse"}]}
+      ]
+    },
+    {
+      "id": "prog:offrande-apostolat",
+      "titre": "Offrande de l’Apostolat de la prière",
+      "motif": {"fins": ["adoration", "intercession"], "objets": ["sacre-coeur"], "note": "pour qui est inscrit à l’Apostolat de la prière : l’offrande de chaque jour, à la place de l’acte d’abandon ou de la recommandation de la journée",
+        "pourquoi": [
+          {"texte": "Vous êtes de l’Apostolat de la prière : chaque matin, l’offrande de la journée. Aucune formule n’est imposée ; celle-ci est du P. Ramière.", "source": "Votre réponse ; livres anciens : Ramière, L’Apostolat de la prière, 1864 ; Beringer, Les Indulgences, 1925, t. II, n° 231"}
+        ]},
+      "revision": 1,
+      "source": "Questionnaire pour tous (docs/conception/QUESTIONNAIRE_2027-01.md, § 7 ; accord de l’utilisateur du 1er janv. 2027) : au choix, jamais coché d’avance ; Beringer 1925, t. II, n° 231, p. 145-150 ; la seule formule d’offrande du P. Ramière",
+      "insertions": [
+        {"hote": "prog:priere-du-matin", "point": "offrande", "quand": {"reponses": {"apostolat-de-la-priere": "oui"}}, "sections": [{"editorial": "## Offrande de l’Apostolat de la prière"}, {"texte": "ramiere:offrande-quotidienne", "extrait": {"de": "« Mon Dieu, je vous offre toutes les actions", "a": "*On pourrait même se contenter"}}]}
+      ]
     },
     {
       "id": "prog:salve-regina",
@@ -523,6 +550,71 @@
         ],
         "sous_titre": {"selon": "jour_semaine", "valeurs": ["Mystères glorieux", "Mystères joyeux", "Mystères douloureux", "Mystères glorieux", "Mystères joyeux", "Mystères douloureux", "Mystères glorieux"]}
       }
+    },
+    {
+      "id": "prog:souvenez-vous",
+      "titre": "Souvenez-vous",
+      "motif": {"fins": ["demande"], "objets": ["sainte-vierge"], "note": "la prière de saint Bernard à la sainte Vierge",
+        "pourquoi": [
+          {"texte": "À la fin du chapelet, le Souvenez-vous, que vous avez ajouté.", "source": "Votre choix ; texte : Thésaurisons pour le ciel, 1941, n° 123 ; à la fin du chapelet : choix de l’app"}
+        ]},
+      "revision": 1,
+      "source": "Questionnaire pour tous (docs/conception/QUESTIONNAIRE_2027-01.md, § 7 ; accord de l’utilisateur du 1er janv. 2027) : au choix, jamais coché d’avance ; texte déjà livré ; Ench. 1952, n° 339",
+      "insertions": [
+        {"hote": "prog:chapelet", "point": "fin", "quand": {"reponses": {"choix:souvenez-vous": "oui"}}, "sections": [{"partie": "Souvenez-vous"}, {"texte": "weber:souvenez-vous"}]}
+      ]
+    },
+    {
+      "id": "prog:notre-dame-de-lourdes",
+      "titre": "Prière à Notre-Dame de Lourdes",
+      "motif": {"fins": ["demande"], "objets": ["sainte-vierge"], "note": "confier ses besoins à Notre-Dame de Lourdes",
+        "pourquoi": [
+          {"texte": "À la fin du chapelet, la prière à Notre-Dame de Lourdes, que vous avez ajoutée.", "source": "Votre choix ; livre ancien : Weber, Notre Mère, 1899, p. 444 ; à la fin du chapelet : choix de l’app"}
+        ]},
+      "revision": 1,
+      "source": "Questionnaire pour tous (docs/conception/QUESTIONNAIRE_2027-01.md, § 7 ; accord de l’utilisateur du 1er janv. 2027) : au choix, jamais coché d’avance ; texte déjà livré",
+      "insertions": [
+        {"hote": "prog:chapelet", "point": "fin", "quand": {"reponses": {"choix:lourdes": "oui"}}, "sections": [{"partie": "À Notre-Dame de Lourdes"}, {"texte": "weber:priere-notre-dame-de-lourdes"}]}
+      ]
+    },
+    {
+      "id": "prog:priere-d-une-mere",
+      "titre": "Prière d’une mère",
+      "motif": {"fins": ["demande", "intercession"], "objets": ["sainte-vierge"], "note": "une mère confie son époux et ses enfants à la sainte Vierge, le samedi",
+        "pourquoi": [
+          {"texte": "Le samedi, jour de la sainte Vierge, la prière d’une mère, que vous avez ajoutée.", "source": "Votre choix ; livre ancien : Dufriche-Desgenettes, Manuel de l’Archiconfrérie, 1852, p. 452-453 ; le samedi : choix de l’app"}
+        ]},
+      "revision": 1,
+      "source": "Questionnaire pour tous (docs/conception/QUESTIONNAIRE_2027-01.md, § 7 ; accord de l’utilisateur du 1er janv. 2027) : au choix, jamais coché d’avance ; texte déjà livré ; le samedi, jour dédié à la sainte Vierge (cycles.json)",
+      "insertions": [
+        {"hote": "prog:chapelet", "point": "fin", "quand": {"jours_semaine": [6], "reponses": {"choix:mere": "oui"}}, "sections": [{"partie": "Prière d’une mère"}, {"texte": "desgenettes:priere-d-une-mere"}]}
+      ]
+    },
+    {
+      "id": "prog:pour-les-pretres",
+      "titre": "Pour les prêtres",
+      "motif": {"fins": ["intercession"], "objets": ["sainte-vierge"], "note": "demander de nombreux et de saints prêtres",
+        "pourquoi": [
+          {"texte": "À la fin du chapelet, une invocation pour les prêtres, que vous avez ajoutée.", "source": "Votre choix ; Enchiridion de 1952, n° 604 ; à la fin du chapelet : choix de l’app"}
+        ]},
+      "revision": 1,
+      "source": "Questionnaire pour tous (docs/conception/QUESTIONNAIRE_2027-01.md, § 7 ; accord de l’utilisateur du 1er janv. 2027) : au choix, jamais coché d’avance ; Ench. 1952, n° 604, p. 467, relu sur l’image",
+      "insertions": [
+        {"hote": "prog:chapelet", "point": "fin", "quand": {"reponses": {"choix:pretres": "oui"}}, "sections": [{"partie": "Pour les prêtres"}, {"texte": "ench1952:marie-reine-du-clerge"}]}
+      ]
+    },
+    {
+      "id": "prog:pour-la-france",
+      "titre": "Pour la France",
+      "motif": {"fins": ["demande", "intercession"], "objets": ["jesus-christ", "coeur-immacule"], "note": "prier pour la France, et invoquer sainte Jeanne d’Arc",
+        "pourquoi": [
+          {"texte": "À la fin du chapelet, la prière pour la France, que vous avez ajoutée.", "source": "Votre choix ; livre ancien : Dufriche-Desgenettes, Manuel de l’Archiconfrérie, 1852, p. 453 ; Enchiridion de 1952, n° 573 ; à la fin du chapelet : choix de l’app"}
+        ]},
+      "revision": 1,
+      "source": "Questionnaire pour tous (docs/conception/QUESTIONNAIRE_2027-01.md, § 7 ; accord de l’utilisateur du 1er janv. 2027) : au choix, jamais coché d’avance ; prière déjà livrée ; invocation : Ench. 1952, n° 573, p. 443, relue sur l’image",
+      "insertions": [
+        {"hote": "prog:chapelet", "point": "fin", "quand": {"reponses": {"choix:france": "oui"}}, "sections": [{"partie": "Pour la France"}, {"texte": "desgenettes:priere-salut-de-la-france"}, {"texte": "ench1952:sainte-jeanne-d-arc"}]}
+      ]
     },
     {
       "id": "prog:petite-couronne",
@@ -1970,6 +2062,49 @@
       }
     },
     {
+      "id": "prog:chemin-de-croix",
+      "titre": "Chemin de la Croix",
+      "motif": {"fins": ["demande", "propitiation", "adoration"], "objets": ["passion"], "note": "le vendredi, jour de la Passion ; il s’arrête au temps pascal, à Noël et aux grandes fêtes",
+        "pourquoi": [
+          {"texte": "Le vendredi, jour de la Passion, le chemin de la Croix de saint Alphonse, que vous avez ajouté.", "source": "Votre choix ; livre ancien : saint Alphonse de Liguori, 1841"}
+        ]},
+      "revision": 1,
+      "quand": {"jours_semaine": [5], "reponses": {"choix:chemin-de-croix": "oui"}, "sauf": {"ou": [{"tempora": ["Temps pascal"]}, {"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"office": "^Épiphanie de Notre-Seigneur$"}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Dédicace de S\\. Michel Archange|Toussaint)$"}, {"reponses": {"recollection": ["seul", "second"], "recollection-exercice": "passion"}}]}},
+      "source": "Questionnaire pour tous (docs/conception/QUESTIONNAIRE_2027-01.md, § 7 ; accord de l’utilisateur du 1er janv. 2027) : au choix, jamais coché d’avance ; texte déjà livré ; le chemin de croix s’arrête au temps pascal ; il cède aussi à Noël, aux fêtes que la dévotion du lundi respecte déjà, et à la récollection du mois quand elle le porte",
+      "page": {"moment": "journee", "ordre": 62, "sections": [
+        {"texte": "liguori1841:chemin-de-croix"}
+      ]}
+    },
+    {
+      "id": "prog:douze-pater",
+      "titre": "Douze Pater, Ave et Gloria",
+      "motif": {"fins": ["adoration", "demande"], "objets": ["trinite", "sainte-vierge"], "note": "pour les tertiaires de saint François qui ne disent ni le bréviaire ni le petit Office",
+        "pourquoi": [
+          {"texte": "Vous êtes du tiers-ordre de saint François : sa règle demande ces douze Pater à qui ne dit ni le bréviaire ni le petit Office.", "source": "Votre réponse ; livre ancien : Beringer, Les Indulgences, 1925, t. II, n° 372, p. 363"}
+        ]},
+      "revision": 1,
+      "duree": 12,
+      "quand": {"reponses": {"tiers-ordre-saint-francois": "oui"}},
+      "source": "Questionnaire pour tous (docs/conception/QUESTIONNAIRE_2027-01.md, § 7 ; accord de l’utilisateur du 1er janv. 2027) : au choix, jamais coché d’avance ; Beringer 1925, t. II, n° 372, § 7, p. 363, relu sur l’image",
+      "page": {"moment": "journee", "ordre": 63, "sections": [
+        {"texte": "beringer:douze-pater-tiers-ordre"}
+      ]}
+    },
+    {
+      "id": "prog:heure-de-garde",
+      "titre": "Offrande de l’Heure de garde",
+      "motif": {"fins": ["reparation", "adoration"], "objets": ["sacre-coeur"], "note": "pour les associés de la Garde d’honneur : offrir l’heure choisie, sans rien changer à ses occupations",
+        "pourquoi": [
+          {"texte": "Vous êtes de la Garde d’honneur : à l’heure que vous avez choisie, offrez-la, sans rien changer à vos occupations.", "source": "Votre réponse ; livres anciens : Manuel de la Garde d’honneur, 1886, p. 131-132 ; Beringer, Les Indulgences, 1925, t. II, n° 227"}
+        ]},
+      "revision": 1,
+      "quand": {"reponses": {"garde-d-honneur": "oui"}},
+      "source": "Questionnaire pour tous (docs/conception/QUESTIONNAIRE_2027-01.md, § 7 ; accord de l’utilisateur du 1er janv. 2027) : au choix, jamais coché d’avance ; texte déjà livré ; Beringer 1925, t. II, n° 227, p. 138-139",
+      "page": {"moment": "journee", "ordre": 64, "sections": [
+        {"texte": "garde1886:offrande-heure-de-garde"}
+      ]}
+    },
+    {
       "id": "prog:devotion-dimanche",
       "titre": "Dévotion du dimanche : la très sainte Trinité",
       "motif": {"fins": ["louange", "action-de-graces"], "objets": ["trinite"], "note": "dédicace du dimanche : la très sainte Trinité (cycles.json)",
@@ -2044,7 +2179,7 @@
         "ordre": 70,
         "sections": [
           {"texte": {"selon": "quand", "cas": [{"quand": {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"office": "^Épiphanie de Notre-Seigneur$"}]}, "texte": "eudes1905:elevation-mystere-enfance"}, {"quand": {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"]}, "texte": "mechtilde1921:cinq-joies-de-la-resurrection"}, {"quand": {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, "texte": "anselme1848:t2-meditation-14-au-saint-esprit"}, {"quand": {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, "texte": "precieuxsang1890:sept-allegresses-de-marie"}, {"quand": {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Dédicace de S\\. Michel Archange)$"}, "texte": "gertrude:invocation-tous-les-saints"}, {"quand": {"office": "^Le Très Précieux Sang"}, "texte": "jardin:les-sept-offrandes-du-precieux-sang"}]}},
-          {"texte": "paroissien:de-profundis", "quand": {"sauf": {"ou": [{"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"office": "^Épiphanie de Notre-Seigneur$"}]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Dédicace de S\\. Michel Archange)$"}, {"office": "^Le Très Précieux Sang"}]}}},
+          {"texte": "paroissien:de-profundis", "quand": {"sauf": {"ou": [{"reponses": {"choix:defunts": "oui"}}, {"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"office": "^Épiphanie de Notre-Seigneur$"}]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Dédicace de S\\. Michel Archange)$"}, {"office": "^Le Très Précieux Sang"}]}}},
           {"texte": {"selon": "rotation", "roue": "roue:gertrude-1", "unite": "semaine", "parmi": ["gertrude:quatre-prieres-morts", "gertrude:pater-pour-les-morts"]}, "quand": {"sauf": {"ou": [{"ou": [{"dates": ["12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31", "01-01"]}, {"office": "^Épiphanie de Notre-Seigneur$"}]}, {"code_tempora": ["Pasc0-0", "Pasc0-1", "Pasc0-2", "Pasc0-3", "Pasc0-4", "Pasc0-5", "Pasc0-6", "Pasc1-0"]}, {"code_tempora": ["Pasc7-0", "Pasc7-1", "Pasc7-2", "Pasc7-3", "Pasc7-4", "Pasc7-5", "Pasc7-6"]}, {"office": "^(Immaculée Conception|Annonciation|Assomption) de la Bienheureuse Vierge Marie$", "sauf": {"tempora": ["Temps du Carême", "Temps de la Passion"]}}, {"office": "^(Nativité de Saint Jean-Baptiste|Les Ss\\. Apôtres Pierre et Paul|Dédicace de S\\. Michel Archange)$"}, {"office": "^Le Très Précieux Sang"}]}}},
           {"texte": "desgenettes:louanges-de-la-semaine", "extrait": {"section": "## Le lundi."}, "quand": {"mois": [8]}}
         ]
@@ -3414,6 +3549,19 @@
       ]
     },
     {
+      "id": "prog:pour-vos-defunts",
+      "titre": "Pour vos défunts",
+      "motif": {"fins": ["intercession", "propitiation"], "objets": ["ames-du-purgatoire"], "note": "le De profundis chaque soir ; le lundi, il quitte la dévotion du jour pour ne se dire qu’une fois",
+        "pourquoi": [
+          {"texte": "Chaque soir, le De profundis pour vos défunts, que vous avez ajouté.", "source": "Votre choix ; livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 614 ; le soir : choix de l’app"}
+        ]},
+      "revision": 1,
+      "source": "Questionnaire pour tous (docs/conception/QUESTIONNAIRE_2027-01.md, § 7 ; accord de l’utilisateur du 1er janv. 2027) : au choix, jamais coché d’avance ; texte déjà livré ; Beringer, t. I, n° 614, p. 322 ; Ench. 1952, n° 585 ; juste après la prière du jour pour les âmes du purgatoire, qui nomme ce psaume",
+      "insertions": [
+        {"hote": "prog:priere-du-soir", "point": "fin", "quand": {"reponses": {"choix:defunts": "oui"}}, "sections": [{"texte": "paroissien:de-profundis"}]}
+      ]
+    },
+    {
       "id": "prog:sainte-famille",
       "titre": "A la Sainte Famille",
       "motif": {
@@ -3595,6 +3743,58 @@
             }
           ]
         }
+      ]
+    },
+    {
+      "id": "prog:pour-votre-famille",
+      "titre": "Prière de la famille chrétienne",
+      "motif": {"fins": ["demande", "intercession"], "objets": ["trinite", "jesus-christ", "sainte-vierge", "saint-joseph"], "note": "confier sa maison et les siens à Dieu ; en février et à sa fête, la prière à la Sainte Famille prend sa place",
+        "pourquoi": [
+          {"texte": "Chaque soir, la prière de la famille chrétienne, que vous avez ajoutée.", "source": "Votre choix ; livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 536 ; le soir : choix de l’app"}
+        ]},
+      "revision": 1,
+      "source": "Questionnaire pour tous (docs/conception/QUESTIONNAIRE_2027-01.md, § 7 ; accord de l’utilisateur du 1er janv. 2027) : au choix, jamais coché d’avance ; Beringer 1925, t. I, n° 536, p. 283-284, relu sur l’image ; jamais le même soir que prog:sainte-famille",
+      "insertions": [
+        {"hote": "prog:priere-du-soir", "point": "fin", "quand": {"sauf": {"ou": [{"mois": [2]}, {"office": "^Sainte Famille"}], "sauf": {"reponses": {"choix:mois": "non"}}}, "reponses": {"choix:famille": "oui"}}, "sections": [{"texte": "beringer:priere-de-la-famille-chretienne"}]}
+      ]
+    },
+    {
+      "id": "prog:pour-un-malade",
+      "titre": "Pour un malade",
+      "motif": {"fins": ["intercession"], "objets": ["jesus-christ"], "note": "demander pour un malade la patience et son salut",
+        "pourquoi": [
+          {"texte": "Chaque soir, la prière pour un malade, que vous avez ajoutée.", "source": "Votre choix ; livre ancien : Prières de sainte Gertrude, trad. d’Alcantara, 1867, p. 283-284 ; le soir : choix de l’app"}
+        ]},
+      "revision": 1,
+      "source": "Questionnaire pour tous (docs/conception/QUESTIONNAIRE_2027-01.md, § 7 ; accord de l’utilisateur du 1er janv. 2027) : au choix, jamais coché d’avance ; texte déjà livré",
+      "insertions": [
+        {"hote": "prog:priere-du-soir", "point": "fin", "quand": {"reponses": {"choix:malade": "oui"}}, "sections": [{"texte": "alcantara1867:pour-un-malade"}]}
+      ]
+    },
+    {
+      "id": "prog:saint-antoine-du-mardi",
+      "titre": "À saint Antoine de Padoue",
+      "motif": {"fins": ["demande"], "objets": ["saints"], "note": "le mardi, jour de saint Antoine ; pendant les treize mardis, leur prière suffit",
+        "pourquoi": [
+          {"texte": "Le mardi est le jour de saint Antoine de Padoue : sa prière, que vous avez ajoutée.", "source": "Votre choix ; livre ancien : Beringer, Les Indulgences, 1925, t. I, n° 503 et 783 ; le soir : choix de l’app"}
+        ]},
+      "revision": 1,
+      "source": "Questionnaire pour tous (docs/conception/QUESTIONNAIRE_2027-01.md, § 7 ; accord de l’utilisateur du 1er janv. 2027) : au choix, jamais coché d’avance ; Beringer 1925, t. I, n° 503, p. 267, et n° 783, p. 399, relus sur l’image ; les treize mardis (plan de l’année) passent devant",
+      "insertions": [
+        {"hote": "prog:priere-du-soir", "point": "fin", "quand": {"jours_semaine": [2], "sauf": {"autour": {"ancre": "06-13", "de": -90, "a": 0}, "sauf": {"reponses": {"choix:longues": "non"}}}, "reponses": {"choix:antoine": "oui"}}, "sections": [{"texte": "beringer:saint-antoine-grace-determinee"}]}
+      ]
+    },
+    {
+      "id": "prog:sainte-therese-du-soir",
+      "titre": "Oraison de sainte Thérèse de l’Enfant Jésus",
+      "motif": {"fins": ["demande"], "objets": ["saints"], "note": "demander d’aimer Dieu et de le faire aimer",
+        "pourquoi": [
+          {"texte": "Chaque soir, l’oraison de sainte Thérèse de l’Enfant Jésus, que vous avez ajoutée.", "source": "Votre choix ; Enchiridion de 1952, n° 577 ; le soir : choix de l’app"}
+        ]},
+      "revision": 1,
+      "source": "Questionnaire pour tous (docs/conception/QUESTIONNAIRE_2027-01.md, § 7 ; accord de l’utilisateur du 1er janv. 2027) : au choix, jamais coché d’avance ; Ench. 1952, n° 577, p. 446, relu sur l’image",
+      "insertions": [
+        {"hote": "prog:priere-du-soir", "point": "fin", "quand": {"reponses": {"choix:therese": "oui"}}, "sections": [{"texte": "ench1952:sainte-therese-de-l-enfant-jesus"}]}
       ]
     },
     {
@@ -3992,7 +4192,13 @@
       "sections": [
         {
           "texte": "jardin:premiers-samedis-du-mois"
-        }
+        },
+        {"partie": "Prière de réparation à la sainte Vierge"},
+        {"texte": "thesaurisons:reparation-injures-sainte-vierge"},
+        {"partie": "Consécration au Cœur de Marie"},
+        {"texte": "desgenettes:oraison-consecration-coeur-de-marie"},
+        {"partie": "Le quart d’heure : les quinze mystères du Rosaire", "replie": true},
+        {"texte": "liguori1841:quinze-mysteres-rosaire"}
       ]
     },
     "douze-samedis-avant-l-immaculee-conception": {
@@ -4457,6 +4663,12 @@
       "entrees": ["prog:jesus-doux-et-humble", "prog:heure-sainte"],
       "raison": "Le jeudi, l'invocation est aussi dans les trois couronnes de l'heure sainte, à chaque mystère : elle y fait partie de la prière, qui n'est pas coupée. L'heure sainte est facultative ; le soir, l'invocation reste dite chaque jour du mois sans exception, et l'indulgence partielle (Ench. 1952, n° 227, 500 jours) se gagne chaque fois.",
       "source": "Décision de l'utilisateur du 31 déc. 2026 (docs/REPRISE.md, « Heure sainte du jeudi »)"
+    },
+    {
+      "texte": "beringer:douze-pater-tiers-ordre",
+      "entrees": ["prog:douze-pater", "prog:saint-antoine-du-mardi", "prog:neuvaine-trinite"],
+      "raison": "Le texte des douze Pater nomme seulement le Pater, l'Ave et le Gloria à dire ; d'autres prières finissent par les mêmes noms. Ce sont des renvois, non une prière redite.",
+      "source": "Beringer 1925, t. II, n° 372, p. 363 (docs/conception/QUESTIONNAIRE_2027-01.md, § 7)"
     }
   ],
   "renvois": [

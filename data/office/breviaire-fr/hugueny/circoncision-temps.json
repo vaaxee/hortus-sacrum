@@ -1,0 +1,2912 @@
+{
+ "titre": "Bréviaire romain en français (Hugueny) : propre du temps, 6. du 1er au 5 janvier (Circoncision, Saint Nom de Jésus, octaves, vigile de l'Épiphanie)",
+ "source": {
+  "ouvrage": "Le Bréviaire romain, textes latins et français, par le P. Étienne Hugueny, O. P., avec la collaboration de l’abbé Obert",
+  "edition": "Paris, Labergerie, 1934 (nouvelle édition 1947) ; scan de la Bibliothèque Saint Libère sur archive.org",
+  "volumes": {
+   "t2": {
+    "titre": "Propre du temps, fascicule 2",
+    "url": "https://archive.org/details/le-breviaire-romain-propre-du-temps-fascicule-2-000001181"
+   }
+  }
+ },
+ "droits": "Hugueny mort en 1942 ; date de mort de l’abbé Obert non trouvée, droits non établis. L’utilisateur a décidé le 31 décembre 2026 de transcrire quand même.",
+ "methode": "Français lu sur l'image de chaque page, puis comparé mot à mot à deux lectures de machine (Tesseract sur la colonne française, et texte d'archive.org) ; écarts tranchés sur l'image. Lignes de vers rendues par un saut de ligne ; coupures de fin de ligne recollées ; espace avant ; : ? ! uniformisée ; numéros de verset, appels de note, notes et rubriques non repris.",
+ "abreges": "Antiennes abrégées de la récitation : premiers mots extraits de l'antienne entière, comme en latin (« note »). La réclame d'un répons, abrégée dans le livre, est rendue par la partie entière après l'étoile, comme en latin.",
+ "alignement": "« la » : ligne, ou suite de lignes, telle que la portent les paragraphes de data/office/breviaire/<année>/communs.json ; « la_sha1 » : 12 premiers caractères de son SHA-1. « heure » : heure où le livre donne ce français ; le même latin peut en avoir un autre à l’autre heure. « apres » : la pièce vaut seulement quand la ligne latine précédente est celle-là, et l’emporte alors sur la pièce sans « apres ». « page » : page imprimée du volume « corps », sauf « source ». « lecture » : point douteux ou coquille. « heure » nomme ici toutes les heures où le Bréviaire livré dit cette ligne. Quand un texte revient dans le livre avec un français un peu différent, le premier est donné, et l'autre noté.",
+ "pieces": [
+  {
+   "la_sha1": "f22f41196e8a",
+   "la": "[r]Ant.[/r] Christus natus est nobis: * Veníte, adorémus.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Le Christ nous est né, * Venez, adorons-le.",
+   "page": "155",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "f1a134859ae5",
+   "la": "Jesu, Redémptor ómnium,\nQuem lucis ante oríginem\nParem patérnæ glóriæ\nPater suprémus édidit.",
+   "heure": "matines, vêpres",
+   "fr": "O Jésus, Rédempteur du monde, avant l'essor de la lumière, vous faisant l'égal de sa gloire, le Père suprême vous engendra.",
+   "page": "153",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "1b4dfcb29638",
+   "la": "Tu lumen, et splendor Patris,\nTu spes perénnis ómnium,\nInténde quas fundunt preces\nTui per orbem sérvuli.",
+   "heure": "matines, vêpres",
+   "fr": "Vous, lumière et splendeur du Père, vous, l'espoir immortel de tous, écoutez les prières qu'exhalent vos serviteurs du monde entier.",
+   "page": "153",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "b3224dd66cee",
+   "la": "Meménto, rerum Cónditor,\nNostri quod olim córporis,\nSacráta ab alvo Vírginis\nNascéndo, formam súmpseris.",
+   "heure": "matines, vêpres",
+   "fr": "Souvenez-vous, ô Créateur, qu'un jour vous avez pris un corps semblable au nôtre, par la naissance au sein consacré de la Vierge.",
+   "page": "153",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "5e50a88d82ab",
+   "la": "Testátur hoc præsens dies,\nCurrens per anni círculum,\nQuod solus e sinu Patris\nMundi salus advéneris.",
+   "heure": "matines, vêpres",
+   "fr": "Il atteste, ce jour présent que ramène le cycle annuel, que seul, sortant du sein du Père, vous êtes venu sauver le monde.",
+   "page": "154",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "9eb52009166d",
+   "la": "Hunc astra, tellus, ǽquora,\nHunc omne, quod cælo subest,\nSalútis auctórem novæ\nNovo salútat cántico.",
+   "heure": "matines, vêpres",
+   "fr": "Les astres, la terre, la mer et tout ce qui est sous le ciel saluent par un nouveau cantique cet auteur du salut nouveau.",
+   "page": "154",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "55ac25785267",
+   "la": "Et nos, beáta quos sacri\nRigávit unda sánguinis,\nNatális ob diem tui\nHymni tribútum sólvimus.",
+   "heure": "matines, vêpres",
+   "fr": "Et nous, lavés par l'onde heureuse de votre sang si précieux, pour le jour de votre naissance, nous offrons le tribut d'une hymne.",
+   "page": "154",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "303a25a2c2a6",
+   "la": "[r]Ant.[/r] Dóminus dixit * ad me: Fílius meus es tu, ego hódie génui te.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Le Seigneur m'a dit : Tu es mon Fils, je t'ai engendré aujourd'hui.",
+   "page": "155",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "2f61e0c6170c",
+   "la": "[r]Ant.[/r] Dóminus dixit ad me: Fílius meus es tu, ego hódie génui te.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Le Seigneur m'a dit : Tu es mon Fils, je t'ai engendré aujourd'hui.",
+   "page": "155",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "b55affe00e19",
+   "la": "[r]Ant.[/r] In sole pósuit * tabernáculum suum: et ipse tamquam sponsus procédens de thálamo suo.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Dans le soleil, il a placé sa tente, et lui-même est comme un époux sortant de sa chambre nuptiale.",
+   "page": "157",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "a11dc656a90a",
+   "la": "[r]Ant.[/r] In sole pósuit tabernáculum suum: et ipse tamquam sponsus procédens de thálamo suo.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Dans le soleil, il a placé sa tente, et lui-même est comme un époux sortant de sa chambre nuptiale.",
+   "page": "157",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "3ae62b1f56f4",
+   "la": "℣. Tamquam sponsus.",
+   "heure": "matines",
+   "fr": "℣. Comme un époux.",
+   "page": "160",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "6be85346eb37",
+   "la": "℟. Dóminus procédens de thálamo suo.",
+   "heure": "matines",
+   "fr": "℟. Le Seigneur sort de sa chambre nuptiale.",
+   "page": "160",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "f11ee7856cc0",
+   "la": "Quid ergo dicémus invenísse Abraham patrem nostrum secúndum carnem?",
+   "heure": "matines",
+   "fr": "Quel avantage dirons-nous donc qu'Abraham notre père, a obtenu par la chair ?",
+   "page": "160",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "3e3df54bc7c2",
+   "la": "Quid enim dicit Scriptúra? Crédidit Abraham Deo: et reputátum est illi ad justítiam.",
+   "heure": "matines",
+   "fr": "Que dit en effet l'Écriture ? Abraham crut à Dieu ; et cela lui fut imputé à justice.",
+   "page": "161",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "f358b6d2c407",
+   "la": "Ei autem, qui operátur, merces non imputátur secúndum grátiam, sed secúndum débitum.",
+   "heure": "matines",
+   "fr": "Or à celui qui fait des œuvres, la récompense n'est pas donnée comme une grâce, mais comme un dû.",
+   "page": "161",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "87549d439f72",
+   "la": "Ei vero, qui non operátur, credénti autem in eum, qui justíficat ímpium, reputátur fides ejus ad justítiam secúndum propósitum grátiæ Dei.",
+   "heure": "matines",
+   "fr": "Tandis qu'à celui qui ne fait point d'œuvres, mais croit en celui qui justifie l'impie, sa foi lui est imputée à justice, selon le dessein de la grâce de Dieu.",
+   "page": "161",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "62abe3141a9d",
+   "la": "Sicut et David dicit beatitúdinem hóminis, cui Deus accépto fert justítiam sine opéribus:",
+   "heure": "matines",
+   "fr": "C'est ainsi que David nous dit la béatitude de l'homme auquel Dieu par bienveillance confère la justice sans les œuvres :",
+   "page": "161",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "db03261d7f0c",
+   "la": "Beáti, quorum remíssæ sunt iniquitátes, et quorum tecta sunt peccáta.",
+   "heure": "matines",
+   "fr": "Bienheureux ceux dont les iniquités sont remises et dont les péchés sont couverts.",
+   "page": "161",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "a9557d80d44a",
+   "la": "Beátus vir, cui non imputávit Dóminus peccátum.",
+   "heure": "matines",
+   "fr": "Bienheureux l'homme auquel Dieu n'a pas imputé son péché.",
+   "page": "161",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "14342c0165e8",
+   "la": "℟. Ecce Agnus Dei, ecce qui tollit peccáta mundi: ecce de quo dicébam vobis: Qui post me venit, ante me factus est:",
+   "heure": "matines",
+   "fr": "℟. Voici l'Agneau de Dieu, voici celui qui enlève les péchés du monde ; voici celui dont je vous disais : Celui qui vient après moi, a été fait avant moi.",
+   "page": "161",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "8a9e2f3f89cf",
+   "la": "* Cujus non sum dignus corrígiam calceaménti sólvere.",
+   "heure": "matines",
+   "fr": "* De qui je ne suis pas digne de délier la courroie de sa chaussure,",
+   "page": "161",
+   "source": "t2",
+   "lecture": "virgule à la fin : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "la courroie de sa chaussure,",
+     "la courroie de sa chaussure."
+    ]
+   ]
+  },
+  {
+   "la_sha1": "0742a5984ed8",
+   "la": "℣. Qui de terra est, de terra lóquitur: qui de cælo venit, super omnes est.",
+   "heure": "matines",
+   "fr": "℣. Celui qui vient de la terre, parle de la terre ; celui qui vient du ciel est au-dessus de tous.",
+   "page": "161",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "bb2222e6ea35",
+   "la": "℟. Cujus non sum dignus corrígiam calceaménti sólvere.",
+   "heure": "matines",
+   "fr": "℟. De qui je ne suis pas digne de délier la courroie de sa chaussure,",
+   "page": "161",
+   "source": "t2",
+   "lecture": "virgule à la fin : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "la courroie de sa chaussure,",
+     "la courroie de sa chaussure."
+    ]
+   ]
+  },
+  {
+   "la_sha1": "15cd67b9c113",
+   "la": "Beatitúdo ergo hæc in circumcisióne tantum manet, an étiam in præpútio? Dícimus enim quia reputáta est Abrahæ fides ad justítiam.",
+   "heure": "matines",
+   "fr": "Le bonheur n'est-il donc encore que pour les circoncis ou bien aussi pour les incirconcis ? Nous disons en effet que la foi d'Abraham lui a été imputée à justice...",
+   "page": "162",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "4668a394ec02",
+   "la": "Quómodo ergo reputáta est? in circumcisióne, an in præpútio? Non in circumcisióne, sed in præpútio.",
+   "heure": "matines",
+   "fr": "Comment donc lui a-t-elle été imputée ? en état de circoncis ou d'incirconcis ? Ce n'est pas dans l'état de circoncis, mais d'incirconcis.",
+   "page": "162",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "c788360a56f9",
+   "la": "Et signum accépit circumcisiónis, signáculum justítiæ fídei, quæ est in præpútio: ut sit pater ómnium credéntium per præpútium, ut reputétur et illis ad justítiam:",
+   "heure": "matines",
+   "fr": "Et il reçut le signe de la circoncision comme signe de la justice de la foi reçue dans l'état d'incirconcis, afin qu'il fût le père de tous les croyants incirconcis, et pour que la justice leur fût aussi imputée",
+   "page": "162",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "f5c34f8ec568",
+   "la": "Et sit pater circumcisiónis non iis tantum, qui sunt ex circumcisióne, sed et iis, qui sectántur vestígia fídei, quæ est in præpútio patris nostri Abrahæ.",
+   "heure": "matines",
+   "fr": "et père aussi des circoncis, qui ne sont pas seulement circoncis, mais qui suivent les traces de la foi de notre père Abraham, quand il était incirconcis.",
+   "page": "162",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "d88572926c32",
+   "la": "℟. Dies sanctificátus illúxit nobis: veníte, gentes, et adoráte Dóminum:",
+   "heure": "matines",
+   "fr": "℟. Un jour sanctifié a brillé pour nous : venez, Nations, et adorez le Seigneur.",
+   "page": "162",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "e556e58a4b49",
+   "la": "* Quia hódie descéndit lux magna in terris.",
+   "heure": "matines",
+   "fr": "* Car aujourd'hui, une grande lumière est descendue sur la terre.",
+   "page": "162",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "54ae1369a213",
+   "la": "℣. Hæc dies quam fecit Dóminus, exsultémus et lætémur in ea.",
+   "heure": "matines",
+   "fr": "℣. Voici le jour que le Seigneur a fait, exultons et réjouissons-nous en lui.",
+   "page": "162",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "057df82020fe",
+   "la": "℟. Quia hódie descéndit lux magna in terris.",
+   "heure": "matines",
+   "fr": "℟. Car aujourd'hui, une grande lumière est descendue sur la terre.",
+   "page": "162",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "ae30bed632ae",
+   "la": "Non enim per legem promíssio Abrahæ, aut sémini ejus, ut heres esset mundi: sed per justítiam fídei.",
+   "heure": "matines",
+   "fr": "Ce n'est pas en effet par le moyen de la loi, que l'héritage du monde a été promis à Abraham et à sa race, mais par la justice de la foi,",
+   "page": "162",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "60012e0f25b1",
+   "la": "Si enim qui ex lege, herédes sunt: exinaníta est fides, abólita est promíssio.",
+   "heure": "matines",
+   "fr": "car si ceux qui sont héritiers le sont de par la loi, la foi est réduite à rien, et la promesse est annihilée.",
+   "page": "163",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "9ab6cc044054",
+   "la": "Lex enim iram operátur. Ubi enim non est lex: nec prævaricátio.",
+   "heure": "matines",
+   "fr": "La loi, en effet, produit la colère ; car où il n'y a pas de loi, il n'y a pas non plus de prévarication.",
+   "page": "163",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "d85ab2a577f2",
+   "la": "Ideo ex fide, ut secúndum grátiam firma sit promíssio omni sémini, non ei, qui ex lege est solum, sed et ei, qui ex fide est Abrahæ, qui pater est ómnium nostrum",
+   "heure": "matines",
+   "fr": "C'est donc de par la foi (qu'on est héritier), afin que ce soit la grâce qui rende ferme la promesse faite à toute la race (d'Abraham), non pas à celle qui est telle seulement de par la loi, mais à celle qui relève de la foi d'Abraham notre père à tous",
+   "page": "163",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "90c04d9cc676",
+   "la": "(sicut scriptum est: Quia patrem multárum géntium pósui te) ante Deum, cui crédidit, qui vivíficat mórtuos, et vocat ea quæ non sunt, tamquam ea quæ sunt.",
+   "heure": "matines",
+   "fr": "ainsi qu'il est écrit : Car je t'ai établi père de beaucoup de nations\n(notre père) devant Dieu, auquel il crut, qui vivifie les morts et appelle les choses qui ne sont pas, aussi bien que celles qui sont.",
+   "page": "163",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "dbc390c2efd5",
+   "la": "℟. Benedíctus qui venit in nómine Dómini, Deus Dóminus, et illúxit nobis:",
+   "heure": "matines",
+   "fr": "℟. Béni soit celui qui vient au nom du Seigneur : c'est Dieu, le Seigneur, et il a fait luire sa lumière sur nous :",
+   "page": "163",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "ea3e5193da20",
+   "la": "[r]Ant.[/r] Exsultábunt ómnia ligna * silvárum ante fáciem Dómini, quóniam venit.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Ils exulteront, tous les arbres des forêts, devant la face du Seigneur, car il vient.",
+   "page": "167",
+   "source": "t2",
+   "lecture": "p. 169, après le psaume : « car il vient » manque"
+  },
+  {
+   "la_sha1": "68223386c300",
+   "la": "[r]Ant.[/r] Exsultábunt ómnia ligna silvárum ante fáciem Dómini, quóniam venit.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Ils exulteront, tous les arbres des forêts, devant la face du Seigneur, car il vient.",
+   "page": "167",
+   "source": "t2",
+   "lecture": "p. 169, après le psaume : « car il vient » manque"
+  },
+  {
+   "la_sha1": "7c3fe2c89813",
+   "la": "℣. Speciósus forma præ fíliis hóminum.",
+   "heure": "matines",
+   "fr": "℣. Vous êtes beau, plus que les fils de l'homme",
+   "page": "169",
+   "source": "t2",
+   "lecture": "sans point : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "plus que les fils de l'homme",
+     "plus que les fils de l'homme."
+    ]
+   ]
+  },
+  {
+   "la_sha1": "5592a6adf086",
+   "la": "Festivitátis hodiérnæ, dilectíssimi, verus venerátor est, et pius cultor, qui nec de Incarnatióne Dómini áliquid falsum, nec de Deitáte áliquid sentit indígnum. Paris enim perículi malum est, si illi aut natúræ nostræ véritas, aut Patérnæ glóriæ negátur æquálitas. Cum ergo ad intellegéndum sacraméntum nativitátis Christi, qua de Matre vírgine est ortus, accédimus, abigátur procul terrenárum calígo ratiónum, et ab illuminátæ fídei óculo mundánæ sapiéntiæ fumus abscédat.",
+   "heure": "matines",
+   "fr": "Celui-la seul, mes bien-aimés, rend à la fête de ce jour l'hommage pieux d'une véritable adoration, qui n'a aucune fausse opinion sur l'Incarnation et qui, d'autre part, ne pense rien qui soit indigne de Dieu. Car c'est aussi périlleux de nier la vérité de la nature humaine du Christ, que de lui refuser l'égalité de gloire avec son Père. Donc, quand nous nous efforçons de pénétrer le mystère par lequel le Christ est né d'une Mère vierge, rejetons loin de nous le brouillard des raisonnements terrestres et que, nos yeux illuminés par la foi, rejettent la fumeuse sagesse du monde.",
+   "page": "169",
+   "source": "t2",
+   "lecture": "« Celui-la », et virgule avant « rejettent » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "Celui-la seul",
+     "Celui-là seul"
+    ],
+    [
+     "et que, nos yeux illuminés par la foi, rejettent",
+     "et que nos yeux, illuminés par la foi, rejettent"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "53723286b135",
+   "la": "℟. Congratulámini mihi, omnes qui dilígitis Dóminum:",
+   "heure": "matines",
+   "fr": "℟. Félicitez-moi, vous tous qui aimez le Seigneur,",
+   "page": "169",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "224babe641b5",
+   "la": "* Quia, cum essem párvula, plácui Altíssimo, et de meis viscéribus génui Deum et hóminem.",
+   "heure": "matines",
+   "fr": "* Parce qu'étant toute petite, j'ai plu au Très-Haut, et de mes entrailles, j'ai enfanté un Dieu homme.",
+   "page": "170",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "0c61a9987017",
+   "la": "℟. Quia, cum essem párvula, plácui Altíssimo, et de meis viscéribus génui Deum et hóminem.",
+   "heure": "matines",
+   "fr": "℟. Parce qu'étant toute petite, j'ai plu au Très-Haut, et de mes entrailles, j'ai enfanté un Dieu homme.",
+   "page": "170",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "23c95cd939b1",
+   "la": "Divína est enim auctóritas, cui crédimus: divína est doctrína, quam séquimur. Quóniam sive legis testificatióni, sive oráculis prophetárum, sive evangélicæ tubæ interiórem admoveámus audítum; verum est, quod Joánnes plenus Spíritu Sancto intónuit: In princípio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum. Hoc erat in princípio apud Deum. Omnia per ipsum facta sunt, et sine ipso factum est nihil. Et simíliter verum est, quod idem prædicátor adjécit: Verbum caro factum est et habitávit in nobis: et vídimus glóriam ejus, glóriam quasi Unigéniti a Patre.",
+   "heure": "matines",
+   "fr": "L'autorité à laquelle nous croyons est en effet celle de Dieu. La doctrine que nous suivons est divine. Que nous prêtions l'oreille intérieure de notre âme aux témoignages de l'ancien Testament, ou bien aux oracles des Prophètes, ou encore aux accents retentissants de l'Évangile, c'est la Vérité que nous entendons. C'est elle aussi, quand retentit comme un tonnerre la voix de Jean tout plein du Saint-Esprit : Au commencement était le Verbe, et le Verbe était en Dieu et le Verbe était Dieu. Il était au commencement en Dieu. Toutes choses ont été faites par lui et rien n'a été fait sans lui. Et c'est encore la vérité, lorsque le même prédicateur ajoute : Le Verbe s'est fait chair et il a habité parmi nous ; nous avons vu sa gloire qui est la gloire du fils unique du Père.",
+   "page": "170",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "46780213e8cc",
+   "la": "℟. Confirmátum est cor Vírginis, in quo divína mystéria, Angelo nuntiánte, concépit: tunc speciósum forma præ fíliis hóminum castis suscépit viscéribus:",
+   "heure": "matines",
+   "fr": "℟. Il a été fortifié, le cœur de la Vierge, dans lequel, à l'annonce de l'Ange, elle a conçu les divins mystères ; c'est alors qu'elle a reçu dans ses chastes entrailles le plus beau des enfants des hommes.",
+   "page": "171",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "a13c5734e4d0",
+   "la": "* Et benedícta in ætérnum, Deum nobis prótulit et hóminem.",
+   "heure": "matines",
+   "fr": "* Et que, bénie pour l'éternité, elle nous a donné un Dieu homme.",
+   "page": "171",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "1f1706cfc270",
+   "la": "℣. Domus pudíci péctoris templum repénte fit Dei: intácta nésciens virum, verbo concépit Fílium.",
+   "heure": "matines",
+   "fr": "℣. La demeure d'un chaste sein devient soudain le temple de Dieu ; la vierge, sans connaître d'homme a, par la parole, conçu le Fils.",
+   "page": "171",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "c5f425a0678a",
+   "la": "℟. Et benedícta in ætérnum, Deum nobis prótulit et hóminem.",
+   "heure": "matines",
+   "fr": "℟. Et que, bénie pour l'éternité, elle nous a donné un Dieu homme.",
+   "page": "171",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "40165e5bb839",
+   "la": "In utráque ergo natúra idem est Dei Fílius, nostra suscípiens, et própria non amíttens: in hómine hóminem rénovans, in se incommutábilis persevérans. Déitas enim, quæ illi cum Patre commúnis est, nullum detriméntum omnipoténtiæ súbiit, nec Dei formam servi forma violávit: quia summa et sempitérna esséntia, quæ se ad humáni géneris inclinávit salútem, nos quidem in suam glóriam tránstulit, sed quod erat, esse non déstitit. Unde cum Unigénitus Dei minórem se Patre confitétur, cui se dicit æquálem, veritátem in se formæ utriúsque demónstrat: ut et humánam probet imparílitas, et divínam decláret æquálitas.",
+   "heure": "matines",
+   "fr": "Dans chacune de ses deux natures il est le même Fils de Dieu, prenant ce qui est nôtre, sans perdre ce qui lui est propre, dans l'homme renouvelant l'homme, et demeurant immuable en lui-même. Car la Divinité qui lui est commune avec le Père n'a subi aucune diminution dans sa toute-puissance. La forme d'esclave n'a porté aucun préjudice à la forme divine, car la souveraine et éternelle essence, qui s'est abaissée pour le salut du genre humain, nous a élevés, en vérité, jusqu'à sa gloire, mais n'a pas cessé d'être ce qu'elle était. Donc, quand le fils unique de Dieu se déclare inférieur à son Père et que, d'autre part, il se dit son égal, il démontre la réalité de sa double nature. Son inégalité prouve sa nature humaine et son égalité proclame sa nature divine.",
+   "page": "171",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "ecc7ac819a85",
+   "la": "℟. Benedícta et venerábilis es, Virgo María, quæ sine tactu pudóris invénta es mater Salvatóris:",
+   "heure": "matines",
+   "fr": "℟. Bénie et vénérable êtes-vous, Vierge Marie, qui, sans atteinte à votre pureté, vous êtes trouvée Mère du Sauveur.",
+   "page": "218",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "9ee75b3342ec",
+   "la": "* Jacébat in præsépio, et fulgébat in cælo.",
+   "heure": "matines",
+   "fr": "* Il était couché dans une crèche et brillait dans le ciel.",
+   "page": "218",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "83520a1acbd5",
+   "la": "℣. Dómine, audívi audítum tuum, et tímui: considerávi ópera tua, et expávi: in médio duórum animálium.",
+   "heure": "matines",
+   "fr": "℣. Seigneur, j'ai entendu votre parole et j'ai craint ; j'ai considéré vos œuvres, et j'ai été effrayé : entre deux animaux.",
+   "page": "218",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "4b0457c6f52f",
+   "la": "℟. Jacébat in præsépio, et fulgébat in cælo.",
+   "heure": "matines",
+   "fr": "℟. Il était couché dans une crèche et brillait dans le ciel.",
+   "page": "218",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "951a2db95f9e",
+   "la": "[r]Ant.[/r] In princípio, * et ante sǽcula Deus erat Verbum, et ipse natus est hódie Salvátor mundi.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Au commencement et avant tous les siècles, le Verbe était Dieu, et c'est lui qui est né aujourd'hui, le Sauveur du monde.",
+   "page": "174",
+   "source": "t2",
+   "lecture": "p. 172, avant le psaume : sans virgule après « commencement » ni « siècles »"
+  },
+  {
+   "la_sha1": "0184ff0d4ffe",
+   "la": "[r]Ant.[/r] In princípio, et ante sǽcula Deus erat Verbum, et ipse natus est hódie Salvátor mundi.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Au commencement et avant tous les siècles, le Verbe était Dieu, et c'est lui qui est né aujourd'hui, le Sauveur du monde.",
+   "page": "174",
+   "source": "t2",
+   "lecture": "p. 172, avant le psaume : sans virgule après « commencement » ni « siècles »"
+  },
+  {
+   "la_sha1": "35462f89f515",
+   "la": "[r]Ant.[/r] Ante lucíferum génitus, * et ante sǽcula, Dóminus Salvátor noster hódie nasci dignátus est.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Engendré avant l'aurore et avant tous les siècles, le Seigneur, notre Sauveur, a daigné naître aujourd'hui.",
+   "page": "174",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "1204c5a8a1a9",
+   "la": "[r]Ant.[/r] Ante lucíferum génitus, et ante sǽcula, Dóminus Salvátor noster hódie nasci dignátus est.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Engendré avant l'aurore et avant tous les siècles, le Seigneur, notre Sauveur, a daigné naître aujourd'hui.",
+   "page": "174",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "9500920c9ee3",
+   "la": "[r]Ant.[/r] Nato Dómino, * Angelórum chorus canébat, dicens: Salus Deo nostro, sedénti super thronum, et Agno.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] A la naissance du Seigneur, le chœur des Anges chantait disant : Salut à notre Dieu assis sur le trône, et à l'Agneau.",
+   "page": "177",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "f783c63de335",
+   "la": "[r]Ant.[/r] Nato Dómino, Angelórum chorus canébat, dicens: Salus Deo nostro, sedénti super thronum, et Agno.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] A la naissance du Seigneur, le chœur des Anges chantait disant : Salut à notre Dieu assis sur le trône, et à l'Agneau.",
+   "page": "177",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "165b53dfb735",
+   "la": "℣. Notum fecit Dóminus, allelúja.",
+   "heure": "matines, vêpres",
+   "fr": "℣. Le Seigneur a manifesté, alléluia.",
+   "page": "226",
+   "source": "t2",
+   "lecture": "p. 70, 88, 100 et 105 : « Le Seigneur a fait connaître, alléluia. »"
+  },
+  {
+   "la_sha1": "26c2f852f59d",
+   "la": "℟. Salutáre suum, allelúja.",
+   "heure": "matines, vêpres",
+   "fr": "℟. Son salut, alléluia.",
+   "page": "185",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "3404903b0dfc",
+   "la": "In illo témpore: Postquam consummáti sunt dies octo, ut circumciderétur Puer: vocátum est nomen ejus Jesus. Et réliqua.",
+   "heure": "matines",
+   "fr": "En ce temps-là : Après que les huit jours furent accomplis pour circoncire l'Enfant, on lui donna le nom de Jésus. Et le reste.",
+   "page": "177",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "e5d0ff5d9bca",
+   "la": "Circumcíditur ítaque Puer. Quis est iste puer, nisi ille, de quo dictum est: Puer natus est nobis, Fílius datus est nobis? Factus est enim sub lege, ut eos, qui sub lege essent, lucrifáceret. Ut sísterent eum Dómino. Quid sit autem in Jerúsalem sisti Dómino, dícerem, nisi in Isaíæ comméntis ante dixíssem. Circumcísus enim vítiis, Domínico dignus judicátur obtútu; quia, Oculi Dómini super justos. Vides omnem legis véteris sériem fuísse typum futúri: nam et circumcísio purgatiónem signíficat delictórum.",
+   "heure": "matines",
+   "fr": "L'enfant est donc circoncis. Qui est donc cet enfant ? C'est celui dont il a été dit : Un enfant nous est né, un Fils nous a été donné. Il a été fait sous la loi pour gagner ceux qui étaient sous la loi.\nPour le présenter au Seigneur. De cette présentation au Seigneur, à Jérusalem, que dirai-je d'autre que ce que j'ai déjà écrit autrefois dans mes commentaires sur Isaïe ? Celui, en effet, qui a été circoncis de tout vice sera jugé digne des regards du Seigneur. Car, les yeux du Seigneur se reposent sur les justes. Voyez comme tous les évènements qui se succèdent dans l'Ancien Testament sont la figure de ce qui doit arriver. Ici la circoncision représente la purification des péchés.",
+   "page": "177",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "cfdebc391081",
+   "la": "Sed quóniam prona quadam cupiditáte peccándi, humánæ carnis et mentis fragílitas inextricabílibus vítiis implicátur, eo per octávum circumcisiónis diem culpæ totíus futúra purgátio, resurrectiónis præfigurabátur ætáte. Hoc est enim illud: Quia omne masculínum adapériens vulvam, sanctum Dómino vocábitur. Verbis enim legis promittebátur Vírginis partus. Et vere sanctus, quia immaculátus. Dénique ipsum esse, qui lege signétur, in eúndem modum ab Angelo repetíta verba declárant: Quod nascétur, inquit, Sanctum, vocábitur Fílius Dei.",
+   "heure": "matines",
+   "fr": "Mais puisqu'un penchant violent pour le mal entraîne notre faible chair et notre volonté fragile dans un réseau inextricable de vices, la circoncision opérée le huitième jour préfigure la purification future de toute faute, qui ne sera complète qu'au jour de la résurrection. Voici, en effet, le texte : Tout mâle ouvrant le sceau de la virginité sera appelé saint au Seigneur. Ces paroles de la Loi promettaient l'enfantement de la Vierge. Et il est vraiment saint parce qu'immaculé. Enfin, que ce soit bien lui qui soit figuré par la Loi, la similitude des paroles répétées par l'Ange nous le déclare : La chose sainte qui naîtra, dit-il, sera appelée Fils de Dieu.",
+   "page": "178",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "751c630188ea",
+   "la": "℟. Nésciens Mater Virgo virum, péperit sine dolóre:",
+   "heure": "matines",
+   "fr": "℟. Sans avoir connu d'homme, la Vierge mère a enfanté sans douleur :",
+   "page": "221",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "a75c5389e04a",
+   "la": "* Salvatórem sæculórum, ipsum Regem Angelórum, sola Virgo lactábat úbere de cælo pleno.",
+   "heure": "matines",
+   "fr": "* C'est le Sauveur des siècles, le Roi même des Anges que la Vierge seule allaitait, d'une mamelle remplie par le ciel.",
+   "page": "221",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "07ac2b6ea2d2",
+   "la": "℟. Salvatórem sæculórum, ipsum Regem Angelórum, sola Virgo lactábat úbere de cælo pleno.",
+   "heure": "matines",
+   "fr": "℟. C'est le Sauveur des siècles, le Roi même des Anges que la Vierge seule allaitait, d'une mamelle remplie par le ciel.",
+   "page": "221",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "ad231e9aeccf",
+   "la": "Solus enim per ómnia ex natis de fémina sanctus Dóminus Jesus, qui terrénæ contágia corruptélæ, immaculáti partus novitáte non sénserit, et cælésti majestáte depúlerit. Nam si lítteram sequámur: quómodo sanctus omnis másculus, cum multos sceleratíssimos fuísse non láteat? Numquid sanctus Achab? numquid sancti pseudoprophétæ, quos ad Elíæ preces ultor cæléstis injúriæ ignis absúmpsit? Sed ille sanctus, quem in figúra futúri mystérii pia legis divínæ præscrípta signábant; eo quod solus sanctæ Ecclésiæ vírginis ad generándos pópulos Dei, immaculátæ fecunditátis aperíret genitále secrétum.",
+   "heure": "matines",
+   "fr": "Seul, en effet, parmi les enfants de la femme, le Seigneur Jésus est entièrement saint. Grâce à la nouveauté de cette naissance immaculée, il n'a pas ressenti la contagion de la corruption terrestre, et l'a écartée par sa céleste Majesté. Car, si nous prenions le sens littéral, comment se peut-il que chaque mâle premier-né soit saint, alors que, de toute évidence, un grand nombre d'entre eux furent des criminels notoires. Était-il saint, Achab ? Étaient-ils saints, les faux prophètes que consuma, sur la prière d'Élie, le feu vengeur du ciel outragé ? Non ; celui-là seul est saint que désignaient les pieuses prescriptions de la loi divine, figure du mystère à venir, et qui seul a pu donner à la virginité de la sainte Église, le secret d'engendrer des peuples à Dieu, dans son immaculée fécondité.",
+   "page": "180",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "4a3e90d443e2",
+   "la": "[r]Ant.[/r] O admirábile commércium: * Creátor géneris humáni, animátum corpus sumens, de Vírgine nasci dignátus est; et procédens homo sine sémine, largítus est nobis suam Deitátem.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] O admirable échange : le Créateur du genre humain, prenant un corps animé, a daigné naître de la Vierge et, devenu homme sans germe humain, nous a fait part de sa divinité.",
+   "page": "181",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "d9fdfa025642",
+   "la": "[r]Ant.[/r] O admirábile commércium: Creátor géneris humáni, animátum corpus sumens, de Vírgine nasci dignátus est; et procédens homo sine sémine, largítus est nobis suam Deitátem.",
+   "heure": "laudes, prime, vêpres",
+   "fr": "[r]Ant.[/r] O admirable échange : le Créateur du genre humain, prenant un corps animé, a daigné naître de la Vierge et, devenu homme sans germe humain, nous a fait part de sa divinité.",
+   "page": "181",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "b07fb8ea8f6e",
+   "la": "[r]Ant.[/r] Quando natus es * ineffabíliter ex Vírgine, tunc implétæ sunt Scriptúræ: sicut plúvia in vellus descendísti, ut salvum fáceres genus humánum: te laudámus, Deus noster.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Quand ineffablement vous êtes né de la Vierge, alors se sont accomplies les Écritures ; vous êtes descendu comme la rosée sur la toison, pour sauver le genre humain. Nous vous louons, ô notre Dieu !",
+   "page": "181",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "bdaf49a91556",
+   "la": "[r]Ant.[/r] Quando natus es ineffabíliter ex Vírgine, tunc implétæ sunt Scriptúræ: sicut plúvia in vellus descendísti, ut salvum fáceres genus humánum: te laudámus, Deus noster.",
+   "heure": "laudes, tierce, vêpres",
+   "fr": "[r]Ant.[/r] Quand ineffablement vous êtes né de la Vierge, alors se sont accomplies les Écritures ; vous êtes descendu comme la rosée sur la toison, pour sauver le genre humain. Nous vous louons, ô notre Dieu !",
+   "page": "181",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "34aa18077901",
+   "la": "[r]Ant.[/r] Rubum, quem víderat Móyses * incombústum, conservátam agnóvimus tuam laudábilem virginitátem: Dei Génitrix, intercéde pro nobis.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Dans le buisson que Moïse voyait brûler sans se consumer, nous reconnaissons la persistance de votre glorieuse virginité. Mère de Dieu, intercédez pour nous.",
+   "page": "181",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "9721ce1f0c48",
+   "la": "[r]Ant.[/r] Rubum, quem víderat Móyses incombústum, conservátam agnóvimus tuam laudábilem virginitátem: Dei Génitrix, intercéde pro nobis.",
+   "heure": "laudes, sexte, vêpres",
+   "fr": "[r]Ant.[/r] Dans le buisson que Moïse voyait brûler sans se consumer, nous reconnaissons la persistance de votre glorieuse virginité. Mère de Dieu, intercédez pour nous.",
+   "page": "181",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "5a5896d90e0c",
+   "la": "[r]Ant.[/r] Germinávit radix Jesse, * orta est stella ex Jacob: Virgo péperit Salvatórem; te laudámus, Deus noster.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Elle a poussé son rejeton, la racine de Jessé, elle s'est levée l'étoile de Jacob ; La Vierge a enfanté le Sauveur : nous vous louons, ô notre Dieu.",
+   "page": "181",
+   "source": "t2",
+   "lecture": "« La Vierge » avec majuscule après le point-virgule : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "Jacob ; La Vierge",
+     "Jacob ; la Vierge"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "3b09a7817946",
+   "la": "[r]Ant.[/r] Germinávit radix Jesse, orta est stella ex Jacob: Virgo péperit Salvatórem; te laudámus, Deus noster.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Elle a poussé son rejeton, la racine de Jessé, elle s'est levée l'étoile de Jacob ; La Vierge a enfanté le Sauveur : nous vous louons, ô notre Dieu.",
+   "page": "181",
+   "source": "t2",
+   "lecture": "« La Vierge » avec majuscule après le point-virgule : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "Jacob ; La Vierge",
+     "Jacob ; la Vierge"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "7ca430cfbb9c",
+   "la": "[r]Ant.[/r] Ecce María génuit * nobis Salvatórem, quem Joánnes videns, exclamávit, dicens: Ecce Agnus Dei, ecce qui tollit peccáta mundi, allelúja.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Voici que Marie a enfanté pour nous le Sauveur, à la vue de qui Jean s'est écrié : Voici l'Agneau de Dieu, voici celui qui enlève les péchés du monde, alléluia.",
+   "page": "153",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "2af9727c8346",
+   "la": "[r]Ant.[/r] Ecce María génuit nobis Salvatórem, quem Joánnes videns, exclamávit, dicens: Ecce Agnus Dei, ecce qui tollit peccáta mundi, allelúja.",
+   "heure": "laudes, none, vêpres",
+   "fr": "[r]Ant.[/r] Voici que Marie a enfanté pour nous le Sauveur, à la vue de qui Jean s'est écrié : Voici l'Agneau de Dieu, voici celui qui enlève les péchés du monde, alléluia.",
+   "page": "153",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "ae2b2001f6eb",
+   "la": "Appáruit grátia Dei Salvatóris nostri ómnibus homínibus, erúdiens nos, ut abnegántes impietátem, et sæculária desidéria, sóbrie, et juste, et pie vivámus in hoc sǽculo.",
+   "heure": "laudes, tierce, vêpres",
+   "fr": "Elle est apparue, la grâce de notre Dieu Sauveur, à tous les hommes, nous apprenant à renoncer à l'iniquité et aux désirs du siècle, pour vivre sobrement, avec justice et piété en ce monde.",
+   "page": "153",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "d126bbac940d",
+   "la": "A solis ortus cárdine\nAd usque terræ límitem,\nChristum canámus Príncipem,\nNatum María Vírgine.",
+   "heure": "laudes",
+   "fr": "Du pôle où le soleil se lève jusqu'aux limites de la terre, célébrons le Christ, notre Chef, né de la Vierge Marie.",
+   "page": "235",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "0ed7f1c06d84",
+   "la": "Beátus auctor sǽculi\nServíle corpus índuit:\nUt carne carnem líberans,\nNe pérderet quos cóndidit.",
+   "heure": "laudes",
+   "fr": "Le bienheureux auteur du monde revêt le corps d'un pauvre esclave, afin de sauver par la chair la chair de ceux qu'il a créés.",
+   "page": "236",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "5d29636355ca",
+   "la": "Castæ Paréntis víscera\nCæléstis intrat grátia:\nVenter Puéllæ bájulat\nSecréta, quæ non nóverat.",
+   "heure": "laudes",
+   "fr": "Dans le sein d'une chaste Mère pénètre la grâce céleste : les flancs d'une Vierge portent un mystère qu'elle ignorait.",
+   "page": "236",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "2362e793f1c8",
+   "la": "Domus pudíci péctoris\nTemplum repénte fit Dei:\nIntácta nésciens virum,\nConcépit alvo Fílium.",
+   "heure": "laudes",
+   "fr": "La demeure d'un cœur pudique devient soudain le Temple de Dieu. La Vierge intacte et sans souillure conçut un Fils dans ses entrailles.",
+   "page": "43",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "cef12e112c95",
+   "la": "Enítitur puérpera,\nQuem Gábriel prædíxerat,\nQuem ventre Matris géstiens,\nBaptísta clausum sénserat.",
+   "heure": "laudes",
+   "fr": "Cette Mère enfante Celui que Gabriel avait prédit, que, captif, avait connu Jean tressaillant au sein maternel.",
+   "page": "236",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "c020091ff7a6",
+   "la": "Fœno jacére pértulit:\nPræsépe non abhórruit:\nEt lacte módico pastus est,\nPer quem nec ales ésurit.",
+   "heure": "laudes",
+   "fr": "Il daigna coucher sur la paille, il ne refusa pas la crèche, il se nourrit d'un peu de lait, lui qui nourrit les oiseaux même.",
+   "page": "236",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "c4802b693162",
+   "la": "Gaudet chorus cæléstium,\nEt Angeli canunt Deo;\nPalámque fit pastóribus\nPastor, Creátor ómnium.",
+   "heure": "laudes",
+   "fr": "Le chœur céleste se réjouit, les anges chantent gloire à Dieu ; il se manifeste aux pasteurs, lui, Pasteur, Créateur du monde.",
+   "page": "236",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "9caeb5f45d5e",
+   "la": "℣. Verbum caro factum est, allelúja.",
+   "heure": "laudes, none",
+   "fr": "℣. Le Verbe s'est fait chair, alléluia.",
+   "page": "154",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "72e56701dc47",
+   "la": "℟. Et habitávit in nobis, allelúja.",
+   "heure": "laudes, none",
+   "fr": "℟. Et il a habité parmi nous, alléluia.",
+   "page": "154",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "712d1040e119",
+   "la": "[r]Ant.[/r] O admirábile commércium:",
+   "heure": "laudes, prime, vêpres",
+   "fr": "[r]Ant.[/r] O admirable échange.",
+   "page": "181",
+   "source": "t2",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "0c89dcd925fc",
+   "la": "Ipsi períbunt, tu autem permanébis; et omnes sicut vestiméntum veteráscent: et velut amíctum mutábis eos, et mutabúntur: tu autem idem ipse es, et anni tui non defícient.",
+   "heure": "prime, none",
+   "fr": "Ils périront (les cieux et la terre), mais vous, vous resterez ; tous vieilliront comme un manteau, vous les changerez et ils seront changés ; mais vous, vous êtes toujours le même, et vos années ne finiront pas.",
+   "page": "185",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "50d53bf7343e",
+   "la": "℟. Qui fecit cælum et terram.",
+   "heure": "laudes, prime, complies",
+   "fr": "℟. Qui a fait le ciel et la terre.",
+   "page": "206",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "d9ccec6eca9d",
+   "la": "[r]Ant.[/r] Quando natus es.",
+   "heure": "laudes, tierce, vêpres",
+   "fr": "[r]Ant.[/r] Quand ineffablement vous êtes né.",
+   "page": "181",
+   "source": "t2",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "41922b956983",
+   "la": "℟.br. Verbum caro factum est, * Allelúja, allelúja.",
+   "heure": "tierce",
+   "fr": "℟.br. Le Verbe s'est fait chair * Alléluia, alléluia.",
+   "page": "184",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "b59f2ea243ad",
+   "la": "℟. Verbum caro factum est, * Allelúja, allelúja.",
+   "heure": "tierce",
+   "fr": "℟. Le Verbe s'est fait chair * Alléluia, alléluia.",
+   "page": "184",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "12fc5221f5da",
+   "la": "℣. Et habitávit in nobis.",
+   "heure": "tierce",
+   "fr": "℣. Et il a habité parmi nous.",
+   "page": "184",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "9c8b2b2e0713",
+   "la": "℣. Ipse invocábit me, allelúja.",
+   "heure": "tierce",
+   "fr": "℣. Lui-même m'invoquera, alléluia.",
+   "page": "184",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "ab3c60ee68aa",
+   "la": "℟. Pater meus es tu, allelúja.",
+   "heure": "tierce",
+   "fr": "℟. Vous êtes mon Père, alléluia.",
+   "page": "184",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "554b6f4d79fd",
+   "la": "[r]Ant.[/r] Rubum, quem víderat Móyses.",
+   "heure": "laudes, sexte, vêpres",
+   "fr": "[r]Ant.[/r] Dans le buisson que Moïse voyait.",
+   "page": "181",
+   "source": "t2",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "91db2f1b1570",
+   "la": "Et: Tu in princípio, Dómine, terram fundásti: et ópera mánuum tuárum sunt cæli.",
+   "heure": "sexte",
+   "fr": "Et (il lui est encore dit) : C'est vous qui, au commencement, Seigneur, avez établi la terre, et les cieux sont l'œuvre de vos mains.",
+   "page": "184",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "22e95c451fa1",
+   "la": "℟.br. Notum fecit Dóminus, * Allelúja, allelúja.",
+   "heure": "sexte",
+   "fr": "℟.br. Le Seigneur a fait connaître * Alléluia, alléluia.",
+   "page": "184",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "8fec95346b0e",
+   "la": "℟. Notum fecit Dóminus, * Allelúja, allelúja.",
+   "heure": "sexte",
+   "fr": "℟. Le Seigneur a fait connaître * Alléluia, alléluia.",
+   "page": "184",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "6a741ea91ad0",
+   "la": "℣. Salutáre suum.",
+   "heure": "sexte",
+   "fr": "℣. Son salut.",
+   "page": "185",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "ef298b11d472",
+   "la": "℣. Vidérunt omnes fines terræ, allelúja.",
+   "heure": "sexte",
+   "fr": "℣. Ils ont vu, tous les confins de la terre, alléluia.",
+   "page": "185",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "25db94283151",
+   "la": "℟. Salutáre Dei nostri, allelúja.",
+   "heure": "sexte",
+   "fr": "℟. Le salut de notre Dieu, alléluia.",
+   "page": "185",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "e4da6e0b6253",
+   "la": "[r]Ant.[/r] Ecce María génuit.",
+   "heure": "laudes, none, vêpres",
+   "fr": "[r]Ant.[/r] Voici que Marie a enfanté.",
+   "page": "153",
+   "source": "t2",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "c8e7584b74d4",
+   "la": "℟.br. Vidérunt omnes fines terræ, * Allelúja, allelúja.",
+   "heure": "none",
+   "fr": "℟.br. Ils ont vu, tous les confins de la terre * Alléluia, alléluia.",
+   "page": "239",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "81f86b3e3850",
+   "la": "℟. Vidérunt omnes fines terræ, * Allelúja, allelúja.",
+   "heure": "none",
+   "fr": "℟. Ils ont vu, tous les confins de la terre * Alléluia, alléluia.",
+   "page": "239",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "cec40aac65c5",
+   "la": "℣. Salutáre Dei nostri.",
+   "heure": "none",
+   "fr": "℣. Le salut de notre Dieu.",
+   "page": "185",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "c88b0b75e3e5",
+   "la": "[r]Ant.[/r] Christum natum, qui beátum hódie coronávit Stéphanum, * Veníte, adorémus.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Le Christ nouveau-né, qui a couronné aujourd'hui le bienheureux Étienne, * Venez, adorons-le.",
+   "page": "57",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "48417c7d6aa8",
+   "la": "Justificáti ergo ex fide, pacem habeámus ad Deum per Dóminum nostrum Jesum Christum:",
+   "heure": "matines",
+   "fr": "Etant donc justifiés par la foi, ayons la paix avec Dieu par Notre Seigneur Jésus-Christ,",
+   "page": "209",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "c3c4733bb014",
+   "la": "Per quem et habémus accéssum per fidem in grátiam istam, in qua stamus, et gloriámur in spe glóriæ filiórum Dei.",
+   "heure": "matines",
+   "fr": "qui nous a donné d'avoir accès par la foi à cette grâce dans laquelle nous nous tenons et nous nous glorifions dans l'espérance de la gloire des enfants de Dieu.",
+   "page": "209",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "ca9f827d557b",
+   "la": "Non solum autem, sed et gloriámur in tribulatiónibus: sciéntes quod tribulátio patiéntiam operátur:",
+   "heure": "matines",
+   "fr": "Bien plus, nous nous glorifions même dans les tribulations, sachant que la tribulation produit la patience ;",
+   "page": "209",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "3e8681ace2e8",
+   "la": "Patiéntia autem probatiónem, probátio vero spem:",
+   "heure": "matines",
+   "fr": "la patience, l'épreuve ; l'épreuve, l'espérance,",
+   "page": "209",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "281ec298d036",
+   "la": "Spes autem non confúndit: quia cáritas Dei diffúsa est in córdibus nostris per Spíritum Sanctum, qui datus est nobis.",
+   "heure": "matines",
+   "fr": "et que l'espérance ne donne pas de confusion ; car la charité de Dieu est répandue dans nos cœurs par l'Esprit-Saint, qui nous a été donné.",
+   "page": "209",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "34d979b1fb3c",
+   "la": "Ut quid enim Christus, cum adhuc infírmi essémus, secúndum tempus, pro ímpiis mórtuus est?",
+   "heure": "matines",
+   "fr": "Pourquoi, en effet, alors que nous étions encore sans force, le Christ est-il mort, au temps marqué, pour des impies ?",
+   "page": "210",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "04ff2c156806",
+   "la": "Vix enim pro justo quis móritur: nam pro bono fórsitan quis áudeat mori.",
+   "heure": "matines",
+   "fr": "Car c'est à peine si, pour un juste, quelqu'un mourrait ; peut-être cependant quelqu'un mourrait-il pour un homme de bien.",
+   "page": "210",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "fdd7c4a9df12",
+   "la": "Comméndat autem caritátem suam Deus in nobis: quóniam cum adhuc peccatóres essémus, secúndum tempus,",
+   "heure": "matines",
+   "fr": "Mais Dieu prouve son amour envers nous, par le fait que le Christ est mort pour nous, alors que nous étions encore pécheurs.",
+   "page": "210",
+   "source": "t2",
+   "lecture": "« le Christ est mort pour nous » rend le début de la ligne suivante : *Christus pro nobis mórtuus est*"
+  },
+  {
+   "la_sha1": "2e333e213ddf",
+   "la": "Christus pro nobis mórtuus est: multo ígitur magis nunc justificáti in sánguine ipsíus, salvi érimus ab ira per ipsum.",
+   "heure": "matines",
+   "fr": "A plus forte raison donc, maintenant que nous sommes justifiés dans son propre sang, serons-nous par lui sauvés de la colère.",
+   "page": "210",
+   "source": "t2",
+   "lecture": "« Christus pro nobis mórtuus est » est rendu une ligne plus haut : « le Christ est mort pour nous »"
+  },
+  {
+   "la_sha1": "8f8a2971d274",
+   "la": "Christus caput Mártyrum prior passus est pro nobis, relínquens vobis exémplum, ut sequámini vestígia ejus. Cujus passiónis vestígia prosecútus beatíssimus Stéphanus, confiténdo Christum lapidátus a Judǽis, corónam méruit tamquam suo sibi nómine pósitam. Stéphanus enim Græce, Latíne coróna appellátur. Jam coróna nomen habébat, et ídeo palmam martýrii suo nómine præferébat. Qui cum lapidarétur, non solum non exspectábat de persecutóribus reportáre vindíctam, sed eis pótius a Deo véniam postulábat.",
+   "heure": "matines",
+   "fr": "Le Christ, chef des Martyrs, a souffert le premier pour nous, vous laissant un exemple, pour que vous suiviez ses traces. De la passion du Christ, le bienheureux Étienne a suivi les traces ; en confessant le Christ, il a été lapidé par les Juifs ; il a mérité la couronne que son nom semblait lui donner ; car Étienne, en Grec, équivaut à couronne, en Latin. Il avait déjà couronne pour nom et donc son nom lui annonçait la palme du martyre. Alors qu'on le lapidait, non seulement il n'aspirait pas à tirer vengeance de ses persécuteurs ; mais, bien mieux, il demandait à Dieu leur pardon.",
+   "page": "211",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "d495ca78a4a7",
+   "la": "Omnípotens sempitérne Deus, qui primítias Mártyrum in beáti Levítæ Stéphani sánguine dedicásti: tríbue quǽsumus; ut pro nobis intercéssor exsístat, qui pro suis étiam persecutóribus exorávit Dóminum nostrum Jesum Christum Fílium tuum:",
+   "heure": "matines, laudes, tierce, sexte, none",
+   "fr": "Dieu tout-puissant et éternel, qui avez consacré les prémices des Martyrs par le sang de votre bienheureux Diacre Étienne ; accordez à notre demande qu'il soit pour nous un intercesseur, celui qui, même pour ses persécuteurs, a prié Notre Seigneur Jésus-Christ, votre Fils.",
+   "page": "212",
+   "source": "t2",
+   "lecture": "le livre abrège la conclusion ; point, où le latin a deux-points"
+  },
+  {
+   "la_sha1": "947a5b6a900e",
+   "la": "Stéphanus autem plenus grátia et fortitúdine, faciébat prodígia et signa magna in pópulo.",
+   "heure": "laudes, tierce",
+   "fr": "Étienne, plein de grâce et de force, faisait des prodiges et de grands miracles dans le peuple.",
+   "page": "70",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "ea756c9cf5e2",
+   "la": "℣. Sepeliérunt Stéphanum viri timoráti.",
+   "heure": "laudes",
+   "fr": "℣. Des hommes craignant Dieu ensevelirent Étienne.",
+   "page": "69",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "bfcbebb30d0b",
+   "la": "℟. Et fecérunt planctum magnum super eum.",
+   "heure": "laudes",
+   "fr": "℟. Et lui firent de grandes lamentations.",
+   "page": "69",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "b629a17b36de",
+   "la": "[r]Ant.[/r] Stéphanus autem.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Étienne plein de grâce.",
+   "page": "69",
+   "source": "t2",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "d815e6011bb3",
+   "la": "[r]Ant.[/r] Stéphanus autem plenus grátia et fortitúdine, faciébat signa magna in pópulo.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Étienne plein de grâce et de force faisait de grands miracles parmi le peuple.",
+   "page": "69",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "081dcaaf661d",
+   "la": "Pósitis autem génibus, clamávit voce magna, dicens: Dómine, ne státuas illis hoc peccátum. Et cum hoc dixísset, obdormívit in Dómino.",
+   "heure": "prime, none",
+   "fr": "Et s'étant mis à genoux, il cria d'une voix forte : « Seigneur, ne leur imputez pas ce péché. » Et après avoir dit cela, il s'endormit dans le Seigneur.",
+   "page": "60",
+   "source": "t2",
+   "lecture": "p. 71, à None, autre traduction : « S'étant agenouillé, il cria… »"
+  },
+  {
+   "la_sha1": "ebeaedd4251f",
+   "la": "Surrexérunt autem quidam de synagóga, quæ appellátur Libertinórum, et Cyrenénsium, et Alexandrinórum, et eórum qui erant a Cilícia, et Asia, disputántes cum Stéphano: et non póterant resístere sapiéntiæ, et Spirítui qui loquebátur.",
+   "heure": "sexte",
+   "fr": "Voici que se levèrent certains hommes de la synagogue qui est appelée des Affranchis et des Cyrénéens et des Alexandrins et de ceux originaires de Cilicie et d'Asie, disputant avec Étienne ; et ils ne pouvaient résister à la sagesse et à l'Esprit qui parlait [par lui].",
+   "page": "70",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "fe3501d4aaef",
+   "la": "[r]Ant.[/r] Omnis * qui invocáverit nomen Dómini, salvus erit.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Quiconque aura invoqué le nom du Seigneur sera sauvé.",
+   "page": "186",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "b6624797d74e",
+   "la": "[r]Ant.[/r] Omnis qui invocáverit nomen Dómini, salvus erit.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Quiconque aura invoqué le nom du Seigneur sera sauvé.",
+   "page": "186",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "6227509c6cf4",
+   "la": "[r]Ant.[/r] Sanctum et terríbile * nomen ejus, inítium sapiéntiæ timor Dómini.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Saint et terrible est son nom ; la crainte du Seigneur est le commencement de la sagesse.",
+   "page": "187",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "d6127faba08c",
+   "la": "[r]Ant.[/r] Sanctum et terríbile nomen ejus, inítium sapiéntiæ timor Dómini.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Saint et terrible est son nom ; la crainte du Seigneur est le commencement de la sagesse.",
+   "page": "187",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "b8a77f5abaf7",
+   "la": "[r]Ant.[/r] Ego autem * in Dómino gaudébo, et exsultábo in Deo Jesu meo.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Pour moi, je me réjouirai dans le Seigneur, et j'exulterai en Dieu, mon Jésus.",
+   "page": "187",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "312ae2b7f808",
+   "la": "[r]Ant.[/r] Ego autem in Dómino gaudébo, et exsultábo in Deo Jesu meo.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Pour moi, je me réjouirai dans le Seigneur, et j'exulterai en Dieu, mon Jésus.",
+   "page": "187",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "a5c2a76c6416",
+   "la": "[r]Ant.[/r] A solis ortu * usque ad occásum laudábile nomen Dómini.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Du lever du soleil à son couchant, le nom du Seigneur est digne de louange.",
+   "page": "187",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "1449fb25ad7e",
+   "la": "[r]Ant.[/r] A solis ortu usque ad occásum laudábile nomen Dómini.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Du lever du soleil à son couchant, le nom du Seigneur est digne de louange.",
+   "page": "187",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "a547bedd9fc6",
+   "la": "[r]Ant.[/r] Sacrificábo * hóstiam laudis, et nomen Dómini invocábo.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Je sacrifierai une hostie de louange et j'invoquerai le nom du Seigneur.",
+   "page": "187",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "1ef3b0593254",
+   "la": "[r]Ant.[/r] Sacrificábo hóstiam laudis, et nomen Dómini invocábo.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Je sacrifierai une hostie de louange et j'invoquerai le nom du Seigneur.",
+   "page": "187",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "2399e4a3d71a",
+   "la": "Fratres: Christus humiliávit semetípsum, factus obédiens usque ad mortem, mortem autem crucis. Propter quod et Deus exaltávit illum, et donávit illi nomen, quod est super omne nomen, ut in nómine Jesu omne genu flectátur.",
+   "heure": "laudes, tierce, vêpres",
+   "fr": "Frères : Le Christ s'est humilié lui-même, s'étant fait obéissant jusqu'à la mort, et à la mort de la croix. C'est pourquoi Dieu l'a exalté et lui a donné un nom qui est au-dessus de tout nom, afin qu'au nom de Jésus tout genou fléchisse.",
+   "page": "188",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "9a5d17099a66",
+   "la": "Jesu, dulcis memória,\nDans vera cordis gáudia:\nSed super mel, et ómnia,\nEjus dulcis præséntia.",
+   "heure": "vêpres",
+   "fr": "O Jésus, douce pensée, donnant les vraies joies du cœur : mais plus que le miel et plus que tout, sa présence est douce.",
+   "page": "188",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "cdf7e226d7c2",
+   "la": "Nil cánitur suávius,\nNil audítur jucúndius,\nNil cogitátur dúlcius,\nQuam Jesus Dei Fílius.",
+   "heure": "vêpres",
+   "fr": "On ne chante rien de plus suave, on n'entend rien de plus joyeux, on ne songe à rien de plus doux, que Jésus Fils de Dieu.",
+   "page": "188",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "fd4ab7d7b43e",
+   "la": "Jesu, spes pœniténtibus,\nQuam pius es peténtibus!\nQuam bonus te quæréntibus!\nSed quid inveniéntibus?",
+   "heure": "vêpres",
+   "fr": "Jésus, espoir des pénitents et combien tendre aux suppliants ! Si bon à ceux qui vous cherchent ! Mais que dire de ceux qui vous trouvent ?",
+   "page": "189",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "1fb52d2746c8",
+   "la": "Nec lingua valet dícere,\nNec líttera exprímere:\nExpértus potest crédere,\nQuid sit Jesum dilígere.",
+   "heure": "vêpres",
+   "fr": "Ni la langue ne peut dire, ni l'écriture exprimer, seule l'expérience peut croire ce que c'est qu'aimer Jésus.",
+   "page": "189",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "af6819da1954",
+   "la": "Sis, Jesu, nostrum gáudium,\nQui es futúrus prǽmium:\nSit nostra in te glória,\nPer cuncta semper sǽcula.\nAmen.",
+   "heure": "vêpres",
+   "fr": "Soyez, ô Jésus, notre joie, qui serez notre récompense ; que votre gloire soit en nous, toujours, pour tous les siècles.\nAmen.",
+   "page": "189",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "438bba0b659f",
+   "la": "℣. Sit nomen Dómini benedíctum, allelúja.",
+   "heure": "vêpres",
+   "fr": "℣. Que le nom du Seigneur soit béni, alléluia.",
+   "page": "189",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "49078371193b",
+   "la": "℟. Ex hoc nunc et usque in sǽculum, allelúja.",
+   "heure": "vêpres",
+   "fr": "℟. Dès maintenant et à jamais alléluia.",
+   "page": "189",
+   "source": "t2",
+   "lecture": "sans virgule avant « alléluia » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "à jamais alléluia",
+     "à jamais, alléluia"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "ce14486a5350",
+   "la": "[r]Ant.[/r] Fecit * mihi magna qui potens est, et sanctum Nomen ejus, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Il a fait pour moi de grandes choses, celui qui est puissant, et grand est son nom, alléluia.",
+   "page": "189",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "2d09d3a5a237",
+   "la": "[r]Ant.[/r] Fecit mihi magna qui potens est, et sanctum Nomen ejus, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Il a fait pour moi de grandes choses, celui qui est puissant, et grand est son nom, alléluia.",
+   "page": "189",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "0e08180f165a",
+   "la": "Deus, qui unigénitum Fílium tuum constituísti humáni géneris Salvatórem, et Jesum vocári jussísti: concéde propítius; ut, cujus sanctum nomen venerámur in terris, ejus quoque aspéctu perfruámur in cælis.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "O Dieu, qui avez établi votre Fils unique Sauveur du genre humain et avez ordonné qu'on l'appelât Jésus, accordez-nous miséricordieusement que, vénérant son saint nom sur la terre, nous jouissions de sa vue dans les cieux.",
+   "page": "189",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "30d81a219732",
+   "la": "[r]Ant.[/r] Admirábile nomen Jesu, quod est super omne nomen, * Veníte, adorémus.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] L'admirable nom de Jésus, qui est au-dessus de tout nom, * Venez, adorons-le.",
+   "page": "190",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "bf4daa730276",
+   "la": "Jesu, Rex admirábilis,\nEt triumphátor nóbilis,\nDulcédo ineffábilis,\nTotus desiderábilis.",
+   "heure": "matines",
+   "fr": "O Jésus, roi admirable et triomphateur glorieux, ô douceur ineffable, ô tout désirable.",
+   "page": "190",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "b26e5b589d1d",
+   "la": "Quando cor nostrum vísitas,\nTunc lucet ei véritas,\nMundi viléscit vánitas,\nEt intus fervet cáritas.",
+   "heure": "matines",
+   "fr": "Quand vous visitez notre cœur, alors la vérité l'éclaire, il méprise la vanité du monde et la charité brûle en lui.",
+   "page": "190",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "f0a0a768a642",
+   "la": "Jesu, dulcédo córdium,\nFons vivus, lumen méntium,\nExcédens omne gáudium,\nEt omne desidérium.",
+   "heure": "matines",
+   "fr": "O Jésus, douceur des cœurs, source vive, lumière des âmes, surpassant toute joie et tout désir.",
+   "page": "190",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "7e1d231adcf0",
+   "la": "Jesum omnes agnóscite,\nAmórem ejus póscite:\nJesum ardénter quǽrite,\nQuæréndo inardéscite.",
+   "heure": "matines",
+   "fr": "Connaissez tous Jésus, demandez son amour ; cherchez ardemment Jésus, embrasez-vous à le chercher.",
+   "page": "190",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "37e5cd90628b",
+   "la": "Te nostra, Jesu, vox sonet,\nNostri te mores éxprimant,\nTe corda nostra díligant,\nEt nunc, et in perpétuum.\nAmen.",
+   "heure": "matines",
+   "fr": "Jésus, que notre voix vous chante, que nos mœurs vous reflètent, que nos cœurs vous chérissent, et maintenant et à jamais.\nAmen.",
+   "page": "190",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "8bdf1d437e62",
+   "la": "[r]Ant.[/r] Dómine, Dóminus noster, * quam admirábile est nomen tuum in univérsa terra!",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Seigneur, notre Seigneur que votre nom est admirable par toute la terre !",
+   "page": "191",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "56b97bb1a0aa",
+   "la": "[r]Ant.[/r] Dómine, Dóminus noster, quam admirábile est nomen tuum in univérsa terra!",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Seigneur, notre Seigneur que votre nom est admirable par toute la terre !",
+   "page": "191",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "fb403893c4f8",
+   "la": "[r]Ant.[/r] In nómine Jesu * omne genu flectátur cæléstium, terréstrium, et infernórum.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Au nom de Jésus, que tout genou fléchisse au ciel, sur terre et dans les enfers.",
+   "page": "191",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "89f03f9f6e62",
+   "la": "[r]Ant.[/r] In nómine Jesu omne genu flectátur cæléstium, terréstrium, et infernórum.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Au nom de Jésus, que tout genou fléchisse au ciel, sur terre et dans les enfers.",
+   "page": "191",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "3d83eba32b9c",
+   "la": "[r]Ant.[/r] Confitémini * Dómino, et invocáte nomen ejus: mementóte, quóniam excélsum est nomen ejus.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Louez le Seigneur et invoquez son nom ; souvenez-vous que son nom est sublime.",
+   "page": "191",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "fe7bb7feec49",
+   "la": "[r]Ant.[/r] Confitémini Dómino, et invocáte nomen ejus: mementóte, quóniam excélsum est nomen ejus.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Louez le Seigneur et invoquez son nom ; souvenez-vous que son nom est sublime.",
+   "page": "191",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "f47f347cedf6",
+   "la": "℣. Propter nomen tuum, Dómine, propitiáberis peccáto meo.",
+   "heure": "matines",
+   "fr": "℣. A cause de votre nom, Seigneur, vous pardonnerez mes péchés.",
+   "page": "191",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "08354d9c16e0",
+   "la": "℟. Multum est enim.",
+   "heure": "matines",
+   "fr": "℟. Car ils sont nombreux.",
+   "page": "191",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "df1b13d9d6a5",
+   "la": "Petrus autem et Joánnes ascendébant in templum ad horam oratiónis nonam.",
+   "heure": "matines",
+   "fr": "Pierre et Jean montaient au Temple à la neuvième heure pour la prière.",
+   "page": "191",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "cd316c8a9908",
+   "la": "Et quidam vir, qui erat claudus ex útero matris suæ, bajulabátur; quem ponébant quotídie ad portam templi, quæ dícitur Speciósa, ut péteret eleemósynam ab introëúntibus in templum.",
+   "heure": "matines",
+   "fr": "Et voilà qu'on portait un homme boiteux de naissance, qu'on plaçait chaque jour à la porte du Temple, appelée La Belle, pour y demander l'aumône à ceux qui entraient au Temple.",
+   "page": "191",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "bf336acafa5f",
+   "la": "Is, cum vidísset Petrum et Joánnem incipiéntes introíre in templum, rogábat ut eleemósynam accíperet.",
+   "heure": "matines",
+   "fr": "Ce boiteux voyant Pierre et Jean qui allaient entrer dans le Temple, leur demanda l'aumône.",
+   "page": "191",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "ec9612a3c815",
+   "la": "Intuens autem in eum Petrus cum Joánne, dixit: Réspice in nos.",
+   "heure": "matines",
+   "fr": "Le fixant alors, Pierre accompagné de Jean lui dit : « Regarde-nous. »",
+   "page": "192",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "804a3d029be4",
+   "la": "At ille intendébat in eos, sperans se áliquid acceptúrum ab eis.",
+   "heure": "matines",
+   "fr": "Le malade les regardait donc, espérant recevoir d'eux quelque chose.",
+   "page": "192",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "938b4b1eb996",
+   "la": "Petrus autem dixit: Argéntum et aurum non est mihi: quod autem hábeo, hoc tibi do: In nómine Jesu Christi Nazaréni surge, et ámbula.",
+   "heure": "matines",
+   "fr": "Pierre lui dit alors : « De l'argent et de l'or, je n'en ai pas ; mais ce que j'ai, je te le donne : au nom de Jésus-Christ de Nazareth, lève-toi et marche. »",
+   "page": "192",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "c09ab177a61c",
+   "la": "Et, apprehénsa manu ejus déxtera, allevávit eum, et prótinus consolidátæ sunt bases ejus, et plantæ.",
+   "heure": "matines",
+   "fr": "Et lui ayant pris la main droite, il le souleva, et aussitôt ses jambes et ses pieds s'affermirent.",
+   "page": "192",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "021a465eab1d",
+   "la": "Et exsíliens stetit, et ambulábat; et intrávit cum illis in templum ámbulans, et exsíliens, et laudans Deum.",
+   "heure": "matines",
+   "fr": "Bondissant, le boiteux se tint debout, et il marchait, et il entra avec eux dans le Temple, marchant, sautant et louant Dieu.",
+   "page": "192",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "78990e1ca694",
+   "la": "℟. Ecce concípies, et paries fílium, et vocábis nomen ejus Jesum:",
+   "heure": "matines",
+   "fr": "℟. Voici que vous concevrez et enfanterez un fils et vous l'appellerez du nom de Jésus :",
+   "page": "192",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "ee62660e7270",
+   "la": "* Ipse enim salvum fáciet pópulum suum a peccátis eórum.",
+   "heure": "matines",
+   "fr": "* Car c'est lui qui sauvera son peuple de leurs péchés.",
+   "page": "192",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "99c253e85457",
+   "la": "℣. Vocátum est nomen ejus Jesus, quod vocátum est ab Angelo, priúsquam in útero conciperétur.",
+   "heure": "matines",
+   "fr": "℣. On l'appela du nom de Jésus que lui avait donné l'Ange avant qu'il fût conçu.",
+   "page": "192",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "ee2494e13306",
+   "la": "℟. Ipse enim salvum fáciet pópulum suum a peccátis eórum.",
+   "heure": "matines",
+   "fr": "℟. Car c'est lui qui sauvera son peuple de leurs péchés.",
+   "page": "192",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "373d6e930f48",
+   "la": "Et vidit omnis pópulus eum ambulántem, et laudántem Deum.",
+   "heure": "matines",
+   "fr": "Et tout le peuple vit le boiteux marchant et louant Dieu.",
+   "page": "193",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "eb83cee19f2b",
+   "la": "Cognoscébant autem illum, quod ipse erat, qui ad eleemósynam sedébat ad Speciósam portam templi; et impléti sunt stupóre et éxtasi in eo, quod contígerat illi.",
+   "heure": "matines",
+   "fr": "Or on savait que c'était lui qui, pour demander l'aumône, s'asseyait à la porte du Temple dite La Belle. Et les gens furent hors d'eux-mêmes et stupéfaits de ce qui était arrivé.",
+   "page": "193",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "970fac6b1699",
+   "la": "Cum tenéret autem Petrum et Joánnem, cucúrrit omnis pópulus ad eos ad pórticum, quæ appellátur Salomónis, stupéntes.",
+   "heure": "matines",
+   "fr": "Et comme le miraculé retenait Pierre et Jean, tout le peuple accourut à eux, au portique dit de Salomon, et ils étaient dans l'étonnement.",
+   "page": "193",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "5b9138821d65",
+   "la": "Videns autem Petrus, respóndit ad pópulum: Viri Israëlítæ, quid mirámini in hoc, aut nos quid intuémini, quasi nostra virtúte aut potestáte fecérimus hunc ambuláre?",
+   "heure": "matines",
+   "fr": "Ce que voyant, Pierre répondit au peuple : Hommes d'Israël, qu'admirez-vous en ceci, et pourquoi nous regardez-vous comme si c'était par notre vertu et pouvoir, que nous avons fait marcher ce boiteux ?",
+   "page": "193",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "61e5e3362628",
+   "la": "Deus Abraham, et Deus Isaac, et Deus Jacob, Deus patrum nostrórum glorificávit Fílium suum Jesum, quem vos quidem tradidístis et negástis ante fáciem Piláti, judicánte illo dimítti.",
+   "heure": "matines",
+   "fr": "Le Dieu d'Abraham, le Dieu d'Isaac, le Dieu de Jacob, le Dieu de nos pères a glorifié son Fils Jésus, que vous avez livré, et renié devant Pilate qui le jugeait innocent.",
+   "page": "193",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "82480357d2e7",
+   "la": "Vos autem sanctum et justum negástis, et petístis virum homicídam donári vobis:",
+   "heure": "matines",
+   "fr": "Vous, au contraire, vous avez renié le saint et le juste et vous avez demandé qu'on vous donne la grâce d'un assassin ;",
+   "page": "193",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "9ce28ea9b1af",
+   "la": "Auctórem vero vitæ interfecístis, quem Deus suscitávit a mórtuis, cujus nos testes sumus.",
+   "heure": "matines",
+   "fr": "vous avez tué l'Auteur de la vie, que Dieu a ressuscité des morts, ce dont nous sommes témoins.",
+   "page": "193",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "ee9d236114b0",
+   "la": "Et in fide nóminis ejus, hunc, quem vos vidístis et nostis, confirmávit nomen ejus: et fides, quæ per eum est, dedit íntegram sanitátem istam in conspéctu ómnium vestrum.",
+   "heure": "matines",
+   "fr": "Et c'est par la foi en son nom, que son nom a affermi ce boiteux que vous avez vu et connu ; et c'est la foi qui vient par lui, qui a donné cette entière guérison sous les yeux de vous tous.",
+   "page": "194",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "da86c18f4adc",
+   "la": "℟. Benedíctum est nomen tuum, Deus patrum nostrórum, qui cum irátus fúeris, misericórdiæ recordáberis,",
+   "heure": "matines",
+   "fr": "℟. Béni est votre nom, Dieu de nos pères, qui, après vous être irrité, vous souviendrez de votre miséricorde,",
+   "page": "194",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "3bbc81241ebb",
+   "la": "* Et in témpore tribulatiónis peccáta dimíttis.",
+   "heure": "matines",
+   "fr": "* Et qui, au temps de l'épreuve, pardonnez les péchés.",
+   "page": "194",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "c5f4afd07fd5",
+   "la": "℣. Et benedíctum nomen majestátis tuæ in ætérnum, qui facis mirabília solus.",
+   "heure": "matines",
+   "fr": "℣. Et béni éternellement, le nom de votre Majesté, vous qui seul faites des merveilles.",
+   "page": "194",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "41cd1072ec73",
+   "la": "℟. Et in témpore tribulatiónis peccáta dimíttis.",
+   "heure": "matines",
+   "fr": "℟. Et qui, au temps de l'épreuve, pardonnez les péchés.",
+   "page": "194",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "320401e03b0c",
+   "la": "Factum est autem in crástinum, ut congregaréntur príncipes eórum, et senióres, et scribæ, in Jerúsalem:",
+   "heure": "matines",
+   "fr": "Or il arriva que le lendemain se réunirent les princes du peuple et les anciens et les scribes, à Jérusalem ;",
+   "page": "194",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "1c3fff5a9d12",
+   "la": "Et Annas princeps sacerdótum, et Cáiphas, et Joánnes, et Alexánder, et quotquot erant de génere sacerdotáli.",
+   "heure": "matines",
+   "fr": "et aussi Anne prince des prêtres et Caïphe, et Jean, et Alexandre et tous ceux qui appartenaient à la caste sacerdotale.",
+   "page": "194",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "935e81a939ce",
+   "la": "Et statuéntes eos in médio, interrogábant: In qua virtúte, aut in quo nómine fecístis hoc vos?",
+   "heure": "matines",
+   "fr": "Ayant alors fait venir Pierre et Jean au milieu d'eux, ils les interrogeaient : En quelle puissance et en quel nom avez-vous fait cela ?",
+   "page": "194",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "1ae1fe12f139",
+   "la": "Tunc replétus Spíritu Sancto Petrus, dixit ad eos: Príncipes pópuli, et senióres, audíte:",
+   "heure": "matines",
+   "fr": "Alors, rempli de l'Esprit-Saint, Pierre leur dit : « Princes du peuple et vous, Anciens, écoutez :",
+   "page": "194",
+   "source": "t2",
+   "lecture": "le guillemet n'est pas refermé à la fin du discours : ainsi imprimé"
+  },
+  {
+   "la_sha1": "96a0b59b1ca5",
+   "la": "Si nos hódie diiudicámur in benefácto hóminis infírmi, in quo iste salvus factus est,",
+   "heure": "matines",
+   "fr": "Puisqu'on nous demande compte aujourd'hui du bien fait à cet homme infirme et de ce par quoi il a été guéri,",
+   "page": "194",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "a216423941ed",
+   "la": "Notum sit ómnibus vobis, et omni plebi Israël, quia in nómine Dómini nostri Jesu Christi Nazaréni, quem vos crucifixístis, quem Deus suscitávit a mórtuis, in hoc iste adstat coram vobis sanus.",
+   "heure": "matines",
+   "fr": "qu'il soit connu de vous tous et de tout le peuple que c'est au nom de Notre Seigneur Jésus-Christ, celui que vous avez crucifié et que Dieu a ressuscité d'entre les morts. C'est en ce nom que ce boiteux se tient guéri devant vous.",
+   "page": "195",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "a0493178ae5a",
+   "la": "Hic est lapis, qui reprobátus est a vobis ædificántibus, qui factus est in caput ánguli:",
+   "heure": "matines",
+   "fr": "Ce Jésus est la pierre qui a été rejetée par vous, les bâtisseurs, et qui est devenue la principale de l'angle.",
+   "page": "195",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "d663e97eb254",
+   "la": "Et non est in álio áliquo salus. Nec enim áliud nomen est sub cælo datum homínibus, in quo opórteat nos salvos fíeri.",
+   "heure": "matines",
+   "fr": "En aucun autre il n'y a de salut ; car il n'a été donné aux hommes, sous le ciel, aucun autre nom par lequel nous devions être sauvés.",
+   "page": "195",
+   "source": "t2",
+   "a_l_ecran": [
+    [
+     "nous devions être sauvés.",
+     "nous devions être sauvés. »"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "338f80f65444",
+   "la": "℟. Laudábo nomen tuum assídue,",
+   "heure": "matines",
+   "fr": "℟. Je louerai votre nom, sans cesse,",
+   "page": "195",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "70ca70778037",
+   "la": "* Et collaudábo illud in confessióne.",
+   "heure": "matines",
+   "fr": "* Et je le glorifierai dans la louange.",
+   "page": "195",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "5b3d59e2c8e0",
+   "la": "℣. Lætábor et exsultábo in te: psallam nómini tuo, Altíssime.",
+   "heure": "matines",
+   "fr": "℣. Je me réjouirai et j'exulterai en vous ; je chanterai votre nom, ô Très-Haut.",
+   "page": "195",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "23e1fcb34fc8",
+   "la": "℟. Et collaudábo illud in confessióne.",
+   "heure": "matines",
+   "fr": "℟. Et je le glorifierai dans la louange.",
+   "page": "195",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "9e685239a164",
+   "la": "[r]Ant.[/r] Mémores erunt * nóminis tui, Dómine, in omni generatióne et generatiónem.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Ils se souviendront de votre nom, dans toute la suite des générations.",
+   "page": "195",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "1ca6beb77f8e",
+   "la": "[r]Ant.[/r] Mémores erunt nóminis tui, Dómine, in omni generatióne et generatiónem.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Ils se souviendront de votre nom, dans toute la suite des générations.",
+   "page": "195",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "49cb57df231b",
+   "la": "[r]Ant.[/r] Magnificáte * Dóminum mecum, et exaltémus nomen ejus in idípsum.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Magnifiez le Seigneur avec moi, et exaltons son nom, tous ensemble.",
+   "page": "195",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "7c943492f099",
+   "la": "[r]Ant.[/r] Magnificáte Dóminum mecum, et exaltémus nomen ejus in idípsum.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Magnifiez le Seigneur avec moi, et exaltons son nom, tous ensemble.",
+   "page": "195",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "9ae0df0aaf14",
+   "la": "[r]Ant.[/r] Omnes gentes, * quascúmque fecísti, vénient, et adorábunt coram te, Dómine, et glorificábunt nomen tuum.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Toutes les nations que vous avez faites viendront et se prosterneront devant vous, Seigneur, et glorifieront votre nom.",
+   "page": "195",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "0f1b8a7a3082",
+   "la": "[r]Ant.[/r] Omnes gentes, quascúmque fecísti, vénient, et adorábunt coram te, Dómine, et glorificábunt nomen tuum.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Toutes les nations que vous avez faites viendront et se prosterneront devant vous, Seigneur, et glorifieront votre nom.",
+   "page": "195",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "5ae2fdfbe0df",
+   "la": "℣. Propter glóriam nóminis tui, Dómine, líbera nos.",
+   "heure": "matines",
+   "fr": "℣. Pour la gloire de votre nom, Seigneur, délivrez-nous.",
+   "page": "196",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "2e1e3744ff83",
+   "la": "℟. Et propítius esto peccátis nostris propter nomen tuum.",
+   "heure": "matines",
+   "fr": "℟. Et pardonnez-nous nos péchés, à cause de votre nom.",
+   "page": "196",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "32f8452dfc95",
+   "la": "Non otióse Spíritus Sanctus nomen Sponsi óleo cómparat, cum ita dóceat sponsam ad Sponsum clamáre: Oleum effúsum nomen tuum. Oleum enim lucet, pascit et ungit. Fovet ignem, nutrit carnem, lenit dolórem: lux, cibus, medicína. Vide idem nunc et de Sponsi nómine: Lucet prædicátum, pascit recogitátum, invocátum lenit et ungit. Et percurrámus síngula. Unde putas in toto orbe tanta et tam súbita fídei lux, nisi de prædicáto nómine Jesu? Nonne in hujus nóminis luce Deus nos vocávit in admirábile lumen suum; quibus illuminátis, et in lúmine isto vidéntibus lumen, dicat mérito Paulus: Fuístis aliquándo ténebræ, nunc autem lux in Dómino?",
+   "heure": "matines",
+   "fr": "Ce n'est pas sans raison que l'Esprit-Saint compare l'Époux à l'huile, lorsqu'il met ces paroles sur les lèvres de l'Épouse : Ton nom est une huile répandue. L'huile donne la lumière, la nourriture et l'onction. Elle entretient le feu, elle alimente la chair, elle adoucit la douleur : lumière, nourriture, remède. Voyez maintenant comme tout cela s'applique bien à l'Époux. Par sa prédication il est notre lumière ; quand nous méditons ses mystères, il devient notre nourriture et, quand nous l'invoquons, il se fait pour nous douce onction. Développons chacun de ces points. D'où vient, pensez-vous, cette si grande et si soudaine lumière, dans le monde entier, sinon de la prédication du nom de Jésus ? N'est-ce point par la lumière de ce nom que Dieu nous a appelés à son admirable lumière ? C'est à ces illuminés, à ceux qui, dans cette lumière, voient la lumière, que Paul dit avec raison : Vous avez été autrefois ténèbres ; mais vous êtes maintenant lumière dans le Seigneur.",
+   "page": "196",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "d84828f992ec",
+   "la": "℟. Sperent in te, qui novérunt nomen tuum:",
+   "heure": "matines",
+   "fr": "℟. Qu'ils espèrent en vous, ceux qui ont connu votre nom.",
+   "page": "197",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "3aa435de1754",
+   "la": "* Quóniam non dereliquísti quæréntes te, Dómine.",
+   "heure": "matines",
+   "fr": "* Car vous n'avez pas abandonné ceux qui vous cherchent, Seigneur.",
+   "page": "197",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "f757a0a2b09f",
+   "la": "℣. Exsúrge, Dómine, ádjuva nos, et líbera nos propter nomen tuum.",
+   "heure": "matines",
+   "fr": "℣. Levez-vous, Seigneur, aidez-nous et délivrez-nous, à cause de votre nom.",
+   "page": "197",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "1eecb6db8050",
+   "la": "℟. Quóniam non dereliquísti quæréntes te, Dómine.",
+   "heure": "matines",
+   "fr": "℟. Car vous n'avez pas abandonné ceux qui vous cherchent, Seigneur.",
+   "page": "197",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "312f0cd9378b",
+   "la": "Hoc dénique nomen coram régibus, et géntibus, et fíliis Israël portáre jussus est idem Apóstolus; et portábat nomen tamquam lumen, et illuminábat pátriam, et clamábat ubíque: Nox præcéssit, dies autem appropinquávit. Abiciámus ergo ópera tenebrárum, et induámur arma lucis, sicut in die honéste ambulémus. Et monstrábat ómnibus lucérnam super candelábrum, annúntians in omni loco Jesum, et hunc crucifíxum. Quómodo lux ista resplénduit ac perstrínxit cunctórum intuéntium óculos, quando de ore Petri, tamquam fulgur egrédiens, claudi uníus corporáles plantas solidávit et bases, multósque spirituáliter cæcos illuminávit? Numquid non ignem sparsit, cum ait: In nómine Jesu Christi Nazaréni surge et ámbula?",
+   "heure": "matines",
+   "fr": "C'est enfin ce nom que le même Apôtre a reçu mission de porter devant les rois et les nations ainsi qu'aux fils d'Israël. Ce nom, il le portait comme un flambeau ; il inondait sa patrie de lumière et il criait partout : La nuit s'éloigne et le jour approche. Rejetons donc les œuvres de ténèbres et revêtons-nous des armes de la lumière ; conduisons-nous honnêtement, comme en plein jour. Et il montrait à tous la lampe sur le candélabre, annonçant en tous lieux Jésus et Jésus crucifié. Comme cette lumière a resplendi et comme elle a frappé vivement les yeux de tous ceux qui la regardaient quand, sortant comme la foudre de la bouche de Pierre, elle affermissait les membres du boiteux et rendait l'aplomb à son corps, et quand elle illuminait spirituellement de nombreux aveugles. N'est-ce pas du feu que Pierre a répandu, quand il a dit : Au nom de Jésus-Christ de Nazareth, lève-toi et marche ?",
+   "page": "197",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "2f19bb78f99b",
+   "la": "℟. Confiteámur nómini tuo magno,",
+   "heure": "matines",
+   "fr": "℟. Confessons la grandeur de votre nom,",
+   "page": "198",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "8821377fcba8",
+   "la": "* Quóniam terríbile et sanctum est.",
+   "heure": "matines",
+   "fr": "* Car il est terrible et saint.",
+   "page": "198",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "a65e517648e9",
+   "la": "℣. Hi in cúrribus, et hi in equis, nos autem in nómine Dómini, Dei nostri, invocábimus.",
+   "heure": "matines",
+   "fr": "℣. Ceux-ci en appellent à leurs chars et à leurs chevaux, mais nous, c'est le nom du Seigneur notre Dieu, que nous invoquerons.",
+   "page": "198",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "8f15f9a451b0",
+   "la": "℟. Quóniam terríbile et sanctum est.",
+   "heure": "matines",
+   "fr": "℟. Car il est terrible et saint.",
+   "page": "198",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "b387fd9a82f1",
+   "la": "Nec tantum lux est nomen Jesu, sed est et cibus. An non tóties confortáris, quóties recordáris? Quid æque mentem cogitántis impínguat? Quid ita exercitátos réparat sensus, virtútes róborat, végetat mores bonos atque honéstos, castas fovet affectiónes? Aridus est omnis ánimæ cibus, si non óleo isto infúnditur; insípidus est, si non hoc sale condítur. Si scribas, non sapit mihi, nisi légero ibi Jesum. Si dísputes aut cónferas, non sapit mihi, nisi sonúerit ibi Jesus. Jesus mel in ore, in aure melos, in corde júbilus. Sed est et medicína. Tristátur áliquis nostrum? Véniat in cor ejus Jesus, et inde sáliat in os. Et ecce ad exórtum nóminis lumen, núbilum omne díffugit, redit serénum. Lábitur quis in crimen? currit ínsuper ad láqueum mortis desperándo? Nonne, si ínvocet nomen vitæ, conféstim respirábit ad vitam?",
+   "heure": "matines",
+   "fr": "Mais le nom de Jésus n'est pas seulement une lumière, c'est aussi un aliment. N'êtes-vous pas réconfortés chaque fois qu'il se présente à votre mémoire ? Y a-t-il un autre aliment qui nourrisse également l'âme en méditation ? Existe-t-il autre chose qui rende ainsi la force aux sens fatigués de la lutte, affermisse les vertus, entretienne les bonnes mœurs, favorise les chastes affections ? Tout aliment est desséché pour l'âme, s'il n'est arrosé de cette huile, et sans goût, s'il n'est pas assaisonné de ce sel. Si vous écrivez, je n'y trouve aucun goût, si je n'y lis le nom de Jésus ; à vos discussions et entretiens, je ne prends aucun goût, si je n'y entends pas le nom de Jésus. Jésus est miel à la bouche, mélodie à l'oreille, jubilation au cœur. Mais il est aussi remède. Quelqu'un de nous est-il triste ? Que le nom de Jésus vienne en son cœur et de là bondisse à ses lèvres ; et voici qu'à l'aurore de ce nom, tout nuage s'enfuit, la sérénité revient. Quelqu'un est-il tombé dans le crime ? Bien plus, court-il en désespéré au lacet de la mort ? Ne va-t-il pas, s'il invoque ce nom de vie, respirer aussitôt la vie ?",
+   "page": "198",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "59a05370dbb6",
+   "la": "℟. Læténtur omnes, qui sperant in te, Dómine, in ætérnum exsultábunt, et habitábis in eis, et gloriabúntur in te omnes,",
+   "heure": "matines",
+   "fr": "℟. Qu'ils se réjouissent, tous ceux qui espèrent en vous, Seigneur ; ils exulteront éternellement et vous habiterez en eux et ils se glorifieront en vous,",
+   "page": "200",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "4f6c8559cd29",
+   "la": "* Qui díligunt nomen tuum.",
+   "heure": "matines",
+   "fr": "* Tous ceux qui aiment votre nom.",
+   "page": "200",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "cc02d4449adf",
+   "la": "℣. Dómine, in lúmine vultus tui ambulábunt, et in nómine tuo exsultábunt tota die.",
+   "heure": "matines",
+   "fr": "℣. Seigneur, à la lumière de votre face, ils marcheront, et dans votre nom ils exulteront tout le jour.",
+   "page": "200",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "53fc35c9be4a",
+   "la": "℟. Qui díligunt nomen tuum.",
+   "heure": "matines",
+   "fr": "℟. Tous ceux qui aiment votre nom.",
+   "page": "200",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "52827afd76fd",
+   "la": "[r]Ant.[/r] Cantáte Dómino * et benedícite nómini ejus: annuntiáte de die in diem salutáre ejus.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Chantez au Seigneur et bénissez son nom ; annoncez de jour en jour son salut.",
+   "page": "200",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "d2c9ef02ec19",
+   "la": "[r]Ant.[/r] Cantáte Dómino et benedícite nómini ejus: annuntiáte de die in diem salutáre ejus.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Chantez au Seigneur et bénissez son nom ; annoncez de jour en jour son salut.",
+   "page": "200",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "a48d2b309926",
+   "la": "[r]Ant.[/r] Secúndum nomen tuum, * Deus, sic et laus tua in fines terræ: justítia plena est déxtera tua.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Comme votre nom, ô Dieu, ainsi va votre louange jusqu'aux confins de la terre ; votre droite est pleine de justice.",
+   "page": "200",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "e42530978fe7",
+   "la": "[r]Ant.[/r] Secúndum nomen tuum, Deus, sic et laus tua in fines terræ: justítia plena est déxtera tua.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Comme votre nom, ô Dieu, ainsi va votre louange jusqu'aux confins de la terre ; votre droite est pleine de justice.",
+   "page": "200",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "a92850064d23",
+   "la": "[r]Ant.[/r] Cantáte Deo, * psalmum dícite nómini ejus: iter fácite ei, qui ascéndit super occásum, Dóminus nomen illi.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Chantez à Dieu, dites un psaume à son nom ; faites un chemin à celui qui s'élève au-dessus du couchant. « Le Seigneur » est son nom.",
+   "page": "200",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "711bff300172",
+   "la": "[r]Ant.[/r] Cantáte Deo, psalmum dícite nómini ejus: iter fácite ei, qui ascéndit super occásum, Dóminus nomen illi.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Chantez à Dieu, dites un psaume à son nom ; faites un chemin à celui qui s'élève au-dessus du couchant. « Le Seigneur » est son nom.",
+   "page": "200",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "a64a7f25eb6e",
+   "la": "℣. Afférte Dómino glóriam et honórem.",
+   "heure": "matines",
+   "fr": "℣. Rendez au Seigneur gloire et honneur.",
+   "page": "200",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "efa1dd700717",
+   "la": "℟. Afférte Dómino glóriam nómini ejus.",
+   "heure": "matines",
+   "fr": "℟. Rendez au Seigneur gloire pour son nom.",
+   "page": "200",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "182175a5dd69",
+   "la": "Magnum et mirábile sacraméntum! Circumcíditur Puer, et vocátur Jesus. Quid sibi vult ista connéxio? Circumcísio nempe magis salvándi, quam Salvatóris esse vidétur; et Salvatórem circumcídere pótius decet, quam circumcídi. Sed agnósce mediatórem Dei et hóminum, qui ab ipso nativitátis suæ exórdio divínis humána sóciat, ima summis. Náscitur ex mulíere, sed cui fecunditátis fructus sic accédat, ut non décidat flos virginitátis. Pannis invólvitur; sed panni ipsi angélicis láudibus honorántur. Abscónditur in præsépio; sed próditur radiánte stella de cælo. Sic et circumcísio veritátem suscéptæ probat humanitátis; et nomen, quod est super omne nomen, glóriam índicat majestátis. Circumcíditur tamquam verus Abrahæ fílius; Jesus vocátur tamquam verus Fílius Dei.",
+   "heure": "matines",
+   "fr": "Grand et glorieux mystère. L'enfant est circoncis et reçoit le nom de Jésus. Pourquoi cette connexion ? A première vue la circoncision paraît devoir être subie par celui qui est sauvé plutôt que par le Sauveur, et il semble que ce soit au Sauveur de circoncire et non pas d'être circoncis. Mais songez qu'il est le Médiateur entre Dieu et les hommes et que, dès les premiers instants de sa Nativité, il a associé les choses humaines aux choses divines, les plus basses aux plus sublimes. Il naît d'une femme, mais d'une femme en qui le fruit de la fécondité n'a pas fait tomber la fleur de la virginité. Il est enveloppé de pauvres langes, mais ces langes sont honorés par les louanges angéliques. Il est caché dans une crèche, mais une étoile brille dans le ciel pour annoncer sa venue. C'est ainsi que la circoncision démontre combien est réelle l'humanité dont il s'est revêtu, tandis que son nom qui est au-dessus de tous les noms indique la gloire de sa majesté. Il est circoncis comme vrai fils d'Abraham, il est nommé Jésus comme vrai fils de Dieu.",
+   "page": "201",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "74513d11357b",
+   "la": "℟. Tribulatiónem et dolórem invéni:",
+   "heure": "matines",
+   "fr": "℟. J'ai rencontré l'épreuve et la douleur :",
+   "page": "202",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "250b7a8c7f85",
+   "la": "* Et nomen Dómini invocávi.",
+   "heure": "matines",
+   "fr": "* Et j'ai invoqué le nom du Seigneur.",
+   "page": "202",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "71bc93d60e97",
+   "la": "℣. Turris fortíssima nomen Dómini, in ipso sperávi, et adjútus sum.",
+   "heure": "matines",
+   "fr": "℣. Le nom du Seigneur est une tour très forte, en lui j'ai espéré et trouvé secours.",
+   "page": "202",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "2a6906a9802c",
+   "la": "℟. Et nomen Dómini invocávi.",
+   "heure": "matines",
+   "fr": "℟. Et j'ai invoqué le nom du Seigneur.",
+   "page": "202",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "00c4176c8be0",
+   "la": "Neque enim ad instar priórum meus iste Jesus nomen vácuum aut ináne portat: non est in eo magni nóminis umbra, sed véritas. Cǽlitus síquidem índitum nomen Evangelísta testátur, quod vocátum est ab Angelo, priúsquam in útero conciperétur. Et atténde verbi profunditátem: Postquam natus est Jesus, Jesus vocátur ab homínibus, qui vocátus est ab Angelo, priúsquam in útero conciperétur. Idem quippe et Angeli Salvátor et hóminis; sed hóminis ab incarnatióne, Angeli ab inítio creatúræ. Vocátum est, ait, nomen ejus Jesus, quod vocátum est ab Angelo. In ore ergo duórum vel trium téstium stat omne verbum; et ipsum, quod in Prophéta abbreviátum, maniféstius in Evangélio légitur caro factum.",
+   "heure": "matines",
+   "fr": "Et en effet le nom que porte mon Jésus que voici, n'est pas comme celui de ceux qui l'ont précédé, un nom vide de signification et sans portée. Il n'y a pas en lui le reflet d'un grand nom, mais sa vérité. L'Évangéliste ne nous atteste-t-il pas que ce nom vient du ciel et qu'il a été indiqué par l'Ange avant même la conception. Voyez la profondeur de cette parole : Après que Jésus fut né, Jésus fut nommé par les hommes du nom qui lui avait été assigné par l'Ange avant sa conception. Or il est Sauveur de l'Ange aussi bien que de l'homme, mais de l'homme depuis l'Incarnation, et de l'ange depuis le début de la création. Il a été appelé, dit Luc, du nom de Jésus qui lui avait été donné par l'Ange. Le dire de deux ou trois témoins certifie toute parole. Et cette parole, qu'il est fait chair, contenue en bref dans le Prophète, se lit en plus clair dans l'Évangile,",
+   "page": "202",
+   "source": "t2",
+   "lecture": "virgule à la fin, et point après « conception » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "avant même la conception.",
+     "avant même la conception ?"
+    ],
+    [
+     "plus clair dans l'Évangile,",
+     "plus clair dans l'Évangile."
+    ]
+   ]
+  },
+  {
+   "la_sha1": "b3172cd6b6bf",
+   "la": "℟. Exspectábo nomen tuum, Dómine,",
+   "heure": "matines",
+   "fr": "℟. J'attendrai votre nom, Seigneur,",
+   "page": "203",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "d0c32b1fc44a",
+   "la": "* Quóniam bonum est in conspéctu sanctórum tuórum.",
+   "heure": "matines",
+   "fr": "* Parce qu'il est bon en présence de vos saints.",
+   "page": "203",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "e615eb9cea62",
+   "la": "℣. Ut confiteámur nómini sancto tuo, et gloriémur in laude tua.",
+   "heure": "matines",
+   "fr": "℣. Afin que nous confessions votre saint nom, et que nous soyons glorifiés dans votre louange.",
+   "page": "203",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "b00707ad2f75",
+   "la": "℟. Quóniam bonum est in conspéctu sanctórum tuórum.",
+   "heure": "matines",
+   "fr": "℟. Parce qu'il est bon en présence de vos saints.",
+   "page": "203",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "241673105ed9",
+   "la": "Ex Tractatu sancti Augustíni Epíscopi in Joánnem",
+   "heure": "matines",
+   "fr": "Du traité sur s. Jean, de saint Augustin Évêque",
+   "page": "216",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "00e0ba7a021d",
+   "la": "In quátuor Evangéliis, vel pótius quátuor libris uníus Evangélii, sanctus Joánnes Apóstolus non immérito secúndum intelligéntiam spiritálem áquilæ comparátus, áltius multóque sublímius áliis tribus eréxit prædicatiónem suam: et in ejus erectióne étiam corda nostra érigi vóluit. Nam céteri tres Evangelístæ tamquam cum hómine Dómino in terra ámbulant, et de divinitáte ejus pauca dixérunt: istum autem quasi pigúerit in terra ambuláre, sicut ipso exórdio sui sermónis intónuit, eréxit se non solum super terram, et super omnem ámbitum áëris et cæli, sed super omnem étiam exércitum Angelórum, omnémque constitutiónem invisibílium Potestátum: et pervénit ad eum, per quem facta sunt ómnia, dicéndo: In princípio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum.",
+   "heure": "matines",
+   "fr": "Des quatre Évangiles ou plutôt des quatre livres d'un seul et même Évangile, celui de saint Jean Apôtre l'a fait justement comparer, dans un sens spirituel, à un aigle, parce qu'il a élevé sa doctrine beaucoup au-dessus de la hauteur et de la sublimité des trois autres, et que, dans cette élévation, il a voulu aussi élever nos cœurs. Car les trois autres Évangélistes semblent, avec le Seigneur dans son humanité, marcher sur la terre et ont dit peu de choses de sa divinité. Mais celui-ci, comme s'il avait peine à marcher sur la terre, dès le début de son discours, a pris sa grande voix et s'est élevé, non seulement au-dessus de la terre et au-dessus de tout ce qu'embrassent l'air et les cieux, mais au-dessus de toute l'armée des Anges, et de toute la hiérarchie des Puissances invisibles, pour arriver à celui par qui tout a été fait, en disant : Au commencement était le Verbe et le Verbe était en Dieu et le Verbe était Dieu.",
+   "page": "216",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "06b548e7159b",
+   "la": "[r]Ant.[/r] Oleum effúsum * nomen tuum, ídeo adolescéntulæ dilexérunt te.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Votre nom est une huile répandue, c'est pourquoi les jeunes filles vous ont aimé.",
+   "page": "204",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "a06b77ca740c",
+   "la": "[r]Ant.[/r] Oleum effúsum nomen tuum, ídeo adolescéntulæ dilexérunt te.",
+   "heure": "laudes, prime",
+   "fr": "[r]Ant.[/r] Votre nom est une huile répandue, c'est pourquoi les jeunes filles vous ont aimé.",
+   "page": "204",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "71ed0ea23859",
+   "la": "[r]Ant.[/r] Scitóte, * quia Dóminus ipse est Deus, cujus nomen in ætérnum.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Sachez que le Seigneur est Dieu, lui dont le nom est éternel.",
+   "page": "205",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "6568679e8e40",
+   "la": "[r]Ant.[/r] Scitóte, quia Dóminus ipse est Deus, cujus nomen in ætérnum.",
+   "heure": "laudes, tierce",
+   "fr": "[r]Ant.[/r] Sachez que le Seigneur est Dieu, lui dont le nom est éternel.",
+   "page": "205",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "9e8e1a1fdbe2",
+   "la": "[r]Ant.[/r] Sitívit * ánima mea ad nomen sanctum tuum, Dómine.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Elle a eu soif, mon âme, de votre saint nom, Seigneur.",
+   "page": "205",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "f282238aec88",
+   "la": "[r]Ant.[/r] Sitívit ánima mea ad nomen sanctum tuum, Dómine.",
+   "heure": "laudes, sexte",
+   "fr": "[r]Ant.[/r] Elle a eu soif, mon âme, de votre saint nom, Seigneur.",
+   "page": "205",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "cdc6c6f8f9c1",
+   "la": "[r]Ant.[/r] Benedíctum * nomen glóriæ tuæ sanctum, et laudábile, et superexaltátum in sǽcula.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Béni est le saint nom de votre gloire, et digne de louanges et exalté dans les siècles, au-dessus de tout.",
+   "page": "205",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "933d506aa852",
+   "la": "[r]Ant.[/r] Benedíctum nomen glóriæ tuæ sanctum, et laudábile, et superexaltátum in sǽcula.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Béni est le saint nom de votre gloire, et digne de louanges et exalté dans les siècles, au-dessus de tout.",
+   "page": "205",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "580856e1644b",
+   "la": "[r]Ant.[/r] Júvenes et vírgines, * senes cum junióribus laudáte nomen Dómini, quia exaltátum est nomen ejus solíus.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Jeunes gens et vierges, vieillards avec les plus jeunes, louez le nom du Seigneur, car son nom seul est au-dessus de tout.",
+   "page": "205",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "513814acd01b",
+   "la": "[r]Ant.[/r] Júvenes et vírgines, senes cum junióribus laudáte nomen Dómini, quia exaltátum est nomen ejus solíus.",
+   "heure": "laudes, none",
+   "fr": "[r]Ant.[/r] Jeunes gens et vierges, vieillards avec les plus jeunes, louez le nom du Seigneur, car son nom seul est au-dessus de tout.",
+   "page": "205",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "c19880a6205f",
+   "la": "Jesu decus angélicum,\nIn aure dulce cánticum,\nIn ore mel miríficum,\nIn corde nectar cǽlicum.",
+   "heure": "laudes",
+   "fr": "Jésus, honneur des anges, à l'oreille doux cantique, à la bouche miel merveilleux, au cœur nectar céleste.",
+   "page": "205",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "279bcf87ff9e",
+   "la": "Qui te gustant, esúriunt;\nQui bibunt, adhuc sítiunt;\nDesideráre nésciunt,\nNisi Jesum, quem díligunt.",
+   "heure": "laudes",
+   "fr": "Ceux qui vous goûtent ont faim ; ceux qui vous boivent ont encore soif ; ils ne savent désirer que Jésus, qu'ils chérissent.",
+   "page": "206",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "43cc43a9782c",
+   "la": "O Jesu mi dulcíssime,\nSpes suspirántis ánimæ!\nTe quærunt piæ lácrimæ,\nTe clamor mentis íntimæ.",
+   "heure": "laudes",
+   "fr": "O Jésus, mon très doux, espoir de l'âme soupirante ! C'est vous que cherchent les pieuses larmes, c'est vous qu'appelle le fond de l'âme.",
+   "page": "206",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "946e2ebfc22d",
+   "la": "Mane nobíscum, Dómine,\nEt nos illústra lúmine;\nPulsa mentis calígine,\nMundum reple dulcédine.",
+   "heure": "laudes",
+   "fr": "Demeurez avec nous, Seigneur, baignez-vous de votre lumière : chassant de l'âme les ténèbres, emplissez le monde de douceur.",
+   "page": "206",
+   "source": "t2",
+   "lecture": "« baignez-vous » pour *nos illústra* : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "baignez-vous de votre lumière",
+     "baignez-nous de votre lumière"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "c86ad5d5813b",
+   "la": "Jesu, flos Matris Vírginis,\nAmor nostræ dulcédinis,\nTibi laus, honor nóminis,\nRegnum beatitúdinis.\nAmen.",
+   "heure": "laudes",
+   "fr": "Jésus, fleur de la Vierge Mère, amour de nos délices, à vous la louange, honneur à votre nom, le règne de la béatitude.\nAmen.",
+   "page": "206",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "910375c35414",
+   "la": "℣. Adjutórium nostrum in nómine Dómini.",
+   "heure": "laudes",
+   "fr": "℣. Notre secours est dans le nom du Seigneur.",
+   "page": "206",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "1245738daadf",
+   "la": "[r]Ant.[/r] Dedit se, * ut liberáret pópulum, et acquíreret sibi nomen ætérnum, allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Il s'est donné, pour délivrer le peuple et s'acquérir un nom éternel, alléluia.",
+   "page": "206",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "325c505a04f9",
+   "la": "[r]Ant.[/r] Dedit se, ut liberáret pópulum, et acquíreret sibi nomen ætérnum, allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Il s'est donné, pour délivrer le peuple et s'acquérir un nom éternel, alléluia.",
+   "page": "206",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "fe8900814a92",
+   "la": "[r]Ant.[/r] Iste est Joánnes, qui supra pectus Dómini in cena recúbuit: beátus Apóstolus, cui reveláta sunt secréta cæléstia.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Celui-ci. est Jean qui reposa pendant la Cène sur la poitrine du Seigneur : bienheureux Apôtre, à qui furent révélés les secrets célestes.",
+   "page": "213",
+   "source": "t2",
+   "lecture": "« Celui-ci. est » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "Celui-ci. est Jean",
+     "Celui-ci est Jean"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "1c988359445b",
+   "la": "℣. Hic est discípulus ille, qui testimónium pérhibet de his.",
+   "heure": "laudes",
+   "fr": "℣. C'est ce même disciple qui rend témoignage de ces choses.",
+   "page": "84",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "288817788fa0",
+   "la": "℟. Et scimus quia verum est testimónium ejus.",
+   "heure": "laudes",
+   "fr": "℟. Et nous savons que son témoignage est vrai.",
+   "page": "84",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "af6f1f6e7d5a",
+   "la": "Ecclésiam tuam, Dómine, benígnus illústra: ut beáti Joánnis Apóstoli tui et Evangelístæ, illumináta doctrínis, ad dona pervéniat sempitérna.",
+   "heure": "laudes",
+   "fr": "Sur votre Église, Seigneur, répandez avec bonté la lumière, pour qu'illuminée par les enseignements du bienheureux Jean, votre Apôtre et Évangéliste, elle parvienne aux dons éternels.",
+   "page": "213",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "0c9864e6ff90",
+   "la": "[r]Ant.[/r] Oleum effúsum.",
+   "heure": "prime",
+   "fr": "[r]Ant.[/r] Votre nom est une huile répandue.",
+   "page": "204",
+   "source": "t2",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "f42eb3f6dc2a",
+   "la": "Omne quodcúmque fácitis in verbo, aut in ópere: ómnia in nómine Dómini Jesu Christi fácite, grátias agéntes Deo et Patri per ipsum.",
+   "heure": "prime, none",
+   "fr": "Tout ce que vous faites en parole ou en action, faites-le au nom du Seigneur Jésus-Christ, rendant par lui grâces à Dieu et au Père.",
+   "page": "208",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "ac58b5423fd8",
+   "la": "[r]Ant.[/r] Scitóte.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Sachez.",
+   "page": "205",
+   "source": "t2",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "e44e9a9f0ab1",
+   "la": "℟.br. Sit nomen Dómini benedíctum, * Allelúja, allelúja.",
+   "heure": "tierce",
+   "fr": "℟.br. Que le nom du Seigneur soit béni, * Alléluia, alléluia.",
+   "page": "207",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "1e4f9bd9e5f0",
+   "la": "℟. Sit nomen Domini benedíctum, * Allelúja, allelúja.",
+   "heure": "tierce",
+   "fr": "℟. Que le nom du Seigneur soit béni, * Alléluia, alléluia.",
+   "page": "207",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "c289330a4a93",
+   "la": "℣. Ex hoc nunc et usque in sǽculum.",
+   "heure": "tierce",
+   "fr": "℣. Dès maintenant et à jamais.",
+   "page": "207",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "cdada5fa7ef9",
+   "la": "℟. Sit nomen Dómini benedíctum, * Allelúja, allelúja.",
+   "heure": "tierce",
+   "fr": "℟. Que le nom du Seigneur soit béni, * Alléluia, alléluia.",
+   "page": "207",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "769c440877e3",
+   "la": "℣. Afférte Dómino glóriam et honórem, allelúja.",
+   "heure": "tierce",
+   "fr": "℣. Rendez au Seigneur gloire et honneur, alléluia, alléluia.",
+   "page": "207",
+   "source": "t2",
+   "lecture": "deux « alléluia », un seul dans le latin en regard : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "gloire et honneur, alléluia, alléluia.",
+     "gloire et honneur, alléluia."
+    ]
+   ]
+  },
+  {
+   "la_sha1": "832bca64e639",
+   "la": "℟. Afférte Dómino glóriam nómini ejus, allelúja.",
+   "heure": "tierce",
+   "fr": "℟. Rendez au Seigneur gloire à son nom, alléluia.",
+   "page": "207",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "18a3c16e55a6",
+   "la": "[r]Ant.[/r] Sitívit.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Elle a eu soif.",
+   "page": "205",
+   "source": "t2",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "9a4aeb6a7b1f",
+   "la": "In nómine Jesu omne genu flectátur cæléstium, terréstrium, et infernórum: et omnis lingua confiteátur, quia Dóminus Jesus Christus in glória est Dei Patris.",
+   "heure": "sexte",
+   "fr": "Au nom de Jésus que tout genou fléchisse au ciel, sur terre et dans les enfers ; et que toute langue confesse que le Seigneur Jésus-Christ est dans la gloire de Dieu le Pére.",
+   "page": "207",
+   "source": "t2",
+   "lecture": "« Pére » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "Dieu le Pére",
+     "Dieu le Père"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "064cd1be19cc",
+   "la": "℟.br. Afférte Dómino glóriam et honórem, * Allelúja, allelúja.",
+   "heure": "sexte",
+   "fr": "℟.br. Rendez au Seigneur gloire et honneur * Alléluia, alléluia.",
+   "page": "207",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "ff03201688e4",
+   "la": "℟. Afférte Dómino glóriam et honórem, * Allelúja, allelúja.",
+   "heure": "sexte",
+   "fr": "℟. Rendez au Seigneur gloire et honneur * Alléluia, alléluia.",
+   "page": "207",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "39ffa9df9b3a",
+   "la": "℣. Afférte Dómino glóriam nómini ejus.",
+   "heure": "sexte",
+   "fr": "℣. Rendez au Seigneur gloire à son nom.",
+   "page": "207",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "07c3dfce4eba",
+   "la": "℣. Magnificáte Dóminum mecum, allelúja.",
+   "heure": "sexte",
+   "fr": "℣. Magnifiez le Seigneur avec moi alléluia.",
+   "page": "207",
+   "source": "t2",
+   "lecture": "sans virgule avant « alléluia » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "avec moi alléluia",
+     "avec moi, alléluia"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "7c4736a33ccb",
+   "la": "℟. Et exaltémus nomen ejus in idípsum, allelúja.",
+   "heure": "sexte",
+   "fr": "℟. Et exaltons ensemble son nom, alléluia.",
+   "page": "207",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "2139ce273c34",
+   "la": "[r]Ant.[/r] Júvenes et vírgines.",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Jeunes gens et vierges.",
+   "page": "205",
+   "source": "t2",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "96b710e8b848",
+   "la": "℟.br. Magnificáte Dóminum mecum, * Allelúja, allelúja.",
+   "heure": "none",
+   "fr": "℟.br. Magnifiez le Seigneur avec moi, * Alléluia, alléluia.",
+   "page": "208",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "ca1f2489870c",
+   "la": "℟. Magnificáte Dóminum mecum, * Allelúja, allelúja.",
+   "heure": "none",
+   "fr": "℟. Magnifiez le Seigneur avec moi, * Alléluia, alléluia.",
+   "page": "208",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "b5ae3bf1d452",
+   "la": "℣. Et exaltémus nomen ejus in idípsum.",
+   "heure": "none",
+   "fr": "℣. Et exaltons ensemble son nom.",
+   "page": "208",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "6f0349b5fe40",
+   "la": "℣. Adjutórium nostrum in nómine Dómini, allelúja.",
+   "heure": "none",
+   "fr": "℣. Notre secours est dans le nom du Seigneur, alléluia.",
+   "page": "208",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "04478040b4a0",
+   "la": "℟. Qui fecit cælum et terram, allelúja.",
+   "heure": "none",
+   "fr": "℟. Qui a fait le ciel et la terre, alléluia.",
+   "page": "208",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "0b14586c740d",
+   "la": "[r]Ant.[/r] Vocábis * nomen ejus Jesum; ipse enim salvum fáciet pópulum suum a peccátis eórum, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Vous l'appellerez du nom de Jésus ; car c'est lui qui sauvera son peuple de leurs péchés, alléluia.",
+   "page": "208",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "fb4d173a6528",
+   "la": "[r]Ant.[/r] Vocábis nomen ejus Jesum; ipse enim salvum fáciet pópulum suum a peccátis eórum, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Vous l'appellerez du nom de Jésus ; car c'est lui qui sauvera son peuple de leurs péchés, alléluia.",
+   "page": "208",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "af1dae2cbc81",
+   "la": "Audit tyránnus ánxius\nAdésse regum Príncipem,\nQui nomen Israël regat,\nTeneátque David régiam.",
+   "heure": "matines",
+   "fr": "Le tyran inquiet apprend l'avènement du Prince des rois, qui doit régir le nom d'Israël et occuper le trône de David.",
+   "page": "88",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "0058e35bc03b",
+   "la": "Exclámat amens núntio:\nSuccéssor instat, péllimur:\nSatélles, i, ferrum rape,\nPerfúnde cunas sánguine.",
+   "heure": "matines",
+   "fr": "Égaré, il crie au messager : voici un successeur, chassons-le ; gardes, allez, prenez le fer, inondez les berceaux de sang.",
+   "page": "88",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "f92bdb0686f0",
+   "la": "Quid próficit tantum nefas?\nQuid crimen Heródem juvat?\nUnus tot inter fúnera\nImpúne Christus tóllitur.",
+   "heure": "matines",
+   "fr": "A quoi sert un tel forfait ? Quel secours, pour Hérode, dans ce crime ? Seul, parmi tant de morts, le Christ est emporté sain et sauf.",
+   "page": "89",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "9b8d5c0312c8",
+   "la": "An ignorátis, fratres, (sciéntibus enim legem loquor) quia lex in hómine dominátur, quanto témpore vivit?",
+   "heure": "matines",
+   "fr": "Ignorez-vous, Frères, (car c'est à ceux qui savent la loi, que je parle) que la loi a pouvoir sur l'homme tant qu'il vit ?",
+   "page": "220",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "bfd81cacae26",
+   "la": "Nam quæ sub viro est múlier, vivénte viro, alligáta est legi: si autem mórtuus fúerit vir ejus, solúta est a lege viri.",
+   "heure": "matines",
+   "fr": "En effet la femme mariée à un homme, tant que vit l'homme, est tenue par la loi du mariage. Mais si le mari vient à mourir, elle est déliée de la loi de cet homme.",
+   "page": "220",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "7f62846ec01c",
+   "la": "Igitur, vivénte viro, vocábitur adúltera si fúerit cum álio viro: si autem mórtuus fúerit vir ejus, liberáta est a lege viri, ut non sit adúltera si fúerit cum álio viro.",
+   "heure": "matines",
+   "fr": "D'où, durant la vie de son mari, elle sera qualifiée d'adultère si elle s'attache à un autre homme. Mais si son mari vient à mourir, elle est libérée de la loi de ce mari, en sorte qu'elle ne sera plus adultère si elle s'attache à un autre.",
+   "page": "220",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "0fbb99f5043b",
+   "la": "Itaque, fratres mei, et vos mortificáti estis legi per corpus Christi: ut sitis altérius, qui ex mórtuis resurréxit, ut fructificémus Deo.",
+   "heure": "matines",
+   "fr": "C'est pourquoi, mes Frères, vous aussi êtes devenus, par le Corps du Christ, morts à la loi, en sorte que vous appartenez à un autre (maître) qui est ressuscité des morts, pour que nous donnions du fruit à Dieu.",
+   "page": "221",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "5d0a1c16aa22",
+   "la": "Cum enim essémus in carne, passiónes peccatórum, quæ per legem erant, operabántur in membris nostris, ut fructificárent morti.",
+   "heure": "matines",
+   "fr": "C'est qu'au temps où nous étions dans la chair, les passions des péchés, provoquées par la loi, opéraient dans nos membres, pour leur faire porter des fruits de mort.",
+   "page": "221",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "b992dcbe9bc2",
+   "la": "Nunc autem solúti sumus a lege mortis, in qua detinebámur, ita ut serviámus in novitáte spíritus, et non in vetustáte lítteræ.",
+   "heure": "matines",
+   "fr": "Mais maintenant nous sommes affranchis de la loi de mort, sous laquelle nous étions retenus, afin de servir dans la nouveauté de l'Esprit, et non plus sous les prescriptions périmées de la lettre.",
+   "page": "221",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "8184fdc1034d",
+   "la": "Nascénte Dómino, luctus cœpit, non cælo, sed mundo: indícitur mátribus lamentátio, Angelis exsultátio, infántibus transmigrátio. Deus est, qui natus est: Innocéntes illi debéntur víctima, qui venit damnáre mundi malítiam. Agnélli debent immolári, quia Agnus futúrus est crucifígi, qui tollit peccáta mundi. Sed oves úlulant matres, quia agnos perdunt sine voce balántes. Grande martýrium, crudéle spectáculum! Exímitur machæra, et nulla intérvenit causa: sola stridet invídia, cum qui natus est, nulli fáciat violéntiam. Sed oves cérnimus matres: quæ super agnos lugent: Vox in Rama audíta est, plorátus et ululátus magnus. Pígnora sunt, non crédita, sed creáta; non depósita, sed expósita.",
+   "heure": "matines",
+   "fr": "Dès la naissance du Seigneur ont commencé des larmes, non pour le ciel, mais pour le monde ; des mères doivent se lamenter, les Anges exulter, des enfants trépasser. C'est un Dieu qui est né, on doit des innocents comme victimes à celui qui vient condamner la malice du monde. Des agnelets doivent être immolés, parce que l'Agneau qui enlève les péchés du monde doit être crucifié. Mais les mères brebis gémissent, parce qu'elles perdent leurs agneaux qui bêlent sans pouvoir parler. Singulier martyre ! cruel spectacle ! Le glaive est tiré sans aucun motif ; seule la jalousie est en rage, puisque le nouveau-né ne fait violence à personne. Mais voyons les mères qui pleurent sur leurs agneaux : Une voix a été entendue dans Rama, des pleurs et un grand gémissement. Ce sont des avances sur l'avenir, non pas créditées mais créées, non pas déposées mais exposées.",
+   "page": "222",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "3f19625959fc",
+   "la": "Deus, cujus hodiérna die præcónium Innocéntes Mártyres non loquéndo, sed moriéndo conféssi sunt: ómnia in nobis vitiórum mala mortífica; ut fidem tuam, quam lingua nostra lóquitur, étiam móribus vita fateátur.",
+   "heure": "matines, laudes, tierce, sexte, none",
+   "fr": "O Dieu, dont les Innocents Martyrs ont, en ce jour, confessé la gloire, non par leur parole, mais par leur mort, faites mourir en nous tout le mal de nos vices, pour que votre foi, que publie notre langue, soit aussi confessée par les mœurs de notre vie.",
+   "page": "219",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "42e167db86b5",
+   "la": "Vidi supra montem Sion Agnum stantem, et cum eo centum quadragínta quátuor míllia habéntes nomen ejus, et nomen Patris ejus scriptum in fróntibus suis.",
+   "heure": "laudes, tierce",
+   "fr": "J'ai vu, sur la montagne de Sion, l'Agneau debout et avec lui cent quarante-quatre mille ayant son nom et le nom de son Père écrit sur leur front.",
+   "page": "99",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "12a8067706b9",
+   "la": "Salvéte, flores Mártyrum,\nQuos lucis ipso in límine\nChristi insecútor sústulit,\nCeu turbo nascéntes rosas.",
+   "heure": "laudes",
+   "fr": "Salut, ô fleurs des Martyrs, qu'au seuil de la lumière le persécuteur du Christ a moissonnées, comme l'orage, les roses naissantes.",
+   "page": "99",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "b133195ea4bf",
+   "la": "Vos prima Christi víctima,\nGrex immolatórum tener,\nAram sub ipsam símplices\nPalma et corónis lúditis.",
+   "heure": "laudes",
+   "fr": "O vous, premières victimes du Christ, tendre troupe d'immolés, sous l'autel même, tout naïvement, vous jouez avec la palme et les couronnes.",
+   "page": "99",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "9f7b787ed1bf",
+   "la": "℣. Heródes irátus occídit multos púeros.",
+   "heure": "laudes",
+   "fr": "℣. Hérode irrité fit tuer beaucoup d'enfants.",
+   "page": "219",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "e6d32279fe40",
+   "la": "℟. In Béthlehem Judæ civitáte David.",
+   "heure": "laudes",
+   "fr": "℟. Dans Bethléem de Juda, cité de David.",
+   "page": "219",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "4dfe07dce959",
+   "la": "[r]Ant.[/r] Hi sunt.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Voici ceux.",
+   "page": "219",
+   "source": "t2",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "614a0252538b",
+   "la": "[r]Ant.[/r] Hi sunt, qui cum muliéribus non sunt coinquináti: vírgines enim sunt, et sequúntur Agnum quocúmque íerit.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Voici ceux qui ne se sont pas souillés avec des femmes ; car ils sont vierges et suivent l'Agneau partout où il va.",
+   "page": "219",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "8414e4eb2ed5",
+   "la": "Hi empti sunt ex homínibus primítiæ Deo et Agno, et in ore ipsórum non est invéntum mendácium: sine mácula enim sunt ante thronum Dei.",
+   "heure": "prime, none",
+   "fr": "Ceux-ci ont été achetés, prémices d'entre les hommes, pour Dieu et l'Agneau, et dans leur bouche ne s'est pas trouvé de mensonge. Ils sont immaculés devant le trône de Dieu.",
+   "page": "101",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "82d7d7ff3d3b",
+   "la": "Hi sunt, qui cum muliéribus non sunt coinquináti: vírgines enim sunt. Hi sequúntur Agnum quocúmque íerit.",
+   "heure": "sexte",
+   "fr": "Voici ceux qui ne se sont point souillés avec des femmes, car ils sont vierges. Ils suivent l'Agneau partout où il va.",
+   "page": "101",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "358ab96f1f3f",
+   "la": "[r]Ant.[/r] Germinávit radix Jesse.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Elle a poussé son rejeton, la racine de Jessé.",
+   "page": "181",
+   "source": "t2",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "43e168526beb",
+   "la": "Fratres: Quanto témpore heres párvulus est, nihil differt a servo, cum sit dóminus ómnium: sed sub tutóribus et actóribus est usque ad præfínitum tempus a patre.",
+   "heure": "laudes, tierce, vêpres",
+   "fr": "Frères, tant que l'héritier est enfant, il ne diffère en rien du serviteur, bien qu'il soit le maître de tous les biens, mais il reste soumis aux tuteurs et curateurs, jusqu'au temps fixé par le père.",
+   "page": "235",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "85d09503002e",
+   "la": "[r]Ant.[/r] Puer Jesus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] L'enfant Jésus.",
+   "page": "226",
+   "source": "t2",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "e0721f2cf481",
+   "la": "[r]Ant.[/r] Puer Jesus proficiébat ætáte et sapiéntia coram Deo et homínibus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] L'enfant Jésus grandissait en âge et en sagesse devant Dieu et devant les hommes.",
+   "page": "226",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "1902da5b6f50",
+   "la": "Omnípotens sempitérne Deus, dírige actus nostros in beneplácito tuo: ut in nómine dilécti Fílii tui mereámur bonis opéribus abundáre:",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "Dieu tout-puissant et éternel, dirigez nos actes selon votre bon plaisir, pour que nous méritions d'abonder en bonnes œuvres, au nom de votre Fils bien-aimé.",
+   "page": "226",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "83e2811d4a7f",
+   "la": "[r]Ant.[/r] Dóminus dixit.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Le Seigneur m'a dit.",
+   "page": "155",
+   "source": "t2",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "4ac5a30f09d3",
+   "la": "[r]Ant.[/r] In sole pósuit.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Dans le soleil, il a placé sa tente.",
+   "page": "157",
+   "source": "t2",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "eee207b6a3bd",
+   "la": "[r]Ant.[/r] Elevámini.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Élevez-vous.",
+   "page": "160",
+   "source": "t2",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "18d6949e3d99",
+   "la": "Nihil ergo nunc damnatiónis est iis, qui sunt in Christo Jesu, qui non secúndum carnem ámbulant.",
+   "heure": "matines",
+   "fr": "Il n'y a donc aucune cause de damnation pour ceux qui sont en Jésus-Christ, qui ne marchent pas selon la chair.",
+   "page": "227",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "63598389da69",
+   "la": "Lex enim spíritus vitæ in Christo Jesu liberávit me a lege peccáti et mortis.",
+   "heure": "matines",
+   "fr": "Car la loi de l'esprit de vie dans le Christ Jésus m'a libéré de la loi du péché et de la mort.",
+   "page": "227",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "a8115afc8c7d",
+   "la": "Nam quod impossíbile erat legi, in quo infirmabátur per carnem: Deus Fílium suum mittens in similitúdinem carnis peccáti, et de peccáto damnávit peccátum in carne,",
+   "heure": "matines",
+   "fr": "Car ce qui était impossible à la loi privée de sa force par le péché, Dieu (l'a rendu possible) en envoyant, dans une chair semblable à celle du péché, son fils qui a utilisé le péché pour condamner le péché dans la chair,",
+   "page": "227",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "4ebe879274a1",
+   "la": "Ut justificátio legis implerétur in nobis, qui non secúndum carnem ambulámus, sed secúndum spíritum.",
+   "heure": "matines",
+   "fr": "afin que la justice de la loi pût se réaliser en nous qui marchons, non plus selon la chair, mais selon l'esprit.",
+   "page": "227",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "625149a532f3",
+   "la": "Qui enim secúndum carnem sunt: quæ carnis sunt, sápiunt. Qui vero secúndum spíritum sunt, quæ sunt spíritus, séntiunt.",
+   "heure": "matines",
+   "fr": "Ceux, en effet, qui vivent selon la chair, ont le goût des choses de la chair ; mais ceux qui vivent selon l'Esprit ont le sentiment des choses de l'esprit.",
+   "page": "228",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "370530ffd90f",
+   "la": "Nam prudéntia carnis, mors est: prudéntia autem spíritus, vita et pax.",
+   "heure": "matines",
+   "fr": "Or la prudence de la chair, c'est la mort, tandis que la prudence de l'esprit, c'est la vie et la paix :",
+   "page": "228",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "1f580f993aa4",
+   "la": "Quóniam sapiéntia carnis inimíca est Deo: legi enim Dei non est subjécta: nec enim potest.",
+   "heure": "matines",
+   "fr": "parce que la sagesse de la chair est l'ennemie de Dieu, car elle ne se soumet pas à la loi divine, et elle ne le peut même pas.",
+   "page": "228",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "0fb32df02430",
+   "la": "Qui autem in carne sunt, Deo placére non possunt.",
+   "heure": "matines",
+   "fr": "Or ceux qui vivent dans la chair ne sauraient plaire à Dieu.",
+   "page": "228",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "8c09d6236f8e",
+   "la": "Vos autem in carne non estis, sed in spíritu: si tamen Spíritus Dei hábitat in vobis.",
+   "heure": "matines",
+   "fr": "Pour vous, vous ne vivez point dans la chair, mais dans l'esprit, si du moins l'Esprit de Dieu habite en vous.",
+   "page": "228",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "647193602fde",
+   "la": "Si quis autem Spíritum Christi non habet: hic non est ejus.",
+   "heure": "matines",
+   "fr": "Si quelqu'un n'a pas l'Esprit du Christ, il ne lui appartient pas.",
+   "page": "229",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "5fbee3d454d4",
+   "la": "Si autem Christus in vobis est: corpus quidem mórtuum est propter peccátum, spíritus vero vivit propter justificatiónem.",
+   "heure": "matines",
+   "fr": "Mais si le Christ est en vous, le corps, il est vrai, est mort à cause du péché, mais l'esprit vit à cause de la justification.",
+   "page": "229",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "b396ec4e4fc6",
+   "la": "Quod si Spíritus ejus, qui suscitávit Jesum a mórtuis, hábitat in vobis: qui suscitávit Jesum Christum a mórtuis, vivificábit, et mortália córpora vestra, propter inhabitántem Spíritum ejus in vobis.",
+   "heure": "matines",
+   "fr": "Et si l'Esprit de celui qui a ressuscité Jésus d'entre les morts habite en vous, celui qui a ressuscité le Christ d'entre les morts rendra aussi la vie à vos corps mortels, à cause de son Esprit qui habite en vous.",
+   "page": "229",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "a21aa4a28974",
+   "la": "[r]Ant.[/r] Exsultábunt ómnia ligna.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Ils exulteront, tous les arbres des forêts.",
+   "page": "167",
+   "source": "t2",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "5a98d7dbaaaa",
+   "la": "Dóminus noster Jesus Christus, fratres caríssimi, qui in ætérnum est cunctórum Creátor, hódie de matre nascéndo factus est nobis Salvátor. Natus est nobis hódie in témpore per voluntátem, ut nos perdúcat ad Patris æternitátem. Factus est Deus homo, ut homo fíeret Deus: ut panem Angelórum manducáret homo, Dóminus Angelórum hódie factus est homo.",
+   "heure": "matines",
+   "fr": "Frères très chers, Notre Seigneur Jésus-Christ, qui est éternellement le Créateur de tous les hommes, en naissant aujourd'hui d'une mère, est devenu pour nous le Sauveur. Il est né pour nous aujourd'hui dans le temps, volontairement, afin de nous conduire à l'éternité du Père. Dieu est devenu homme, afin que l'homme devînt Dieu. Pour que l'homme mange le pain des Anges, le Seigneur des Anges aujourd'hui se fait homme.",
+   "page": "229",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "ed1274db308f",
+   "la": "Hódie impléta est prophetía illa, quæ dicit: Roráte, cæli, désuper, et nubes pluant justum: aperiátur terra, et gérminet Salvatórem. Factus est ígitur qui fécerat, ut invenirétur qui períerat. Sic enim in Psalmis homo confitétur: Priúsquam humiliárer, ego peccávi. Peccávit homo, et factus est reus: natus est homo Deus, ut liberarétur reus. Homo ígitur cécidit, sed Deus descéndit. Cécidit homo miserabíliter, descéndit Deus misericórditer; cécidit homo per supérbiam, descéndit Deus cum grátia.",
+   "heure": "matines",
+   "fr": "Aujourd'hui s'est accomplie cette prophétie, qui disait : Cieux, versez d'en haut votre rosée, et que les nuées pleuvent le juste ; que la terre s'ouvre, et germe un Sauveur. Il a donc été créé, Celui qui avait créé, afin de retrouver ce qui était perdu. Voici en effet comment l'homme confesse cette vérité, dans les Psaumes : Avant que je fusse humilié, j'avais péché. L'homme a péché, et il est devenu coupable ; Dieu est né homme, afin de délivrer le coupable. L'homme donc est tombé, mais Dieu est descendu. L'homme est tombé misérablement, Dieu est descendu miséricordieusement. L'homme est tombé par orgueil, Dieu est descendu avec la grâce.",
+   "page": "230",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "fb59db071bf5",
+   "la": "O mirácula, o prodígia, fratres mei! Natúræ jura mutántur in hómine; Deus náscitur, virgo sine viro gravidátur, viri nésciam sermo Dei marítat: simul facta est mater et virgo; mater facta, sed incorrúpta; virgo habens fílium, nésciens virum; semper clausa, sed non infœcúnda. Solus enim sine peccáto est natus, quem sine viríli compléxu non concupiscéntia carnis, sed obediéntia génuit mentis.",
+   "heure": "matines",
+   "fr": "O miracle, ô prodige, mes frères ! Les lois de la nature sont changées dans l'homme ! Un Dieu naît, une vierge devient mère, sans intervention de l'homme : la parole de Dieu rend mariée celle qui ne connaît pas l'homme ; elle devient mère et vierge tout ensemble ; mère, elle garde sa pureté ; vierge, elle enfante un fils sans connaître d'homme ; elle reste intacte, mais n'est pas stérile. Car seul est né sans péché celui qui fut engendré sans embrassement dans la concupiscence de la chair, mais par l'obéissance de l'esprit.",
+   "page": "232",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "24ed7cead175",
+   "la": "[r]Ant.[/r] In princípio.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Au commencement.",
+   "page": "174",
+   "source": "t2",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "f6eb0f6e1261",
+   "la": "[r]Ant.[/r] Nato Dómino.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] A la naissance du Seigneur.",
+   "page": "177",
+   "source": "t2",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "620228426529",
+   "la": "In illo témpore: Defúncto Heróde, ecce Angelus Dómini appáruit in somnis Joseph in Ægýpto, dicens: Surge, et áccipe púerum et matrem ejus, et vade in terram Israël. Et réliqua.",
+   "heure": "matines",
+   "fr": "En ce temps là, Hérode étant mort, voilà qu'un Ange du Seigneur apparut en songe à Joseph, en Égypte, et lui dit : « Lève-toi, prends l'Enfant et sa Mère, et va dans la terre d'Israël ! » Et le reste.",
+   "page": "233",
+   "source": "t2",
+   "lecture": "« En ce temps là » : ainsi imprimé, sans trait d'union",
+   "a_l_ecran": [
+    [
+     "En ce temps là",
+     "En ce temps-là"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "31bac9a9a97e",
+   "la": "Ex hoc loco intellígimus non solum Heródem, sed et sacerdótes et scribas eódem témpore necem Dómini fuísse meditátos. Qui surgens accépit púerum, et matrem ejus. Non dixit: Accépit fílium suum et uxórem suam, sed Púerum et matrem ejus; quasi nutrítius, non marítus.",
+   "heure": "matines",
+   "fr": "Ce passage nous fait entendre que non seulement Hérode, mais aussi les prêtres et les Scribes méditaient en ce même temps la perte du Sauveur. (Joseph), se levant, prit l'Enfant et sa Mère ; on ne dit point : Il prit son fils et son épouse, mais : l'Enfant et sa Mère ; car il est le nourricier, non le mari.",
+   "page": "233",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "920ff6a70bc2",
+   "la": "Audiens autem quod Archeláus regnáret in Judǽa pro Heróde patre suo, tímuit illo ire. Multi labúntur erróre propter ignorántiam históriæ, putántes eumdem esse Heródem, a quo in passióne sua Dóminus irridétur, et qui nunc mórtuus esse referátur. Ergo Heródes ille qui cum Piláto póstea amicítias fecit, hujus Heródis fílius est, frater Archelái.",
+   "heure": "matines",
+   "fr": "Mais, ayant appris qu'Archélaüs régnait en Judée, à la place d'Hérode, son père, il appréhenda d'y aller. Beaucoup tombent ici dans l'erreur, par ignorance de l'histoire ; ils croient que c'est ici le même Hérode qui se moque du Sauveur dans sa passion. Mais on rapporte ici sa mort. Donc cet Hérode, qui, dans la suite, se lia d'amitié avec Pilate, est le fils de celui-ci, et le frère d'Archélaüs.",
+   "page": "234",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "83da2f528639",
+   "la": "Quóniam Nazarǽus vocábitur. Si fixum de Scriptúris posuísset exémplum, numquam díceret: Quod dictum est per prophétas: sed simplíciter: Quod dictum est per prophétam. Nunc autem pluráliter prophétas vocans, osténdit se non verba de Scriptúris sumpsísse, sed sensum. Nazarǽus sanctus interpretátur; sanctum autem Dóminum futúrum omnis Scriptúra commémorat.",
+   "heure": "matines",
+   "fr": "Il sera appelé Nazaréen. Si l'Évangéliste avait eu en vue un passage précis des Écritures, jamais il n'aurait écrit : Ce qui a été dit par les prophètes, mais simplement : Ce qui a été dit par le prophète. Dès lors, en effet, qu'il parle de prophètes au pluriel, il nous manifeste qu'il ne cite pas les mots, mais la pensée des Écritures. Nazaréen veut dire, saint ; et, que le Seigneur doive être saint, toute l'Écriture nous le rappelle.",
+   "page": "234",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "59e65ad99f93",
+   "la": "[r]Ant.[/r] Dum médium siléntium.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Tandis qu'un paisible silence.",
+   "page": "237",
+   "source": "t2",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "81f5731a48f3",
+   "la": "[r]Ant.[/r] Dum médium siléntium tenérent ómnia, et nox in suo cursu médium iter perágeret, omnípotens Sermo tuus, Dómine, a regálibus sédibus venit, allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Tandis qu'un paisible silence enveloppait toutes choses et que la nuit était au milieu de son cours, votre toute-puissante Parole, Seigneur, est venue du trône royal, alléluia.",
+   "page": "237",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "b96b5653efa8",
+   "la": "Itaque jam non est servus, sed fílius: quod si fílius, et hæres per Deum.",
+   "heure": "prime, none",
+   "fr": "C'est pourquoi nul n'est plus serviteur, mais fils ; mais s'il est fils, il est, de par Dieu, héritier.",
+   "page": "239",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "328848679cab",
+   "la": "At ubi venit plenitúdo témporis, misit Deus Fílium suum factum ex mulíere, factum sub lege, ut eos, qui sub lege erant, redímeret, ut adoptiónem filiórum reciperémus.",
+   "heure": "sexte",
+   "fr": "Mais dès qu'est arrivée la plénitude du temps, Dieu a envoyé son Fils fait chair, d'une femme, fait chair, sous la loi, pour racheter ceux qui étaient sous la loi et nous faire recevoir l'adoption des fils.",
+   "page": "238",
+   "source": "t2"
+  },
+  {
+   "la_sha1": "ebc6555f7eba",
+   "la": "Si enim Abraham ex opéribus justificátus est, habet glóriam, sed non apud Deum.",
+   "heure": "matines",
+   "fr": "Car si Abraham a été justifié par les œuvres, il a de la gloire, mais non pas auprès de Dieu.",
+   "page": "160",
+   "source": "t2"
+  }
+ ]
+}

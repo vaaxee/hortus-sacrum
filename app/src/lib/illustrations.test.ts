@@ -20,6 +20,7 @@ import {
 	oeuvreDeLHeure,
 	oeuvreDePriere,
 	oeuvresDuJour,
+	pourLeBreviaire,
 	selonDirection,
 	sujetsDeLaDevotion,
 	sujetsDeLaFete,
@@ -38,11 +39,14 @@ const livrees = lire<DonneesIllustrations>('programme', 'illustrations.json');
 const d = selonDirection(livrees, 'latine');
 const enCouleur = [...d.oeuvres, ...d.grecques, ...d.francaises];
 const toutes = [...enCouleur, ...d.gravures];
-const programme = lire<{ entrees: { id: string; titres?: { titre: string }[]; page?: { sous_titre?: { valeurs?: string[] } } }[] }>(
-	'programme',
-	'programme.json'
-);
+const programme = lire<{
+	plan: Record<string, unknown>;
+	entrees: { id: string; titres?: { titre: string }[]; page?: { sous_titre?: { valeurs?: string[] } } }[];
+}>('programme', 'programme.json');
 const jours = readdirSync(join(racine, 'data', 'calendar')).flatMap((f) => lire<Jour[]>('calendar', f));
+const joursDeFrance = readdirSync(join(racine, 'data', 'calendar-france')).flatMap((f) =>
+	Object.entries(lire<{ jours: Record<string, Partial<Jour>> }>('calendar-france', f).jours).map(([date, j]) => ({ ...j, date }) as Jour)
+);
 const fichiers = join(racine, 'app', 'static', 'illustrations');
 const grands = join(racine, 'app', 'static', 'oeuvres');
 
@@ -55,7 +59,7 @@ describe('œuvres', () => {
 			if (o.genre === 'gravure') expect(o.page, o.id).toBe('https://archive.org/details/bnf-bpt6k10443187');
 			else
 				expect(o.page, o.id).toMatch(
-					/^https:\/\/(clevelandart\.org|www\.artic\.edu|www\.nga\.gov|www\.getty\.edu|www\.metmuseum\.org|commons\.wikimedia\.org|www\.navigart\.fr|www\.petitpalais\.paris\.fr)\//
+					/^https:\/\/(clevelandart\.org|www\.artic\.edu|www\.nga\.gov|www\.getty\.edu|www\.metmuseum\.org|artgallery\.yale\.edu|art\.thewalters\.org|id\.rijksmuseum\.nl|www\.slam\.org|musees-reims\.fr|zbiory\.mnk\.pl|commons\.wikimedia\.org|www\.navigart\.fr|www\.petitpalais\.paris\.fr)\//
 				);
 		}
 		expect(new Set(toutes.map((o) => o.id)).size).toBe(toutes.length);
@@ -109,9 +113,37 @@ describe('œuvres', () => {
 	});
 	it('les pages illustrées existent au programme, et les mystères du chapelet portent les sous-titres du programme', () => {
 		const ids = new Set(programme.entrees.map((e) => e.id));
-		for (const id of Object.keys(d.pages)) expect(ids.has(id), id).toBe(true);
+		for (const id of Object.keys(d.pages)) expect(id.startsWith('plan:') ? id.slice(5) in programme.plan : ids.has(id), id).toBe(true);
 		const st = programme.entrees.find((e) => e.id === 'prog:chapelet')?.page?.sous_titre?.valeurs ?? [];
 		expect(new Set(Object.keys(d.pages['prog:chapelet']))).toEqual(new Set(st));
+	});
+});
+
+describe('les saints en peinture réaliste seulement (2 janvier 2027)', () => {
+	it('latine et française : jamais une enluminure pour ces sujets ; grecque et bréviaires : rien ne change', () => {
+		for (const dir of ['latine', 'francaise'] as const) {
+			const v = selonDirection(livrees, dir);
+			for (const s of v.peints)
+				for (let n = 1; n <= 28; n++) {
+					const date = `2027-02-${String(n).padStart(2, '0')}`;
+					expect(choisir(v, [s], date)!.classique, `${dir} ${s}`).toBe(true);
+					expect(oeuvreDePriere(v, [s], `cle-${n}`, { date, office: 'Férie' })!.genre, `${dir} ${s}`).toBe('tableau');
+				}
+			expect(choisir(pourLeBreviaire(v), ['saint-marc'], '2027-02-01')!.genre).toBe('enluminure');
+		}
+		const grecque = selonDirection(livrees, 'grecque');
+		for (const s of livrees.peints) expect(choisir(grecque, [s], '2027-02-01')!.classique, s).toBeUndefined();
+		for (const s of ['saint-luc', 'saint-nicolas']) expect(choisir(grecque, [s], '2027-02-01')!.or, s).toBe(true);
+	});
+});
+
+describe('sainte Jeanne d’Arc', () => {
+	it('sa peinture le jour de son office, même remis, et dans ses prières', () => {
+		const siens = joursDeFrance.filter((j) => /^Ste Jeanne d’Arc/.test(j.office ?? ''));
+		expect(siens.length).toBeGreaterThan(0);
+		for (const j of siens) expect(illustrationDuSaint(d, j)?.id, j.date).toBe('jeanne-matejko');
+		for (const titre of ['Prière à sainte Jeanne d’Arc', "À sainte Jeanne d'Arc"])
+			expect(sujetsDeLaPriere(d, { id: 'x', titre }, []).sujets, titre).toEqual(['sainte-jeanne-d-arc']);
 	});
 });
 
@@ -128,7 +160,7 @@ describe('choix', () => {
 	it('chaque règle de fête sert au moins un jour', () => {
 		for (const r of d.fetes)
 			expect(
-				jours.some((j) => sujetsDeLaFete(d, j) === r.sujets),
+				[...jours, ...joursDeFrance].some((j) => sujetsDeLaFete(d, j) === r.sujets),
 				r.quand.office
 			).toBe(true);
 	});
@@ -149,7 +181,6 @@ describe('choix', () => {
 			'S. Antoine Marie Zaccaria, Confesseur',
 			'S. Eustache et ses compagnons, Martyrs',
 			'S. Vincent Ferrier, Confesseur',
-			'S. Vincent de Paul, Confesseur',
 			'S. Philippe Benizi, Confesseur',
 			'S. François de Borgia, Confesseur',
 			'S. Augustin de Cantorbéry, Évêque et Confesseur',
@@ -289,7 +320,8 @@ describe('heures de l’office', () => {
 		for (const j of annee) {
 			const o = heures.map((h) => oeuvreDeLHeure(d, 'romain', h, j)?.id);
 			const duMois = d.oeuvres.filter((x) => d.mois[Number(j.date.slice(5, 7))].some((s) => x.sujets.includes(s)));
-			const duJour = [...oeuvresDuJour(d, j), ...duMois].map((x) => x.id);
+			// les bréviaires gardent aussi leurs enluminures
+			const duJour = [...oeuvresDuJour(d, j), ...oeuvresDuJour(pourLeBreviaire(d), j), ...duMois].map((x) => x.id);
 			expect(
 				o.filter((x, i) => !x || !duJour.includes(x) || x === duJour[0] || x === o[i - 1]),
 				j.date
@@ -392,6 +424,8 @@ describe('lectures', () => {
 		expect(oeuvreDeLecture(d, sujetsDeLaSomme(d, 1), ordinaire)?.id).toBe('thomas-aquin-zurbaran');
 		expect(oeuvreDeLecture(d, sujetsDeLaSomme(d, 3), ordinaire, 'doctrine', 3)?.sujets).toContain('majeste');
 		expect(oeuvreDeLecture(d, sujetsDeLaSomme(d, 90), ordinaire)?.id).toBe('thomas-aquin-zurbaran');
+		// la q. 3 de la deuxième partie (la béatitude) ne prend pas le sujet de la q. 3 de la première
+		expect(sujetsDeLaSomme(d, 3, 'Ia-IIae')[0]).toEqual(d.lectures.somme.defaut);
 	});
 	it('une entrée de recueil montre sa fête, son temps ou son mystère', () => {
 		for (const [r, cle, sujet] of [
@@ -502,7 +536,6 @@ describe('prières', () => {
 		for (const p of prieres.filter((x) => /^Prière de saint.* à la sainte Vierge$/.test(x.titre)))
 			expect(p.sujets, p.titre).toEqual(['vierge']);
 		for (const titre of [
-			'À saint Vincent de Paul',
 			'Neuvaine à saint Antoine Marie Claret',
 			'Litanies de saint François de Sales',
 			'Prière à saint Jean Bosco',

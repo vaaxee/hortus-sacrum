@@ -1,0 +1,167 @@
+{
+ "ref": "Iª q. 52",
+ "partie": "Ia",
+ "question": 52,
+ "titre": {
+  "la": "De comparatione Angelorum ad loca",
+  "fr": "Des anges considérés relativement au lieu."
+ },
+ "prooemium": {
+  "la": "Deinde quaeritur de loco Angeli. Et circa hoc quaeruntur tria. Primo, utrum Angelus sit in loco. Secundo, utrum possit esse in pluribus locis simul. Tertio, utrum plures Angeli possint esse in eodem loco.",
+  "fr": "Nous devons, après ce qui précède, envisager les anges par rapport au lieu.\n\nOn demande trois choses : 1° Les anges sont-ils dans le lieu? 2° Peuvent-ils être en même temps dans plusieurs lieux? 3° Plusieurs anges peuvent-ils être à la fois dans le même lieu?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 52 a. 1",
+   "titre": {
+    "la": "Utrum Angelus sit in loco",
+    "fr": "Les anges sont-ils dans le lieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod Angelus non sit in loco. Dicit enim Boetius, in libro de Hebd., *communis animi conceptio apud sapientes est, incorporalia in loco non esse*. Et Aristoteles, in IV Physic., dicit quod *non omne quod est, est in loco, sed mobile corpus*. Sed Angelus non est corpus, ut supra ostensum est. Ergo Angelus non est in loco.",
+     "fr": "Il paroît que les anges ne sont pas dans le lieu. 1° Boèce dit, De Consol. : « Le sentiment commun des philosophes est que les choses incorporelles ne sont pas dans le lieu; » et Aristote, Phys., IV : « Tout ce qui existe n’est pas dans le lieu, mais seulement les corps. » Or les anges ne sont pas des corps, ainsi que nous l’avons prouvé précédemment : donc ils ne sont pas dans le lieu."
+    },
+    {
+     "la": "Praeterea, locus est quantitas positionem habens. Omne ergo quod est in loco, habet aliquem situm. Sed habere situm non potest convenire Angelo, cum substantia sua sit immunis a quantitate, cuius propria differentia est positionem habere. Ergo Angelus non est in loco.",
+     "fr": "2° Le lieu est la quantité ayant une position : donc tout ce qui est dans le lieu a une position. Or l’ange ne peut avoir de position; car sa substance est dégagée de la quantité, dont la position forme une espèce. Donc l’ange n’est pas dans le lieu."
+    },
+    {
+     "la": "Praeterea, esse in loco est mensurari loco et contineri a loco, ut patet per philosophum in IV Physic. Sed Angelus non potest mensurari neque contineri a loco, quia continens est formalius contento, sicut aer aqua, ut dicitur in IV Physic. Ergo Angelus non est in loco.",
+     "fr": "3° Etre dans le lieu, c’est être mesuré par le lieu, contenu dans le lieu, comme le dit le Philosophe. Or les anges ne sont ni mesurés ni contenus par le lieu; car le contenant a une forme plus parfaite que le contenu, il suffit pour s’en convaincre de comparer l’air et l’eau. Donc les anges ne sont pas dans le lieu."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod in collecta dicitur, *Angeli tui sancti, habitantes in ea, nos in pace custodiant*.",
+    "fr": "Mais l’Eglise dit dans une oraison : « Que vos saints anges qui habitent dans la paix, nous conservent dans la paix. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod Angelo convenit esse in loco, aequivoce tamen dicitur Angelus esse in loco, et corpus. Corpus enim est in loco per hoc, quod applicatur loco secundum contactum dimensivae quantitatis. Quae quidem in Angelis non est; sed est in eis quantitas virtualis. Per applicationem igitur virtutis angelicae ad aliquem locum qualitercumque, dicitur Angelus esse in loco corporeo. Et secundum hoc patet quod non oportet dicere quod Angelus commensuretur loco; vel quod habeat situm in continuo. Haec enim conveniunt corpori locato, prout est quantum quantitate dimensiva. Similiter etiam non oportet propter hoc, quod contineatur a loco. Nam substantia incorporea sua virtute contingens rem corpoream, continet ipsam, et non continetur ab ea, anima enim est in corpore ut continens, et non ut contenta. Et similiter Angelus dicitur esse in loco corporeo, non ut contentum, sed ut continens aliquo modo.",
+    "fr": "Il faut dire ceci : les anges sont dans le lieu, mais d’une autre manière que les corps. Les corps sont dans le lieu par le contact de la quantité dimensive; or les anges n’ont pas cette sorte de quantité, mais la quantité virtuelle; ils sont donc dans le lieu corporel par le contact quelconque de leur vertu. En conséquence les anges ne sont ni mesurés par le lieu, ni placés dans le continu; c’est là le propre des corps, puisqu’ils ont seuls, encore une fois, la quantité dimensive. Ils ne sont pas non plus contenus par le lieu; car la substance incorporelle qui touche une chose corporelle par sa vertu n’en est pas contenue, mais c’est elle qui la contient. De même que l’ame est dans le corps comme le contenant et non comme le contenu, ainsi l’ange n’est pas contenu dans le lieu corporel, mais il le contient en quelque sorte."
+   },
+   "reponses": [
+    {
+     "la": "Et per hoc patet responsio ad obiecta.",
+     "fr": "Ces réflexions renferment la réponse aux objections."
+    }
+   ],
+   "pages": {
+    "fr": [
+     460,
+     462
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 52 a. 2",
+   "titre": {
+    "la": "Utrum Angelus possit esse in pluribus locis simul",
+    "fr": "Les anges peuvent-ils être en même temps dans plusieurs lieux?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod Angelus possit esse in pluribus locis simul. Angelus enim non est minoris virtutis quam anima. Sed anima est simul in pluribus locis, quia est tota in qualibet parte corporis, ut Augustinus dicit. Ergo Angelus potest esse in pluribus locis simul.",
+     "fr": "Il paroît que les anges peuvent être en même temps dans plusieurs lieux. 1° Assurément les anges n’ont pas moins de vertu que l’ame humaine. Or l’ame humaine peut être à la fois dans plusieurs lieux, puisqu’elle est tout entière dans chaque partie du corps, comme le dit saint Augustin. Donc les anges peuvent être à la fois dans plusieurs lieux."
+    },
+    {
+     "la": "Praeterea, Angelus est in corpore assumpto; et cum assumat corpus continuum, videtur quod sit in qualibet eius parte. Sed secundum partes eius considerantur diversa loca. Ergo Angelus est simul in pluribus locis.",
+     "fr": "2° Les anges sont dans les corps dont ils se revêtent, et comme ces corps ont la continuité, l’étendue, ils sont dans toutes leurs parties. Or chacune de ces parties forme un lieu séparé : donc les anges sont dans plusieurs lieux à la fois."
+    },
+    {
+     "la": "Praeterea, Damascenus dicit quod ubi Angelus operatur, ibi est. Sed aliquando operatur simul in pluribus locis, ut patet de Angelo subvertente Sodomam, Gen. XIX. Ergo Angelus potest esse in pluribus locis simul.",
+     "fr": "3° Saint Jean Damascène dit, De Fide orth., II, 3 : « L’ange est où il agit. » Or les anges peuvent agir en même temps dans plusieurs lieux : on le voit par ceux qui détruisirent Sodome. Donc les anges peuvent être dans plusieurs lieux à la fois."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Damascenus dicit, quod *Angeli, dum sunt in caelo, non sunt in terra*.",
+    "fr": "Mais on lit dans le même saint Jean Damascène, ibid. : « Quand les anges sont dans le ciel, ils ne sont pas sur la terre. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod Angelus est virtutis et essentiae finitae. Divina autem virtus et essentia infinita est, et est universalis causa omnium, et ideo sua virtute omnia contingit, et non solum in pluribus locis est, sed ubique. Virtus autem Angeli, quia finita est, non se extendit ad omnia, sed ad aliquid unum determinatum. Oportet enim quidquid comparatur ad unam virtutem, ut unum aliquid comparari ad ipsam. Sicut igitur universum ens comparatur ut unum aliquid ad universalem Dei virtutem, ita et aliquod particulare ens comparatur ut aliquid unum ad Angeli virtutem. Unde cum Angelus sit in loco per applicationem virtutis suae ad locum, sequitur quod non sit ubique, nec in pluribus locis, sed in uno loco tantum. Circa hoc tamen aliqui decepti sunt. Quidam enim, imaginationem transcendere non valentes, cogitaverunt indivisibilitatem Angeli ad modum indivisibilitatis puncti, et inde crediderunt quod Angelus non posset esse nisi in loco punctali. Sed manifeste decepti sunt. Nam punctum est indivisibile habens situm, sed Angelus est indivisibile extra genus quantitatis et situs existens. Unde non est necesse quod determinetur ei unus locus indivisibilis secundum situm; sed vel divisibilis vel indivisibilis, vel maior vel minor, secundum quod voluntarie applicat suam virtutem ad corpus maius vel minus. Et sic totum corpus cui per suam virtutem applicatur, correspondet ei ut unus locus. Nec tamen oportet quod si aliquis Angelus movet caelum, quod sit ubique. Primo quidem, quia non applicatur virtus eius nisi ad id quod primo ab ipso movetur, una autem pars caeli est in qua primo est motus, scilicet pars orientis, unde etiam philosophus, in VIII Physic., virtutem motoris caelorum attribuit parti orientis. Secundo, quia non ponitur a philosophis quod una substantia separata moveat omnes orbes immediate. Unde non oportet quod sit ubique. Sic igitur patet quod diversimode esse in loco convenit corpori, et Angelo, et Deo. Nam corpus est in loco circumscriptive, quia commensuratur loco. Angelus autem non circumscriptive, cum non commensuretur loco, sed definitive, quia ita est in uno loco, quod non in alio. Deus autem neque circumscriptive neque definitive, quia est ubique.",
+    "fr": "Il faut dire ceci : la vertu et l’essence de l’ange est finie, tandis que celle de Dieu est infinie et la cause universelle de tous les êtres. En conséquence Dieu touche tout par sa vertu, il est dans tous les lieux, partout; mais comme la vertu de l’ange est limitée, elle ne s’étend pas à tout, elle ne touche qu’un espace déterminé. Car tout ce qui se rapporte à une vertu s’y rapporte nécessairement comme quelque chose de un : de même que tout l’être se rapporte à la vertu de Dieu comme quelque chose de un, ainsi l’être particulier se rapporte à la vertu de l’ange comme quelque chose de un. Puis donc que l’ange est dans le lieu par l’application de sa vertu, il n’est ni partout ni dans plusieurs lieux, mais dans un seul. Cependant il est une erreur qu’il faut éviter. Quelques auteurs, ne pouvant s’élever au-dessus de l’imagination, ont conçu l’indivisibilité des esprits célestes comme l’indivisibilité du point, et dès lors ils ont cru que l’ange ne peut habiter que dans un seul point de l’espace. Cette idée est manifestement fausse. Le point est indivisible avec la situation, mais l’ange est indivisible sans la quantité ni la situation : il peut donc exister dans un lieu divisible relativement à la situation; il peut exister dans un lieu divisible ou indivisible, plus grand ou plus petit, suivant qu’il applique sa vertu à un corps plus ou moins étendu. On voit donc que le corps sur lequel il déploie sa vertu, lui correspond comme un seul lieu. Conclurons-nous de là que les intelligences supérieures sont partout, puisqu’elles meuvent le ciel? Non, pour deux raisons. D’abord leur énergie n’atteint que la partie du ciel, que le corps, la substance qui reçoit la première impulsion. Or la première impulsion du mouvement sidéral est imprimée à l’Orient; et voilà ce qui a déterminé le Philosophe à placer la force motrice dans cette région céleste. Ensuite la science ne nous oblige pas de faire mouvoir tous les astres par une seule substance spirituelle; rien n’exige donc que ces substances soient partout.\n\nD’après tout cela, les corps, les anges et Dieu ne sont pas dans le lieu de la même manière. Les corps sont dans le lieu par circonscription, puisque l’espace leur sert de mesure; les anges sont dans le lieu par exclusion, vu qu’ils sont tellement dans un point de l’espace qu’ils ne sont point dans un autre; enfin Dieu n’est dans le lieu ni par circonscription ni par exclusion, parce qu’il est partout."
+   },
+   "reponses": [
+    {
+     "la": "Et per hoc patet de facili responsio ad obiecta, quia totum illud cui immediate applicatur virtus Angeli, reputatur ut unus locus eius, licet sit continuum.",
+     "fr": "Il est facile maintenant de répondre aux objections; il suffit de considérer que le lieu des anges, ce sont toutes les choses, continues ou non, qu’ils touchent par leur vertu."
+    }
+   ],
+   "pages": {
+    "fr": [
+     463,
+     465
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 52 a. 3",
+   "titre": {
+    "la": "Utrum plures Angeli possint simul esse in eodem loco",
+    "fr": "Plusieurs anges peuvent-ils être à la fois dans le même lieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod plures Angeli possint simul esse in eodem loco. Plura enim corpora non possunt esse simul in eodem loco, quia replent locum. Sed Angeli non replent locum, quia solum corpus replet locum, ut non sit vacuum, ut patet per philosophum, in IV Physic. Ergo plures Angeli possunt esse in uno loco.",
+     "fr": "Il paroît que plusieurs anges peuvent être à la fois dans le même lieu. 1° Si plusieurs corps ne peuvent être à la fois dans le même lieu, c’est qu’ils le remplissent. Or les anges ne remplissent pas le lieu, puisque les êtres corporels accomplissent seuls cette fonction pour exclure le vide. Donc plusieurs anges peuvent être à la fois dans le même lieu."
+    },
+    {
+     "la": "Praeterea, plus differt Angelus et corpus quam duo Angeli. Sed Angelus et corpus sunt simul in eodem loco, quia nullus locus est qui non sit plenus sensibili corpore, ut probatur in IV Physic. Ergo multo magis duo Angeli possunt esse in eodem loco.",
+     "fr": "2° Un ange diffère plus d’un corps que d’un autre ange. Or un ange et un corps peuvent être simultanément dans le même lieu; car il n’y a point de lieu, comme le prouve le Philosophe, qui ne soit rempli d’une substance matérielle. Donc, à plus forte raison, deux anges peuvent être à la fois dans le même lieu."
+    },
+    {
+     "la": "Praeterea, anima est in qualibet parte corporis, secundum Augustinum. Sed Daemones, licet non illabantur mentibus, illabuntur tamen interdum corporibus, et sic anima et Daemon sunt simul in eodem loco. Ergo, eadem ratione, quaecumque aliae spirituales substantiae.",
+     "fr": "3° L’âme est dans chaque partie du corps : saint Augustin l’enseigne formellement. Or si le démon ne peut pénétrer dans l’ame, il se glisse quelquefois dans le corps, et l’ame et le démon sont pour lors dans le même lieu. Pourquoi donc n’en seroit-il pas ainsi de deux autres substances spirituelles?"
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, duae animae non sunt in eodem corpore. Ergo, pari ratione, neque duo Angeli in eodem loco.",
+    "fr": "Mais il n’y a pas deux ames dans le même corps : donc il n’y a pas non plus deux anges dans le même lieu."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod duo Angeli non sunt simul in eodem loco. Et ratio huius est, quia impossibile est quod duae causae completae sint immediatae unius et eiusdem rei. Quod patet in omni genere causarum, una enim est forma proxima unius rei, et unum est proximum movens, licet possint esse plures motores remoti. Nec habet instantiam de pluribus trahentibus navem, quia nullus eorum est perfectus motor, cum virtus uniuscuiusque sit insufficiens ad movendum; sed omnes simul sunt in loco unius motoris, inquantum omnes virtutes eorum aggregantur ad unum motum faciendum. Unde cum Angelus dicatur esse in loco per hoc quod virtus eius immediate contingit locum per modum continentis perfecti, ut dictum est, non potest esse nisi unus Angelus in uno loco.",
+    "fr": "Il faut dire ceci : deux anges ne sont jamais ensemble dans le même lieu. La raison en est que deux causes complètes ne peuvent être immédiatement le principe d’une seule et même chose : on le voit partout; car ainsi que l’être n’a qu’une seule forme, de même il n’y a qu’un moteur prochain, bien qu’il puisse y avoir plusieurs moteurs éloignés. Et qu’on ne nous objecte pas l’exemple de plusieurs hommes traînant un navire : aucun de ces hommes n’est un moteur complet, puisqu’il ne peut à lui seul faire marcher le bâtiment; tous ensemble ne forment qu’un moteur, vu qu’ils ne produisent qu’un mouvement. Or que faut-il pour que l’ange soit dans un lieu? Il faut, nous le savons, que sa vertu le touche d’une manière immédiate, qu’elle le contienne entièrement, complètement; il ne peut donc y avoir qu’un ange dans un seul lieu."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod plures Angelos esse in uno loco non impeditur propter impletionem loci, sed propter aliam causam, ut dictum est.",
+     "fr": "Je réponds aux arguments : Si plusieurs anges ne peuvent se trouver ensemble dans le même lieu, ce n’est pas qu’ils le remplissent, mais c’est qu’ils le contiennent entièrement par leur vertu."
+    },
+    {
+     "la": "Ad secundum dicendum quod Angelus et corpus non eodem modo sunt in loco, unde ratio non sequitur.",
+     "fr": "2° Les anges et les corps ne sont pas dans le lieu de la même manière : l’argument pèche donc contre les règles de la logique."
+    },
+    {
+     "la": "Ad tertium dicendum quod nec etiam Daemon et anima comparantur ad corpus secundum eandem habitudinem causae; cum anima sit forma, non autem Daemon. Unde ratio non sequitur.",
+     "fr": "3° Le démon et l’ame n’ont pas, comme causes, les mêmes rapports avec le corps : l’ame en est la forme, et non le démon. Nous devons donc répéter ce que nous venons de dire : le raisonnement est faux."
+    }
+   ],
+   "pages": {
+    "fr": [
+     465,
+     467
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   460,
+   467
+  ]
+ },
+ "revision": 1
+}

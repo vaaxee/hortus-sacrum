@@ -6,6 +6,30 @@
     "Ste Geneviève, Vierge"
    ]
   },
+  "2027-01-10": {
+   "mentions": [
+    {
+     "fete": "France/solennite-epiphanie",
+     "texte": "En France, solennité de l’Épiphanie, remise à ce dimanche"
+    }
+   ]
+  },
+  "2027-05-09": {
+   "mentions": [
+    {
+     "fete": "France/solennite-jeanne-d-arc",
+     "texte": "En France, solennité de sainte Jeanne d’Arc, célébrée ce dimanche"
+    }
+   ]
+  },
+  "2027-05-30": {
+   "mentions": [
+    {
+     "fete": "France/solennite-fete-dieu",
+     "texte": "En France, solennité de la Fête-Dieu, remise à ce dimanche"
+    }
+   ]
+  },
   "2027-06-03": {
    "commemoraisons": [
     "Ste Clotilde, Reine, Veuve"
@@ -22,9 +46,35 @@
    "fete_propre": "France/05-30",
    "titre_propre": "Patronne secondaire de la France",
    "fichier_divinum_officium": null,
-   "introit_incipit": null,
-   "introit": null,
+   "introit_incipit": "Cantémus Dómino",
+   "introit": {
+    "la": [
+     "!Exod 15:1-2",
+     "v. Cantémus Dómino: glorióse enim magnificátus est. Fortitúdo mea et laus mea Dóminus, et factus est mihi in salútem. (T. P. Allelúja, allelúja.)",
+     "!Ps 97:1",
+     "Cantáte Dómino cánticum novum, quia mirabília fecit.",
+     "&Gloria",
+     "v. Cantémus Dómino: glorióse enim magnificátus est. Fortitúdo mea et laus mea Dóminus, et factus est mihi in salútem. (T. P. Allelúja, allelúja.)"
+    ],
+    "fr": [
+     "!Exod 15:1-2",
+     "v. Chantons le Seigneur : car il a manifesté sa grande gloire. Le Seigneur est ma force et ma louange : c’est lui qui m’a sauvé. (T. P. Alleluja, alleluja.)",
+     "!Ps 97:1",
+     "Chantez au Seigneur un cantique nouveau : car il a opéré des merveilles.",
+     "&Gloria",
+     "v. Chantons le Seigneur : car il a manifesté sa grande gloire. Le Seigneur est ma force et ma louange : c’est lui qui m’a sauvé. (T. P. Alleluja, alleluja.)"
+    ],
+    "source": "Missæ propriæ ad usum insignis Ecclesiæ Carnutensis, 1921, p. 31 ; français : Propre du diocèse de Strasbourg, 1949, p. 50."
+   },
    "notice_martyrologe": "À Rouen, sainte Jeanne d’Arc, Vierge, nommée la “Pucelle d’Orléans”. Après avoir courageusement combattu pour sa patrie, elle fut livrée au pouvoir des ennemis, condamnée par un jugement inique et brûlée vive. […]"
+  },
+  "2027-07-04": {
+   "mentions": [
+    {
+     "fete": "France/solennite-pierre-et-paul",
+     "texte": "En France, solennité des saints Pierre et Paul, remise à ce dimanche"
+    }
+   ]
   },
   "2027-07-19": {
    "rang": "dbl maj.",

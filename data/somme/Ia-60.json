@@ -1,0 +1,289 @@
+{
+ "ref": "Iª q. 60",
+ "partie": "Ia",
+ "question": 60,
+ "titre": {
+  "la": "De amore seu dilectione Angelorum",
+  "fr": "De l’amour ou de la dilection des anges."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de actu voluntatis, qui est amor sive dilectio, nam omnis actus appetitivae virtutis ex amore seu dilectione derivatur. Et circa hoc quaeruntur quinque. Primo, utrum in Angelis sit dilectio naturalis. Secundo, utrum in eis sit dilectio electiva. Tertio, utrum Angelus diligat seipsum dilectione naturali an electiva. Quarto, utrum unus Angelus diligat alium dilectione naturali sicut seipsum. Quinto, utrum Angelus naturali dilectione diligat Deum plus quam seipsum.",
+  "fr": "Etudions maintenant l’acte de la volonté dans les anges, c’est-à-dire l’amour ou la dilection. Car c’est la dilection ou l’amour qui enfante tous les actes de la vertu appétitive.\n\nCinq questions se présentent ici : 1° Les anges ont-ils l’amour ou la dilection naturelle? 2° Ont-ils l’amour électif? 3° S’aiment-ils eux-mêmes d’amour naturel et d’amour électif? 4° S’aiment-ils les uns les autres comme eux-mêmes? 5° Enfin aiment-ils d’amour naturel Dieu plus qu’eux-mêmes?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 60 a. 1",
+   "titre": {
+    "la": "Utrum in Angelo sit amor seu dilectio naturalis",
+    "fr": "Les anges ont-ils l’amour ou la dilection naturelle?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod in Angelis non sit amor vel dilectio naturalis. Amor enim naturalis dividitur contra intellectualem; ut patet per Dionysium, IV cap. de Div. Nom. Sed amor Angeli est intellectualis. Ergo non est naturalis.",
+     "fr": "Il paroît que les anges n’ont point l’amour ou la dilection naturelle. 1° La division de l’amour en général présente, selon la remarque de saint Denis, l’amour naturel et l’amour intellectuel comme deux termes opposés. Or les anges ont l’amour intellectuel : donc ils n’ont pas l’amour naturel."
+    },
+    {
+     "la": "Praeterea, ea quae amant amore naturali, magis aguntur quam agant, nihil enim habet dominium suae naturae. Sed Angeli non aguntur, sed agunt; cum sint liberi arbitrii, ut ostensum est. Ergo in Angelis non est amor seu dilectio naturalis.",
+     "fr": "2° Les êtres qui aiment d’un amour naturel, subissent plus l’action qu’ils n’agissent dans leur amour, puisque nul n’a le domaine de sa nature. Or les anges ne subissent point l’action, mais ils agissent en tout et partout; car ils jouissent du libre arbitre, comme nous l’avons vu. Donc les anges n’ont pas l’amour naturel."
+    },
+    {
+     "la": "Praeterea, omnis dilectio aut est recta, aut non recta. Dilectio autem recta pertinet ad caritatem, dilectio autem non recta pertinet ad iniquitatem. Neutrum autem horum pertinet ad naturam, quia caritas est supra naturam, iniquitas autem est contra naturam. Ergo nulla dilectio naturalis est in Angelis.",
+     "fr": "3° La dilection est droite ou ne l’est pas : quand elle est droite, elle appartient à la charité; quand elle ne l’est pas, elle forme l’iniquité. Or ces deux dernières choses ne sont pas naturelles; car la charité est au-dessus de la nature, et l’iniquité est contre. Donc les anges n’ont pas la dilection naturelle."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dilectio sequitur cognitionem, nihil enim amatur nisi cognitum, ut Augustinus dicit, X de Trin. Sed in Angelis est cognitio naturalis. Ergo et dilectio naturalis.",
+    "fr": "Mais l’amour suit nécessairement la connoissance; car on n’aime que ce que l’on connoît, comme le dit saint Augustin. Or les anges ont la connoissance naturelle : donc ils ont aussi l’amour naturel."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est in Angelis ponere dilectionem naturalem. Ad cuius evidentiam, considerandum est quod semper prius salvatur in posteriori. Natura autem prior est quam intellectus, quia natura cuiuscumque rei est essentia eius. Unde id quod est naturae, oportet salvari etiam in habentibus intellectum. Est autem hoc commune omni naturae, ut habeat aliquam inclinationem, quae est appetitus naturalis vel amor. Quae tamen inclinatio diversimode invenitur in diversis naturis, in unaquaque secundum modum eius. Unde in natura intellectuali invenitur inclinatio naturalis secundum voluntatem; in natura autem sensitiva, secundum appetitum sensitivum, in natura vero carente cognitione, secundum solum ordinem naturae in aliquid. Unde cum Angelus sit natura intellectualis, oportet quod in voluntate eius sit naturalis dilectio.",
+    "fr": "Il faut dire ceci : nous devons nécessairement admettre dans les anges la connoissance naturelle, et voici pourquoi. En tout et partout, ce qui précède se retrouve dans ce quit suit. Or la nature précède l’intelligence; car elle forme l’essence des choses : donc ce qui est dans la nature se retrouve dans l’intelligence. Eh bien, toute nature renferme une certaine inclination, qui constitue dans elle l’appétit naturel ou l’amour. Remarquons, toutefois, que les diverses natures ont cette inclination diversement, selon le mode de leur être : la nature intellectuelle l’a dans la volonté, la nature sensitive dans l’appétit des sens, et la nature dénuée de la connoissance dans les rapports des choses. Puis donc que les anges renferment la nature intellectuelle, ils ont nécessairement l’amour naturel dans leur volonté."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod intellectualis amor dividitur contra naturalem qui est solum naturalis, inquantum est naturae quae non addit supra rationem naturae perfectionem sensus aut intellectus.",
+     "fr": "Je réponds aux arguments : 1° L’amour naturel peut avoir pour siége la nature pure ou la nature qui a reçu son complément, la nature qui n’est point perfectionnée par l’intelligence ou la nature qui a cette perfection. Dans le premier cas, l’amour naturel est le terme opposé de l’amour intellectuel; mais il ne l’est pas dans le second."
+    },
+    {
+     "la": "Ad secundum dicendum quod omnia quae sunt in toto mundo, aguntur ab aliquo, praeter primum agens, quod ita agit quod nullo modo ab alio agitur, in quo est idem natura et voluntas. Et ideo non est inconveniens si Angelus agatur, inquantum inclinatio naturalis est sibi indita ab auctore suae naturae. Non tamen sic agitur quod non agat; cum habeat liberam voluntatem.",
+     "fr": "2° Tout ce qui existe dans le monde subit l’action; le premier agent seul agit de telle sorte que rien ne peut agir sur lui, et cela parce que sa nature est sa volonté. L’ange donc peut recevoir l’action, dans ce sens que l’inclination naturelle est mise en lui par l’auteur de toute chose. Cependant l’action ne s’exerce pas sur lui de telle sorte qu’il n’agisse lui-même, car il a le libre arbitre."
+    },
+    {
+     "la": "Ad tertium dicendum quod, sicut cognitio naturalis semper est vera ita dilectio naturalis semper est recta, cum amor naturalis nihil aliud sit quam inclinatio naturae indita ab auctore naturae. Dicere ergo quod inclinatio naturalis non sit recta, est derogare auctori naturae. Alia tamen est rectitudo naturalis dilectionis, et alia est rectitudo caritatis et virtutis, quia una rectitudo est perfectiva alterius. Sicut etiam alia est veritas naturalis cognitionis; et alia est veritas cognitionis infusae vel acquisitae.",
+     "fr": "3° Comme la connoissance naturelle est toujours vraie, de même l’amour naturel est toujours droit, car cet amour est l’inclination que le suprême Ordonnateur a mise dans les êtres. Prétendre donc que l’amour naturel se fourvoie dans sa direction, c’est accuser l’Auteur de la nature. Néanmoins autre est la droiture de l’amour naturel, autre la droiture de la charité considérée comme vertu; la première trouve sa perfection dans la seconde. C’est ainsi que la connoissance naturelle diffère de la connoissance infuse ou de la connoissance acquise."
+    }
+   ],
+   "pages": {
+    "fr": [
+     572,
+     574
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 60 a. 2",
+   "titre": {
+    "la": "Utrum in Angelis sit dilectio electiva",
+    "fr": "Les anges ont-ils l’amour électif?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod in Angelis non sit dilectio electiva. Dilectio enim electiva videtur esse amor rationalis, cum electio sequatur consilium, quod in inquisitione consistit, ut dicitur in III Ethic. Sed rationalis amor dividitur contra intellectualem (qui est proprius Angelorum); ut dicitur IV cap. de Div. Nom. Ergo in Angelis non est dilectio electiva.",
+     "fr": "Il paroît que les anges n’ont pas l’amour électif. 1° L’amour électif n’est autre chose que l’amour raisonnable; car l’élection suit la délibération, qui consiste dans la recherche de la vérité, selon le Philosophe. Or l’amour raisonnable est le terme opposé de l’amour intellectuel, qui appartient aux anges, comme l’enseigne l’Aréopagite. Donc les anges n’ont pas l’amour électif."
+    },
+    {
+     "la": "Praeterea, in Angelis non est nisi cognitio naturalis, praeter cognitionem infusam, quia non discurrunt de principiis ad acquirendum conclusiones. Et sic ad omnia quae naturaliter cognoscere possunt, sic se habent sicut intellectus noster ad prima principia quae naturaliter cognoscere potest. Sed dilectio sequitur cognitionem, ut dictum est. Ergo in Angelis, praeter dilectionem gratuitam, non est nisi dilectio naturalis. Non ergo electiva.",
+     "fr": "2° Outre la connoissance donnée par la grace, les anges n’ont que la connoissance naturelle; car ils ne procèdent point à l’aide du raisonnement par voie d’induction, mais ils connoissent tout ce qu’ils peuvent découvrir naturellement comme nous connoissons les premiers principes. Or l’amour suit la connoissance, ainsi que nous l’avons dit précédemment. Donc les anges, outre l’amour donné par la grace, n’ont que l’amour naturel; donc ils n’ont pas l’amour électif."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, naturalibus neque meremur neque demeremur. Sed Angeli sua dilectione aliqua merentur, vel demerentur. Ergo in eis est aliqua dilectio electiva.",
+    "fr": "Mais nous ne méritons ni ne déméritons par l’amour naturel, nécessaire. Or les anges méritent ou déméritent par l’amour : donc ils ont l’amour électif."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod in Angelis est quaedam dilectio naturalis et quaedam electiva. Et naturalis dilectio in eis est principium electivae, quia semper id quod pertinet ad prius, habet rationem principii; unde, cum natura sit primum quod est in unoquoque, oportet quod id quod ad naturam pertinet, sit principium in quolibet. Et hoc apparet in homine et quantum ad intellectum, et quantum ad voluntatem. Intellectus enim cognoscit principia naturaliter, et ex hac cognitione causatur in homine scientia conclusionum, quae non cognoscuntur naturaliter ab homine, sed per inventionem vel doctrinam. Similiter in voluntate finis hoc modo se habet, sicut principium in intellectu, ut dicitur in II Physic. Unde voluntas naturaliter tendit in suum finem ultimum, omnis enim homo naturaliter vult beatitudinem. Et ex hac naturali voluntate causantur omnes aliae voluntates, cum quidquid homo vult, velit propter finem. Dilectio igitur boni quod homo naturaliter vult sicut finem, est dilectio naturalis, dilectio autem ab hac derivata, quae est boni quod diligitur propter finem, est dilectio electiva. Hoc tamen differenter se habet ex parte intellectus, et voluntatis. Quia, sicut supra dictum est, cognitio intellectus fit secundum quod res cognitae sunt in cognoscente. Est autem ex imperfectione intellectualis naturae in homine, quod non statim eius intellectus naturaliter habet omnia intelligibilia, sed quaedam, a quibus in alia quodammodo movetur. Sed actus appetitivae virtutis est, e converso, secundum ordinem appetentis ad res. Quarum quaedam sunt secundum se bona, et ideo secundum se appetibilia, quaedam vero habent rationem bonitatis ex ordine ad aliud, et sunt appetibilia propter aliud. Unde non est ex imperfectione appetentis, quod aliquid appetat naturaliter ut finem, et aliquid per electionem, ut ordinatur in finem. Quia igitur natura intellectualis in Angelis perfecta est, invenitur in eis sola cognitio naturalis, non autem ratiocinativa, sed invenitur in eis dilectio et naturalis et electiva. Haec autem dicta sunt, praetermissis his quae supra naturam sunt, horum enim natura non est principium sufficiens. De his autem infra dicetur.",
+    "fr": "Il faut dire ceci : les anges ont un amour naturel et un amour électif, et cela de telle sorte que le premier est le principe du second. En effet, ce qui précède dans les choses implique l’idée de principe; or, en tout et partout, la nature précède les autres entités : donc ce qui appartient à la nature est principe. Cela se voit clairement dans les deux principales facultés de l’homme. Son intelligence connoît naturellement les principes; puis cette connoissance produit la connoissance des conclusions, que nous ne découvrons point naturellement, mais par l’enseignement ou par l’investigation. Et ce que les principes sont dans l’intelligence, la fin l’est dans la volonté, comme le remarque le Philosophe; car de même que l’intelligence veut les principes naturellement, ainsi la volonté veut la fin naturellement. La volonté veut naturellement sa fin dernière, puisque tout homme cherche le bonheur par l’impulsion de sa nature; puis cette volonté naturelle produit toutes les autres volontés, car tout ce que nous voulons, nous le voulons pour la fin. Or l’amour du bien que l’homme veut comme fin, c’est l’amour naturel; puis l’amour qui dérive de celui-là, l’amour du bien que l’on veut à cause de la fin, comme moyen, c’est l’amour électif. Il y a pourtant une différence entre l’acte de l’intelligence et l’acte de la volonté. La connoissance s’opère, comme nous l’avons dit ailleurs, par cela que le connu est dans le connoissant; et c’est une imperfection de la nature intellectuelle de l’homme, qu’il ne connoisse pas naturellement dès le principe toutes les choses, et qu’il soit obligé d’aller laborieusement du connu à l’inconnu dans le champ de la vérité. L’acte de la volonté s’accomplit, au contraire, par cela que le voulant se porte vers le voulu. Or parmi les choses, les unes sont bonnes absolument et par suite appétibles en elles-mêmes, tandis que les autres n’ont la bonté que relativement ni partant l’appétibilité que dans leurs rapports avec les êtres. Ce n’est donc pas une imperfection de la volonté, qu’elle veuille naturellement certaines choses en elles-mêmes, comme fin, et par élection d’autres choses dans leurs rapports, comme moyen. Eh bien, la nature intellectuelle est parfaite dans les anges : ils ont donc seulement la connoissance naturelle sans la connoissance raisonnée, discursive; mais on trouve en eux l’amour naturel et l’amour électif. — Il faudroit ajouter à cela l’amour et la connoissance surnaturelle; mais nous passons pour le moment ces vertus sous silence, parce qu’elles n’ont pas dans la nature un principe suffisant; nous en traiterons plus tard spécialement."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod non omnis dilectio electiva est amor rationalis, secundum quod rationalis amor dividitur contra intellectualem. Dicitur enim sic amor rationalis, qui sequitur cognitionem ratiocinativam, non omnis autem electio consequitur discursum rationis, ut supra dictum est, cum de libero arbitrio ageretur; sed solum electio hominis. Unde ratio non sequitur.",
+     "fr": "Je réponds aux arguments : 1° Tout amour électif n’est pas cet amour raisonnable, qui forme le terme opposé de l’amour naturel. En effet, par amour raisonnable, on entend l’amour que la connoissance raisonnée fait naître dans les cœurs. Eh bien, nous l’avons vu, les procédés discursifs de la raison ne produisent pas toute élection, mais uniquement l’élection de l’homme. On voit donc que l’argument développé dans l’objection n’est pas concluant."
+    },
+    {
+     "la": "Ad secundum patet responsio ex dictis.",
+     "fr": "2° La réponse à la seconde objection résulte de ce qu’on vient de lire."
+    }
+   ],
+   "pages": {
+    "fr": [
+     574,
+     576
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 60 a. 3",
+   "titre": {
+    "la": "Utrum Angelus diligat seipsum dilectione naturali et electiva",
+    "fr": "Les anges s’aiment-ils eux-mêmes d’amour naturel et d’amour électif?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod Angelus non diligat seipsum dilectione naturali et electiva. Dilectio enim naturalis est ipsius finis, sicut dictum est; dilectio autem electiva, eorum quae sunt ad finem. Sed idem non potest esse finis et ad finem, respectu eiusdem. Ergo non potest esse eiusdem dilectio naturalis et electiva.",
+     "fr": "Il paroît que les anges ne s’aiment pas eux-mêmes d’amour naturel et d’amour électif. 1° Comme nous l’avons dit, l’amour naturel a pour objet la fin même, et l’amour électif les moyens. Or la même chose ne peut être en même temps, sous le même rapport, la fin et le moyen. Donc on ne peut aimer la même chose d’amour naturel et d’amour électif."
+    },
+    {
+     "la": "Praeterea, amor est virtus unitiva et concretiva, ut Dionysius dicit, IV cap. de Div. Nom. Sed unitio et concretio est diversorum in unum reductorum. Ergo non potest Angelus diligere seipsum.",
+     "fr": "2° L’amour est « une force d’union et de concrétion, » comme le dit l’Aréopagite. Or l’union et la concrétion ont pour effet d’unir plusieurs choses en une seule. Donc l’ange ne peut s’aimer lui-même d’aucune manière."
+    },
+    {
+     "la": "Praeterea, dilectio est quidam motus. Sed omnis motus in alterum tendit. Ergo videtur quod Angelus non possit amare seipsum dilectione naturali, nec electiva.",
+     "fr": "3° L’amour est un certain mouvement. Or tout mouvement tend à un terme qui lui est étranger. Donc l’ange ne peut s’aimer lui-même ni d’amour naturel ni d’amour électif."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, IX Ethic., quod *amicabilia quae sunt ad alterum, veniunt ex amicabilibus quae sunt ad seipsum*.",
+    "fr": "Mais le Philosophe dit, Ethic., IX, 4 : « L’amour pour les autres vient de l’amour qu’on a pour soi. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, cum amor sit boni, bonum autem sit et in substantia et in accidente, ut patet I Ethic., dupliciter aliquid amatur, uno modo, ut bonum subsistens; alio modo, ut bonum accidentale sive inhaerens. Illud quidem amatur ut bonum subsistens, quod sic amatur ut ei aliquis velit bonum. Ut bonum vero accidentale seu inhaerens amatur id quod desideratur alteri, sicut amatur scientia, non ut ipsa sit bona, sed ut habeatur. Et hunc modum amoris quidam nominaverunt concupiscentiam, primum vero amicitiam. Manifestum est autem quod in rebus cognitione carentibus, unumquodque naturaliter appetit consequi id quod est sibi bonum; sicut ignis locum sursum. Unde et Angelus et homo naturaliter appetunt suum bonum et suam perfectionem. Et hoc est amare seipsum. Unde naturaliter tam Angelus quam homo diligit seipsum, inquantum aliquod bonum naturali appetitu sibi desiderat. Inquantum vero sibi desiderat aliquod bonum per electionem, intantum amat seipsum dilectione electiva.",
+    "fr": "Il faut dire ceci : puisque l’amour a le bien pour objet, d’une part; puisque le bien réside dans la substance et dans l’accident, d’une autre part, on peut aimer une chose de deux manières : d’abord comme bien subsistant, ensuite comme bien accidentel. Aimer un objet comme bien subsistant, c’est lui vouloir du bien; puis l’aimer comme bien accidentel, c’est le vouloir pour soi-même : ainsi l’on aime la science, non pas qu’on ait pour elle de la bienveillance, mais parce qu’on souhaite de la posséder. Ce premier amour s’appelle amour d’amitié, et le dernier amour de concupiscence. Or il est clair que toutes les choses privées de connoissance tendent naturellement vers ce qui leur est bon : soit pour exemple la flamme qui s’élance en haut. De même l’ange et l’homme recherchent leur bien, leur perfection, et c’est là précisément ce qu’on appelle s’aimer soi-même. Ainsi l’ange et l’homme s’aiment d’amour naturel, quand ils désirent leur bien par l’impulsion de leur nature; puis ils s’aiment d’amour électif, quand ils désirent tel ou tel bien par élection."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Angelus aut homo non diligit se dilectione naturali et electiva secundum idem; sed secundum diversa, ut dictum est.",
+     "fr": "Je réponds aux arguments : 1° L’ange, non plus que l’homme, ne s’aime pas d’amour naturel et d’amour électif sous le même rapport, mais sous des rapports différents : voilà ce que nous avons montré dans le précédent article."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut plus est esse unum quam uniri, ita amor magis est unus ad seipsum, quam ad diversa quae ei uniuntur. Sed ideo Dionysius usus fuit nomine unitionis et concretionis, ut ostenderet derivationem amoris a se in alia, sicut ab uno derivatur unitio.",
+     "fr": "2° Comme être un c’est plus que d’être uni, de même l’amour de soi est plus un que l’amour pour les objets qui lui sont unis; et l’Aréopagite appelle l’amour une force d’union et de concrétion, pour faire entendre que l’amour de soi se répand sur les autres objets, comme le un se reproduit dans l’union."
+    },
+    {
+     "la": "Ad tertium dicendum quod, sicut amor est actio manens in agente, ita est motus manens in amante, non autem tendens in aliquid aliud ex necessitate; sed potest reflecti super amantem, ut amet seipsum, sicut et cognitio reflectitur in cognoscentem, ut cognoscat seipsum.",
+     "fr": "3° De même que l’amour demeure dans l’agent comme action, de même il reste dans le cœur aimant comme mouvement. Il ne se projette donc pas nécessairement vers les objets extérieurs; mais il peut se replier au dedans, de manière que le sujet s’aime lui-même. Ainsi la connoissance se réfléchit en arrière, si bien que l’esprit se connoît."
+    }
+   ],
+   "pages": {
+    "fr": [
+     577,
+     579
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 60 a. 4",
+   "titre": {
+    "la": "Utrum unus Angelus naturali dilectione diligat alium sicut seipsum",
+    "fr": "Un ange aime-t-il d’amour naturel un autre ange comme lui-même?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod unus Angelus non diligat naturali dilectione alium sicut seipsum. Dilectio enim sequitur cognitionem. Sed unus Angelus non cognoscit alium sicut seipsum, quia seipsum cognoscit per suam essentiam, alium vero per eius similitudinem, ut supra dictum est. Ergo videtur quod unus Angelus non diligat alium sicut seipsum.",
+     "fr": "Il paroît qu’un ange n’aime pas d’amour naturel un autre ange comme lui-même. 1° L’amour suit la connoissance. Or un ange n’en connoît pas un autre comme lui-même; car il se connoît par son essence, mais il connoît les autres anges par leur similitude. Donc un ange n’aime pas un autre ange comme lui-même."
+    },
+    {
+     "la": "Praeterea, causa est potior causato, et principium eo quod ex principio derivatur. Sed dilectio quae est ad alium, derivatur ab ea quae est ad seipsum; sicut dicit philosophus, IX Ethic. Ergo Angelus non diligit alium sicut seipsum, sed seipsum magis.",
+     "fr": "2° La cause est avant l’effet, le principe avant le dérivé. Or l’amour de soi est le principe et la cause de l’amour d’autrui, comme le remarque le Philosophe. Donc les anges ne s’aiment pas les uns les autres comme ils s’aiment eux-mêmes, mais ils s’aiment d’abord et partant davantage."
+    },
+    {
+     "la": "Praeterea, dilectio naturalis est alicuius tanquam finis; et non potest removeri. Sed unus Angelus non est finis alterius; et iterum haec dilectio potest removeri, ut patet in Daemonibus, qui non diligunt bonos Angelos. Ergo unus Angelus non diligit alium naturali dilectione sicut seipsum.",
+     "fr": "3° L’amour naturel se rapporte à la fin et s’impose nécessairement. Or un ange n’est pas la fin d’un autre ange, puis il peut ne pas avoir d’amour pour lui, car les esprits de ténèbres n’aiment pas les esprits de lumière. Donc un ange n’aime pas d’amour naturel un autre ange comme il s’aime lui-même."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est, quia illud quod invenitur in omnibus, etiam ratione carentibus, videtur esse naturale. Sed sicut dicitur Eccli. XIII, omne animal diligit sibi simile. Ergo Angelus diligit naturaliter alium sicut seipsum.",
+    "fr": "Mais ce qui se trouve partout, même dans les êtres privés de connoissance, est naturel. Or, comme le dit l’Esprit saint, Eccli., XIII, 19 : « Tout être animé aime son semblable. » Donc les anges s’aiment naturellement les uns les autres comme ils s’aiment eux-mêmes."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut dictum est, Angelus et homo naturaliter seipsum diligit. Illud autem quod est unum cum aliquo, est ipsummet, unde unumquodque diligit id quod est unum sibi. Et si quidem sit unum sibi unione naturali, diligit illud dilectione naturali, si vero sit unum secum unione non naturali, diligit ipsum dilectione non naturali. Sicut homo diligit civem suum dilectione politicae virtutis; consanguineum autem suum dilectione naturali, inquantum est unum cum eo in principio generationis naturalis. Manifestum est autem quod id quod est unum cum aliquo, genere vel specie, est unum per naturam. Et ideo dilectione naturali quaelibet res diligit id quod est secum unum secundum speciem, inquantum diligit speciem suam. Et hoc etiam apparet in his quae cognitione carent, nam ignis naturalem inclinationem habet ut communicet alteri suam formam, quod est bonum eius; sicut naturaliter inclinatur ad hoc quod quaerat bonum suum, ut esse sursum. Sic ergo dicendum est quod unus Angelus diligit alium naturali dilectione, inquantum convenit cum eo in natura. Sed inquantum convenit cum eo in aliquibus aliis vel etiam inquantum differt ab eo secundum quaedam alia, non diligit eum naturali dilectione.",
+    "fr": "Il faut dire ceci : l’ange, comme l’homme, s’aime naturellement lui-même, nous l’avons vu dans les discussions précédentes. Mais tout ce qui est un avec un être est cet être même; tout être aime donc ce qui est un avec lui : il l’aime d’amour naturel, quand il est un avec lui par union de nature, puis il l’aime d’une autre manière, quand il est un avec lui par union d’une autre sorte : ainsi l’homme aime son concitoyen d’amour patriotique, puis son frère d’amour naturel, parce qu’il lui est uni dans le principe de la génération. Or il est clair que ce qui est un avec un être dans le genre ou dans l’espèce, est un avec lui par nature : donc tout être, par cela même qu’il aime son espèce, aime d’amour naturel tout ce qui est un avec lui dans l’espèce. Cela se voit même dans les choses qui n’ont pas la connoissance : ainsi le feu tend naturellement à communiquer avec sa forme le bien qu’il possède, de même qu’il s’efforce d’acquérir le bien qu’il n’a pas encore en s’élevant en haut. D’après tout cela, nous devons dire qu’un ange aime d’amour naturel un autre ange dans les choses qui l’unissent à lui par union de nature; mais qu’il l’aime d’une autre manière dans les choses qui forment entre l’un et l’autre une union moins étroite, ou qui constituent leurs différences respectives."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod hoc quod dico sicut seipsum, potest uno modo determinare cognitionem seu dilectionem ex parte cogniti et dilecti. Et sic cognoscit alium sicut seipsum, quia cognoscit alium esse, sicut cognoscit seipsum esse. Alio modo potest determinare cognitionem et dilectionem ex parte diligentis et cognoscentis. Et sic non cognoscit alium sicut seipsum, quia se cognoscit per suam essentiam, alium autem non per eius essentiam. Et similiter non diligit alium sicut seipsum, quia seipsum diligit per suam voluntatem, alium autem non diligit per eius voluntatem.",
+     "fr": "Je réponds aux arguments : 1° Quand on dit : « Connoître ou aimer comme soi-même, » les deux derniers mots peuvent se prendre de deux manières. D’abord comme soi-même peut qualifier la connoissance ou l’amour dans l’objet aimé ou connu : alors un ange connoît un autre ange comme lui-même, car il connoît l’être de cet ange comme le sien propre. Ensuite nos deux mots peuvent qualifier la connoissance et l’amour dans le sujet qui aime et qui connoît : alors il ne connoît pas un autre ange comme lui-même; car il se connoît par son essence, mais il ne connoît pas les autres anges par leur essence. Il n’aime pas non plus, dans le sens fixé, un autre ange comme lui-même; car il s’aime par sa volonté, mais il n’aime pas les autres par leur volonté."
+    },
+    {
+     "la": "Ad secundum dicendum quod ly sicut non designat aequalitatem, sed similitudinem. Cum enim dilectio naturalis super unitatem naturalem fundetur, illud quod est minus unum cum eo, naturaliter minus diligit. Unde naturaliter plus diligit quod est unum numero, quam quod est unum specie vel genere. Sed naturale est quod similem dilectionem habeat ad alium sicut ad seipsum, quantum ad hoc, quod sicut seipsum diligit inquantum vult sibi bonum, ita alium diligat inquantum vult eius bonum.",
+     "fr": "2° L’adverbe comme, figurant toujours dans notre phrase, ne marque pas l’égalité, mais la ressemblance. En effet, comme l’amour naturel repose sur l’unité de nature, l’être aime naturellement moins ce qui lui est rattaché par des liens moins étroits; il aime donc plus ce qui est un avec lui numériquement que ce qui lui est uni dans l’espèce ou dans le genre. Mais il lui est naturel d’avoir pour les autres un amour semblable à celui qu’il a pour lui-même, c’est-à-dire de les aimer en voulant leur bien comme il s’aime en voulant son bien propre."
+    },
+    {
+     "la": "Ad tertium dicendum quod dilectio naturalis dicitur esse ipsius finis, non tanquam cui aliquis velit bonum; sed tanquam bonum quod quis vult sibi, et per consequens alii, inquantum est unum sibi. Nec ista dilectio naturalis removeri potest etiam ab Angelis malis, quin dilectionem naturalem habeant ad alios Angelos, inquantum cum eis communicant in natura. Sed odiunt eos, inquantum diversificantur secundum iustitiam et iniustitiam.",
+     "fr": "3° Quand on dit que l’amour naturel se rapporte à la fin, on n’entend pas qu’il se rapporte à la fin de celui à qui nous voulons du bien, mais à la fin que nous voulons comme notre bien propre; par conséquent il se rapporte aux autres comme faisant un avec nous. Les mauvais anges ne peuvent eux-mêmes éteindre cet amour dans leur cœur ulcéré par la haine : ils aiment naturellement les bons anges en tant qu’ils partagent leur nature; mais ils les détestent en tant qu’ils diffèrent entre eux par la justice et l’injustice."
+    }
+   ],
+   "pages": {
+    "fr": [
+     579,
+     582
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 60 a. 5",
+   "titre": {
+    "la": "Utrum Angelus naturali dilectione diligat Deum plus quam seipsum",
+    "fr": "Les anges aiment-ils d’amour naturel Dieu plus qu’eux-mêmes?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod Angelus naturali dilectione non diligat Deum plus quam seipsum. Quia, ut dictum est, dilectio naturalis fundatur super unione naturali. Sed natura divina maxime distat a natura Angeli. Ergo naturali dilectione Angelus minus diligit Deum quam se, vel etiam alium Angelum.",
+     "fr": "Il paroît que les anges n’aiment pas d’amour naturel Dieu plus qu’eux-mêmes? 1° L’amour naturel repose, comme nous l’avons dit, sur l’unité de nature. Or la nature divine est éloignée de la nature angélique par une distance infinie. Donc les anges aiment d’amour naturel Dieu moins qu’eux-mêmes, je dis plus, moins que les autres anges."
+    },
+    {
+     "la": "Praeterea, propter quod unumquodque, et illud magis. Sed naturali dilectione quilibet diligit alium propter se, unumquodque enim diligit aliquid inquantum est bonum sibi. Ergo dilectione naturali Angelus non diligit Deum plus quam seipsum.",
+     "fr": "2° On aime davantage, selon l’axiôme, ce pour quoi l’on aime. Or on aime d’amour naturel les autres pour soi, car chaque être aime les choses en tant qu’il en retire du bien. Donc les anges n’aiment pas d’amour naturel Dieu plus qu’eux-mêmes."
+    },
+    {
+     "la": "Praeterea, natura reflectitur in seipsam, videmus enim quod omne agens naturaliter agit ad conservationem sui. Non autem reflecteretur in seipsam natura, si tenderet in aliud plus quam in seipsam. Non ergo naturali dilectione diligit Angelus Deum plus quam se.",
+     "fr": "3° La nature est penchée vers elle-même; car nous voyons tous les êtres agir naturellement pour leur conservation. Or la nature ne seroit point penchée vers elle-même, si elle inclinoit davantage vers les autres êtres. Donc les anges n’aiment pas naturellement Dieu plus qu’eux-mêmes."
+    },
+    {
+     "la": "Praeterea, hoc videtur esse proprium caritatis, ut aliquis Deum plus quam seipsum diligat. Sed dilectio caritatis non est naturalis in Angelis, sed diffunditur in cordibus eorum per spiritum sanctum, qui datus est eis, ut dicit Augustinus, XII de Civ. Dei. Ergo non diligunt Deum Angeli dilectione naturali plus quam seipsos.",
+     "fr": "4° La charité seule fait aimer Dieu plus que soi-même. Or les anges n’ont pas naturellement la charité; mais elle est répandue dans leur cœur, ainsi que le dit l’évêque d’Hippone, par le Saint-Esprit. Donc les anges n’aiment pas naturellement Dieu plus qu’eux-mêmes."
+    },
+    {
+     "la": "Praeterea, dilectio naturalis semper manet, manente natura. Sed diligere Deum plus quam seipsum non manet in peccante Angelo vel homine, quia, ut Augustinus dicit, XIV de Civ. Dei, *fecerunt civitates duas amores duo, terrenam scilicet amor sui usque ad Dei contemptum, caelestem vero amor Dei usque ad contemptum sui*. Ergo diligere Deum supra seipsum non est naturale.",
+     "fr": "5° L’amour naturel subsiste aussi longtemps que la nature. Or l’amour qui fait aimer Dieu plus que soi-même s’éteint dans l’ange ou dans l’homme prévaricateur; car saint Augustin dit encore, De Civit. Dei, XIV, 28 : « Deux amours ont bâti deux cités : l’amour de soi jusqu’au mépris de Dieu a bâti la cité de la terre, et l’amour de Dieu jusqu’au mépris de soi la cité de Dieu. » Donc l’amour qui fait aimer Dieu plus que soi-même n’est pas naturel."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, omnia moralia legis praecepta sunt de lege naturae. Sed praeceptum de diligendo Deum supra seipsum, est praeceptum morale legis. Ergo est de lege naturae. Ergo dilectione naturali Angelus diligit Deum supra seipsum.",
+    "fr": "Mais les préceptes de la loi positive sont fondés sur la loi naturelle. Or la loi positive commande d’aimer Dieu plus que soi-même. Donc ce précepte est fondé sur la loi naturelle; donc les anges aiment d’amour naturel Dieu plus qu’eux-mêmes."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod quidam dixerunt quod Angelus naturali dilectione diligit Deum plus quam se, amore concupiscentiae, quia scilicet plus appetit sibi bonum divinum quam bonum suum. Et quodammodo amore amicitiae, inquantum scilicet Deo vult naturaliter Angelus maius bonum quam sibi, vult enim naturaliter Deum esse Deum, se autem vult habere naturam propriam. Sed simpliciter loquendo, naturali dilectione plus diligit se quam Deum, quia intensius et principalius naturaliter diligit se quam Deum. Sed falsitas huius opinionis manifeste apparet, si quis in rebus naturalibus consideret ad quid res naturaliter moveatur, inclinatio enim naturalis in his quae sunt sine ratione, demonstrat inclinationem naturalem in voluntate intellectualis naturae. Unumquodque autem in rebus naturalibus, quod secundum naturam hoc ipsum quod est, alterius est, principalius et magis inclinatur in id cuius est, quam in seipsum. Et haec inclinatio naturalis demonstratur ex his quae naturaliter aguntur, quia *unumquodque, sicut agitur naturaliter, sic aptum natum est agi*, ut dicitur in II Physic. Videmus enim quod naturaliter pars se exponit, ad conservationem totius, sicut manus exponitur ictui, absque deliberatione, ad conservationem totius corporis. Et quia ratio imitatur naturam, huiusmodi inclinationem invenimus in virtutibus politicis, est enim virtuosi civis, ut se exponat mortis periculo pro totius reipublicae conservatione; et si homo esset naturalis pars huius civitatis, haec inclinatio esset ei naturalis. Quia igitur bonum universale est ipse Deus, et sub hoc bono continetur etiam Angelus et homo et omnis creatura, quia omnis creatura naturaliter, secundum id quod est, Dei est; sequitur quod naturali dilectione etiam Angelus et homo plus et principalius diligat Deum quam seipsum. Alioquin, si naturaliter plus seipsum diligeret quam Deum, sequeretur quod naturalis dilectio esset perversa; et quod non perficeretur per caritatem, sed destrueretur.",
+    "fr": "Quelques auteurs disent : L’ange aime Dieu plus que lui-même de deux manières : d’amour de concupiscence, parce qu’il désire plus d’obtenir les biens divins que les biens propres à son être; puis d’amour d’amitié, parce qu’il veut plus de bien à Dieu qu’à lui-même, car il veut que Dieu soit Dieu, tandis qu’il ne veut être pour lui que créature; mais il s’aime plus lui-même que Dieu d’amour naturel pur et simple, sans qualificatif, parce qu’il s’aime plus fortement, avec plus de puissance, plus d’intensité.\n\nCette opinion n’est pas dans le vrai; il suffit, pour s’en convaincre, de considérer la tendance des choses : car les inclinations naturelles dans les substances privées de raison, nous révèlent les inclinations naturelles dans les substances intellectuelles. Or tout penche dans la nature plus vers ce dont son être dépend que vers soi-même; et ce penchant naturel se manifeste dans ce qui se fait ordinairement, parce que « chaque chose agit, dit le Philosophe, d’après ses propriétés natives. » Nous voyons la partie s’exposer naturellement pour la conservation du tout : ainsi la main s’expose au coup spontanément, comme d’instinct, pour préserver le corps. Et comme la raison imite la nature, ce phénomène s’observe dans l’ordre politique; car le bon citoyen ne craint point d’affronter la mort pour sauver la patrie; et si l’homme formoit une partie naturelle de l’Etat, ce dévouement lui seroit nécessairement imposé par la nature. Puis donc que Dieu est le bien universel dont participent l’ange et l’homme (car toute créature dépend de Dieu dans son être), il s’ensuit que l’homme et l’ange aiment d’amour naturel Dieu plus qu’eux-mêmes; si vous disiez le contraire, vous seriez forcé de soutenir que l’amour naturel est contre l’ordre, et que la charité le détruit au lieu de le perfectionner."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ratio illa procedit in his quae ex aequo dividuntur, quorum unum non est alteri ratio existendi et bonitatis, in talibus enim unumquodque diligit naturaliter magis seipsum quam alterum, inquantum est magis sibi ipsi unum quam alteri. Sed in illis quorum unum est tota ratio existendi et bonitatis alii, magis diligitur naturaliter tale alterum quam ipsum; sicut dictum est quod unaquaeque pars diligit naturaliter totum plus quam se. Et quodlibet singulare naturaliter diligit plus bonum suae speciei, quam bonum suum singulare. Deus autem non solum est bonum unius speciei, sed est ipsum universale bonum simpliciter. Unde unumquodque suo modo naturaliter diligit Deum plus quam seipsum.",
+     "fr": "Je réponds aux arguments : 1° Quand un être est indépendant d’un autre être, et c’est là l’hypothèse de l’objection; quand il ne trouve point en lui la raison de ce qu’il est, il s’aime plus que cet être, parce qu’il est plus un avec soi qu’avec lui : mais quand il trouve dans un autre être toute la raison de son existence et de sa bonté, il l’aime naturellement plus que soi, parce que la partie se sacrifie pour le tout, parce que l’individu préfère le bien de son espèce à son bien particulier. Or Dieu est non-seulement le bien d’une espèce d’êtres, mais le bien universel de tous les êtres; tous les êtres aiment donc naturellement, chacun à sa manière, Dieu plus qu’eux-mêmes."
+    },
+    {
+     "la": "Ad secundum dicendum quod, cum dicitur quod Deus diligitur ab Angelo inquantum est ei bonus, si ly inquantum dicat finem, sic falsum est, non enim diligit naturaliter Deum propter bonum suum, sed propter ipsum Deum. Si vero dicat rationem amoris ex parte amantis, sic verum est, non enim esset in natura alicuius quod amaret Deum, nisi ex eo quod unumquodque dependet a bono quod est Deus.",
+     "fr": "2° Dans cette phrase : « L’ange aime Dieu en tant qu’il en reçoit du bien, » la locution adverbiale en tant met la cause de l’amour dans l’objet aimé ou dans le sujet aimant. Si dans l’objet aimé, la proposition est fausse, car l’ange n’aime pas Dieu pour son propre bien, mais pour Dieu même; si dans le sujet aimant, l’énonciation est vraie, car l’ange n’auroit pas l’inclination naturelle d’aimer Dieu s’il n’en dépendoit comme du souverain bien."
+    },
+    {
+     "la": "Ad tertium dicendum quod natura reflectitur in seipsam non solum quantum ad id quod est ei singulare, sed multo magis quantum ad commune, inclinatur enim unumquodque ad conservandum non solum suum individuum, sed etiam suam speciem. Et multo magis habet naturalem inclinationem unumquodque in id quod est bonum universale simpliciter.",
+     "fr": "3° La nature est penchée vers elle-même et dans ce qu’elle a de propre et plus encore dans ce qu’elle a de commun; car les êtres tendent à conserver non-seulement leur individualité, mais leur espèce. Combien donc plus n’ont-ils pas d’inclination naturelle vers le bien universel?"
+    },
+    {
+     "la": "Ad quartum dicendum quod Deus, secundum quod est universale bonum, a quo dependet omne bonum naturale, diligitur naturali dilectione ab unoquoque. Inquantum vero est bonum beatificans naturaliter omnes supernaturali beatitudine, sic diligitur dilectione caritatis.",
+     "fr": "4° Dieu est aimé d’amour naturel comme le bien suprême d’où dépend tout bien naturel; puis il est aimé d’amour de charité comme le bien qui donne à tous la béatitude surnaturelle."
+    },
+    {
+     "la": "Ad quintum dicendum quod, cum in Deo sit unum et idem eius substantia et bonum commune, omnes qui vident ipsam Dei essentiam, eodem motu dilectionis moventur in ipsam Dei essentiam prout est ab aliis distincta, et secundum quod est quoddam bonum commune. Et quia inquantum est bonum commune, naturaliter amatur ab omnibus; quicumque videt eum per essentiam, impossibile est quin diligat ipsum. Sed illi qui non vident essentiam eius, cognoscunt eum per aliquos particulares effectus, qui interdum eorum voluntati contrariantur. Et sic hoc modo dicuntur odio habere Deum, cum tamen, inquantum est bonum commune omnium, unumquodque naturaliter diligat plus Deum quam seipsum.",
+     "fr": "5° Puisque le bien universel et la substance infinie sont une seule et même chose, ceux qui voient l’essence de Dieu le connoissent comme le bien universel; et vu que tous les êtres aiment naturellement le bien universel, on ne peut voir l’essence de Dieu sans l’aimer. Mais ceux qui ne voient pas son essence adorable, le connoissent par des effets particuliers, qui peuvent contrarier leur volonté. Dans ce cas on dit qu’ils le haïssent, quoique tous les êtres l’aiment naturellement, comme le souverain bien, plus qu’eux-mêmes."
+    }
+   ],
+   "pages": {
+    "fr": [
+     582,
+     586
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   571,
+   586
+  ]
+ },
+ "revision": 1
+}

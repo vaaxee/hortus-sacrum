@@ -1,0 +1,729 @@
+{
+ "ref": "Iª q. 79",
+ "partie": "Ia",
+ "question": 79,
+ "titre": {
+  "la": "De potentiis intellectivis",
+  "fr": "Des puissances intellectives."
+ },
+ "prooemium": {
+  "la": "Deinde quaeritur de potentiis intellectivis. Circa quod quaeruntur tredecim. Primo, utrum intellectus sit potentia animae, vel eius essentia. Secundo, si est potentia, utrum sit potentia passiva. Tertio, si est potentia passiva, utrum sit ponere aliquem intellectum agentem. Quarto, utrum sit aliquid animae. Quinto, utrum intellectus agens sit unus omnium. Sexto, utrum memoria sit in intellectu. Septimo, utrum sit alia potentia ab intellectu. Octavo, utrum ratio sit alia potentia ab intellectu. Nono, utrum ratio superior et inferior sint diversae potentiae. Decimo, utrum intelligentia sit alia potentia praeter intellectum. Undecimo, utrum intellectus speculativus et practicus sint diversae potentiae. Duodecimo, utrum synderesis sit aliqua potentia intellectivae partis. Tertiodecimo, utrum conscientia sit aliqua potentia intellectivae partis.",
+  "fr": "Vient donc ensuite la question des puissances intellectives; elle se divise en treize articles, suivant le nombre des points qui se présentent à traiter : 1° L’intelligence est-elle une puissance, ou bien l’essence même de l’ame? 2° Si l’intelligence est une puissance, est-elle une puissance passive? 3° Si elle est une puissance passive, peut-on admettre un intellect agent? 4° Est-elle quelque chose de l’ame? 5° L’intelligence active doit-elle être mise au rang des facultés distinctes? 6° La mémoire est-elle dans l’intellect; 7° Est-elle une autre puissance que l’intellect? 8° La raison est-elle une puissance différente de l’intellect? 9° La raison supérieure et la raison inférieure sont-elles des puissances distinctes? 10° L’intelligence est-elle une puissance distincte de l’intellect? 11° L’intellect spéculatif et l’intellect pratique sont-ils des puissances différentes? 12° La syndérèse est-elle une puissance de la partie intellective de l’ame? 13° La conscience est-elle une puissance de cette même partie intellective."
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 79 a. 1",
+   "titre": {
+    "la": "Utrum intellectus sit aliqua potentia animae",
+    "fr": "L’intellect est-il une puissance de l’ame?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod intellectus non sit aliqua potentia animae, sed sit ipsa eius essentia. Intellectus idem enim videtur esse quod mens. Sed mens non est potentia animae sed essentia, dicit enim Augustinus, IX de Trin., *mens et spiritus non relative dicuntur, sed essentiam demonstrant*. Ergo intellectus est ipsa essentia animae.",
+     "fr": "Il paroît que l’intellect n’est pas une puissance, mais bien l’essence même de l’ame. 1° L’intellect, en effet, paroît être la même chose que l’esprit. Or, l’esprit n’est pas une puissance de l’ame, il en est l’essence même : « L’ame et l’esprit n’indiquent pas un rapport, mais désignent l’essence même, » dit saint Augustin, De Trin., IX. Donc l’intellect est l’essence même de l’ame."
+    },
+    {
+     "la": "Praeterea, diversa genera potentiarum animae non uniuntur in aliqua potentia una, sed in sola essentia animae. Appetitivum autem et intellectivum sunt diversa genera potentiarum animae, ut dicitur in II de anima; conveniunt autem in mente, quia Augustinus, X de Trin., ponit intelligentiam et voluntatem in mente. Ergo mens et intellectus est ipsa essentia animae, et non aliqua eius potentia.",
+     "fr": "2° Les diverses puissances de l’ame ne se trouvent pas réunies dans une puissance particulière, mais uniquement dans l’essence même de l’ame. Or l’appétit et l’intellect sont deux puissances diverses et constituant deux différents genres, comme le dit Aristote, De anima, II. Ces puissances se réunissent néanmoins dans l’esprit; car saint Augustin, De Trin., dit que l’intelligence et la volonté résident dans l’esprit. Donc l’esprit et l’intellect sont l’essence même de l’ame, et non une de ses puissances."
+    },
+    {
+     "la": "Praeterea, secundum Gregorium, in homilia ascensionis, homo intelligit cum Angelis. Sed Angeli dicuntur mentes et intellectus. Ergo mens et intellectus hominis non est aliqua potentia animae, sed ipsa anima.",
+     "fr": "3° Saint Grégoire, dans l’Homélie sur l’Ascension ou vingt-neuvième Homélie sur l’Evangile, dit que « l’homme est doué d’intelligence comme les anges. » Or les anges sont appelés esprits et intelligences. Donc l’esprit et l’intelligence de l’homme ne sont pas une certaine puissance, mais bien l’essence même de l’ame."
+    },
+    {
+     "la": "Praeterea, ex hoc convenit alicui substantiae quod sit intellectiva, quia est immaterialis. Sed anima est immaterialis per suam essentiam. Ergo videtur quod anima per suam essentiam sit intellectiva.",
+     "fr": "4° Une substance n’a la propriété d’être intellective que parce qu’elle est immatérielle. Or l’ame est immatérielle par son essence. C’est donc aussi par son essence que l’ame doit être intellective."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus ponit intellectivum potentiam animae, ut patet in II de anima.",
+    "fr": "Mais le Philosophe établit le contraire et dit clairement, De anima, II, que « l’intellect est une puissance de l’ame humaine. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est dicere, secundum praemissa, quod intellectus sit aliqua potentia animae, et non ipsa animae essentia. Tunc enim solum immediatum principium operationis est ipsa essentia rei operantis, quando ipsa operatio est eius esse, sicut enim potentia se habet ad operationem ut ad suum actum, ita se habet essentia ad esse. In solo Deo autem idem est intelligere quod suum esse. Unde in solo Deo intellectus est eius essentia, in aliis autem creaturis intellectualibus intellectus est quaedam potentia intelligentis.",
+    "fr": "Une conséquence de ce que nous avons dit jusqu’ici, c’est que l’intellect est une puissance déterminée de l’ame, et non point son essence. Le principe immédiat de l’opération est l’essence même de l’être qui opère, uniquement quand l’opération même se confond avec son être. Car ce qu’est la puissance par rapport à l’opération, c’est-à-dire par rapport à ce qui la fait être en acte, l’essence l’est également par rapport à l’être. Or ce n’est qu’en Dieu que l’intelligence et l’être sont la même chose. En Dieu seul, par conséquent, l’intellect est l’essence; mais dans les créatures intelligentes, l’intellect est une puissance déterminée."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod sensus accipitur aliquando pro potentia, aliquando vero pro ipsa anima sensitiva, denominatur enim anima sensitiva nomine principalioris suae potentiae, quae est sensus. Et similiter anima intellectiva quandoque nominatur nomine intellectus, quasi a principaliori sua virtute; sicut dicitur in I de anima, quod intellectus est substantia quaedam. Et etiam hoc modo Augustinus dicit quod mens est spiritus, vel essentia.",
+     "fr": "Je réponds aux arguments : 1° Le sens est pris quelquefois pour une puissance et quelquefois pour l’ame sensitive elle-même, quand on désigne l’ame sensitive par le nom de sa principale puissance qui est le sens. De même l’ame intellective est quelquefois désignée sous le nom d’intellect, comme par sa faculté principale; ainsi le Philosophe dit, De anima, I, que « l’intellect est une substance. » C’est encore dans le même sens que saint Augustin appelle l’esprit une espèce ou essence."
+    },
+    {
+     "la": "Ad secundum dicendum quod appetitivum et intellectivum sunt diversa genera potentiarum animae, secundum diversas rationes obiectorum. Sed appetitivum partim convenit cum intellectivo, et partim cum sensitivo, quantum ad modum operandi per organum corporale, vel sine huiusmodi organo, nam appetitus sequitur apprehensionem. Et secundum hoc Augustinus ponit voluntatem in mente, et philosophus in ratione.",
+     "fr": "2° L’appétit et l’intellect constituent deux différents genres de puissances relativement aux diverses manières dont ils atteignent leur objet; mais l’appétit tient en partie de l’intellect et en partie des sens, suivant qu’il agit par les organes corporels ou sans le concours de ces organes. L’appétit suit en effet la perception; c’est pour cela que saint Augustin place la volonté dans l’esprit, et que le Philosophe la place dans la raison."
+    },
+    {
+     "la": "Ad tertium dicendum quod in Angelis non est alia vis nisi intellectiva, et voluntas, quae ad intellectum consequitur. Et propter hoc Angelus dicitur mens vel intellectus, quia tota virtus sua in hoc consistit. Anima autem habet multas alias vires, sicut sensitivas et nutritivas, et ideo non est simile.",
+     "fr": "3° Dans les anges il n’existe pas d’autre puissance que l’intellect et la volonté, laquelle est une conséquence de l’intellect. Voilà pourquoi l’ange est appelé esprit ou intelligence, car toute sa puissance consiste en cela. L’ame, au contraire, a plusieurs autres facultés ou fonctions, telles que les sensitives et les nutritives. Il n’y a donc pas de parité."
+    },
+    {
+     "la": "Ad quartum dicendum quod ipsa immaterialitas substantiae intelligentis creatae non est eius intellectus; sed ex immaterialitate habet virtutem ad intelligendum. Unde non oportet quod intellectus sit substantia animae, sed eius virtus et potentia.",
+     "fr": "4° L’immatérialité même de la substance intelligente dans les êtres créés n’est pas son intellect; il résulte seulement de l’immatérialité de l’être qu’il possède aussi la faculté de comprendre. Il faut donc reconnoître que l’intellect n’est pas la substance de l’ame, mais bien une de ses vertus ou puissances."
+    }
+   ],
+   "pages": {
+    "fr": [
+     227,
+     230
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 79 a. 2",
+   "titre": {
+    "la": "Utrum intellectus sit potentia passiva",
+    "fr": "L’intellect est-il une puissance passive?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod intellectus non sit potentia passiva. Patitur enim unumquodque secundum materiam; sed agit ratione formae. Sed virtus intellectiva consequitur immaterialitatem substantiae intelligentis. Ergo videtur quod intellectus non sit potentia passiva.",
+     "fr": "Il paroît que l’intellect n’est pas une puissance passive. 1° L’intellect est sans doute complètement passif sous le rapport de la matière, mais il est actif sous le rapport de la forme. Or la puissance intellective est une conséquence de l’immatérialité dans la substance intelligente. Donc l’intellect ne doit pas être une puissance passive.",
+     "notes_latin": [
+      {
+       "livre": "L’intellect est sans doute complètement passif sous le rapport de la matière",
+       "latin": "Patitur enim unumquodque secundum materiam",
+       "sens": "toute chose est passive selon la matière"
+      }
+     ]
+    },
+    {
+     "la": "Praeterea, potentia intellectiva est incorruptibilis, ut supra dictum est. Sed intellectus si est passivus, est corruptibilis, ut dicitur in III de anima. Ergo potentia intellectiva non est passiva.",
+     "fr": "2° Une puissance intellective est incorruptible, comme nous l’avons démontré plus haut dans le sixième article de la question soixante-quinzième. Mais si l’intellect « est passif, il est corruptible, » suivant ce qui est dit, De anima, III. Donc la puissance intellective n’est pas une puissance passive."
+    },
+    {
+     "la": "Praeterea, agens est nobilius patiente, ut dicit Augustinus XII super Gen. ad Litt., et Aristoteles in III de anima. Potentiae autem vegetativae partis omnes sunt activae, quae tamen sunt infimae inter potentias animae. Ergo multo magis potentiae intellectivae, quae sunt supremae, omnes sunt activae.",
+     "fr": "3° « L’être actif est plus noble que l’être passif, » suivant la théorie de saint Augustin et celle d’Aristote. Or toutes les puissances de l’ame végétative, qui occupent le dernier rang parmi les puissances de l’ame, sont des puissances actives. Donc à plus forte raison les puissances intellectives, qui sont les plus élevées, doivent être toutes des puissances actives."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, in III de anima, quod *intelligere est pati quoddam*.",
+    "fr": "Mais le contraire est établi par le Philosophe, De anima, III, où il est dit que « connoître est quelque chose de passif. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod pati tripliciter dicitur. Uno modo, propriissime, scilicet quando aliquid removetur ab eo quod convenit sibi secundum naturam, aut secundum propriam inclinationem; sicut cum aqua frigiditatem amittit per calefactionem, et cum homo aegrotat aut tristatur. Secundo modo, minus proprie dicitur aliquis pati ex eo quod aliquid ab ipso abiicitur, sive sit ei conveniens, sive non conveniens. Et secundum hoc dicitur pati non solum qui aegrotat, sed etiam qui sanatur; non solum qui tristatur, sed etiam qui laetatur; vel quocumque modo aliquis alteretur vel moveatur. Tertio modo, dicitur aliquid pati communiter, ex hoc solo quod id quod est in potentia ad aliquid, recipit illud ad quod erat in potentia, absque hoc quod aliquid abiiciatur. Secundum quem modum, omne quod exit de potentia in actum, potest dici pati, etiam cum perficitur. Et sic intelligere nostrum est pati. Quod quidem hac ratione apparet. Intellectus enim, sicut supra dictum est, habet operationem circa ens in universali. Considerari ergo potest utrum intellectus sit in actu vel potentia, ex hoc quod consideratur quomodo intellectus se habeat ad ens universale. Invenitur enim aliquis intellectus qui ad ens universale se habet sicut actus totius entis, et talis est intellectus divinus, qui est Dei essentia, in qua originaliter et virtualiter totum ens praeexistit sicut in prima causa. Et ideo intellectus divinus non est in potentia, sed est actus purus. Nullus autem intellectus creatus potest se habere ut actus respectu totius entis universalis, quia sic oporteret quod esset ens infinitum. Unde omnis intellectus creatus, per hoc ipsum quod est, non est actus omnium intelligibilium, sed comparatur ad ipsa intelligibilia sicut potentia ad actum. Potentia autem dupliciter se habet ad actum. Est enim quaedam potentia quae semper est perfecta per actum; sicut diximus de materia corporum caelestium. Quaedam autem potentia est, quae non semper est in actu, sed de potentia procedit in actum; sicut invenitur in generabilibus et corruptibilibus. Intellectus igitur angelicus semper est in actu suorum intelligibilium, propter propinquitatem ad primum intellectum, qui est actus purus, ut supra dictum est. Intellectus autem humanus, qui est infimus in ordine intellectuum, et maxime remotus a perfectione divini intellectus, est in potentia respectu intelligibilium, et in principio est sicut tabula rasa in qua nihil est scriptum, ut philosophus dicit in III de anima. Quod manifeste apparet ex hoc, quod in principio sumus intelligentes solum in potentia, postmodum autem efficimur intelligentes in actu. Sic igitur patet quod intelligere nostrum est quoddam pati, secundum tertium modum passionis. Et per consequens intellectus est potentia passiva.",
+    "fr": "Disons d’abord que l’état de passivité peut être compris de trois manières : en premier lieu de la manière la plus rigoureuse; ainsi, par exemple, quand une chose est retirée de son état naturel ou de l’état vers lequel elle est portée par sa propre tendance; comme quand l’eau reçoit la chaleur contraire à sa froideur naturelle, ou quand l’homme souffre la tristesse ou la maladie. En second lieu, cet état de passivité est entendu d’une manière moins rigoureuse, quand un être perd ce qui lui convient ou même ce qui ne lui convient pas; et dans ce sens on appelle être passif non-seulement celui qui est malade, mais encore celui qui est guéri, non-seulement celui qui est triste, mais encore celui qui est dans la joie, et en un mot tout être qui souffre une modification ou altération quelconque. En troisième lieu, un être est appelé passif d’une manière commune par cela seul qu’étant en puissance pour quelque chose, il acquiert ou reçoit ce pour quoi il étoit en puissance, abstraction faite de ce qui lui est enlevé; dans ce sens tout ce qui passe de la puissance à l’acte est appelé passif, alors même qu’il se perfectionne. Et c’est ainsi que comprendre est pour nous un état passif. Voici la raison de cela : l’intellect s’exerce, ainsi que nous l’avons dit, sur l’être en général. On peut donc considérer si l’intellect est en acte ou en puissance, du moment où l’on examine les rapports de l’intellect avec l’être en général. Il est en effet un intellect qui est par rapport à l’être en général un acte parfait; et tel est l’intellect divin, c’est-à-dire l’essence même de Dieu, dans laquelle tout être existe d’une manière éminente et primordiale, comme dans sa cause première; et voilà pourquoi l’intellect divin n’est en puissance sous aucun rapport, voilà pourquoi il est un acte pur. Or nul intellect créé n’est en acte par rapport à tous les êtres en général, puisqu’il faudroit pour cela qu’il fût lui-même un être infini. D’où il suit que tout intellect créé, par là même qu’il est tel, ne sauroit être en acte par rapport à tous les êtres intelligibles, et n’est par rapport à ces mêmes êtres que comme la puissance par rapport à l’acte. Or, la puissance peut être de deux manières par rapport à l’acte : il est une puissance qui est toujours dans son acte parfait, comme, par exemple, la matière des corps célestes; mais il est une puissance qui n’est pas toujours en acte et qui passe de la puissance à l’acte, comme cela a lieu dans les êtres soumis à la génération et à la corruption. L’intellect angélique est toujours en acte par rapport aux choses intelligibles pour lui, comme étant plus rapproché du premier intellect que nous avons appelé un acte pur. Mais l’intellect humain, qui est placé au dernier degré des intellects et qui se trouve le plus éloigné de la perfection de l’intellect divin, est toujours en puissance par rapport aux choses intelligibles; au commencement, il est même « comme une table rase où rien n’est encore écrit, » suivant l’expression du Philosophe, De anima, III. Et cela résulte manifestement de notre expérience, puisque dans les premiers temps de la vie nous ne sommes intelligents qu’en puissance, et que plus tard nous le devenons graduellement en acte. Il est donc évident que comprendre est en nous quelque chose de passif, dans le troisième sens que nous avons attaché à ce mot, et que, par conséquent, l’intellect est une puissance passive."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod obiectio illa procedit de primo et secundo modo passionis, qui sunt proprii materiae primae. Tertius autem modus passionis est cuiuscumque in potentia existentis quod in actum reducitur.",
+     "fr": "Je réponds aux arguments : 1° L’objection repose sur le premier et le second sens attaché au mot passivité, et ces deux sens sont propres à la matière première; tandis que le troisième s’applique à un être quelconque qui de l’état de puissance passe à celui d’acte."
+    },
+    {
+     "la": "Ad secundum dicendum quod intellectus passivus secundum quosdam dicitur appetitus sensitivus, in quo sunt animae passiones; qui etiam in I Ethic. dicitur rationalis per participationem, quia obedit rationi. Secundum alios autem intellectus passivus dicitur virtus cogitativa, quae nominatur ratio particularis. Et utroque modo passivum accipi potest secundum primos duos modos passionis, inquantum talis intellectus sic dictus, est actus alicuius organi corporalis. Sed intellectus qui est in potentia ad intelligibilia, quem Aristoteles ob hoc nominat intellectum possibilem, non est passivus nisi tertio modo, quia non est actus organi corporalis. Et ideo est incorruptibilis.",
+     "fr": "2° L’intellect passif, suivant certains philosophes, c’est l’appétit sensitif, qui est le siége des passions de l’ame, et qui est encore appelé rationnel par communication, en ce que il obéit à la raison. Suivant d’autres, l’intellect passif est la faculté pensante qui est nommée raison particulière. Dans l’une et l’autre de ces deux opinions, le mot passif peut être pris dans les deux premiers sens que nous lui avons donnés, puisque l’intellect ainsi compris est toujours l’acte d’un organe corporel. Mais l’intellect qui est en puissance par rapport aux choses intelligibles et qu’Aristote appelle pour cela intellect possible, n’est passif que dans le troisième sens, puisqu’il n’est pas l’acte d’un organe corporel. Et voilà pourquoi il est incorruptible."
+    },
+    {
+     "la": "Ad tertium dicendum quod agens est nobilius patiente, si ad idem actio et passio referantur, non autem semper, si ad diversa. Intellectus autem est vis passiva respectu totius entis universalis. Vegetativum autem est activum respectu cuiusdam entis particularis, scilicet corporis coniuncti. Unde nihil prohibet huiusmodi passivum esse nobilius tali activo.",
+     "fr": "3° Celui qui fait une action est supérieur à celui qui la souffre, si dans l’une et dans l’autre l’action a le même objet; mais cela n’est pas toujours vrai si les objets sont différents. L’intellect est une puissance passive par rapport à tout être universel; la force végétative est active par rapport à un certain être particulier, c’est-à-dire, par rapport à son propre corps. Aussi rien n’empêche que dans ce cas l’être passif ne soit plus noble que l’être actif."
+    }
+   ],
+   "pages": {
+    "fr": [
+     230,
+     233
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 79 a. 3",
+   "titre": {
+    "la": "Utrum sit ponere intellectum agentem",
+    "fr": "Faut-il admettre un intellect agent?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod non sit ponere intellectum agentem. Sicut enim se habet sensus ad sensibilia, ita se habet intellectus noster ad intelligibilia. Sed quia sensus est in potentia ad sensibilia non ponitur sensus agens, sed sensus patiens tantum. Ergo, cum intellectus noster sit in potentia ad intelligibilia, videtur quod non debeat poni intellectus agens, sed possibilis tantum.",
+     "fr": "Il paroît qu’on ne sauroit admettre un intellect agent. 1° L’intellect est par rapport aux choses intelligibles comme le sens par rapport aux choses sensibles. Or, comme le sens est en puissance à l’égard des choses sensibles, on doit dire, non que le sens est actif, mais qu’il est seulement passif. Donc notre intellect étant en puissance par rapport aux choses intelligibles, il semble qu’on ne sauroit admettre un intellect actif ou agent, et qu’on doit uniquement admettre un intellect possible."
+    },
+    {
+     "la": "Praeterea, si dicatur quod in sensu etiam est aliquod agens, sicut lumen, contra, lumen requiritur ad visum inquantum facit medium lucidum in actu, nam color ipse secundum se est motivus lucidi. Sed in operatione intellectus non ponitur aliquod medium quod necesse sit fieri in actu. Ergo non est necessarium ponere intellectum agentem.",
+     "fr": "2° Si l’en objecte que même dans le sens il existe une sorte d’agent tel que la lumière, il faut dire au contraire que la lumière, sans doute, est nécessaire à la vue, mais en tant qu’elle rend le milieu lumineux en acte; car la couleur par elle-même est l’objet de la vue. Or dans l’opération de l’intellect, il n’existe pas de milieu qu’il soit nécessaire de mettre en acte. Donc il n’est pas nécessaire non plus d’admettre un intellect actif ou agent."
+    },
+    {
+     "la": "Praeterea, similitudo agentis recipitur in patiente secundum modum patientis. Sed intellectus possibilis est virtus immaterialis. Ergo immaterialitas eius sufficit ad hoc quod recipiantur in eo formae immaterialiter. Sed ex hoc ipso aliqua forma est intelligibilis in actu, quod est immaterialis. Ergo nulla necessitas est ponere intellectum agentem, ad hoc quod faciat species intelligibiles in actu.",
+     "fr": "3° La ressemblance de l’agent est reçue dans l’être passif suivant le mode d’existence de ce dernier. Or l’intellect possible est une puissance immatérielle; donc son immatérialité suffit pour que les formes y soient reçues d’une manière immatérielle. Mais du moment où une forme est immatérielle elle est par là même intelligible en acte. Il n’y a donc aucune nécessité à admettre un intellect actif dans le but de faire passer les formes ou espèces intelligibles en acte."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, in III de anima, quod *sicut in omni natura ita et in anima est aliquid quo est omnia fieri, et aliquid quo est omnia facere*. Est ergo ponere intellectum agentem.",
+    "fr": "Mais c’est le contraire qu’il faut dire, d’après ce principe posé par le Philosophe, De anima, III : « comme dans toute la nature, il y a dans l’ame humaine ce par quoi toutes choses peuvent être et ce par quoi toutes choses sont faites. » Il faut donc admettre un intellect actif."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, secundum opinionem Platonis, nulla necessitas erat ponere intellectum agentem ad faciendum intelligibilia in actu; sed forte ad praebendum lumen intelligibile intelligenti, ut infra dicetur. Posuit enim Plato formas rerum naturalium sine materia subsistere, et per consequens eas intelligibiles esse, quia ex hoc est aliquid intelligibile actu, quod est immateriale. Et huiusmodi vocabat species, sive ideas, ex quarum participatione dicebat etiam materiam corporalem formari, ad hoc quod individua naturaliter constituerentur in propriis generibus et speciebus; et intellectus nostros, ad hoc quod de generibus et speciebus rerum scientiam haberent. Sed quia Aristoteles non posuit formas rerum naturalium subsistere sine materia; formae autem in materia existentes non sunt intelligibiles actu, sequebatur quod naturae seu formae rerum sensibilium, quas intelligimus, non essent intelligibiles actu. Nihil autem reducitur de potentia in actum, nisi per aliquod ens actu, sicut sensus fit in actu per sensibile in actu. Oportebat igitur ponere aliquam virtutem ex parte intellectus, quae faceret intelligibilia in actu, per abstractionem specierum a conditionibus materialibus. Et haec est necessitas ponendi intellectum agentem.",
+    "fr": "Disons d’abord que, dans l’opinion de Platon, il n’y avoit aucune nécessité d’admettre un intellect actif pour faire passer les choses intelligibles en acte, mais tout au plus pour fournir à l’être intelligent la lumière nécessaire à ses fonctions, comme nous aurons à le dire plus tard. Platon, en effet, pose en principe que les formes des choses naturelles subsistent en dehors de la matière, et sont par conséquent intelligibles; et cela par la raison qu’une chose est intelligible en acte du moment où elle est immatérielle. C’est ce que ce philosophe appelle espèces ou idées. C’est par la participation de ces espèces ou idées, suivant la même théorie, que la matière corporelle est formée de manière à ce que chaque être particulier soit naturellement constitué dans son genre et dans son espèce, et de manière aussi à ce que notre intelligence puisse acquérir la science des choses selon leur genre et selon leur espèce. Mais comme, d’après Aristote, les formes des choses naturelles ne subsistent pas sans la matière, comme en outre les formes existant dans la matière ne sont pas intelligibles en actes, il s’ensuit que les natures ou formes des choses sensibles comprises par nous ne sont pas également intelligibles en acte. Or rien ne passe de la puissance à l’acte que par la vertu d’un être déjà en acte; ainsi, par exemple, le sens n’est en acte que par une chose actuellement sensible. Il faut par conséquent reconnoître dans l’intellect une certaine vertu propre à faire passer les choses intelligibles en acte, abstraction faite des espèces existant dans la matière. Et voilà d’où résulte la nécessité d’admettre un intellect actif."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod sensibilia inveniuntur actu extra animam, et ideo non oportuit ponere sensum agentem. Et sic patet quod in parte nutritiva omnes potentiae sunt activae; in parte autem sensitiva, omnes passivae; in parte vero intellectiva est aliquid activum, et aliquid passivum.",
+     "fr": "Je réponds aux arguments : 1° Les objets sensibles se trouvent en acte hors de notre ame, il n’étoit donc pas nécessaire d’admettre un sens actif. Et de là vient évidemment que toutes les puissances de l’ame nutritive sont des puissances actives, et que celles de l’ame sensitive sont au contraire passives; tandis que dans l’ame intellective il y a en même temps quelque chose d’actif et quelque chose de passif."
+    },
+    {
+     "la": "Ad secundum dicendum quod circa effectum luminis est duplex opinio. Quidam enim dicunt quod lumen requiritur ad visum, ut faciat colores actu visibiles. Et secundum hoc, similiter requiritur, et propter idem, intellectus agens ad intelligendum, propter quod lumen ad videndum. Secundum alios vero, lumen requiritur ad videndum, non propter colores, ut fiant actu visibiles; sed ut medium fiat actu lucidum, ut Commentator dicit in II de anima. Et secundum hoc, similitudo qua Aristoteles assimilat intellectum agentem lumini, attenditur quantum ad hoc, quod sicut hoc est necessarium ad videndum, ita illud ad intelligendum; sed non propter idem.",
+     "fr": "2° Il existe deux opinions concernant l’effet de la lumière : les uns prétendent que la lumière est nécessaire à la vue en cela qu’elle rend les couleurs actuellement visibles; dans ce sens, de la même manière et pour le même motif, l’intellect actif est nécessaire à l’exercice de l’intelligence, comme la lumière à la vue. D’autres prétendent que si la lumière est nécessaire à la vue, ce n’est pas pour rendre les couleurs actuellement visibles, mais bien pour que le milieu soit rendu lucide, comme le dit le commentateur, De anima, II. Et d’après cela, quand Aristote compare l’intellect actif à la lumière, il prétend dire seulement que l’un est nécessaire à l’intelligence comme l’autre l’est à la vue, mais non sous le même rapport ou par un même genre d’action."
+    },
+    {
+     "la": "Ad tertium dicendum quod, supposito agente, bene contingit diversimode recipi eius similitudinem in diversis propter eorum dispositionem diversam. Sed si agens non praeexistit, nihil ad hoc faciet dispositio recipientis. Intelligibile autem in actu non est aliquid existens in rerum natura, quantum ad naturam rerum sensibilium, quae non subsistunt praeter materiam. Et ideo ad intelligendum non sufficeret immaterialitas intellectus possibilis, nisi adesset intellectus agens, qui faceret intelligibilia in actu per modum abstractionis.",
+     "fr": "3° Etant donné un agent, il arrive assurément que sa ressemblance est imprimée de différentes manières dans des sujets différents et suivant leurs dispositions diverses; mais si l’agent n’existe pas préalablement, les dispositions du sujet demeureront à cet égard entièrement inutiles. Or l’intelligible en acte n’est pas une chose qui existe dans la nature, du moins dans la nature des choses sensibles, qui n’existent pas indépendamment de la matière. Et voilà pourquoi il ne suffiroit pas pour comprendre que l’intellect possible fût immatériel, s’il n’y avoit en outre un intellect actif qui rend les objets intelligibles en acte, en procédant par abstraction."
+    }
+   ],
+   "pages": {
+    "fr": [
+     233,
+     236
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 79 a. 4",
+   "titre": {
+    "la": "Utrum intellectus agens sit aliquid animae",
+    "fr": "L’intellect agent est-il une chose appartenant à l’ame?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod intellectus agens non sit aliquid animae nostrae. Intellectus enim agentis effectus est illuminare ad intelligendum. Sed hoc fit per aliquid quod est altius anima; secundum illud Ioan. I, *erat lux vera, quae illuminat omnem hominem venientem in hunc mundum*. Ergo videtur quod intellectus agens non sit aliquid animae.",
+     "fr": "Il paroît que l’intellect actif n’est pas une chose qui appartienne à notre ame. 1° L’intellect actif a pour effet d’illuminer l’ame et de la mettre ainsi en état de comprendre. Mais cet effet ne sauroit être produit que par un principe supérieur à l’ame, d’après cette parole de saint Jean, dans le chapitre premier de son Evangile : « Il étoit la vraie lumière qui illumine tout homme venant en ce monde. » Il semble donc que l’intellect actif ne soit pas quelque chose de l’ame."
+    },
+    {
+     "la": "Praeterea, philosophus, in III de anima, attribuit intellectui agenti quod non aliquando intelligit et aliquando non intelligit. Sed anima nostra non semper intelligit; sed aliquando intelligit et aliquando non intelligit. Ergo intellectus agens non est aliquid animae nostrae.",
+     "fr": "2° Le Philosophe, De anima, III, dit en parlant de l’intellect actif que « ce n’est pas là une chose qui tantôt comprend et tantôt ne comprend pas. » Mais notre ame ne comprend pas toujours, tantôt elle comprend et tantôt elle ne comprend pas. Donc l’intellect actif n’est pas une chose de l’ame."
+    },
+    {
+     "la": "Praeterea, agens et patiens sufficiunt ad agendum. Si igitur intellectus possibilis est aliquid animae nostrae, qui est virtus passiva, et similiter intellectus agens, qui est virtus activa; sequitur quod homo semper poterit intelligere cum voluerit, quod patet esse falsum. Non est ergo intellectus agens aliquid animae nostrae.",
+     "fr": "3° L’être actif et l’être passif suffisent pour agir. Si donc l’intellect passif, d’une part, est quelque chose de notre ame, ce qui constitue une puissance passive; si, d’autre part, l’intellect actif est également une chose de l’ame, ce qui donne une puissance active, il s’ensuivra que l’homme pourra toujours comprendre quand il voudra; ce qui est évidemment faux. Donc l’intellect actif n’est pas quelque chose de notre ame."
+    },
+    {
+     "la": "Praeterea, philosophus dicit, in III de anima, quod intellectus agens est substantia actu ens. Nihil autem est respectu eiusdem in actu et in potentia. Si ergo intellectus possibilis, qui est in potentia ad omnia intelligibilia, est aliquid animae nostrae; videtur impossibile quod intellectus agens sit aliquid animae nostrae.",
+     "fr": "4° Le Philosophe dit, De anima, III : « l’intellect actif est une substance qui est un être en acte. » Or il n’est rien qui puisse être sous le même rapport en acte et en puissance. Si donc l’intellect possible qui est en puissance par rapport à tous les intelligibles, est quelque chose de notre ame, il semble par là même impossible que l’intellect actif soit également une chose de notre ame."
+    },
+    {
+     "la": "Praeterea, si intellectus agens est aliquid animae nostrae, oportet quod sit aliqua potentia. Non est enim nec passio nec habitus, nam habitus et passiones non habent rationem agentis respectu passionum animae; sed magis passio est ipsa actio potentiae passivae, habitus autem est aliquid quod ex actibus consequitur. Omnis autem potentia fluit ab essentia animae. Sequeretur ergo quod intellectus agens ab essentia animae procederet. Et sic non inesset animae per participationem ab aliquo superiori intellectu, quod est inconveniens. Non ergo intellectus agens est aliquid animae nostrae.",
+     "fr": "5° Si l’intellect actif est quelque chose de notre ame, il faut qu’il en soit une puissance; car il n’en est ni une passion ni une habitude. Les habitudes et les passions ne peuvent jamais, en effet, devenir des agents par rapport à ce que l’ame éprouve; la passion est plutôt l’action même de la puissance passive, et l’habitude est le résultat même des actes. Or toute puissance découle de l’essence de l’ame; il s’ensuivroit donc que l’intellect actif procéderoit aussi de l’essence de l’ame et qu’il ne seroit pas alors communiqué à l’ame par l’action d’un intellect supérieur; ce qui répugne. L’intellect actif n’est donc pas quelque chose de l’ame."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, III de anima quod *necesse est in anima has esse differentias*, scilicet intellectum possibilem, et agentem.",
+    "fr": "Mais à cela nous opposons ce que dit le Philosophe, De anima, III, à savoir : que l’ame doit présenter les deux éléments observés par lui dans toute la nature, et par conséquent un intellect possible et un intellect actif ou agent."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod intellectus agens de quo philosophus loquitur, est aliquid animae. Ad cuius evidentiam, considerandum est quod supra animam intellectivam humanam necesse est ponere aliquem superiorem intellectum, a quo anima virtutem intelligendi obtineat. Semper enim quod participat aliquid, et quod est mobile, et quod est imperfectum, praeexigit ante se aliquid quod est per essentiam suam tale, et quod est immobile et perfectum. Anima autem humana intellectiva dicitur per participationem intellectualis virtutis, cuius signum est, quod non tota est intellectiva, sed secundum aliquam sui partem. Pertingit etiam ad intelligentiam veritatis cum quodam discursu et motu, arguendo. Habet etiam imperfectam intelligentiam, tum quia non omnia intelligit; tum quia in his quae intelligit, de potentia procedit ad actum. Oportet ergo esse aliquem altiorem intellectum, quo anima iuvetur ad intelligendum. Posuerunt ergo quidam hunc intellectum secundum substantiam separatum, esse intellectum agentem, qui quasi illustrando phantasmata, facit ea intelligibilia actu. Sed, dato quod sit aliquis talis intellectus agens separatus, nihilominus tamen oportet ponere in ipsa anima humana aliquam virtutem ab illo intellectu superiori participatam, per quam anima humana facit intelligibilia in actu. Sicut et in aliis rebus naturalibus perfectis, praeter universales causas agentes, sunt propriae virtutes inditae singulis rebus perfectis, ab universalibus agentibus derivatae, non enim solus sol generat hominem, sed est in homine virtus generativa hominis; et similiter in aliis animalibus perfectis. Nihil autem est perfectius in inferioribus rebus anima humana. Unde oportet dicere quod in ipsa sit aliqua virtus derivata a superiori intellectu, per quam possit phantasmata illustrare. Et hoc experimento cognoscimus, dum percipimus nos abstrahere formas universales a conditionibus particularibus, quod est facere actu intelligibilia. Nulla autem actio convenit alicui rei, nisi per aliquod principium formaliter ei inhaerens; ut supra dictum est, cum de intellectu possibili ageretur. Ergo oportet virtutem quae est principium huius actionis, esse aliquid in anima. Et ideo Aristoteles comparavit intellectum agentem lumini, quod est aliquid receptum in aere. Plato autem intellectum separatum imprimentem in animas nostras, comparavit soli; ut Themistius dicit in commentario tertii de anima. Sed intellectus separatus, secundum nostrae fidei documenta, est ipse Deus, qui est creator animae, et in quo solo beatificatur, ut infra patebit. Unde ab ipso anima humana lumen intellectuale participat, secundum illud Psalmi IV, *signatum est super nos lumen vultus tui, domine*.",
+    "fr": "Nous disons que l’intellect agent dont il est parlé dans le Philosophe est quelque chose appartenant à l’ame. Pour mettre cette vérité dans tout son jour, il faut d’abord reconnoître qu’au-dessus de notre ame intellective il doit nécessairement exister un intellect supérieur qui communique à l’ame la faculté de comprendre. Tout être, en effet, qui participe à une certaine puissance, qui est mobile et imparfait, suppose un être préexistant qui possède essentiellement cette puissance, qui soit immobile et parfait. Or, l’ame est appelée intellective par sa participation à la puissance intellectuelle; et ce qui le prouve c’est qu’elle est intellective, non dans sa totalité, mais dans une certaine partie de son être; elle ne parvient en outre à l’intelligence de la vérité que par une sorte d’effort et de mouvement qui s’appelle raisonnement ou argumentation; elle n’acquiert enfin qu’une imparfaite intelligence des choses, soit parce qu’elle ne les comprend jamais toutes, soit parce que, dans celles mêmes qu’elle comprend, elle procède toujours de la puissance à l’acte. Il faut donc qu’il y ait une intelligence supérieure où elle puise la faculté de comprendre. C’est pour cela que certains philosophes ont supposé que cette intelligence substantiellement séparée étoit l’intellect agent, qui, en éclairant en quelque sorte les images, rend les choses intelligibles en acte. Mais en admettant même cet agent intellectuel séparé, il faut encore admettre dans l’ame humaine une certaine vertu provenant de cet intellect supérieur, et par laquelle l’ame rend les choses intelligibles en acte.\n\nDans tous les êtres naturels complets, outre l’action des causes universelles, il faut remarquer les vertus propres communiquées à chaque être complet, et qui sont une dérivation des causes universelles. Ce n’est pas le soleil seul, par exemple, qui est la cause de la génération de l’homme, il y a en outre dans l’homme une puissance générative; ainsi dans tous les autres animaux parfaits. Or, rien n’est plus parfait dans les êtres inférieurs que l’ame humaine. Donc il faut reconnoître en elle une certaine vertu émanant d’un intellect supérieur et par laquelle elle est apte à éclairer ou illustrer les images des choses. Et nous voyons cela par expérience quand nous dégageons les formes universelles des êtres particuliers par le travail de l’abstraction, ce qui est rendre les choses intelligibles en acte. Mais aucune action ne convient à une chose si ce n’est en vertu d’un principe formellement inhérent à cette chose, ainsi que nous l’avons dit plus haut en traitant de l’acte possible. Donc la vertu qui est dans l’ame le principe de son action, est quelque chose de l’ame. C’est encore pour cela que le Philosophe a comparé l’intellect actif à la lumière, laquelle est quelque chose qui se mêle à l’air. Platon, au contraire, admettant un intellect séparé qui imprime une action dans nos ames, le compare au soleil, comme le dit Thémistius dans son commentaire, De anima, III. Mais cet intellect séparé, d’après les enseignements de notre foi, c’est Dieu même, qui est le créateur de l’ame et le seul principe de sa béatitude, comme nous aurons à l’expliquer dans la suite. C’est de Dieu, par conséquent, que l’ame tire sa lumière intellectuelle, d’après cette parole du Psalmiste : « la lumière de votre visage, Seigneur, est imprimée sur nous. »",
+    "notes_latin": [
+     {
+      "livre": "en traitant de l’acte possible",
+      "latin": "cum de intellectu possibili ageretur",
+      "sens": "de l’intellect possible"
+     }
+    ]
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod illa lux vera illuminat sicut causa universalis, a qua anima humana participat quandam particularem virtutem, ut dictum est.",
+     "fr": "Je réponds aux arguments : 1° cette vraie lumière dont il est parlé, illumine les hommes comme cause universelle, à laquelle l’ame emprunte sa vertu particulière, ainsi que nous l’avons dit."
+    },
+    {
+     "la": "Ad secundum dicendum quod philosophus illa verba non dicit de intellectu agente, sed de intellectu in actu. Unde supra de ipso praemiserat, idem autem est secundum actum scientia rei. Vel, si intelligatur de intellectu agente, hoc dicitur quia non est ex parte intellectus agentis hoc quod quandoque intelligimus et quandoque non intelligimus; sed ex parte intellectus qui est in potentia.",
+     "fr": "2° Les paroles qui nous sont opposées ne sont pas appliquées par le Philosophe à l’intellect actif, mais bien à l’intellect en acte; car il avoit dit antérieurement que « cet intellect, en tant qu’il est en acte, est la science même des choses. » Et si l’on veut appliquer ces paroles à l’intellect actif, elles signifient que ce n’est pas l’intellect actif qui fait que « tantôt nous comprenons et que tantôt nous ne comprenons pas; » cela ne peut être entendu que de l’intellect en puissance."
+    },
+    {
+     "la": "Ad tertium dicendum quod, si intellectus agens compararetur ad intellectum possibilem ut obiectum agens ad potentiam, sicut visibile in actu ad visum; sequeretur quod statim omnia intelligeremus, cum intellectus agens sit quo est omnia facere. Nunc autem non se habet ut obiectum, sed ut faciens obiecta in actu, ad quod requiritur, praeter praesentiam intellectus agentis, praesentia phantasmatum, et bona dispositio virium sensitivarum, et exercitium in huiusmodi opere; quia per unum intellectum fiunt etiam alia intellecta, sicut per terminos propositiones, et per prima principia conclusiones. Et quantum ad hoc, non differt utrum intellectus agens sit aliquid animae, vel aliquid separatum.",
+     "fr": "3° Si l’intellect actif étoit, ainsi qu’on le prétend, par rapport à l’intellect possible comme l’objet actif par rapport à la puissance; comme, par exemple, la chose visible en acte par rapport à la vue, il s’ensuivroit que nous comprendrions instantanément toutes choses, puisque l’intellect actif est ce qui fait l’ame toutes choses possibles. Mais l’intellect actif n’est pas lui-même l’objet, il est le principe par lequel les objets passent en acte; et pour cela il faut, outre la présence de l’intellect actif, la présence des fantômes ou images, une disposition convenable des puissances sensitives et l’exercice direct de ces mêmes puissances; car une chose comprise aide à l’intelligence de plusieurs autres; ainsi l’intelligence des termes conduit à celle des propositions, et la connoissance des premiers principes conduit à celle des conclusions. Et, sous ce rapport, peu importe que l’intellect actif soit ou non quelque chose de l’ame."
+    },
+    {
+     "la": "Ad quartum dicendum quod anima intellectiva est quidem actu immaterialis, sed est in potentia ad determinatas species rerum. Phantasmata autem, e converso, sunt quidem actu similitudines specierum quarundam, sed sunt potentia immaterialia. Unde nihil prohibet unam et eandem animam, inquantum est immaterialis in actu, habere aliquam virtutem per quam faciat immaterialia in actu abstrahendo a conditionibus individualis materiae, quae quidem virtus dicitur intellectus agens; et aliam virtutem receptivam huiusmodi specierum, quae dicitur intellectus possibilis, inquantum est in potentia ad huiusmodi species.",
+     "fr": "4° L’ame intellective est à la vérité immatérielle en acte; mais elle n’est qu’en puissance par rapport aux idées déterminées des choses. Les images, au contraire, sont en acte comme représentations de certaines espèces; mais elles ne sont immatérielles qu’en puissance. Rien n’empêche donc qu’une seule et même ame, en tant qu’immatérielle en acte, possède en même temps, et une vertu par laquelle elle fasse passer en acte des choses immatérielles, en les séparant par la pensée des conditions de l’individualité matérielle, vertu que nous appelons intellect actif; et une vertu propre à recevoir ces sortes d’images ou espèces, vertu qu’on nomme l’intellect possible, comme étant seulement en puissance par rapport aux espèces de cette nature."
+    },
+    {
+     "la": "Ad quintum dicendum quod, cum essentia animae sit immaterialis, a supremo intellectu creata, nihil prohibet virtutem quae a supremo intellectu participatur, per quam abstrahit a materia, ab essentia ipsius procedere, sicut et alias eius potentias.",
+     "fr": "5° L’essence de l’ame étant immatérielle et créée par le suprême intellect, rien n’empêche que cette vertu, qu’elle tient de ce même intellect suprême, et par laquelle elle fait abstraction des choses matérielles, ne procède de son essence comme toutes ses autres facultés."
+    }
+   ],
+   "pages": {
+    "fr": [
+     237,
+     241
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 79 a. 5",
+   "titre": {
+    "la": "Utrum intellectus agens sit unus in omnibus",
+    "fr": "L’intellect agent est-il le même chez tous les hommes?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod intellectus agens sit unus in omnibus. Nihil enim quod est separatum a corpore, multiplicatur secundum multiplicationem corporum. Sed intellectus agens est separatus, ut dicitur in III de anima. Ergo non multiplicatur in multis corporibus hominum, sed est unus in omnibus.",
+     "fr": "Il paroît que l’intellect agent est le même chez tous les hommes. 1° Rien, en effet, de ce qui est séparé du corps ne se multiplie selon le nombre des corps. Or l’intellect actif est séparé, comme il est dit, De anima, III. Donc il ne se multiplie pas avec le nombre des corps, et il est le même chez tous les hommes."
+    },
+    {
+     "la": "Praeterea, intellectus agens facit universale, quod est unum in multis. Sed illud quod est causa unitatis, magis est unum. Ergo intellectus agens est unus in omnibus.",
+     "fr": "2° L’intellect actif produit l’idée d’universalité, ce qui est bien l’unité dans la multiplicité. Mais la cause de l’unité doit être éminemment une. Il n’existe donc qu’un seul intellect actif chez tous les hommes."
+    },
+    {
+     "la": "Praeterea, omnes homines conveniunt in primis conceptionibus intellectus. His autem assentiunt per intellectum agentem. Ergo conveniunt omnes in uno intellectu agente.",
+     "fr": "3° Tous les hommes sont d’accord dans les premières conceptions de l’intellect. Or ce consentement se fait par l’intellect agent. Donc tous les hommes se trouvent réunis dans un même intellect agent."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, in III de anima, quod intellectus agens est sicut lumen. Non autem est idem lumen in diversis illuminatis. Ergo non est idem intellectus agens in diversis hominibus.",
+    "fr": "Mais le contraire résulte du principe établi par le Philosophe que « l’intellect agent est comme la lumière; » car la lumière n’est pas la même dans les divers sujets illuminés. Donc l’intellect agent n’est pas le même dans différents hommes."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod veritas huius quaestionis dependet ex praemissis. Si enim intellectus agens non esset aliquid animae, sed esset quaedam substantia separata, unus esset intellectus agens omnium hominum. Et hoc intelligunt qui ponunt unitatem intellectus agentis. Si autem intellectus agens sit aliquid animae, ut quaedam virtus ipsius, necesse est dicere quod sint plures intellectus agentes, secundum pluralitatem animarum, quae multiplicantur secundum multiplicationem hominum, ut supra dictum est. Non enim potest esse quod una et eadem virtus numero sit diversarum substantiarum.",
+    "fr": "Constatons en premier lieu que la vérité de cette proposition découle logiquement de la précédente. Si l’intellect actif n’étoit pas quelque chose de l’ame, s’il formoit une substance séparée, il seroit vrai de dire qu’il n’y a qu’un intellect actif pour tous les hommes; et c’est ainsi que l’entendent ceux qui admettent l’unité de cet intellect. Si l’intellect actif est au contraire quelque chose de l’ame et comme l’une de ses facultés, il faut de toute nécessité qu’il y ait plusieurs intellects actifs suivant le nombre même des ames, lesquelles se multiplient comme les hommes eux-mêmes, ainsi que nous l’avons antérieurement expliqué. Car il est impossible qu’une seule et même vertu ou faculté soit en même temps celle de plusieurs sujets."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod philosophus probat intellectum agentem esse separatum, per hoc quod possibilis est separatus; quia, ut ipse dicit, agens est honorabilius patiente. Intellectus autem possibilis dicitur separatus, quia non est actus alicuius organi corporalis. Et secundum hunc modum etiam intellectus agens dicitur separatus, non quasi sit aliqua substantia separata.",
+     "fr": "Je réponds aux arguments : 1° D’après le Philosophe, l’intellect actif est séparé de la même manière que l’intellect possible; car la raison qu’il en donne, c’est que « l’actif est plus noble que le passif. » Or l’intellect possible est dit séparé parce qu’il n’est l’acte d’aucun organe corporel. De cette manière on peut également dire que l’intellect actif est séparé, sans prétendre pour cela qu’il forme une substance à part."
+    },
+    {
+     "la": "Ad secundum dicendum quod intellectus agens causat universale abstrahendo a materia. Ad hoc autem non requiritur quod sit unus in omnibus habentibus intellectum, sed quod sit unus in omnibus secundum habitudinem ad omnia a quibus abstrahit universale, respectu quorum universale est unum. Et hoc competit intellectui agenti inquantum est immaterialis.",
+     "fr": "2° L’intellect actif produit l’idée de l’universel en faisant abstraction des choses matérielles. Mais pour cela il n’est pas nécessaire qu’il soit le même dans tous les êtres doués d’intelligence, il suffit qu’il agisse chez tous de la même manière par rapport aux objets dont il tire l’idée de l’universalité, objets par rapport auxquels l’universel est un. Et voilà ce que réalise l’intellect actif par cela même qu’il est immatériel."
+    },
+    {
+     "la": "Ad tertium dicendum quod omnia quae sunt unius speciei, communicant in actione consequente naturam speciei, et per consequens in virtute, quae est actionis principium, non quod sit eadem numero in omnibus. Cognoscere autem prima intelligibilia est actio consequens speciem humanam. Unde oportet quod omnes homines communicent in virtute quae est principium huius actionis, et haec est virtus intellectus agentis. Non tamen oportet quod sit eadem numero in omnibus. Oportet tamen quod ab uno principio in omnibus derivetur. Et sic illa communicatio hominum in primis intelligibilibus, demonstrat unitatem intellectus separati, quem Plato comparat soli; non autem unitatem intellectus agentis, quem Aristoteles comparat lumini.",
+     "fr": "3° Toutes les choses qui sont de la même espèce se réunissent dans l’action qui résulte de la nature même de l’espèce, et par conséquent dans la puissance ou vertu qui est le principe de cette action; ce qui ne veut pas dire que la puissance soit numériquement la même chez tous. Or connoître les premiers principes intelligibles est une action inhérente à l’espèce humaine; il faut donc que tous les hommes participent à la faculté qui est le principe de cette action; et cette faculté n’est autre chose que l’intellect actif. Mais il n’est pas nécessaire que cet intellect soit le même chez tous; il faut néanmoins qu’il soit chez tous une émanation du même principe. Et en cela l’accord de tous les hommes concernant les premiers principes intelligibles démontre réellement l’unité de cet intellect séparé que Platon compare au soleil, mais non point l’unité de l’intellect actif qu’Aristote compare à la lumière."
+    }
+   ],
+   "pages": {
+    "fr": [
+     242,
+     244
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 79 a. 6",
+   "titre": {
+    "la": "Utrum memoria sit in parte intellectiva animae",
+    "fr": "La mémoire fait-elle partie de l’ame intellective?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod memoria non sit in parte intellectiva animae. Dicit enim Augustinus, XII de Trin., quod ad partem superiorem animae pertinent quae non sunt hominibus pecoribusque communia. Sed memoria est hominibus pecoribusque communis, dicit enim ibidem quod *possunt pecora sentire per corporis sensus corporalia, et ea mandare memoriae*. Ergo memoria non pertinet ad partem animae intellectivam.",
+     "fr": "Il paroît que la mémoire n’est pas dans la partie intellective de l’ame. 1° Saint Augustin, De Trin., XII, dit : « A la partie supérieure de l’ame appartiennent les facultés qui ne sont pas communes aux hommes et aux bêtes. » Or la mémoire est commune aux hommes et aux bêtes; car le même docteur ajoute : « les bêtes sentent les objets matériels au moyen de leurs sens extérieurs, et peuvent ainsi les graver dans la mémoire. » Donc la mémoire n’appartient pas à l’ame intellective."
+    },
+    {
+     "la": "Praeterea, memoria praeteritorum est. Sed praeteritum dicitur secundum aliquod determinatum tempus. Memoria igitur est cognoscitiva alicuius sub determinato tempore; quod est cognoscere aliquid sub hic et nunc. Hoc autem non est intellectus, sed sensus. Memoria igitur non est in parte intellectiva, sed solum in parte sensitiva.",
+     "fr": "2° La mémoire s’applique aux choses passées. Mais le passé n’est ainsi nommé que par rapport à un temps déterminé; la mémoire ne peut donc connoître une chose qu’avec cette condition de temps déterminé, ce qui revient à connoître une chose individuellement et actuellement. Or cela appartient aux sens et non à l’intellect. La mémoire fait donc partie, non de l’ame intellective, mais uniquement de l’ame sensitive."
+    },
+    {
+     "la": "Praeterea, in memoria conservantur species rerum quae actu non cogitantur. Sed hoc non est possibile accidere in intellectu, quia intellectus fit in actu per hoc quod informatur specie intelligibili; intellectum autem esse in actu, est ipsum intelligere in actu; et sic intellectus omnia intelligit in actu, quorum species apud se habet. Non ergo memoria est in parte intellectiva.",
+     "fr": "3° Dans la mémoire sont conservées les images des choses qui ne sont pas actuellement pensées. Mais cela ne sauroit avoir lieu dans l’intellect, par la raison que l’intellect est en acte, du moment qu’il a présente une forme intelligible. Or c’est une même chose de dire que l’intellect est en acte ou bien qu’il connoît actuellement. Ainsi donc l’intellect connoît actuellement toutes les choses dont il possède les images ou espèces. Donc la mémoire n’est pas dans la partie intellective de l’ame."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, X de Trin., quod *memoria, intelligentia et voluntas sunt una mens*.",
+    "fr": "Mais à cela nous opposons ce que dit saint Augustin, De Trin., X : « La mémoire, l’intelligence et la volonté sont une même ame. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, cum de ratione memoriae sit conservare species rerum quae actu non apprehenduntur, hoc primum considerari oportet, utrum species intelligibiles sic in intellectu conservari possint. Posuit enim Avicenna hoc esse impossibile. In parte enim sensitiva dicebat hoc accidere, quantum ad aliquas potentias, inquantum sunt actus organorum corporalium, in quibus conservari possunt aliquae species absque actuali apprehensione. In intellectu autem, qui caret organo corporali, nihil existit nisi intelligibiliter. Unde oportet intelligi in actu illud cuius similitudo in intellectu existit. Sic ergo, secundum ipsum, quam cito aliquis actu desinit intelligere aliquam rem, desinit esse illius rei species in intellectu, sed oportet, si denuo vult illam rem intelligere, quod convertat se ad intellectum agentem, quem ponit substantiam separatam, ut ab illo effluant species intelligibiles in intellectum possibilem. Et ex exercitio et usu convertendi se ad intellectum agentem, relinquitur, secundum ipsum, quaedam habilitas in intellectu possibili convertendi se ad intellectum agentem, quam dicebat esse habitum scientiae. Secundum igitur hanc positionem, nihil conservatur in parte intellectiva, quod non actu intelligatur. Unde non poterit poni memoria in parte intellectiva, secundum hunc modum. Sed haec opinio manifeste repugnat dictis Aristotelis. Dicit enim, in III de anima, quod, cum intellectus possibilis *sic fiat singula ut sciens, dicitur qui secundum actum; et quod hoc accidit cum possit operari per seipsum. Est quidem igitur et tunc potentia quodammodo; non tamen similiter ut ante addiscere aut invenire*. Dicitur autem intellectus possibilis fieri singula, secundum quod recipit species singulorum. Ex hoc ergo quod recipit species intelligibilium, habet quod possit operari cum voluerit, non autem quod semper operetur, quia et tunc est quodammodo in potentia, licet aliter quam ante intelligere; eo scilicet modo quo sciens in habitu est in potentia ad considerandum in actu. Repugnat etiam praedicta positio rationi. Quod enim recipitur in aliquo, recipitur in eo secundum modum recipientis. Intellectus autem est magis stabilis naturae et immobilis, quam materia corporalis. Si ergo materia corporalis formas quas recipit, non solum tenet dum per eas agit in actu, sed etiam postquam agere per eas cessaverit; multo fortius intellectus immobiliter et inamissibiliter recipit species intelligibiles, sive a sensibilibus acceptas, sive etiam ab aliquo superiori intellectu effluxas. Sic igitur, si memoria accipiatur solum pro vi conservativa specierum, oportet dicere memoriam esse in intellectiva parte. Si vero de ratione memoriae sit quod eius obiectum sit praeteritum, ut praeteritum; memoria in parte intellectiva non erit, sed sensitiva tantum, quae est apprehensiva particularium. Praeteritum enim, ut praeteritum, cum significet esse sub determinato tempore, ad conditionem particularis pertinet.",
+    "fr": "Comme il est de l’essence de la mémoire de conserver les espèces des choses qui ne sont pas actuellement perçues, la première chose à considérer est si les espèces intelligibles peuvent de la sorte être conservées dans l’intellect. Avicenne déclare que cela est impossible. Il reconnoît bien que dans la partie sensitive de l’ame cela peut avoir lieu par rapport à certaines puissances, en tant qu’elles sont les actes des organes corporels dans lesquels peuvent de la sorte être conservées certaines images ou espèces sans qu’il y ait de perception actuelle; mais dans l’intellect qui n’a pas d’organes corporels, rien ne peut exister qu’à l’état d’intelligible en acte; il faut donc qu’une chose dont la ressemblance existe dans l’intellect soit actuellement comprise. Ainsi donc, d’après ce philosophe, aussitôt qu’un homme cesse de comprendre une chose, l’espèce de cette chose n’existe plus dans son intellect; il faut, par conséquent, s’il veut de nouveau la comprendre, qu’il se tourne vers l’intellect actif qui forme, suivant l’opinion d’Avicenne, une substance séparée, afin que les espèces intelligibles en découlent dans l’intellect possible. Et de cet exercice répété, de cet usage, de se tourner vers l’intellect actif, il reste dans l’intellect possible une sorte d’aptitude à se tourner vers la même source; et c’est là ce qu’il appelle l’habitude de la science. D’après cette exposition, rien n’est donc conservé dans la partie intellective, qui ne soit actuellement compris. Il résulte de là évidemment qu’on ne sauroit placer la mémoire dans la partie intellective de l’ame.\n\nMais cette opinion est formellement opposée à celle d’Aristote; car il dit, De anima, III : « l’intellect possible pouvant devenir chaque chose, de telle sorte que l’homme doive être considéré comme possédant une science en acte, cela n’arrivant toutefois que lorsqu’il peut opérer par lui-même, il est vrai qu’il est encore sous un rapport en puissance, mais non absolument, comme avant d’apprendre ou de trouver une chose. » Or nous disons que l’intellect possible devient chaque chose dans ce sens qu’il reçoit les espèces de toutes les choses. Donc par cela même qu’il reçoit les espèces des choses intelligibles, il possède la faculté d’opérer quand il veut, sans que pour cela il opère toujours; car alors même il est toujours de quelque façon en puissance, mais d’une autre manière qu’avant de comprendre, de la manière, par exemple, qu’un homme qui sait au fond, est en puissance par rapport à la considération actuelle des choses qu’il sait. L’explication d’Avicenne répugne d’autre part à ce principe : « Ce qui est reçu dans un sujet, l’est toujours suivant le mode d’être du sujet qui reçoit. » Or l’intellect est d’une nature plus stable et plus immobile que la matière corporelle. Si donc la matière corporelle garde les formes qu’elle a reçues, non-seulement pendant qu’elle agit en vertu de ces formes, mais encore après même qu’elle a cessé d’agir par elles, à plus forte raison l’intellect retiendra-t-il d’une manière forte et durable les espèces intelligibles qu’il a reçues, soit qu’elles lui viennent des objets sensibles, soit qu’elles lui aient été communiquées par un intellect supérieur. Si donc on considère la mémoire comme la faculté de conserver les espèces intelligibles, il faut dire que la mémoire est dans l’ame intellective. Mais si la mémoire est considérée comme ayant pour objet le passé en tant que passé, elle ne fera plus partie de l’ame intellective, mais bien de l’ame sensitive qui perçoit les êtres en particulier; car le passé considéré comme tel, impliquant par là même un temps déterminé, rentre dans la condition des êtres particuliers."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod memoria, secundum quod est conservativa specierum, non est nobis pecoribusque communis. Species enim conservantur non in parte animae sensitiva tantum, sed magis in coniuncto; cum vis memorativa sit actus organi cuiusdam. Sed intellectus secundum seipsum est conservativus specierum, praeter concomitantiam organi corporalis. Unde philosophus dicit, in III de anima, quod *anima est locus specierum, non tota, sed intellectus*.",
+     "fr": "Je réponds aux arguments : 1° La mémoire, comme faculté de conserver les espèces, n’est pas commune aux hommes et aux bêtes; car les espèces ne sont pas conservées uniquement par la partie sensitive de l’ame, elles le sont plutôt par l’être humain pris dans son ensemble, parce que la force mémorative est l’acte d’un organe. Or l’intellect est apte par lui-même à conserver les espèces, sans le concours d’un organe corporel. De là vient que le Philosophe dit, De anima, III : « l’ame est le lieu des espèces, non dans sa totalité, mais dans son intellect. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod praeteritio potest ad duo referri, scilicet ad obiectum quod cognoscitur; et ad cognitionis actum. Quae quidem duo simul coniunguntur in parte sensitiva, quae est apprehensiva alicuius per hoc quod immutatur a praesenti sensibili, unde simul animal memoratur se prius sensisse in praeterito, et se sensisse quoddam praeteritum sensibile. Sed quantum ad partem intellectivam pertinet, praeteritio accidit, et non per se convenit, ex parte obiecti intellectus. Intelligit enim intellectus hominem, inquantum est homo, homini autem, inquantum est homo, accidit vel in praesenti vel in praeterito vel in futuro esse. Ex parte vero actus, praeteritio per se accipi potest etiam in intellectu, sicut in sensu. Quia intelligere animae nostrae est quidam particularis actus, in hoc vel in illo tempore existens, secundum quod dicitur homo intelligere nunc vel heri vel cras. Et hoc non repugnat intellectualitati, quia huiusmodi intelligere, quamvis sit quoddam particulare, tamen est immaterialis actus, ut supra de intellectu dictum est; et ideo sicut intelligit seipsum intellectus, quamvis ipse sit quidam singularis intellectus, ita intelligit suum intelligere, quod est singularis actus vel in praeterito vel in praesenti vel in futuro existens. Sic igitur salvatur ratio memoriae, quantum ad hoc quod est praeteritorum, in intellectu, secundum quod intelligit se prius intellexisse, non autem secundum quod intelligit praeteritum, prout est hic et nunc.",
+     "fr": "2° Le passé peut être entendu de deux manières, ou bien par rapport à l’objet connu, ou bien par rapport à l’acte même de cette connoissance. Or ces deux choses se trouvent réunies dans l’ame sensitive, laquelle perçoit un objet parce qu’elle est modifiée par la présence d’une chose sensible. D’où il suit que l’animal se souvient en même temps et de l’impression qu’il a eue dans le passé, et de ce passé sensible qu’il a senti. Mais en tant que la mémoire appartient à l’ame intellective, le passé peut avoir lieu sans qu’il s’applique à l’objet même de l’intellect; car l’intellect comprend l’homme en tant qu’il est homme, et l’homme considéré comme tel, s’étend au présent, au passé et à l’avenir. En ce qui concerne l’acte même, le passé peut se rencontrer dans l’intellect aussi bien que dans le sens; car comprendre est un acte particulier de notre ame, acte qui se produit dans tel temps ou dans tel autre; ainsi l’on dit qu’un homme comprend en ce moment, qu’il a compris hier, ou qu’il comprendra demain. Et cela ne répugne en rien à l’essence de l’être intelligent; car comprendre ou connoître de cette manière, quoique ce soit un acte particulier, est toujours un acte immatériel, comme nous l’avons dit plus haut en parlant de l’intellect. Et voilà pourquoi, de même que l’intellect se connoît lui-même, quoiqu’il soit un être particulier, de même il connoît son acte intellectuel, quoique cet acte soit particulier et qu’il existe dans le passé, le présent ou l’avenir. C’est ainsi qu’on explique que la mémoire soit dans l’intellect, tout en s’appliquant aux choses passées; car l’intellect comprend qu’il avoit antérieurement compris; mais il ne connoît pas le passé comme une chose particulière."
+    },
+    {
+     "la": "Ad tertium dicendum quod species intelligibilis aliquando est in intellectu in potentia tantum, et tunc dicitur intellectus esse in potentia. Aliquando autem secundum ultimam completionem actus, et tunc intelligit actu. Aliquando medio modo se habet inter potentiam et actum, et tunc dicitur esse intellectus in habitu. Et secundum hunc modum intellectus conservat species, etiam quando actu non intelligit.",
+     "fr": "3° Les espèces intelligibles ne sont quelquefois dans l’intellect qu’en puissance, et l’on dit alors que « l’intellect lui-même est en puissance; » elles y sont quelquefois dans toute la plénitude de l’acte, et alors l’intellect lui-même est en acte; mais quelquefois l’esprit se trouve à cet égard dans une sorte de milieu entre la puissance et l’acte, et l’on dit alors que « l’intellect est en habitude. » C’est de cette dernière manière que l’intellect conserve les espèces, alors même qu’il ne voit ou ne connoît pas actuellement."
+    }
+   ],
+   "pages": {
+    "fr": [
+     244,
+     249
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 79 a. 7",
+   "titre": {
+    "la": "Utrum alia potentia sit memoria intellectiva, et alia intellectus",
+    "fr": "La mémoire intellective et l’intellect forment-ils deux puissances distinctes?"
+   },
+   "objections": [
+    {
+     "la": "Ad septimum sic proceditur. Videtur quod alia potentia sit memoria intellectiva, et alia intellectus. Augustinus enim, in X de Trin., ponit in mente memoriam, intelligentiam et voluntatem. Manifestum est autem quod memoria est alia potentia a voluntate. Ergo similiter est alia ab intellectu.",
+     "fr": "Il paroît que la mémoire intellective est une puissance et l’intellect une autre. 1° Saint Augustin, en effet, dans le célèbre passage que nous avons déjà cité, place dans l’esprit « la mémoire, l’intelligence et la volonté. » Or, il est manifeste que la mémoire est une puissance autre que la volonté. Donc elle est aussi une puissance autre que l’intellect."
+    },
+    {
+     "la": "Praeterea, eadem ratio distinctionis est potentiarum sensitivae partis et intellectivae. Sed memoria in parte sensitiva est alia potentia a sensu, ut supra dictum est. Ergo memoria partis intellectivae est alia potentia ab intellectu.",
+     "fr": "2° Le même principe de distinction doit être établi entre les puissances de l’ame sensitive et celles de l’ame intellective. Mais la mémoire dans la partie sensitive de l’ame est une autre puissance que le sens, ainsi que nous l’avons montré plus haut. Donc également dans la partie intellective, la mémoire doit être une autre puissance que l’intellect."
+    },
+    {
+     "la": "Praeterea, secundum Augustinum, memoria, intelligentia et voluntas sunt sibi invicem aequalia, et unum eorum ab alio oritur. Hoc autem esse non posset, si memoria esset eadem potentia cum intellectu. Non est ergo eadem potentia.",
+     "fr": "3° Suivant saint Augustin, à la suite de l’endroit cité, « la mémoire, l’intelligence et la volonté sont égales entre elles et proviennent l’une de l’autre. » Or cela ne sauroit être si la mémoire étoit la même puissance que l’intellect. Donc elle est une puissance différente."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, de ratione memoriae est, quod sit thesaurus vel locus conservativus specierum. Hoc autem philosophus, in III de anima, attribuit intellectui, ut dictum est. Non ergo in parte intellectiva est alia potentia memoria ab intellectu.",
+    "fr": "Mais c’est le contraire qu’il faut dire. La mémoire est de sa nature le lieu ou le trésor où se conservent les espèces. Or le Philosophe, De anima, III, attribue cela à l’intellect lui-même. Donc la mémoire, en tant qu’elle appartient à l’ame intellective, n’est pas une autre puissance que l’intellect."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra dictum est, potentiae animae distinguuntur secundum diversas rationes obiectorum; eo quod ratio cuiuslibet potentiae consistit in ordine ad id ad quod dicitur, quod est eius obiectum. Dictum est etiam supra quod, si aliqua potentia secundum propriam rationem ordinetur ad aliquod obiectum secundum communem rationem obiecti, non diversificabitur illa potentia secundum diversitates particularium differentiarum, sicut potentia visiva, quae respicit suum obiectum secundum rationem colorati, non diversificatur per diversitatem albi et nigri. Intellectus autem respicit suum obiectum secundum communem rationem entis; eo quod intellectus possibilis est quo est omnia fieri. Unde secundum nullam differentiam entium, diversificatur differentia intellectus possibilis. Diversificatur tamen potentia intellectus agentis, et intellectus possibilis, quia respectu eiusdem obiecti, aliud principium oportet esse potentiam activam, quae facit obiectum esse in actu; et aliud potentiam passivam, quae movetur ab obiecto in actu existente. Et sic potentia activa comparatur ad suum obiectum, ut ens in actu ad ens in potentia, potentia autem passiva comparatur ad suum obiectum e converso, ut ens in potentia ad ens in actu. Sic igitur nulla alia differentia potentiarum in intellectu esse potest, nisi possibilis et agentis. Unde patet quod memoria non est alia potentia ab intellectu, ad rationem enim potentiae passivae pertinet conservare, sicut et recipere.",
+    "fr": "Il faut rappeler d’abord un principe que nous avons établi dans l’article troisième de la soixante-dix-septième question, c’est que les puissances de l’ame se distinguent entre elles d’après la différence de leurs objets, et cela parce que la nature d’une puissance se prend de la nature même de la chose pour laquelle cette puissance est ordonnée, c’est-à-dire de la nature de son objet. Nous avons dit au même endroit que s’il arrive qu’une puissance soit par elle-même ordonnée de manière à saisir le caractère commun de son objet, et non son caractère spécial, cette puissance ne sera pas distinguée par rapport aux différences particulières qu’elle embrasse. Ainsi la puissance visuelle qui s’applique à son objet en tant qu’il est coloré, ne se distingue pas suivant qu’elle s’applique au blanc ou au noir. Or l’intellect se propose son objet sous la notion commune d’être, puisque l’intellect possible est ce par quoi l’esprit devient toutes choses intelligibles; la différence des êtres ne peut donc pas établir une différence analogue dans l’intellect possible. La différence existe entre l’intellect agent et l’intellect possible, parce que, relativement au même objet, l’un de ces deux principes est la puissance active qui fait passer l’objet à l’état d’être en acte, tandis que l’autre est la puissance passive qui est mue ou modifiée par l’objet déjà existant en acte; d’où il suit que la puissance active est par rapport à son objet comme un être en acte par rapport à un être en puissance; et la puissance passive, au contraire, est comme l’être en puissance par rapport à l’être en acte. Il ne peut donc exister dans l’intellect d’autre différence que celle de l’intellect actif et de l’intellect possible. D’où il suit évidemment que la mémoire n’est pas une autre puissance que l’intellect; car il appartient à la puissance passive de conserver aussi bien que de recevoir."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, quamvis in III dist. I Sent. dicatur quod memoria, intelligentia et voluntas sint tres vires; tamen hoc non est secundum intentionem Augustini, qui expresse dicit in XIV de Trin., quod *si accipiatur memoria, intelligentia et voluntas, secundum quod semper praesto sunt animae, sive cogitentur sive non cogitentur, ad solam memoriam pertinere videntur. Intelligentiam autem nunc dico qua intelligimus cogitantes; et eam voluntatem, sive amorem vel dilectionem, quae istam prolem parentemque coniungit*. Ex quo patet quod ista tria non accipit Augustinus pro tribus potentiis; sed memoriam accipit pro habituali animae retentione, intelligentiam autem pro actu intellectus, voluntatem autem pro actu voluntatis.",
+     "fr": "Je réponds aux arguments : 1° Quoiqu’il soit dit par le Maître des sentences (dist. 3, lib. 1) que « la mémoire, l’intelligence et la volonté sont trois puissances, » cela n’est nullement conforme au sentiment de saint Augustin; car il dit expressément, De Trin., XIV, 7 : « Si l’on prend la mémoire, l’intelligence et la volonté en tant qu’elles sont toujours présentes à l’ame, qu’elle y pense ou qu’elle n’y pense pas, ces trois facultés sont ramenées à la mémoire seule. Je l’appelle intelligence, quand nous connoissons une chose en y pensant; je l’appelle volonté, amour ou dilection, quand elle unit la fille avec la mère » (c’est-à-dire la faculté dérivée avec celle dont elle dérive). Ce qui prouve évidemment que saint Augustin ne prend pas ces trois choses pour trois différentes puissances; la mémoire selon lui est l’aptitude habituelle de l’ame à retenir, l’intelligence est l’acte même de l’intellect, et la volonté est prise également pour l’acte même de la volonté."
+    },
+    {
+     "la": "Ad secundum dicendum quod praeteritum et praesens possunt esse propriae differentiae potentiarum sensitivarum diversificativae; non autem potentiarum intellectivarum, ratione supra dicta.",
+     "fr": "2° Le passé et le présent peuvent établir des différences proprement dites dans les puissances sensitives de l’ame par la différence même des objets désignés; mais il n’en est pas de même quand il s’agit des puissances intellectives, pour la raison déjà exposée."
+    },
+    {
+     "la": "Ad tertium dicendum quod intelligentia oritur ex memoria, sicut actus ex habitu. Et hoc modo etiam aequatur ei; non autem sicut potentia potentiae.",
+     "fr": "3° L’intelligence vient de la mémoire comme l’acte vient de la puissance habituelle; et c’est dans ce sens qu’elle lui est comparée, mais ce n’est pas comme puissance à puissance."
+    }
+   ],
+   "pages": {
+    "fr": [
+     249,
+     251
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 79 a. 8",
+   "titre": {
+    "la": "Utrum ratio sit alia potentia ab intellectu",
+    "fr": "La raison est-elle une autre puissance que l’intellect?"
+   },
+   "objections": [
+    {
+     "la": "Ad octavum sic proceditur. Videtur quod ratio sit alia potentia ab intellectu. In libro enim de spiritu et anima dicitur, *cum ab inferioribus ad superiora ascendere volumus, prius occurrit nobis sensus, deinde imaginatio, deinde ratio, deinde intellectus*. Est ergo alia potentia ratio ab intellectu, sicut imaginatio a ratione.",
+     "fr": "Il paroît que la raison n’est pas la même puissance que l’intellect. 1° Dans le Livre de l’esprit et de l’ame, XIV, saint Augustin dit : « Quand nous remontons des puissances inférieures aux puissances supérieures, ce qui se présente à nous d’abord, c’est le sens, puis l’imagination, puis encore la raison, et enfin l’intellect. » Donc la raison est une puissance différente de l’intellect, comme l’imagination est une puissance différente de la raison."
+    },
+    {
+     "la": "Praeterea, Boetius dicit, in libro de Consol., quod intellectus comparatur ad rationem sicut aeternitas ad tempus. Sed non est eiusdem virtutis esse in aeternitate et esse in tempore. Ergo non est eadem potentia ratio et intellectus.",
+     "fr": "2° Boëce, De consol., dit : « L’intellect est par rapport à la raison comme l’éternité par rapport au temps. » Or la puissance qui touche à l’éternité est différente de celle qui touche au temps. Donc la raison et l’intellect ne sont pas une même puissance."
+    },
+    {
+     "la": "Praeterea, homo communicat cum Angelis in intellectu, cum brutis vero in sensu. Sed ratio, quae est propria hominis, qua animal rationale dicitur, est alia potentia a sensu. Ergo pari ratione est alia potentia ab intellectu, qui proprie convenit Angelis, unde et intellectuales dicuntur.",
+     "fr": "3° L’homme est semblable aux anges par son intellect, et aux animaux par les sens. Mais la raison qui est le caractère propre de l’homme et qui le fait nommer animal raisonnable, est une puissance différente des sens. Donc la raison est également une puissance différente de l’intellect qui est le caractère propre des anges, puisqu’on les nomme natures intellectuelles."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, III super Gen. ad Litt., quod *illud quo homo irrationabilibus animalibus antecellit, est ratio, vel mens, vel intelligentia, vel si quo alio vocabulo commodius appellatur*. Ratio ergo et intellectus et mens sunt una potentia.",
+    "fr": "Mais c’est le contraire qu’il faut dire, d’après ce principe établi par saint Augustin, Sup. Gen. ad litt., III : « Ce qui fait que l’homme s’élève au-dessus des animaux privés de raison, c’est l’esprit, la raison ou l’intelligence, n’importe le nom qu’on voudra lui donner. » Donc la raison, l’esprit et l’intelligence ne sont qu’une même puissance."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod ratio et intellectus in homine non possunt esse diversae potentiae. Quod manifeste cognoscitur, si utriusque actus consideretur. Intelligere enim est simpliciter veritatem intelligibilem apprehendere. Ratiocinari autem est procedere de uno intellecto ad aliud, ad veritatem intelligibilem cognoscendam. Et ideo Angeli, qui perfecte possident, secundum modum suae naturae, cognitionem intelligibilis veritatis, non habent necesse procedere de uno ad aliud; sed simpliciter et absque discursu veritatem rerum apprehendunt, ut Dionysius dicit, VII cap. de Div. Nom. Homines autem ad intelligibilem veritatem cognoscendam perveniunt, procedendo de uno ad aliud, ut ibidem dicitur, et ideo rationales dicuntur. Patet ergo quod ratiocinari comparatur ad intelligere sicut moveri ad quiescere, vel acquirere ad habere, quorum unum est perfecti, aliud autem imperfecti. Et quia motus semper ab immobili procedit, et ad aliquid quietum terminatur; inde est quod ratiocinatio humana, secundum viam inquisitionis vel inventionis, procedit a quibusdam simpliciter intellectis, quae sunt prima principia; et rursus, in via iudicii, resolvendo redit ad prima principia, ad quae inventa examinat. Manifestum est autem quod quiescere et moveri non reducuntur ad diversas potentias, sed ad unam et eandem, etiam in naturalibus rebus, quia per eandem naturam aliquid movetur ad locum, et quiescit in loco. Multo ergo magis per eandem potentiam intelligimus et ratiocinamur. Et sic patet quod in homine eadem potentia est ratio et intellectus.",
+    "fr": "Nous établissons donc que la raison et l’intellect dans l’homme ne peuvent pas être deux différentes puissances. C’est ce qui résulte clairement de la considération de leurs actes. Connoître, en effet, c’est percevoir simplement une vérité intelligible; et raisonner, c’est aller d’une chose connue à une autre qui l’est moins, dans le but de connoître la vérité intelligible. Voilà pourquoi les anges qui possèdent parfaitement, selon les lois de leur nature, la connoissance de la vérité intelligible, n’ont pas besoin d’aller de l’une à l’autre; ils voient simplement et sans effort, sans l’aide d’aucun raisonnement, la vérité des choses (saint Denis, De div. Nom., VII). Les hommes, au contraire, parviennent ordinairement à la connoissance de la vérité intelligible en allant d’un objet à un autre, comme l’observe le même auteur, et c’est pour cela qu’ils sont appelés êtres raisonnables. Il est donc évident que raisonner est par rapport à connoître comme se mouvoir par rapport à être en repos, comme acquérir par rapport à posséder : l’un est d’un être imparfait et l’autre d’un être parfait. Mais comme le mouvement procède toujours du repos et se termine toujours au repos, il suit de là que le raisonnement humain, pour entrer dans la voie de l’acquisition ou de l’invention, procède de certaines vérités simplement connues qui sont les premiers principes; et puis quand il prononce un jugement par le rapprochement des termes, il revient aux premiers principes, à la lumière desquels il examine ce qu’il a trouvé. Or, il est manifeste que le repos et le mouvement n’appartiennent pas à diverses puissances, même dans les choses naturelles; ils appartiennent à une seule et même puissance, car c’est la même cause qui fait mouvoir un objet d’un lieu à un autre et le fait s’arrêter dans un lieu. Donc à plus forte raison est-ce par la même puissance que nous connoissons et raisonnons. D’où il résulte clairement que dans l’homme la raison et l’intellect sont une seule et même puissance."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod illa enumeratio fit secundum ordinem actuum, non secundum distinctionem potentiarum. Quamvis liber ille non sit magnae auctoritatis.",
+     "fr": "Je réponds aux arguments : 1° L’énumération renfermée dans le premier se fait selon l’ordre des actes, et non comme indiquant la distinction des puissances; j’ajoute que le livre d’où elle est prise n’est pas d’une grande autorité, ainsi que nous l’avons déjà dit dans un autre article."
+    },
+    {
+     "la": "Ad secundum patet responsio ex dictis. Aeternitas enim comparatur ad tempus, sicut immobile ad mobile. Et ideo Boetius comparavit intellectum aeternitati, rationem vero tempori.",
+     "fr": "2° La réponse au second argument résulte clairement de ce que nous avons dit; car l’éternité est par rapport au temps comme l’immobile par rapport au mobile. Et voilà pourquoi Boëce compare l’intellect à l’éternité et la raison au temps."
+    },
+    {
+     "la": "Ad tertium dicendum quod alia animalia sunt ita infra hominem, quod non possunt attingere ad cognoscendam veritatem, quam ratio inquirit. Homo vero attingit ad cognoscendam intelligibilem veritatem, quam Angeli cognoscunt; sed imperfecte. Et ideo vis cognoscitiva Angelorum non est alterius generis a vi cognoscitiva rationis, sed comparatur ad ipsam ut perfectum ad imperfectum.",
+     "fr": "3° Les autres animaux sont tellement inférieurs à l’homme parce qu’ils ne peuvent atteindre à la connoissance de la vérité que la raison poursuit de ses recherches; tandis que l’homme parvient à connoître, quoique d’une manière imparfaite, la vérité que les anges connoissent parfaitement. Et voilà pourquoi le principe de la connoissance dans les anges n’est pas d’une autre nature que le principe de la connoissance appelée raison; le premier est par rapport au second comme le parfait par rapport à l’imparfait."
+    }
+   ],
+   "pages": {
+    "fr": [
+     252,
+     254
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 79 a. 9",
+   "titre": {
+    "la": "Utrum ratio superior et inferior sint diversae potentiae",
+    "fr": "La raison supérieure et la raison inférieure sont-elles des puissances différentes?"
+   },
+   "objections": [
+    {
+     "la": "Ad nonum sic proceditur. Videtur quod ratio superior et inferior sint diversae potentiae. Dicit enim Augustinus, XII de Trin., quod imago Trinitatis est in superiori parte rationis, non autem in inferiori. Sed partes animae sunt ipsae eius potentiae. Ergo duae potentiae sunt ratio superior et inferior.",
+     "fr": "Il paroît que la raison supérieure et la raison inférieure sont des puissances différentes. 1° Saint Augustin dit, De Trin., XII : « L’image de la Trinité est dans la partie supérieure de la raison et non dans la partie inférieure. » Or, ce qu’on appelle partie de l’ame, ce sont ses puissances mêmes. Donc la raison supérieure et la raison inférieure constituent deux puissances."
+    },
+    {
+     "la": "Praeterea, nihil oritur a seipso. Sed ratio inferior oritur a superiori, et ab ea regulatur et dirigitur. Ergo ratio superior est alia potentia ab inferiori.",
+     "fr": "2° Rien ne vient de soi-même. Or la raison inférieure vient de la raison supérieure qui la régularise et la dirige. Donc la raison supérieure est une puissance différente de la raison inférieure."
+    },
+    {
+     "la": "Praeterea, philosophus dicit, in VI Ethic., quod scientificum animae quo cognoscit anima necessaria, est aliud principium et alia pars animae ab opinativo et ratiocinativo, quo cognoscit contingentia. Et hoc probat per hoc, quia *ad ea quae sunt genere altera, altera genere particula animae* ordinatur; contingens autem et necessarium sunt altera genere, sicut corruptibile et incorruptibile. Cum autem idem sit necessarium quod aeternum, et temporale idem quod contingens; videtur quod idem sit quod philosophus vocat scientificum, et superior pars rationis, quae secundum Augustinum intendit aeternis conspiciendis et consulendis; et quod idem sit quod philosophus vocat ratiocinativum vel opinativum, et inferior ratio, quae secundum Augustinum intendit temporalibus disponendis. Est ergo alia potentia animae ratio superior, et ratio inferior.",
+     "fr": "3° Le Philosophe, dans le livre sixième de sa Morale, dit : « Le principe d’intuition par lequel l’ame conçoit les choses nécessaires, est autre et forme une autre partie de l’ame, que le principe d’opinion et de raisonnement par lequel elle connoît les choses contingentes. » Et il en donne pour raison que « les choses différentes de genre présupposent dans l’ame des puissances ou parties génériquement différentes. » Or le contingent et le nécessaire appartiennent à des genres différents, comme le corruptible et l’incorruptible. Et comme le nécessaire et l’éternel sont la même chose, aussi bien que le temporel et le contingent, il semble que le principe d’intuition dont parle le Philosophe est la même chose que la partie supérieure de l’ame, laquelle, suivant saint Augustin, De Trin., XII, 7, « dirige sa vue et ses soins vers les choses éternelles. » Il semble aussi que le principe d’opinion et de raisonnement, comme parle encore Aristote, se confond avec la partie inférieure de l’ame, qui, toujours d’après saint Augustin, « s’applique à la direction des choses temporelles. » Donc la raison supérieure et la raison inférieure sont deux puissances différentes."
+    },
+    {
+     "la": "Praeterea, Damascenus dicit quod *ex imaginatione fit opinio; deinde mens, diiudicans opinionem sive vera sit sive falsa, diiudicat veritatem; unde et mens dicitur a metiendo. De quibus igitur iudicatum est iam et determinatum vere, dicitur intellectus*. Sic igitur opinativum, quod est ratio inferior, est aliud a mente et intellectu, per quod potest intelligi ratio superior.",
+     "fr": "4° Saint Jean Damascène, De Fide orth., II, 22., dit : « L’opinion vient de l’imagination, et l’esprit soumettant l’opinion à son jugement, qu’elle soit vraie ou qu’elle soit fausse, arrive ainsi à la vérité. » C’est pour cela que le mot latin mens, esprit, vient du mot metiri, mensus, mesurer. « Puis quand l’esprit a jugé et décidé, il prend à juste titre le nom d’intellect. » Ainsi donc le principe d’opinion, qui est la raison inférieure de l’ame, doit être distingué de l’esprit ou intellect, qui peut être considéré comme la raison supérieure."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, XII de Trin., quod ratio superior et inferior non nisi per officia distinguuntur. Non ergo sunt duae potentiae.",
+    "fr": "Mais à tout cela nous opposons l’autorité de saint Augustin lui-même, De Trin., XII, 4 : « La raison supérieure et la raison inférieure, dit ce docteur, ne se distinguent que par leurs fonctions. » Elles ne constituent donc pas deux puissances différentes."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod ratio superior et inferior, secundum quod ab Augustino accipiuntur, nullo modo duae potentiae animae esse possunt. Dicit enim quod ratio superior est quae intendit aeternis conspiciendis aut consulendis, conspiciendis quidem, secundum quod ea in seipsis speculatur; consulendis vero, secundum quod ex eis accipit regulas agendorum. Ratio vero inferior ab ipso dicitur, quae intendit temporalibus rebus. Haec autem duo, scilicet temporalia et aeterna, comparantur ad cognitionem nostram hoc modo, quod unum eorum est medium ad cognoscendum alterum. Nam secundum viam inventionis, per res temporales in cognitionem devenimus aeternorum, secundum illud apostoli, ad Rom. I, *invisibilia Dei per ea quae facta sunt, intellecta, conspiciuntur*, in via vero iudicii, per aeterna iam cognita de temporalibus iudicamus, et secundum rationes aeternorum temporalia disponimus. Potest autem contingere quod medium, et id ad quod per medium pervenitur, ad diversos habitus pertineant, sicut principia prima indemonstrabilia pertinent ad habitum intellectus, conclusiones vero ex his deductae ad habitum scientiae. Et ideo ex principiis geometriae contingit aliquid concludere in alia scientia, puta in perspectiva. Sed eadem potentia rationis est, ad quam pertinet et medium et ultimum. Est enim actus rationis quasi quidam motus de uno in aliud perveniens, idem autem est mobile quod pertransiens medium pertingit ad terminum. Unde una et eadem potentia rationis est ratio superior et inferior. Sed distinguuntur, secundum Augustinum, per officia actuum, et secundum diversos habitus, nam superiori rationi attribuitur sapientia, inferiori vero scientia.",
+    "fr": "Il faut donc établir que la raison supérieure et la raison inférieure, telles que les comprend saint Augustin, ne forment nullement deux puissances de l’ame. « La raison supérieure, selon ce docteur, est celle qui dirige ses vues et ses soins vers les choses éternelles; » ses vues, en tant qu’elle les considère en elles-mêmes, ses soins, en ce qu’elle puise dans cette considération des règles sûres pour la conduite de la vie. La raison inférieure, d’après le même docteur, « est celle qui s’applique aux choses temporelles. » Or ces deux sortes de choses, celles du temps et celles de l’éternité, deviennent l’objet de notre connoissance dans un ordre tel que les unes servent de moyen pour arriver à la connoissance des autres; car, en suivant la voie d’induction, par la vue des choses temporelles nous devons nous élever à la connoissance des biens éternels, suivant cette parole de l’Apôtre : « les biens invisibles de Dieu deviennent intelligibles et se découvrent à nous par le moyen des créatures visibles. » Ad Rom., I, 20. En suivant au contraire la voix de déduction, c’est par la connoissance des biens éternels que nous jugeons des objets temporels; et nous disposons ces derniers en vue des premiers. Or, il peut arriver que la connoissance qui sert de moyen et celle à laquelle on parvient par ce moyen, appartiennent à des habitudes différentes de l’ame; ainsi les premiers principes, les principes indémontrables, rentrent dans les habitudes de l’intellect; tandis que les conclusions qu’on en tire sont du domaine de la science. C’est pour cela que de certains principes de géométrie on tire des conclusions qui appartiennent à une autre science, à la perspective, par exemple; mais c’est à la même puissance intellectuelle que se rapportent le moyen et la fin; car l’acte de la raison est ici une sorte de mouvement pour aller d’une chose à une autre. Or, c’est le même mobile qui passe par le moyen pour arriver à la fin. Donc la raison supérieure et la raison inférieure sont une seule et même puissance; elles ne sont distinguées, d’après saint Augustin, que par leurs fonctions et leurs habitudes, puisqu’à la première appartient la sagesse et à la seconde la science."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod secundum quamcumque rationem partitionis potest pars dici. Inquantum ergo ratio dividitur secundum diversa officia, ratio superior et inferior partitiones dicuntur, et non quia sunt diversae potentiae.",
+     "fr": "Je réponds aux arguments : 1° Toute sorte de participation suffit pour qu’on puisse dire : la partie d’une chose. En tant donc qu’elles diffèrent de fonctions, la raison supérieure et la raison inférieure peuvent être appelées parties, mais elles ne le peuvent pas comme formant deux puissances différentes.",
+     "notes_latin": [
+      {
+       "livre": "Toute sorte de participation suffit",
+       "latin": "secundum quamcumque rationem partitionis",
+       "sens": "toute sorte de partage (partition)"
+      }
+     ]
+    },
+    {
+     "la": "Ad secundum dicendum quod ratio inferior dicitur a superiori deduci, vel ab ea regulari, inquantum principia quibus utitur inferior ratio, deducuntur et diriguntur a principiis superioris rationis.",
+     "fr": "2° La raison inférieure est regardée comme émanant de la raison supérieure et comme étant dirigée par elle, en ce que les principes dont se sert la raison inférieure sont comme la conséquence et l’application des principes de la raison supérieure."
+    },
+    {
+     "la": "Ad tertium dicendum quod scientificum de quo philosophus loquitur non est idem quod ratio superior, nam necessaria scibilia inveniuntur etiam in rebus temporalibus, de quibus est scientia naturalis et mathematica. Opinativum autem et ratiocinativum in minus est quam ratio inferior, quia est contingentium tantum. Nec tamen est simpliciter dicendum quod sit alia potentia qua intellectus cognoscit necessaria, et alia qua cognoscit contingentia, quia utraque cognoscit secundum eandem rationem obiecti, scilicet secundum rationem entis et veri. Unde et necessaria, quae habent perfectum esse in veritate, perfecte cognoscit; utpote ad eorum quidditatem pertingens, per quam propria accidentia de his demonstrat. Contingentia vero imperfecte cognoscit; sicut et habent imperfectum esse et veritatem. Perfectum autem et imperfectum in actu non diversificant potentiam; sed diversificant actus quantum ad modum agendi, et per consequens principia actuum et ipsos habitus. Et ideo philosophus posuit duas particulas animae, scientificum et ratiocinativum, non quia sunt duae potentiae; sed quia distinguuntur secundum diversam aptitudinem ad recipiendum diversos habitus, quorum diversitatem ibi inquirere intendit. Contingentia enim et necessaria, etsi differant secundum propria genera, conveniunt tamen in communi ratione entis, quam respicit intellectus, ad quam diversimode se habent secundum perfectum et imperfectum.",
+     "fr": "3° Le principe d’intuition dont parle le Philosophe n’est pas la même chose que la raison supérieure; car les axiômes nécessaires se trouvent également dans les choses temporelles, parmi lesquelles doivent être rangées les sciences naturelles et mathématiques. Le principe d’opinion et de raisonnement dit moins que la raison inférieure, puisqu’il ne s’applique qu’aux idées contingentes. Il ne faudroit pas dire néanmoins que la puissance par laquelle l’intellect connoît les choses nécessaires est autre que la puissance par laquelle il connoît les choses contingentes; car il connoît les unes et les autres en les considérant comme objet, c’est-à-dire, sous les seuls rapports d’être et de vrai. Aussi les choses nécessaires qui ont l’être parfait en vérité, lui sont parfaitement connues, en tant qu’il en saisit la nature au moyen de laquelle il en démontre ensuite les accidents propres; mais les choses contingentes ne lui sont qu’imparfaitement connues comme n’ayant elles-mêmes qu’un être imparfait et une vérité relative. Or le parfait et l’imparfait dans les actes n’établissent pas une diversité dans la puissance; cette diversité ne tombe que sur les actes eux-mêmes, sur leur mode, leur principe et les habitudes qui en sont la conséquence. Et voilà pourquoi le Philosophe distingue dans l’ame le principe d’intuition du principe de raisonnement, non qu’il y voie deux puissances différentes, mais uniquement à raison des aptitudes diverses qu’il y découvre pour des actes différents, et dont la diversité fait justement en cet endroit l’objet de ses recherches. Les êtres contingents et les êtres nécessaires, quoique appartenant à des genres différents, se réunissent toutefois sous la dénomination commune d’être, la seule que l’intellect saisit, dénomination qui leur convient d’une manière différente, à savoir parfaitement ou imparfaitement."
+    },
+    {
+     "la": "Ad quartum dicendum quod illa distinctio Damasceni est secundum diversitatem actuum, non secundum diversitatem potentiarum. Opinio enim significat actum intellectus qui fertur in unam partem contradictionis cum formidine alterius. Diiudicare vero, vel mensurare, est actus intellectus applicantis principia certa ad examinationem propositorum. Et ex hoc sumitur nomen mentis. Intelligere autem est cum quadam approbatione diiudicatis inhaerere.",
+     "fr": "4° La distinction établie par saint Jean Damascène tombe sur la diversité des actes, et non point sur celle des puissances. Le mot opinion, en effet, désigne un acte de l’intelligence par lequel celle-ci se porte vers l’un des deux termes d’une opposition, mais sans laisser de craindre la vérité de l’autre. Juger au contraire, c’est-à-dire mesurer, dans le sens que nous avons dit, c’est l’acte par lequel l’intelligence applique des principes certains à l’examen des objets qu’il se propose. Et voilà encore une fois d’où vient le mot latin mens, esprit; comprendre c’est en quelque sorte s’attacher par l’approbation aux choses jugées."
+    }
+   ],
+   "pages": {
+    "fr": [
+     254,
+     259
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 79 a. 10",
+   "titre": {
+    "la": "Utrum intelligentia sit alia potentia ab intellectu",
+    "fr": "L’intelligence est-elle une puissance différente de l’intellect?"
+   },
+   "objections": [
+    {
+     "la": "Ad decimum sic proceditur. Videtur quod intelligentia sit alia potentia ab intellectu. Dicitur enim in libro de spiritu et anima, quod *cum ab inferioribus ad superiora ascendere volumus, prius occurrit nobis sensus, deinde imaginatio, deinde ratio, postea intellectus, et postea intelligentia*. Sed imaginatio et sensus sunt diversae potentiae. Ergo et intellectus et intelligentia.",
+     "fr": "Il paroît que l’intelligence n’est pas la même puissance que l’intellect. 1° Il est dit, en effet, De spiritu et anima, XI : « En s’élevant des choses inférieures aux choses supérieures on trouve d’abord le sens, puis l’imagination, puis la raison, l’intellect ensuite et enfin l’intelligence. » Mais l’imagination et le sens sont des puissances différentes. Donc également l’intellect et l’intelligence."
+    },
+    {
+     "la": "Praeterea, Boetius dicit, in V de Consol., quod *ipsum hominem aliter sensus, aliter imaginatio, aliter ratio, aliter intelligentia intuetur*. Sed intellectus est eadem potentia cum ratione. Ergo videtur quod intelligentia sit alia potentia quam intellectus; sicut ratio est alia potentia quam imaginatio et sensus.",
+     "fr": "2° Boëce, De consol., dit que « l’homme lui-même est vu sous des aspects bien différents par le sens, l’imagination, la raison et l’intelligence. » Or l’intellect est la même puissance que la raison. Il semble donc que l’intelligence soit une autre puissance que l’intellect, comme la raison est une autre puissance que l’imagination et le sens."
+    },
+    {
+     "la": "Praeterea, actus sunt praevii potentiis, ut dicitur in II de anima. Sed intelligentia est quidam actus ab aliis actibus qui attribuuntur intellectui divisus. Dicit enim Damascenus quod *primus motus intelligentia dicitur; quae vero circa aliquid est intelligentia, intentio vocatur; quae permanens et figurans animam ad id quod intelligitur, excogitatio dicitur; excogitatio vero in eodem manens, et seipsam examinans et diiudicans, phronesis dicitur* (idest sapientia); *phronesis autem dilatata facit cogitationem, idest interius dispositum sermonem; ex quo aiunt provenire sermonem per linguam enarratum*. Ergo videtur quod intelligentia sit quaedam specialis potentia.",
+     "fr": "3° Les actes sont conçus préalablement aux puissances, comme il est dit, De anima, II. Or l’intelligence est un acte différent des autres actes qui sont attribués à l’intellect. Saint Jean Damascène, en effet, De Fide orth., II, 12, dit : « le premier mouvement de l’ame s’appelle intelligence, l’intelligence venant à s’appliquer à une chose s’appelle intention; puis l’intelligence s’arrêtant sur son objet en imprimant dans l’ame l’image de ce qu’elle a compris s’appelle réflexion; la réflexion en se fixant sur le même objet, puis en se considérant et en se jugeant elle-même, s’appelle prudence ou sagesse; enfin la sagesse en s’étendant devient la science, c’est-à-dire le discours intérieur conforme à son objet. » C’est de cette source que le même auteur fait « découler le discours que la langue prononce. » Il semble donc que l’intelligence est une puissance à part."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, in III de anima, quod *intelligentia indivisibilium est, in quibus non est falsum*. Sed huiusmodi cognoscere pertinet ad intellectum. Ergo intelligentia non est alia potentia praeter intellectum.",
+    "fr": "Mais tout cela se trouve renversé par ce que dit le Philosophe, De anima, III : « L’intelligence s’applique aux choses indivisibles, dans lesquelles il n’y a pas d’erreur. Or une connoissance de ce genre appartient à l’intellect. » Donc l’intelligence n’est pas une autre puissance que l’intellect."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod hoc nomen intelligentia proprie significat ipsum actum intellectus qui est intelligere. In quibusdam tamen libris de Arabico translatis, substantiae separatae quas nos Angelos dicimus, intelligentiae vocantur; forte propter hoc, quod huiusmodi substantiae semper actu intelligunt. In libris tamen de Graeco translatis, dicuntur intellectus seu mentes. Sic ergo intelligentia ab intellectu non distinguitur sicut potentia a potentia; sed sicut actus a potentia. Invenitur enim talis divisio etiam a philosophis. Quandoque enim ponunt quatuor intellectus, scilicet intellectum agentem, possibilem, et in habitu, et adeptum. Quorum quatuor intellectus agens et possibilis sunt diversae potentiae; sicut et in omnibus est alia potentia activa, et alia passiva. Alia vero tria distinguuntur secundum tres status intellectus possibilis, qui quandoque est in potentia tantum, et sic dicitur possibilis; quandoque autem in actu primo, qui est scientia, et sic dicitur intellectus in habitu; quandoque autem in actu secundo, qui est considerare, et sic dicitur intellectus in actu, sive intellectus adeptus.",
+    "fr": "Il faut d’abord observer que le nom même d’intelligence signifie, à proprement parler, l’acte de l’intellect. Il est vrai néanmoins que dans certains livres traduits de l’arabe les substances séparées que nous appelons Anges, sont nommées Intelligences; et cela probablement parce que les substances de cette nature sont toujours intelligentes en actes. Mais, dans les livres traduits du grec, elles sont nommées Intellects ou Esprits. Ainsi donc l’intelligence n’est pas distinguée de l’intellect comme une puissance d’une autre puissance, mais bien comme l’acte est distingué de la puissance. Une semblable distinction se trouve parfois chez les philosophes; il en est qui admettent jusqu’à quatre sortes d’intellects, « l’intellect actif, l’intellect possible, l’intellect en habitude et l’intellect acquis. » De ces quatre il n’est que l’intellect actif et l’intellect possible qui constituent deux puissances différentes; les autres indiquent seulement divers états de l’intellect possible; car celui-ci est tantôt en puissance, et c’est alors qu’on l’appelle possible, tantôt dans l’acte premier qui est la science, et c’est alors l’intellect en habitude, tantôt enfin dans l’acte second qui consiste dans la réflexion, et on le nomme alors intellect en acte ou intellect acquis."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, si recipi debet illa auctoritas, intelligentia ponitur pro actu intellectus. Et sic dividitur contra intellectum, sicut actus contra potentiam.",
+     "fr": "Je réponds aux arguments : 1° S’il faut admettre l’autorité du livre cité, intelligence est ici pris pour l’acte de l’intellect; et dans ce sens on distingue l’intelligence de l’intellect comme l’acte de la puissance."
+    },
+    {
+     "la": "Ad secundum dicendum quod Boetius accipit intelligentiam pro actu intellectus qui transcendit actum rationis. Unde ibidem dicit quod *ratio tantum humani generis est, sicut intelligentia sola divini*, proprium enim Dei est quod absque omni investigatione omnia intelligat.",
+     "fr": "2° Boëce entend l’intelligence pour l’acte de l’intellect comme étant supérieur à l’acte de la raison. Aussi ajoute-il au même endroit : « la raison est le caractère propre du genre humain, comme l’intelligence pure appartient exclusivement à Dieu; car le propre de la divinité c’est de tout comprendre sans aucune recherche. »"
+    },
+    {
+     "la": "Ad tertium dicendum quod omnes illi actus quos Damascenus enumerat, sunt unius potentiae, scilicet intellectivae. Quae primo quidem simpliciter aliquid apprehendit, et hic actus dicitur intelligentia. Secundo vero, id quod apprehendit, ordinat ad aliquid aliud cognoscendum vel operandum, et hic vocatur intentio. Dum vero persistit in inquisitione illius quod intendit, vocatur excogitatio. Dum vero id quod est excogitatum examinat ad aliqua certa, dicitur scire vel sapere; quod est phronesis, vel sapientiae, nam sapientiae est iudicare, ut dicitur in I Metaphys. Ex quo autem habet aliquid pro certo, quasi examinatum, cogitat quomodo possit illud aliis manifestare, et haec est dispositio interioris sermonis; ex qua procedit exterior locutio. Non enim omnis differentia actuum potentias diversificat; sed solum illa quae non potest reduci in idem principium, ut supra dictum est.",
+     "fr": "3° Ces actes énumérés par saint Jean Damascène appartiennent tous à la même puissance, à la puissance intellective. Avant tout, celle-ci perçoit purement et simplement une chose, et ce premier acte est appelé intelligence; en second lieu, elle coordonne ou dirige ce qu’elle a perçu vers une connoissance ou une action, et c’est ce qu’on appelle intention; quand elle persiste dans la recherche de l’objet qu’elle s’est proposé, on l’appelle réflexion; et quand elle rapporte à quelques principes certains ce qu’elle a ainsi médité, elle reçoit alors le nom de science ou doctrine, c’est aussi ce que l’auteur appelle sagesse; car « à la sagesse appartient de juger, » comme il est dit, Metaph., I. Quand après un mûr examen elle tient une science pour certaine, elle songe aux moyens de la manifester aux autres, et c’est là ce que le même acteur appelle « disposition du discours intérieur, » source de la parole extérieure. Toute différence dans les actes n’établit pas, en effet, une puissance différente; il n’y a que la différence qu’on ne peut pas ramener à un même principe, ainsi que nous l’avons expliqué."
+    }
+   ],
+   "pages": {
+    "fr": [
+     259,
+     262
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 79 a. 11",
+   "titre": {
+    "la": "Utrum intellectus speculativus et practicus sint diversae potentiae",
+    "fr": "L’intellect spéculatif et l’intellect pratique sont-ils des puissances différentes?"
+   },
+   "objections": [
+    {
+     "la": "Ad undecimum sic proceditur. Videtur quod intellectus speculativus et practicus sint diversae potentiae. Apprehensivum enim et motivum sunt diversa genera potentiarum, ut patet in II de anima. Sed intellectus speculativus est apprehensivus tantum, intellectus autem practicus est motivus. Ergo sunt diversae potentiae.",
+     "fr": "Il paroît que l’intellect spéculatif et l’intellect pratique sont des puissances différentes. 1° La perception, en effet, et l’impulsion n’appartiennent pas au même genre de puissance, d’après ce qui est clairement dit, De anima, II. Or l’intellect spéculatif consiste uniquement à percevoir, tandis que l’intellect pratique pousse ou détermine. Donc ils constituent deux puissances différentes."
+    },
+    {
+     "la": "Praeterea, diversa ratio obiecti diversificat potentiam. Sed obiectum speculativi intellectus est verum, practici autem bonum; quae differunt ratione. Ergo intellectus speculativus et practicus sunt diversae potentiae.",
+     "fr": "2° Les différents rapports sous lesquels un objet est saisi indiquent des puissances différentes. Or l’objet de l’intellect spéculatif est le vrai, et celui de l’intellect pratique est le bon ou le bien : choses rationnellement différentes. Donc l’intellect spéculatif et l’intellect pratique ne sont pas la même puissance."
+    },
+    {
+     "la": "Praeterea, in parte intellectiva intellectus practicus comparatur ad speculativum, sicut aestimativa ad imaginativam in parte sensitiva. Sed aestimativa differt ab imaginativa sicut potentia a potentia, ut supra dictum est. Ergo et intellectus practicus a speculativo.",
+     "fr": "3° Dans la partie intellective de l’ame l’intellect pratique est par rapport à l’intellect spéculatif, comme ce que nous avons nommé l’appréciation est par rapport à l’imagination, dans la partie sensitive. Or, l’appréciation diffère de l’imagination comme une puissance diffère d’une autre puissance, ainsi que nous l’avons dit plus haut. Donc l’intellect spéculatif diffère de l’intellect pratique de la même manière."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur in III de anima, quod intellectus speculativus per extensionem fit practicus. Una autem potentia non mutatur in aliam. Ergo intellectus speculativus et practicus non sunt diversae potentiae.",
+    "fr": "Mais c’est le contraire qu’il faut dire, d’après ce principe d’Aristote, De anima, III : « L’intellect spéculatif devient pratique par extension. » Or une puissance ne devient pas une autre puissance. Donc l’intellect spéculatif et l’intellect pratique ne sont pas des puissances différentes."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod intellectus practicus et speculativus non sunt diversae potentiae. Cuius ratio est quia, ut supra dictum est, id quod accidentaliter se habet ad obiecti rationem quam respicit aliqua potentia, non diversificat potentiam, accidit enim colorato quod sit homo, aut magnum aut parvum; unde omnia huiusmodi eadem visiva potentia apprehenduntur. Accidit autem alicui apprehenso per intellectum, quod ordinetur ad opus, vel non ordinetur. Secundum hoc autem differunt intellectus speculativus et practicus. Nam intellectus speculativus est, qui quod apprehendit, non ordinat ad opus, sed ad solam veritatis considerationem, practicus vero intellectus dicitur, qui hoc quod apprehendit, ordinat ad opus. Et hoc est quod philosophus dicit in III de anima, quod *speculativus differt a practico, fine*. Unde et a fine denominatur uterque, hic quidem speculativus, ille vero practicus, idest operativus.",
+    "fr": "Il faut donc établir que l’intellect pratique et l’intellect spéculatif ne sont pas deux différentes puissances. Et la raison de cela est, comme nous l’avons dit plus haut, que ce qui n’est compris qu’accidentellement dans la notion de l’objet que se propose une puissance, ne sauroit faire que cette puissance soit différente. Ainsi un objet coloré peut être un homme, par exemple, une chose grande ou une chose petite; mais tout cela tombe également sous la puissance visuelle. De même une chose perçue par l’intellect peut accidentellement être ramenée à la pratique comme n’y être pas ramenée; et ce n’est qu’en cela que l’intellect pratique et l’intellect spéculatif sont distingués l’un de l’autre. On appelle, en effet, intellect spéculatif celui qui ne dirige pas vers la pratique les objets de ses perceptions, mais qui s’en tient à la simple considération de la vérité; on appelle au contraire intellect pratique celui qui tend à réaliser ou appliquer les choses qu’il a perçues. Et c’est ce que le Philosophe exprime, De anima, III, quand il dit que « l’intellect spéculatif et l’intellect pratique diffèrent par leur fin; » et c’est même ce qui est indiqué par leur dénomination, laquelle est prise de leur fin, l’un s’en tenant à la spéculation et l’autre tendant à la pratique ou action."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod intellectus practicus est motivus, non quasi exequens motum, sed quasi dirigens ad motum. Quod convenit ei secundum modum suae apprehensionis.",
+     "fr": "Je réponds aux arguments : 1° L’intellect pratique est un principe d’impulsion, non parce qu’il exécute lui-même le mouvement, mais parce qu’il incline au mouvement; et cette propriété lui vient de son mode de perception."
+    },
+    {
+     "la": "Ad secundum dicendum quod verum et bonum se invicem includunt, nam verum est quoddam bonum, alioquin non esset appetibile; et bonum est quoddam verum, alioquin non esset intelligibile. Sicut igitur obiectum appetitus potest esse verum, inquantum habet rationem boni, sicut cum aliquis appetit veritatem cognoscere; ita obiectum intellectus practici est bonum ordinabile ad opus, sub ratione veri. Intellectus enim practicus veritatem cognoscit, sicut et speculativus; sed veritatem cognitam ordinat ad opus.",
+     "fr": "2° Le vrai et le bien sont renfermés l’un dans l’autre; car le vrai est toujours un bien, sans cela il ne seroit pas désirable; et le bien est toujours vrai, sans cela il ne seroit pas intelligible. De même donc que l’objet de l’appétit peut être vrai, en tant qu’il a le caractère du bien, comme, par exemple, quand on désire de connoître la vérité; de même l’objet de l’intellect pratique est un bien réalisable, en tant qu’il a le caractère du vrai. L’intellect pratique connoît la vérité, comme l’intellect spéculatif, mais il dirige vers les œuvres la vérité connue."
+    },
+    {
+     "la": "Ad tertium dicendum quod multae differentiae diversificant sensitivas potentias, quae non diversificant potentias intellectivas, ut supra dictum est.",
+     "fr": "3° Beaucoup de différences établissant une distinction entre les puissances sensitives, n’ont pas le même effet sur les puissances intellectives, d’après ce que nous avons expliqué dans la question soixante-dix-septième."
+    }
+   ],
+   "pages": {
+    "fr": [
+     262,
+     264
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 79 a. 12",
+   "titre": {
+    "la": "Utrum synderesis sit quaedam specialis potentia ab aliis distincta",
+    "fr": "La syndérèse est-elle une puissance spéciale et distincte des autres?"
+   },
+   "objections": [
+    {
+     "la": "Ad duodecimum sic proceditur. Videtur quod synderesis sit quaedam specialis potentia ab aliis distincta. Ea enim quae cadunt sub una divisione, videntur esse unius generis. Sed in Glossa Hieronymi Ezech. I, dividitur synderesis contra irascibilem et concupiscibilem et rationalem; quae sunt quaedam potentiae. Ergo synderesis est quaedam potentia.",
+     "fr": "Il paroît que la syndérèse est une puissance spéciale et distincte des autres. 1° Les choses, en effet, qui forment les termes d’une division, rentrent dans un même genre. Or, d’après saint Jérôme, dans son commentaire sur Ezéchiel, la syndérèse fait opposition à l’appétit irascible, concupiscible et rationnel de l’ame. Mais ce sont là autant de puissances. La syndérèse est donc aussi une puissance."
+    },
+    {
+     "la": "Praeterea, opposita sunt unius generis. Sed synderesis et sensualitas opponi videntur, quia synderesis semper inclinat ad bonum, sensualitas autem semper ad malum; unde per serpentem significatur, ut patet per Augustinum, XII de Trin. Videtur ergo quod synderesis sit potentia, sicut et sensualitas.",
+     "fr": "Les termes opposés d’une contradiction appartiennent au même genre, d’après ce qui est dit vers la fin du chapitre d’Aristote De Oppos. Or la syndérèse et la sensualité semblant former opposition, en ce que la syndérèse incline toujours au bien et que la sensualité pousse toujours au mal; ce qui fait que la sensualité a été représentée par le serpent, selon l’explication de saint Augustin, De Trin., XII, 12 et 13. Il semble donc que la syndérèse soit une puissance aussi bien que la sensualité."
+    },
+    {
+     "la": "Praeterea, Augustinus dicit, in libro de libero arbitrio, quod in naturali iudicatorio adsunt quaedam *regulae et semina virtutum et vera et incommutabilia*, haec autem dicimus synderesim. Cum ergo regulae incommutabiles quibus iudicamus, pertineant ad rationem secundum sui superiorem partem, ut Augustinus dicit XII de Trin.; videtur quod synderesis sit idem quod ratio. Et ita est quaedam potentia.",
+     "fr": "3° Saint Augustin, De libero arbitrio, II, 10, dit que « dans nos jugements naturels il y a certaines règles, et comme des semences de vertu vraies et immuables. » Or c’est là ce que nous appelons syndérèse; et comme « ces règles immuables d’après lesquelles nous jugeons, appartiennent à la partie supérieure de notre raison, » ainsi que le dit le même saint Augustin, De Trin., XII, 2, il semble que la syndérèse ait les mêmes propriétés que la raison et qu’elle soit comme elle une puissance."
+    }
+   ],
+   "sed_contra": {
+    "la": "*Sed contra, potentiae rationales se habent ad opposita*, secundum philosophum. Synderesis autem non se habet ad opposita, sed ad bonum tantum inclinat. Ergo synderesis non est potentia. Si enim esset potentia, oporteret quod esset rationalis potentia, non enim invenitur in brutis.",
+    "fr": "Mais c’est le contraire qu’il faut dire. « Les puissances rationnelles se rapportent à des termes opposés, » comme s’exprime le Philosophe, Métaph., IX. Or la syndérèse ne se rapporte pas à des termes opposés; elle incline uniquement au bien. Donc la syndérèse n’est pas une puissance. Si elle étoit une puissance, en effet, elle ne pourroit être qu’une puissance rationnelle, puisqu’elle n’existe pas dans les brutes."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod synderesis non est potentia, sed habitus, licet quidam posuerint synderesim esse quandam potentiam ratione altiorem; quidam vero dixerint eam esse ipsam rationem, non ut est ratio, sed ut est natura. Ad huius autem evidentiam, considerandum est quod, sicut supra dictum est, ratiocinatio hominis, cum sit quidam motus, ab intellectu progreditur aliquorum, scilicet naturaliter notorum absque investigatione rationis, sicut a quodam principio immobili, et ad intellectum etiam terminatur, inquantum iudicamus per principia per se naturaliter nota, de his quae ratiocinando invenimus. Constat autem quod, sicut ratio speculativa ratiocinatur de speculativis, ita ratio practica ratiocinatur de operabilibus. Oportet igitur naturaliter nobis esse indita, sicut principia speculabilium, ita et principia operabilium. Prima autem principia speculabilium nobis naturaliter indita, non pertinent ad aliquam specialem potentiam; sed ad quendam specialem habitum, qui dicitur intellectus principiorum, ut patet in VI Ethic. Unde et principia operabilium nobis naturaliter indita, non pertinent ad specialem potentiam; sed ad specialem habitum naturalem, quem dicimus synderesim. Unde et synderesis dicitur instigare ad bonum, et murmurare de malo, inquantum per prima principia procedimus ad inveniendum, et iudicamus inventa. Patet ergo quod synderesis non est potentia, sed habitus naturalis.",
+    "fr": "Il faut donc établir que la syndérèse n’est pas une puissance, mais bien une habitude, quoique plusieurs docteurs aient soutenu que la syndérèse étoit une sorte de puissance supérieure à la raison et que plusieurs autres aient dit qu’elle était la raison elle-même, non en tant que raison, mais en tant que nature. Pour mettre cette vérité dans tout son jour, il faut se souvenir que le raisonnement chez l’homme étant une sorte de mouvement, a pour point de départ l’intelligence de certaines choses naturellement connues et que la raison saisit sans effort ni recherche; c’est de là qu’il part comme d’un point immobile, il se termine à l’intellect lui-même, puisque nous jugeons, en vertu de certains principes reçus de la nature, les résultats de nos propres raisonnements. Or de même que la raison spéculative se renferme dans la spéculation, de même la raison pratique s’occupe des actions et des œuvres. Il faut donc que nous ayons reçu de la nature des principes applicables aux œuvres aussi bien que des principes limités à la spéculation. Mais les premiers principes spéculatifs que nous tenons de la nature n’appartiennent pas à une puissance spéciale, ils appartiennent à une habitude déterminée qui s’appelle intelligence des principes; comme cela est clairement indiqué, Ethic., VI. D’où il suit que les principes applicables aux actes et que nous avons également reçus de la nature, n’appartiennent pas à une puissance spéciale, mais appartiennent à une certaine habitude naturelle que nous appelons syndérèse. Voilà pourquoi la syndérèse est appelée « une instigation au bien et une répulsion du mal, » instigation et répulsion basées sur les premiers principes qui nous guident dans nos recherches et nos jugements. Il est donc évident que la syndérèse n’est pas une puissance, mais qu’elle est une habitude naturelle."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod illa divisio Hieronymi attenditur secundum diversitatem actuum, non secundum diversitatem potentiarum. Diversi autem actus possunt esse unius potentiae.",
+     "fr": "Je réponds aux arguments : 1° La division de saint Jérôme est établie selon la diversité des actes et non selon la diversité des puissances; car divers actes peuvent appartenir à une même puissance."
+    },
+    {
+     "la": "Ad secundum dicendum quod similiter oppositio sensualitatis et synderesis attenditur secundum oppositionem actuum; non sicut diversarum specierum unius generis.",
+     "fr": "2° L’opposition qui existe entre la sensualité et la syndérèse ne se prend également que de l’opposition des actes; ce ne sont pas là diverses espèces d’un même genre."
+    },
+    {
+     "la": "Ad tertium dicendum quod huiusmodi incommutabiles rationes sunt prima principia operabilium, circa quae non contingit errare; et attribuuntur rationi sicut potentiae, et synderesi sicut habitui. Unde et utroque, scilicet ratione et synderesi, naturaliter iudicamus.",
+     "fr": "3° Ces sortes de raisons immuables sont les premiers principes applicables aux œuvres et touchant lesquels il n’est pas possible d’errer; ils sont attribués à la raison comme à une puissance, et à la syndérèse comme à une habitude. Aussi est-ce sur l’une et sur l’autre que doivent naturellement reposer nos jugements."
+    }
+   ],
+   "pages": {
+    "fr": [
+     264,
+     267
+    ]
+   },
+   "notes": [
+    "Lachat n’imprime pas le numéro de l’objection 2 ; le paragraphe est rendu tel quel."
+   ]
+  },
+  {
+   "ref": "Iª q. 79 a. 13",
+   "titre": {
+    "la": "Utrum conscientia sit quaedam potentia",
+    "fr": "La conscience est-elle une puissance?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertiumdecimum sic proceditur. Videtur quod conscientia sit quaedam potentia. Dicit enim Origenes quod *conscientia est spiritus corrector et paedagogus animae sociatus, quo separatur a malis et adhaeret bonis*. Sed spiritus in anima nominat potentiam aliquam, vel ipsam mentem, secundum illud Ephes. IV, *renovamini spiritu mentis vestrae*; vel ipsam imaginationem; unde et imaginaria visio spiritualis vocatur, ut patet per Augustinum, XII super Gen. ad Litt. Est ergo conscientia quaedam potentia.",
+     "fr": "Il paroît que la conscience est une puissance. 1° Origène expliquant ces mots de l’Epître aux Romains, « la conscience leur rendant témoignage, » dit : « la conscience est un esprit d’enseignement et de correction donné à l’ame pour l’éloigner du mal et l’attacher au bien. » Mais qui dit esprit dans notre ame dit une certaine puissance; que cette puissance soit l’ame elle-même, comme dans ces mots de l’Epître aux Ephésiens : « Renouvelez-vous dans l’esprit de votre ame; » que cette puissance ne soit autre chose que l’imagination, ce qui fait que saint Augustin appelle la vue de l’imagination une vue spirituelle. Donc la conscience est une puissance."
+    },
+    {
+     "la": "Praeterea, nihil est peccati subiectum nisi potentia animae. Sed conscientia est subiectum peccati, dicitur enim ad Tit. I, de quibusdam, quod *inquinatae sunt eorum mens et conscientia*. Ergo videtur quod conscientia sit potentia.",
+     "fr": "2° Il n’y a qu’une puissance de l’ame qui puisse être le sujet du péché. Or la conscience est le sujet du péché; car l’Apôtre, dans son épître à Tite, parle de ceux qui ont l’ame et la conscience souillées par le péché. Il faut donc que la conscience soit une puissance."
+    },
+    {
+     "la": "Praeterea, necesse est quod conscientia sit vel actus, vel habitus, vel potentia. Sed non est actus, quia non semper maneret in homine. Nec est habitus, non enim esset unum quid conscientia, sed multa; per multos enim habitus cognoscitivos dirigimur in agendis. Ergo conscientia est potentia.",
+     "fr": "3° La conscience ne peut être qu’un acte, une habitude ou une puissance. Or elle n’est pas un acte, car elle ne seroit pas toujours dans l’homme; elle n’est pas non plus une habitude, car elle ne seroit pas une chose une, elle seroit multiple, puisque c’est la réunion de plusieurs connoissances habituelles qui nous dirigent dans notre conduite. Donc la conscience est une puissance."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, conscientia deponi potest, non autem potentia. Ergo conscientia non est potentia.",
+    "fr": "Mais c’est le contraire qu’il faut dire; car la conscience peut être mise de côté, ce qui ne peut avoir lieu pour une puissance. Donc la conscience n’est pas une puissance."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod conscientia, proprie loquendo, non est potentia, sed actus. Et hoc patet tum ex ratione nominis, tum etiam ex his quae secundum communem usum loquendi, conscientiae attribuuntur. Conscientia enim, secundum proprietatem vocabuli, importat ordinem scientiae ad aliquid, nam conscientia dicitur cum alio scientia. Applicatio autem scientiae ad aliquid fit per aliquem actum. Unde ex ista ratione nominis patet quod conscientia sit actus. Idem autem apparet ex his quae conscientiae attribuuntur. Dicitur enim conscientia testificari, ligare vel instigare, et etiam accusare vel remordere sive reprehendere. Et haec omnia consequuntur applicationem alicuius nostrae cognitionis vel scientiae ad ea quae agimus. Quae quidem applicatio fit tripliciter. Uno modo, secundum quod recognoscimus aliquid nos fecisse vel non fecisse, secundum illud Eccle. VII, *scit conscientia tua te crebro maledixisse aliis*, et secundum hoc, conscientia dicitur testificari. Alio modo applicatur secundum quod per nostram conscientiam iudicamus aliquid esse faciendum vel non faciendum, et secundum hoc, dicitur conscientia instigare vel ligare. Tertio modo applicatur secundum quod per conscientiam iudicamus quod aliquid quod est factum, sit bene factum vel non bene factum, et secundum hoc, conscientia dicitur excusare vel accusare, seu remordere. Patet autem quod omnia haec consequuntur actualem applicationem scientiae ad ea quae agimus. Unde proprie loquendo, conscientia nominat actum. Quia tamen habitus est principium actus, quandoque nomen conscientiae attribuitur primo habitui naturali, scilicet synderesi, sicut Hieronymus, in Glossa Ezech. I, synderesim conscientiam nominat; et Basilius naturale iudicatorium; et Damascenus dicit quod est lex intellectus nostri. Consuetum enim est quod causae et effectus per invicem nominentur.",
+    "fr": "Il faut donc établir que la conscience, à proprement parler, n’est pas une puissance, mais un acte. Et cela est évident, soit que l’on considère la valeur même du mot, soit que l’on examine ce que l’on attribue communément à la conscience. Le mot conscience, d’après son étymologie, indique le rapport d’une science avec autre chose, car conscience signifie savoir avec. Or l’application de la science à une chose se fait par un acte. Il s’ensuit que dans le sens propre du mot la conscience est un acte.\n\nLa même chose ressort évidemment des attributions de la conscience. La conscience est dite témoigner, lier, stimuler, ou bien encore accuser, déchirer et reprendre. Or toutes ces choses sont une conséquence de l’application que nous faisons à nos propres actes d’une connoissance ou science de notre esprit. Cette application se fait de trois manières : d’abord quand nous reconnoissons que nous avons fait ou omis quelque chose, d’après cette parole de l’Ecclésiaste : « Votre conscience sait que vous avez souvent dit des malédictions contre les autres; » et c’est ainsi que la conscience est dite témoigner. En second lieu, quand nous jugeons suivant notre conscience qu’une chose doit ou ne doit pas être faite; et c’est ainsi que la conscience nous sert de frein ou d’aiguillon. Enfin cette application a lieu d’une troisième manière quand nous jugeons qu’une chose faite a été bien ou mal faite; et c’est ainsi que la conscience excuse, accuse et déchire. Or il est évident que toutes ces choses sont une conséquence de l’application que nous faisons de notre science à nos actes. Donc à proprement parler le mot conscience désigne un acte. Toutefois comme l’habitude est le principe de l’acte, le nom de conscience est quelquefois donné à l’habitude naturelle désignée sous le nom de syndérèse; ainsi saint Jérôme dans son commentaire sur Ezéchiel, I, appelle la syndérèse « conscience; » saint Basile nomme la conscience « un tribunal basé sur les lumières naturelles; » saint Jean Damascène dit qu’elle est « la lumière de notre intellect, » à cause de l’usage où l’on est de prendre l’effet pour la cause, et réciproquement."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod conscientia dicitur spiritus, secundum quod spiritus pro mente ponitur, quia est quoddam mentis dictamen.",
+     "fr": "Je réponds aux arguments : 1° Lorsqu’on nomme la conscience esprit, on la prend pour l’ame elle-même dont elle est comme la loi intérieure."
+    },
+    {
+     "la": "Ad secundum dicendum quod inquinatio dicitur esse in conscientia, non sicut in subiecto, sed sicut cognitum in cognitione, inquantum scilicet aliquis scit se esse inquinatum.",
+     "fr": "2° La souillure du péché est dite se trouver dans notre conscience, non comme dans son sujet, mais comme l’objet connu dans la connoissance elle-même, dans ce sens qu’un homme connoît ses propres souillures."
+    },
+    {
+     "la": "Ad tertium dicendum quod actus, etsi non semper maneat in se, semper tamen manet in sua causa, quae est potentia et habitus. Habitus autem ex quibus conscientia informatur, etsi multi sint, omnes tamen efficaciam habent ab uno primo, scilicet ab habitu primorum principiorum, qui dicitur synderesis. Unde specialiter hic habitus interdum conscientia nominatur, ut supra dictum est.",
+     "fr": "3° L’acte, quoique ne subsistant pas toujours par lui-même, persévère néanmoins toujours dans sa cause, c’est-à-dire dans la puissance ou l’habitude. Or quoique la conscience soit éclairée par un grand nombre d’habitudes diverses, toutes ces habitudes tirent leur efficacité d’une seule première source, à savoir de l’habitude qui a pour objet les premiers principes et que nous nommons syndérèse; de là vient que cette dernière habitude est parfois exclusivement nommée conscience, comme nous l’avons expliqué."
+    }
+   ],
+   "pages": {
+    "fr": [
+     267,
+     269
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome troisième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique03thom",
+   "controle": "https://archive.org/details/sommetheologique0003thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   226,
+   270
+  ]
+ },
+ "revision": 2
+}

@@ -1,5 +1,7 @@
 # Inventaire : bibliotheque-catholique.com (14 novembre 2026)
 
+Relevé complet du site, le 1er janvier 2027 : `docs/audits/BIBLIOTHEQUE_CATHOLIQUE_2027-01-01.md`.
+
 Index des PDF : https://pdfs.bibliotheque-catholique.com/pdfs/ (4884 fichiers en tout). Sélection des ouvrages de prières, dévotions, indulgences, mois et neuvaines (138 titres distincts). Chaque texte retenu est recopié et relu sur le scan avant d'entrer dans l'app.
 
 | Rubrique | Ouvrage | Taille |

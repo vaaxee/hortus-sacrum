@@ -52,6 +52,12 @@ compact(join(racine, 'data', 'prieres', 'dimensions-textes.json'), join(cible, '
 // Officium parvum B.M.V. (engine/office/parvum.py, d'après Divinum Officium)
 mkdirSync(join(cible, 'office'), { recursive: true });
 compact(join(racine, 'data', 'office', 'parvum.json'), join(cible, 'office', 'parvum.json'));
+// propre de France au Bréviaire romain : mémoires, offices entiers (engine/office/breviaire_france.py), app/src/lib/office/breviaire-france.ts
+const deFrance = join(racine, 'data', 'office', 'breviaire-france');
+for (const f of readdirSync(deFrance, { recursive: true }).filter((f) => f.endsWith('.json'))) {
+	mkdirSync(dirname(join(cible, 'office', 'breviaire-france', f)), { recursive: true });
+	compact(join(deFrance, f), join(cible, 'office', 'breviaire-france', f));
+}
 // psautier du Bréviaire romain en français (Fillion 1917, engine/recueils/relecture/fillion), en regard du latin
 mkdirSync(join(cible, 'office', 'breviaire-fr'), { recursive: true });
 compact(

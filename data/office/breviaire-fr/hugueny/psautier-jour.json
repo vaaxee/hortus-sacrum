@@ -2775,67 +2775,65 @@
    "fr": "[r]Ant.[/r] Dieu a relevé.",
    "page": "301",
    "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "5a396b6185c8",
+   "la": "Splendor Patérnæ glóriæ,\nDe luce lucem próferens,\nLux lucis, et fons lúminis,\nDiem dies illúminans:",
+   "heure": "laudes",
+   "fr": "Splendeur de la gloire du Père,\nDe la lumière apportant la lumière,\nLumière de lumière et source de lumière,\nO jour illuminant le jour.",
+   "page": "74"
+  },
+  {
+   "la_sha1": "7e8272b33b2c",
+   "la": "Verúsque sol illábere,\nMicans nitóre pérpeti:\nJubárque Sancti Spíritus\nInfúnde nostris sénsibus.",
+   "heure": "laudes",
+   "fr": "Véritable soleil, rayonne,\nBrillant d'un éclat perpétuel,\nEt de l'ardeur du Saint-Esprit,\nPénètre nos sentiments",
+   "page": "74",
+   "lecture": "sans point final : ainsi imprimé"
+  },
+  {
+   "la_sha1": "7954eb615e8a",
+   "la": "Votis vocémus et Patrem,\nPatrem poténtis grátiæ,\nPatrem perénnis glóriæ:\nCulpam reléget lúbricam.",
+   "heure": "laudes",
+   "fr": "De nos vœux appelons aussi le Père,\nLe Père de la puissante grâce,\nLe Père de l'éternelle gloire ;\nQu'il bannisse la faute qui fait glisser.",
+   "page": "74"
+  },
+  {
+   "la_sha1": "0e801ef1c983",
+   "la": "Confírmet actus strénuos:\nDentes retúndat ínvidi:\nCasus secúndet ásperos:\nAgénda recte dírigat.",
+   "heure": "laudes",
+   "fr": "Qu'il renforce nos actes de vigueur,\nQu'il émousse les dents de l'envieux,\nQu'il nous aide aux passes difficiles,\nQu'il dirige en droiture notre action,",
+   "page": "74"
+  },
+  {
+   "la_sha1": "8445da489b2f",
+   "la": "Mentem gubérnet et regat:\nSit pura nobis cástitas:\nFides calóre férveat,\nFraudis venéna nésciat.",
+   "heure": "laudes",
+   "fr": "Qu'il gouverne et régisse notre esprit,\nQu'à nous soit une pure chasteté,\nQue notre foi brûlante de ferveur,\nDe la fraude ignore le venin.",
+   "page": "74-75"
+  },
+  {
+   "la_sha1": "b129c299b0b0",
+   "la": "Christúsque nobis sit cibus,\nPotúsque noster sit fides:\nLæti bibámus sóbriam\nProfusiónem Spíritus.",
+   "heure": "laudes",
+   "fr": "Que le Christ nous soit nourriture,\nEt que notre breuvage soit la foi,\nEn sorte que joyeux nous buvions\nAux sobres libations de l'Esprit.",
+   "page": "75"
+  },
+  {
+   "la_sha1": "9814b2875b6f",
+   "la": "Lætus dies hic tránseat:\nPudor sit ut dilúculum:\nFides velut merídies:\nCrepúsculum mens nésciat.",
+   "heure": "laudes",
+   "fr": "Que joyeusement passe ce jour,\nQue la pudeur en soit l'aurore !\nQue la foi en soit le plein jour\nEt que l'esprit ignore le crépuscule.",
+   "page": "75"
+  },
+  {
+   "la_sha1": "8d849635aef1",
+   "la": "Auróra lucem próvehit,\nCum luce nobis pródeat\nIn Patre totus Fílius,\nEt totus in Verbo Pater.",
+   "heure": "laudes",
+   "fr": "L'aurore apporte la lumière ;\nQu'avec la lumière nous arrive,\nDans le Père le Fils tout entier,\nEt le Père tout entier dans le Verbe.",
+   "page": "75"
   }
  ],
- "hors_annee": {
-  "raison": "hymne de Laudes du lundi, que l'année livrée 2026-2027 ne dit jamais ; seul le premier vers latin de chaque strophe est donné, comme repère",
-  "pieces": [
-   {
-    "la": "Splendor patérnæ glóriæ",
-    "heure": "laudes",
-    "fr": "Splendeur de la gloire du Père,\nDe la lumière apportant la lumière,\nLumière de lumière et source de lumière,\nO jour illuminant le jour.",
-    "page": "74"
-   },
-   {
-    "la": "Verúsque sol, illábere",
-    "heure": "laudes",
-    "fr": "Véritable soleil, rayonne,\nBrillant d'un éclat perpétuel,\nEt de l'ardeur du Saint-Esprit,\nPénètre nos sentiments",
-    "page": "74"
-   },
-   {
-    "la": "Votis vocémus et Patrem",
-    "heure": "laudes",
-    "fr": "De nos vœux appelons aussi le Père,\nLe Père de la puissante grâce,\nLe Père de l'éternelle gloire ;\nQu'il bannisse la faute qui fait glisser.",
-    "page": "74"
-   },
-   {
-    "la": "Confírmet actus strénuos",
-    "heure": "laudes",
-    "fr": "Qu'il renforce nos actes de vigueur,\nQu'il émousse les dents de l'envieux,\nQu'il nous aide aux passes difficiles,\nQu'il dirige en droiture notre action,",
-    "page": "74"
-   },
-   {
-    "la": "Mentem gubérnet et regat",
-    "heure": "laudes",
-    "fr": "Qu'il gouverne et régisse notre esprit,\nQu'à nous soit une pure chasteté,\nQue notre foi brûlante de ferveur,\nDe la fraude ignore le venin.",
-    "page": "74-75"
-   },
-   {
-    "la": "Christúsque nobis sit cibus",
-    "heure": "laudes",
-    "fr": "Que le Christ nous soit nourriture,\nEt que notre breuvage soit la foi,\nEn sorte que joyeux nous buvions\nAux sobres libations de l'Esprit.",
-    "page": "75"
-   },
-   {
-    "la": "Lætus dies hic tránseat",
-    "heure": "laudes",
-    "fr": "Que joyeusement passe ce jour,\nQue la pudeur en soit l'aurore !\nQue la foi en soit le plein jour\nEt que l'esprit ignore le crépuscule.",
-    "page": "75"
-   },
-   {
-    "la": "Auróra lucem próvehit",
-    "heure": "laudes",
-    "fr": "L'aurore apporte la lumière ;\nQu'avec la lumière nous arrive,\nDans le Père le Fils tout entier,\nEt le Père tout entier dans le Verbe.",
-    "page": "75"
-   },
-   {
-    "la": "Deo Patri sit glória",
-    "heure": "laudes",
-    "fr": "Qu'au Dieu Père soit la gloire\nEt à son Fils unique\nAvec l'Esprit Paraclet\nMaintenant et dans tous les siècles.",
-    "page": "75"
-   }
-  ]
- },
  "manquent": [
   {
    "la": "[r]Ant.[/r] Illúmina, Dómine.",

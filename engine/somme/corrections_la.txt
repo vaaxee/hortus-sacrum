@@ -5,3 +5,14 @@
 5	2	arg3	* et cetera.	* etc.
 6	4	co	per se bonum et per se unum	per se ens et per se unum
 12	3	arg3	* et cetera.	* etc.
+# depuis la q. 50 : tome V (Rome, 1889 ; archive.org operaomniaiussu05thom)
+56	2	arg2	omnis intelligentia sit quod est supra se	omnis intelligentia scit quod est supra se
+57	2	sc	* et cetera.	* etc.
+58	7	arg2	* et cetera.	* etc.
+65	2	co	Unde haec positione remota	Unde hac positione remota
+71	1	ad4	* et cetera.	* etc.
+# Iª-IIæ : édition léonine, t. VI, Rome, 1891 (archive.org operaomniaiussui06thom), p. n42, n53, n76 et n81 du scan ; clés des questions : parties.py
+Ia-IIae 3	5	co	licet imperfectae	licet imperfecte
+Ia-IIae 4	5	co	quando anima perfectior	quanto anima perfectior
+Ia-IIae 7	2	arg2	theologos non habet	theologus non habet
+Ia-IIae 8	2	arg3	proportionantur potentis,	proportionantur potentiis,

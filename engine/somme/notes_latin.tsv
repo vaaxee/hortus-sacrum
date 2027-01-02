@@ -1,0 +1,111 @@
+# Fautes du livre qui changent le sens (les deux éditions les portent) : le mot imprimé reste, une note dit ce que porte le latin.
+# Décision de l'utilisateur, 2 janvier 2027 : « garder, avec une note ». Tableau : docs/audits/SOMME_FRANCAIS_LATIN_2027-01-02.md
+# tome, page du scan de 1880, question, article (0 : prologue), partie (ti, objN, sc, co, repN, pro), mots du livre, mots du latin, sens (audit, mot pour mot)
+2	456	51	1	obj3	que dans l’animal	quam in animabus	que dans l’ame
+2	477	53	1	sc	descendit aux enfers après la résurrection	secundum animam, descendit ad Inferos	descendit aux enfers selon son ame
+2	490	53	3	rep3	quand le temps est discret	Si autem tempus motus Angeli sit continuum	quand le temps est continu
+2	565	58	7	obj2	Si donc la connoissance vespertinale ne différoit pas de la connoissance matutinale	si cognitio vespertina esset alia a matutina	si elle en différoit
+2	600	61	2	obj1	Il paroît que les anges n’ont pas été créés par Dieu de toute éternité	Videtur quod Angelus sit productus a Deo ab aeterno	qu’ils ont été créés de toute éternité
+2	686	64	3	rep3	révèle dans le supplice la bonne volonté	attestatur bonitati naturae	révèle la bonne nature
+3	11	65	0	pro	des eaux qui étoient au-dessus;	ab aquis quae sunt sub firmamento	des eaux au-dessous
+3	31	66	1	rep5	l’Ecriture nomme le ciel et la terre	nominat terram et aquam	nomme la terre et l’eau
+3	32	66	1	rep5	que le feu ait été représenté par le feu	ignem vero intellexerit significari per caelum	le feu représenté par le ciel
+3	50	67	3	co	aucune forme substantielle n’est pas sensible par elle-même	nulla forma substantialis est per se sensibilis	aucune n’est sensible
+3	86	70	2	obj5	La lune ne préside pas à la nuit quand elle est pleine	luna non praeest nocti quando est prima	quand elle est nouvelle ; créée nouvelle
+3	97	71	1	rep4	entre les animaux célestes et aquatiques	inter terrestria et aquatica animalia	terrestres et aquatiques
+3	108	73	2	co	il est dit s’être reposé dans ses œuvres	non dicitur quod in suis operibus requievit	s’être reposé de ses œuvres, non dans ses œuvres
+3	164	76	3	obj3	on est animal par l’ame nutritive	est enim animal per animam sensitivam	par l’ame sensitive
+3	180	76	6	sc	l’accident est postérieur à la puissance	accidens est posterius substantia	à la substance
+3	206	77	5	rep3	produit par l’être sensible	exit a sentiente	par l’être qui sent
+3	231	78	4	co	La puissance sensitive étant dans l’acte de l’organe corporel	cum potentia sensitiva sit actus organi corporalis	étant l’acte de l’organe
+3	239	79	2	obj1	L’intellect est sans doute complètement passif sous le rapport de la matière	Patitur enim unumquodque secundum materiam	toute chose est passive selon la matière
+3	249	79	4	co	en traitant de l’acte possible	cum de intellectu possibili ageretur	de l’intellect possible
+3	266	79	9	rep1	Toute sorte de participation suffit	secundum quamcumque rationem partitionis	toute sorte de partage (partition)
+3	284	80	2	rep2	L’appétit naturel	appetitus intellectivus	l’appétit intellectif
+3	306	82	4	rep1	ces puissances s’excluent réciproquement	hae potentiae suis actibus invicem se includunt	s’incluent
+3	327	84	2	obj1	par les images des corps le saint docteur entend les corps eux-mêmes	per similitudines corporum corpora intelligit	l’ame connoît les corps par leurs images
+3	336	84	4	co	Ces formes, dans son opinion, participent à la fois de la nature de l’ame et de la matière corporelle	Has ergo formas separatas ponebat participari et ab anima nostra, et a materia corporali	c’est l’ame et la matière qui participent des formes
+3	340	84	5	ti	les êtres immatériels	res materiales	les choses matérielles
+3	340	84	5	obj1	les êtres immatériels	res materiales	les choses matérielles
+3	343	84	5	co	toutes les choses ne sont pas connues dans les raisons éternelles	non sic intellexerit omnia cognosci in rationibus aeternis, vel in incommutabili veritate, quasi ipsae rationes aeternae videantur	elles y sont connues, mais non comme si l’on voyoit ces raisons mêmes
+3	372	85	3	co	quelqu’un qui sait une chose distinctement est encore en puissance	qui scit aliquid indistincte, adhuc est in potentia	qui la sait indistinctement
+3	387	85	8	sc	l’indivisible nous est connu par abstraction	indivisibile monstratur sicut privatio	par privation
+3	397	86	3	co	les raisons universelles des choses sensibles	rationes universales scibilium	des choses qu’on peut savoir (scibilium)
+3	411	87	3	rep2	l’acte et la perfection de la nature intelligible	actus et perfectio naturae intellectae materialis	de la nature matérielle connue
+3	419	88	1	co	les moyens qui conduisent à la fin d’une espèce	finem alicuius speciei ut in paucioribus consequantur ea quae continentur sub specie	les êtres de l’espèce, qui atteindroient rarement leur fin
+3	421	88	1	rep2	abstraction faite des images	a phantasmatibus abstractis	les ressemblances tirées (abstraites) des images
+3	445	89	6	rep3	non d’une manière juste, c’est-à-dire, purement par plaisir	non iuste, idest delectabiliter	non justement, c’est-à-dire avec plaisir (ce qui manque, c’est le plaisir)
+3	448	89	8	obj1	que Moïse les avertisse	ut testificetur illis	pas de nom ; dans l’Evangile, c’est Lazare
+3	459	90	4	obj1	le corps a pour fin l’ornement	corpus autem factum est in fine ornatus	le corps fut fait à la fin de l’œuvre d’ornement
+3	461	90	4	co	a été produite à part dans les œuvres des six jours	in operibus sex dierum sunt producta	« à part » n’est pas dans le latin et va contre la suite
+3	468	91	2	rep2	être engendrés par l’influence d’un corps céleste	generari per solam virtutem caelestis corporis	par la seule vertu d’un corps céleste
+3	474	91	4	obj5	ne fut pas faite avant le corps	fuit facta ante corpus	fut faite avant le corps
+3	484	92	3	rep1	et s’il n’y a qu’un agrandissement dans les dimensions	absque additione, nisi per hoc quod maiores dimensiones accipiat	sans addition, sinon en ce qu’elle reçoit de plus grandes dimensions
+3	505	93	6	rep4	ni dans la vision intellectuelle	neque in spirituali	ni dans la vision spirituelle (par images)
+3	505	93	7	obj1	selon que nous dirigeons notre être et notre connoissance	id esse ac nosse diligimus	selon que nous aimons notre être et notre connoissance
+3	508	93	7	rep3	ne sont pas seulement trois puissances	non sunt tres vires	ne sont pas trois puissances
+3	510	93	8	co	n’est pas spécifiquement la même chose que l’amour	nec idem specie amor	l’amour non plus n’est pas de même espèce
+3	512	93	8	rep3	la mémoire, la connoissance et l’amour de Dieu n’existent en nous que par un don de la grace	meritoria Dei cognitio et dilectio non est nisi per gratiam	la connoissance et l’amour méritoires
+3	519	94	1	co	son incommunicable vérité	ipsa incommutabili veritate	de sa vérité immuable
+3	528	94	4	co	fuite naturelle du péché	devitatio tranquilla peccati	fuite tranquille du péché
+3	536	95	3	sc	revêtu de charité	claritate splendidum	resplendissant de clarté
+3	537	95	3	co	quoique le péché, la douleur et la misère répugnent également	perfectioni enim primi status repugnat tam dolor, quam culpa et miseria	car le péché, la douleur et la misère répugnent
+3	549	96	3	rep3	et sans autre défaut dans la nature elle-même	absque aliquo defectu naturae	sans aucun défaut de la nature
+3	551	96	4	co	de gouverner et de diriger des enfants	officium gubernandi et dirigendi liberos	des hommes libres
+3	557	97	2	rep3	par les conditions mêmes de son existence, laquelle repoussoit alors tout objet nuisible	per propriam rationem, per quam poterat nociva vitare	par sa propre raison, qui pouvoit éviter ce qui nuit
+3	567	98	2	obj4	Donc la virginité n’eût pas été altérée	Ergo coitus in statu innocentiae non fuisset	donc l’union des sexes n’eût pas existé
+3	569	98	2	rep2	qui leur donna l’empire sur toutes choses	a qua acceperunt universale mandatum	de qui ils reçurent le commandement universel
+3	585	101	2	co	les puissances inférieures entravées	impeditis interioribus viribus sensitivis	les puissances sensitives intérieures
+3	607	103	5	co	la cause non immédiate de chaque chose en particulier	causa non quidem particularis unius generis rerum	la cause, non d’un seul genre de choses en particulier
+3	624	104	2	co	le mouvement divin	motus, scilicet diurnus	le mouvement diurne
+3	627	104	4	obj2	ne peut pas se mouvoir pendant un temps infini	non potest movere tempore infinito	ne peut pas mouvoir pendant un temps infini
+3	629	104	4	rep2	qui vient de celui à qui une puissance finie ne peut résister	ex aliquo contrario agente, cui finita virtus non potest resistere	c’est à l’agent contraire que la puissance finie ne peut résister
+3	633	105	2	co	de la forme qui le produit et qui porte par là le nom de moteur	formam quae datur a generante, ratione cuius generans dicitur movens	de la forme donnée par celui qui engendre, et qui reçoit de là le nom de moteur
+3	635	105	2	rep3	qu’une telle vertu ne puisse pas mouvoir dans le temps	quod moveat in non tempore	qu’elle meuve en dehors du temps
+3	642	105	5	co	puisque celui-là est toujours, dans son action, mû par l’autre	nam primum agens movet secundum ad agendum	car le premier agent meut le second
+3	648	105	7	rep2	contre l’ordre de la nature, mais non contre celui de la grace	Supra spem etiam naturae miraculum esse dicitur; non supra spem gratiae	au-dessus de l’espérance de la nature, non de celle de la grace
+4	30	107	3	co	quand de la considération de ce qu’ils ont en eux-mêmes ils s’élèvent	cum per hoc quod super semetipsos respiciunt	quand ils regardent au-dessus d’eux-mêmes
+4	52	108	6	co	au-dessous des Puissances et au-dessus des Anges	sub potestatibus et supra Archangelos	au-dessous des Puissances et au-dessus des Archanges
+4	63	109	1	obj3	ils ne sont pas non plus dans les autres ordres	non sunt in aliquibus ordinibus	ils ne sont dans aucun ordre
+4	75	110	2	obj3	qu’il prenne la forme du bois coupé	quod perveniatur ad formam lecti	qu’il prenne la forme d’un lit
+4	84	111	1	rep3	quiconque comprend une vérité ne connoît pas l’intelligence	non quicumque intelligit aliquam veritatem, cognoscit quid sit intellectus	qui comprend une vérité ne connoît pas toujours ce qu’est l’intelligence
+4	97	112	2	co	l’ordre angélique ne doit pas être considéré selon les dons gratuits	ordo angelicus attenditur secundum dona gratiarum	l’ordre des anges se considère selon les dons de la grace
+4	112	113	3	rep1	des anges qui sont les premiers dans leur ordre	de supremis in ordine infimo Angelorum	des premiers dans le dernier ordre des anges
+4	121	113	7	rep3	Dans le châtiment infligé aux hommes	in poenitentia hominum	dans la pénitence des hommes
+4	129	114	3	co	l’homme qui coupe du bois	ille qui siccat ligna	celui qui sèche du bois
+4	141	115	1	rep3	la quantité ajoutée n’est pas toujours une cause de pesanteur	additio quantitatis non est causa gravitatis	la quantité ajoutée n’est pas une cause de pesanteur
+4	142	115	1	rep5	Un accident peut même agir par sa propre vertu	Ad accidens vero agit propria virtute	sur un accident, elle agit par sa propre vertu
+4	148	115	3	rep4	que les générations humaines sont à peu près partagées entre les deux sexes	quod materia conceptus humani non est disposita totaliter ad masculinum sexum	que la matière d’une conception n’est pas toute disposée au sexe masculin
+4	149	115	4	co	ils n’exercent qu’une influence indirecte et accidentelle sur les puissances de l’ame	In vires autem animae quae sunt actus organorum corporeorum, directe quidem, sed per accidens	sur ces puissances de l’ame, l’influence est directe, mais accidentelle
+4	150	115	4	co	contraire même à la conservation de l’espèce humaine	conversationi humanae contraria	contraire à la vie des hommes entre eux
+4	165	116	3	co	que la condition à laquelle il est soumis est vraie ou nécessaire	hanc conditionalem esse veram vel necessariam	que cette proposition conditionnelle est vraie ou nécessaire
+4	166	116	4	obj1	les actes et les idées des hommes	actus fortunasque hominum	les actes et les fortunes des hommes
+4	173	117	1	rep2	elle est un principe par lequel l’homme est dirigé dans ses opérations	est principium quo aliquis dirigitur in docendo	elle est un principe qui dirige l’homme quand il enseigne
+4	178	117	3	rep1	Ceux qui procèdent de la puissance du Fils de Dieu	qui filii Dei ex potestate sunt	ceux qui ont le pouvoir d’être fils de Dieu
+4	179	117	3	rep3	pour que l’ame puisse percevoir certains objets, que l’appétit sensitif soit excité	ad apprehensionem animae humanae, commoveatur appetitus sensitivus	qu’à la suite de ce que l’ame perçoit, l’appétit sensitif soit excité
+4	185	118	1	rep4	L’ame végétative et l’ame sensitive ne se trouvent d’abord dans l’animal qu’en puissance	statim a principio est anima vegetabilis, non quidem secundum actum secundum, sed secundum actum primum	l’ame végétative est là dès le commencement, en acte premier
+4	191	118	2	rep5	le désordre de la volonté	inordinatae voluptatis	le désordre de la volupté
+4	221	Ia-IIae 1	5	co	Telle est la dernière fin d’un homme par rapport à un autre homme	Sicut autem se habet ultimus finis hominis simpliciter ad totum humanum genus, ita se habet ultimus finis huius hominis ad hunc hominem	ce que la dernière fin de l’homme est pour tout le genre humain, la dernière fin de tel homme l’est pour lui
+4	229	Ia-IIae 2	1	obj2	pour servir comme d’un fidei-commis	ut sit quasi fideiussor	pour servir comme de garant
+4	230	Ia-IIae 2	1	co	ainsi les derniers, par exemple	ut denarii	ainsi les deniers, la monnaie
+4	234	Ia-IIae 2	3	obj1	La béatitude paroît telle, parce qu’elle est accordée aux saints	In eo enim videtur beatitudo consistere, quod redditur sanctis	la béatitude paroît consister en ce qui est accordé aux saints
+4	244	Ia-IIae 2	6	co	les choses invisibles sont, en quelque sorte, infinies	immaterialia sunt quodammodo infinita	les choses immatérielles
+4	249	Ia-IIae 2	8	obj2	est, par rapport à l’homme, appelé le petit monde	comparatur ad hominem, qui in VIII Physic. dicitur minor mundus	est, par rapport à l’homme, qui est appelé le petit monde
+4	254	Ia-IIae 3	2	obj4	est une chose qui se transmet	non permanet, sed transit	ne demeure pas, mais passe
+4	263	Ia-IIae 3	4	rep4	La délectation surpasse la connoissance dans l’impulsion à donner au mouvement; mais la connoissance devance la délectation	dilectio praeeminet cognitioni in movendo, sed cognitio praevia est dilectioni	l’amour, et non la délectation, les deux fois
+4	274	Ia-IIae 3	8	co	de manière même à savoir ce qu’elle est	per quam non possit cognosci essentia causae, ut scilicet sciatur de causa quid est	sans pouvoir par là connoître l’essence de la cause, ni savoir ce qu’elle est
+4	282	Ia-IIae 4	3	co	la délectation parfaite qu’elle produit répond à la délectation imparfaite de la vie présente	delectatio in fine iam praesenti consequitur dilectionem	la délectation dans la fin déjà présente répond à l’amour
+4	354	Ia-IIae 7	3	rep3	n’est pas appelée circonstance, mais une simple condition surajoutée	non dicitur circumstantia; sed aliqua conditio adiuncta	n’est pas appelée circonstance; ce nom revient à une condition surajoutée
+4	364	Ia-IIae 8	3	rep2	Quelquefois on voit, par le même acte, et la couleur et la lumière	quandocumque videtur color, eodem actu videtur lumen	toutes les fois qu’on voit la couleur, on voit par le même acte la lumière; de même, toutes les fois qu’on veut ce qui mène à la fin, on veut par le même acte la fin
+4	375	Ia-IIae 9	4	rep3	comme par un moteur prochain	sicut a primo movente	comme par un premier moteur
+4	377	Ia-IIae 9	5	rep1	ont pour cause uniforme l’intelligence et la volonté d’une puissance supérieure	reducuntur in aliquam causam uniformem, quae tamen est intellectu et voluntate superior	se ramènent à une cause uniforme, qui est au-dessus de l’intelligence et de la volonté
+4	384	Ia-IIae 10	1	rep2	le feu ne s’élève pas toujours en l’air, il sort quelquefois de son lieu	ignis non semper movetur sursum, sed quando est extra locum suum	le feu ne s’élève pas toujours, mais seulement quand il est hors de son lieu
+4	387	Ia-IIae 10	2	rep2	Un objet meut nécessairement la volonté quand il est	intellectus ex necessitate movetur a tali obiecto quod est	un tel objet meut nécessairement l’intelligence, et non la volonté
+4	428	Ia-IIae 14	1	rep1	la volonté qui tend vers la fin, en suivant cet ordre	actus voluntatis secundum regimen rationis in ea tendentis	la volonté qui, réglée par la raison, tend vers ces choses, celles qui mènent à la fin
+4	432	Ia-IIae 14	3	rep2	le commandement de la loi est la seule raison pour laquelle on doive agir	ista est una ratio aliquid operandi, mandatum legis	le commandement de la loi est une raison d’agir
+4	446	Ia-IIae 15	4	co	la raison est la puissance supérieure à laquelle il appartient de juger toutes les autres	superior ratio est quae habet de omnibus iudicare	c’est la raison supérieure qui a le pouvoir de juger de tout
+4	447	Ia-IIae 15	4	rep1	à une puissance inférieure, puissance de laquelle dépend aussi la fin	ad inferiorem artem vel potentiam pertinet quam finis ad quem ordinatur	à une puissance inférieure à celle dont dépend la fin
+4	448	Ia-IIae 15	4	rep3	parce que ses actions sont conformes à ces raisons	quia secundum rationes aeternas non dissentit	parce que, d’après ces raisons, elle ne s’y oppose pas
+4	449	Ia-IIae 16	1	obj3	en jugeant des choses qui ont été données à l’homme	iudicando ratio quae hominibus data est	c’est la raison qui a été donnée à l’homme (le latin imprimé par Lachat porte « ea quæ hominibus data sunt »)
+4	469	Ia-IIae 17	6	co	ils sont soumis au commandement de la nature	nec imperio subiacet	ils ne sont pas soumis au commandement (le latin imprimé par Lachat porte « naturæ imperio subjacet »)
+4	471	Ia-IIae 17	7	co	est subitement dirigé vers l’appréhension de l’imagination ou des sens	subito concitatur ad apprehensionem imaginationis vel sensus	est excité soudain par l’appréhension de l’imagination ou des sens

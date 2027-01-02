@@ -7,6 +7,7 @@
 	 * Réglages techniques : une partie à la fois, chacune sur sa page de « L’application » (Profil).
 	 */
 	import { franceActive, reglerFrance } from '#lib/propre-de-france.ts';
+	import { reglerSiegeVacant, siegeVacant } from '#lib/siege-vacant.ts';
 	import { suiteDesReponses } from '#lib/vos-reponses.ts';
 	import { habitsActifs, reglerHabits } from '#lib/habits.ts';
 	import { basculeHoraire, choisirTheme, choixEnVigueur, direction, reglerBascule, type Direction, type Theme } from '#lib/apparence.ts';
@@ -340,6 +341,15 @@
 		<p class="aide">
 			Sainte Jeanne d’Arc, sainte Geneviève et sainte Clotilde, et le rang de fêtes comme saint Louis et saint Martin, sans diocèse
 			particulier. Case décochée, l’app suit le calendrier romain universel. Vos prières et vos fêtes ne changent pas.
+		</p>
+	</section>
+	<section>
+		<label class="case"
+			><input type="checkbox" checked={$siegeVacant} onchange={(e) => reglerSiegeVacant(e.currentTarget.checked)} /> Siège apostolique vacant</label
+		>
+		<p class="aide">
+			Le Bréviaire romain omet alors les versets pour le pape et pour l’évêque, et les litanies des saints suivent le Rituel. À la
+			communion, on prie pour l’élection d’un pape. Case décochée, tout revient.
 		</p>
 	</section>
 {:else if partie === 'sans-reseau'}

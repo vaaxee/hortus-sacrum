@@ -1,0 +1,428 @@
+{
+ "ref": "Iª-IIæ q. 5",
+ "partie": "Ia-IIae",
+ "question": 5,
+ "titre": {
+  "la": "De adeptione beatitudinis",
+  "fr": "De l’acquisition de la béatitude."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de ipsa adeptione beatitudinis. Et circa hoc quaeruntur octo. Primo, utrum homo possit consequi beatitudinem. Secundo, utrum unus homo possit esse alio beatior. Tertio, utrum aliquis possit esse in hac vita beatus. Quarto, utrum beatitudo habita possit amitti. Quinto, utrum, homo per sua naturalia possit acquirere beatitudinem. Sexto, utrum homo consequatur beatitudinem per actionem alicuius superioris creaturae. Septimo, utrum requirantur opera hominis aliqua ad hoc quod homo beatitudinem consequatur a Deo. Octavo, utrum omnis homo appetat beatitudinem.",
+  "fr": "Nous avons maintenant à considérer la manière dont on acquiert la béatitude.\n\nA ce sujet, huit questions se présentent : 1° L’homme peut-il acquérir la béatitude? 2° Un homme peut-il être plus heureux qu’un autre? 3° Un homme peut-il être heureux dans la vie présente? 4° La béatitude acquise peut-elle être perdue? 5° L’homme, avec ses seules ressources naturelles, peut-il acquérir la béatitude? 6° L’homme acquiert-il la béatitude par l’action d’une créature supérieure à lui? 7° Y a-t-il des œuvres nécessaires de la part de l’homme, pour que Dieu lui donne la béatitude? 8° Tout homme désire-t-il la béatitude?"
+ },
+ "articles": [
+  {
+   "ref": "Iª-IIæ q. 5 a. 1",
+   "titre": {
+    "la": "Utrum homo possit consequi beatitudinem",
+    "fr": "L’homme peut-il acquérir la béatitude?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod homo beatitudinem adipisci non possit. Sicut enim natura rationalis est supra sensibilem ita natura intellectualis est supra rationalem ut patet per Dionysium in libro de Div. Nom., in multis locis. Sed bruta animalia, quae habent naturam sensibilem tantum, non possunt pervenire ad finem rationalis naturae. Ergo nec homo, qui est rationalis naturae, potest pervenire ad finem intellectualis naturae, qui est beatitudo.",
+     "fr": "Il paroît que l’homme ne peut pas acquérir la béatitude. 1° Autant la nature douée de raison est au-dessus de celle qui n’a que la sensibilité, autant la nature intellectuelle est au-dessus de la nature raisonnable, comme nous le voyons fréquemment dans saint Denis. Or les animaux, qui ne possèdent que la sensibilité, ne peuvent pas parvenir à la fin de la créature raisonnable. Donc, pour le même motif, l’homme, qui n’a que la nature raisonnable, ne sauroit parvenir à la fin de la nature intellectuelle, fin qui n’est autre que la béatitude."
+    },
+    {
+     "la": "Praeterea, beatitudo vera consistit in visione Dei, qui est veritas pura. Sed homini est connaturale ut veritatem intueatur in rebus materialibus, unde species intelligibiles in phantasmatibus intelligit, ut dicitur in III de anima. Ergo non potest ad beatitudinem pervenire.",
+     "fr": "2° La vraie béatitude consiste dans la vision de Dieu, qui est la vérité pure. Or, il est dans la nature de l’homme de ne voir la vérité qu’au moyen des choses matérielles; ce qui fait qu’il voit les espèces intelligibles par les images ou fantômes, ainsi que nous l’avons dit souvent à la suite du Philosophe. Donc l’homme ne peut pas parvenir à la béatitude."
+    },
+    {
+     "la": "Praeterea, beatitudo consistit in adeptione summi boni. Sed aliquis non potest pervenire ad summum, nisi transcendat media. Cum igitur inter Deum et naturam humanam media sit natura angelica, quam homo transcendere non potest; videtur quod non possit beatitudinem adipisci.",
+     "fr": "3° La béatitude consiste dans l’acquisition du bien suprême. Or, nul ne peut s’élever à ce qu’il y a de suprême, sans franchir les choses intermédiaires. Donc, comme entre Dieu et l’homme se trouve placée la nature angélique, au-dessus de laquelle l’homme ne peut s’élever, celui-ci ne semble pas non plus pouvoir acquérir la béatitude."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur in Psalmo XCIII, *beatus homo quem tu erudieris, domine*.",
+    "fr": "Mais c’est le contraire qu’il faut dire, conformément à cette parole, Ps. XCIII, 12 : « Heureux l’homme que vous aurez instruit, Seigneur. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod beatitudo nominat adeptionem perfecti boni. Quicumque ergo est capax perfecti boni, potest ad beatitudinem pervenire. Quod autem homo perfecti boni sit capax, ex hoc apparet, quia et eius intellectus apprehendere potest universale et perfectum bonum, et eius voluntas appetere illud. Et ideo homo potest beatitudinem adipisci. Apparet etiam idem ex hoc quod homo est capax visionis divinae essentiae, sicut in primo habitum est; in qua quidem visione perfectam hominis beatitudinem consistere diximus.",
+    "fr": "Le mot béatitude exprime l’acquisition du bien parfait. Quiconque donc est capable du bien parfait, peut aussi acquérir la béatitude. Or, que l’homme soit capable du bien parfait, c’est ce qui résulte clairement de ce que son intellect conçoit la pensée du bien universel et parfait, et de ce que sa volonté en a le désir : d’où il suit que l’homme peut acquérir la béatitude. Cela résulte également de ce que l’homme est capable de voir l’essence divine, comme nous l’avons dit dans la première partie, quest. 12, art. 1; et nous savons que la parfaite béatitude consiste dans cette vision de Dieu."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod aliter excedit natura rationalis sensitivam, et aliter intellectualis rationalem. Natura enim rationalis excedit sensitivam quantum ad cognitionis obiectum, quia sensus nullo modo potest cognoscere universale, cuius ratio est cognoscitiva. Sed intellectualis natura excedit rationalem quantum ad modum cognoscendi eandem intelligibilem veritatem, nam intellectualis natura statim apprehendit veritatem, ad quam rationalis natura per inquisitionem rationis pertingit, ut patet ex his quae in primo dicta sunt. Et ideo ad id quod intellectus apprehendit, ratio per quendam motum pertingit. Unde rationalis natura consequi potest beatitudinem, quae est perfectio intellectualis naturae, tamen alio modo quam Angeli. Nam Angeli consecuti sunt eam statim post principium suae conditionis, homines autem per tempus ad ipsam perveniunt. Sed natura sensitiva ad hunc finem nullo modo pertingere potest.",
+     "fr": "Je réponds aux arguments : 1° La nature raisonnable surpasse la nature sensitive d’une autre manière que la nature intellectuelle ne surpasse la nature raisonnable. La nature raisonnable, en effet, surpasse la nature sensitive, par rapport à l’objet même de sa connoissance; car le sens ne peut, en aucune facon, s’élever à l’idée de l’universel, tandis que la raison la perçoit. La nature intellectuelle surpasse la nature raisonnable quant au mode seulement de connoître la vérité intelligible; car la nature intellectuelle saisit tout d’abord la vérité à laquelle la nature raisonnable ne s’élève que par de longs raisonnements, comme nous l’avons expliqué dans la première partie, quest. 79, art. 8 : de telle sorte que l’intellect perçoit immédiatement ce à quoi la raison n’arrive que par des efforts successifs. Mais il suit évidemment de là que la nature raisonnable peut acquérir la béatitude, dans laquelle consiste la perfection de la nature intellectuelle; seulement l’homme l’acquiert d’une autre manière que l’ange. En effet, les anges l’ont acquise aussitôt après leur création, tandis que les hommes n’y parviennent qu’après un certain temps; mais la nature sensitive ne peut jamais y parvenir."
+    },
+    {
+     "la": "Ad secundum dicendum quod homini, secundum statum praesentis vitae, est connaturalis modus cognoscendi veritatem intelligibilem per phantasmata. Sed post huius vitae statum, habet alium modum connaturalem, ut in primo dictum est.",
+     "fr": "2° Sans doute il est dans la nature de l’homme, durant le cours de la vie présente, de ne connoître la vérité intelligible que par le moyen des fantômes; mais, après le temps de cette vie, il lui sera tout aussi naturel de connoître directement cette même vérité, comme nous l’avons dit dans la première partie, quest. 74 et 89."
+    },
+    {
+     "la": "Ad tertium dicendum quod homo non potest transcendere Angelos gradu naturae, ut scilicet naturaliter sit eis superior. Potest tamen eos transcendere per operationem intellectus, dum intelligit aliquid super Angelos esse, quod homines beatificat; quod cum perfecte consequetur, perfecte beatus erit.",
+     "fr": "3° L’homme ne peut pas, sans doute, passer au-dessus des anges par l’élévation même de sa nature, de manière à leur être naturellement supérieur; mais il peut passer au-dessus d’eux par l’opération de son intellect; ce qui a lieu quand il comprend qu’il est au-dessus des anges un être qui rend l’homme heureux, et dont la parfaite possession fera son bonheur parfait."
+    }
+   ],
+   "pages": {
+    "fr": [
+     290,
+     293
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 5 a. 2",
+   "titre": {
+    "la": "Utrum unus homo possit esse beatior altero",
+    "fr": "Un homme peut-il être plus heureux qu’un autre?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod unus homo alio non possit esse beatior. Beatitudo enim est praemium virtutis, ut philosophus dicit in I Ethic. Sed pro operibus virtutum omnibus aequalis merces redditur, dicitur enim Matth. XX, quod omnes qui operati sunt in vinea, acceperunt singulos denarios; quia, ut dicit Gregorius, *aequalem aeternae vitae retributionem sortiti sunt*. Ergo unus non erit alio beatior.",
+     "fr": "Il paroît qu’un homme ne peut pas être plus heureux qu’un autre. 1° La béatitude est la récompense de la vertu, selon la pensée du Philosophe. Mais une égale récompense est accordée à toutes les œuvres de vertu, puisque l’Evangile nous dit, Matth., XX, 10 : « Tous ceux qui travaillèrent à la vigne reçurent chacun un denier; » ce qui signifie, d’après saint Grégoire, Homil., XIX, que « tous les hommes vertueux recevront également la vie éternelle pour récompense. » Donc l’un ne sera pas plus heureux que l’autre."
+    },
+    {
+     "la": "Praeterea, beatitudo est summum bonum. Sed summo non potest esse aliquid maius. Ergo beatitudine unius hominis non potest esse alia maior beatitudo.",
+     "fr": "2° La béatitude est le bien suprême. Mais rien n’est supérieur à ce qu’il y a de suprême. Donc la béatitude d’un homme ne peut être plus grande que la béatitude d’un autre."
+    },
+    {
+     "la": "Praeterea, beatitudo, cum sit perfectum et sufficiens bonum, desiderium hominis quietat. Sed non quietatur desiderium, si aliquod bonum deest quod suppleri possit. Si autem nihil deest quod suppleri possit, non poterit esse aliquid aliud maius bonum. Ergo vel homo non est beatus, vel, si est beatus, non potest alia maior beatitudo esse.",
+     "fr": "3° La béatitude, étant un bien parfait et surabondant, remplit tous les désirs de l’homme; et les désirs de l’homme ne sont remplis que lorsqu’il ne reste plus rien que l’homme puisse acquérir. Mais, quand il ne reste plus rien à acquérir, il ne peut y avoir un bien plus grand. Donc, ou bien l’homme n’est pas heureux, ou bien, s’il est heureux, il ne sauroit y avoir de béatitude plus grande que la sienne."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Ioan. XIV, *in domo patris mei mansiones multae sunt*; per quas, ut Augustinus dicit, *diversae meritorum dignitates intelliguntur in vita aeterna*. Dignitas autem vitae aeternae, quae pro merito datur, est ipsa beatitudo. Ergo sunt diversi gradus beatitudinis, et non omnium est aequalis beatitudo.",
+    "fr": "Mais le Seigneur lui-même nous dit le contraire, Joan., XIV, 2 : « Il y a différentes demeures dans la maison de mon Père; » et ces demeures correspondent, d’après saint Augustin, « aux différents degrés de mérite de ceux qui possèdent la vie éternelle; » car la vie éternelle, dont la gloire est accordée aux hommes selon leur mérite, c’est la béatitude même. Donc il y a différents degrés de béatitude, et tous ne la possèdent pas au même degré."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra dictum est, in ratione beatitudinis duo includuntur, scilicet ipse finis ultimus, qui est summum bonum; et adeptio vel fruitio ipsius boni. Quantum igitur ad ipsum bonum quod est beatitudinis obiectum et causa, non potest esse una beatitudo alia maior, quia non est nisi unum summum bonum, scilicet Deus, cuius fruitione homines sunt beati. Sed quantum ad adeptionem huiusmodi boni vel fruitionem, potest aliquis alio esse beatior, quia quanto magis hoc bono fruitur, tanto beatior est. Contingit autem aliquem perfectius frui Deo quam alium, ex eo quod est melius dispositus vel ordinatus ad eius fruitionem. Et secundum hoc potest aliquis alio beatior esse.",
+    "fr": "Suivant une distinction que nous avons déjà établie, l’idée de béatitude renferme deux choses; d’abord la fin dernière elle-même, c’est-à-dire, le souverain bien, puis l’acquisition ou jouissance de ce bien. Quant à ce bien qui est l’objet et la cause de la béatitude, il est évident que l’un ne peut pas être plus heureux que l’autre, puisqu’il n’y a qu’un bien suprême, qui est Dieu, dont la possession fait seule le bonheur de l’homme. Mais quant à l’acquisition ou jouissance de ce bien, l’un peut être plus heureux que l’autre; car plus on en jouit pleinement, plus on est heureux. Or, il arrive qu’un homme jouit de Dieu plus parfaitement qu’un autre, parce qu’il rentre d’une manière plus parfaite dans l’ordre de cette affection : et c’est ainsi que l’un peut être plus heureux que l’autre."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod unitas denarii significat unitatem beatitudinis ex parte obiecti. Sed diversitas mansionum significat diversitatem beatitudinis secundum diversum gradum fruitionis.",
+     "fr": "Je réponds aux arguments : 1° Le même denier donné aux ouvriers représente l’unité de la béatitude sous le rapport de l’objet; et la diversité des demeures dans la maison du Père céleste représente les différents degrés de béatitude, sous le rapport de la jouissance."
+    },
+    {
+     "la": "Ad secundum dicendum quod beatitudo dicitur esse summum bonum, inquantum est summi boni perfecta possessio sive fruitio.",
+     "fr": "2° La béatitude est appelée le bien suprême, comme étant la parfaite possession ou la jouissance de ce bien."
+    },
+    {
+     "la": "Ad tertium dicendum quod nulli beato deest aliquod bonum desiderandum, cum habeat ipsum bonum infinitum, quod est bonum omnis boni, ut Augustinus dicit. Sed dicitur aliquis alio beatior, ex diversa eiusdem boni participatione. Additio autem aliorum bonorum non auget beatitudinem, unde Augustinus dicit, in V Confess., *qui te et alia novit, non propter illa beatior, sed propter te solum beatus*.",
+     "fr": "3° L’homme qui jouit de la béatitude ne manque d’aucun bien qu’il puisse désirer, puisqu’il possède le bien infini qui est « le bien de tous les biens, » selon l’expression de saint Augustin. Mais nous disons que l’un est plus heureux que l’autre, d’après leur différente participation à ce bien suprême; et l’addition d’un autre bien quelconque ne sauroit accroître la béatitude, ce qui fait dire à saint Augustin, Confes., V, 6 : « Celui qui vous connoît et connoît en même temps les autres choses, n’est pas rendu plus heureux par ces choses qu’il connoît; vous seul faites son bonheur. »"
+    }
+   ],
+   "pages": {
+    "fr": [
+     293,
+     295
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 5 a. 3",
+   "titre": {
+    "la": "Utrum aliquis in hac vita possit esse beatus",
+    "fr": "Un homme peut-il avoir la béatitude dans cette vie?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod beatitudo possit in hac vita haberi. Dicitur enim in Psalmo CXVIII, *beati immaculati in via, qui ambulant in lege domini*. Hoc autem in hac vita contingit. Ergo aliquis in hac vita potest esse beatus.",
+     "fr": "Il paroît que la béatitude peut être obtenue dès cette vie. 1° Le Prophète dit, Ps. CXVIII, 1 : « Heureux ceux qui se gardent de toute souillure dans la voie, et qui marchent dans la loi du Seigneur. » Or, cela a lieu dans la vie présente. Donc un homme peut avoir la béatitude dès cette vie."
+    },
+    {
+     "la": "Praeterea, imperfecta participatio summi boni non adimit rationem beatitudinis, alioquin unus non esset alio beatior. Sed in hac vita homines possunt participare summum bonum, cognoscendo et amando Deum, licet imperfecte. Ergo homo in hac vita potest esse beatus.",
+     "fr": "2° Une participation imparfaite au bien suprême n’exclut pas l’idée de la béatitude; car, sans cela, l’un ne seroit pas plus heureux que l’autre. Or, les hommes peuvent, dès cette vie, participer au bien suprême, puisqu’ils connoissent et aiment Dieu, bien que d’une manière imparfaite. Donc l’homme peut avoir la béatitude dès cette vie."
+    },
+    {
+     "la": "Praeterea, quod a pluribus dicitur, non potest totaliter falsum esse, videtur enim esse naturale quod in pluribus est; natura autem non totaliter deficit. Sed plures ponunt beatitudinem in hac vita, ut patet per illud Psalmi CXLIII, *beatum dixerunt populum cui haec sunt*, scilicet praesentis vitae bona. Ergo aliquis in hac vita potest esse beatus.",
+     "fr": "3° Ce qui est dit par la majeure partie des hommes ne sauroit être entièrement faux; car ce qui existe dans le plus grand nombre appartient évidemment à la nature, et la nature n’est jamais complètement en défaut. Or, la plupart des hommes placent la béatitude dans cette vie, comme on le voit par cette parole de l’Ecriture, Ps. CXLIII, 15 : « Ils ont proclamé heureux le peuple qui possède ces biens, » à savoir, les biens de la vie présente. Donc il est des hommes qui peuvent être heureux ici-bas."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Iob XIV, *homo natus de muliere, brevi vivens tempore, repletur multis miseriis*. Sed beatitudo excludit miseriam. Ergo homo in hac vita non potest esse beatus.",
+    "fr": "Mais le contraire se trouve renfermé dans cette autre parole, Job, XIV, 1 : « L’homme né de la femme vit peu de temps, et sa vie est remplie de beaucoup de misères. » Or, la béatitude exclut la misère. Donc il ne sauroit y avoir de béatitude dans cette vie."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod aliqualis beatitudinis participatio in hac vita haberi potest, perfecta autem et vera beatitudo non potest haberi in hac vita. Et hoc quidem considerari potest dupliciter. Primo quidem, ex ipsa communi beatitudinis ratione. Nam beatitudo, cum sit perfectum et sufficiens bonum, omne malum excludit, et omne desiderium implet. In hac autem vita non potest omne malum excludi. Multis enim malis praesens vita subiacet, quae vitari non possunt, et ignorantiae ex parte intellectus, et inordinatae affectioni ex parte appetitus, et multiplicibus poenalitatibus ex parte corporis; ut Augustinus diligenter prosequitur XIX de Civ. Dei. Similiter etiam desiderium boni in hac vita satiari non potest. Naturaliter enim homo desiderat permanentiam eius boni quod habet. Bona autem praesentis vitae transitoria sunt, cum et ipsa vita transeat, quam naturaliter desideramus, et eam perpetuo permanere vellemus, quia naturaliter homo refugit mortem. Unde impossibile est quod in hac vita vera beatitudo habeatur. Secundo, si consideretur id in quo specialiter beatitudo consistit, scilicet visio divinae essentiae, quae non potest homini provenire in hac vita, ut in primo ostensum est. Ex quibus manifeste apparet quod non potest aliquis in hac vita veram et perfectam beatitudinem adipisci.",
+    "fr": "Il peut bien exister dans cette vie une certaine participation à la béatitude; mais la véritable et parfaite béatitude ne s’y rencontre pas. C’est ce que nous pouvons démontrer de deux manières : d’abord, par la notion même de la béatitude. Car la béatitude étant un bien parfait et surabondant, exclut tous les maux et remplit tous les désirs. Or, d’un côte, il n’est pas possible d’éviter tous les maux dans la vie présente; elle est sujette à des maux inévitables, au mal de l’ignorance, de la part de l’intellect, au mal des affections désordonnées, de la part de l’appétit, aux innombrables souffrances qui lui viennent du corps, comme saint Augustin nous le montre avec tant de vérité, De Civit. Dei, XIX, 5, 6, etc. D’un autre côté, le désir que nous avons du bien ne peut jamais être satisfait ici-bas; car l’homme désire naturellement la durée du bien qu’il possède; et les biens de la vie présente sont passagers, puisque la vie elle-même est si rapide, et trompe ainsi le désir naturel que nous avons de la voir durer toujours, à cause de l’horreur, également naturelle, que la mort nous inspire : il est donc impossible que la vraie béatitude se trouve dans la vie présente. Cette même vérité résulte, en second lieu, de la considération de l’objet dans lequel la béatitude consiste, à savoir, de la vision de Dieu, vision que l’homme ne peut obtenir dans la vie présente, comme nous l’avons démontré dans la première partie. Il est manifeste, d’après tout cela, que nul ne peut, dans cette vie, posséder la véritable et parfaite béatitude."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod beati dicuntur aliqui in hac vita, vel propter spem beatitudinis adipiscendae in futura vita, secundum illud Rom. VIII, *spe salvi facti sumus*, vel propter aliquam participationem beatitudinis, secundum aliqualem summi boni fruitionem.",
+     "fr": "Je réponds aux arguments : 1° Certains hommes sont appelés heureux dans cette vie, soit à cause de l’espoir qu’ils ont d’acquérir la béatitude dans la vie future, conformément à ces paroles de saint Paul, Rom., VIII, 24 : « C’est par l’espérance que nous sommes sauvés; » soit à cause d’une certaine participation à la béatitude et une sorte d’avant-goût du bien suprême."
+    },
+    {
+     "la": "Ad secundum dicendum quod participatio beatitudinis potest esse imperfecta dupliciter. Uno modo, ex parte ipsius obiecti beatitudinis, quod quidem secundum sui essentiam non videtur. Et talis imperfectio tollit rationem verae beatitudinis. Alio modo potest esse imperfecta ex parte ipsius participantis, qui quidem ad ipsum obiectum beatitudinis secundum seipsum attingit, scilicet Deum, sed imperfecte, per respectum ad modum quo Deus seipso fruitur. Et talis imperfectio non tollit veram rationem beatitudinis, quia, cum beatitudo sit operatio quaedam, ut supra dictum est, vera ratio beatitudinis, consideratur ex obiecto, quod dat speciem actui, non autem ex subiecto.",
+     "fr": "2° La participation à la béatitude peut avoir deux genres d’imperfection : d’abord, de la part de l’objet même de la béatitude, quand cet objet ne peut être vu dans son essence : et une telle imperfection détruit l’idée de la vraie béatitude. La béatitude peut être imparfaite, en second lieu, de la part de celui qui y participe, puisqu’il n’atteint l’objet de sa béatitude, c’est-à-dire, Dieu, que selon sa capacité relative, d’une manière par conséquent imparfaite, eu égard à la manière dont Dieu jouit de lui-même : et une telle imperfection ne détruit pas l’idée de la béatitude; car la béatitude étant une opération, comme nous l’avons dit, et comme l’objet spécifie l’acte, c’est d’après l’objet, et non d’après le sujet, qu’on doit se former l’idée vraie de la béatitude."
+    },
+    {
+     "la": "Ad tertium dicendum quod homines reputant in hac vita esse aliquam beatitudinem, propter aliquam similitudinem verae beatitudinis. Et sic non ex toto in sua aestimatione deficiunt.",
+     "fr": "3° Si les hommes se persuadent qu’il existe une certaine béatitude dans cette vie, c’est parce qu’ils y voient une image de la vraie béatitude; et, dans ce sens, leur idée n’est pas entièrement fausse."
+    }
+   ],
+   "pages": {
+    "fr": [
+     295,
+     297
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 5 a. 4",
+   "titre": {
+    "la": "Utrum beatitudo habita possit amitti",
+    "fr": "La béatitude une fois acquise peut-elle se perdre?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod beatitudo possit amitti. Beatitudo enim est perfectio quaedam. Sed omnis perfectio inest perfectibili secundum modum ipsius. Cum igitur homo secundum suam naturam sit mutabilis, videtur quod beatitudo mutabiliter ab homine participetur. Et ita videtur quod homo beatitudinem possit amittere.",
+     "fr": "Il paroît que la béatitude peut se perdre. 1° La béatitude est une certaine perfection. Or, toute perfection existe dans son sujet selon le mode d’être de ce sujet même. Mais l’homme étant variable de sa nature, ne semble pouvoir participer à la béatitude que d’une manière variable. Donc il semble aussi que l’homme puisse perdre la béatitude."
+    },
+    {
+     "la": "Praeterea, beatitudo consistit in actione intellectus, qui subiacet voluntati. Sed voluntas se habet ad opposita. Ergo videtur quod possit desistere ab operatione qua homo beatificatur, et ita homo desinet esse beatus.",
+     "fr": "2° La béatitude consiste dans une opération de l’intellect, et l’intellect est soumis à la volonté. Or, la volonté s’applique aux contraires. Donc elle peut se désister de l’opération qui fait la béatitude de l’homme; et l’homme peut ainsi perdre sa béatitude."
+    },
+    {
+     "la": "Praeterea, principio respondet finis. Sed beatitudo hominis habet principium, quia homo non semper fuit beatus. Ergo videtur quod habeat finem.",
+     "fr": "3° La fin correspond toujours au commencement. Or, la béatitude de l’homme a un commencement, puisque l’homme n’a pas toujours été heureux. Donc il semble qu’elle doive avoir une fin."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Matth. XXV, de iustis, quod ibunt in vitam aeternam; quae, ut dictum est, est beatitudo sanctorum. Quod autem est aeternum, non deficit. Ergo beatitudo non potest amitti.",
+    "fr": "Mais le contraire est ainsi énoncé dans l’Evangile, Matth., XXV, 46 : « Ceux-ci (les justes) iront dans la vie éternelle; » vie qui n’est autre, comme nous l’avons dit, que la béatitude des saints. Or, ce qui est éternel ne sauroit finir. Donc l’homme ne sauroit perdre sa béatitude."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, si loquamur de beatitudine imperfecta, qualis in hac vita potest haberi, sic potest amitti. Et hoc patet in felicitate contemplativa, quae amittitur vel per oblivionem, puta cum corrumpitur scientia ex aliqua aegritudine; vel etiam per aliquas occupationes, quibus totaliter abstrahitur aliquis a contemplatione. Patet etiam idem in felicitate activa, voluntas enim hominis transmutari potest, ut in vitium degeneret a virtute, in cuius actu principaliter consistit felicitas. Si autem virtus remaneat integra, exteriores transmutationes possunt quidem beatitudinem talem perturbare, inquantum impediunt multas operationes virtutum, non tamen possunt eam totaliter auferre, quia adhuc remanet operatio virtutis, dum ipsas adversitates homo laudabiliter sustinet. Et quia beatitudo huius vitae amitti potest, quod videtur esse contra rationem beatitudinis; ideo philosophus dicit, in I Ethic., aliquos esse in hac vita beatos, non simpliciter, sed sicut homines quorum natura mutationi subiecta est. Si vero loquamur de beatitudine perfecta quae expectatur post hanc vitam, sciendum est quod Origenes posuit, quorundam Platonicorum errorem sequens, quod post ultimam beatitudinem homo potest fieri miser. Sed hoc manifeste apparet esse falsum dupliciter. Primo quidem, ex ipsa communi ratione beatitudinis. Cum enim ipsa beatitudo sit perfectum bonum et sufficiens, oportet quod desiderium hominis quietet, et omne malum excludat. Naturaliter autem homo desiderat retinere bonum quod habet, et quod eius retinendi securitatem obtineat, alioquin necesse est quod timore amittendi, vel dolore de certitudine amissionis, affligatur. Requiritur igitur ad veram beatitudinem quod homo certam habeat opinionem bonum quod habet, nunquam se amissurum. Quae quidem opinio si vera sit, consequens est quod beatitudinem nunquam amittet. Si autem falsa sit, hoc ipsum est quoddam malum, falsam opinionem habere, nam falsum est malum intellectus, sicut verum est bonum ipsius, ut dicitur in VI Ethic. Non igitur iam vere erit beatus, si aliquod malum ei inest. Secundo idem apparet, si consideretur ratio beatitudinis in speciali. Ostensum est enim supra quod perfecta beatitudo hominis in visione divinae essentiae consistit. Est autem impossibile quod aliquis videns divinam essentiam, velit eam non videre. Quia omne bonum habitum quo quis carere vult, aut est insufficiens, et quaeritur aliquid sufficientius loco eius, aut habet aliquod incommodum annexum, propter quod in fastidium venit. Visio autem divinae essentiae replet animam omnibus bonis, cum coniungat fonti totius bonitatis, unde dicitur in Psalmo XVI, *satiabor cum apparuerit gloria tua*; et Sap. VII, dicitur, *venerunt mihi omnia bona pariter cum illa*, scilicet cum contemplatione sapientiae. Similiter etiam non habet aliquod incommodum adiunctum, quia de contemplatione sapientiae dicitur, Sap. VIII, *non habet amaritudinem conversatio illius, nec taedium convictus eius*. Sic ergo patet quod propria voluntate beatus non potest beatitudinem deserere. Similiter etiam non potest eam perdere, Deo subtrahente. Quia, cum subtractio beatitudinis sit quaedam poena, non potest talis subtractio a Deo, iusto iudice, provenire, nisi pro aliqua culpa, in quam cadere non potest qui Dei essentiam videt, cum ad hanc visionem ex necessitate sequatur rectitudo voluntatis, ut supra ostensum est. Similiter etiam nec aliquod aliud agens potest eam subtrahere. Quia mens Deo coniuncta super omnia alia elevatur; et sic ab huiusmodi coniunctione nullum aliud agens potest ipsam excludere. Unde inconveniens videtur quod per quasdam alternationes temporum transeat homo de beatitudine ad miseriam, et e converso, quia huiusmodi temporales alternationes esse non possunt, nisi circa ea quae subiacent tempori et motui.",
+    "fr": "Si par béatitude on entend cette béatitude imparfaite dont on peut jouir ici-bas, il faut avouer que l’homme peut la perdre. La félicité qui se trouve dans la contemplation peut d’abord se perdre, soit par l’oubli ou par la destruction de la science, destruction qu’une maladie suffit seule à causer, soit par les occupations, quand elles détournent entièrement une ame de la vie contemplative. La félicité de la vie active est également sujette à se perdre; car la volonté de l’homme peut changer en abandonnant le chemin de la vertu, dans l’exercice de laquelle consiste principalement cette félicité; et si la vertu demeure inaltérable, les impressions du dehors peuvent encore en troubler le bonheur, puisqu’elles empêchent plusieurs opérations vertueuses; il est vrai cependant qu’elles ne peuvent pas la détruire en totalité, puisque c’est encore par une opération de la vertu que l’homme supporte avec honneur les adversités elles-mêmes. Par conséquent, comme la béatitude de cette vie peut se perdre, ce qui semble détruire la notion même de la béatitude, le Philosophe a pu dire, comme nous l’avons déjà rapporté : « Certains hommes peuvent être heureux dans cette vie, non d’une manière absolue, mais comme il convient à des hommes, » c’est-à-dire, à des êtres sujets au changement. Si par béatitude on entend, au contraire, cette béatitude parfaite qui nous est promise pour une autre vie, Origène suppose encore, entraîné qu’il étoit par les opinions de certains platoniciens, que l’homme peut tomber dans le malheur, même après avoir obtenu cette dernière béatitude. Mais l’erreur de cette opinion se démontre par deux raisons principales.\n\nLa première raison est tirée de l’essence même de la béatitude. En effet, la béatitude étant, comme nous l’avons dit, un bien parfait et surabondant, elle doit nécessairement contenter tous les désirs de l’homme et repousser toutes sortes de maux. Mais l’homme désire naturellement garder le bien qu’il possède, il veut même avoir la sécurité de cette possession; car, sans cela, la crainte de perdre ce bien, et plus encore, la certitude de le perdre, sont pour lui une source de tristesse. La véritable béatitude exige donc qu’un homme ait la conviction bien profonde qu’il ne perdra jamais l’objet de son bonheur. Si cette conviction repose sur la vérité, il est évident que l’homme ne sauroit perdre la béatitude; et si ce n’est là qu’une fausse opinion, cela même est un mal, car le faux est le mal de l’intellect, comme le vrai est son bien, ainsi que le dit Aristote. Il n’y a donc pas de béatitude pour celui qui est sujet à un mal quelconque.\n\nLa seconde raison se tire encore de l’essence de la béatitude, mais considérée en particulier. Nous avons déjà montré que la parfaite béatitude de l’homme consiste dans la vision de l’essence divine. Or il est impossible qu’un être, voyant l’essence divine, veuille ne plus la voir; car un bien obtenu, et dont on veut se dépouiller, accuse par là même quelque défaut; ou il est insuffisant, et l’on en cherche un plus complet, ou il est accompagné de quelque déplaisir, et c’est à cause de cela qu’on le prend en dégoût. Mais la vision de l’essence divine remplit l’ame de toutes sortes de biens, en l’unissant à la source de toute bonté : c’est ce qui fait dire au Psalmiste, Ps. XVI, 15 : « Je serai rassasié lorsque votre gloire m’aura apparu; » et au Sage, Sapient., VII, 11 : « Tous les biens me sont venus avec elle, » c’est-à-dire, avec la contemplation de la divine sagesse. De plus, cette vision n’entraîne aucun déplaisir; car c’est d’elle qu’il est encore dit, Sapient., VIII, 16 : « Sa conversation ne renferme aucune amertume, et la vie qu’elle anime n’a point d’ennui. » Il résulte donc clairement de là que l’être heureux ne sauroit, par sa propre volonté, renoncer à la béatitude. Dieu ne peut pas non plus la lui ravir; car la perte de la béatitude étant un châtiment, Dieu, qui est la justice même, ne peut la ravir à sa créature, si ce n’est pour une faute commise; mais celui qui voit Dieu ne peut pas commettre de faute, puisque la droiture de la volonté est la conséquence nécessaire de cette vision, ainsi que nous l’avons montré dans la question précédente. Aucun autre agent ne peut en outre porter atteinte à la béatitude, car l’ame unie à Dieu est par là même élevée au-dessus de toutes les autres choses, et, par suite, aucun agent ne peut briser cette union. Il répugne donc de supposer que par les vicissitudes des temps, l’homme puisse passer de la béatitude au malheur, et réciproquement; car ces sortes de vicissitudes ne peuvent agir que sur les choses soumises au temps et au mouvement."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod beatitudo est perfectio consummata, quae omnem defectum excludit a beato. Et ideo absque mutabilitate advenit eam habenti, faciente hoc virtute divina, quae hominem sublevat in participationem aeternitatis transcendentis omnem mutationem.",
+     "fr": "Je réponds aux arguments : 1° La béatitude est la perfection consommée, et ne comporte aucun défaut dans celui qui la possède : aussi exclut-elle toute idée de mutabilité, la puissance divine élevant ainsi la nature humaine à la participation de son éternité, et la mettant au-dessus de toute vicissitude."
+    },
+    {
+     "la": "Ad secundum dicendum quod voluntas ad opposita se habet in his quae ad finem ordinantur, sed ad ultimum finem naturali necessitate ordinatur. Quod patet ex hoc, quod homo non potest non velle esse beatus.",
+     "fr": "2° La volonté se rapporte aux contraires dans les choses qui conduisent à la fin; mais, quant à la fin dernière, la volonté s’y trouve nécessairement dirigée par sa nature, puisque l’homme ne peut pas ne pas vouloir être heureux."
+    },
+    {
+     "la": "Ad tertium dicendum quod beatitudo habet principium ex conditione participantis, sed caret fine, propter conditionem boni cuius participatio facit beatum. Unde ab alio est initium beatitudinis; et ab alio est quod caret fine.",
+     "fr": "3° La béatitude a un commencement, par la raison qu’elle est une participation; mais elle n’a pas de fin en vertu du bien même qui est l’objet de la béatitude : ainsi donc c’est pour une cause que la béatitude a un commencement, et c’est pour une autre cause qu’elle n’a pas de fin."
+    }
+   ],
+   "pages": {
+    "fr": [
+     298,
+     301
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 5 a. 5",
+   "titre": {
+    "la": "Utrum homo per sua naturalia possit acquirere beatitudinem",
+    "fr": "L’homme peut-il par ses forces naturelles acquérir la béatitude?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod homo per sua naturalia possit beatitudinem consequi. Natura enim non deficit in necessariis. Sed nihil est homini tam necessarium quam id per quod finem ultimum consequitur. Ergo hoc naturae humanae non deest. Potest igitur homo per sua naturalia beatitudinem consequi.",
+     "fr": "Il paroît que l’homme peut, par ses forces naturelles, acquérir la béatitude. 1° La nature ne fait pas défaut dans les choses nécessaires, comme nous l’avons dit plusieurs fois à la suite du Philosophe. Or, rien n’est plus nécessaire à l’homme que ce par quoi il obtient sa fin dernière. Donc cela ne fait pas défaut à la nature humaine; et, par conséquent aussi, l’homme, au moyen de ses forces naturelles, peut acquérir la béatitude."
+    },
+    {
+     "la": "Praeterea, homo, cum sit nobilior irrationalibus creaturis, videtur esse sufficientior. Sed irrationales creaturae per sua naturalia possunt consequi suos fines. Ergo multo magis homo per sua naturalia potest beatitudinem consequi.",
+     "fr": "2° L’homme étant supérieur aux créatures privées de raison, doit pouvoir mieux qu’elles se suffire à lui-même. Or, les créatures privées de raison parviennent à leur fin par leurs seules forces naturelles. Donc, à plus forte raison, l’homme peut-il, de la même manière, acquérir la béatitude."
+    },
+    {
+     "la": "Praeterea, beatitudo est operatio perfecta, secundum philosophum. Eiusdem autem est incipere rem, et perficere ipsam. Cum igitur operatio imperfecta, quae est quasi principium in operationibus humanis, subdatur naturali hominis potestati, qua suorum actuum est dominus; videtur quod per naturalem potentiam possit pertingere ad operationem perfectam, quae est beatitudo.",
+     "fr": "3° La béatitude est une opération parfaite, comme nous l’avons dit avec les expressions mêmes du Philosophe. Or, il appartient au même être de commencer et de perfectionner une œuvre. Donc, puisque l’opération imparfaite, qui est comme le commencement des opérations humaines, dépend du pouvoir naturel de l’homme, du pouvoir qui rend l’homme maître de ses actions, il semble que, par ce même pouvoir naturel, l’homme doive s’élever à l’opération parfaite, qui est la béatitude."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, homo est principium naturaliter actuum suorum per intellectum et voluntatem. Sed ultima beatitudo sanctis praeparata, excedit intellectum hominis et voluntatem, dicit enim apostolus, I ad Cor. II, *oculus non vidit, et auris non audivit, et in cor hominis non ascendit, quae praeparavit Deus diligentibus se*. Ergo homo per sua naturalia non potest beatitudinem consequi.",
+    "fr": "Mais c’est le contraire qu’il faut dire. En effet, c’est par son intellect et sa volonté que l’homme est naturellement le principe de ses actions. Or, la dernière béatitude promise aux saints dépasse l’intellect et la volonté de l’homme; ce que nous voyons par ces paroles de l’Apôtre, I Corinth., II, 9 : « L’œil de l’homme n’a pas vu, son oreille n’a pas entendu, son cœur ne peut comprendre le bonheur que Dieu a préparé pour ceux qui l’aiment. » Donc l’homme, avec ses seules forces naturelles, ne peut pas acquérir la béatitude."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod beatitudo imperfecta quae in hac vita haberi potest, potest ab homine acquiri per sua naturalia, eo modo quo et virtus, in cuius operatione consistit, de quo infra dicetur. Sed beatitudo hominis perfecta, sicut supra dictum est, consistit in visione divinae essentiae. Videre autem Deum per essentiam est supra naturam non solum hominis, sed etiam omnis creaturae, ut in primo ostensum est. Naturalis enim cognitio cuiuslibet creaturae est secundum modum substantiae eius, sicut de intelligentia dicitur in libro de causis, quod *cognoscit ea quae sunt supra se, et ea quae sunt infra se, secundum modum substantiae suae*. Omnis autem cognitio quae est secundum modum substantiae creatae, deficit a visione divinae essentiae, quae in infinitum excedit omnem substantiam creatam. Unde nec homo, nec aliqua creatura, potest consequi beatitudinem ultimam per sua naturalia.",
+    "fr": "La béatitude imparfaite, telle qu’elle existe ici-bas, peut être acquise par l’homme, avec les seules ressources de sa nature, de la même manière que la vertu dans laquelle cette béatitude consiste; ce dont nous aurons à parler plus bas, question 13. Mais la béatitude parfaite de l’homme consiste, comme nous l’avons dit plusieurs fois, dans la vision de l’essence divine : et voir Dieu par son essence, est une chose qui dépasse non-seulement la nature de l’homme, mais encore celle de tout être créé, ainsi que nous l’avons montré dans la première partie, quest. 2, art. 4. Or, la connoissance naturelle de chaque créature est nécessairement conforme à sa substance, comme on l’a dit de l’intelligence, De Causis : « Elle connoît les choses qui sont au-dessus d’elle, et celles qui sont au-dessous, d’une manière conforme à sa propre substance. » Mais une connoissance simplement conforme à une substance créée, ne peut atteindre à la vision de l’essence divine, puisque celle-ci dépasse infiniment toute substance créée. Donc ni l’homme ni aucune créature ne peuvent acquérir la suprême béatitude par leurs seules forces naturelles."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, sicut natura non deficit homini in necessariis, quamvis non dederit sibi arma et tegumenta sicut aliis animalibus quia dedit ei rationem et manus, quibus possit haec sibi conquirere; ita nec deficit homini in necessariis, quamvis non daret sibi aliquod principium quo posset beatitudinem consequi; hoc enim erat impossibile. Sed dedit ei liberum arbitrium, quo possit converti ad Deum, qui eum faceret beatum. *Quae enim per amicos possumus, per nos aliqualiter possumus*, ut dicitur in III Ethic.",
+     "fr": "Je réponds aux arguments : 1° De même que la nature ne fait pas défaut à l’homme dans les choses nécessaires, quoiqu’elle ne l’ait pas pourvu d’armes et de vêtements, comme cela a lieu pour le reste des animaux, car elle lui a donné la raison et les mains, par lesquelles il peut tout se procurer : de même la nature ne fait pas défaut à l’homme dans les choses nécessaires, quoiqu’elle ne lui ait pas donné un moyen pour acquérir la béatitude, puisque c’étoit là une chose impossible; car elle lui a donné le libre arbitre, par lequel il peut se retourner vers Dieu, source de béatitude; et le Philosophe dit : « Ce que nous pouvons par nos amis, nous le pouvons en quelque sorte par nous-mêmes. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod nobilioris conditionis est natura quae potest consequi perfectum bonum, licet indigeat exteriori auxilio ad hoc consequendum, quam natura quae non potest consequi perfectum bonum, sed consequitur quoddam bonum imperfectum, licet ad consecutionem eius non indigeat exteriori auxilio, ut philosophus dicit in II de caelo. Sicut melius est dispositus ad sanitatem qui potest consequi perfectam sanitatem, licet hoc sit per auxilium medicinae; quam qui solum potest consequi quandam imperfectam sanitatem, sine medicinae auxilio. Et ideo creatura rationalis, quae potest consequi perfectum beatitudinis bonum, indigens ad hoc divino auxilio, est perfectior quam creatura irrationalis, quae huiusmodi boni non est capax, sed quoddam imperfectum bonum consequitur virtute suae naturae.",
+     "fr": "2° La nature qui peut acquérir le bien parfait, quoiqu’ayant besoin pour cela d’un secours extérieur, est d’une condition supérieure à celle de la nature qui ne peut pas acquérir le bien parfait, quoiqu’elle puisse acquérir un bien imparfait, sans même avoir besoin pour cela d’un secours extérieur : ainsi celui-là est dans de meilleures dispositions par rapport à la santé, qui peut recouvrer une santé parfaite, bien que ce soit par le secours de la médecine, que celui qui peut uniquement recouvrer une santé imparfaite sans ce même secours. Voilà pourquoi la créature raisonnable, pouvant acquérir le bien parfait, dans lequel consiste la béatitude, tout en ayant besoin, pour cela, du secours divin, est par là même supérieure à la créature privée de raison, et qui n’est pas capable d’un tel bien, quoique pouvant du reste acquérir un bien imparfait par les seules forces de sa nature."
+    },
+    {
+     "la": "Ad tertium dicendum quod, quando imperfectum et perfectum sunt eiusdem speciei, ab eadem virtute causari possunt. Non autem hoc est necesse, si sunt alterius speciei, non enim quidquid potest causare dispositionem materiae, potest ultimam perfectionem conferre. Imperfecta autem operatio, quae subiacet naturali hominis potestati, non est eiusdem speciei cum operatione illa perfecta quae est hominis beatitudo, cum operationis species dependeat ex obiecto. Unde ratio non sequitur.",
+     "fr": "3° Quand l’imparfait et le parfait sont de la même espèce, ils peuvent procéder de la même puissance ou de la même cause; mais il n’en est pas nécessairement de même quand ils n’appartiennent pas à la même espèce : ainsi la puissance capable de disposer la matière, ne l’est pas toujours de donner la dernière perfection. Or, l’opération imparfaite qui dépend de la puissance naturelle de l’homme, n’est pas de la même espèce que l’opération parfaite dans laquelle consiste la béatitude, puisque c’est l’objet qui détermine l’espèce de l’opération : cet argument n’a donc pas ici de valeur."
+    }
+   ],
+   "pages": {
+    "fr": [
+     301,
+     304
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 5 a. 6",
+   "titre": {
+    "la": "Utrum homo consequatur beatitudinem per actionem alicuius superioris creaturae",
+    "fr": "L’homme acquiert-il la béatitude par l’action d’une créature supérieure à lui?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod homo possit fieri beatus per actionem alicuius superioris creaturae, scilicet Angeli. Cum enim duplex ordo inveniatur in rebus, unus partium universi ad invicem, alius totius universi ad bonum quod est extra universum; primus ordo ordinatur ad secundum sicut ad finem, ut dicitur XII Metaphys.; sicut ordo partium exercitus ad invicem est propter ordinem totius exercitus ad ducem. Sed ordo partium universi ad invicem attenditur secundum quod superiores creaturae agunt in inferiores, ut in primo dictum est, beatitudo autem consistit in ordine hominis ad bonum quod est extra universum, quod est Deus. Ergo per actionem superioris creaturae, scilicet Angeli, in hominem, homo beatus efficitur.",
+     "fr": "Il paroît que l’homme peut acquérir la béatitude par l’action d’une créature supérieure à lui, c’est-à-dire, de l’ange. 1° Comme il existe deux sortes d’ordres dans les êtres, l’ordre réciproque des diverses parties de l’univers, et l’ordre de l’univers lui-même, par rapport au bien placé en dehors de l’universalité des créatures, le premier de ces ordres se rapporte au second comme à sa fin : ainsi l’ordre réciproque des diverses parties d’une armée a pour fin l’ordre qui rattache cette armée à son chef. Mais l’ordre réciproque des diverses parties de l’univers consiste surtout en ce que les créatures supérieures agissent sur les inférieures, comme nous l’avons dit dans la première partie, quest. 100, art. 1. Et la béatitude consiste dans l’ordre qui met l’homme en rapport avec le bien placé en dehors de l’univers, c’est-à-dire, avec Dieu. Donc c’est par l’action d’une créature supérieure, de l’ange, par conséquent, que l’homme acquiert la béatitude."
+    },
+    {
+     "la": "Praeterea, quod est in potentia tale, potest reduci in actum per id quod est actu tale, sicut quod est potentia calidum, fit actu calidum per id quod est actu calidum. Sed homo est in potentia beatus. Ergo potest fieri actu beatus per Angelum, qui est actu beatus.",
+     "fr": "2° Une chose telle en puissance peut être réduite en acte par une autre chose qui est elle-même telle en acte : ainsi ce qui est chaud en puissance devient chaud en acte par l’action d’une chose actuellement chaude elle-même. Or, l’homme est heureux en puissance. Donc il peut être rendu heureux en acte par l’action de l’ange, qui est lui-même actuellement heureux."
+    },
+    {
+     "la": "Praeterea, beatitudo consistit in operatione intellectus, ut supra dictum est. Sed Angelus potest illuminare intellectum hominis, ut in primo habitum est. Ergo Angelus potest facere hominem beatum.",
+     "fr": "3° La béatitude consiste dans l’opération de l’intellect, nous l’avons dit. Or, nous avons dit également que l’ange peut illuminer l’intellect de l’homme. Donc l’ange peut rendre l’homme heureux."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur in Psalmo LXXXIII, *gratiam et gloriam dabit dominus*.",
+    "fr": "Mais le contraire est exprimé dans ce mot de l’Ecriture, Ps. LXXXIII, 12 : « C’est le Seigneur qui donnera la grace et la gloire. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, cum omnis creatura naturae legibus sit subiecta, utpote habens limitatam virtutem et actionem; illud quod excedit naturam creatam, non potest fieri virtute alicuius creaturae. Et ideo si quid fieri oporteat quod sit supra naturam, hoc fit immediate a Deo; sicut suscitatio mortui, illuminatio caeci, et cetera huiusmodi. Ostensum est autem quod beatitudo est quoddam bonum excedens naturam creatam. Unde impossibile est quod per actionem alicuius creaturae conferatur, sed homo beatus fit solo Deo agente, si loquamur de beatitudine perfecta. Si vero loquamur de beatitudine imperfecta, sic eadem ratio est de ipsa et de virtute, in cuius actu consistit.",
+    "fr": "Toute créature étant soumise aux lois de la nature, et n’ayant qu’une vertu et une action limitées, ce qui s’élève au-dessus de la nature ne sauroit avoir lieu par la puissance d’une créature quelconque; cela doit venir immédiatement de Dieu, ainsi, par exemple, la résurrection d’un mort, la vue rendue à un aveugle, et autres faits du même genre. Or, nous avons déjà montré que la béatitude est un bien supérieur à toute nature créée : il est donc impossible que la béatitude soit procurée à l’homme par l’action d’une créature; Dieu seul peut donner à l’homme la béatitude parfaite. Quant à la béatitude imparfaite, il faut dire d’elle ce que nous disons de la vertu, dans l’acte de laquelle elle consiste."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod plerumque contingit in potentiis activis ordinatis, quod perducere ad ultimum finem pertinet ad supremam potentiam, inferiores vero potentiae coadiuvant ad consecutionem illius ultimi finis disponendo, sicut ad artem gubernativam, quae praeest navifactivae, pertinet usus navis, propter quem navis ipsa fit. Sic igitur et in ordine universi, homo quidem adiuvatur ab Angelis ad consequendum ultimum finem, secundum aliqua praecedentia, quibus disponitur ad eius consecutionem, sed ipsum ultimum finem consequitur per ipsum primum agentem, qui est Deus.",
+     "fr": "Je réponds aux arguments : 1° Une loi qui s’applique généralement à toutes les puissances actives ordonnées entre elles, c’est qu’il n’appartient qu’à la plus haute de ces puissances de conduire un être à sa dernière fin; les puissances inférieures y conduisent seulement par des dispositions plus ou moins éloignées : c’est ainsi qu’il appartient à l’art du pilote de gouverner le navire dans le but pour lequel le navire a été fait. Ainsi donc, dans l’ordre universel, l’homme est sans doute aidé par les anges dans l’acquisition de sa fin dernière, en tant qu’il y est disposé de loin comme par des conditions préalables; au fond, il n’obtient la fin dernière elle-même que par l’action du premier agent, qui est Dieu."
+    },
+    {
+     "la": "Ad secundum dicendum quod, quando aliqua forma actu existit in aliquo secundum esse perfectum et naturale, potest esse principium actionis in alterum; sicut calidum per calorem calefacit. Sed si forma existit in aliquo imperfecte, et non secundum esse naturale, non potest esse principium communicationis sui ad alterum, sicut intentio coloris quae est in pupilla, non potest facere album; neque etiam omnia quae sunt illuminata aut calefacta, possunt alia calefacere et illuminare; sic enim illuminatio at calefactio essent usque ad infinitum. Lumen autem gloriae, per quod Deus videtur, in Deo quidem est perfecte secundum esse naturale, in qualibet autem creatura est imperfecte, et secundum esse similitudinarium vel participatum. Unde nulla creatura beata potest communicare suam beatitudinem alteri.",
+     "fr": "2° Quand une forme existe dans une chose selon son être parfaiet et naturel, cette forme peut alors être le principe de l’action exercée sur une autre chose; c’est ainsi qu’un corps chaud communique sa chaleur à un autre. Quand une forme, au contraire, existe seulement d’une manière imparfaite et non selon son être naturel, elle ne sauroit alors, comme principe, se communiquer à un autre; ainsi la couleur intentionnelle qui est dans la pupille n’a pas la propriété de rendre une chose blanche. C’est encore ainsi que toutes les choses éclairées ou échauffées n’ont pas la propriété d’en éclairer ou d’en échauffer d’autres; car, autrement, l’illumination et la caléfaction se propageroient à l’infini. Or, la lumière de la gloire, au moyen de laquelle Dieu est vu dans son essence, existe en Dieu d’une manière parfaite et selon son être naturel; tandis qu’elle n’existe dans une créature quelconque que d’une manière imparfaite, par ressemblance ou participation : et de là vient qu’une créature heureuse ne peut pas communiquer sa béatitude à une autre."
+    },
+    {
+     "la": "Ad tertium dicendum quod Angelus beatus illuminat intellectum hominis, vel etiam inferioris Angeli, quantum ad aliquas rationes divinorum operum non autem quantum ad visionem divinae essentiae, ut in primo dictum est. Ad eam enim videndam, omnes immediate illuminantur a Deo.",
+     "fr": "3° L’ange, au sein de la béatitude, peut bien illuminer l’intellect de l’homme, ou bien celui d’un ange inférieur, quant à certaines choses qui concernent les œuvres de Dieu, mais non quant à la vision de l’essence divine, comme nous l’avons dit dans la première partie, quest. 106, art. 1 : pour cette vision, tous sont immédiatement illuminés par Dieu."
+    }
+   ],
+   "pages": {
+    "fr": [
+     304,
+     307
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 5 a. 7",
+   "titre": {
+    "la": "Utrum requirantur aliqua opera bona ad hoc quod homo beatitudinem consequatur a Deo",
+    "fr": "Certaines bonnes œuvres sont-elles requises pour que l’homme puisse obtenir de Dieu la béatitude?"
+   },
+   "objections": [
+    {
+     "la": "Ad septimum sic proceditur. Videtur quod non requirantur aliqua opera hominis ad hoc ut beatitudinem consequatur a Deo. Deus enim, cum sit agens infinitae virtutis, non praeexigit in agendo materiam, aut dispositionem materiae, sed statim potest totum producere. Sed opera hominis, cum non requirantur ad beatitudinem eius sicut causa efficiens, ut dictum est, non possunt requiri ad eam nisi sicut dispositiones. Ergo Deus, qui dispositiones non praeexigit in agendo, beatitudinem sine praecedentibus operibus confert.",
+     "fr": "Il paroît qu’aucune bonne œuvre n’est requise, de la part de l’homme, pour qu’il puisse obtenir de Dieu la béatitude. 1° Comme Dieu est un agent d’une puissance infinie, il n’a pas besoin, pour son action, d’une matière préalable ou d’une certaine disposition dans la matière; il peut tout produire à la fois. Or, les œuvres de l’homme, n’étant pas requises pour la béatitude, comme étant sa cause efficiente, ainsi que nous venons de le voir, elles ne pourroient être requises que comme dispositions. Donc, puisque Dieu n’exige pas de dispositions préalables pour son action, il accorde la béatitude sans qu’il y ait de bonnes œuvres dans l’homme."
+    },
+    {
+     "la": "Praeterea, sicut Deus est auctor beatitudinis immediate, ita et naturam immediate instituit. Sed in prima institutione naturae, produxit creaturas nulla dispositione praecedente vel actione creaturae; sed statim fecit unumquodque perfectum in sua specie. Ergo videtur quod beatitudinem conferat homini sine aliquibus operationibus praecedentibus.",
+     "fr": "2° Dieu produit immédiatement la béatitude comme il créa immédiatement la nature. Mais dans la première institution des êtres, Dieu les créa sans aucune disposition préalable, sans aucune action de leur part; il fit chaque être parfait dans son espèce. Donc il semble qu’il donne aussi la béatitude à l’homme sans exiger de lui aucune opération préalable."
+    },
+    {
+     "la": "Praeterea, apostolus dicit, Rom. IV, beatitudinem hominis esse cui Deus confert iustitiam sine operibus. Non ergo requiruntur aliqua opera hominis ad beatitudinem consequendam.",
+     "fr": "3° Selon la pensée de l’Apôtre, Rom., IV, « la béatitude est donnée à l’homme, parce que Dieu lui confère la justice sans les œuvres. » Les œuvres ne sont donc pas requises pour que l’homme acquière la béatitude."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Ioan. XIII, *si haec scitis, beati eritis si feceritis ea*. Ergo per actionem ad beatitudinem pervenitur.",
+    "fr": "Mais le contraire est renfermé dans ces mots, Joan., XIII, 17 : « Si vous savez ces choses vous serez heureux, pourvu que vous les accomplissiez. » C’est donc par l’action que nous parvenons à la béatitude."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod rectitudo voluntatis, ut supra dictum est, requiritur ad beatitudinem, cum nihil aliud sit quam debitus ordo voluntatis ad ultimum finem; quae ita exigitur ad consecutionem ultimi finis, sicut debita dispositio materiae ad consecutionem formae. Sed ex hoc non ostenditur quod aliqua operatio hominis debeat praecedere eius beatitudinem, posset enim Deus simul facere voluntatem recte tendentem in finem, et finem consequentem; sicut quandoque simul materiam disponit, et inducit formam. Sed ordo divinae sapientiae exigit ne hoc fiat, ut enim dicitur in II de caelo, *eorum quae nata sunt habere bonum perfectum, aliquid habet ipsum sine motu, aliquid uno motu, aliquid pluribus*. Habere autem perfectum bonum sine motu, convenit ei quod naturaliter habet illud. Habere autem beatitudinem naturaliter est solius Dei. Unde solius Dei proprium est quod ad beatitudinem non moveatur per aliquam operationem praecedentem. Cum autem beatitudo excedat omnem naturam creatam, nulla pura creatura convenienter beatitudinem consequitur absque motu operationis, per quam tendit in ipsam. Sed Angelus, qui est superior ordine naturae quam homo, consecutus est eam, ex ordine divinae sapientiae, uno motu operationis meritoriae, ut in primo expositum est. Homines autem consequuntur ipsam multis motibus operationum, qui merita dicuntur. Unde etiam, secundum philosophum, beatitudo est praemium virtuosarum operationum.",
+    "fr": "Nous avons déjà dit que la droiture de la volonté est requise pour la béatitude; car cette rectitude n’est autre chose que l’état légitime de la volonté dans l’ordre de la fin dernière; et cette disposition de la volonté n’est pas moins nécessaire pour acquérir cette fin, qu’une bonne disposition de la matière pour acquérir la forme. Il ne résulte pas néanmoins de là qu’une opération de la part de l’homme doive précéder sa béatitude; car Dieu pourroit produire en même temps et la volonté parfaitement ordonnée vers la fin, et cette même fin qui en est l’objet : c’est ainsi que parfois il dispose la matière et communique la forme d’un seul coup. Mais l’ordre de la sagesse divine exige qu’il n’en soit pas ainsi; car, comme le dit Aristote, De cœlo, II : « Parmi les êtres destinés à posséder le bien parfait, l’un le possède sans mouvement, l’autre l’acquiert par un seul mouvement, il en est enfin qui n’y parviennent que par un grand nombre de mouvements. Or, posséder le bien parfait sans mouvement ne convient qu’à celui qui le possède par nature. » Et c’est Dieu seul qui possède ainsi la béatitude : lui seul donc n’a pas besoin d’y parvenir par une opération quelconque. Mais comme la béatitude dépasse toute nature créée, une simple créature ne peut pas acquérir la béatitude sans une opération préalable, par laquelle elle tend à ce but. L’ange étant par sa nature supérieur à l’homme, a, selon les desseins de la sagesse divine, acquis le bien suprême par un seul mouvement, par une seule opération méritoire, comme nous l’avons dit dans la première partie, question 62, article 5. Les hommes n’acquièrent ce même bien que par un grand nombre de mouvements successifs ou d’opérations, que l’on appelle mérites. Aussi le Philosophe a-t-il dit : « La béatitude est la récompense des actions vertueuses. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod operatio hominis non praeexigitur ad consecutionem beatitudinis propter insufficientiam divinae virtutis beatificantis, sed ut servetur ordo in rebus.",
+     "fr": "Je réponds aux arguments : 1° Si l’opération de l’homme est exigée comme condition préalable pour acquérir la béatitude, ce n’est pas que le pouvoir manque à Dieu pour cela, c’est pour que l’ordre soit observé dans les choses."
+    },
+    {
+     "la": "Ad secundum dicendum quod primas creaturas statim Deus perfectas produxit, absque aliqua dispositione vel operatione creaturae praecedente, quia sic instituit prima individua specierum, ut per ea natura propagaretur ad posteros. Et similiter, quia per Christum, qui est Deus et homo, beatitudo erat ad alios derivanda, secundum illud apostoli ad Heb. II, *qui multos filios in gloriam adduxerat*; statim a principio suae conceptionis, absque aliqua operatione meritoria praecedente, anima eius fuit beata. Sed hoc est singulare in ipso, nam pueris baptizatis subvenit meritum Christi ad beatitudinem consequendam, licet desint eis merita propria, eo quod per Baptismum sunt Christi membra effecti.",
+     "fr": "2° Dieu a produit les premières créatures dans un état parfait, sans aucune disposition ou opération préalable de leur part, parce qu’il a voulu établir les premiers individus de chaque espèce comme chefs et types de leur race. Or, comme c’est de Jésus-Christ, Dieu et homme tout ensemble, que la béatitude doit découler dans tous les autres êtres, selon cette parole de saint Paul, Hebr., II, 10 : « Il a introduit après lui ses nombreux enfants dans la gloire; » son ame, dès le premier instant de sa conception, sans aucune opération méritoire, fut mise en possession de la béatitude. Mais c’est là un privilége unique; car chez les enfants mêmes qui ont reçu le baptême, les mérites de Jésus-Christ précèdent l’acquisition de la béatitude, bien que ces enfants n’aient aucun mérite propre; ils sont devenus par le baptême les membres de Jésus-Christ."
+    },
+    {
+     "la": "Ad tertium dicendum quod apostolus loquitur de beatitudine spei, quae habetur per gratiam iustificantem, quae quidem non datur propter opera praecedentia. Non enim habet rationem termini motus, ut beatitudo, sed magis est principium motus quo ad beatitudinem tenditur.",
+     "fr": "3° L’Apôtre parle en cet endroit de la béatitude de l’espérance, laquelle s’obtient par la grace de la justification, grace qui n’est pas donnée à cause des œuvres précédentes; car ce n’est pas là le terme du mouvement, comme la béatitude, c’est bien plutôt le principe du mouvement par lequel on tend à la béatitude."
+    }
+   ],
+   "pages": {
+    "fr": [
+     307,
+     310
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 5 a. 8",
+   "titre": {
+    "la": "Utrum omnis homo appetat beatitudinem",
+    "fr": "Tout homme désire-t-il la béatitude?"
+   },
+   "objections": [
+    {
+     "la": "Ad octavum sic proceditur. Videtur quod non omnes appetant beatitudinem. Nullus enim potest appetere quod ignorat, cum bonum apprehensum sit obiectum appetitus, ut dicitur in III de anima. Sed multi nesciunt quid sit beatitudo, quod, sicut Augustinus dicit in XIII de Trin., patet ex hoc, quod *quidam posuerunt beatitudinem in voluptate corporis, quidam in virtute animi, quidam in aliis rebus*. Non ergo omnes beatitudinem appetunt.",
+     "fr": "Il paroît que tous les hommes ne désirent pas la béatitude. 1° On ne sauroit désirer ce que l’on ne connoît pas, puisque le bien perçu est l’objet de l’appétit, comme nous l’avons dit plusieurs fois, à la suite du Philosophe. Or, un grand nombre ignorent ce qu’est la béatitude; ce qui résulte clairement, comme le remarque saint Augustin, De Trin., XIII, 4, « de ce que les uns ont mis la béatitude dans les voluptés des sens, les autres dans les puissances de l’ame, et ainsi de suite. » Donc tous les hommes ne désirent pas la béatitude."
+    },
+    {
+     "la": "Praeterea, essentia beatitudinis est visio essentiae divinae, ut dictum est. Sed aliqui opinantur hoc esse impossibile, quod Deus per essentiam ab homine videatur, unde hoc non appetunt. Ergo non omnes homines appetunt beatitudinem.",
+     "fr": "2° L’essence de la béatitude consiste dans la vision de l’essence divine. Mais plusieurs pensent que l’homme est dans l’impossibilité de voir Dieu par essence. Ils ne peuvent donc pas désirer cette vision; et par là même tous les hommes ne désirent pas la béatitude."
+    },
+    {
+     "la": "Praeterea, Augustinus dicit, in XIII de Trin. quod *beatus est qui habet omnia quae vult, et nihil male vult*. Sed non omnes hoc volunt, quidam enim male aliqua volunt, et tamen volunt illa se velle. Non ergo omnes volunt beatitudinem.",
+     "fr": "3° Saint Augustin dit, dans l’endroit que nous venons de citer : « Celui-là est heureux qui possède tout ce qu’il veut, et qui ne veut rien de mal. » Mais il n’en est pas ainsi de tous, puisqu’il en est qui veulent le mal et qui consentent d’une manière réfléchie à cette volonté. Donc tous ne désirent pas la béatitude."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, XIII de Trin., *si minus dixisset, omnes beati esse vultis, miseri esse non vultis, dixisset aliquid quod nullus in sua non cognosceret voluntate*. Quilibet ergo vult esse beatus.",
+    "fr": "Mais c’est le contraire qu’il faut dire. Saint Augustin, ayant rapporté le mot d’un acteur, ajoute : « Si du moins il eût dit : Vous voulez tous être heureux, aucun de vous ne veut être malheureux, il eût exprimé un sentiment que chacun auroit retrouvé au fond de lui-même. » Donc tout homme désire la béatitude."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod beatitudo dupliciter potest considerari. Uno modo, secundum communem rationem beatitudinis. Et sic necesse est quod omnis homo beatitudinem velit. Ratio autem beatitudinis communis est ut sit bonum perfectum, sicut dictum est. Cum autem bonum sit obiectum voluntatis, perfectum bonum est alicuius, quod totaliter eius voluntati satisfacit. Unde appetere beatitudinem nihil aliud est quam appetere ut voluntas satietur. Quod quilibet vult. Alio modo possumus loqui de beatitudine secundum specialem rationem, quantum ad id in quo beatitudo consistit. Et sic non omnes cognoscunt beatitudinem, quia nesciunt cui rei communis ratio beatitudinis conveniat. Et per consequens, quantum ad hoc, non omnes eam volunt.",
+    "fr": "La béatitude peut être considérée sous un double rapport : en premier lieu, dans son idée générale, et sous ce rapport tout homme veut nécessairement la béatitude. Or, nous appelons idée générale de la béatitude l’idée même du bien parfait, ainsi que nous l’avons déjà dit; et comme le bien est l’objet de la volonté, le bien parfait est celui par lequel la volonté doit être pleinement satisfaite : vouloir donc la béatitude, ce n’est pas autre chose que désirer la pleine satisfaction de sa volonté, ce dont nul ne peut se défendre. En second lieu, nous pouvons considérer la béatitude dans sa propre essence, ou dans son véritable objet; et sous ce rapport tous ne connoissent pas la béatitude, parce qu’ils ne savent pas quelle est la chose où se réalise l’idée générale qu’ils en ont : et dans ce sens il est vrai de dire que tous ne la désirent pas."
+   },
+   "reponses": [
+    {
+     "la": "Unde patet responsio ad primum.",
+     "fr": "De là résulte clairement la réponse à la première objection."
+    },
+    {
+     "la": "Ad secundum dicendum quod, cum voluntas sequatur apprehensionem intellectus seu rationis, sicut contingit quod aliquid est idem secundum rem, quod tamen est diversum secundum rationis considerationem; ita contingit quod aliquid est idem secundum rem, et tamen uno modo appetitur, alio modo non appetitur. Beatitudo ergo potest considerari sub ratione finalis boni et perfecti, quae est communis ratio beatitudinis, et sic naturaliter et ex necessitate voluntas in illud tendit, ut dictum est. Potest etiam considerari secundum alias speciales considerationes, vel ex parte ipsius operationis, vel ex parte potentiae operativae, vel ex parte obiecti, et sic non ex necessitate voluntas tendit in ipsam.",
+     "fr": "2° Bien que la volonté suive toujours la perception de l’intellect ou de la raison, il arrive néanmoins que la même chose peut être considérée sous différents aspects; et de même il arrive aussi qu’une même chose est désirée sous un rapport et ne l’est pas sous un autre. Si la béatitude se présente sous l’idée du bien final et parfait, c’est-à-dire, sous l’idée générale de béatitude, tout homme doit naturellement et nécessairement tendre à ce but, comme nous l’avons déjà dit. Mais si l’on considère la béatitude dans ses conditions spéciales et constitutives, soit de la part de l’opération, soit de la part de la puissance qui opère, soit enfin de la part de l’objet, il faut avouer que tout homme ne tend pas nécessairement à la béatitude ainsi comprise."
+    },
+    {
+     "la": "Ad tertium dicendum quod ista definitio beatitudinis quam quidam posuerunt, beatus est qui habet omnia quae vult, vel, cui omnia optata succedunt, quodam modo intellecta, est bona et sufficiens; alio vero modo, est imperfecta. Si enim intelligatur simpliciter de omnibus quae vult homo naturali appetitu, sic verum est quod qui habet omnia quae vult, est beatus, nihil enim satiat naturalem hominis appetitum, nisi bonum perfectum, quod est beatitudo. Si vero intelligatur de his quae homo vult secundum apprehensionem rationis, sic habere quaedam quae homo vult, non pertinet ad beatitudinem, sed magis ad miseriam inquantum huiusmodi habita impediunt hominem ne habeat quaecumque naturaliter vult, sicut etiam ratio accipit ut vera interdum quae impediunt a cognitione veritatis. Et secundum hanc considerationem, Augustinus addidit ad perfectionem beatitudinis, quod nihil mali velit. Quamvis primum posset sufficere, si recte intelligeretur, scilicet quod beatus est qui habet omnia quae vult.",
+     "fr": "3° Cette définition que quelques-uns donnent de la béatitude : « Celui-là est heureux qui possède tout ce qu’il désire, » ou bien « dont tous les désirs sont accomplis, » peut dans un sens être regardée comme bonne et suffisante; mais elle est défectueuse dans un autre sens. Si l’on entend par là la possession de toutes les choses que l’homme désire par son appétit naturel, il est vrai de dire que celui-là est heureux qui possède tout ce qu’il désire; car rien ne satisfait l’appétit naturel de l’homme si ce n’est le bien parfait, dans lequel consiste la béatitude. Mais si l’on entend par là la possession des choses que l’homme veut d’après les lumières de sa propre raison, il est des choses ainsi comprises et voulues qui, bien loin de contribuer à la béatitude, sont une source de malheur; car ces sortes de possessions empêchent l’homme d’avoir ce qu’il désire conformément à sa nature : comme aussi la raison accepte quelquefois pour vrai ce qui n’est qu’un obstacle à la connoissance de la vérité. Et voilà pourquoi saint Augustin ajoute, comme condition nécessaire à la parfaite béatitude : « Pourvu qu’il ne désire rien de mal; » quoique la première partie de sa proposition : « Celui-là est heureux qui possède tout ce qu’il désire, » pût rigoureusement suffire si elle étoit bien entendue."
+    }
+   ],
+   "pages": {
+    "fr": [
+     310,
+     313
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. VI : Prima Secundae Summae theologiae a quaestione I ad quaestionem LXX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1891",
+   "url": "https://archive.org/details/operaomniaiussui06thom",
+   "transcription": "https://www.corpusthomisticum.org/sth2001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1891 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   290,
+   313
+  ]
+ },
+ "revision": 1
+}

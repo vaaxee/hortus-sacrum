@@ -188,6 +188,8 @@ test('« Choisir mes prières » et « Régler le programme » montrent le même
 	const profil = async () => {
 		await page.goto('/profil/prieres/choisir');
 		await expect(prieres.locator('.niveaux small').first()).toBeVisible({ timeout: 60_000 });
+		// sainte Brigitte attend derrière « En voir d’autres »
+		await prieres.locator('details summary').first().click();
 	};
 	const brigitte = prieres.getByRole('checkbox', { name: /sainte Brigitte/ });
 	const couronne = prieres.getByRole('checkbox', { name: /Petite couronne/ });

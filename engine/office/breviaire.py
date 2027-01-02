@@ -14,6 +14,7 @@ Sorties (data/office/breviaire/<AAAA-AAAA>/) :
 - `MM-JJ.json`    : { date, office, heures: [[réf…] ×8], propres: [texte…] } — réf. >= 0 : paragraphe commun ;
                     réf. < 0 : propres[-réf - 1].
 Le latin de DO est gardé tel quel, sauf aux endroits de `corrections_latin.json` (bréviaire imprimé, vu sur l'image).
+La IXe leçon suit la rubrique imprimée quand une octave n'a qu'une mémoire (`moteur_corrige`).
 Garde-fous : une correction qui ne trouve plus son passage arrête la génération d'une année entière ; la version choisie par DO est relue dans chaque page ; une heure vide, un renvoi DO non résolu
 (« &psalm », « $Pater », « @Commune ») ou une page d'erreur arrête la génération.
 """
@@ -24,10 +25,12 @@ import concurrent.futures as cf
 import datetime as dt
 import html
 import json
+import multiprocessing
 import os
 import re
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -46,6 +49,24 @@ HEURES = [
 ]
 
 CORRECTIONS = json.loads((Path(__file__).parent / "corrections_latin.json").read_text(encoding="utf-8"))["corrections"]
+
+
+# Un jour dans l'octave, quand on n'en fait que mémoire, ne donne jamais la IXe leçon, « licet habeat Evangelium proprium et
+# Homiliam » (Rubriques générales du Bréviaire, tit. IX, n. 10). DO l'oublie quand ce jour est au propre du temps.
+CONDITION_DO = "      && $comrank > 1\n      && $version !~ /Cist/i\n      && ($rank > 4 ||"
+CONDITION_LIVRE = "      && $commemoratio{Rank} !~ /infra octavam/i\n"
+
+
+def moteur_corrige(dossier: Path) -> Path:
+    """Copie de liens du moteur de DO dans `dossier`, avec la règle de la IXe leçon ; rend son dossier d'exécution."""
+    subprocess.run(["cp", "-rs", str(DO.resolve() / "web"), str(dossier / "web")], check=True)
+    f = dossier / "web" / "cgi-bin" / "horas" / "specmatins.pl"
+    texte = f.read_text(encoding="utf-8")
+    if texte.count(CONDITION_DO) != 1:
+        raise SystemExit("specmatins.pl : la condition de la IXe leçon a changé chez DO, à relire")
+    f.unlink()
+    f.write_text(texte.replace(CONDITION_DO, CONDITION_LIVRE + CONDITION_DO), encoding="utf-8")
+    return f.parent
 
 
 def corriger(texte: str) -> str:
@@ -149,7 +170,7 @@ def heure(date: dt.date, cle_do: str) -> tuple[list[str], str]:
     # le nom de l'office, au-dessus de l'heure (couleur liturgique en attribut, absente pour le blanc)
     titre = re.search(r"<P ALIGN=CENTER><FONT[^>]*>(.*?)</FONT>", page, re.S)
     office = html.unescape(re.sub(r"<[^>]+>", " ", titre.group(1))).split("~")[0].strip() if titre else ""
-    office = re.sub(r"\s+", " ", office)
+    office = corriger(re.sub(r"\s+", " ", office))
     ps: list[str] = []
     for c in cellules(page):
         ps.extend(paragraphes(corriger(en_balisage(c))))
@@ -200,8 +221,11 @@ def main() -> None:
     dates = [debut + dt.timedelta(days=i) for i in range((fin - debut).days + 1)]
     if a.jours:
         dates = dates[: a.jours]
-    with cf.ProcessPoolExecutor(a.processus) as ex:
-        jours = list(ex.map(jour, dates, chunksize=4))
+    global CGI
+    with tempfile.TemporaryDirectory() as tmp:
+        CGI = moteur_corrige(Path(tmp))  # avant les processus, qui en héritent
+        with cf.ProcessPoolExecutor(a.processus, mp_context=multiprocessing.get_context("fork")) as ex:
+            jours = list(ex.map(jour, dates, chunksize=4))
 
     if not a.jours:
         tout = "\n".join(p for j in jours for h in j["heures"] for p in h)

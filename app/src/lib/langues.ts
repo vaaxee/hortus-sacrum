@@ -8,6 +8,7 @@
 import { get, writable } from 'svelte/store';
 import { latinEnPremier, type Fiche } from './indulgences.ts';
 import { langueDuLatin, latinSeul, rendre, rendreLecture, type Renvoi } from './markup.ts';
+import { selonLeSiege } from './siege-vacant.ts';
 import { apparier, ecart, paragraphes, PLAUSIBLE } from './regard.ts';
 
 export type Langue = 'fr' | 'la';
@@ -296,6 +297,8 @@ export function rendrePriere(
 	fiche?: Fiche,
 	renvois: Renvoi[] = []
 ): PriereRendue {
+	texte = { ...texte, corps: selonLeSiege(texte.id, texte.corps) };
+	extrait = selonLeSiege(texte.id, extrait);
 	const premiere = premiereLangue(texte.id, fiche);
 	const deux = deuxLangues(texte, extrait, premiere, renvois);
 	if (deux !== null) return { nom: premiere === 'la' ? 'Français' : 'Latin', html: deux };

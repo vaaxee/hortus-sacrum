@@ -117,7 +117,7 @@ Vêpres, du dimanche au samedi (pp. 14-301). Prime et Complies étaient au lot 0
 - La dernière strophe d'une hymne et sa doxologie font une pièce : la doxologie varie d'une férie à l'autre.
 - Un même latin traduit de plusieurs façons selon la férie (*Nox præcéssit*, *Benedíctus Deus et Pater*, *Repléti sumus*,
   *Dirigátur*) n'a qu'une forme ; `note` donne les autres. Servir la forme de chaque férie demanderait une clé de jour.
-- `hors_annee` garde l'hymne de Laudes du lundi (*Splendor patérnæ glóriæ*), que l'année 2026-2027 ne dit jamais.
+- L'hymne de Laudes du lundi (*Splendor Patérnæ glóriæ*), d'abord mise à part, est rendue depuis le 2 janvier 2027 (§ 28).
 - Suite : Matines (invitatoires, hymnes, absolutions, bénédictions, *Te Deum*, antiennes et versets du Psautier), puis lot 2.
 
 ## 11. Lot 1, troisième morceau : Matines
@@ -245,3 +245,132 @@ Quinquagésime (fascicules IV, pp. 116-192, `t4`, et V, pp. 4-27, `t5`, du Propr
 - Restent en latin : psaume 94 ; conclusions abrégées par le livre ; *Misereátur nostri* ; les saints du 25 au 31 janvier (Propre des saints,
   fascicule II, déjà accessible).
 - Suite : le reste de l'année.
+
+## 19. Propres : saints du 14 au 31 janvier (1er janvier 2027)
+
+`data/office/breviaire-fr/hugueny/saints-janvier.json`, 235 pièces : de S. Hilaire à S. Jean Bosco (Propre des saints, fascicule II,
+pp. 4-82, `s2`). Le latin et le français y sont sur deux pages en regard. Rien à changer dans l'application. Mêmes règles qu'au § 14.
+
+- Part des lignes du 13 au 31 janvier qui ont leur français : Matines 90 % (85 avant), Laudes 97 % (93), Prime 99 % (99), petites heures
+  98 % (97), Vêpres 97 % (92), Complies 99 % (99).
+- Restent en latin : l'Écriture et les répons des semaines après l'Épiphanie, les IIe et IIIe dimanches, l'octave de l'Épiphanie (13 janvier) :
+  Propre du temps, fascicules III et IV ; psaume 94 ; conclusions abrégées par le livre.
+- Trois lignes des leçons de la semaine (1 Cor. 6 ; 2 Cor. 12), citées aussi par le fascicule II dans une homélie ou une antienne, sont
+  laissées au Propre du temps.
+- Suite : § 20.
+
+## 20. Propres : Épiphanie et temps après l'Épiphanie (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/epiphanie-temps.json`, 637 pièces : des premières Vêpres de l'Épiphanie (5 janvier au soir) au samedi avant
+la Septuagésime (23 janvier en 2027), Sainte Famille comprise (Propre du temps, fascicules III, pp. 4-191, `t3`, et IV, pp. 6-22 et 116, `t4`). Rien
+à changer dans l'application. Mêmes règles qu'au § 14 ; tirets longs entre les membres d'Isaïe rendus par un saut de ligne (§ 15).
+
+- Part des lignes du 1er au 23 janvier qui ont leur français : Matines 91 % (71 avant), Laudes 92 % (76), Prime 99 % (97), petites heures
+  96 % (86), Vêpres 91 % (71), Complies 99 % (97).
+- Du 6 au 23 janvier, il ne reste en latin que le psaume 94, les conclusions abrégées par le livre, *Misereátur*, et un
+  verset du Commun à Laudes (*Amávit eum Dóminus*, 15 janvier), donné au Commun pour d'autres heures seulement.
+- Les 1er-5 janvier (Circoncision, Saint Nom de Jésus, 2, 4 et 5 janvier) : § 21.
+- **Propre à 2027** : Septuagésime tôt (24 janvier). Les semaines III à VI après l'Épiphanie (fascicule IV, pp. 22-114) ne servent pas cette année ;
+  le IIIe dimanche, anticipé au samedi 23, est transcrit.
+- Suite : fascicule II (1er-5 janvier), temps pascal, ou le reste de l'année, selon l'accord.
+
+## 21. Propres : 1er-5 janvier (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/circoncision-temps.json`, 344 pièces : Circoncision, Saint Nom de Jésus (3 janvier en 2027), octaves de saint Étienne,
+de saint Jean et des saints Innocents, vigile de l'Épiphanie (Propre du temps, fascicule II, `t2`). La première impression du livre est donnée : ce
+qui vient de Noël ou des 26-28 décembre porte la page de ces jours (pp. 43-101). Rien à changer dans l'application. Mêmes règles qu'au § 14.
+
+- Part des lignes du 1er au 5 janvier qui ont leur français : Matines 97 % (65 avant), Laudes 99 % (66), Prime 100 % (98), petites heures
+  98 % (86), Vêpres 99 % (61), Complies 99 % (99).
+- Restent en latin : le psaume 94, les conclusions abrégées par le livre, *Misereátur*, et deux paragraphes de la IXe leçon du 3 janvier (octave de
+  saint Jean : *Huic tantæ sublimitáti*, *Aquila ipse est Joánnes*), que le fascicule n'imprime pas : il ne donne que le premier (pp. 215-216).
+- Suite : temps pascal, par lots (§ 22).
+
+## 22. Propres : temps pascal, 1. de Quasimodo au samedi de la IIIe semaine après Pâques (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/quasimodo-temps.json`, 565 pièces : des premières Vêpres de Quasimodo (3 avril 2027 au soir) au samedi 24 avril, solennité
+de saint Joseph et son octave comprises (Propre du temps, fascicule VIII, pp. 5-193, `t8` ; PDF de canadienfrancais.org, § 2, le fascicule étant absent
+d'archive.org). Le texte d'archive.org manquant, la seconde lecture de machine est un autre réglage de Tesseract. Rien à changer dans
+l'application. Mêmes règles qu'au § 14.
+
+- Part des lignes du 3 au 24 avril qui ont leur français : Matines 96 % (77 avant), Laudes 97 % (84), Prime 100 % (99), petites heures
+  98 % (93), Vêpres 95 % (89), Complies 99 % (99).
+- Restent en latin : les saints d'avril (Annonciation le 5, S. Herménégilde, S. Justin, S. Anicet, S. Anselme, SS. Soter et Caius, S. Georges, S. Fidèle,
+  S. Marc aux Vêpres du 24) et « O Doctor óptime », au Propre des saints, fascicule IV ; deux abrégés du samedi de la Sainte Vierge (*Regína cæli.*,
+  *Dóminus tecum*) ; le psaume 94, les conclusions abrégées, *Misereátur*.
+- Suite : § 23.
+
+## 23. Propres : saints d'avril (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/saints-avril.json`, 149 pièces : l'Annonciation (le 5 avril en 2027), puis les saints jusqu'à sainte Catherine de Sienne (30 avril)
+et les premières Vêpres de saint Philippe et saint Jacques (Propre des saints, fascicule IV, pp. 26-114, `s4`). Rien à changer dans l'application. Mêmes règles qu'au § 14.
+L'alléluia du Temps pascal, entre parenthèses au livre (« T. P. »), est donné sans elles.
+
+- Six textes viennent du Commun (`corps`) : « O Docteur des plus sages » avec le nom de S. Isidore, S. Léon et S. Anselme, comme pour les autres docteurs, et les premiers
+  mots de trois antiennes ; l'alléluia y suit la règle de la p. [3]. Ils ne sont pas dans `temps-pascal.json`, faute du latin sans alléluia dans l'année.
+- Part des lignes du 3 au 30 avril qui ont leur français : Matines 95 % (93 avant), Laudes 93 % (91), Prime 100 % (99,5), petites heures 99 % (98),
+  Vêpres 99 % (95), Complies 99 % (99).
+- Restent en latin : l'Écriture et les répons du 25 au 30 avril (fascicule IX du temps) ; les litanies du 25 ; *Gregem tuum* pour deux papes ensemble (22 et
+  26 avril), le livre ne donnant que le singulier (p. [289]) ; le psaume 94, les conclusions abrégées, *Misereátur*.
+- Suite : § 24.
+
+## 24. Propre du temps : du IVe dimanche après Pâques à la veille de l'Ascension (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/rogations-temps.json`, 203 pièces : épîtres de saint Jacques et de saint Pierre, IVe et Ve dimanches, Rogations, premières Vêpres
+de l'Ascension (Propre du temps, fascicule IX, pp. 4-66, `t9`) ; du 25 avril au 5 mai 2027. Deux pièces viennent du Commun (`corps`). Rien à changer dans
+l'application.
+
+- Part des lignes de ces onze jours qui ont leur français : Matines 93 % (83 avant), Vêpres 94 % (89), petites heures 97 % (96), Prime et Complies 99 % ; Laudes 60 % (59) à cause des
+  litanies. Le texte du temps est complet.
+- Restent en latin : les litanies du 25 avril ; les saints des 1er au 5 mai (Propre des saints, fascicule V) ; *Gregem tuum* pour deux papes ; le psaume 94, les
+  conclusions abrégées.
+- Latin : les mots sautés par Divinum Officium le 14 avril (leçon IV) sont rétablis, par `engine/office/corrections_latin.json`.
+- Suite : § 25.
+
+## 25. Propre du temps : de l'Ascension à la vigile de la Pentecôte (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/ascension-temps.json`, 311 pièces (Propre du temps, fascicule IX, pp. 64-203, `t9`), du 6 au 15 mai 2027. Une pièce vient du
+Commun (`corps`, antienne de saint Robert Bellarmin). Rien à changer dans l'application.
+
+- Part des lignes de ces dix jours qui ont leur français : Matines 93 % (62 avant), Laudes 94 % (66), petites heures 97 % (85), Vêpres 87 % (81), Prime 100 % (97),
+  Complies 98 %. Le texte du temps est complet.
+- Restent en latin : l'apparition de saint Michel (8 mai) et les autres saints de mai (Propre des saints, fascicule V) ; les premières Vêpres de la Pentecôte
+  (fascicule X) ; le psaume 94, les conclusions abrégées.
+- Latin : deux fautes de Divinum Officium corrigées par `engine/office/corrections_latin.json` (13 et 14 mai, leçon V).
+- Suite : § 26.
+
+## 26. Propre du temps : Pentecôte et son octave (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/pentecote-temps.json`, 190 pièces (Propre du temps, fascicule X, pp. 4-62, `t10`), du 15 mai au soir au 22 mai 2027, premières
+Vêpres de la Trinité comprises. Rien à changer dans l'application.
+
+- Part des lignes du 15 au 22 mai qui ont leur français : Matines 97 % (62 avant), Laudes 99 % (55), petites heures 100 % (Tierce 48, Sexte et None 74), Vêpres 99 % (47),
+  Complies 99 % (94).
+- Restent en latin : les oraisons des saints de mai, celle du Ier dimanche après la Pentecôte en mémoire, le psaume 94.
+- Latin : une faute de Divinum Officium corrigée (19 mai, antienne du *Magnificat*).
+- Coquilles du fascicule X (quatre) et trois formes déjà accordées ailleurs : corrigées à l'écran (accord du 2 janvier 2027, audit).
+- Suite : § 27.
+
+## 27. Propre des saints : mai (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/saints-mai.json`, 286 pièces (Propre des saints, fascicule V, `s5`, pp. 8-123 ; l'invitatoire de sainte Monique est du Commun). Rien
+à changer dans l'application. Seuls sont pris les textes que l'année 2026-2027 dit : les fêtes simplifiées n'ont que leur leçon abrégée.
+
+- Part des lignes des jours du 1er au 15, du 19 et du 20 mai qui ont leur français : Matines 98 % (92 avant), Laudes 78 % (74), petites heures 99 % (96 à 97),
+  Vêpres 99 % (92).
+- Restent en latin : les litanies des Rogations et leurs oraisons (Laudes des 3 au 5 mai), le psaume 94, et l'oraison des papes du 25 mai (*Deus, qui Ecclésiam tuam*),
+  qui n'est pas au livre.
+- Suite : la Trinité, la Fête-Dieu et la fin de mai (Propre du temps, fascicule X, pp. 60-217 ; Propre des saints, fascicule VI).
+
+## 28. Propre du temps : Trinité et Fête-Dieu (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/trinite-temps.json`, 495 pièces (Propre du temps, fascicule X, `t10`, pp. 60-216 : de la Trinité au jeudi octave du Saint-Sacrement).
+Rien à changer dans l'application.
+
+- Part des lignes du 22 mai au 3 juin qui ont leur français : Matines 98 % (62 avant), Laudes 99 % (68), Prime presque 100 % (97), Tierce, Sexte et None 99 % (85 à 86),
+  Vêpres 95 % (56), Complies 98 %.
+- L'hymne de Laudes du lundi (*Splendor Patérnæ glóriæ*) avait été mise à part dans `hors_annee` (§ 10), comme jamais dite : l'année la dit le 24 mai et les 6 et 13
+  septembre. Ses huit strophes, relues sur l'image, sont maintenant des pièces de `psautier-jour.json` ; `hors_annee` n'existe plus.
+- Dix fautes du latin de Divinum Officium corrigées par `engine/office/corrections_latin.json`, année régénérée : seuls les 23, 27 et 29 mai, 1er et 2 juin changent.
+- Restent en latin : les premières Vêpres du Sacré-Cœur (3 juin), les oraisons des saints des 25, 28 et 29 mai, 1er et 2 juin, le psaume 94.
+- Suite : le Sacré-Cœur (fascicule XI) et les saints de la fin de mai et de juin (Propre des saints, fascicule VI).

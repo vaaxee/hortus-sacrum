@@ -10,6 +10,15 @@ import { db } from './db.ts';
 export interface Bilingue {
 	la: string;
 	fr: string;
+	/** Là où le livre imprime autre chose que le latin : le mot imprimé reste, la note le dit (engine/somme/notes_latin.tsv). */
+	notes_latin?: NoteLatin[];
+}
+export interface NoteLatin {
+	/** Mots du livre, tels quels dans « fr ». */
+	livre: string;
+	/** Mots du latin, tels quels dans « la » (sans les astérisques de l'italique). */
+	latin: string;
+	sens: string;
 }
 export interface Article {
 	ref: string;
@@ -32,6 +41,8 @@ export interface Question {
 	ref: string;
 	partie: string;
 	question: number;
+	/** Prologue de saint Thomas en tête de la Somme (Iª q. 1) ou d'une partie (Iª-IIæ q. 1), sur sa première question. */
+	prologue_partie?: { titre: Bilingue; texte: Bilingue; page_fr: number };
 	titre: Bilingue;
 	prooemium: Bilingue;
 	articles: Article[];
@@ -41,6 +52,8 @@ export interface Question {
 export interface EntreeIndex {
 	ref: string;
 	fichier: string;
+	/** Absente : première partie. « Ia-IIae » : première partie de la seconde. */
+	partie?: string;
 	question: number;
 	article: number;
 }
