@@ -99,6 +99,8 @@ DOXOLOGIES = {
 
 # Même français pour deux latins un peu différents : c'est bien ce que porte le livre (empreinte du latin : différence).
 MEMES = {
+    "3dd89522a97b": "propre du temps X, p. 85 : verset et début d'antienne, mêmes mots",
+    "09c059c898c5": "propre du temps X, pp. 120 et 142 : « Sermo » et « De Sermóne », même titre",
     "0608d3e2005c": "« Homilía » et « De Homilía » : même titre d'homélie",
     "dc7c4d165b45": "« Homilía » et « De Homilía » : même titre d'homélie",
     "769c440877e3": "propre du temps II, p. 207 : deux « alléluia » imprimés, un seul en latin (note de lecture)",
