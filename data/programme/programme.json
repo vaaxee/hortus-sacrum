@@ -3139,6 +3139,32 @@
       }
     },
     {
+      "id": "prog:octave-patronage-saint-joseph",
+      "titre": "Octave du Patronage de saint Joseph",
+      "motif": {"fins": ["louange", "demande"], "objets": ["saint-joseph"], "note": "la fête (mercredi, Pasc2-3) et les sept jours de son octave de 1954 ; le livre, qui met la fête au dimanche, nomme les jours de la semaine : l'app garde son ordre, du premier au huitième jour ; le vendredi du livre (bonne mort) est remplacé, au temps pascal, par la méditation de la veille",
+        "pourquoi": [
+          {"texte": "{rang} jour de l’octave du Patronage de saint Joseph : un passage court et une prière ; l’ordre des jours est un choix de l’app.", "source": "Livre ancien : Huguet, Pouvoir de saint Joseph, 6e éd., Lyon, 1859, p. 226-313 et 382 ; choix de l’app"}
+        ]},
+      "revision": 1,
+      "quand": {"code_tempora": ["Pasc2-3", "Pasc2-4", "Pasc2-5", "Pasc2-6", "Pasc3-0", "Pasc3-1", "Pasc3-2", "Pasc3-3"]},
+      "source": "Demande de l'utilisateur du 2 janv. 2027 : P. Huguet, Pouvoir de saint Joseph, 6e éd., Lyon et Paris, Périsse, 1859 (approuvé par le cardinal de Bonald), méditations de l'octave du Patronage, p. 226-313, et première visite, p. 382-383, relus sur l'image ; extraits ; dévotion privée, le calendrier n'est pas touché",
+      "page": {
+        "moment": "journee",
+        "ordre": 77,
+        "sections": [
+          {"texte": "huguet1859:octave-patronage", "extrait": {"section": "## Saint Joseph comblé de grâces et de mérites"}, "quand": {"code_tempora": ["Pasc2-3"]}},
+          {"texte": "huguet1859:octave-patronage", "extrait": {"section": "## Saint Joseph élevé au dessus de tous les Saints"}, "quand": {"code_tempora": ["Pasc2-4"]}},
+          {"texte": "huguet1859:octave-patronage", "extrait": {"section": "## Saint Joseph honoré par les Saints"}, "quand": {"code_tempora": ["Pasc2-5"]}},
+          {"texte": "huguet1859:octave-patronage", "extrait": {"section": "## De la confiance que nous devons avoir en saint Joseph"}, "quand": {"code_tempora": ["Pasc2-6"]}},
+          {"texte": "huguet1859:octave-patronage", "extrait": {"section": "## Saint Joseph refuge des pécheurs"}, "quand": {"code_tempora": ["Pasc3-0"]}},
+          {"texte": "huguet1859:octave-patronage", "extrait": {"section": "## Saint Joseph patron et modèle des Religieux"}, "quand": {"code_tempora": ["Pasc3-1"]}},
+          {"texte": "huguet1859:octave-patronage", "extrait": {"section": "## Saint Joseph protecteur de l'Église"}, "quand": {"code_tempora": ["Pasc3-2"]}},
+          {"texte": "huguet1859:octave-patronage", "extrait": {"section": "## Prééminence de saint Joseph dans le ciel"}, "quand": {"code_tempora": ["Pasc3-3"]}},
+          {"texte": "huguet1859:visite-saint-joseph"}
+        ]
+      }
+    },
+    {
       "id": "prog:neuvaine-saint-joseph-janvier",
       "titre": "Neuvaine à saint Joseph, avant le 23 janvier",
       "motif": {"fins": ["demande"], "objets": ["saint-joseph"], "note": "les neuf jours avant le 23 janvier, Mariage de la sainte Vierge avec saint Joseph, première des trois fêtes que le livre nomme (Huguet, 1863) ; mars et le Patronage ont déjà leur neuvaine et leur triduum",

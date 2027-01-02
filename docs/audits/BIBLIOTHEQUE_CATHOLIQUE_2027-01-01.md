@@ -136,7 +136,7 @@ lien mort : une copie du *Jésus dans la dévotion à son Cœur Sacré* de Caron
 Ce qui mérite d'être repris, dans l'ordre proposé :
 
 1. **Huguet, *Pouvoir de saint Joseph*** (1859, approuvé par le cardinal de Bonald) : huit méditations pour l'octave du Patronage de saint Joseph,
-   que l'app n'a pas.
+   que l'app n'avait pas. **Fait, par extraits, le 2 janv. 2027.**
 2. **Saint Alphonse, *L'Arme du chrétien*** (1875, imprimatur de Tournai) : trois prières (persévérance, grâce de toujours prier, prière de chaque jour).
 3. **Saint Alphonse, *Le saint nom de Marie*** (1869) : cinq psaumes du nom de Marie, pour le 12 septembre ou le samedi.
 4. **Binet, *Tableau des divines faveurs*** (1866, approuvé par l'évêque d'Amiens) : prières et litanies de sainte Anne.
