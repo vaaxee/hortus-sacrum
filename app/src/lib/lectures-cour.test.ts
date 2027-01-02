@@ -14,7 +14,8 @@ describe('« Cour » lu par la machine pour « Cœur » ou « pour »', () => {
 		expect(restes.sort()).toEqual([
 			'gueranger/v01.json : Cour du grand Roi,',
 			"gueranger/v03.json : Cour de l'Emmanuel",
-			'gueranger/v03.json : Cour du Roi nouvea'
+			'gueranger/v03.json : Cour du Roi nouvea',
+			'gueranger/v10.json : Cour céleste. Puis'
 		]);
 	});
 	it('passages rétablis d’après l’image', () => {
