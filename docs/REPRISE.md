@@ -281,7 +281,7 @@ semaine après Pâques, saint Joseph et son octave compris (fasc. VIII du temps 
 `claude/hugueny-saints-avril`) : `hugueny/saints-avril.json`, 149 pièces, Annonciation comprise (fasc. IV des saints ; plan, § 23). Huit coquilles à soumettre (une neuvième déjà accordée ailleurs).
 **IVe dimanche après
 Pâques à la veille de l'Ascension** (2 janvier, branche `claude/hugueny-rogations`) : `hugueny/rogations-temps.json`, 203 pièces (fasc. IX, pp. 4-66 ; plan, § 24) ;
-quatre coquilles à soumettre ; latin du 14 avril corrigé. **Ascension à la vigile de la
+quatre coquilles corrigées (PR à part) ; latin du 14 avril corrigé. **Ascension à la vigile de la
 Pentecôte** (2 janvier, branche `claude/hugueny-ascension`) : `hugueny/ascension-temps.json`, 311 pièces (fasc. IX, pp. 64-203 ; plan, § 25) ; six coquilles à
 soumettre ; latin des 13 et 14 mai corrigé. **Suite** : saints du 1er au 15 mai (fasc. V des saints), Pentecôte (fasc. X du temps), puis le reste de l'année.
 Les 64 coquilles des cinq premiers lots de propres sont corrigées à l'écran (accords du 1er janvier 2027) : audit. Trois mots du latin de Divinum
