@@ -528,6 +528,8 @@ Dans ce même n° 477, l'édition imprime « ô puissances ennemies », sans ver
   `gtu_32400002703050` : une paraphrase en vers, et la variante latine « vitis frugifera ») ; recherche en plein texte
   d'archive.org (« Fleur du Carmel » « vigne ») ; Gallica non interrogeable depuis cet environnement. Pistes : *Manuel du
   Tiers-Ordre de Notre-Dame du Mont-Carmel*, missel ou paroissien carmélitain latin-français.
+  Cherché de nouveau le 2 janv. 2027 (Brocard 1845, *Petits Bollandistes*, *Le Scapulaire*, 1898, recherche en plein texte
+  d'archive.org) : toujours des citations dans un récit, pas la prière imprimée à part.
   **Forme longue non reprise** : la séquence entière en huit strophes (« … Carmelitis esto propitia, Stella maris. Radix
   Jesse germinans flosculum… Paradisi clavis et janua… »), que donnent des sites récents ; le missel des Carmes de 1953
   n'imprime que les deux strophes, avec « da privilegia », au 16 mai comme au 16 juillet. Aucun livre ancien lu ne porte la
