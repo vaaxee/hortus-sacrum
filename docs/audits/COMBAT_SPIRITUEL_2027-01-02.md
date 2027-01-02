@@ -25,13 +25,19 @@ Non repris : la préface de l’éditeur, non signée (p. 7-11), les prières de
 
 - p. 99 « qu’il entraîne avec **lui** la médisance » : le mot est effacé ; l’édition de 1818 dit autrement (« traîne après soi »).
 - p. 213 « Luc., **XXII**, 42 » : le chiffre romain est à demi effacé ; c’est celui du verset cité.
-- Un accent ou un point noté absent ci-dessous peut aussi être usé : rien ne s’en voit sur l’image.
+- Un accent ou un point noté absent ci-dessous pouvait aussi être usé : rien ne s’en voyait sur l’image.
 
-## Fautes de l’imprimé, gardées telles quelles
+## Fautes de l’imprimé, corrigées
 
-Les renvois sont donnés d’après la Vulgate.
+Corrigées le 2 janvier 2027 à la demande de l’utilisateur (« Coquilles du Combat spirituel : tout corriger. ») ; `revision` 2. La liste
+garde ce que le livre imprime.
 
-| Page | Imprimé | On attendrait |
+- Renvois : chapitre et verset vérifiés sur la Vulgate du projet (`data/ecriture/`).
+- « inclination » (p. 159) et « trêve » (p. 217) : confirmés par les éditions de 1774 et de 1818.
+- « trève » est aussi imprimé p. 64, même phrase (« ni paix ni trève ») : oublié dans la première liste, corrigé de même.
+- p. 238 : le guillemet ouvrant est mis au début du chapitre, devant « Venez à moi », où commence la citation.
+
+| Page | Imprimé | Corrigé |
 |---|---|---|
 | 13 | Borromée Je ne | un point après « Borromée » |
 | 14 | ont éte publiés | ont été publiés |
@@ -41,6 +47,7 @@ Les renvois sont donnés d’après la Vulgate.
 | 45 | ou il est | où il est |
 | 53 | la volonté ne viennent | la volonté ne vienne |
 | 64 | ont conjure | ont conjuré |
+| 64 | ni paix ni trève | trêve |
 | 74 | vos freres | vos frères |
 | 81 | S. Matth., XXIII, 21 | XXV, 21 |
 | 99 | en géneral | en général |
@@ -69,7 +76,7 @@ Les renvois sont donnés d’après la Vulgate.
 | 152 | epreuves | épreuves |
 | 154 | indiscretement | indiscrètement |
 | 156 | exterieurs | extérieurs |
-| 159 | inclinaison à juger | inclination ? |
+| 159 | inclinaison à juger | inclination |
 | 163 | m'avoir creé | m’avoir créé |
 | 166 | Seigneur de me secourir | une virgule après « Seigneur » |
 | 166 | dirons.: | dirons : |
@@ -89,12 +96,12 @@ Les renvois sont donnés d’après la Vulgate.
 | 210 | de ses grâces | un point à la fin |
 | 212 | Ps. IX, 2 | IX, 22 |
 | 212 | Tobie, I, 21 | III, 21 |
-| 217 | trève | trêve (usage ancien) |
+| 217 | trève | trêve |
 | 221 | la dispute Si | un point après « dispute » |
 | 224 | ingénuement | ingénument |
 | 225 | la mort Mais | un point après « mort » |
 | 226 | 1er liv. des Rois, XIII | XV |
-| 238 | » | guillemet fermé sans être ouvert |
+| 238 | » | guillemet ouvert devant « Venez à moi » |
 | 254 | lors que | lorsque |
 | 254 | ou l'avaient fait monter | où l’avaient fait monter |
 | 261 | habitudes Ainsi | un point après « habitudes » |

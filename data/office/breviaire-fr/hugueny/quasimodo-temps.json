@@ -174,7 +174,13 @@
    "fr": "Nous avons, dit-il, une parole prophétique plus sûre encore. Vous faites bien d'y prêter attention, comme à une lampe en un lieu obscur, jusqu'à ce que le jour brille et que l'étoile du matin se lève dans vos cœurs. Ayez donc vos reins ceints et des lampes allumées dans vos mains... soyez vous-mêmes semblables aux hommes qui attendent leur maître à son retour des noces. Voilà qu'ils viennent, les jours dont le Seigneur dit : Un peu de temps, et vous ne me verrez plus, et de nouveau un peu de temps, et vous me verrez. C'est l'heure dont il a dit : Vous serez tristes, tandis que le monde se réjouira... voulant signifier cette vie pleine d'épreuves, en laquelle nous prégrinons loin de lui. Mais de nouveau, dit-il, je vous reverrai, et votre cœur se réjouira, et personne ne vous ravira votre joie.",
    "page": "12",
    "source": "t8",
-   "lecture": "« prégrinons » : ainsi imprimé"
+   "lecture": "« prégrinons » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "prégrinons",
+     "pérégrinons"
+    ]
+   ]
   },
   {
    "la_sha1": "16541f924332",
@@ -444,7 +450,13 @@
    "fr": "et il frauda sur son prix, avec la complicité de sa femme, en n'en apportant qu'une partie qu'il déposa aux pieds des Apôtres",
    "page": "35",
    "source": "t8",
-   "lecture": "sans point : ainsi imprimé"
+   "lecture": "sans point : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "qu'il déposa aux pieds des Apôtres",
+     "qu'il déposa aux pieds des Apôtres."
+    ]
+   ]
   },
   {
    "la_sha1": "aa2badee1965",
@@ -1089,7 +1101,13 @@
    "fr": "Mes bien-aimés, les jours qui se sont écoulés entre la résurrection du Seigneur et son Ascension n'ont point passé infructueux pour nous ; mais en ces jours de grands sacrements ont été confirmés, de grands mystères révélés. En ces jours, la crainte d'une mort funeste nous est enlevée et non seulement l'immortalité de l'âme, mais aussi celle du corps nous est révélée. C'est en ces jours aussi que, par le souffle du Seigneur, le Saint Esprit se répand sur tous les Apôtres et que le bienheureux Apôtre Pierre reçoit, de préférence aux autres, après les clefs du royaume, le soin du troupeau du Seigneur.",
    "page": "51",
    "source": "t8",
-   "lecture": "« Saint Esprit » : ainsi imprimé, sans trait d'union"
+   "lecture": "« Saint Esprit » : ainsi imprimé, sans trait d'union",
+   "a_l_ecran": [
+    [
+     "le Saint Esprit se répand",
+     "le Saint-Esprit se répand"
+    ]
+   ]
   },
   {
    "la_sha1": "5c8342f875f3",
@@ -1106,7 +1124,13 @@
    "fr": "Devant ces miracles et d'autres encore, les disciples étaient agités de pensées craintives, bien que le Seigneur eût apparu au milieu d'eux et leur eût dit : « Paix à vous. » Pour chasser le doute qui flottait dans leur cœur, (car ils croyaient voir un esprit et non un corps), le Sauveur confond des pensées si peu conformes à la vérité ; il met sous les yeux des disciples, qui doutaient encore, les marques de son crucifiement demeurées dans ses mains et dans ses pieds ; il invite à les examiner attentivement et à les toucher. Les traces des blessures faites par la lance et par les clous étaient conservées pour guérir les plaies des cœurs infidèles, et pour que l'on crût, non d'une fois chancelante, mais par une connaissance très sûre, que cette même nature, qui avait été gisante dans le tombeau, devait s'asseoir sur le trône de Dieu le Père.",
    "page": "53",
    "source": "t8",
-   "lecture": "« non d'une fois chancelante » : ainsi imprimé"
+   "lecture": "« non d'une fois chancelante » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "une fois chancelante",
+     "une foi chancelante"
+    ]
+   ]
   },
   {
    "la_sha1": "a7f1af9d120d",
@@ -1147,7 +1171,13 @@
    "fr": "Il s'est livré à celui qui le jugeait injustement, lui qui a porté nos péchés dans son propre corps sur le bois, afin que, morts au péché ; nous vivions à la justice ; par ses plaies nous avons été guéris.",
    "page": "59",
    "source": "t8",
-   "lecture": "« morts au péché ; nous vivions » : ainsi imprimé"
+   "lecture": "« morts au péché ; nous vivions » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "morts au péché ; nous vivions",
+     "morts au péché, nous vivions"
+    ]
+   ]
   },
   {
    "la_sha1": "904f8590f4cf",
@@ -1173,7 +1203,13 @@
    "fr": "[r]Ant.[/r] Je suis le Bon Pasteur, je fait paître mes brebis et je donne ma vie pour elles, alléluia.",
    "page": "60",
    "source": "t8",
-   "lecture": "« je fait paître » : ainsi imprimé"
+   "lecture": "« je fait paître » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "je fait paître",
+     "je fais paître"
+    ]
+   ]
   },
   {
    "la_sha1": "6dcd677064b0",
@@ -1399,7 +1435,13 @@
    "fr": "Debout au milieu de l'Aréopage, Paul dit : « Athéniens, je vous vois, à tout égards, les plus religieux des hommes.",
    "page": "64",
    "source": "t8",
-   "lecture": "« à tout égards » : ainsi imprimé"
+   "lecture": "« à tout égards » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "à tout égards",
+     "à tous égards"
+    ]
+   ]
   },
   {
    "la_sha1": "5e911f076b1f",
@@ -1963,7 +2005,13 @@
    "fr": "Toutes les grâces particulières communiquées à quelque créature raisonnable sont ainsi réglées, habituellement : quand la bonté divine choisit quelqu'un pour quelque grâce spéciale, ou pour quelque condition élevé, elle accorde tous les dons qui sont nécessaires à la personne ainsi choisie et à sa mission, et qui la comblent d'honneur. Cela s'est surtout réalisé chez saint Joseph, père putatif de notre Seigneur Jésus-Christ et véritable époux de la Reine du monde et de la Souveraine des Anges. C'est lui qui fut choisi par le Père éternel, comme fidèle nourricier et gardien de ses principaux trésors, c'est-à-dire de son Fils et de son Épouse, mission qu'il remplit très fidèlement. C'est pourquoi le Seigneur lui a dit : Serviteur bon et fidèle, entre dans la joie de ton Seigneur.",
    "page": "133",
    "source": "t8",
-   "lecture": "« condition élevé » : ainsi imprimé"
+   "lecture": "« condition élevé » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "condition élevé,",
+     "condition élevée,"
+    ]
+   ]
   },
   {
    "la_sha1": "38f72d494053",
@@ -2243,7 +2291,13 @@
    "fr": "Louange éternelle à la Trés-Haute Trinité qui, vous accordant les honneurs du ciel, daigne nous donner, par vos mérites, les joies de la vie bienheureuse.\nAmen.",
    "page": "142",
    "source": "t8",
-   "lecture": "« Trés-Haute » : ainsi imprimé"
+   "lecture": "« Trés-Haute » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "Trés-Haute",
+     "Très-Haute"
+    ]
+   ]
   },
   {
    "la_sha1": "21bfa13b8337",
@@ -2774,7 +2828,13 @@
    "fr": "Car, dit-il, Joseph, son époux, était un homme juste. Ici juste signifie parfait en toute vertu. Comme il était donc juste, c'est-à-dire homme sage et bon, il inclinait à la renvoyer secrètement. L'Évangéliste dit ce qui est arrivé à ce juste, ayant la connaissance du mystère, afin que vous ne doutiez nullement des choses qui arrivèrent après cette connaissance. Et certes, si Marie eût été telle que l'apparence le laissait supposer, non seulement elle eût mérité d'être dénoncée, mais encore d'être punie en vertu de la loi ; mais Joseph ne voulut, ni la condamner, ni même la diffamer. Vous voyez là un homme d'une philosophie sublime et exempt d'une passion tyrannique. Pourtant faut-il parler d'un simple soupçon, quand sa grossesse paraissait prouver le fait ? Cependant cet homme était si parfaitement exempt de cette passion qu'il ne voulut pas causer la moindre peine à la Vierge. Vivant encore sous la loi, il s'éleva au-dessus de la loi, par sa sagesse. D'ailleurs, le règne de la grâce étant proche, il importait de produire des témoignages d'une discipline beaucoup plus élevée.",
    "page": "157",
    "source": "t8",
-   "lecture": "« ayant la connaissance » pour *ante notítiam* : ainsi imprimé"
+   "lecture": "« ayant la connaissance » pour *ante notítiam* : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "ayant la connaissance du mystère",
+     "avant la connaissance du mystère"
+    ]
+   ]
   },
   {
    "la_sha1": "719af9d8d9da",
@@ -3240,7 +3300,13 @@
    "heure": "matines",
    "fr": "℟. J'entendis du ciel une voix, comme la voix d'un grand tonnerre, alléluia ; notre Dieu règnera éternellement, alléluia.",
    "page": "89",
-   "source": "t8"
+   "source": "t8",
+   "a_l_ecran": [
+    [
+     "règnera",
+     "régnera"
+    ]
+   ]
   },
   {
    "la_sha1": "6341e5e26aa6",
@@ -3588,7 +3654,13 @@
    "fr": "Je sais ta tribulation et ta pauvreté ; mais tu es riche et tu es calomniée par ceux qui se disent être Juifs et ne le sont pas, mais qui sont de la synagogue de Satan.",
    "page": "102",
    "source": "t8",
-   "lecture": "« tu es calomniée » : ainsi imprimé"
+   "lecture": "« tu es calomniée » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "tu es calomniée",
+     "tu es calomnié"
+    ]
+   ]
   },
   {
    "la_sha1": "16ec7fa430ac",
@@ -3733,7 +3805,13 @@
    "fr": "Nous remarquons encore que saint Matthieu a mentionné ce Jacob, qui fut père de Joseph, fils de Nathan, alors que saint Luc a écrit que Joseph, à qui Marie avait été fiancée, était fils d'Héli et qu'Héli l'était de Melchi. Comment deux pères pour un seul homme, c'est-à-dire Héli et Jacob ? Il a été appelé fils des deux, parce qu'il est fils de l'un selon la génération et fils de l'autre selon la loi. Dans cette prescription légale, le peuple Juif ne vit pas la perpétuité future de la race des défunts, qui nous avait été promise ; mais, prenant le texte de l'Écriture dans le sens littéral, il altéra la beauté de la prophétie. Il y avait, en effet, un autre frère qui susciterait une descendance à ses frères défunts, frères non selon la parenté de la chair, mais selon la pureté de la grâce. Et c'est pourquoi peut-être il a été dit : Le frère n'a pas racheté, l'homme a racheté ; parce que ce n'est pas ce frère-là mais le médiateur entre Dieu et les hommes, l'homme qui est le Christ Jésus, qui a propagé la grâce de la résurrection.",
    "page": "178",
    "source": "t8",
-   "lecture": "« fils de Nathan » pour *fílium Mathat* : ainsi imprimé"
+   "lecture": "« fils de Nathan » pour *fílium Mathat* : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "Joseph, fils de Nathan",
+     "Joseph, fils de Mathat"
+    ]
+   ]
   },
   {
    "la_sha1": "b507d60bf753",
@@ -3894,7 +3972,13 @@
    "fr": "Ainsi donc, Joseph, se jugeant lui aussi indigne et pécheur, se disait en lui-même qu'elle ne devait pas plus longtemps partager avec lui le logement familial, une telle et si noble Vierge dont l'éminente grandeur l'effrayait. Il voyait en elle les signes évidents de la divine présence et en était bouleversé ; et parce qu'il ne pouvait pénétrer le mystère, il inclinait à la renvoyer, Pierre fut effrayé par la grandeur de la puissance de Jésus ; le centurion fut effrayé par la majesté de sa présence ; Joseph assurément frémit aussi, comme un simple mortel, devant la nouveauté d'un si grand miracle. Vous vous étonnez de ce que Joseph se jugeât indigne d'habiter avec une Vierge qui allait devenir mère, quand vous entendez sainte Élisabeth elle-même, qui ne peut soutenir sa présence sans être saisie de crainte et de respect ? Ne dit-elle pas, en effet : D'où m'arrive ceci que la Mère de mon Seigneur vienne à moi ?",
    "page": "181",
    "source": "t8",
-   "lecture": "« à la renvoyer, Pierre fut effrayé » : ainsi imprimé"
+   "lecture": "« à la renvoyer, Pierre fut effrayé » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "la renvoyer, Pierre fut",
+     "la renvoyer. Pierre fut"
+    ]
+   ]
   },
   {
    "la_sha1": "6187e0f8d6b3",
@@ -3903,7 +3987,13 @@
    "fr": "Voila donc pourquoi Joseph inclinait à la renvoyer. Mais pourquoi secrètement et non pas ouvertement ? De crainte sans doute qu'on ne recherchât la cause de ce départ et qu'on ne voulût en connaître le motif. En effet, qu'eût répondu l'homme juste à un peuple à la tête dure, à un peuple incroyant et rebelle ? S'il dit ce qu'il pense et comment il a été convaincu de la pureté de Marie, est-ce que les Juifs incrédules et cruels ne vont pas aussitôt se moquer de lui, et lapider son épouse ? Comment pourraient-ils croire à la Vérité qui se tait dans le sein maternel, ceux qui, plus tard, méprisèrent sa voix dans le temple ? Que feraient-ils à celui qui ne paraît pas encore, quand peu après ils portèrent des mains impies sur celui qui se révèle par d'éclatants miracles ? C'est donc à bon droit que cet homme juste, pour n'être pas exposé à mentir ou à diffamer son épouse innocente, inclinait à la renvoyer en secret.",
    "page": "182",
    "source": "t8",
-   "lecture": "« Voila » : ainsi imprimé, sans accent"
+   "lecture": "« Voila » : ainsi imprimé, sans accent",
+   "a_l_ecran": [
+    [
+     "Voila donc",
+     "Voilà donc"
+    ]
+   ]
   },
   {
    "la_sha1": "5c4872750eff",
@@ -4146,7 +4236,13 @@
    "fr": "et chantant le cantique de Moïse, le serviteur de Dieu, et le cantique de l'Agneau, disant : « Grandes et admirables sont vos œuvres, Seigneur, Dieu tout puissant ; justes et vraies sont vos voies, Roi des siècles.",
    "page": "113",
    "source": "t8",
-   "lecture": "« tout puissant » : ainsi imprimé, sans trait d'union"
+   "lecture": "« tout puissant » : ainsi imprimé, sans trait d'union",
+   "a_l_ecran": [
+    [
+     "Dieu tout puissant ; justes",
+     "Dieu tout-puissant ; justes"
+    ]
+   ]
   },
   {
    "la_sha1": "8d051996923a",
@@ -4347,7 +4443,13 @@
    "fr": "Les armées qui sont dans le ciel le suivaient sur des cheveaux blancs vêtus de byssus blanc et pur.",
    "page": "119",
    "source": "t8",
-   "lecture": "« cheveaux » : ainsi imprimé"
+   "lecture": "« cheveaux » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "cheveaux",
+     "chevaux"
+    ]
+   ]
   },
   {
    "la_sha1": "2ec592a054ec",
@@ -4468,7 +4570,13 @@
    "fr": "Je suis l'alpha et l'oméga, le premier et le dernier. le commencement et la fin,",
    "page": "122",
    "source": "t8",
-   "lecture": "« dernier. le commencement et la fin, » : ainsi imprimé"
+   "lecture": "« dernier. le commencement et la fin, » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "le dernier. le commencement et la fin,",
+     "le dernier, le commencement et la fin."
+    ]
+   ]
   },
   {
    "la_sha1": "17fc4edc0001",

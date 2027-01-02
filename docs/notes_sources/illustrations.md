@@ -739,6 +739,7 @@ Acceptées une à une par l'utilisateur. Règle et usage : `docs/conception/ILLU
 | `agathe-turchi` | Sainte Agathe visitée en prison par saint Pierre et un ange (détail) | Alessandro Turchi, v. 1640-1645 | [Walters Art Museum, Baltimore, 37.552](https://art.thewalters.org/object/37.552/) | CC0 |
 | `raphael-strozzi` | Tobie guérit son père, avec l’archange Raphaël (détail) | Bernardo Strozzi, 1630-1635 | [Metropolitan Museum of Art, New York, 57.23](https://www.metmuseum.org/art/collection/search/437763) | domaine public |
 | `salomon-francken` | Salomon reçoit la reine de Saba | Frans Francken le Jeune, 1620-1629 | [Walters Art Museum, Baltimore, 37.2746](https://art.thewalters.org/object/37.2746/) | CC0 |
+| `jeanne-matejko` | Jeanne d’Arc entre à Reims (détail d’une esquisse) | Jan Matejko, 1883 | [Musée national, Cracovie, MNK II-a-383](https://zbiory.mnk.pl/en/search-result/advance/catalog/360437) | CC0 |
 
 ## Gravures de Gustave Doré (1er janvier 2027)
 

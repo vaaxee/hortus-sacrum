@@ -317,7 +317,8 @@ export function illustrationDePage(
 	j: JourIllustre,
 	titre = ''
 ): Oeuvre | null {
-	const p = d.pages[id];
+	// une pratique du plan porte l'année (« plan:2026:… ») : son image vaut chaque année
+	const p = d.pages[id.replace(/^plan:\d{4}:/, 'plan:')];
 	const propres = d.titres_de_fete?.[titre] ?? (Array.isArray(p) ? p : p?.[sousTitre ?? '']);
 	if (propres) return choisirAPart(d, propres, j);
 	return PRATIQUES[id] ? illustrationDeLEcran(d, PRATIQUES[id], j) : choisirAPart(d, sujetsDuJour(d, j), j);

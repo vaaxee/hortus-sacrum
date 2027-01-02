@@ -337,13 +337,16 @@ Commun (`corps`, antienne de saint Robert Bellarmin). Rien à changer dans l'app
 - Restent en latin : l'apparition de saint Michel (8 mai) et les autres saints de mai (Propre des saints, fascicule V) ; les premières Vêpres de la Pentecôte
   (fascicule X) ; le psaume 94, les conclusions abrégées.
 - Latin : deux fautes de Divinum Officium corrigées par `engine/office/corrections_latin.json` (13 et 14 mai, leçon V).
-- Suite : les saints du 1er au 15 mai (Propre des saints, fascicule V), puis la Pentecôte (Propre du temps, fascicule X).
+- Suite : § 26.
 
-## 26. Pentecôte et son octave : état du travail (2 janvier 2027, 9 h)
+## 26. Propre du temps : Pentecôte et son octave (2 janvier 2027)
 
-- PR 444 (§ 25) et 447 (43 coquilles à l'écran) ouvertes, relues, en attente de fusion. Branche de ce lot : `claude/hugueny-pentecote`, partie de celle de la 444.
-- Source : Propre du temps, fascicule X, archive.org `le-breviaire-romain-propre-du-temps-fascicule-10-000001189`. Jours : du 15 mai au soir au 22 mai 2027, à borner sur le livre.
-- À faire dans la même PR : trois coquilles de forme déjà accordée, par `a_l_ecran` : « Saint Esprit » (IX, 38 ; III, 5), « Dieu tout puissant » (Carême, 116), et
-  les ranger à l'audit avec celles de la 444. Les six de la 444 attendent la réponse de l'utilisateur.
-- Méthode : comme aux §§ 24 et 25 (deux lectures de machine, lecture sur l'image, contre-lecture à part). Deux lecteurs au plus à la fois.
-- Ensuite : saints de mai (Propre des saints, fascicule V), une PR.
+`data/office/breviaire-fr/hugueny/pentecote-temps.json`, 190 pièces (Propre du temps, fascicule X, pp. 4-62, `t10`), du 15 mai au soir au 22 mai 2027, premières
+Vêpres de la Trinité comprises. Rien à changer dans l'application.
+
+- Part des lignes du 15 au 22 mai qui ont leur français : Matines 97 % (62 avant), Laudes 99 % (55), petites heures 100 % (Tierce 48, Sexte et None 74), Vêpres 99 % (47),
+  Complies 99 % (94).
+- Restent en latin : les oraisons des saints de mai, celle du Ier dimanche après la Pentecôte en mémoire, le psaume 94.
+- Latin : une faute de Divinum Officium corrigée (19 mai, antienne du *Magnificat*).
+- Trois coquilles de forme déjà accordée corrigées à l'écran (audit).
+- Suite : les saints de mai (Propre des saints, fascicule V) ; puis la Trinité et la Fête-Dieu (même fascicule X, pp. 60-217).
