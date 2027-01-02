@@ -798,3 +798,42 @@ Non traduit par le livre : *Addúxit autem Isai Samma, de quo ait: Etiam hunc no
 | jeudi, leçon II | ostendámus vobis | ostendémus vobis | XI, 121 | 389 |
 
 Laissé : *typho supérbiæ* (6 juin, leçon VII), *typo* dans les deux livres : simple graphie.
+
+**Saints du 28 mai au 26 juin** (2 janvier 2027), `hugueny/saints-juin.json`, 251 pièces (fascicule VI des saints, pp. 6-126). Double lecture et contre-lecture de
+toutes les pages : aucun écart dans le corps des textes ; une virgule finale rétablie (105).
+
+**Coquilles du fascicule VI des saints : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+
+| n° | imprimé | proposé | page | raison |
+| --- | --- | --- | --- | --- |
+| 1 | le seize des Calendes de Décembre Au même instant | Décembre. Au même instant | 59 | point tombé |
+| 2 | et de prières, Dès sa tendre enfance | et de prières. Dès | 67 | virgule pour un point |
+| 3 | Grégoire de Naziance | Nazianze | 76 | « Nazianze » p. 74 et dans la leçon abrégée |
+| 4 | le quatorze des Calendes de Juin | Juillet | 82 | latin *Kaléndas Júlii* ; il s'agit du 18 juin |
+| 5 | le onze des Calendes de Juin | Juillet | 94 | latin *Kaléndas Júlii* ; il s'agit du 21 juin |
+| 6 | C'est de façon toute extraordinaire. / Que Dieu te console | extraordinaire / Que Dieu | 86 | point au milieu de la phrase |
+| 7 | Le divin Beniti | Béniti | 88 | « Béniti » en haut de la même page |
+| 8 | encore qu'il eut | eût | 92 | subjonctif |
+| 9 | l'une d'elle | d'elles | 93 | pluriel |
+| 10 | le désir et le recherche | la recherche | 102 | genre |
+| 11 | qu'il a annoncé. Notre-Seigneur | annoncé, Notre-Seigneur | 105 | point au milieu de la phrase |
+| 12 | dans l'obscureté | obscurité | 112 | lettre confondue |
+| 13 | Jacob fut appelé Israel | Israël | 114 | tréma manquant |
+| 14 | mieux que tu ne l'as été. | l'as été. » | 125 | guillemet non fermé |
+
+Douteux, **non proposés** : « a mis au monde, un grand homme » (114) et « Jean, est venu en témoignage » (111), virgules ; « comme devant naître grand. / Ton nom… »
+(107), ponctuation de l'hymne ; « les débuts même » (110). Le livre rend *Cýprius génere* par « fils de Cyprien » (64) et ne rend pas *Pontíficis* (6) ni *Doctóris* (71) :
+traduction, laissée telle quelle. « Ut queant laxis » est imprimé deux fois avec de petites différences : la version retenue est celle de la p. 117, l'autre est en note de lecture.
+
+**Latin corrigé** : huit fautes de Divinum Officium, même table, mêmes deux livres, vus tous deux sur l'image.
+
+| jour et leçon | Divinum Officium | les deux livres | Hugueny | Desclée |
+| --- | --- | --- | --- | --- |
+| 9 juin, leçon III | Qui factum sit | Quid factum sit | 57 | 603 |
+| 9 juin, leçon III | duos leónis | duos leónes | 57 | 604 |
+| 10 juin, leçon V | templa pluria | templa plúrima | 58 | 605 |
+| 10 juin, leçon VI | preiosa monília | pretiósa monília | 59 | 605 |
+| 18 juin, leçon V | ad tantum venit claritudinem | ad tantam venit claritúdinem | 81 | 624 |
+| 19 juin, leçon IV | « vel levíssima, erroris macula pura fuit, ut óculos » écrit deux fois | une seule fois | 88 | 630 |
+| 19 juin, leçon IV | contremúerit. Expleto | contremúerit; immo, scéleris narratióne percúlsa, íllico prope exánimis corrúerit. Expleto | 88 | 630 |
+| 24 juin, leçon VI | splendidíssimus justítiæ solem | splendidíssimum justítiæ solem | 112 | 653 |

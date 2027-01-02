@@ -288,8 +288,9 @@ octave** (2 janvier, branche `claude/hugueny-pentecote`) : `hugueny/pentecote-te
 latin du 19 mai corrigé. **Saints de mai** (2 janvier, branche
 `claude/hugueny-saints-mai`) : `hugueny/saints-mai.json`, 286 pièces (fasc. V des saints, pp. 8-123 ; plan, § 27) ; huit coquilles à soumettre. **Trinité et Fête-Dieu** (2 janvier, branche
 `claude/hugueny-trinite`) : `hugueny/trinite-temps.json`, 495 pièces (fasc. X, pp. 60-216 ; plan, § 28) ; huit coquilles à soumettre ; dix fautes du latin corrigées. **Sacré-Cœur et son octave** (2 janvier, branche
-`claude/hugueny-sacre-coeur`) : `hugueny/sacre-coeur-temps.json`, 286 pièces (fasc. XI, pp. 4-146 ; plan, § 29) ; cinq coquilles à soumettre ; dix autres fautes du latin corrigées. **Suite** :
-saints de la fin de mai et de juin (fasc. VI des saints), puis le reste de l'année.
+`claude/hugueny-sacre-coeur`) : `hugueny/sacre-coeur-temps.json`, 286 pièces (fasc. XI, pp. 4-146 ; plan, § 29) ; cinq coquilles à soumettre ; dix autres fautes du latin corrigées. **Saints du
+28 mai au 26 juin** (2 janvier, branche `claude/hugueny-saints-juin`) : `hugueny/saints-juin.json`, 251 pièces (fasc. VI des saints, pp. 6-126 ; plan, § 30) ;
+quatorze coquilles à soumettre ; huit fautes du latin corrigées. **Suite** : semaines après la Pentecôte (fasc. XI, pp. 147 et suivantes, puis XII), puis le reste de l'année.
 Les 64 coquilles des cinq premiers lots de propres sont corrigées à l'écran (accords du 1er janvier 2027) : audit. Trois mots du latin de Divinum
 Officium suivent le bréviaire imprimé : table `engine/office/corrections_latin.json`, appliquée à la génération ; toute correction du latin passe par elle.
 Celles des saints de janvier (14, le n° 12 est laissé) et de l'Épiphanie (12) le sont aussi (accord du 2 janvier 2027).

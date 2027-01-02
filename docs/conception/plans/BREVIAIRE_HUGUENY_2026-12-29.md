@@ -390,3 +390,17 @@ leçons du samedi qui suit l'octave). Rien à changer dans l'application.
 - Restent en latin : la fête de Marie Reine (5 juin), de 1954, absente d'Hugueny ; les saints (4, 6, 9 au 12 juin) ; une phrase de la leçon III du 12 juin
   (*Addúxit autem Isai Samma…*), que le livre ne traduit pas ; le psaume 94.
 - Suite : les saints de la fin de mai et de juin (Propre des saints, fascicule VI), puis les semaines après la Pentecôte (fascicules XI et suivants).
+
+## 30. Propre des saints : fin de mai et juin (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/saints-juin.json`, 251 pièces (Propre des saints, fascicule VI, `s6`, pp. 6-126 : de saint Augustin de Cantorbéry, 28 mai, aux saints
+Jean et Paul, 26 juin). Rien à changer dans l'application. Seuls sont pris les textes que l'année 2026-2027 dit.
+
+- Part des lignes du 25 mai au 27 juin qui ont leur français : Matines 94 % (91 avant), Laudes 99 % (96), Prime presque 100 %, Tierce, Sexte et None 98 % (97),
+  Vêpres 98 % (93), Complies 99 %.
+- Huit fautes du latin de Divinum Officium corrigées par `engine/office/corrections_latin.json`, année régénérée : seuls les 9, 10, 18, 19 et 24 juin changent ; l'office
+  propre à la France ne change pas.
+- Marie Reine (5 juin) prend au livre les passages de l'Écriture qu'elle a en commun avec la fête de Marie Médiatrice (pp. 31-34) ; son invitatoire, ses répons propres et
+  son verset *Stabat juxta crucem* restent en latin.
+- Restent en latin : les semaines après la Pentecôte (13 au 27 juin : leçons des Rois, répons, antiennes du Magnificat), l'oraison des papes du 25 mai, le psaume 94.
+- Suite : les semaines après la Pentecôte (Propre du temps, fascicule XI, pp. 147 et suivantes, puis XII), et les saints de la fin de juin et de juillet (fascicule VII).
