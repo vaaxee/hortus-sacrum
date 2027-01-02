@@ -56,3 +56,15 @@
 3	567	98	2	obj4	Donc la virginité n’eût pas été altérée	Ergo coitus in statu innocentiae non fuisset	donc l’union des sexes n’eût pas existé
 3	569	98	2	rep2	qui leur donna l’empire sur toutes choses	a qua acceperunt universale mandatum	de qui ils reçurent le commandement universel
 3	585	101	2	co	les puissances inférieures entravées	impeditis interioribus viribus sensitivis	les puissances sensitives intérieures
+3	607	103	5	co	la cause non immédiate de chaque chose en particulier	causa non quidem particularis unius generis rerum	la cause, non d’un seul genre de choses en particulier
+3	624	104	2	co	le mouvement divin	motus, scilicet diurnus	le mouvement diurne
+3	627	104	4	obj2	ne peut pas se mouvoir pendant un temps infini	non potest movere tempore infinito	ne peut pas mouvoir pendant un temps infini
+3	629	104	4	rep2	qui vient de celui à qui une puissance finie ne peut résister	ex aliquo contrario agente, cui finita virtus non potest resistere	c’est à l’agent contraire que la puissance finie ne peut résister
+3	633	105	2	co	de la forme qui le produit et qui porte par là le nom de moteur	formam quae datur a generante, ratione cuius generans dicitur movens	de la forme donnée par celui qui engendre, et qui reçoit de là le nom de moteur
+3	635	105	2	rep3	qu’une telle vertu ne puisse pas mouvoir dans le temps	quod moveat in non tempore	qu’elle meuve en dehors du temps
+3	642	105	5	co	puisque celui-là est toujours, dans son action, mû par l’autre	nam primum agens movet secundum ad agendum	car le premier agent meut le second
+3	648	105	7	rep2	contre l’ordre de la nature, mais non contre celui de la grace	Supra spem etiam naturae miraculum esse dicitur; non supra spem gratiae	au-dessus de l’espérance de la nature, non de celle de la grace
+4	30	107	3	co	quand de la considération de ce qu’ils ont en eux-mêmes ils s’élèvent	cum per hoc quod super semetipsos respiciunt	quand ils regardent au-dessus d’eux-mêmes
+4	52	108	6	co	au-dessous des Puissances et au-dessus des Anges	sub potestatibus et supra Archangelos	au-dessous des Puissances et au-dessus des Archanges
+4	63	109	1	obj3	ils ne sont pas non plus dans les autres ordres	non sunt in aliquibus ordinibus	ils ne sont dans aucun ordre
+4	75	110	2	obj3	qu’il prenne la forme du bois coupé	quod perveniatur ad formam lecti	qu’il prenne la forme d’un lit

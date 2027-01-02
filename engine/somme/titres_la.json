@@ -1110,5 +1110,98 @@
    "3": "Utrum homo sit positus in Paradiso ut operaretur et custodiret illum",
    "4": "Utrum homo factus fuerit in Paradiso"
   }
+ },
+ "103": {
+  "titre": "De gubernatione rerum in communi",
+  "page_scan": 462,
+  "articles": {
+   "1": "Utrum mundus gubernetur ab aliquo",
+   "2": "Utrum finis gubernationis mundi sit aliquid extra mundum",
+   "3": "Utrum mundus gubernetur ab uno",
+   "4": "Utrum effectus gubernationis sit unus tantum, et non plures",
+   "5": "Utrum omnia divinae gubernationi subdantur",
+   "6": "Utrum omnia immediate gubernentur a Deo",
+   "7": "Utrum aliquid praeter ordinem divinae gubernationis contingere possit",
+   "8": "Utrum aliquid possit reniti contra ordinem gubernationis divinae"
+  }
+ },
+ "104": {
+  "titre": "De effectibus divinae gubernationis in speciali",
+  "page_scan": 472,
+  "articles": {
+   "1": "Utrum creaturae indigeant ut a Deo conserventur",
+   "2": "Utrum Deus immediate omnem creaturam conservet",
+   "3": "Utrum Deus possit aliquid in nihilum redigere",
+   "4": "Utrum aliquid in nihilum redigatur"
+  }
+ },
+ "105": {
+  "titre": "De mutatione creaturarum a Deo",
+  "page_scan": 480,
+  "articles": {
+   "1": "Utrum Deus possit immediate movere materiam ad formam",
+   "2": "Utrum Deus possit immediate movere aliquod corpus",
+   "3": "Utrum Deus moveat immediate intellectum creatum",
+   "4": "Utrum Deus possit movere voluntatem creatam",
+   "5": "Utrum Deus operetur in omni operante",
+   "6": "Utrum Deus possit facere aliquid praeter ordinem rebus inditum",
+   "7": "Utrum omnia quae Deus facit praeter ordinem naturalem rerum, sint miracula",
+   "8": "Utrum unum miraculum sit maius alio"
+  }
+ },
+ "106": {
+  "titre": "Quomodo una creatura moveat aliam",
+  "page_scan": 490,
+  "articles": {
+   "1": "Utrum unus angelus illuminet alium",
+   "2": "Utrum unus angelus possit movere voluntatem alterius",
+   "3": "Utrum angelus inferior superiorem illuminare possit",
+   "4": "Utrum angelus superior illuminet inferiorem de omnibus sibi notis"
+  }
+ },
+ "107": {
+  "titre": "De locutionibus angelorum",
+  "page_scan": 497,
+  "articles": {
+   "1": "Utrum unus angelus alteri loquatur",
+   "2": "Utrum inferior angelus superiori loquatur",
+   "3": "Utrum angelus Deo loquatur",
+   "4": "Utrum localis distantia operetur aliquid in locutione angelica",
+   "5": "Utrum locutionem unius angeli ad alterum omnes cognoscant"
+  }
+ },
+ "108": {
+  "titre": "De ordinatione angelorum secundum hierarchias et ordines",
+  "page_scan": 503,
+  "articles": {
+   "1": "Utrum omnes angeli sint unius hierarchiae",
+   "2": "Utrum in una hierarchia sint plures ordines",
+   "3": "Utrum in uno ordine sint plures angeli",
+   "4": "Utrum distinctio hierarchiarum et ordinum sit a natura in angelis",
+   "5": "Utrum ordines angelorum convenienter nominentur",
+   "6": "Utrum convenienter gradus ordinum assignentur",
+   "7": "Utrum ordines remanebunt post diem iudicii",
+   "8": "Utrum homines assumantur ad ordines angelorum"
+  }
+ },
+ "109": {
+  "titre": "De ordinatione malorum angelorum",
+  "page_scan": 515,
+  "articles": {
+   "1": "Utrum ordines sint in daemonibus",
+   "2": "Utrum in daemonibus sit praelatio",
+   "3": "Utrum in daemonibus sit illuminatio",
+   "4": "Utrum boni angeli habeant praelationem super malos"
+  }
+ },
+ "110": {
+  "titre": "De praesidentia angelorum super creaturam corporalem",
+  "page_scan": 519,
+  "articles": {
+   "1": "Utrum creatura corporalis administretur per angelos",
+   "2": "Utrum materia corporalis obediat angelis ad nutum",
+   "3": "Utrum corpora obediant angelis ad motum localem",
+   "4": "Utrum angeli possint facere miracula"
+  }
  }
 }

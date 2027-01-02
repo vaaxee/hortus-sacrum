@@ -111,7 +111,7 @@ describe('Somme : données', () => {
 							: /^(Mais,?|D’une autre part,|A tout cela nous opposons|Saint Augustin,? (prouve )?au contraire,?) /
 					);
 				expect(a.reponses[0].fr, a.ref).toMatch(
-					/^(Je r[ée]ponds? aux |Il est facile maintenant de répondre aux objections|On peut répondre aux arguments de deux manières|Ces principes renferment la réponse aux objections|Je réponds arguments |Ces observations|Restent quelques appropriations|De là résulte clairement la réponse |Ce que nous avons dit renferme clairement la réponse |La réponse au premier argument ressort évidemment |A ces arguments, je réponds : |1° Le jour même |Par cette démonstration se trouvent résolues |Ces réflexions (donnent|renferment) la réponse)/
+					/^(Je r[ée]ponds? aux |Il est facile maintenant de répondre aux objections|On peut répondre aux arguments de deux manières|Ces principes renferment la réponse aux objections|Je réponds arguments |Ces observations|Restent quelques appropriations|De là résulte (clairement )?la réponse |De ce que nous avons dit résulte clairement la réponse |Ainsi s’évanouissent les difficultés |Ce que nous avons dit renferme clairement la réponse |La réponse au premier argument ressort évidemment |A ces arguments, je réponds : |1° Le jour même |Par cette démonstration se trouvent résolues |Ces réflexions (donnent|renferment) la réponse)/
 				);
 				expect(a.objections.length, a.ref).toBe(a.objections.filter((o) => o.la).length);
 				expect(a.pages.fr[0]).toBeLessThanOrEqual(a.pages.fr[1]);
@@ -135,8 +135,8 @@ describe('Somme : données', () => {
 		const nu = (s: string) => s.replace(/\(\d\)|[\s\-¶§¤]/g, '').replaceAll('’', "'");
 		for (const q of questions.filter((x) => x.question >= 14)) {
 			const [p0, p1] = q.source.pages_fr;
-			// tome II depuis la q. 27, III depuis la q. 65 : pages dans texte/t2/ et t3/, page imprimée = page du scan moins 9 (tome I : moins 3)
-			const [decalage, tome] = q.question >= 65 ? [9, 't3/'] : q.question >= 27 ? [9, 't2/'] : [3, ''];
+			// tome II depuis la q. 27, III depuis la q. 65, IV depuis la q. 106 : pages dans texte/t2/, t3/ et t4/, page imprimée = page du scan moins 9 (tome I : moins 3)
+			const [decalage, tome] = q.question >= 106 ? [9, 't4/'] : q.question >= 65 ? [9, 't3/'] : q.question >= 27 ? [9, 't2/'] : [3, ''];
 			let livre = '';
 			for (let n = p0 + decalage; n <= p1 + decalage; n++) livre += readFileSync(new URL(`${tome}${n}.txt`, pages), 'utf8');
 			livre = nu(livre);
@@ -148,7 +148,7 @@ describe('Somme : données', () => {
 	});
 
 	it("fautes d'impression : chaque correction est faite une fois, à sa page, et la forme de 1880 n'est plus dans le texte", () => {
-		expect(coquilles).toHaveLength(314);
+		expect(coquilles).toHaveLength(319);
 		for (const c of coquilles) {
 			const q = questions[c.question - 1];
 			const ou = `t. ${c.tome}, p. ${c.page} : ${c.f1880}`;
@@ -157,7 +157,7 @@ describe('Somme : données', () => {
 			expect([combien(c.f1880), combien(c.f1855)], ou).toEqual([0, 1]);
 			const [p0, p1] = q.source.pages_fr;
 			const imprimee = c.page - (c.tome >= 2 ? 9 : 3);
-			expect(c.tome, ou).toBe(c.question >= 65 ? 3 : c.question >= 27 ? 2 : 1);
+			expect(c.tome, ou).toBe(c.question >= 106 ? 4 : c.question >= 65 ? 3 : c.question >= 27 ? 2 : 1);
 			expect(imprimee >= p0 && imprimee <= p1, ou).toBe(true);
 			// corrigées après leur première livraison ; depuis la q. 44, la question arrive déjà corrigée
 			if (c.question <= 43) expect(q.revision, ou).toBeGreaterThanOrEqual(2);
@@ -248,7 +248,15 @@ describe('Somme : données', () => {
 			96: '47cce0e5686d098b',
 			97: 'dbfbdd4b028a5094',
 			98: '87b757e5cf028350',
-			101: '3542ad7018cbb15e'
+			101: '3542ad7018cbb15e',
+			103: 'c121d00b481d4e51',
+			104: '8a982cd0e2d95c03',
+			105: '2301152d59734956',
+			106: 'a064aa05c1391973',
+			107: '32d91aad2c71543d',
+			108: '72702d0b6b3b3ae8',
+			109: 'ea84c4efffe01ebc',
+			110: '00678ce5251bee0c'
 		};
 		for (const q of questions.filter((x) => parties(x).some((p) => p.notes_latin))) {
 			const t = parties(q)

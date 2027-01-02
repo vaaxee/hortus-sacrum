@@ -156,3 +156,9 @@ Iª q. 96-102, pages 543 à 597 du tome III (texte/t3/). Rien d'illisible. Lettr
 Blanc remis d'après 1855 : 573 « en revenir à dire ». Faute corrigée dans l'app d'après 1855 : 564.
 Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 96 à 102 ».
 Marques : « ¤ » 547, 552, 563, 578, 595 (réponse sans numéro) ; « § » 586 (objection 2 sans numéro).
+
+Iª q. 103-110, pages 597 à 650 du tome III (texte/t3/), puis 10 à 81 du tome IV (texte/t4/). Rien d'illisible. Lettres abîmées ou rognées en 1880, lues sur 1855 :
+t. III 603, 608, 612, 624 (bord droit), 630, 631, 638, 650 ; t. IV 22, 30 et 50 (bord gauche), 46, 52 (fins de ligne 4 à 6), 59, 80.
+Traits d'union sans espaces : t. IV 52, 53, 58. Blanc remis d'après 1855 : t. IV 22 « ange à un ».
+Fautes corrigées dans l'app d'après 1855 : t. III 634 ; t. IV 45, 55, 57, 60. Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 103 à 110 ».
+Marques : « ¤ » t. III 606, 650 ; t. IV 28, 33, 44 (réponse sans numéro), 15, 34, 43, 51, 57, 66, 77, 79 (Sed contra).

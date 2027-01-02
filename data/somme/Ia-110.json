@@ -1,0 +1,247 @@
+{
+ "ref": "Iª q. 110",
+ "partie": "Ia",
+ "question": 110,
+ "titre": {
+  "la": "De praesidentia angelorum super creaturam corporalem",
+  "fr": "De la présidence confiée aux anges sur la créature corporelle."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de praesidentia Angelorum super creaturam corporalem. Et circa hoc quaeruntur quatuor. Primo, utrum creatura corporalis administretur per Angelos. Secundo, utrum creatura corporalis obediat Angelis ad nutum. Tertio, utrum Angeli sua virtute possint immediate movere corpora localiter. Quarto, utrum Angeli boni vel mali possint facere miracula.",
+  "fr": "Nous avons à traiter maintenant de la présidence confiée aux anges sur la créature corporelle.\n\nSur ce sujet, quatre questions se présentent : 1° La créature corporelle est-elle gouvernée par les anges? 2° Leur obéit-elle à volonté? 3° Les anges peuvent-ils, par leur puissance, changer immédiatement les corps de place? 4° Les anges bons ou mauvais peuvent-ils faire des miracles?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 110 a. 1",
+   "titre": {
+    "la": "Utrum creatura corporalis administretur per angelos",
+    "fr": "La créature corporelle est-elle gouvernée par les anges?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod creatura corporalis non administretur per Angelos. Res enim quae habent determinatum modum operandi, non indigent gubernari ab aliquo praesidente, ideo enim indigemus gubernari, ne aliter operemur quam oporteat. Sed res corporales habent determinatas actiones ex naturis sibi divinitus datis. Non ergo indigent gubernatione Angelorum.",
+     "fr": "Il paroît que la créature corporelle n’est pas gouvernée par les anges. 1° Les choses qui opèrent d’une manière déterminée, n’ont pas besoin d’être gouvernées par un être supérieur; car nous n’avons besoin d’être gouvernés, qu’afin de ne pas opérer autrement qu’il ne faut. Or les actions des choses corporelles sont déterminées par les natures que Dieu leur a données. Donc elles n’ont pas besoin du gouvernement des anges."
+    },
+    {
+     "la": "Praeterea, inferiora in entibus gubernantur per superiora. Sed in corporibus quaedam dicuntur inferiora, quaedam superiora. Inferiora igitur gubernantur per superiora. Non ergo est necessarium quod gubernentur per Angelos.",
+     "fr": "2° Parmi les êtres, les inférieurs sont gouvernés par les supérieurs. Or parmi les corps, les uns sont appelés inférieurs, et les autres supérieurs; et par suite les inférieurs sont gouvernés par les supérieurs. Donc il n’est pas nécessaire qu’ils soient gouvernés par les anges."
+    },
+    {
+     "la": "Praeterea, diversi ordines Angelorum distinguuntur secundum diversa officia. Sed si creaturae corporales administrantur per Angelos, tot erunt officia Angelorum, quot sunt species rerum. Ergo etiam tot erunt ordines Angelorum, quot sunt species rerum. Quod est contra supra dicta. Non ergo corporalis creatura administratur per Angelos.",
+     "fr": "3° Les divers ordres des anges se distinguent par leurs divers offices. Mais si les créatures corporelles sont administrées par les anges, il y aura autant d’offices pour les anges qu’il y a d’espèces de choses. Donc, il y aura autant d’ordres angéliques qu’il y a d’espèces de choses, ce qui va contre ce qui a été dit plus haut. Donc la créature corporelle n’est pas administrée par les anges."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, III de Trin., quod *omnia corpora reguntur per spiritum vitae rationalem*. Et Gregorius dicit, in IV Dial., quod *in hoc mundo visibili nihil nisi per creaturam invisibilem disponi potest*.",
+    "fr": "Mais saint Augustin dit le contraire, De Trin., III, 4 : « Tous les corps sont gouvernés par l’esprit de vie raisonnable; » et saint Grégoire dit in IV Dialog. 6 : « Dans ce monde visible, rien ne peut être disposé sans l’intervention de la créature invisible. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod tam in rebus humanis quam in rebus naturalibus, hoc communiter invenitur, quod potestas particularis gubernatur et regitur a potestate universali; sicut potestas ballivi gubernatur per potestatem regis. Et in Angelis etiam est dictum quod superiores Angeli, qui praesunt inferioribus, habent scientiam magis universalem. Manifestum est autem quod virtus cuiuslibet corporis est magis particularis quam virtus spiritualis substantiae, nam omnis forma corporalis est forma individuata per materiam, et determinata ad hic et nunc; formae autem immateriales sunt absolutae et intelligibiles. Et ideo sicut inferiores Angeli, qui habent formas minus universales, reguntur per superiores; ita omnia corporalia reguntur per Angelos et hoc non solum a sanctis doctoribus ponitur, sed etiam ab omnibus philosophis qui incorporeas substantias posuerunt.",
+    "fr": "Il y a cela de commun aux choses humaines et aux choses naturelles, que la puissance particulière est gouvernée et régie par la puissance universelle. Ainsi la puissance du bailli est gouvernée par la puissance royale. Nous avons dit également, en parlant des anges, que les anges supérieurs ont une science plus universelle. Or il est évident que la force d’un corps quelconque est plus particulière que la force d’une substance spirituelle. Car toute forme corporelle est une forme individualisée par la matière et déterminée à tel point du temps et de l’espace; tandis que les formes immatérielles sont absolues et intelligibles. Aussi, de même que les anges inférieurs, lesquels ont des formes moins universelles, sont gouvernés par les supérieurs, les êtres corporels sont régis par les anges. Ce qu’enseignent non-seulement les saints docteurs, mais encore tous les philosophes qui ont admis l’existence des êtres incorporels."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod res corporales habent determinatas actiones, sed has actiones non exercent nisi secundum quod moventur, quia proprium corporis est quod non agat nisi motum. Et ideo oportet quod creatura corporalis a spirituali moveatur.",
+     "fr": "Je réponds aux arguments : 1° Les choses corporelles ont leurs actions déterminées; mais elles ne produisent ces actions qu’en tant qu’elles sont mûes, car cela est propre au corps, de n’agir que par le mouvement. C’est pourquoi il est nécessaire que la créature corporelle soit mûe par la spirituelle."
+    },
+    {
+     "la": "Ad secundum dicendum quod ratio ista procedit secundum opinionem Aristotelis, qui posuit quod corpora caelestia moventur a substantiis spiritualibus; quarum numerum conatus fuit assignare secundum numerum motuum qui apparent in corporibus caelestibus. Sed non posuit quod essent aliquae substantiae spirituales quae haberent immediatam praesidentiam supra inferiora corpora, nisi forte animas humanas. Et hoc ideo, quia non consideravit aliquas operationes in inferioribus corporibus exerceri nisi naturales, ad quas sufficiebat motus corporum caelestium. Sed quia nos ponimus multa in corporibus inferioribus fieri praeter naturales actiones corporum, ad quae non sufficiunt virtutes caelestium corporum; ideo secundum nos, necesse est ponere quod Angeli habeant immediatam praesidentiam non solum supra caelestia corpora, sed etiam supra corpora inferiora.",
+     "fr": "2° Cette objection est conforme à l’opinion d’Aristote, qui dit que les corps célestes sont mûs par les substances spirituelles dont il a tâché de déterminer le nombre d’après le nombre des mouvements qu’on remarque dans les corps célestes. Mais il n’a pas dit qu’il y eût des substances spirituelles, lesquelles auroient un pouvoir immédiat sur les corps inférieurs, si ce n’est les ames humaines. Et cela, parce qu’il n’a considéré, parmi les opérations accomplies sur les corps inférieurs, que les opérations naturelles auxquelles suffisoient les mouvements des corps célestes. Mais comme nous croyons qu’il se passe beaucoup de choses dans les corps inférieurs, outre les actions naturelles des corps, choses auxquelles ne suffisent pas les forces des corps célestes, il nous semble nécessaire de dire que les anges exercent une puissance immédiate, non-seulement sur les corps célestes, mais aussi sur les corps inférieurs."
+    },
+    {
+     "la": "Ad tertium dicendum quod de substantiis immaterialibus diversimode philosophi sunt locuti. Plato enim posuit substantias immateriales esse rationes et species sensibilium corporum, et quasdam aliis universaliores, et ideo posuit substantias immateriales habere praesidentiam immediatam circa omnia sensibilia corpora, et diversas circa diversa. Aristoteles autem posuit quod substantiae immateriales non sunt species corporum sensibilium, sed aliquid altius et universalius, et ideo non attribuit eis immediatam praesidentiam supra singula corpora, sed solum supra universalia agentia, quae sunt corpora caelestia. Avicenna vero mediam viam secutus est. Posuit enim cum Platone, aliquam substantiam spiritualem praesidentem immediate sphaerae activorum et passivorum; eo quod, sicut Plato ponebat quod formae horum sensibilium derivantur a substantiis immaterialibus, ita etiam Avicenna hoc posuit. Sed in hoc a Platone differt, quod posuit unam tantum substantiam immaterialem praesidentem omnibus corporibus inferioribus, quam vocavit intelligentiam agentem. Doctores autem sancti posuerunt, sicut et Platonici, diversis rebus corporeis diversas substantias spirituales esse praepositas. Dicit enim Augustinus, in libro octoginta trium quaest., *unaquaeque res visibilis in hoc mundo habet angelicam potestatem sibi praepositam*. Et Damascenus dicit, *Diabolus erat ex iis angelicis virtutibus quae praeerant terrestri ordini*. Et Origenes dicit, super illud Num. XXII, *cum vidisset asina Angelum, quod opus est mundo Angelis, qui praesunt super bestias, et praesunt animalium nativitati, et virgultorum et plantationum et ceterarum rerum incrementis*. Sed hoc non est ponendum propter hoc, quod secundum suam naturam unus Angelus magis se habeat ad praesidendum animalibus quam plantis, quia quilibet Angelus, etiam minimus, habet altiorem virtutem et universaliorem quam aliquod genus corporalium. Sed est ex ordine divinae sapientiae, quae diversis rebus diversos rectores praeposuit. Nec tamen propter hoc sequitur quod sint plures ordines Angelorum quam novem, quia, sicut supra dictum est, ordines distinguuntur secundum generalia officia. Unde sicut, secundum Gregorium, ad ordinem potestatum pertinent omnes Angeli qui habent proprie praesidentiam super Daemones; ita ad ordinem virtutum pertinere videntur omnes Angeli qui habent praesidentiam super res pure corporeas; horum enim ministerio interdum etiam miracula fiunt.",
+     "fr": "3° Les philosophes se sont exprimés de diverses manières, au sujet des substances immatérielles. Platon a dit que les substances immatérielles étoient les idées ou espèces des choses sensibles, et que les unes étoient plus universelles que les autres. Pour cela, il a dit que les substances immatérielles exerçoient un pouvoir immédiat sur les corps sensibles, substances diverses suivant les divers corps. Aristote a cru que les substances immatérielles ne sont pas les espèces des corps sensibles, mais quelque chose de plus élevé et de plus universel. C’est pourquoi il ne leur a pas attribué un pouvoir immédiat sur tous les corps en particulier, mais sur les agents universels, qui sont les corps célestes. Avicenne a suivi une route intermédiaire. Il a avancé, avec Platon, l’existence d’une substance spirituelle présidant immédiatement à la sphère des êtres actifs et passifs; et, de même que Platon, il a enseigné que les formes des êtres sensibles dérivent des substances immatérielles. Mais il s’éloigne de Platon, en ce qu’il ne suppose qu’une seule substance immatérielle présidant à tous les corps inférieurs; il la nomme intelligence agente. Les saints docteurs ont dit, comme les platoniciens, qu’aux diverses classes d’êtres corporels étoient préposées diverses substances spirituelles. « Chaque chose visible, dit saint Augustin, a dans ce monde une puissance angélique qui lui est préposée. » — « Le diable, dit saint Damascène, étoit une des vertus angéliques préposées à l’ordre terrestre. » Origène, sur ce passage des Nombres, XXII : « Lorsque l’ânesse eût vu l’ange, » dit que le monde a besoin d’anges qui président aux animaux, à leur naissance, et à l’accroissement des arbustes, des plantes et des autres choses. Mais il ne faut pas entendre cela en ce sens que, par leur nature, certains anges soient plus propres à présider aux animaux qu’aux plantes; parce que tout ange, même le plus petit, a une vertu plus élevée et plus universelle qu’un genre quelconque d’êtres corporels; c’est l’ordre réglé par la divine sagesse qui a préposé à des choses diverses, des gardiens différents. Et il ne s’ensuit pas qu’il y ait plus de neuf ordres d’anges; parce que, d’après ce qui a été dit plus haut, les ordres se distinguent selon les fonctions générales. D’où, selon saint Grégoire, à l’ordre des Puissances appartiennent tous les anges qui ont proprement pouvoir sur les démons; de même, à l’ordre des Vertus paroissent appartenir tous les anges qui président aux choses purement corporelles; car, de temps en temps, des miracles se font par leur ministère."
+    }
+   ],
+   "pages": {
+    "fr": [
+     61,
+     65
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 110 a. 2",
+   "titre": {
+    "la": "Utrum materia corporalis obediat angelis ad nutum",
+    "fr": "La matière corporelle obéit-elle aux anges à volonté?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod materia corporalis obediat Angelis ad nutum. Maior est enim virtus Angeli quam virtus animae. Sed conceptioni animae obedit materia corporalis, immutatur enim corpus hominis ex conceptione animae, ad calorem et frigus, et quandoque usque ad sanitatem et aegritudinem. Ergo multo magis secundum conceptionem Angeli, materia corporalis transmutatur.",
+     "fr": "Il paroît que la matière corporelle obéit aux anges à volonté : 1° La puissance de l’ange est plus grande que celle de l’ame. Or la matière corporelle obéit à la conception de l’ame; car le corps de l’homme change suivant les diverses conceptions de l’ame; il passe du chaud au froid, quelquefois au point de recouvrer ou de perdre la santé. A plus forte raison, la conception de l’ange changera-t-elle la matière corporelle."
+    },
+    {
+     "la": "Praeterea, quidquid potest virtus inferior, potest virtus superior. Sed virtus Angeli est superior quam virtus corporalis. Corpus autem sua virtute potest transmutare materiam corporalem ad formam aliquam; sicut cum ignis generat ignem. Ergo multo fortius virtute sua Angeli possunt materiam corporalem transmutare ad aliquam formam.",
+     "fr": "2° Ce que peut une puissance inférieure, une puissance supérieure le peut aussi. Or la puissance de l’ange est supérieure à celle de la nature corporelle; et le corps, par sa puissance, peut faire passer la matière corporelle à une forme déterminée, lorsque, par exemple, le feu engendre le feu. Donc, à plus forte raison, les anges peuvent-ils, par leur vertu, faire passer à une certaine forme la matière corporelle."
+    },
+    {
+     "la": "Praeterea, tota natura corporalis administratur per Angelos, ut dictum est, et sic videtur quod corpora se habet ad Angelos sicut instrumenta; nam ratio instrumenti est quod sit movens motum. Sed in effectibus aliquid invenitur ex virtute principalium agentium, quod non potest esse per virtutem instrumenti; et hoc est id quod est principalius in effectu. Sicut digestio nutrimenti est per virtutem caloris naturalis, qui est instrumentum animae nutritivae; sed quod generetur caro viva, est ex virtute animae. Similiter quod secetur lignum, pertinet ad serram; sed quod perveniatur ad formam lecti, est ex ratione artis. Ergo forma substantialis, quae est principalius in effectibus corporalibus, est ex virtute Angelorum. Materia ergo obedit, ad sui informationem, Angelis.",
+     "fr": "3° Toute la nature corporelle est administrée par les anges; on l’a vu. Les corps paroissent ainsi être pour les anges des instruments; car il est de la nature de l’instrument de communiquer le mouvement reçu. Mais dans les effets on trouve quelque chose provenant de la vertu des agents principaux; et cela ne peut être exécuté par la vertu de l’instrument : et c’est ce qu’il y a de principal dans l’effet. Ainsi, la digestion de la nourriture a lieu par la vertu de la chaleur naturelle, instrument de l’ame nutritive; mais qu’il en résulte de la chair vivante, cela provient de la vertu de l’ame : de même, que le bois soit scié, cela vient de la scie; mais qu’il prenne la forme du bois coupé, la vertu de l’ouvrier seul le fait. Donc la forme substantielle, qui est le principal des effets corporels, se produit par la vertu des anges. Donc la matière obéit aux anges quant à ce qui regarde sa formation.",
+     "notes_latin": [
+      {
+       "livre": "qu’il prenne la forme du bois coupé",
+       "latin": "quod perveniatur ad formam lecti",
+       "sens": "qu’il prenne la forme d’un lit"
+      }
+     ]
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, III de Trin., *non est putandum istis transgressoribus Angelis ad nutum servire hanc visibilium rerum materiam, sed soli Deo*.",
+    "fr": "Mais saint Augustin dit, au contraire, De Trin., III, 8 : « On ne doit pas croire que cette nature visible obéisse à ces anges transgresseurs, à leur volonté : elle n’obéit ainsi qu’à Dieu. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod Platonici posuerunt formas quae sunt in materia, causari ex immaterialibus formis, quia formas materiales ponebant esse participationes quasdam immaterialium formarum. Et hos, quantum ad aliquid, secutus est Avicenna, qui posuit omnes formas quae sunt in materia, procedere a conceptione intelligentiae, et quod agentia corporalia sunt solum disponentia ad formas. Qui in hoc videntur fuisse decepti, quia existimaverunt formam quasi aliquid per se factum, ut sic ab aliquo formali principio procederet. Sed sicut philosophus probat in VII Metaphys., hoc quod proprie fit, est compositum, hoc enim proprie est quasi subsistens. Forma autem non dicitur ens quasi ipsa sit, sed sicut quo aliquid est, et sic per consequens nec forma proprie fit; eius enim est fieri, cuius est esse, cum fieri nihil aliud sit quam via in esse. Manifestum est autem quod factum est simile facienti, quia omne agens agit sibi simile. Et ideo id quod facit res naturales, habet similitudinem cum composito, vel quia est compositum, sicut ignis generat ignem; vel quia totum compositum, et quantum ad materiam et quantum ad formam, est in virtute ipsius; quod est proprium Dei. Sic igitur omnis informatio materiae vel est a Deo immediate, vel ab aliquo agente corporali; non autem immediate ab Angelo.",
+    "fr": "Les platoniciens ont dit que les formes de la matière sont causées par les formes immatérielles; parce qu’ils croyoient que les formes matérielles étoient certaines participations des formes immatérielles. Avicenne les a suivis en quelque chose, lorsqu’il a dit que toutes les formes matérielles procèdent de la conception de l’intelligence, et que les agents corporels disposent seulement à ces formes. Ils se sont trompés en ce qu’ils ont cru la forme quelque chose de fait en soi, et procédant, par suite, d’un principe formel. Mais, comme le prouve le Philosophe, ce qui se fait, à proprement parler, est une chose composée; car c’est là une sorte d’être subsistant. Or la forme n’est pas appelée être, comme une chose qui est, mais comme une chose par laquelle une autre chose est; par conséquent, la forme ne se fait pas à proprement parler. A celui-là seul il appartient d’être fait, à qui il appartient d’être, puisque être fait est la voie qui mène à l’être. Or il est manifeste que ce qui est fait ressemble à celui qui l’a fait; parce que « tout agent fait quelque chose qui lui ressemble. » C’est pourquoi, ce qui fait les choses naturelles a une certaine ressemblance avec le composé, ou bien parce qu’il est lui-même composé, comme le feu qui engendre le feu; ou bien parce qu’il renferme virtuellement tout le composé, et quant à la forme et quant à la matière : et cela est propre à Dieu. Ainsi donc, toute formation de la matière vient ou immédiatement de Dieu, ou de quelque agent corporel, mais non pas de l’ange immédiatement."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod anima nostra unitur corpori ut forma; et sic non est mirum, si formaliter transmutatur ex conceptione ipsius; praesertim cum motus sensitivi appetitus, qui fit cum quadam transmutatione corporali, subdatur imperio rationis. Angelus autem non sic se habet ad corpora naturalia. Unde ratio non sequitur.",
+     "fr": "Je réponds aux arguments : 1° Notre ame est unie au corps comme sa forme : et ainsi il n’y a rien d’étonnant à ce que le corps éprouve un changement de forme en vertu d’une conception de l’ame, alors surtout que le mouvement de l’appétit sensitif qui entraîne quelque changement corporel, est soumis à l’empire de la raison. Il n’en est pas ainsi de l’ange par rapport aux corps naturels. Par suite cette raison n’a pas de valeur."
+    },
+    {
+     "la": "Ad secundum dicendum quod id quod potest virtus inferior, potest superior non eodem, sed excellentiori modo, sicut intellectus cognoscit sensibilia excellentiori modo quam sensus. Et sic Angelus excellentiori modo transmutat materiam corporalem quam agentia corporalia, scilicet movendo ipsa agentia corporalia, tanquam causa superior.",
+     "fr": "2° Ce que peut une force inférieure, une force supérieure le peut, non de la même manière, mais d’une manière plus excellente. Ainsi l’intellect connoît les sensibles d’une manière plus excellente que le sens. De même les anges changent la matière corporelle d’une façon plus excellente que les agents corporels, en mouvant ces agents eux-mêmes, comme cause supérieure."
+    },
+    {
+     "la": "Ad tertium dicendum quod nihil prohibet ex virtute Angelorum aliquos effectus sequi in rebus naturalibus, ad quae agentia corporalia non sufficerent. Sed hoc non est obedire materiam Angelis ad nutum; sicut nec coquis obedit materia ad nutum, quia aliquem modum decoctionis operantur per ignem secundum aliquam artis moderationem, quam ignis per se non faceret, cum reducere materiam in actum formae substantialis, non excedat virtutem corporalis agentis, quia simile natum est sibi simile facere.",
+     "fr": "3° Rien n’empêche que, par la puissance des anges, se produisent dans les choses naturelles certains effets auxquels ne suffiroient pas les agents corporels. Mais cela n’est pas la même chose que si la matière leur obéissoit à volonté; de même que la matière n’obéit pas aux cuisiniers à volonté, parce qu’ils opèrent avec le feu et à l’aide de certains procédés de leur art, certaines décoctions que le feu ne produiroit pas par lui seul : car faire passer la matière à l’acte de la forme substantielle n’excède pas la vertu d’un agent corporel; parce que « le semblable produit naturellement son semblable. »"
+    }
+   ],
+   "pages": {
+    "fr": [
+     65,
+     67
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 110 a. 3",
+   "titre": {
+    "la": "Utrum corpora obediant angelis ad motum localem",
+    "fr": "Les corps obéissent-ils aux anges pour le mouvement local?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod corpora non obediant Angelis ad motum localem. Motus enim localis corporum naturalium sequitur formas eorum. Sed Angeli non causant formas corporum naturalium, ut dictum est. Ergo neque possunt causare in eis motum localem.",
+     "fr": "Il paroît que les corps n’obéissent pas aux anges pour le mouvement local. 1° Le mouvement local des corps naturels suit leurs formes. Or les anges, d’après ce que nous venons de dire, ne produisent pas les formes des corps naturels. Donc ils ne peuvent pas causer en eux le mouvement local."
+    },
+    {
+     "la": "Praeterea, in VIII Physic. probatur quod motus localis est primus motuum. Sed Angeli non possunt causare alios motus, transmutando materiam formaliter. Ergo neque etiam possunt causare motum localem.",
+     "fr": "2° Le Philosophe prouve, Physic., VIII, que le mouvement local est le premier des mouvements. Or les anges ne peuvent causer les autres mouvements en faisant subir à la matière des changements de forme. Donc ils ne peuvent pas non plus causer le mouvement local."
+    },
+    {
+     "la": "Praeterea, membra corporalia obediunt conceptioni animae ad motum localem, inquantum habent in seipsis aliquod principium vitae. In corporibus autem naturalibus non est aliquod principium vitae. Ergo non obediunt Angelis ad motum localem.",
+     "fr": "3° Les membres corporels obéissent, pour le mouvement local, à la conception de l’ame, en tant qu’ils ont en eux un certain principe de vie. Or, dans les corps naturels il n’y a pas de principe de vie. Donc ils n’obéissent pas aux anges pour le mouvement local."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, III de Trin., quod Angeli adhibent semina corporalia ad aliquos effectus producendos. Sed hoc non possunt facere nisi localiter movendo. Ergo corpora obediunt eis ad motum localem.",
+    "fr": "Mais, au contraire, saint Augustin dit, De Trin., III : « Les anges emploient les semences corporelles pour produire certains effets. » Or ils ne peuvent faire cela qu’à l’aide du mouvement local. Donc les corps leur obéissent pour le mouvement local."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut Dionysius dicit VII cap. de Div. Nom., *divina sapientia coniungit fines primorum principiis secundorum*, ex quo patet quod natura inferior in sui supremo attingitur a natura superiori. Natura autem corporalis est infra naturam spiritualem. Inter omnes autem motus corporeos perfectior est motus localis, ut probatur in VIII Physic., cuius ratio est, quia mobile secundum locum non est in potentia ad aliquid intrinsecum, inquantum huiusmodi, sed solum ad aliquid extrinsecum, scilicet ad locum. Et ideo natura corporalis nata est moveri immediate a natura spirituali secundum locum. Unde et philosophi posuerunt suprema corpora moveri localiter a spiritualibus substantiis. Unde videmus quod anima movet corpus primo et principaliter locali motu.",
+    "fr": "Selon la parole de saint Denis, De div. Nom.,VII, « la sagesse divine joint ensemble les fins des premières choses et les principes des secondes. » D’où il suit qu’une nature inférieure touche par ce qu’elle a de plus élevé à la nature supérieure. Or la nature corporelle est inférieure à la nature spirituelle. Parmi les mouvements corporels, le plus parfait est le mouvement local, comme Aristote le prouve, Physic., VIII. La raison en est que ce qui est mobile selon le lieu, n’est pas comme tel en puissance par rapport à quelque chose qui lui est intrinsèque, mais seulement par rapport à quelque chose d’extrinsèque, c’est-à-dire, au lieu : c’est pourquoi la nature corporelle est disposée pour être mûe immédiatement par la nature spirituelle. Aussi les philosophes ont-ils avancé que les corps supérieurs sont mûs localement par les substances spirituelles. De là nous voyons que l’ame communique principalement et en premier lieu au corps le mouvement local."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod in corporibus sunt alii motus locales praeter eos qui consequuntur formas, sicut fluxus et refluxus maris non consequitur formam substantialem aquae, sed virtutem lunae. Et multo magis aliqui motus locales consequi possunt virtutem spiritualium substantiarum.",
+     "fr": "Je réponds aux arguments : 1° Il y a dans les corps d’autres mouvements locaux que ceux qui suivent les formes. Ainsi le flux et le reflux de la mer ne suit pas la forme substantielle de l’eau, mais la vertu de la lune. A plus forte raison certains mouvements locaux peuvent-ils résulter de la vertu des substances spirituelles."
+    },
+    {
+     "la": "Ad secundum dicendum quod Angeli, causando motum localem tanquam priorem, per eum causare possunt alios motus, adhibendo scilicet agentia corporalia ad huiusmodi effectus producendos; sicut faber adhibet ignem ad emollitionem ferri.",
+     "fr": "2° En causant le mouvement local comme le premier, les anges peuvent par lui causer d’autres mouvements; je veux dire, en employant des agents corporels pour produire ces sortes d’effets : ainsi le forgeron emploie le feu pour amollir le fer."
+    },
+    {
+     "la": "Ad tertium dicendum quod Angeli habent virtutem minus contractam quam animae. Unde virtus motiva animae contrahitur ad corpus unitum, quod per eam vivificatur, quo mediante alia potest movere. Sed virtus Angeli non est contracta ad aliquod corpus. Unde potest corpora non coniuncta localiter movere.",
+     "fr": "3° Les anges possèdent une vertu moins restreinte que celle de l’ame. La vertu motrice de l’ame est bornée au corps auquel elle est unie et qu’elle vivifie : c’est par son moyen qu’elle peut mouvoir les autres. Mais la vertu de l’ange n’est pas bornée à un corps : c’est pourquoi il peut mouvoir localement les corps auxquels il n’est pas uni."
+    }
+   ],
+   "pages": {
+    "fr": [
+     68,
+     70
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 110 a. 4",
+   "titre": {
+    "la": "Utrum angeli possint facere miracula",
+    "fr": "Les anges peuvent-ils faire des miracles?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod Angeli possunt facere miracula. Dicit enim Gregorius, *virtutes vocantur illi spiritus, per quos signa et miracula frequentius fiunt*.",
+     "fr": "Il paroît que les anges peuvent faire des miracles : 1° « On appelle vertus, dit saint Grégoire, ces esprits par le moyen desquels se font le plus souvent les prodiges et les miracles. »"
+    },
+    {
+     "la": "Praeterea, Augustinus dicit, in libro octoginta trium quaestionum, *quod magi faciunt miracula per privatos contractus, boni Christiani per publicam iustitiam, mali Christiani per signa publicae iustitiae*. Sed magi faciunt miracula per hoc quod exaudiuntur a Daemonibus, ut ipse alibi in eodem libro dicit. Ergo Daemones miracula possunt facere. Ergo multo magis Angeli boni.",
+     "fr": "2° Saint Augustin dit, Quœst. LXXXIII, 79 : « Les magiciens font des miracles en vertu de pactes secrets; les bons chrétiens par la justice publique, et les mauvais par les signes de la justice publique. Mais les mages ne font des miracles que parce que les démons les exaucent, » comme il est dit dans un autre endroit du même livre. Donc les démons peuvent faire des miracles; et à plus forte raison les bons anges."
+    },
+    {
+     "la": "Praeterea, Augustinus in eodem libro dicit quod *omnia quae visibiliter fiunt, etiam per inferiores potestates aeris huius non absurde fieri posse creduntur*. Sed quando effectus aliquis naturalium causarum producitur absque ordine naturalis causae, hoc dicimus esse miraculum; puta cum aliquis sanatur a febre, non per operationem naturae. Ergo Angeli et Daemones possunt facere miracula.",
+     "fr": "3° Saint Augustin dit, dans ce même livre, que « toutes les choses qui se font visiblement, sont crues, sans absurdité, pouvoir arriver par les puissances inférieures répandues dans l’air : » mais nous appelons miracle un effet des causes naturelles produit sans l’intervention d’une de ces causes. Donc les anges et les démons peuvent faire des miracles."
+    },
+    {
+     "la": "Praeterea, virtus superior non subditur ordini inferioris causae. Sed natura corporalis est inferior Angelo. Ergo Angelus potest operari praeter ordinem corporalium agentium. Quod est miracula facere.",
+     "fr": "4° Une puissance supérieure ne dépend pas d’une cause inférieure. Or la nature corporelle est inférieure à l’ange. Donc l’ange peut agir en dehors de l’ordre des agents corporels, c’est-à-dire, faire des miracles."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod de Deo dicitur in Psalmo, *qui facit mirabilia magna solus*.",
+    "fr": "Mais, au contraire, le Psalmiste dit de Dieu, Ps. LXXI, et XXXV : « Seul il fait les choses grandes et merveilleuses. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod miraculum proprie dicitur, cum aliquid fit praeter ordinem naturae. Sed non sufficit ad rationem miraculi si aliquid fiat praeter ordinem naturae alicuius particularis, quia sic, cum aliquis proiicit lapidem sursum, miraculum faceret, cum hoc sit praeter ordinem naturae lapidis. Ex hoc ergo aliquid dicitur esse miraculum, quod fit praeter ordinem totius naturae creatae. Hoc autem non potest facere nisi Deus, quia quidquid facit Angelus, vel quaecumque alia creatura, propria virtute, hoc fit secundum ordinem naturae creatae; et sic non est miraculum. Unde relinquitur quod solus Deus miracula facere possit.",
+    "fr": "On appelle proprement miracle ce qui se fait en dehors de l’ordre de la nature. Mais il ne suffit pas, pour qu’il y ait miracle, que quelque chose se fasse en dehors de l’ordre d’une nature particulière : dans ce cas, celui qui jetteroit une pierre en l’air feroit un miracle; puisque cela est en dehors de l’ordre naturel à la pierre. Une chose est donc dite miracle, lorsqu’elle est en dehors de l’ordre de toute la nature créée. Or Dieu seul peut faire un miracle ainsi conçu, parce que tout ce que fait un ange ou toute autre créature par sa propre vertu, est toujours selon l’ordre de la nature créée; et ainsi il n’y a pas de miracle. Il reste donc que Dieu seul peut faire des miracles."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Angeli aliqui dicuntur miracula facere, vel quia ad eorum desiderium Deus miracula facit, sicut et sancti homines dicuntur miracula facere. Vel quia aliquod ministerium exhibent in miraculis quae fiunt; sicut colligendo pulveres in resurrectione communi, vel huiusmodi aliquid agendo.",
+     "fr": "Je réponds aux arguments : 1° Quelques anges sont dits faire des miracles, ou parce que Dieu, condescendant à leur désir, fait lui-même ces miracles, comme quelques saints sont dits aussi faire des miracles; ou parce qu’ils remplissent quelque ministère dans les miracles qui se font : par exemple, en rassemblant la poussière, pour la résurrection générale, ou en faisant quelque chose de semblable."
+    },
+    {
+     "la": "Ad secundum dicendum quod miracula simpliciter loquendo, dicuntur, ut dictum est, cum aliqua fiunt praeter ordinem totius naturae creatae. Sed quia non omnis virtus naturae creatae est nota nobis, ideo cum aliquid fit praeter ordinem naturae creatae nobis notae, per virtutem creatam nobis ignotam, est miraculum quoad nos. Sic igitur cum Daemones aliquid faciunt sua virtute naturali, miracula dicuntur non simpliciter, sed quoad nos. Et hoc modo magi per Daemones miracula faciunt. Et dicuntur fieri per privatos contractus, quia quaelibet virtus creaturae in universo se habet ut virtus alicuius privatae personae in civitate; unde cum magus aliquid facit per pactum initum cum Daemone, hoc fit quasi per quendam privatum contractum. Sed iustitia divina est in toto universo sicut lex publica in civitate. Et ideo boni Christiani, inquantum per iustitiam divinam miracula faciunt, dicuntur facere miracula per publicam iustitiam. Mali autem Christiani per signa publicae iustitiae, sicut invocando nomen Christi, vel exhibendo aliqua sacramenta.",
+     "fr": "2° Comme nous venons de le dire, les miracles, à proprement parler, sont les choses qui se font en dehors de l’ordre de toute la nature créée. Mais, comme nous ne connoissons pas toute la vertu de la nature créée, lorsqu’il arrive quelque chose en dehors de l’ordre naturel à nous connu, par une puissance créée à nous inconnue, il y a miracle par rapport à nous. Ainsi, lorsque les démons font certaines choses par leur puissance naturelle, on appelle cela miracles, non simplement, mais par rapport à nous. C’est ainsi que les magiciens font des miracles par le secours des démons. On dit qu’ils les font en vertu de pactes secrets, parce que la vertu d’une créature quelconque est dans l’univers, ce qu’est dans une cité la puissance d’une personne privée. Par suite, lorsqu’un magicien fait quelque chose en vertu d’un pacte conclu avec le démon, il le fait comme en vertu d’un contrat privé. Mais la justice divine est dans l’univers ce qu’une loi publique est dans une cité : aussi, les bons chrétiens, en tant que faisant des miracles par la justice divine, sont dits les faire par la justice publique, et les mauvais chrétiens sont dits les faire par les signes de cette justice publique; par exemple, en invoquant le nom de Jésus-Christ, ou en faisant quelques cérémonies sacrées."
+    },
+    {
+     "la": "Ad tertium dicendum quod spirituales potestates possunt facere ea quae visibiliter fiunt in hoc mundo, adhibendo corporalia semina per motum localem.",
+     "fr": "3° Les puissances spirituelles peuvent faire les choses qui se font visiblement dans le monde, en employant les semences corporelles, au moyen du mouvement local."
+    },
+    {
+     "la": "Ad quartum dicendum quod, licet Angeli possint aliquid facere praeter ordinem naturae corporalis, non tamen possunt aliquid facere praeter ordinem totius creaturae, quod exigitur ad rationem miraculi, ut dictum est.",
+     "fr": "4° Quoique les anges puissent faire quelque chose en dehors de l’ordre de la nature corporelle, ils ne peuvent rien faire en dehors de l’ordre de toute la création; ce qu’exige la nature du miracle, comme nous l’avons dit."
+    }
+   ],
+   "pages": {
+    "fr": [
+     70,
+     72
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   61,
+   72
+  ]
+ },
+ "revision": 1
+}

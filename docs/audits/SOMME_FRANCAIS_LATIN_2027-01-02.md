@@ -1,4 +1,4 @@
-# Somme, Iª q. 50 à 102 : le français relu face au latin (2 janvier 2027)
+# Somme, Iª q. 50 à 110 : le français relu face au latin (2 janvier 2027)
 
 Chaque paragraphe du français de Lachat a été relu face au latin léonin (un lecteur, puis un contrôleur).
 Chaque point signalé a ensuite été vu sur l'image des deux éditions, 1880 et 1855.
@@ -77,6 +77,18 @@ Une nouvelle ligne du tableau demande sa note : l'essai `somme.test.ts` le véri
 | q. 98 a. 2, obj. 4 | III, 567 | Donc la virginité n'eût pas été altérée | donc l'union des sexes n'eût pas existé |
 | q. 98 a. 2, rép. 2 | III, 569 | de cette autorité suprême qui leur donna l'empire sur toutes choses | de qui ils reçurent le commandement universel |
 | q. 101 a. 2, corps | III, 585 | les puissances inférieures entravées | les puissances sensitives intérieures |
+| q. 103 a. 5, corps | III, 607 | la cause non immédiate de chaque chose en particulier | la cause, non d'un seul genre de choses en particulier |
+| q. 104 a. 2, corps | III, 624 | le mouvement divin | le mouvement diurne |
+| q. 104 a. 4, obj. 2 | III, 627 | ne peut pas se mouvoir pendant un temps infini | ne peut pas mouvoir pendant un temps infini |
+| q. 104 a. 4, rép. 2 | III, 629 | qui vient de celui à qui une puissance finie ne peut résister | c'est à l'agent contraire que la puissance finie ne peut résister |
+| q. 105 a. 2, corps | III, 633 | de la forme qui le produit et qui porte par là le nom de moteur | de la forme donnée par celui qui engendre, et qui reçoit de là le nom de moteur |
+| q. 105 a. 2, rép. 3 | III, 635 | qu'une telle vertu ne puisse pas mouvoir dans le temps | qu'elle meuve en dehors du temps |
+| q. 105 a. 5, corps | III, 642 | puisque celui-là est toujours, dans son action, mû par l'autre | car le premier agent meut le second |
+| q. 105 a. 7, rép. 2 | III, 648 | contre l'ordre de la nature, mais non contre celui de la grace | au-dessus de l'espérance de la nature, non de celle de la grace |
+| q. 107 a. 3, corps | IV, 30 | quand de la considération de ce qu'ils ont en eux-mêmes ils s'élèvent | quand ils regardent au-dessus d'eux-mêmes |
+| q. 108 a. 6, corps | IV, 52 | au-dessous des Puissances et au-dessus des Anges | au-dessous des Puissances et au-dessus des Archanges |
+| q. 109 a. 1, obj. 3 | IV, 63 | ils ne sont pas non plus dans les autres ordres | ils ne sont dans aucun ordre |
+| q. 110 a. 2, obj. 3 | IV, 75 | qu'il prenne la forme du bois coupé | qu'il prenne la forme d'un lit |
 
 ## Autres fautes du livre, gardées
 
@@ -143,3 +155,16 @@ Sans faute, après examen : q. 54 a. 1 rép. 3, « il l'est seulement dans l'exp
 - **Phrases du latin que Lachat n'a pas traduites** : q. 96 a. 3 sed contra, « Ordo autem maxime videtur in disparitate consistere » ; q. 98 a. 1 corps, « Est autem considerandum… quod est semper et perpetuum » ;
   q. 98 a. 2 rép. 3, « fuisset enim tanto maior delectatio sensibilis… » et « Tunc autem fuisset fecunditas absque libidine » ; rép. 4, la citation de saint Augustin, résumée : Lachat le dit lui-même entre parenthèses.
 - **Réponse sans numéro** : q. 96 a. 2 et a. 4, q. 97 a. 4, q. 100 a. 1, q. 102 a. 3, rendue comme dans le livre. q. 102 a. 1, l'objection 2 n'a pas de numéro : une note le dit sous l'article.
+
+### Questions 103 à 110
+
+- **Renvois** : q. 104 a. 4 sed contra, Eccli. III → Eccle. III ; corps, I Cor. XII, 17 (le verset cité est le 7 ; le latin ne donne pas de verset) ; q. 105 a. 1 obj. 1, Metaph. VIII → VII ;
+  q. 108 a. 1 corps, De Civit. Dei I → XII ; a. 4 sed contra, Sent. IX, 2 → livre II, dist. 9 ; a. 5 rép. 3, De cœl. Hier. V → IX ; a. 6 corps, Metaph. 52 → XII ;
+  q. 110 a. 4 sed contra, Ps. XXXV (sans doute CXXXV ; le latin ne donne pas de numéro). q. 109 a. 1 obj. 1, « De Nat. bon. et mal. » (latin : De natura boni).
+- **Mots** : q. 103 a. 6 rép. 1, « en trois » omis ; a. 8 corps « la divine sagesse » (latin : providence) ; q. 104 a. 1 obj. 3 « appelle » (latin : appetit) ;
+  q. 105 a. 7 obj. 2, « des pierres précieuses » omis ; a. 8 corps « de la source » (latin : du seau) ; q. 106 a. 2 corps, « suffisamment » omis (la suite, « il l'incline seulement », garde le sens) ;
+  a. 4 rép. 3 « laquelle » ; q. 107 a. 1 corps « perçu ou reçu » (latin : considéré ou conçu) ; a. 2 sed contra, phrase commencée par « Puisque » et jamais finie ;
+  a. 3 sed contra « L'ange répondit à Dieu » (latin : l'ange du Seigneur répondit) ; q. 108 a. 3 obj. 2 « d'une manière » (latin : par un seul) ; a. 5 rép. 4, « et » déplacé ;
+  rép. 5 « activité pénétrante » (latin : acuité) ; a. 6 corps « distinction » (latin : définition) ; q. 110 a. 4 obj. 2, guillemet fermé trop loin.
+- **Phrase du latin que Lachat n'a pas traduite** : q. 110 a. 4 obj. 3, l'exemple « puta cum aliquis sanatur a febre, non per operationem naturae ».
+- **Réponse sans numéro**, ou qui en réunit plusieurs : q. 103 a. 4, q. 105 a. 8, q. 107 a. 2 et a. 5, q. 108 a. 4, rendue comme dans le livre.
