@@ -223,7 +223,8 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   français transcrit le 26 déc. pour 175 des 177 fêtes de saints de 2026-2027 (Hugueny, et un feuillet de Bruges)
   (`data/office/breviaire-fr/oraisons-hugueny.json`). **Manquent deux oraisons**, affichées en latin : S. Pie X
   (3 sept., canonisé en 1954, après le livre) et S. Jean Léonardi (9 oct., absent du fascicule 12) ; recherche du
-  26 déc. plus bas. Reste d'Hugueny : **Prime et Complies de l'Ordinaire, *Quicumque*
+  26 déc. plus bas. Cherché de nouveau le 2 janv. 2027 (archive.org : missels de 1941 à 1955, dont deux en accès restreint,
+  et Propre de Strasbourg de 1949), sans résultat. Reste d'Hugueny : **Prime et Complies de l'Ordinaire, *Quicumque*
   compris, transcrits** (31 déc., `data/office/breviaire-fr/hugueny/ordinaire.json`). **Manque** le *Misereátur nostri* de la
   récitation privée : le livre n'en imprime que la forme « vous » du chœur (p. LV). **Ordinaire de Laudes, Tierce, Sexte,
   None et Vêpres transcrit** (`hugueny/ordinaire-jour.json`) ; **manquent** les conclusions « Per eúmdem », « Qui vivis »
@@ -532,6 +533,8 @@ Dans ce même n° 477, l'édition imprime « ô puissances ennemies », sans ver
   `gtu_32400002703050` : une paraphrase en vers, et la variante latine « vitis frugifera ») ; recherche en plein texte
   d'archive.org (« Fleur du Carmel » « vigne ») ; Gallica non interrogeable depuis cet environnement. Pistes : *Manuel du
   Tiers-Ordre de Notre-Dame du Mont-Carmel*, missel ou paroissien carmélitain latin-français.
+  Cherché de nouveau le 2 janv. 2027 (Brocard 1845, *Petits Bollandistes*, *Le Scapulaire*, 1898, recherche en plein texte
+  d'archive.org) : toujours des citations dans un récit, pas la prière imprimée à part.
   **Forme longue non reprise** : la séquence entière en huit strophes (« … Carmelitis esto propitia, Stella maris. Radix
   Jesse germinans flosculum… Paradisi clavis et janua… »), que donnent des sites récents ; le missel des Carmes de 1953
   n'imprime que les deux strophes, avec « da privilegia », au 16 mai comme au 16 juillet. Aucun livre ancien lu ne porte la
@@ -599,19 +602,20 @@ droite est coupée, reste aussi à contrôler.
 
 ## Martyrologe romain : éloges sans français ou sans texte (29 déc. 2026)
 
-- **Traduction ancienne à trouver** (Martyrologe romain en français, avant 1955) : 6 juillet, octave des saints Pierre et Paul ; 29 juillet,
-  S. Félix II. L'app les montre en latin seul.
-- **Texte à voir sur un Martyrologe romain imprimé, édition en usage en 1954** : quatorze clés que la liste latine de Divinum Officium appelle
-  et dont la section est vide, en latin comme en français : 18 avril, 27 avril, 16 mai, 29 mai, 15 juin, 17 juin, 9 juillet, 9 septembre,
-  25 septembre, 3 octobre, 23 octobre, 14 novembre, 27 novembre, 26 décembre (noms dans `docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`).
-  Dire si l'éloge y est lu ce jour-là, et son texte.
+- ~~6 juillet et 29 juillet en latin seul~~ **Fait le 2 janvier 2027** : français d'un *Martyrologe romain* de Paris, Poussielgue, 1878
+  (`data/source/martyrologe_francais.json`, voir `SOURCES_UTILISEES.md`).
+- **Quatorze éloges vides** (clés que la liste latine de Divinum Officium appelle, sans texte ni en latin ni en français) : cherché le
+  2 janvier 2027 dans le texte OCR des Martyrologes latins imprimés de 1902 et de 1928 (archive.org `gtu_32400004276022`,
+  `bwb_C0-CEZ-272`) : ces saints n'y sont pas lus à ces dates. L'app n'a rien à montrer. Reste à voir : une édition de 1930 à 1954
+  (aucune lisible trouvée).
 
-## Itinéraire (prière du départ en voyage) : livré, un passage sans français
+## Itinéraire (prière du départ en voyage) : livré
 
-Livré en latin (Bréviaire romain, 1888) et en français (Heures du cardinal de Noailles, 1762), choix de l'utilisateur. Le livre de 1762
-renvoie, pour le **Cantique de Zacharie**, à l'Office de la Vierge, que le volume numérisé n'a pas : ce français de 1762 manque (le latin est
-entier). Il ne donne pas non plus le *Kyrie*, *Dominus vobiscum* ni *Procedamus in pace*. Une édition des mêmes Heures avec l'Office de la
-Vierge est à trouver.
+Latin (Bréviaire romain, 1888) et français (Heures du cardinal de Noailles, 1762), choix de l'utilisateur. Le livre de 1762
+renvoie pour le **Cantique de Zacharie** à l'Office de la Vierge sans l'imprimer (l'édition de 1716, archive.org
+`bub_gb_4nR7wBIAq30C`, de même) : **fait le 2 janvier 2027** avec le français du *Petit office* de Montréal, 1905, dit sous le
+cantique. Le livre de 1762 ne donne pas non plus le *Kyrie*, *Dominus vobiscum* ni *Procedamus in pace* : ces trois-là restent
+en latin.
 
 ## Chant grégorien : Introïts sans partition (1er janv. 2027)
 
@@ -658,15 +662,19 @@ Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1
 
 - **Prière des époux** (Enchiridion de 1952, n° 769, p. 586-587) et **prière des parents pour leurs enfants** (n° 770-771, p. 588-589) :
   latin seul. Il manque un français d'un livre d'avant 1955. Rien n'est traduit par nous ; aucune case ne les propose.
+  Cherché le 2 janv. 2027 (recherche en plein texte d'archive.org), sans résultat.
 - **Prière d'un père de famille** : rien trouvé dans les livres du projet. La prière d'une mère (Desgenettes, 1852) est proposée.
 
 ## Siège apostolique vacant : français de la collecte (2 janv. 2027)
 
 - **Collecte « Súpplici, Dómine, humilitáte depóscimus »** (messe « Pro eligendo Summo Pontifice ») : latin seul à la carte de communion. Il
-  manque un français d'un missel d'avant 1955. Pas encore cherché dans les missels des fidèles ; rien n'est traduit par nous.
+  manque un français d'un missel d'avant 1955. Cherché le 2 janv. 2027 (48 paroissiens, eucologes et missels français
+  d'archive.org, dont 8 illisibles ; recherche en plein texte), sans résultat : seulement des paraphrases dans des mandements
+  canadiens de 1878. Rien n'est traduit par nous.
 
 ## Premiers samedis du mois : second acte de réparation (2 janv. 2027)
 
 - **« Gloriosissima Vergine, Madre di Dio e Madre nostra Maria »** (Enchiridion de 1952, n° 328, p. 209-210, « Actus reparationis contra
   blasphemias in B. M. Virginem ») : italien seul. Absent de *Thésaurisons pour le ciel* (1941). Il manque un français d'un livre d'avant 1955.
   En attendant, la page dit la prière voisine, n° 329. Rien n'est traduit par nous.
+  Cherché le 2 janv. 2027 (recherche en plein texte d'archive.org), sans résultat.

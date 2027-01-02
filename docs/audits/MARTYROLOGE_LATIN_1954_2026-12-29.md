@@ -49,6 +49,7 @@ l'année civile avec le lecteur de l'Office (`do.liste_1954`, `do.martyrologe_19
    section est vide en latin aussi**, et le Bréviaire livré ne les lit pas non plus.
    - En latin seul, à leur place, avec la mention « Cet éloge n’a pas ici de traduction française » : 6 juillet, octave des saints Pierre
      et Paul (`Petri-Pauli`) ; 29 juillet, S. Félix II (`Felicis-Secundi`).
+   - Depuis le 2 janvier 2027, ces deux éloges ont leur français (Martyrologe de 1878, `data/source/martyrologe_francais.json`).
    - Sans texte, donc non montrés : 18 avril (Anthiae), 27 avril (Egberti-Presbyteri), 16 mai (Simonis-Stock), 29 mai
      (Mille-Quingentorum-Viginti-Quinque-Martyrum), 15 juin (Philippi-Nerii), 17 juin (Botulphi-Abbatis), 9 juillet
      (Willibaldi-Eystettensis), 9 septembre (Petri-Claver), 25 septembre (Vincentii-Strambi), 3 octobre (Thomae-Herefordensis),

@@ -67,7 +67,7 @@ ETATS_ECARTES = [("2027-01-13", "Octava-Epiphaniae", "rubrica 1955"),
 HORS_LISTE = {("2027-01-01", "Octava-Nativitatis"), ("2027-05-01", "Joseph-Opificis"), ("2027-07-03", "Irenaei"),
               ("2027-07-21", "Laurentii"), ("2027-10-08", "Sergii-Bacchi"),
               ("2026-12-06", "Separatio"), ("2026-12-07", "Separatio"), ("2026-12-08", "Separatio")}
-# Éloges de 1954 que la source ne donne qu'en latin : ajoutés sans français.
+# Éloges de 1954 que DO ne donne qu'en latin : ajoutés, avec le français de data/source/martyrologe_francais.json.
 LATIN_SEUL = {("2027-07-06", "Petri-Pauli"), ("2027-07-29", "Felicis-Secundi")}
 
 
@@ -81,7 +81,8 @@ def martyrologe_de_1954(r):
             item = (cle, " ".join(l.strip() for l in corps if l.strip()))
             del liste[len(liste) - 1 - liste[::-1].index(item)]
     liste = [(k, t) for k, t in liste if (r["date"], k) not in HORS_LISTE]
-    return liste + [(k, "") for j, k in LATIN_SEUL if j == r["date"]]
+    complements = do.martyrologe_complements()
+    return liste + [(k, complements.get((j[5:], k), "")) for j, k in LATIN_SEUL if j == r["date"]]
 
 
 def introit_ok(ref, new):
