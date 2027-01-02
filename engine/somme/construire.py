@@ -34,7 +34,7 @@ GARDE_TRAIT = {'elle', 'elles', 'il', 'ils', 'on', 'même', 'mêmes', 'dessus', 
                'Christ', 'Esprit', 'Saint', 'dire'}
 
 # mots composés coupés à leur trait d'union : « non-/seulement », « tout-/puissant »
-COMPOSES = {('au', 'dehors'), ('aveugle', 'né'), ('en', 'haut'), ('ici', 'bas'), ('non', 'être'), ('non', 'êtres'), ('non', 'engendr'), ('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'imparfa'), ('très', 'simple'), ('soixante', 'quinziè')}
+COMPOSES = {('au', 'dehors'), ('aveugle', 'né'), ('dès', 'lors'), ('en', 'haut'), ('ici', 'bas'), ('non', 'être'), ('non', 'êtres'), ('non', 'engendr'), ('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'imparfa'), ('très', 'simple'), ('soixante', 'quinziè')}
 
 # plusieurs réponses du latin que Lachat fond en un seul alinéa, numéros compris : (première, dernière)
 REUNIES = {'Iª q. 85 a. 6': (1, 3), 'Iª q. 85 a. 7': (1, 2), 'Iª q. 89 a. 1': (1, 2)}
@@ -460,6 +460,12 @@ def main():
                 if m and int(m.group(1)) != j:
                     # faute d'impression vue sur l'image (q. 10 a. 2 : « 5° » pour « 3° »), gardée telle quelle
                     notes.append(f'Lachat imprime « {m.group(1)}° » au lieu de « {j}° » devant l’objection {j} ; '
+                                 'le numéro est rendu tel quel.')
+            for j, r in enumerate(reponses, 1):
+                m = re.match(r'(\d+)°', r['fr'])
+                if m and int(m.group(1)) != j and not reunies:
+                    # même faute dans une réponse (Iª-IIæ q. 17 a. 5 : « 2° » pour « 3° »)
+                    notes.append(f'Lachat imprime « {m.group(1)}° » au lieu de « {j}° » devant la réponse {j} ; '
                                  'le numéro est rendu tel quel.')
             articles.append({
                 'ref': ref,

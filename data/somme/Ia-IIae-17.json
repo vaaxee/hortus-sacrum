@@ -1,0 +1,494 @@
+{
+ "ref": "Iª-IIæ q. 17",
+ "partie": "Ia-IIae",
+ "question": 17,
+ "titre": {
+  "la": "De actibus imperatis a voluntate",
+  "fr": "Des actes commandés par la volonté."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de actibus imperatis a voluntate. Et circa hoc quaeruntur novem. Primo, utrum imperare sit actus voluntatis, vel rationis. Secundo, utrum imperare pertineat ad bruta animalia. Tertio, de ordine imperii ad usum. Quarto, utrum imperium et actus imperatus sint unus actus, vel diversi. Quinto, utrum actus voluntatis imperetur. Sexto, utrum actus rationis. Septimo, utrum actus appetitus sensitivi. Octavo, utrum actus animae vegetabilis. Nono, utrum actus exteriorum membrorum.",
+  "fr": "Il faut examiner les actes commandés par la volonté.\n\nA ce sujet, neuf questions se présentent : 1° Le commandement est-il un acte de la volonté ou de la raison? 2° Le commandement convient-il aux animaux? 3° Quel rapport existe-t-il entre le commandement et l’usage? 4° Le commandement et l’acte commandé sont-ils un même acte ou deux actes distincts? 5° Les actes de la volonté sont-ils commandés? 6° Les actes de la raison le sont-ils? 7° Les actes de l’appétit sensitif? 8° Les actes de l’ame végétative? 9° Les actes des membres extérieurs?"
+ },
+ "articles": [
+  {
+   "ref": "Iª-IIæ q. 17 a. 1",
+   "titre": {
+    "la": "Utrum imperare sit actus rationis, vel voluntatis",
+    "fr": "Le commandement est-il un acte de la raison ou de la volonté?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod imperare non sit actus rationis, sed voluntatis. Imperare enim est movere quoddam, dicit enim Avicenna quod quadruplex est movens, scilicet perficiens, disponens, imperans et consilians. Sed ad voluntatem pertinet movere omnes alias vires animae, ut dictum est supra. Ergo imperare est actus voluntatis.",
+     "fr": "Il paroît que le commandement n’est pas un acte de la raison, mais de la volonté. 1° Commander c’est mouvoir un objet; car Avicenne dit que le moteur est de quatre espèces, « il perfectionne, dispose, commande ou conseille. » Or, c’est la volonté qui meut toutes les autres puissances de l’ame. Donc le commandement est un acte de la volonté."
+    },
+    {
+     "la": "Praeterea, sicut imperari pertinet ad id quod est subiectum, ita imperare pertinere videtur ad id quod est maxime liberum. Sed radix libertatis est maxime in voluntate. Ergo voluntatis est imperare.",
+     "fr": "2° Si être commandé est le propre de la sujétion, commander semble être le propre de la parfaite liberté. Or, la racine de la liberté est dans la volonté. Donc c’est la volonté qui commande."
+    },
+    {
+     "la": "Praeterea, ad imperium statim sequitur actus. Sed ad actum rationis non statim sequitur actus, non enim qui iudicat aliquid esse faciendum, statim illud operatur. Ergo imperare non est actus rationis, sed voluntatis.",
+     "fr": "3° L’acte suit immédiatement le commandement. Or, l’acte commandé ne suit pas immédiatement l’acte de la raison; car celui qui juge convenable de faire une action, ne l’exécute pas aussitôt. Donc le commandement n’est pas un acte de la raison, mais de la volonté."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Gregorius Nyssenus dicit, et etiam philosophus quod appetitivum obedit rationi. Ergo rationis est imperare.",
+    "fr": "Mais, au contraire, saint Grégoire de Nysse et le Philosophe disent que « l’appétit obéit à la raison. » Donc c’est à la raison de commander."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod imperare est actus rationis, praesupposito tamen actu voluntatis. Ad cuius evidentiam, considerandum est quod, quia actus voluntatis et rationis supra se invicem possunt ferri, prout scilicet ratio ratiocinatur de volendo, et voluntas vult ratiocinari; contingit actum voluntatis praeveniri ab actu rationis, et e converso. Et quia virtus prioris actus remanet in actu sequenti, contingit quandoque quod est aliquis actus voluntatis, secundum quod manet virtute in ipso aliquid de actu rationis, ut dictum est de usu et de electione; et e converso aliquis est actus rationis, secundum quod virtute manet in ipso aliquid de actu voluntatis. Imperare autem est quidem essentialiter actus rationis, imperans enim ordinat eum cui imperat, ad aliquid agendum, intimando vel denuntiando; sic autem ordinare per modum cuiusdam intimationis, est rationis. Sed ratio potest aliquid intimare vel denuntiare dupliciter. Uno modo, absolute, quae quidem intimatio exprimitur per verbum indicativi modi; sicut si aliquis alicui dicat, hoc est tibi faciendum. Aliquando autem ratio intimat aliquid alicui, movendo ipsum ad hoc, et talis intimatio exprimitur per verbum imperativi modi; puta cum alicui dicitur, fac hoc. Primum autem movens in viribus animae ad exercitium actus, est voluntas, ut supra dictum est. Cum ergo secundum movens non moveat nisi in virtute primi moventis, sequitur quod hoc ipsum quod ratio movet imperando, sit ei ex virtute voluntatis. Unde relinquitur quod imperare sit actus rationis, praesupposito actu voluntatis, in cuius virtute ratio movet per imperium ad exercitium actus.",
+    "fr": "Commander est un acte de la raison, lequel toutefois présuppose un acte de la volonté. Pour mettre cela dans tout son jour, il faut considérer que les actes de la volonté et de la raison pouvant être l’objet l’un de l’autre, en tant que la raison raisonne touchant un acte volontaire, et que la volonté veut raisonner, il arrive que ces actes peuvent se prévenir réciproquement. Et comme la vertu du premier acte se manifeste encore dans l’acte suivant, il arrive quelquefois que dans un acte de la volonté, il demeure quelque chose de la vertu d’un acte de la raison; et réciproquement, que dans un acte appartenant à la raison il demeure aussi quelque chose de la vertu d’un acte de la volonté. Or, commander est essentiellement un acte de la raison; car celui qui commande en intimant ou en faisant connoître un ordre au sujet commandé, établit un rapport entre l’action de celui-ci et un objet déterminé; et c’est à la raison d’établir un tel rapport. Mais la raison peut intimer ou faire connoître un ordre de deux manières : d’abord absolument, et alors l’indicatif exprime l’intimation; lorsque, par exemple, on dit à quelqu’un : Vous devez faire cela. Quelquefois aussi la raison intime un ordre à quelqu’un en le portant vers l’action à faire; et dans ce cas l’intimation est exprimée par l’impératif; comme lorsqu’on dit à quelqu’un : Faites cela. Or, parmi les puissances de l’ame, celle qui a la qualité de premier moteur, ainsi qu’on l’a vu, c’est la volonté. Mais le second moteur ne mouvant qu’en vertu du premier, il suit de là que si la raison meut dans le commandement, c’est par la vertu de la volonté. D’où il résulte que le commandement est un acte de la raison, mais qui présuppose toutefois un acte de la volonté, à l’aide de laquelle la raison, qui commande, meut quant à l’exercice de l’acte."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod imperare non est movere quocumque modo, sed cum quadam intimatione denuntiativa ad alterum. Quod est rationis.",
+     "fr": "Je réponds aux arguments : 1° Commander n’est pas mouvoir d’une façon quelconque, mais avec une intimation qui détermine l’objet de l’acte, ce qui appartient à la raison."
+    },
+    {
+     "la": "Ad secundum dicendum quod radix libertatis est voluntas sicut subiectum, sed sicut causa, est ratio. Ex hoc enim voluntas libere potest ad diversa ferri, quia ratio potest habere diversas conceptiones boni. Et ideo philosophi definiunt liberum arbitrium quod est liberum de ratione iudicium, quasi ratio sit causa libertatis.",
+     "fr": "2° La racine de la liberté, c’est la volonté comme sujet; comme cause, c’est la raison; car la volonté ne peut se porter librement vers divers objets, que parce que la raison peut concevoir le bien de diverses manières. C’est pourquoi les philosophes définissent le libre arbitre, un jugement libre de la raison; donnant ainsi la raison pour cause de la liberté."
+    },
+    {
+     "la": "Ad tertium dicendum quod ratio illa concludit quod imperium non sit actus rationis absolute, sed cum quadam motione, ut dictum est.",
+     "fr": "3° Cette objection prouve que le commandement n’appartient pas exclusivement à la raison, mais qu’il y faut joindre une impulsion de la volonté."
+    }
+   ],
+   "pages": {
+    "fr": [
+     448,
+     450
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 17 a. 2",
+   "titre": {
+    "la": "Utrum imperare pertineat ad animalia bruta",
+    "fr": "Le commandement appartient-il aux animaux?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod imperare conveniat brutis animalibus. Quia secundum Avicennam, *virtus imperans motum est appetitiva, et virtus exequens motum est in musculis et in nervis*. Sed utraque virtus est in brutis animalibus. Ergo imperium invenitur in brutis animalibus.",
+     "fr": "Il paroît que le commandement appartient aux animaux. 1° D’après Avicenne, la force appétitive est celle qui commande le mouvement, et la force qui l’accomplit réside dans les muscles et les nerfs. Or, ces deux forces sont dans les animaux. Donc le commandement aussi."
+    },
+    {
+     "la": "Praeterea, de ratione servi est quod ei imperetur. Sed corpus comparatur ad animam sicut servus ad dominum, sicut dicit philosophus in I Polit. Ergo corpori imperatur ab anima, etiam in brutis, quae sunt composita ex anima et corpore.",
+     "fr": "2° Il est de la nature de l’esclave d’être commandé. Or, le corps est par rapport à l’ame ce que l’esclave est par rapport à son maître, Polit., I. Donc l’ame commande au corps, même dans les animaux, puisqu’ils sont composés d’une ame et d’un corps."
+    },
+    {
+     "la": "Praeterea, per imperium homo facit impetum ad opus. Sed impetus in opus invenitur in brutis animalibus, ut Damascenus dicit. Ergo in brutis animalibus invenitur imperium.",
+     "fr": "3° Par le commandement l’homme se précipite vers une œuvre. Or cette impétuosité, d’après saint Damascène, se trouve dans les animaux. Donc le commandement aussi."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, imperium est actus rationis, ut dictum est. Sed in brutis non est ratio. Ergo neque imperium.",
+    "fr": "Mais au contraire, le commandement est un acte de la raison. Or la raison n’est pas dans les animaux. Donc le commandement ne leur convient pas."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod imperare nihil aliud est quam ordinare aliquem ad aliquid agendum, cum quadam intimativa motione. Ordinare autem est proprius actus rationis. Unde impossibile est quod in brutis animalibus, in quibus non est ratio, sit aliquo modo imperium.",
+    "fr": "Commander n’est autre chose que rapporter un agent à une action en lui donnant une certaine impulsion. Or, c’est la raison seule qui établit des rapports. Donc il est impossible que les animaux, qui sont dépourvus de raison, jouissent du commandement."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod vis appetitiva dicitur imperare motum, inquantum movet rationem imperantem. Sed hoc est solum in hominibus. In brutis autem animalibus virtus appetitiva non est proprie imperativa, nisi imperativum sumatur large pro motivo.",
+     "fr": "Je réponds aux arguments : 1° La force appétitive est dite commander, en tant qu’elle meut la raison qui commande : mais cela est particulier aux hommes. Dans les animaux, cette force n’est pas proprement impérative, à moins qu’on ne donne à l’impératif le sens de motif ou moteur."
+    },
+    {
+     "la": "Ad secundum dicendum quod in brutis animalibus corpus quidem habet unde obediat, sed anima non habet unde imperet, quia non habet unde ordinet. Et ideo non est ibi ratio imperantis et imperati; sed solum moventis et moti.",
+     "fr": "2° Le corps, dans les animaux, est bien, de sa nature, apte à obéir; mais l’ame n’est pas apte à commander, étant incapable d’établir un seul rapport. C’est pourquoi il n’y a pas en eux de commandant ni de commandé, mais un moteur et un objet mû."
+    },
+    {
+     "la": "Ad tertium dicendum quod aliter invenitur impetus ad opus in brutis animalibus, et aliter in hominibus. Homines enim faciunt impetum ad opus per ordinationem rationis, unde habet in eis impetus rationem imperii. In brutis autem fit impetus ad opus per instinctum naturae, quia scilicet appetitus eorum statim apprehenso convenienti vel inconvenienti, naturaliter movetur ad prosecutionem vel fugam. Unde ordinantur ab alio ad agendum, non autem ipsa seipsa ordinant ad actionem. Et ideo in eis est impetus, sed non imperium.",
+     "fr": "3° La précipitation des animaux est différente de celle des hommes. Les hommes se précipitent vers une œuvre par suite de ce que la raison a ordonné, et cette impétuosité en eux se confond avec le commandement; la précipitation des brutes vient de l’instinct naturel, en vertu duquel leur appétit, dès qu’il a saisi un objet qui lui convient ou non, se porte aussitôt vers lui ou le fuit; en sorte qu’un autre, et non elles-mêmes, les met en rapport avec une action déterminée. C’est pourquoi, bien qu’il y ait en elles ce que nous nommons précipitation, il n’y a pas de commandement."
+    }
+   ],
+   "pages": {
+    "fr": [
+     450,
+     452
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 17 a. 3",
+   "titre": {
+    "la": "Utrum usus praecedat imperium",
+    "fr": "L’usage précède-t-il le commandement?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod usus praecedat imperium. Imperium enim est actus rationis praesupponens actum voluntatis, ut supra dictum est. Sed usus est actus voluntatis, ut supra dictum est. Ergo usus praecedit imperium.",
+     "fr": "Il paroît que l’usage précède le commandement. 1° Le commandement est un acte de la raison, lequel présuppose un acte de la volonté. Or, l’usage est un acte de la volonté. Donc l’usage précède le commandement."
+    },
+    {
+     "la": "Praeterea, imperium est aliquid eorum quae ad finem ordinantur. Eorum autem quae sunt ad finem, est usus. Ergo videtur quod usus sit prius quam imperium.",
+     "fr": "2° Le commandement est une des choses qui se rapportent à la fin. Or, l’usage a pour objet les choses qui se rapportent à la fin. Donc l’usage précède le commandement."
+    },
+    {
+     "la": "Praeterea, omnis actus potentiae motae a voluntate, usus dicitur, quia voluntas utitur aliis potentiis, ut supra dictum est. Sed imperium est actus rationis prout mota est a voluntate, sicut dictum est. Ergo imperium est quidam usus. Commune autem est prius proprio. Ergo usus est prius quam imperium.",
+     "fr": "3° Tout acte d’une puissance mûe par la volonté s’appelle usage, parce que la volonté use des autres puissances, ainsi qu’on l’a dit. Mais le commandement est un acte de la raison, en tant qu’elle est mûe par la volonté. Donc le commandement est une espèce d’usage. Or, le général est avant le particulier. Donc l’usage est avant le commandement."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Damascenus dicit, quod impetus ad operationem praecedit usum. Sed impetus ad operationem fit per imperium. Ergo imperium praecedit usum.",
+    "fr": "Mais saint Damascène dit, au contraire, dans le passage cité plus haut : « La précipitation vers l’opération précède l’usage. » Or, cette précipitation a lieu par le commandement. Donc le commandement précède l’usage."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod usus eius quod est ad finem, secundum quod est in ratione referente ipsum in finem, praecedit electionem, ut supra dictum est. Unde multo magis praecedit imperium. Sed usus eius quod est ad finem, secundum quod subditur potentiae executivae, sequitur imperium, eo quod usus utentis coniunctus est cum actu eius quo quis utitur; non enim utitur aliquis baculo, antequam aliquo modo per baculum operetur. Imperium autem non est simul cum actu eius cui imperatur, sed naturaliter prius est imperium quam imperio obediatur, et aliquando etiam est prius tempore. Unde manifestum est quod imperium est prius quam usus.",
+    "fr": "On a vu que l’usage de ce qui mène à la fin, en tant que dépendant de la raison qui le rapporte à la fin, précède l’élection; à plus forte raison le commandement. Mais l’usage de ce qui mène à la fin, en tant que dépendant d’une puissance exécutive, suit le commandement, parce que l’usage accompagne l’acte de la puissance dont on use : ainsi, on n’use du bâton qu’autant qu’on s’en sert pour exécuter quelque chose. Or, le commandement n’accompagne pas l’acte de celui auquel on commande; mais le commandement précède naturellement son exécution, même quelquefois dans l’ordre du temps. Donc l’usage est évidemment postérieur au commandement."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod non omnis actus voluntatis praecedit hunc actum rationis qui est imperium, sed aliquis praecedit, scilicet electio; et aliquis sequitur, scilicet usus. Quia post determinationem consilii, quae est iudicium rationis, voluntas eligit; et post electionem, ratio imperat ei per quod agendum est quod eligitur; et tunc demum voluntas alicuius incipit uti, exequendo imperium rationis; quandoque quidem voluntas alterius, cum aliquis imperat alteri; quandoque autem voluntas ipsius imperantis, cum aliquis imperat sibi ipsi.",
+     "fr": "Je réponds aux arguments : 1° Tout acte de la volonté ne précède pas l’acte de la raison, nommé commandement. Mais l’un le précède, à savoir, l’élection; un autre le suit, l’usage. Voici pourquoi : après la détermination du conseil, laquelle est un jugement de la raison, la volonté choisit, et la raison commande ensuite à la puissance qui doit exécuter ce qui a été choisi; et enfin la volonté commence à user, en accomplissant ce que la raison a commandé : quelquefois c’est une volonté étrangère, lorsqu’un homme commande à un autre; quelquefois c’est la volonté de celui même qui commande, lorsqu’il se commande à lui-même."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut actus sunt praevii potentiis, ita obiecta actibus. Obiectum autem usus est id quod est ad finem. Ex hoc ergo quod ipsum imperium est ad finem, magis potest concludi quod imperium sit prius usu, quam quod sit posterius.",
+     "fr": "2° Comme les actes précèdent les puissances, les objets précèdent les actes. Or, l’objet de l’usage est ce qui mène à la fin. Donc par cela que le commandement a pour objet la fin, il est plutôt antérieur que postérieur à l’usage."
+    },
+    {
+     "la": "Ad tertium dicendum quod, sicut actus voluntatis utentis ratione ad imperandum, praecedit ipsum imperium; ita etiam potest dici quod et istum usum voluntatis praecedit aliquod imperium rationis, eo quod actus harum potentiarum supra seipsos invicem reflectuntur.",
+     "fr": "3° De même que l’acte de la volonté, employant la raison pour commander, précède ce commandement; de même on peut dire que cet usage de la volonté précède un certain commandement de la raison, parce que les actes de ces puissances se replient mutuellement sur eux-mêmes."
+    }
+   ],
+   "pages": {
+    "fr": [
+     452,
+     454
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 17 a. 4",
+   "titre": {
+    "la": "Utrum imperium et actus imperatus sint actus unus, vel diversi",
+    "fr": "Le commandement et l’acte commandé sont-ils un même acte ou des actes divers?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod actus imperatus non sit unus actus cum ipso imperio. Diversarum enim potentiarum diversi sunt actus. Sed alterius potentiae est actus imperatus, et alterius ipsum imperium, quia alia est potentia quae imperat, et alia cui imperatur. Ergo non est idem actus imperatus cum imperio.",
+     "fr": "Il paroît que l’acte commandé n’est pas un même acte avec le commandement. 1° Les puissances diverses ont des actes divers. Or, l’acte commandé appartient à une puissance et le commandement à une autre; car autre est la puissance qui commande, et autre celle qui est commandée. Donc l’acte commandé n’est pas un même acte avec le commandement."
+    },
+    {
+     "la": "Praeterea, quaecumque possunt ab invicem separari, sunt diversa, nihil enim separatur a seipso. Sed aliquando actus imperatus separatur ab imperio, praecedit enim quandoque imperium, et non sequitur actus imperatus. Ergo alius actus est imperium ab actu imperato.",
+     "fr": "2° Les choses que l’on peut séparer l’une de l’autre sont diverses; car on ne sépare pas une chose d’elle-même. Or quelquefois l’acte commandé est séparé du commandement; quelquefois, en effet, le commandement n’est pas suivi de l’acte commandé. Donc le commandement est un acte différent de l’acte commandé."
+    },
+    {
+     "la": "Praeterea, quaecumque se habent secundum prius et posterius, sunt diversa. Sed imperium naturaliter praecedit actum imperatum. Ergo sunt diversa.",
+     "fr": "3° Deux choses, dont l’une est antérieure à l’autre, sont diverses. Or, le commandement précède naturellement l’acte commandé. Donc ils sont divers."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, quod *ubi est unum propter alterum, ibi est unum tantum*. Sed actus imperatus non est nisi propter imperium. Ergo sunt unum.",
+    "fr": "Mais, au contraire, le Philosophe dit, Topic., III, 2 : « Il n’y a qu’une seule chose là où un objet dépend d’un autre. » Or, l’acte commandé dépend du commandement. Donc ils ne forment qu’un seul objet."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod nihil prohibet aliqua esse secundum quid multa, et secundum quid unum. Quinimmo omnia multa sunt secundum aliquid unum, ut Dionysius dicit, ult. cap. de Div. Nom. Est tamen differentia attendenda in hoc, quod quaedam sunt simpliciter multa, et secundum quid unum, quaedam vero e converso. Unum autem hoc modo dicitur sicut et ens. Ens autem simpliciter est substantia, sed ens secundum quid est accidens, vel etiam ens rationis. Et ideo quaecumque sunt unum secundum substantiam, sunt unum simpliciter, et multa secundum quid. Sicut totum in genere substantiae, compositum ex suis partibus vel integralibus vel essentialibus, est unum simpliciter, nam totum est ens et substantia simpliciter, partes vero sunt entia et substantiae in toto. Quae vero sunt diversa secundum substantiam, et unum secundum accidens, sunt diversa simpliciter, et unum secundum quid, sicut multi homines sunt unus populus, et multi lapides sunt unus acervus; quae est unitas compositionis, aut ordinis. Similiter etiam multa individua, quae sunt unum genere vel specie, sunt simpliciter multa, et secundum quid unum, nam esse unum genere vel specie, est esse unum secundum rationem. Sicut autem in genere rerum naturalium, aliquod totum componitur ex materia et forma, ut homo ex anima et corpore, qui est unum ens naturale, licet habeat multitudinem partium; ita etiam in actibus humanis, actus inferioris potentiae materialiter se habet ad actum superioris, inquantum inferior potentia agit in virtute superioris moventis ipsam, sic enim et actus moventis primi formaliter se habet ad actum instrumenti. Unde patet quod imperium et actus imperatus sunt unus actus humanus, sicut quoddam totum est unum, sed est secundum partes multa.",
+    "fr": "Rien n’empêche que certains objets ne soient un sous un rapport, et multiples sous un autre; bien plus, toute multiciplité, d’après saint Denis, De div. Nom., cap. ult., est ramenée à une certaine unité. Il y a cependant cette différence que, parmi les êtres, les uns sont multiples absolument, et un relativement; pour d’autres, c’est le contraire. Or, ce qu’on dit de l’être s’applique également à l’unité. L’être, en soi, est substance; l’être, sous quelques rapports, est accident ou bien être de raison. C’est pourquoi tous les êtres qui sont un quant à la substance, sont un absolument, et relativement multiples. Ainsi, dans les genres des substances, le tout composé de ses parties, soit intégrantes, soit essentielles, est un en soi; car le tout est être et substance en soi, tandis que les parties sont êtres et substances dans le tout. Mais les choses qui sont diverses quant à la substance, et une seule chose quant à l’accident, sont diverses en elles-mêmes et n’ont qu’une unité relative. Ainsi plusieurs hommes forment un seul peuple, plusieurs pierres un seul monceau, et cette unité est une unité de composition ou d’ordre. Pareillement, plusieurs individus, appartenant à un seul genre ou à une seule espèce, sont en eux-mêmes multiples, et un relativement; car l’unité de genre ou d’espèce est une unité de raison. Or, de même que, dans les choses naturelles, un tout est composé de matière et de forme, comme l’homme l’est d’une ame et d’un corps, et jouit d’une unité naturelle, quoique ses parties soient multiples; de même, dans les actes humains, l’acte d’une puissance inférieure est matière par rapport à l’acte de la puissance supérieure, en tant qu’elle agit par la vertu motrice de celle-ci; et l’acte du premier moteur est forme par rapport à l’acte de l’instrument. D’où il suit que le commandement et l’acte commandé sont un seul et même acte humain, en tant que formant un seul tout; mais, considérés en tant que parties, ils sont distincts et multiples."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, si essent potentiae diversae ad invicem non ordinatae, actus earum essent simpliciter diversi. Sed quando una potentia est movens alteram, tunc actus earum sunt quodammodo unus, nam idem est actus moventis et moti, ut dicitur in III Physic.",
+     "fr": "Je réponds aux arguments : 1° Si les puissances diverses n’étoient pas rapportées l’une à l’autre, leurs actes seroient divers en eux-mêmes. Mais lorsqu’une puissance meut l’autre, leurs actes sont, d’une certaine manière, un seul et même acte; car l’acte du moteur et celui du mobile sont le même. Physic., III."
+    },
+    {
+     "la": "Ad secundum dicendum quod ex hoc quod imperium et actus imperatus possunt ab invicem separari, habetur quod sunt multa partibus. Nam partes hominis possunt ab invicem separari, quae tamen sunt unum toto.",
+     "fr": "2° De ce que le commandement et l’acte commandé peuvent être séparés, il suit qu’ils sont distincts, mais en tant que parties seulement : ainsi les parties de l’homme peuvent être séparées, quoiqu’elles soient une seule chose dans le tout."
+    },
+    {
+     "la": "Ad tertium dicendum quod nihil prohibet in his quae sunt multa partibus et unum toto, unum esse prius alio. Sicut anima quodammodo est prius corpore, et cor est prius aliis membris.",
+     "fr": "3° Rien n’empêche que dans les choses distinctes quant aux parties, mais formant une seule chose quant au tout, une partie soit antérieure à l’autre : ainsi l’ame est d’une certaine façon antérieure au corps, et le cœur est antérieur aux autres membres."
+    }
+   ],
+   "pages": {
+    "fr": [
+     454,
+     456
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 17 a. 5",
+   "titre": {
+    "la": "Utrum actus voluntatis imperetur",
+    "fr": "L’acte de la volonté est-il commandé?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod actus voluntatis non sit imperatus. Dicit enim Augustinus, in VIII Confess., *imperat animus ut velit animus, nec tamen facit*. Velle autem est actus voluntatis. Ergo actus voluntatis non imperatur.",
+     "fr": "Il paroît que l’acte de la volonté n’est pas commandé. 1° Saint Augustin, Confess., VIII, dit : « L’esprit commande à l’esprit de vouloir, et l’esprit n’obéit pas. » Or, vouloir est l’acte de la volonté. Donc l’acte de la volonté n’est pas commandé."
+    },
+    {
+     "la": "Praeterea, ei convenit imperari, cui convenit imperium intelligere. Sed voluntatis non est intelligere imperium, differt enim voluntas ab intellectu, cuius est intelligere. Ergo actus voluntatis non imperatur.",
+     "fr": "2° Il convient d’être commandé à celui seul qui peut comprendre le commandement. Or, la volonté ne comprend pas le commandement; car elle diffère de l’intelligence, à qui il appartient de comprendre. Donc l’acte de la volonté n’est pas commandé."
+    },
+    {
+     "la": "Praeterea, si aliquis actus voluntatis imperatur, pari ratione omnes imperantur. Sed si omnes actus voluntatis imperantur, necesse est in infinitum procedere, quia actus voluntatis praecedit actum imperantis rationis, ut dictum est; qui voluntatis actus si iterum imperatur, illud iterum imperium praecedet alius rationis actus, et sic in infinitum. Hoc autem est inconveniens, quod procedatur in infinitum. Non ergo actus voluntatis imperatur.",
+     "fr": "3° Si un acte de la volonté est commandé, pour la même raison tous les autres le seront. Or, si tous les actes de la volonté sont commandés, il faudra remonter ainsi infiniment, parce que, d’après ce qu’on a dit, un acte de la volonté précède l’acte de la raison qui commande : par suite, si cet acte de la volonté est commandé, il sera précédé d’un acte de la raison, et ainsi à l’infini; ce qui ne peut être admis. Donc l’acte de la volonté n’est pas commandé."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, omne quod est in potestate nostra, subiacet imperio nostro. Sed actus voluntatis sunt maxime in potestate nostra, nam omnes actus nostri intantum dicuntur in potestate nostra esse, inquantum voluntarii sunt. Ergo actus voluntatis imperantur a nobis.",
+    "fr": "Mais, au contraire, tout ce qui est en notre pouvoir est soumis à notre commandement. Or, les actes de la volonté, surtout, sont en notre pouvoir; car tous nos actes sont dits être en notre pouvoir en tant qu’ils sont volontaires. Donc les actes de la volonté sont commandés."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut dictum est, imperium nihil aliud est quam actus rationis ordinantis, cum quadam motione, aliquid ad agendum. Manifestum est autem quod ratio potest ordinare de actu voluntatis, sicut enim potest iudicare quod bonum sit aliquid velle, ita potest ordinare imperando quod homo velit. Ex quo patet quod actus voluntatis potest esse imperatus.",
+    "fr": "Le commandement, ainsi qu’on l’a vu, n’est qu’un acte de la raison qui coordonne, acte qu’accompagne une impulsion vers une action déterminée. Or, il est évident que la raison peut coordonner les actes de la volonté; car, de même qu’elle peut juger qu’il est bon de vouloir une chose, elle peut disposer, par son commandement, l’homme à la vouloir. D’où il suit que l’acte de la volonté peut être commandé."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, sicut Augustinus ibidem dicit, animus, quando perfecte imperat sibi ut velit, tunc iam vult, sed quod aliquando imperet et non velit, hoc contingit ex hoc quod non perfecte imperat. Imperfectum autem imperium contingit ex hoc, quod ratio ex diversis partibus movetur ad imperandum vel non imperandum, unde fluctuat inter duo, et non perfecte imperat.",
+     "fr": "Je réponds aux arguments : 1° Saint Augustin dit au même endroit : « Quand l’esprit se commande parfaitement à lui-même de vouloir, dès-lors il veut; mais s’il commande et ne veut pas, cela vient de ce que son commandement est imparfait. » Or, le commandement est imparfait lorsque la raison est poussée par des idées contraires à vouloir et à ne pas vouloir; et flottant entre ces deux décisions, elle ne prononce pas un parfait commandement."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut in membris corporalibus quodlibet membrum operatur non sibi soli, sed toti corpori, ut oculus videt toti corpori; ita etiam est in potentiis animae. Nam intellectus intelligit non solum sibi, sed omnibus potentiis; et voluntas vult non solum sibi, sed omnibus potentiis. Et ideo homo imperat sibi ipsi actum voluntatis, inquantum est intelligens et volens.",
+     "fr": "2° Chacun des membres du corps n’opère pas pour lui seul, mais pour tout le corps; ainsi l’œil voit pour tout le corps. Or, il en est de même pour les puissances de l’ame : l’intelligence ne comprend pas pour elle seule, mais pour toutes les autres puissances; et la volonté ne veut pas pour elle seule, mais aussi pour les autres puissances. C’est pourquoi l’homme se commande à lui-même un acte de la volonté, en tant qu’il est intelligent et voulant."
+    },
+    {
+     "la": "Ad tertium dicendum quod, cum imperium sit actus rationis, ille actus imperatur, qui rationi subditur. Primus autem voluntatis actus non est ex rationis ordinatione, sed ex instinctu naturae, aut superioris causae, ut supra dictum est. Et ideo non oportet quod in infinitum procedatur.",
+     "fr": "2° Le commandement étant un acte de la raison, cet acte sera commandé qui sera soumis à la raison. Or le premier acte de la volonté ne provient pas de la raison, mais de l’instinct naturel ou d’une cause supérieure, ainsi qu’on l’a dit plus haut. Donc il n’est pas nécessaire de remonter à l’infini."
+    }
+   ],
+   "pages": {
+    "fr": [
+     457,
+     458
+    ]
+   },
+   "notes": [
+    "Lachat imprime « 2° » au lieu de « 3° » devant la réponse 3 ; le numéro est rendu tel quel."
+   ]
+  },
+  {
+   "ref": "Iª-IIæ q. 17 a. 6",
+   "titre": {
+    "la": "Utrum actus rationis imperetur",
+    "fr": "L’acte de la raison est-il commandé?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod actus rationis non possit esse imperatus. Inconveniens enim videtur quod aliquid imperet sibi ipsi. Sed ratio est quae imperat, ut supra dictum est. Ergo rationis actus non imperatur.",
+     "fr": "Il paroît que l’acte de la raison ne peut être commandé. 1° Il semble répugner qu’un être se commande à lui-même. Or, c’est la raison qui commande, ainsi qu’on l’a dit. Donc l’acte de la raison n’est pas commandé."
+    },
+    {
+     "la": "Praeterea, id quod est per essentiam, diversum est ab eo quod est per participationem. Sed potentia cuius actus imperatur a ratione, est ratio per participationem, ut dicitur in I Ethic. Ergo illius potentiae actus non imperatur, quae est ratio per essentiam.",
+     "fr": "2° Ce qui est tel par essence diffère de ce qui est tel par participation. Or, la puissance dont l’acte est commandé par la raison, est « raison par participation, » Ethic., I. Donc on ne commande pas l’acte de la puissance, qui est « raison par essence. »"
+    },
+    {
+     "la": "Praeterea, ille actus imperatur, qui est in potestate nostra. Sed cognoscere et iudicare verum, quod est actus rationis, non est semper in potestate nostra. Non ergo actus rationis potest esse imperatus.",
+     "fr": "3° Cet acte est commandé qui est en notre pouvoir. Or, connoître et juger le vrai, qui sont des actes de la raison, ne sont pas toujours en notre pouvoir. Donc l’acte de la raison ne peut être commandé."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, id quod libero arbitrio agimus, nostro imperio agi potest. Sed actus rationis exercentur per liberum arbitrium, dicit enim Damascenus quod *libero arbitrio homo exquirit, et scrutatur, et iudicat, et disponit*. Ergo actus rationis possunt esse imperati.",
+    "fr": "Mais, au contraire, ce que nous faisons par notre libre arbitre, nous pouvons le faire par notre commandement. Or, les actes de la raison sont exercés par le libre arbitre; car saint Damascène dit que, par le libre arbitre, l’homme s’enquiert, scrute, juge et dispose. Donc les actes de la raison peuvent être commandés."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, quia ratio supra seipsam reflectitur, sicut ordinat de actibus aliarum potentiarum, ita etiam potest ordinare de actu suo. Unde etiam actus suus potest esse imperatus. Sed attendendum est quod actus rationis potest considerari dupliciter. Uno modo, quantum ad exercitium actus. Et sic actus rationis semper imperari potest, sicut cum indicitur alicui quod attendat, et ratione utatur. Alio modo, quantum ad obiectum, respectu cuius, duo actus rationis attenduntur. Primo quidem, ut veritatem circa aliquid apprehendat. Et hoc non est in potestate nostra, hoc enim contingit per virtutem alicuius luminis, vel naturalis vel supernaturalis. Et ideo quantum ad hoc, actus rationis non est in potestate nostra, nec imperari potest. Alius autem actus rationis est, dum his quae apprehendit assentit. Si igitur fuerint talia apprehensa, quibus naturaliter intellectus assentiat, sicut prima principia, assensus talium vel dissensus non est in potestate nostra, sed in ordine naturae, et ideo, proprie loquendo, nec imperio subiacet. Sunt autem quaedam apprehensa, quae non adeo convincunt intellectum, quin possit assentire vel dissentire, vel saltem assensum vel dissensum suspendere, propter aliquam causam, et in talibus assensus ipse vel dissensus in potestate nostra est, et sub imperio cadit.",
+    "fr": "La raison se repliant sur elle-même, comme elle dispose des actes des autres puissances, elle peut disposer de son acte propre. D’où il suit que son acte peut aussi être commandé. Mais il faut observer que l’acte de la raison peut être envisagé de deux manières : d’abord, dans son exercice, et dans ce sens l’acte de la raison peut être toujours commandé; comme lorsqu’on signifie à quelqu’un d’être attentif ou de se servir de sa raison. On peut l’envisager ensuite dans son objet; et, sous ce rapport, il y a dans la raison deux sortes d’actes : les premiers consistent à saisir une vérité, et ces actes ne sont pas en notre puissance, ils s’exécutent par la vertu d’une lumière naturelle ou surnaturelle : dans ce sens, les actes de la raison ne sont pas en notre puissance et ne peuvent être commandés. La deuxième sorte d’actes de la raison consiste dans l’assentiment qu’elle donne à la vérité perçue. Conséquemment, si les vérités perçues sont telles que l’intelligence y adhère naturellement, comme sont les premiers principes, l’assentiment ou la désapprobation n’est pas en notre pouvoir; de tels actes sont réglés par la nature : ils sont soumis au commandement de la nature. Mais il y a des objets saisis qui ne convainquent pas tellement l’intelligence, qu’elle ne puisse donner ou refuser son assentiment, ou du moins le suspendre pour certains motifs; et, dans ces cas, l’assentiment est en notre pouvoir et devient l’objet du commandement de la raison.",
+    "notes_latin": [
+     {
+      "livre": "ils sont soumis au commandement de la nature",
+      "latin": "nec imperio subiacet",
+      "sens": "ils ne sont pas soumis au commandement (le latin imprimé par Lachat porte « naturæ imperio subjacet »)"
+     }
+    ]
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ratio hoc modo imperat sibi ipsi, sicut et voluntas movet seipsam, ut supra dictum est, inquantum scilicet utraque potentia reflectitur supra suum actum, et ex uno in aliud tendit.",
+     "fr": "Je réponds aux arguments : 1° La raison se commande à elle-même de la même manière dont la volonté se meut elle-même, comme on l’a dit plus haut; à savoir, en tant que cette puissance se replie sur elle-même, et tend d’un objet vers un autre."
+    },
+    {
+     "la": "Ad secundum dicendum quod, propter diversitatem obiectorum quae actui rationis subduntur, nihil prohibet rationem seipsam participare, sicut in cognitione conclusionum participatur cognitio principiorum.",
+     "fr": "2° La diversité des objets qui sont soumis en acte à la raison fait qu’il ne répugne pas que la raison participe d’elle-même, dans le même sens que la connoissance des conclusions participe à la connoissance des principes."
+    },
+    {
+     "la": "Ad tertium patet responsio ex dictis.",
+     "fr": "Le troisième argument est clairement résolu par ce qui a été dit."
+    }
+   ],
+   "pages": {
+    "fr": [
+     459,
+     460
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 17 a. 7",
+   "titre": {
+    "la": "Utrum actus appetitus sensitivi imperetur",
+    "fr": "L’acte de l’appétit sensitif est-il commandé?"
+   },
+   "objections": [
+    {
+     "la": "Ad septimum sic proceditur. Videtur quod actus sensitivi appetitus non sit imperatus. Dicit enim apostolus, Rom. VII, *non enim quod volo bonum, hoc ago*, et Glossa exponit quod homo vult non concupiscere, et tamen concupiscit. Sed concupiscere est actus appetitus sensitivi. Ergo actus appetitus sensitivi non subditur imperio nostro.",
+     "fr": "Il paroît que l’acte de l’appétit sensitif n’est pas commandé. 1° L’Apôtre, Rom., VII, 19, dit : « Je ne fais pas le bien que je veux; » ce que la Glose explique en disant que « l’homme veut s’opposer à la concupiscence, et néanmoins n’en peut venir à bout. » Or la concupiscence appartient à l’appétit sensitif. Donc l’acte de l’appétit sensitif n’est pas soumis à notre commandement."
+    },
+    {
+     "la": "Praeterea, materia corporalis soli Deo obedit, quantum ad transmutationem formalem, ut in primo habitum est. Sed actus appetitus sensitivi habet quandam formalem transmutationem corporis, scilicet calorem vel frigus. Ergo actus appetitus sensitivi non subditur imperio humano.",
+     "fr": "2° On a vu dans la première partie, quest. 105 et 110, que la matière n’obéit qu’à Dieu quant au changement formel. Or, l’acte de l’appétit sensitif renferme une espèce de changement formel du corps, suivant la chaleur ou le froid qu’il ressent. Donc l’acte de l’appétit sensitif n’est pas soumis au commandement de l’homme."
+    },
+    {
+     "la": "Praeterea, proprium motivum appetitus sensitivi est apprehensum secundum sensum vel imaginationem. Sed non est in potestate nostra semper quod aliquid apprehendamus sensu vel imaginatione. Ergo actus appetitus sensitivi non subiacet imperio nostro.",
+     "fr": "3° Le motif propre de l’appétit sensitif est l’objet saisi par les sens ou l’imagination. Mais il n’est pas toujours en notre puissance de saisir un objet par les sens ou l’imagination. Donc l’acte de l’appétit sensitif n’est pas soumis à notre commandement."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Gregorius Nyssenus dicit, quod *obediens rationi dividitur in duo, in desiderativum et irascitivum*, quae pertinent ad appetitum sensitivum. Ergo actus appetitus sensitivi subiacet imperio rationis.",
+    "fr": "Mais saint Grégoire de Nysse dit, au contraire, « les actes qui obéissent à la raison sont de deux sortes, le désir et la colère, qui appartiennent à l’appétit sensitif. » Donc l’acte de l’appétit sensitif est soumis au commandement de la raison."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod secundum hoc aliquis actus imperio nostro subiacet, prout est in potestate nostra, ut supra dictum est. Et ideo ad intelligendum qualiter actus appetitus sensitivi subdatur imperio rationis, oportet considerare qualiter sit in potestate nostra. Est autem sciendum quod appetitus sensitivus in hoc differt ab appetitu intellectivo, qui dicitur voluntas, quod appetitus sensitivus est virtus organi corporalis, non autem voluntas. Omnis autem actus virtutis utentis organo corporali, dependet non solum ex potentia animae, sed etiam ex corporalis organi dispositione, sicut visio ex potentia visiva, et qualitate oculi, per quam iuvatur vel impeditur. Unde et actus appetitus sensitivi non solum dependet ex vi appetitiva, sed etiam ex dispositione corporis. Illud autem quod est ex parte potentiae animae, sequitur apprehensionem. Apprehensio autem imaginationis, cum sit particularis, regulatur ab apprehensione rationis, quae est universalis, sicut virtus activa particularis a virtute activa universali. Et ideo ex ista parte, actus appetitus sensitivi subiacet imperio rationis. Qualitas autem et dispositio corporis non subiacet imperio rationis. Et ideo ex hac parte, impeditur quin motus sensitivi appetitus totaliter subdatur imperio rationis. Contingit etiam quandoque quod motus appetitus sensitivi subito concitatur ad apprehensionem imaginationis vel sensus. Et tunc ille motus est praeter imperium rationis, quamvis potuisset impediri a ratione, si praevidisset. Unde philosophus dicit, in I Polit., quod ratio praeest irascibili et concupiscibili non principatu despotico, qui est domini ad servum; sed principatu politico aut regali, qui est ad liberos, qui non totaliter subduntur imperio.",
+    "fr": "Comme nous l’avons dit précédemment, un acte est soumis à notre commandement suivant qu’il est en notre pouvoir. Conséquemment, pour voir de quelle manière l’appétit sensitif est soumis à notre commandement, il faut examiner de quelle manière il est en notre pouvoir. Or, l’appétit sensitif diffère de l’appétit intellectif, qui est la volonté, en ce que celui-là est une force appartenant à un organe corporel, tandis qu’il n’en est pas ainsi de la volonté. Mais, tout acte d’une force qui se sert d’un organe corporel, ne dépend pas seulement de la puissance de l’ame; il dépend aussi de la disposition de l’organe : ainsi, la vision dépend à la fois de la puissance visive et de la qualité de l’œil qui l’aide ou lui fait obstacle. Par suite l’acte de l’appétit sensitif dépend non-seulement de l’ame, mais aussi du corps. Ce qui vient du côté de l’ame suit l’appréhension; mais l’appréhension de l’imagination n’ayant pour objet que le particulier, est réglée par l’appréhension de la raison qui saisit l’universel, comme la vertu active particulière l’est par la vertu active universelle. C’est pourquoi, quant à cette partie de son acte, l’appétit sensitif est soumis à l’empire de la raison. Mais la qualité et la disposition du corps ne sont point soumises à cet empire; et de là vient que le mouvement de l’appétit sensitif n’est pas complètement soumis au commandement de la raison. Il arrive aussi quelquefois que le mouvement de l’appétit sensitif est subitement dirigé vers l’appréhension de l’imagination ou des sens, et ce mouvement est encore indépendant de la raison, qui auroit pu toutefois l’empêcher si elle l’avoit prévu. De là le Philosophe dit, Politic., I, 3 : « La raison commande aux puissances irascible et concupiscible, non despotiquement, comme le maître gouverne son esclave, mais d’une manière politique ou royale, comme sont gouvernés des hommes libres et jouissant de quelques droits. »",
+    "notes_latin": [
+     {
+      "livre": "est subitement dirigé vers l’appréhension de l’imagination ou des sens",
+      "latin": "subito concitatur ad apprehensionem imaginationis vel sensus",
+      "sens": "est excité soudain par l’appréhension de l’imagination ou des sens"
+     }
+    ]
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod hoc quod homo vult non concupiscere, et tamen concupiscit, contingit ex dispositione corporis, per quam impeditur appetitus sensitivus ne totaliter sequatur imperium rationis. Unde et apostolus ibidem subdit, *video aliam legem in membris meis, repugnantem legi mentis meae*. Hoc etiam contingit propter subitum motum concupiscentiae, ut dictum est.",
+     "fr": "Je réponds aux larguments : 1° si ’homme veut s’opposer à la concupiscence, et n’en vient pas à bout, cela provient de la disposition du corps qui empêche l’appétit sensitif de suivre le commandement de la raison. C’est pourquoi l’Apôtre ajoute : « Je vois dans mes membres une loi opposée à la loi de mon intelligence; » ce qui arrive à cause du mouvement spontané de la concupiscence, comme nous venons de le dire."
+    },
+    {
+     "la": "Ad secundum dicendum quod qualitas corporalis dupliciter se habet ad actum appetitus sensitivi. Uno modo, ut praecedens, prout aliquis est aliqualiter dispositus secundum corpus, ad hanc vel illam passionem. Alio modo, ut consequens, sicut cum ex ira aliquis incalescit. Qualitas igitur praecedens non subiacet imperio rationis, quia vel est ex natura, vel ex aliqua praecedenti motione, quae non statim quiescere potest. Sed qualitas consequens sequitur imperium rationis, quia sequitur motum localem cordis, quod diversimode movetur secundum diversos actus sensitivi appetitus.",
+     "fr": "2° La qualité corporelle a des rapports de deux sortes avec l’acte de l’appétit sensitif : premièrement, en tant qu’elle le précède, lorsque quelqu’un, par exemple, vu la disposition présente de son corps, est porté à telle ou telle passion; secondement, en tant qu’elle le suit, lorsque, par exemple, la colère enflamme quelqu’un. La qualité qui précède n’est pas soumise à l’empire de la raison; car elle provient, ou de la nature, ou d’une impulsion précédente qui ne peut être de suite annulée. Mais la qualité subséquente suit le commandement de la raison, parce qu’elle suit le mouvement local du cœur, qui est mû diversement, selon la diversité des actes de l’appétit sensitif."
+    },
+    {
+     "la": "Ad tertium dicendum quod, quia ad apprehensionem sensus requiritur sensibile exterius, non est in potestate nostra apprehendere aliquid sensu, nisi sensibili praesente; cuius praesentia non semper est in potestate nostra. Tunc enim homo potest uti sensu cum voluerit, nisi sit impedimentum ex parte organi. Apprehensio autem imaginationis subiacet ordinationi rationis, secundum modum virtutis vel debilitatis imaginativae potentiae. Quod enim homo non possit imaginari quae ratio considerat, contingit vel ex hoc quod non sunt imaginabilia, sicut incorporalia; vel propter debilitatem virtutis imaginativae, quae est ex aliqua indispositione organi.",
+     "fr": "3° Un objet sensible extérieur étant requis pour l’appréhension des sens, il n’est en notre puissance de saisir par les sens qu’un objet présent, et cette présence n’est pas toujours en notre pouvoir. Dans ce cas, l’homme peut faire de ses sens l’usage qu’il voudra, pourvu qu’il n’y ait pas d’obstacle du côté de l’organe. Pour l’appréhension de l’imagination, elle dépend de la raison, suivant la force ou la foiblesse de la puissance imaginative. Car si l’homme ne peut imaginer ce que considère la raison, cela résulte, ou de ce que ces objets ne peuvent être imaginés, comme les objets incorporels, ou de la foiblesse de l’imagination, foiblesse provenant d’une indisposition des organes."
+    }
+   ],
+   "pages": {
+    "fr": [
+     461,
+     464
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 17 a. 8",
+   "titre": {
+    "la": "Utrum actus animae vegetabilis imperetur",
+    "fr": "L’acte de l’ame végétative est-il commandé?"
+   },
+   "objections": [
+    {
+     "la": "Ad octavum sic proceditur. Videtur quod actus vegetabilis animae imperio rationis subdantur. Vires enim sensitivae nobiliores sunt viribus animae vegetabilis. Sed vires animae sensitivae subduntur imperio rationis. Ergo multo magis vires animae vegetabilis.",
+     "fr": "Il paroît que les actes de l’ame végétative sont soumis au commandement de la raison. 1° Les forces de l’ame sensitive sont plus nobles que les forces de l’ame végétative. Or, les forces de l’ame sensitive sont soumises à l’empire de la raison. A plus forte raison les forces de l’ame végétative."
+    },
+    {
+     "la": "Praeterea, homo dicitur minor mundus, quia sic est anima in corpore, sicut Deus in mundo. Sed Deus sic est in mundo, quod omnia quae sunt in mundo, obediunt eius imperio. Ergo et omnia quae sunt in homine, obediunt imperio rationis, etiam vires vegetabilis animae.",
+     "fr": "2° On compare l’homme à un petit monde; car l’ame est dans le corps ce que Dieu est dans le monde. Mais Dieu est dans le monde d’une telle manière, que toutes choses obéissent à son commandement. Donc toutes les choses qui sont dans l’homme obéissent au commandement de sa raison, et, par suite, les forces de l’ame végétative lui obéissent aussi."
+    },
+    {
+     "la": "Praeterea, laus et vituperium non contingit nisi in actibus qui subduntur imperio rationis. Sed in actibus nutritivae et generativae potentiae, contingit esse laudem et vituperium, et virtutem et vitium, sicut patet in gula et luxuria, et virtutibus oppositis. Ergo actus harum potentiarum subduntur imperio rationis.",
+     "fr": "3° La louange et le blâme n’ont lieu que pour les actes soumis à l’empire de la raison. Or, les actes de la puissance nutritive et générative sont susceptibles de louange et de blâme, de vertu et de vice; par exemple la gourmandise et la luxure, avec les vertus qui leur sont opposées. Donc les actes de ces puissances sont soumis à l’empire de la raison."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Gregorius Nyssenus dicit, quod *id quod non persuadetur a ratione, est nutritivum et generativum*.",
+    "fr": "Mais saint Grégoire de Nysse dit, au contraire : « Ce qui n’obéit pas à la raison, se rattache à la nutrition et à la génération. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod actuum quidam procedunt ex appetitu naturali, quidam autem ex appetitu animali vel intellectuali, omne enim agens aliquo modo appetit finem. Appetitus autem naturalis non consequitur aliquam apprehensionem, sicut sequitur appetitus animalis et intellectualis. Ratio autem imperat per modum apprehensivae virtutis. Et ideo actus illi qui procedunt ab appetitu intellectivo vel animali, possunt a ratione imperari, non autem actus illi qui procedunt ex appetitu naturali. Huiusmodi autem sunt actus vegetabilis animae, unde Gregorius Nyssenus dicit quod vocatur naturale quod generativum et nutritivum. Et propter hoc, actus vegetabilis animae non subduntur imperio rationis.",
+    "fr": "Parmi nos actes, certains procèdent de la nature, d’autres, de l’appétit animal ou intellectuel; de plus, tout agent tend d’une certaine manière vers une fin. Mais l’appétit naturel ne naît pas d’une appréhension, comme l’appétit animal ou intellectuel; et la raison ne commande que par manière de puissance appréhensive. C’est pourquoi elle peut commander les actes qui procèdent de l’appétif animal ou intellectuel, mais non ceux qui procèdent de l’appétit naturel : tels sont néanmoins les actes de l’ame végétative. De là saint Grégoire de Nysse dit qu’on appelle naturel ce qui se rattache à la génération et à la nutrition. Par suite, les actes de l’ame végétative ne sont pas soumis à l’empire de la raison."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, quanto aliquis actus est immaterialior, tanto est nobilior, et magis subditus imperio rationis. Unde ex hoc ipso quod vires animae vegetabilis non obediunt rationi, apparet has vires infimas esse.",
+     "fr": "Je réponds aux arguments : 1° Plus un acte est immatériel, plus il est noble et soumis à l’empire de la raison. Si donc les forces de l’ame végétative n’obéissent pas à la raison, c’est qu’elles sont au degré le moins élevé."
+    },
+    {
+     "la": "Ad secundum dicendum quod similitudo attenditur quantum ad aliquid, quia scilicet, sicut Deus movet mundum, ita anima movet corpus. Non autem quantum ad omnia, non enim anima creavit corpus ex nihilo, sicut Deus mundum; propter quod totaliter subditur eius imperio.",
+     "fr": "2° La parité qu’on veut établir existe sans doute à certains égards : ainsi, de même que Dieu meut le monde, l’ame meut le corps; mais elle n’est pas vraie sous tous les rapports : l’ame, en effet, n’a pas tiré le corps du néant, comme Dieu en a tiré le monde, qui, à cause de cela, est entièrement soumis à son empire."
+    },
+    {
+     "la": "Ad tertium dicendum quod virtus et vitium, laus et vituperium, non debentur ipsis actibus nutritivae vel generativae potentiae, qui sunt digestio et formatio corporis humani; sed actibus sensitivae partis ordinatis ad actus generativae vel nutritivae; puta in concupiscendo delectationem cibi et venereorum, et utendo, secundum quod oportet, vel non secundum quod oportet.",
+     "fr": "3° La vertu et le vice, la louange et le blâme, ne doivent pas être attribués aux actes de la puissance nutritive ou génératrice, qui produisent la digestion et la formation du corps humain; mais bien aux actes de la partie sensitive qui se rapportent aux actes des deux puissances que nous venons de nommer; par exemple lorsqu’on désire les plaisirs de la table ou de la chair, et lorsqu’on en fait un usage légitime ou illégitime."
+    }
+   ],
+   "pages": {
+    "fr": [
+     464,
+     466
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 17 a. 9",
+   "titre": {
+    "la": "Utrum actus exteriorum membrorum imperentur",
+    "fr": "Les actes des membres extérieurs sont-ils commandés?"
+   },
+   "objections": [
+    {
+     "la": "Ad nonum sic proceditur. Videtur quod membra corporis non obediant rationi quantum ad actus suos. Constat enim quod membra corporis magis distant a ratione quam vires animae vegetabilis. Sed vires animae vegetabilis non obediunt rationi, ut dictum est. Ergo multo minus membra corporis.",
+     "fr": "Il paroît que les membres du corps n’obéissent pas, dans leurs actes, à la raison. 1° Il est certain que les membres du corps sont, par rapport à la raison, placés bien au-dessous des forces de l’ame végétative. Or les forces de l’ame végétative n’obéissent pas à la raison, ainsi qu’on l’a dit. Encore moins les membres du corps lui obéiront-ils."
+    },
+    {
+     "la": "Praeterea, cor est principium motus animalis. Sed motus cordis non subditur imperio rationis, dicit enim Gregorius Nyssenus quod *pulsativum non est persuasibile ratione*. Ergo motus membrorum corporalium non subiacet imperio rationis.",
+     "fr": "2° Le cœur est le principe du mouvement animal. Or, le mouvement du cœur n’est pas soumis à l’empire de la raison; car saint Grégoire de Nysse dit que « la raison ne peut diriger les pulsations du cœur. » Donc le mouvement des membres corporels n’est pas soumis à l’empire de la raison."
+    },
+    {
+     "la": "Praeterea, Augustinus dicit, XIV de Civ. Dei, quod *motus membrorum genitalium aliquando importunus est, nullo poscente, aliquando autem destituit inhiantem, et cum in animo concupiscentia ferveat, friget in corpore*. Ergo motus membrorum non obediunt rationi.",
+     "fr": "3° Saint Augustin dit, De Civit. Dei, XIV : « Souvent la chair se révolte contre la volonté et nous devient importune. D’autres fois, au contraire, elle trompe les désirs de la passion, et tandis que la concupiscence met l’esprit en effervescence, le corps demeure glacé. » Donc les mouvements des membres du corps n’obéissent pas à la raison."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, VIII Confess., *imperat animus ut moveatur manus, et tanta est facilitas, ut vix a servitio discernatur imperium*.",
+    "fr": "Mais saint Augustin dit, au contraire, Confess., VIII : « L’ame commande et les mains se meuvent, et la communication est si rapide, qu’on distingue à peine le commandement de son exécution. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod membra corporis sunt organa quaedam potentiarum animae. Unde eo modo quo potentiae animae se habent ad hoc quod obediant rationi, hoc modo se habent etiam corporis membra. Quia igitur vires sensitivae subduntur imperio rationis, non autem vires naturales; ideo omnes motus membrorum quae moventur a potentiis sensitivis, subduntur imperio rationis; motus autem membrorum qui consequuntur vires naturales, non subduntur imperio rationis.",
+    "fr": "Les membres du corps sont les organes des puissances de l’ame; ils obéissent donc à la raison de la même manière que ces puissances. Les forces sensitives étant soumises à l’empire de la raison, tandis que les forces naturelles ne le sont pas, il sensuit que les mouvements des membres que meuvent les puissances sensitives obéissent à la raison, tandis que les membres dont le mouvement résulte des forces naturelles, ne lui obéissent pas."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod membra non movent seipsa, sed moventur per potentias animae; quarum quaedam sunt rationi viciniores quam vires animae vegetabilis.",
+     "fr": "Je réponds aux arguments : 1° Les membres ne se meuvent pas eux-mêmes, mais sont mûs par les puissances de l’ame, dont certaines sont plus rapprochées de la raison que les forces de l’ame végétative."
+    },
+    {
+     "la": "Ad secundum dicendum quod in his quae ad intellectum et voluntatem pertinent, primum invenitur id quod est secundum naturam, ex quo alia derivantur, ut a cognitione principiorum naturaliter notorum, cognitio conclusionum; et a voluntate finis naturaliter desiderati, derivatur electio eorum quae sunt ad finem. Ita etiam in corporalibus motibus principium est secundum naturam. Principium autem corporalis motus est a motu cordis. Unde motus cordis est secundum naturam, et non secundum voluntatem, consequitur enim sicut per se accidens vitam, quae est ex unione animae et corporis. Sicut motus gravium et levium consequitur formam substantialem ipsorum, unde et a generante moveri dicuntur, secundum philosophum in VIII Physic. Et propter hoc motus iste vitalis dicitur. Unde Gregorius Nyssenus dicit quod sicut generativum et nutritivum non obedit rationi, ita nec pulsativum, quod est vitale. Pulsativum autem appellat motum cordis, qui manifestatur per venas pulsatiles.",
+     "fr": "2° Dans les choses qui appartiennent à l’intelligence et à la volonté, celle-là est la première qui est déterminée par la nature, et c’est de celle-là que les autres découlent : ainsi de la connoissance des principes évidents par eux-mêmes découle la connoissance des conclusions; et de la volonté qui a pour objet le bien naturellement désiré, découle l’élection des moyens qui y conduiront. De même le principe des mouvements corporels est déterminé par la nature; et ce principe consiste dans le mouvement du cœur : d’où il suit que ce mouvement dépend de la nature et non de la volonté. De même que l’accident suit l’essence, il suit la vie résultant de l’union de l’ame et du corps : ainsi, par exemple, le mouvement des corps pesants ou légers suit leur forme substantielle; ce qui fait dire au Philosophe, Phys., VIII, qu’ils reçoivent leur mouvement de l’être générateur. C’est pourquoi le mouvement du cœur est dit mouvement vital. De là cette parole de saint Grégoire de Nysse : « De même que les fonctions génératives et nutritives n’obéissent pas à la raison, le mouvement du cœur, qui se manifeste par des pulsations et qui est le signe de la vie, ne lui obéit pas non plus. »"
+    },
+    {
+     "la": "Ad tertium dicendum quod, sicut Augustinus dicit in XIV de Civ. Dei, hoc quod motus genitalium membrorum rationi non obedit, est ex poena peccati, ut scilicet anima suae inobedientiae ad Deum in illo praecipue membro poenam inobedientiae patiatur, per quod peccatum originale ad posteros traducitur. Sed quia per peccatum primi parentis, ut infra dicetur, natura est sibi relicta, subtracto supernaturali dono quod homini divinitus erat collatum; ideo consideranda est ratio naturalis quare motus huiusmodi membrorum specialiter rationi non obedit. Cuius causam assignat Aristoteles in libro de causis motus animalium, dicens involuntarios esse motus cordis et membri pudendi, quia scilicet ex aliqua apprehensione huiusmodi membra commoventur, inquantum scilicet intellectus et phantasia repraesentant aliqua ex quibus consequuntur passiones animae, ad quas consequitur motus horum membrorum. Non tamen moventur secundum iussum rationis aut intellectus, quia scilicet ad motum horum membrorum requiritur aliqua alteratio naturalis, scilicet caliditatis et frigiditatis, quae quidem alteratio non subiacet imperio rationis. Specialiter autem hoc accidit in his duobus membris, quia utrumque istorum membrorum est quasi quoddam animal separatum, inquantum est principium vitae, principium autem est virtute totum. Cor enim principium est sensuum, et ex membro genitali virtus exit seminalis, quae est virtute totum animal. Et ideo habent proprios motus naturaliter, quia principia oportet esse naturalia, ut dictum est.",
+     "fr": "3° Comme le dit saint Augustin, De Civit. Dei, XIV, si la chair n’obéit pas à la raison, c’est une suite du péché; l’ame portant principalement la peine de sa désobéissance à Dieu, dans la désobéissance de ce qui transmet la faute originelle. Mais, par la faute du premier homme, la nature, comme nous le dirons plus bas, ayant été abandonnée à elle-même, et la grace surnaturelle dont Dieu l’avoit enrichi lui ayant été retirée, il faut rechercher dans la nature même pourquoi les mouvements des membres n’obéissent pas toujours à la raison. Aristote en assigne la cause, De caus. mot. animal., en disant que les mouvements du cœur, comme les mouvements de la chair, sont involontaires; car ils se meuvent à l’occasion d’une certaine appréhension, lorsque, par exemple, l’intelligence et l’imagination représentent des objets propres à exciter les passions d’où résultent les mouvements de ces membres. Cependant ils ne se meuvent pas suivant l’ordre de la raison ou de l’intelligence, parce que de tels mouvements ont besoin d’une altération naturelle, à savoir, de la chaleur ou du refroidissement, altération qui n’est pas soumise à l’empire de la raison. Or, cela arrive dans deux organes, parce que chacun d’eux, en tant que principe vital, forme comme un animal à part; et, le principe renferme le tout en puissance. Le cœur est le principe des sens; et de la chair vient la force séminale qui est en puissance tout l’animal; c’est pourquoi ils ont chacun naturellement leurs mouvements propres, puisque les principes doivent être naturels, et soumis à la nature, ainsi que nous l’avons dit."
+    }
+   ],
+   "pages": {
+    "fr": [
+     466,
+     469
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. VI : Prima Secundae Summae theologiae a quaestione I ad quaestionem LXX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1891",
+   "url": "https://archive.org/details/operaomniaiussui06thom",
+   "transcription": "https://www.corpusthomisticum.org/sth2001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1891 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   448,
+   469
+  ]
+ },
+ "revision": 1
+}
