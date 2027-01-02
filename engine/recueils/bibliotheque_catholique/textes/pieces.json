@@ -683,5 +683,43 @@
    "gay-rosaire.md"
   ],
   "note_interne": "Extraits choisis, recopiés sur l’image, puis comparés à l’OCR de Google. Titres des mystères : de l’app. Appels de notes (références bibliques) non repris. Agonie : la fin de la phrase (« : car c'est là, en définitive… ») est coupée, signe […]. T. I, PDF = page + 17 ; t. II, PDF = page + 9. Aucune approbation vue dans les premières pages ; l’auteur est évêque."
+ },
+ {
+  "id": "huguet1859:octave-patronage",
+  "titre": "Octave du Patronage de saint Joseph : un passage pour chaque jour",
+  "partie": "Neuvaines",
+  "categorie": "",
+  "usage": "Pour la fête du Patronage de saint Joseph et les sept jours suivants. Un passage court de chaque méditation du livre, avec sa pratique ; […] marque ce qui est passé. Le sixième passage est pris à la méditation de la veille de la fête.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "P. A.-M. Huguet, Mariste, Pouvoir de saint Joseph, ou exercices de piété et nouvelles méditations pour honorer saint Joseph",
+   "edition": "6e édition, Lyon et Paris, Périsse frères, 1859 ; approuvé par le cardinal de Bonald, archevêque de Lyon",
+   "page": "226-227, 235, 242-244, 246, 254-256, 264, 266, 273-274, 276, 283, 286, 301-303, 312-313 (PDF p. 249-336)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/piete/saint-joseph/R%C3%A9v%C3%A9rend%20P%C3%A8re%20Jean-Joseph%20Huguet%20-%20Pouvoir%20de%20saint%20Joseph.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "huguet1859-octave.md"
+  ],
+  "note_interne": "Recopié sur l’image, comparé à l’OCR. Ordre du livre : fête, lundi à samedi, dimanche. Le vendredi (bonne mort, p. 287-295) est remplacé par la méditation préparatoire : pas de bonne mort au temps pascal (coherence.test.ts). Exemples et notes non repris."
+ },
+ {
+  "id": "huguet1859:visite-saint-joseph",
+  "titre": "Visite à saint Joseph : Glorieux saint Joseph, noble rejeton des rois de Juda",
+  "partie": "Saint Joseph",
+  "categorie": "",
+  "usage": "Première des prières que le livre donne pour finir une visite à saint Joseph, « pour tous les jours du mois ».",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "P. A.-M. Huguet, Mariste, Pouvoir de saint Joseph, ou exercices de piété et nouvelles méditations pour honorer saint Joseph",
+   "edition": "6e édition, Lyon et Paris, Périsse frères, 1859 ; approuvé par le cardinal de Bonald, archevêque de Lyon",
+   "page": "382-383 (PDF p. 405-406)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/piete/saint-joseph/R%C3%A9v%C3%A9rend%20P%C3%A8re%20Jean-Joseph%20Huguet%20-%20Pouvoir%20de%20saint%20Joseph.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "huguet1859-visite.md"
+  ],
+  "note_interne": "Recopié sur l’image, comparé à l’OCR."
  }
 ]
