@@ -572,3 +572,23 @@ III, 166 ; « attaché », III, 167 ; « nous-même », IV, 7) : paraît voulu, 
 **Latin à vérifier** (rien de changé) : Sainte Famille, répons bref de None (III, 68-69). Le livre a *Pauper sum ego, et in labóribus * A juventúte mea* ; le
 latin livré a l'étoile après *ego,*. La reprise change de même (*A juventúte mea* au livre, *Et in labóribus a juventúte mea* chez nous). Le français suit la place imprimée de l'étoile ;
 la reprise suit le latin livré, avec les mots du répons entier.
+
+**1er-5 janvier** (2 janvier 2027), `hugueny/circoncision-temps.json`, 344 pièces (fascicule II du temps, pp. 43-239). Double lecture et contre-lecture de
+toutes les pages, sans écart de texte ; doutes tranchés sur l'image.
+
+**Coquilles des 1er-5 janvier : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+
+1. P. 206, hymne de Laudes du Saint Nom : « Seigneur, baignez-vous de votre lumière » (*nos illústra lúmine*) → « baignez-nous ».
+2. P. 213, antienne de l'octave de saint Jean : « Celui-ci. est Jean » → « Celui-ci est Jean ».
+3. P. 207, capitule de Sexte : « Dieu le Pére » → « Dieu le Père ».
+4. P. 233, évangile de la vigile : « En ce temps là » → « En ce temps-là ».
+5. P. 169, leçon de saint Léon : « Celui-la seul » → « Celui-là seul ».
+6. P. 169, même leçon : « et que, nos yeux illuminés par la foi, rejettent » → « et que nos yeux, illuminés par la foi, rejettent ».
+7. P. 169, verset : « les fils de l'homme » → avec le point final.
+8. P. 161, répons : « la courroie de sa chaussure, » → point final.
+9. Pp. 202-203, leçon VIII, de saint Bernard : « ne nous atteste-t-il pas (…) avant même la conception. » → point d'interrogation ; et, à la fin, « dans l'Évangile, » → point.
+10. P. 181, antienne : « Jacob ; La Vierge » → « la Vierge ».
+11. P. 207, verset de Tierce : « alléluia, alléluia. » → un seul « alléluia », comme le latin en regard.
+12. P. 189 et 207, versets : « à jamais alléluia », « avec moi alléluia » → virgule avant « alléluia ».
+13. Pp. 194-195, discours de saint Pierre : guillemet ouvert, jamais refermé → le refermer à la fin.
+

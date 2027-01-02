@@ -272,7 +272,9 @@ plan, § 16). **Triduum et octave de Pâques** (même jour, branche `claude/hugu
 `hugueny/septuagesime-temps.json`, 437 pièces, jusqu'au mardi de la Quinquagésime (fasc. IV et V du temps ; plan, § 18). **Saints du 14 au 31
 janvier** (même jour, branche `claude/hugueny-saints-janvier`) : `hugueny/saints-janvier.json`, 235 pièces (fasc. II des saints ; plan, § 19).
 **Épiphanie et temps après l'Épiphanie** (2 janvier, branche `claude/hugueny-epiphanie`) : `hugueny/epiphanie-temps.json`, 637 pièces, du 5 janvier au soir au
-samedi avant la Septuagésime (fasc. III et IV du temps ; plan, § 20) ; les 1er-5 janvier (fasc. II) restent à faire.
+samedi avant la Septuagésime (fasc. III et IV du temps ; plan, § 20).
+**1er-5 janvier** (2 janvier, branche `claude/hugueny-circoncision`) : `hugueny/circoncision-temps.json`, 344 pièces, Circoncision, Saint Nom de Jésus,
+octaves, vigile de l'Épiphanie (fasc. II du temps ; plan, § 21). Ses 13 coquilles sont soumises, non corrigées : audit. Janvier à l'octave de Pâques est fini.
 **Suite** : le reste de l'année,
 une PR par temps liturgique.
 Les 64 coquilles des cinq premiers lots de propres sont corrigées à l'écran (accords du 1er janvier 2027) : audit. Trois mots du latin de Divinum
