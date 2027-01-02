@@ -81,6 +81,9 @@ def recoller(a, b):
     avant = re.search(r'(\w+)-$', a)
     if avant and (avant.group(1).lower(), nu[:7]) in COMPOSES:
         return a + b
+    # verbe coupé devant son pronom (« con-/noissent-ils ») : le trait de coupure tombe
+    if avant and re.fullmatch(r'[a-zà-ÿœæ]+-(t-)?(ils?|elles?|on|ce|je|tu|nous|vous)', nu) and not re.fullmatch(r'(ci|là|t)-.*', nu):
+        return a[:-1] + b
     if nu in GARDE_TRAIT or '-' in nu or (nu[:1].isupper() and not a[-2:-1].isupper()):
         return a + b
     return a[:-1] + b
@@ -100,7 +103,7 @@ def typo(s):
 
 
 INTITULE = re.compile(r'(A[RC]TICLES?|QUESTION)\b')
-MARQUE = re.compile(r'(\d+°|Il paro[iî]t|Mais |\(Conclusion|Il faut dire|Je réponds|Ces observations|Disons donc|'
+MARQUE = re.compile(r'(\d+°|Il paro[iî]t|Mais |\(Conclusion|Il faut dire|Je r[ée]ponds|Ces observations|Disons donc|'
                     r'(Premi|Deuxi|Secon|Troisi|Quatri|Cinqui|Sixi)[eè]m?e?ment\b)')
 FIN = re.compile(r'[.?!:»)]$')
 FORT = re.compile(r'[.»)]$')  # « 2° » après « : » ou « ? » : suite d'une énumération (prologues)
@@ -174,7 +177,7 @@ def decouper_article(ps, ref, sans_numero=None):
             # un seul alinéa, fermé d'ordinaire par « .) » (une fois par « » » : Iª q. 3 a. 1, faute d'impression)
             etat = 'apres-concl'
             continue
-        if p.startswith(('Je réponds aux', 'Je répond aux', 'Je réponds arguments', 'Ces observations renferment la réponse',
+        if p.startswith(('Je réponds aux', 'Je reponds aux', 'Je répond aux', 'Je réponds arguments', 'Ces observations renferment la réponse',
                          'Ces réflexions donnent la réponse', 'Ces réflexions renferment la réponse')):
             etat = 'rep'
             rep.append(p)
@@ -252,6 +255,13 @@ def main():
                             'isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation '
                             'du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image'},
     }
+    # depuis la q. 50, le latin est au tome V de l'édition léonine
+    LA_V = dict(source['la'],
+                ouvrage=source['la']['ouvrage'].replace('t. IV', 't. V').replace('I ad quaestionem XLIX', 'L ad quaestionem CXIX'),
+                edition=source['la']['edition'].replace('1888', '1889'),
+                url='https://archive.org/details/operaomniaiussu05thom',
+                transcription=source['la']['transcription'].replace('sth1001', 'sth1050'),
+                relecture=source['la']['relecture'].replace('1888', '1889').replace(' (corrections_la.txt)', ''))
     # depuis la q. 14 : pages entières lues à l'œil, l'exemplaire de 1855 (même composition) en contrôle
     SOURCE_1855 = dict(source['fr'], edition='Paris, Louis Vivès, 4e édition, 1880, tome premier (même composition que '
                                              'l’édition de 1855)',
@@ -366,7 +376,7 @@ def main():
             'titre': {'la': tq['titre'], 'fr': titre_fr},
             'prooemium': {'la': Q['pr'], 'fr': '\n\n'.join(pro)},
             'articles': articles,
-            'source': dict(source, **({'fr': SOURCES_1855[tome]} if int(q) >= 14 else {}), pages_fr=[p0 - decalage, p1 - decalage]),
+            'source': dict(source, **({'fr': SOURCES_1855[tome]} if int(q) >= 14 else {}), **({'la': LA_V} if int(q) >= 50 else {}), pages_fr=[p0 - decalage, p1 - decalage]),
             'revision': 1,
         }
         coquilles.corriger(doc, coquilles.table().get(int(q), []))

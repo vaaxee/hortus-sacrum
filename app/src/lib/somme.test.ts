@@ -99,7 +99,7 @@ describe('Somme : données', () => {
 						a.notes?.some((n) => n.includes('numérote les raisons')) ? /^\d° / : /^(Mais,?|D’une autre part,) /
 					);
 				expect(a.reponses[0].fr, a.ref).toMatch(
-					/^(Je réponds? aux |Je réponds arguments |Ces observations|Restent quelques appropriations|Ces réflexions (donnent|renferment) la réponse)/
+					/^(Je r[ée]ponds? aux |Il est facile maintenant de répondre aux objections|On peut répondre aux arguments de deux manières|Ces principes renferment la réponse aux objections|Je réponds arguments |Ces observations|Restent quelques appropriations|Ces réflexions (donnent|renferment) la réponse)/
 				);
 				expect(a.objections.length, a.ref).toBe(a.objections.filter((o) => o.la).length);
 				expect(a.pages.fr[0]).toBeLessThanOrEqual(a.pages.fr[1]);
@@ -136,7 +136,7 @@ describe('Somme : données', () => {
 	});
 
 	it("fautes d'impression : chaque correction est faite une fois, à sa page, et la forme de 1880 n'est plus dans le texte", () => {
-		expect(coquilles).toHaveLength(286);
+		expect(coquilles).toHaveLength(297);
 		for (const c of coquilles) {
 			const q = questions[c.question - 1];
 			const ou = `t. ${c.tome}, p. ${c.page} : ${c.f1880}`;

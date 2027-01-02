@@ -5,3 +5,7 @@
 5	2	arg3	* et cetera.	* etc.
 6	4	co	per se bonum et per se unum	per se ens et per se unum
 12	3	arg3	* et cetera.	* etc.
+# depuis la q. 50 : tome V (Rome, 1889 ; archive.org operaomniaiussu05thom)
+56	2	arg2	omnis intelligentia sit quod est supra se	omnis intelligentia scit quod est supra se
+57	2	sc	* et cetera.	* etc.
+58	7	arg2	* et cetera.	* etc.
