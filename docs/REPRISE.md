@@ -862,8 +862,8 @@ Deuxième livre (branche `claude/introduction-vie-devote`) : l'Introduction à l
 1909). « Un passage par jour » y donne le chapitre entier. Doutes et fautes gardées :
 `docs/audits/INTRODUCTION_VIE_DEVOTE_2027-01-01.md`.
 Troisième livre (2 janv. 2027, branche `claude/combat-spirituel`) : le Combat spirituel, traduction du P. Brignon (Montréal, 1912).
-Sa couverture est toujours une peinture (`PEINTURE_SEULE`, `galerie-lecture.ts`). Doutes et fautes gardées, à soumettre à
-l'utilisateur : `docs/audits/COMBAT_SPIRITUEL_2027-01-02.md`.
+Sa couverture est toujours une peinture (`PEINTURE_SEULE`, `galerie-lecture.ts`). Doutes, et fautes de l'imprimé corrigées à la
+demande de l'utilisateur (`revision` 2) : `docs/audits/COMBAT_SPIRITUEL_2027-01-02.md`.
 
 ## Dévotions en galerie (1er janv. 2027, branche `claude/lecture-devotions`)
 

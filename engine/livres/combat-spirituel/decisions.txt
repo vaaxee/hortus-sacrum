@@ -79,3 +79,69 @@
 185 | bienheu reuse (bout de ligne sans trait) | bienheureuse
 241 | Fin du Combat spirituel | mention non reprise
 # Titres : le point final, imprimé à certains et non à d'autres, n'est pas repris.
+# Fautes de l’imprimé corrigées le 2 janvier 2027, à la demande de l’utilisateur (page du livre | imprimé | corrigé ; $ : fin d’alinéa, ^ : début)
+13 | Borromée Je ne | Borromée. Je ne
+14 | ont éte publiés | ont été publiés
+21 | milliers de pécheurs$ | milliers de pécheurs.
+24 | s'intruisent | s'instruisent
+37 | facultes | facultés
+45 | ou il est | où il est
+53 | la volonté ne viennent | la volonté ne vienne
+64 | ont conjure | ont conjuré
+64 | ni paix ni trève | ni paix ni trêve
+74 | vos freres | vos frères
+81 | S. Matth., XXIII, 21 | S. Matth., XXV, 21
+99 | en géneral | en général
+99 | la necessité | la nécessité
+99 | retenue Si | retenue. Si
+100 | confiance en Dieu beaucoup | confiance en Dieu, beaucoup
+105 | nos inquietudes | nos inquiétudes
+113 | ne peuvent êtres fermes | ne peuvent être fermes
+114 | emporter a une | emporter à une
+115 | de nous-même | de nous-mêmes
+116 | presomption | présomption
+127 | s'y est glisse | s'y est glissé
+127 | considerer | considérer
+127 | qu'a la grandeur | qu'à la grandeur
+137 | a eté dit | a été dit
+138 | la colere | la colère
+138 | pas privee | pas privée
+138 | qnand | quand
+138 | (Prov., IX, 22) *Vous | (Prov., XVI, 32). *Vous
+138 | S. Luc, II, 9 | S. Luc, XXI, 19
+138 | Epitre aux Hébreux, XXII | Epitre aux Hébreux, XII
+142 | que vous désirez$ | que vous désirez.
+148 | le plus besoin$ | le plus besoin.
+149 | persevère | persévère
+152 | epreuves | épreuves
+154 | indiscretement | indiscrètement
+156 | exterieurs | extérieurs
+159 | inclinaison à juger | inclination à juger
+163 | m'avoir creé | m'avoir créé
+166 | Seigneur de me secourir | Seigneur, de me secourir
+166 | dirons.: | dirons :
+171 | Adressez vous | Adressez-vous
+174 | quelque facon | quelque façon
+176 | étant arrive | étant arrivé
+177 | il n'etait | il n'était
+178 | vos péches | vos péchés
+180 | la charite | la charité
+182 | patir | pâtir
+187 | du démon,$ | du démon.
+190 | nos ennemis nous | nos ennemis, nous
+190 | Ce desir | Ce désir
+192 | Pere eternel | Père éternel
+198 | sa volonte, | sa volonté,
+204 | des siècles ? | des siècles.
+210 | de ses grâces$ | de ses grâces.
+212 | (Ps. IX, 2) | (Ps. IX, 22)
+212 | Tobie, I, 21 | Tobie, III, 21
+217 | ni paix ni trève | ni paix ni trêve
+221 | la dispute Si | la dispute. Si
+224 | ingénuement | ingénument
+225 | la mort Mais | la mort. Mais
+226 | 1er liv. des Rois, XIII | 1er liv. des Rois, XV
+238 | ^Venez à moi, vous tous | « Venez à moi, vous tous
+254 | lors que | lorsque
+254 | ou l'avaient fait monter | où l'avaient fait monter
+261 | habitudes Ainsi | habitudes. Ainsi
