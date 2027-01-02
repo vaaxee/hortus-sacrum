@@ -38,6 +38,7 @@ RUBRIQUE = re.compile(
 
 # Français court pour son latin, mais conforme au livre : chaque cas a été vu sur l'image (empreinte du latin : raison).
 COURTES = {
+    "99c253e85457": "propre du temps II, p. 192 : entier, tour plus bref (« On l'appela du nom de Jésus que lui avait donné l'Ange »)",
     "cadddca0a0e2": "« Deus, in adjutórium » : formule brève, entière",
     "295034b7f9bf": "« Deus, in adjutórium » : formule brève, entière",
     "4b5be98b1026": "« Pour nos frères absents. » : entier",
@@ -92,6 +93,7 @@ DOXOLOGIES = {
 
 # Même français pour deux latins un peu différents : c'est bien ce que porte le livre (empreinte du latin : différence).
 MEMES = {
+    "769c440877e3": "propre du temps II, p. 207 : deux « alléluia » imprimés, un seul en latin (note de lecture)",
     "7d3e712ff292": "p. 285, « exaltáre » ; p. 9, « exsúrge »",
     "93eadc94e55c": "p. 48, « autem » non rendu",
     "e61c140aa1b4": "p. 294, « tacúeris » ; p. 229, « táceas »",

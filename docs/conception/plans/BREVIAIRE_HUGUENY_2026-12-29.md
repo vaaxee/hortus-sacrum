@@ -269,7 +269,19 @@ la Septuagésime (23 janvier en 2027), Sainte Famille comprise (Propre du temps,
   96 % (86), Vêpres 91 % (71), Complies 99 % (97).
 - Du 6 au 23 janvier, il ne reste en latin que le psaume 94, les conclusions abrégées par le livre, *Misereátur*, et un
   verset du Commun à Laudes (*Amávit eum Dóminus*, 15 janvier), donné au Commun pour d'autres heures seulement.
-- **Restent en latin** les 1er-5 janvier (Circoncision, Saint Nom de Jésus, 2, 4 et 5 janvier) : Propre du temps, fascicule II.
+- Les 1er-5 janvier (Circoncision, Saint Nom de Jésus, 2, 4 et 5 janvier) : § 21.
 - **Propre à 2027** : Septuagésime tôt (24 janvier). Les semaines III à VI après l'Épiphanie (fascicule IV, pp. 22-114) ne servent pas cette année ;
   le IIIe dimanche, anticipé au samedi 23, est transcrit.
 - Suite : fascicule II (1er-5 janvier), temps pascal, ou le reste de l'année, selon l'accord.
+
+## 21. Propres : 1er-5 janvier (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/circoncision-temps.json`, 344 pièces : Circoncision, Saint Nom de Jésus (3 janvier en 2027), octaves de saint Étienne,
+de saint Jean et des saints Innocents, vigile de l'Épiphanie (Propre du temps, fascicule II, `t2`). La première impression du livre est donnée : ce
+qui vient de Noël ou des 26-28 décembre porte la page de ces jours (pp. 43-101). Rien à changer dans l'application. Mêmes règles qu'au § 14.
+
+- Part des lignes du 1er au 5 janvier qui ont leur français : Matines 97 % (65 avant), Laudes 99 % (66), Prime 100 % (98), petites heures
+  98 % (86), Vêpres 99 % (61), Complies 99 % (99).
+- Restent en latin : le psaume 94, les conclusions abrégées par le livre, *Misereátur*, et deux paragraphes de la IXe leçon du 3 janvier (octave de
+  saint Jean : *Huic tantæ sublimitáti*, *Aquila ipse est Joánnes*), que le fascicule n'imprime pas : il ne donne que le premier (pp. 215-216).
+- Suite : temps pascal, par lots.
