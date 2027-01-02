@@ -168,3 +168,7 @@ Traits d'union sans espaces : 82, 83, 98, 101, 104. Blanc ôté, imprimé ainsi 
 Fautes corrigées dans l'app d'après 1855 : 93, 107, 110, 176, 202. Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 111 à 119 ».
 Marques : « ¤ » 82, 85, 88, 96, 159 (Sed contra), 100, 119, 123, 128, 130, 136, 161, 165 (réponse sans numéro) ; « § » 128 (réponse 2 sans numéro).
 203 : q. 119 a. 2 non traduit, dit par Lachat. 204 et 205 : latin seul. La Iª-IIæ commence page 206.
+
+Iª-IIæ, prologue et q. 1-5, pages 206 à 322 du tome IV (texte/t4/). Rien d'illisible. Lettres abîmées ou rognées en 1880, lues sur 1855 : 209 (« contraire »), 226 (guillemet), 322 (bord gauche).
+304 : le trait d'union de « souil-/lure » manque en 1855. Faute corrigée dans l'app d'après 1855 : 212. Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Iª-IIæ, questions 1 à 5 ».
+Marques : « ¤ » 227, 258, 321 (réponse sans numéro), 237, 297 (Sed contra). La q. 6 commence page 323.

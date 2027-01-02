@@ -81,7 +81,14 @@
     },
     {
      "la": "Praeterea, beatitudo permanet in beato. Operatio autem non permanet, sed transit. Ergo beatitudo non est operatio.",
-     "fr": "4° La béatitude est quelque chose de permanent dans son sujet. L’opération, au contraire, est une chose qui se transmet. Donc la béatitude n’est pas une opération."
+     "fr": "4° La béatitude est quelque chose de permanent dans son sujet. L’opération, au contraire, est une chose qui se transmet. Donc la béatitude n’est pas une opération.",
+     "notes_latin": [
+      {
+       "livre": "est une chose qui se transmet",
+       "latin": "non permanet, sed transit",
+       "sens": "ne demeure pas, mais passe"
+      }
+     ]
     },
     {
      "la": "Praeterea, unius hominis est una beatitudo. Operationes autem sunt multae. Ergo beatitudo non est operatio.",
@@ -229,7 +236,14 @@
     },
     {
      "la": "Ad quartum dicendum quod dilectio praeeminet cognitioni in movendo, sed cognitio praevia est dilectioni in attingendo, non enim diligitur nisi cognitum, ut dicit Augustinus in X de Trin. Et ideo intelligibilem finem primo attingimus per actionem intellectus; sicut et finem sensibilem primo attingimus per actionem sensus.",
-     "fr": "4° La délectation surpasse la connoissance dans l’impulsion à donner au mouvement; mais la connoissance devance la délectation pour atteindre la fin, puisqu’on ne sauroit aimer une chose inconnue, comme le dit saint Augustin : il suit de là que c’est par l’action de l’intellect que nous atteignons d’abord la fin intelligible; de même que nous atteignons d’abord la fin sensible par l’action du sens."
+     "fr": "4° La délectation surpasse la connoissance dans l’impulsion à donner au mouvement; mais la connoissance devance la délectation pour atteindre la fin, puisqu’on ne sauroit aimer une chose inconnue, comme le dit saint Augustin : il suit de là que c’est par l’action de l’intellect que nous atteignons d’abord la fin intelligible; de même que nous atteignons d’abord la fin sensible par l’action du sens.",
+     "notes_latin": [
+      {
+       "livre": "La délectation surpasse la connoissance dans l’impulsion à donner au mouvement; mais la connoissance devance la délectation",
+       "latin": "dilectio praeeminet cognitioni in movendo, sed cognitio praevia est dilectioni",
+       "sens": "l’amour, et non la délectation, les deux fois"
+      }
+     ]
     },
     {
      "la": "Ad quintum dicendum quod ille qui habet omnia quae vult, ex hoc est beatus, quod habet ea quae vult, quod quidem est per aliud quam per actum voluntatis. Sed nihil male velle requiritur ad beatitudinem sicut quaedam debita dispositio ad ipsam. Voluntas autem bona ponitur in numero bonorum quae beatum faciunt, prout est inclinatio quaedam in ipsa, sicut motus reducitur ad genus sui termini, ut alteratio ad qualitatem.",
@@ -412,7 +426,14 @@
    },
    "respondeo": {
     "la": "Respondeo dicendum quod ultima et perfecta beatitudo non potest esse nisi in visione divinae essentiae. Ad cuius evidentiam, duo consideranda sunt. Primo quidem, quod homo non est perfecte beatus, quandiu restat sibi aliquid desiderandum et quaerendum. Secundum est, quod uniuscuiusque potentiae perfectio attenditur secundum rationem sui obiecti. Obiectum autem intellectus est quod quid est, idest essentia rei, ut dicitur in III de anima. Unde intantum procedit perfectio intellectus, inquantum cognoscit essentiam alicuius rei. Si ergo intellectus aliquis cognoscat essentiam alicuius effectus, per quam non possit cognosci essentia causae, ut scilicet sciatur de causa quid est; non dicitur intellectus attingere ad causam simpliciter, quamvis per effectum cognoscere possit de causa an sit. Et ideo remanet naturaliter homini desiderium, cum cognoscit effectum, et scit eum habere causam, ut etiam sciat de causa quid est. Et illud desiderium est admirationis, et causat inquisitionem, ut dicitur in principio Metaphys. Puta si aliquis cognoscens eclipsim solis, considerat quod ex aliqua causa procedit, de qua, quia nescit quid sit, admiratur, et admirando inquirit. Nec ista inquisitio quiescit quousque perveniat ad cognoscendum essentiam causae. Si igitur intellectus humanus, cognoscens essentiam alicuius effectus creati, non cognoscat de Deo nisi an est; nondum perfectio eius attingit simpliciter ad causam primam, sed remanet ei adhuc naturale desiderium inquirendi causam. Unde nondum est perfecte beatus. Ad perfectam igitur beatitudinem requiritur quod intellectus pertingat ad ipsam essentiam primae causae. Et sic perfectionem suam habebit per unionem ad Deum sicut ad obiectum, in quo solo beatitudo hominis consistit, ut supra dictum est.",
-    "fr": "La dernière et parfaite béatitude ne peut consister que dans la vision de l’essence divine. Pour rendre cette proposition évidente, nous avons deux choses à considérer : d’abord, que l’homme ne sauroit être parfaitement heureux tant qu’il lui reste quelque chose à désirer ou à découvrir; puis, que la perfection de toute puissance doit être appréciée selon la nature de son objet. Or, l’objet de l’intellect, c’est la quiddité de l’être, ou bien l’essence de chaque chose, comme nous l’avons dit ailleurs, à la suite du Philosophe. D’où il résulte que la perfection de l’intellect se mesure sur la connoissance qu’il a de l’essence des choses. Quand donc un intellect, par la connoissance qu’il a d’un effet, remonte à la connoissance de la cause, de manière même à savoir ce qu’elle est, on ne dit pas pour cela qu’un intellect saisit purement et absolument une cause, quoique l’existence de cette cause soit manifestée par l’effet. Voilà pourquoi l’homme, connoissant un effet et sachant que cet effet a une cause, conçoit naturellement le désir de savoir ce qu’est cette cause; et c’est là ce que le Philosophe appelle un désir d’étonnement et la source des investigations humaines. Ainsi quelqu’un voyant une éclipse de soleil, se demande quelle peut en être la cause; et comme il l’ignore, son esprit est dans l’étonnement ou l’admiration; et ce sentiment le pousse à faire des recherches; et il n’aura de repos que lorsqu’il sera parvenu à connoître l’essence même de cette cause. De même, l’intellect humain, connoissant les effets créés, et ne sachant de Dieu qu’une chose, à savoir, qu’il est, ne possède pas encore cette perfection qui l’unit à la cause première, il lui reste un désir de la rechercher et de la connoître : il n’est donc pas encore parfaitement heureux. Pour la parfaite béatitude, il faut donc que l’intellect atteigne à l’essence même de la cause première : c’est ainsi qu’il obtiendra sa perfection par son union avec Dieu comme avec son objet, puisqu’en Dieu seul consiste la béatitude de l’homme, comme nous l’avons démontré plus haut."
+    "fr": "La dernière et parfaite béatitude ne peut consister que dans la vision de l’essence divine. Pour rendre cette proposition évidente, nous avons deux choses à considérer : d’abord, que l’homme ne sauroit être parfaitement heureux tant qu’il lui reste quelque chose à désirer ou à découvrir; puis, que la perfection de toute puissance doit être appréciée selon la nature de son objet. Or, l’objet de l’intellect, c’est la quiddité de l’être, ou bien l’essence de chaque chose, comme nous l’avons dit ailleurs, à la suite du Philosophe. D’où il résulte que la perfection de l’intellect se mesure sur la connoissance qu’il a de l’essence des choses. Quand donc un intellect, par la connoissance qu’il a d’un effet, remonte à la connoissance de la cause, de manière même à savoir ce qu’elle est, on ne dit pas pour cela qu’un intellect saisit purement et absolument une cause, quoique l’existence de cette cause soit manifestée par l’effet. Voilà pourquoi l’homme, connoissant un effet et sachant que cet effet a une cause, conçoit naturellement le désir de savoir ce qu’est cette cause; et c’est là ce que le Philosophe appelle un désir d’étonnement et la source des investigations humaines. Ainsi quelqu’un voyant une éclipse de soleil, se demande quelle peut en être la cause; et comme il l’ignore, son esprit est dans l’étonnement ou l’admiration; et ce sentiment le pousse à faire des recherches; et il n’aura de repos que lorsqu’il sera parvenu à connoître l’essence même de cette cause. De même, l’intellect humain, connoissant les effets créés, et ne sachant de Dieu qu’une chose, à savoir, qu’il est, ne possède pas encore cette perfection qui l’unit à la cause première, il lui reste un désir de la rechercher et de la connoître : il n’est donc pas encore parfaitement heureux. Pour la parfaite béatitude, il faut donc que l’intellect atteigne à l’essence même de la cause première : c’est ainsi qu’il obtiendra sa perfection par son union avec Dieu comme avec son objet, puisqu’en Dieu seul consiste la béatitude de l’homme, comme nous l’avons démontré plus haut.",
+    "notes_latin": [
+     {
+      "livre": "de manière même à savoir ce qu’elle est",
+      "latin": "per quam non possit cognosci essentia causae, ut scilicet sciatur de causa quid est",
+      "sens": "sans pouvoir par là connoître l’essence de la cause, ni savoir ce qu’elle est"
+     }
+    ]
    },
    "reponses": [
     {
