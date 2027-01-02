@@ -117,7 +117,7 @@ Vêpres, du dimanche au samedi (pp. 14-301). Prime et Complies étaient au lot 0
 - La dernière strophe d'une hymne et sa doxologie font une pièce : la doxologie varie d'une férie à l'autre.
 - Un même latin traduit de plusieurs façons selon la férie (*Nox præcéssit*, *Benedíctus Deus et Pater*, *Repléti sumus*,
   *Dirigátur*) n'a qu'une forme ; `note` donne les autres. Servir la forme de chaque férie demanderait une clé de jour.
-- `hors_annee` garde l'hymne de Laudes du lundi (*Splendor patérnæ glóriæ*), que l'année 2026-2027 ne dit jamais.
+- L'hymne de Laudes du lundi (*Splendor Patérnæ glóriæ*), d'abord mise à part, est rendue depuis le 2 janvier 2027 (§ 28).
 - Suite : Matines (invitatoires, hymnes, absolutions, bénédictions, *Te Deum*, antiennes et versets du Psautier), puis lot 2.
 
 ## 11. Lot 1, troisième morceau : Matines
@@ -361,3 +361,16 @@ Vêpres de la Trinité comprises. Rien à changer dans l'application.
 - Restent en latin : les litanies des Rogations et leurs oraisons (Laudes des 3 au 5 mai), le psaume 94, et l'oraison des papes du 25 mai (*Deus, qui Ecclésiam tuam*),
   qui n'est pas au livre.
 - Suite : la Trinité, la Fête-Dieu et la fin de mai (Propre du temps, fascicule X, pp. 60-217 ; Propre des saints, fascicule VI).
+
+## 28. Propre du temps : Trinité et Fête-Dieu (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/trinite-temps.json`, 495 pièces (Propre du temps, fascicule X, `t10`, pp. 60-216 : de la Trinité au jeudi octave du Saint-Sacrement).
+Rien à changer dans l'application.
+
+- Part des lignes du 22 mai au 3 juin qui ont leur français : Matines 98 % (62 avant), Laudes 99 % (68), Prime presque 100 % (97), Tierce, Sexte et None 99 % (85 à 86),
+  Vêpres 95 % (56), Complies 98 %.
+- L'hymne de Laudes du lundi (*Splendor Patérnæ glóriæ*) avait été mise à part dans `hors_annee` (§ 10), comme jamais dite : l'année la dit le 24 mai et les 6 et 13
+  septembre. Ses huit strophes, relues sur l'image, sont maintenant des pièces de `psautier-jour.json` ; `hors_annee` n'existe plus.
+- Dix fautes du latin de Divinum Officium corrigées par `engine/office/corrections_latin.json`, année régénérée : seuls les 23, 27 et 29 mai, 1er et 2 juin changent.
+- Restent en latin : les premières Vêpres du Sacré-Cœur (3 juin), les oraisons des saints des 25, 28 et 29 mai, 1er et 2 juin, le psaume 94.
+- Suite : le Sacré-Cœur (fascicule XI) et les saints de la fin de mai et de juin (Propre des saints, fascicule VI).

@@ -91,6 +91,76 @@
    "livre": "S. Hieronymi Presbyteri Confessoris",
    "source": "Breviarium Romanum, Pars autumnalis, Tournai, Desclée, 1942, Index festorum, p. [289] ; Hugueny, Propre des saints, fascicule 11, p. 71",
    "accord": "2027-01-02"
+  },
+  {
+   "jour": "Fête de la Sainte Trinité, Matines, hymne",
+   "do": "Uníus et substántiæ,\nTrinúsque persónis Deus:\n\nDa déxteram surgéntibus,\nExsúrgat et mens sóbria,\nFlagrans et in laudem Dei\nGrates repéndet débitas.",
+   "livre": "Uníus et substántiæ,\nTrinúsque persónis Deus:\n\nDa déxteram surgéntibus,\nExsúrgat ut mens sóbria,\nFlagrans et in laudem Dei\nGrates repéndat débitas.",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 63 ; Breviarium Romanum, Pars æstiva, Tournai, Desclée, 1942, p. 276",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Fête de la Sainte Trinité, Matines, leçon I (Isaïe, 6)",
+   "do": "Dóminus exercítuum, plena est omnis terra glória ejus.\nEt commóta",
+   "livre": "Dóminus Deus exercítuum, plena est omnis terra glória ejus.\nEt commóta",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 64 ; Breviarium Romanum, Pars æstiva, Tournai, Desclée, 1942, p. 278",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Fête du Très Saint Sacrement, Matines, leçon IX (S. Augustin)",
+   "do": "Si autem ita dictus est",
+   "livre": "Si autem ita dictum est",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 132 ; Breviarium Romanum, Pars æstiva, Tournai, Desclée, 1942, p. 308",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Samedi dans l'octave du Très Saint Sacrement, Matines, leçon I (I Rois, 3)",
+   "do": "Factus est ergo in quadam die, Heli",
+   "livre": "Factum est ergo in die quadam, Heli",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 149 ; Breviarium Romanum, Pars æstiva, Tournai, Desclée, 1942, p. 314",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Samedi dans l'octave du Très Saint Sacrement, Matines, leçon I (I Rois, 3)",
+   "do": "nec póterant vidére",
+   "livre": "nec póterat vidére",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 149 ; Breviarium Romanum, Pars æstiva, Tournai, Desclée, 1942, p. 314",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Samedi dans l'octave du Très Saint Sacrement, Matines, leçon I (I Rois, 3)",
+   "do": "cucúrrit ad Heli et dixit: Non vocávi:",
+   "livre": "cucúrrit ad Heli et dixit: Ecce ego; vocásti enim me. Qui dixit: Non vocávi:",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 149 ; Breviarium Romanum, Pars æstiva, Tournai, Desclée, 1942, p. 314",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Samedi dans l'octave du Très Saint Sacrement, Matines, leçon VI (S. Jean Chrysostome)",
+   "do": "talíque cogitátio",
+   "livre": "talísque cogitátio",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 155 ; Breviarium Romanum, Pars æstiva, Tournai, Desclée, 1942, p. 316",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Mardi dans l'octave du Très Saint Sacrement, Matines, leçon II (I Rois, 6)",
+   "do": "quæ exsolvétis ei",
+   "livre": "quæ exsolvístis ei",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 187 ; Breviarium Romanum, Pars æstiva, Tournai, Desclée, 1942, p. 331",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Mardi dans l'octave du Très Saint Sacrement, Matines, leçon VI (S. Cyprien)",
+   "do": "per Melchísedech sacerdótem posset rite",
+   "livre": "per Melchísedech sacerdótem benedíctio circa Abraham posset rite",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 192 ; Breviarium Romanum, Pars æstiva, Tournai, Desclée, 1942, p. 333",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Mercredi dans l'octave du Très Saint Sacrement, Matines, leçon V (S. Ambroise)",
+   "do": "Cælum non erat, terra non erat",
+   "livre": "Cælum non erat, mare non erat, terra non erat",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 202 ; Breviarium Romanum, Pars æstiva, Tournai, Desclée, 1942, p. 337",
+   "accord": "2027-01-02"
   }
  ]
 }
