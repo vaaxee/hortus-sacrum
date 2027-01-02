@@ -37,6 +37,7 @@ const A_GARDER = [PAGE, ...[...immutable, ...assets].map((f) => '/' + String(f.p
 		(!f.startsWith('/data/livres/') || f === '/data/livres/index.json') &&
 		!f.startsWith('/data/office/breviaire-fr/hugueny/') &&
 		!f.startsWith('/illustrations/') &&
+		!f.startsWith('/recompenses/') &&
 		!f.startsWith('/oeuvres/')
 );
 // Ces mêmes fichiers (~57 Mo, illustrations comprises) sont téléchargés d'avance, en arrière-plan, quand la page le demande (au premier
@@ -45,13 +46,17 @@ const A_GARDER = [PAGE, ...[...immutable, ...assets].map((f) => '/' + String(f.p
 const D_AVANCE = assets
 	.map((f) => '/' + String(f.path).replace(/^\//, ''))
 	.filter((f) =>
-		/^\/(data\/recueils|data\/somme|data\/ecriture|data\/office\/breviaire|data\/office\/breviaire-fr\/hugueny|illustrations)\//.test(f)
+		/^\/(data\/recueils|data\/somme|data\/ecriture|data\/office\/breviaire|data\/office\/breviaire-fr\/hugueny|illustrations|recompenses)\//.test(
+			f
+		)
 	)
 	.filter((f) => !A_GARDER.includes(f));
 // Les mêmes illustrations en grand ne sont pas prises d'avance : gardées une fois vues, et remplacées sans réseau par la petite.
 // Sauf sur demande (Profil › L'application › Sans réseau, « Garder aussi les grandes images ») : GRANDES, après tout le reste.
 const GRANDES = assets.map((f) => '/' + String(f.path).replace(/^\//, '')).filter((f) => f.startsWith('/oeuvres/'));
-const IMAGES = new Set(assets.map((f) => '/' + String(f.path).replace(/^\//, '')).filter((f) => /^\/(illustrations|oeuvres)\//.test(f)));
+const IMAGES = new Set(
+	assets.map((f) => '/' + String(f.path).replace(/^\//, '')).filter((f) => /^\/(illustrations|oeuvres|recompenses)\//.test(f))
+);
 /** Un livre de la grande bibliothèque : lib/livres.ts le garde et le retire ; ici on ne fait que le rafraîchir. */
 const LIVRE = (url: URL) => url.pathname.startsWith('/data/livres/');
 const A_LA_DEMANDE = (url: URL) => url.origin === sw.location.origin && url.pathname.startsWith('/data/');
@@ -90,7 +95,10 @@ async function toutGarder(premiers: string[]): Promise<Fin> {
 	// les illustrations qui ne sont plus livrées, et les polices prises autrefois chez Google, sont effacées de l'appareil
 	for (const r of await donnees.keys()) {
 		const { hostname, pathname } = new URL(r.url);
-		if (/^fonts\.g(oogleapis|static)\.com$/.test(hostname) || (/^\/(illustrations|oeuvres)\//.test(pathname) && !IMAGES.has(pathname)))
+		if (
+			/^fonts\.g(oogleapis|static)\.com$/.test(hostname) ||
+			(/^\/(illustrations|oeuvres|recompenses)\//.test(pathname) && !IMAGES.has(pathname))
+		)
 			await donnees.delete(r);
 	}
 	return prendre(donnees, [...premiers.filter((f) => D_AVANCE.includes(f)), ...D_AVANCE]);
@@ -276,7 +284,7 @@ sw.addEventListener('fetch', (e) => {
 				if (enCache) return enCache;
 			}
 			// illustrations : le cache d'abord, sans les redemander (une image refaite change de nom)
-			if (url.origin === sw.location.origin && /^\/(illustrations|oeuvres)\//.test(url.pathname)) {
+			if (url.origin === sw.location.origin && /^\/(illustrations|oeuvres|recompenses)\//.test(url.pathname)) {
 				const donnees = await caches.open(DONNEES);
 				const garde = await donnees.match(url.pathname);
 				if (garde) return garde;

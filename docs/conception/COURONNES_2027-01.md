@@ -1,6 +1,7 @@
 # Couronnes et médailles : étude et maquettes (janvier 2027)
 
-État : **conception arrêtée, dessin à valider**. Aucun code de l'app n'est écrit.
+État : **étape 1 faite** (2 janvier 2027) : les cinq formes et la page commune, avec les couronnes déjà dans l'app. Étape 2 : médailles
+nouvelles et cachées. Étape 3 : réceptions animées. Ce qui a changé en route est au § 8.
 
 Décisions de l'utilisateur (1er janvier 2027) : « un type d'affichage par type de succès » ; jour manqué : « on compte le total » ; médailles
 cachées : « rien ne les annonce ». Décisions de la session directrice : une seule carte pour ce qui est déjà gagné, puis une par jour au plus.
@@ -302,3 +303,15 @@ suffit à trancher, sans rien stocker. Les autres (Enfant, Esclave, Disciple, Ro
 | Ami des âmes du purgatoire | Secours des âmes du purgatoire |
 | Compagnon du désert | Quarantaine au désert |
 | Héraut de l’Évangile | L’annonce de l’Évangile |
+
+## 8. Ce que l'étape 1 a changé
+
+- **Goût de l'utilisateur** : ni enluminure plate, ni vitrail, ni statue. Les tableaux sont des peintures modelées : saint Matthieu et
+  saint Jean, Caravage ; saint Marc, *L'Ascension* de Doré ; saint Luc, *L'Annonciation* de Gentileschi ; les quatre Évangiles, *La
+  Transfiguration* de Raphaël ; juin, *Le Bon Pasteur* de Murillo. Le reste de la liste (§ 6) est à revoir de même à l'étape 2.
+- **Versets** : toujours une phrase entière, aucun mot ajouté. Passages étendus ou changés : 2 M 12, 45-46 ; Ep 2, 19-20 ; janvier, Ph 2,
+  9-11 ; mai, Ct 2, 11-13 ; juillet, Ep 2, 13 ; septembre, Lc 2, 34-35 ; saint Luc, Lc 21, 33. Un essai contrôle tous les versets de l'app.
+- **Titres** (§ 7) : le nouveau titre vaut pour toute couronne achevée à partir du 4 janvier 2027.
+- **Séries** : dix jours au plus, d'un jour à l'autre, font une image ; les samedis, les dimanches et les longues préparations, un retable.
+- **Médailles** : la page écrit la prière et ses jours sous le titre, car plusieurs médailles portent le même.
+- **Pas encore faits** : volets et sceau du retable, marge qui se remplit, rayons et pierres, années au dos de l'image.

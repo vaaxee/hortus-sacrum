@@ -63,6 +63,8 @@ test('récollection : choisir son jour, la trouver dans Aujourd’hui, changer l
 	await page.getByRole('checkbox', { name: 'Récollection du mois : fait' }).click();
 	await expect(page.locator('aside.proposee')).toContainText('faite');
 	await page.goto('/recollection');
+	// les réponses gardées sont lues : « La prochaine » ne disparaîtra qu'une fois l'effacement enregistré
+	await expect(page.getByText('La prochaine')).toBeVisible();
 	await page.getByLabel('Votre jour').selectOption('');
 	await expect(page.getByText('La prochaine')).toHaveCount(0);
 	await page.goto('/?date=2027-08-18');

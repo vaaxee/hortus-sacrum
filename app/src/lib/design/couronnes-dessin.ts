@@ -1,6 +1,6 @@
 /**
  * La couronne de feuillage des quêtes : deux branches liées d'un ruban, et au centre l'emblème de la dévotion. Tracés
- * dessinés pour l'app : rien n'est tiré d'un manuscrit ni donné comme ancien. Couleurs dans couronnes.css.
+ * dessinés pour l'app : rien n'est tiré d'un manuscrit ni donné comme ancien. Au trait, pour les quêtes en chemin.
  */
 import type { Couronne } from '../couronnes.ts';
 
@@ -20,20 +20,6 @@ const REGLES: [RegExp, Motif][] = [
 ];
 export const motifDe = (c: Pick<Couronne, 'titre' | 'genre'>): Motif =>
 	REGLES.find(([re]) => re.test(c.titre))?.[1] ?? (c.genre === 'lecture' ? 'livre' : c.genre === 'constance' ? 'laurier' : 'croix');
-
-/** Ton du motif : rubis (Notre-Seigneur, Rosaire, défunts), lapis (Notre-Dame, saint Joseph), vert (constance, lectures). */
-export const TON: Record<Motif, 'rubis' | 'lapis' | 'vert'> = {
-	coeur: 'rubis',
-	epi: 'rubis',
-	flamme: 'rubis',
-	croix: 'rubis',
-	lis: 'lapis',
-	rose: 'rubis',
-	etoile: 'lapis',
-	laurier: 'vert',
-	colonne: 'vert',
-	livre: 'vert'
-};
 
 const g = (t: string, corps: string, cls = '') => `<g transform="${t}"${cls ? ` class="${cls}"` : ''}>${corps}</g>`;
 const n = (x: number) => +x.toFixed(2);
@@ -82,8 +68,6 @@ const PLANTE: Record<Motif, keyof typeof FEUILLES> = {
 	livre: 'laurier',
 	flamme: 'olivier'
 };
-/** Rang de pose (`--i`) : pied et ruban d'abord, puis les feuilles en montant, l'emblème à la fin (couronnes.css). */
-const pose = (i: number, corps: string) => `<g class="pose" style="--i:${i}">${corps}</g>`;
 export const BOITE = '0 2 120 120';
 
 export function dessin(c: Pick<Couronne, 'titre' | 'genre'>): string {
@@ -102,18 +86,16 @@ export function dessin(c: Pick<Couronne, 'titre' | 'genre'>): string {
 		const e = 1 - k * 0.028;
 		const ici = `rotate(${n(deg)} 60 60) translate(60 ${60 - R}) scale(-1 1)`;
 		const bout = `<path d="${f}"/><path class="nervure" d="M3-1.500L13-6.300"/>`;
-		branche +=
-			g(`${ici} rotate(-14) scale(${n(e)})`, pose(k, bout), 'feuille') +
-			g(`${ici} rotate(14) scale(${n(e)} ${n(-e)})`, pose(k, bout), 'feuille');
+		branche += g(`${ici} rotate(-14) scale(${n(e)})`, bout, 'feuille') + g(`${ici} rotate(14) scale(${n(e)} ${n(-e)})`, bout, 'feuille');
 		if (fleurie ? k % 3 === 1 : k % fruits === fruits - 1) {
 			const a = ((deg - 7) * Math.PI) / 180;
 			const [x, y] = [n(60 + R * Math.sin(a)), n(60 - R * Math.cos(a))];
 			fleurs += fleurie
-				? g(`translate(${x} ${y}) rotate(${k * 24}) scale(.74)`, pose(k + 2, MOTIFS.rose), m === 'lis' ? 'fleur blanche' : 'fleur')
-				: g(`translate(${x} ${y})`, pose(k + 2, '<circle r="2.700"/>'), 'baie');
+				? g(`translate(${x} ${y}) rotate(${k * 24}) scale(.74)`, MOTIFS.rose, m === 'lis' ? 'fleur blanche' : 'fleur')
+				: g(`translate(${x} ${y})`, '<circle r="2.700"/>', 'baie');
 		}
 	}
-	const pointe = g(`rotate(9 60 60) translate(60 ${60 - R}) scale(-1 1) rotate(4) scale(.58)`, pose(NB, `<path d="${f}"/>`), 'feuille');
+	const pointe = g(`rotate(9 60 60) translate(60 ${60 - R}) scale(-1 1) rotate(4) scale(.58)`, `<path d="${f}"/>`, 'feuille');
 	const cote = pointe + branche + fleurs;
 	// le ruban qui lie le pied
 	const ruban = `<path class="ruban" d="M58 105C52 97.500 43 98 44 104C45 109.500 53 109 58 106.500C52 111 49 115 47 119.500L51.500 118L54 121.500C55.500 115.500 57.500 111 60 107.500C62.500 111 64.500 115.500 66 121.500L68.500 118L73 119.500C71 115 68 111 62 106.500C67 109 75 109.500 76 104C77 98 68 97.500 62 105Z"/><path class="ruban" d="M57 102.500H63V108.500H57Z"/>`;
@@ -121,6 +103,6 @@ export function dessin(c: Pick<Couronne, 'titre' | 'genre'>): string {
 		cote +
 		g('translate(120 0) scale(-1 1)', cote) +
 		ruban +
-		g(`translate(60 58) scale(${m === 'epi' || m === 'laurier' ? 2.3 : m === 'etoile' ? 2.2 : 1.9})`, pose(NB + 2, MOTIFS[m]), 'embleme')
+		g(`translate(60 58) scale(${m === 'epi' || m === 'laurier' ? 2.3 : m === 'etoile' ? 2.2 : 1.9})`, MOTIFS[m], 'embleme')
 	);
 }

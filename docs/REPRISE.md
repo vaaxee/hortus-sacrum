@@ -98,11 +98,14 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   (`text-align: var(--hs-appui)`, jamais `justify` dans une page) ; un texte de recueil se rend par `rendreLecture()`, qui
   marque ses paragraphes latins. Mesures : `docs/audits/LECTURE_TELEPHONE_2026-12-25.md`.
 - **Couronnes des quêtes** (25 déc., branche `claude/couronnes-quetes`) : couronne de feuillage choisie par l'utilisateur, avec
-  l'emblème de la dévotion (`lib/design/Couronne.svelte`, `couronnes-dessin.ts`, `couronnes.css`). Profil › Couronnes montre aussi
+  l'emblème de la dévotion (`lib/design/Couronne.svelte`, `couronnes-dessin.ts`, qui ne servent plus qu'à « En chemin »). Profil › Couronnes montre aussi
   les quêtes « En cours » au trait (`quetesEnCours`, tout est déduit des coches : séries sans jour manqué, mois, Évangiles). La
   constance n'y paraît pas. L'or en surface n'est admis que là (DESIGN.md).
   Depuis le 1er janvier 2027, l'historique n'est plus relu à chaque coche : lu une fois après l'affichage de la liste, puis tenu à
   jour en mémoire ligne à ligne (`couronnes-memoire.ts`). Mesures : `docs/conception/COURONNES_2027-01.md`, § 2.
+  Depuis le 2 janvier 2027, chaque couronne a l'une de cinq formes, avec un tableau (`Recompense.svelte`, `recompenses.ts`) ; la page est
+  refaite, une carte s'ouvre et se ferme par le retour du téléphone. Les titres conviennent à tous ; une couronne achevée avant
+  le 4 janvier garde le sien. Restent à venir : les médailles nouvelles et cachées, puis les réceptions animées.
 - **Introït absent** (24 déc., branche `claude/introit-semaine-sainte`) : le Vendredi et le Samedi saints n'ont pas
   d'Introït (`introit` et `introit_incipit` à `null` dans `data/calendar`) ; l'app montre la station seule. Détail :
   `docs/cahier/DECISIONS_ET_LIMITES.md`, « Introït du jour ».
@@ -290,7 +293,7 @@ déplacés, aucun mot changé. Ne pas corriger ces champs à la main : relancer 
 
 ## Impression : les encres du jour, le nom à l'aise sous l'arc (29 déc., branche `claude/impression-grandes-fetes`)
 
-Les jetons de nuit (`tokens.css`, `habits.css`, `couronnes.css`, `grecque.css`) ne valent plus que pour l'écran (`@media screen`), comme
+Les jetons de nuit (`tokens.css`, `habits.css`, `grecque.css`) ne valent plus que pour l'écran (`@media screen`), comme
 la direction française l'écrivait déjà : **le papier prend toujours le jour**, dans les trois directions. Toute nouvelle règle de nuit
 s'écrit de même. Sur papier, pas de transition (l'encre de nuit y paraissait encore), et le nom de la fête se mesure à la largeur de
 l'arche (`Arche.svelte`), avec ou sans habit. Essai : `tests/e2e/impression-fetes.spec.ts`.
