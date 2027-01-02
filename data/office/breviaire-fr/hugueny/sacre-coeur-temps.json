@@ -2311,6 +2311,24 @@
    "fr": "Accordez-nous, Seigneur, s'il vous plaît, que le cours du monde, dirigé selon votre ordre, nous procure la paix, et que votre Église se réjouisse dans une tranquille dévotion.",
    "page": "146",
    "source": "t11"
+  },
+  {
+   "la_sha1": "b4ba6583e5bc",
+   "la": "[r]Ant.[/r] Homo.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] L'homme de mon intimité.",
+   "page": "18",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "d9e001c1c12f",
+   "la": "[r]Ant.[/r] Fili.",
+   "heure": "laudes, none, vêpres",
+   "fr": "[r]Ant.[/r] Mon fils.",
+   "page": "44",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
   }
  ]
 }
