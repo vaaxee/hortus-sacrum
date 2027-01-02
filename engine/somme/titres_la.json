@@ -804,5 +804,56 @@
    "2": "Utrum omnes isti dies sint unus dies",
    "3": "Utrum Scriptura utatur convenientibus verbis ad exprimendum opera sex dierum"
   }
+ },
+ "75": {
+  "titre": "De homine, qui ex spirituali et corporali substantia componitur. Et primo, quantum ad essentiam animae",
+  "page_scan": 203,
+  "articles": {
+   "1": "Utrum anima sit corpus",
+   "2": "Utrum anima humana sit aliquid subsistens",
+   "3": "Utrum animae brutorum animalium sint subsistentes",
+   "4": "Utrum anima sit homo",
+   "5": "Utrum anima sit composita ex materia et forma",
+   "6": "Utrum anima humana sit corruptibilis",
+   "7": "Utrum anima et Angelus sint unius speciei"
+  }
+ },
+ "76": {
+  "titre": "De unione animae ad corpus",
+  "page_scan": 217,
+  "articles": {
+   "1": "Utrum intellectivum principium uniatur corpori ut forma",
+   "2": "Utrum intellectivum principium multiplicetur secundum multiplicationem corporum",
+   "3": "Utrum praeter animam intellectivam sint in homine aliae animae per essentiam differentes",
+   "4": "Utrum in homine sit alia forma praeter animam intellectivam",
+   "5": "Utrum anima intellectiva convenienter tali corpori uniatur",
+   "6": "Utrum anima intellectiva uniatur corpori mediantibus dispositionibus accidentalibus",
+   "7": "Utrum anima uniatur corpori animalis mediante aliquo corpore",
+   "8": "Utrum anima sit tota in qualibet parte corporis"
+  }
+ },
+ "77": {
+  "titre": "De his quae pertinent ad potentias animae in generali",
+  "page_scan": 245,
+  "articles": {
+   "1": "Utrum ipsa essentia animae sit eius potentia",
+   "2": "Utrum sint plures potentiae animae",
+   "3": "Utrum potentiae distinguantur per actus et obiecta",
+   "4": "Utrum in potentiis animae sit ordo",
+   "5": "Utrum omnes potentiae animae sint in anima sicut in subiecto",
+   "6": "Utrum potentiae animae fluant ab eius essentia",
+   "7": "Utrum una potentia animae oriatur ab alia",
+   "8": "Utrum omnes potentiae animae remaneant in anima a corpore separata"
+  }
+ },
+ "78": {
+  "titre": "De potentiis animae in speciali",
+  "page_scan": 259,
+  "articles": {
+   "1": "Utrum quinque genera potentiarum animae sint distinguenda",
+   "2": "Utrum convenienter partes vegetativae assignentur, scilicet nutritivum, augmentativum, et generativum",
+   "3": "Utrum convenienter distinguantur quinque sensus exteriores",
+   "4": "Utrum interiores sensus convenienter distinguantur"
+  }
  }
 }

@@ -118,3 +118,10 @@ Fautes gardées (1855 les porte aussi) : 11 « des eaux qui étoient au-dessus �
 Marque « ¤ » : 27 « 4° » et 112 « 4° », « 5° » (raisons du Sed contra, numérotées à la suite) ; 31 les deux réponses aux raisons contraires ; 46 « De là résulte » ;
 62 « La solution du deuxième » ; 104 « Mais, le contraire » ; 117 « 1° Le jour même » (réponses sans formule).
 Q. 71 et 72 : un seul article, sans intitulé. Q. 74 a. 3 : ni Sed contra ni corps (latin vu sur l'image, léonine t. V, scan n201).
+
+Iª q. 75-78, pages 124 à 235 du tome III (texte/t3/). Rien d'illisible. Lettres abîmées en 1880, lues sur 1855 : 161, 169, 195, 196, 218, 219, 222, 227, 235.
+Blancs rétablis : 133 « genredes » ; 210 « de lan ature ». Trait d'union de fin de ligne absent, rétabli : 230 « ces deux der / nières ». 234 « que l'homme, » : virgule abîmée en 1880.
+Faute d'impression des pages, corrigée dans l'app d'après 1855 : 213 « De Dogm » sans point.
+Fautes gardées (1855 les porte aussi) et écarts de mots entre les deux éditions : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 75 à 78 ».
+Marque « ¤ » : 132 « A tout cela nous opposons », 135 « Saint Augustin, au contraire », 138 « Saint Augustin prouve au contraire » (Sed contra) ;
+156 « Et cette réponse fait disparoître » et 219 « Par cette démonstration » (une seule réponse pour deux objections, comme en latin).
