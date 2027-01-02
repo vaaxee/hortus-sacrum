@@ -1,0 +1,431 @@
+{
+ "ref": "Iª-IIæ q. 1",
+ "partie": "Ia-IIae",
+ "question": 1,
+ "prologue_partie": {
+  "titre": {
+   "la": "Prima Secundae Summae theologiae",
+   "fr": "Première partie de la Seconde"
+  },
+  "texte": {
+   "la": "Quia, sicut Damascenus dicit, homo factus ad imaginem Dei dicitur, secundum quod per imaginem significatur *intellectuale et arbitrio liberum et per se potestativum*; postquam praedictum est de exemplari, scilicet de Deo, et de his quae processerunt ex divina potestate secundum eius voluntatem; restat ut consideremus de eius imagine, idest de homine, secundum quod et ipse est suorum operum principium, quasi liberum arbitrium habens et suorum operum potestatem.",
+   "fr": "Comme nous disons que l’homme est fait à l’image de Dieu, par la raison que cette image consiste, selon saint Jean Damascène, De fide orthod., II, 12, en ce que l’homme est doué d’intelligence, de liberté et d’action; après avoir parlé du modèle ou du type qui est Dieu, et de choses qui ont émané de sa puissance conformément à sa volonté, nous avons maintenant à étudier l’image ou copie, c’est-à-dire l’homme, en tant qu’il est lui-même le principe de ses propres actes, possédant le libre arbitre et pouvant agir sur la direction de sa vie."
+  },
+  "page_fr": 197
+ },
+ "titre": {
+  "la": "De ultimo fine hominis",
+  "fr": "De la fin dernière de l’homme considérée en général."
+ },
+ "prooemium": {
+  "la": "Ubi primo considerandum occurrit de ultimo fine humanae vitae; et deinde de his per quae homo ad hunc finem pervenire potest, vel ab eo deviare, ex fine enim oportet accipere rationes eorum quae ordinantur ad finem. Et quia ultimus finis humanae vitae ponitur esse beatitudo, oportet primo considerare de ultimo fine in communi; deinde de beatitudine. Circa primum quaeruntur octo. Primo, utrum hominis sit agere propter finem. Secundo, utrum hoc sit proprium rationalis naturae. Tertio, utrum actus hominis recipiant speciem a fine. Quarto, utrum sit aliquis ultimus finis humanae vitae. Quinto, utrum unius hominis possint esse plures ultimi fines. Sexto, utrum homo ordinet omnia in ultimum finem. Septimo, utrum idem sit finis ultimus omnium hominum. Octavo, utrum in illo ultimo fine omnes aliae creaturae conveniant.",
+  "fr": "Ce qui se présente d’abord à considérer c’est la fin dernière de la vie humaine; on doit considérer ensuite ce par quoi l’homme parvient à sa fin, ou ce qui peut l’en détourner; car c’est d’après la fin qu’il faut se former une idée des choses qui s’y rapportent. Et comme la béatitude est la fin dernière de la vie humaine, nous avons d’abord à considérer cette fin dernière en général; puis nous parlerons de la béatitude.\n\nSur le premier point huit questions se présentent : 1° Appartient-il à l’homme d’agir pour une fin? 2° Est-ce là le propre de la nature raisonnable? 3° Les actes de l’homme sont-ils spécifiés par la fin? 4° La vie humaine a-t-elle une fin dernière? 5° Le même homme peut-il avoir plusieurs fins dernières? 6° L’homme dispose-t-il toutes choses pour sa fin dernière? 7° Les hommes ont-ils tous une même fin dernière? 8° Toutes les autres créatures ont-elles comme l’homme une même fin dernière?"
+ },
+ "articles": [
+  {
+   "ref": "Iª-IIæ q. 1 a. 1",
+   "titre": {
+    "la": "Utrum homini conveniat agere propter finem",
+    "fr": "Appartient-il à l’homme d’agir pour une fin?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod homini non conveniat agere propter finem. Causa enim naturaliter prior est. Sed finis habet rationem ultimi, ut ipsum nomen sonat. Ergo finis non habet rationem causae. Sed propter illud agit homo, quod est causa actionis, cum haec praepositio propter designet habitudinem causae. Ergo homini non convenit agere propter finem.",
+     "fr": "Il paroît qu’il n’appartient pas à l’homme d’agir pour une fin. 1° La cause précède naturellement son effet. Or, la fin est toujours la dernière chose, comme le nom même le dit. Donc la fin ne peut être considérée comme cause. Mais l’homme n’agit que pour ce qui est cause de son action, car la préposition pour désigne un rapport avec la cause. Donc il n’appartient pas à l’homme d’agir pour une fin."
+    },
+    {
+     "la": "Praeterea, illud quod est ultimus finis, non est propter finem. Sed in quibusdam actiones sunt ultimus finis; ut patet per philosophum in I Ethic. Ergo non omnia homo agit propter finem.",
+     "fr": "2° Ce qui constitue la fin dernière ne sauroit avoir évidemment de fin. Or, en beaucoup de choses l’action même constitue la fin dernière, ainsi que l’établit Aristote, Ethic., I. Donc l’homme ne fait pas toutes choses pour une fin."
+    },
+    {
+     "la": "Praeterea, tunc videtur homo agere propter finem, quando deliberat. Sed multa homo agit absque deliberatione, de quibus etiam quandoque nihil cogitat; sicut cum aliquis movet pedem vel manum aliis intentus, vel fricat barbam. Non ergo homo omnia agit propter finem.",
+     "fr": "3° L’homme ne semble agir pour une fin que lorsque la délibération précède son action. Mais l’homme fait beaucoup de choses sans délibération, ou même sans y penser; ainsi quand il remue le pied, la main, ou qu’il se frotte la barbe, en s’appliquant à autre chose. Donc l’homme ne fait pas toutes ses actions pour une fin."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, omnia quae sunt in aliquo genere, derivantur a principio illius generis. Sed finis est principium in operabilibus ab homine; ut patet per philosophum in II Physic. Ergo homini convenit omnia agere propter finem.",
+    "fr": "Mais c’est le contraire qu’il faut dire. Toutes les choses qui rentrent dans un genre, découlent du principe de ce genre. Or, la fin est le principe de toutes les opérations que l’homme peut accomplir, comme le démontre Aristote, Physic., II. Donc il appartient à l’homme d’agir pour une fin."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod actionum quae ab homine aguntur, illae solae proprie dicuntur humanae, quae sunt propriae hominis inquantum est homo. Differt autem homo ab aliis irrationalibus creaturis in hoc, quod est suorum actuum dominus. Unde illae solae actiones vocantur proprie humanae, quarum homo est dominus. Est autem homo dominus suorum actuum per rationem et voluntatem, unde et liberum arbitrium esse dicitur facultas voluntatis et rationis. Illae ergo actiones proprie humanae dicuntur, quae ex voluntate deliberata procedunt. Si quae autem aliae actiones homini conveniant, possunt dici quidem hominis actiones; sed non proprie humanae, cum non sint hominis inquantum est homo. Manifestum est autem quod omnes actiones quae procedunt ab aliqua potentia, causantur ab ea secundum rationem sui obiecti. Obiectum autem voluntatis est finis et bonum. Unde oportet quod omnes actiones humanae propter finem sint.",
+    "fr": "Parmi les actions que l’homme fait, celles-là seules peuvent être appelées humaines, qui sont les actions propres de l’homme considéré comme tel. Or, l’homme diffère des créatures privées de raison, en ce qu’il est le maître de ses actes. D’où il suit qu’il faut uniquement appeler humaines les seules actions dont l’homme est le maître. Mais c’est par sa raison et sa volonté que l’homme est maître de ses actions; ce qui fait que le libre arbitre est appelé « une faculté de la volonté et de la raison. » Il n’y a donc de proprement humaines que les actions qui procèdent d’une volonté délibérée. S’il est d’autres actes qui conviennent à l’homme, on pourra bien les appeler actes de l’homme, mais non actes humains; car ils n’appartiennent pas à l’homme en tant qu’homme. Il est manifeste que toutes les actions qui procèdent d’une puissance sont produites par celle-ci en raison de son objet. Or l’objet de la volonté, c’est la fin et le bien. Donc toutes les actions humaines doivent nécessairement êtres faites pour une fin."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod finis, etsi sit postremus in executione, est tamen primus in intentione agentis. Et hoc modo habet rationem causae.",
+     "fr": "Je réponds aux arguments : 1° Bien que la fin soit la dernière chose à réaliser, elle est la première dans l’intention de l’agent; et c’est pour cela qu’elle doit être considérée comme cause."
+    },
+    {
+     "la": "Ad secundum dicendum quod, si qua actio humana sit ultimus finis, oportet eam esse voluntariam, alias non esset humana, ut dictum est. Actio autem aliqua dupliciter dicitur voluntaria, uno modo, quia imperatur a voluntate, sicut ambulare vel loqui; alio modo, quia elicitur a voluntate, sicut ipsum velle. Impossibile autem est quod ipse actus a voluntate elicitus sit ultimus finis. Nam obiectum voluntatis est finis, sicut obiectum visus est color, unde sicut impossibile est quod primum visibile sit ipsum videre, quia omne videre est alicuius obiecti visibilis; ita impossibile est quod primum appetibile, quod est finis, sit ipsum velle. Unde relinquitur quod, si qua actio humana sit ultimus finis, quod ipsa sit imperata a voluntate. Et ita ibi aliqua actio hominis, ad minus ipsum velle, est propter finem. Quidquid ergo homo faciat, verum est dicere quod homo agit propter finem, etiam agendo actionem quae est ultimus finis.",
+     "fr": "2° S’il est une action humaine qui soit sa dernière fin, encore faut-il qu’elle soit volontaire, puisqu’autrement elle ne seroit pas une action humaine, d’après ce que nous venons de dire. Or, une action peut être volontaire de deux manières : d’abord, parce qu’elle est commandée par la volonté, comme l’action de marcher ou de parler; puis, parce qu’elle émane immédiatement de la volonté, comme l’action même de vouloir. Mais il est impossible que l’acte propre et immédiat de la volonté soit sa propre fin; car c’est l’objet de la volonté qui en est la fin, comme la couleur est l’objet de la vue. De même donc qu’il est impossible de concevoir l’acte visuel sans un objet visible auquel il s’applique : de même il est impossible de confondre l’acte même de la volonté avec l’objet appétible qui en est la fin. Il faut dire, par conséquent, que s’il est une action humaine qui soit sa propre fin dernière, il faut que ce soit une action commandée par la volonté; et, de la sorte, il demeure toujours un acte, du moins l’acte même de vouloir, qui existe pour une fin. Quoi que ce soit donc que l’homme fasse, il est vrai de dire qu’il agit pour une fin, alors même qu’il fait une action qui est sa fin dernière."
+    },
+    {
+     "la": "Ad tertium dicendum quod huiusmodi actiones non sunt proprie humanae, quia non procedunt ex deliberatione rationis, quae est proprium principium humanorum actuum. Et ideo habent quidem finem imaginatum, non autem per rationem praestitutum.",
+     "fr": "3° On ne peut pas proprement appeler actions humaines celles qui ne procèdent pas d’une délibération de la raison; car c’est là le vrai principe des actes humains : aussi ces actions ont-elles une fin imaginaire ou fictive, et non une fin marquée par la raison."
+    }
+   ],
+   "pages": {
+    "fr": [
+     199,
+     201
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 1 a. 2",
+   "titre": {
+    "la": "Utrum agere propter finem sit proprium rationalis naturae",
+    "fr": "Agir pour une fin est-ce le propre de la créature raisonnable?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod agere propter finem sit proprium rationalis naturae. Homo enim, cuius est agere propter finem, nunquam agit propter finem ignotum. Sed multa sunt quae non cognoscunt finem, vel quia omnino carent cognitione, sicut creaturae insensibiles; vel quia non apprehendunt rationem finis, sicut bruta animalia. Videtur ergo proprium esse rationalis naturae agere propter finem.",
+     "fr": "Il paroît qu’agir pour une fin, est le propre de la créature raisonnable. 1° L’homme, ayant le pouvoir d’agir pour une fin, n’agit jamais pour une fin inconnue. Mais il y a beaucoup d’êtres qui ne connoissent pas leur fin, soit parce qu’ils sont entièrement privés de la faculté de connoître, comme les êtres inanimés, soit parce qu’ils ne peuvent s’élever à l’idée de fin, comme les animaux privés de raison. Il paroît donc que c’est le propre de la créature raisonnable d’agir pour une fin."
+    },
+    {
+     "la": "Praeterea, agere propter finem est ordinare suam actionem ad finem. Sed hoc est rationis opus. Ergo non convenit his quae ratione carent.",
+     "fr": "2° Agir pour une fin, c’est ordonner son action par rapport à un objet déterminé. Mais c’est là ce que la raison seule peut faire. Donc cela ne convient pas aux êtres privés de raison."
+    },
+    {
+     "la": "Praeterea, bonum et finis est obiectum voluntatis. Sed voluntas in ratione est, ut dicitur in III de anima. Ergo agere propter finem non est nisi rationalis naturae.",
+     "fr": "3° Le bien et la fin sont l’objet de la volonté. Or, la volonté réside dans la partie raisonnable de l’ame, comme le dit le Philosophe, De anima, III. Donc il n’appartient qu’à la créature raisonnable d’agir pour une fin."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus probat in II Physic., quod *non solum intellectus, sed etiam natura agit propter finem*.",
+    "fr": "Mais le Philosophe prouve, au contraire, Physic., II, que « non-seulement l’intellect, mais encore la nature, agissent pour une fin. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod omnia agentia necesse est agere propter finem. Causarum enim ad invicem ordinatarum, si prima subtrahatur, necesse est alias subtrahi. Prima autem inter omnes causas est causa finalis. Cuius ratio est, quia materia non consequitur formam nisi secundum quod movetur ab agente, nihil enim reducit se de potentia in actum. Agens autem non movet nisi ex intentione finis. Si enim agens non esset determinatum ad aliquem effectum, non magis ageret hoc quam illud, ad hoc ergo quod determinatum effectum producat, necesse est quod determinetur ad aliquid certum, quod habet rationem finis. Haec autem determinatio, sicut in rationali natura fit per rationalem appetitum, qui dicitur voluntas; ita in aliis fit per inclinationem naturalem, quae dicitur appetitus naturalis. Tamen considerandum est quod aliquid sua actione vel motu tendit ad finem dupliciter, uno modo, sicut seipsum ad finem movens, ut homo; alio modo, sicut ab alio motum ad finem, sicut sagitta tendit ad determinatum finem ex hoc quod movetur a sagittante, qui suam actionem dirigit in finem. Illa ergo quae rationem habent, seipsa movent ad finem, quia habent dominium suorum actuum per liberum arbitrium, quod est facultas voluntatis et rationis. Illa vero quae ratione carent, tendunt in finem per naturalem inclinationem, quasi ab alio mota, non autem a seipsis, cum non cognoscant rationem finis, et ideo nihil in finem ordinare possunt, sed solum in finem ab alio ordinantur. Nam tota irrationalis natura comparatur ad Deum sicut instrumentum ad agens principale, ut supra habitum est. Et ideo proprium est naturae rationalis ut tendat in finem quasi se agens vel ducens ad finem, naturae vero irrationalis, quasi ab alio acta vel ducta, sive in finem apprehensum, sicut bruta animalia, sive in finem non apprehensum, sicut ea quae omnino cognitione carent.",
+    "fr": "Tous les agents doivent nécessairement agir pour une fin. Quand, en effet, des causes sont ordonnées entre elles, la première venant à disparoître, il faut que les autres disparoissent aussi. Or, la première de toutes les causes, c’est la cause finale; et la raison en est que la matière ne revêt sa forme qu’autant qu’elle est mûe par un agent, puisque rien ne peut de soi passer de la puissance à l’acte. Mais l’agent ne meut qu’en vue d’une fin; car, s’il n’étoit déterminé dans son action, il ne produiroit pas une chose plutôt qu’une autre. Pour qu’il produise donc un effet déterminé, il faut que lui-même soit déterminé par un objet fixe, lequel n’est autre chose que la fin. Cette détermination qui, dans les natures intelligentes, a lieu par l’appétit raisonnable appelé volonté, se produit dans les autres créatures, par l’inclination naurelle appelée appétit naturel. Il faut remarquer, néanmoins, qu’une chose, dans son action ou son mouvement, peut tendre vers sa fin de deux manières : ou bien par une impulsion propre et intrinsèque, et c’est ainsi que l’homme tend à sa fin; ou bien par une impulsion étrangère, et c’est ainsi que la flèche va au but, mais par la direction que lui donne la main de l’archer, lequel a une fin dans son action. Les êtres doués de raison se meuvent donc eux-mêmes vers la fin, parce qu’ils sont maîtres de leurs propres actes au moyen du libre arbitre, qui est une faculté de la raison et de la volonté, ainsi que nous venons de le dire. Les choses, au contraire, qui sont privées de raison, tendent à leur fin par leur inclination naturelle, comme étant mûes par une force étrangère, et nullement par elles-mêmes, puisqu’elles ne peuvent avoir l’idée de fin; ce qui fait qu’elles ne peuvent rien ordonner, mais qu’elles sont ordonnées elles-mêmes par rapport à une fin. Tous les êtres privés de raison sont, en effet, par rapport à Dieu, comme un instrument par rapport à l’agent principal, ainsi que nous l’avons dit dans plusieurs endroits de cet ouvrage. Le propre de la nature raisonnable est donc de tendre vers sa fin, en tant qu’elle s’y porte elle-même ou qu’elle y conduit; et le propre de la nature privée de raison, c’est d’être mûe ou dirigée par un autre vers une fin, qui tantôt est perçue, quand il s’agit des animaux, et tantôt ne l’est pas, quand il s’agit des êtres entièrement privés de connoissance."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod homo, quando per seipsum agit propter finem, cognoscit finem, sed quando ab alio agitur vel ducitur, puta cum agit ad imperium alterius, vel cum movetur altero impellente, non est necessarium quod cognoscat finem. Et ita est in creaturis irrationalibus.",
+     "fr": "Je réponds aux arguments : 1° Quand l’homme agit de lui-même pour une fin, il connoît cette fin; mais quand il est poussé ou dirigé par un autre, comme, par exemple, lorsqu’il obéit à un ordre ou qu’il cède à une impulsion, il peut ne pas connoître sa fin; et c’est ce qui a toujours lieu dans les créatures privées de raison."
+    },
+    {
+     "la": "Ad secundum dicendum quod ordinare in finem est eius quod seipsum agit in finem. Eius vero quod ab alio in finem agitur, est ordinari in finem. Quod potest esse irrationalis naturae, sed ab aliquo rationem habente.",
+     "fr": "2° Ordonner les choses par rapport à la fin, n’appartient qu’à celui qui agit de lui-même pour la fin; quant à l’être qui est mû par un autre, il peut uniquement être ordonné par rapport à sa fin; et c’est là ce que fait, pour les choses privées de raison, l’être qui est doué de cette faculté."
+    },
+    {
+     "la": "Ad tertium dicendum quod obiectum voluntatis est finis et bonum in universali. Unde non potest esse voluntas in his quae carent ratione et intellectu, cum non possint apprehendere universale, sed est in eis appetitus naturalis vel sensitivus, determinatus ad aliquod bonum particulare. Manifestum autem est quod particulares causae moventur a causa universali, sicut rector civitatis, qui intendit bonum commune, movet suo imperio omnia particularia officia civitatis. Et ideo necesse est quod omnia quae carent ratione, moveantur in fines particulares ab aliqua voluntate rationali, quae se extendit in bonum universale, scilicet a voluntate divina.",
+     "fr": "3° L’objet de la volonté, c’est la fin et le bien considérés en général : aussi une telle volonté ne peut-elle se trouver dans les êtres privés de raison et d’intellect, puisqu’ils ne peuvent atteindre à une idée générale; mais en eux se trouve l’appétit naturel ou sensitif qui se propose un bien particulier. Or, il est manifeste que les causes particulières sont mûes par une cause générale; ainsi le chef d’une cité, ayant en vue le bien commun, fait mouvoir, par son commandement, tous les ressorts particuliers de son administration : il faut donc que tous les êtres privés de raison soient mûs vers leur fin particulière, par une volonté raisonnable qui embrasse le bien universel, et qui n’est autre que la volonté de Dieu."
+    }
+   ],
+   "pages": {
+    "fr": [
+     201,
+     204
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 1 a. 3",
+   "titre": {
+    "la": "Utrum actus hominis recipiant speciem ex fine",
+    "fr": "Les actes humains sont-ils spécifiés par leur fin?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod actus humani non recipiant speciem a fine. Finis enim est causa extrinseca. Sed unumquodque habet speciem ab aliquo principio intrinseco. Ergo actus humani non recipiunt speciem a fine.",
+     "fr": "Il paroît que les actes humains ne sont pas spécifiés par leur fin. 1° La fin est une cause extrinsèque. Mais toute chose tire son espèce d’un principe intrinsèque. Donc ce n’est pas de leur fin que les actes humains tirent leur espèce."
+    },
+    {
+     "la": "Praeterea, illud quod dat speciem, oportet esse prius. Sed finis est posterior in esse. Ergo actus humanus non habet speciem a fine.",
+     "fr": "2° Ce qui donne l’espèce doit évidemment préexister. Or, la fin n’existe évidemment que la dernière. Donc les actes humains ne sont pas spécifiés par leur fin."
+    },
+    {
+     "la": "Praeterea, idem non potest esse nisi in una specie. Sed eundem numero actum contingit ordinari ad diversos fines. Ergo finis non dat speciem actibus humanis.",
+     "fr": "3° Une même chose ne peut appartenir qu’à une seule espèce. Or, il arrive parfois que le même acte, absolument le même, se trouve dirigé vers plusieurs fins. Donc ce n’est pas la fin qui donne l’espèce aux actes humains."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Augustinus, in libro de moribus Ecclesiae et Manichaeorum, *secundum quod finis est culpabilis vel laudabilis, secundum hoc sunt opera nostra culpabilia vel laudabilia*.",
+    "fr": "Mais c’est le contraire qu’il faut dire, d’après saint Augustin, De Mor. Eccles. et Manich. : « Suivant que la fin est criminelle ou louable, nos œuvres le sont également. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod unumquodque sortitur speciem secundum actum, et non secundum potentiam, unde ea quae sunt composita ex materia et forma, constituuntur in suis speciebus per proprias formas. Et hoc etiam considerandum est in motibus propriis. Cum enim motus quodammodo distinguatur per actionem et passionem, utrumque horum ab actu speciem sortitur, actio quidem ab actu qui est principium agendi; passio vero ab actu qui est terminus motus. Unde calefactio actio nihil aliud est quam motio quaedam a calore procedens, calefactio vero passio nihil aliud est quam motus ad calorem, definitio autem manifestat rationem speciei. Et utroque modo actus humani, sive considerentur per modum actionum, sive per modum passionum, a fine speciem sortiuntur. Utroque enim modo possunt considerari actus humani, eo quod homo movet seipsum, et movetur a seipso. Dictum est autem supra quod actus dicuntur humani, inquantum procedunt a voluntate deliberata. Obiectum autem voluntatis est bonum et finis. Et ideo manifestum est quod principium humanorum actuum, inquantum sunt humani, est finis. Et similiter est terminus eorundem, nam id ad quod terminatur actus humanus, est id quod voluntas intendit tanquam finem; sicut in agentibus naturalibus forma generati est conformis formae generantis. Et quia, ut Ambrosius dicit, super Lucam, *mores proprie dicuntur humani*, actus morales proprie speciem sortiuntur ex fine, nam idem sunt actus morales et actus humani.",
+    "fr": "Toute chose est spécifiée en tant qu’elle est en acte, et non en tant qu’elle est en puissance; ce qui fait que les êtres composés de matière et de forme sont constitués dans leur espèce par leur propre forme. C’est ce qu’on peut également remarquer dans les mouvements : comme dans le mouvement, en effet, on peut en quelque sorte distinguer ce qu’il y a d’actif et ce qu’il y a de passif, l’une et l’autre de ces deux choses tirent leur espèce de l’acte : d’abord cela est évident pour ce qu’il y a d’actif, puisque l’acte est son principe; ce qu’il y a de passif se trouve aussi spécifié par l’acte, puisque celui-ci est le terme du mouvement. D’où il suit que la caléfaction, considérée comme activité, n’est autre chose qu’une impulsion procédant de la chaleur; et la caléfaction, considérée comme passivité, est au contraire un mouvement reçu vers la chaleur. L’idée de l’espèce doit se manifester dans la définition. Or, quand on définit les actes humains, soit qu’on les considère comme action, soit qu’on les considère comme passion, on voit qu’ils sont spécifiés par leur fin. Les actes humains peuvent réellement être considérés sous ce double aspect, puisque l’homme se meut lui-même, et, de plus, est mû par lui-même. Mais, d’après ce que nous avons dit plus haut, les actes sont appelés humains en tant qu’ils procèdent d’une volonté délibérée; et comme l’objet de la volonté est le bien et la fin, il est évident que le principe des actes humains, en tant qu’ils sont tels, c’est la fin; elle est aussi leur terme. Ce à quoi se termine en effet un acte humain, c’est ce que la volonté se propose comme sa fin : ainsi, dans les agents naturels, la forme de l’être produit est celle de son principe. Et comme, d’après saint Ambroise, expliquant un passage de saint Luc, « ce sont les mœurs qui caractérisent éminemment les actes humains, » les actes moraux sont surtout spécifiés par leur fin; car, en réalité, les actes moraux et les actes humains sont la même chose."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod finis non est omnino aliquid extrinsecum ab actu, quia comparatur ad actum ut principium vel terminus; et hoc ipsum est de ratione actus, ut scilicet sit ab aliquo, quantum ad actionem, et ut sit ad aliquid, quantum ad passionem.",
+     "fr": "Je réponds aux arguments : 1° La fin n’est pas une chose entièrement extrinsèque à l’acte, puisqu’elle en est le principe ou le terme. Voici donc comment on peut raisonner touchant l’essence même de l’acte : considéré dans son activité, il vient d’un principe; considéré dans sa passivité, il est mû vers un terme."
+    },
+    {
+     "la": "Ad secundum dicendum quod finis secundum quod est prior in intentione, ut dictum est, secundum hoc pertinet ad voluntatem. Et hoc modo dat speciem actui humano sive morali.",
+     "fr": "2° C’est parce que la fin est la première chose dans l’intention, comme nous l’avons dit plus haut, qu’elle appartient à la volonté; et c’est ainsi qu’elle donne l’espèce à l’acte humain ou moral."
+    },
+    {
+     "la": "Ad tertium dicendum quod idem actus numero, secundum quod semel egreditur ab agente, non ordinatur nisi ad unum finem proximum, a quo habet speciem, sed potest ordinari ad plures fines remotos, quorum unus est finis alterius. Possibile tamen est quod unus actus secundum speciem naturae, ordinetur ad diversos fines voluntatis, sicut hoc ipsum quod est occidere hominem, quod est idem secundum speciem naturae, potest ordinari sicut in finem ad conservationem iustitiae, et ad satisfaciendum irae. Et ex hoc erunt diversi actus secundum speciem moris, quia uno modo erit actus virtutis, alio modo erit actus vitii. Non enim motus recipit speciem ab eo quod est terminus per accidens, sed solum ab eo quod est terminus per se. Fines autem morales accidunt rei naturali; et e converso ratio naturalis finis accidit morali. Et ideo nihil prohibet actus qui sunt iidem secundum speciem naturae, esse diversos secundum speciem moris, et e converso.",
+     "fr": "3° Un seul et même acte, en tant qu’il procède de son agent comme d’un principe unique, n’est dirigé que vers une fin prochaine, à laquelle il doit son espèce; mais il peut en même temps être ordonné par rapport à plusieurs fins éloignées, dont l’une est la fin de l’autre. Il est possible aussi que tel acte, entièrement un quant à son espèce naturelle, soit dirigé vers plusieurs fins par la volonté de l’agent. Ainsi, par exemple, tuer un homme, acte qui demeure toujours le même quant à son espèce naturelle, peut avoir pour fin, ou bien la conservation de la justice, ou bien la satisfaction d’une haine; et ce sont là deux actes fort différents quant à l’espèce morale, puisque l’un est un acte vertueux, et l’autre, un acte mauvais. Un mouvement quelconque tire en effet son espèce, non de ce qui en est le terme accidentel, mais bien de ce qui en est le terme essentiel. Or, la fin morale est un accident par rapport à un mouvement naturel, et réciproquement, la fin naturelle est un accident par rapport à un acte moral. Rien n’empêche donc que le même acte quant à l’espèce naturelle, ne constitue plusieurs actes différents quant à l’espèce morale, et réciproquement."
+    }
+   ],
+   "pages": {
+    "fr": [
+     204,
+     207
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 1 a. 4",
+   "titre": {
+    "la": "Utrum sit aliquis ultimus finis humanae vitae",
+    "fr": "La vie humaine a-t-elle une fin dernière?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod non sit aliquis ultimus finis humanae vitae, sed procedatur in finibus in infinitum. Bonum enim, secundum suam rationem, est diffusivum sui; ut patet per Dionysium, IV cap. de Div. Nom. Si ergo quod procedit ex bono, ipsum etiam est bonum, oportet quod illud bonum diffundat aliud bonum, et sic processus boni est in infinitum. Sed bonum habet rationem finis. Ergo in finibus est processus in infinitum.",
+     "fr": "Il paroît que la vie humaine n’a pas de fin dernière, et qu’elle va indéfiniment d’une fin à l’autre. 1° Le bien cherche naturellement à se répandre, selon la pensée de saint Denis, De div. Nom., IV. Si donc une chose qui procède du bien est elle-même un bien, il faut que ce second bien en transmette un autre; et, d’émanation en émanation, on ira de la sorte jusqu’à l’infini. Mais le bien est essentiellement une fin. Donc il y a une série infinie de fins successives."
+    },
+    {
+     "la": "Praeterea, ea quae sunt rationis, in infinitum multiplicari possunt, unde et mathematicae quantitates in infinitum augentur. Species etiam numerorum propter hoc sunt infinitae, quia, dato quolibet numero, ratio alium maiorem excogitare potest. Sed desiderium finis sequitur apprehensionem rationis. Ergo videtur quod etiam in finibus procedatur in infinitum.",
+     "fr": "2° Les êtres de raison peuvent se multiplier à l’infini; ce qui fait que les quantités mathématiques sont sans nombre, et que les espèces de nombres sont infinies, puisque, en prenant un nombre quelconque, on peut toujours en former un plus grand. Or, le désir de la fin résulte d’une conception rationnelle. Donc il semble bien qu’il doive y avoir une série infinie de fins successives."
+    },
+    {
+     "la": "Praeterea, bonum et finis est obiectum voluntatis. Sed voluntas infinities potest reflecti supra seipsam, possum enim velle aliquid, et velle me velle illud, et sic in infinitum. Ergo in finibus humanae voluntatis proceditur in infinitum, et non est aliquis ultimus finis humanae voluntatis.",
+     "fr": "3° Le bien et la fin sont l’objet de la volonté. Or, la volonté peut se replier sur elle-même un nombre infini de fois; car je puis vouloir une chose, puis vouloir cet acte même de ma volonté, ainsi de suite, jusqu’à l’infini. Donc la volonté humaine procède indéfiniment d’une fin à l’autre, et ne sauroit avoir, par conséquent, de fin dernière."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, II Metaphys., quod *qui infinitum faciunt, auferunt naturam boni*. Sed bonum est quod habet rationem finis. Ergo contra rationem finis est quod procedatur in infinitum. Necesse est ergo ponere unum ultimum finem.",
+    "fr": "Mais c’est le contraire qu’il faut dire, d’après cette pensée du Philosophe : « Ceux qui se jettent dans l’infini, font disparoître la nature même du bien. » Or, le bien possède essentiellement la propriété de fin. Donc il est contre l’essence même de la fin de suivre une progression infinie; et, dès-lors, il faut nécessairement admettre une fin dernière."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, per se loquendo, impossibile est in finibus procedere in infinitum, ex quacumque parte. In omnibus enim quae per se habent ordinem ad invicem, oportet quod, remoto primo, removeantur ea quae sunt ad primum. Unde philosophus probat, in VIII Physic., quod non est possibile in causis moventibus procedere in infinitum, quia iam non esset primum movens, quo subtracto alia movere non possunt, cum non moveant nisi per hoc quod moventur a primo movente. In finibus autem invenitur duplex ordo, scilicet ordo intentionis, et ordo executionis, et in utroque ordine oportet esse aliquid primum. Id enim quod est primum in ordine intentionis est quasi principium movens appetitum, unde, subtracto principio, appetitus a nullo moveretur. Id autem quod est principium in executione, est unde incipit operatio, unde, isto principio subtracto, nullus inciperet aliquid operari. Principium autem intentionis est ultimus finis, principium autem executionis est primum eorum quae sunt ad finem. Sic ergo ex neutra parte possibile est in infinitum procedere, quia si non esset ultimus finis, nihil appeteretur, nec aliqua actio terminaretur, nec etiam quiesceret intentio agentis; si autem non esset primum in his quae sunt ad finem, nullus inciperet aliquid operari, nec terminaretur consilium, sed in infinitum procederet. Ea vero quae non habent ordinem per se, sed per accidens sibi invicem coniunguntur, nihil prohibet infinitatem habere, causae enim per accidens indeterminatae sunt. Et hoc etiam modo contingit esse infinitatem per accidens in finibus, et in his quae sunt ad finem.",
+    "fr": "A bien comprendre la valeur des mots, quand il s’agit de fins, il n’est pas possible d’admettre une série infinie, ni de part ni d’autre; car, dans les choses qui sont coordonnées entre elles, la première venant à disparoître, il faut que toutes les autres disparoissent également. Voilà pourquoi le Philosophe prouve que, dans les causes motrices, on ne sauroit admettre une progression infinie, puisqu’il n’y auroit pas alors de premier moteur, et que celui-là étant ôté, les autres ne peuvent évidemment rien produire, le mouvement transmis n’étant qu’une conséquence du mouvement reçu. Dans les fins, on distingue deux sortes d’ordres, l’ordre d’intention et l’ordre d’exécution; l’un et l’autre exigent nécessairement un premier terme. Ce qui est le premier dans l’ordre d’intention, est comme le principe qui meut l’appétit; si bien que, ce principe disparoissant, l’appétit ne seroit plus mû par rien. Pareillement, ce qui est le principe dans l’exécution, est le point où l’opération commence, d’où elle part; ce principe venant donc encore à disparoître, aucune opération ne pourroit commencer. Or, c’est le principe d’intention qui est la fin dernière; et le principe d’exécution, c’est le premier des termes qui conduisent à la fin. Sous aucun rapport donc il n’est possible d’admettre une progression infinie; car s’il n’y avoit pas de fin dernière, l’appétit n’auroit aucun objet, aucune action n’auroit un terme, il n’y auroit rien d’arrêté dans l’intention de l’agent. S’il n’y avoit point également un premier terme dans les moyens qui conduisent à la fin, nul ne commenceroit à agir, sa délibération seroit sans terme, et il en seroit indéfiniment ainsi. Mais, dans les choses qui ne sont pas essentiellement coordonnées entre elles, et qui ne le sont que par accident, rien n’empêche d’admettre une sorte d’infinité; car les causes accidentelles sont indéterminées, et peuvent, par là même, offrir quelque chose d’indéfini, soit dans la fin, soit dans les moyens."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod de ratione boni est quod aliquid ab ipso effluat, non tamen quod ipsum ab alio procedat. Et ideo, cum bonum habeat rationem finis, et primum bonum sit ultimus finis, ratio ista non probat quod non sit ultimus finis; sed quod a fine primo supposito procedatur in infinitum inferius versus ea quae sunt ad finem. Et hoc quidem competeret, si consideraretur sola virtus primi boni, quae est infinita. Sed quia primum bonum habet diffusionem secundum intellectum, cuius est secundum aliquam certam formam profluere in causata; aliquis certus modus adhibetur bonorum effluxui a primo bono, a quo omnia alia bona participant virtutem diffusivam. Et ideo diffusio bonorum non procedit in infinitum, sed, sicut dicitur Sap. XI, Deus omnia disposuit in numero, pondere et mensura.",
+     "fr": "Je réponds aux arguments : 1° Il est sans doute de l’essence du bien qu’il se répande et se communique, mais non qu’il procède lui-même d’un autre bien. Voilà pourquoi tout bien est essentiellement une fin, et le premier de tous les biens, la fin dernière. Aussi l’argument ne va-t-il pas contre cette dernière proposition; il va seulement à prouver qu’on peut, en partant de ce premier bien, s’engager dans une série interminable de moyens. Cela sembleroit fondé, si l’on ne faisoit attention qu’à la vertu de ce premier bien, laquelle est infinie; mais comme ce premier bien doit se répandre d’après des lois connues par l’intellect, et comme il est de la nature de l’intellect de concevoir les effets produits d’après une cause déterminée, il faut admettre un mode certain dans les émanations successives qui procèdent de ce premier bien, auquel tous les biens particuliers empruntent leur puissance diffusive. Voilà pourquoi l’effusion des biens particuliers n’implique pas une progession infinie; et nous devons plutôt dire avec l’Ecriture, Sap., XI : « Dieu dispose toutes choses avec nombre, poids et mesure. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod in his quae sunt per se, ratio incipit a principiis naturaliter notis, et ad aliquem terminum progreditur. Unde philosophus probat, in I Poster., quod in demonstrationibus non est processus in infinitum, quia in demonstrationibus attenditur ordo aliquorum per se ad invicem connexorum, et non per accidens. In his autem quae per accidens connectuntur, nihil prohibet rationem in infinitum procedere. Accidit autem quantitati aut numero praeexistenti, inquantum huiusmodi, quod ei addatur quantitas aut unitas. Unde in huiusmodi nihil prohibet rationem procedere in infinitum.",
+     "fr": "2° Dans tout ce qui est de soi, la raison part de principes naturellement connus, et marche vers un but déterminé. C’est pour cela que le Philosophe prouve, Poster., I, 6, que « dans les démonstrations il ne peut y avoir une série infinie de termes. » Dans les démonstrations, en effet, on envisage l’ordre de certaines choses coordonnées entre elles d’une manière essentielle et non par accident, puisque dans les choses unies par accident, la raison est, comme nous l’avons dit, lancée dans une sorte d’infinité. Or, la quantité et le nombre, considérés comme tels, peuvent toujours admettre un accroissement : et de la sorte la raison peut là s’avancer en quelque sorte dans l’infini."
+    },
+    {
+     "la": "Ad tertium dicendum quod illa multiplicatio actuum voluntatis reflexae supra seipsam, per accidens se habet ad ordinem finium. Quod patet ex hoc, quod circa unum et eundem finem indifferenter semel vel pluries supra seipsam voluntas reflectitur.",
+     "fr": "3° Cette série d’actes réflexes de la part de la volonté ne sauroit rentrer que par accident dans l’ordre d’une fin; et la preuve c’est que, par rapport à un seul et même acte, la volonté peut indifféremment se replier une ou plusieurs fois sur elle-même."
+    }
+   ],
+   "pages": {
+    "fr": [
+     207,
+     210
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 1 a. 5",
+   "titre": {
+    "la": "Utrum unius hominis possint esse plures ultimi fines",
+    "fr": "Un homme peut-il avoir plusieurs fins dernières?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod possibile sit voluntatem unius hominis in plura ferri simul, sicut in ultimos fines. Dicit enim Augustinus, XIX de Civ. Dei, quod quidam ultimum hominis finem posuerunt in quatuor, scilicet *in voluptate, in quiete, in primis naturae, et in virtute*. Haec autem manifeste sunt plura. Ergo unus homo potest constituere ultimum finem suae voluntatis in multis.",
+     "fr": "Il paroît qu’un homme peut se porter vers plusieurs choses en même temps, comme vers plusieurs fins dernières. 1° Saint Augustin dit, De Civit. Dei, XIX, 1 : « Quelques-uns ont placé la fin dernière de l’homme dans quatre choses, la volupté, le repos, les biens de la nature et la vertu. » Evidemment il y a là multiplicité. Donc un homme peut mettre en plusieurs choses la fin dernière de sa volonté."
+    },
+    {
+     "la": "Praeterea, ea quae non opponuntur ad invicem, se invicem non excludunt. Sed multa inveniuntur in rebus quae sibi invicem non opponuntur. Ergo si unum ponatur ultimus finis voluntatis, non propter hoc alia excluduntur.",
+     "fr": "2° Les choses qui ne sont pas opposées entre elles ne s’excluent pas. Or, il y a beaucoup de choses qui ne sont pas opposées entre elles. Donc si l’une est prise pour fin dernière par notre volonté, les autres ne sont pas exclues."
+    },
+    {
+     "la": "Praeterea, voluntas per hoc quod constituit ultimum finem in aliquo, suam liberam potentiam non amittit. Sed antequam constitueret ultimum finem suum in illo, puta in voluptate, poterat constituere finem suum ultimum in alio, puta in divitiis. Ergo etiam postquam constituit aliquis ultimum finem suae voluntatis in voluptate, potest simul constituere ultimum finem in divitiis. Ergo possibile est voluntatem unius hominis simul ferri in diversa, sicut in ultimos fines.",
+     "fr": "3° En mettant sa fin dernière dans une chose, la volonté ne perd pas sa libre puissance. Mais avant de placer sa fin dernière dans une chose, par exemple, la volupté, elle eût pu la placer dans une autre, par exemple, les richesses; ce qui prouve qu’elle le peut encore après coup. Donc il est possible que la volonté d’un homme se porte vers plusieurs choses en même temps, comme vers ses fins dernières."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, illud in quo quiescit aliquis sicut in ultimo fine, hominis affectui dominatur, quia ex eo totius vitae suae regulas accipit. Unde de gulosis dicitur Philipp. III, *quorum Deus venter est*, quia scilicet constituunt ultimum finem in deliciis ventris. Sed sicut dicitur Matth. VI, *nemo potest duobus dominis servire*, ad invicem scilicet non ordinatis. Ergo impossibile est esse plures ultimos fines unius hominis ad invicem non ordinatos.",
+    "fr": "Mais c’est le contraire qu’il faut dire; car ce en quoi l’homme se repose comme dans sa dernière fin, domine toutes ses affections et préside à la conduite de toute sa vie. Voilà pourquoi il est dit des hommes adonnés à la gourmandise, Philipp., III, 19 : « Ils se sont fait un Dieu de leur ventre; » ce qui veut dire qu’ils ont mis leur dernière fin dans un plaisir de cette nature. Or, il est également dit, Matth., VI, 24 : « Nul ne peut servir deux maîtres, » à savoir deux maîtres qui n’ont pas de rapport entre eux. Donc il est impossible qu’un homme ait plusieurs fins dernières et non coordonnées entre elles."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod impossibile est quod voluntas unius hominis simul se habeat ad diversa, sicut ad ultimos fines. Cuius ratio potest triplex assignari. Prima est quia, cum unumquodque appetat suam perfectionem, illud appetit aliquis ut ultimum finem, quod appetit, ut bonum perfectum et completivum sui ipsius. Unde Augustinus dicit, XIX de Civ. Dei, *finem boni nunc dicimus, non quod consumatur ut non sit, sed quod perficiatur ut plenum sit*. Oportet igitur quod ultimus finis ita impleat totum hominis appetitum, quod nihil extra ipsum appetendum relinquatur. Quod esse non potest, si aliquid extraneum ad ipsius perfectionem requiratur. Unde non potest esse quod in duo sic tendat appetitus, ac si utrumque sit bonum perfectum ipsius. Secunda ratio est quia, sicut in processu rationis principium est id quod naturaliter cognoscitur, ita in processu rationalis appetitus, qui est voluntas, oportet esse principium id quod naturaliter desideratur. Hoc autem oportet esse unum, quia natura non tendit nisi ad unum. Principium autem in processu rationalis appetitus est ultimus finis. Unde oportet id in quod tendit voluntas sub ratione ultimi finis, esse unum. Tertia ratio est quia, cum actiones voluntarie ex fine speciem sortiantur, sicut supra habitum est, oportet quod a fine ultimo, qui est communis, sortiantur rationem generis, sicut et naturalia ponuntur in genere secundum formalem rationem communem. Cum igitur omnia appetibilia voluntatis, inquantum huiusmodi, sint unius generis, oportet ultimum finem esse unum. Et praecipue quia in quolibet genere est unum primum principium, ultimus autem finis habet rationem primi principii, ut dictum est. Sicut autem se habet ultimus finis hominis simpliciter ad totum humanum genus, ita se habet ultimus finis huius hominis ad hunc hominem. Unde oportet quod, sicut omnium hominum est naturaliter unus finis ultimus, ita huius hominis voluntas in uno ultimo fine statuatur.",
+    "fr": "Il est impossible que la volonté d’un homme se dirige en même temps vers différents objets conçus comme ses fins dernières; et nous pouvons donner de cela trois raisons.\n\nVoici la première : comme tout être désire sa perfection, il doit se proposer pour fin dernière ce qu’il désire comme le bien parfait et le complément de son être. Ce qui fait dire à saint Augustin, De Civit. Dei, XIX, 1 : « Ce que nous appelons fin de l’homme n’est pas ce qui se détruit de manière à ne plus être, mais ce qui se perfectionne de manière à être pleinement. » Il faut donc que la fin dernière comble tellement le désir de l’homme, qu’il ne lui reste plus rien à désirer : et cela ne sauroit être s’il est une chose extrinsèque qui soit nécessaire à sa perfection. Il est par conséquent impossible que son désir ou son appétit tende à la fois vers deux choses comme étant l’une et l’autre son bien parfait.\n\nVoici la seconde raison : de même que dans la marche de la raison, les idées naturellement connues servent de principe; de même dans la marche de l’appétit raisonnable, c’est-à-dire, de la volonté, ce qui est naturellement désiré doit également servir de principe. Or, ce principe est nécessairement un, puisque « la nature ne peut tendre qu’à l’unité; » et ce qui est le principe du mouvement imprimé à l’appétit raisonnable, c’est la fin dernière. Donc il faut que ce que la volonté se propose comme dernière fin ait le caractère de l’unité.\n\nVoici enfin la troisième raison : comme les actes volontaires sont spécifiés par leur fin, ainsi que nous l’avons démontré plus haut, il faut que la fin dernière, nécessairement conçue comme plus générale, leur assigne leur genre : c’est ainsi que les choses naturelles sont classées dans leur genre d’après l’idée formelle qui leur est commune. Donc comme tous les objets de l’appétit raisonnable ou de la volonté, considérés comme tels, sont tous du même genre, il faut que la fin dernière soit une; et cela est d’autant plus vrai que dans chaque genre le principe est un, et la fin dernière est essentiellement premier principe, comme nous venons de le dire dans l’article précédent. Telle est la dernière fin d’un homme par rapport à un autre homme. Par conséquent, la fin dernière de tous les hommes étant naturellement une, il faut que la volonté de tel homme en particulier se porte vers une seule fin dernière."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod omnia illa plura accipiebantur in ratione unius boni perfecti ex his constituti, ab his qui in eis ultimum finem ponebant.",
+     "fr": "Je réponds aux arguments : 1° Ces biens multiples étoient conçus comme formant un seul bien parfait, dans la pensée de ceux qui y mettoient leur dernière fin."
+    },
+    {
+     "la": "Ad secundum dicendum quod, etsi plura accipi possint quae ad invicem oppositionem non habeant, tamen bono perfecto opponitur quod sit aliquid de perfectione rei extra ipsum.",
+     "fr": "2° Bien que l’on puisse trouver plusieurs choses n’ayant entre elles aucune opposition, il est néanmoins contraire au bien parfait qu’il y ait en dehors de lui une chose capable de le perfectionner."
+    },
+    {
+     "la": "Ad tertium dicendum quod potestas voluntatis non habet ut faciat opposita esse simul. Quod contingeret, si tenderet in plura disparata sicut in ultimos fines, ut ex dictis patet.",
+     "fr": "3° La puissance de la volonté ne va pas jusqu’à faire que les opposés soient en même temps; et c’est ce qui auroit lieu si elle pouvoit tendre vers plusieurs objets disparates comme vers ses dernières fins : cela résulte clairement de ce que nous avons dit."
+    }
+   ],
+   "pages": {
+    "fr": [
+     210,
+     213
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 1 a. 6",
+   "titre": {
+    "la": "Utrum homo omnia quae vult, velit propter ultimum finem",
+    "fr": "Tout ce que l’homme veut, le veut-il pour une fin dernière?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod non omnia quaecumque homo vult, propter ultimum finem velit. Ea enim quae ad finem ultimum ordinantur, seriosa dicuntur, quasi utilia. Sed iocosa a seriis distinguuntur. Ergo ea quae homo iocose agit, non ordinat in ultimum finem.",
+     "fr": "Il paroît que tout ce que l’homme veut, il ne le veut pas pour une fin dernière. 1° Les choses qui sont ordonnées par rapport à une fin dernière sont appelées choses sérieuses, c’est-à-dire, utiles. Or, il faut distinguer les choses légères ou amusantes des choses sérieuses. Donc ce que l’homme fait par amusement, il ne le dirige pas vers une fin dernière."
+    },
+    {
+     "la": "Praeterea, philosophus dicit, in principio Metaphys., quod scientiae speculativae propter seipsas quaeruntur. Nec tamen potest dici quod quaelibet earum sit ultimus finis. Ergo non omnia quae homo appetit, appetit propter ultimum finem.",
+     "fr": "2° Le Philosophe dit au commencement de sa Métaphysique : « Les sciences spéculatives sont recherchées pour elles-mêmes. » On ne peut pas dire de chacune d’elles néanmoins qu’elle soit une fin dernière. Donc tout ce que l’homme désire, il ne le désire pas pour une fin dernière."
+    },
+    {
+     "la": "Praeterea, quicumque ordinat aliquid in finem aliquem, cogitat de illo fine. Sed non semper homo cogitat de ultimo fine in omni eo quod appetit aut facit. Non ergo omnia homo appetit aut facit propter ultimum finem.",
+     "fr": "3° Celui qui se propose une fin dans un acte quelconque, pense au moins à cette fin. Or l’homme ne pense pas toujours à une fin dernière, dans ce qu’il désire ou fait. Donc l’homme ne désire ni ne fait pas toutes choses pour une fin dernière."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Augustinus, XIX de Civ. Dei, *illud est finis boni nostri, propter quod amantur cetera, illud autem propter seipsum*.",
+    "fr": "Mais c’est le contraire qu’il faut dire, d’après cette pensée de saint Augustin, De Civit. Dei, XIX, 1 : « La fin de notre bien, ou notre bien suprême, est celui pour lequel tous les autres sont aimés, et qui est aimé pour lui-même. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est quod omnia quae homo appetit, appetat propter ultimum finem. Et hoc apparet duplici ratione. Primo quidem, quia quidquid homo appetit, appetit sub ratione boni. Quod quidem si non appetitur ut bonum perfectum, quod est ultimus finis, necesse est ut appetatur ut tendens in bonum perfectum, quia semper inchoatio alicuius ordinatur ad consummationem ipsius; sicut patet tam in his quae fiunt a natura, quam in his quae fiunt ab arte. Et ideo omnis inchoatio perfectionis ordinatur in perfectionem consummatam, quae est per ultimum finem. Secundo, quia ultimus finis hoc modo se habet in movendo appetitum, sicut se habet in aliis motionibus primum movens. Manifestum est autem quod causae secundae moventes non movent nisi secundum quod moventur a primo movente. Unde secunda appetibilia non movent appetitum nisi in ordine ad primum appetibile, quod est ultimus finis.",
+    "fr": "Tout ce que l’homme appète ou désire, il doit nécessairement le désirer pour une dernière fin; et nous pouvons le prouver par une double raison : d’abord parce que tout ce que l’homme désire, il le conçoit comme un bien. Or, si ce bien n’est pas désiré comme le bien parfait dans lequel réside la fin dernière, encore faut-il qu’il soit désiré comme tendant à ce bien parfait; car le commencement d’une chose est toujours un acheminement vers sa consommation, comme cela se voit également dans les ouvrages de la nature et dans les ouvrages de l’art. Ainsi donc tout commencement de perfection est un acheminement vers une perfection consommée dans laquelle se trouve la fin dernière. Cela est vrai, en second lieu, parce que la fin dernière est par rapport au mouvement imprimé à notre appétit, ce qu’est le premier moteur dans les mouvements d’un autre genre. Or, il est manifeste que les causes secondes ne peuvent produire un mouvement qu’à la condition d’être mûes elles-mêmes par le premier moteur. Donc les objets secondaires de notre appétit ne peuvent mouvoir cet appétit que dans l’ordre de son premier objet, c’est-à-dire, de sa fin dernière."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod actiones ludicrae non ordinantur ad aliquem finem extrinsecum; sed tamen ordinantur ad bonum ipsius ludentis, prout sunt delectantes vel requiem praestantes. Bonum autem consummatum hominis est ultimus finis eius.",
+     "fr": "Je réponds aux arguments : 1° Les actions amusantes ou récréatives ne sont pas ordonnées par rapport à une fin extrinsèque; elles n’ont d’autre but que le bien du sujet, en tant qu’elles lui procurent un plaisir ou un délassement; mais le bien parfait de l’homme est toujours sa dernière fin."
+    },
+    {
+     "la": "Et similiter dicendum ad secundum, de scientia speculativa; quae appetitur ut bonum quoddam speculantis, quod comprehenditur sub bono completo et perfecto, quod est ultimus finis.",
+     "fr": "2° La science spéculative que l’homme poursuit comme une chose bonne pour lui, rentre dans son bien total et parfait; et dans ce bien est sa fin dernière."
+    },
+    {
+     "la": "Ad tertium dicendum quod non oportet ut semper aliquis cogitet de ultimo fine, quandocumque aliquid appetit vel operatur, sed virtus primae intentionis, quae est respectu ultimi finis, manet in quolibet appetitu cuiuscumque rei, etiam si de ultimo fine actu non cogitetur. Sicut non oportet quod qui vadit per viam, in quolibet passu cogitet de fine.",
+     "fr": "3° Il n’est pas nécessaire qu’un homme ait toujours présente à l’esprit l’idée d’une dernière fin, quand il désire ou fait quelque chose; la vertu de la première intention qu’il a dirigée vers une fin dernière, demeure dans chaque mouvement de son appétit, alors même qu’il ne songe pas actuellement à cette fin dernière : il n’est pas nécessaire que le voyageur, dans son chemin, pense à chaque pas qu’il fait au terme de son voyage."
+    }
+   ],
+   "pages": {
+    "fr": [
+     213,
+     215
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 1 a. 7",
+   "titre": {
+    "la": "Utrum sit unus ultimus finis omnium hominum",
+    "fr": "N’y a-t-il qu’une même fin dernière pour tous les hommes?"
+   },
+   "objections": [
+    {
+     "la": "Ad septimum sic proceditur. Videtur quod non omnium hominum sit unus finis ultimus. Maxime enim videtur hominis ultimus finis esse incommutabile bonum. Sed quidam avertuntur ab incommutabili bono, peccando. Non ergo omnium hominum est unus ultimus finis.",
+     "fr": "Il paroît que tous les hommes n’ont pas une même fin dernière. 1° La fin dernière de l’homme est surtout le bien immuable et parfait. Mais il est des hommes qui se détournent de ce bien immuable par le péché. Donc tous les hommes n’ont pas une même fin dernière."
+    },
+    {
+     "la": "Praeterea, secundum ultimum finem tota vita hominis regulatur. Si igitur esset unus ultimus finis omnium hominum, sequeretur quod in hominibus non essent diversa studia vivendi. Quod patet esse falsum.",
+     "fr": "2° C’est d’après la fin dernière que toute la vie de l’homme est réglée. Si donc il n’y avoit qu’une fin dernière pour tous les hommes, il s’ensuivroit qu’il n’y auroit chez eux aucune diversité de goûts et de conduite; ce qui est évidemment faux."
+    },
+    {
+     "la": "Praeterea, finis est actionis terminus. Actiones autem sunt singularium. Homines autem, etsi conveniant in natura speciei, tamen differunt secundum ea quae ad individua pertinent. Non ergo omnium hominum est unus ultimus finis.",
+     "fr": "3° La fin est le terme de l’action. Or, les actions appartiennent aux individus; et les hommes, quoique appartenant tous à la même espèce, diffèrent entre eux quant aux choses individuelles. Donc tous les hommes n’ont pas la même fin."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, XIII de Trin., quod omnes homines conveniunt in appetendo ultimum finem, qui est beatitudo.",
+    "fr": "Mais saint Augustin dit, au contraire, De Trin., XIII, 3 : « Tous les hommes s’accordent dans le désir de leur fin dernière qui est la béatitude. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod de ultimo fine possumus loqui dupliciter, uno modo, secundum rationem ultimi finis; alio modo, secundum id in quo finis ultimi ratio invenitur. Quantum igitur ad rationem ultimi finis, omnes conveniunt in appetitu finis ultimi, quia omnes appetunt suam perfectionem adimpleri, quae est ratio ultimi finis, ut dictum est. Sed quantum ad id in quo ista ratio invenitur, non omnes homines conveniunt in ultimo fine, nam quidam appetunt divitias tanquam consummatum bonum, quidam autem voluptatem, quidam vero quodcumque aliud. Sicut et omni gustui delectabile est dulce, sed quibusdam maxime delectabilis est dulcedo vini, quibusdam dulcedo mellis, aut alicuius talium. Illud tamen dulce oportet esse simpliciter melius delectabile, in quo maxime delectatur qui habet optimum gustum. Et similiter illud bonum oportet esse completissimum, quod tanquam ultimum finem appetit habens affectum bene dispositum.",
+    "fr": "La fin dernière peut être considérée sous un double rapport : d’abord comme fin dernière proprement dite; puis quant à l’objet même dans lequel cette fin dernière doit être placée. Pour ce qui regarde la fin dernière proprement dite, il est évident que tous les hommes s’accordent à la désirer; car tous aspirent à la perfection de leur être, laquelle est réellement leur dernière fin, ainsi que nous l’avons dit. Mais pour ce qui concerne l’objet dans lequel il faut placer la dernière fin, les hommes sont loin de s’accorder entre eux; les uns voient le bien parfait dans la possession des richesses, les autres dans la volupté, et ainsi de suite. Ce qui est doux convient à un goût quelconque; mais les uns préfèrent la douceur du vin, les autres celle du miel, etc... Il faut bien cependant que la douceur la plus agréable, absolument parlant, soit celle qui convient le mieux au goût le plus pur : de même le bien le plus parfait est nécessairement celui que l’appétit le mieux ordonné se propose comme fin dernière."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod illi qui peccant, avertuntur ab eo in quo vere invenitur ratio ultimi finis, non autem ab ipsa ultimi finis intentione, quam quaerunt falso in aliis rebus.",
+     "fr": "Je réponds aux arguments : 1° Ceux qui pèchent se détournent de l’objet où réside véritablement leur dernière fin; mais ils ne se dépouillent pas du désir de cette fin dernière, en se trompant sur son objet."
+    },
+    {
+     "la": "Ad secundum dicendum quod diversa studia vivendi contingunt in hominibus propter diversas res in quibus quaeritur ratio summi boni.",
+     "fr": "2° La diversité de conduite et de goût que l’on remarque chez les hommes, provient des diverses choses dans lesquelles ils voient leur souverain bien."
+    },
+    {
+     "la": "Ad tertium dicendum quod, etsi actiones sint singularium, tamen primum principium agendi in eis est natura, quae tendit ad unum, ut dictum est.",
+     "fr": "3° S’il est vrai de dire que les actions appartiennent aux individus, il l’est également que le premier principe de l’action c’est la nature, laquelle tend à l’unité, comme nous l’avons déjà dit plusieurs fois."
+    }
+   ],
+   "pages": {
+    "fr": [
+     215,
+     217
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 1 a. 8",
+   "titre": {
+    "la": "Utrum in illo ultimo fine aliae creaturae conveniant",
+    "fr": "Toutes les autres créatures ont-elles la même fin dernière que l’homme?"
+   },
+   "objections": [
+    {
+     "la": "Ad octavum sic proceditur. Videtur quod in ultimo fine hominis etiam omnia alia conveniant. Finis enim respondet principio. Sed illud quod est principium hominum, scilicet Deus, est etiam principium omnium aliorum. Ergo in ultimo fine hominis omnia alia communicant.",
+     "fr": "Il paroît que toutes les autres créatures ont la même fin dernière que l’homme. 1° La fin répond toujours au principe. Or Dieu, qui est le principe des hommes, est aussi le principe de toutes les autres créatures. Donc toutes les créatures se trouveront unies à l’homme dans leur fin dernière."
+    },
+    {
+     "la": "Praeterea, Dionysius dicit, in libro de Div. Nom., quod *Deus convertit omnia ad seipsum, tanquam ad ultimum finem*. Sed ipse est etiam ultimus finis hominis, quia solo ipso fruendum est, ut Augustinus dicit. Ergo in fine ultimo hominis etiam alia conveniunt.",
+     "fr": "2° Selon la pensée de saint Denis, « Dieu ramène tout à lui-même comme étant la fin dernière de tout. » Or, Dieu est la fin dernière de l’homme, puisqu’il n’est que Dieu dont l’homme ait le droit de jouir. Donc toutes les créatures ont la même fin dernière que l’homme."
+    },
+    {
+     "la": "Praeterea, finis ultimus hominis est obiectum voluntatis. Sed obiectum voluntatis est bonum universale, quod est finis omnium. Ergo necesse est quod in ultimo fine hominis omnia conveniant.",
+     "fr": "3° La fin dernière de l’homme est l’objet de la volonté. Or, l’objet de la volonté, c’est le bien universel, et ce bien est la fin de toutes choses. Donc il faut nécessairement que toutes les créatures aient avec l’homme une même fin dernière."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod ultimus finis hominum est beatitudo; quam omnes appetunt, ut Augustinus dicit. *Sed non cadit in animalia rationis expertia ut beata sint*, sicut Augustinus dicit in libro octoginta trium quaest. Non ergo in ultimo fine hominis alia conveniunt.",
+    "fr": "Mais c’est le contraire qu’il faut dire; car la fin dernière de l’homme est la béatitude, que nul ne peut s’empêcher de désirer, comme le remarque saint Augustin. Or, d’après une autre parole de ce même docteur, « les animaux privés de raison ne sont pas capables de bonheur ou de béatitude. » Donc la fin dernière de l’homme n’est pas celle des autres créatures."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut philosophus dicit in II Physic. et in V Metaphys., finis dupliciter dicitur, scilicet cuius, et quo, idest ipsa res in qua ratio boni invenitur, et usus sive adeptio illius rei. Sicut si dicamus quod motus corporis gravis finis est vel locus inferior ut res, vel hoc quod est esse in loco inferiori, ut usus, et finis avari est vel pecunia ut res, vel possessio pecuniae ut usus. Si ergo loquamur de ultimo fine hominis quantum ad ipsam rem quae est finis, sic in ultimo fine hominis omnia alia conveniunt, quia Deus est ultimus finis hominis et omnium aliarum rerum. Si autem loquamur de ultimo fine hominis quantum ad consecutionem finis, sic in hoc fine hominis non communicant creaturae irrationales. Nam homo et aliae rationales creaturae consequuntur ultimum finem cognoscendo et amando Deum, quod non competit aliis creaturis, quae adipiscuntur ultimum finem inquantum participant aliquam similitudinem Dei, secundum quod sunt, vel vivunt, vel etiam cognoscunt.",
+    "fr": "D’après le Philosophe, la fin peut être considérée sous un double rapport, dans l’objet même où se trouve le bien qui est la fin, et dans l’usage ou l’acquisition de cet objet : c’est comme si nous disions que le mouvement d’un corps grave a pour fin, ou bien le lieu même où il tend, et c’est là l’objet, ou bien l’arrêt du mouvement dans ce même lieu, et c’est là comme l’usage; ainsi encore, la fin de l’avare c’est l’argent considéré comme objet, et c’est aussi la possession de l’argent, c’est-à-dire, l’usage. Quand il s’agit donc de la fin dernière de l’homme, si l’on entend l’objet même dans lequel cette fin consiste, tous les êtres ont la même fin dernière que l’homme; car c’est pour Dieu que l’homme et toutes les créatures existent. Mais lorsqu’en parlant de la fin dernière de l’homme, on entend l’acquisition ou l’usage de cette fin, on ne peut plus attribuer aux créatures privées de raison la fin dernière de l’homme; car l’homme et les autres créatures intelligentes acquièrent leur dernière fin par la connoissance et l’amour de Dieu, ce qui ne sauroit convenir au reste des créatures, lesquelles parviennent à leur dernière fin par une sorte de participation éloignée à la ressemblance divine, en tant qu’elles possèdent ou la simple existence, ou la vie, ou même un foible degré de connoissance."
+   },
+   "reponses": [
+    {
+     "la": "Et per hoc patet responsio ad obiecta.",
+     "fr": "De ce que nous venons de dire résulte clairement la réponse aux objections; par béatitude, en effet, il faut entendre l’acquisition de la fin dernière."
+    }
+   ],
+   "pages": {
+    "fr": [
+     217,
+     218
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. VI : Prima Secundae Summae theologiae a quaestione I ad quaestionem LXX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1891",
+   "url": "https://archive.org/details/operaomniaiussui06thom",
+   "transcription": "https://www.corpusthomisticum.org/sth2001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1891 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   198,
+   218
+  ]
+ },
+ "revision": 1
+}

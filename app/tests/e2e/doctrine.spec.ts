@@ -47,3 +47,26 @@ test('Somme : l’article que Lachat laisse en latin se lit en latin, et la note
 	// quatre objections, le Sed contra, le corps, quatre réponses
 	await expect(page.locator('.bloc [lang="la"]')).toHaveCount(10);
 });
+
+test('Somme : la deuxième partie suit la première, avec son prologue', async ({ page }, info) => {
+	// la flèche du dernier article de la première partie mène au premier de la deuxième
+	await page.goto('/lecture/doctrine?ref=' + encodeURIComponent('Iª q. 119 a. 2'));
+	await page.getByRole('link', { name: 'Article suivant' }).click();
+	await expect(page.locator('.date')).toContainText('Iª-IIæ q. 1 a. 1');
+	const prologue = page.getByRole('region', { name: 'Prologue de la partie' });
+	await expect(page.getByText('Première partie de la Seconde')).toBeVisible();
+	await expect(prologue).toContainText('Comme nous disons que l’homme est fait à l’image de Dieu');
+	await expect(page.getByText('De la fin dernière de l’homme considérée en général')).toBeVisible();
+	if (info.project.name === 'telephone') {
+		const deborde = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
+		expect(deborde, 'défilement horizontal sur téléphone').toBe(false);
+	}
+	// le prologue n'est donné qu'à son premier article
+	await page.getByRole('link', { name: 'Article suivant' }).click();
+	await expect(page.locator('.date')).toContainText('Iª-IIæ q. 1 a. 2');
+	await expect(prologue).toHaveCount(0);
+	// la première partie n'a pas changé
+	await page.goto('/lecture/doctrine?ref=' + encodeURIComponent('Iª q. 1 a. 1'));
+	await expect(page.getByRole('heading', { name: 'Article I' })).toBeVisible();
+	await expect(prologue).toHaveCount(0);
+});

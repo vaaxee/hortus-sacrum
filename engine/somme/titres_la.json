@@ -1297,5 +1297,75 @@
    "1": "Utrum aliquid de alimento convertatur in veritatem humanae naturae",
    "2": "Utrum semen sit de superfluo alimento"
   }
+ },
+ "Ia-IIae 1": {
+  "titre": "De ultimo fine hominis",
+  "page_scan": 17,
+  "articles": {
+   "1": "Utrum homini conveniat agere propter finem",
+   "2": "Utrum agere propter finem sit proprium rationalis naturae",
+   "3": "Utrum actus hominis recipiant speciem ex fine",
+   "4": "Utrum sit aliquis ultimus finis humanae vitae",
+   "5": "Utrum unius hominis possint esse plures ultimi fines",
+   "6": "Utrum homo omnia quae vult, velit propter ultimum finem",
+   "7": "Utrum sit unus ultimus finis omnium hominum",
+   "8": "Utrum in illo ultimo fine aliae creaturae conveniant"
+  }
+ },
+ "Ia-IIae 2": {
+  "titre": "De his in quibus hominis beatitudo consistit",
+  "page_scan": 28,
+  "articles": {
+   "1": "Utrum beatitudo hominis consistat in divitiis",
+   "2": "Utrum beatitudo hominis consistat in honoribus",
+   "3": "Utrum beatitudo hominis consistat in fama, sive gloria",
+   "4": "Utrum beatitudo hominis consistat in potestate",
+   "5": "Utrum beatitudo hominis consistat in aliquo corporis bono",
+   "6": "Utrum beatitudo hominis consistat in voluptate",
+   "7": "Utrum beatitudo hominis consistat in aliquo bono animae",
+   "8": "Utrum beatitudo hominis consistat in aliquo bono creato"
+  }
+ },
+ "Ia-IIae 3": {
+  "titre": "Quid sit beatitudo",
+  "page_scan": 37,
+  "articles": {
+   "1": "Utrum beatitudo sit aliquid increatum",
+   "2": "Utrum beatitudo sit operatio",
+   "3": "Utrum beatitudo sit operatio sensitivae partis, aut intellectivae tantum",
+   "4": "Utrum, si beatitudo est intellectivae partis, sit operatio intellectus, an voluntatis",
+   "5": "Utrum beatitudo sit operatio intellectus speculativi, an practici",
+   "6": "Utrum beatitudo consistat in consideratione scientiarum speculativarum",
+   "7": "Utrum beatitudo consistat in cognitione substantiarum separatarum, scilicet angelorum",
+   "8": "Utrum beatitudo hominis sit in visione divinae essentiae"
+  }
+ },
+ "Ia-IIae 4": {
+  "titre": "De his quae ad beatitudinem exiguntur",
+  "page_scan": 48,
+  "articles": {
+   "1": "Utrum delectatio requiratur ad beatitudinem",
+   "2": "Utrum in beatitudine sit principalius visio quam delectatio",
+   "3": "Utrum ad beatitudinem requiratur comprehensio",
+   "4": "Utrum ad beatitudinem requiratur rectitudo voluntatis",
+   "5": "Utrum ad beatitudinem hominis requiratur corpus",
+   "6": "Utrum ad beatitudinem requiratur aliqua perfectio corporis",
+   "7": "Utrum ad beatitudinem requirantur aliqua exteriora bona",
+   "8": "Utrum ad beatitudinem requiratur societas amicorum"
+  }
+ },
+ "Ia-IIae 5": {
+  "titre": "De adeptione beatitudinis",
+  "page_scan": 58,
+  "articles": {
+   "1": "Utrum homo possit consequi beatitudinem",
+   "2": "Utrum unus homo possit esse beatior altero",
+   "3": "Utrum aliquis in hac vita possit esse beatus",
+   "4": "Utrum beatitudo habita possit amitti",
+   "5": "Utrum homo per sua naturalia possit acquirere beatitudinem",
+   "6": "Utrum homo consequatur beatitudinem per actionem alicuius superioris creaturae",
+   "7": "Utrum requirantur aliqua opera bona ad hoc quod homo beatitudinem consequatur a Deo",
+   "8": "Utrum omnis homo appetat beatitudinem"
+  }
  }
 }
