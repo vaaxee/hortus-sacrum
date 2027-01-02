@@ -13,8 +13,22 @@ celle du 12 novembre 2026 (« pas de propre de France, calendrier romain univers
 - `fete_propre` (« France/05-30 ») suit la fête jusqu'au jour où elle est remise ; `titre_propre` dit le patronage ; `mentions`
   signale ce qui ne change pas l'office. Une fête déjà universelle garde son fichier DO : neuvaines et rappels la retrouvent.
 
-**État : calculé, pas encore montré.** L'app ne lit pas cette couche. Elle ne le fera que lorsque l'office du Bréviaire, vêpres de
-la veille comprises, suivra la même date.
+## Dans l'app
+
+- **Lecture** : `scripts/seed.mjs` joint à chaque jour livré ce que la France y change (`france`) ; un seul fichier par année, pas de
+  second téléchargement, environ 23 Ko de plus pour six ans. `calendrier.ts` (`annee`) pose ces champs ou les ôte
+  (`propre-de-france.ts`, `avecFrance`) ; tout le reste de l'app lit le jour comme avant. `universel` garde l'office, le rang et les
+  mémoires du calendrier universel.
+- **Réglage** : Profil › L'application › Calendrier, « Fêtes propres à la France » (`calendrier-france`, allumé d'office, gardé dans le
+  compte). Éteint, chaque jour est celui de `data/calendar`. Rien d'autre ne change, et les rappels sont refaits.
+- **Bréviaire romain** : ses heures livrées suivent encore l'universel. Quand la France fait un autre office, ou élève un simple
+  (S. Remi), `breviaireDuJour` et `oraisonDuJour` ne rendent rien et la page le dit. Quand seuls le rang ou une mémoire changent, les
+  heures restent, avec une ligne. La veille d'une fête changée, une ligne avertit que les vêpres suivent encore l'universel.
+- **Messe et office absents** (Ste Geneviève, Ste Jeanne d'Arc, Ste Clotilde) : la page du jour et celle du saint le disent.
+- **Fêtes personnelles** : celle qui porte le nom du saint de France fêté ce jour ne fait pas une seconde ligne (`sansDoublon`) ; elle
+  n'est jamais effacée, et les dates du profil restent.
+- **Gardes** : `propre-de-france.test.ts` essaie les 49 jours changés (journée de prière identique et sans conflit, Bréviaire, veilles,
+  réglage) ; `tests/e2e/propre-de-france.spec.ts` les écrans.
 
 ## Les fêtes et leurs preuves
 
@@ -43,13 +57,14 @@ confirment les rangs, et la mention « pro Gallia » ou « in Proprio Galliæ »
 
 Écarté : S. Louis de 2e classe (Chartres, 1917-1921), S. Denis double majeur (Lille), et les propres de diocèse.
 
-## Choix soumis à l'utilisateur (codés ainsi, chacun se change en un endroit de `propres.py` ou de `_libre`)
+## Choix confirmés par l'utilisateur (1er janvier 2027 ; chacun se change en un endroit de `propres.py` ou de `_libre`)
 
 1. **Dédicace du 6 novembre** : simple mention, car elle dépend de l'église où l'on est.
-2. **Solennités remises au dimanche** : une ligne, dans une PR à part.
+2. **Solennités remises au dimanche** : une ligne qui le dit, dans une PR à part.
 3. **S. Denis** : double.
 4. **Ste Jeanne d'Arc en 2027** : lundi 7 juin. Le 30 mai est dans l'octave du Saint-Sacrement ; le premier jour libre est le 5 juin,
-   où Marie Reine (2e classe, instituée en 1954) est déjà remise ; le 6 est un dimanche.
+   où Marie Reine (2e classe, instituée en 1954) est déjà remise ; le 6 est un dimanche. Choisi en sachant que le passage après Marie
+   Reine n'est prouvé par aucun livre.
 
 Preuve de la règle : *Le Foyer paroissial*, Saint-Pierre, n° 161, 15 mai 1937, p. 92, « Calendrier du mois de juin 1937 », vu sur
 l'image, porte « 5 samedi, Ste Jeanne d'Arc » ; Pâques tombait aussi le 28 mars. C'est un calendrier paroissial, non un ordo. Le
@@ -68,7 +83,7 @@ mémoire de tous les apôtres aux saints Pierre et Paul et de tous les martyrs �
 
 ## Suite, par petites PR
 
-1. App : réglage (France d'office, retour à l'universel), fêtes personnelles sans doublon, avec l'office du Bréviaire (vêpres de
-   la veille ; Commun et oraison propre quand elle est sourcée, sinon l'app le dit). Avant juin 2027.
+1. Office du Bréviaire pour la France, calculé hors ligne, vêpres de la veille comprises ; Commun et oraison propre quand elle est
+   sourcée, sinon l'app le dit. Avant juin 2027. L'avertissement et la retenue de `propre-de-france.ts` tombent alors.
 2. Textes manquants : voir `A_FOURNIR.md`.
-3. Solennités du dimanche, selon la réponse de l'utilisateur.
+3. Solennités du dimanche : la ligne.

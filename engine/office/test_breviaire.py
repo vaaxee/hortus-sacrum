@@ -7,7 +7,9 @@
    calendrier (data/calendar, champ `fichier_divinum_officium`, section [Oratio] du fichier latin de DO) doit se
    retrouver dans les Laudes produites par le moteur de DO. Un désaccord signale une erreur de précédence de l'un des
    deux. Les écarts connus sont listés dans CONNUS avec leur raison.
-3. Aucun renvoi DO non résolu (« &psalm », « $Pater », « @Commune ») ni balise HTML ne reste dans le texte.
+3. Aucun renvoi DO non résolu (« &psalm », « $Pater », « @Commune ») ni balise HTML ne reste dans le texte, et aucun titre n'est
+   fait d'une seule lettre (lettrine ou « N. » détachés de leur ligne).
+4. Chaque passage de corrections_latin.json est donné une fois dans l'année, comme au bréviaire imprimé, et jamais comme chez DO.
 """
 from __future__ import annotations
 
@@ -83,6 +85,9 @@ def main() -> int:
         tout = "\n".join(heures)
         if re.search(r"<[A-Za-z/][^>]*>|&psalm|\$[A-Z][a-z]+ [a-z]|@[A-Z][a-z]+[:/]", tout):
             fautes.append(f"{j['date']} : reste de HTML ou de renvoi DO")
+        # une lettre seule (lettrine « O » d'une strophe, « N. » pour un nom) n'est pas un titre
+        for t in re.findall(r"^#+ (\S{1,2})$", tout, re.M):
+            fautes.append(f"{j['date']} : titre d'une seule lettre, « {t} »")
         o = oraison(j.get("fichier_divinum_officium") or "")
         if o:
             # jusqu'au premier « N. » (le nom du saint, que DO remplace), huit mots au plus
@@ -93,6 +98,11 @@ def main() -> int:
                 non_verifiees.append(j["date"])
             elif debut not in norm(heures[1]) and j["date"] not in CONNUS:
                 ecarts.append(f"{j['date']} {j['office']} ({j['fichier_divinum_officium']}) — DO : {d['office']}")
+    corrections = json.loads((Path(__file__).parent / "corrections_latin.json").read_text(encoding="utf-8"))["corrections"]
+    livre = "\n".join(P + [p for f in DOSSIER.glob("[0-9]*.json") for p in json.loads(f.read_text(encoding="utf-8"))["propres"]])
+    for c in corrections:
+        if livre.count(c["livre"]) != 1 or c["do"] in livre:
+            fautes.append(f"{c['jour']} : correction du latin non tenue, « {c['livre']} »")
     print(
         f"{len(cal)} jours ; {len(P)} paragraphes communs ; {len(fautes)} faute(s) ; {len(ecarts)} écart(s) d'oraison ;"
         f" {len(non_verifiees)} oraison(s) trop courte(s) pour comparer {non_verifiees}"

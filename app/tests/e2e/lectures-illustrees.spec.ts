@@ -4,7 +4,6 @@ import { expect, test, type Page } from '@playwright/test';
 
 const JOUR = 'date=2027-05-12';
 const PAGES = [
-	['lectures du jour', `/lecture?${JOUR}`, '.lectures li'],
 	['spirituel', `/lecture/spirituel?${JOUR}`, '.lectures li'],
 	['écriture', `/ecriture?ref=Mt%202&${JOUR}`, '.verset'],
 	['somme', `/lecture/doctrine?${JOUR}`, '.texte .intitule'],
@@ -86,4 +85,17 @@ test('rien ne bouge quand l’œuvre arrive ; ni œuvre ni place en mode église
 	await page.emulateMedia({ media: 'screen' });
 	await page.evaluate(() => document.documentElement.setAttribute('data-eglise', ''));
 	await expect(page.locator('.illustration img')).toBeHidden();
+});
+
+test('le Vendredi saint, la gravure de Doré prend la place de l’image, sur la page Lecture du jour seulement', async ({ page }) => {
+	const VENDREDI = 'date=2027-03-26';
+	await page.goto(`/lecture?${VENDREDI}`);
+	await expect(page.locator('.grand img')).toHaveAttribute('src', /mort-dore/, { timeout: 30_000 });
+	await expect(page.locator('.rayon img[src*="-dore"]')).toHaveCount(1);
+	await page.getByText('Les œuvres de cette page').click();
+	await expect(page.locator('.oeuvres')).toContainText('Gustave Doré, 1866');
+	for (const url of ['/', '/lecture/spirituel', '/saint']) {
+		await ouvrir(page, `${url}?${VENDREDI}`);
+		expect(await oeuvre(page), url).not.toContain('mort-dore');
+	}
 });

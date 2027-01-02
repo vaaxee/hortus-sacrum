@@ -86,15 +86,19 @@ function charger<T>(chemin: string, fetchFn: typeof fetch): Promise<T | null> {
 	return cache.get(chemin) as Promise<T | null>;
 }
 
-/** Le passage : versets latins et français retenus, et la source (chaque livre est un fichier, chargé à la demande). */
+/**
+ * Le passage : versets latins et français retenus, et la source (chaque livre est un fichier, chargé à la demande). null : le
+ * livre n'est ni sur l'appareil, ni donné par le réseau ; undefined : le livre est là, mais pas ce passage.
+ */
 export async function passage(r: Ref, fetchFn: typeof fetch = fetch) {
 	const id = LIVRES[r.livre]?.id;
 	if (!id) return;
 	const [l, source] = await Promise.all([charger<Livre>(`${id}.json`, fetchFn), charger<Source>('source.json', fetchFn)]);
-	const c = l?.chapitres.find((x) => x.n === r.chapitre);
-	const cl = r.la ? l?.chapitres.find((x) => x.n === r.la!.chapitre) : c;
-	if (!c || !source) return;
+	if (!l || !source) return null;
+	const c = l.chapitres.find((x) => x.n === r.chapitre);
+	const cl = r.la ? l.chapitres.find((x) => x.n === r.la!.chapitre) : c;
+	if (!c) return;
 	const dans = (x: Lieu) => (v: Verset) => !x.de || (v[0] >= x.de && v[0] <= (x.a ?? x.de));
 	/** Numérotations différentes : le latin suit sa propre référence, et ne se lit pas verset contre verset. */
-	return { la: cl?.la.filter(dans(r.la ?? r)) ?? [], fr: c.fr.filter(dans(r)), source, decale: !!r.la, titre: l!.titre };
+	return { la: cl?.la.filter(dans(r.la ?? r)) ?? [], fr: c.fr.filter(dans(r)), source, decale: !!r.la, titre: l.titre };
 }

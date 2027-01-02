@@ -3,7 +3,9 @@
 	import { page } from '$app/state';
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { db } from '#lib/db.ts';
-	import { jourDu, type Jour } from '#lib/calendrier.ts';
+	import { dansLAnnee, jourDu, RANG, type Jour, type JourDeLAnnee } from '#lib/calendrier.ts';
+	import { lendemainDe } from '#lib/oraison.ts';
+	import { manquesDuBreviaire, officeAVenir } from '#lib/propre-de-france.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
@@ -126,10 +128,13 @@
 	chargerIllustrations().then((d) => (illustrationsLivrees = d));
 	const illustrations = $derived(illustrationsLivrees && selonDirection(illustrationsLivrees, $direction));
 	let jour = $state<Jour | undefined>();
+	let demain = $state<JourDeLAnnee | undefined>();
 	$effect(() => {
 		const d = date;
 		jourDu(d).then((j) => d === date && (jour = j));
+		dansLAnnee(lendemainDe(d)).then((j) => d === date && (demain = j));
 	});
+	const manques = $derived(manquesDuBreviaire(jour, demain, (r) => RANG[r] ?? r));
 	const office = $derived(
 		breviaire === 'romain'
 			? { corps: romain?.corps, heures: heuresRomain }
@@ -187,6 +192,7 @@
 					<p class="petit"><em lang="la">{romain.office}</em> · latin{enRegard ? ' et français' : ''}</p>
 					<BoutonLangue nom="Français" ouvert={francais} basculer={basculerFrancais} />
 				</div>
+				{#each manques as m (m)}<p class="petit" data-test="manque-de-france">{m}</p>{/each}
 				<Office
 					corps={romain.corps}
 					heures={heuresRomain}
@@ -207,6 +213,11 @@
 						<a href={fillion.source.url}><em>Le nouveau psautier du Bréviaire romain</em></a>, 7<sup>e</sup> éd., Paris, Lecoffre-Gabalda,
 						1917 (<em>imprimatur</em> Paris, 1912).{/if} La traduction des leçons est sur
 					<a href="/saint{q}">la page du saint</a>.
+				</p>
+			{:else if romain === null && !horsCalcul && officeAVenir(jour)}
+				<p class="aide" data-test="office-a-venir">
+					En France, on fête ce jour : {jour?.office}. Son office n’est pas encore dans l’app. Pour prier celui du calendrier universel,
+					décochez «&nbsp;Fêtes propres à la France&nbsp;» dans <a href="/profil/application/calendrier">les réglages du calendrier</a>.
 				</p>
 			{:else if romain === null && !horsCalcul}
 				<PasEncoreLa quoi="Le Bréviaire romain de ce jour" reessayer={() => essai++} />

@@ -472,9 +472,10 @@ méthode ; contre-lecture à part de **toutes** les pages où un texte est pris 
 *qui creávit cælum et terram* (V, 27) ; p. 176, il nomme Cham avant Sem ; p. 174, il imprime et traduit *Dixit Dóminus ad Noë* : gardé, dit dans la
 `lecture`.
 
-**Coquilles de la Septuagésime : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+**Coquilles de la Septuagésime : n° 1 à 14 corrigées à l'écran** (accord du 1er janvier 2027, chaque endroit revu sur l'image) ; `fr` garde la forme imprimée,
+`a_l_ecran` donne la forme montrée. **Le n° 15 est laissé tel quel.**
 
-| N° | Imprimé | Proposé | Fasc., page | Raison |
+| N° | Imprimé | Montré | Fasc., page | Raison |
 |---|---|---|---|---|
 | 1 | il entretient la vicacité de leurs sens | vivacité | IV, 125 | latin *vegetáre sensus* |
 | 2 | comme un maître a ses serviteurs | à ses serviteurs | IV, 126 | accent |
@@ -490,8 +491,14 @@ méthode ; contre-lecture à part de **toutes** les pages où un texte est pris 
 | 12 | les ennemis en tes mains .» | en tes mains. » | V, 27 | point détaché |
 | 13 | engendra Heber (deux fois) | Héber | IV, 189 | « Héber » quelques lignes plus bas |
 | 14 | Arioch roi d'Ellasor | Ellasar | V, 25 | nom de la ville (Genèse 14, 1) ; la Vulgate dit *regem Ponti* |
-| 15 | au faîte du véritable bonheur | honneur | IV, 167 | latin *veri honóris* ; peut aussi être une traduction libre |
+| 15 | au faîte du véritable bonheur | (inchangé ; « honneur » proposé) | IV, 167 | latin *veri honóris* ; peut aussi être une traduction libre |
 
-**Latin à vérifier** (rien de changé). Le livre, bilingue, n'a pas le latin livré (Divinum Officium) à trois endroits de ces leçons : IV, 125,
-*Mélius enim judicávit* (livré : *judicáre*) ; IV, 166, *cum illæ pungant* (livré : *pugnant*) ; V, 10, *quadam commoratióne égredi* (livré :
-*commemoratióne*). Son français suit son latin.
+**Latin corrigé d'après le livre** (même accord). Le bréviaire imprimé diffère à trois endroits de Divinum Officium ; son français suit son
+latin. Table versionnée `engine/office/corrections_latin.json`, appliquée par `breviaire.py` dans ce passage seul ; année régénérée : ces trois
+mots changent, rien d'autre. `vendor/do` n'est pas touché.
+
+| Jour, leçon | Avant (Divinum Officium) | Après (livre) | Fasc., page |
+|---|---|---|---|
+| Septuagésime, leçon VI | *Mélius enim judicáre* | *judicávit* | IV, 125 |
+| Sexagésime, leçon VIII | *cum illæ pugnant* | *pungant* | IV, 166 |
+| Quinquagésime, leçon VI | *quadam commemoratióne égredi* | *commoratióne* | V, 10 |

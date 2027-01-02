@@ -8,6 +8,7 @@ import { SUPABASE_URL, VAPID_PUBLIC } from './config.ts';
 import { planEcarte } from './choix.ts';
 import { db, estModifie } from './db.ts';
 import { combatDuJour, type CombatExamen } from './examen/carnet.ts';
+import { sansDoublon } from './propre-de-france.ts';
 import { occurrenceDu } from './pratiques.ts';
 import { compterLaJournee } from './programme/avancee.ts';
 import { contenuDe } from './programme/bilan.ts';
@@ -182,7 +183,10 @@ export async function rappelsDu(date: string, r: ReglagesRappels, ctx: Contexte)
 			}
 		}
 		if (r.fetesPerso) {
-			for (const f of ctx.fetes.filter((f) => !f.supprimeLe && f.rappelVeille && f.mois === dd.getMonth() + 1 && f.jour === dd.getDate()))
+			for (const f of sansDoublon(
+				ctx.fetes.filter((f) => !f.supprimeLe && f.rappelVeille && f.mois === dd.getMonth() + 1 && f.jour === dd.getDate()),
+				r.veilleFetes && /1re cl|2e cl/.test(jd.rang ?? '') ? jd : undefined
+			))
 				veille.push(f.profil === 'defunt' ? DEFUNT_SANS_NOM : f.titre);
 		}
 		if (veille.length)

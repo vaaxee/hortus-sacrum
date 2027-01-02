@@ -405,13 +405,19 @@
    "source": "t4"
   },
   {
-   "la_sha1": "754d77c38d51",
-   "la": "Ad iram quippe Dei pértinet justam, quidquid cæca et indómita concupiscéntia fáciunt libénter mali, et quidquid maniféstis opertísque pœnis patiúntur invíti: non sane Creatóris desisténte bonitáte, et malis ángelis subministráre vitam, vivacémque poténtiam, (quæ subministrátio si auferátur, interíbunt) et hóminum, quamvis de propágine vitiáta damnatáque nascéntium, formáre sémina, et animáre, et ordináre membra per témporum ætátes, per locórum spátia vegetáre sensus, aliménta donáre. Mélius enim judicáre de malis bene fácere, quam mala nulla esse permíttere.",
+   "la_sha1": "aa95e9ca438b",
+   "la": "Ad iram quippe Dei pértinet justam, quidquid cæca et indómita concupiscéntia fáciunt libénter mali, et quidquid maniféstis opertísque pœnis patiúntur invíti: non sane Creatóris desisténte bonitáte, et malis ángelis subministráre vitam, vivacémque poténtiam, (quæ subministrátio si auferátur, interíbunt) et hóminum, quamvis de propágine vitiáta damnatáque nascéntium, formáre sémina, et animáre, et ordináre membra per témporum ætátes, per locórum spátia vegetáre sensus, aliménta donáre. Mélius enim judicávit de malis bene fácere, quam mala nulla esse permíttere.",
    "heure": "matines",
    "fr": "Car il faut considérer comme une conséquence de la juste colère de Dieu, les désordres auxquels les méchants sont portés par une concupiscence aveugle et sans frein, ainsi que les maux visibles ou invisibles qu'ils souffrent malgré eux. Cependant la bonté du Créateur n'a pas cessé de se manifester envers les mauvais anges, en leur conservant la vie et la puissance toujours active sans laquelle ils cesseraient d'être ; comme envers les hommes, en en propageant la race, bien qu'issue d'une souche viciée et condamnée. Il forme leur corps qu'il anime du souffle de la vie ; il dispose leurs membres qu'il met en harmonie avec les différents âges ; il entretient la vicacité de leurs sens, suivant la disposition des organes ; il leur fournit des aliments. Dans sa sagesse, il a mieux aimé tirer le bien du mal, que de ne permettre aucun mal.",
    "page": "124",
    "source": "t4",
-   "lecture": "« vicacité » : ainsi imprimé"
+   "lecture": "« vicacité » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "la vicacité",
+     "la vivacité"
+    ]
+   ]
   },
   {
    "la_sha1": "62abce20b75f",
@@ -469,7 +475,13 @@
    "fr": "Il est dit que le royaume des cieux est semblable à un père de famille qui loue des ouvriers pour cultiver sa vigne. Or, qui peut être plus justement représenté par le père de famille que notre Créateur, qui gouverne ceux qu'il a créés, et qui possède ses élus dans ce monde, comme un maître a ses serviteurs dans sa maison ? Il possède une vigne, à savoir l'Église universelle qui a poussé autant de sarments qu'elle a produit de saints, depuis le juste Abel jusqu'au dernier élu qui doit naître à la fin du monde.",
    "page": "126",
    "source": "t4",
-   "lecture": "« comme un maître a ses serviteurs » : ainsi imprimé, sans accent"
+   "lecture": "« comme un maître a ses serviteurs » : ainsi imprimé, sans accent",
+   "a_l_ecran": [
+    [
+     "maître a ses serviteurs",
+     "maître à ses serviteurs"
+    ]
+   ]
   },
   {
    "la_sha1": "447e1ff3e7bd",
@@ -1119,7 +1131,13 @@
    "fr": "Maintenant tu seras maudit sur la terre. qui a ouvert sa bouche pour recevoir de ta main le sang de ton frère.",
    "page": "148",
    "source": "t4",
-   "lecture": "« sur la terre. qui a ouvert » : ainsi imprimé, un point pour une virgule"
+   "lecture": "« sur la terre. qui a ouvert » : ainsi imprimé, un point pour une virgule",
+   "a_l_ecran": [
+    [
+     "sur la terre. qui a ouvert",
+     "sur la terre, qui a ouvert"
+    ]
+   ]
   },
   {
    "la_sha1": "5c83ca40674d",
@@ -1224,7 +1242,13 @@
    "fr": "Cain sera vengé sept fois, mais Lamech septante fois sept fois. »",
    "page": "151",
    "source": "t4",
-   "lecture": "« Cain » : ainsi imprimé, sans tréma"
+   "lecture": "« Cain » : ainsi imprimé, sans tréma",
+   "a_l_ecran": [
+    [
+     "Cain sera vengé",
+     "Caïn sera vengé"
+    ]
+   ]
   },
   {
    "la_sha1": "5d8d08de6948",
@@ -1633,7 +1657,13 @@
    "fr": "Et voici comment tu la feras : la longueur de l'arche sera de trois cent coudées ; sa largeur de cinquante coudées et sa hauteur de trente coudées. »",
    "page": "160",
    "source": "t4",
-   "lecture": "« trois cent coudées » : ainsi imprimé"
+   "lecture": "« trois cent coudées » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "trois cent coudées",
+     "trois cents coudées"
+    ]
+   ]
   },
   {
    "la_sha1": "cc3a56806a24",
@@ -1821,8 +1851,8 @@
    "source": "t4"
   },
   {
-   "la_sha1": "52c7bc887452",
-   "la": "Exponéndo ergo quod dixit, figuráte se loqui innótuit: quátenus certos nos rédderet, cum vobis nostra fragílitas verbórum illíus figúras aperíret. Quis enim mihi umquam créderet, si spinas divítias interpretári voluíssem? máxime cum illæ pugnant, istæ deléctent. Et tamen spinæ sunt, quia cogitatiónum suárum punctiónibus mentem lácerant: et cum usque ad peccátum pértrahunt, quasi inflícto vúlnere cruéntant. Quas bene hoc in loco, álio Evangelísta testánte, nequáquam Dóminus divítias, sed falláces divítias appéllat.",
+   "la_sha1": "2c1b2bd55a2b",
+   "la": "Exponéndo ergo quod dixit, figuráte se loqui innótuit: quátenus certos nos rédderet, cum vobis nostra fragílitas verbórum illíus figúras aperíret. Quis enim mihi umquam créderet, si spinas divítias interpretári voluíssem? máxime cum illæ pungant, istæ deléctent. Et tamen spinæ sunt, quia cogitatiónum suárum punctiónibus mentem lácerant: et cum usque ad peccátum pértrahunt, quasi inflícto vúlnere cruéntant. Quas bene hoc in loco, álio Evangelísta testánte, nequáquam Dóminus divítias, sed falláces divítias appéllat.",
    "heure": "matines",
    "fr": "En expliquant ce qu'il venait de dire, Jésus-Christ nous a fait connaître qu'il avait parlé dans un sens figuré, de manière à nous donner pleine assurance, quand notre faiblesse nous découvrirait les figures que renferment ses paroles. Qui, en effet, m'eût jamais cru, si j'eusse dit de moi-même que les épines signifient les richesses ; d'autant que celles-là piquent tandis que celles-ci délectent ? Et néanmoins les richesses sont des épines, car elles déchirent l'esprit par les piqûres des soucis qu'elles donnent ; et lorsqu'elles nous entraînent jusqu'au péché, elles nous font pour ainsi dire une blessure sanglante. Aussi est-ce justement qu'en cet endroit, selon le témoignage d'un autre Évangéliste, le Seigneur ne les appelle pas simplement richesses, mais richesses fallacieuses.",
    "page": "165",
@@ -2053,7 +2083,13 @@
    "fr": "[r]Ant.[/r] Si vraiment, frères, vous désirez êtres riches, aimez les vraies richesses.",
    "page": "172",
    "source": "t4",
-   "lecture": "« êtres riches » : ainsi imprimé"
+   "lecture": "« êtres riches » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "êtres riches",
+     "être riches"
+    ]
+   ]
   },
   {
    "la_sha1": "82d84a088d71",
@@ -2168,7 +2204,13 @@
    "fr": "L'an six cent de la vie de Noé, au second mois, le six-septième jour du mois, toutes les sources du grand abîme jaillirent, et les cataractes du ciel furent ouvertes ;",
    "page": "175",
    "source": "t4",
-   "lecture": "« six-septième » : ainsi imprimé"
+   "lecture": "« six-septième » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "six-septième",
+     "dix-septième"
+    ]
+   ]
   },
   {
    "la_sha1": "1313777f7306",
@@ -2363,7 +2405,13 @@
    "fr": "Mais Sem et Japhet mirent un manteau sur leurs épaules, et marchant à reculons, il couvrirent la nudité de leur père; ainsi, leurs visages étant détournés, ils ne virent pas la nudité de leur père.",
    "page": "184",
    "source": "t4",
-   "lecture": "« il couvrirent » : ainsi imprimé"
+   "lecture": "« il couvrirent » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "il couvrirent",
+     "ils couvrirent"
+    ]
+   ]
   },
   {
    "la_sha1": "9f3f05475bc7",
@@ -2452,7 +2500,13 @@
    "fr": "Or Salé vécut trente ans, et engendra Heber.",
    "page": "189",
    "source": "t4",
-   "lecture": "« Heber » : ainsi imprimé, sans accent ; « Héber » quelques lignes plus bas"
+   "lecture": "« Heber » : ainsi imprimé, sans accent ; « Héber » quelques lignes plus bas",
+   "a_l_ecran": [
+    [
+     "Heber",
+     "Héber"
+    ]
+   ]
   },
   {
    "la_sha1": "8b20fd6d8b19",
@@ -2461,7 +2515,13 @@
    "fr": "Et Salé vécut, après qu'il eut engendré Heber, quatre cent trois ans et il engendra des fils et des filles.",
    "page": "189",
    "source": "t4",
-   "lecture": "« Heber » : ainsi imprimé, sans accent ; « Héber » quelques lignes plus bas"
+   "lecture": "« Heber » : ainsi imprimé, sans accent ; « Héber » quelques lignes plus bas",
+   "a_l_ecran": [
+    [
+     "Heber",
+     "Héber"
+    ]
+   ]
   },
   {
    "la_sha1": "46c89f05e76e",
@@ -2922,7 +2982,13 @@
    "fr": "Mais si ces détails sont ajoutés, c'est pour prouver l'affection d'Abram : pour qu'il ne paraisse pas s'être engagé imprudemment ou qu'il n'y ait aucune surprise à redouter dans les ordres du ciel. D'autre part, de même qu'il convenait de charger les formules du précepte, pour que rien n'en fût ignoré, ainsi fallait-il proposer les récompenses, de façon à prévenir tout désespoir. Il est tenté en tant que fort, attiré en tant que croyant, appelé en tant que juste. Et Lot partit avec lui. Cela même qui est célébré comme grand, dans les aphorismes des sept sages : Suivre Dieu, Abraham l'a réalisé, il a fait d'avance ce qu'on dit les sages, il a suivi Dieu, en sortant de son pays.",
    "page": "9",
    "source": "t5",
-   "lecture": "« ce qu'on dit les sages » : ainsi imprimé ; le français ne rend pas « meritóque exívit, quemádmodum locútus est illi Dóminus »"
+   "lecture": "« ce qu'on dit les sages » : ainsi imprimé ; le français ne rend pas « meritóque exívit, quemádmodum locútus est illi Dóminus »",
+   "a_l_ecran": [
+    [
+     "ce qu'on dit les sages",
+     "ce qu'ont dit les sages"
+    ]
+   ]
   },
   {
    "la_sha1": "00d8d459b66f",
@@ -2957,8 +3023,8 @@
    "source": "t5"
   },
   {
-   "la_sha1": "1fe48203ad64",
-   "la": "Sed quia ante terra ei fúerat ália, hoc est, régio Chaldæórum, de qua exívit Thare pater Abrahæ, et in Charran demigrávit: et quia secum edúxit nepótem suum, cui dictum fúerat, Exi de cognatióne tua: considerémus, ne forte hoc sit exíre de terra sua, de hujus terræ, hoc est, de córporis nostri quadam commemoratióne égredi, de qua exívit Paulus, qui dixit: Nostra autem conversátio in cælis est.",
+   "la_sha1": "7fbe557726fa",
+   "la": "Sed quia ante terra ei fúerat ália, hoc est, régio Chaldæórum, de qua exívit Thare pater Abrahæ, et in Charran demigrávit: et quia secum edúxit nepótem suum, cui dictum fúerat, Exi de cognatióne tua: considerémus, ne forte hoc sit exíre de terra sua, de hujus terræ, hoc est, de córporis nostri quadam commoratióne égredi, de qua exívit Paulus, qui dixit: Nostra autem conversátio in cælis est.",
    "heure": "matines",
    "fr": "Mais parce qu'auparavant, il avait eu un autre pays, le pays des Chaldéens, d'où était sorti Tharé, le père d'Abraham, pour émigrer à Haran, et parce qu'il a emmené avec lui son neveu, alors qu'il lui avait été dit : Sors de ta parenté, examinons si sortir de son pays ne voudrait pas dire sortir d'une certaine manière de la demeure de cette terre et de notre corps, dont Paul est sorti, lui qui a dit : Mais notre société, à nous, est dans les cieux.",
    "page": "10",
@@ -3302,7 +3368,13 @@
    "fr": "Et reprenant le chemin par oû il était descendu, il revint du Midi à Béthel, jusqu'au lieu où il avait d'abord fixé sa tente entre Béthel et Haï,",
    "page": "21",
    "source": "t5",
-   "lecture": "« par oû » : ainsi imprimé"
+   "lecture": "« par oû » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "par oû",
+     "par où"
+    ]
+   ]
   },
   {
    "la_sha1": "6fb4630e47b0",
@@ -3447,7 +3519,13 @@
    "heure": "matines",
    "fr": "Et je ferai ta postérité nombreuse comme la poussière de la terre.",
    "page": "23",
-   "source": "t5"
+   "source": "t5",
+   "a_l_ecran": [
+    [
+     "la poussière de la terre.",
+     "la poussière de la terre. »"
+    ]
+   ]
   },
   {
    "la_sha1": "85c872431e2d",
@@ -3464,7 +3542,13 @@
    "fr": "c'est-à-dire contre Chodorlahomor roi des Élamites, et Thadal roi de Gojim, et Amraphel roi de Sennaar, et Arioch roi d'Ellasor ; quatre rois contre cinq.",
    "page": "25",
    "source": "t5",
-   "lecture": "« Ellasor » : ainsi imprimé ; note du livre : « Vulgate : roi du Pont »"
+   "lecture": "« Ellasor » : ainsi imprimé ; note du livre : « Vulgate : roi du Pont »",
+   "a_l_ecran": [
+    [
+     "Ellasor",
+     "Ellasar"
+    ]
+   ]
   },
   {
    "la_sha1": "2698ecd83e79",
@@ -3554,7 +3638,13 @@
    "fr": "et béni soit le Dieu très haut dont la protection a mis les ennemis en tes mains .» Et Abram lui donna la dîme de tout.",
    "page": "27",
    "source": "t5",
-   "lecture": "« en tes mains .» » : ainsi imprimé"
+   "lecture": "« en tes mains .» » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "en tes mains .»",
+     "en tes mains. »"
+    ]
+   ]
   },
   {
    "la_sha1": "fd04e8685b82",
