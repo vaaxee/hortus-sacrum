@@ -562,7 +562,13 @@ export const CATALOGUE: Medaille[] = [
 		cachee: true
 	}),
 
-	// saints de France (propre-de-france.ts) ; sainte Jeanne d'Arc attend son tableau
+	// saints de France (propre-de-france.ts)
+	image(['jeanne', 'La fête de sainte Jeanne d’Arc', 'Sous la bannière de sainte Jeanne d’Arc', 'Ps 20, 6 | 19, 6-7', 'jeanne-matejko'], {
+		// sa fête, même remise, ou sa solennité : une année compte une fois
+		unites: (h) => (h.reperes.jeanne ?? []).flatMap((an) => an.filter((d) => h.fait('lec:saint', d)).slice(0, 1)),
+		paliers: [1, 3, 7],
+		mots: ANNEES
+	}),
 	image(['martin', 'La fête de saint Martin, évêque de Tours', 'La moitié du manteau', 'Mt 25, 40', 'martin-van-dyck'], {
 		unites: (h) => h.jours('lec:saint').filter((d) => d.endsWith('-11-11')),
 		paliers: [1, 3, 7],
@@ -722,6 +728,10 @@ export function reperesDe(annees: JourDeLAnnee[][], conditions: Record<string, Q
 		ajouter(
 			'france',
 			dans(a, (j) => j.fete_propre)
+		);
+		ajouter(
+			'jeanne',
+			dans(a, (j) => j.fete_propre === 'France/05-30' || j.mentions?.some((m) => m.fete === 'France/solennite-jeanne-d-arc'))
 		);
 		// les Quatre-Temps de septembre suivent l'Exaltation de la sainte Croix
 		const croix = a.find((j) => j.date.endsWith('-09-14'))?.date;
