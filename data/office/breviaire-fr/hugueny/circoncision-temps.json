@@ -190,7 +190,13 @@
    "fr": "* De qui je ne suis pas digne de délier la courroie de sa chaussure,",
    "page": "161",
    "source": "t2",
-   "lecture": "virgule à la fin : ainsi imprimé"
+   "lecture": "virgule à la fin : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "la courroie de sa chaussure,",
+     "la courroie de sa chaussure."
+    ]
+   ]
   },
   {
    "la_sha1": "0742a5984ed8",
@@ -207,7 +213,13 @@
    "fr": "℟. De qui je ne suis pas digne de délier la courroie de sa chaussure,",
    "page": "161",
    "source": "t2",
-   "lecture": "virgule à la fin : ainsi imprimé"
+   "lecture": "virgule à la fin : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "la courroie de sa chaussure,",
+     "la courroie de sa chaussure."
+    ]
+   ]
   },
   {
    "la_sha1": "15cd67b9c113",
@@ -346,7 +358,13 @@
    "fr": "℣. Vous êtes beau, plus que les fils de l'homme",
    "page": "169",
    "source": "t2",
-   "lecture": "sans point : ainsi imprimé"
+   "lecture": "sans point : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "plus que les fils de l'homme",
+     "plus que les fils de l'homme."
+    ]
+   ]
   },
   {
    "la_sha1": "5592a6adf086",
@@ -355,7 +373,17 @@
    "fr": "Celui-la seul, mes bien-aimés, rend à la fête de ce jour l'hommage pieux d'une véritable adoration, qui n'a aucune fausse opinion sur l'Incarnation et qui, d'autre part, ne pense rien qui soit indigne de Dieu. Car c'est aussi périlleux de nier la vérité de la nature humaine du Christ, que de lui refuser l'égalité de gloire avec son Père. Donc, quand nous nous efforçons de pénétrer le mystère par lequel le Christ est né d'une Mère vierge, rejetons loin de nous le brouillard des raisonnements terrestres et que, nos yeux illuminés par la foi, rejettent la fumeuse sagesse du monde.",
    "page": "169",
    "source": "t2",
-   "lecture": "« Celui-la », et virgule avant « rejettent » : ainsi imprimé"
+   "lecture": "« Celui-la », et virgule avant « rejettent » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "Celui-la seul",
+     "Celui-là seul"
+    ],
+    [
+     "et que, nos yeux illuminés par la foi, rejettent",
+     "et que nos yeux, illuminés par la foi, rejettent"
+    ]
+   ]
   },
   {
    "la_sha1": "53723286b135",
@@ -639,7 +667,13 @@
    "fr": "[r]Ant.[/r] Elle a poussé son rejeton, la racine de Jessé, elle s'est levée l'étoile de Jacob ; La Vierge a enfanté le Sauveur : nous vous louons, ô notre Dieu.",
    "page": "181",
    "source": "t2",
-   "lecture": "« La Vierge » avec majuscule après le point-virgule : ainsi imprimé"
+   "lecture": "« La Vierge » avec majuscule après le point-virgule : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "Jacob ; La Vierge",
+     "Jacob ; la Vierge"
+    ]
+   ]
   },
   {
    "la_sha1": "3b09a7817946",
@@ -648,7 +682,13 @@
    "fr": "[r]Ant.[/r] Elle a poussé son rejeton, la racine de Jessé, elle s'est levée l'étoile de Jacob ; La Vierge a enfanté le Sauveur : nous vous louons, ô notre Dieu.",
    "page": "181",
    "source": "t2",
-   "lecture": "« La Vierge » avec majuscule après le point-virgule : ainsi imprimé"
+   "lecture": "« La Vierge » avec majuscule après le point-virgule : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "Jacob ; La Vierge",
+     "Jacob ; la Vierge"
+    ]
+   ]
   },
   {
    "la_sha1": "7ca430cfbb9c",
@@ -1210,7 +1250,13 @@
    "fr": "℟. Dès maintenant et à jamais alléluia.",
    "page": "189",
    "source": "t2",
-   "lecture": "sans virgule avant « alléluia » : ainsi imprimé"
+   "lecture": "sans virgule avant « alléluia » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "à jamais alléluia",
+     "à jamais, alléluia"
+    ]
+   ]
   },
   {
    "la_sha1": "ce14486a5350",
@@ -1603,7 +1649,13 @@
    "heure": "matines",
    "fr": "En aucun autre il n'y a de salut ; car il n'a été donné aux hommes, sous le ciel, aucun autre nom par lequel nous devions être sauvés.",
    "page": "195",
-   "source": "t2"
+   "source": "t2",
+   "a_l_ecran": [
+    [
+     "nous devions être sauvés.",
+     "nous devions être sauvés. »"
+    ]
+   ]
   },
   {
    "la_sha1": "338f80f65444",
@@ -1932,7 +1984,17 @@
    "fr": "Et en effet le nom que porte mon Jésus que voici, n'est pas comme celui de ceux qui l'ont précédé, un nom vide de signification et sans portée. Il n'y a pas en lui le reflet d'un grand nom, mais sa vérité. L'Évangéliste ne nous atteste-t-il pas que ce nom vient du ciel et qu'il a été indiqué par l'Ange avant même la conception. Voyez la profondeur de cette parole : Après que Jésus fut né, Jésus fut nommé par les hommes du nom qui lui avait été assigné par l'Ange avant sa conception. Or il est Sauveur de l'Ange aussi bien que de l'homme, mais de l'homme depuis l'Incarnation, et de l'ange depuis le début de la création. Il a été appelé, dit Luc, du nom de Jésus qui lui avait été donné par l'Ange. Le dire de deux ou trois témoins certifie toute parole. Et cette parole, qu'il est fait chair, contenue en bref dans le Prophète, se lit en plus clair dans l'Évangile,",
    "page": "202",
    "source": "t2",
-   "lecture": "virgule à la fin, et point après « conception » : ainsi imprimé"
+   "lecture": "virgule à la fin, et point après « conception » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "avant même la conception.",
+     "avant même la conception ?"
+    ],
+    [
+     "plus clair dans l'Évangile,",
+     "plus clair dans l'Évangile."
+    ]
+   ]
   },
   {
    "la_sha1": "b3172cd6b6bf",
@@ -2093,7 +2155,13 @@
    "fr": "Demeurez avec nous, Seigneur, baignez-vous de votre lumière : chassant de l'âme les ténèbres, emplissez le monde de douceur.",
    "page": "206",
    "source": "t2",
-   "lecture": "« baignez-vous » pour *nos illústra* : ainsi imprimé"
+   "lecture": "« baignez-vous » pour *nos illústra* : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "baignez-vous de votre lumière",
+     "baignez-nous de votre lumière"
+    ]
+   ]
   },
   {
    "la_sha1": "c86ad5d5813b",
@@ -2134,7 +2202,13 @@
    "fr": "[r]Ant.[/r] Celui-ci. est Jean qui reposa pendant la Cène sur la poitrine du Seigneur : bienheureux Apôtre, à qui furent révélés les secrets célestes.",
    "page": "213",
    "source": "t2",
-   "lecture": "« Celui-ci. est » : ainsi imprimé"
+   "lecture": "« Celui-ci. est » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "Celui-ci. est Jean",
+     "Celui-ci est Jean"
+    ]
+   ]
   },
   {
    "la_sha1": "1c988359445b",
@@ -2225,7 +2299,13 @@
    "fr": "℣. Rendez au Seigneur gloire et honneur, alléluia, alléluia.",
    "page": "207",
    "source": "t2",
-   "lecture": "deux « alléluia », un seul dans le latin en regard : ainsi imprimé"
+   "lecture": "deux « alléluia », un seul dans le latin en regard : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "gloire et honneur, alléluia, alléluia.",
+     "gloire et honneur, alléluia."
+    ]
+   ]
   },
   {
    "la_sha1": "832bca64e639",
@@ -2251,7 +2331,13 @@
    "fr": "Au nom de Jésus que tout genou fléchisse au ciel, sur terre et dans les enfers ; et que toute langue confesse que le Seigneur Jésus-Christ est dans la gloire de Dieu le Pére.",
    "page": "207",
    "source": "t2",
-   "lecture": "« Pére » : ainsi imprimé"
+   "lecture": "« Pére » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "Dieu le Pére",
+     "Dieu le Père"
+    ]
+   ]
   },
   {
    "la_sha1": "064cd1be19cc",
@@ -2284,7 +2370,13 @@
    "fr": "℣. Magnifiez le Seigneur avec moi alléluia.",
    "page": "207",
    "source": "t2",
-   "lecture": "sans virgule avant « alléluia » : ainsi imprimé"
+   "lecture": "sans virgule avant « alléluia » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "avec moi alléluia",
+     "avec moi, alléluia"
+    ]
+   ]
   },
   {
    "la_sha1": "7c4736a33ccb",
@@ -2743,7 +2835,13 @@
    "fr": "En ce temps là, Hérode étant mort, voilà qu'un Ange du Seigneur apparut en songe à Joseph, en Égypte, et lui dit : « Lève-toi, prends l'Enfant et sa Mère, et va dans la terre d'Israël ! » Et le reste.",
    "page": "233",
    "source": "t2",
-   "lecture": "« En ce temps là » : ainsi imprimé, sans trait d'union"
+   "lecture": "« En ce temps là » : ainsi imprimé, sans trait d'union",
+   "a_l_ecran": [
+    [
+     "En ce temps là",
+     "En ce temps-là"
+    ]
+   ]
   },
   {
    "la_sha1": "31bac9a9a97e",
