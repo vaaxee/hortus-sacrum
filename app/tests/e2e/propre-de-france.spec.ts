@@ -87,20 +87,40 @@ test('sainte Thérèse : vêpres le 2 octobre, l’office le 3, les leçons et l
 	expect(erreurs).toEqual([]);
 });
 
-test('une fête dont l’office manque : rien ce jour-là, un mot la veille, les heures les autres jours', async ({ page }) => {
+test('saint Denis : vêpres le 8 octobre, l’office le 9 avec saint Jean Léonardi, et le français', async ({ page }) => {
 	const erreurs = ecouter(page);
-	const denis = 'Ss. Denis, Évêque, Rustique';
-	await page.goto('/lecture/office?date=2027-10-09&breviaire=romain');
-	await expect(page.locator('[data-test="office-a-venir"]')).toContainText(denis, { timeout: 45_000 });
-	expect(await tient(page)).toBe(true);
-	await page.goto('/lecture/office?date=2027-10-08&breviaire=romain');
-	await expect(page.locator('[data-test="manque-de-france"]')).toContainText(`Demain, fête propre à la France : ${denis}`, {
-		timeout: 45_000
-	});
-	await page.goto('/lecture/office?date=2027-06-09&breviaire=romain');
-	await expect(page.getByText('Matines').first()).toBeVisible({ timeout: 45_000 });
+	const livre = page.locator('[data-test="source-de-france"]');
+	await page.goto('/lecture/office?date=2027-10-08&breviaire=romain&heure=vepres');
+	await expect(page.getByText('Deus, qui hodiérna die beátum Dionýsium').first()).toBeVisible({ timeout: 45_000 });
+	await expect(page.getByText('S. Birgittæ Viduæ').first()).toBeVisible();
+	await expect(livre).toContainText('p. 44-49');
+	await page.goto('/lecture/office?date=2027-10-09&breviaire=romain&heure=matines');
+	await expect(page.getByText('unus ex Areopagítis judícibus').first()).toBeVisible({ timeout: 45_000 });
+	await expect(page.getByText('Joánnes Leonárdi non longe').first()).toBeVisible();
+	await page.getByRole('button', { name: 'Français' }).click();
+	await expect(page.getByText('La tradition rapporte de lui, qu')).toBeVisible();
+	await expect(livre).toContainText(/Français : .*Hugueny.*1934, p\. 6-9/);
 	await expect(page.locator('[data-test="manque-de-france"], [data-test="office-a-venir"]')).toHaveCount(0);
+	expect(await tient(page)).toBe(true);
 	expect(erreurs).toEqual([]);
+});
+
+test.describe('une fête dont l’office manque', () => {
+	test.use({ serviceWorkers: 'block' });
+	test('rien ce jour-là, un mot la veille, les heures les autres jours', async ({ page }) => {
+		const denis = 'Ss. Denis, Évêque, Rustique';
+		await page.route(/breviaire-france\/2026-2027\/10-0[89]\.json/, (r) => r.fulfill({ status: 404 }));
+		await page.goto('/lecture/office?date=2027-10-09&breviaire=romain');
+		await expect(page.locator('[data-test="office-a-venir"]')).toContainText(denis, { timeout: 45_000 });
+		expect(await tient(page)).toBe(true);
+		await page.goto('/lecture/office?date=2027-10-08&breviaire=romain');
+		await expect(page.locator('[data-test="manque-de-france"]')).toContainText(`Demain, fête propre à la France : ${denis}`, {
+			timeout: 45_000
+		});
+		await page.goto('/lecture/office?date=2027-06-09&breviaire=romain');
+		await expect(page.getByText('Matines').first()).toBeVisible({ timeout: 45_000 });
+		await expect(page.locator('[data-test="manque-de-france"], [data-test="office-a-venir"]')).toHaveCount(0);
+	});
 });
 
 test('sainte Geneviève : sa mémoire aux vêpres du 2 janvier et à Laudes du 3, avec son livre', async ({ page }) => {

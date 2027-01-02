@@ -111,9 +111,16 @@ le plus proche l'Épiphanie, la Fête-Dieu, les saints Pierre et Paul et les pat
 mémoire de tous les apôtres aux saints Pierre et Paul et de tous les martyrs à saint Étienne, et met la Dédicace de toutes les
 églises au dimanche après l'octave de la Toussaint. Les calendriers de 1949-1951 ont pour celle-ci le 6 novembre.
 
+## S. Denis, 9 octobre (office de Lille, 1950, p. 44-49)
+
+Lille le fait double majeur, l'app double. En 2027, aux vêpres du 8, Ste Brigitte et S. Denis sont donc du même rang, et S. Denis
+n'a les vêpres qu'à partir du capitule ; les psaumes sont ceux du vendredi dans les deux cas, et les textes restent ceux du livre.
+S. Jean Léonardi, office de l'universel, garde ses mémoires et sa IXe leçon, comme à Lille (`MEMOIRES` dans `breviaire_france.py`).
+Un mot s'écarte de Divinum Officium : « instrúctus » (Lille, et Hugueny 1934) pour « instinctus ».
+
 ## Suite, par petites PR
 
-1. Office du Bréviaire pour la France, calculé hors ligne, vêpres de la veille comprises ; Commun et oraison propre quand elle est
-   sourcée, sinon l'app le dit. Avant juin 2027. L'avertissement et la retenue de `propre-de-france.ts` tombent alors.
+1. Office du Bréviaire pour la France, calculé hors ligne : fait pour l'année 2026-2027. L'avertissement et la retenue de
+   `propre-de-france.ts` restent pour une fête dont le fichier manquerait.
 2. Textes manquants : voir `A_FOURNIR.md`.
 3. Solennités du dimanche : la ligne.

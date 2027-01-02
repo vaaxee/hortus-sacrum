@@ -24,9 +24,11 @@ import breviaire as b
 
 FICHES = Path(__file__).parent / "france"
 # fiche (date propre de la fête) → rang de DO dans son calendrier ; le livre est cité dans data/office/breviaire-france/offices.json
-RANGS = {"05-30": "5", "10-01": "4", "10-03": "5"}
+RANGS = {"05-30": "5", "10-01": "4", "10-03": "5", "10-09": "3"}
 # jours où DO fête déjà ce saint, à un rang plus bas : la ligne de la France la remplace sans rien perdre
 RELEVES = {"10-01", "10-03"}
+# l'office de DO ce jour-là, dont on fait mémoire après la fête de France : (fiche de DO, nom, rang)
+MEMOIRES = {"10-09": ("10-09", "S. Joannis Leonardi Confessoris", "3")}
 # les calendriers dont celui de 1954 hérite
 HERITAGE = ("1939", "1906", "1888", "1570")
 
@@ -58,9 +60,13 @@ def moteur_avec(dossier: Path, posees: dict[str, str]) -> None:
     kal.unlink()
     for date, fiche in posees.items():
         mmjj = date[5:]
-        if mmjj not in RELEVES and any(l.startswith(mmjj + "=") for l in (texte + "\n" + herites).split("\n")):
+        memoire = MEMOIRES.get(mmjj)
+        if memoire and f"{mmjj}={memoire[0]}~" not in herites:
+            raise SystemExit(f"{date} : {memoire[1]} n'est plus l'office de DO ce jour-là")
+        if not memoire and mmjj not in RELEVES and any(l.startswith(mmjj + "=") for l in (texte + "\n" + herites).split("\n")):
             raise SystemExit(f"{date} : ce jour a déjà une ligne au calendrier de 1954, à traiter à la main")
-        texte += f"\n{mmjj}={fiche}France={titre(fiche)}={RANGS[fiche]}="
+        a_deux = f"~{memoire[0]}={titre(fiche)}={RANGS[fiche]}={memoire[1]}={memoire[2]}=" if memoire else f"={titre(fiche)}={RANGS[fiche]}="
+        texte += f"\n{mmjj}={fiche}France{a_deux}"
         shutil.copy(FICHES / f"{fiche}.txt", www / "horas" / "Latin" / "Sancti" / f"{fiche}France.txt")
     kal.write_text(texte + "\n", encoding="utf-8")
 
