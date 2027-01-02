@@ -214,10 +214,10 @@ describe('coquilles du livre : quatre-vingt-cinq corrigées à l’écran (accor
 	it('IV, 167, « véritable bonheur » pour *veri honóris* : laissé tel quel, peut être une traduction libre', () =>
 		expect(montre).toContain('véritable bonheur'));
 
-	it('trois mots du latin suivent le bréviaire imprimé (engine/office/corrections_latin.json), et leur français est en regard', () => {
+	it('huit endroits du latin suivent le bréviaire imprimé (engine/office/corrections_latin.json), et leur français est en regard', () => {
 		const { corrections } = lire<{ corrections: { do: string; livre: string }[] }>('../../engine/office/corrections_latin.json');
-		const matines = ['01-24', '01-31', '02-07'].flatMap((d) => couples(d, 'Matines'));
-		expect(corrections).toHaveLength(3);
+		const matines = ['01-18', '01-24', '01-29', '01-31', '02-07'].flatMap((d) => couples(d, 'Matines'));
+		expect(corrections).toHaveLength(8);
 		for (const c of corrections) {
 			expect(matines.filter(([la, fr]) => la.includes(c.livre) && fr)).toHaveLength(1);
 			expect(matines.some(([la]) => la.includes(c.do))).toBe(false);

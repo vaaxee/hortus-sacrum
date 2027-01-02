@@ -26,6 +26,9 @@ import lire as do  # noqa: E402
 CONTEXTE = do.Contexte(annee=1954, mois=1, jour=1, dayofweek=5, dayname0="Nat01")
 EN_TETE = re.compile(r"^\[([^\]]+)\]\s*(?:\((.*)\))?\s*$")
 
+# Le latin du bréviaire imprimé, là où DO s'en écarte : la même table que l'office.
+CORRECTIONS = json.loads((RACINE / "engine" / "office" / "corrections_latin.json").read_text(encoding="utf-8"))["corrections"]
+
 HORAS = RACINE / "vendor" / "do" / "web" / "www" / "horas"
 
 
@@ -90,6 +93,8 @@ def main() -> None:
         nom = f.stem
         fichier = f"Sancti/{nom}"
         la = [propre(lire("Latin", fichier, f"Lectio{i}")) for i in (4, 5, 6)]
+        for c in CORRECTIONS:
+            la = [t.replace(c["do"], c["livre"]) for t in la]
         fr = [propre(lire("Francais", fichier, f"Lectio{i}")) for i in (4, 5, 6)]
         if not any(la):
             continue

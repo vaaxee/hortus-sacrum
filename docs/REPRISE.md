@@ -272,7 +272,8 @@ janvier** (même jour, branche `claude/hugueny-saints-janvier`) : `hugueny/saint
 une PR par temps liturgique.
 Les 64 coquilles des cinq premiers lots de propres sont corrigées à l'écran (accords du 1er janvier 2027) : audit. Trois mots du latin de Divinum
 Officium suivent le bréviaire imprimé : table `engine/office/corrections_latin.json`, appliquée à la génération ; toute correction du latin passe par elle.
-Celles des saints de janvier (15) et sept différences de latin sont soumises, non corrigées : audit.
+Celles des saints de janvier (15) sont soumises, non corrigées : audit. Latin des 18 et 29 janvier : cinq endroits de plus dans la table
+(2 janvier, branche `claude/latin-janvier`), contrôlés sur un bréviaire de 1942 ; 28 et 30 janvier laissés, le latin livré est bon.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
