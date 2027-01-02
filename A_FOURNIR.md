@@ -218,7 +218,8 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   français transcrit le 26 déc. pour 175 des 177 fêtes de saints de 2026-2027 (Hugueny, et un feuillet de Bruges)
   (`data/office/breviaire-fr/oraisons-hugueny.json`). **Manquent deux oraisons**, affichées en latin : S. Pie X
   (3 sept., canonisé en 1954, après le livre) et S. Jean Léonardi (9 oct., absent du fascicule 12) ; recherche du
-  26 déc. plus bas. Reste d'Hugueny : **Prime et Complies de l'Ordinaire, *Quicumque*
+  26 déc. plus bas. Cherché de nouveau le 2 janv. 2027 (archive.org : missels de 1941 à 1955, dont deux en accès restreint,
+  et Propre de Strasbourg de 1949), sans résultat. Reste d'Hugueny : **Prime et Complies de l'Ordinaire, *Quicumque*
   compris, transcrits** (31 déc., `data/office/breviaire-fr/hugueny/ordinaire.json`). **Manque** le *Misereátur nostri* de la
   récitation privée : le livre n'en imprime que la forme « vous » du chœur (p. LV). **Ordinaire de Laudes, Tierce, Sexte,
   None et Vêpres transcrit** (`hugueny/ordinaire-jour.json`) ; **manquent** les conclusions « Per eúmdem », « Qui vivis »
@@ -605,8 +606,9 @@ droite est coupée, reste aussi à contrôler.
 
 Livré en latin (Bréviaire romain, 1888) et en français (Heures du cardinal de Noailles, 1762), choix de l'utilisateur. Le livre de 1762
 renvoie, pour le **Cantique de Zacharie**, à l'Office de la Vierge, que le volume numérisé n'a pas : ce français de 1762 manque (le latin est
-entier). Il ne donne pas non plus le *Kyrie*, *Dominus vobiscum* ni *Procedamus in pace*. Une édition des mêmes Heures avec l'Office de la
-Vierge est à trouver.
+entier). Il ne donne pas non plus le *Kyrie*, *Dominus vobiscum* ni *Procedamus in pace*. Cherché le 2 janv. 2027 : l'édition de 1716 des mêmes Heures
+(archive.org `bub_gb_4nR7wBIAq30C`) renvoie aussi à l'Office de la Vierge sans imprimer ce cantique ; pas d'édition avec cet
+office trouvée.
 
 ## Chant grégorien : Introïts sans partition (1er janv. 2027)
 
@@ -653,15 +655,19 @@ Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1
 
 - **Prière des époux** (Enchiridion de 1952, n° 769, p. 586-587) et **prière des parents pour leurs enfants** (n° 770-771, p. 588-589) :
   latin seul. Il manque un français d'un livre d'avant 1955. Rien n'est traduit par nous ; aucune case ne les propose.
+  Cherché le 2 janv. 2027 (recherche en plein texte d'archive.org), sans résultat.
 - **Prière d'un père de famille** : rien trouvé dans les livres du projet. La prière d'une mère (Desgenettes, 1852) est proposée.
 
 ## Siège apostolique vacant : français de la collecte (2 janv. 2027)
 
 - **Collecte « Súpplici, Dómine, humilitáte depóscimus »** (messe « Pro eligendo Summo Pontifice ») : latin seul à la carte de communion. Il
-  manque un français d'un missel d'avant 1955. Pas encore cherché dans les missels des fidèles ; rien n'est traduit par nous.
+  manque un français d'un missel d'avant 1955. Cherché le 2 janv. 2027 (48 paroissiens, eucologes et missels français
+  d'archive.org, dont 8 illisibles ; recherche en plein texte), sans résultat : seulement des paraphrases dans des mandements
+  canadiens de 1878. Rien n'est traduit par nous.
 
 ## Premiers samedis du mois : second acte de réparation (2 janv. 2027)
 
 - **« Gloriosissima Vergine, Madre di Dio e Madre nostra Maria »** (Enchiridion de 1952, n° 328, p. 209-210, « Actus reparationis contra
   blasphemias in B. M. Virginem ») : italien seul. Absent de *Thésaurisons pour le ciel* (1941). Il manque un français d'un livre d'avant 1955.
   En attendant, la page dit la prière voisine, n° 329. Rien n'est traduit par nous.
+  Cherché le 2 janv. 2027 (recherche en plein texte d'archive.org), sans résultat.
