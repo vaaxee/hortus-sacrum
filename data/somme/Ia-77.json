@@ -286,7 +286,14 @@
     },
     {
      "la": "Ad tertium dicendum quod opinio Platonis fuit quod sentire est operatio animae propria, sicut et intelligere. In multis autem quae ad philosophiam pertinent, Augustinus utitur opinionibus Platonis, non asserendo, sed recitando. Tamen, quantum ad praesens pertinet, hoc quod dicitur anima quaedam sentire cum corpore et quaedam sine corpore, dupliciter potest intelligi. Uno modo, quod hoc quod dico cum corpore vel sine corpore, determinet actum sentiendi secundum quod exit a sentiente. Et sic nihil sentit sine corpore, quia actio sentiendi non potest procedere ab anima nisi per organum corporale. Alio modo potest intelligi ita quod praedicta determinent actum sentiendi ex parte obiecti quod sentitur. Et sic quaedam sentit cum corpore, idest in corpore existentia, sicut cum sentit vulnus vel aliquid huiusmodi, quaedam vero sentit sine corpore, idest non existentia in corpore, sed solum in apprehensione animae, sicut cum sentit se tristari vel gaudere de aliquo audito.",
-     "fr": "3° Dans l’opinion de Platon, sentir est une opération propre de l’ame, aussi bien que comprendre. Mais souvent, en ce qui concerne la philosophie, saint Augustin se sert des opinions de Platon, en les rappelant uniquement et sans prétendre les affirmer. Du reste, dans le cas présent, cette proposition : « l’ame sent certaines choses avec le corps et d’autres sans le corps, » peut être entendue de deux manières : dans ce sens, en premier lieu, que les mots avec le corps ou sans le corps déterminent l’acte de sentir en tant qu’il est produit par l’être sensible; et dans ce sens l’ame ne sent rien sans le corps, par la raison que l’action de sentir ne peut être produite par l’ame qu’au moyen d’un organe corporel. Ces mêmes mots peuvent être compris, en second lieu, dans ce sens qu’ils déterminent l’acte de sentir comme provenant de l’objet senti; et dans ce sens l’ame sent en effet certaines choses avec le corps, par exemple les choses qui existent dans son corps, comme quand elle sent une blessure ou autre impression de ce genre. Elle sent également certaines choses sans le corps, c’est-à-dire des choses qui n’existent pas dans son corps et ne sont saisies que par l’ame, comme quand elle se sent ou triste ou joyeuse à l’occasion d’une chose qu’elle a entendue."
+     "fr": "3° Dans l’opinion de Platon, sentir est une opération propre de l’ame, aussi bien que comprendre. Mais souvent, en ce qui concerne la philosophie, saint Augustin se sert des opinions de Platon, en les rappelant uniquement et sans prétendre les affirmer. Du reste, dans le cas présent, cette proposition : « l’ame sent certaines choses avec le corps et d’autres sans le corps, » peut être entendue de deux manières : dans ce sens, en premier lieu, que les mots avec le corps ou sans le corps déterminent l’acte de sentir en tant qu’il est produit par l’être sensible; et dans ce sens l’ame ne sent rien sans le corps, par la raison que l’action de sentir ne peut être produite par l’ame qu’au moyen d’un organe corporel. Ces mêmes mots peuvent être compris, en second lieu, dans ce sens qu’ils déterminent l’acte de sentir comme provenant de l’objet senti; et dans ce sens l’ame sent en effet certaines choses avec le corps, par exemple les choses qui existent dans son corps, comme quand elle sent une blessure ou autre impression de ce genre. Elle sent également certaines choses sans le corps, c’est-à-dire des choses qui n’existent pas dans son corps et ne sont saisies que par l’ame, comme quand elle se sent ou triste ou joyeuse à l’occasion d’une chose qu’elle a entendue.",
+     "notes_latin": [
+      {
+       "livre": "produit par l’être sensible",
+       "latin": "exit a sentiente",
+       "sens": "par l’être qui sent"
+      }
+     ]
     }
    ],
    "pages": {
@@ -488,5 +495,5 @@
    205
   ]
  },
- "revision": 1
+ "revision": 2
 }

@@ -19,6 +19,7 @@
 		romain,
 		voisins,
 		type Article,
+		type Bilingue,
 		type IndexSomme,
 		type Marque,
 		type Question
@@ -101,6 +102,14 @@
 
 <svelte:head><title>{entree?.ref ?? 'Somme théologique'} — Hortus Sacrum</title></svelte:head>
 
+{#snippet notesDuLatin(p: Bilingue)}
+	{#each p.notes_latin ?? [] as n (n.livre)}
+		<aside class="note-latin petit">
+			<span class="pc">Note.</span> Le livre imprime « {n.livre.replace(/[;,]$/, '')} ». Le latin dit « <i lang="la">{n.latin}</i> » : {n.sens}.
+		</aside>
+	{/each}
+{/snippet}
+
 <main class="page entree" class:livre={!latin}>
 	<div class="page-gauche">
 		<div class="tete-page">
@@ -136,7 +145,7 @@
 
 				{#if premierDeLaQuestion}
 					<section class="bloc prologue" aria-label="Prologue de la question">
-						<div class="fr">{@html rendre(question.prooemium.fr)}</div>
+						<div class="fr">{@html rendre(question.prooemium.fr)}{@render notesDuLatin(question.prooemium)}</div>
 						{#if latin}<div class="la" lang="la">{@html rendre(question.prooemium.la)}</div>{/if}
 					</section>
 				{/if}
@@ -145,17 +154,20 @@
 					<h2 class="pc">Article {romain(entree.article)}</h2>
 					<p class="titre-article">{article.titre.fr}</p>
 					{#if latin}<p class="la" lang="la">{article.titre.la}</p>{/if}
+					{@render notesDuLatin(article.titre)}
 				</header>
 
 				{#each article.objections as o, i (i)}
 					<section class="bloc">
-						<div class="fr">{@html rendre(o.fr)}</div>
+						<div class="fr">{@html rendre(o.fr)}{@render notesDuLatin(o)}</div>
 						{#if latin}<div class="la" lang="la">{@html rendre(o.la)}</div>{/if}
 					</section>
 				{/each}
 				{#if article.sed_contra.fr || article.sed_contra.la}
 					<section class="bloc">
-						{#if article.sed_contra.fr}<div class="fr">{@html rendre(article.sed_contra.fr)}</div>{/if}
+						{#if article.sed_contra.fr}<div class="fr">
+								{@html rendre(article.sed_contra.fr)}{@render notesDuLatin(article.sed_contra)}
+							</div>{/if}
 						{#if article.sed_contra.la && (latin || !article.sed_contra.fr)}<div class="la" lang="la">
 								{@html rendre(article.sed_contra.la)}
 							</div>{/if}
@@ -163,13 +175,13 @@
 				{/if}
 				{#if article.respondeo.fr}
 					<section class="bloc corps">
-						<div class="fr">{@html rendre(article.respondeo.fr)}</div>
+						<div class="fr">{@html rendre(article.respondeo.fr)}{@render notesDuLatin(article.respondeo)}</div>
 						{#if latin}<div class="la" lang="la">{@html rendre(article.respondeo.la)}</div>{/if}
 					</section>
 				{/if}
 				{#each article.reponses as r, i (i)}
 					<section class="bloc">
-						{#if r.fr}<div class="fr">{@html rendre(r.fr)}</div>{/if}
+						{#if r.fr}<div class="fr">{@html rendre(r.fr)}{@render notesDuLatin(r)}</div>{/if}
 						{#if latin || !r.fr}<div class="la" lang="la">{@html rendre(r.la)}</div>{/if}
 					</section>
 				{/each}
@@ -258,6 +270,19 @@
 	.note {
 		color: var(--hs-encre-douce);
 		font-style: italic;
+	}
+	/* une note de l'app, jamais confondue avec le texte de saint Thomas : encadrée, petite, droite */
+	.note-latin {
+		margin: var(--hs-e2) 0 0;
+		padding: var(--hs-e2) var(--hs-e3);
+		border: var(--hs-cheveu) solid var(--hs-or-trait);
+		color: var(--hs-encre-douce);
+		font-style: normal;
+		text-align: left;
+		hyphens: manual;
+	}
+	.note-latin .pc {
+		color: var(--hs-or-texte);
 	}
 	.lu {
 		text-align: center;

@@ -69,7 +69,14 @@
    "objections": [
     {
      "la": "Ad secundum sic proceditur. Videtur quod Angelus sit productus a Deo ab aeterno. Deus enim est causa Angeli per suum esse, non enim agit per aliquid additum suae essentiae. Sed esse eius est aeternum. Ergo ab aeterno Angelos produxit.",
-     "fr": "Il paroît que les anges n’ont pas été créés par Dieu de toute éternité. 1° Dieu est la cause des anges par son être; car il n’agit point par un principe ajouté à son essence. Or l’être de Dieu est éternel. Donc Dieu a produit les anges de toute éternité."
+     "fr": "Il paroît que les anges n’ont pas été créés par Dieu de toute éternité. 1° Dieu est la cause des anges par son être; car il n’agit point par un principe ajouté à son essence. Or l’être de Dieu est éternel. Donc Dieu a produit les anges de toute éternité.",
+     "notes_latin": [
+      {
+       "livre": "Il paroît que les anges n’ont pas été créés par Dieu de toute éternité",
+       "latin": "Videtur quod Angelus sit productus a Deo ab aeterno",
+       "sens": "qu’ils ont été créés de toute éternité"
+      }
+     ]
     },
     {
      "la": "Praeterea, omne quod quandoque est et quandoque non est, subiacet tempori. Sed Angelus est supra tempus, ut dicitur in libro de causis. Ergo Angelus non quandoque est, et quandoque non est, sed semper.",
@@ -228,5 +235,5 @@
    598
   ]
  },
- "revision": 1
+ "revision": 2
 }

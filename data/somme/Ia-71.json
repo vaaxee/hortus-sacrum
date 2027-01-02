@@ -62,7 +62,14 @@
     },
     {
      "la": "Ad quartum dicendum quod natura de uno extremo ad aliud transit per media. Et ideo inter terrestria et aquatica animalia sunt quaedam media, quae communicant cum utrisque; et computantur cum illis cum quibus magis communicant, secundum id quod cum eis communicant; non secundum id quod communicant cum alio extremo. Tamen, ut includantur omnia huiusmodi quae habent aliquid speciale inter pisces, subiungit, postquam dixerat, *producant aquae reptile animae viventis, creavit Deus cete grandia,* etc.",
-     "fr": "4° La nature arrive d’un extrême à l’autre par degrés. Et ainsi, entre les animaux célestes et aquatiques, il y a des animaux intermédiaires qui ont quelque chose de commun avec les uns et les autres, et sont rangés parmi ceux qui se rapprochent le plus de leur nature quant aux propriétés qui leur sont communes, mais non quant aux propriétés qu’ils ont communes avec les animaux de l’espèce opposée. Cependant afin de renfermer parmi les poissons, tous les animaux qui ont quelque chose de particulier, après avoir dit : « que les eaux produisent des reptiles à l’ame vivante, » l’Ecrivain sacré ajoute : « Dieu créa aussi des monstres marins, etc. »"
+     "fr": "4° La nature arrive d’un extrême à l’autre par degrés. Et ainsi, entre les animaux célestes et aquatiques, il y a des animaux intermédiaires qui ont quelque chose de commun avec les uns et les autres, et sont rangés parmi ceux qui se rapprochent le plus de leur nature quant aux propriétés qui leur sont communes, mais non quant aux propriétés qu’ils ont communes avec les animaux de l’espèce opposée. Cependant afin de renfermer parmi les poissons, tous les animaux qui ont quelque chose de particulier, après avoir dit : « que les eaux produisent des reptiles à l’ame vivante, » l’Ecrivain sacré ajoute : « Dieu créa aussi des monstres marins, etc. »",
+     "notes_latin": [
+      {
+       "livre": "entre les animaux célestes et aquatiques",
+       "latin": "inter terrestria et aquatica animalia",
+       "sens": "terrestres et aquatiques"
+      }
+     ]
     },
     {
      "la": "Ad quintum dicendum quod productio horum animalium ordinatur secundum ordinem corporum quae eis ornantur, magis quam secundum propriam dignitatem. Et tamen, in via generationis, ab imperfectioribus ad perfectiora pervenitur.",
@@ -100,5 +107,5 @@
    88
   ]
  },
- "revision": 1
+ "revision": 2
 }

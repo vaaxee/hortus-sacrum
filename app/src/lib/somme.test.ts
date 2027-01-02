@@ -188,6 +188,72 @@ describe('Somme : données', () => {
 		});
 	});
 
+	// fautes du livre qui changent le sens : « garder, avec une note » (utilisateur, 2 janv. 2027)
+	const parties = (q: Question) => [
+		q.titre,
+		q.prooemium,
+		...q.articles.flatMap((a) => [a.titre, ...a.objections, a.sed_contra, a.respondeo, ...a.reponses])
+	];
+
+	it('notes sur le latin : mots du livre et du latin cités tels quels, sens donné par le tableau de l’audit', () => {
+		const audit = readFileSync(new URL('../../../docs/audits/SOMME_FRANCAIS_LATIN_2027-01-02.md', import.meta.url), 'utf8')
+			.split('\n')
+			.filter((l) => l.startsWith('| q. '))
+			.map((l) => l.slice(2, -2).split(' | '))
+			.map((c) => `${c[0].match(/^q\. (\d+)/)![1]} ${c[3].replaceAll("'", '’')}`);
+		const posees = questions.flatMap((q) =>
+			parties(q).flatMap((p) =>
+				(p.notes_latin ?? []).map((n) => {
+					expect(p.fr.split(n.livre).length, `${q.ref} : ${n.livre}`).toBe(2);
+					expect(p.la.replaceAll('*', '').split(n.latin).length, `${q.ref} : ${n.latin}`).toBe(2);
+					return `${q.question} ${n.sens}`;
+				})
+			)
+		);
+		// chaque ligne du tableau a sa note, et aucune note n'est hors du tableau
+		expect([...new Set(posees)].sort()).toEqual([...new Set(audit)].sort());
+	});
+
+	it('notes sur le latin : le texte imprimé n’a pas bougé (empreintes prises avant les notes)', () => {
+		const avant: Record<number, string> = {
+			51: '208421ba23c398a4',
+			53: '0d796bf8243b831f',
+			58: '83636ba5eb08ecce',
+			61: 'b9d11622e873d4eb',
+			64: 'b5f239bb058218b7',
+			65: '5d0e6ce9947b8f66',
+			66: 'f94548115c53c0ec',
+			67: '89573f03eea54dfa',
+			70: '0b24347c56f0d170',
+			71: 'f3da2fc2e2e6150e',
+			73: 'fca94f3e593ca7ae',
+			76: '919cc38bff79bbc4',
+			77: '5a756476183b1461',
+			78: '8258c399bb013a15',
+			79: 'a10127d9526512c0',
+			80: '76d36f800e71df44',
+			82: 'c5d1bf80fb97bc4b',
+			84: 'fd4df0ad442a9f81',
+			85: '6f86c283efde1bd9',
+			86: '11b0364e64000616',
+			87: 'ed559846c5d388ac',
+			88: 'd6cab032a6acc533',
+			89: '83b9eed451fe6a68',
+			90: '80079178c9a554bb',
+			91: '96b116c3b2a0e6c6',
+			92: 'd5ed5250a4e107d4',
+			93: '4f18d5c505e13599',
+			94: '8c5e6cff87d2fc2b',
+			95: '1ab18e73ab5cd866'
+		};
+		for (const q of questions.filter((x) => parties(x).some((p) => p.notes_latin))) {
+			const t = parties(q)
+				.map((p) => `${p.fr}\n\n${p.la}`)
+				.join('\n\n');
+			expect(createHash('sha256').update(t).digest('hex').slice(0, 16), q.ref).toBe(avant[q.question]);
+		}
+	});
+
 	it('chaque question porte sa source et sa révision', () => {
 		for (const q of questions) {
 			expect(q.source.fr.url).toMatch(/^https:\/\/archive\.org\//);
