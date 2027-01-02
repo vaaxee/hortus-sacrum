@@ -101,3 +101,7 @@ méditation la veille, une pour la fête et une par jour de l'octave (p. 226-313
 - **Douteux, laissés** : 243 « fatiguants » ; 273 « au plus haut degré que toutes les autres » ; 301 « contre ces ennemis » (ses ?).
 - **Pour plus tard** : les méditations entières et leurs exemples ; l'acte de consécration « pour la clôture du mois de mars » (p. 314) ; les autres visites
   (p. 383 et suiv.) ; le Rosaire en l'honneur de saint Joseph (p. 362-380).
+- **Adresse corrigée à la relecture** (PR #469) : les deux pièces renvoyaient par erreur à un autre livre du site. Le texte, lui, venait bien de Huguet :
+  page de titre et p. 246 et 382 rouvertes. Contrôle ajouté, `verifier_adresses.py`, lancé par `inserer.py` ; avec `--en-ligne`, le fichier derrière
+  chaque adresse est comparé à celui qui a servi à recopier. Les neuf livres de `pieces.json` sont bons. Les 96 méditations de saint Anselme (1848),
+  plus anciennes, ont pour adresse une rubrique du site et non le livre : imprécis, à préciser plus tard.
