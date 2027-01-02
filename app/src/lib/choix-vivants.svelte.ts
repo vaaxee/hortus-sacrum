@@ -20,7 +20,8 @@ const seulementLesChoix = (r: Reponses | undefined) =>
 			.sort()
 	);
 
-export function choixVivants(vie: ReturnType<typeof journeeVivante>) {
+/** `neuf` : la première ouverture, où un temps coche moins (choix.ts, `ECARTES_NEUF`). */
+export function choixVivants(vie: ReturnType<typeof journeeVivante>, neuf: () => boolean = () => false) {
 	/** Le temps touché, avant que la base le rende ; sinon celui qui est gardé, relu avec les réponses. */
 	let touche = $state.raw<Rang | null>(null);
 	const habituel = $derived(touche ?? (void vie.reponses, seuilHabituel()));
@@ -49,7 +50,17 @@ export function choixVivants(vie: ReturnType<typeof journeeVivante>) {
 		return new Map(
 			CHOIX.filter((c) => !c.lecture).map((c) => [
 				c.id,
-				Math.round(tout - total(vie.selon({ ...sans, [cleDuChoix(c.id)]: 'non' }), 'supererogatoria'))
+				Math.round(
+					tout -
+						total(
+							vie.selon({
+								...sans,
+								...Object.fromEntries(CHOIX.filter((x) => x.suit === c.id).map((x) => [cleDuChoix(x.id), 'oui'])),
+								[cleDuChoix(c.id)]: 'non'
+							}),
+							'supererogatoria'
+						)
+				)
 			])
 		);
 	});
@@ -87,7 +98,7 @@ export function choixVivants(vie: ReturnType<typeof journeeVivante>) {
 		get minutes() {
 			return total(journee, seuil);
 		},
-		minutesDuNiveau: (n: Niveau) => total(vie.selon(reponsesDuNiveau(n, vie.reponses)), rangDuNiveau(n)),
+		minutesDuNiveau: (n: Niveau) => total(vie.selon(reponsesDuNiveau(n, vie.reponses, neuf())), rangDuNiveau(n)),
 		dit(c: Choix): string {
 			if (c.lecture) return 'lecture';
 			const m = ajouts.get(c.id) ?? 0;
@@ -95,15 +106,15 @@ export function choixVivants(vie: ReturnType<typeof journeeVivante>) {
 		},
 		choisirNiveau(n: Niveau) {
 			touche = rangDuNiveau(n);
-			return ecrire(reponsesDuNiveau(n, reponses), () => choisirNiveau(n));
+			return ecrire(reponsesDuNiveau(n, reponses, neuf()), () => choisirNiveau(n, neuf()));
 		},
 		cocher(c: Choix, oui: boolean) {
 			if (!etat) return;
 			const depart = vie.depart;
-			const { reponse } = basculer(c, oui, etat, depart);
+			const { reponse, suites } = basculer(c, oui, etat, depart);
 			const { [cleDuChoix(c.id)]: _, ...suite } = reponses ?? {};
 			const v = reponse ?? depart[cleDuChoix(c.id)];
-			return ecrire({ ...suite, ...(v && { [cleDuChoix(c.id)]: v }) }, () => cocher(c, oui));
+			return ecrire({ ...suite, ...(v && { [cleDuChoix(c.id)]: v }), ...suites }, () => cocher(c, oui));
 		},
 		/** Les réponses gardées, sans les cases : ce qu'on a dit de soi. */
 		get deSoi() {

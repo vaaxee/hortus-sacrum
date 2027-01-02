@@ -266,10 +266,13 @@ au samedi avant la Passion (fasc. V et VI ; plan, § 14). **Temps de la Passion*
 `claude/hugueny-saints-fevrier-mars`) : `hugueny/saints-fevrier-mars.json`, 633 pièces, du 1er février au 24 mars (fasc. II à IV des saints ;
 plan, § 16). **Triduum et octave de Pâques** (même jour, branche `claude/hugueny-triduum-paques`) : `hugueny/paques-temps.json`, 497 pièces
 (fasc. VII du temps ; plan, § 17). **Septuagésime** (même jour, branche `claude/hugueny-septuagesime`) :
-`hugueny/septuagesime-temps.json`, 437 pièces, jusqu'au mardi de la Quinquagésime (fasc. IV et V du temps ; plan, § 18). **Suite** : le reste de l'année,
+`hugueny/septuagesime-temps.json`, 437 pièces, jusqu'au mardi de la Quinquagésime (fasc. IV et V du temps ; plan, § 18). **Saints du 14 au 31
+janvier** (même jour, branche `claude/hugueny-saints-janvier`) : `hugueny/saints-janvier.json`, 235 pièces (fasc. II des saints ; plan, § 19).
+**Suite** : le reste de l'année,
 une PR par temps liturgique.
 Les 64 coquilles des cinq premiers lots de propres sont corrigées à l'écran (accords du 1er janvier 2027) : audit. Trois mots du latin de Divinum
 Officium suivent le bréviaire imprimé : table `engine/office/corrections_latin.json`, appliquée à la génération ; toute correction du latin passe par elle.
+Celles des saints de janvier (15) et sept différences de latin sont soumises, non corrigées : audit.
 
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
@@ -303,8 +306,15 @@ le test compare l'ordre et le latin à Prime du Bréviaire livré.
 
 Première tranche, tomes I à XI et XV (68 lectures, dont saint Alban au t. XII) : les colonnes mêlées par la lecture automatique sont relues sur
 l'image. Relues trois fois de plus le 1er janvier 2027 (2 311 corrections), puis les 1 030 dernières pages, en entier (branche
-`claude/gueranger-pages-restantes`, 275 mots et 30 suites d'alinéas). Reste : neuf pages du t. XV et les tomes XII à XIV. À leur livraison, ajouter ces tomes à `RELUS` dans
-`app/src/lib/gueranger-colonnes.test.ts`. Liste, coquilles gardées, pages non relues : `docs/audits/GUERANGER_COLONNES_2026-12-30.md`.
+`claude/gueranger-pages-restantes`, 275 mots et 30 suites d'alinéas). Tomes XII à XIV et fin du t. XV : faits le 2 janvier 2027
+(branche `claude/gueranger-tomes-12-14`, 49 lectures, 810 pages). `app/src/lib/gueranger-colonnes.test.ts` garde les quinze tomes. Liste, coquilles gardées, pages non relues : `docs/audits/GUERANGER_COLONNES_2026-12-30.md`.
+
+## Guéranger : chaque jour sa lecture (2 janv. 2027, branche `claude/gueranger-jours-propres`)
+
+Le découpage d'origine avait laissé 113 jours à la suite d'un autre : la Chandeleur sous saint Pierre Nolasque, saint Martin sous le 9 novembre,
+presque tout le temps pascal sous le 2e dimanche après Pâques. Chaque jour a maintenant sa lecture (`jours_separes.tsv`), **ajoutée en fin de
+tome** : aucun rang ne change, les corrections de l'utilisateur restent à leur place. Fêtes de dimanche mises à leur date de 1954. Essai :
+`app/src/lib/gueranger-jours.test.ts`. Détail et textes encore absents : `docs/audits/GUERANGER_JOURS_2027-01-02.md`.
 
 ## Oraison à saint Gabriel (29 déc., branche `claude/oraison-saint-gabriel`)
 
@@ -827,6 +837,12 @@ Deuxième livre (branche `claude/introduction-vie-devote`) : l'Introduction à l
 1909). « Un passage par jour » y donne le chapitre entier. Doutes et fautes gardées :
 `docs/audits/INTRODUCTION_VIE_DEVOTE_2027-01-01.md`.
 
+## Dévotions en galerie (1er janv. 2027, branche `claude/lecture-devotions`)
+
+Même direction : les trois dévotions les plus proches en grandes arches, un rayon par mois sur trois mois, et toutes les autres, avec
+leur règle et une recherche, derrière une ligne. Une série interrompue y est « à recommencer si vous voulez », sans reproche.
+Détail et raisons : `docs/conception/LECTURE_ET_DEVOTIONS_2027-01-01.md` ; code : `lib/galerie-devotions.ts`.
+
 ## Lecture en galerie (1er janv. 2027, branche `claude/lecture-devotions`)
 
 Direction choisie par l'utilisateur sur captures : l'Évangile seul dans une grande arche, les autres lectures du jour derrière une
@@ -1059,3 +1075,18 @@ Remarque de l'utilisateur : la dévotion des premiers samedis ne se voyait pas d
 sous le Chapelet. Elle a maintenant sa ligne, comme le premier vendredi (`programme.json › plan › premier-samedi-du-mois`),
 avec `jardin:premiers-samedis-du-mois` : la demande de Notre-Dame à Pontevedra, les quatre exercices, la promesse. Le texte
 et le compte de la série ne changent pas ; la ligne se coche à part du Chapelet.
+
+## Siège apostolique vacant (2 janv. 2027, branche `claude/siege-vacant`)
+
+Décision de l'utilisateur, le 1er janvier 2027 : « considère le siège vacant oui ». Le Bréviaire romain omet donc d'office, aux prières
+fériales de Laudes et de Vêpres, « Orémus pro beatíssimo Papa nostro N. » et son répons, latin et français (Hugueny, pp. XLI et XCIV : « En
+cas de vacance du Siège Apostolique ou du siège épiscopal, on omet le verset et le répons correspondants. »). Règle et réglage :
+`app/src/lib/siege-vacant.ts` ; Profil › L'application › Calendrier pour le remettre. Aucun texte effacé. Le verset de l'évêque n'est pas
+touché. Reste à décider : « Orémus pro Pontífice nostro N. » des litanies des Saints (25 avril et Rogations, à Laudes), et les autres prières
+de l'app qui nomment le pape.
+
+## Le questionnaire pour tous (2 janv. 2027, branche `claude/questions-pour-tous`)
+
+Les cases de goût ne se cochent plus chez un nouveau ; « Les petites prières » sont deux cases ; les prières plus particulières attendent
+derrière « En voir d'autres » ; une seule question sur ce que l'on porte. Rien ne change pour qui a déjà l'app, même après reprise ou
+synchronisation. Détail et mécanisme : `docs/conception/QUESTIONNAIRE_2027-01.md`, § 6. La suite (nouvelles prières) : seconde PR.

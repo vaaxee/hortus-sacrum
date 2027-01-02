@@ -2,7 +2,7 @@
 import Dexie from 'dexie';
 import { IDBFactory, IDBKeyRange } from 'fake-indexeddb';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { CHOIX, cleDuChoix, CLE_TEMPS, ECARTES } from './choix.ts';
+import { CHOIX, cleDuChoix, CLE_TEMPS, ECARTES, ECARTES_NEUF } from './choix.ts';
 import { PROGRAMME } from './programme/donnees-de-test.ts';
 
 let db: (typeof import('./db.ts'))['db'];
@@ -42,6 +42,14 @@ describe('le temps', () => {
 		expect(stockage.get('seuil-habituel')).toBe('supererogatoria');
 		expect(await dites()).toEqual({ 'medaille-miraculeuse': 'oui', [CLE_TEMPS]: 'tout' });
 	});
+	it('à la première ouverture, les cases de goût ne sont pas cochées ; au Profil, un temps coche ce qu’il a toujours coché', async () => {
+		await ch.choisirNiveau('plus', true);
+		expect(await dites()).toEqual({ ...ECARTES_NEUF.plus, [CLE_TEMPS]: 'plus' });
+		await ch.choisirNiveau('tout', true);
+		expect(await dites()).toEqual({ ...ECARTES_NEUF.tout, [CLE_TEMPS]: 'tout' });
+		await ch.choisirNiveau('tout');
+		expect(await dites()).toEqual({ [CLE_TEMPS]: 'tout' });
+	});
 	it('le choix du jour cède au temps choisi après lui', async () => {
 		const { iso } = await import('./calendrier.ts');
 		stockage.set(`seuil:${iso(new Date())}`, 'supererogatoria');
@@ -68,7 +76,9 @@ describe('une case', () => {
 	it('deux cases touchées à la suite s’écrivent toutes deux', async () => {
 		await ch.choisirNiveau('essentiel');
 		await Promise.all([ch.cocher(choix('brigitte'), true), ch.cocher(choix('courtes'), true)]);
-		const { [cleDuChoix('courtes')]: _, ...reste } = ECARTES.essentiel;
+		// les deux moitiés des petites prières n'en faisaient qu'une : celle qu'on ne touche pas reste comme elle était
+		const { [cleDuChoix('courtes')]: _, ...autres } = ECARTES.essentiel;
+		const reste = { ...autres, [cleDuChoix('particulieres')]: 'non' };
 		expect(await dites()).toEqual({ ...reste, [CLE_TEMPS]: 'essentiel', [cleDuChoix('brigitte')]: 'oui' });
 		await ch.cocher(choix('brigitte'), false);
 		expect(await dites()).toEqual({ ...reste, [CLE_TEMPS]: 'essentiel' });
@@ -76,7 +86,7 @@ describe('une case', () => {
 	it('sans temps choisi, une app neuve : la case s’écrit par-dessus les quatre', async () => {
 		stockage.set('seuil-depart', 'quatre');
 		await ch.cocher(choix('courtes'), true);
-		expect(await dites()).toEqual({ [cleDuChoix('courtes')]: 'oui' });
+		expect(await dites()).toEqual({ [cleDuChoix('courtes')]: 'oui', [cleDuChoix('particulieres')]: 'non' });
 		expect(stockage.has('seuil-habituel')).toBe(false);
 	});
 	it('qui avait déjà l’app : décocher écrit cette case, et rien d’autre', async () => {
@@ -92,6 +102,28 @@ describe('une case', () => {
 		const r = await db.programme.get('prog:brigitte');
 		expect(r).toMatchObject({ id: 'prog:brigitte', duree: 12 });
 		expect(r).not.toHaveProperty('actif');
+	});
+});
+
+describe('« Les petites prières » coupées en deux', () => {
+	const [COURTES, PARTICULIERES] = [cleDuChoix('courtes'), cleDuChoix('particulieres')];
+	it('décocher l’une garde l’autre, pour qui avait les deux', async () => {
+		await ch.choisirNiveau('tout');
+		await ch.cocher(choix('courtes'), false);
+		expect(await dites()).toEqual({ [CLE_TEMPS]: 'tout', [COURTES]: 'non', [PARTICULIERES]: 'oui' });
+		await ch.choisirNiveau('tout');
+		await ch.cocher(choix('particulieres'), false);
+		expect(await dites()).toEqual({ [CLE_TEMPS]: 'tout', [PARTICULIERES]: 'non' });
+	});
+	it('un compte réglé avant la coupure revient tel quel, dans un sens comme dans l’autre, et rien ne s’y ajoute', async () => {
+		const le = '2027-01-01T10:00:00.000Z';
+		const compte = { date: le, vu: true, etape: 7, reponses: { [CLE_TEMPS]: { v: 'plus', le }, [COURTES]: { v: 'non', le } } };
+		const neuf = { date: le, reponses: {} };
+		for (const p of [rep.fusionnerReponses(compte, neuf), rep.fusionnerReponses(neuf, compte), rep.fusionnerReponses(compte, compte)]) {
+			expect(p?.reponses).toEqual(compte.reponses);
+			expect(rep.reponsesDuJour(p, '2027-01-03')).toEqual({ [CLE_TEMPS]: 'plus', [COURTES]: 'non' });
+		}
+		expect(await dites()).toEqual({});
 	});
 });
 

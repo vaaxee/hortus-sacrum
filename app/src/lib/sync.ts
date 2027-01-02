@@ -30,6 +30,7 @@ import { mettreIntentionDeCote, poserIntentionEnAttente, reprendreBrouillons, re
 import { lireIntentions } from './intentions.ts';
 import { habitsActifs } from './habits.ts';
 import { franceActive } from './propre-de-france.ts';
+import { siegeVacant } from './siege-vacant.ts';
 import { reunirCombats } from './examen/carnet.ts';
 import * as intime from './intime.ts';
 import { fondre, noteLibre } from './notes-libres.ts';
@@ -341,6 +342,7 @@ function refleter(k: string, valeur: string | null) {
 	else if (k === 'hs-eglise') eglise.set(valeur === 'oui');
 	else if (k === 'hs-habits') habitsActifs.set(valeur !== 'non');
 	else if (k === 'calendrier-france') franceActive.set(valeur !== 'non');
+	else if (k === 'siege-vacant') siegeVacant.set(valeur !== 'non');
 }
 
 /** L'écran suit tous les réglages locaux qu'une sauvegarde vient de poser. */

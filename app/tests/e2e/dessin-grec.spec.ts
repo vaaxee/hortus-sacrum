@@ -175,7 +175,7 @@ test('grecque : le tapis, les bandes et le bandeau des moments sont les mêmes v
 	expect(barres.droit).toBe('none');
 	expect(Math.abs(barres.g - barres.d)).toBeLessThanOrEqual(0.5);
 	// les bandes de fleurs : parties du milieu, elles finissent des deux côtés sur une fleur entière
-	await page.goto('/devotions');
+	await page.goto('/examen');
 	const bande = page.locator('svg.bande.fleurs').nth(1);
 	await expect(bande).toBeVisible();
 	const b = await bande.evaluate((e) => {
