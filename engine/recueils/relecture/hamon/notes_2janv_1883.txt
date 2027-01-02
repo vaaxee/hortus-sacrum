@@ -1,0 +1,7 @@
+# Quatre notes illisibles sur les scans de l'app, lues sur l'image d'une autre édition : Paris, V. Lecoffre, 1883, 15e éd., t. I, p. 267 ;
+# t. II, p. 46, 133 et 405 (bibliotheque-catholique.com, PDF p. 341 ; 118, 205, 477). Accord de l'utilisateur du 2 janvier 2027.
+# La ponctuation de l'édition livrée est gardée ; seul ce qui manquait est repris.
+(Joan., …, 33.)	(Joan., I, 33.)
+(III Imit., …, 1.)	(III Imit., I, 1.)
+Nihilum rebelle in Deum ar…	Nihilum rebelle in Deum armatum.
+sed non ut lex tua. (Ps. CXVIII, ….)	sed non ut lex tua. (Ps. CXVIII, 85.)

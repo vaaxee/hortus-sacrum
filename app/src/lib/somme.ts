@@ -10,6 +10,15 @@ import { db } from './db.ts';
 export interface Bilingue {
 	la: string;
 	fr: string;
+	/** Là où le livre imprime autre chose que le latin : le mot imprimé reste, la note le dit (engine/somme/notes_latin.tsv). */
+	notes_latin?: NoteLatin[];
+}
+export interface NoteLatin {
+	/** Mots du livre, tels quels dans « fr ». */
+	livre: string;
+	/** Mots du latin, tels quels dans « la » (sans les astérisques de l'italique). */
+	latin: string;
+	sens: string;
 }
 export interface Article {
 	ref: string;

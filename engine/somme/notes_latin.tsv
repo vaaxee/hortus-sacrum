@@ -1,0 +1,52 @@
+# Fautes du livre qui changent le sens (les deux éditions les portent) : le mot imprimé reste, une note dit ce que porte le latin.
+# Décision de l'utilisateur, 2 janvier 2027 : « garder, avec une note ». Tableau : docs/audits/SOMME_FRANCAIS_LATIN_2027-01-02.md
+# tome, page du scan de 1880, question, article (0 : prologue), partie (ti, objN, sc, co, repN, pro), mots du livre, mots du latin, sens (audit, mot pour mot)
+2	456	51	1	obj3	que dans l’animal	quam in animabus	que dans l’ame
+2	477	53	1	sc	descendit aux enfers après la résurrection	secundum animam, descendit ad Inferos	descendit aux enfers selon son ame
+2	490	53	3	rep3	quand le temps est discret	Si autem tempus motus Angeli sit continuum	quand le temps est continu
+2	565	58	7	obj2	Si donc la connoissance vespertinale ne différoit pas de la connoissance matutinale	si cognitio vespertina esset alia a matutina	si elle en différoit
+2	600	61	2	obj1	Il paroît que les anges n’ont pas été créés par Dieu de toute éternité	Videtur quod Angelus sit productus a Deo ab aeterno	qu’ils ont été créés de toute éternité
+2	686	64	3	rep3	révèle dans le supplice la bonne volonté	attestatur bonitati naturae	révèle la bonne nature
+3	11	65	0	pro	des eaux qui étoient au-dessus;	ab aquis quae sunt sub firmamento	des eaux au-dessous
+3	31	66	1	rep5	l’Ecriture nomme le ciel et la terre	nominat terram et aquam	nomme la terre et l’eau
+3	32	66	1	rep5	que le feu ait été représenté par le feu	ignem vero intellexerit significari per caelum	le feu représenté par le ciel
+3	50	67	3	co	aucune forme substantielle n’est pas sensible par elle-même	nulla forma substantialis est per se sensibilis	aucune n’est sensible
+3	86	70	2	obj5	La lune ne préside pas à la nuit quand elle est pleine	luna non praeest nocti quando est prima	quand elle est nouvelle ; créée nouvelle
+3	97	71	1	rep4	entre les animaux célestes et aquatiques	inter terrestria et aquatica animalia	terrestres et aquatiques
+3	108	73	2	co	il est dit s’être reposé dans ses œuvres	non dicitur quod in suis operibus requievit	s’être reposé de ses œuvres, non dans ses œuvres
+3	164	76	3	obj3	on est animal par l’ame nutritive	est enim animal per animam sensitivam	par l’ame sensitive
+3	180	76	6	sc	l’accident est postérieur à la puissance	accidens est posterius substantia	à la substance
+3	206	77	5	rep3	produit par l’être sensible	exit a sentiente	par l’être qui sent
+3	231	78	4	co	La puissance sensitive étant dans l’acte de l’organe corporel	cum potentia sensitiva sit actus organi corporalis	étant l’acte de l’organe
+3	239	79	2	obj1	L’intellect est sans doute complètement passif sous le rapport de la matière	Patitur enim unumquodque secundum materiam	toute chose est passive selon la matière
+3	249	79	4	co	en traitant de l’acte possible	cum de intellectu possibili ageretur	de l’intellect possible
+3	266	79	9	rep1	Toute sorte de participation suffit	secundum quamcumque rationem partitionis	toute sorte de partage (partition)
+3	284	80	2	rep2	L’appétit naturel	appetitus intellectivus	l’appétit intellectif
+3	306	82	4	rep1	ces puissances s’excluent réciproquement	hae potentiae suis actibus invicem se includunt	s’incluent
+3	327	84	2	obj1	par les images des corps le saint docteur entend les corps eux-mêmes	per similitudines corporum corpora intelligit	l’ame connoît les corps par leurs images
+3	336	84	4	co	Ces formes, dans son opinion, participent à la fois de la nature de l’ame et de la matière corporelle	Has ergo formas separatas ponebat participari et ab anima nostra, et a materia corporali	c’est l’ame et la matière qui participent des formes
+3	340	84	5	ti	les êtres immatériels	res materiales	les choses matérielles
+3	340	84	5	obj1	les êtres immatériels	res materiales	les choses matérielles
+3	343	84	5	co	toutes les choses ne sont pas connues dans les raisons éternelles	non sic intellexerit omnia cognosci in rationibus aeternis, vel in incommutabili veritate, quasi ipsae rationes aeternae videantur	elles y sont connues, mais non comme si l’on voyoit ces raisons mêmes
+3	372	85	3	co	quelqu’un qui sait une chose distinctement est encore en puissance	qui scit aliquid indistincte, adhuc est in potentia	qui la sait indistinctement
+3	387	85	8	sc	l’indivisible nous est connu par abstraction	indivisibile monstratur sicut privatio	par privation
+3	397	86	3	co	les raisons universelles des choses sensibles	rationes universales scibilium	des choses qu’on peut savoir (scibilium)
+3	411	87	3	rep2	l’acte et la perfection de la nature intelligible	actus et perfectio naturae intellectae materialis	de la nature matérielle connue
+3	419	88	1	co	les moyens qui conduisent à la fin d’une espèce	finem alicuius speciei ut in paucioribus consequantur ea quae continentur sub specie	les êtres de l’espèce, qui atteindroient rarement leur fin
+3	421	88	1	rep2	abstraction faite des images	a phantasmatibus abstractis	les ressemblances tirées (abstraites) des images
+3	445	89	6	rep3	non d’une manière juste, c’est-à-dire, purement par plaisir	non iuste, idest delectabiliter	non justement, c’est-à-dire avec plaisir (ce qui manque, c’est le plaisir)
+3	448	89	8	obj1	que Moïse les avertisse	ut testificetur illis	pas de nom ; dans l’Evangile, c’est Lazare
+3	459	90	4	obj1	le corps a pour fin l’ornement	corpus autem factum est in fine ornatus	le corps fut fait à la fin de l’œuvre d’ornement
+3	461	90	4	co	a été produite à part dans les œuvres des six jours	in operibus sex dierum sunt producta	« à part » n’est pas dans le latin et va contre la suite
+3	468	91	2	rep2	être engendrés par l’influence d’un corps céleste	generari per solam virtutem caelestis corporis	par la seule vertu d’un corps céleste
+3	474	91	4	obj5	ne fut pas faite avant le corps	fuit facta ante corpus	fut faite avant le corps
+3	484	92	3	rep1	et s’il n’y a qu’un agrandissement dans les dimensions	absque additione, nisi per hoc quod maiores dimensiones accipiat	sans addition, sinon en ce qu’elle reçoit de plus grandes dimensions
+3	505	93	6	rep4	ni dans la vision intellectuelle	neque in spirituali	ni dans la vision spirituelle (par images)
+3	505	93	7	obj1	selon que nous dirigeons notre être et notre connoissance	id esse ac nosse diligimus	selon que nous aimons notre être et notre connoissance
+3	508	93	7	rep3	ne sont pas seulement trois puissances	non sunt tres vires	ne sont pas trois puissances
+3	510	93	8	co	n’est pas spécifiquement la même chose que l’amour	nec idem specie amor	l’amour non plus n’est pas de même espèce
+3	512	93	8	rep3	la mémoire, la connoissance et l’amour de Dieu n’existent en nous que par un don de la grace	meritoria Dei cognitio et dilectio non est nisi per gratiam	la connoissance et l’amour méritoires
+3	519	94	1	co	son incommunicable vérité	ipsa incommutabili veritate	de sa vérité immuable
+3	528	94	4	co	fuite naturelle du péché	devitatio tranquilla peccati	fuite tranquille du péché
+3	536	95	3	sc	revêtu de charité	claritate splendidum	resplendissant de clarté
+3	537	95	3	co	quoique le péché, la douleur et la misère répugnent également	perfectioni enim primi status repugnat tam dolor, quam culpa et miseria	car le péché, la douleur et la misère répugnent

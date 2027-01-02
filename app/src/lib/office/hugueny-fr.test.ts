@@ -88,7 +88,7 @@ describe('Hugueny, mot pour mot', () => {
 	});
 });
 
-describe('coquilles du livre : quatre-vingt-cinq corrigées à l’écran (accords du 1er janvier 2027), gardées dans la donnée', () => {
+describe('coquilles du livre : cent onze corrigées à l’écran (accords des 1er et 2 janvier 2027), gardées dans la donnée', () => {
 	/** [imprimé, montré, pages] ; liste et raisons : docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md. */
 	const COQUILLES: [string, string, string][] = [
 		['notre puissance', 'votre puissance', '245'],
@@ -178,7 +178,35 @@ describe('coquilles du livre : quatre-vingt-cinq corrigées à l’écran (accor
 		['par oû', 'par où', 'V, 21'],
 		['la poussière de la terre.', 'la poussière de la terre. »', 'V, 23'],
 		['Ellasor', 'Ellasar', 'V, 25'],
-		['en tes mains .»', 'en tes mains. »', 'V, 27']
+		['en tes mains .»', 'en tes mains. »', 'V, 27'],
+		// Saints du 14 au 31 janvier : fascicule des saints, page
+		['plus tard fut préposé', 'plus tard, fut préposé', 'II, 5'],
+		['que, Lucine', 'que Lucine', 'II, 12'],
+		['que ce fut celui', 'que ce fût celui', 'II, 24'],
+		["jusqu'à ce qu'il rendit son âme", "jusqu'à ce qu'il rendît son âme", 'II, 30'],
+		['les chants raisonnent', 'les chants résonnent', 'II, 34'],
+		['à lui seul, que je garde', 'à lui seul que je garde', 'II, 35'],
+		['sa bouche, le miel', 'sa bouche le miel', 'II, 35'],
+		['Martyre. qui présageait', 'Martyre, qui présageait', 'II, 35'],
+		['Ecoutez, Seigneur, nos supplications', 'Écoutez, Seigneur, nos supplications', 'II, 43'],
+		['il les conduisit enchaînés', 'il les conduisît enchaînés', 'II, 55'],
+		['Seigneur que voulez-vous', 'Seigneur, que voulez-vous', 'II, 55'],
+		['aux prêtres pour être punis.', 'aux prêtres pour être punis. »', 'II, 58'],
+		['Marc Antoine et de', 'Marc Antonin et de', 'II, 65'],
+		['le dix des Calendes de Février', 'le six des Calendes de Février', 'II, 69'],
+		// Épiphanie : fascicule du temps, page
+		['apportetont', 'apporteront', 'III, 6'],
+		["vénus l'adorer", "venus l'adorer", 'III, 23'],
+		['ofrent', 'offrent', 'III, 38'],
+		["apportant l'or, de l'encens et publiant", "apportant l'or, l'encens et publiant", 'III, 41'],
+		['lui à départie', 'lui a départie', 'III, 83'],
+		['Soyez aimant sans', 'Soyez aimants sans', 'III, 85'],
+		["d'Hérode ils sont", "d'Hérode, ils sont", 'III, 129'],
+		['ne veut par le', 'ne veut pas le', 'III, 132'],
+		["dit-il d'être", "dit-il, d'être", 'III, 132'],
+		['femme paienne', 'femme païenne', 'III, 154'],
+		['mari paien', 'mari païen', 'III, 154'],
+		["l'avait intitué", "l'avait institué", 'III, 170']
 	];
 	/** Le français seul : les clés sont le latin (« Cain », « Heber », « non despérent »). */
 	const montre = Object.values(heures)
@@ -199,7 +227,7 @@ describe('coquilles du livre : quatre-vingt-cinq corrigées à l’écran (accor
 		const changees = pieces.filter((p) =>
 			p.a_l_ecran?.some(([a]) => COQUILLES.some(([c]) => a.includes(c.replace(/.*(?=votre Martyre)/, ''))))
 		);
-		expect(changees).toHaveLength(101);
+		expect(changees).toHaveLength(128);
 		const sansAlleluia = (p: (typeof pieces)[number]) =>
 			!/allel/i.test(p.la) && p.a_l_ecran!.every(([a, b]) => a.replace(', alléluia', '') === b && a !== b);
 		const reste = pieces.filter((x) => !changees.includes(x) && x.a_l_ecran);
@@ -211,14 +239,17 @@ describe('coquilles du livre : quatre-vingt-cinq corrigées à l’écran (accor
 		expect(pieces.find((p) => p.la.startsWith('Tu Rex glóriæ'))?.a_l_ecran).toBeUndefined();
 	});
 
+	it('II des saints, 57, « ce qui arrive en Paul » : laissé tel quel, peut être un présent voulu', () =>
+		expect(montre).toContain('ce qui arrive en Paul'));
+
 	it('IV, 167, « véritable bonheur » pour *veri honóris* : laissé tel quel, peut être une traduction libre', () =>
 		expect(montre).toContain('véritable bonheur'));
 
-	it('trois mots du latin suivent le bréviaire imprimé (engine/office/corrections_latin.json), et leur français est en regard', () => {
+	it('huit endroits du latin suivent le bréviaire imprimé (engine/office/corrections_latin.json), et leur français est en regard', () => {
 		const { corrections } = lire<{ corrections: { do: string; livre: string }[] }>('../../engine/office/corrections_latin.json');
-		const matines = ['01-24', '01-31', '02-07'].flatMap((d) => couples(d, 'Matines'));
+		const matines = ['01-18', '01-24', '01-29', '01-31', '02-07'].flatMap((d) => couples(d, 'Matines'));
 		const mots = corrections.filter((c) => !c.do.startsWith('S. '));
-		expect(mots).toHaveLength(3);
+		expect(mots).toHaveLength(8);
 		for (const c of mots) {
 			expect(matines.filter(([la, fr]) => la.includes(c.livre) && fr)).toHaveLength(1);
 			expect(matines.some(([la]) => la.includes(c.do))).toBe(false);
