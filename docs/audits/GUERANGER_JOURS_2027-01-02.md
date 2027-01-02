@@ -35,8 +35,6 @@ fois) et 83 appels « [1] » qui ne menaient à rien.
 Le samedi avant la Septuagésime (« Suspension de l'Alleluia ») n'a pas de code au calendrier : sa lecture suit celle du dimanche, sous son titre.
 
 ## Ce qui reste
-- **Textes du livre encore absents de l'app**, jamais découpés ou perdus à la lecture automatique : le jour de Noël (t. II), la semaine de Pâques et le
-  dimanche de Quasimodo (t. VII), la Fête-Dieu, son octave et le Sacré-Cœur (t. X), les 2e et 9e dimanches après la Pentecôte. À relire sur l'image.
-- T. I, samedi de la première semaine de l'Avent : le début manque (la lecture commence au français de l'hymne).
-- T. XV : la fête de la Dédicace des églises (dimanche après l'octave de la Toussaint) reste à la suite du 8 novembre.
+- Textes absents (Noël, semaine de Pâques, Quasimodo, Fête-Dieu, Sacré-Cœur, 2e et 9e dimanches après la Pentecôte), début du samedi de la première
+  semaine de l'Avent, Dédicace des églises : **faits** le même jour, voir `GUERANGER_ABSENTS_2027-01-02.md`.
 - Saint Laurent et saint Louis gardent des mots abîmés par la lecture automatique (voir `GUERANGER_COLONNES_2026-12-30.md`).

@@ -29,11 +29,7 @@ describe('Guéranger : chaque jour a sa lecture', () => {
 					.map((x) => `${v + 1} ${e.cle} ${x}`)
 			)
 		);
-		expect(colles).toEqual([
-			'3 D:01-06 VI JANVIER.',
-			// fête sans date fixe, gardée à la suite de l'octave de la Toussaint
-			'15 D:11-08 LE DIMANCHE APRÈS L’OCTAVE DE LA TOUSSAINT.'.replace('’', "'")
-		]);
+		expect(colles).toEqual(['3 D:01-06 VI JANVIER.']);
 	});
 	it('l’index mène à chaque lecture, sous sa clé', () => {
 		const vues = new Set<string>();
@@ -59,6 +55,7 @@ describe('Guéranger : chaque jour a sa lecture', () => {
 			return r.length ? entree(r[0]).titre : '';
 		};
 		for (const [date, t] of [
+			['2026-12-25', 'Le saint jour de Noël'],
 			['2027-01-17', 'Le Deuxième Dimanche après l’Épiphanie'],
 			['2027-01-24', 'Le Dimanche de la Septuagésime'],
 			['2027-02-01', 'Saint Ignace'],
@@ -67,9 +64,15 @@ describe('Guéranger : chaque jour a sa lecture', () => {
 			['2027-02-21', 'Le Deuxième Dimanche de Carême'],
 			['2027-03-07', 'Le Quatrième Dimanche de Carême'],
 			['2027-03-23', 'Le Mardi Saint'],
+			['2027-03-29', 'Le Lundi de Pâques'],
+			['2027-04-03', 'Le Samedi de Pâques'],
+			['2027-04-04', 'Le Dimanche de Quasimodo'],
+			['2027-04-06', 'Le Mardi de la deuxième semaine après Pâques'],
 			['2027-04-14', 'Le Troisième Dimanche après Pâques. Le Patronage de saint Joseph'],
 			['2027-04-25', 'Saint Marc'],
 			['2027-05-03', 'L’Invention de la Sainte Croix'],
+			['2027-05-27', 'La Fête du Très Saint Sacrement'],
+			['2027-06-04', 'La Fête du Sacré-Cœur de Jésus'],
 			['2027-07-01', 'La Fête du Précieux Sang'],
 			['2027-08-10', 'Saint Laurent'],
 			['2027-08-16', 'Saint Joachim'],
@@ -84,5 +87,18 @@ describe('Guéranger : chaque jour a sa lecture', () => {
 			['2027-11-25', 'Sainte Catherine']
 		])
 			expect(titre(date).startsWith(t.replaceAll('’', "'")), `${date} : ${titre(date)}`).toBe(true);
+	});
+	it('les textes repris des transcriptions suivent le livre (corrections vues sur l’image)', () => {
+		const corps = (cle: string) => entree(index[cle][0]).corps;
+		expect(corps('D:12-25')).toContain("à l'heure de minuit, la Vierge a senti que le moment suprême est arrivé");
+		expect(corps('D:12-25')).toContain('des enfants de saint François, des héros de la pauvreté');
+		expect(corps('T:Pasc1-3')).toContain('Que la tristesse fasse place à la joie');
+		// la messe et les vêpres du Sacré-Cœur, absentes de la transcription, recopiées du livre
+		expect(corps('T:Pent02-5')).toContain("C'est bien du Cœur de l'Homme-Dieu qu'elle est née.");
+		// la Dédicace des églises a sa lecture
+		expect(index['D:11-09'].map((r) => entree(r).titre)).toEqual([
+			'La Dédicace de la Basilique du Très Saint Sauveur',
+			'La Fête de la Dédicace des églises'
+		]);
 	});
 });
