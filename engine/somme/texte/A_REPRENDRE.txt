@@ -132,3 +132,9 @@ Blancs rétablis : 295 « rationnelle,puisque » ; 301 « bien,dont » ; 303, 31
 Trait d'union de fin de ligne absent, rétabli : 302 « con / siste ».
 Fautes corrigées dans l'app d'après 1855 : 268, 276, 279, 311. Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 79 à 83 ».
 Marques : « § » 273 (numéro omis) ; « ¤ » 309 « De ce que nous venons de dire » (réponse sans numéro).
+
+Iª q. 84-86, pages 322 à 401 du tome III (texte/t3/). Rien d'illisible. Lettres abîmées en 1880, lues sur 1855 : 333, 341, 354, 369, 373, 375, 380, 392, 393.
+Blancs rétablis d'après 1855 : 324 « sanceim matérielle » ; 340 « Ep ître », « Romains,il » ; 347 « etqu'elles ». Trait d'union de fin de ligne absent, rétabli : 345 « saint Au / gustin ».
+Traits d'union sans espaces : 328, 333, 337, 343-362, 394, 399, 401.
+Faute corrigée dans l'app d'après 1855 : 392. Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 84 à 86 ».
+Marques : « ¤ » 343, 385, 391, 397 (réponse sans numéro ou qui en réunit plusieurs).

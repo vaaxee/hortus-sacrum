@@ -104,7 +104,7 @@ describe('Somme : données', () => {
 							: /^(Mais,?|D’une autre part,|A tout cela nous opposons|Saint Augustin,? (prouve )?au contraire,?) /
 					);
 				expect(a.reponses[0].fr, a.ref).toMatch(
-					/^(Je r[ée]ponds? aux |Il est facile maintenant de répondre aux objections|On peut répondre aux arguments de deux manières|Ces principes renferment la réponse aux objections|Je réponds arguments |Ces observations|Restent quelques appropriations|De là résulte clairement la réponse aux objections|A ces arguments, je réponds : |1° Le jour même |Par cette démonstration se trouvent résolues |Ces réflexions (donnent|renferment) la réponse)/
+					/^(Je r[ée]ponds? aux |Il est facile maintenant de répondre aux objections|On peut répondre aux arguments de deux manières|Ces principes renferment la réponse aux objections|Je réponds arguments |Ces observations|Restent quelques appropriations|De là résulte clairement la réponse |Ce que nous avons dit renferme clairement la réponse |La réponse au premier argument ressort évidemment |A ces arguments, je réponds : |1° Le jour même |Par cette démonstration se trouvent résolues |Ces réflexions (donnent|renferment) la réponse)/
 				);
 				expect(a.objections.length, a.ref).toBe(a.objections.filter((o) => o.la).length);
 				expect(a.pages.fr[0]).toBeLessThanOrEqual(a.pages.fr[1]);
@@ -141,7 +141,7 @@ describe('Somme : données', () => {
 	});
 
 	it("fautes d'impression : chaque correction est faite une fois, à sa page, et la forme de 1880 n'est plus dans le texte", () => {
-		expect(coquilles).toHaveLength(307);
+		expect(coquilles).toHaveLength(308);
 		for (const c of coquilles) {
 			const q = questions[c.question - 1];
 			const ou = `t. ${c.tome}, p. ${c.page} : ${c.f1880}`;
