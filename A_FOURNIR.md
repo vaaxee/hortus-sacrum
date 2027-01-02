@@ -18,10 +18,11 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
 | 7 | Propre de France | **Oui, sans diocèse particulier** (décision du 1er janvier 2027, qui remplace l'abandon du 12 novembre). `docs/conception/PROPRE_DE_FRANCE.md`. | Montré dans l'app. Textes manquants : voir « Propre de France », plus bas. |
 
 ## Restent ouverts
-- **Hamon, quatre notes de bas de page abîmées (26 déc. ; il y en avait huit)** : le scan de Google Livres y est illisible ; l'app met « … ». À fournir : une
-  autre copie ou une photo de ces pages (numéro de l'image dans le PDF) : t. 2, p. 350 et 398 ; t. 3, p. 35 et 436. Les quatre
-  autres (t. 1, p. 197 et 377 ; t. 2, p. 28 et 215) ont été lues le 2 janv. 2027 dans l'édition Lecoffre de 1883, t. I et II ; il faudrait ses
-  tomes III et IV, absents de bibliotheque-catholique.com. Détail : `docs/audits/NOTES_HAMON_2026-12-26.md`.
+- **Hamon, quatre notes de bas de page abîmées** : t. 2, p. 350 et 398 ; t. 3, p. 35 et 436 ; l'app met « … ». **Cherché le
+  2 janv. 2027, sans résultat** : les t. 2 et 3 de bibliotheque-catholique.com (rubrique catéchisme) portent les mêmes
+  images que les scans de l'app ; son édition de 1883 n'a que les t. I et II (quatre autres notes y ont été lues) ;
+  archive.org n'a pas d'autre édition française ; Google Livres (d'autres tirages, 1875-1883) refuse l'accès automatique.
+  À réessayer plus tard. Détail : `docs/audits/NOTES_HAMON_2026-12-26.md`.
 - **Supplique de la Médaille miraculeuse (25 déc.)** : aucune édition d'avant 1955 trouvée pour
   `utilisateur:supplique-medaille-miraculeuse`, ni pour l'usage du 27 de chaque mois. Cherché : plein texte d'archive.org en
   français, italien, espagnol et anglais ; pages modernes (le texte y circule en italien, sans source ni date). **Non
@@ -498,14 +499,15 @@ En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux
 - **Saints encore montrés par une image plate**, faute de peinture réaliste libre : Antoine abbé, Catherine de Sienne, Côme et
   Damien, Simon et Jude, Jacques le Mineur, Matthias, Barnabé, Blaise, Clément, Vincent, Bernardin, Thomas Becket, la Toussaint.
 
-### Guéranger, t. XIV, p. 270 : trois mots perdus (26 décembre 2026)
-Notre-Dame des Sept Douleurs (D:09-15), commentaire : une bande de la page manque au scan, et l'autre exemplaire consulté
-n'a pas permis de les lire. Marqués « […] » dans l'app : « union sublime […] Père », « même Fils […] sa virginité », « bien
-aussi […] Marie ». À fournir : une photo de la page 270 du t. XIV (Paris et Poitiers, H. Oudin), ou une autre numérisation.
+### ~~Guéranger, t. XIV, p. 270 : trois mots perdus~~ — fait (2 janv. 2027)
+Notre-Dame des Sept Douleurs : « union sublime **au** Père », « même Fils **de** sa virginité », « bien aussi **à** Marie »,
+lus dans la transcription d'abbe-pivert.com (le bord droit manque à la seule numérisation ; canadienfrancais.org en est
+tiré). Script : `engine/recueils/relecture/gueranger/trous/t14_p270.py`.
 
-### Guéranger, t. XI, p. 232-233 : deux pages absentes du scan (30 décembre 2026)
-Les deux pages manquent à la numérisation suivie : une oraison s'y arrête au milieu d'un mot (« … ubertatis suæ fruc- », « qu'elle ait »).
-Laissé tel quel. À fournir : une photo de ces deux pages, ou une autre numérisation du t. XI.
+### ~~Guéranger, t. XI, p. 232-233 : deux pages absentes du scan~~ — fait (2 janv. 2027)
+Reprises de la 6e édition (Paris, H. Oudin, 1890, archive.org `lanneliturgique00fromgoog`, p. 210-211) ; le neuvième
+dimanche, collé à la suite du huitième, en est ôté (il a sa propre lecture). Le livre coupe la préface latine sur
+« supernis civitatibus meream » : gardé. Script : `engine/recueils/relecture/gueranger/trous/t11_p232.py`.
 
 ### Prière à saint Michel de l'Enchiridion, n° 446 (26 décembre 2026)
 Concédée en italien (« O principe gloriosissimo delle milizie celesti », 500 jours). À trouver : une **traduction française
@@ -575,17 +577,20 @@ Dans ce même n° 477, l'édition imprime « ô puissances ennemies », sans ver
 Office du vendredi, hymne (`breviaire-sc:office-vendredi`) : « Je vous salue, Cour de Jésus, soulagement des affligés » est sans doute une
 faute de lecture pour « Cœur ». Le PDF (13e éd., Nancy, Librairie Notre-Dame, imprimatur 1883) n'est pas sur le serveur de travail, et
 aucune copie n'a été trouvée (archive.org, bibliotheque-catholique.com, recherche web ; Gallica et Google Livres refusent l'accès
-automatique). Le texte n'est pas touché. À fournir : une photo de cette page (PDF, p. 101-114).
+automatique). Le texte n'est pas touché. **Cherché de nouveau le 2 janv. 2027, sans résultat** : un exemplaire est numérisé à la
+Bibliothèque d'État de Bavière (notice de la Deutsche Digitale Bibliothek), mais son site refuse la lecture automatique ; celui de
+Lyon passe par Google Livres (captcha) ; Numelyo est hors ligne jusqu'en 2027.
 
 Autres fautes de lecture probables des sept offices et des prières du même livre, à voir sur le PDF entier (« magrâce », « leurfaire »,
-« HMNNE », « êtrepetit », « aimepeutil », « iljouit »…) : liste dans `docs/audits/COQUILLES_BIBLIOTHEQUE_2026-12-29.md`. À fournir : le PDF.
+« HMNNE », « êtrepetit », « aimepeutil », « iljouit »…) : liste dans `docs/audits/COQUILLES_BIBLIOTHEQUE_2026-12-29.md`.
 
 ## Mois de saint Joseph : un mot effacé (30 déc. 2026)
 
 Lefebvre, *Mois de saint Joseph*, Paris, 1890, p. 137, onzième jour : « … les conditions des divines promesses ; […] d'autre part, elle bannit les
 craintes ». Un mot très court est effacé en fin de ligne sur le scan d'archive.org (`moisdesaintjosep00lefe`). Aucun autre exemplaire
-numérisé trouvé (archive.org, recherche web ; HathiTrust refuse l'accès automatique, Google Livres à réessayer). À fournir : une photo de cette page ;
-la p. 148, dont la marge droite est coupée, servirait aussi de contrôle.
+numérisé trouvé (archive.org, recherche web ; HathiTrust refuse l'accès automatique). **Cherché de nouveau le 2 janv. 2027, sans
+résultat** : l'édition de 1869 (Paris, Putois-Cretté) n'est que sur Google Livres, qui refuse (captcha). La p. 148, dont la marge
+droite est coupée, reste aussi à contrôler.
 
 ## Martyrologe romain : éloges sans français ou sans texte (29 déc. 2026)
 
