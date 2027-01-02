@@ -1084,3 +1084,9 @@ cas de vacance du Siège Apostolique ou du siège épiscopal, on omet le verset 
 `app/src/lib/siege-vacant.ts` ; Profil › L'application › Calendrier pour le remettre. Aucun texte effacé. Le verset de l'évêque n'est pas
 touché. Reste à décider : « Orémus pro Pontífice nostro N. » des litanies des Saints (25 avril et Rogations, à Laudes), et les autres prières
 de l'app qui nomment le pape.
+
+## Le questionnaire pour tous (2 janv. 2027, branche `claude/questions-pour-tous`)
+
+Les cases de goût ne se cochent plus chez un nouveau ; « Les petites prières » sont deux cases ; les prières plus particulières attendent
+derrière « En voir d'autres » ; une seule question sur ce que l'on porte. Rien ne change pour qui a déjà l'app, même après reprise ou
+synchronisation. Détail et mécanisme : `docs/conception/QUESTIONNAIRE_2027-01.md`, § 6. La suite (nouvelles prières) : seconde PR.

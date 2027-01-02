@@ -8,8 +8,8 @@ import { CALENDRIER, corps, PLAN, PROGRAMME } from '../programme/donnees-de-test
 import { journee } from '../programme/journee.ts';
 import type { ProfilReponses } from '../reponses.ts';
 import { contour, decoupe, embrasure, HAUTEUR, LARGEUR, perce, rameaux } from './arche.ts';
-import { aReprendre, FINI, jamaisVu } from './etat.ts';
-import { changements, jourEtMois, neuvaineAvant, QUESTIONS, questionsPosees } from './parcours.ts';
+import { aReprendre, COMMENCE, enCours, FINI, jamaisVu } from './etat.ts';
+import { changements, jourEtMois, neuvaineAvant, OBJETS, QUESTIONS, questionsPosees, reponseObjet } from './parcours.ts';
 
 const LE = '2026-12-27T08:00:00.000Z';
 const profil = (reponses: Record<string, string>, reste: Partial<ProfilReponses> = {}): ProfilReponses => ({
@@ -22,8 +22,8 @@ const ILLUSTRATIONS = JSON.parse(readFileSync('../data/programme/illustrations.j
 };
 
 describe('les questions', () => {
-	it('six rangs, dans l’ordre, sans trou', () => {
-		expect([...new Set(QUESTIONS.map((q) => q.numero))]).toEqual([1, 2, 3, 4, 5, 6]);
+	it('trois rangs, dans l’ordre, sans trou', () => {
+		expect([...new Set(QUESTIONS.map((q) => q.numero))]).toEqual([1, 2, 3]);
 		expect(QUESTIONS.map((q) => q.numero)).toEqual([...QUESTIONS.map((q) => q.numero)].sort((a, b) => a - b));
 	});
 	it('chaque question montre une œuvre ancienne déjà livrée, en couleur, créditée', () => {
@@ -42,18 +42,38 @@ describe('les questions', () => {
 			expect(page, q.id).toContain(q.titre.replace(/\u00a0/g, ' '));
 			for (const c of q.choix ?? []) expect(page, `${q.id} : ${c.nom}`).toContain(`>${c.nom}<`);
 		}
+		// un objet : la même clé, et une valeur que le Profil sait montrer
+		for (const o of OBJETS) {
+			expect(page, o.id).toContain(`valeur('${o.id}')`);
+			expect(page, o.id).toContain(`value="${o.v}"`);
+			expect(
+				ILLUSTRATIONS.oeuvres.some((x) => x.id === o.oeuvre),
+				o.id
+			).toBe(true);
+		}
+	});
+	it('un objet coché puis décoché rend la réponse d’avant ; décocher n’est pas dire « non »', () => {
+		const [carmel, medaille] = OBJETS;
+		expect(reponseObjet(medaille, true, '')).toBe('oui');
+		expect(reponseObjet(medaille, false, '')).toBe('');
+		expect(reponseObjet(medaille, false, 'oui')).toBe('');
+		expect(reponseObjet(medaille, true, 'non')).toBe('oui');
+		expect(reponseObjet(medaille, false, 'non')).toBe('non');
+		expect(reponseObjet(carmel, true, '')).toBe('porte');
+		expect(reponseObjet(carmel, true, 'impose')).toBe('impose');
+		expect(reponseObjet(carmel, false, 'inconnu')).toBe('inconnu');
 	});
 	it('rien n’est dit obligatoire : le mot ne paraît que nié', () => {
 		for (const q of QUESTIONS)
-			for (const t of [q.aide, ...(q.choix ?? []).map((c) => c.effet ?? '')])
+			for (const t of [q.aide, ...(q.choix ?? []).map((c) => c.effet ?? ''), ...OBJETS.flatMap((o) => [o.effet, o.quoi])])
 				for (const m of t.matchAll(/obligatoires?|exigée?s?/g))
 					expect(t.slice(0, m.index), `${q.id} : ${t}`).toMatch(/(non|n’est|Aucune prière[^.]*)\s?$/);
 	});
 	it('la sous-question de l’Office ne paraît que pour un scapulaire imposé', () => {
 		const ids = (p?: ProfilReponses) => questionsPosees(p).map((q) => q.id);
-		expect(ids()).toEqual(['carmel', 'medaille', 'michel', 'cordon', 'bapteme', 'sacrements']);
+		expect(ids()).toEqual(['porte', 'bapteme', 'sacrements']);
 		expect(ids(profil({ 'scapulaire-carmel': 'porte' }))).not.toContain('carmel-office');
-		expect(ids(profil({ 'scapulaire-carmel': 'impose' })).slice(0, 3)).toEqual(['carmel', 'carmel-office', 'medaille']);
+		expect(ids(profil({ 'scapulaire-carmel': 'impose' })).slice(0, 3)).toEqual(['porte', 'carmel-office', 'bapteme']);
 	});
 });
 
@@ -71,6 +91,9 @@ describe('reprise', () => {
 		expect(aReprendre(profil({}, { vu: true }))).toBe(true);
 		expect(aReprendre(profil({}, { vu: true, etape: 4 }))).toBe(true);
 		expect(aReprendre(profil({}, { vu: true, etape: FINI }))).toBe(false);
+		// commencé avant les règles des nouveaux (aucune étape) ou fini : les temps d'avant ; commencé depuis : les siens
+		for (const p of [undefined, profil({}, { vu: true }), profil({}, { vu: true, etape: FINI })]) expect(enCours(p)).toBe(false);
+		expect(enCours(profil({}, { vu: true, etape: COMMENCE }))).toBe(true);
 	});
 });
 

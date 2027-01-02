@@ -20,6 +20,8 @@ const bouton = (page: Page, nom: string) =>
 const deborde = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
 const segments = (page: Page) => parcours(page).locator('svg.da-latine .rameau.la');
 const caseDe = (page: Page, nom: string | RegExp) => ecran(page).getByRole('checkbox', { name: nom });
+/** Ce qui attend derrière « En voir d'autres ». */
+const enVoirDAutres = (page: Page) => ecran(page).getByText('En voir d’autres').click();
 const duree = (page: Page) => parcours(page).locator('.bas .duree b');
 /** Ce que l'appareil garde : réponses, dates du profil, temps de chaque jour. */
 const garde = (page: Page) =>
@@ -68,14 +70,7 @@ const BRIGITTE = 'prog:brigitte';
 const ligne = (page: Page, id: string) => page.locator(`[id="ligne-${id}"]`);
 const TEMPS = 'Combien de temps voulez-vous donner à la prière ?';
 const GROUPES = ['Des prières de chaque jour ?', 'Et au fil de l’année ?', 'De petites prières, des lectures ?'];
-const QUESTIONS = [
-	'Portez-vous le scapulaire brun du Mont-Carmel ?',
-	'Portez-vous la médaille miraculeuse ?',
-	'Portez-vous le scapulaire de saint Michel ?',
-	'Portez-vous le cordon de saint Joseph ?',
-	'Quand avez-vous été baptisé ?',
-	'Et vos autres sacrements ?'
-];
+const QUESTIONS = ['Portez-vous l’un de ces objets bénits ?', 'Quand avez-vous été baptisé ?', 'Et vos autres sacrements ?'];
 /** Les lignes de la liste du jour, sans leurs rotations. */
 const lignes = (page: Page) => page.locator('[id^="ligne-"]').evaluateAll((e) => e.map((x) => x.id.slice(6)));
 const LES_QUATRE = ['prog:priere-du-matin', 'prog:angelus', 'prog:chapelet', 'prog:priere-du-soir'];
@@ -125,7 +120,7 @@ test('« Passer » au temps : les quatre prières seules ; aucune réponse n’e
 	// les quatre prières sont déjà dans l'arche ; trois temps, chacun avec sa durée d'aujourd'hui
 	await expect(segments(page)).toHaveCount(4);
 	await expect(ecran(page).getByRole('radio')).toHaveCount(3);
-	await expect(ecran(page).locator('.option small')).toHaveText([/^\d+ min$/, /^\d h \d\d$/, /^\d h \d\d$/]);
+	await expect(ecran(page).locator('.option small')).toHaveText([/^\d+ min$/, /^(\d h \d\d|\d+ min)$/, /^\d h \d\d$/]);
 	await expect(ecran(page).getByText('Toujours là : la prière du matin, l’Angélus, le chapelet et la prière du soir.')).toBeVisible();
 	expect(await deborde(page)).toBeLessThanOrEqual(0);
 	await bouton(page, 'Passer').click();
@@ -170,17 +165,22 @@ test('le temps coche, on ajoute et on retire : la durée, l’arche, « Votre jo
 	await expect(parcours(page).getByText('2 sur 4', { exact: true })).toBeVisible();
 	const avant = await duree(page).innerText();
 	const n = await segments(page).count();
-	// une case change la durée, l'arche et l'œuvre
+	// les prières plus particulières attendent derrière une ligne, sous le nom de qui l'on prie, et rien n'y est coché d'avance
 	const plaies = caseDe(page, /Salut à toutes les plaies/);
-	await expect(plaies).toBeChecked();
-	await plaies.uncheck();
-	await expect(duree(page)).not.toHaveText(avant);
-	await expect(segments(page)).toHaveCount(n - 1);
+	await expect(plaies).toHaveCount(0);
+	await enVoirDAutres(page);
+	await expect(ecran(page).getByRole('heading', { level: 3 })).toHaveText(['Jésus', 'Les saints']);
+	await expect(ecran(page).getByRole('checkbox', { checked: true })).toHaveCount(0);
+	// une case change la durée, l'arche et l'œuvre ; la ligne à déplier dit ce qui est pris
 	await plaies.check();
-	await expect(duree(page)).toHaveText(avant);
-	await expect(segments(page)).toHaveCount(n);
+	await expect(duree(page)).not.toHaveText(avant);
+	await expect(segments(page)).toHaveCount(n + 1);
+	await expect(ecran(page).locator('summary')).toContainText('3, dont 1 prise');
 	await expect(parcours(page).locator('.credit').last()).not.toContainText('Lochner');
 	await plaies.uncheck();
+	await expect(duree(page)).toHaveText(avant);
+	await expect(segments(page)).toHaveCount(n);
+	await caseDe(page, /Petite couronne/).check();
 	await bouton(page, 'Continuer').click();
 
 	await expect(titre(page, GROUPES[1])).toBeVisible();
@@ -188,12 +188,15 @@ test('le temps coche, on ajoute et on retire : la durée, l’arche, « Votre jo
 	// le retour du téléphone recule d'un écran, sans quitter l'app ; les cases y sont
 	await page.goBack();
 	await expect(titre(page, GROUPES[0])).toBeVisible();
-	await expect(caseDe(page, /Salut à toutes les plaies/)).not.toBeChecked();
+	await expect(caseDe(page, /Petite couronne/)).toBeChecked();
 	await bouton(page, 'Continuer').click();
 	await expect(caseDe(page, /La dévotion du jour/)).not.toBeChecked();
 	await bouton(page, 'Continuer').click();
 
 	await expect(titre(page, GROUPES[2])).toBeVisible();
+	await expect(caseDe(page, /^Les petites prières/)).toBeChecked();
+	await enVoirDAutres(page);
+	await expect(caseDe(page, /moins connues/)).not.toBeChecked();
 	await expect(caseDe(page, /Somme théologique/)).not.toBeChecked();
 	await caseDe(page, /Somme théologique/).check();
 	expect(await deborde(page)).toBeLessThanOrEqual(0);
@@ -211,7 +214,11 @@ test('le temps coche, on ajoute et on retire : la durée, l’arche, « Votre jo
 	expect(await lignes(page)).not.toContain('prog:salut-plaies');
 	await expect(page.getByText(new RegExp(`0 / ${lignesDites}(?!\\d)`)).first()).toBeAttached();
 	expect(await reponses(page)).toEqual({
+		'choix:petite-couronne': 'oui',
+		'choix:joseph': 'non',
 		'choix:plaies': 'non',
+		'choix:longues': 'non',
+		'choix:particulieres': 'non',
 		'choix:semaine': 'non',
 		'choix:saint': 'non',
 		'choix:breviaire': 'non',
@@ -222,6 +229,7 @@ test('le temps coche, on ajoute et on retire : la durée, l’arche, « Votre jo
 	await page.goto('/profil/prieres/choisir');
 	const prieres = page.locator('#prieres');
 	await expect(prieres.getByRole('radio', { name: /^Un peu plus/ })).toBeChecked({ timeout: 60_000 });
+	for (const d of await prieres.getByText('En voir d’autres').all()) await d.click();
 	await expect(prieres.getByRole('checkbox', { name: /Salut à toutes les plaies/ })).not.toBeChecked();
 	await expect(prieres.getByRole('checkbox', { name: /Somme théologique/ })).toBeChecked();
 	await prieres.getByRole('radio', { name: /^Tout/ }).check();
@@ -251,19 +259,37 @@ test('« Me parler de vous » : chaque réponse est gardée aussitôt, « Votre 
 	await expect(titre(page, 'Votre journée')).toBeVisible();
 	await bouton(page, 'Me parler de vous (facultatif)').click();
 
-	// 1 : scapulaire brun, imposé ; la sous-question de l'Office suit, sous le même rang
-	await ecran(page).getByText('Oui, un prêtre me l’a imposé').click();
+	// 1 : ce que l'on porte, en une seule question ; une case n'écrit que « oui », décocher efface
+	await expect(titre(page, QUESTIONS[0])).toBeVisible();
+	await expect(parcours(page).getByText('1 sur 3', { exact: true })).toBeVisible();
+	await expect(ecran(page).getByRole('checkbox')).toHaveCount(4);
+	await expect(ecran(page).getByRole('checkbox', { checked: true })).toHaveCount(0);
+	await caseDe(page, 'Cordon de saint Joseph').check();
+	await expect.poll(() => reponses(page)).toMatchObject({ 'cordon-saint-joseph': 'oui' });
+	await caseDe(page, 'Cordon de saint Joseph').uncheck();
+	await expect.poll(async () => (await reponses(page))['cordon-saint-joseph']).toBeUndefined();
+	await caseDe(page, 'Scapulaire de saint Michel').check();
+	await expect(ecran(page).getByRole('status')).toContainText('C’est un choix, non une obligation ; elle n’a pas d’indulgence.');
+	await caseDe(page, 'Scapulaire de saint Michel').uncheck();
+	// scapulaire brun, imposé ; la sous-question de l'Office suit, sous le même rang
+	await caseDe(page, 'Scapulaire brun du Mont-Carmel').check();
+	await expect.poll(() => reponses(page)).toMatchObject({ 'scapulaire-carmel': 'porte' });
+	await expect(ecran(page).getByRole('status')).toContainText('Demandez l’imposition à un prêtre.');
+	await caseDe(page, 'Un prêtre me l’a imposé').check();
 	await expect(ecran(page).getByRole('status')).toContainText('Reine, parure du Carmel, priez pour nous');
 	await expect(ecran(page).getByRole('status')).toContainText('conseillée, non obligatoire');
 	await expect(ecran(page).getByRole('status')).toContainText(
 		'Le 16 juillet, la prière de saint Simon Stock, Flos Carmeli, s’ajoute à la prière du matin.'
 	);
 	await expect.poll(() => reponses(page)).toMatchObject({ 'scapulaire-carmel': 'impose' });
-	await ecran(page).getByText('D’où cela vient').click();
+	await ecran(page).getByText('Ce que c’est, et d’où cela vient').click();
 	await expect(ecran(page).getByText('Beringer, Les Indulgences, 1925, t. II, n° 239')).toBeVisible();
+	await caseDe(page, 'Médaille miraculeuse').check();
+	await caseDe(page, 'Scapulaire de saint Michel').check();
+	expect(await deborde(page)).toBeLessThanOrEqual(0);
 	await bouton(page, 'Continuer').click();
 	await expect(titre(page, /Un prêtre a-t-il changé pour vous le petit Office/)).toBeVisible();
-	await expect(parcours(page).getByText('1 sur 6', { exact: true })).toBeVisible();
+	await expect(parcours(page).getByText('1 sur 3', { exact: true })).toBeVisible();
 	await ecran(page).getByText('Oui, en chapelet').click();
 	await bouton(page, 'Continuer').click();
 
@@ -274,23 +300,7 @@ test('« Me parler de vous » : chaque réponse est gardée aussitôt, « Votre 
 	await expect(ecran(page).getByRole('radio', { name: 'Oui, en chapelet' })).toBeChecked();
 	await bouton(page, 'Continuer').click();
 
-	// 2 : médaille ; 3 : saint Michel ; 4 : cordon
-	await expect(titre(page, QUESTIONS[1])).toBeVisible();
-	await ecran(page).getByRole('radio', { name: 'Oui' }).check();
-	await bouton(page, 'Continuer').click();
-	await expect(titre(page, QUESTIONS[2])).toBeVisible();
-	await ecran(page).getByRole('radio', { name: 'Oui' }).check();
-	await expect(ecran(page).getByRole('status')).toContainText('C’est un choix, non une obligation ; elle n’a pas d’indulgence.');
-	await bouton(page, 'Continuer').click();
-	await expect(titre(page, QUESTIONS[3])).toBeVisible();
-	await ecran(page).getByRole('radio', { name: 'Non' }).check();
-	await expect(ecran(page).getByRole('status')).toContainText(
-		'Les sept Gloria Patri et le renouvellement du mercredi ne vous sont pas proposés.'
-	);
-	await bouton(page, 'Continuer').click();
-
-	// 5 : baptême, jour et mois seulement ; la neuvaine est proposée, à cocher
-	await expect(titre(page, QUESTIONS[4])).toBeVisible();
+	// 2 : baptême, jour et mois seulement ; la neuvaine est proposée, à cocher
 	const bapteme = ecran(page).getByRole('group', { name: 'Date de votre baptême' });
 	await expect(ecran(page).getByRole('checkbox')).toHaveCount(0);
 	await bapteme.getByLabel('Jour').fill('31');
@@ -309,8 +319,8 @@ test('« Me parler de vous » : chaque réponse est gardée aussitôt, « Votre 
 	expect(await deborde(page)).toBeLessThanOrEqual(0);
 	await bouton(page, 'Continuer').click();
 
-	// 6 : confirmation, avec l'année
-	await expect(titre(page, QUESTIONS[5])).toBeVisible();
+	// 3 : confirmation, avec l'année
+	await expect(titre(page, QUESTIONS[2])).toBeVisible();
 	const confirmation = ecran(page).getByRole('group', { name: 'Confirmation' });
 	await confirmation.getByLabel('Jour').fill('7');
 	await confirmation.getByLabel('Mois').fill('6');
@@ -323,8 +333,6 @@ test('« Me parler de vous » : chaque réponse est gardée aussitôt, « Votre 
 	const recap = ecran(page).locator('.soi');
 	await expect(recap).toContainText('Vous portez le scapulaire brun : à la fin du chapelet, une fois, l’invocation à la Reine du Carmel.');
 	await expect(recap).toContainText('Vous portez le scapulaire de saint Michel : chaque soir, une courte prière à l’archange.');
-	// le temps choisi cache la ligne du cordon et celle qui la remplace : le récapitulatif n'annonce que ce qui se verra
-	await expect(recap).not.toContainText('À saint Joseph, pour la pureté');
 	await expect(recap).toContainText('Le 20 mai');
 	await expect(recap).toContainText('la neuvaine le précède, du 11 mai au 19 mai');
 	await expect(recap).toContainText('Le 7 juin');
@@ -345,7 +353,6 @@ test('« Me parler de vous » : chaque réponse est gardée aussitôt, « Votre 
 		'carmel-office': 'chapelet',
 		'medaille-miraculeuse': 'oui',
 		'scapulaire-saint-michel': 'oui',
-		'cordon-saint-joseph': 'non',
 		'neuvaine-bapteme': 'oui'
 	});
 	expect(g.profil).toMatchObject({ vu: true, etape: 7 });
@@ -383,6 +390,7 @@ test('reprise : l’app fermée au milieu se rouvre comme chaque jour, et propos
 		.getByRole('radio', { name: /^L’essentiel/ })
 		.check();
 	await bouton(page, 'Mes prières').click();
+	await enVoirDAutres(page);
 	await caseDe(page, /Quinze oraisons/).check();
 	await expect.poll(async () => (await reponses(page))['choix:brigitte']).toBe('oui');
 
@@ -396,6 +404,8 @@ test('reprise : l’app fermée au milieu se rouvre comme chaque jour, et propos
 	await expect(segments(page)).toHaveCount(5);
 	expect(await parcours(page).evaluate((e) => e.getAnimations({ subtree: true }).length)).toBe(0);
 	await bouton(page, 'Mes prières').click();
+	await expect(ecran(page).locator('summary')).toContainText('dont 1 prise');
+	await enVoirDAutres(page);
 	await expect(caseDe(page, /Quinze oraisons/)).toBeChecked();
 	// le temps, puis la bienvenue, puis « Plus tard » : l'accueil du jour, et la même proposition
 	await bouton(page, 'Retour').click();
@@ -505,6 +515,81 @@ test('utilisateur actuel : rien ne s’ouvre ; un lien discret vers « Vos répo
 	expect([...erreurs, ...erreurs2], [...erreurs, ...erreurs2].join('\n')).toEqual([]);
 });
 
+test('appareil déjà réglé : rien ne bouge, ni à l’ouverture, ni au Profil, ni en reprenant les questions ; ses réponses restent', async ({
+	page
+}) => {
+	test.setTimeout(180_000);
+	const erreurs = surveiller(page);
+	await page.clock.setFixedTime(new Date(JOUR));
+	await page.addInitScript(() => sessionStorage.setItem('accueil-vu', '1'));
+	await page.goto('/');
+	await expect(ligne(page, CHAPELET)).toBeVisible({ timeout: 90_000 });
+	// « Tout », choisi avant la coupure des petites prières, un « non » au cordon, et un parcours laissé en chemin
+	const le = '2027-01-01T10:00:00.000Z';
+	const avant = { 'choix:temps': 'tout', 'choix:semaine': 'non', 'cordon-saint-joseph': 'non', 'scapulaire-carmel': 'impose' };
+	await page.evaluate(
+		([reponses, le]) =>
+			new Promise<void>((ok, non) => {
+				localStorage.setItem('seuil-depart', 'quatre');
+				localStorage.setItem('seuil-habituel', 'supererogatoria');
+				const o = indexedDB.open('hebdomada');
+				o.onsuccess = () => {
+					const tx = o.result.transaction('meta', 'readwrite');
+					tx.objectStore('meta').put({
+						cle: 'profil-reponses',
+						valeur: { date: le, vu: true, reponses: Object.fromEntries(Object.entries(reponses).map(([k, v]) => [k, { v, le }])) }
+					});
+					tx.oncomplete = () => (o.result.close(), ok());
+					tx.onerror = () => non(tx.error);
+				};
+			}),
+		[avant, le] as const
+	);
+	await page.reload();
+	await expect(ligne(page, BRIGITTE)).toBeVisible({ timeout: 60_000 });
+	const liste = await lignes(page);
+	expect(liste).toContain('prog:salut-plaies');
+
+	// le Profil montre ses cases, celles de derrière comprises
+	await page.goto('/profil/prieres/choisir');
+	const prieres = page.locator('#prieres');
+	await expect(prieres.locator('summary').last()).toContainText('3, dont 3 prises', { timeout: 60_000 });
+	await expect(prieres.locator('summary').first()).toContainText('3, dont 3 prises');
+
+	// les questions reprises d'un bout à l'autre, sans rien toucher
+	const suite = await page.context().newPage();
+	const erreurs2 = surveiller(suite);
+	await suite.clock.setFixedTime(new Date(JOUR));
+	await suite.goto('/');
+	await accueil(suite).getByRole('button', { name: 'Choisir mes prières' }).click({ timeout: 60_000 });
+	await expect(ecran(suite).getByRole('radio', { name: /^Tout/ })).toBeChecked();
+	await bouton(suite, 'Mes prières').click();
+	for (const g of GROUPES) {
+		await expect(titre(suite, g)).toBeVisible();
+		await bouton(suite, 'Continuer').click();
+	}
+	await bouton(suite, 'Me parler de vous (facultatif)').click();
+	await expect(caseDe(suite, 'Scapulaire brun du Mont-Carmel')).toBeChecked();
+	await expect(caseDe(suite, 'Cordon de saint Joseph')).not.toBeChecked();
+	// un toucher par erreur, puis l'inverse : le « non » et l'imposition reviennent
+	for (const [nom, cle] of [
+		['Cordon de saint Joseph', 'cordon-saint-joseph'],
+		['Scapulaire brun du Mont-Carmel', 'scapulaire-carmel']
+	] as const) {
+		const la = await caseDe(suite, nom).isChecked();
+		await caseDe(suite, nom).click();
+		await expect.poll(async () => (await reponses(suite))[cle]).not.toBe(avant[cle]);
+		await caseDe(suite, nom).setChecked(la);
+		await expect.poll(async () => (await reponses(suite))[cle]).toBe(avant[cle]);
+	}
+	await bouton(suite, 'Terminer').click();
+	await bouton(suite, 'Entrer au jardin').click();
+	await expect(parcours(suite)).toHaveCount(0);
+	expect(await reponses(suite)).toEqual(avant);
+	await expect.poll(() => lignes(suite)).toEqual(liste);
+	expect([...erreurs, ...erreurs2], [...erreurs, ...erreurs2].join('\n')).toEqual([]);
+});
+
 test('« J’ai déjà un compte » : les réponses reviennent, on entre sans questions ; un compte sans réponse les commence', async ({
 	browser
 }) => {
@@ -533,6 +618,10 @@ test('« J’ai déjà un compte » : les réponses reviennent, on entre sans qu
 	await a.goto('/profil/moi/reponses');
 	await a.locator('#reponses').getByLabel('Portez-vous le cordon de saint Joseph').selectOption('non');
 	await expect.poll(() => JSON.stringify([...serveur.docs.values()]), { timeout: 60_000 }).toContain('cordon-saint-joseph');
+	// et un temps choisi au Profil : toutes ses prières, sainte Brigitte et la Flèche d'or comprises
+	await a.goto('/profil/prieres/choisir');
+	await a.locator('#prieres').getByRole('radio', { name: /^Tout/ }).check();
+	await expect.poll(() => JSON.stringify([...serveur.docs.values()]), { timeout: 60_000 }).toContain('choix:temps');
 	await premier.close();
 
 	// l'icône supprimée puis remise : une app neuve, la bienvenue, « J'ai déjà un compte »
@@ -549,7 +638,8 @@ test('« J’ai déjà un compte » : les réponses reviennent, on entre sans qu
 	await expect(parcours(b)).toHaveCount(0, { timeout: 60_000 });
 	await expect(accueil(b)).toHaveCount(0);
 	await expect(b.locator('.liste a.titre').first()).toBeVisible();
-	expect(await reponses(b)).toEqual({ 'cordon-saint-joseph': 'non' });
+	expect(await reponses(b)).toEqual({ 'cordon-saint-joseph': 'non', 'choix:temps': 'tout' });
+	await expect(ligne(b, BRIGITTE)).toBeVisible();
 	await b.evaluate(() => sessionStorage.clear());
 	await b.goto('/');
 	await expect(accueil(b).getByRole('button', { name: 'Entrer au jardin' })).toBeVisible({ timeout: 60_000 });
@@ -578,12 +668,12 @@ test('mouvement réduit : mêmes écrans, aucun déplacement', async ({ page }) 
 	await ouvrir(page);
 	await bouton(page, 'Commencer').click();
 	await ecran(page).getByRole('radio', { name: /^Tout/ }).check();
-	// l'arche entière et sa croix sont là, sans glissement
-	await expect(segments(page)).toHaveCount(20);
+	// l'arche entière et sa croix sont là, sans glissement : tout ce que « Tout » coche pour un nouveau
+	await expect(segments(page)).toHaveCount(16);
 	await expect(parcours(page).locator('.cle')).toHaveCSS('opacity', '1');
 	await bouton(page, 'Mes prières').click();
-	await caseDe(page, /Quinze oraisons/).uncheck();
-	await expect(segments(page)).toHaveCount(18);
+	await caseDe(page, /Chapelet de saint Michel/).uncheck();
+	await expect(segments(page)).toHaveCount(15);
 	expect(await parcours(page).evaluate((e) => e.getAnimations({ subtree: true }).length)).toBe(0);
 	for (let i = 0; i < 3; i++) await bouton(page, 'Continuer').click();
 	await bouton(page, 'Entrer au jardin').click();
@@ -660,7 +750,9 @@ test.describe('iPhone, dans Safari', () => {
 		for (const g of GROUPES) {
 			await expect(titre(page, g)).toBeVisible();
 			expect(await deborde(page)).toBeLessThanOrEqual(0);
-			// la dernière case se touche au-dessus de la barre
+			// la dernière case se touche au-dessus de la barre, même dépliée
+			if (await ecran(page).getByText('En voir d’autres').count()) await enVoirDAutres(page);
+			expect(await deborde(page)).toBeLessThanOrEqual(0);
 			const derniere = ecran(page).locator('.option').last();
 			await derniere.scrollIntoViewIfNeeded();
 			await derniere.click({ trial: true });
@@ -668,11 +760,10 @@ test.describe('iPhone, dans Safari', () => {
 			await bouton(page, 'Continuer').click();
 		}
 		await bouton(page, 'Me parler de vous (facultatif)').click();
-		for (let i = 0; i < 4; i++) {
-			await expect(titre(page, QUESTIONS[i])).toBeVisible();
-			await bouton(page, 'Passer').click();
-		}
-		await expect(titre(page, QUESTIONS[4])).toBeVisible();
+		await expect(titre(page, QUESTIONS[0])).toBeVisible();
+		expect(await deborde(page)).toBeLessThanOrEqual(0);
+		await bouton(page, 'Passer').click();
+		await expect(titre(page, QUESTIONS[1])).toBeVisible();
 		// les champs de date : 16 px au moins, sinon Safari agrandit la page
 		const jour = ecran(page).getByRole('group', { name: 'Date de votre baptême' }).getByLabel('Jour');
 		expect(parseFloat(await jour.evaluate((e) => getComputedStyle(e).fontSize))).toBeGreaterThanOrEqual(16);
