@@ -1,4 +1,4 @@
-# Somme, Iª q. 50 à 83 : le français relu face au latin (2 janvier 2027)
+# Somme, Iª q. 50 à 86 : le français relu face au latin (2 janvier 2027)
 
 Chaque paragraphe du français de Lachat a été relu face au latin léonin (un lecteur, puis un contrôleur).
 Chaque point signalé a ensuite été vu sur l'image des deux éditions, 1880 et 1855.
@@ -42,6 +42,13 @@ Les deux éditions les portent. Rien n'est corrigé : la décision revient à l'
 | q. 79 a. 9, rép. 1 | III, 266 | toute sorte de participation suffit | toute sorte de partage (partition) |
 | q. 80 a. 2, rép. 2 | III, 284 | l'appétit naturel | l'appétit intellectif |
 | q. 82 a. 4, rép. 1 | III, 306 | ces puissances s'excluent réciproquement | s'incluent |
+| q. 84 a. 2, obj. 1 | III, 327 | par les images des corps le saint docteur entend les corps eux-mêmes | l'ame connoît les corps par leurs images |
+| q. 84 a. 4, corps | III, 336 | les formes participent de l'ame et de la matière, et en tiennent l'intelligence et l'être | c'est l'ame et la matière qui participent des formes |
+| q. 84 a. 5, titre et obj. 1 | III, 340 | les êtres immatériels | les choses matérielles |
+| q. 84 a. 5, corps | III, 343 | toutes les choses ne sont pas connues dans les raisons éternelles | elles y sont connues, mais non comme si l'on voyoit ces raisons mêmes |
+| q. 85 a. 3, corps | III, 372 | quelqu'un qui sait une chose distinctement est encore en puissance | qui la sait indistinctement |
+| q. 85 a. 8, sed contra | III, 387 | l'indivisible est connu par abstraction | par privation |
+| q. 86 a. 3, corps | III, 397 | les raisons universelles des choses sensibles | des choses qu'on peut savoir (scibilium) |
 
 ## Autres fautes du livre, gardées
 
@@ -70,3 +77,13 @@ Sans faute, après examen : q. 54 a. 1 rép. 3, « il l'est seulement dans l'exp
   a. 7 rép. 3 « comparée » (latin : égalée) ; a. 13 corps « la lumière de notre intellect » (latin : la loi) ; q. 81 a. 2 rép. 2 « non-seulement… mais encore » (latin : non… mais) ;
   q. 83 a. 3 rép. 2 « cette conclusion tient, ou bien… », phrase boiteuse.
 - **Guillemet jamais fermé** : q. 83 a. 3, corps.
+
+### Questions 84 à 86
+
+- **Renvois et noms** : q. 84 a. 2 corps, Metaph. sans numéro (IX) ; a. 6 sed contra, la fin des Postérieurs manque ; a. 6 corps, sur la Genèse XXIV (latin : XII) ;
+  q. 85 a. 3 sed contra, Metaph. I → Physic. I ; a. 8 obj. 1, Physic. III → I ; q. 86 a. 4 sed contra, Eccli. VIII → Eccle. VIII.
+- **Mots** : q. 84 a. 1 rép. 3 « transmission », « transmise » (latin : changement) ; a. 2 corps « en elles-mêmes » (pour « en elle-même »), « ne reçoivent que les formes des choses matérielles »
+  (latin : ne reçoivent les formes que matériellement) ; a. 6 corps, une étape omise (les choses avertissent l'ame sensitive, et les sens l'ame intellective) ;
+  a. 7 corps « chaque être en particulier » (latin : la quiddité), rép. 3 « composition » (latin : éminence) ; q. 85 a. 4 rép. 1, phrase sans verbe ;
+  a. 5 rép. 2 « les actes » (latin : en acte) ; q. 86 a. 4 rép. 2 « dans nos sens » (latin : l'imagination).
+- **Réponses fondues** : q. 85 a. 6, Lachat met les trois réponses en un alinéa ; a. 7, les deux premières. Une note le dit sous l'article.

@@ -34,6 +34,9 @@ GARDE_TRAIT = {'elle', 'elles', 'il', 'ils', 'on', 'même', 'mêmes', 'dessus', 
 # mots composés coupés à leur trait d'union : « non-/seulement », « tout-/puissant »
 COMPOSES = {('non', 'être'), ('non', 'êtres'), ('non', 'engendr'), ('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'simple'), ('soixante', 'quinziè')}
 
+# plusieurs réponses du latin que Lachat fond en un seul alinéa, numéros compris : (première, dernière)
+REUNIES = {'Iª q. 85 a. 6': (1, 3), 'Iª q. 85 a. 7': (1, 2)}
+
 # page imprimée = page du scan de 1880 moins le décalage ; tome II depuis la q. 27, tome III depuis la q. 65
 DECALAGE = {1: 3, 2: 9, 3: 9}
 
@@ -345,6 +348,9 @@ def main():
             joint = len(la['ad']) == len(rep) + 1 and la['ad'][-1].startswith('Ea vero quae sunt in contrarium')
             if joint:  # q. 13 a. 5
                 la['ad'][-2:] = ['\n\n'.join(la['ad'][-2:])]
+            reunies = REUNIES.get(ref)
+            if reunies:
+                la['ad'][reunies[0] - 1 : reunies[1]] = ['\n\n'.join(la['ad'][reunies[0] - 1 : reunies[1]])]
             if len(rep) != len(la['ad']) and not (len(rep) == 1 and len(la['ad']) <= 1):
                 print(f'{ref} : {len(rep)} réponses en français, {len(la["ad"])} en latin', file=sys.stderr)
             n = max(len(rep), len(la['ad']))
@@ -366,6 +372,8 @@ def main():
                 notes.append('Lachat numérote les raisons du « Sed contra » à la suite des objections ; les numéros sont rendus tels quels.')
             if joint:
                 notes.append(f'Lachat rend en une seule réponse, la {len(rep)}e, la dernière réponse du latin et la remarque qui la suit.')
+            if reunies:
+                notes.append(f'Lachat rend en un seul alinéa les réponses {reunies[0]} {"et" if reunies[1] - reunies[0] == 1 else "à"} {reunies[1]} du latin.')
             for j in non_traduites:
                 notes.append(f'La réponse {j} n’est pas traduite dans l’édition de Lachat : le latin est donné seul.')
             for s_ in sans_numero:
