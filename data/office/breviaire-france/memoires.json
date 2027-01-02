@@ -1,0 +1,21 @@
+{
+  "note": "Mémoires du propre de France, posées sur les heures du Bréviaire romain (app/src/lib/office/breviaire-france.ts). Mot pour mot d'après l'image ; signes et conclusions dits en entier comme dans data/office/breviaire. « avec » : l'office du jour pour lequel le livre donne cette règle.",
+  "memoires": [
+    {
+      "fete": "01-03",
+      "nom": "Ste Geneviève, Vierge",
+      "avec": "Très Saint Nom de Jésus",
+      "source": {
+        "ouvrage": "Officia propria ad usum archidiœcesis Rotomagensis, Pars hiemalis",
+        "edition": "Tours, Mame, 1951",
+        "page": "28-30",
+        "url": "https://archive.org/details/propre-de-rouen-1951-breviaire",
+        "note": "P. 30 : « Quando Festum Ssmi Nominis Jesu hac die celebratur ». La IXe leçon prend la place de celle de l'octave de saint Jean ; à Laudes, l'oraison se conclut avec celle de l'octave, qui suit. Même oraison et mêmes antiennes dans le fascicule « pro Gallia », Mame, 1949 (propre-d-avignon-1948-breviaire, p. 3)."
+      },
+      "veille": "[r]Commemoratio S. Genovefæ Virginis[/r]\n[r]Ant.[/r] Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.\n\n℣. Spécie tua et pulchritúdine tua.\n℟. Inténde, próspere procéde, et regna.\n\nOrémus.\nEffúnde super nos, Dómine, spíritum agnitiónis et dilectiónis tuæ, quo ancíllam tuam Genovéfam implevísti: ut sédula ejus imitatióne tibi sincére obsequéntes, fide tibi et ópere placeámus.\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.\n℟. Amen.",
+      "lecon9": "[r]Commemoratio: S. Genovefæ Virginis[/r]\nGenovéfa, in agro Parisiénsi nata, magno virtútis splendóre a téneris annis cláruit. Germánus Autissiodorénsis, iter fáciens in Británniam, ut Pelagiánæ hæréseos relíquias profligáret, Genovéfam vidit, et Deo caram ac vitæ sanctitáte illústrem fore præséntiens, ecclésiam frequénti pópulo ingréssus, puéllæ manus impósuit, et inter crebros psalmórum concéntus vírginem Deo consecrávit. Plúrima prophético spíritu prædíxit, atque in primis, Attila, Hunnórum rege, Gállias invadénte, cives Parisiénses adhortáta est ne, relíctis sédibus, fortúnas suas álio transférrent, affírmans urbem vana trepidatióne cóncuti. Rei veritátem probávit evéntus, idque Genovéfæ patrocínio datum. Grassánte deínde fame, et in máxima annónæ caritáte, urbem magna fruménti cópia, et páuperes innúmeros erogátis pánibus sustentávit. Neque tamen tot éditis miráculis effúgere pótuit quin malevolórum ódio et contuméliis premerétur. Germánus íterum in Británniam profectúrus, eam ádiit, et váriis impetítam calúmniis, divíno elóquio consolátus est. Abstinéntiæ et jejúniis vacábat impénsius. Miraculórum dono et multitúdine excélluit, quorum audíta fama, Símeon Stylítes ejus se précibus vóluit commendátum. Ad annos octogínta et novem in Christi servitúte consénuit. Lutétiæ sepúlta est, in basílica sanctórum Apostolórum Petri et Pauli, quæ subínde ipsíus Genovéfæ nomen accépit, ad cujus túmulum preces factæ, et sǽpius exaudítæ, mirábilem Deum in Sanctis suis testántur.\n℣. Tu autem, Dómine, miserére nobis.\n℟. Deo grátias.",
+      "laudes": "[r]Commemoratio S. Genovefæ Virginis[/r]\n[r]Ant.[/r] Símile est regnum cælórum hómini negotiatóri quærénti bonas margarítas: invénta una pretiósa, dedit ómnia sua, et comparávit eam.\n\n℣. Diffúsa est grátia in lábiis tuis.\n℟. Proptérea benedíxit te Deus in ætérnum.\n\nOrémus.\nEffúnde super nos, Dómine, spíritum agnitiónis et dilectiónis tuæ, quo ancíllam tuam Genovéfam implevísti: ut sédula ejus imitatióne tibi sincére obsequéntes, fide tibi et ópere placeámus.",
+      "vepres": "[r]Commemoratio S. Genovefæ Virginis[/r]\n[r]Ant.[/r] Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.\n\n℣. Diffúsa est grátia in lábiis tuis.\n℟. Proptérea benedíxit te Deus in ætérnum.\n\nOrémus.\nEffúnde super nos, Dómine, spíritum agnitiónis et dilectiónis tuæ, quo ancíllam tuam Genovéfam implevísti: ut sédula ejus imitatióne tibi sincére obsequéntes, fide tibi et ópere placeámus.\nPer Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.\n℟. Amen."
+    }
+  ]
+}
