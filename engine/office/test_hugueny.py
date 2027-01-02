@@ -38,6 +38,7 @@ RUBRIQUE = re.compile(
 
 # Français court pour son latin, mais conforme au livre : chaque cas a été vu sur l'image (empreinte du latin : raison).
 COURTES = {
+    "d562e206f7f1": "propre des saints VI, p. 32 : entier, tour plus bref",
     "bba95ba99945": "propre du temps VIII, p. 42 : entier, tour plus bref",
     "55bf64991f5a": "propre du temps VIII, p. 43 : entier, tour plus bref",
     "0e22d1bbacb0": "propre du temps VIII, p. 77 : entier, tour plus bref",
@@ -85,6 +86,7 @@ COURTES = {
     "a34dada5f3b0": "propre du temps, p. 191 : entier, tour plus bref",
     "b625148beaee": "propre du temps, p. 26 : entier, tour plus bref",
     "3a5121524e77": "propre du temps, p. 27 : « qui creávit cælum et terram » non rendu par le livre",
+    "0cf1d2e6c922": "propre du temps XI, p. 59 : titre entier, « De l'Encyclique du Pape Pie XI »",
 }
 
 # Doxologies propres : ce que dit le latin, et ce que le français de la même strophe doit donc dire.
@@ -99,6 +101,8 @@ DOXOLOGIES = {
 
 # Même français pour deux latins un peu différents : c'est bien ce que porte le livre (empreinte du latin : différence).
 MEMES = {
+    "3dd89522a97b": "propre du temps X, p. 85 : verset et début d'antienne, mêmes mots",
+    "09c059c898c5": "propre du temps X, pp. 120 et 142 : « Sermo » et « De Sermóne », même titre",
     "0608d3e2005c": "« Homilía » et « De Homilía » : même titre d'homélie",
     "dc7c4d165b45": "« Homilía » et « De Homilía » : même titre d'homélie",
     "769c440877e3": "propre du temps II, p. 207 : deux « alléluia » imprimés, un seul en latin (note de lecture)",

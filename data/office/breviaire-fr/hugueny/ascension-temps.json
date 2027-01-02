@@ -58,7 +58,13 @@
    "fr": "Pour que le monde créé, à ses trois étages : le ciel, la terre et l'enfer, désormais soumis, fléchissent le genou devant vous.",
    "page": "67",
    "source": "t9",
-   "lecture": "« le monde créé (…) fléchissent » : ainsi imprimé"
+   "lecture": "« le monde créé (…) fléchissent » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "soumis, fléchissent le genou",
+     "soumis, fléchisse le genou"
+    ]
+   ]
   },
   {
    "la_sha1": "e1b1da9ea096",
@@ -170,7 +176,13 @@
    "heure": "matines",
    "fr": "jusqu'au jour où, après avoir donné ses ordres par le Saint Esprit, aux Apôtres qu'il avait choisis, il fut enlevé au ciel.",
    "page": "73",
-   "source": "t9"
+   "source": "t9",
+   "a_l_ecran": [
+    [
+     "par le Saint Esprit, aux Apôtres",
+     "par le Saint-Esprit, aux Apôtres"
+    ]
+   ]
   },
   {
    "la_sha1": "712dc575496e",
@@ -1415,7 +1427,13 @@
    "fr": "* Quand il sera venu, il vous enseignera toute vérité, alléluia,",
    "page": "133",
    "source": "t9",
-   "lecture": "virgule imprimée après « alléluia »"
+   "lecture": "virgule imprimée après « alléluia »",
+   "a_l_ecran": [
+    [
+     "toute vérité, alléluia,",
+     "toute vérité, alléluia."
+    ]
+   ]
   },
   {
    "la_sha1": "4bc8f57efa33",
@@ -1432,7 +1450,13 @@
    "fr": "℟. Quand il sera venu, il vous enseignera toute vérité, alléluia,",
    "page": "133",
    "source": "t9",
-   "lecture": "virgule imprimée après « alléluia »"
+   "lecture": "virgule imprimée après « alléluia »",
+   "a_l_ecran": [
+    [
+     "toute vérité, alléluia,",
+     "toute vérité, alléluia."
+    ]
+   ]
   },
   {
    "la_sha1": "856dc4adecc1",
@@ -1554,7 +1578,13 @@
    "fr": "Par la se font connaître les fils de Dieu et les fils du démon. Quiconque n'est pas juste n'est pas de Dieu, non plus que celui qui n'aime pas son frère.",
    "page": "142",
    "source": "t9",
-   "lecture": "« Par la » : ainsi imprimé, sans accent"
+   "lecture": "« Par la » : ainsi imprimé, sans accent",
+   "a_l_ecran": [
+    [
+     "Par la se font",
+     "Par là se font"
+    ]
+   ]
   },
   {
    "la_sha1": "114022a1f646",
@@ -2140,7 +2170,13 @@
    "fr": "Toutes les merveilles, mes bien-aimés, que le Seigneur Jésus-Christ revêtu de notre faiblesse a faites en ce monde, nous sont profitables. En transportant la nature humaine dans les cieux, il a montré que le ciel peut s'ouvrir aux croyants ; et en élevant aux régions célestes le vainqueur de la mort, il a montré aux vainqueurs où ils devaient le suivre. L'ascension du Seigneur a donc été la confirmation de la foi catholique, en nous permettant de croire fermement que nous obtiendront plus tard le don de ce miracle dont nous avons déjà perçu l'effet présentement. Que chaque fidèle, après avoir déjà vu de si grandes choses, apprenne, par ce qu'il voit réalisé, à espérer les choses promises, regardant la bonté passée et présente de son Dieu comme un gage des biens futurs.",
    "page": "174",
    "source": "t9",
-   "lecture": "« nous obtiendront » : ainsi imprimé"
+   "lecture": "« nous obtiendront » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "nous obtiendront plus tard",
+     "nous obtiendrons plus tard"
+    ]
+   ]
   },
   {
    "la_sha1": "b144fa4cd839",
@@ -2309,7 +2345,13 @@
    "fr": "Si notre Sauveur, mes bien aimés, n'a pas triomphé du diable dans notre chair, il n'a fait que combattre, mais n'a pas vaincu pour nous. S'il n'a pas ressuscité dans notre corps, il n'a rien changé à notre condition en ressuscitant. Celui qui dit cela ne comprend pas la raison pour laquelle il a revêtu notre chair et l'a élevée au ciel, il viole l'ordre de la rédemption et il en perd le fruit. Si ce n'est pas dans notre chair qu'il a accompli notre guérison, il n'a donc choisi chez l'homme que la bassesse de sa naissance. Qu'une si dangereuse conviction abandonne notre esprit. Ce que nous lui avons coûté vient de nous, ce qu'il a donné vient de lui. J'atteste que ce qui a succombé est à moi, afin que ce qui est ressuscité soit à moi. J'atteste que ce qui a séjourné dans le tombeau est à moi, afin que ce qui est monté au ciel soit à moi.",
    "page": "184",
    "source": "t9",
-   "lecture": "« mes bien aimés » : ainsi imprimé, sans trait d'union"
+   "lecture": "« mes bien aimés » : ainsi imprimé, sans trait d'union",
+   "a_l_ecran": [
+    [
+     "Sauveur, mes bien aimés",
+     "Sauveur, mes bien-aimés"
+    ]
+   ]
   },
   {
    "la_sha1": "d38948a1a123",
@@ -2334,7 +2376,13 @@
    "fr": "Le jour de la Pentecôte, l'Esprit-Saint descendit sur cent-vingt personnes assemblées, parmi lesquelles étaient tous les Apôtres qui, remplis de cet Esprit, parlaient les langues de toutes les nations. Un grand nombre de ceux qui étaient présents furent stupéfaits d'un si grand miracle, voyant comment Pierre, dans son discours, rendait un grand et divin témoignage du Christ, puisqu'il prouvait que, mis à mort par eux et compté parmi les morts, il était ressuscité et vivant. Saisis de componction, ils se convertirent du fond du cœur, et reçurent leur pardon de ce sang si précieux, versé par une si cruelle impiété ; ils furent rachetés par ce même sang qu'ils avaient répandu.",
    "page": "188",
    "source": "t9",
-   "lecture": "« cent-vingt » : ainsi imprimé"
+   "lecture": "« cent-vingt » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "cent-vingt personnes",
+     "cent vingt personnes"
+    ]
+   ]
   },
   {
    "la_sha1": "e5ed5af43bdf",

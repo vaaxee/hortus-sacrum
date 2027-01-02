@@ -586,6 +586,38 @@ Laissées, 1855 les porte aussi (page du scan) : 209 « êtres faites » ; 211 �
 
 Aucun écart de mots entre 1880 et 1855 dans ces pages.
 
+## Prologue de la Somme ; Iª-IIæ, questions 6 à 10
+
+Lus le 2 janvier 2027, tome I (prologue général) et tome IV (le volontaire, les circonstances, la volonté et ce qui la meut), avec la même règle.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| Iª 1 (prologue) | I, 4 | III, 1-2, : « | III, 1-2 : « |
+| Iª-IIæ 6 | IV, 341 | selon cette notion. ou | selon cette notion, ou |
+
+Laissées, 1855 les porte aussi (page du scan) : 341 « non-seument » et « ou peut » pour « on peut » ; 345 « La premiere » ; 357 « eu second lieu » ; 371 « àla vérité » ;
+388 « III. Ethic. » ; 389 « je haïs », « Quoique il y ait », « aux arguments. ». Page 378, un « e » est imprimé à l'envers dans les deux (« de même ») : lu « e ».
+
+Aucun écart de mots entre 1880 et 1855 dans ces pages.
+
+## Iª-IIæ, questions 11 à 17
+
+Lues le 2 janvier 2027 (la jouissance, l'intention, l'élection, le conseil, le consentement, l'usage, les actes commandés), tome IV, avec la même règle.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| Iª-IIæ 13 | IV, 412 | qui menent à la fin (intitulé) | qui mènent à la fin |
+| Iª-IIæ 13 | IV, 415 | à la fin Mais la prudence (sans point) | à la fin. Mais la prudence |
+| Iª-IIæ 13 | IV, 415 | in princip Metaph. | in princip. Metaph. |
+| Iª-IIæ 17 | IV, 470 | la matiere | la matière |
+
+Laissées, 1855 les porte aussi (page du scan) : 395 « Quœstion. : » ; 397 « Le fruits » ; 402 et 448 question finie par un point ; 412 « sucessivement » ; 416 « dépouvus » ; 417 « sentitif » ;
+418 « ella a » ; 419 « demonstration » ; 421 « intervient est, » ; 434 « les choses qui, sont » ; 436 « conoissance » ; 438 « du côte », « un eautre » ; 439 « apppartient », « unacte » ;
+440 « est tendre » ; 441 « consenment » ; 448 « A-il » ; 449 « à été fait » ; 452 « il » pour « ils » ; 456 « dépandent » ; 464 « multiciplité » ; 467 « 2° » pour « 3° » (une note le dit) ;
+470 « qu'il sont » ; 472 « larguments », « si 'homme » ; 474 « appétif » ; 476 « il sensuit ». Page 455, le « l » de « volonté » manque en 1855, non en 1880.
+
+Aucun écart de mots entre 1880 et 1855 dans ces pages.
+
 ## Écarts de mots : 1880 gardé
 
 Déjà relevés pour les q. 14 à 43 dans `A_REPRENDRE.txt`. Vus en plus aux q. 1 à 11 (page du scan ; 1880 / 1855) : 48 « s'explique » / « s'exprime » ;

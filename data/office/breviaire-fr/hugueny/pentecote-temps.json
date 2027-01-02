@@ -441,7 +441,13 @@
    "fr": "Et mon Père l'aimera, et nous viendrons à lui, nous ferons en lui notre demeure. Pensez, frères très chers, quel grand honneur c'est de posséder, dans la demeure de notre cœur, la présence de Dieu. Certes, si quelqu'ami riche ou puissant devait entrer dans notre maison, celle-ci tout entière serait nettoyée en grande hâte, de crainte qu'il ne s'y trouvât quelque chose qui blessât les yeux de l'ami à son entrée. Qu'il efface donc les souillures causées par toute œuvre mauvaise, celui qui prépare à Dieu la demeure de son âme. Mais voyez ce que dit la Vérité : Nous viendrons et nous ferons en lui notre demeure. Il vient, en effet, dans le cœur de certaines personnes sans y faire sa demeure : car, après avoir, par la componction, senti le regard de Dieu, ces gens oublient, au moment de la tentation, ce qui les avait touchés et ainsi retombent dans leurs péchés, comme s'ils ne les avaient jamais pleurés.",
    "page": "24",
    "source": "t10",
-   "lecture": "« quelqu'ami » : ainsi imprimé"
+   "lecture": "« quelqu'ami » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "quelqu'ami",
+     "quelque ami"
+    ]
+   ]
   },
   {
    "la_sha1": "4018cf33b1df",
@@ -450,7 +456,13 @@
    "fr": "Le cycle de l'année nous a ramené les joies bienheureuses du jour où l'esprit Paraclet a envahi les Apôtres.",
    "page": "26",
    "source": "t10",
-   "lecture": "« l'esprit Paraclet » : ainsi imprimé, minuscule"
+   "lecture": "« l'esprit Paraclet » : ainsi imprimé, minuscule",
+   "a_l_ecran": [
+    [
+     "jour où l'esprit Paraclet",
+     "jour où l'Esprit Paraclet"
+    ]
+   ]
   },
   {
    "la_sha1": "33c34e1c8989",
@@ -524,7 +536,13 @@
    "fr": "Juifs aussi bien que Prosélytes, Crétois et Arabes, nous les avons entendu célébrer en nos langues les grandes œuvres de Dieu.",
    "page": "29",
    "source": "t10",
-   "lecture": "« entendu » : ainsi imprimé"
+   "lecture": "« entendu » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "avons entendu célébrer",
+     "avons entendus célébrer"
+    ]
+   ]
   },
   {
    "la_sha1": "cbf21f3b9c0a",
@@ -1038,7 +1056,13 @@
    "fr": "Donne-moi quelqu'un qui aime, celui-là sent ce que je dis ; donne-moi quelqu'un qui désire, donne-moi quelqu'un qui ait faim, donne-moi quelqu'un qui, pérégrinant en cette solitude d'ici-bas, ait soif et soupire après la source de l'éternelle patrie, donne-moi un tel homme, celui-là sait ce que je dis. Mais si je parle à un cœur froid, il ne sait pas ce que je dis. Tels étaient ces gens qui murmuraient entre eux. Celui que le Père aura attiré, dit le Seigneur, vient à moi. Mais que signifie cette parole : Celui que le Père aura attiré, puisque le Christ lui-même attire. Pourquoi a-t-il voulu dire : Celui que le Père aura attiré ? Si nous devons être attirés, soyons attirés par celui auquel une âme aimante dit : Après vous, nous courons à l'odeur de vos parfums. Prenons donc garde à ce que le Seigneur a voulu nous faire entendre, frères, et, autant que nous le pouvons, comprenons-le. Le Père attire au Fils ceux qui croient au Fils, parce qu'ils pensent qu'il a Dieu pour Père. En effet, Dieu le Père a engendré un Fils égal à lui ; et le fidèle qui pense, qui reconnaît dans sa foi et qui médite que celui auquel il croit est égal au Père, celui-là est attiré au Fils par le Père.",
    "page": "41",
    "source": "t10",
-   "lecture": "« lui-même attire. » : ainsi imprimé, avec un point (*trahat?*)"
+   "lecture": "« lui-même attire. » : ainsi imprimé, avec un point (*trahat?*)",
+   "a_l_ecran": [
+    [
+     "puisque le Christ lui-même attire.",
+     "puisque le Christ lui-même attire ?"
+    ]
+   ]
   },
   {
    "la_sha1": "0f86bc198744",

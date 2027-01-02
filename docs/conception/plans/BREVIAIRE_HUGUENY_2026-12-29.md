@@ -117,7 +117,7 @@ Vêpres, du dimanche au samedi (pp. 14-301). Prime et Complies étaient au lot 0
 - La dernière strophe d'une hymne et sa doxologie font une pièce : la doxologie varie d'une férie à l'autre.
 - Un même latin traduit de plusieurs façons selon la férie (*Nox præcéssit*, *Benedíctus Deus et Pater*, *Repléti sumus*,
   *Dirigátur*) n'a qu'une forme ; `note` donne les autres. Servir la forme de chaque férie demanderait une clé de jour.
-- `hors_annee` garde l'hymne de Laudes du lundi (*Splendor patérnæ glóriæ*), que l'année 2026-2027 ne dit jamais.
+- L'hymne de Laudes du lundi (*Splendor Patérnæ glóriæ*), d'abord mise à part, est rendue depuis le 2 janvier 2027 (§ 28).
 - Suite : Matines (invitatoires, hymnes, absolutions, bénédictions, *Te Deum*, antiennes et versets du Psautier), puis lot 2.
 
 ## 11. Lot 1, troisième morceau : Matines
@@ -348,5 +348,59 @@ Vêpres de la Trinité comprises. Rien à changer dans l'application.
   Complies 99 % (94).
 - Restent en latin : les oraisons des saints de mai, celle du Ier dimanche après la Pentecôte en mémoire, le psaume 94.
 - Latin : une faute de Divinum Officium corrigée (19 mai, antienne du *Magnificat*).
-- À soumettre : quatre coquilles du fascicule X, et trois formes déjà accordées ailleurs (audit).
-- Suite : les saints de mai (Propre des saints, fascicule V) ; puis la Trinité et la Fête-Dieu (même fascicule X, pp. 60-217).
+- Coquilles du fascicule X (quatre) et trois formes déjà accordées ailleurs : corrigées à l'écran (accord du 2 janvier 2027, audit).
+- Suite : § 27.
+
+## 27. Propre des saints : mai (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/saints-mai.json`, 286 pièces (Propre des saints, fascicule V, `s5`, pp. 8-123 ; l'invitatoire de sainte Monique est du Commun). Rien
+à changer dans l'application. Seuls sont pris les textes que l'année 2026-2027 dit : les fêtes simplifiées n'ont que leur leçon abrégée.
+
+- Part des lignes des jours du 1er au 15, du 19 et du 20 mai qui ont leur français : Matines 98 % (92 avant), Laudes 78 % (74), petites heures 99 % (96 à 97),
+  Vêpres 99 % (92).
+- Restent en latin : les litanies des Rogations et leurs oraisons (Laudes des 3 au 5 mai), le psaume 94, et l'oraison des papes du 25 mai (*Deus, qui Ecclésiam tuam*),
+  qui n'est pas au livre.
+- Suite : la Trinité, la Fête-Dieu et la fin de mai (Propre du temps, fascicule X, pp. 60-217 ; Propre des saints, fascicule VI).
+
+## 28. Propre du temps : Trinité et Fête-Dieu (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/trinite-temps.json`, 495 pièces (Propre du temps, fascicule X, `t10`, pp. 60-216 : de la Trinité au jeudi octave du Saint-Sacrement).
+Rien à changer dans l'application.
+
+- Part des lignes du 22 mai au 3 juin qui ont leur français : Matines 98 % (62 avant), Laudes 99 % (68), Prime presque 100 % (97), Tierce, Sexte et None 99 % (85 à 86),
+  Vêpres 95 % (56), Complies 98 %.
+- L'hymne de Laudes du lundi (*Splendor Patérnæ glóriæ*) avait été mise à part dans `hors_annee` (§ 10), comme jamais dite : l'année la dit le 24 mai et les 6 et 13
+  septembre. Ses huit strophes, relues sur l'image, sont maintenant des pièces de `psautier-jour.json` ; `hors_annee` n'existe plus.
+- Dix fautes du latin de Divinum Officium corrigées par `engine/office/corrections_latin.json`, année régénérée : seuls les 23, 27 et 29 mai, 1er et 2 juin changent.
+- Restent en latin : les premières Vêpres du Sacré-Cœur (3 juin), les oraisons des saints des 25, 28 et 29 mai, 1er et 2 juin, le psaume 94.
+- Suite : le Sacré-Cœur (fascicule XI) et les saints de la fin de mai et de juin (Propre des saints, fascicule VI).
+
+## 29. Propre du temps : le Sacré-Cœur et son octave (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/sacre-coeur-temps.json`, 286 pièces (Propre du temps, fascicule XI, `t11`, pp. 4-146 : des premières Vêpres du Sacré-Cœur aux
+leçons du samedi qui suit l'octave). Rien à changer dans l'application.
+
+- Part des lignes du 3 au 12 juin qui ont leur français : Matines 94 % (67 avant), Laudes 97 % (70), Prime presque 100 % (94), Tierce, Sexte et None 96 % (78 à 79),
+  Vêpres 96 % (59), Complies 99 %.
+- Dix fautes du latin de Divinum Officium corrigées par `engine/office/corrections_latin.json`, année régénérée : seuls les 27, 28 et 30 mai, 3, 6, 8 et 10 juin changent.
+  Cinq sont du fascicule X : la comparaison au bréviaire de 1942 a été refaite sur tout le § 28 avec un outil plus fin, qui relève aussi les mots omis. Les pièces de
+  `trinite-temps.json` suivent le latin corrigé ; leur français n'a pas changé.
+- Une correction du latin se porte aussi dans l'office propre à la France, qui recopie la veille de ses fêtes (ici le 6 juin) : après `breviaire.py`, relancer
+  `python3 engine/office/breviaire_france.py 2026`. L'essai de `propre-de-france.test.ts` signale l'oubli.
+- Restent en latin : la fête de Marie Reine (5 juin), de 1954, absente d'Hugueny ; les saints (4, 6, 9 au 12 juin) ; une phrase de la leçon III du 12 juin
+  (*Addúxit autem Isai Samma…*), que le livre ne traduit pas ; le psaume 94.
+- Suite : les saints de la fin de mai et de juin (Propre des saints, fascicule VI), puis les semaines après la Pentecôte (fascicules XI et suivants).
+
+## 30. Propre des saints : fin de mai et juin (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/saints-juin.json`, 251 pièces (Propre des saints, fascicule VI, `s6`, pp. 6-126 : de saint Augustin de Cantorbéry, 28 mai, aux saints
+Jean et Paul, 26 juin). Rien à changer dans l'application. Seuls sont pris les textes que l'année 2026-2027 dit.
+
+- Part des lignes du 25 mai au 27 juin qui ont leur français : Matines 94 % (91 avant), Laudes 99 % (96), Prime presque 100 %, Tierce, Sexte et None 98 % (97),
+  Vêpres 98 % (93), Complies 99 %.
+- Huit fautes du latin de Divinum Officium corrigées par `engine/office/corrections_latin.json`, année régénérée : seuls les 9, 10, 18, 19 et 24 juin changent ; l'office
+  propre à la France ne change pas.
+- Marie Reine (5 juin) prend au livre les passages de l'Écriture qu'elle a en commun avec la fête de Marie Médiatrice (pp. 31-34) ; son invitatoire, ses répons propres et
+  son verset *Stabat juxta crucem* restent en latin.
+- Restent en latin : les semaines après la Pentecôte (13 au 27 juin : leçons des Rois, répons, antiennes du Magnificat), l'oraison des papes du 25 mai, le psaume 94.
+- Suite : les semaines après la Pentecôte (Propre du temps, fascicule XI, pp. 147 et suivantes, puis XII), et les saints de la fin de juin et de juillet (fascicule VII).

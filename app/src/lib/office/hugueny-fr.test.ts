@@ -88,7 +88,7 @@ describe('Hugueny, mot pour mot', () => {
 	});
 });
 
-describe('coquilles du livre : cent cinquante-cinq endroits corrigés à l’écran (accords des 1er et 2 janvier 2027), gardées dans la donnée', () => {
+describe('coquilles du livre : deux cent deux endroits corrigés à l’écran (accords des 1er et 2 janvier 2027), gardées dans la donnée', () => {
 	/** [imprimé, montré, pages] ; liste et raisons : docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md. */
 	const COQUILLES: [string, string, string][] = [
 		['notre puissance', 'votre puissance', '245'],
@@ -252,7 +252,54 @@ describe('coquilles du livre : cent cinquante-cinq endroits corrigés à l’éc
 		["D'ou viennent", "D'où viennent", 'IX, 29'],
 		['Chirst', 'Christ', 'IX, 38'],
 		["Jusqu'a présent", "Jusqu'à présent", 'IX, 47'],
-		['glorifie Dieu en ce monde', 'glorifie Dieu en ce nom', 'IX, 59']
+		['glorifie Dieu en ce monde', 'glorifie Dieu en ce nom', 'IX, 59'],
+		['soumis, fléchissent le genou', 'soumis, fléchisse le genou', 'IX, 67'],
+		['toute vérité, alléluia,', 'toute vérité, alléluia.', 'IX, 133'],
+		['Par la se font', 'Par là se font', 'IX, 142'],
+		['nous obtiendront plus tard', 'nous obtiendrons plus tard', 'IX, 174'],
+		['Sauveur, mes bien aimés', 'Sauveur, mes bien-aimés', 'IX, 184'],
+		['cent-vingt personnes', 'cent vingt personnes', 'IX, 188'],
+		["quelqu'ami", 'quelque ami', 'X, 24'],
+		["jour où l'esprit Paraclet", "jour où l'Esprit Paraclet", 'X, 26'],
+		['avons entendu célébrer', 'avons entendus célébrer', 'X, 29'],
+		['puisque le Christ lui-même attire.', 'puisque le Christ lui-même attire ?', 'X, 42'],
+		['le Saint Esprit envoyé', 'le Saint-Esprit envoyé', 'IX, 38'],
+		['avec le Père et le Saint Esprit', 'avec le Père et le Saint-Esprit', 'III, 5'],
+		['Dieu tout puissant, que', 'Dieu tout-puissant, que', 'Carême, 116'],
+		['pour leur donner à manger ?', 'pour leur donner à manger ? »', 'saints V, 8'],
+		["sans qu'il parut aucune", "sans qu'il parût aucune", 'saints V, 50'],
+		['à cause de tes paroles.', 'à cause de tes paroles. »', 'saints V, 56'],
+		["Le Fils de l'Homme. est venu", "Le Fils de l'Homme est venu", 'saints V, 67'],
+		['souvenez-nous de nous', 'souvenez-vous de nous', 'saints V, 71'],
+		['sacrificier', 'sacrifier', 'saints V, 79'],
+		['auprès du fils du Seigneur', 'auprès du fils du seigneur', 'saints V, 81'],
+		['Grégoire X le porta', 'Grégoire XV le porta', 'saints V, 121'],
+		['par le Saint Esprit, aux Apôtres', 'par le Saint-Esprit, aux Apôtres', 'IX, 73'],
+		['éclaira le cœurs', 'éclaira les cœurs', 'X, 143-144'],
+		['Voila pourquoi nous aussi', 'Voilà pourquoi nous aussi', 'X, 170'],
+		['Il nous ont amené', 'Ils nous ont amené', 'X, 176'],
+		['Aussi, mes bien aimés', 'Aussi, mes bien-aimés', 'X, 155'],
+		["quelqu'autre vice de ce", 'quelque autre vice de ce', 'X, 155'],
+		['pourra-t-il demeurer ?', 'pourra-t-il demeurer ? »', 'X, 197'],
+		['au milieu du pays.', 'au milieu du pays. »', 'X, 67'],
+		['Pénètre nos sentiments', 'Pénètre nos sentiments.', 'Psautier, 74'],
+		['Rédemteur', 'Rédempteur', 'XI, 13'],
+		['témoinages', 'témoignages', 'XI, 31'],
+		['precrivit', 'prescrivit', 'XI, 32'],
+		['Amalac', 'Amalec', 'XI, 132'],
+		['le Seigneur regarde le cœur.', 'le Seigneur regarde le cœur. »', 'XI, 144'],
+		['Calendes de Décembre Au même', 'Calendes de Décembre. Au même', 'saints VI, 59'],
+		['et de prières, Dès sa', 'et de prières. Dès sa', 'saints VI, 67'],
+		['Naziance', 'Nazianze', 'saints VI, 76'],
+		['façon toute extraordinaire.\n', 'façon toute extraordinaire\n', 'saints VI, 86'],
+		['Le divin Beniti', 'Le divin Béniti', 'saints VI, 88'],
+		["encore qu'il eut", "encore qu'il eût", 'saints VI, 92'],
+		["l'une d'elle ", "l'une d'elles ", 'saints VI, 93'],
+		['et le recherche', 'et la recherche', 'saints VI, 102'],
+		["qu'il a annoncé. Notre-Seigneur", "qu'il a annoncé, Notre-Seigneur", 'saints VI, 105'],
+		['obscureté', 'obscurité', 'saints VI, 112'],
+		['fut appelé Israel', 'fut appelé Israël', 'saints VI, 114'],
+		["mieux que tu ne l'as été.", "mieux que tu ne l'as été. »", 'saints VI, 125']
 	];
 	/** Le français seul : les clés sont le latin (« Cain », « Heber », « non despérent »). */
 	const montre = Object.values(heures)
@@ -273,7 +320,7 @@ describe('coquilles du livre : cent cinquante-cinq endroits corrigés à l’éc
 		const changees = pieces.filter((p) =>
 			p.a_l_ecran?.some(([a]) => COQUILLES.some(([c]) => a.includes(c.replace(/.*(?=votre Martyre)/, ''))))
 		);
-		expect(changees).toHaveLength(179);
+		expect(changees).toHaveLength(228);
 		const sansAlleluia = (p: (typeof pieces)[number]) =>
 			!/allel/i.test(p.la) && p.a_l_ecran!.every(([a, b]) => a.replace(', alléluia', '') === b && a !== b);
 		const reste = pieces.filter((x) => !changees.includes(x) && x.a_l_ecran);
@@ -291,16 +338,42 @@ describe('coquilles du livre : cent cinquante-cinq endroits corrigés à l’éc
 	it('IV, 167, « véritable bonheur » pour *veri honóris* : laissé tel quel, peut être une traduction libre', () =>
 		expect(montre).toContain('véritable bonheur'));
 
-	it('douze endroits du latin suivent le bréviaire imprimé (engine/office/corrections_latin.json), et leur français est en regard', () => {
+	it('quarante endroits du latin suivent le bréviaire imprimé (engine/office/corrections_latin.json), et leur français est en regard', () => {
 		const { corrections } = lire<{ corrections: { do: string; livre: string }[] }>('../../engine/office/corrections_latin.json');
-		const places = ['01-18', '01-24', '01-29', '01-31', '02-07', '04-14', '05-13', '05-14']
+		const places = [
+			'01-18',
+			'01-24',
+			'01-29',
+			'01-31',
+			'02-07',
+			'04-14',
+			'05-13',
+			'05-14',
+			'05-23',
+			'05-27',
+			'05-28',
+			'05-29',
+			'05-30',
+			'06-01',
+			'06-02',
+			'06-03',
+			'06-06',
+			'06-08',
+			'06-09',
+			'06-10',
+			'06-18',
+			'06-19',
+			'06-24'
+		]
 			.flatMap((d) => couples(d, 'Matines'))
 			.concat(couples('05-19', 'Vêpres'));
 		const mots = corrections.filter((c) => !c.do.startsWith('S. '));
-		expect(mots).toHaveLength(12);
+		expect(mots).toHaveLength(40);
 		for (const c of mots) {
-			expect(places.filter(([la, fr]) => la.includes(c.livre) && fr)).toHaveLength(1);
-			expect(places.some(([la]) => la.includes(c.do))).toBe(false);
+			// une correction peut porter sur plusieurs lignes, rendues à part : seules comptent celles qui changent
+			const [avant, apres] = [c.do.split('\n'), c.livre.split('\n')];
+			for (const l of apres.filter((x) => !avant.includes(x))) expect(places.filter(([la, fr]) => la.includes(l) && fr)).toHaveLength(1);
+			for (const l of avant.filter((x) => !apres.includes(x))) expect(places.some(([la]) => la.includes(l))).toBe(false);
 		}
 	});
 

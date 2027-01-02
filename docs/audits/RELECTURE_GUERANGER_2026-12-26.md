@@ -99,7 +99,7 @@ que des transcriptions propres.
 - environ 500 mots où un seul témoin propose mieux (t. VIII et XII : 150 chacun ; XI et XIII : 90 environ ; les autres moins) ;
 - 363 signes de verset ou de répons illisibles (« j^. ») et environ 3 100 signes parasites isolés (t. XIV : 773, t. XIII : 604) ;
 - colonnes latine et française entremêlées par endroits, lettrines brouillées, appels de note collés ;
-- t. XIV, p. 270 : trois mots perdus, marqués « […] » (voir `A_FOURNIR.md`) ;
+- t. XIV, p. 270 : trois mots perdus, repris le 2 janv. 2027 d'abbe-pivert.com (voir `A_FOURNIR.md`) ;
 - t. XII : les psaumes des prières communes (p. 41 à 70) ne sont pas dans l'app ; ils n'y étaient pas avant.
 
 ## Livraison

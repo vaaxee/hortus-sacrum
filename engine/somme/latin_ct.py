@@ -70,7 +70,7 @@ def main():
         m = re.match(r'(.+?\.) (Et videtur .*)$', a[0], re.S)
         if not Q['pr'] and m:
             Q['pr'], a[0] = m.groups()
-    if pr_partie:
+    if pr_partie and q0 <= 1:
         out[f'{prefixe}1']['pr_partie'] = pr_partie
     json.dump(out, open(dest, 'w'), ensure_ascii=False, indent=1)
     for q in out:

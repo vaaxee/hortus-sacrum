@@ -1,0 +1,194 @@
+{
+ "ref": "Iª-IIæ q. 8",
+ "partie": "Ia-IIae",
+ "question": 8,
+ "titre": {
+  "la": "De voluntate, quorum sit ut volitorum",
+  "fr": "De la volonté. Vers quel objet elle se porte."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de ipsis actibus voluntariis in speciali. Et primo, de actibus qui sunt immediate ipsius voluntatis velut ab ipsa voluntate eliciti; secundo de actibus imperatis a voluntate. Voluntas autem movetur et in finem, et in ea quae sunt ad finem. Primo igitur considerandum est de actibus voluntatis quibus movetur in finem; et deinde de actibus eius quibus movetur in ea quae sunt ad finem. Actus autem voluntatis in finem videntur esse tres, scilicet velle, frui et intendere. Primo ergo considerabimus de voluntate; secundo, de fruitione; tertio, de intentione. Circa primum consideranda sunt tria, primo quidem, quorum voluntas sit; secundo, a quo moveatur; tertio, quomodo moveatur. Circa primum quaeruntur tria. Primo, utrum voluntas sit tantum boni. Secundum, utrum sit tantum finis, an etiam eorum quae sunt ad finem. Tertio, si est aliquo modo eorum quae sunt ad finem, utrum uno motu moveatur in finem et in ea quae sunt ad finem.",
+  "fr": "Il faut ensuite examiner les actes de la volonté en particulier; et d’abord les actes qui viennent immédiatement de la volonté, ou qui sont immédiatement produits par elle; puis les actes commandés par elle. Or la volonté se porte vers la fin et vers les choses qui conduisent à cette fin.\n\nIl faut donc examiner d’abord, les actes par lesquels la volonté se porte vers la fin, et puis les actes par lesquels elle se porte vers les choses qui conduisent à cette fin. Or, il semble y avoir trois actes par lesquels la volonté se porte vers la fin, vouloir, jouir, et se proposer. Nous examinerons, par conséquent, en premier lieu, la volonté, en second lieu, la jouissance, en troisième lieu, l’intention.\n\nRelativement à la volonté proprement dite, trois choses sont à considérer : d’abord, vers quels objets se porte la volonté; eu second lieu, par quoi elle est mûe; enfin comment elle est mûe.\n\nSur la première de ces choses, trois questions se présentent : 1° La volonté se porte-t-elle seulement vers le bien? 2° Se porte-t-elle seulement vers la fin, et ne se porte-t-elle pas en outre vers les choses qui conduisent à cette fin? 3° Si elle se porte de quelque manière vers les choses qui conduisent à la fin, est-ce par le seul et même mouvement qui la porte vers cette fin?"
+ },
+ "articles": [
+  {
+   "ref": "Iª-IIæ q. 8 a. 1",
+   "titre": {
+    "la": "Utrum voluntas sit tantum boni",
+    "fr": "La volonté ne se porte-t-elle que vers le bien?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod voluntas non tantum sit boni. Eadem enim est potentia oppositorum, sicut visus albi et nigri. Sed bonum et malum sunt opposita. Ergo voluntas non solum est boni, sed etiam mali.",
+     "fr": "Il paroît que la volonté ne se porte pas seulement vers le bien. 1° La même puissance saisit les choses opposées; ainsi, la vue perçoit le blanc et le noir. Or, le bien et le mal sont opposés. Donc la volonté ne se porte pas seulement vers le bien, elle se porte aussi vers le mal."
+    },
+    {
+     "la": "Praeterea, potentiae rationales se habent ad opposita prosequenda, secundum philosophum. Sed voluntas est potentia rationalis, est enim in ratione, ut dicitur in III de anima. Ergo voluntas se habet ad opposita. Non ergo tantum ad volendum bonum, sed etiam ad volendum malum.",
+     "fr": "2° Les puissances rationnelles, d’après le Philosophe, peuvent se porter vers des choses opposées. Or, la volonté est une puissance rationnelle; car elle est dans la raison, comme le dit Aristote, De anima, III. Donc la volonté peut se porter vers des choses opposées. Donc elle peut vouloir, non-seulement le bien, mais aussi le mal."
+    },
+    {
+     "la": "Praeterea, bonum et ens convertuntur. Sed voluntas non solum est entium, sed etiam non entium, volumus enim quandoque non ambulare et non loqui. Volumus etiam interdum quaedam futura, quae non sunt entia in actu. Ergo voluntas non tantum est boni.",
+     "fr": "3° Le bien et l’être sont une seule et même chose. Or, la volonté se porte non-seulement vers ce qui est, mais encore vers ce qui n’est pas; car, nous voulons quelquefois ne pas marcher et ne pas parler; nous voulons aussi des choses futures, qui ne sont pas des êtres en acte. Donc la volonté ne se porte pas seulement vers le bien."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Dionysius dicit, IV cap. de Div. Nom., quod *malum est praeter voluntatem, et quod omnia bonum appetunt*.",
+    "fr": "Mais au contraire, saint Denis dit, De div. Nomin., IV : « Le mal est en dehors de la volonté, tous veulent le bien. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod voluntas est appetitus quidam rationalis. Omnis autem appetitus non est nisi boni. Cuius ratio est quia appetitus nihil aliud est quam inclinatio appetentis in aliquid. Nihil autem inclinatur nisi in aliquid simile et conveniens. Cum igitur omnis res, inquantum est ens et substantia, sit quoddam bonum, necesse est ut omnis inclinatio sit in bonum. Et inde est quod philosophus dicit, in I Ethic., quod bonum est quod omnia appetunt. Sed considerandum est quod, cum omnis inclinatio consequatur aliquam formam, appetitus naturalis consequitur formam in natura existentem, appetitus autem sensitivus, vel etiam intellectivus seu rationalis, qui dicitur voluntas, sequitur formam apprehensam. Sicut igitur id in quod tendit appetitus naturalis, est bonum existens in re; ita id in quod tendit appetitus animalis vel voluntarius, est bonum apprehensum. Ad hoc igitur quod voluntas in aliquid tendat, non requiritur quod sit bonum in rei veritate, sed quod apprehendatur in ratione boni. Et propter hoc philosophus dicit, in II Physic., quod *finis est bonum, vel apparens bonum*.",
+    "fr": "La volonté est un appétit rationnel. Or, tout appétit a le bien pour objet. La raison en est que l’appétit n’est que l’inclination du sujet vers quelque chose. Or, nul être n’est incliné que vers un objet qui a avec lui des rapports de convenance et de similitude. Donc, tout être, en tant qu’être et substance, étant un certain bien, toute inclination doit nécessairement avoir le bien pour terme : et de là le Philosophe dit, Ethic., I : « Le bien est ce vers quoi se portent tous les êtres. »\n\nMais il faut considérer de plus que toute inclination suit une forme déterminée. L’appétit naturel suit la forme telle qu’elle existe dans la nature; l’appétit sensitif et même l’intellectif ou le rationnel appelé volonté, suivent la forme perçue par l’intellect. De même donc que l’objet vers lequel tend l’appétit naturel, est le bien tel qu’il existe en réalité, l’objet vers lequel se porte l’appétit rationnel ou volontaire, est le bien tel qu’il est perçu par l’intellect. Conséquemment, pour que la volonté tende vers une chose, il n’est pas besoin que cette chose soit un bien réel, mais qu’elle soit saisie comme bien : voilà pourquoi le Philosophe dit, Ethic., II : « La fin est le bien ou une apparence de bien. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod eadem potentia est oppositorum, sed non eodem modo se habet ad utrumque. Voluntas igitur se habet et ad bonum et ad malum, sed ad bonum, appetendo ipsum; ad malum vero, fugiendo illud. Ipse ergo actualis appetitus boni vocatur voluntas, secundum quod nominat actum voluntatis, sic enim nunc loquimur de voluntate. Fuga autem mali magis dicitur noluntas. Unde sicut voluntas est boni, ita noluntas est mali.",
+     "fr": "Je réponds aux arguments : 1° La même puissance a pour objet des choses opposées; mais elle n’est pas avec elles dans les mêmes rapports : la volonté a pour objet le bien et le mal; mais le bien, elle le souhaite, le mal, au contraire, elle le fuit. Le désir actuel du bien s’appelle volonté, en tant que la volonté désigne l’acte même, et c’est dans ce sens que nous la prenons maintenant. La fuite du mal s’appelleroit mieux nolonté, et, comme il y a une volonté du bien, il y a une nolonté du mal."
+    },
+    {
+     "la": "Ad secundum dicendum quod potentia rationalis non se habet ad quaelibet opposita prosequenda, sed ad ea quae sub suo obiecto convenienti continentur, nam nulla potentia prosequitur nisi suum conveniens obiectum. Obiectum autem voluntatis est bonum. Unde ad illa opposita prosequenda se habet voluntas, quae sub bono comprehenduntur, sicut moveri et quiescere, loqui et tacere, et alia huiusmodi, in utrumque enim horum fertur voluntas sub ratione boni.",
+     "fr": "2° La puissance rationnelle ne se porte pas vers les choses opposées, quelles qu’elles soient, mais vers celles qui sont renfermées dans une classe d’objets qui lui conviennent; car, une puissance ne poursuit que l’objet qui lui convient. Or, l’objet de la volonté est le bien : d’où elle se porte vers les choses opposées qui rentrent dans la classe du bien; par exemple, se remuer ou demeurer en repos, parler ou se taire, et autres choses semblables. La volonté se porte vers chacune de ces choses, en tant qu’elle lui semble bonne."
+    },
+    {
+     "la": "Ad tertium dicendum quod illud quod non est ens in rerum natura, accipitur ut ens in ratione, unde negationes et privationes dicuntur entia rationis. Per quem etiam modum futura, prout apprehenduntur, sunt entia. Inquantum igitur sunt huiusmodi entia, apprehenduntur sub ratione boni, et sic voluntas in ea tendit. Unde philosophus dicit, in V Ethic., quod *carere malo habet rationem boni*.",
+     "fr": "3° Ce qui n’est pas dans la nature des choses, est considéré comme être par notre raison. C’est pourquoi on appelle les négations et les privations, des êtres de raison. Et de cette manière les choses futures, en tant que perçues, sont des êtres : et en tant que possédant un être de ce genre, elles sont saisies comme bonnes, et la volonté se porte ainsi vers elles : c’est pour cela que le Philosophe dit, Ethic., V, que « l’absence du mal dans une chose rend cette chose bonne. »"
+    }
+   ],
+   "pages": {
+    "fr": [
+     348,
+     350
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 8 a. 2",
+   "titre": {
+    "la": "Utrum voluntas sit tantum finis, an etiam eorum quae sunt ad finem",
+    "fr": "La volonté se porte-t-elle seulement vers la fin, ou se porte-t-elle aussi vers les choses qui conduisent à cette fin?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod voluntas non sit eorum quae sunt ad finem, sed tantum finis. Dicit enim philosophus, in III Ethic., quod *voluntas est finis, electio autem eorum quae sunt ad finem.",
+     "fr": "Il paroît que la volonté ne se porte pas vers les choses qui conduisent à une fin, mais seulement vers cette fin elle-même. 1° Le Philosophe dit, Ethic., III : « La volonté se porte vers la fin, et l’élection, vers les choses qui mènent à cette fin. »"
+    },
+    {
+     "la": "Praeterea, ad ea quae sunt diversa genere, diversae potentiae animae ordinantur*, ut dicitur in VI Ethic. Sed finis et ea quae sunt ad finem sunt in diverso genere boni, nam finis, qui est bonum honestum vel delectabile, est in genere qualitatis, vel actionis aut passionis; bonum autem quod dicitur utile, quod est ad finem, est in ad aliquid, ut dicitur in I Ethic. Ergo, si voluntas est finis, non erit eorum quae sunt ad finem.",
+     "fr": "2° Aux choses qui appartiennent à des genres différents, correspondent différentes puissances de l’âme, comme le dit Aristote, Ethic., VI. Or, la fin et les choses qui conduisent à cette fin appartiennent à différents genres de bien : la fin, qui est un bien honnête ou délectable, appartient au genre de la qualité, de l’action ou de la passion; le bien qui mène à la fin, nommé l’utile, est dans le genre des choses qui sont rapportées à d’autres, comme il est également dit, Ethic., I. Donc, si la volonté se porte vers la fin, elle ne se portera pas vers les choses qui mènent à cette fin."
+    },
+    {
+     "la": "Praeterea, habitus proportionantur potentiis, cum sint earum perfectiones. Sed in habitibus qui dicuntur artes operativae, ad aliud pertinet finis, et ad aliud quod est ad finem, sicut ad gubernatorem pertinet usus navis, qui est finis eius; ad navifactivam vero constructio navis, quae est propter finem. Ergo, cum voluntas sit finis, non erit eorum quae sunt ad finem.",
+     "fr": "3° Les habitudes sont proportionnées aux puissances, puisqu’elles sont ces puissances perfectionnées. Or, dans les habitudes que l’on appelle arts d’opération, à l’une se rapporte la fin, et à l’autre ce qui mène à cette fin; par exemple, à l’art de gouverner un navire, appartient l’usage de ce navire, qui est la fin; à l’art de le construire, appartient sa construction, laquelle mène à la fin. Donc la volonté se portant vers la fin, ne peut se porter vers les choses qui conduisent à cette fin."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est, quia in rebus naturalibus per eandem potentiam aliquid pertransit media, et pertingit ad terminum. Sed ea quae sunt ad finem, sunt quaedam media per quae pervenitur ad finem sicut ad terminum. Ergo, si voluntas est finis, ipsa etiam est eorum quae sunt ad finem.",
+    "fr": "Mais le contraire résulte de ce que, dans les choses naturelles, la même puissance se sert des moyens et arrive à son terme. Or les choses qui conduisent à une fin sont des moyens par lesquels on arrive à cette fin, comme au terme de l’action. Donc si la volonté se porte vers la fin, elle se porte aussi vers les choses qui y conduisent."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod voluntas quandoque dicitur ipsa potentia qua volumus; quandoque autem ipse voluntatis actus. Si ergo loquamur de voluntate secundum quod nominat potentiam, sic se extendit et ad finem, et ad ea quae sunt ad finem. Ad ea enim se extendit unaquaeque potentia, in quibus inveniri potest quocumque modo ratio sui obiecti, sicut visus se extendit ad omnia quaecumque participant quocumque modo colorem. Ratio autem boni, quod est obiectum potentiae voluntatis, invenitur non solum in fine, sed etiam in his quae sunt ad finem. Si autem loquamur de voluntate secundum quod nominat proprie actum, sic, proprie loquendo, est finis tantum. Omnis enim actus denominatus a potentia, nominat simplicem actum illius potentiae, sicut intelligere nominat simplicem actum intellectus. Simplex autem actus potentiae est in id quod est secundum se obiectum potentiae. Id autem quod est propter se bonum et volitum, est finis. Unde voluntas proprie est ipsius finis. Ea vero quae sunt ad finem, non sunt bona vel volita propter seipsa, sed ex ordine ad finem. Unde voluntas in ea non fertur, nisi quatenus fertur in finem, unde hoc ipsum quod in eis vult, est finis. Sicut et intelligere proprie est eorum quae secundum se cognoscuntur, scilicet principiorum, eorum autem quae cognoscuntur per principia, non dicitur esse intelligentia, nisi inquantum in eis ipsa principia considerantur, *sic enim se habet finis in appetibilibus, sicut se habet principium in intelligibilibus*, ut dicitur in VII Ethic.",
+    "fr": "On appelle volonté tantôt la puissance en vertu de laquelle nous voulons, tantôt l’acte volontaire lui-même. Si nous parlons de la volonté comme puissance, elle s’étend à la fin et aux choses qui conduisent à cette fin. Toute puissance, en effet, s’étend aux choses dans lesquelles elle trouve de quelque manière la nature de son objet; ainsi, la vue s’étend à tous les objets possédant une couleur quelconque. Or la nature du bien, objet de la volonté, se trouve non-seulement dans la fin, mais dans les choses qui mènent à cette fin. Si nous parlons de la volonté considérée comme acte, elle n’a alors, à proprement parler, que la fin pour objet. En effet, tout acte qui prend le nom de sa puissance, désigne l’acte simple de cette puissance; ainsi, connoître ou comprendre désigne l’acte simple de l’intelligence. Or, l’acte simple d’une puissance se borne à ce qui est en soi l’objet de cette puissance. Mais ce qui est bon et voulu en soi, c’est la fin. Donc la volonté a proprement la fin pour objet. Les choses qui mènent à la fin ne sont ni bonnes de soi, ni voulues pour elles-mêmes; elles le sont à cause de leur rapport avec la fin : d’où la volonté ne se porte vers elles qu’en tant qu’elle se porte vers la fin, et elle ne veut en elle que cette même fin. Ainsi l’intelligence a pour objet propre les choses qui sont connues en elles-mêmes, c’est-à-dire, les principes; mais les choses qui ne sont connues qu’à l’aide des principes ne sont regardées comme l’objet de l’intelligence que parce qu’on y voit les principes eux-mêmes. Or, la fin est parmi les objets des appétits ce qu’est le principe parmi les objets de l’intelligence, comme le dit le Philosophe, Ethic., VII."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod philosophus loquitur de voluntate, secundum quod proprie nominat simplicem actum voluntatis, non autem secundum quod nominat potentiam.",
+     "fr": "Je réponds aux arguments : 1° Le Philosophe parle de la volonté en tant qu’elle désigne le simple acte de cette puissance, et non en tant qu’elle désigne la puissance elle-même."
+    },
+    {
+     "la": "Ad secundum dicendum quod ad ea quae sunt diversa genere ex aequo se habentia, ordinantur diversae potentiae, sicut sonus et color sunt diversa genera sensibilium, ad quae ordinantur auditus et visus. Sed utile et honestum non ex aequo se habent, sed sicut quod est secundum se et secundum alterum. Huiusmodi autem semper referuntur ad eandem potentiam, sicut per potentiam visivam sentitur et color, et lux, per quam color videtur.",
+     "fr": "2° Aux choses de divers genres et qui sont comme parallèles, correspondent des puissances diverses : ainsi au son et à la couleur, qui sont des choses sensibles de genres différents, correspondent l’ouïe et la vue. Mais l’utile et l’honnête n’offrent pas ce parallélisme; ces choses sont entre elles comme l’absolu et le relatif, qui sont toujours rapportés à la même puissance : ainsi, la puissance qui perçoit la couleur, perçoit aussi la lumière qui fait voir la couleur."
+    },
+    {
+     "la": "Ad tertium dicendum quod non quidquid diversificat habitum, diversificat potentiam, habitus enim sunt quaedam determinationes potentiarum ad aliquos speciales actus. Et tamen quaelibet ars operativa considerat et finem et id quod est ad finem. Nam ars gubernativa considerat quidem finem, ut quem operatur, id autem quod est ad finem, ut quod imperat. E contra vero navifactiva considerat id quod est ad finem, ut quod operatur, id vero quod est finis, ut ad quod ordinat id quod operatur. Et iterum in unaquaque arte operativa est aliquis finis proprius, et aliquid quod est ad finem, quod proprie ad illam artem pertinet.",
+     "fr": "3° Tout ce qui diversifie l’habitude ne diversifie pas la puissance; car les habitudes sont les puissances déterminées à certains actes particuliers : et cependant chaque art d’opération considère et la fin et ce qui mène à la fin. L’art de gouverner un vaisseau considère la fin, comme la chose que cet art produit; et ce qui mène à la fin, comme la chose qu’il commande. Au contraire, l’art de construire un vaisseau considère ce qui mène à la fin comme ce qu’il produit, et ce en quoi consiste la fin, comme ce à quoi se rapporte ce qu’il produit. De même il y a, dans chaque art d’opération, une fin propre, et quelque chose qui est rapporté à cette fin; et ceci appartient proprement à cette sorte d’art."
+    }
+   ],
+   "pages": {
+    "fr": [
+     351,
+     353
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 8 a. 3",
+   "titre": {
+    "la": "Utrum voluntas eodem actu moveatur in finem, et in id quod est ad finem",
+    "fr": "Le même acte qui porte la volonté vers la fin, la porte-t-il vers les choses qui mènent à cette fin?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod eodem actu voluntas feratur in finem, et in id quod est ad finem. Quia secundum philosophum, *ubi est unum propter alterum, ibi est unum tantum*. Sed voluntas non vult id quod est ad finem, nisi propter finem. Ergo eodem actu movetur in utrumque.",
+     "fr": "Il paroît que la volonté se porte par un même acte vers la fin et vers ce qui mène à cette fin. 1° « Là où une chose est à cause d’une autre il n’y a, d’après le Philosophe, qu’une seule chose. » Or la volonté ne veut ce qui mène à la fin que pour la fin elle-même. Donc, par le même acte, elle se porte vers l’une et l’autre de ces deux choses."
+    },
+    {
+     "la": "Praeterea, finis est ratio volendi ea quae sunt ad finem, sicut lumen est ratio visionis colorum. Sed eodem actu videtur lumen et color. Ergo idem est motus voluntatis quo vult finem, et ea quae sunt ad finem.",
+     "fr": "2° La fin est la raison pour laquelle on veut les choses qui mènent à cette fin; comme la lumière est la raison de la vision des couleurs. Mais le même acte suffit pour voir la lumière et la couleur. Donc le même mouvement de la volonté la porte vers la fin, et vers ce qui mène à cette fin."
+    },
+    {
+     "la": "Praeterea, idem numero motus naturalis est qui per media tendit ad ultimum. Sed ea quae sunt ad finem, comparantur ad finem sicut media ad ultimum. Ergo idem motus voluntatis est quo voluntas fertur in finem, et in ea quae sunt ad finem.",
+     "fr": "3° Il n’y a numériquement qu’un seul et même acte qui tende vers un terme en passant par les points intermédiaires. Mais les choses qui mènent à une fin sont à la fin ce que les moyens sont à un terme. Donc le même acte porte la volonté et vers la fin et vers ce qui mène à cette fin."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, actus diversificantur secundum obiecta. Sed diversae species boni sunt finis, et id quod est ad finem, quod dicitur utile. Ergo non eodem actu voluntas fertur in utrumque.",
+    "fr": "Mais, au contraire, les actes sont diversifiés par leurs objets. Or la fin, c’est-à-dire l’honnête, et ce qui mène à la fin, à savoir l’utile, sont des espèces diverses de bien. Donc la volonté ne se porte pas vers eux par un même acte."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, cum finis sit secundum se volitus, id autem quod est ad finem, inquantum huiusmodi, non sit volitum nisi propter finem; manifestum est quod voluntas potest ferri in finem sine hoc quod feratur in ea quae sunt ad finem; sed in ea quae sunt ad finem, inquantum huiusmodi, non potest ferri, nisi feratur in ipsum finem. Sic ergo voluntas in ipsum finem dupliciter fertur, uno modo, absolute secundum se; alio modo, sicut in rationem volendi ea quae sunt ad finem. Manifestum est ergo quod unus et idem motus voluntatis est quo fertur in finem, secundum quod est ratio volendi ea quae sunt ad finem, et in ipsa quae sunt ad finem. Sed alius actus est quod fertur in ipsum finem absolute. Et quandoque praecedit tempore, sicut cum aliquis primo vult sanitatem, et postea, deliberans quomodo possit sanari, vult conducere medicum ut sanetur. Sicut etiam et circa intellectum accidit, nam primo aliquis intelligit ipsa principia secundum se; postmodum autem intelligit ea in ipsis conclusionibus, secundum quod assentit conclusionibus propter principia.",
+    "fr": "La fin étant voulue en elle-même, et ce qui mène à la fin n’étant voulu, comme tel, qu’à cause de la fin, il est évident que la volonté peut se porter vers la fin considérée en elle-même, sans se porter vers ce qui mène à cette fin; mais elle ne peut se porter vers ce qui mène à la fin, considéré comme tel, sans se porter vers la fin elle-même. Conséquemment, la volonté se porte vers une fin de deux manières : d’abord, en la considérant absolument et en elle-même; puis, en tant qu’elle embrasse les choses qui mènent à cette fin. Il est donc évident que, par le même acte, la volonté se porte et vers la fin, considérée comme raison de vouloir les choses qui mènent à cette fin, et vers ces choses elles-mêmes. Mais l’acte par lequel elle se porte vers la fin, considéré d’une manière absolue, est différent, et il précède quelquefois dans l’ordre du temps : par exemple, un malade veut sa guérison d’abord; puis, cherchant comment il pourra l’obtenir, il veut s’adresser à un médecin afin d’être guéri. Cela arrive aussi dans l’intelligence : ainsi quelqu’un comprend d’abord les principes en eux-mêmes; puis il les comprend dans les conclusions qui en découlent, en tant qu’il donne son assentiment à ces conclusions à cause de ces principes eux-mêmes."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ratio illa procedit secundum quod voluntas fertur in finem, ut est ratio volendi ea quae sunt ad finem.",
+     "fr": "Je réponds aux arguments : 1° Cette première objection considère la volonté se portant vers la fin, en tant que celle-ci est la raison de vouloir ce qui conduit à cette même fin."
+    },
+    {
+     "la": "Ad secundum dicendum quod quandocumque videtur color, eodem actu videtur lumen, potest tamen videri lumen sine hoc quod videatur color. Et similiter quandocumque quis vult ea quae sunt ad finem, vult eodem actu finem, non tamen e converso.",
+     "fr": "2° Quelquefois on voit, par le même acte, et la couleur et la lumière; mais on peut voir la lumière sans voir la couleur. De même, quelquefois on voit, par le même acte, la fin et ce qui mène à cette fin; le contraire cependant n’a pas lieu.",
+     "notes_latin": [
+      {
+       "livre": "Quelquefois on voit, par le même acte, et la couleur et la lumière",
+       "latin": "quandocumque videtur color, eodem actu videtur lumen",
+       "sens": "toutes les fois qu’on voit la couleur, on voit par le même acte la lumière; de même, toutes les fois qu’on veut ce qui mène à la fin, on veut par le même acte la fin"
+      }
+     ]
+    },
+    {
+     "la": "Ad tertium dicendum quod in executione operis, ea quae sunt ad finem se habent ut media, et finis ut terminus. Unde sicut motus naturalis interdum sistit in medio, et non pertingit ad terminum; ita quandoque operatur aliquis id quod est ad finem, et tamen non consequitur finem. Sed in volendo est e converso, nam voluntas per finem devenit ad volendum ea quae sunt ad finem; sicut et intellectus devenit in conclusiones per principia, quae media dicuntur. Unde intellectus aliquando intelligit medium, et ex eo non procedit ad conclusionem. Et similiter voluntas aliquando vult finem, et tamen non procedit ad volendum id quod est ad finem.",
+     "fr": "3° Dans l’accomplissement d’une œuvre les choses qui mènent à la fin sont comme les moyens ou points intermédiaires, et la fin est le terme. Or, de même que le mouvement naturel s’arrête quelquefois au moyen sans arriver au terme; de même quelquefois on fera ce qui mène à la fin, sans atteindre celle-ci. Dans les actes de la volonté c’est le contraire qui a lieu; car la volonté, n’envisageant d’abord que la fin, parvient ensuite à vouloir les choses qui mènent à cette fin, comme l’intelligence arrive aux conclusions à l’aide des principes que l’on appelle intermédiaires : l’intelligence comprend quelquefois le principe intermédiaire, sans en tirer la conclusion; de même la volonté veut quelquefois la fin, et cependant elle n’arrive pas jusqu’à vouloir ce qui mène à cette fin."
+    },
+    {
+     "la": "Ad illud vero quod in contrarium obiicitur, patet solutio per ea quae supra dicta sunt. Nam utile et honestum non sunt species boni ex aequo divisae, sed se habent sicut propter se et propter alterum. Unde actus voluntatis in unum potest ferri sine hoc quod feratur in alterum, sed non e converso.",
+     "fr": "Quant à la raison apportée en sens contraire, elle est modifiée par ce qui a été dit plus haut. L’utile et l’honnête ne sont pas des espèces de bien parallèles; ils sont l’un à l’autre ce que l’absolu est au relatif. D’où il suit que l’acte de la volonté peut se porter vers le premier sans se porter vers le second; mais la réciproque n’a pas lieu."
+    }
+   ],
+   "pages": {
+    "fr": [
+     354,
+     356
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. VI : Prima Secundae Summae theologiae a quaestione I ad quaestionem LXX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1891",
+   "url": "https://archive.org/details/operaomniaiussui06thom",
+   "transcription": "https://www.corpusthomisticum.org/sth2001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1891 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   347,
+   356
+  ]
+ },
+ "revision": 1
+}

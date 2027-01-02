@@ -207,7 +207,13 @@
    "heure": "matines, laudes, prime, tierce, sexte, none, vêpres, complies",
    "fr": "O Jésus, à vous soit la gloire, vous qui vous fîtes voir aux Gentils, avec le Père et le Saint Esprit, dans les siècles sempiternels.\nAmen.",
    "page": "5",
-   "source": "t3"
+   "source": "t3",
+   "a_l_ecran": [
+    [
+     "avec le Père et le Saint Esprit",
+     "avec le Père et le Saint-Esprit"
+    ]
+   ]
   },
   {
    "la_sha1": "9a1b87366763",

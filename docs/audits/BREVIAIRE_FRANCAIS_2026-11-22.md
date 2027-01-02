@@ -670,7 +670,7 @@ première place.
 **De l'Ascension à la vigile de la Pentecôte** (2 janvier 2027), `hugueny/ascension-temps.json`, 311 pièces (fascicule IX du temps, pp. 64-203). Double lecture et
 contre-lecture de toutes les pages : aucun écart de mot. Un répons pris p. 107 avec deux *alléluia* a été remplacé par celui de la p. 85, qui en a trois comme le latin.
 
-**Coquilles du fascicule IX, pp. 64-203 : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+**Coquilles du fascicule IX, pp. 64-203 : corrigées à l'écran** (accord de l'utilisateur du 2 janvier 2027 : « Treize coquilles du bréviaire : tout corriger. »). `fr` garde la forme imprimée.
 
 | n° | imprimé | proposé | page | raison |
 | --- | --- | --- | --- | --- |
@@ -681,8 +681,9 @@ contre-lecture de toutes les pages : aucun écart de mot. Un répons pris p. 107
 | 5 | mes bien aimés | bien-aimés | 184 | trait d'union, comme ailleurs |
 | 6 | cent-vingt personnes | cent vingt | 188 | trait d'union |
 
-**Mêmes formes que celles déjà accordées, à d'autres endroits : à soumettre, rien de corrigé** : « par le Saint Esprit envoyé du Ciel » (IX, 38) ;
+**Mêmes formes que celles déjà accordées, à d'autres endroits : corrigées à l'écran** (même accord) : « par le Saint Esprit envoyé du Ciel » (IX, 38) ;
 « le Père et le Saint Esprit » (III, 5) ; « Dieu tout puissant » (Carême, 116). « Saint Esprit » dans les hymnes en vers (XIV et 3) n'est pas proposé.
+Trouvée depuis : « ses ordres par le Saint Esprit, aux Apôtres » (IX, 73), **corrigée à l'écran** en « Saint-Esprit » (accord « Dix-sept coquilles du bréviaire : tout corriger. »).
 
 Douteux, **non proposés** : « il vous enverra » (84) pour *dabit* ; « du Père » (122), que le latin n'a pas à cet endroit. P. 97, « ℟. Vous qui montez » est un
 verset : le signe suit le latin.
@@ -694,7 +695,7 @@ pour *inferúntur* (Hugueny, p. 175 ; Pustet, 1927, p. 602). Le lendemain, leço
 **Pentecôte et son octave** (2 janvier 2027), `hugueny/pentecote-temps.json`, 190 pièces (fascicule X du temps, pp. 4-62). Double lecture et contre-lecture de toutes
 les pages : aucun écart.
 
-**Coquilles du fascicule X, pp. 4-62 : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+**Coquilles du fascicule X, pp. 4-62 : corrigées à l'écran** (même accord). `fr` garde la forme imprimée.
 
 | n° | imprimé | proposé | page | raison |
 | --- | --- | --- | --- | --- |
@@ -707,3 +708,133 @@ Douteux, **non proposés** : « une multitude s'assembla, qui disaient » (23), 
 
 **Latin corrigé** : mercredi des Quatre-Temps de la Pentecôte, antienne du *Magnificat*. Divinum Officium y répète *dicit Dóminus*, qui n'est qu'à celle du *Benedictus*.
 Hugueny (fascicule X, p. 45) et Pustet (1927, p. 631) ne l'ont pas, vus sur l'image. Corrigé par `engine/office/corrections_latin.json`.
+
+**Saints de mai** (2 janvier 2027), `hugueny/saints-mai.json`, 286 pièces (Propre des saints, fascicule V, pp. 8-123 ; deux du Commun). Double lecture et
+contre-lecture de toutes les pages : aucun écart.
+
+**Coquilles du fascicule V des saints : corrigées à l'écran** (accord de l'utilisateur du 2 janvier 2027, rapporté par la session principale : « Dix-sept coquilles du bréviaire : tout corriger. »). `fr` garde la forme imprimée, `a_l_ecran` donne la forme montrée.
+
+| n° | imprimé | proposé | page | raison |
+| --- | --- | --- | --- | --- |
+| 1 | pour leur donner à manger ? | à manger ? » | 8 | guillemet non fermé |
+| 2 | sans qu'il parut aucune trace | parût | 50 | subjonctif |
+| 3 | je suis venu à cause de tes paroles. | paroles. » | 56 | guillemet non fermé |
+| 4 | Le Fils de l'Homme. est venu | l'Homme est venu | 67 | point de trop |
+| 5 | souvenez-nous de nous | souvenez-vous | 71 | latin *esto memor nostri* |
+| 6 | refusé de sacrificier | sacrifier | 79 | faute de lettre |
+| 7 | auprès du fils du Seigneur | du seigneur | 81 | latin *réguli* ; « le fils d'un seigneur » plus haut |
+| 8 | Grégoire X le porta | Grégoire XV | 121 | latin *décimus quintus* |
+
+Douteux, **non proposés** : « et c'est témoignage de Jésus-Christ » (51 et 68), fautif, mais sans correction sûre ; « sans trève » (116) ; le répons IV de saint Michel (60)
+n'a pas d'*alléluia*, et le verset du VIe (62) en a un que le latin n'a pas.
+
+**Trinité et Fête-Dieu** (2 janvier 2027), `hugueny/trinite-temps.json`, 495 pièces (fascicule X du temps, pp. 60-216). Double lecture et contre-lecture de toutes les
+pages : une fin de leçon oubliée (Trinité, leçon III, p. 66-67), ajoutée ; aucun autre écart.
+
+**Coquilles du fascicule X, pp. 60-216, et du Psautier, p. 74 : corrigées à l'écran** (accord de l'utilisateur du 2 janvier 2027, rapporté par la session principale : « Dix-sept coquilles du bréviaire : tout corriger. »). `fr` garde la forme imprimée, `a_l_ecran` donne la forme montrée.
+
+| n° | imprimé | proposé | page | raison |
+| --- | --- | --- | --- | --- |
+| 1 | éclaira le cœurs des disciples | les cœurs | 143-144 | latin *corda* |
+| 2 | Voila | Voilà | 170 | accent ; capitales après la lettrine |
+| 3 | Il nous ont amené | Ils nous ont amené | 176 | pluriel |
+| 4 | Aussi, mes bien aimés, veillons | mes bien-aimés | 155 | même forme que celle déjà accordée (IX, 184) |
+| 5 | quelqu'autre vice | quelque autre vice | 155 | même élision que « quelqu'ami » (X, 24) |
+| 6 | pourra-t-il demeurer ? | demeurer ? » | 197 | guillemet non fermé |
+| 7 | au milieu du pays. | du pays. » | 67 | guillemet non fermé |
+| 8 | Pénètre nos sentiments | sentiments. | Psautier, 74 | point final manquant |
+
+Douteux, **non proposés** : « que tu sais être homme » (157) pour *quo constas ut homo sis* ; « fiat, fiat » non traduit (66) ; « et exaltons-le » absent du répons bref (84).
+
+**Latin corrigé** : dix fautes de Divinum Officium, et non du livre, par `engine/office/corrections_latin.json`. Hugueny (fascicule X) et le *Breviarium Romanum*, Pars
+æstiva (Tournai, Desclée, 1942) s'accordent, vus tous deux sur l'image.
+
+| jour et leçon | Divinum Officium | les deux livres | Hugueny | Desclée |
+| --- | --- | --- | --- | --- |
+| Trinité, hymne de Matines | Exsúrgat et mens… repéndet | Exsúrgat ut mens… repéndat | 63 | 276 |
+| Trinité, leçon I | Dóminus exercítuum | Dóminus Deus exercítuum | 64 | 278 |
+| Fête-Dieu, leçon IX | ita dictus est | ita dictum est | 132 | 308 |
+| samedi, leçon I | Factus est ergo in quadam die | Factum est ergo in die quadam | 149 | 314 |
+| samedi, leçon I | nec póterant vidére | nec póterat vidére | 149 | 314 |
+| samedi, leçon I | et dixit: Non vocávi | et dixit: Ecce ego; vocásti enim me. Qui dixit: Non vocávi | 149 | 314 |
+| samedi, leçon VI | talíque cogitátio | talísque cogitátio | 155 | 316 |
+| mardi, leçon II | quæ exsolvétis | quæ exsolvístis | 187 | 331 |
+| mardi, leçon VI | sacerdótem posset rite | sacerdótem benedíctio circa Abraham posset rite | 192 | 333 |
+| mercredi, leçon V | Cælum non erat, terra non erat | Cælum non erat, mare non erat, terra non erat | 202 | 337 |
+
+La même phrase d'Isaïe sans *Deus* se lit aussi chez Divinum Officium le 4 décembre : laissée, faute d'avoir vu les livres à ce jour.
+
+**Sacré-Cœur et son octave** (2 janvier 2027), `hugueny/sacre-coeur-temps.json`, 286 pièces (fascicule XI du temps, pp. 4-146). Double lecture et contre-lecture de
+toutes les pages : aucun écart.
+
+**Coquilles du fascicule XI, pp. 4-146 : corrigées à l'écran** (règle du 2 janvier 2027 : fautes évidentes du livre corrigées sans être soumises). `fr` garde la forme imprimée, `a_l_ecran` donne la forme montrée.
+
+| n° | imprimé | proposé | page | raison |
+| --- | --- | --- | --- | --- |
+| 1 | Christ, Rédemteur de tous | Rédempteur | 13 | lettre tombée à la coupure « Rédem-/teur » |
+| 2 | des témoinages insignes | témoignages | 31 | lettre tombée à la coupure « témoi-/nages » |
+| 3 | Il lui precrivit | prescrivit | 32 | lettre manquante ; latin *præcépit* |
+| 4 | frappez Amalac | Amalec | 132 | latin *Amalec* ; « Amalec » quatre lignes plus haut et p. 133 |
+| 5 | le Seigneur regarde le cœur. | le cœur. » | 144 | guillemet non fermé |
+
+Douteux, **non proposés** : guillemet fermé sans avoir été ouvert (« suivant le Seigneur votre Dieu. », 100) ; deux guillemets ouverts, un seul fermé (132) ; « Saul » sans
+tréma dans les capitales après la lettrine (68) ; « prètre » (123), accent mal venu à l'impression, lu « prêtre » comme cinq lignes plus haut.
+
+Non traduit par le livre : *Addúxit autem Isai Samma, de quo ait: Etiam hunc non elégit Dóminus* (145).
+
+**Latin corrigé** : dix fautes de Divinum Officium, même table, mêmes deux livres, vus tous deux sur l'image. Les cinq premières complètent le lot de la Trinité.
+
+| jour et leçon | Divinum Officium | les deux livres | Hugueny | Desclée |
+| --- | --- | --- | --- | --- |
+| Fête-Dieu, leçon IV | reconcilatióne | reconciliatióne | X, 120 | 303 |
+| vendredi, leçon IV | institútum solémnia | institútum, inter Missárum solémnia | X, 142 | 311 |
+| dimanche, leçon VII | in istis appetítus saturitátem | in istis appetítus vilis est, et experiéntia magis placet. In illis appetítus saturitátem | X, 169 | 323 |
+| octave, leçon IV | in nocta | in nocte | X, 210 | 340 |
+| octave, leçon VIII | Sicut enim si quis | Sícuti enim si quis | X, 214 | 342 |
+| dimanche dans l'octave du Sacré-Cœur, leçon I | locútus est mihi | locútus es mihi | XI, 69 | 369 |
+| même jour, leçon VIII | condescéndunt: quo | condescéndunt, et quo | XI, 78 | 372 |
+| mardi, leçon V | Reparatiónis caritátem | Reparatóris caritátem | XI, 103 | 382 |
+| jeudi, leçon II | statióni Philísthiim | statióni Philisthinórum | XI, 121 | 389 |
+| jeudi, leçon II | ostendámus vobis | ostendémus vobis | XI, 121 | 389 |
+
+Laissé : *typho supérbiæ* (6 juin, leçon VII), *typo* dans les deux livres : simple graphie.
+
+**Saints du 28 mai au 26 juin** (2 janvier 2027), `hugueny/saints-juin.json`, 251 pièces (fascicule VI des saints, pp. 6-126). Double lecture et contre-lecture de
+toutes les pages : aucun écart dans le corps des textes ; une virgule finale rétablie (105).
+
+**Coquilles du fascicule VI des saints : corrigées à l'écran, sauf les n° 4 et 5** (règle du 2 janvier 2027 : fautes évidentes du livre corrigées sans être soumises). `fr` garde la forme imprimée, `a_l_ecran` donne la forme montrée.
+Les n° 4 et 5 changent le sens (un mois pour un autre) : **à soumettre, rien de corrigé**.
+
+| n° | imprimé | proposé | page | raison |
+| --- | --- | --- | --- | --- |
+| 1 | le seize des Calendes de Décembre Au même instant | Décembre. Au même instant | 59 | point tombé |
+| 2 | et de prières, Dès sa tendre enfance | et de prières. Dès | 67 | virgule pour un point |
+| 3 | Grégoire de Naziance | Nazianze | 76 ; X du temps, 76 | « Nazianze » p. 74 et dans la leçon abrégée |
+| 4 | le quatorze des Calendes de Juin | Juillet | 82 | latin *Kaléndas Júlii* ; il s'agit du 18 juin |
+| 5 | le onze des Calendes de Juin | Juillet | 94 | latin *Kaléndas Júlii* ; il s'agit du 21 juin |
+| 6 | C'est de façon toute extraordinaire. / Que Dieu te console | extraordinaire / Que Dieu | 86 | point au milieu de la phrase |
+| 7 | Le divin Beniti | Béniti | 88 | « Béniti » en haut de la même page |
+| 8 | encore qu'il eut | eût | 92 | subjonctif |
+| 9 | l'une d'elle | d'elles | 93 | pluriel |
+| 10 | le désir et le recherche | la recherche | 102 | genre |
+| 11 | qu'il a annoncé. Notre-Seigneur | annoncé, Notre-Seigneur | 105 | point au milieu de la phrase |
+| 12 | dans l'obscureté | obscurité | 112 | lettre confondue |
+| 13 | Jacob fut appelé Israel | Israël | 114 | tréma manquant |
+| 14 | mieux que tu ne l'as été. | l'as été. » | 125 | guillemet non fermé |
+
+Douteux, **non proposés** : « a mis au monde, un grand homme » (114) et « Jean, est venu en témoignage » (111), virgules ; « comme devant naître grand. / Ton nom… »
+(107), ponctuation de l'hymne ; « les débuts même » (110). Le livre rend *Cýprius génere* par « fils de Cyprien » (64) et ne rend pas *Pontíficis* (6) ni *Doctóris* (71) :
+traduction, laissée telle quelle. « Ut queant laxis » est imprimé deux fois avec de petites différences : la version retenue est celle de la p. 117, l'autre est en note de lecture.
+
+**Latin corrigé** : huit fautes de Divinum Officium, même table, mêmes deux livres, vus tous deux sur l'image.
+
+| jour et leçon | Divinum Officium | les deux livres | Hugueny | Desclée |
+| --- | --- | --- | --- | --- |
+| 9 juin, leçon III | Qui factum sit | Quid factum sit | 57 | 603 |
+| 9 juin, leçon III | duos leónis | duos leónes | 57 | 604 |
+| 10 juin, leçon V | templa pluria | templa plúrima | 58 | 605 |
+| 10 juin, leçon VI | preiosa monília | pretiósa monília | 59 | 605 |
+| 18 juin, leçon V | ad tantum venit claritudinem | ad tantam venit claritúdinem | 81 | 624 |
+| 19 juin, leçon IV | « vel levíssima, erroris macula pura fuit, ut óculos » écrit deux fois | une seule fois | 88 | 630 |
+| 19 juin, leçon IV | contremúerit. Expleto | contremúerit; immo, scéleris narratióne percúlsa, íllico prope exánimis corrúerit. Expleto | 88 | 630 |
+| 24 juin, leçon VI | splendidíssimus justítiæ solem | splendidíssimum justítiæ solem | 112 | 653 |

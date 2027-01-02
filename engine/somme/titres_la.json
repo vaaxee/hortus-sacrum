@@ -1367,5 +1367,140 @@
    "7": "Utrum requirantur aliqua opera bona ad hoc quod homo beatitudinem consequatur a Deo",
    "8": "Utrum omnis homo appetat beatitudinem"
   }
+ },
+ "Ia-IIae 6": {
+  "titre": "De voluntario et involuntario",
+  "page_scan": 66,
+  "articles": {
+   "1": "Utrum in humanis actibus inveniatur voluntarium",
+   "2": "Utrum voluntarium inveniatur in animalibus brutis",
+   "3": "Utrum voluntarium possit esse absque omni actu",
+   "4": "Utrum violentia voluntati possit inferri",
+   "5": "Utrum violentia causet involuntarium",
+   "6": "Utrum metus causet involuntarium simpliciter",
+   "7": "Utrum concupiscentia causet involuntarium",
+   "8": "Utrum ignorantia causet involuntarium"
+  }
+ },
+ "Ia-IIae 7": {
+  "titre": "De circumstantiis humanorum actuum",
+  "page_scan": 75,
+  "articles": {
+   "1": "Utrum circumstantia sit accidens actus humani",
+   "2": "Utrum circumstantiae humanorum actuum sint considerandae a theologo",
+   "3": "Utrum convenienter enumerentur circumstantiae in tertio Ethicorum",
+   "4": "Utrum sint principales circumstantiae propter quid, et ea in quibus est operatio"
+  }
+ },
+ "Ia-IIae 8": {
+  "titre": "De voluntate, quorum sit ut volitorum",
+  "page_scan": 79,
+  "articles": {
+   "1": "Utrum voluntas sit tantum boni",
+   "2": "Utrum voluntas sit tantum finis, an etiam eorum quae sunt ad finem",
+   "3": "Utrum voluntas eodem actu moveatur in finem, et in id quod est ad finem"
+  }
+ },
+ "Ia-IIae 9": {
+  "titre": "De motivo voluntatis",
+  "page_scan": 85,
+  "articles": {
+   "1": "Utrum voluntas moveatur ab intellectu",
+   "2": "Utrum voluntas moveatur ab appetitu sensitivo",
+   "3": "Utrum voluntas moveat seipsam",
+   "4": "Utrum voluntas moveatur ab aliquo exteriori principio",
+   "5": "Utrum voluntas moveatur a corpore caelesti",
+   "6": "Utrum voluntas moveatur a Deo solo sicut ab exteriori principio"
+  }
+ },
+ "Ia-IIae 10": {
+  "titre": "De modo quo voluntas movetur",
+  "page_scan": 94,
+  "articles": {
+   "1": "Utrum voluntas ad aliquid naturaliter moveatur",
+   "2": "Utrum voluntas moveatur de necessitate a suo obiecto",
+   "3": "Utrum voluntas moveatur de necessitate ab inferiori appetitu",
+   "4": "Utrum voluntas moveatur de necessitate ab exteriori motivo quod est Deus"
+  }
+ },
+ "Ia-IIae 11": {
+  "titre": "De fruitione, quae est actus voluntatis",
+  "page_scan": 101,
+  "articles": {
+   "1": "Utrum frui sit actus appetitivae potentiae",
+   "2": "Utrum frui conveniat tantum rationali creaturae, an etiam animalibus brutis",
+   "3": "Utrum fruitio sit tantum ultimi finis",
+   "4": "Utrum fruitio sit solum finis habiti"
+  }
+ },
+ "Ia-IIae 12": {
+  "titre": "De intentione",
+  "page_scan": 105,
+  "articles": {
+   "1": "Utrum intentio sit actus intellectus, vel voluntatis",
+   "2": "Utrum intentio sit tantum ultimi finis",
+   "3": "Utrum aliquis possit simul duo intendere",
+   "4": "Utrum intentio finis sit idem actus cum voluntate eius quod est ad finem",
+   "5": "Utrum intentio conveniat brutis animalibus"
+  }
+ },
+ "Ia-IIae 13": {
+  "titre": "De electione, quae est actus voluntatis respectu eorum quae sunt ad finem",
+  "page_scan": 109,
+  "articles": {
+   "1": "Utrum electio sit actus voluntatis, vel rationis",
+   "2": "Utrum electio conveniat brutis animalibus",
+   "3": "Utrum electio sit solum eorum quae sunt ad finem, vel etiam quandoque ipsius finis",
+   "4": "Utrum electio sit tantum eorum quae per nos aguntur",
+   "5": "Utrum electio sit solum possibilium",
+   "6": "Utrum homo ex necessitate eligat, vel libere"
+  }
+ },
+ "Ia-IIae 14": {
+  "titre": "De consilio, quod electionem praecedit",
+  "page_scan": 116,
+  "articles": {
+   "1": "Utrum consilium sit inquisitio",
+   "2": "Utrum consilium sit de fine, vel solum de his quae sunt ad finem",
+   "3": "Utrum consilium sit solum de his quae a nobis aguntur",
+   "4": "Utrum consilium sit de omnibus quae a nobis aguntur",
+   "5": "Utrum consilium procedat ordine resolutorio",
+   "6": "Utrum consilium procedat in infinitum"
+  }
+ },
+ "Ia-IIae 15": {
+  "titre": "De consensu, qui est actus voluntatis in comparatione ad ea quae sunt ad finem",
+  "page_scan": 121,
+  "articles": {
+   "1": "Utrum consensus sit actus appetitivae, vel apprehensivae virtutis",
+   "2": "Utrum consensus conveniat brutis animalibus",
+   "3": "Utrum consensus sit de fine, vel de his quae sunt ad finem",
+   "4": "Utrum consensus in actum pertineat solum ad superiorem animae partem"
+  }
+ },
+ "Ia-IIae 16": {
+  "titre": "De usu, qui est actus voluntatis in comparatione ad ea quae sunt ad finem",
+  "page_scan": 125,
+  "articles": {
+   "1": "Utrum uti sit actus voluntatis",
+   "2": "Utrum uti conveniat brutis animalibus",
+   "3": "Utrum usus possit esse etiam ultimi finis",
+   "4": "Utrum usus praecedat electionem"
+  }
+ },
+ "Ia-IIae 17": {
+  "titre": "De actibus imperatis a voluntate",
+  "page_scan": 129,
+  "articles": {
+   "1": "Utrum imperare sit actus rationis, vel voluntatis",
+   "2": "Utrum imperare pertineat ad animalia bruta",
+   "3": "Utrum usus praecedat imperium",
+   "4": "Utrum imperium et actus imperatus sint actus unus, vel diversi",
+   "5": "Utrum actus voluntatis imperetur",
+   "6": "Utrum actus rationis imperetur",
+   "7": "Utrum actus appetitus sensitivi imperetur",
+   "8": "Utrum actus animae vegetabilis imperetur",
+   "9": "Utrum actus exteriorum membrorum imperentur"
+  }
  }
 }
