@@ -69,4 +69,6 @@ test('Somme : la deuxième partie suit la première, avec son prologue', async (
 	await page.goto('/lecture/doctrine?ref=' + encodeURIComponent('Iª q. 1 a. 1'));
 	await expect(page.getByRole('heading', { name: 'Article I' })).toBeVisible();
 	await expect(prologue).toHaveCount(0);
+	// elle s'ouvre sur le prologue de la Somme
+	await expect(page.getByRole('region', { name: 'Prologue de la Somme' })).toContainText('Comme le Docteur de la vérité catholique');
 });

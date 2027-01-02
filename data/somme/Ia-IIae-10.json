@@ -1,0 +1,232 @@
+{
+ "ref": "Iª-IIæ q. 10",
+ "partie": "Ia-IIae",
+ "question": 10,
+ "titre": {
+  "la": "De modo quo voluntas movetur",
+  "fr": "De la manière dont est mûe la volonté."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de modo quo voluntas movetur. Et circa hoc quaeruntur quatuor. Primo, utrum voluntas ad aliquid naturaliter moveatur. Secundo, utrum de necessitate moveatur a suo obiecto. Tertio, utrum de necessitate moveatur ab appetitu inferiori. Quarto, utrum de necessitate moveatur ab exteriori motivo quod est Deus.",
+  "fr": "Il faut ensuite examiner la manière dont est mûe la volonté.\n\nA ce sujet, on demande quatre choses : 1° La volonté se porte-t-elle naturellement vers quelque chose? 2° Son objet la meut-il nécessairement? 3° Est-ce nécessairement que la meut l’appétit inférieur? 4° Son moteur extérieur, à savoir, Dieu, la meut-il nécessairement?"
+ },
+ "articles": [
+  {
+   "ref": "Iª-IIæ q. 10 a. 1",
+   "titre": {
+    "la": "Utrum voluntas ad aliquid naturaliter moveatur",
+    "fr": "La volonté se porte-t-elle naturellement vers quelque chose?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod voluntas non moveatur ad aliquid naturaliter. Agens enim naturale dividitur contra agens voluntarium, ut patet in principio II Physic. Non ergo voluntas ad aliquid naturaliter movetur.",
+     "fr": "Il paroît que la volonté ne se porte naturellement vers aucune chose. 1° L’agent naturel est opposé à l’agent volontaire, comme on le voit au commencement du second livre de la Physique d’Aristote. Donc, la volonté ne se porte pas vers quelque chose naturellement."
+    },
+    {
+     "la": "Praeterea, id quod est naturale, inest alicui semper; sicut igni esse calidum. Sed nullus motus inest voluntati semper. Ergo nullus motus est naturalis voluntati.",
+     "fr": "2° Ce qui est naturel à une chose est toujours dans cette chose; ainsi la chaleur est toujours dans le feu. Or, nul mouvement n’est toujours dans la volonté. Donc, aucun n’est naturel à la volonté."
+    },
+    {
+     "la": "Praeterea, natura est determinata ad unum. Sed voluntas se habet ad opposita. Ergo voluntas nihil naturaliter vult.",
+     "fr": "3° La nature est déterminée à une seule chose. Or, la volonté se porte vers des choses opposées. Donc, elle ne veut rien naturellement."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod motus voluntatis sequitur actum intellectus. Sed intellectus aliqua intelligit naturaliter. Ergo et voluntas aliqua vult naturaliter.",
+    "fr": "Mais, au contraire, le mouvement de la volonté suit l’acte de l’intelligence. Or, l’intelligence connoît certaines choses naturellement. Donc, la volonté veut aussi certaines choses naturellement."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut Boetius dicit in libro de duabus naturis, et philosophus in V Metaphys., natura dicitur multipliciter. Quandoque enim dicitur principium intrinsecum in rebus mobilibus. Et talis natura est vel materia, vel forma materialis, ut patet ex II Physic. Alio modo dicitur natura quaelibet substantia, vel etiam quodlibet ens. Et secundum hoc, illud dicitur esse naturale rei, quod convenit ei secundum suam substantiam. Et hoc est quod per se inest rei. In omnibus autem, ea quae non per se insunt, reducuntur in aliquid quod per se inest, sicut in principium. Et ideo necesse est quod, hoc modo accipiendo naturam, semper principium in his quae conveniunt rei, sit naturale. Et hoc manifeste apparet in intellectu, nam principia intellectualis cognitionis sunt naturaliter nota. Similiter etiam principium motuum voluntariorum oportet esse aliquid naturaliter volitum. Hoc autem est bonum in communi, in quod voluntas naturaliter tendit, sicut etiam quaelibet potentia in suum obiectum, et etiam ipse finis ultimus, qui hoc modo se habet in appetibilibus, sicut prima principia demonstrationum in intelligibilibus, et universaliter omnia illa quae conveniunt volenti secundum suam naturam. Non enim per voluntatem appetimus solum ea quae pertinent ad potentiam voluntatis; sed etiam ea quae pertinent ad singulas potentias, et ad totum hominem. Unde naturaliter homo vult non solum obiectum voluntatis, sed etiam alia quae conveniunt aliis potentiis, ut cognitionem veri, quae convenit intellectui; et esse et vivere et alia huiusmodi, quae respiciunt consistentiam naturalem; quae omnia comprehenduntur sub obiecto voluntatis, sicut quadam particularia bona.",
+    "fr": "Comme le disent Boëce, De duab. natur., et le Philosophe, Metaph., V, le mot nature s’emploie en plusieurs sens. Quelquefois il signifie le principe intrinsèque des choses susceptibles de mouvement; et cette nature est alors, ou la matière, ou une forme matérielle, Physic., II. On appelle encore nature une substance ou un être quelconque; et, dans ce sens, une chose est naturelle à une autre quand elle convient à sa substance, c’est-à-dire quand, de soi, elle est dans cette chose. Mais les choses qui ne sont pas dans un être par elles-mêmes, sont toujours rapportées à une autre chose qui est dans cet être par elle-même, comme à leur principe : et en donnant cette acception au mot nature, il est nécessaire que le principe des choses qui conviennent à un être soit naturel. On voit cela clairement dans l’intelligence; car les principes de la connoissance intellectuelle sont connus naturellement. De même, le principe des mouvements volontaires doit être une chose voulue naturellement. Or, cette chose est le bien en général, vers lequel la volonté tend naturellement, comme chaque puissance vers son objet; c’est encore la fin dernière qui joue, parmi les objets des appétits, le rôle que jouent, parmi les objets de l’intelligence, les premiers principes de toute démonstration; et de plus, en général, toutes les choses qui conviennent à la nature de celui qui veut. Car, par la volonté, nous ne nous portons pas seulement vers les choses qui appartiennent à cette puissance, mais encore vers les choses qui appartiennent à chacune de nos puissances, et à l’homme tout entier. C’est pourquoi l’homme veut naturellement, non-seulement l’objet propre de la volonté, mais aussi les choses qui conviennent aux autres puissances, comme la connoissance du vrai, qui est le bien de l’intelligence, l’être, la vie, et toutes les choses qui regardent le bien-être de notre nature, choses qui sont comprises dans l’objet de la volonté, comme autant de biens particuliers."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod voluntas dividitur contra naturam, sicut una causa contra aliam, quaedam enim fiunt naturaliter, et quaedam fiunt voluntarie. Est autem alius modus causandi proprius voluntati, quae est domina sui actus, praeter modum qui convenit naturae, quae est determinata ad unum. Sed quia voluntas in aliqua natura fundatur, necesse est quod motus proprius naturae, quantum ad aliquid, participetur in voluntate, sicut quod est prioris causae, participatur a posteriori. Est enim prius in unaquaque re ipsum esse, quod est per naturam, quam velle, quod est per voluntatem. Et inde est quod voluntas naturaliter aliquid vult.",
+     "fr": "Je réponds aux arguments : 1° La volonté est opposée à la nature, comme une cause l’est à une autre; certains actes, en effet, se font naturellement, certains autres, volontairement. Mais, outre le mode ou genre de cause propre à la nature, qui est déterminée à une seule chose, il y a un autre mode propre à la volonté, qui est maîtresse de ses actes. Cependant, la volonté étant fondée sur la nature, elle doit participer en quelque chose au mouvement propre à la nature, comme la cause seconde participe à l’essence de la cause première. En effet, en toute chose, l’être, qui est en elle par nature, a la priorité sur l’acte qui s’exerce par la volonté : et de là vient que la volonté veut certaines choses naturellement."
+    },
+    {
+     "la": "Ad secundum dicendum quod in rebus naturalibus id quod est naturale quasi consequens formam tantum, semper actu inest, sicut calidum igni. Quod autem est naturale sicut consequens materiam, non semper actu inest, sed quandoque secundum potentiam tantum. Nam forma est actus, materia vero potentia. Motus autem est actus existentis in potentia. Et ideo illa quae pertinent ad motum, vel quae consequuntur motum, in rebus naturalibus, non semper insunt, sicut ignis non semper movetur sursum, sed quando est extra locum suum. Et similiter non oportet quod voluntas, quae de potentia in actum reducitur dum aliquid vult, semper actu velit, sed solum quando est in aliqua dispositione determinata. Voluntas autem Dei, quae est actus purus, semper est in actu volendi.",
+     "fr": "2° Ce qui, dans les choses naturelles, leur est naturel comme résultant seulement de la forme de ces choses, est toujours en acte dans ces choses, comme la chaleur est toujours dans le feu. Mais ce qu’il y a de naturel résultant de la matière, n’est pas toujours en acte dans ces choses; cela ne s’y trouve quelquefois qu’en puissance : car la forme est l’acte, et la matière la puissance. Or, le mouvement est l’acte d’un être en puissance : ainsi, les choses qui appartiennent au mouvement, ou qui le suivent dans les choses naturelles, ne sont pas toujours en elles : par exemple, le feu ne s’élève pas toujours en l’air, il sort quelquefois de son lieu. Il ne faut pas, de même, que la volonté, qui, en voulant, passe de la puissance à l’acte, veuille toujours en acte; mais seulement lorsqu’elle se trouve dans une disposition déterminée. La volonté de Dieu, laquelle est un acte pur, est seule toujours en acte."
+    },
+    {
+     "la": "Ad tertium dicendum quod naturae semper respondet unum, proportionatum tamen naturae. Naturae enim in genere, respondet aliquid unum in genere; et naturae in specie acceptae, respondet unum in specie; naturae autem individuatae respondet aliquid unum individuale. Cum igitur voluntas sit quaedam vis immaterialis sicut et intellectus, respondet sibi naturaliter aliquod unum commune, scilicet bonum, sicut etiam intellectui aliquod unum commune, scilicet verum, vel ens, vel quod quid est. Sub bono autem communi multa particularia bona continentur, ad quorum nullum voluntas determinatur.",
+     "fr": "3° A la nature correspond toujours un objet qui lui est proportionné. A la nature, considérée dans le genre, correspond un objet qui est un en général; à la nature, prise dans l’espèce, correspond un objet spécifiquement un; à la nature individualisée, correspond un objet individuellement un. La volonté étant, comme l’intelligence, une force immatérielle, l’objet qui lui correspond doit être naturellement un en général, à savoir, le bien; de même qu’à l’intelligence correspond un objet un en général, à savoir, le vrai, l’être ou toute autre chose de ce genre. Mais le bien, en général, renferme une foule de biens particuliers; et la volonté n’est déterminée pour aucun."
+    }
+   ],
+   "pages": {
+    "fr": [
+     372,
+     375
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 10 a. 2",
+   "titre": {
+    "la": "Utrum voluntas moveatur de necessitate a suo obiecto",
+    "fr": "La volonté est-elle mûe nécessairement par son objet?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod voluntas de necessitate moveatur a suo obiecto. Obiectum enim voluntatis comparatur ad ipsam sicut motivum ad mobile, ut patet in III de anima. Sed motivum, si sit sufficiens, ex necessitate movet mobile. Ergo voluntas ex necessitate potest moveri a suo obiecto.",
+     "fr": "Il paroît que la volonté est mûe nécessairement par son objet. 1° L’objet de la volonté est, par rapport à elle, ce que le moteur est au mobile, De anima, III. Or le moteur, lorsqu’il est suffisant, meut nécessairement le mobile. Donc la volonté peut être mûe nécessairement par son objet."
+    },
+    {
+     "la": "Praeterea, sicut voluntas est vis immaterialis, ita et intellectus, et utraque potentia ad obiectum universale ordinatur, ut dictum est. Sed intellectus ex necessitate movetur a suo obiecto. Ergo et voluntas a suo.",
+     "fr": "2° La volonté et l’intelligence sont des forces immatérielles, et se rapportent, comme on l’a dit, à un objet universel. Or, l’intelligence est mûe nécessairement par son objet. Donc la volonté l’est aussi."
+    },
+    {
+     "la": "Praeterea, omne quod quis vult, aut est finis, aut aliquid ordinatum ad finem. Sed finem aliquis ex necessitate vult, ut videtur, quia est sicut principium in speculativis, cui ex necessitate assentimus. Finis autem est ratio volendi ea quae sunt ad finem, et sic videtur quod etiam ea quae sunt ad finem, ex necessitate velimus. Voluntas ergo ex necessitate movetur a suo obiecto.",
+     "fr": "3° Tout ce que veut un être, est ou la fin, ou ce qui est ordonné à cette fin. Or on veut nécessairement une fin, puisqu’elle est ce qu’est, dans les choses de spéculation, le principe auquel nous donnons nécessairement notre assentiment; et la fin est la raison de l’acte par lequel la volonté embrasse les choses qui mènent à cette fin. Donc, nous devons vouloir nécessairement les choses qui mènent à la fin. Donc, la volonté est mûe nécessairement par son objet."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod potentiae rationales, secundum philosophum, sunt ad opposita. Sed voluntas est potentia rationalis, est enim in ratione, ut dicitur in III de anima. Ergo voluntas se habet ad opposita. Non ergo ex necessitate movetur ad alterum oppositorum.",
+    "fr": "Mais le contraire résulte de ce que, d’après le Philosophe, « les puissances rationnelles peuvent se porter vers des objets opposés. » Or, la volonté est une puissance rationnelle, puisqu’elle est dans la raison, De anima, III. Donc elle ne se porte pas nécessairement vers l’un des deux objets opposés."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod voluntas movetur dupliciter, uno modo, quantum ad exercitium actus; alio modo, quantum ad specificationem actus, quae est ex obiecto. Primo ergo modo, voluntas a nullo obiecto ex necessitate movetur, potest enim aliquis de quocumque obiecto non cogitare, et per consequens neque actu velle illud. Sed quantum ad secundum motionis modum, voluntas ab aliquo obiecto ex necessitate movetur, ab aliquo autem non. In motu enim cuiuslibet potentiae a suo obiecto, consideranda est ratio per quam obiectum movet potentiam. Visibile enim movet visum sub ratione coloris actu visibilis. Unde si color proponatur visui, ex necessitate movet visum, nisi aliquis visum avertat, quod pertinet ad exercitium actus. Si autem proponeretur aliquid visui quod non omnibus modis esset color in actu, sed secundum aliquid esset tale, secundum autem aliquid non tale, non ex necessitate visus tale obiectum videret, posset enim intendere in ipsum ex ea parte qua non est coloratum in actu, et sic ipsum non videret. Sicut autem coloratum in actu est obiectum visus, ita bonum est obiectum voluntatis. Unde si proponatur aliquod obiectum voluntati quod sit universaliter bonum et secundum omnem considerationem, ex necessitate voluntas in illud tendet, si aliquid velit, non enim poterit velle oppositum. Si autem proponatur sibi aliquod obiectum quod non secundum quamlibet considerationem sit bonum, non ex necessitate voluntas feretur in illud. Et quia defectus cuiuscumque boni habet rationem non boni, ideo illud solum bonum quod est perfectum et cui nihil deficit, est tale bonum quod voluntas non potest non velle, quod est beatitudo. Alia autem quaelibet particularia bona, inquantum deficiunt ab aliquo bono, possunt accipi ut non bona, et secundum hanc considerationem, possunt repudiari vel approbari a voluntate, quae potest in idem ferri secundum diversas considerationes.",
+    "fr": "La volonté est mûe de deux manières : d’abord quant à l’exercice de l’acte; en second lieu, quant à la détermination de l’acte, détermination qui dépend de l’objet. De la première manière, la volonté n’est mûe nécessairement par aucun objet; car il est toujours au pouvoir de quelqu’un de ne pas penser à un certain objet, et, par suite, de ne le pas vouloir en acte. Mais quant à la seconde manière, certains objets meuvent nécessairement la volonté, certains autres ne la meuvent pas. Dans le mouvement qu’imprime à chaque puissance son objet, il faut considérer sous quel rapport cet objet le lui imprime. Un objet visible meut la vue par la couleur visible elle-même en acte. D’où, si un objet frappe la vue, il la meut nécessairement, à moins qu’on ne la détourne, ce qui regarde l’exercice de l’acte. Mais si l’on présentoit à la vue un objet dont la couleur ne seroit pas en acte sous tous ses rapports, mais le seroit sous tel rapport, et sous tel autre ne le seroit pas, elle ne l’apercevroit pas nécessairement; car elle pourroit envisager la partie qui ne seroit point colorée en acte, et, par suite, elle ne verroit pas l’objet lui-même. Or, de même que la couleur en acte est l’objet de la vue, le bien est l’objet de la volonté. Par conséquent, si on présente à la volonté un objet bon universellement et sous tous les rapports, nécessairement la volonté, si elle veut quelque chose, se portera vers lui; car elle ne pourra vouloir ce qui lui est opposé. Si, au contraire, on lui présente un objet qui, sous quelque rapport, ne soit pas bon, elle ne se portera pas vers lui nécessairement. Et comme tout défaut, dans un objet bon, n’est que l’absence d’un bien, le bien seul, qui est parfait, et auquel rien ne manque, à savoir la béatitude, est celui que la volonté ne peut s’empêcher de vouloir. Pour les biens particuliers, en tant qu’ils manquent de quelque bien, ils peuvent n’être pas considérés comme biens : on peut donc, sous ce rapport, les rejeter, ou bien les embrasser; car la volonté peut se porter vers une chose pour des considérations différentes."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod sufficiens motivum alicuius potentiae non est nisi obiectum quod totaliter habet rationem motivi. Si autem in aliquo deficiat, non ex necessitate movebit, ut dictum est.",
+     "fr": "Je réponds aux arguments : 1° Le moteur suffisant d’une puissance n’est autre que l’objet qui est tel sous tous ses rapports. S’il manque de cette qualité sous quelque rapport, il n’imprimera pas un mouvement nécessaire, comme nous venons de le dire."
+    },
+    {
+     "la": "Ad secundum dicendum quod intellectus ex necessitate movetur a tali obiecto quod est semper et ex necessitate verum, non autem ab eo quod potest esse verum et falsum, scilicet a contingenti, sicut et de bono dictum est.",
+     "fr": "2° Un objet meut nécessairement la volonté quand il est toujours et nécessairement vrai; mais non un objet qui peut être vrai ou faux, par exemple, un objet contingent : il en est du vrai comme du bien."
+    },
+    {
+     "la": "Ad tertium dicendum quod finis ultimus ex necessitate movet voluntatem, quia est bonum perfectum. Et similiter illa quae ordinantur ad hunc finem, sine quibus finis haberi non potest, sicut esse et vivere et huiusmodi. Alia vero, sine quibus finis haberi potest, non ex necessitate vult qui vult finem, sicut conclusiones sine quibus principia possunt esse vera, non ex necessitate credit qui credit principia.",
+     "fr": "3° La fin dernière meut nécessairement la volonté, parce qu’elle est le bien parfait; il en est de même des choses qui se rapportent à cette fin, et sans lesquelles on ne pourroit l’atteindre, comme l’être, la vie, et autres choses semblables. Mais les choses sans lesquelles cette fin peut être obtenue, ne sont pas voulues nécessairement : tout comme les conclusions qui ne font rien à la vérité des principes ne sont pas admises nécessairement par celui qui admet les principes."
+    }
+   ],
+   "pages": {
+    "fr": [
+     376,
+     378
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 10 a. 3",
+   "titre": {
+    "la": "Utrum voluntas moveatur de necessitate ab inferiori appetitu",
+    "fr": "La volonté est-elle mûe nécessairement par l’appétit inférieur?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod voluntas ex necessitate moveatur a passione appetitus inferioris. Dicit enim apostolus, Rom. VII, *non enim quod volo bonum, hoc ago; sed quod odi malum, illud facio*, quod dicitur propter concupiscentiam, quae est passio quaedam. Ergo voluntas ex necessitate movetur a passione.",
+     "fr": "Il paroît que la volonté est mûe nécessairement par l’appétit inférieur. 1° L’Apôtre dit, Rom., VII, 19 : « Le bien que je veux, je ne le fais pas; et le mal que je hais, je le fais. » Or, cela n’arrive qu’à cause de la concupiscence qui est une passion. Donc la volonté est mûe nécessairement par la passion."
+    },
+    {
+     "la": "Praeterea, sicut dicitur in III Ethic., *qualis unusquisque est, talis finis videtur ei*. Sed non est in potestate voluntatis quod statim passionem abiiciat. Ergo non est in potestate voluntatis quod non velit illud ad quod passio se inclinat.",
+     "fr": "2° Comme il est dit par le Philosophe, III. Ethic. : « Tel vous êtes, telle la fin vous apparoît. » Or, il n’est pas au pouvoir de la volonté de rejeter instantanément une passion. Donc il n’est pas en son pouvoir de ne pas vouloir ce à quoi la passion l’incline."
+    },
+    {
+     "la": "Praeterea, causa universalis non applicatur ad effectum particularem nisi mediante causa particulari, unde et ratio universalis non movet nisi mediante aestimatione particulari, ut dicitur in III de anima. Sed sicut se habet ratio universalis ad aestimationem particularem, ita se habet voluntas ad appetitum sensitivum. Ergo ad aliquod particulare volendum non movetur voluntas nisi mediante appetitu sensitivo. Ergo si appetitus sensitivus sit per aliquam passionem ad aliquid dispositus, voluntas non poterit in contrarium moveri.",
+     "fr": "3° Une cause universelle ne s’applique à un effet particulier que par l’intermédiaire d’une cause particulière; tout comme la raison universelle ne meut que par l’intermédiaire d’un jugement particulier, suivant la pensée d’Aristote, De anima, III. Or, ce qu’est la raison universelle par rapport à un jugement particulier, la volonté l’est par rapport à l’appétit sensitif. Donc, la volonté ne se porte à vouloir un objet particulier que par l’intermédiaire de l’appétit sensitif. Donc, si quelque passion met l’appétit sensitif dans une disposition déterminée, la volonté ne pourra suivre une direction opposée."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Gen. IV, *subter te erit appetitus tuus, et tu dominaberis illius*. Non ergo voluntas hominis ex necessitate movetur ab appetitu inferiori.",
+    "fr": "Mais le contraire résulte de ces paroles, Genèse, IV, 7 : « Au-dessous de toi sera ton appétit, et tu exerceras sur lui ta domination. » Donc la volonté humaine n’est pas mûe nécessairement par l’appétit inférieur."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra dictum est, passio appetitus sensitivi movet voluntatem ex ea parte qua voluntas movetur ab obiecto, inquantum scilicet homo aliqualiter dispositus per passionem, iudicat aliquid esse conveniens et bonum quod extra passionem existens non iudicaret. Huiusmodi autem immutatio hominis per passionem duobus modis contingit. Uno modo, sic quod totaliter ratio ligatur, ita quod homo usum rationis non habet, sicut contingit in his qui propter vehementem iram vel concupiscentiam furiosi vel amentes fiunt, sicut et propter aliquam aliam perturbationem corporalem; huiusmodi enim passiones non sine corporali transmutatione accidunt. Et de talibus eadem est ratio sicut et de animalibus brutis, quae ex necessitate sequuntur impetum passionis, in his enim non est aliquis rationis motus, et per consequens nec voluntatis. Aliquando autem ratio non totaliter absorbetur a passione, sed remanet quantum ad aliquid iudicium rationis liberum. Et secundum hoc remanet aliquid de motu voluntatis. Inquantum ergo ratio manet libera et passioni non subiecta, intantum voluntatis motus qui manet, non ex necessitate tendit ad hoc ad quod passio inclinat. Et sic aut motus voluntatis non est in homine, sed sola passio dominatur, aut, si motus voluntatis sit, non ex necessitate sequitur passionem.",
+    "fr": "Comme on l’a dit plus haut, la passion de l’appétit sensitif meut la volonté de la manière dont la meut son objet, à savoir, en tant que l’homme soumis à l’influence de la passion juge convenable et bonne une chose qu’il jugeroit autrement, affranchi de cette influence. Or, cette modification de l’homme par la passion, arrive de deux façons. Dans le premier cas, la raison est entièrement liée, en sorte que l’homme n’en conserve pas l’usage, comme il arrive à ceux qui, dans la violence de la colère, de la concupiscence, ou par suite de toute autre perturbation corporelle, deviennent fous ou furieux. Ces sortes de passions n’arrivent pas sans quelque changement corporel, et il en est alors de l’homme comme de la brute qui suit aveuglément l’impétuosité de sa passion, et dans laquelle, la raison faisant défaut, il ne sauroit plus y avoir de volonté. D’autres fois la raison n’est pas tellement absorbée par la passion, que son jugement ne jouisse d’une certaine liberté; et sous ce rapport il reste quelque chose du mouvement volontaire. En tant donc que la raison demeure libre, et non soumise à la passion, le mouvement de la volonté ne tend pas nécessairement vers la chose à laquelle incline la passion. Ainsi, ou bien il n’y a pas le mouvement de la volonté dans l’homme, et la passion seule domine; ou bien, il y a mouvement de la volonté, et il ne suit pas alors nécessairement la passion."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, etsi voluntas non possit facere quin motus concupiscentiae insurgat, de quo apostolus dicit Rom. VII, *quod odi malum, illud facio*, idest concupisco; tamen potest voluntas non velle concupiscere, aut concupiscentiae non consentire. Et sic non ex necessitate sequitur concupiscentiae motum.",
+     "fr": "Je réponds aux arguments. 1° Sans doute, la volonté ne peut faire que la concupiscence ne se soulève; et c’est ce que dit l’Apôtre, car ces paroles : « Je fais le mal que je haïs, » signifient « je suis porté au mal que je haïs; » néanmoins, la volonté peut ne pas vouloir, ou ne pas consentir à la concupiscence; et ainsi, elle ne suit pas nécessairement le mouvement de la concupiscence."
+    },
+    {
+     "la": "Ad secundum dicendum quod, cum in homine duae sint naturae, intellectualis scilicet et sensitiva, quandoque quidem est homo aliqualis uniformiter secundum totam animam, quia scilicet vel pars sensitiva totaliter subiicitur rationi, sicut contingit in virtuosis; vel e converso ratio totaliter absorbetur a passione sicut accidit in amentibus. Sed aliquando, etsi ratio obnubiletur a passione, remanet tamen aliquid rationis liberum. Et secundum hoc potest aliquis vel totaliter passionem repellere; vel saltem se tenere ne passionem sequatur. In tali enim dispositione, quia homo secundum diversas partes animae diversimode disponitur, aliud ei videtur secundum rationem, et aliud secundum passionem.",
+     "fr": "2° Quoique il y ait dans l’homme deux natures, la nature intellectuelle et la nature sensitive, quelquefois l’uniformité règne dans l’ame humaine; car, ou bien la partie sensitive est complètement soumise à la raison, dans les hommes vertueux, par exemple; ou bien la raison est complètement absorbée par la passion, comme il arrive à ceux qui ont perdu la raison. D’autres fois aussi, quoique la raison soit obscurcie par la passion, il lui reste pourtant une certaine liberté en vertu de laquelle on peut repousser entièrement la passion, ou du moins se contenir assez pour ne pas lui céder : dans une telle disposition, l’homme étant soumis aux influences diverses des diverses parties de son ame, la raison lui montre une chose et la passion lui en montre une autre."
+    },
+    {
+     "la": "Ad tertium dicendum quod voluntas non solum movetur a bono universali apprehenso per rationem, sed etiam a bono apprehenso per sensum. Et ideo potest moveri ad aliquod particulare bonum absque passione appetitus sensitivi. Multa enim volumus et operamur absque passione, per solam electionem, ut maxime patet in his in quibus ratio renititur passioni.",
+     "fr": "3° La volonté est mûe, non-seulement par le bien universel saisi par la raison, mais encore par le bien particulier saisi par les sens : c’est pourquoi, elle peut se porter vers un bien particulier sans aucune passion de la part de l’appétit sensitif. Effectivement, nous voulons et nous faisons beaucoup de choses sans passion, d’après le seul choix de l’appétit, les choses par exemple, dans lesquelles la raison surmonte la passion."
+    }
+   ],
+   "pages": {
+    "fr": [
+     378,
+     381
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 10 a. 4",
+   "titre": {
+    "la": "Utrum voluntas moveatur de necessitate ab exteriori motivo quod est Deus",
+    "fr": "Le moteur extérieur de la volonté, à savoir Dieu, la meut-il nécessairement?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod voluntas ex necessitate moveatur a Deo. Omne enim agens cui resisti non potest, ex necessitate movet. Sed Deo, cum sit infinitae virtutis, resisti non potest, unde dicitur Rom. IX, *voluntati eius quis resistit?* Ergo Deus ex necessitate movet voluntatem.",
+     "fr": "Il paroît que Dieu meut nécessairement la volonté. 1° Tout agent auquel on ne peut résister, meut nécessairement. Or, on ne peut résister à Dieu qui possède une puissance infinie : d’où il est dit, Rom., IX, 19 : « Qui résiste à sa volonté? » Donc, c’est nécessairement que Dieu meut la volonté."
+    },
+    {
+     "la": "Praeterea, voluntas ex necessitate movetur in illa quae naturaliter vult, ut dictum est. *Sed hoc est unicuique rei naturale, quod Deus in ea operatur*, ut Augustinus dicit, XXVI contra Faustum. Ergo voluntas ex necessitate vult omne illud ad quod a Deo movetur.",
+     "fr": "2° La volonté est mûe nécessairement dans les choses qu’elle veut naturellement, comme on l’a dit plus haut. Mais on appelle chose naturelle à un être, celle que Dieu opère en cet être, comme l’enseigne saint Augustin, Cont. Faustin. Donc, la volonté veut nécessairement ce vers quoi la porte l’action de Dieu."
+    },
+    {
+     "la": "Praeterea, possibile est quo posito non sequitur impossibile. Sequitur autem impossibile, si ponatur quod voluntas non velit hoc ad quod Deus eam movet, quia secundum hoc, operatio Dei esset inefficax. Non ergo est possibile voluntatem non velle hoc ad quod Deus eam movet. Ergo necesse est eam hoc velle.",
+     "fr": "3° Le possible est tel que sa supposition n’entraîne aucune impossibilité. Or, si l’on suppose que la volonté ne veut pas ce vers quoi Dieu la meut, il en résulte une impossibilité, puisqu’alors l’action divine seroit inefficace. Donc, il n’est pas possible que la volonté ne veuille pas ce vers quoi Dieu la meut. Donc elle le veut nécessairement."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Eccli. XV, *Deus ab initio constituit hominem, et reliquit eum in manu consilii sui*. Non ergo ex necessitate movet voluntatem eius.",
+    "fr": "Mais le contraire suit de ces paroles de l’Ecriture, Eccli., XV, 14 : « Dieu a fait l’homme dès le commencement, et l’a laissé dans la main de son conseil. » Ce n’est donc pas nécessairement qu’il meut sa volonté."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut Dionysius dicit, IV cap. de Div. Nom., *ad providentiam divinam non pertinet naturam rerum corrumpere, sed servare*. Unde omnia movet secundum eorum conditionem, ita quod ex causis necessariis per motionem divinam consequuntur effectus ex necessitate; ex causis autem contingentibus sequuntur effectus contingenter. Quia igitur voluntas est activum principium non determinatum ad unum, sed indifferenter se habens ad multa, sic Deus ipsam movet, quod non ex necessitate ad unum determinat, sed remanet motus eius contingens et non necessarius, nisi in his ad quae naturaliter movetur.",
+    "fr": "Comme le dit saint Denys, De Div. Nomin., IV, la Providence divine doit maintenir intacte la nature des êtres, et non l’altérer : c’est pourquoi, elle les meut tous d’après leur condition, de telle sorte que des causes nécessaires l’action divine tire des effets nécessaires, et des causes contingentes, des effets contingents. La volonté étant un principe actif lequel n’est pas déterminé à une chose, mais peut se porter indifféremment vers plusieurs, Dieu la meut de telle façon qu’il ne la détermine pas à un objet, mais que son acte demeure contingent et exempt de nécessité, excepté dans les actes qu’elle fait naturellement."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod voluntas divina non solum se extendit ut aliquid fiat per rem quam movet, sed ut etiam eo modo fiat quo congruit naturae ipsius. Et ideo magis repugnaret divinae motioni, si voluntas ex necessitate moveretur, quod suae naturae non competit; quam si moveretur libere, prout competit suae naturae.",
+     "fr": "Je réponds aux arguments : 1° La volonté divine ne va pas seulement jusqu’à obtenir un effet de la chose qu’elle meut, mais aussi jusqu’à l’obtenir de la manière qui convient à la nature de cette chose. C’est pourquoi, il répugneroit beaucoup plus à l’action divine de mouvoir nécessairement la volonté, ce qui est en opposition avec la nature de celle-ci, que de la mouvoir librement, selon ce que demande sa nature."
+    },
+    {
+     "la": "Ad secundum dicendum quod naturale est unicuique quod Deus operatur in ipso ut sit ei naturale, sic enim unicuique convenit aliquid, secundum quod Deus vult quod ei conveniat. Non autem vult quod quidquid operatur in rebus, sit eis naturale, puta quod mortui resurgant. Sed hoc vult unicuique esse naturale, quod potestati divinae subdatur.",
+     "fr": "2° On dit qu’une chose est naturelle à un être, lorsque Dieu l’opère en cet être de manière à ce qu’elle lui soit naturelle : ainsi, une chose convient à un être en tant que Dieu veut qu’elle lui convienne. Mais, il ne veut pas que tout ce qu’il opère dans les êtres leur soit naturel, comme par exemple, la résurrection des morts. Ce qu’il veut de naturel en chaque être, c’est qu’il soit soumis à sa puissance."
+    },
+    {
+     "la": "Ad tertium dicendum quod, si Deus movet voluntatem ad aliquid, incompossibile est huic positioni quod voluntas ad illud non moveatur. Non tamen est impossibile simpliciter. Unde non sequitur quod voluntas a Deo ex necessitate moveatur.",
+     "fr": "3° Si Dieu meut la volonté vers un objet, il devient impossible de supposer que la volonté ne se meuve pas vers cet objet; pourtant ce n’est pas impossible en soi : aussi ne résulte-t-il pas de là que la volonté soit mûe nécessairement par Dieu."
+    }
+   ],
+   "pages": {
+    "fr": [
+     381,
+     383
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. VI : Prima Secundae Summae theologiae a quaestione I ad quaestionem LXX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1891",
+   "url": "https://archive.org/details/operaomniaiussui06thom",
+   "transcription": "https://www.corpusthomisticum.org/sth2001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1891 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   372,
+   383
+  ]
+ },
+ "revision": 1
+}

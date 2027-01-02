@@ -1,0 +1,232 @@
+{
+ "ref": "Iª-IIæ q. 7",
+ "partie": "Ia-IIae",
+ "question": 7,
+ "titre": {
+  "la": "De circumstantiis humanorum actuum",
+  "fr": "Des circonstances des actes humains."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de circumstantiis humanorum actuum. Et circa hoc quaeruntur quatuor. Primo, quid sit circumstantia. Secundo, utrum circumstantiae sint circa humanos actus attendendae a theologo. Tertio, quot sunt circumstantiae. Quarto, quae sunt in eis principaliores.",
+  "fr": "Il faut ensuite parler des circonstances des actes humains.\n\nA ce sujet, quatre questions se présentent : 1° Que faut-il entendre par circonstance? 2° Le théologien doit-il faire attention aux circonstances des actes humains? 3° Quel est le nombre de ces circonstances? 4° Quelles sont les principales?"
+ },
+ "articles": [
+  {
+   "ref": "Iª-IIæ q. 7 a. 1",
+   "titre": {
+    "la": "Utrum circumstantia sit accidens actus humani",
+    "fr": "La circonstance est-elle un accident de l’acte humain?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod circumstantia non sit accidens actus humani. Dicit enim Tullius, in rhetoricis, quod *circumstantia est per quam argumentationi auctoritatem et firmamentum adiungit oratio*. Sed oratio dat firmamentum argumentationi praecipue ab his quae sunt de substantia rei, ut definitio, genus, species, et alia huiusmodi; a quibus etiam Tullius oratorem argumentari docet. Ergo circumstantia non est accidens humani actus.",
+     "fr": "Il paroît que la circonstance n’est pas un accident de l’acte humain. 1° Cicéron dit dans sa Rhétorique : « La circonstance est ce qui donne à l’argumentation d’un discours de l’autorité et de la force. » Mais ce qui donne de la force à l’argumentation d’un discours consiste principalement dans ce qui fait partie de la substance même de la chose, comme la définition, le genre et l’espèce, et autres choses semblables, à l’aide desquelles l’orateur, comme l’enseigne le même Cicéron, doit argumenter. Donc la circonstance n’est pas un accident de l’acte humain."
+    },
+    {
+     "la": "Praeterea, accidentis proprium est inesse. Quod autem circumstat, non inest, sed magis est extra. Ergo circumstantiae non sunt accidentia humanorum actuum.",
+     "fr": "2° Le propre de l’accident est d’être inhérent à une chose. Or, ce qui est adhérent à une chose n’est pas dans cette chose, mais plutôt en dehors. Donc les circonstances ne sont pas des accidents par rapport aux actes humains."
+    },
+    {
+     "la": "Praeterea, accidentis non est accidens. Sed ipsi humani actus sunt quaedam accidentia. Non ergo circumstantiae sunt accidentia actuum.",
+     "fr": "3° L’accident n’a pas d’accident. Or, les actes humains sont eux-mêmes des accidents. Donc les circonstances ne sont pas leurs accidents."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, particulares conditiones cuiuslibet rei singularis dicuntur accidentia individuantia ipsam. Sed philosophus, in III Ethic., circumstantias nominat particularia, idest particulares singulorum actuum conditiones. Ergo circumstantiae sunt accidentia individualia humanorum actuum.",
+    "fr": "Mais, au contraire, on dit que les conditions particulières d’un objet individuel quelconque sont des accidents qui individualisent cet objet. Or, le Philosophe, Ethic., III, donne le nom de circonstances à des particularités ou à certaines conditions particulières des actes individuels. Donc les circonstances sont des accidents individuels des actes humains."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, quia nomina, secundum philosophum, sunt signa intellectuum, necesse est quod secundum processum intellectivae cognitionis, sit etiam nominationis processus. Procedit autem nostra cognitio intellectualis a notioribus ad minus nota. Et ideo apud nos a notioribus nomina transferuntur ad significandum res minus notas. Et inde est quod, sicut dicitur in X Metaphys., *ab his quae sunt secundum locum, processit nomen distantiae ad omnia contraria*, et similiter nominibus pertinentibus ad motum localem, utimur ad significandum alios motus, eo quod corpora, quae loco circumscribuntur, sunt maxime nobis nota. Et inde est quod nomen circumstantiae ab his quae in loco sunt, derivatur ad actus humanos. Dicitur autem in localibus aliquid circumstare, quod est quidem extrinsecum a re, tamen attingit ipsam, vel appropinquat ei secundum locum. Et ideo quaecumque conditiones sunt extra substantiam actus, et tamen attingunt aliquo modo actum humanum, circumstantiae dicuntur. Quod autem est extra substantiam rei ad rem ipsam pertinens, accidens eius dicitur. Unde circumstantiae actuum humanorum accidentia eorum dicenda sunt.",
+    "fr": "Les noms étant, d’après le Philosophe, les signes des pensées, il est nécessaire que la marche suivie par l’intelligence dans la connoissance, soit suivie aussi dans la dénomination. Or, l’intelligence, dans la connoissance, procède du connu à l’inconnu. C’est pourquoi nous transportons les noms qui signifient les choses les plus connues, aux choses moins connues que nous voulons nommer : et de là vient que le nom de distance, comme le dit Aristote, Metaph., X, a servi à désigner, non-seulement l’opposition des lieux, mais toutes les oppositions. Nous nous servons également des noms signifiant le mouvement local, pour signifier d’autres mouvements; parce que les corps, circonscrits par un lieu, nous sont mieux connus. C’est ainsi que le nom de circonstance, des choses qui sont dans un lieu, a passé aux actes humains. Or, dans les objets qui occupent un lieu, une chose est dite adhérer à une autre ou l’entourer (circumstare), lorsque tout en étant en dehors d’elle, elle la touche néanmoins, ou en est localement rapprochée. C’est pourquoi on appelle circonstances, les conditions qui, en dehors de la substance d’un acte humain, l’atteignent toutefois d’une certaine manière. Or, on appelle accident d’une chose, ce qui, appartenant à cette chose, est en dehors de sa substance. Donc les circonstances des actes humains doivent être appelées aussi leurs accidents."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod oratio quidem dat firmamentum argumentationi, primo ex substantia actus, secundario vero, ex his quae circumstant actum. Sicut primo accusabilis redditur aliquis ex hoc quod homicidium fecit, secundario vero, ex hoc quod dolo fecit, vel propter lucrum, vel in tempore aut loco sacro, aut aliquid aliud huiusmodi. Et ideo signanter dicit quod per circumstantiam oratio argumentationi firmamentum adiungit, quasi secundario.",
+     "fr": "Je réponds aux arguments : 1° Le discours puise d’abord sans doute la force de l’argumentation dans la substance de l’acte; mais en second lieu dans ses circonstances. Par exemple, un individu se rend susceptible d’être accusé en justice, d’abord, par l’homicide qu’il a commis; en second lieu, parce qu’il l’a commis par fraude, ou pour un gain déterminé, ou dans un temps ou un lieu sacré, et autres choses semblables. C’est pourquoi ici on dit que la circonstance augmente dans le discours, mais comme venant en second lieu, la force de l’argumentation."
+    },
+    {
+     "la": "Ad secundum dicendum quod aliquid dicitur accidens alicuius dupliciter. Uno modo, quia inest ei, sicut album dicitur accidens Socratis. Alio modo quia est simul cum eo in eodem subiecto, sicut dicitur quod album accidit musico, inquantum conveniunt, et quodammodo se contingunt, in uno subiecto. Et per hunc modum dicuntur circumstantiae accidentia actuum.",
+     "fr": "2° Une chose est dite l’accident d’une autre de deux manières : premièrement, comme étant en elle : ainsi, être blanc, est un accident de Socrate; secondement, en tant que se trouvant avec cette chose dans le même sujet : ainsi, on dit d’un musicien qu’il est blanc, en tant que ces deux qualités conviennent et se touchent, pour ainsi dire, dans un même sujet. C’est dans ce dernier sens que l’on appelle les circonstances accidents des actes."
+    },
+    {
+     "la": "Ad tertium dicendum quod, sicut dictum est, accidens dicitur accidenti accidere propter convenientiam in subiecto. Sed hoc contingit dupliciter. Uno modo, secundum quod duo accidentia comparantur ad unum subiectum absque aliquo ordine, sicut album et musicum ad Socratem. Alio modo, cum aliquo ordine, puta quia subiectum recipit unum accidens alio mediante, sicut corpus recipit colorem mediante superficie. Et sic unum accidens dicitur etiam alteri inesse, dicimus enim colorem esse in superficie. Utroque autem modo circumstantiae se habent ad actus. Nam aliquae circumstantiae ordinatae ad actum, pertinent ad agentem non mediante actu, puta locus et conditio personae, aliquae vero mediante ipso actu, sicut modus agendi.",
+     "fr": "3° D’après ce que l’on vient de dire, un accident est dit l’accident d’un autre, parce qu’ils sont dans un même sujet. Mais cela arrive de deux manières : d’abord, en tant que ces accidents sont comparés à un même sujet, sans aucun rapport de coordination; lorsque, par exemple, on compare avec Socrate les qualités de blanc et de musicien. En second lieu, en tant que ce rapport existe; lorsque, par exemple, le sujet reçoit un accident par l’intermédiaire de l’autre : ainsi, un corps reçoit la couleur par l’intermédiaire de sa surface, et dans ce sens on dit qu’un accident est dans un autre; car nous disons que la couleur est dans la surface. Ces deux sens s’appliquent aux circonstances par rapport aux actes; car certaines circonstances se rapportant à l’acte, appartiennent à l’agent sans l’intermédiaire de l’acte, le lieu et la condition de la personne, par exemple; et d’autres s’y rapportent par son intermédiaire, comme le mode d’action."
+    }
+   ],
+   "pages": {
+    "fr": [
+     338,
+     340
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 7 a. 2",
+   "titre": {
+    "la": "Utrum circumstantiae humanorum actuum sint considerandae a theologo",
+    "fr": "Les circonstances des actes humains doivent-elles être étudiées par le théologien?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod circumstantiae humanorum actuum non sint considerandae a theologo. Non enim considerantur a theologo actus humani, nisi secundum quod sunt aliquales, idest boni vel mali. Sed circumstantiae non videntur posse facere actus aliquales, quia nihil qualificatur, formaliter loquendo, ab eo quod est extra ipsum, sed ab eo quod in ipso est. Ergo circumstantiae actuum non sunt a theologo considerandae.",
+     "fr": "Il paroît que les circonstances des actes humains ne doivent pas être étudiées par le théologien. 1° Les théologiens ne considèrent les actes humains que sous un certain rapport, comme bons ou mauvais. Mais les circonstances ne semblent pas pouvoir rendre les actes tels, parce qu’on ne qualifie pas une chose, formellement parlant, par ce qui est en dehors de cette chose, mais par ce qui est dans cette chose. Donc le théologien ne doit pas considérer les circonstances des actes."
+    },
+    {
+     "la": "Praeterea, circumstantiae sunt accidentia actuum. Sed uni infinita accidunt, et ideo, ut dicitur in VI Metaphys., *nulla ars vel scientia est circa ens per accidens, nisi sola sophistica*. Ergo theologus non habet considerare circumstantias humanorum actuum.",
+     "fr": "2° Les circonstances sont des accidents par rapport aux actes. Mais un seul acte a une infinité d’accidents; ce qui fait dire au Philosophe, Metaph., VI : « Aucun art ni aucune science ne considèrent l’être accidentel, si ce n’est la sophistique. » Donc le théologien n’a pas à s’occuper des circonstances des actes humains."
+    },
+    {
+     "la": "Praeterea, circumstantiarum consideratio pertinet ad rhetorem. Rhetorica autem non est pars theologiae. Ergo consideratio circumstantiarum non pertinet ad theologum.",
+     "fr": "3° C’est au rhéteur à examiner les circonstances. Or, la rhétorique n’est pas une partie de la théologie. Donc ce n’est pas au théologien à considérer les circonstances."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, ignorantia circumstantiarum causat involuntarium, ut Damascenus et Gregorius Nyssenus dicunt. Sed involuntarium excusat a culpa, cuius consideratio pertinet ad theologum. Ergo et consideratio circumstantiarum ad theologum pertinet.",
+    "fr": "Mais, au contraire, l’ignorance des circonstances rend un acte involontaire, comme disent saint Damascène et saint Grégoire de Nysse. Or, l’involontaire excuse de la faute que doit considérer le théologien. Donc la considération des circonstances appartient au théologien."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod circumstantiae pertinent ad considerationem theologi triplici ratione. Primo quidem, quia theologus considerat actus humanos secundum quod per eos homo ad beatitudinem ordinatur. Omne autem quod ordinatur ad finem, oportet esse proportionatum fini. Actus autem proportionantur fini secundum commensurationem quandam, quae fit per debitas circumstantias. Unde consideratio circumstantiarum ad theologum pertinet. Secundo, quia theologus considerat actus humanos secundum quod in eis invenitur bonum et malum, et melius et peius, et hoc diversificatur secundum circumstantias, ut infra patebit. Tertio, quia theologus considerat actus humanos secundum quod sunt meritorii vel demeritorii, quod convenit actibus humanis; ad quod requiritur quod sint voluntarii. Actus autem humanus iudicatur voluntarius vel involuntarius, secundum cognitionem vel ignorantiam circumstantiarum, ut dictum est. Et ideo consideratio circumstantiarum pertinet ad theologum.",
+    "fr": "Les circonstances doivent être examinées par le théologien pour trois raisons : d’abord, parce que le théologien considère les actes humains, en tant qu’ils conduisent l’homme à la béatitude. Or, tout ce qui est ordonné par rapport à une fin, doit être proportionné à cette fin. Mais les actes sont proportionnés à leur fin suivant une mesure que donnent des circonstances déterminées. C’est pourquoi le théologien doit examiner les circonstances. En second lieu, le théologien considère les actes humains en tant qu’en eux on trouve le bien et le mal, le meilleur et le pire; et ce sont les circonstances qui produisent cette diversité, comme on le verra dans la suite. Troisièmement, le théologien considère les actes humains en tant qu’ils sont méritoires ou non, qualité qui leur convient et demande qu’ils soient volontaires. Or, les actes humains ne sont jugés volontaires ou involontaires que selon que l’on en connoît ou qu’on en ignore les circonstances, comme nous l’avons déjà dit. Donc au théologien appartient l’étude des circonstances."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod bonum ordinatum ad finem dicitur utile, quod importat relationem quandam, unde philosophus dicit, in I Ethic., quod *in ad aliquid bonum est utile*. In his autem quae ad aliquid dicuntur, denominatur aliquid non solum ab eo quod inest, sed etiam ab eo quod extrinsecus adiacet, ut patet in dextro et sinistro, aequali et inaequali, et similibus. Et ideo, cum bonitas actuum sit inquantum sunt utiles ad finem, nihil prohibet eos bonos vel malos dici secundum proportionem ad aliqua quae exterius adiacent.",
+     "fr": "Je réponds aux arguments : 1° Le bien rapporté à sa fin est nommé le bien utile, ce qui emporte une certaine relation. C’est pourquoi le Philosophe dit, Ethic., I, que l’utile consiste dans ce qui est rapporté à quelque chose de bien. Or, ce que l’on dit être rapporté à quelque chose est caractérisé non-seulement par ses qualités intrinsèques, mais aussi par les rapports extrinsèques : c’est ainsi que l’on appelle une position, position de droite ou position de gauche; une chose égale ou inégale, et ainsi de suite. Et comme la bonté des actes consiste dans leur utilité par rapport à leur fin, rien n’empêche qu’on les nomme bons ou mauvais d’après les rapports qu’ils ont avec les choses qui les touchent extérieurement."
+    },
+    {
+     "la": "Ad secundum dicendum quod accidentia quae omnino per accidens se habent, relinquuntur ab omni arte, propter eorum incertitudinem et infinitatem. Sed talia accidentia non habent rationem circumstantiae, quia, ut dictum est, sic circumstantiae sunt extra actum, quod tamen actum aliquo modo contingunt, ordinatae ad ipsum. Accidentia autem per se cadunt sub arte.",
+     "fr": "2° Les arts ne s’occupent pas des accidents qui ont un être complètement accidentel, à cause de leur incertitude et de leur infinité. Mais ces accidents ne sont pas rangés parmi les circonstances, parce que les circonstances, comme nous avons dit, sont extérieures à l’acte, de telle sorte néanmoins qu’elles l’atteignent de quelque manière, lui étant subordonnées. Pour les accidents qui sont tels par eux-mêmes, ils sont l’objet de l’art."
+    },
+    {
+     "la": "Ad tertium dicendum quod consideratio circumstantiarum pertinet ad moralem, et politicum, et ad rhetorem. Ad moralem quidem, prout secundum eas invenitur vel praetermittitur medium virtutis in humanis actibus et passionibus. Ad politicum autem et rhetorem, secundum quod ex circumstantiis actus redduntur laudabiles vel vituperabiles, excusabiles vel accusabiles. Diversimode tamen, nam quod rhetor persuadet, politicus diiudicat. Ad theologum autem, cui omnes aliae artes deserviunt, pertinent omnibus modis praedictis, nam ipse habet considerationem de actibus virtuosis et vitiosis, cum morali; et considerat actus secundum quod merentur poenam vel praemium, cum rhetore et politico.",
+     "fr": "3° La considération des circonstances est l’objet du moraliste, du politique et du rhéteur. Du moraliste, en tant que les circonstances dépassent ou ne dépassent pas ce milieu qui fait la vertu dans les passions et les actes de l’homme. Du politique et du rhéteur, en tant que les circonstances rendent les actes louables ou blâmables, susceptibles d’excuse ou d’accusation, sous divers rapports, toutefois; car, ce que le rhéteur persuade, le politique le juge. Et c’est aussi l’objet du théologien à qui tous les autres arts servent, pour toutes les raisons précédentes; car il s’occupe avec le moraliste des actes vertueux et vicieux, et considère avec le rhéteur et le politique, les actes humains en tant qu’ils sont dignes de châtiment ou de récompense."
+    }
+   ],
+   "pages": {
+    "fr": [
+     341,
+     343
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 7 a. 3",
+   "titre": {
+    "la": "Utrum convenienter enumerentur circumstantiae in tertio Ethicorum",
+    "fr": "Les circonstances sont-elles convenablement énumérées dans le troisième livre de l’Ethique?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod inconvenienter circumstantiae numerentur in III Ethic. Circumstantia enim actus dicitur quod exterius se habet ad actum. Huiusmodi autem sunt tempus et locus. Ergo solae duae sunt circumstantiae, scilicet quando et ubi.",
+     "fr": "Il paroît que les circonstances ne sont pas convenablement énumérées dans le troisième livre de l’Ethique. 1° On appelle circonstance d’un acte une chose extérieure qui se rapporte à cet acte. Or, tels sont le temps et le lieu. Donc il n’y a que ces deux circonstances, à savoir, quand et où."
+    },
+    {
+     "la": "Praeterea, ex circumstantiis accipitur quid bene vel male fiat. Sed hoc pertinet ad modum actus. Ergo omnes circumstantiae concluduntur sub una, quae est modus agendi.",
+     "fr": "2° Par les circonstances on connoît si une chose est bonne ou mauvaise. Or, cela regarde le mode de l’acte. Donc toutes les circonstances sont renfermées dans une seule, qui est le mode d’action."
+    },
+    {
+     "la": "Praeterea, circumstantiae non sunt de substantia actus. Sed ad substantiam actus pertinere videntur causae ipsius actus. Ergo nulla circumstantia debet sumi ex causa ipsius actus. Sic ergo neque quis, neque propter quid, neque circa quid, sunt circumstantiae, nam quis pertinet ad causam efficientem, propter quid ad finalem, circa quid ad materialem.",
+     "fr": "3° Les circonstances n’appartiennent pas à la substance de l’acte. Mais les causes d’un acte paroissent appartenir à la substance de cet acte. Donc aucune circonstance ne doit être prise dans la cause de l’acte lui-même. Donc, ces questions : Qui a fait l’acte, pourquoi l’a-t-il fait, quel a été son objet, n’indiquent pas des circonstances; car la première désigne la cause efficiente, la seconde, la cause finale, la troisième, la cause matérielle."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est auctoritas philosophi in III Ethicorum.",
+    "fr": "Mais le contraire est appuyé sur l’autorité du Philosophe."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod Tullius, in sua rhetorica, assignat septem circumstantias, quae hoc versu continentur, *quis, quid, ubi, quibus auxiliis, cur, quomodo, quando*. Considerandum est enim in actibus quis fecit, quibus auxiliis vel instrumentis fecerit, quid fecerit, ubi fecerit, cur fecerit, quomodo fecerit, et quando fecerit. Sed Aristoteles, in III Ethic., addit aliam, scilicet circa quid, quae a Tullio comprehenditur sub quid. Et ratio huius annumerationis sic accipi potest. Nam circumstantia dicitur quod, extra substantiam actus existens, aliquo modo attingit ipsum. Contingit autem hoc fieri tripliciter, uno modo, inquantum attingit ipsum actum; alio modo, inquantum attingit causam actus; tertio modo, inquantum attingit effectum. Ipsum autem actum attingit, vel per modum mensurae, sicut tempus et locus; vel per modum qualitatis actus, sicut modus agendi. Ex parte autem effectus, ut cum consideratur quid aliquis fecerit. Ex parte vero causae actus, quantum ad causam finalem, accipitur propter quid; ex parte autem causae materialis, sive obiecti, accipitur circa quid; ex parte vero causae agentis principalis, accipitur quis egerit; ex parte vero causae agentis instrumentalis, accipitur quibus auxiliis.",
+    "fr": "Cicéron, dans sa Rhétorique, assigne les sept circonstances suivantes : « quel est celui qui a fait l’acte, où, avec quel secours, pourquoi, comment et quand il l’a fait. » On doit examiner dans un acte, qui l’a fait, avec quel secours ou quels instruments il l’a fait, ce qu’il a fait, où il l’a fait, pourquoi, comment et quand il l’a fait. Mais Aristote, Ethic., III, ajoute une autre circonstance, à savoir, sur quelle matière l’acte a été accompli, ce que Cicéron fait rentrer dans celle-ci, à savoir, ce que l’on a fait. On peut assigner ainsi la raison de cette énumération : la circonstance étant une chose qui, existant en dehors de la substance de l’acte, y est néanmoins adhérente, cela peut avoir lieu de trois manières : d’abord, en tant que cette chose atteint l’acte lui-même; en second lieu, en tant qu’elle atteint la cause de cet acte; en troisième lieu, en tant qu’elle atteint son effet. Or, elle atteint l’acte lui-même, ou par manière de mesure, comme le temps et le lieu; ou par manière de qualité de cet acte même, comme le mode d’action. Du côté de l’effet, on considère ce que quelqu’un a fait. Du côté de la cause de l’acte, la cause finale est ce pourquoi on l’a fait; la cause matérielle indique ce sur quoi on l’a fait; la cause principale agissante indique qui l’a fait; et la cause instrumentale agissante indique avec quels secours on l’a fait."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod tempus et locus circumstant actum per modum mensurae, sed alia circumstant actum inquantum attingunt ipsum quocumque alio modo, extra substantiam eius existentia.",
+     "fr": "Je réponds aux arguments : 1° Le temps et le lieu sont des circonstances qui se rapportent à l’acte par manière de mesure. Mais les autres circonstances se rapportent à l’acte en tant que, existant en dehors de sa substance, elles atteignent cet acte d’une manière quelconque."
+    },
+    {
+     "la": "Ad secundum dicendum quod iste modus qui est bene vel male, non ponitur circumstantia, sed consequens ad omnes circumstantias. Sed specialis circumstantia ponitur modus qui pertinet ad qualitatem actus, puta quod aliquis ambulet velociter vel tarde, et quod aliquis percutit fortiter vel remisse, et sic de aliis.",
+     "fr": "2° Cette qualité de bien et de mal ne doit pas être regardée comme circonstance, mais comme résultant de toutes les circonstances. On regarde comme circonstance particulière, le mode appartenant à une qualité de l’acte, par exemple, la vitesse ou la lenteur avec laquelle un homme marche; la force ou la modération avec laquelle il frappe, et ainsi des autres cas."
+    },
+    {
+     "la": "Ad tertium dicendum quod illa conditio causae ex qua substantia actus dependet, non dicitur circumstantia; sed aliqua conditio adiuncta. Sicut in obiecto non dicitur circumstantia furti quod sit alienum, hoc enim pertinet ad substantiam furti; sed quod sit magnum vel parvum. Et similiter est de aliis circumstantiis quae accipiuntur ex parte aliarum causarum. Non enim finis qui dat speciem actus, est circumstantia; sed aliquis finis adiunctus. Sicut quod fortis fortiter agat propter bonum fortitudinis, non est circumstantia; sed si fortiter agat propter liberationem civitatis, vel populi Christiani, vel aliquid huiusmodi. Similiter etiam ex parte eius quod est quid, nam quod aliquis perfundens aliquem aqua, abluat ipsum, non est circumstantia ablutionis; sed quod abluendo infrigidet vel calefaciat, et sanet vel noceat, hoc est circumstantia.",
+     "fr": "3° La condition de la cause qui fait que la substance de l’acte dépend de cette cause, n’est pas appelée circonstance, mais une simple condition surajoutée : ainsi on n’appelle pas la circonstance du vol, la qualité qu’a l’objet volé d’appartenir à autrui, cela est de la substance du vol; mais on appelle circonstance, la petitesse ou la grandeur de cet objet. Et il en est de même des autres circonstances que l’on remarque dans les autres causes; car la fin qui spécifie l’acte n’est pas une circonstance; on ne peut regarder comme circonstance qu’une fin surajoutée. Ainsi, que celui qui est courageux agisse avec vigueur, en vue du bien que la force implique, ce n’est pas une circonstance; mais bien, s’il travaille courageusement pour la délivrance de la cité ou du peuple chrétien, ou pour toute autre fin semblable. Il en est de même si l’on considère encore ce qui est produit; car, quelqu’un répandant de l’eau sur un autre, le lave, ce n’est pas une circonstance de l’ablution; mais qu’en le lavant, il lui fasse sentir le froid ou le chaud, qu’il le guérisse ou lui nuise, il y aura alors circonstance."
+    }
+   ],
+   "pages": {
+    "fr": [
+     343,
+     345
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 7 a. 4",
+   "titre": {
+    "la": "Utrum sint principales circumstantiae propter quid, et ea in quibus est operatio",
+    "fr": "Les principales circonstances sont-elles ce pourquoi l’acte est fait, et les choses qui constituent l’opération?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod non sint principales circumstantiae propter quid, et ea in quibus est operatio, ut dicitur in III Ethic. Ea enim in quibus est operatio, videntur esse locus et tempus, quae non videntur esse principalia inter circumstantias, cum sint maxime extrinseca ab actu. Ea ergo in quibus est operatio non sunt principalissimae circumstantiarum.",
+     "fr": "Il paroît que les principales circonstances ne sont pas ce pourquoi l’acte est accompli et les choses qui constituent l’opération, comme le dit Aristote, Ethic., III. 1° Il semble que les choses dans lesquelles se passe l’action, sont le temps et le lieu, qui ne paroissent pas occuper le premier rang parmi les circonstances, puisqu’ils sont les circonstances les plus extérieures à l’acte. Donc les choses dans lesquelles se passe l’action ne sont pas les circonstances principales."
+    },
+    {
+     "la": "Praeterea, finis est extrinsecus rei. Non ergo videtur esse principalissima circumstantiarum.",
+     "fr": "2° La fin d’une chose lui est extérieure. Donc la fin n’est pas la circonstance principale."
+    },
+    {
+     "la": "Praeterea, principalissimum in unoquoque est causa eius et forma ipsius. Sed causa ipsius actus est persona agens; forma autem actus est modus ipsius. Ergo istae duae circumstantiae videntur esse principalissimae.",
+     "fr": "3° Ce qu’il y a de principal dans une chose est sa cause et sa forme. Or la cause de l’acte est la personne agissante, et la forme de cet acte, le mode qu’il revêt. Donc ces deux circonstances semblent être les principales."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Gregorius Nyssenus dicit, quod *principalissimae circumstantiae sunt cuius gratia agitur, et quid est quod agitur*.",
+    "fr": "Mais, au contraire, saint Grégoire de Nysse dit : « Les circonstances principales sont la chose pour laquelle on agit, et la chose même qui est faite. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod actus proprie dicuntur humani, sicut supra dictum est, prout sunt voluntarii. Voluntatis autem motivum et obiectum est finis. Et ideo principalissima est omnium circumstantiarum illa quae attingit actum ex parte finis, scilicet cuius gratia, secundaria vero, quae attingit ipsam substantiam actus, idest quid fecit. Aliae vero circumstantiae sunt magis vel minus principales, secundum quod magis vel minus ad has appropinquant.",
+    "fr": "Un acte est appelé humain en tant qu’il est volontaire; on l’a déjà vu. Or, la fin est le motif et l’objet de la volonté; c’est pourquoi celle-là est la principale des circonstances, qui atteint l’acte du côté de la fin, c’est-à-dire, la chose pour laquelle on agit. La seconde est celle qui atteint la substance de l’acte, à savoir, ce que l’on a fait. Les autres circonstances sont plus ou moins importantes selon qu’elles se rapprochent plus ou moins de celles-là."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod per ea in quibus est operatio, philosophus non intelligit tempus et locum, sed ea quae adiunguntur ipsi actui. Unde Gregorius Nyssenus, quasi exponens dictum philosophi, loco eius quod philosophus dixit, in quibus est operatio, dicit quid agitur.",
+     "fr": "Je réponds aux arguments : 1° Par les choses dans lesquelles est l’opération, le Philosophe n’entend pas le temps et le lieu, mais les choses qui s’adjoignent à l’acte lui-même : d’où saint Grégoire de Nysse, expliquant les paroles du Philosophe, à la place de ces mots, « dans lesquelles est l’opération, » met, « ce qui est fait. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod finis, etsi non sit de substantia actus, est tamen causa actus principalissima, inquantum movet ad agendum. Unde et maxime actus moralis speciem habet ex fine.",
+     "fr": "2° Quoiqu’elle n’appartienne pas à la substance de l’acte, la fin est cependant la principale cause de l’acte, en tant qu’elle détermine l’agent; c’est pourquoi l’acte moral est surtout spécifié par sa fin."
+    },
+    {
+     "la": "Ad tertium dicendum quod persona agens causa est actus secundum quod movetur a fine; et secundum hoc principaliter ordinatur ad actum. Aliae vero conditiones personae non ita principaliter ordinantur ad actum. Modus etiam non est substantialis forma actus, hoc enim attenditur in actu secundum obiectum et terminum vel finem, sed est quasi quaedam qualitas accidentalis.",
+     "fr": "3° La personne agissante est cause de l’acte en tant qu’elle est déterminée par la fin : et c’est par là principalement qu’elle est ordonnée par rapport à l’acte; les autres conditions de la personne ne se rapportent pas aussi directement à l’acte; le mode lui-même n’est pas la forme substantielle de l’acte; car cette forme est déterminée dans l’acte, par son objet, sa fin ou son terme; mais il en est, pour ainsi dire, une qualité accidentelle."
+    }
+   ],
+   "pages": {
+    "fr": [
+     346,
+     347
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. VI : Prima Secundae Summae theologiae a quaestione I ad quaestionem LXX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1891",
+   "url": "https://archive.org/details/operaomniaiussui06thom",
+   "transcription": "https://www.corpusthomisticum.org/sth2001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1891 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   337,
+   347
+  ]
+ },
+ "revision": 1
+}

@@ -76,8 +76,9 @@ describe('Somme : données', () => {
 		expect(articleDuJour(index, { ref: fin.ref, date: '2027-01-02' }, '2027-01-03')).toEqual({ entree: debut, fin: false });
 		expect(voisins(index, debut.ref).avant).toBe(fin);
 		const avecPrologue = questions.filter((q) => q.prologue_partie);
-		expect(avecPrologue.map((q) => q.ref)).toEqual(['Iª-IIæ q. 1']);
-		expect(avecPrologue[0].prologue_partie!.texte.la).toMatch(/^Quia, sicut Damascenus dicit/);
+		expect(avecPrologue.map((q) => q.ref)).toEqual(['Iª q. 1', 'Iª-IIæ q. 1']);
+		expect(avecPrologue[0].prologue_partie!.texte.la).toMatch(/^Quia Catholicae veritatis doctor/);
+		expect(avecPrologue[1].prologue_partie!.texte.la).toMatch(/^Quia, sicut Damascenus dicit/);
 	});
 
 	it("l'index donne tous les articles, dans l'ordre, et rien d'autre", () => {
@@ -184,26 +185,31 @@ describe('Somme : données', () => {
 				for (const p of [a.titre, ...a.objections, a.sed_contra, a.respondeo, ...a.reponses])
 					for (const alinea of comme1880(cle(q), p.fr).split('\n\n'))
 						expect(livre.includes(nu(alinea)), `${a.ref} : ${alinea.slice(0, 60)}`).toBe(true);
-			const prologue = q.prologue_partie;
-			if (prologue)
-				expect(nu(readFileSync(new URL(`${tome}${prologue.page_fr + decalage}.txt`, pages), 'utf8'))).toContain(
-					nu(`PROLOGUE.${prologue.texte.fr}`)
-				);
+		}
+		// prologue de la Somme (t. I, scan 4 et 5), prologue de la Iª-IIæ (t. IV, scan 206)
+		for (const [ref, feuilles] of [
+			['Iª q. 1', ['4.txt', '5.txt']],
+			['Iª-IIæ q. 1', ['t4/206.txt']]
+		] as const) {
+			const q = questions.find((x) => x.ref === ref)!;
+			const livre = feuilles.map((f) => readFileSync(new URL(f, pages), 'utf8')).join('');
+			expect(nu(livre).endsWith(nu(`PROLOGUE.${comme1880(cle(q), q.prologue_partie!.texte.fr)}`)), ref).toBe(true);
 		}
 	});
 
 	it("fautes d'impression : chaque correction est faite une fois, à sa page, et la forme de 1880 n'est plus dans le texte", () => {
-		expect(coquilles).toHaveLength(325);
+		expect(coquilles).toHaveLength(327);
 		for (const c of coquilles) {
 			const q = questions.find((x) => cle(x) === c.question)!;
 			const ou = `t. ${c.tome}, p. ${c.page} : ${c.f1880}`;
-			const combien = (f: string) => francais(q).reduce((n, t) => n + [...t.matchAll(motif(f))].length, 0);
+			const combien = (f: string) =>
+				[q.prologue_partie?.texte.fr ?? '', ...francais(q)].reduce((n, t) => n + [...t.matchAll(motif(f))].length, 0);
 			expect(c.f1880, ou).not.toBe(c.f1855);
 			expect([combien(c.f1880), combien(c.f1855)], ou).toEqual([0, 1]);
 			const [p0, p1] = q.source.pages_fr;
 			const imprimee = c.page - (c.tome >= 2 ? 9 : 3);
 			expect(c.tome, ou).toBe(tomeDe(q));
-			expect(imprimee >= p0 && imprimee <= p1, ou).toBe(true);
+			expect(imprimee >= (q.prologue_partie?.page_fr ?? p0) && imprimee <= p1, ou).toBe(true);
 			// corrigées après leur première livraison ; depuis la q. 44, la question arrive déjà corrigée
 			if (q.partie === 'Ia' && q.question <= 43) expect(q.revision, ou).toBeGreaterThanOrEqual(2);
 			expect(q.source.fr.relecture, ou).toContain('coquilles_1855.tsv');
