@@ -531,19 +531,22 @@ corriger. ») ; `fr` garde la forme imprimée, `a_l_ecran` donne la forme montr�
 Douteux : p. 45, « frappé de la hache » : un trait partiel au-dessus du *a* (accent ou tache) ; transcrit « hache », comme p. 46 ; p. 57, « le trône des douze » pour *thronum duodécimum*
 (le douzième) : peut être une traduction libre.
 
-**Latin à vérifier** (rien de changé). Différences entre le latin du livre et le latin livré (Divinum Officium), vues sur l'image :
+**Latin vérifié** (2 janvier 2027, branche `claude/latin-janvier`). Sept différences entre le latin du livre et le latin livré (Divinum Officium),
+contrôlées sur l'image d'un second bréviaire : *Breviarium Romanum*, editio juxta typicam amplificata, *Pars hiemalis*, Rome-Tournai-Paris, Desclée
+(approbation de Tournai, 6 juin 1942 ; archive.org, `breviarium-romanum-1942-pars-hiemalis`).
 
-| Jour | Livre | Livré |
-|---|---|---|
-| 18 janvier, leçon V | *turbulentíssimæ profunditátis* | *turbullentíssimæ* |
-| 18 janvier, leçon VII | *quem se hómines esse dícerent ; et adjécit* | *ut adjécit* |
-| 18 janvier, leçon VII | *quid de se ipsi séntiant quærit* | *ipse* |
-| 18 janvier, leçon VIII | *sit in cælo ; ut quæ in terris aut ligáta sint aut solúta, statúti ejúsdem conditiónem obtíneant et in cælo.* | la leçon finit à *sit in cælo !* |
-| 28 janvier, leçon VI | *Cujus festivitátem Alexánder séptimus die trigésima prima Januárii celebrári præcépit.* | *Ejus autem festum Alexánder séptimus ad univérsam exténdit Ecclésiam.* |
-| 29 janvier, leçon VI | *cœpítque statim miráculis claréscere* | *statis* |
-| 30 janvier, hymne de Vêpres | *sánguinis hóstium* | *hósticum* |
+| Jour | Hugueny | Livré jusqu'ici | Bréviaire de 1942 | Suite |
+|---|---|---|---|---|
+| 18 janvier, leçon V | *turbulentíssimæ profunditátis* | *turbullentíssimæ* | p. 768, comme Hugueny | corrigé |
+| 18 janvier, leçon VII | *dícerent ; et adjécit* | *ut adjécit* | p. 769, comme Hugueny | corrigé |
+| 18 janvier, leçon VII | *quid de se ipsi séntiant quærit* | *ipse* | p. 769, comme Hugueny | corrigé |
+| 18 janvier, leçon VIII | *sit in cælo ; ut quæ in terris aut ligáta sint aut solúta, statúti ejúsdem conditiónem obtíneant et in cælo.* | la leçon finit à *sit in cælo !* | p. 769-770, comme Hugueny | fin ajoutée, avec son français (Hugueny, p. 25) |
+| 28 janvier, leçon VI | *Cujus festivitátem Alexánder séptimus die trigésima prima Januárii celebrári præcépit.* | *Ejus autem festum Alexánder séptimus ad univérsam exténdit Ecclésiam.* | p. 821, comme le livré | laissé : Hugueny garde la phrase d'avant le transfert de la fête |
+| 29 janvier, leçon VI | *cœpítque statim miráculis claréscere* | *statis* | p. 824, comme Hugueny | corrigé |
+| 30 janvier, hymne | *sánguinis hóstium* | *hósticum* | p. 829, comme le livré (*hósticum robur*) | laissé |
 
-Le français suit son latin. La fin de la leçon VIII du 18 janvier n'est donc pas donnée en français non plus (dit dans la `lecture`).
+Les cinq corrections passent par `engine/office/corrections_latin.json` ; accord de l'utilisateur le 2 janvier 2027 (champ `accord`).
+Les leçons IV à VI de `data/recueils/breviaire.json` suivent la même table.
 
 **Épiphanie et temps après l'Épiphanie** (2 janvier 2027), `hugueny/epiphanie-temps.json`, 637 pièces (fascicules III, pp. 4-191, et IV, pp. 6-22 et
 116). Même méthode ; contre-lecture à part de **toutes** les pages de la liste : aucune faute. Quatre pièces ajoutées après elle (pp. 101, 157 et 177 ; IV, 116),

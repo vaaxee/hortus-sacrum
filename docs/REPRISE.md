@@ -277,7 +277,10 @@ samedi avant la Septuagésime (fasc. III et IV du temps ; plan, § 20) ; les 1er
 une PR par temps liturgique.
 Les 64 coquilles des cinq premiers lots de propres sont corrigées à l'écran (accords du 1er janvier 2027) : audit. Trois mots du latin de Divinum
 Officium suivent le bréviaire imprimé : table `engine/office/corrections_latin.json`, appliquée à la génération ; toute correction du latin passe par elle.
-Celles des saints de janvier (14, le n° 12 est laissé) et de l'Épiphanie (12) le sont aussi (accord du 2 janvier 2027). Les différences de latin restantes : audit.
+Celles des saints de janvier (14, le n° 12 est laissé) et de l'Épiphanie (12) le sont aussi (accord du 2 janvier 2027).
+Latin des 18 et 29 janvier : cinq endroits de plus dans la table
+(accord du 2 janvier 2027, branche `claude/latin-janvier`), contrôlés sur un bréviaire de 1942 ; 28 et 30 janvier laissés, le latin livré est bon.
+Accord du 2 janvier 2027 : « S. Hieronymi Presbyteri » pour « Presbyteris », titre de S. Jérôme, d'après le bréviaire de Tournai, 1942.
 
 ## IXe leçon et jours dans l'octave (2 janv. 2027, branche `claude/propre-de-france`)
 
@@ -933,7 +936,7 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
     data/somme`. Les fichiers intermédiaires (R.json, V.json, LA.json, TL.json, Dsel.json, scans) sont hors dépôt : à
     régénérer avec les scripts s'ils sont perdus. App : `app/src/lib/somme.ts` (article du jour d'après le marque-page
     de l'appareil, meta `marque-somme`), `/lecture/doctrine` (latin en regard comme l'Évangile), `lec:doctrine` comptée
-    dans « Lectures du jour » (programme, révision 2). **Suite** : q. 6-11 faites (25 nov., branche `claude/somme-suite`, « § » en tête d'une ligne corrigée = numéro qu'omet Lachat) ; q. 12-13 faites (29 déc., branche `claude/somme-q12-13` : pages entières dans `engine/somme/texte/`, portées dans `corrections_fr.txt` ; `R.json` n'est plus nécessaire pour elles ; « ¤ » en tête d'une ligne = raison du *Sed contra* que Lachat numérote avec les objections) ; q. 14-26 faites, tome I complet (1er janv. 2027, branches `claude/somme-q14`, `claude/somme-q19` ; q. 27-43, tome II, pages dans `texte/t2/`, branches `claude/somme-q39`, `claude/somme-q33`, `claude/somme-q27` : pages entières prises directement par `construire.py`, exemplaire de 1855 en contrôle, outils `comparer.py` et `bandes.py`, audit `docs/audits/RELECTURE_SOMME_2027-01-01.md`) ; fautes d'impression de 1880 corrigées d'après 1855, q. 1-43 (1er janv., branche `claude/somme-coquilles` : `engine/somme/coquilles_1855.tsv`, `coquilles.py`, audit `docs/audits/COQUILLES_SOMME_2027-01-01.md` ; les écarts de mots entre les deux tirages restent ceux de 1880) ; q. 44-49 faites (1er janv., branche `claude/somme-q44`, même règle dès le départ ; fin du t. IV de la léonine : depuis la q. 50, latin au t. V) ; q. 50-64 faites (1er janv., branche `claude/somme-q50` : le traité des anges, fin du tome II) ; q. 65-74 faites (2 janv., branche `claude/somme-q65` : l'œuvre des six jours ; tome III, pages dans `texte/t3/`, page imprimée = scan moins 9 ; exemplaire de 1855 : scan moins 2) ; q. 75-78 faites (2 janv., branche `claude/somme-q75` : l'ame, son union au corps, ses puissances ; q. 50-78 relues face au latin, `docs/audits/SOMME_FRANCAIS_LATIN_2027-01-02.md`, à refaire à chaque lot) ; q. 79-83 faites (2 janv., branche `claude/somme-q79` : l'intelligence, la volonté, le libre arbitre) ; q. 84-86 faites (branche `claude/somme-q84` : comment l'ame connoît les choses matérielles) ; q. 87-89 faites (branche `claude/somme-q87` : l'ame se connoît, ce qui est au-dessus d'elle, l'ame séparée du corps) ; suite : q. 90 et suivantes (scan n451), même tome ; latin : t. V de la léonine jusqu'à la q. 119. Points douteux : `SOURCES_UTILISEES.md` (Somme).
+    dans « Lectures du jour » (programme, révision 2). **Suite** : q. 6-11 faites (25 nov., branche `claude/somme-suite`, « § » en tête d'une ligne corrigée = numéro qu'omet Lachat) ; q. 12-13 faites (29 déc., branche `claude/somme-q12-13` : pages entières dans `engine/somme/texte/`, portées dans `corrections_fr.txt` ; `R.json` n'est plus nécessaire pour elles ; « ¤ » en tête d'une ligne = raison du *Sed contra* que Lachat numérote avec les objections) ; q. 14-26 faites, tome I complet (1er janv. 2027, branches `claude/somme-q14`, `claude/somme-q19` ; q. 27-43, tome II, pages dans `texte/t2/`, branches `claude/somme-q39`, `claude/somme-q33`, `claude/somme-q27` : pages entières prises directement par `construire.py`, exemplaire de 1855 en contrôle, outils `comparer.py` et `bandes.py`, audit `docs/audits/RELECTURE_SOMME_2027-01-01.md`) ; fautes d'impression de 1880 corrigées d'après 1855, q. 1-43 (1er janv., branche `claude/somme-coquilles` : `engine/somme/coquilles_1855.tsv`, `coquilles.py`, audit `docs/audits/COQUILLES_SOMME_2027-01-01.md` ; les écarts de mots entre les deux tirages restent ceux de 1880) ; q. 44-49 faites (1er janv., branche `claude/somme-q44`, même règle dès le départ ; fin du t. IV de la léonine : depuis la q. 50, latin au t. V) ; q. 50-64 faites (1er janv., branche `claude/somme-q50` : le traité des anges, fin du tome II) ; q. 65-74 faites (2 janv., branche `claude/somme-q65` : l'œuvre des six jours ; tome III, pages dans `texte/t3/`, page imprimée = scan moins 9 ; exemplaire de 1855 : scan moins 2) ; q. 75-78 faites (2 janv., branche `claude/somme-q75` : l'ame, son union au corps, ses puissances ; q. 50-78 relues face au latin, `docs/audits/SOMME_FRANCAIS_LATIN_2027-01-02.md`, à refaire à chaque lot) ; q. 79-83 faites (2 janv., branche `claude/somme-q79` : l'intelligence, la volonté, le libre arbitre) ; q. 84-86 faites (branche `claude/somme-q84` : comment l'ame connoît les choses matérielles) ; q. 87-89 faites (branche `claude/somme-q87` : l'ame se connoît, ce qui est au-dessus d'elle, l'ame séparée du corps) ; q. 90-95 faites (branche `claude/somme-q90` : la création de l'homme et de la femme, l'image de Dieu, l'état du premier homme) ; suite : q. 96 et suivantes (scan n542), même tome ; latin : t. V de la léonine jusqu'à la q. 119. Points douteux : `SOURCES_UTILISEES.md` (Somme).
 14. **Cartes de communion et de communion spirituelle : faites (24 déc., branche `claude/carte-communion`).** Deux boutons sur
     Aujourd'hui ; conception et décisions dans `docs/conception/CARTE_COMMUNION_2026-12-24.md`.
     **Motif du jour pour chaque fin : fait (24 déc., branche `claude/carte-communion-motifs`)** : tableau approuvé dans
@@ -1085,7 +1088,7 @@ Décision de l'utilisateur, qui remplace celle du 12 novembre : propre de France
 par-dessus le calendrier universel, resté intact ; l'app le montre d'office (Profil › L'application › Calendrier pour l'éteindre).
 Le Bréviaire romain a les mémoires de Ste Geneviève et de Ste Clotilde, les offices de Ste Jeanne d’Arc, de S. Remi, de Ste Thérèse et de S. Denis.
 L'Introït de Ste Geneviève, de Ste Jeanne d’Arc et de Ste Clotilde, absentes de Divinum Officium, vient de `engine/messe/france.json`.
-Le dimanche où l'indult de 1802 remet la solennité de l'Épiphanie, de la Fête-Dieu ou des saints Pierre et Paul, une ligne le dit ; l'office ne change pas.
+Le dimanche où l'indult de 1802 remet la solennité de l'Épiphanie, de la Fête-Dieu ou des saints Pierre et Paul, une ligne le dit, et de même la solennité de Ste Jeanne d'Arc au 2e dimanche de mai ; l'office ne change pas.
 Si le fichier d’un office manque, l’app le dit et n’en montre pas un autre. Fêtes, preuves, choix
 confirmés et suite : `docs/conception/PROPRE_DE_FRANCE.md`.
 
@@ -1101,9 +1104,17 @@ et le compte de la série ne changent pas ; la ligne se coche à part du Chapele
 Décision de l'utilisateur, le 1er janvier 2027 : « considère le siège vacant oui ». Le Bréviaire romain omet donc d'office, aux prières
 fériales de Laudes et de Vêpres, « Orémus pro beatíssimo Papa nostro N. » et son répons, latin et français (Hugueny, pp. XLI et XCIV : « En
 cas de vacance du Siège Apostolique ou du siège épiscopal, on omet le verset et le répons correspondants. »). Règle et réglage :
-`app/src/lib/siege-vacant.ts` ; Profil › L'application › Calendrier pour le remettre. Aucun texte effacé. Le verset de l'évêque n'est pas
-touché. Reste à décider : « Orémus pro Pontífice nostro N. » des litanies des Saints (25 avril et Rogations, à Laudes), et les autres prières
-de l'app qui nomment le pape.
+`app/src/lib/siege-vacant.ts` ; Profil › L'application › Calendrier pour le remettre. Aucun texte effacé.
+
+Suite, décidée par l'utilisateur le 2 janvier 2027 (branche `claude/siege-vacant-suite`), sous la même case :
+- **évêque** (« l'omettre aussi ») : « Orémus et pro Antístite nostro N. » et son répons, même règle du livre ;
+- **litanies des saints** (« suivre le rituel ») : Laudes du 25 avril et des Rogations, « Ut omnes ecclesiásticos órdines… », sans « Orémus pro
+  Pontífice nostro N. », son répons ni l'oraison (*Rituale Romanum*, tit. V, ch. 3, p. 107) ; en français, sans « le Souverain Pontife et » ;
+- **communion** (« mettre la collecte ») : l'intention « pour le Pape » cède sa place à « pour l'élection d'un pape » (`siege` dans
+  `communion.json`), avec la collecte du Missel, en latin seul (français ancien : A_FOURNIR) ;
+- **neuvaines de 1886** : le renvoi à l'oraison pour le pape est omis ; **indulgences** « aux intentions du Souverain Pontife » : rien ne
+  change, une note (`NoteDesIntentions.svelte`) dit pourquoi (Mahoney, 1949, q. 485). Tout le reste (Guéranger, Précieux-Sang, Sainte Face…)
+  demeure. Les mots omis sont écrits dans `siege-vacant.ts`, jamais retirés des données.
 
 ## Le questionnaire pour tous (2 janv. 2027, branche `claude/questions-pour-tous`)
 

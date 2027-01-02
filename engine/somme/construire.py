@@ -32,10 +32,13 @@ GARDE_TRAIT = {'elle', 'elles', 'il', 'ils', 'on', 'même', 'mêmes', 'dessus', 
                'Christ', 'Esprit', 'Saint', 'dire'}
 
 # mots composés coupés à leur trait d'union : « non-/seulement », « tout-/puissant »
-COMPOSES = {('non', 'être'), ('non', 'êtres'), ('non', 'engendr'), ('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'simple'), ('soixante', 'quinziè')}
+COMPOSES = {('non', 'être'), ('non', 'êtres'), ('non', 'engendr'), ('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'imparfa'), ('très', 'simple'), ('soixante', 'quinziè')}
 
 # plusieurs réponses du latin que Lachat fond en un seul alinéa, numéros compris : (première, dernière)
 REUNIES = {'Iª q. 85 a. 6': (1, 3), 'Iª q. 85 a. 7': (1, 2), 'Iª q. 89 a. 1': (1, 2)}
+
+# première réponse que Lachat imprime dans le dernier alinéa du corps de l'article : ses premiers mots
+REPONSE_DANS_LE_CORPS = {'Iª q. 94 a. 2': 'De là résulte clairement la réponse à la première objection.'}
 
 # page imprimée = page du scan de 1880 moins le décalage ; tome II depuis la q. 27, tome III depuis la q. 65
 DECALAGE = {1: 3, 2: 9, 3: 9}
@@ -348,6 +351,12 @@ def main():
                 raise SystemExit(f'{ref} : pas de corps de l’article')
             if len(obj) != len(la['arg']):
                 raise SystemExit(f'{ref} : {len(obj)} objections en français, {len(la["arg"])} en latin')
+            dans_le_corps = REPONSE_DANS_LE_CORPS.get(ref)
+            if dans_le_corps:
+                if not co.endswith(' ' + dans_le_corps):
+                    raise SystemExit(f'{ref} : « {dans_le_corps} » ne finit pas le corps de l’article')
+                co = co[: -len(dans_le_corps) - 1]
+                rep.insert(0, dans_le_corps)
             joint = len(la['ad']) == len(rep) + 1 and la['ad'][-1].startswith('Ea vero quae sunt in contrarium')
             if joint:  # q. 13 a. 5
                 la['ad'][-2:] = ['\n\n'.join(la['ad'][-2:])]
@@ -365,6 +374,8 @@ def main():
                 notes.append('Cette question n’a qu’un article, sans intitulé propre : le titre est celui de la question.')
             if not co and not la['co']:
                 notes.append('Cet article n’a pas de corps, ni dans l’édition léonine ni chez Lachat : les réponses suivent les objections.')
+            elif not la['co']:
+                notes.append('L’édition léonine n’a pas de corps dans cet article ; Lachat annonce en une phrase la démonstration, donnée dans les réponses : le français est donné seul.')
             if not sc and not la['sc']:
                 notes.append('Cet article n’a pas de « Sed contra », ni dans l’édition léonine ni chez Lachat.')
             elif not sc:
@@ -377,6 +388,8 @@ def main():
                 notes.append(f'Lachat rend en une seule réponse, la {len(rep)}e, la dernière réponse du latin et la remarque qui la suit.')
             if reunies:
                 notes.append(f'Lachat rend en un seul alinéa les réponses {reunies[0]} {"et" if reunies[1] - reunies[0] == 1 else "à"} {reunies[1]} du latin.')
+            if dans_le_corps:
+                notes.append('Lachat imprime la réponse 1 à la suite du corps de l’article, sans alinéa.')
             for j in non_traduites:
                 notes.append(f'La réponse {j} n’est pas traduite dans l’édition de Lachat : le latin est donné seul.')
             for s_ in sans_numero:

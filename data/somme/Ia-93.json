@@ -1,0 +1,517 @@
+{
+ "ref": "Iª q. 93",
+ "partie": "Ia",
+ "question": 93,
+ "titre": {
+  "la": "De fine sive termino productionis hominis",
+  "fr": "De la fin ou terme de la création de l’homme."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de fine sive termino productionis hominis, prout dicitur factus ad imaginem et similitudinem Dei. Et circa hoc quaeruntur novem. Primo, utrum in homine sit imago Dei. Secundo, utrum imago Dei sit in irrationalibus creaturis. Tertio, utrum imago Dei sit magis in Angelo quam in homine. Quarto, utrum imago Dei sit in omni homine. Quinto, utrum in homine sit imago Dei per comparationem ad essentiam, vel ad personas divinas omnes, aut unam earum. Sexto, utrum imago Dei inveniatur in homine solum secundum mentem. Septimo, utrum imago Dei sit in homine secundum potentias, aut secundum habitus, aut actus. Octavo, utrum per comparationem ad omnia obiecta. Nono, de differentia imaginis et similitudinis.",
+  "fr": "Nous sommes amenés à considérer maintenant la fin ou terme de la création de l’homme, en tant qu’il est dit avoir été fait à l’image et ressemblance de Dieu. Et sur cela neuf questions se présentent à résoudre : 1° L’image de Dieu est-elle dans l’homme? 2° L’image de Dieu est-elle dans les créatures privées de raison? 3° L’image de Dieu est-elle à un plus haut degré dans l’ange que dans l’homme? 4° Cette image est-elle dans tout homme? 5° Est-elle dans l’homme par comparaison avec l’essence divine, ou bien avec les trois personnes de la Trinité, ou bien seulement avec l’une d’elles? 6° L’image de Dieu est-elle dans l’homme par les puissances, les habitudes ou les actes de ce dernier? 7° Ou bien encore par rapport à tous les objets? 8° L’image de Dieu ne se trouve-t-elle que dans l’esprit de l’homme? 9° Quelle différence peut-on établir entre l’image et la ressemblance?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 93 a. 1",
+   "titre": {
+    "la": "Utrum imago Dei sit in homine",
+    "fr": "L’image de Dieu se trouve-t-elle dans l’homme?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod imago Dei non sit in homine. Dicitur enim Isaiae XL, *cui similem fecistis Deum; aut quam imaginem ponetis ei?*",
+     "fr": "Il paroît que l’image de Dieu ne se trouve pas dans l’homme. 1° Il est dit, en effet, Is., XL, 18 : « A qui avez-vous comparé Dieu, et quelle image vous faites-vous de lui? »"
+    },
+    {
+     "la": "Praeterea, esse Dei imaginem est proprium primogeniti, de quo dicit apostolus, ad Colos. I, *qui est imago Dei invisibilis, primogenitus omnis creaturae*. Non ergo in homine invenitur Dei imago.",
+     "fr": "2° Etre l’image de Dieu, c’est le propre de son Fils unique, dont l’Apôtre dit, Coloss., I, 15 : « Il est l’image du Dieu invisible, le premier-né de toute créature. » Ce n’est donc pas dans l’homme que se trouve l’image de Dieu."
+    },
+    {
+     "la": "Praeterea, Hilarius dicit, in libro de Synod., quod *imago est eius rei ad quam imaginatur, species indifferens*; et iterum dicit quod *imago est rei ad rem coaequandam indiscreta et unita similitudo*. Sed non est species indifferens Dei et hominis; nec potest esse aequalitas hominis ad Deum. Ergo in homine non potest esse imago Dei.",
+     "fr": "3° Saint Hilaire, De synodis, s’exprime ainsi : « L’image est une espèce qui ne diffère pas de l’objet qu’elle représente. » Il dit encore : « L’image est une ressemblance qui s’applique indifféremment à l’objet qu’elle représente et à celui qu’on lui compare. » Or il n’y a pas d’espèce qui s’applique indifféremment à Dieu et à l’homme; il n’y a pas non plus d’égalité entre Dieu et l’homme. Donc l’image de Dieu ne se trouve pas dans l’homme."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Gen. I, *faciamus hominem ad imaginem et similitudinem nostram*.",
+    "fr": "Mais le contraire est dit dans la Genèse : « Faisons l’homme à notre image et ressemblance. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut Augustinus dicit in libro octoginta trium quaest., *ubi est imago, continuo est et similitudo; sed ubi est similitudo, non continuo est imago*. Ex quo patet quod similitudo est de ratione imaginis, et quod imago aliquid addit supra rationem similitudinis, scilicet quod sit ex alio expressum, imago enim dicitur ex eo quod agitur ad imitationem alterius. Unde ovum, quantumcumque sit alteri ovo simile et aequale, quia tamen non est expressum ex illo, non dicitur imago eius. Aequalitas autem non est de ratione imaginis, quia, ut Augustinus ibidem dicit, *ubi est imago, non continuo est aequalitas*; ut patet in imagine alicuius in speculo relucente. Est tamen de ratione perfectae imaginis, nam in perfecta imagine non deest aliquid imagini, quod insit illi de quo expressa est. Manifestum est autem quod in homine invenitur aliqua Dei similitudo, quae deducitur a Deo sicut ab exemplari, non tamen est similitudo secundum aequalitatem, quia in infinitum excedit exemplar hoc tale exemplatum. Et ideo in homine dicitur esse imago Dei, non tamen perfecta, sed imperfecta. Et hoc significat Scriptura, cum dicit hominem factum ad imaginem Dei, praepositio enim ad accessum quendam significat, qui competit rei distanti.",
+    "fr": "Disons d’abord avec saint Augustin : « Là où est l’image se trouve nécessairement une ressemblance; mais là où est la ressemblance ne se trouve pas toujours l’image. » D’où il est évident que la ressemblance rentre essentiellement dans l’idée d’image; mais l’image ajoute quelque chose à l’idée de ressemblance, à savoir qu’elle a été transmise. L’image est ainsi nommée parce qu’elle est faite, agitur, à l’imitation d’un autre objet. Un œuf, par exemple, quoique parfaitement semblable et même égal à un autre œuf, n’en sauroit être appelé l’image, puisque l’un n’est pas le modèle de l’autre. L’égalité ne rentre pas non plus dans l’image; saint Augustin ajoute en effet : « Là où est l’image ne se trouve pas par là même l’égalité. » Ce qui auroit lieu néanmoins dans l’image parfaite; car dans l’image parfaite rien ne doit manquer de ce qui se trouve dans le modèle. Or il est évident que dans l’homme se trouve une certaine ressemblance avec Dieu, laquelle se tire de ce que Dieu est le prototype de l’homme; mais il n’y a pas de ressemblance fondée sur l’égalité, vu qu’il y a une distance infinie entre un tel modèle et sa copie. Voilà pourquoi il faut dire que dans l’homme se trouve sans doute l’image de Dieu, mais une image imparfaite. Et c’est ce que l’Ecriture nous fait entendre en disant que « l’homme a été fait à l’image de Dieu; » car cette locution, à l’image, indique un rapport réel, mais éloigné."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod propheta loquitur de corporalibus imaginibus ab homine fabricatis, et ideo signanter dicit, *quam imaginem ponetis ei?* Sed Deus ipse sibi in homine posuit spiritualem imaginem.",
+     "fr": "Je réponds aux arguments : 1° Dans le texte cité, le Prophète parle des représentations matérielles et fabriquées par la main de l’homme. C’est à l’homme qu’il s’adresse : « Quelle image vous ferez-vous de Dieu? » Mais c’est Dieu lui-même qui s’est fait dans l’homme son image spirituelle."
+    },
+    {
+     "la": "Ad secundum dicendum quod primogenitus omnis creaturae est imago Dei perfecta, perfecte implens illud cuius imago est, et ideo dicitur imago, et nunquam ad imaginem. Homo vero et propter similitudinem dicitur imago; et propter imperfectionem similitudinis, dicitur ad imaginem. Et quia similitudo perfecta Dei non potest esse nisi in identitate naturae, imago Dei est in filio suo primogenito sicut imago regis in filio sibi connaturali; in homine autem sicut in aliena natura, sicut imago regis in nummo argenteo; ut patet per Augustinum in libro de decem chordis.",
+     "fr": "2° Le premier-né de toute créature est l’image parfaite de Dieu, reproduisant parfaitement celui dont il est l’image. Aussi est-il simplement appelé image, et jamais fait à l’image. Tandis que l’homme porte, il est vrai, le nom d’image à cause de la ressemblance; mais à cause de l’imperfection de cette ressemblance, il est dit fait à l’image. Or, comme la parfaite ressemblance avec Dieu ne peut exister qu’avec l’identité de nature, l’image parfaite de Dieu est dans son Fils premier-né, comme l’image du roi est dans son propre fils; mais cette image n’est dans l’homme que comme dans une nature étrangère, de la manière à peu près que l’image du roi se trouve dans une monnaie métallique, ainsi que le dit saint Augustin."
+    },
+    {
+     "la": "Ad tertium dicendum quod, cum unum sit ens indivisum, eo modo dicitur species indifferens, quo una. Unum autem dicitur aliquid non solum numero aut specie aut genere, sed etiam secundum analogiam vel proportionem quandam, et sic est unitas vel convenientia creaturae ad Deum. Quod autem dicit rei ad rem coaequandam, pertinet ad rationem perfectae imaginis.",
+     "fr": "3° L’unité étant un être simple, est appelée une espèce sans différence, de la même manière qu’elle est sans multiplicité, de la même manière qu’elle est une. Or une chose est appelée une, non-seulement quant au nombre, à l’espèce, au genre, mais encore quant à l’analogie, à tel rapport qu’elle peut avoir avec une autre chose. Et telle est l’unité ou la ressemblance de la créature à l’égard de Dieu. Et quand saint Hilaire parle de l’égalité d’une chose avec une autre, cela s’applique uniquement à l’image parfaite."
+    }
+   ],
+   "pages": {
+    "fr": [
+     478,
+     481
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 93 a. 2",
+   "titre": {
+    "la": "Utrum imago Dei inveniatur in irrationalibus creaturis",
+    "fr": "L’image de Dieu se trouve-t-elle dans les créatures privées de raison?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod imago Dei inveniatur in irrationalibus creaturis. Dicit enim Dionysius, in libro de Div. Nom., *habent causata causarum suarum contingentes imagines*. Sed Deus est causa non solum rationalium creaturarum, sed etiam irrationalium. Ergo imago Dei invenitur in irrationalibus creaturis.",
+     "fr": "Il paroît que l’image de Dieu se trouve dans les créatures privées de raison. 1° Saint Denis dit, De div. Nom., II : « Les effets ont une ressemblance accidentelle avec leurs causes. » Or Dieu est la cause, non-seulement des créatures raisonnables, mais encore des créatures privées de raison. Donc l’image de Dieu se trouve aussi dans ces dernières."
+    },
+    {
+     "la": "Praeterea, quanto est expressior similitudo in aliquo, tanto magis accedit ad rationem imaginis. Sed Dionysius dicit, IV cap. de Div. Nom., quod radius solaris maxime habet similitudinem divinae bonitatis. Ergo est ad imaginem Dei.",
+     "fr": "2° Plus une ressemblance est parfaite dans un être, et plus il se rapproche de l’essence même de l’image. Or saint Denis, dans le livre cité, chapitre 4, dit que « rien ne représente mieux la bonté divine que les rayons du soleil. » Donc ces rayons sont faits à l’image de Dieu."
+    },
+    {
+     "la": "Praeterea, quanto aliquid est magis perfectum in bonitate, tanto magis est Deo simile. Sed totum universum est perfectius in bonitate quam homo, quia etsi bona sint singula, tamen simul omnia dicuntur valde bona, Gen. I. Ergo totum universum est ad imaginem Dei, et non solum homo.",
+     "fr": "3° Plus une chose est parfaite en bonté, plus elle est semblable à Dieu. Mais le monde tout entier possède une bonté plus parfaite que l’homme seul; car si chaque chose en particulier est bonne, toutes les choses réunies ensemble sont parfaitement bonnes, Genes., I. Donc c’est le monde entier qui est fait à l’image de Dieu, et non l’homme seul."
+    },
+    {
+     "la": "Praeterea, Boetius in libro de Consol., dicit de Deo, *mundum mente gerens, similique in imagine formans*. Ergo totus mundus est ad imaginem Dei, et non solum rationalis creatura.",
+     "fr": "4° Boèce, De consol., dit de Dieu : « Il portoit le monde dans sa pensée, et il le créa conformément à cette image. » Donc le monde tout entier est fait à l’image de Dieu, et ce n’est pas seulement la créature raisonnable."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Augustinus, VI super Gen. ad Litt., *hoc excellit in homine, quia Deus ad imaginem suam hominem fecit, propter hoc quod dedit ei mentem intellectualem, qua praestat pecoribus*. Ea ergo quae non habent intellectum, non sunt ad imaginem Dei.",
+    "fr": "Mais le contraire est établi sur l’autorité de saint Augustin, Super Gen. ad lit., VI, 12 : « Ce qui fait l’excellence de l’homme, c’est que Dieu a créé l’homme à son image en lui donnant une ame intellective qui l’élève au-dessus des animaux. » Donc les êtres qui n’ont pas l’intelligence ne sont pas faits à l’image de Dieu."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod non quaelibet similitudo, etiam si sit expressa ex altero, sufficit ad rationem imaginis. Si enim similitudo sit secundum genus tantum, vel secundum aliquod accidens commune, non propter hoc dicetur aliquid esse ad imaginem alterius, non enim posset dici quod vermis qui oritur ex homine, sit imago hominis propter similitudinem generis; neque iterum potest dici quod, si aliquid fiat album ad similitudinem alterius, quod propter hoc sit ad eius imaginem, quia album est accidens commune pluribus speciebus. Requiritur autem ad rationem imaginis quod sit similitudo secundum speciem, sicut imago regis est in filio suo, vel ad minus secundum aliquod accidens proprium speciei, et praecipue secundum figuram, sicut hominis imago dicitur esse in cupro. Unde signanter Hilarius dicit quod imago est species indifferens. Manifestum est autem quod similitudo speciei attenditur secundum ultimam differentiam. Assimilantur autem aliqua Deo, primo quidem, et maxime communiter, inquantum sunt; secundo vero, inquantum vivunt; tertio vero, inquantum sapiunt vel intelligunt. Quae, ut Augustinus dicit in libro octoginta trium quaest., *ita sunt Deo similitudine proxima, ut in creaturis nihil sit propinquius*. Sic ergo patet quod solae intellectuales creaturae, proprie loquendo, sunt ad imaginem Dei.",
+    "fr": "Toute ressemblance, alors même qu’elle se tire de son objet, ne suffit pas pour constituer l’image; car si la ressemblance est seulement dans le genre ou dans un accident commun, on ne peut pas dire pour cela qu’une chose est faite à l’image d’une autre. Il ne faudroit pas dire, par exemple, que le ver qui sort de l’homme est son image, quoiqu’il soit, comme l’homme, du genre animal. Il ne faudroit pas dire non plus qu’une chose qui a été rendue blanche à l’exemple d’une autre, fût pour cela faite à son image; car la couleur blanche est un accident commun à plusieurs espèces. La ressemblance dans l’espèce est nécessaire pour constituer l’essence de l’image. C’est ainsi que l’image du roi est dans son fils. Ou du moins, il faut que cette ressemblance soit dans un accident propre à l’espèce, comme l’image de l’homme se trouve dans le miroir. C’est pour cela que saint Hilaire dit expressément que « l’image est une espèce non différente. » Mais il est manifeste que la ressemblance dans l’espèce doit être prise de la différence extrême. Il est des choses, en effet, qui ressemblent à Dieu, ou bien, de la manière la plus commune, par la seule existence; ou bien en ce qu’elles ont la vie; ou enfin, en ce qu’elles possèdent la sagesse et l’intelligence. « Et ces dernières, dit saint Augustin, sont tellement rapprochées de lui par la ressemblance, qu’il ne sauroit y avoir de degré supérieur dans les créatures. » D’où il résulte évidemment que les créatures intelligentes sont, à proprement parler, les seules qui soient faites à l’image de Dieu."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod omne imperfectum est quaedam participatio perfecti. Et ideo etiam ea quae deficiunt a ratione imaginis, inquantum tamen aliqualem Dei similitudinem habent, participant aliquid de ratione imaginis. Et ideo Dionysius dicit quod causata habent causarum contingentes imagines, idest quantum contingit ea habere, et non simpliciter.",
+     "fr": "Je réponds aux arguments : 1° Tout être imparfait est une participation quelconque de ce qui est parfait. Et voilà pourquoi les choses qui n’ont pas tout ce qu’il faut pour être images, participent néanmoins à la nature de l’image, en tant qu’elles ont quelque ressemblance avec Dieu. C’est dans ce sens que saint Denis a pu dire que « les effets portent en eux une image accidentelle des causes, » c’est-à-dire, une image telle que la comporte leur nature, mais non une image proprement dite."
+    },
+    {
+     "la": "Ad secundum dicendum quod Dionysius assimilat radium solarem divinae bonitati quantum ad causalitatem; non secundum dignitatem naturae, quae requiritur ad rationem imaginis.",
+     "fr": "2° Saint Denis compare le rayon du soleil à la bonté divine, sous le rapport seul de causalité, mais nullement quant à la dignité de la nature, ce qui rentre néanmoins dans l’essence de l’image."
+    },
+    {
+     "la": "Ad tertium dicendum quod universum est perfectius in bonitate quam intellectualis creatura extensive et diffusive. Sed intensive et collective similitudo divinae perfectionis magis invenitur in intellectuali creatura, quae est capax summi boni. Vel dicendum quod pars non dividitur contra totum, sed contra aliam partem. Unde cum dicitur quod sola natura intellectualis est ad imaginem Dei, non excluditur quin universum, secundum aliquam sui partem, sit ad imaginem Dei; sed excluduntur aliae partes universi.",
+     "fr": "3° L’ensemble des créatures, ou le monde entier, surpasse en bonté la créature intelligente, par la grandeur et l’étendue, cela est vrai; mais la ressemblance de la perfection divine, quant à la profondeur et à l’intensité, se trouve plutôt dans la créature intelligente, par la raison qu’elle est capable du souverain bien. Il faut dire encore que, dans une division, on ne doit pas opposer la partie au tout, mais bien la partie à la partie. Ainsi, quand on dit que la nature spirituelle est seule faite à l’image de Dieu, on ne nie pas évidemment que le monde ne soit fait à l’image de Dieu, dans l’une de ses parties, on nie seulement qu’il le soit dans les autres."
+    },
+    {
+     "la": "Ad quartum dicendum quod imago accipitur a Boetio secundum rationem similitudinis qua artificiatum imitatur speciem artis quae est in mente artificis, sic autem quaelibet creatura est imago rationis exemplaris quam habet in mente divina. Sic autem non loquimur nunc de imagine, sed secundum quod attenditur secundum similitudinem in natura; prout scilicet primo enti assimilantur omnia, inquantum sunt entia; et primae vitae inquantum sunt viventia; et summae sapientiae, inquantum sunt intelligentia.",
+     "fr": "4° Le mot image est pris, par Boëce, pour cette sorte de ressemblance qui existe entre une œuvre d’art et le type même de cet art, tel qu’il est dans la pensée de l’artiste. Dans ce sens, toute créature est l’image du prototype correspondant qui se trouve dans la pensée divine. Mais ce n’est pas dans ce sens que nous entendons ici l’image; nous entendons par là une ressemblance de nature, qui fait que tous les êtres ressemblent, comme tels, au premier Etre; à la première vie, s’ils sont vivants; à la sagesse suprême, s’ils sont intelligents."
+    }
+   ],
+   "pages": {
+    "fr": [
+     481,
+     484
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 93 a. 3",
+   "titre": {
+    "la": "Utrum angelus sit magis ad imaginem Dei quam homo",
+    "fr": "L’ange est-il plus fait à l’image de Dieu que l’homme?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod Angelus non sit magis ad imaginem Dei quam homo. Dicit enim Augustinus, in sermone de imagine, quod Deus nulli alii creaturae dedit quod sit ad imaginem suam, nisi homini. Non ergo verum est quod Angelus magis dicatur ad imaginem Dei quam homo.",
+     "fr": "Il paroît que l’ange n’est pas fait à l’image de Dieu d’une manière plus parfaite que l’homme. 1° Saint Augustin, dans un sermon sur cette image, s’exprime ainsi : « Dieu n’a pas donné à d’autres créatures que l’homme d’être à son image. » Il n’est donc pas vrai de dire que l’ange soit, plus que l’homme, fait à l’image de Dieu."
+    },
+    {
+     "la": "Praeterea, secundum Augustinum, in libro octoginta trium quaest., *homo ita est ad imaginem Dei, ut, nulla interposita creatura, formetur a Deo. Et ideo nihil est illi coniunctius*. Sed imago Dei dicitur aliqua creatura, inquantum Deo coniungitur. Ergo Angelus non est magis ad imaginem Dei quam homo.",
+     "fr": "2° Suivant saint Augustin, Questions quodlibétiques, LXXXIII : « l’homme est tellement fait à l’image de Dieu, qu’aucune créature ne sert d’intermédiaire entre l’homme et Dieu, et que rien, par conséquent, ne lui est plus uni. » Or une créature est appelée image de Dieu, en tant qu’elle est unie à Dieu. Donc l’ange n’est pas fait à l’image de Dieu d’une manière plus éminente que l’homme."
+    },
+    {
+     "la": "Praeterea, creatura dicitur ad imaginem Dei, inquantum est intellectualis naturae. Sed intellectualis natura non intenditur nec remittitur, non enim est de genere accidentis, cum sit in genere substantiae. Ergo Angelus non est magis ad imaginem Dei quam homo.",
+     "fr": "3° On dit qu’une créature est faite à l’image de Dieu, en tant qu’elle est d’une nature intellectuelle. Or, dans la nature intellectuelle, il n’y a pas plus ou moins d’intensité, puisqu’une telle nature n’appartient pas au genre des accidents, mais bien à celui des substances. Donc l’ange n’est pas fait à l’image de Dieu d’une manière plus éminente que l’homme."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Gregorius, in quadam homilia, quod *Angelus dicitur signaculum similitudinis, quia in eo similitudo divinae imaginis magis insinuatur expressa*.",
+    "fr": "Mais c’est le contraire qu’il faut dire, d’après saint Grégoire, dans une de ses homélies : « L’ange est appelé le sceau de la ressemblance, par la raison que l’image divine se trouve empreinte en lui d’une manière plus profonde. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod de imagine Dei loqui dupliciter possumus. Uno modo, quantum ad id in quo primo consideratur ratio imaginis, quod est intellectualis natura. Et sic imago Dei est magis in Angelis quam sit in hominibus, quia intellectualis natura perfectior est in eis, ut ex supra dictis patet. Secundo potest considerari imago Dei in homine, quantum ad id in quo secundario consideratur, prout scilicet in homine invenitur quaedam Dei imitatio, inquantum scilicet homo est de homine, sicut Deus de Deo; et inquantum anima hominis est tota in toto corpore eius, et iterum tota in qualibet parte ipsius, sicut Deus se habet ad mundum. Et secundum haec et similia, magis invenitur Dei imago in homine quam in Angelo. Sed quantum ad hoc non attenditur per se ratio divinae imaginis in homine, nisi praesupposita prima imitatione, quae est secundum intellectualem naturam, alioquin etiam animalia bruta essent ad imaginem Dei. Et ideo, cum quantum ad intellectualem naturam Angelus sit magis ad imaginem Dei quam homo, simpliciter concedendum est Angelum magis esse ad imaginem Dei; hominem autem secundum quid.",
+    "fr": "L’image de Dieu peut être considérée de deux manières : en premier lieu, dans ce qui est la base et la raison de cette image, à savoir dans la nature intellectuelle; et, dans ce sens, l’image de Dieu existe plus parfaitement dans l’ange qu’elle ne peut exister dans l’homme, par la raison que la nature intellectuelle est plus parfaite chez le premier, comme nous l’avons démontré ailleurs. En second lieu, l’image de Dieu peut être considérée dans l’homme d’une manière secondaire, en tant qu’on découvre dans l’homme une sorte d’imitation de Dieu : ainsi, par exemple, l’homme est de l’homme, comme Dieu est de Dieu; ainsi l’ame humaine est toute dans le corps et toute dans chaque partie du corps, comme Dieu est par rapport au monde. Ainsi comprise, l’image de Dieu se trouve plus dans l’homme que dans l’ange. Mais l’image de Dieu ne peut être ainsi considérée dans l’homme, que si l’on suppose préalablement la ressemblance radicale, qui consiste dans la nature intellectuelle. Il faudroit dire, autrement, que les animaux privés de raison sont eux-mêmes faits à l’image de Dieu. Or, comme sous le rapport de la nature intellectuelle, l’ange est plus fait à l’image de Dieu que l’homme, il faut dire simplement que l’image est plus parfaite dans l’ange, tandis que, dans l’homme, cette supériorité n’existe qu’à certains égards."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Augustinus excludit a Dei imagine alias inferiores creaturas intellectu carentes, non autem Angelos.",
+     "fr": "Je réponds aux arguments : 1° Saint Augustin refuse l’image de Dieu aux créatures inférieures privées de raison, mais nullement aux anges."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut ignis dicitur esse subtilissimum corporum secundum suam speciem, cum tamen unus ignis sit alio subtilior; ita dicitur quod nihil est coniunctius Deo quam mens humana, secundum genus intellectualis naturae; quia, sicut ipse supra praemiserat, *quae sapiunt, ita sunt illi similitudine proxima, ut in creaturis nihil sit propinquius*. Unde per hoc non excluditur quin Angelus sit magis ad Dei imaginem.",
+     "fr": "2° De même que le feu est appelé le plus subtil des corps dans son espèce, quoiqu’un feu soit plus subtil qu’un autre, de même l’ame humaine est appelée l’être le plus uni à Dieu, quant à sa nature intellectuelle; car le saint Docteur, qui s’exprime ainsi, venoit de dire : « Les êtres doués de sagesse sont tellement rapprochés de lui par la ressemblance, que rien, dans les créatures, ne sauroit en être plus rapproché. » Ce qui n’exclut nullement que l’ange ne soit à l’image de Dieu."
+    },
+    {
+     "la": "Ad tertium dicendum quod, cum dicitur quod substantia non recipit magis et minus, non intelligitur quod una species substantiae non sit perfectior quam alia, sed quod unum et idem individuum non participet suam speciem quandoque magis, quandoque minus. Nec etiam a diversis individuis participatur species substantiae secundum magis et minus.",
+     "fr": "3° Quand on dit qu’une substance n’admet pas le plus et le moins, cela ne veut pas dire que telle espèce de substance n’est pas plus parfaite qu’une autre; cela veut dire uniquement qu’un seul et même individu ne participe pas, tantôt plus, tantôt moins, à son espèce. On ne sauroit même admettre le plus et le moins dans la manière dont les différents individus d’une même espèce participent à cette espèce."
+    }
+   ],
+   "pages": {
+    "fr": [
+     484,
+     486
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 93 a. 4",
+   "titre": {
+    "la": "Utrum imago Dei inveniatur in quolibet homine",
+    "fr": "L’image de Dieu est-elle dans tout homme?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod imago Dei non inveniatur in quolibet homine. Dicit enim apostolus, I ad Cor. XI, quod *vir est imago Dei, mulier autem est imago viri*. Cum ergo mulier sit individuum humanae speciei, non cuilibet individuo convenit esse imaginem Dei.",
+     "fr": "Il paroît que l’image de Dieu ne se trouve pas dans tout homme. 1° « L’homme est l’image de Dieu, dit l’Apôtre, II Cor., XI, 7, et la femme est l’image de l’homme. » Donc, la femme étant un individu de l’espèce humaine, il n’appartient pas à chaque individu de cette espèce d’être fait à l’image de Dieu."
+    },
+    {
+     "la": "Praeterea, apostolus dicit, Rom. VIII, quod *illos quos Deus praescivit conformes fieri imagini filii sui, hos praedestinavit*. Sed non omnes homines praedestinati sunt. Ergo non omnes homines habent conformitatem imaginis.",
+     "fr": "2° Le même Apôtre, Rom., VIII, 29, s’exprime de la sorte : « Ceux que Dieu a prévu devoir être conformes à l’image de son Fils, ce sont ceux-là qu’il a prédestinés. » Or tous les hommes ne sont pas prédestinés. Donc tous les hommes ne portent pas en eux la conformité de cette image."
+    },
+    {
+     "la": "Praeterea, similitudo est de ratione imaginis, ut supra dictum est. Sed per peccatum fit homo Deo dissimilis. Ergo amittit Dei imaginem.",
+     "fr": "3° La ressemblance est essentielle à l’image, comme nous l’avons dit plus haut. Or, par le péché, l’homme perd sa ressemblance avec Dieu. Donc il n’est plus alors fait à son image."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur in Psalmo XXXVIII, *veruntamen in imagine pertransit homo*.",
+    "fr": "Mais c’est le contraire qu’il faut dire, d’après ces paroles du Ps. XXXVIII : « L’homme passe dans la vie comme une image. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, cum homo secundum intellectualem naturam ad imaginem Dei esse dicatur, secundum hoc est maxime ad imaginem Dei, secundum quod intellectualis natura Deum maxime imitari potest. Imitatur autem intellectualis natura maxime Deum quantum ad hoc, quod Deus seipsum intelligit et amat. Unde imago Dei tripliciter potest considerari in homine. Uno quidem modo, secundum quod homo habet aptitudinem naturalem ad intelligendum et amandum Deum, et haec aptitudo consistit in ipsa natura mentis, quae est communis omnibus hominibus. Alio modo, secundum quod homo actu vel habitu Deum cognoscit et amat, sed tamen imperfecte, et haec est imago per conformitatem gratiae. Tertio modo, secundum quod homo Deum actu cognoscit et amat perfecte, et sic attenditur imago secundum similitudinem gloriae. Unde super illud Psalmi IV, *signatum est super nos lumen vultus tui, domine*, Glossa distinguit triplicem imaginem, scilicet creationis, recreationis et similitudinis. Prima ergo imago invenitur in omnibus hominibus; secunda in iustis tantum; tertia vero solum in beatis.",
+    "fr": "Comme c’est par sa nature intellectuelle que l’homme est fait à l’image de Dieu, cette image est d’autant plus parfaite en lui que sa nature intellectuelle peut davantage imiter Dieu. Or la nature intellectuelle imite surtout Dieu dans la connoissance et l’amour qu’il a de lui-même. D’où il suit que l’image de Dieu peut être considérée dans l’homme sous un triple aspect : d’abord en ce que l’homme a une aptitude naturelle à connoître et aimer Dieu; et cette aptitude est renfermée dans la nature même de l’ame, dans ce qui est commun, par conséquent, à tous les hommes. Puis en tant que l’homme connoît et aime Dieu en acte ou en habitude, mais d’une manière imparfaite; et cette image résulte de la conformité produite par la grace. Troisièmement enfin, en tant que l’homme connoît et aime Dieu actuellement et d’une manière parfaite; et cette image est celle que réalise en nous la similitude provenant de la gloire. C’est pour cela que, sur ces paroles du Psalmiste : « Elle a été gravée sur nous la lumière de votre visage, ô mon Dieu, » la Glose distingue une triple image, de création, de réconciliation et de similitude. La première se trouve dans tous les hommes, la seconde, dans les justes seuls, le troisième, uniquement dans les bienheureux."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod tam in viro quam in muliere invenitur Dei imago quantum ad id in quo principaliter ratio imaginis consistit, scilicet quantum ad intellectualem naturam. Unde Gen. I, cum dixisset, *ad imaginem Dei creavit illum*, scilicet hominem, subdidit, *masculum et feminam creavit eos*, et dixit pluraliter eos, ut Augustinus dicit, ne intelligatur in uno individuo uterque sexus fuisse coniunctus. Sed quantum ad aliquid secundario imago Dei invenitur in viro, secundum quod non invenitur in muliere, nam vir est principium mulieris et finis, sicut Deus est principium et finis totius creaturae. Unde cum apostolus dixisset quod *vir imago et gloria est Dei, mulier autem est gloria viri*; ostendit quare hoc dixerit, subdens, *non enim vir est ex muliere, sed mulier ex viro; et vir non est creatus propter mulierem, sed mulier propter virum*.",
+     "fr": "Je réponds aux arguments : 1° Dans l’homme et dans la femme se trouve également l’image de Dieu, quant à ce qui constitue principalement la nature de l’image, à savoir quant à la nature intellectuelle. Aussi la Genèse, après avoir dit : « Il le créa (l’homme) à l’image de Dieu, » ajoute aussitôt : « il les créa mâle et femelle. » Ce qui est dit au pluriel, remarque saint Augustin, pour qu’on ne s’imagine pas que les deux sexes ont été réunis dans un même individu. Mais, sous un rapport secondaire, il est vrai que l’image de Dieu est dans l’homme comme elle n’est pas dans la femme; car l’homme est le principe de la femme et sa fin, comme Dieu est le principe et la fin de toute créature. Voilà pourquoi l’Apôtre, après avoir dit : « L’homme est l’image et la gloire de Dieu, et la femme, la gloire de l’homme, » explique le sens de ces paroles en ajoutant : « l’homme ne vient pas de la femme, c’est la femme qui vient de l’homme; l’homme n’a pas été créé pour la femme, c’est la femme qui a été créée pour l’homme. »"
+    },
+    {
+     "la": "Ad secundum et tertium dicendum quod illae rationes procedunt de imagine quae est secundum conformitatem gratiae et gloriae.",
+     "fr": "Au second et au troisième argument, il faut répondre que les raisons qu’on y donne se prennent de l’image provenant de la conformité produite par la grace et par la gloire."
+    }
+   ],
+   "pages": {
+    "fr": [
+     486,
+     488
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 93 a. 5",
+   "titre": {
+    "la": "Utrum in homine sit imago Dei quantum ad Trinitatem Personarum",
+    "fr": "L’image de Dieu est-elle dans l’homme quant à la Trinité des personnes?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod in homine non sit imago Dei quantum ad Trinitatem divinarum personarum. Dicit enim Augustinus, in libro de fide ad Petrum, *una est sanctae Trinitatis essentialiter divinitas, et imago ad quam factus est homo*. Et Hilarius, in V de Trin., dicit quod *homo fit ad communem Trinitatis imaginem*. Est ergo in homine imago Dei quantum ad essentiam, et non quantum ad Trinitatem personarum.",
+     "fr": "Il paroît que l’image de Dieu n’est pas dans l’homme quant à la Trinité des personnes divines. 1° Saint Augustin dit, De fide, I : « La divinité de la sainte Trinité est essentiellement une, ainsi que son image, selon laquelle l’homme a été fait. » Saint Hilaire, De Trin., dit aussi que « l’homme est fait à l’image de la Trinité prise en commun. » Donc c’est quant à l’essence, et non quant à la Trinité des personnes, que l’image de Dieu se trouve dans l’homme."
+    },
+    {
+     "la": "Praeterea, in libro de Eccles. Dogmat. dicitur quod imago Dei attenditur in homine secundum aeternitatem. Damascenus etiam dicit quod *hominem esse ad imaginem Dei, significat intellectuale, et arbitrio liberum, et per se potestativum*. Gregorius etiam Nyssenus dicit quod, cum Scriptura dixit hominem factum ad imaginem Dei, *aequale est ac si diceret humanam naturam omnis boni factam esse participem; bonitatis enim plenitudo divinitas est*. Haec autem omnia non pertinent ad distinctionem personarum, sed magis ad essentiae unitatem. Ergo in homine est imago Dei, non secundum Trinitatem personarum, sed secundum essentiae unitatem.",
+     "fr": "2° De Eccles. dogm., il est dit que « l’image de Dieu ne doit être considérée, dans l’homme, que par rapport à l’éternité. » Suivant saint Damascène : « L’homme est fait à l’image de Dieu en tant qu’il est une créature intelligente, douée du libre arbitre et comme ayant le pouvoir d’agir de soi. » Voici comment s’exprime saint Grégoire de Nysse : « Quand l’Ecriture dit que l’homme a été fait à l’image de Dieu, c’est comme si elle disoit que la nature humaine a été rendue participante de tout bien; car la divinité est la plénitude même de tout bien. » Or toutes ces choses se rapportent, non à la Trinité des personnes, mais à l’unité de l’essence. Donc l’image de Dieu, dans l’homme, est selon l’unité de l’essence, et non selon la Trinité des personnes."
+    },
+    {
+     "la": "Praeterea, imago ducit in cognitionem eius cuius est imago. Si igitur in homine est imago Dei secundum Trinitatem personarum, cum homo per naturalem rationem seipsum cognoscere possit, sequeretur quod per naturalem cognitionem posset homo cognoscere Trinitatem divinarum personarum. Quod est falsum, ut supra ostensum est.",
+     "fr": "3° L’image conduit à la connoissance de l’objet qu’elle représente. Si donc l’homme portoit en lui l’image de Dieu quant à la Trinité des personnes, l’homme pouvant se connoître lui-même par sa raison naturelle, il s’ensuivroit que, par les lumières de cette même raison, il pourroit connoître la Trinité des personnes divines; erreur déjà réfutée."
+    },
+    {
+     "la": "Praeterea, nomen imaginis non cuilibet trium personarum convenit, sed soli filio, dicit enim Augustinus, in VI de Trin., quod *solus filius est imago patris*. Si igitur in homine attenderetur Dei imago secundum personam, non esset in homine imago totius Trinitatis, sed filii tantum.",
+     "fr": "4° Le nom d’image ne convient pas à chacune des trois personnes divines, il ne convient qu’au Fils; saint Augustin, De Trin., VI, 2, dit en effet : « Le Fils seul est l’image du Père. » Si donc l’image de Dieu, dans l’homme, avoit rapport aux Personnes, cette image ne seroit pas celle de la Trinité tout entière, mais bien du Fils seulement."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Hilarius, in IV de Trin., per hoc quod homo dicitur ad imaginem Dei factus, ostendit pluralitatem divinarum personarum.",
+    "fr": "Mais saint Hilaire, De Trin., IV, dit au contraire : « Par là même que l’homme est dit avoir été fait à l’image de Dieu, il montre en lui la pluralité des personnes divines."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra habitum est, distinctio divinarum personarum non est nisi secundum originem, vel potius secundum relationes originis. Non autem est idem modus originis in omnibus, sed modus originis uniuscuiusque est secundum convenientiam suae naturae, aliter enim producuntur animata, aliter inanimata; aliter animalia, atque aliter plantae. Unde manifestum est quod distinctio divinarum personarum est secundum quod divinae naturae convenit. Unde esse ad imaginem Dei secundum imitationem divinae naturae, non excludit hoc quod est esse ad imaginem Dei secundum repraesentationem trium personarum; sed magis unum ad alterum sequitur. Sic igitur dicendum est in homine esse imaginem Dei et quantum ad naturam divinam, et quantum ad Trinitatem personarum, nam et in ipso Deo in tribus personis una existit natura.",
+    "fr": "La distinction des personnes divines n’existe, comme nous l’avons dit ailleurs, que sous le rapport d’origine, ou plutôt quant aux relations d’origine. Or le mode d’origine n’est pas le même dans tous les êtres; il est, dans chacun, selon l’ordre de sa nature : les êtres animés sont produits d’une manière, et les êtres inanimés d’une autre; autre est la production des animaux, autre celle des plantes. Il suit évidemment de là que la distinction entre les personnes divines existe d’une manière conforme à la nature divine. D’où il faut conclure aussi qu’un même être peut porter en lui l’image de Dieu, et par ressemblance avec la nature divine, et par une sorte d’imitation des trois personnes; l’un est même la conséquence naturelle de l’autre. Ainsi donc, nous devons dire que l’image de Dieu se trouve dans l’homme, et quant à la nature divine, et quant à la Trinité des personnes; car, en Dieu même, la Trinité des personnes existe dans l’unité de nature."
+   },
+   "reponses": [
+    {
+     "la": "Et per hoc patet responsio ad duo prima.",
+     "fr": "De là résulte clairement la réponse aux deux premiers arguments."
+    },
+    {
+     "la": "Ad tertium dicendum quod ratio illa procederet, si imago Dei esset in homine perfecte repraesentans Deum. Sed, sicut Augustinus dicit in XV de Trin., maxima est differentia huius Trinitatis quae est in nobis, ad Trinitatem divinam. Et ideo, ut ipse ibidem dicit, *Trinitatem quae in nobis est, videmus potius quam credimus, Deum vero esse Trinitatem, credimus potius quam videmus*.",
+     "fr": "3° La raison donnée ici auroit son application, si l’on admettoit dans l’homme une image parfaite ou une expression absolue de Dieu. Mais, comme le dit saint Augustin, De Trin., XV, 6, « il existe une extrême différence entre la trinité telle qu’elle est en nous, et la Trinité divine. » Et voilà pourquoi, ajoute ce docteur, « nous voyons plutôt que nous ne croyons la trinité qui est en nous, tandis que la Trinité qui est Dieu, nous la croyons plutôt que nous ne la voyons. »"
+    },
+    {
+     "la": "Ad quartum dicendum quod quidam dixerunt in homine esse solum imaginem filii. Sed hoc improbat Augustinus, in XII de Trin. Primo quidem, per hoc quod, cum secundum aequalitatem essentiae filius sit patri similis, necesse est, si homo sit factus ad similitudinem filii, quod sit factus ad similitudinem patris. Secundo quia, si homo esset factus solum ad imaginem filii, non diceret pater, *faciamus hominem ad imaginem et similitudinem nostram*, sed tuam. Cum ergo dicitur, ad imaginem Dei fecit illum, non est intelligendum quod pater fecerit hominem solum ad imaginem filii, qui est Deus, ut quidam exposuerunt, sed intelligendum est quod Deus Trinitas fecit hominem ad imaginem suam, idest totius Trinitatis. Cum autem dicitur quod Deus fecit hominem ad imaginem suam, dupliciter potest intelligi. Uno modo, quod haec praepositio ad designet terminum factionis, ut sit sensus, faciamus hominem taliter, ut sit in eo imago. Alio modo, haec praepositio ad potest designare causam exemplarem; sicut cum dicitur, iste liber est factus ad illum. Et sic imago Dei est ipsa essentia divina, quae abusive imago dicitur, secundum quod imago ponitur pro exemplari. Vel, secundum quod quidam dicunt, divina essentia dicitur imago, quia secundum eam una persona aliam imitatur.",
+     "fr": "4° Plusieurs ont dit qu’il n’y avoit dans l’homme que l’image du Fils. Mais saint Augustin repousse cette opinion; d’abord, parce que le Fils étant égal au Père par égalité d’essence, si l’homme est fait à la ressemblance du Fils, il faut nécessairement aussi qu’il soit fait à la ressemblance du Père; en second lieu, parce que si l’homme étoit fait uniquement à l’image du Fils, le Père n’eût pas dit : « Faisons l’homme à notre image et ressemblance, » mais bien à ton image etc.... Ainsi donc, ces mots : « il le fit à l’image de Dieu, » ne veulent pas dire que le Créateur ait fait l’homme uniquement à l’image du Fils, qui est Dieu, comme quelques-uns les entendent; ils signifient que la Trinité, qui est Dieu, fit l’homme à son image, c’est-à-dire à l’image de la Trinité elle-même. Or, que Dieu ait fait l’homme à son image, cela peut être entendu de deux manières : ou bien en tant que cette image est le but ou le terme de cette création, comme si Dieu avoit dit, faisons l’homme de telle sorte que notre image soit en lui; ou bien en tant que Dieu désigne le type ou modèle de son œuvre, comme quand on dit, ce livre est fait d’après celui-là. Et, dans ce sens, l’image seroit prise, par extension, pour l’essence elle-même, et le mot image voudroit alors dire exemplaire; ou bien, comme d’autres l’expliquent, la divine essence est appelée image, parce que, par elle, une personne imite ou égale l’autre."
+    }
+   ],
+   "pages": {
+    "fr": [
+     488,
+     491
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 93 a. 6",
+   "titre": {
+    "la": "Utrum imago Dei sit in homine solum secundum mentem",
+    "fr": "L’image de Dieu est-elle dans l’homme quant à l’ame seulement?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod imago Dei non sit in homine solum secundum mentem. Dicit enim apostolus, I ad Cor. XI, quod vir est imago Dei. Sed vir non est solum mens. Ergo imago Dei non attenditur solum secundum mentem.",
+     "fr": "Il paroît que l’image de Dieu n’est pas dans l’homme quant à l’ame seulement. 1° L’Apôtre dit, I Corinth., XI, 7 : « L’homme est l’image de Dieu. » Mais l’homme n’est pas seulement une ame. Donc l’image n’est pas considérée dans l’ame seulement."
+    },
+    {
+     "la": "Praeterea, Gen. I, *creavit Deus hominem ad imaginem suam, ad imaginem Dei creavit illum, masculum et feminam creavit eos*. Sed distinctio masculi et feminae est secundum corpus. Ergo etiam secundum corpus attenditur Dei imago in homine, et non secundum mentem tantum.",
+     "fr": "2° La Genèse dit : « Dieu créa l’homme à son image, il le fit à l’image de Dieu, il les créa mâle et femelle. » Or cette distinction des sexes n’existe que par le corps. Donc l’image de Dieu est considérée dans le corps, et non dans l’ame seule."
+    },
+    {
+     "la": "Praeterea, imago praecipue videtur attendi secundum figuram. Sed figura ad corpus pertinet. Ergo imago Dei attenditur in homine etiam secundum corpus, et non secundum mentem tantum.",
+     "fr": "3° L’image doit surtout être considérée dans la figure. Or la figure appartient au corps. Donc l’image de Dieu doit être vue dans le corps, et non dans l’ame uniquement."
+    },
+    {
+     "la": "Praeterea, secundum Augustinum, XII super Gen. ad Litt., triplex visio invenitur in nobis, scilicet corporalis, spiritualis sive imaginaria, et intellectualis. Si ergo secundum visionem intellectualem, quae ad mentem pertinet, est aliqua Trinitas in nobis, secundum quam sumus ad imaginem Dei; pari ratione et in aliis visionibus.",
+     "fr": "4° D’après saint Augustin, Super Gen. ad lit., il y a en nous trois sortes de visions, la vision corporelle, la vision spirituelle ou imaginaire, et la vision intellectuelle. Si c’est donc par la vision intellectuelle qui appartient à l’ame, qu’il existe en nous une trinité par laquelle nous sommes faits à l’image de Dieu, elle doit exister également par les autres visions."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod apostolus dicit, ad Eph. IV, *renovamini spiritu mentis vestrae, et induite novum hominem*, ex quo datur intelligi quod renovatio nostra, quae fit secundum novi hominis indumentum, ad mentem pertinet. Sed ad Col. III, dicit, *induentes novum hominem, qui renovatur in agnitionem Dei, secundum imaginem eius qui creavit eum*, ubi renovationem quae est secundum novi hominis indumentum, attribuit imagini Dei. Esse ergo ad imaginem Dei pertinet solum ad mentem.",
+    "fr": "Mais le contraire se déduit de ces paroles de l’Apôtre, Ephes., IV, 23 : « Renouvelez-vous dans l’esprit de votre ame, et revêtez l’homme nouveau. » Par où nous pouvons comprendre que notre rénovation, qui se fait quand nous revêtons l’homme nouveau, appartient à l’ame. Or le même Apôtre dit ailleurs, Coloss., III, 10 : « Revêtez l’homme nouveau, celui qui se renouvelle dans la connoissance de Dieu, selon l’image de celui qui l’a créé. » Par conséquent, la rénovation qui se produit par le revêtement de l’homme nouveau, est attribuée à l’image de Dieu. Cette image appartient donc uniquement à l’ame."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, cum in omnibus creaturis sit aliqualis Dei similitudo, in sola creatura rationali invenitur similitudo Dei per modum imaginis, ut supra dictum est, in aliis autem creaturis per modum vestigii. Id autem in quo creatura rationalis excedit alias creaturas, est intellectus sive mens. Unde relinquitur quod nec in ipsa rationali creatura invenitur Dei imago, nisi secundum mentem. In aliis vero partibus, si quas habet rationalis creatura, invenitur similitudo vestigii; sicut et in ceteris rebus quibus secundum partes huiusmodi assimilatur. Cuius ratio manifeste cognosci potest, si attendatur modus quo repraesentat vestigium, et quo repraesentat imago. Imago enim repraesentat secundum similitudinem speciei, ut dictum est. Vestigium autem repraesentat per modum effectus qui sic repraesentat suam causam, quod tamen ad speciei similitudinem non pertingit, impressiones enim quae ex motu animalium relinquuntur, dicuntur vestigia; et similiter cinis dicitur vestigium ignis; et desolatio terrae, vestigium hostilis exercitus. Potest ergo huiusmodi differentia attendi inter creaturas rationales et alias creaturas, et quantum ad hoc quod in creaturis repraesentatur similitudo divinae naturae, et quantum ad hoc quod in eis repraesentatur similitudo Trinitatis increatae. Nam quantum ad similitudinem divinae naturae pertinet, creaturae rationales videntur quodammodo ad repraesentationem speciei pertingere, inquantum imitantur Deum non solum in hoc quod est et vivit, sed etiam in hoc quod intelligit, ut supra dictum est. Aliae vero creaturae non intelligunt; sed apparet in eis quoddam vestigium intellectus producentis, si earum dispositio consideretur. Similiter, cum increata Trinitas distinguatur secundum processionem verbi a dicente, et amoris ab utroque, ut supra habitum est; in creatura rationali, in qua invenitur processio verbi secundum intellectum, et processio amoris secundum voluntatem, potest dici imago Trinitatis increatae per quandam repraesentationem speciei. In aliis autem creaturis non invenitur principium verbi, et verbum, et amor; sed apparet in eis quoddam vestigium quod haec inveniantur in causa producente. Nam hoc ipsum quod creatura habet substantiam modificatam et finitam, demonstrat quod sit a quodam principio; species vero eius demonstrat verbum facientis, sicut forma domus demonstrat conceptionem artificis; ordo vero demonstrat amorem producentis, quo effectus ordinatur ad bonum, sicut usus aedificii demonstrat artificis voluntatem. Sic igitur in homine invenitur Dei similitudo per modum imaginis secundum mentem; sed secundum alias partes eius, per modum vestigii.",
+    "fr": "Dans toutes les créatures il existe une certaine ressemblance de Dieu; dans la seule créature intelligente, néanmoins, cette ressemblance peut être appelée image, comme nous l’avons dit plus haut; elle n’est que trace ou vestige dans le reste des créatures. Or ce en quoi la créature raisonnable s’élève au-dessus des autres, c’est l’intellect ou ame. D’où il faut conclure que, dans la créature intelligente elle-même, l’image de Dieu ne se trouve que dans l’ame ou partie immatérielle; tandis que, dans les autres parties, s’il en existe dans la créature douée d’intelligence ou de raison, il n’y a que la ressemblance de vestige, comme dans les autres corps; auxquels, du reste, la créature raisonnable doit être assimilée quant à ces parties matérielles. Et la raison peut en être aisément comprise, si l’on fait attention à la manière diverse dont le vestige et l’image représentent un objet : l’image le représente selon la ressemblance de l’espèce, comme nous l’avons dit; et le vestige le représente comme un effet représente sa cause, ce qui ne peut aller jusqu’à la ressemblance de l’espèce. Les empreintes laissées par la marche des animaux, sont appelées vestiges, la cendre est le vestige du feu, et la désolation d’une contrée est celui d’une armée ennemie. C’est donc là une différence qu’on peut signaler entre les créatures raisonnables et les autres, parce que, dans les créatures raisonnables, se trouve exprimée, soit la ressemblance de la nature divine, soit la ressemblance de la Trinité incréée. En ce qui regarde la ressemblance de la nature divine, les créatures raisonnables vont, en quelque sorte, jusqu’à la représentation de l’espèce, puisqu’elles imitent Dieu, non-seulement sous le rapport de l’être et de la vie, mais encore sous celui de sa nature intellectuelle. Les autres créatures ne sont pas douées d’intelligence; on y voit cependant une trace de l’intelligence qui les a formées, si l’on fait attention à leur structure. De même, comme dans l’éternelle Trinité la distinction des personnes repose sur ce que le Verbe procède de Celui qui parle, et l’Amour, de l’un et de l’autre, ainsi que nous l’avons expliqué en son lieu, on peut dire que la créature raisonnable, représentant dans son intellect la procession du Verbe et celle de l’amour dans sa volonté, est une image de la Trinité divine, par la représentation même de l’espèce. Dans les autres créatures, on ne trouve ni le principe du Verbe, ni le Verbe, ni l’Amour; mais on peut y découvrir comme une empreinte de ces trois forces ou vertus existant dans leur cause efficiente. Car, par cela seul que la créature a une substance modifiée et délimitée, on ne peut douter qu’elle ne vienne d’un principe; sa beauté montre l’action du Verbe qui l’a produite, comme la forme d’une maison manifeste l’idée préconçue de l’ouvrier; l’ordre qu’on y remarque fait connoître l’amour, dont le propre est d’ordonner l’effet en vue du bien, comme l’usage auquel un édifice est destiné fait connoître la volonté de celui qui l’a construit. Ainsi donc, la ressemblance de Dieu, comme image, se trouve dans l’ame; elle est comme vestige dans toutes les autres parties de l’être humain."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod homo dicitur imago Dei, non quia ipse essentialiter sit imago, sed quia in eo est Dei imago impressa secundum mentem; sicut denarius dicitur imago Caesaris, inquantum habet Caesaris imaginem. Unde non oportet quod secundum quamlibet partem hominis accipiatur Dei imago.",
+     "fr": "Je réponds aux arguments : 1° Quand nous disons que l’homme est l’image de Dieu, ce n’est pas qu’il soit de l’essence de l’homme d’être une image, c’est qu’il porte l’image de Dieu gravée dans son ame. Ainsi la pièce de monnaie est appelée l’image de César, parce que l’image de César s’y trouve empreinte. Il n’est donc pas nécessaire que l’image de Dieu soit aperçue dans chaque partie de l’homme."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut Augustinus dicit XII de Trin., quidam imaginem Trinitatis in homine posuerunt, non secundum unum individuum, sed secundum plura; dicentes quod *vir patris personam intimat; filii vero personam, quod de viro ita processit ut de illo nasceretur; atque ita tertiam personam, velut spiritum sanctum, dicunt esse mulierem, quae ita de viro processit ut non ipsa esset filius aut filia*. Quod prima facie absurdum videtur. Primo quidem, quia sequeretur quod spiritus sanctus esset principium filii, sicut mulier est principium prolis quae nascitur de viro. Secundo, quia unus homo non esset nisi ad imaginem unius personae. Tertio, quia secundum hoc Scriptura de imagine Dei in homine mentionem facere non debuisset, nisi producta iam prole. Et ideo dicendum est quod Scriptura, postquam dixerat, ad imaginem Dei creavit illum, addidit, masculum et feminam creavit eos, non ut imago Dei secundum distinctiones sexuum attendatur; sed quia imago Dei utrique sexui est communis, cum sit secundum mentem, in qua non est distinctio sexuum. Unde apostolus, ad Col. III, postquam dixerat, secundum imaginem eius qui creavit illum, subdit, ubi non est masculus et femina.",
+     "fr": "2° Plusieurs, comme le remarque saint Augustin, De Trin., XII, 5, en admettant l’image de la Trinité dans l’homme, la voient, non dans un seul individu, mais dans plusieurs sujets. « Ainsi, d’après eux, l’homme représente la personne du Père; celle du Fils est représentée par celui qui procède de l’homme par voie de filiation; ainsi la femme représente la troisième personne ou l’Esprit saint, en tant qu’elle procède de l’homme, mais non par voie de filiation. » L’absurdité de cette opinion se voit du premier coup d’œil : d’abord parce qu’il suivroit de là que l’Esprit saint seroit le principe du Fils, comme la femme est le principe de l’enfant qui vient aussi de l’homme; puis parce que chaque homme seroit l’image d’une seule personne; enfin parce que, s’il en étoit ainsi, l’Ecriture n’auroit dû faire mention de l’image de Dieu dans l’homme qu’après la naissance de l’enfant. Aussi faut-il dire que lorsque l’Ecriture, après ces mots : « il le créa à l’image de Dieu, » ajoute : « il les créa mâle et femelle, » on ne doit pas entendre que l’image de Dieu résulte de la distinction des sexes, mais que l’image de Dieu est commune aux deux sexes, puisque cette image s’applique à l’ame où la distinction des sexes n’a pas lieu. Voilà pourquoi l’Apôtre, Coloss., III, après avoir dit : « Selon l’image de Celui qui l’a créé, » ajoute : « en quoi il n’y a ni mâle ni femelle. »"
+    },
+    {
+     "la": "Ad tertium dicendum quod, quamvis imago Dei in homine non accipiatur secundum figuram corpoream, tamen *corpus hominis, quia solum inter terrenorum animalium corpora non pronum in alvum prostratum est, sed tale est ut ad contemplandum caelum sit aptius, magis in hoc ad imaginem et similitudinem Dei, quam cetera corpora animalium, factum iure videri potest*; ut Augustinus dicit in libro octoginta trium quaest. Quod tamen non est sic intelligendum, quasi in corpore hominis sit imago Dei, sed quia ipsa figura humani corporis repraesentat imaginem Dei in anima, per modum vestigii.",
+     "fr": "3° Quoique l’image de Dieu, dans l’homme, ne s’applique pas à la figure ou forme du corps, toutefois, comme le corps de l’homme, seul entre tous les corps des animaux terrestres, n’est pas penché vers la terre, comme il est fait de telle manière que l’homme puisse aisément contempler le ciel, on peut dire avec raison que ce corps semble beaucoup mieux fait à l’image et ressemblance de Dieu, que les corps des autres animaux, suivant la réflexion de saint Augustin. Ce qui, du reste, ne doit pas être entendu comme si l’image de Dieu étoit empreinte sur le corps de l’homme, mais bien en ce que la conformation du corps humain est comme le vestige ou reflet extérieur de l’image de Dieu qui se trouve dans l’ame."
+    },
+    {
+     "la": "Ad quartum dicendum quod tam in visione corporali quam in visione imaginaria invenitur quaedam Trinitas, ut Augustinus dicit in libro de Trin. In visione enim corporali est quidem primo species exterioris corporis; secundo vero ipsa visio, quae fit per impressionem cuiusdam similitudinis praedictae speciei in visum; tertio est ibi intentio voluntatis applicans visum ad videndum, et eum in re visa detinens. Similiter etiam in visione imaginaria invenitur primo quidem species in memoria reservata; secundo ipsa imaginaria visio, quae provenit ex hoc quod acies animae, idest ipsa vis imaginaria, informatur secundum praedictam speciem; tertio vero invenitur intentio voluntatis coniungens utrumque. Sed utraque Trinitas deficit a ratione divinae imaginis. Nam ipsa species exterioris corporis est extra naturam animae, species autem quae est in memoria, etsi non sit extra animam, est tamen adventitia animae, et ita utrobique deficit repraesentatio connaturalitatis et coaeternitatis divinarum personarum. Visio vero corporalis non procedit tantum a specie exterioris corporis, sed simul cum hoc a sensu videntis, et similiter visio imaginaria non solum procedit a specie quae in memoria conservatur, sed etiam a virtute imaginativa, et ita per hoc non repraesentatur convenienter processio filii a solo patre. Intentio vero voluntatis, quae coniungit duo praedicta, non ex eis procedit, neque in visione corporea neque in spirituali, unde non convenienter repraesentatur processio spiritus sancti a patre et filio.",
+     "fr": "4° Dans la vision corporelle, aussi bien que dans la vision imaginaire, se trouve une sorte de trinité, comme le dit saint Augustin. Dans la vision corporelle, en effet, on distingue, d’abord l’image du corps extérieur, puis la vision elle-même qui se produit par une empreinte de cette image faite dans le sens de la vue, et enfin l’intention de la volonté qui dirige le sens, l’applique et le fixe à son objet. Dans la vision imaginaire, on distingue également, d’abord l’image conservée dans la mémoire, puis la vision imaginaire elle-même qui vient de ce que la vue de l’ame ou la puissance imaginative reçoit la ressemblance de cette image, et enfin l’intention de la volonté qui établit ce rapport et forme cette union. Mais ni l’une ni l’autre de ces deux trinités ne s’élève à la grandeur d’image de Dieu. Car, en premier lieu, l’image du corps extérieur se trouve en dehors de l’ame; l’image elle-même qui se conserve dans la mémoire, quoique n’étant pas hors de l’ame, est néanmoins une chose adventice; ainsi, ni de part ni d’autre l’unité de nature et la coéternité des personnes divines n’est représentée. En second lieu, la vision corporelle ne procède pas seulement de l’image du corps extérieur, elle procède aussi du sens de celui qui voit; de même la vision imaginaire ne procède pas seulement de l’image conservée dans la mémoire, elle procède aussi de la puissance imaginative; par là donc ne sauroit être convenablement représentée la procession du Fils ayant le Père seul pour principe. Enfin l’intention de la volonté réunissant ces deux choses différentes, ne procède nullement d’elles, ni dans la vision corporelle ni dans la vision intellectuelle. Par là ne se trouve donc pas convenablement représentée la procession du Saint-Esprit, par rapport au Père et au Fils."
+    }
+   ],
+   "pages": {
+    "fr": [
+     491,
+     496
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 93 a. 7",
+   "titre": {
+    "la": "Utrum imago Dei inveniatur in anima secundum actus",
+    "fr": "L’image de Dieu se trouve-t-elle dans l’ame quant aux actes?"
+   },
+   "objections": [
+    {
+     "la": "Ad septimum sic proceditur. Videtur quod imago Dei non inveniatur in anima secundum actus. Dicit enim Augustinus, XI de Civ. Dei, quod homo factus est ad imaginem Dei, secundum quod *sumus, et nos esse novimus, et id esse ac nosse diligimus*. Sed esse non significat actum. Ergo imago Dei non attenditur in anima secundum actus.",
+     "fr": "Il paroît que l’image de Dieu ne se trouve pas dans l’ame quant aux actes. 1° Saint Augustin dit, De Civit. Dei, XI, 26 : « L’homme a été fait à l’image de Dieu selon notre être et la connoissance que nous en avons, et selon que nous dirigeons notre être et notre connoissance. » Or l’être ne signifie pas l’acte. Donc ce n’est pas quant aux actes que l’image de Dieu est dans notre ame."
+    },
+    {
+     "la": "Praeterea, Augustinus, in IX de Trin., assignat imaginem Dei in anima secundum haec tria, quae sunt mens, notitia et amor. Mens autem non significat actum; sed magis potentiam, vel etiam essentiam intellectivae animae. Ergo imago Dei non attenditur secundum actus.",
+     "fr": "2° Le même saint Augustin dit aussi, De Trin., IX, 4, que l’ame porte en elle l’image de Dieu par trois choses, l’esprit, la connoissance et l’amour. Or le mot esprit n’exprime pas un acte, mais plutôt une puissance ou même l’essence propre de l’ame intellective. Donc l’image de Dieu ne sauroit être observée dans les actes."
+    },
+    {
+     "la": "Praeterea, Augustinus, X de Trin., assignat imaginem Trinitatis in anima secundum memoriam, intelligentiam et voluntatem. Sed haec tria sunt vires naturales animae, ut Magister dicit, III distinctione I libri Sent. Ergo imago attenditur secundum potentias, et non secundum actus.",
+     "fr": "3° Saint Augustin trouve encore, De Trin., X, 11, l’image de Dieu dans l’ame par la mémoire, l’intelligence et la volonté. Or ce sont là trois puissances de l’ame, comme le dit le Maître des Sentences. Donc l’image de Dieu doit être vue dans les puissances, et non dans les actes."
+    },
+    {
+     "la": "Praeterea, imago Trinitatis semper manet in anima. Sed actus non semper manet. Ergo imago Dei non attenditur in anima secundum actus.",
+     "fr": "4° L’image de Dieu demeure toujours dans l’ame. Or l’acte n’est pas une chose permanente. Donc l’image de Dieu n’est pas dans l’ame quant aux actes."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus, XI de Trin., assignat Trinitatem in inferioribus animae partibus secundum actualem visionem sensibilem et imaginariam. Ergo et Trinitas quae est in mente, secundum quam homo est ad imaginem Dei, debet attendi secundum actualem visionem.",
+    "fr": "Mais c’est le contraire qu’il faut dire. Saint Augustin, De Trin., IX, 6, trouve l’image de la Trinité dans les parties inférieures de l’ame, à savoir dans la vision actuelle, soit sensible, soit imaginaire. Donc la trinité qui se trouve dans notre ame et selon laquelle l’homme est fait à l’image de Dieu, se manifeste par la vision actuelle."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra dictum est, ad rationem imaginis pertinet aliqualis repraesentatio speciei. Si ergo imago Trinitatis divinae debet accipi in anima, oportet quod secundum illud principaliter attendatur, quod maxime accedit, prout possibile est, ad repraesentandum speciem divinarum personarum. Divinae autem personae distinguuntur secundum processionem verbi a dicente, et amoris connectentis utrumque. Verbum autem in anima nostra sine actuali cogitatione esse non potest, ut Augustinus dicit XIV de Trin. Et ideo primo et principaliter attenditur imago Trinitatis in mente secundum actus, prout scilicet ex notitia quam habemus, cogitando interius verbum formamus, et ex hoc in amorem prorumpimus. Sed quia principia actuum sunt habitus et potentiae; unumquodque autem virtualiter est in suo principio, secundario, et quasi ex consequenti, imago Trinitatis potest attendi in anima secundum potentias, et praecipue secundum habitus, prout in eis scilicet actus virtualiter existunt.",
+    "fr": "Dans la nature même de l’image est comprise, ainsi que nous l’avons dit plus haut, une certaine représentation de l’espèce. Si donc l’image de la divine Trinité doit être admise dans notre ame, il faut que ce soit principalement en ce qui se rapproche le plus, dans les limites du possible, de représenter l’espèce des personnes divines. Or la distinction des personnes divines consiste en ce que le Verbe procède de Celui qui parle, et ensuite dans la procession de l’Amour qui unit ces deux personnes. Mais le Verbe ne sauroit exister dans notre ame sans l’exercice actuel de la pensée, comme le remarque saint Augustin. Ainsi donc l’image de la Trinité dans notre ame doit principalement et avant tout être saisie dans les actes, en tant que de la connoissance que nous obtenons par la pensée, nous formons notre verbe intérieur, pour passer de là à l’amour. Mais comme les habitudes et les puissances sont les principes des actes, et comme en outre chaque chose est virtuellement dans son principe, secondairement et par voie de conséquence, l’image de la Trinité dans notre ame peut être saisie dans les puissances et surtout dans les habitudes, en tant qu’elles renferment virtuellement les actes."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod esse nostrum ad imaginem Dei pertinet, quod est nobis proprium supra alia animalia; quod quidem esse competit nobis inquantum mentem habemus. Et ideo eadem est haec Trinitas cum illa quam Augustinus ponit in IX de Trin., quae consistit in mente, notitia et amore.",
+     "fr": "Je réponds aux arguments : 1° Si notre être porte le caractère d’image de Dieu, cela s’entend de notre être propre et qui nous place au-dessus des autres animaux. Or cet être ne nous appartient que parce que nous avons une ame. Cette sorte de trinité ne diffère donc pas de celle que saint Augustin fait consister dans l’esprit, la connoissance et l’amour."
+    },
+    {
+     "la": "Ad secundum dicendum quod Augustinus hanc Trinitatem primo adinvenit in mente. Sed quia mens, etsi se totam quodammodo cognoscat, etiam quodammodo se ignorat, prout scilicet est ab aliis distincta; et sic etiam se quaerit, ut Augustinus consequenter probat in X de Trin., ideo, quasi notitia non totaliter menti coaequetur, accipit in anima tria quaedam propria mentis, scilicet memoriam, intelligentiam et voluntatem, quae nullus ignorat se habere, et in istis tribus potius imaginem Trinitatis assignat, quasi prima assignatio sit quodammodo deficiens.",
+     "fr": "2° Saint Augustin trouve sans doute en premier lieu cette trinité dans l’ame. Mais comme l’ame, quoique se connoissant elle-même tout entière sous un rapport, s’ignore néanmoins elle-même sous un autre, c’est-à-dire en tant qu’elle est distincte des autres êtres, ainsi que le prouve saint Augustin lui-même; ce docteur voyant par conséquent que la connoissance n’égale pas entièrement l’ame elle-même, distingue dans cette ame trois choses qui lui sont propres et dont chacun a la conscience certaine, la mémoire, l’intelligence et la volonté; et c’est dans ces trois choses qu’il montre principalement l’image de la Trinité, donnant à entendre par là que sa première énumération étoit en quelque sorte défectueuse."
+    },
+    {
+     "la": "Ad tertium dicendum quod, sicut Augustinus probat XIV de Trin., intelligere dicimur et velle seu amare aliqua, et quando de his cogitamus, et quando de his non cogitamus. Sed quando sine cogitatione sunt, ad solam memoriam pertinent; quae nihil est aliud, secundum ipsum, quam habitualis retentio notitiae et amoris. Sed quia, ut ipse dicit, *verbum ibi esse sine cogitatione non potest (cogitamus enim omne quod dicimus etiam illo interiori verbo quod ad nullius gentis pertinet linguam), in tribus potius illis imago ista cognoscitur, memoria scilicet, intelligentia et voluntate. Hanc autem nunc dico intelligentiam, qua intelligimus cogitantes; et eam voluntatem sive amorem vel dilectionem, quae istam prolem parentemque coniungit*. Ex quo patet quod imaginem divinae Trinitatis potius ponit in intelligentia et voluntate actuali, quam secundum quod sunt in habituali retentione memoriae, licet etiam quantum ad hoc, aliquo modo sit imago Trinitatis in anima, ut ibidem dicitur. Et sic patet quod memoria, intelligentia et voluntas non sunt tres vires, ut in sententiis dicitur.",
+     "fr": "3° Comme saint Augustin le prouve dans l’ouvrage déjà cité, nous sommes dits connoître et vouloir ou aimer certaines choses, soit que nous y pensions, soit que nous n’y pensions pas. Mais quand nous n’y pensons pas, ces choses n’appartiennent qu’à la mémoire, laquelle n’est, suivant lui, que la persistance habituelle de la connoissance et de l’amour. Mais, comme il le dit encore lui-même, « le Verbe ne peut être dans notre ame sans la pensée, puisque nous pensons tout ce que nous disons, alors même que nous le disons avec cette parole intérieure qui n’appartient à la langue d’aucun peuple; aussi l’image de Dieu doit-elle plutôt être saisie dans ces trois choses, la mémoire, l’intelligence et la volonté. J’entends ici cette intelligence qui est accompagnée de la pensée, et cette volonté, amour ou dilection qui unit l’être engendré et l’être générateur. » Il résulte de là clairement que ce docteur place l’image de la Trinité divine plutôt dans l’intelligence et la volonté actuelles que dans leur état habituel, tel qu’il est conservé dans la mémoire, bien que, même sous ce rapport, l’image de la Trinité se trouve aussi en quelque sorte dans notre ame, comme il est dit au même endroit. On voit par là que la mémoire, l’intelligence et la volonté ne sont pas seulement trois puissances, ainsi que le prétend le livre des Sentences."
+    },
+    {
+     "la": "Ad quartum dicendum quod aliquis respondere posset per hoc quod Augustinus dicit XIV de Trin., quod *mens semper sui meminit, semper se intelligit et amat*. Quod quidam sic intelligunt, quasi animae adsit actualis intelligentia et amor sui ipsius. Sed hunc intellectum excludit per hoc quod subdit, quod *non semper se cogitat discretam ab his quae non sunt quod ipsa*. Et sic patet quod anima semper intelligit et amat se, non actualiter, sed habitualiter. Quamvis etiam dici possit quod, percipiendo actum suum, seipsam intelligit quandocumque aliquid intelligit. Sed quia non semper est actu intelligens, ut patet in dormiente, ideo oportet dicere quod actus, etsi non semper maneant in seipsis, manent tamen semper in suis principiis, scilicet potentiis et habitibus. Unde Augustinus dicit, XIV de Trin., *si secundum hoc facta est ad imaginem Dei anima rationalis, quod uti ratione atque intellectu ad intelligendum et conspiciendum Deum potest, ab initio quo esse coepit, fuit in ea Dei imago*.",
+     "fr": "4° On pourroit répondre à cette objection par ces paroles de saint Augustin : « L’ame se souvient toujours d’elle-même, se connoît et s’aime toujours elle-même. » Ce que quelques-uns entendent comme si l’ame étoit une connoissance actuelle et un amour actuel d’elle-même. Mais cette interprétation est repoussée par la suite du texte : « L’ame ne se discerne pas toujours par une pensée actuelle des choses qui ne sont pas ce qu’elle est. » D’où il résulte clairement que l’ame se connoît et s’aime toujours, non d’une manière actuelle, mais d’une manière habituelle. On pourroit dire néanmoins que par la perception de son acte, l’ame se connoît elle-même toutes les fois qu’elle connoît quelque chose. Mais comme elle n’est pas toujours intelligente en acte, ainsi, par exemple, pendant le sommeil, il faut dire que les actes, quoique ne subsistant pas par eux-mêmes, subsistent alors dans leurs principes, c’est-à-dire dans les puissances et les habitudes. Ce qui fait dire à saint Augustin : « Si l’ame raisonnable a été faite à l’image de Dieu en ce qu’elle peut user de sa raison et de son intellect pour connoître et contempler Dieu, dès le premier moment de son existence elle a porté en elle cette image divine."
+    }
+   ],
+   "pages": {
+    "fr": [
+     496,
+     499
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 93 a. 8",
+   "titre": {
+    "la": "Utrum imago divinae Trinitatis sit in anima solum per comparationem ad obiectum quod est Deus",
+    "fr": "L’image de la divine Trinité n’est-elle dans l’ame que par rapport à son objet, qui est Dieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad octavum sic proceditur. Videtur quod imago divinae Trinitatis sit in anima non solum per comparationem ad obiectum quod est Deus. Imago enim divinae Trinitatis invenitur in anima, sicut dictum est, secundum quod verbum in nobis procedit a dicente et amor ab utroque. Sed hoc invenitur in nobis secundum quodcumque obiectum. Ergo secundum quodcumque obiectum invenitur in mente nostra imago divinae Trinitatis.",
+     "fr": "Il paroît que ce n’est pas seulement par rapport à son objet, qui est Dieu, que l’image de la divine Trinité se trouve dans notre ame. 1° L’image de la Trinité se trouve dans notre ame, comme nous l’avons dit, en ce que le Verbe procède, en nous, de l’être qui parle, et en ce que l’amour procède de l’un et de l’autre. Mais cela se produit en nous touchant un objet quelconque. Donc à l’égard de tout objet, l’image de la Trinité se trouve dans notre ame."
+    },
+    {
+     "la": "Praeterea, Augustinus dicit, in XII de Trin., quod *cum quaerimus in anima Trinitatem, in tota quaerimus, non separantes actionem rationalem in temporalibus a contemplatione aeternorum*. Ergo etiam secundum temporalia obiecta invenitur imago Trinitatis in anima.",
+     "fr": "2° Saint Augustin dit, De Trin., XII, 4 : « Quand nous cherchons la Trinité dans notre ame, c’est dans notre ame tout entière que nous la cherchons, et nous ne séparons pas l’action de la raison dans les choses temporelles de la contemplation des choses éternelles. » Donc l’image de la Trinité se trouve dans notre ame à l’égard même des objets temporels."
+    },
+    {
+     "la": "Praeterea, quod Deum intelligamus et amemus, convenit nobis secundum gratiae donum. Si igitur secundum memoriam, intelligentiam et voluntatem seu dilectionem Dei, attendatur imago Trinitatis in anima, non erit imago Dei in homine secundum naturam, sed secundum gratiam. Et sic non erit omnibus communis.",
+     "fr": "3° La connoissance et l’amour de Dieu n’existent en nous que par un don de la grâce. Si c’est donc par la mémoire, l’intelligence et la volonté ou l’amour de Dieu que nous voyons dans notre ame l’image de la Trinité, cette image existe dans l’homme non selon la nature, mais selon la grâce. Ce n’est donc pas une chose commune à tous les hommes."
+    },
+    {
+     "la": "Praeterea, sancti qui sunt in patria, maxime conformantur imagini Dei secundum gloriae visionem, unde dicitur, II ad Cor. III, *in eandem imaginem transformamur, a claritate in claritatem*. Sed secundum visionem gloriae temporalia cognoscuntur. Ergo etiam per comparationem ad temporalia, Dei imago attenditur in nobis.",
+     "fr": "4° Les saints, dans la patrie, sont éminemment conformes à l’image de Dieu, par la vision de la gloire; ce qui fait dire à l’Apôtre, II Corinth., III, 18 : « Nous sommes transformés dans la même image en montant de clarté en clarté. » Or les choses temporelles sont connues par la vision de la gloire. Donc l’image de Dieu se manifeste en nous par rapport aux objets temporels."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, XIV de Trin., quod *non propterea est Dei imago in mente, quia sui meminit, et intelligit et diligit se, sed quia potest etiam meminisse, intelligere et amare Deum, a quo facta est*. Multo igitur minus secundum alia obiecta attenditur imago Dei in mente.",
+    "fr": "Mais saint Augustin dit au contraire, De Trin., XIV, 12 : « L’image de Dieu est dans notre ame, non parce qu’elle se souvient d’elle-même, s’aime et se connoît, mais bien parce que sa mémoire, son intelligence et son amour peuvent avoir pour objet le Dieu qui l’a formée. » Donc l’image de Dieu est encore beaucoup moins dans l’ame, par rapport aux objets différents d’elle-même."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra dictum est, imago importat similitudinem utcumque pertingentem ad speciei repraesentationem. Unde oportet quod imago divinae Trinitatis attendatur in anima secundum aliquid quod repraesentat divinas personas repraesentatione speciei, sicut est possibile creaturae. Distinguuntur autem divinae personae, ut dictum est, secundum processionem verbi a dicente, et amoris ab utroque. Verbum autem Dei nascitur de Deo secundum notitiam sui ipsius, et amor procedit a Deo secundum quod seipsum amat. Manifestum est autem quod diversitas obiectorum diversificat speciem verbi et amoris, non enim idem est specie in corde hominis verbum conceptum de lapide et de equo, nec idem specie amor. Attenditur igitur divina imago in homine secundum verbum conceptum de Dei notitia, et amorem exinde derivatum. Et sic imago Dei attenditur in anima secundum quod fertur, vel nata est ferri in Deum. Fertur autem in aliquid mens dupliciter, uno modo, directe et immediate; alio modo, indirecte et mediate, sicut cum aliquis, videndo imaginem hominis in speculo, dicitur ferri in ipsum hominem. Et ideo Augustinus dicit, in XIV de Trin., quod *mens meminit sui, intelligit se, et diligit se, hoc si cernimus, cernimus Trinitatem; nondum quidem Deum, sed iam imaginem Dei*. Sed hoc est, non quia fertur mens in seipsam absolute, sed prout per hoc ulterius potest ferri in Deum; ut patet per auctoritatem supra inductam.",
+    "fr": "Nous avons déjà dit que l’image emporte l’idée d’une ressemblance qui, d’une certaine façon, va jusqu’à la représentation de l’espèce. Il faut donc que l’image de la Trinité soit considérée dans l’ame en tant que celle-ci représente les personnes divines sous le rapport même de l’espèce, autant que cela est possible à la créature. Or les personnes divines se distinguent entre elles, comme nous l’avons également dit, en ce que le Verbe procède de Celui qui le prononce, et l’Amour, de l’un et de l’autre. Le Verbe naît de Dieu par la connoissance que Dieu a de lui-même, et l’amour procède de Dieu, parce que Dieu s’aime lui-même. Mais il est évident que la diversité des objets fait la diversité spécifique de la connoissance et de l’amour; car, dans le cœur de l’homme, le Verbe conçu ou l’idée qu’il se forme d’une pierre ou d’un cheval n’est pas spécifiquement la même chose que l’amour. Donc l’image divine, dans l’homme, se prend et du Verbe conçu touchant la notion de Dieu, et de l’amour qui en dérive. Et dès lors l’image de Dieu doit être considérée dans l’ame, en tant que celle-ci se porte ou doit naturellement se porter vers Dieu. Or l’ame peut se porter vers un objet de deux manières : ou bien directement et immédiatement, ou bien d’une manière indirecte et médiate; et ceci, par exemple, lorsque voyant l’image d’un homme dans un miroir, on est dit se porter vers cet homme même. C’est ce qui fait dire à saint Augustin, dans l’ouvrage si fréquemment cité : « Quand nous considérons notre ame comme se souvenant d’elle-même, se connoissant et s’aimant elle-même, nous y voyons déjà la Trinité; ce n’est pas encore là Dieu même sans doute, mais c’est l’image de Dieu. » Cela n’est pas dit néanmoins en tant que l’ame se porte absolument vers elle-même, mais bien parce qu’elle peut de la sorte se porter ultérieurement vers Dieu, comme le dit plus haut saint Augustin lui-même."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ad rationem imaginis, non solum oportet attendere quod aliquid procedat ab aliquo; sed etiam quid a quo procedat, scilicet quod verbum Dei procedit a notitia de Deo.",
+     "fr": "Je réponds aux arguments : 1° Pour avoir une idée juste de l’image, il ne faut pas seulement considérer qu’une chose procède d’une autre, il faut encore connoître les deux termes de cette procession, à savoir le Verbe de Dieu procédant de la connoissance de Dieu."
+    },
+    {
+     "la": "Ad secundum dicendum quod in tota quidem anima invenitur aliqua Trinitas, non quidem ita quod praeter actionem temporalium et contemplationem aeternorum, *quaeratur aliquod tertium quo Trinitas impleatur*, prout ibidem subditur. Sed in illa parte rationis quae derivatur a parte temporalium, etsi *Trinitas inveniri possit, non tamen imago Dei potest inveniri*, ut postea dicitur, quia huiusmodi temporalium notitia adventitia est animae. Et habitus etiam ipsi quibus temporalia cognoscuntur, non semper adsunt; sed quandoque quidem praesentialiter adsunt, quandoque autem secundum memoriam tantum, etiam postquam adesse incipiunt. Sicut patet de fide, quae temporaliter nobis advenit in praesenti, in statu autem futurae beatitudinis iam non erit fides, sed memoria fidei.",
+     "fr": "2° Il est vrai que dans notre ame tout entière se trouve une sorte de trinité; mais ce n’est pas qu’à l’action concernant les choses temporelles et à la contemplation des choses éternelles, il faille ajouter une troisième opération pour compléter ainsi la Trinité. Il faut dire cependant que si dans cette partie de la raison qui ressort des choses temporelles, on peut voir une sorte de trinité, on ne peut pas y trouver l’image de Dieu, ainsi que nous aurons à l’expliquer plus tard. La connoissance, en effet, des choses de cette nature est adventice dans notre ame; et les habitudes mêmes qui nous disposent à la connoissance de ces choses temporelles, ne sont pas toujours présentes à notre ame; tantôt elles y sont réellement présentes, et tantôt elles n’y sont plus que par la mémoire, alors même qu’elles auront commencé d’être en nous. Ainsi, par exemple, la foi vient en nous et y demeure durant le temps de la vie présente, tandis que dans la vie future, nous n’aurons plus que la mémoire de la foi."
+    },
+    {
+     "la": "Ad tertium dicendum quod meritoria Dei cognitio et dilectio non est nisi per gratiam. Est tamen aliqua Dei cognitio et dilectio naturalis, ut supra habitum est. Et hoc etiam ipsum naturale est, quod mens ad intelligendum Deum ratione uti potest, secundum quod imaginem Dei semper diximus permanere in mente, sive haec imago Dei ita sit obsoleta, quasi obumbrata, ut pene nulla sit, ut in his qui non habent usum rationis; sive sit obscura atque deformis, ut in peccatoribus; sive sit clara et pulchra, ut in iustis, sicut Augustinus dicit, XIV de Trin.",
+     "fr": "3° Sans doute, la mémoire, la connoissance et l’amour de Dieu n’existent en nous que par un don de la grace; il peut néanmoins exister une connoissance et une dilection naturelles, comme nous l’avons admis plus haut. Et cela même est conforme à la nature, que l’ame puisse user de sa raison pour arriver à la connoissance de Dieu, puisque l’image de Dieu demeure toujours en nous, d’après ce que nous avons dit, soit que cette image se trouve oblitérée et presque anéantie, comme cela a lieu dans les hommes privés de l’usage de la raison, soit qu’elle se trouve obscurcie et défigurée, comme il arrive chez les pécheurs, soit qu’elle brille de son éclat et de sa beauté, comme chez les justes; c’est ce que dit saint Augustin dans l’ouvrage cité."
+    },
+    {
+     "la": "Ad quartum dicendum quod secundum visionem gloriae, temporalia videbuntur in ipso Deo; et ideo huiusmodi temporalium visio ad Dei imaginem pertinebit. Et hoc est quod Augustinus dicit, XIV de Trin., quod *in illa natura cui mens feliciter adhaerebit, immutabile videbit omne quod viderit*. Nam et in ipso verbo increato sunt rationes omnium creaturarum.",
+     "fr": "4° Dans la vision de la gloire, les choses temporelles seront vues en Dieu même. La vue donc de ces mêmes objets temporels devra concourir à l’image de Dieu. Et voilà ce qu’entend saint Augustin, lorsqu’il dit : « Dans cette nature divine à laquelle l’ame sera heureusement unie, nous verrons tout ce qu’il nous sera donné de voir. » Car dans le Verbe incréé se trouvent les raisons primordiales de toutes les créatures."
+    }
+   ],
+   "pages": {
+    "fr": [
+     500,
+     503
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 93 a. 9",
+   "titre": {
+    "la": "Utrum similitudo ab imagine convenienter distinguatur",
+    "fr": "La ressemblance est-elle avec raison distinguée de l’image?"
+   },
+   "objections": [
+    {
+     "la": "Ad nonum sic proceditur. Videtur quod similitudo ab imagine non convenienter distinguatur. Genus enim non convenienter distinguitur a specie. Sed similitudo comparatur ad imaginem, ut genus ad speciem, quia *ubi est imago, ibi est continuo similitudo, sed non convertitur*, ut dicitur in libro octoginta trium quaest. Ergo inconvenienter similitudo ab imagine distinguitur.",
+     "fr": "Il paroît que la ressemblance n’est pas avec raison distinguée de l’image. 1° Le genre n’est pas avec raison distingué de l’espèce. Or la ressemblance est par rapport à l’image comme le genre par rapport à l’espèce; car « là où est l’image, là est nécessairement la ressemblance, mais non réciproquement, » comme s’exprime saint Augustin, Quæst., LXXXIII. Donc la ressemblance ne sauroit être avec raison distinguée de l’image."
+    },
+    {
+     "la": "Praeterea, ratio imaginis attenditur non solum secundum repraesentationem divinarum personarum, sed etiam secundum repraesentationem divinae essentiae, ad quam repraesentationem pertinet immortalitas et indivisibilitas. Non ergo convenienter dicitur quod *similitudo est in essentia, quia est immortalis et indivisibilis; imago autem in aliis*.",
+     "fr": "2° A l’essence de l’image appartient, non-seulement la représentation des personnes divines, mais encore la représentation de l’essence divine, et dans cette dernière représentation sont comprises l’immortalité et l’indivisibilité. Donc il n’est pas juste de dire que la ressemblance se trouve dans l’essence qui est immortelle et indivisible, et que l’image est dans les autres parties de l’être."
+    },
+    {
+     "la": "Praeterea, imago Dei in homine est triplex, scilicet naturae, gratiae et gloriae, ut supra habitum est. Sed innocentia et iustitia ad gratiam pertinent. Inconvenienter ergo dicitur quod *imago accipitur secundum memoriam, intelligentiam et voluntatem; similitudo autem secundum innocentiam et iustitiam*.",
+     "fr": "3° L’image de Dieu, dans l’homme, est triple; elle existe par la nature, la grace et la gloire, comme nous l’avons établi plus haut. Or l’innocence et la justice dépendent de la grace. Il n’est donc pas rationnel de dire que l’image se manifeste par la mémoire, l’intelligence et l’amour, et que la ressemblance existe par la justice et l’innocence."
+    },
+    {
+     "la": "Praeterea, cognitio veritatis ad intelligentiam pertinet, amor autem virtutis ad voluntatem, quae sunt duae partes imaginis. Non ergo convenienter dicitur quod *imago sit in cognitione veritatis, similitudo in dilectione virtutis*.",
+     "fr": "4° La connoissance de la vérité est du ressort de l’intelligence, et l’amour de la vertu appartient à la volonté : deux choses qui font partie de l’image. C’est donc à tort qu’on attribueroit l’image à la connoissance de la vérité, et la ressemblance à l’amour de la vertu."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, in libro octoginta trium quaest., *sunt qui non frustra intelligunt duo dicta esse ad imaginem et similitudinem; cum, si una res esset, unum nomen sufficere potuisset*.",
+    "fr": "Mais saint Augustin dit au contraire, Quæst., LXXXIII : « Il en est qui pensent que l’Ecriture n’a pas inutilement employé cette double expression, à son image et ressemblance; car s’il n’y avoit qu’une seule chose exprimée, un seul mot auroit suffi. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod similitudo quaedam unitas est, unum enim in qualitate similitudinem causat, ut dicitur in V Metaphys. Unum autem, cum sit de transcendentibus, et commune est omnibus, et ad singula potest aptari; sicut et bonum et verum. Unde, sicut bonum alicui rei particulari potest comparari ut praeambulum ad ipsam, et ut subsequens, prout designat aliquam perfectionem ipsius; ita etiam est de comparatione similitudinis ad imaginem. Est enim bonum praeambulum ad hominem, secundum quod homo est quoddam particulare bonum, et rursus bonum subsequitur ad hominem, inquantum aliquem hominem specialiter dicimus esse bonum, propter perfectionem virtutis. Et similiter similitudo consideratur ut praeambulum ad imaginem, inquantum est communius quam imago, ut supra dictum est, consideratur etiam ut subsequens ad imaginem, inquantum significat quandam imaginis perfectionem; dicimus enim imaginem alicuius esse similem vel non similem ei cuius est imago, inquantum perfecte vel imperfecte repraesentat ipsum. Sic ergo similitudo potest ab imagine distingui dupliciter. Uno modo, prout est praeambula ad ipsam, et in pluribus existens. Et sic similitudo attenditur secundum ea quae sunt communiora proprietatibus naturae intellectualis, secundum quas proprie attenditur imago. Et secundum hoc dicitur in libro octoginta trium quaest., quod spiritus, idest mens, ad imaginem Dei, nullo dubitante, factus est, cetera autem hominis, scilicet quae pertinent ad inferiores partes animae, vel etiam ad ipsum corpus, ad similitudinem facta esse aliqui volunt. Secundum hoc etiam in libro de quantitate animae dicitur quod similitudo Dei attenditur in anima, inquantum est incorruptibilis, nam corruptibile et incorruptibile sunt differentiae entis communis. Alio modo potest considerari similitudo, secundum quod significat imaginis expressionem et perfectionem. Et secundum hoc Damascenus dicit quod *id quod est secundum imaginem, intellectuale significat, et arbitrio liberum per se potestativum, quod autem secundum similitudinem, virtutis, secundum quod homini possibile est inesse, similitudinem*. Et ad idem refertur quod similitudo dicitur ad dilectionem virtutis pertinere, non enim est virtus sine dilectione virtutis.",
+    "fr": "La ressemblance est une sorte d’unité; car « c’est l’unité de qualité qui cause la ressemblance, » comme le dit le Philosophe, Metaph., V. Or l’unité étant au nombre des notions transcendantales, est à la fois commune à tous les êtres et applicable à chaque être en particulier, comme le bon et le vrai. Elle peut, par conséquent, de la même manière que le bon, être considérée par rapport à une chose particulière comme un antécédent ou prédisposition, et comme un complément ou ce qui marque la perfection même de cette chose. C’est ainsi que la ressemblance peut être comparée à l’image. Le bon, en effet, est comme un antécédent qui précède et prépare la notion de l’homme, en tant que l’homme est un bien particulier; et de plus, le bon est comme un complément de l’homme, en tant qu’un homme est spécialement appelé bon à cause de la perfection de sa vertu. De même, la ressemblance est considérée comme un antécédent ou prédisposition à l’image, en tant qu’elle est une chose plus générale que l’image, ainsi que nous l’avons dit plus haut; elle est, de plus, considérée comme un complément de l’image, en tant qu’elle en marque la perfection. Nous disons, en effet, que l’image d’un homme a plus ou moins de ressemblance avec celui qu’elle représente, suivant qu’elle le représente d’une manière parfaite ou imparfaite. Ainsi donc la ressemblance peut être distinguée de l’image de deux manières : en premier lieu, comme étant une prédisposition à l’image et une chose plus générale; et dans ce sens la ressemblance s’applique à des choses plus générales ou plus communes que ne le sont les propriétés de la nature intellectuelle, auxquelles s’applique proprement la notion de l’image; ce qui fait dire à saint Augustin : « L’esprit (par où il faut entendre l’ame intellective) a été fait à l’image de Dieu, comme nul ne sauroit en douter. » Sous les autres rapports, c’est-à-dire quant aux parties inférieures de l’ame et même quant au corps, l’homme a été fait seulement à la ressemblance de Dieu, selon l’opinion de quelques auteurs. C’est conformément à cette opinion que saint Augustin, De quantitate animæ, dit que la ressemblance de Dieu se trouve, dans notre ame, considérée comme un être incorruptible; car le corruptible et l’incorruptible expriment des différences qui s’appliquent à l’être d’une manière générale. La ressemblance peut, en second lieu, être conçue comme marquant le degré d’expression et de perfection de l’image. C’est dans ce sens que saint Jean Damascène dit, De fide orth., II, 12 : « Ce qui a rapport à l’image signifie la partie intellectuelle de notre être, celle qui est capable de libre arbitre et de spontanéité; ce qui a rapport à la ressemblance s’entend de la ressemblance de vertu, autant qu’elle est possible à l’homme. » C’est ce qu’il faut entendre aussi quand on dit que la ressemblance se rattache à l’amour de la vertu; car il n’y a pas de vertu sans cet amour."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod similitudo non distinguitur ab imagine secundum communem rationem similitudinis (sic enim includitur in ratione ipsius imaginis), sed secundum quod aliqua similitudo deficit a ratione imaginis, vel etiam est imaginis perfectiva.",
+     "fr": "Je réponds aux arguments : 1° La ressemblance n’est pas distinguée de l’image dans sa notion générale de ressemblance; car, ainsi comprise, elle rentre dans l’essence de l’image; elle en est distinguée, ou bien parce que la ressemblance est moins parfaite que l’image, ou bien même parce qu’elle perfectionne l’image."
+    },
+    {
+     "la": "Ad secundum dicendum quod essentia animae pertinet ad imaginem, prout repraesentat divinam essentiam secundum ea quae sunt propria intellectualis naturae, non autem secundum conditiones consequentes ens in communi, ut est esse simplicem et indissolubilem.",
+     "fr": "2° A l’image appartient l’essence de l’ame, en tant qu’elle représente l’essence divine par les propriétés de sa nature intellectuelle; mais non par les qualités de son être en général, telles que la simplicité et l’indissolubilité."
+    },
+    {
+     "la": "Ad tertium dicendum quod etiam virtutes quaedam naturaliter insunt animae, ad minus secundum quaedam earum semina, et secundum has posset attendi similitudo naturalis. Quamvis non sit inconveniens ut id quod secundum assignationem unam dicitur imago, secundum aliam dicatur similitudo.",
+     "fr": "3° Certaines vertus naturelles sont inhérentes à l’ame, au moins quant à leur germe; et dans ces vertus on peut voir une ressemblance naturelle. On pourroit dire encore qu’il ne répugne nullement qu’une même chose soit image dans un sens, ressemblance dans un autre."
+    },
+    {
+     "la": "Ad quartum dicendum quod dilectio verbi, quod est amata notitia, pertinet ad rationem imaginis, sed dilectio virtutis pertinet ad similitudinem, sicut et virtus.",
+     "fr": "4° L’amour du Verbe, c’est-à-dire la connoissance aimée, est du ressort de l’image; mais l’amour de la vertu appartient à la ressemblance, comme la vertu elle-même."
+    }
+   ],
+   "pages": {
+    "fr": [
+     503,
+     506
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome troisième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique03thom",
+   "controle": "https://archive.org/details/sommetheologique0003thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   478,
+   507
+  ]
+ },
+ "revision": 1
+}

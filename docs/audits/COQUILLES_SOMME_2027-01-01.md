@@ -497,6 +497,25 @@ Laissées, 1855 les porte aussi (page du scan) : 405 « Un chose » ; 407, 414 �
 
 Aucun écart de mots entre 1880 et 1855 dans ces pages.
 
+## Questions 90 à 95
+
+Lues le 2 janvier 2027 (la création de l'homme et de la femme, l'image de Dieu, l'état du premier homme), avec la même règle.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 90 | III, 442 | de la première production de l'homme Et ici | de la première production de l'homme. Et ici |
+| 95 | III, 521 | a le Saint Esprit. | a le Saint-Esprit. |
+| 95 | III, 522 | Donc l'homme, lui aussi. fut créé | Donc l'homme, lui aussi, fut créé |
+
+Blancs tombés en 1880, remis d'après 1855 : scan 479 « lesexe », 492 « C'estdans ».
+
+Laissées, 1855 les porte aussi (page du scan) : 460 « été,selon » ; 473 « n'étant pas pas affaissé » ; 475 « saint Angustin » ; 476 « IV Corinth. », « il souffia », « ce souffie divin » ;
+496 « le troisième » (pour « la ») ; 526 « developpée » ; 528 « dicernement ». Guillemets jamais fermés : 498, 508, 526, 527, 528.
+
+Gardé comme en 1880 : 528 « l'amour de sa propre excellence et une pensée d'orgueil » (1855 : « excellence, »).
+
+Aucun écart de mots entre 1880 et 1855 dans ces pages.
+
 ## Écarts de mots : 1880 gardé
 
 Déjà relevés pour les q. 14 à 43 dans `A_REPRENDRE.txt`. Vus en plus aux q. 1 à 11 (page du scan ; 1880 / 1855) : 48 « s'explique » / « s'exprime » ;
