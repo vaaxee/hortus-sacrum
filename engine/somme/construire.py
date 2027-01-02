@@ -41,8 +41,8 @@ REUNIES = {'Iª q. 85 a. 6': (1, 3), 'Iª q. 85 a. 7': (1, 2), 'Iª q. 89 a. 1':
 # première réponse que Lachat imprime dans le dernier alinéa du corps de l'article : ses premiers mots
 REPONSE_DANS_LE_CORPS = {'Iª q. 94 a. 2': 'De là résulte clairement la réponse à la première objection.'}
 
-# page imprimée = page du scan de 1880 moins le décalage ; tome II depuis la q. 27, tome III depuis la q. 65
-DECALAGE = {1: 3, 2: 9, 3: 9}
+# page imprimée = page du scan de 1880 moins le décalage ; tome II depuis la q. 27, tome III depuis la q. 65, tome IV depuis la q. 106
+DECALAGE = {1: 3, 2: 9, 3: 9, 4: 9}
 
 
 def charger_corrections(path):
@@ -56,7 +56,7 @@ def charger_corrections(path):
 
 
 def page_entiere(n, tome=1):
-    """texte/NNN.txt (tomes II et III : texte/t2/NNN.txt, texte/t3/NNN.txt) : la page transcrite sur l'image, une ligne par ligne imprimée."""
+    """texte/NNN.txt (tomes II à IV : texte/t2/NNN.txt, texte/t3/NNN.txt, texte/t4/NNN.txt) : la page transcrite sur l'image, une ligne par ligne imprimée."""
     chemin = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'texte', *([f't{tome}'] if tome > 1 else []), f'{n}.txt')
     return [dict(t=t.strip(), page=n) for t in open(chemin, encoding='utf-8') if t.strip()]
 
@@ -290,9 +290,13 @@ def main():
         SOURCE_1855, edition=SOURCE_1855['edition'].replace('premier', 'troisième'),
         url='https://archive.org/details/sommetheologique03thom',
         controle='https://archive.org/details/sommetheologique0003thom')
+    SOURCES_1855[4] = dict(
+        SOURCE_1855, edition=SOURCE_1855['edition'].replace('premier', 'quatrième'),
+        url='https://archive.org/details/sommetheologique04thom',
+        controle='https://archive.org/details/sommetheologique0004thom')
     for q in sorted(PAGES, key=int):
         p0, p1 = PAGES[q]
-        tome = 3 if int(q) >= 65 else 2 if int(q) >= 27 else 1
+        tome = 4 if int(q) >= 106 else 3 if int(q) >= 65 else 2 if int(q) >= 27 else 1
         decalage = DECALAGE[tome]
         lignes = []
         for n in range(p0, p1 + 1):

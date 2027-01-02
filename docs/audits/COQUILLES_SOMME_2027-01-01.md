@@ -531,6 +531,28 @@ Laissées, 1855 les porte aussi (page du scan) : 550 « pas empire » ; 558 « p
 
 Aucun écart de mots entre 1880 et 1855 dans ces pages.
 
+## Questions 103 à 110
+
+Lues le 2 janvier 2027 (le gouvernement du monde, la parole, les hiérarchies et l'action des anges), avec la même règle. Les q. 106 et suivantes sont au tome IV
+(`sommetheologique04thom`, 1880 ; `sommetheologique0004thom`, 1855).
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 105 | III, 634 | toute son entité puisqu'elle | toute son entité, puisqu'elle |
+| 108 | IV, 45 | des ordres spéciaux | des ordres spéciaux. |
+| 108 | IV, 55 | le bien d'un individu De là | le bien d'un individu. De là |
+| 108 | IV, 57 | après le jour du jugement | après le jour du jugement? |
+| 108 | IV, 60 | au contraire, des saints « Ils | au contraire, des saints : « Ils |
+
+Blanc mal placé en 1880, remis d'après 1855 : t. IV, scan 22 « ang eàun ».
+
+Laissées, 1855 les porte aussi (page du scan). Tome III : 602 « l'uuivers » ; 609 « sagesse du Dieu ». Tome IV : 16 « nepeut » ; 17 « réprésente » ; 48 « autres;» » ;
+53 « Metaph., 52 » ; 54 « recoit » ; 56 « etcelle-ci », « est plus excellent que leur connoissance » ; 69 « I. Cor. » ; 71 « dit in IV Dialog. » ; 73 « Lorsque l'ânesse eût vu » ; 77 « Nom.,VII ».
+
+Gardé comme en 1880 : t. IV, 21 « également, » (1855 : « ; »).
+
+Aucun écart de mots entre 1880 et 1855 dans ces pages.
+
 ## Écarts de mots : 1880 gardé
 
 Déjà relevés pour les q. 14 à 43 dans `A_REPRENDRE.txt`. Vus en plus aux q. 1 à 11 (page du scan ; 1880 / 1855) : 48 « s'explique » / « s'exprime » ;

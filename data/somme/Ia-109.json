@@ -1,0 +1,231 @@
+{
+ "ref": "Iª q. 109",
+ "partie": "Ia",
+ "question": 109,
+ "titre": {
+  "la": "De ordinatione malorum angelorum",
+  "fr": "De la coordination des mauvais anges."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de ordinatione malorum Angelorum. Et circa hoc quaeruntur quatuor. Primo, utrum ordines sint in Daemonibus. Secundo, utrum in eis sit praelatio. Tertio, utrum unus illuminet alium. Quarto, utrum subiiciantur praelationi bonorum Angelorum.",
+  "fr": "Il faut ensuite examiner la coordination des mauvais anges.\n\nQuatre questions se présentent sur ce sujet : 1° Y a-t-il des ordres parmi les démons? 2° Y a-t-il quelque supériorité parmi eux? 3° L’un illumine-t-il l’autre? 4° Sont-ils soumis au pouvoir des bons anges?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 109 a. 1",
+   "titre": {
+    "la": "Utrum ordines sint in daemonibus",
+    "fr": "Y a-t-il des ordres parmi les démons?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod ordines non sint in Daemonibus. Ordo enim pertinet ad rationem boni, sicut et modus et species, ut Augustinus dicit in libro de natura boni; et e contrario inordinatio pertinet ad rationem mali. Sed in bonis Angelis nihil est inordinatum. Ergo in malis Angelis non sunt aliqui ordines.",
+     "fr": "Il paroît qu’il n’y a point d’ordres parmi les démons. 1° L’idée d’ordre se rattache à l’idée du bien, comme le mode et l’espèce, ainsi que le dit saint Augustin, De Nat. bon. et mal.; au contraire, l’idée de désordre se rattache à l’idée du mal. Or, parmi les bons anges il n’y a rien de désordonné. Donc parmi les mauvais anges il n’y a pas d’ordres."
+    },
+    {
+     "la": "Praeterea, ordines angelici sub aliqua hierarchia continentur. Sed Daemones non sunt sub aliqua hierarchia, quae est sacer principatus, cum ab omni sanctitate sint vacui. Ergo in Daemonibus non sunt ordines.",
+     "fr": "2° Les ordres angéliques font partie de quelque hiérarchie. Or les démons ne font pas partie d’une hiérarchie, laquelle est une principauté sacrée, puisqu’ils sont dépouillés de toute sainteté. Donc il n’y a pas d’ordres parmi les démons."
+    },
+    {
+     "la": "Praeterea, Daemones de singulis ordinibus Angelorum ceciderunt, ut communiter dicitur. Si ergo aliqui Daemones dicuntur esse alicuius ordinis, quia de illo ordine ceciderunt; videtur quod deberent eis attribui nomina singulorum ordinum. Nunquam autem invenitur quod dicantur Seraphim, vel throni, vel dominationes. Ergo, pari ratione, non sunt in aliquibus ordinibus.",
+     "fr": "3° Les démons, dans l’opinion commune, sont déchus de chacun des ordres angéliques. Donc, si l’on range quelques démons dans un ordre, parce qu’ils sont déchus de cet ordre, on devroit aussi leur attribuer les noms de chacun de ces ordres. Or nulle part ils ne sont appelés Séraphins, ou Trônes, ou Dominations. Donc, pour la même raison, ils ne sont pas non plus dans les autres ordres.",
+     "notes_latin": [
+      {
+       "livre": "ils ne sont pas non plus dans les autres ordres",
+       "latin": "non sunt in aliquibus ordinibus",
+       "sens": "ils ne sont dans aucun ordre"
+      }
+     ]
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod apostolus dicit, ad Ephes. ult., quod *est nobis colluctatio adversus principes et potestates, adversus mundi rectores tenebrarum harum*.",
+    "fr": "Mais l’Apôtre enseigne le contraire, lorsqu’il dit, Eph., VI, 12 : « Nous avons à combattre les princes et les puissances, et les chefs des ténèbres de ce monde. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut iam dictum est, ordo angelicus consideratur et secundum gradum naturae, et secundum gradum gratiae. Gratia vero habet duplicem statum, scilicet imperfectum, qui est status merendi; et perfectum, qui est status gloriae consummatae. Si ergo considerentur ordines angelici quantum ad perfectionem gloriae, sic Daemones neque sunt in ordinibus angelicis, neque unquam fuerunt. Si autem considerentur quantum ad id quod est gratiae imperfectae, sic Daemones fuerunt quidem aliquando in ordinibus Angelorum, sed ab eis ceciderunt; secundum illud quod supra posuimus, omnes Angelos in gratia creatos fuisse. Si autem considerentur quantum ad id quod est naturae, sic adhuc sunt in ordinibus, quia data naturalia non amiserunt, ut Dionysius dicit.",
+    "fr": "On doit considérer les ordres angéliques, ainsi que nous l’avons dit, et dans le degré provenant de la nature, et dans le degré provenant de la grace. Dans la grace il y a deux états, l’un imparfait, l’état de mérite; l’autre parfait, et c’est l’état de la consommation glorieuse. Si l’on considère les ordres angéliques en tant que possédant une gloire parfaite, les démons n’en font pas et n’en ont jamais fait partie. Si on les considère dans l’état de la grace imparfaite, ils ont fait partie un jour des ordres angéliques, mais ils en sont déchus; car tous les anges, comme nous l’avons établi plus haut, ont été créés en état de grace. Si on considère les ordres en tant que fondés sur la nature, les démons en font encore partie, « parce qu’ils n’ont pas perdu les dons naturels, » comme le dit saint Denys."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod bonum potest inveniri sine malo; sed malum non potest inveniri sine bono, ut supra habitum est. Et ideo Daemones, inquantum habent naturam bonam, ordinati sunt.",
+     "fr": "Je réponds aux arguments : 1° Le bien peut exister sans mal, mais le mal ne sauroit exister sans bien, comme nous l’avons dit plus haut : c’est pourquoi les démons sont dans l’ordre en tant que possédant une nature bonne."
+    },
+    {
+     "la": "Ad secundum dicendum quod ordinatio Daemonum, si consideretur ex parte Dei ordinantis, est sacra, utitur enim Daemonibus propter seipsum. Sed ex parte voluntatis Daemonum, non est sacra, quia abutuntur sua natura ad malum.",
+     "fr": "2° La coordination des démons, considérée du côté de Dieu qui en est l’auteur, est sacrée; car il se sert des démons pour lui-même. Considérée du côté de la volonté des démons, elle n’est pas sacrée, parce qu’ils abusent de leur nature pour faire le mal."
+    },
+    {
+     "la": "Ad tertium dicendum quod nomen Seraphim imponitur ab ardore caritatis, nomen autem thronorum ab inhabitatione divina, nomen autem dominationum importat libertatem quandam, quae omnia opponuntur peccato. Et ideo peccantibus Angelis huiusmodi nomina non attribuuntur.",
+     "fr": "3° Le nom des Séraphins leur vient de l’ardeur de leur charité; celui des Trônes de l’habitation de Dieu en eux; celui des Dominations indique une certaine liberté; toutes choses opposées au péché. C’est donc à cause de leur péché que ces noms ne sont pas attribués aux démons."
+    }
+   ],
+   "pages": {
+    "fr": [
+     53,
+     55
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 109 a. 2",
+   "titre": {
+    "la": "Utrum in daemonibus sit praelatio",
+    "fr": "Y a-t-il quelque supériorité parmi les démons?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod in Daemonibus non sit praelatio. Omnis enim praelatio est secundum aliquem ordinem iustitiae. Sed Daemones totaliter a iustitia ceciderunt. Ergo in eis non est praelatio.",
+     "fr": "Il paroît qu’il n’y a pas de supériorité parmi les démons : 1° Toute supériorité repose sur un ordre réglé par la justice. Or les démons sont complètement déchus de la justice. Donc parmi eux il n’y a point de supériorité."
+    },
+    {
+     "la": "Praeterea, ubi non est obedientia et subiectio, non est praelatio. Haec autem sine concordia esse non possunt; quae in Daemonibus nulla est, secundum illud Prov. XIII, *inter superbos semper sunt iurgia*. Ergo in Daemonibus non est praelatio.",
+     "fr": "2° Là où il n’y a pas obéissance et soumission, il n’y a pas supériorité. Or ces choses ne peuvent exister sans la concorde, qui est impossible parmi les démons, selon ce passage des Proverbes, XIII, 10 : « Entre les superbes il y a toujours des querelles. » Donc parmi les démons il n’y a pas de supériorité."
+    },
+    {
+     "la": "Praeterea, si in eis est aliqua praelatio, aut hoc pertinet ad eorum naturam, aut ad eorum culpam vel poenam. Sed non ad eorum naturam, quia subiectio et servitus non est ex natura, sed est ex peccato subsecuta. Nec pertinet ad culpam vel poenam, quia sic superiores Daemones, qui magis peccaverunt, inferioribus subderentur. Non ergo est praelatio in Daemonibus.",
+     "fr": "3° S’il y a quelque supériorité parmi eux, elle est une conséquence ou de leur nature, ou de leur faute, ou de leur châtiment. Or elle n’est pas une conséquence de leur nature, car la soumission et l’asservissement ne viennent pas de la nature, mais sont des suites du péché : elle n’est pas non plus une conséquence de leur faute ou de leur châtiment, parce que, alors, les démons les plus élevés ayant péché plus grièvement, devroient être soumis à leurs inférieurs. Donc il n’y a pas de supériorité parmi les démons."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Glossa, I ad Cor. XV, *quandiu durat mundus, Angeli Angelis, homines hominibus, et Daemones Daemonibus praesunt*.",
+    "fr": "Mais la Glose dit le contraire, I Cor., XV : « Tant que durera le monde les anges commanderont aux anges, les hommes aux hommes, et les démons aux démons. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, cum actio sequatur naturam rei, quorumcumque naturae sunt ordinatae, oportet quod etiam actiones sub invicem ordinentur. Sicut patet in rebus corporalibus, quia enim inferiora corpora naturali ordine sunt infra corpora caelestia actiones et motus eorum subduntur actionibus et motibus caelestium corporum. Manifestum est autem ex praemissis quod Daemonum quidam naturali ordine sub aliis constituuntur. Unde et actiones eorum sub actionibus superiorum sunt. Et hoc est quod rationem praelationis facit, ut scilicet actio subditi subdatur actioni praelati. Sic igitur ipsa naturalis dispositio Daemonum requirit quod sit in eis praelatio. Convenit etiam hoc divinae sapientiae, quae nihil in universo inordinatum relinquit, *quae attingit a fine usque ad finem fortiter, et disponit omnia suaviter*, ut dicitur Sap. VIII.",
+    "fr": "Comme l’action suit la nature de la chose, il faut que là où les natures sont dans un certain ordre entre elles, les actions de ces natures soient dans le même ordre : cela est évident dans les choses corporelles. Car, l’ordre naturel plaçant les corps inférieurs au-dessous des corps célestes, les actions et les mouvements de ceux-là sont soumis aux actions et aux mouvements de ceux-ci. Or il est évident, d’après ce que nous avons déjà dit, que l’ordre naturel range les démons les uns au-dessous des autres; par suite les actions des uns sont au-dessous des actions de ceux qui leur sont supérieurs. Et c’est là la nature de la supériorité, que l’action de l’inférieur dépende de l’action du supérieur. Ainsi, la disposition naturelle des démons demande elle-même qu’il y ait supériorité parmi eux. Cela convient aussi à la divine sagesse, qui ne laisse rien de désordonné dans l’univers, « qui arrive irrésistiblement à ses fins et dispose toutes choses avec suavité, » Sap., VIII, 1."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod praelatio Daemonum non fundatur super eorum iustitia, sed super iustitia Dei cuncta ordinantis.",
+     "fr": "Je réponds aux arguments : 1° Le fondement de la supériorité des démons n’est pas leur justice, mais celle de Dieu ordonnateur de l’univers."
+    },
+    {
+     "la": "Ad secundum dicendum quod concordia Daemonum, qua quidam aliis obediunt, non est ex amicitia quam inter se habeant; sed ex communi nequitia, qua homines odiunt, et Dei iustitiae repugnant. Est enim proprium hominum impiorum, ut eis se adiungant et subiiciant, ad propriam nequitiam exequendam, quos potiores viribus vident.",
+     "fr": "2° La concorde en vertu de laquelle les démons obéissent les uns aux autres ne provient pas de l’amitié qu’ils se portent, mais de leur malice commune, qui les fait haïr les hommes et se refuser à la justice de Dieu. Car c’est le propre des impies de se joindre et de se soumettre, pour accomplir leurs noirs desseins, à ceux qu’ils voient plus puissants et plus forts."
+    },
+    {
+     "la": "Ad tertium dicendum quod Daemones non sunt aequales secundum naturam, unde in eis est naturalis praelatio. Quod in hominibus non contingit, qui natura sunt pares. Quod autem superioribus inferiores subdantur, non est ad bonum superiorum, sed magis ad malum eorum; quia cum mala facere maxime ad miseriam pertineat, praeesse in malis est esse magis miserum.",
+     "fr": "3° Les démons ne sont pas égaux en nature : c’est pourquoi il y a parmi eux une supériorité naturelle; ce qui n’a pas lieu parmi les hommes, lesquels sont tous égaux en nature. Que les inférieurs soient soumis aux supérieurs, ce n’est pas pour le bien des supérieurs, mais plutôt pour leur mal; parce que faire le mal étant une chose essentiellement funeste, présider au mal lui-même est le comble de la misère."
+    }
+   ],
+   "pages": {
+    "fr": [
+     55,
+     57
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 109 a. 3",
+   "titre": {
+    "la": "Utrum in daemonibus sit illuminatio",
+    "fr": "Parmi les démons, l’un illumine-t-il l’autre?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod in Daemonibus sit illuminatio. Illuminatio enim consistit in manifestatione veritatis. Sed unus Daemon potest alteri veritatem manifestare, quia superiores magis acumine naturalis scientiae vigent. Ergo superiores Daemones possunt inferiores illuminare.",
+     "fr": "Il paroît que parmi les démons l’un illumine l’autre. 1° L’illumination consiste dans la manifestation de la vérité. Or un démon peut manifester la vérité à un autre, puisque les démons les plus élevés possèdent naturellement une intelligence douée d’une plus grande pénétration. Donc les démons d’un ordre supérieur peuvent illuminer les inférieurs."
+    },
+    {
+     "la": "Praeterea, corpus quod superabundat in lumine, potest illuminare corpus quod in lumine deficit; sicut sol lunam. Sed superiores Daemones magis abundant in participatione luminis naturalis. Ergo videtur quod superiores Daemones possunt inferiores illuminare.",
+     "fr": "2° Un corps qui surabonde en lumière peut illuminer celui à qui elle fait défaut, comme le soleil éclaire la lune. Or les démons supérieurs participent plus abondamment à la lumière naturelle. Donc il semble que les démons supérieurs peuvent illuminer les inférieurs."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, illuminatio cum purgatione est et perfectione, ut supra dictum est. Sed purgare non convenit Daemonibus; secundum illud Eccli. XXXIV, *ab immundo quid mundabitur?* Ergo etiam neque illuminare.",
+    "fr": "Mais, au contraire, l’illumination est accompagnée de la purification et du perfectionnement, comme on l’a déjà vu. Or, purifier n’appartient pas aux démons, selon cette parole de l’Ecriture, Eccli., XXXIV, 4 : « Que purifiera celui qui est impur? » Donc ils ne peuvent pas non plus illuminer."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod in Daemonibus non potest esse illuminatio proprie. Dictum est enim supra quod illuminatio proprie est manifestatio veritatis, secundum quod habet ordinem ad Deum, qui illuminat omnem intellectum. Alia autem manifestatio veritatis potest esse locutio; sicut cum unus Angelus alteri suum conceptum manifestat. Perversitas autem Daemonum hoc habet, quod unus alium non intendit ordinare ad Deum, sed magis ab ordine divino abducere. Et ideo unus Daemon alium non illuminat; sed unus alii suum conceptum per modum locutionis intimare potest.",
+    "fr": "Il ne peut pas y avoir, dans les démons, de véritable illumination. Nous avons dit plus haut que l’illumination proprement dite est la manifestation de la vérité, en tant qu’elle ramène à Dieu, lumière de toute intelligence. Il peut y avoir une autre manifestation de la vérité, à savoir, le langage; lorsque un ange manifeste à un autre sa pensée. Or la perversité des démons fait que l’un, au lieu de ramener l’autre à Dieu, cherche plutôt à l’en éloigner : c’est pourquoi un démon n’illumine pas l’autre; mais il peut lui découvrir sa pensée par une sorte de langage."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod non quaelibet veritatis manifestatio habet rationem illuminationis, sed solum quae dicta est.",
+     "fr": "Je réponds aux arguments : 1° Toute manifestation de la vérité n’est pas illumination, mais uniquement celle que nous avons dite."
+    },
+    {
+     "la": "Ad secundum dicendum quod secundum ea quae ad naturalem cognitionem pertinent, non est necessaria manifestatio veritatis neque in Angelis neque in Daemonibus, quia, sicut supra dictum est, statim a principio suae conditionis omnia cognoverunt quae ad naturalem cognitionem pertinent. Et ideo maior plenitudo naturalis luminis quae est in superioribus Daemonibus, non potest esse ratio illuminationis.",
+     "fr": "2° Pour les choses qui appartiennent à la connoissance naturelle, la manifestation de la vérité n’est nécessaire, ni pour les anges, ni pour les démons; car, nous l’avons dit, dès le commencement de leur création, ils ont connu tout ce qu’ils pouvoient connoître naturellement; aussi une plus grande abondance de lumière naturelle que possèdent les démons supérieurs, ne peut constituer l’illumination."
+    }
+   ],
+   "pages": {
+    "fr": [
+     57,
+     58
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 109 a. 4",
+   "titre": {
+    "la": "Utrum boni angeli habeant praelationem super malos",
+    "fr": "Les bons anges ont-ils quelque supériorité sur les mauvais?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod boni Angeli non habeant praelationem super malos. Praelatio enim Angelorum praecipue attenditur secundum illuminationes. Sed mali Angeli, cum sint tenebrae, non illuminantur a bonis. Ergo boni Angeli non habent praelationem super malos.",
+     "fr": "Il paroît que les bons anges n’ont pas de supériorité sur les mauvais. 1° La supériorité des anges est surtout en raison de leurs illuminations. Or les mauvais anges, n’étant que ténèbres, ne sont pas illuminés par les bons. Donc les bons anges n’ont pas de supériorité sur les mauvais."
+    },
+    {
+     "la": "Praeterea, ad negligentiam praesidentis pertinere videntur ea quae per subditos male fiunt. Sed Daemones multa mala faciunt. Si igitur subsunt praelationi bonorum Angelorum, videtur in Angelis bonis esse aliqua negligentia. Quod est inconveniens.",
+     "fr": "2° Le supérieur paroît être responsable du mal que les inférieurs font. Or les démons font bien des maux. Donc, s’ils sont soumis aux bons anges, ceux-ci pourront être taxés de négligence; ce qui répugne."
+    },
+    {
+     "la": "Praeterea, praelatio Angelorum sequitur naturae ordinem, ut supra dictum est. Sed si Daemones de singulis ordinibus ceciderunt, ut communiter dicitur, multi Daemones multis bonis Angelis sunt superiores ordine naturae. Non ergo boni Angeli praelationem habent super omnes malos.",
+     "fr": "3° La supériorité des anges suit l’ordre de la nature, comme nous l’avons souvent dit. Mais si les démons sont déchus de chacun des ordres, comme le veut l’opinion commune, beaucoup de démons sont supérieurs, selon l’ordre de la nature, à plusieurs bons anges. Donc les bons anges n’ont pas de supériorité sur tous les mauvais."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, III de Trin., quod *spiritus vitae desertor atque peccator regitur per spiritum vitae rationalem, pium et iustum*. Et Gregorius dicit quod *potestates dicuntur Angeli quorum ditioni virtutes adversae subiectae sunt*.",
+    "fr": "Mais saint Augustin dit le contraire, De Trin., III, 4 : « L’esprit déserteur de la vie et pécheur est régi par l’esprit raisonnable, pieux et juste qui n’a pas abandonné la vie. » Et saint Grégoire dit à son tour : « Les Puissances sont des anges au pouvoir desquels les vertus ennemies sont soumises. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod totus ordo praelationis primo et originaliter est in Deo, et participatur a creaturis secundum quod Deo magis appropinquant, illae enim creaturae super alias influentiam habent, quae sunt perfectiores et Deo propinquiores. Maxima autem perfectio, et per quam maxime Deo appropinquatur, est creaturarum fruentium Deo, sicut sunt sancti Angeli, qua perfectione Daemones privantur. Et ideo boni Angeli super malos praelationem habent, et per eos reguntur.",
+    "fr": "Tout ordre de supériorité existe originellement en Dieu, et est communiqué aux créatures, en raison de leur proximité avec Dieu. Car les créatures qui sont plus parfaites et plus proches de Dieu ont l’influence sur les autres. Or la perfection la plus grande et qui approche le plus de Dieu, est la perfection des créatures qui jouissent de Dieu, comme les saints anges; perfection dont les mauvais anges sont privés. C’est pourquoi les bons anges exercent une supériorité sur les mauvais et les gouvernent."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod per sanctos Angelos multa de divinis mysteriis Daemonibus revelantur, cum divina iustitia exigit ut per Daemones aliqua fiant vel ad punitionem malorum, vel ad exercitationem bonorum, sicut in rebus humanis assessores iudicis revelant tortoribus eius sententiam. Huiusmodi autem revelationes, si ad Angelos revelantes comparentur, illuminationes sunt, quia ordinant eas ad Deum. Ex parte vero Daemonum, non sunt illuminationes, quia eas in Deum non ordinant, sed ad expletionem propriae iniquitatis.",
+     "fr": "Je réponds aux arguments : 1° Les saints anges révèlent aux démons bien des choses touchant les mystères divins, lorsque la divine justice veut se servir des démons pour la punition des méchants ou l’épreuve des bons : comme, dans les choses humaines, les assesseurs du juge communiquent la sentence aux bourreaux. Ces révélations, considérées du côté des anges révélateurs, sont de véritables illuminations, car ils les rapportent à Dieu; elles ne le sont pas, du côté des démons, parce que les démons ne les rapportent pas à Dieu, mais à la satisfaction de leur propre malice."
+    },
+    {
+     "la": "Ad secundum dicendum quod sancti Angeli sunt ministri divinae sapientiae. Unde sicut divina sapientia permittit aliqua mala fieri per malos Angelos vel homines, propter bona quae ex eis elicit; ita et boni Angeli non totaliter cohibent malos a nocendo.",
+     "fr": "2° Les saints anges sont les ministres de la sagesse divine. Et comme la sagesse divine permet que quelques maux arrivent par le moyen des démons ou des hommes, en faveur des biens qu’elle en tire; les bons anges aussi n’empêchent pas entièrement les mauvais de nuire."
+    },
+    {
+     "la": "Ad tertium dicendum quod Angelus qui est inferior ordine naturae, praeest Daemonibus, quamvis superioribus ordine naturae; quia virtus divinae iustitiae, cui inhaerent boni Angeli, potior est quam virtus naturalis Angelorum. Unde et apud homines, spiritualis iudicat omnia, ut dicitur I ad Cor. II. Et philosophus dicit, in libro Ethic., quod *virtuosus est regula et mensura omnium humanorum actuum*.",
+     "fr": "3° Un ange, quoique inférieur dans l’ordre de nature à des démons placés dans un ordre supérieur, leur commande cependant, parce que la vertu de la justice divine à laquelle sont unis les bons anges, l’emporte sur la vertu naturelle des anges. Ainsi, chez les hommes, « celui qui est spirituel juge toutes choses, » I. Cor., II. Et le Philosophe dit, Ethic., III : « L’homme vertueux est la règle et la mesure de toutes les actions humaines. »"
+    }
+   ],
+   "pages": {
+    "fr": [
+     59,
+     60
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   53,
+   61
+  ]
+ },
+ "revision": 1
+}
