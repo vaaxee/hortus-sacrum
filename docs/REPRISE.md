@@ -277,7 +277,7 @@ samedi avant la Septuagésime (fasc. III et IV du temps ; plan, § 20) ; les 1er
 une PR par temps liturgique.
 Les 64 coquilles des cinq premiers lots de propres sont corrigées à l'écran (accords du 1er janvier 2027) : audit. Trois mots du latin de Divinum
 Officium suivent le bréviaire imprimé : table `engine/office/corrections_latin.json`, appliquée à la génération ; toute correction du latin passe par elle.
-Celles des saints de janvier (15), de l'Épiphanie (12) et les différences de latin sont soumises, non corrigées : audit.
+Celles des saints de janvier (14, le n° 12 est laissé) et de l'Épiphanie (12) le sont aussi (accord du 2 janvier 2027). Les différences de latin restantes : audit.
 
 ## IXe leçon et jours dans l'octave (2 janv. 2027, branche `claude/propre-de-france`)
 

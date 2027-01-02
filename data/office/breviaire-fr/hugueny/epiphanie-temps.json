@@ -224,7 +224,13 @@
    "fr": "℟. Les rois d'Arabie et de Saba apportetont des dons.",
    "page": "6",
    "source": "t3",
-   "lecture": "« apportetont » : ainsi imprimé"
+   "lecture": "« apportetont » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "apportetont",
+     "apporteront"
+    ]
+   ]
   },
   {
    "la_sha1": "77a405bed93e",
@@ -563,7 +569,13 @@
    "fr": "Réjouissez-vous dans le Seigneur, mes bien-aimés, je le dis encore, réjouissez-vous : puisque, peu de temps après la solennité de la Nativité du Christ, voici que resplendit la fête de sa manifestation ; et Celui qu'en ce jour-là, la Vierge enfanta, est aujourd'hui reconnu par le monde. Car le Verbe fait chair a disposé les débuts de l'œuvre de notre relèvement de façon que la naissance de Jésus fût manifestée aux croyants et cachée aux persécuteurs. Alors déjà les cieux racontèrent la gloire de Dieu et la résonance de la vérité se répandit dans toute la terre, quand l'armée des Anges apparut aux pasteurs pour leur annoncer la naissance du Sauveur, et qu'une étoile conduisit les Mages vénus l'adorer. C'est ainsi que, du levant au couchant, l'enfantement du vrai Roi fut manifesté avec éclat, puisque les Royaumes d'Orient apprirent à y croire par les Mages, et que l'Empire romain ne l'ignora pas.",
    "page": "22",
    "source": "t3",
-   "lecture": "« vénus l'adorer » : ainsi imprimé"
+   "lecture": "« vénus l'adorer » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "vénus l'adorer",
+     "venus l'adorer"
+    ]
+   ]
   },
   {
    "la_sha1": "9ec8f98704d0",
@@ -853,7 +865,13 @@
    "fr": "Après l'avoir vu, les Mages présentent les dons de l'Orient, et prosternés ofrent avec leurs vœux, l'encens, la myrrhe et l'or royal.",
    "page": "38",
    "source": "t3",
-   "lecture": "« ofrent » : ainsi imprimé"
+   "lecture": "« ofrent » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "ofrent",
+     "offrent"
+    ]
+   ]
   },
   {
    "la_sha1": "0759e1ab783e",
@@ -910,7 +928,13 @@
    "fr": "Tous viendront de Saba, apportant l'or, de l'encens et publiant les louanges du Seigneur.",
    "page": "41",
    "source": "t3",
-   "lecture": "« apportant l'or, de l'encens » : ainsi imprimé"
+   "lecture": "« apportant l'or, de l'encens » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "apportant l'or, de l'encens et publiant",
+     "apportant l'or, l'encens et publiant"
+    ]
+   ]
   },
   {
    "la_sha1": "7f9fa2b688e7",
@@ -1421,7 +1445,13 @@
    "fr": "Car je dis, en vertu de la grâce qui m'a été donnée, à tous ceux qui sont parmi vous, de ne pas être sage plus qu'il ne faut être sage, mais d'être sage avec sobriété, et chacun selon la mesure de foi que Dieu lui à départie.",
    "page": "83",
    "source": "t3",
-   "lecture": "« que Dieu lui à départie » : ainsi imprimé"
+   "lecture": "« que Dieu lui à départie » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "lui à départie",
+     "lui a départie"
+    ]
+   ]
   },
   {
    "la_sha1": "a462f67f8f78",
@@ -1470,7 +1500,13 @@
    "fr": "Soyez aimant sans dissimulation ; haïssant le mal, attachés au bien ;",
    "page": "85",
    "source": "t3",
-   "lecture": "« Soyez aimant » : ainsi imprimé, au singulier"
+   "lecture": "« Soyez aimant » : ainsi imprimé, au singulier",
+   "a_l_ecran": [
+    [
+     "Soyez aimant sans",
+     "Soyez aimants sans"
+    ]
+   ]
   },
   {
    "la_sha1": "80a0d33153b1",
@@ -3459,7 +3495,13 @@
    "fr": "Et, ayant reçu pendant le sommeil, l'avis de ne pas retourner près d'Hérode ils sont retournés par un autre chemin. Voyez-moi la foi de ces Mages, comment ils ne sont pas choqués, mais demeurent tranquilles et dociles, sans aucun trouble, ne faisant pas des réflexions comme celles-ci : « Vraiment, si cet enfant est grand et s'il a quelque pouvoir, qu'est-il besoin que nous fuyions et que nous nous en allions en secret ? Pourquoi, alors que nous sommes venus publiquement à un si grand peuple, et que nous avons comparu devant le roi irrité, l'Ange nous renvoie-t-il de la cité, en fugitifs ? » Mais ils ne dirent ni ne pensèrent rien de tel. Car ce qui caractérise surtout la foi, c'est qu'elle ne demande pas raison des commandements, mais obéit simplement à leurs intimations.",
    "page": "129",
    "source": "t3",
-   "lecture": "« près d'Hérode ils sont retournés » : ainsi imprimé, sans virgule"
+   "lecture": "« près d'Hérode ils sont retournés » : ainsi imprimé, sans virgule",
+   "a_l_ecran": [
+    [
+     "d'Hérode ils sont",
+     "d'Hérode, ils sont"
+    ]
+   ]
   },
   {
    "la_sha1": "e7a66e3b3218",
@@ -3654,7 +3696,17 @@
    "fr": "Jean baptise et Jésus s'approche, sanctifiant à la vérité celui-là même qui baptise, mais surtout pour ensevelir le vieil Adam dans les eaux et avant tout pour qu'ainsi les eaux du Jourdain soient sanctifiées ; afin qu'étant lui-même esprit et chair il transmette l'héritage de sa sanctification à ceux qui seraient baptisés dans l'esprit et dans l'eau. Le Baptiste ne veut par le recevoir, et Jésus insiste : J'ai besoin, dit-il d'être par toi baptisé. La lampe s'adresse au Soleil et la voix parle au Verbe.",
    "page": "131",
    "source": "t3",
-   "lecture": "« ne veut par le recevoir », et « dit-il d'être » sans virgule : ainsi imprimé"
+   "lecture": "« ne veut par le recevoir », et « dit-il d'être » sans virgule : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "ne veut par le",
+     "ne veut pas le"
+    ],
+    [
+     "dit-il d'être",
+     "dit-il, d'être"
+    ]
+   ]
   },
   {
    "la_sha1": "de2c8d261c7d",
@@ -3855,7 +3907,13 @@
    "fr": "Pour les autres, je leur dis ceci, non pas le Seigneur mais moi. Si quelque frère a une femme paienne et qu'elle consente à vivre avec lui, qu'il ne la répudie pas.",
    "page": "154",
    "source": "t3",
-   "lecture": "« paienne » : ainsi imprimé, sans tréma"
+   "lecture": "« paienne » : ainsi imprimé, sans tréma",
+   "a_l_ecran": [
+    [
+     "femme paienne",
+     "femme païenne"
+    ]
+   ]
   },
   {
    "la_sha1": "07e3f6f52a5c",
@@ -3864,7 +3922,13 @@
    "fr": "Si une femme a un mari paien et qu'il consente à vivre avec elle, qu'elle ne répudie pas son mari.",
    "page": "154",
    "source": "t3",
-   "lecture": "« paien » : ainsi imprimé, sans tréma"
+   "lecture": "« paien » : ainsi imprimé, sans tréma",
+   "a_l_ecran": [
+    [
+     "mari paien",
+     "mari païen"
+    ]
+   ]
   },
   {
    "la_sha1": "6f05df936d76",
@@ -4535,7 +4599,13 @@
    "fr": "Le fait que le Seigneur invité aux noces y est venu, même en dehors de toute signification mystique, indique sa volonté d'assurer que c'est bien lui qui a institué le mariage. Car il devait y avoir de ces gens dont a parlé l'Apôtre, qui interdiraient le mariage, disant que c'était un mal et que c'était le diable qui l'avait intitué, alors que le même Seigneur auquel on demande dans l'Évangile s'il est permis à un homme de renvoyer sa femme pour n'importe quel motif, répond que cela n'est permis que pour cause d'adultère. En cette réponse, s'il vous en souvient, il dit : Ce que Dieu a uni, que l'homme ne le sépare point.",
    "page": "170",
    "source": "t3",
-   "lecture": "« intitué » : ainsi imprimé"
+   "lecture": "« intitué » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "l'avait intitué",
+     "l'avait institué"
+    ]
+   ]
   },
   {
    "la_sha1": "627c7da220f6",
