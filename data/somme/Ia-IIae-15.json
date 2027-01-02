@@ -184,12 +184,26 @@
    },
    "respondeo": {
     "la": "Respondeo dicendum quod finalis sententia semper pertinet ad eum qui superior est, ad quem pertinet de aliis iudicare, quandiu enim iudicandum restat quod proponitur, nondum datur finalis sententia. Manifestum est autem quod superior ratio est quae habet de omnibus iudicare, quia de sensibilibus per rationem iudicamus; de his vero quae ad rationes humanas pertinent, iudicamus secundum rationes divinas, quae pertinent ad rationem superiorem. Et ideo quandiu incertum est an secundum rationes divinas resistatur vel non, nullum iudicium rationis habet rationem finalis sententiae. Finalis autem sententia de agendis est consensus in actum. Et ideo consensus in actum pertinet ad rationem superiorem, secundum tamen quod in ratione voluntas includitur, sicut supra dictum est.",
-    "fr": "La sentence définitive doit toujours être portée par l’être supérieur qui a le pouvoir de juger les autres; et tant que la question proposée n’est pas encore jugée, la sentence définitive n’est pas portée. Or, il est évident que la raison est la puissance supérieure à laquelle il appartient de juger toutes les autres; car c’est la raison qui juge même des choses sensibles. Pour les choses qui regardent les raisons humaines, nous les jugeons à l’aide des raisons divines qui sont du ressort de la raison supérieure. C’est pourquoi tant qu’on ignore si l’on résiste ou non, d’après les raisons divines, aucun jugement de la raison ne peut être considéré comme une sentence définitive. Or, la sentence définitive portée sur les choses qu’il faut faire, n’est autre que le consentement à un acte. Par suite, le consentement appartient à la raison supérieure considérée comme renfermant la volonté, ainsi que nous l’avons déjà dit."
+    "fr": "La sentence définitive doit toujours être portée par l’être supérieur qui a le pouvoir de juger les autres; et tant que la question proposée n’est pas encore jugée, la sentence définitive n’est pas portée. Or, il est évident que la raison est la puissance supérieure à laquelle il appartient de juger toutes les autres; car c’est la raison qui juge même des choses sensibles. Pour les choses qui regardent les raisons humaines, nous les jugeons à l’aide des raisons divines qui sont du ressort de la raison supérieure. C’est pourquoi tant qu’on ignore si l’on résiste ou non, d’après les raisons divines, aucun jugement de la raison ne peut être considéré comme une sentence définitive. Or, la sentence définitive portée sur les choses qu’il faut faire, n’est autre que le consentement à un acte. Par suite, le consentement appartient à la raison supérieure considérée comme renfermant la volonté, ainsi que nous l’avons déjà dit.",
+    "notes_latin": [
+     {
+      "livre": "la raison est la puissance supérieure à laquelle il appartient de juger toutes les autres",
+      "latin": "superior ratio est quae habet de omnibus iudicare",
+      "sens": "c’est la raison supérieure qui a le pouvoir de juger de tout"
+     }
+    ]
    },
    "reponses": [
     {
      "la": "Ad primum ergo dicendum quod consensus in delectationem operis pertinet ad superiorem rationem, sicut et consensus in opus, sed consensus in delectationem cogitationis, pertinet ad rationem inferiorem, sicut ad ipsam pertinet cogitare. Et tamen de hoc ipso quod est cogitare vel non cogitare, inquantum consideratur ut actio quaedam, habet iudicium superior ratio, et similiter de delectatione consequente. Sed inquantum accipitur ut ad actionem aliam ordinatum, sic pertinet ad inferiorem rationem. Quod enim ad aliud ordinatur, ad inferiorem artem vel potentiam pertinet quam finis ad quem ordinatur, unde ars quae est de fine, architectonica, seu principalis, vocatur.",
-     "fr": "Je réponds aux arguments : 1° Le consentement donné à la délectation que procure une action, appartient à la raison supérieure, aussi bien que le consentement donné à cette action elle-même. Mais le consentement donné à la délectation que procure une pensée appartient à la raison inférieure, à laquelle il appartient aussi de penser. Cependant l’action de penser ou de ne pas penser, considérée comme action, est jugée par la raison supérieure. Il en est de même de la délectation qui la suit. Mais considérée comme action se rapportant à une autre, elle appartient à la raison inférieure; car, une chose qui est rapportée à une autre appartient à un art ou à une puissance inférieure, puissance de laquelle dépend aussi la fin. C’est pourquoi l’art, qui a pour objet la fin, est dit architectonique ou principal."
+     "fr": "Je réponds aux arguments : 1° Le consentement donné à la délectation que procure une action, appartient à la raison supérieure, aussi bien que le consentement donné à cette action elle-même. Mais le consentement donné à la délectation que procure une pensée appartient à la raison inférieure, à laquelle il appartient aussi de penser. Cependant l’action de penser ou de ne pas penser, considérée comme action, est jugée par la raison supérieure. Il en est de même de la délectation qui la suit. Mais considérée comme action se rapportant à une autre, elle appartient à la raison inférieure; car, une chose qui est rapportée à une autre appartient à un art ou à une puissance inférieure, puissance de laquelle dépend aussi la fin. C’est pourquoi l’art, qui a pour objet la fin, est dit architectonique ou principal.",
+     "notes_latin": [
+      {
+       "livre": "à une puissance inférieure, puissance de laquelle dépend aussi la fin",
+       "latin": "ad inferiorem artem vel potentiam pertinet quam finis ad quem ordinatur",
+       "sens": "à une puissance inférieure à celle dont dépend la fin"
+      }
+     ]
     },
     {
      "la": "Ad secundum dicendum quod, quia actiones dicuntur voluntariae ex hoc quod eis consentimus, non oportet quod consensus sit cuiuslibet potentiae, sed voluntatis, a qua dicitur voluntarium; quae est in ratione, sicut dictum est.",
@@ -197,7 +211,14 @@
     },
     {
      "la": "Ad tertium dicendum quod ratio superior dicitur consentire, non solum quia secundum rationes aeternas semper moveat ad agendum; sed etiam quia secundum rationes aeternas non dissentit.",
-     "fr": "3° Le consentement est attribué à la raison supérieure, non-seulement parce que c’est d’après les raisons éternelles qu’elle se porte à agir, mais aussi parce que ses actions sont conformes à ces raisons."
+     "fr": "3° Le consentement est attribué à la raison supérieure, non-seulement parce que c’est d’après les raisons éternelles qu’elle se porte à agir, mais aussi parce que ses actions sont conformes à ces raisons.",
+     "notes_latin": [
+      {
+       "livre": "parce que ses actions sont conformes à ces raisons",
+       "latin": "quia secundum rationes aeternas non dissentit",
+       "sens": "parce que, d’après ces raisons, elle ne s’y oppose pas"
+      }
+     ]
     }
    ],
    "pages": {

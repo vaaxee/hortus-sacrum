@@ -42,7 +42,14 @@
    "reponses": [
     {
      "la": "Ad primum ergo dicendum quod, quando actus duarum potentiarum ad invicem ordinantur, in utroque est aliquid quod est alterius potentiae, et ideo uterque actus ab utraque potentia denominari potest. Manifestum est autem quod actus rationis dirigentis in his quae sunt ad finem, et actus voluntatis secundum regimen rationis in ea tendentis, ad se invicem ordinantur. Unde et in actu voluntatis, quae est electio, apparet aliquid rationis, scilicet ordo, et in consilio, quod est actus rationis, apparet aliquid voluntatis sicut materia, quia consilium est de his quae homo vult facere; et etiam sicut motivum, quia ex hoc quod homo vult finem, movetur ad consiliandum de his quae sunt ad finem. Et ideo sicut philosophus dicit, in VI Ethic., quod electio est intellectus appetitivus, ut ad electionem utrumque concurrere ostendat; ita Damascenus dicit quod consilium est appetitus inquisitivus, ut consilium aliquo modo pertinere ostendat et ad voluntatem, circa quam et ex qua fit inquisitio, et ad rationem inquirentem.",
-     "fr": "Je réponds aux arguments : 1° Lorsque les actes de deux puissances sont coordonnés entre eux, chacun de ces actes renferme un élément qui appartient à l’autre puissance, et peut, de cette façon, prendre le nom de l’une ou de l’autre. Or, il est évident que les actes par lesquels la raison indique l’ordre à suivre dans les choses qui mènent à la fin, et les actes de la volonté qui tend vers la fin, en suivant cet ordre, sont coordonnés entre eux. Par suite, dans l’acte de la volonté nommé élection, apparoît un élément de la raison, l’ordre; et dans le conseil, qui est un acte de la raison, on voit un élément de la volonté jouer le rôle de matière, parce que le conseil a pour objet les choses que l’homme veut faire, ou même de motif, parce que, en voulant la fin, l’homme est porté à rechercher les choses qui le mèneront à cette fin. C’est pour cela que le Philosophe, Ethic., VI, appelle l’élection « un intellect appétitif, » montrant ainsi les divers éléments dont elle se compose. Saint Damascène dit dans le même sens, que le conseil est « un appétit inquisitif, » afin de montrer qu’il appartient, de quelque manière, et à la volonté, qui fournit la matière et le motif du conseil, et à la raison, qui recherche."
+     "fr": "Je réponds aux arguments : 1° Lorsque les actes de deux puissances sont coordonnés entre eux, chacun de ces actes renferme un élément qui appartient à l’autre puissance, et peut, de cette façon, prendre le nom de l’une ou de l’autre. Or, il est évident que les actes par lesquels la raison indique l’ordre à suivre dans les choses qui mènent à la fin, et les actes de la volonté qui tend vers la fin, en suivant cet ordre, sont coordonnés entre eux. Par suite, dans l’acte de la volonté nommé élection, apparoît un élément de la raison, l’ordre; et dans le conseil, qui est un acte de la raison, on voit un élément de la volonté jouer le rôle de matière, parce que le conseil a pour objet les choses que l’homme veut faire, ou même de motif, parce que, en voulant la fin, l’homme est porté à rechercher les choses qui le mèneront à cette fin. C’est pour cela que le Philosophe, Ethic., VI, appelle l’élection « un intellect appétitif, » montrant ainsi les divers éléments dont elle se compose. Saint Damascène dit dans le même sens, que le conseil est « un appétit inquisitif, » afin de montrer qu’il appartient, de quelque manière, et à la volonté, qui fournit la matière et le motif du conseil, et à la raison, qui recherche.",
+     "notes_latin": [
+      {
+       "livre": "la volonté qui tend vers la fin, en suivant cet ordre",
+       "latin": "actus voluntatis secundum regimen rationis in ea tendentis",
+       "sens": "la volonté qui, réglée par la raison, tend vers ces choses, celles qui mènent à la fin"
+      }
+     ]
     },
     {
      "la": "Ad secundum dicendum quod ea quae dicuntur de Deo, accipienda sunt absque omni defectu qui invenitur in nobis, sicut in nobis scientia est conclusionum per discursum a causis in effectus; sed scientia dicta de Deo, significat certitudinem de omnibus effectibus in prima causa, absque omni discursu. Et similiter consilium attribuitur Deo quantum ad certitudinem sententiae vel iudicii, quae in nobis provenit ex inquisitione consilii. Sed huiusmodi inquisitio in Deo locum non habet, et ideo consilium secundum hoc Deo non attribuitur. Et secundum hoc Damascenus dicit quod *Deus non consiliatur, ignorantis enim est consiliari*.",
@@ -140,7 +147,14 @@
     },
     {
      "la": "Ad secundum dicendum quod id quod est lege positum, quamvis non sit ex operatione quaerentis consilium, tamen est directivum eius ad operandum, quia ista est una ratio aliquid operandi, mandatum legis.",
-     "fr": "2° Quoique ce qui est établi dans la loi ne soit pas l’œuvre du jurisconsulte, cela le dirige dans ses actions, parce que le commandement de la loi est la seule raison pour laquelle on doive agir."
+     "fr": "2° Quoique ce qui est établi dans la loi ne soit pas l’œuvre du jurisconsulte, cela le dirige dans ses actions, parce que le commandement de la loi est la seule raison pour laquelle on doive agir.",
+     "notes_latin": [
+      {
+       "livre": "le commandement de la loi est la seule raison pour laquelle on doive agir",
+       "latin": "ista est una ratio aliquid operandi, mandatum legis",
+       "sens": "le commandement de la loi est une raison d’agir"
+      }
+     ]
     },
     {
      "la": "Ad tertium dicendum quod consilium non solum est de his quae aguntur, sed de his quae ordinantur ad operationes. Et propter hoc consultatio dicitur fieri de futuris eventibus, inquantum homo per futuros eventus cognitos dirigitur ad aliquid faciendum vel vitandum.",

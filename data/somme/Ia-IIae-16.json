@@ -28,7 +28,14 @@
     },
     {
      "la": "Praeterea, Augustinus dicit, in libro octoginta trium quaest., *omnia quae facta sunt, in usum hominis facta sunt, quia omnibus utitur iudicando ratio quae hominibus data est*. Sed iudicare de rebus a Deo creatis pertinet ad rationem speculativam; quae omnino separata videtur a voluntate, quae est principium humanorum actuum. Ergo uti non est actus voluntatis.",
-     "fr": "3° Saint Augustin dit, Quœst., LXXXIII : « Tout ce qui a été fait, à été fait pour l’usage de l’homme, parce que la raison se sert de tout cela en jugeant des choses qui ont été données à l’homme. » Or, juger des choses que Dieu a créées appartient à la raison spéculative, qui semble tout-à-fait distincte de la volonté, laquelle est le principe des actes humains. Donc l’usage n’est pas un acte de la volonté."
+     "fr": "3° Saint Augustin dit, Quœst., LXXXIII : « Tout ce qui a été fait, à été fait pour l’usage de l’homme, parce que la raison se sert de tout cela en jugeant des choses qui ont été données à l’homme. » Or, juger des choses que Dieu a créées appartient à la raison spéculative, qui semble tout-à-fait distincte de la volonté, laquelle est le principe des actes humains. Donc l’usage n’est pas un acte de la volonté.",
+     "notes_latin": [
+      {
+       "livre": "en jugeant des choses qui ont été données à l’homme",
+       "latin": "iudicando ratio quae hominibus data est",
+       "sens": "c’est la raison qui a été donnée à l’homme (le latin imprimé par Lachat porte « ea quæ hominibus data sunt »)"
+      }
+     ]
     }
    ],
    "sed_contra": {

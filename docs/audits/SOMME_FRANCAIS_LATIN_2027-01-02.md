@@ -1,4 +1,4 @@
-# Somme, Iª q. 50 à 119 et Iª-IIæ q. 1 à 10 : le français relu face au latin (2 janvier 2027)
+# Somme, Iª q. 50 à 119 et Iª-IIæ q. 1 à 17 : le français relu face au latin (2 janvier 2027)
 
 Chaque paragraphe du français de Lachat a été relu face au latin léonin (un lecteur, puis un contrôleur).
 Chaque point signalé a ensuite été vu sur l'image des deux éditions, 1880 et 1855.
@@ -11,7 +11,7 @@ Aucun texte décalé, aucune erreur de mot dans la recopie.
 
 - Espaces autour du trait d'union (imprimées ainsi, sans valeur) : q. 73 « Jésus-Christ », « lui-même » ; q. 74 « quelques-unes », « vingt-quatre » ;
   q. 76 « au-dessus », « elle-même ».
-- Mot composé coupé en fin de ligne, mal recollé par l'outil : Iª-IIæ q. 4 a. 3, « ici-bas » ; q. 6 a. 6, « au-dehors ».
+- Mot composé coupé en fin de ligne, mal recollé par l'outil : Iª-IIæ q. 4 a. 3, « ici-bas » ; q. 6 a. 6, « au-dehors » ; q. 17 a. 5, « dès-lors ».
 - Mot coupé en fin de ligne, mal recollé par l'outil : q. 12 a. 13 et q. 62 a. 4, « quelques-uns » (et non « quel-ques-uns »).
 - Faute de 1880, corrigée d'après 1855 : q. 78 a. 3, obj. 3, virgule après « du froid et du chaud ».
 
@@ -123,6 +123,14 @@ Une nouvelle ligne du tableau demande sa note : l'essai `somme.test.ts` le véri
 | Iª-IIæ q. 9 a. 5, rép. 1 | IV, 377 | ont pour cause uniforme l'intelligence et la volonté d'une puissance supérieure | se ramènent à une cause uniforme, qui est au-dessus de l'intelligence et de la volonté |
 | Iª-IIæ q. 10 a. 1, rép. 2 | IV, 384 | le feu ne s'élève pas toujours en l'air, il sort quelquefois de son lieu | le feu ne s'élève pas toujours, mais seulement quand il est hors de son lieu |
 | Iª-IIæ q. 10 a. 2, rép. 2 | IV, 387 | Un objet meut nécessairement la volonté quand il est | un tel objet meut nécessairement l'intelligence, et non la volonté |
+| Iª-IIæ q. 14 a. 1, rép. 1 | IV, 428 | la volonté qui tend vers la fin, en suivant cet ordre | la volonté qui, réglée par la raison, tend vers ces choses, celles qui mènent à la fin |
+| Iª-IIæ q. 14 a. 3, rép. 2 | IV, 432 | le commandement de la loi est la seule raison pour laquelle on doive agir | le commandement de la loi est une raison d'agir |
+| Iª-IIæ q. 15 a. 4, corps | IV, 446 | la raison est la puissance supérieure à laquelle il appartient de juger toutes les autres | c'est la raison supérieure qui a le pouvoir de juger de tout |
+| Iª-IIæ q. 15 a. 4, rép. 1 | IV, 447 | à une puissance inférieure, puissance de laquelle dépend aussi la fin | à une puissance inférieure à celle dont dépend la fin |
+| Iª-IIæ q. 15 a. 4, rép. 3 | IV, 448 | parce que ses actions sont conformes à ces raisons | parce que, d'après ces raisons, elle ne s'y oppose pas |
+| Iª-IIæ q. 16 a. 1, obj. 3 | IV, 449 | en jugeant des choses qui ont été données à l'homme | c'est la raison qui a été donnée à l'homme (le latin imprimé par Lachat porte « ea quæ hominibus data sunt ») |
+| Iª-IIæ q. 17 a. 6, corps | IV, 469 | ils sont soumis au commandement de la nature | ils ne sont pas soumis au commandement (le latin imprimé par Lachat porte « naturæ imperio subjacet ») |
+| Iª-IIæ q. 17 a. 7, corps | IV, 471 | est subitement dirigé vers l'appréhension de l'imagination ou des sens | est excité soudain par l'appréhension de l'imagination ou des sens |
 
 ## Autres fautes du livre, gardées
 
@@ -248,3 +256,17 @@ Une lecture face au latin, puis chaque passage relevé revu sur l'image des deux
 - **Omis par Lachat** : q. 6 a. 2 sed contra, « Et idem dicunt Damascenus et Gregorius Nyssenus » ; a. 5 rép. 3, « etsi non sit naturalis corpori » ;
   q. 7 a. 3 corps, le « quid » du vers de Cicéron (la phrase suivante dit « ce qu'il a fait »).
 - **Réponses réunies** : q. 6 a. 8, une seule, comme dans le latin.
+
+### Iª-IIæ, questions 11 à 17
+
+Une lecture face au latin, puis chaque passage relevé revu sur l'image des deux éditions.
+
+- **Autre latin chez Lachat**, vu au bas de ses pages : q. 16 a. 1 obj. 3 « ea quæ hominibus data sunt » (la léonine cite cette variante) ; q. 17 a. 6 corps « naturæ imperio subjacet »
+  (léonine : nec imperio subiacet) ; rép. 2 « actu rationi » (léonine : actui rationis). Son français suit ce latin ; une note le dit pour les deux premiers.
+- **Renvois** : q. 11 a. 3 obj. 3, De Trinit., XX → X ; q. 12 a. 1 sed contra et a. 4 obj. 1, De Trinit., X → XI ; a. 5 obj. 1, Physic., IV → II ; q. 13 a. 6 obj. 1, Ethic., I → VII ;
+  q. 16 a. 3 obj. 1, De Trin., XI → X.
+- **Mots** : q. 11 a. 2 obj. 3 « il ne convient pas » (la jouissance : elle) ; q. 13 a. 1 rép. 2 « est appelé » (la conclusion : appelée) ; a. 6 obj. 2 « prémices » (prémisses) ;
+  q. 15 a. 3 rép. 3 « à l'intelligence » (absent du latin) ; q. 16 a. 4 rép. 2 « les relations qui résultent de ses effets » (latin : elle a relation à plus d'effets) ;
+  q. 17 a. 3 rép. 2 « a pour objet la fin » (latin : est ad finem).
+- **Omis par Lachat** : q. 15 a. 3 corps, deux étapes de l'énumération (l'appétit de la fin, puis le conseil).
+- **Numéro** : q. 17 a. 5, réponse 3 imprimée « 2° » (une note le dit) ; a. 6, réponse 3 sans numéro.
