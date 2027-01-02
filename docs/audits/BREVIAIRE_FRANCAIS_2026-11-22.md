@@ -543,3 +543,32 @@ Douteux : p. 45, « frappé de la hache » : un trait partiel au-dessus du *a* (
 | 30 janvier, hymne de Vêpres | *sánguinis hóstium* | *hósticum* |
 
 Le français suit son latin. La fin de la leçon VIII du 18 janvier n'est donc pas donnée en français non plus (dit dans la `lecture`).
+
+**Épiphanie et temps après l'Épiphanie** (2 janvier 2027), `hugueny/epiphanie-temps.json`, 637 pièces (fascicules III, pp. 4-191, et IV, pp. 6-22 et
+116). Même méthode ; contre-lecture à part de **toutes** les pages de la liste : aucune faute. Quatre pièces ajoutées après elle (pp. 101, 157 et 177 ; IV, 116),
+avec deux antiennes abrégées : lues une seule fois, sur l'image. Quand un texte revient avec un autre français (pp. 14, 41, 59, 66, 70 ; IV, 22), le premier est donné, l'autre est dit dans la `lecture`.
+
+**Coquilles de l'Épiphanie : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+
+| N° | Imprimé | Proposé | Fasc., page | Raison |
+|---|---|---|---|---|
+| 1 | apportetont | apporteront | III, 6 | lettre |
+| 2 | les Mages vénus l'adorer | venus | III, 23 | accent |
+| 3 | ofrent | offrent | III, 38 | lettre ; coupé « of-/rent » |
+| 4 | apportant l'or, de l'encens | l'or, l'encens | III, 41 | latin *aurum et thus* ; « l'or et l'encens » p. 24 |
+| 5 | que Dieu lui à départie | lui a départie | III, 83 | accent |
+| 6 | Soyez aimant sans dissimulation | aimants | III, 85 | « vous » pluriel dans tout le passage |
+| 7 | de ne pas retourner près d'Hérode ils sont retournés | d'Hérode, ils | III, 129 | ponctuation |
+| 8 | Le Baptiste ne veut par le recevoir | ne veut pas | III, 132 | lettre |
+| 9 | J'ai besoin, dit-il d'être par toi baptisé | dit-il, d'être | III, 132 | ponctuation |
+| 10 | une femme paienne | païenne | III, 154 | tréma quelques lignes plus bas |
+| 11 | un mari paien | païen | III, 154 | tréma quelques lignes plus bas |
+| 12 | l'avait intitué | institué | III, 170 | latin *diábolus eas fecísset* ; « a institué » plus haut |
+
+Douteux, **non proposés** : « nous » suivi d'un singulier, pour un seul homme qui parle (« consolé », « encouragé », III, 164 ; « accablé » et « nous-même », III, 165 ; « délivré »,
+III, 166 ; « attaché », III, 167 ; « nous-même », IV, 7) : paraît voulu, mais « en nous-mêmes » est au pluriel III, 165 ; « détruira l'un comme les autres » (III, 150) ;
+« Béni soit Dieu et Père » (III, 164) ; « Apollon » pour *Apóllo* (III, 139) ; « salut » (IV, 6), sans mot latin.
+
+**Latin à vérifier** (rien de changé) : Sainte Famille, répons bref de None (III, 68-69). Le livre a *Pauper sum ego, et in labóribus * A juventúte mea* ; le
+latin livré a l'étoile après *ego,*. La reprise change de même (*A juventúte mea* au livre, *Et in labóribus a juventúte mea* chez nous). Le français suit la place imprimée de l'étoile ;
+la reprise suit le latin livré, avec les mots du répons entier.

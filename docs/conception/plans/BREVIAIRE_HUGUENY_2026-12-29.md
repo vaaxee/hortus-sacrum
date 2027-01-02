@@ -257,4 +257,19 @@ pp. 4-82, `s2`). Le latin et le français y sont sur deux pages en regard. Rien 
   Propre du temps, fascicules III et IV ; psaume 94 ; conclusions abrégées par le livre.
 - Trois lignes des leçons de la semaine (1 Cor. 6 ; 2 Cor. 12), citées aussi par le fascicule II dans une homélie ou une antienne, sont
   laissées au Propre du temps.
-- Suite : le temps après l'Épiphanie ou le temps pascal, selon l'accord.
+- Suite : § 20.
+
+## 20. Propres : Épiphanie et temps après l'Épiphanie (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/epiphanie-temps.json`, 637 pièces : des premières Vêpres de l'Épiphanie (5 janvier au soir) au samedi avant
+la Septuagésime (23 janvier en 2027), Sainte Famille comprise (Propre du temps, fascicules III, pp. 4-191, `t3`, et IV, pp. 6-22 et 116, `t4`). Rien
+à changer dans l'application. Mêmes règles qu'au § 14 ; tirets longs entre les membres d'Isaïe rendus par un saut de ligne (§ 15).
+
+- Part des lignes du 1er au 23 janvier qui ont leur français : Matines 91 % (71 avant), Laudes 92 % (76), Prime 99 % (97), petites heures
+  96 % (86), Vêpres 91 % (71), Complies 99 % (97).
+- Du 6 au 23 janvier, il ne reste en latin que le psaume 94, les conclusions abrégées par le livre, *Misereátur*, et un
+  verset du Commun à Laudes (*Amávit eum Dóminus*, 15 janvier), donné au Commun pour d'autres heures seulement.
+- **Restent en latin** les 1er-5 janvier (Circoncision, Saint Nom de Jésus, 2, 4 et 5 janvier) : Propre du temps, fascicule II.
+- **Propre à 2027** : Septuagésime tôt (24 janvier). Les semaines III à VI après l'Épiphanie (fascicule IV, pp. 22-114) ne servent pas cette année ;
+  le IIIe dimanche, anticipé au samedi 23, est transcrit.
+- Suite : fascicule II (1er-5 janvier), temps pascal, ou le reste de l'année, selon l'accord.
