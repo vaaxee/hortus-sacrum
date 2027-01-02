@@ -161,10 +161,12 @@
 							</div>{/if}
 					</section>
 				{/if}
-				<section class="bloc corps">
-					<div class="fr">{@html rendre(article.respondeo.fr)}</div>
-					{#if latin}<div class="la" lang="la">{@html rendre(article.respondeo.la)}</div>{/if}
-				</section>
+				{#if article.respondeo.fr}
+					<section class="bloc corps">
+						<div class="fr">{@html rendre(article.respondeo.fr)}</div>
+						{#if latin}<div class="la" lang="la">{@html rendre(article.respondeo.la)}</div>{/if}
+					</section>
+				{/if}
 				{#each article.reponses as r, i (i)}
 					<section class="bloc">
 						{#if r.fr}<div class="fr">{@html rendre(r.fr)}</div>{/if}

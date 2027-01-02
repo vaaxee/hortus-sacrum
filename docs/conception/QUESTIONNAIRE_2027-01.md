@@ -21,7 +21,7 @@ lot 4 de `PREMIERE_OUVERTURE.md` et s'appuie sur le même socle (« Vos réponse
 2. **Une case ne note que son écart avec le temps** : réponse `choix:<id>` = `oui` / `non` dans `meta['profil-reponses']`
    (synchronisée, fusionnée réponse par réponse, valable à partir de son jour : l'Historique ne bouge pas). Ce que les rangs
    ne savent pas dire (prières insérées, lectures, plan de l'année) s'écrit « non » au premier ou au deuxième temps (`ECARTES`).
-3. **Catalogue** : `app/src/lib/choix.ts`, quinze cases en trois groupes (`CHOIX`, `GROUPES`). Un essai exige que chaque entrée du
+3. **Catalogue** : `app/src/lib/choix.ts`, seize cases en trois groupes (`CHOIX`, `GROUPES`). Un essai exige que chaque entrée du
    programme soit l'une des quatre, ou dans une seule case, ou demandée par ailleurs (`DEMANDEES`). **Toute entrée ajoutée au
    programme doit donc y trouver sa place** : l'essai la nomme.
 4. **Calcul** : `appliquerChoix(reglages, reponses)`, pure, appelée par `journee()` avant la surcouche. « non » éteint les entrées,
@@ -33,7 +33,7 @@ lot 4 de `PREMIERE_OUVERTURE.md` et s'appuie sur le même socle (« Vos réponse
 7. **Le temps est aussi une réponse datée** (`choix:temps`) et chaque case garde ce qui valait avant (`avant`, un état par jour,
    douze au plus) : changer de temps ne change aucun jour passé. « Mon année de prière » part de ce qui a été prié ; une prière
    dite puis décochée le même jour y garde son détail (`avecLesPriees`, `annee-priere.ts`).
-8. **Deux appareils** : choisir un temps redit les quinze cases, vides comprises, à la même date ; le dernier temps l'emporte donc
+8. **Deux appareils** : choisir un temps redit toutes les cases, vides comprises, à la même date ; le dernier temps l'emporte donc
    en entier. Un `seuil-depart` = `praecipua` n'est jamais remplacé par `quatre`.
 9. **Annonces** : les rappels et les promesses d'Aujourd'hui taisent une pratique du plan écartée
    (`planEcarte`) ; jamais une pratique ajoutée à la main.
@@ -48,6 +48,8 @@ Moyennes et médianes sur les 364 jours de 2026-2027, lectures non comptées (`m
 | L'essentiel | 48 min  | 48 min  | 47 à 51         |
 | Un peu plus | 1 h 13  | 1 h 12  | 62 à 96         |
 | Tout        | 2 h 05  | 2 h 04  | 1 h 54 à 2 h 28 |
+
+À la première ouverture (§ 6), « Un peu plus » et « Tout » cochent moins : 1 h 04 et 1 h 42 en moyenne (53 min à 1 h 29, 1 h 31 à 2 h 05).
 
 Les durées montrées sont toujours celles du jour, calculées (`choix-vivants.svelte.ts`), jamais écrites.
 
@@ -66,3 +68,25 @@ Au Profil : « Mes prières » › « Choisir mes prières » (`/profil/prieres/
 
 `choix.test.ts` (toute l'année, trois temps, chaque case seule, unicité, aucune différence sans réponse), `choisir.test.ts`
 (écriture, jours passés, deux appareils), `sync.test.ts`, `rappels.test.ts`, `ouverture/parcours.test.ts`, `e2e/premiere-ouverture`, `premiere-visite`, `vos-reponses`, `regler-rang`.
+
+## 6. Pour tous : ce qu'un nouveau trouve coché (2 janvier 2027, branche `claude/questions-pour-tous`)
+
+L'app était faite pour une personne ; ses goûts se cochaient chez tout le monde. Décidé par l'utilisateur le 1er janvier :
+
+- **À la première ouverture seulement**, « Un peu plus » ne coche plus les Gloria de saint Joseph, le salut aux plaies ni les
+  dévotions sur plusieurs semaines ; « Tout » ne coche plus sainte Brigitte, le petit bréviaire ni la Somme (`ECARTES_NEUF`, `choix.ts`).
+  Ce sont des « non » écrits au moment où l'on choisit son temps, comme `ECARTES`. Au Profil, un temps coche ce qu'il a toujours
+  coché. Un parcours commencé ainsi s'écrit `etape` 1 (`COMMENCE`) : interrompu, il se reprend avec les mêmes règles ; un parcours
+  laissé avant cette version, sans étape, garde celles d'avant.
+- **« Les petites prières » coupées en deux** : les courantes (`courtes`) et les moins connues (`particulieres` : Flèche d'or, louange de
+  sainte Mechtilde, prière de Marie-Julie Jahenny), jamais cochées chez un nouveau. Sans réponse à elle, la seconde **suit** la première
+  (`Choix.suit`) : qui avait les deux les garde, qui les avait ôtées aussi, sans qu'aucune réponse soit réécrite. Toucher l'une fixe
+  l'autre dans l'état où elle était (`basculer`, `suites`).
+- **« En voir d'autres »** (`Choix.derriere`, `ListeDesChoix.svelte`) : les prières plus particulières attendent derrière une ligne, sous
+  « Jésus » ou « Les saints ». La ligne dit combien y sont prises : rien de coché ne se cache. Mêmes lignes au Profil.
+- **Une seule question sur ce que l'on porte** (`OBJETS`, `parcours.ts`) : « Me parler de vous » passe de six questions à trois. Les clés et
+  les valeurs sont celles de « Vos réponses ». Une case n'écrit que « je le porte » ; décocher efface, ou rend la réponse d'avant,
+  sans jamais écrire « non ». Un « non » se dit au Profil.
+
+Contrôle : la journée de l'année 2026-2027, calculée avec seize jeux de réponses d'avant, est identique (lignes, lectures et textes) à celle de
+`main` (78d9d8a) ; `e2e/premiere-ouverture` (« appareil déjà réglé »), `choix.test.ts` et `choisir.test.ts` gardent cette règle.

@@ -10,6 +10,7 @@ import {
 	cleDuChoix,
 	DEMANDEES,
 	ECARTES,
+	ECARTES_NEUF,
 	estPris,
 	GROUPES,
 	LONGUES,
@@ -99,6 +100,22 @@ describe('sans case, rien ne change pour qui a déjà l’app', () => {
 	});
 });
 
+describe('« Les petites prières » coupées en deux : rien ne change pour qui avait répondu', () => {
+	const [COURTES, PARTICULIERES] = ['courtes', 'particulieres'].map(cleDuChoix);
+	it('sans réponse à elle, la seconde moitié suit la première, toute l’année', () => {
+		for (const v of ['oui', 'non']) {
+			const base: Record<string, string> = { ...reponsesDuNiveau('plus'), [COURTES]: v };
+			expect(annee(base)).toEqual(annee({ ...base, [PARTICULIERES]: v }));
+			expect(estPris(choix('particulieres'), etat('plus', { [COURTES]: v }))).toBe(v === 'oui');
+		}
+		expect(estPris(choix('particulieres'), etat('tout'))).toBe(true);
+	}, 20_000);
+	it('sa propre réponse l’emporte', () => {
+		expect(estPris(choix('particulieres'), etat('tout', { [COURTES]: 'non', [PARTICULIERES]: 'oui' }))).toBe(true);
+		expect(estPris(choix('courtes'), etat('tout', { [COURTES]: 'non', [PARTICULIERES]: 'oui' }))).toBe(false);
+	});
+});
+
 describe('les trois temps, toute l’année', () => {
 	it('l’essentiel : les quatre, sans ajout, sans annotation du plan, sans lecture', () => {
 		const fournies = new Set(Object.keys(DEMANDEES));
@@ -135,13 +152,22 @@ describe('les trois temps, toute l’année', () => {
 	it('aucun doublon, aucune insertion sans hôte', () => {
 		for (const { id } of NIVEAUX) enOrdre(auNiveau(id), id);
 	});
+	it('à la première ouverture : « Un peu plus » et « Tout » sans les cases de goût, sans doublon', () => {
+		const neuf = (n: Niveau) => ({ ...etat(n), reponses: reponsesDuNiveau(n, undefined, true) });
+		const decochees = (n: Niveau) => CHOIX.filter((c) => !pris(neuf(n)).has(c.id)).map((c) => c.id);
+		expect(reponsesDuNiveau('essentiel', undefined, true)).toEqual(reponsesDuNiveau('essentiel'));
+		expect([...pris(neuf('plus'))]).toEqual(['semaine', 'neuvaines', 'mois', 'courtes', 'evangile', 'meditation']);
+		expect(decochees('tout')).toEqual(['brigitte', 'particulieres', 'somme', 'breviaire']);
+		expect(Object.keys(ECARTES_NEUF.tout)).toHaveLength(4);
+		for (const n of ['plus', 'tout'] as const) enOrdre(annee(reponsesDuNiveau(n, undefined, true)), `${n}, nouveau`);
+	});
 });
 
 describe('chaque case seule, sur les quatre', () => {
 	for (const c of CHOIX)
 		it(`${c.nom} : elle paraît, sans rien d’autre ni doublon`, () => {
-			const { reponse } = basculer(c, true, etat('essentiel'));
-			const r = { ...(reponse && { [cleDuChoix(c.id)]: reponse }) };
+			const { reponse, suites } = basculer(c, true, etat('essentiel'));
+			const r = { ...(reponse && { [cleDuChoix(c.id)]: reponse }), ...suites };
 			const base = { ...ECARTES.essentiel, ...r };
 			if (!reponse) delete base[cleDuChoix(c.id)];
 			const jours = annee(base);
@@ -189,7 +215,7 @@ describe('l’état des cases', () => {
 			}
 	});
 	it('cocher une ligne à l’essentiel la montre : elle prend le premier rang', () => {
-		expect(basculer(choix('brigitte'), true, etat('essentiel'))).toEqual({ reponse: 'oui', aOublier: [] });
+		expect(basculer(choix('brigitte'), true, etat('essentiel'))).toEqual({ reponse: 'oui', aOublier: [], suites: {} });
 		expect(basculer(choix('neuvaines'), true, etat('essentiel')).reponse).toBe('oui');
 		expect(basculer(choix('courtes'), true, etat('essentiel')).reponse).toBeNull();
 	});

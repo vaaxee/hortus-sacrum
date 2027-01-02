@@ -1,0 +1,371 @@
+{
+ "ref": "Iª q. 58",
+ "partie": "Ia",
+ "question": 58,
+ "titre": {
+  "la": "De modo cognitionis angelicae",
+  "fr": "Du mode de la connoissance des anges."
+ },
+ "prooemium": {
+  "la": "Post haec considerandum est de modo angelicae cognitionis. Et circa hoc quaeruntur septem. Primo, utrum intellectus Angeli quandoque sit in potentia, quandoque in actu. Secundo, utrum Angelus possit simul intelligere multa. Tertio, utrum intelligat discurrendo. Quarto, utrum intelligat componendo et dividendo. Quinto, utrum in intellectu Angeli possit esse falsitas. Sexto, utrum cognitio Angeli possit dici matutina et vespertina. Septimo, utrum sit eadem cognitio matutina et vespertina, vel diversae.",
+  "fr": "Parlons maintenant du mode de la connoissance angélique.\n\nOn demande sept choses sur ce sujet : 1° L’intelligence des anges est-elle quelquefois en puissance et quelquefois en acte? 2° Les anges peuvent-ils connoître plusieurs choses à la fois? 3° Connoissent-ils les choses d’une manière discursive? 4° Connoissent-ils par la composition et la division des idées? 5° Sont-ils sujets à l’erreur dans leur connoissance? 6° Ont-ils la connoissance matutinale et la connoissance vespertinale? 7° Enfin la connoissance matutinale et la connoissance vespertinale sont-elles une seule et même chose."
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 58 a. 1",
+   "titre": {
+    "la": "Utrum intellectus Angeli quandoque sit in potentia, quandoque in actu",
+    "fr": "L’intelligence des anges est-elle quelquefois en puissance et quelquefois en acte?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod intellectus Angeli quandoque sit in potentia. Motus enim est actus existentis in potentia, ut dicitur III Physic. Sed mentes angelicae intelligendo moventur, ut dicit Dionysius, IV cap. de Div. Nom. Ergo mentes angelicae quandoque sunt in potentia.",
+     "fr": "Il paroît que l’intelligence des anges est quelquefois en puissance. 1° Le mouvement est, selon le Philosophe, l’acte de l’être existant en puissance. Or l’intelligence des anges se meut dans la connoissance, comme l’enseigne saint Denis. Donc cette intelligence est quelquefois en puissance."
+    },
+    {
+     "la": "Praeterea, cum desiderium sit rei non habitae, possibilis tamen haberi, quicumque desiderat aliquid intelligere, est in potentia ad illud. Sed I Petri I, dicitur, *in quem desiderant Angeli prospicere*. Ergo intellectus Angeli quandoque est in potentia.",
+     "fr": "2° On désire les choses qu’on n’a pas, mais qu’on peut avoir : donc celui qui désire connoître une chose ne la connoît pas, mais il a seulement la puissance de la connoître. Or nous lisons, I. Pierre, I, 12 : « Que les anges désirent de contempler. » Donc l’intelligence des anges a quelquefois seulement la puissance de connoître."
+    },
+    {
+     "la": "Praeterea, in libro de causis dicitur quod intelligentia intelligit secundum modum suae substantiae. Sed substantia Angeli habet aliquid de potentia permixtum. Ergo quandoque intelligit in potentia.",
+     "fr": "3° Le Livre des Causes dit, VIII : « L’intelligence connoît selon le mode de sa substance. » Or la substance des anges a quelque chose de potentiel; donc leur connoissance est quelquefois en puissance."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, II super Gen. ad Litt., quod *Angeli, ex quo creati sunt, ipsa verbi aeternitate, sancta et pia contemplatione perfruuntur*. Sed intellectus contemplans non est in potentia, sed in actu. Ergo intellectus Angeli non est in potentia.",
+    "fr": "Mais on lit dans saint Augustin, Super Gen. ad lit., II, 8 : « Les anges, depuis le moment de leur création, jouissent éternellement du Verbe par une sainte et pieuse contemplation. » Or l’intelligence qui contemple n’est pas en puissance, mais en acte. Donc l’intelligence angélique n’est pas en puissance."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut philosophus dicit, in III de anima et in VIII Physic., intellectus dupliciter est in potentia, uno modo, sicut ante addiscere vel invenire, idest antequam habeat habitum scientiae; alio modo dicitur esse in potentia, sicut cum iam habet habitum scientiae, sed non considerat. Primo igitur modo, intellectus Angeli nunquam est in potentia respectu eorum ad quae eius cognitio naturalis se extendere potest. Sicut enim corpora superiora, scilicet caelestia, non habent potentiam ad esse, quae non sit completa per actum; ita caelestes intellectus, scilicet Angeli, non habent aliquam intelligibilem potentiam, quae non sit totaliter completa per species intelligibiles connaturales eis. Sed quantum ad ea quae eis divinitus revelantur, nihil prohibet intellectus eorum esse in potentia, quia sic etiam corpora caelestia sunt in potentia quandoque ut illuminentur a sole. Secundo vero modo, intellectus Angeli potest esse in potentia ad ea quae cognoscit naturali cognitione, non enim omnia quae naturali cognitione cognoscit, semper actu considerat. Sed ad cognitionem verbi, et eorum quae in verbo videt, nunquam hoc modo est in potentia, quia semper actu intuetur verbum, et ea quae in verbo videt. In hac enim visione eorum beatitudo consistit, beatitudo autem non consistit in habitu, sed in actu, ut dicit philosophus, in I Ethic.",
+    "fr": "Il faut dire ceci : l’intelligence peut, comme le remarque le Philosophe, être en puissance de deux manières : avant la connoissance, quand elle n’a pas encore perçu les choses; après la connoissance, quand elle ne considère pas les choses. Or l’intelligence angélique n’est jamais en puissance, de la première manière, à l’égard des choses qu’elle connoît naturellement. Comme la capacité d’être est totalement remplie dans les corps supérieurs par leur existence actuelle, ainsi la capacité de connoître est comblée tout entière dans les esprits célestes par leurs espèces innées; mais rien n’empêche qu’ils ne soient en puissance relativement aux choses qu’ils connoissent par la révélation divine, tout comme les corps supérieurs peuvent ne pas être éclairés dans un moment donné par la lumière du soleil. Ensuite l’intelligence angélique peut être en puissance, de la seconde manière, par rapport aux choses qu’elle connoît naturellement, car elle ne les considère pas toujours; mais elle ne peut être en puissance à l’égard du Verbe éternel et des choses qu’elle découvre en lui, car elle le contemple incessamment. L’ineffable vision du Verbe constitue la béatitude des anges; or la béatitude ne consiste pas, comme le remarque le Philosophe, dans la possession habituelle, mais dans la jouissance actuelle."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod motus ibi non sumitur secundum quod est actus imperfecti, idest existentis in potentia; sed secundum quod est actus perfecti, idest existentis in actu. Sic enim intelligere et sentire dicuntur motus, ut dicitur in III de anima.",
+     "fr": "Je réponds aux arguments : 1° Le terme de mouvement ne désigne pas, dans l’objection, l’acte de l’être imparfait, c’est-à-dire potentiel; mais il exprime l’acte de l’être parfait, existant actuellement; car il renferme toujours ce dernier sens, comme le remarque le Philosophe, quand on l’emploie pour dénoter la connoissance ou la sensation."
+    },
+    {
+     "la": "Ad secundum dicendum quod desiderium illud Angelorum non excludit rem desideratam, sed eius fastidium. Vel dicuntur desiderare Dei visionem, quantum ad novas revelationes, quas pro opportunitate negotiorum a Deo recipiunt.",
+     "fr": "2° Si les anges désirent de voir leur divin Auteur, ce n’est pas qu’ils soient privés de sa vision béatifique, mais c’est qu’ils n’en sont jamais rassasiés. On peut dire aussi qu’ils brûlent de voir Dieu plus complètement, par des lumières plus abondantes, à l’aide des nouvelles révélations qu’ils reçoivent quand ils sont chargés de missions nouvelles."
+    },
+    {
+     "la": "Ad tertium dicendum quod in substantia Angeli non est aliqua potentia denudata ab actu. Et similiter nec intellectus Angeli sic est in potentia, quod sit absque actu.",
+     "fr": "3° La substance des anges n’a point de potentialité privée d’acte, et nous devons en dire autant de leur intelligence."
+    }
+   ],
+   "pages": {
+    "fr": [
+     537,
+     540
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 58 a. 2",
+   "titre": {
+    "la": "Utrum Angelus simul possit multa intelligere",
+    "fr": "Les anges peuvent-ils connoître plusieurs choses à la fois?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod Angelus non possit simul multa intelligere. Dicit enim philosophus, II Topic., quod *contingit multa scire, sed unum tantum intelligere*.",
+     "fr": "Il paroît que les anges ne peuvent connoître plusieurs choses à la fois. 1° Le Philosophe dit, Topic., II, 4 : « On peut savoir plusieurs choses, mais on n’en peut connoître qu’une à la fois. »"
+    },
+    {
+     "la": "Praeterea, nihil intelligitur nisi secundum quod intellectus formatur per speciem intelligibilem, sicut corpus formatur per figuram. Sed unum corpus non potest formari diversis figuris. Ergo unus intellectus non potest simul intelligere diversa intelligibilia.",
+     "fr": "2° L’intelligence reçoit, dans la connoissance, la forme de l’espèce intelligible, de même que les corps reçoivent la forme de la figure. Or le même corps ne peut recevoir en même temps les formes de figures diverses : donc l’intelligence ne peut non plus connoître à la fois des choses différentes."
+    },
+    {
+     "la": "Praeterea, intelligere est motus quidam. Nullus autem motus terminatur ad diversos terminos. Ergo non contingit simul multa intelligere.",
+     "fr": "3° La connoissance est une espèce de mouvement. Or le mouvement n’a pas plusieurs termes : donc on ne peut connoître plusieurs choses à la fois par le même acte intellectuel."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Augustinus, IV Sup. Gen. ad Litt., *potentia spiritualis mentis angelicae cuncta quae voluerit, facillime simul comprehendit*.",
+    "fr": "Mais saint Augustin dit, Super Gen. ad lit., IV, 32 : « Les anges peuvent très facilement connoître à la fois, par un seul acte, tout ce qu’ils veulent. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut ad unitatem motus requiritur unitas termini, ita ad unitatem operationis requiritur unitas obiecti. Contingit autem aliqua accipi ut plura, et ut unum; sicut partes alicuius continui. Si enim unaquaeque per se accipiatur, plures sunt, unde et non una operatione, nec simul accipiuntur per sensum et intellectum. Alio modo accipiuntur secundum quod sunt unum in toto, et sic simul et una operatione cognoscuntur tam per sensum quam per intellectum, dum totum continuum consideratur, ut dicitur in III de anima. Et sic etiam intellectus noster simul intelligit subiectum et praedicatum, prout sunt partes unius propositionis; et duo comparata, secundum quod conveniunt in una comparatione. Ex quo patet quod multa, secundum quod sunt distincta, non possunt simul intelligi; sed secundum quod uniuntur in uno intelligibili, sic simul intelliguntur. Unumquodque autem est intelligibile in actu, secundum quod eius similitudo est in intellectu. Quaecumque igitur per unam speciem intelligibilem cognosci possunt, cognoscuntur ut unum intelligibile; et ideo simul cognoscuntur. Quae vero per diversas species intelligibiles cognoscuntur, ut diversa intelligibilia capiuntur. Angeli igitur ea cognitione qua cognoscunt res per verbum, omnia cognoscunt una intelligibili specie, quae est essentia divina. Et ideo quantum ad talem cognitionem, omnia simul cognoscunt, sicut et in patria *non erunt volubiles nostrae cogitationes, ab aliis in alia euntes atque redeuntes, sed omnem scientiam nostram simul uno conspectu videbimus*, ut Augustinus dicit in XV de Trin. Ea vero cognitione qua cognoscunt res per species innatas, omnia illa simul possunt intelligere, quae una specie cognoscuntur; non autem illa quae diversis.",
+    "fr": "Il faut dire ceci : comme l’unité du mouvement réclame l’unité du but, semblablement l’unité de l’opération requiert l’unité de l’objet. Or certaines choses, par exemple le continu, l’étendue, peuvent être conçues comme multiples et comme unes. Quand on les conçoit comme multiples, chacune séparément, elles ne sont connues toutes ensemble, à l’aide d’une seule opération, ni par les sens ni par l’intelligence; quand on les conçoit comme unes, sous l’idée d’un tout, elles sont connues, soit par les sens soit par l’intelligence, à l’aide d’une seule opération, simultanément. C’est ainsi que notre esprit embrasse du même regard le sujet et l’attribut parce qu’ils sont les parties d’une seule proposition, et les deux termes d’une équation parce qu’ils constituent les éléments d’une seule comparaison. On voit donc que plusieurs choses ne peuvent être connues à la fois comme distinctes; mais qu’elles peuvent l’être toutes ensemble comme ne constituant qu’un seul objet intelligible. Or les objets sont intelligibles selon qu’ils sont représentés dans l’intelligence par leur similitude. Les anges connoissent donc par une seule espèce intelligible, qui est l’essence infinie, toutes les choses qu’ils découvrent dans le Verbe, ils les connoissent par conséquent toutes à la fois, simultanément; et nous-mêmes, quand nous habiterons la céleste patrie, nous jouirons de cette ineffable prérogative : « Nos pensées, dit saint Augustin, De Trin., XV, 16, ne seront plus mobiles, allant et venant d’une vérité à une autre; mais nous verrons simultanément, d’un seul coup d’œil, tous les objets de nos connoissances. » Quant aux choses que les anges découvrent dans leur essence, ils les connoissent toutes ensemble lorsqu’elles sont représentées par une seule espèce; mais ils les connoissent séparément, les unes après les autres, quand elles sont représentées par plusieurs espèces."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod intelligere multa ut unum, est quodammodo unum intelligere.",
+     "fr": "Je réponds aux arguments : 1° Connoître plusieurs choses comme n’en faisant qu’une, c’est en quelque sorte ne connoître qu’un seul objet."
+    },
+    {
+     "la": "Ad secundum dicendum quod intellectus formatur per intelligibilem speciem quam apud se habet. Et ideo sic potest una specie intelligibili multa simul intelligibilia intueri, sicut unum corpus per unam figuram potest simul multis corporibus assimilari.",
+     "fr": "2° L’intelligence est informée par l’espèce intelligible qu’elle renferme en elle-même. Rien n’empêche donc qu’elle ne connoisse plusieurs choses par une seule espèce; car cette espèce peut représenter plusieurs objets, tout comme le même corps peut ressembler par une seule figure à plusieurs corps."
+    },
+    {
+     "la": "Ad tertium dicendum sicut ad primum.",
+     "fr": "3° Il faut donner ici la même réponse qu’au premier argument."
+    }
+   ],
+   "pages": {
+    "fr": [
+     540,
+     542
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 58 a. 3",
+   "titre": {
+    "la": "Utrum Angelus cognoscat discurrendo",
+    "fr": "Les anges connoissent-ils les choses d’une manière discursive?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod Angelus cognoscat discurrendo. Discursus enim intellectus attenditur secundum hoc, quod unum per aliud cognoscitur. Sed Angeli cognoscunt unum per aliud, cognoscunt enim creaturas per verbum. Ergo intellectus Angeli cognoscit discurrendo.",
+     "fr": "Il paroît que les anges connoissent les choses d’une manière discursive. 1° Connoître d’une manière discursive, c’est connoître une chose par une autre. Or les anges connoissent une chose par une autre, puisqu’ils acquièrent la connoissance des créatures par le Verbe. Donc les anges connoissent d’une manière discursive."
+    },
+    {
+     "la": "Praeterea, quidquid potest virtus inferior, potest et virtus superior. Sed intellectus humanus potest syllogizare, et in effectibus causas cognoscere, secundum quae discursus attenditur. Ergo intellectus Angeli, qui superior est ordine naturae, multo magis hoc potest.",
+     "fr": "2° Ce que peut la vertu inférieure, la vertu supérieure le peut également. Or l’intelligence humaine peut connoître par le raisonnement et découvrir les causes dans les effets, ce qui constitue la connoissance discursive. Combien donc plus l’intelligence angélique ne le peut-elle pas, puisqu’elle est dans l’ordre de la nature supérieure à l’intelligence humaine?"
+    },
+    {
+     "la": "Praeterea, Isidorus dicit quod Daemones per experientiam multa cognoscunt. Sed experimentalis cognitio est discursiva, *ex multis enim memoriis fit unum experimentum, et ex multis experimentis fit unum universale*, ut dicitur in fine Poster., et in principio Metaphys. Ergo cognitio Angelorum est discursiva.",
+     "fr": "3° Isidore dit, De Summo Bono, I : « Les démons connoissent beaucoup de choses par l’expérience. » Or la connoissance expérimentale est discursive; car on lit dans le Philosophe, Part., II, text. ult. et Metaph., I, 1 : « Les aperçus généraux résultent des souvenirs. » Donc la connoissance des anges est discursive."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Dionysius dicit, VII cap. de Div. Nom., quod *Angeli non congregant divinam cognitionem a sermonibus diffusis, neque ab aliquo communi ad ista specialia simul aguntur*.",
+    "fr": "Mais saint Denis prononce cette parole, De div. Nom., VII : « Les anges n’acquièrent pas la connoissance par des raisonnements diffus, en déduisant les propositions particulières des principes généraux."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut saepius dictum est, Angeli illum gradum tenent in substantiis spiritualibus, quem corpora caelestia in substantiis corporeis, nam et caelestes mentes a Dionysio dicuntur. Est autem haec differentia inter caelestia et terrena corpora, quod corpora terrena per mutationem et motum adipiscuntur suam ultimam perfectionem, corpora vero caelestia statim, ex ipsa sua natura, suam ultimam perfectionem habent. Sic igitur et inferiores intellectus, scilicet hominum, per quendam motum et discursum intellectualis operationis perfectionem in cognitione veritatis adipiscuntur; dum scilicet ex uno cognito in aliud cognitum procedunt. Si autem statim in ipsa cognitione principii noti, inspicerent quasi notas omnes conclusiones consequentes, in eis discursus locum non haberet. Et hoc est in Angelis, quia statim in illis quae primo naturaliter cognoscunt, inspiciunt omnia quaecumque in eis cognosci possunt. Et ideo dicuntur intellectuales, quia etiam apud nos, ea quae statim naturaliter apprehenduntur, intelligi dicuntur; unde intellectus dicitur habitus primorum principiorum. Animae vero humanae, quae veritatis notitiam per quendam discursum acquirunt, rationales vocantur. Quod quidem contingit ex debilitate intellectualis luminis in eis. Si enim haberent plenitudinem intellectualis luminis, sicut Angeli, statim in primo aspectu principiorum totam virtutem eorum comprehenderent, intuendo quidquid ex eis syllogizari posset.",
+    "fr": "Il faut dire ceci : les anges occupent, parmi les substances spirituelles, le même rang que les corps célestes parmi les substances matérielles, et c’est pour cela que saint Denis leur donne le même qualificatif en les appelant esprits célestes. Or, tandis que les corps terrestres parviennent à leur dernière perfection par le changement et le mouvement, les corps célestes possèdent toute leur perfection dès le premier moment de leur existence, par le fait même de leur nature. Semblablement les intelligences inférieures, je veux dire les intelligences humaines acquièrent leur perfection dans la connoissance de la vérité par un certain mouvement, en discourant, c’est-à-dire en allant du connu à l’inconnu; car si elles connoissoient toutes les conclusions par cela même qu’elles connoissent les principes, qu’auroient-elles besoin de raisonner, de comparer, de procéder par voie d’induction dans la recherche du vrai? Aussi les anges n’ont-ils point recours à ces laborieuses opérations de notre faible intelligence : sitôt qu’ils ont reçu par la lumière naturelle les idées premières dont ils portent l’empreinte dans leur essence, ils découvrent immédiatement toutes les vérités qu’elles renferment. C’est pour cela qu’on les appelle intellectuels : car nous saisissons par intellection les choses que nous percevons de première vue, naturellement; et l’intelligence se constitue, pour ainsi dire, par les premiers principes. Mais comme l’ame humaine parvient à la connoissance de la vérité par le raisonnement, nous la disons raisonnable. Ce qualificatif, dont nous sommes si fiers, est le titre de notre foiblesse; car si nous avions la plénitude de la lumière intellectuelle, comme les anges, nous découvririons tout d’abord, au premier coup d’œil, toutes les vérités que renferment les principes, toutes les conséquences qu’on peut en déduire par le raisonnement."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod discursus quendam motum nominat. Omnis autem motus est de uno priori in aliud posterius. Unde discursiva cognitio attenditur secundum quod ex aliquo prius noto devenitur in cognitionem alterius posterius noti, quod prius erat ignotum. Si autem in uno inspecto simul aliud inspiciatur, sicut in speculo inspicitur simul imago rei et res; non est propter hoc cognitio discursiva. Et hoc modo cognoscunt Angeli res in verbo.",
+     "fr": "Je réponds aux arguments : 1° Discourir implique un certain mouvement. Or tout mouvement va d’un point à un autre, avec priorité et postériorité. Le procédé discursif part donc d’une vérité connue pour arriver, toujours avec priorité et postériorité, à la connoissance d’une vérité inconnue. Mais quand, en envisageant une chose, j’en perçois une autre simultanément; par exemple, quand je connois un objet en en voyant l’image dans un miroir, ma connoissance n’est pas discursive. Or les anges connoissent les choses dans le Verbe de cette façon."
+    },
+    {
+     "la": "Ad secundum dicendum quod Angeli syllogizare possunt, tanquam syllogismum cognoscentes; et in causis effectus vident, et in effectibus causas, non tamen ita quod cognitionem veritatis ignotae acquirant syllogizando ex causis in causata, et ex causatis in causas.",
+     "fr": "2° Les anges peuvent raisonner, car ils connoissent éminemment les lois du syllogisme; ils peuvent aussi voir les effets dans les causes et les causes dans les effets; mais toutes ces opérations, les raisonnements, les inductions, ne sauroient leur révéler aucune chose qu’ils ne connoissent déjà."
+    },
+    {
+     "la": "Ad tertium dicendum quod experientia in Angelis et Daemonibus dicitur secundum quandam similitudinem, prout scilicet cognoscunt sensibilia praesentia; tamen absque omni discursu.",
+     "fr": "3° Ni les anges ni les démons n’ont l’expérience dans le sens propre du mot; elle leur est attribuée figurément, parce qu’ils connoissent les choses sensibles; mais cette connoissance n’est pas discursive."
+    }
+   ],
+   "pages": {
+    "fr": [
+     543,
+     545
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 58 a. 4",
+   "titre": {
+    "la": "Utrum Angeli intelligant componendo et dividendo",
+    "fr": "Les anges connoissent-ils par la composition et la division des idées?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod Angeli intelligant componendo et dividendo. Ubi enim est multitudo intellectuum, ibi est compositio intellectuum, ut dicitur in III de anima. Sed in intellectu Angeli est multitudo intellectuum, cum per diversas species diversa intelligat, et non omnia simul. Ergo in intellectu Angeli est compositio et divisio.",
+     "fr": "Il paroît que les anges connoissent par la composition et la division des idées. 1° Où il y a multiplicité de concepts, là se trouve nécessairement composition et division d’idées, comme le dit le Philosophe. Or il y a multiplicité de concepts dans l’intelligence angélique, puisque les choses différentes y sont représentées par plusieurs espèces. Donc les anges connoissent par la composition et la division des idées."
+    },
+    {
+     "la": "Praeterea, plus distat negatio ab affirmatione, quam quaecumque duae naturae oppositae, quia prima distinctio est per affirmationem et negationem. Sed aliquas naturas distantes Angelus non cognoscit per unum, sed per diversas species, ut ex dictis patet. Ergo oportet quod affirmationem et negationem cognoscat per diversa. Et ita videtur quod Angelus intelligat componendo et dividendo.",
+     "fr": "2° La négation est plus éloignée de l’affirmation que toutes les choses ne le sont les unes des autres, car la première distinction des choses repose sur l’affirmation et la négation. Or il y a des choses que les anges ne conçoivent pas, comme nous l’avons vu, par une seule espèce, mais par plusieurs. Donc ils conçoivent aussi l’affirmation et la négation par plusieurs concepts; donc ils connoissent par la composition et la division des idées."
+    },
+    {
+     "la": "Praeterea, locutio est signum intellectus. Sed Angeli hominibus loquentes, proferunt affirmativas et negativas enuntiationes, quae sunt signa compositionis et divisionis in intellectu; ut ex multis locis sacrae Scripturae apparet. Ergo videtur quod Angelus intelligat componendo et dividendo.",
+     "fr": "3° Le langage est le signe de la conception. Or les anges, parlant aux hommes, ont souvent énoncé, comme on le voit dans l’Ecriture, des propositions affirmatives ou négatives. Donc ils connoissent par la composition et la division des idées."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Dionysius dicit, VII cap. de Div. Nom., quod *virtus intellectualis Angelorum resplendet conspicaci divinorum intellectuum simplicitate*. Sed simplex intelligentia est sine compositione et divisione, ut dicitur in III de anima. Ergo Angelus intelligit sine compositione et divisione.",
+    "fr": "Mais saint Denis dit, De div. Nom., VII : « Les anges se distinguent par la simplicité de leurs sublimes connoissances. » Or la simplicité des connoissances exclut la composition et la division des idées. Donc les anges ne connoissent point par cette double opération intellectuelle."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut in intellectu ratiocinante comparatur conclusio ad principium, ita in intellectu componente et dividente comparatur praedicatum ad subiectum. Si enim intellectus statim in ipso principio videret conclusionis veritatem, nunquam intelligeret discurrendo vel ratiocinando. Similiter si intellectus statim in apprehensione quidditatis subiecti, haberet notitiam de omnibus quae possunt attribui subiecto vel removeri ab eo, nunquam intelligeret componendo et dividendo, sed solum intelligendo quod quid est. Sic igitur patet quod ex eodem provenit quod intellectus noster intelligit discurrendo, et componendo et dividendo, ex hoc scilicet, quod non statim in prima apprehensione alicuius primi apprehensi, potest inspicere quidquid in eo virtute continetur. Quod contingit ex debilitate luminis intellectualis in nobis, sicut dictum est. Unde cum in Angelo sit lumen intellectuale perfectum, cum sit speculum purum et clarissimum, ut dicit Dionysius, IV cap. de Div. Nom.; relinquitur quod Angelus, sicut non intelligit ratiocinando, ita non intelligit componendo et dividendo. Nihilominus tamen compositionem et divisionem enuntiationum intelligit, sicut et ratiocinationem syllogismorum, intelligit enim composita simpliciter, et mobilia immobiliter, et materialia immaterialiter.",
+    "fr": "Il faut dire ceci : comme l’intelligence met la conséquence en regard du principe dans le raisonnement, de même elle établit une sorte de parallèle entre l’attribut et le sujet dans la composition et la division des idées, dans le jugement. Car si notre esprit voyoit tout d’abord la vérité de la conséquence dans le principe, nous ne chercherions point à la découvrir par le procédé discursif, à l’aide du raisonnement; et si nous percevions du premier coup d’œil, en concevant l’essence du sujet, tous les attributs qui lui conviennent ou lui répugnent, nous ne nous efforcerions pas de les surprendre à la lumière du jugement, par la composition et la division des idées. D’où vient-il donc que nous appelons à notre aide ces deux sortes d’opérations intellectuelles, le raisonnement et le jugement? Cela vient d’une seule cause, de ce que nous parvenons à la connoissance par la méthode discursive et par la combinaison des idées, de ce que nous ne découvrons pas tout d’un coup, dans nos premières perceptions, toutes les verités qu’elles renferment; cela vient en un mot, comme nous l’avons dit ailleurs, de la faiblesse de la lumière qui éclaire notre esprit. Eh bien, la lumière intellectuelle est parfaite dans les anges; elle forme en eux, comme le dit l’Aréopagite, « un miroir pur et limpide : » ils ne connoissent donc point à l’aide du jugement, pas plus que par le raisonnement. Cependant, comme nous avons vu qu’ils comprennent l’art du syllogisme, de même ils saisissent parfaitement le mécanisme des propositions affirmatives ou négatives; car ils conçoivent les choses composées sans composition, les choses mobiles sans mobilité et les choses matérielles sans matière."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod non qualiscumque multitudo intellectuum compositionem causat, sed multitudo illorum intellectuum quorum unum attribuitur alteri, vel removetur ab altero. Angelus autem, intelligendo quidditatem alicuius rei, simul intelligit quidquid ei attribui potest vel removeri ab ea. Unde intelligendo quod quid est, intelligit quidquid nos intelligere possumus et componendo et dividendo, per unum suum simplicem intellectum.",
+     "fr": "Je réponds aux arguments : 1° Pour qu’il y ait composition ou division d’idées, il ne suffit pas que l’esprit renferme plusieurs concepts, mais il faut qu’il les compare pour les affirmer ou pour les nier les uns des autres. Or les anges découvrent immédiatement, en concevant l’essence des choses, tout ce qui doit en être affirmé ou nié : ils connoissent donc, dans la nature des objets, par une intellection pure et simple, tout ce que nous pouvons connoître par la composition et la division des idées."
+    },
+    {
+     "la": "Ad secundum dicendum quod diversae quidditates rerum minus differunt, quantum ad rationem existendi, quam affirmatio et negatio. Tamen quantum ad rationem cognoscendi, affirmatio et negatio magis conveniunt, quia statim per hoc quod cognoscitur veritas affirmationis, cognoscitur falsitas negationis oppositae.",
+     "fr": "2° Les choses opposées diffèrent moins les unes des autres, sous le rapport de l’être, que l’affirmation et la négation; mais la négation et l’affirmation se rapprochent davantage sous le point de vue de la perception, relativement à la connoissance; car dès que l’on connoît la vérité de l’affirmation, l’on connoît par cela même la fausseté de la négation."
+    },
+    {
+     "la": "Ad tertium dicendum quod hoc quod Angeli loquuntur enuntiationes affirmativas et negativas, manifestat quod Angeli cognoscunt compositionem et divisionem, non autem quod cognoscant componendo et dividendo, sed simpliciter cognoscendo quod quid est.",
+     "fr": "3° Si les anges énoncent des propositions affirmatives et des propositions négatives, qu’est-ce que cela prouve? Une seule chose : qu’ils connoissent la composition et la division des idées, mais non qu’ils connoissent par cette double opération de notre foible intelligence; car ils perçoivent les rapports des choses en percevant leur nature."
+    }
+   ],
+   "pages": {
+    "fr": [
+     546,
+     548
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 58 a. 5",
+   "titre": {
+    "la": "Utrum in intellectu Angeli possit esse falsitas",
+    "fr": "Les anges sont-ils sujets à l’erreur dans leur connoissance?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod in intellectu Angeli possit esse falsitas. Protervitas enim ad falsitatem pertinet. Sed in Daemonibus est phantasia proterva, ut dicit Dionysius, IV cap. de Div. Nom. Ergo videtur quod in Angelorum intellectu possit esse falsitas.",
+     "fr": "Il paroît que les anges sont sujets à l’erreur dans leur connoissance. 1° La dépravation intellectuelle ou morale trouve sa cause dans l’erreur et dans la fausseté. Or saint Denis dit, De div. Nom. IV : « Les démons ont l’imagination dépravée. » Donc les anges sont sujets à l’erreur."
+    },
+    {
+     "la": "Praeterea, nescientia est causa falsae aestimationis. Sed in Angelis potest esse nescientia, ut Dionysius dicit, VI cap. Eccles. Hier. Ergo videtur quod in eis possit esse falsitas.",
+     "fr": "2° L’ignorance porte de faux jugements. Or « les anges peuvent être dans l’ignorance, » comme l’enseigne encore le même Aréopagite. Donc les anges peuvent tomber dans l’erreur."
+    },
+    {
+     "la": "Praeterea, omne quod cadit a veritate sapientiae, et habet rationem depravatam, habet falsitatem vel errorem in suo intellectu. Sed hoc Dionysius dicit de Daemonibus, VII cap. de Div. Nom. Ergo videtur quod in intellectu Angelorum possit esse falsitas.",
+     "fr": "3° L’être qui s’écarte de la vérité de la sagesse et déprave sa raison, a l’erreur et la fausseté dans l’intelligence. Or saint Denis attribue au démons ce double égarement. Donc les anges sont sujets à l’erreur."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, philosophus dicit, III de anima, quod *intellectus semper verus est*. Augustinus etiam dicit, in libro octoginta trium quaest., quod *nihil intelligitur nisi verum*. Sed Angeli non cognoscunt aliquid nisi intelligendo. Ergo in Angeli cognitione non potest esse deceptio et falsitas.",
+    "fr": "Mais le Philosophe dit, De anima, III : « L’erreur ne se trouve jamais dans la perception; » et saint Augustin, quæst., LXXXIII, 54 : « On ne peut percevoir que le vrai. » Or les anges n’ont que la perception : donc ils ne sont point sujets à l’erreur dans leur connoissance."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod huius quaestionis veritas aliquatenus ex praemissa dependet. Dictum est enim quod Angelus non intelligit componendo et dividendo, sed intelligendo quod quid est. Intellectus autem circa quod quid est semper verus est, sicut et sensus circa proprium obiectum, ut dicitur in III de anima. Sed per accidens in nobis accidit deceptio et falsitas intelligendo quod quid est, scilicet secundum rationem alicuius compositionis, vel cum definitionem unius rei accipimus ut definitionem alterius; vel cum partes definitionis sibi non cohaerent, sicut si accipiatur pro definitione alicuius rei, animal quadrupes volatile (nullum enim animal tale est); et hoc quidem accidit in compositis, quorum definitio ex diversis sumitur, quorum unum est materiale ad aliud. Sed intelligendo quidditates simplices, ut dicitur in IX Metaphys., non est falsitas, quia vel totaliter non attinguntur, et nihil intelligimus de eis; vel cognoscuntur ut sunt. Sic igitur per se non potest esse falsitas aut error aut deceptio in intellectu alicuius Angeli; sed per accidens contingit. Alio tamen modo quam in nobis. Nam nos componendo et dividendo quandoque ad intellectum quidditatis pervenimus, sicut cum dividendo vel demonstrando definitionem investigamus. Quod quidem in Angelis non contingit; sed per quod quid est rei cognoscunt omnes enuntiationes ad illam rem pertinentes. Manifestum est autem quod quidditas rei potest esse principium cognoscendi respectu eorum quae naturaliter conveniunt rei vel ab ea removentur, non autem eorum quae a supernaturali Dei ordinatione dependent. Angeli igitur boni, habentes rectam voluntatem, per cognitionem quidditatis rei non iudicant de his quae naturaliter ad rem pertinent, nisi salva ordinatione divina. Unde in eis non potest esse falsitas aut error. Daemones vero, per voluntatem perversam subducentes intellectum a divina sapientia, absolute interdum de rebus iudicant secundum naturalem conditionem. Et in his quae naturaliter ad rem pertinent, non decipiuntur. Sed decipi possunt quantum ad ea quae supernaturalia sunt, sicut si considerans hominem mortuum, iudicet eum non resurrecturum; et si videns hominem Christum, iudicet eum non esse Deum.",
+    "fr": "Il faut dire ceci : la question présente trouve sa solution dans les principes établis jusqu’ici. Nous avons montré que les anges ne parviennent point à la connoissance par la composition et la division des idées, mais par la perception de l’essence des choses. Or l’intelligence ne se trompe jamais, comme le remarque le Philosophe, dans la perception des essences, pas plus que les sens dans la perception de leur objet propre; mais elle peut se tromper d’une manière accidentelle, à raison de la composition des idées, dans les jugements qu’elle porte sur les essences, soit en confondant les définitions d’objets différents, soit en faisant entrer dans la définition d’un seul objet des termes incompatibles, comme si nous définissions tel ou tel animal, par exemple, un quadrupède volant. Ces sortes d’erreurs surprennent l’esprit dans les choses composées, lorsque les définitions comprennent des éléments divers, dont les uns forment le sujet matériel des autres; mais dans le domaine des essences simples, la surprise n’est pas possible, toujours d’après la doctrine du Stagyrite : car ou l’on ne conçoit rien, ou l’on conçoit l’essence tout entière et partant telle qu’elle est. En conséquence l’erreur, la fausseté, la déception ne peuvent d’elles-mêmes écarter l’ange de la vérité; mais elles peuvent le tromper par accident, toutefois d’une autre manière que l’homme. Souvent nous découvrons les essences à l’aide de la combinaison des idées, ce qui arrive toutes les fois que nous trouvons les définitions par le jugement ou par le raisonnement. Les anges ne font rien de semblable : ils perçoivent dans les essences toutes les énonciations qui les concernent. Mais si les essences font connoître tous les attributs que les choses appellent ou repoussent naturellement, elles ne révèlent pas les qualificatifs qui peuvent s’y rattacher par l’ordonnance surnaturelle de Dieu. Aussi les bons anges, droits dans la volonté, ne jugent-ils point par les essences, de ce qui concerne les choses surnaturellement, sans tenir compte des décrets suprêmes, si bien qu’ils ne se trompent jamais dans cette matière. Mais les démons, pervertis dans la volonté, séparent leur intelligence de la sagesse divine et jugent des choses uniquement selon leur condition naturelle. En cela les esprits de malice, toujours en possession de leur vaste intelligence, ne se trompent point sur les propriétés naturelles des choses; mais ils peuvent tomber dans l’erreur à l’égard des faits, des mystères qui s’y rattachent dans l’ordre surnaturel : ainsi, en voyant un mort, ils jugeront qu’il ne renaîtra point à la vie; en considérant le Verbe revêtu de notre chair, ils prononceront qu’il n’est pas le Fils de Dieu."
+   },
+   "reponses": [
+    {
+     "la": "Et per hoc patet responsio ad ea quae utrinque obiiciuntur. Nam protervitas Daemonum est secundum quod non subduntur divinae sapientiae. Nescientia autem est in Angelis, non respectu naturalium cognoscibilium, sed supernaturalium. Patet etiam quod intellectus eius quod quid est semper est verus, nisi per accidens, secundum quod indebite ordinatur ad aliquam compositionem vel divisionem.",
+     "fr": "Ces principes renferment la réponse aux objections tirées de la condition des anges fidèles et de celle des anges prévaricateurs. D’abord le déréglement, la perversion des démons consistent en ce qu’ils ne soient point soumis à la sagesse divine. Ensuite les bons anges sont dans l’ignorance à l’égard des choses surnaturelles, mais non relativement aux choses naturelles. Il est clair, au surplus, que l’intelligence ne peut se tromper dans la perception des essences, si ce n’est d’une manière accidentelle, lorsqu’elle s’immisce illégalement dans la composition et la division des idées."
+    }
+   ],
+   "pages": {
+    "fr": [
+     549,
+     552
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 58 a. 6",
+   "titre": {
+    "la": "Utrum in Angelis sit cognitio matutina et vespertina",
+    "fr": "Les anges ont-ils la connoissance matutinale et la connoissance vespertinale?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod in Angelis non sit vespertina neque matutina cognitio. Vespere enim et mane admixtionem tenebrarum habent. Sed in cognitione Angeli non est aliqua tenebrositas; cum non sit ibi error vel falsitas. Ergo cognitio Angeli non debet dici matutina vel vespertina.",
+     "fr": "Il paroît que les anges n’ont pas la connoissance matutinale et la connoissance vespertinale. 1° Le soir et le matin mêlent le jour aux ténèbres. Or la connoissance des anges n’a pas de ténèbres, parce qu’elle ne renferme ni l’erreur ni la fausseté. Donc on ne peut admettre, dans les anges, la connoissance matutinale et la connoissance vespertinale."
+    },
+    {
+     "la": "Praeterea, inter vespere et mane cadit nox; et inter mane et vespere cadit meridies. Si igitur in Angelis cadit cognitio matutina et vespertina, pari ratione videtur quod in eis debeat esse meridiana et nocturna cognitio.",
+     "fr": "2° La nuit est entre le soir et le matin, et le jour entre le matin et le soir. Si donc on accorde aux anges la connoissance matutinale et la vespertinale, il faut leur attribuer aussi la connoissance diurne et la nocturne."
+    },
+    {
+     "la": "Praeterea, cognitio distinguitur secundum differentiam cognitorum, unde in III de anima dicit philosophus quod *scientiae secantur quemadmodum et res*. Triplex autem est esse rerum, scilicet in verbo, in propria natura, et in intelligentia angelica, ut Augustinus dicit, II super Gen. ad Litt. Ergo, si ponatur cognitio matutina in Angelis et vespertina, propter esse rerum in verbo et in propria natura; debet etiam in eis poni tertia cognitio, propter esse rerum in intelligentia angelica.",
+     "fr": "3° La connoissance se distingue d’après son objet; d’où le Philosophe dit, De anima, III : « On divise les sciences comme on divise les choses. » Or les choses existent, ainsi que l’enseigne l’évêque d’Hippone, ou dans le Verbe, ou dans leur propre nature, ou dans l’intelligence angélique. Si donc l’on accorde aux esprits célestes la connoissance du matin et celle du soir, parce que les choses existent dans le Verbe et dans leur propre nature, il faut leur accorder une troisième connoissance, parce que les choses existent dans l’intelligence angélique."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus, IV super Gen. ad Litt., et XI de Civ. Dei, distinguit cognitionem Angelorum per matutinam et vespertinam.",
+    "fr": "Mais saint Augustin, Super Gen. ad lit., IV, 22, et De civ. Dei, XI, 7, distingue dans les anges la connoissance matutinale et la connoissance vespertinale."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod hoc quod dicitur de cognitione matutina et vespertina in Angelis, introductum est ab Augustino, qui sex dies in quibus Deus legitur fecisse cuncta, Gen. I, intelligi vult non hos usitatos dies qui solis circuitu peraguntur, cum sol quarto die factus legatur; sed unum diem, scilicet cognitionem angelicam sex rerum generibus praesentatam. Sicut autem in die consueto mane est principium diei, vespere autem terminus, ita cognitio ipsius primordialis esse rerum, dicitur cognitio matutina, et haec est secundum quod res sunt in verbo. Cognitio autem ipsius esse rei creatae secundum quod in propria natura consistit, dicitur cognitio vespertina, nam esse rerum fluit a verbo sicut a quodam primordiali principio, et hic effluxus terminatur ad esse rerum quod in propria natura habent.",
+    "fr": "Il faut dire ceci : la distinction qui assigne dans les anges la connoissance matutinale et la connoissance vespertinale, a pour auteur saint Augustin. Par les six jours de la création, cet illustre docteur n’entend pas des jours ordinaires, semblables à ceux que le soleil mesure dans sa course, car cet astre a été fait dans le quatrième; il voit dans les six jours genésiaques l’expression figurée de la connoissance angélique s’appliquant aux six ordres des choses qui forment le monde. Et comme le matin est le commencement et le soir la fin du jour ordinaire, le grand pontife appelle matutinale la connoissance qui voit les choses dans leur être primordial, comme elles sont dans le Verbe; puis il donne le nom de vespertinale à la connoissance qui perçoit les choses dans leur être créé, telles qu’elles sont dans leur nature; car les choses ont procédé du Verbe comme de leur premier principe, puis elles ont trouvé le terme de leur procession dans elles-mêmes."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod vespere et mane non accipiuntur in cognitione angelica secundum similitudinem ad admixtionem tenebrarum; sed secundum similitudinem principii et termini. Vel dicendum quod nihil prohibet, ut dicit Augustinus IV super Gen. ad Litt., aliquid in comparatione ad unum dici lux, et in comparatione ad aliud dici tenebra. Sicut vita fidelium et iustorum, in comparatione ad impios, dicitur lux, secundum illud Ephes. V, *fuistis aliquando tenebrae, nunc autem lux in domino*; quae tamen vita fidelium, in comparatione ad vitam gloriae, tenebrosa dicitur, secundum illud II Petri I, *habetis propheticum sermonem, cui bene facitis attendentes quasi lucernae lucenti in caliginoso loco*. Sic igitur cognitio Angeli qua cognoscit res in propria natura, dies est per comparationem ad ignorantiam vel errorem, sed obscura est per comparationem ad visionem verbi.",
+     "fr": "Je réponds aux arguments : 1° Ce n’est point l’idée de lumière jointe aux ténèbres, mais l’idée de principe et de terme qui a fait donner à la connoissance angélique, par similitude, la dénomination de matutinale et de vespertinale. D’ailleurs une chose peut être tout à la fois, comme le remarque saint Augustin, lumière et ténèbres comparativement : ainsi la vie du fidèle et du juste est lumière relativement à la vie de l’impie, mais elle est ténèbres relativement à la vie de la gloire : elle est lumière relativement à la vie de l’impie, selon cette parole, Ephés., V, 8 : « Autrefois vous étiez ténèbres, et maintenant vous êtes lumière dans le Seigneur; » elle est ténèbres relativement à la vie de la gloire, d’après ce texte, II. Pierre, I, 19 : « Vous avez la parole des prophètes, à laquelle vous faites bien d’être attentifs, comme à une lampe qui luit dans un lieu obscur. » Ainsi quand l’ange perçoit les choses dans leur propre nature, sa connoissance est jour vis-à-vis de l’ignorance et de l’erreur, mais elle est obscure à l’égard de la vision dans le Verbe."
+    },
+    {
+     "la": "Ad secundum dicendum quod matutina et vespertina cognitio ad diem pertinet, idest ad Angelos illuminatos, qui sunt distincti a tenebris, idest a malis Angelis. Angeli autem boni, cognoscentes creaturam, non in ea figuntur, quod esset tenebrescere et noctem fieri; sed hoc ipsum referunt ad laudem Dei, in quo sicut in principio omnia cognoscunt. Et ideo post vesperam non ponitur nox, sed mane, ita quod mane sit finis praecedentis diei et principium sequentis, inquantum Angeli cognitionem praecedentis operis ad laudem Dei referunt. Meridies autem sub nomine diei comprehenditur, quasi medium inter duo extrema. Vel potest meridies referri ad cognitionem ipsius Dei, qui non habet principium nec finem.",
+     "fr": "2° La connoissance matutinale et la connoissance vespertinale appartiennent au jour, c’est-à-dire aux anges illuminés; car les esprits célestes sont séparés des ténèbres, je veux dire des esprits de l’abîme. Et quand ils connoissent les créatures, les anges fidèles ne s’arrêtent pas dans cette connoissance (autrement ils tomberoient dans les ténèbres et dans la nuit); mais ils la rapportent à la gloire de Dieu, qui en est le principe. Le soir n’est donc pas suivi dans leur intelligence de la nuit, mais du matin; le matin donc est pour eux la fin du jour précédent et le commencement du suivant, puisqu’ils rapportent à Dieu, comme nous venons de le dire, la perception de chacune de ses œuvres : ainsi, dans eux, point de connoissance nocturne. Quant au midi, la Genèse ne le nomme point en propres termes; mais elle le comprend dans le jour, qui touche au soir et au matin, si bien que la connoissance diurne se résout dans la connoissance matutinale ou vespertinale. On pourroit dire aussi que le midi se rapporte à la connoissance de Dieu même, connoissance qui n’a ni principe ni terme."
+    },
+    {
+     "la": "Ad tertium dicendum quod etiam ipsi Angeli creaturae sunt. Unde esse rerum in intelligentia angelica comprehenditur sub vespertina cognitione, sicut et esse rerum in propria natura.",
+     "fr": "3° L’ange est créature lui-même. Qu’il conçoive donc les choses soit comme existantes dans son intelligence, soit comme existantes dans leur être, il les conçoit toujours dans la créature, et sa connoissance dès lors est du soir."
+    }
+   ],
+   "pages": {
+    "fr": [
+     552,
+     555
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 58 a. 7",
+   "titre": {
+    "la": "Utrum una sit cognitio matutina et vespertina",
+    "fr": "La connoissance matutinale et la connoissance vespertinale sont-elles une seule et même chose?"
+   },
+   "objections": [
+    {
+     "la": "Ad septimum sic proceditur. Videtur quod una sit cognitio vespertina et matutina. Dicitur enim Gen. I, *factum est vespere et mane dies unus*. Sed per diem intelligitur cognitio angelica, ut Augustinus dicit. Ergo una et eadem est cognitio in Angelis matutina et vespertina.",
+     "fr": "Il paroît que la connoissance matutinale et la connoissance verpertinale sont une seule et même chose. 1° Il est écrit, Gen., I, 5 : « Du soir et du matin se fit un jour. » Or le mot jour désigne, dans ce passage, la connoissance angélique, comme l’enseigne saint Augustin. Donc la connoissance matutinale et la connoissance vespertinale sont une."
+    },
+    {
+     "la": "Praeterea, impossibile est unam potentiam simul duas operationes habere. Sed Angeli semper sunt in actu cognitionis matutinae, quia semper vident Deum et res in Deo, secundum illud Matth. XVIII, *Angeli eorum semper vident faciem patris mei* etc. Ergo, si cognitio vespertina esset alia a matutina, nullo modo Angelus posset esse in actu cognitionis vespertinae.",
+     "fr": "2° La même faculté ne peut avoir dans le même temps deux opérations. Or les anges ont toujours la connoissance matutinale; car ils voient toujours Dieu et les choses en Dieu, conformément à cette parole, Matth., XVIII, 10 : « Les anges voient toujours la face de mon Père qui est dans les cieux. » Si donc la connoissance vespertinale ne différoit pas de la connoissance matutinale, les anges ne pourroient l’avoir."
+    },
+    {
+     "la": "Praeterea, apostolus dicit, I Cor. XIII, *cum venerit quod perfectum est, evacuabitur quod ex parte est*. Sed si cognitio vespertina sit alia a matutina, comparatur ad ipsam sicut imperfectum ad perfectum. Ergo non poterit simul vespertina cognitio esse cum matutina.",
+     "fr": "3° L’Apôtre dit, I. Cor., XIII, 10 : « Quand viendra ce qui est parfait, ce qui n’est qu’en partie s’évanouira. » Or si la connoissance vespertinale différoit de la connoissance matutinale, elle lui seroit ce que la chose imparfaite est à la chose parfaite. Donc la connoissance vespertinale ne pourroit exister, dans les anges, avec la connoissance matutinale."
+    }
+   ],
+   "sed_contra": {
+    "la": "In contrarium est quod dicit Augustinus, IV super Gen. ad Litt., *quod multum interest inter cognitionem rei cuiuscumque in verbo Dei, et cognitionem eius in natura eius, ut illud merito pertineat ad diem, hoc ad vesperam*.",
+    "fr": "Mais nous lisons dans saint Augustin, Super Gen. ad lit., IV, 23 : « Il y a une grande différence entre connoître une chose dans le Verbe et la connoître dans sa nature; l’un appartient au jour, et l’autre à la nuit. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut dictum est, cognitio vespertina dicitur, qua Angeli cognoscunt res in propria natura. Quod non potest ita intelligi quasi ex propria rerum natura cognitionem accipiant, ut haec praepositio in indicet habitudinem principii, quia non accipiunt Angeli cognitionem a rebus, ut supra habitum est. Relinquitur igitur quod hoc quod dicitur in propria natura, accipiatur secundum rationem cogniti, secundum quod subest cognitioni; ut scilicet cognitio vespertina in Angelis dicatur secundum quod cognoscunt esse rerum quod habent res in propria natura. Quod quidem per duplex medium cognoscunt, scilicet per species innatas, et per rationes rerum in verbo existentes. Non enim, videndo verbum, cognoscunt solum illud esse rerum quod habent in verbo; sed illud esse quod habent in propria natura; sicut Deus per hoc quod videt se, cognoscit esse rerum quod habent in propria natura. Si ergo dicatur cognitio vespertina secundum quod cognoscunt esse rerum quod habent in propria natura, videndo verbum; sic una et eadem secundum essentiam est cognitio vespertina et matutina, differens solum secundum cognita. Si vero cognitio vespertina dicatur secundum quod Angeli cognoscunt esse rerum quod habent in propria natura, per formas innatas; sic alia est cognitio vespertina et matutina. Et ita videtur intelligere Augustinus, cum unam ponat imperfectam respectu alterius.",
+    "fr": "Il faut dire ceci : la connoissance vespertinale est celle par laquelle l’ange perçoit les choses dans leur propre nature. Remarquez les termes, s’il vous plaît : nous n’avons point dit par leur propre nature, ne voulant pas mettre le principe de la connoissance dans l’objet, car les esprits célestes ne la reçoivent pas des choses, comme on l’a vu précédemment; nous avons dit dans leur propre nature, pour indiquer que le terme de la connoissance est dans l’objet. Qu’est-ce donc que la connoissance vespertinale? C’est la perception de l’être que les choses ont dans leur propre nature. Or les anges ont deux moyens pour obtenir cette perception : les espèces innées gravées dans leur substance, et les types représentant les choses dans le Verbe. Car, en voyant le Verbe, ils conçoivent non-seulement l’être que les choses ont dans la Sagesse infinie, mais encore celui qu’elles ont dans leur propre nature; tout comme Dieu, en contemplant son essence, les voit telles qu’elles sont en elles-mêmes. Quand donc les anges connoissent par la vision du Verbe l’être que les choses ont dans leur propre nature, la connoissance vespertinale est essentiellement la même chose que la connoissance matutinale, seulement elle en diffère par son objet; mais quand les intelligences supérieures connoissent par les formes innées l’être que les choses ont pareillement dans elles-mêmes, la connoissance vespertinale se distingue et dans son essence et dans son objet de la connoissance matutinale. C’est là ce qu’entend saint Augustin, quand il dit que l’une est imparfaite à l’égard de l’autre."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, sicut numerus sex dierum, secundum intellectum Augustini, accipitur secundum sex genera rerum quae cognoscuntur ab Angelis; ita unitas diei accipitur secundum unitatem rei cognitae, quae tamen diversis cognitionibus cognosci potest.",
+     "fr": "Je réponds aux arguments : 1° Comme les six jours expriment, d’après saint Augustin, les six œuvres connues par les anges, de même un jour désigne un de ses ouvrages, qui peut être connu par les espèces innées ou par le Verbe, c’est-à-dire par la connoissance vespertinale ou par la connoissance matutinale."
+    },
+    {
+     "la": "Ad secundum dicendum quod duae operationes possunt simul esse unius potentiae, quarum una ad aliam refertur; ut patet cum voluntas simul vult et finem et ea quae sunt ad finem, et intellectus simul intelligit principia et conclusiones per principia, quando iam scientiam acquisivit. Cognitio autem vespertina in Angelis refertur ad matutinam, ut Augustinus dicit. Unde nihil prohibet utramque simul esse in Angelis.",
+     "fr": "2° Quand deux opérations se rapportent l’une à l’autre, elles peuvent être produites en même temps par la même faculté : ainsi la volonté veut simultanément la fin et les moyens; ainsi l’intelligence, éclairée par la science, connoît à la fois le principe et la conséquence. Eh bien, la connoissance vespertinale se rapporte à la connoissance matutinale, comme l’explique saint Augustin : l’ange peut donc les avoir en même temps l’une et l’autre."
+    },
+    {
+     "la": "Ad tertium dicendum quod, veniente perfecto, evacuatur imperfectum quod ei opponitur, sicut fides, quae est eorum quae non videntur, evacuatur visione veniente. Sed imperfectio vespertinae cognitionis non opponitur perfectioni matutinae. Quod enim cognoscatur aliquid in seipso, non est oppositum ei quod cognoscatur in sua causa. Nec iterum quod aliquid cognoscatur per duo media, quorum unum est perfectius et aliud imperfectius, aliquid repugnans habet, sicut ad eandem conclusionem habere possumus et medium demonstrativum et dialecticum. Et similiter eadem res potest sciri ab Angelo per verbum increatum, et per speciem innatam.",
+     "fr": "3° La chose imparfaite disparoît en présence de la chose parfaite, quand elle lui est opposée : ainsi la foi, qui a pour objet les choses invisibles, s’évanouit devant la vision. Or l’imperfection de la connoissance vespertinale n’est point opposée à la perfection de la connoissance matutinale; car quelle opposition y a-t-il à connoître une chose en elle-même et dans sa cause? On peut même la connoître par deux moyens dont l’un est plus parfait que l’autre; et, de fait, ne découvrons-nous pas souvent la conséquence par la voie démonstrative et par le procédé dialectique? Après cela, nous le demandons, pourquoi les anges ne pourroient-ils pas connoître la même chose par le Verbe et par les espèces innées?"
+    }
+   ],
+   "pages": {
+    "fr": [
+     555,
+     558
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   536,
+   558
+  ]
+ },
+ "revision": 1
+}

@@ -1,0 +1,191 @@
+{
+ "ref": "Iª q. 56",
+ "partie": "Ia",
+ "question": 56,
+ "titre": {
+  "la": "De cognitione Angelorum ex parte rerum immaterialium",
+  "fr": "De la connoissance des anges relativement aux choses immatérielles."
+ },
+ "prooemium": {
+  "la": "Deinde quaeritur de cognitione Angelorum ex parte rerum quas cognoscunt. Et primo, de cognitione rerum immaterialium; secundo, de cognitione rerum materialium. Circa primum quaeruntur tria. Primo, utrum Angelus cognoscat seipsum. Secundo, utrum unus cognoscat alium. Tertio, utrum Angelus per sua naturalia cognoscat Deum.",
+  "fr": "Après cela, nous devons considérer la connoissance des anges dans son objet, d’abord relativement aux choses immatérielles, ensuite relativement aux choses matérielles.\n\nOn demande trois choses sur le premier point : 1° Les anges se connoissent-ils eux-mêmes? 2° Se connoissent-ils les uns les autres? 3° Connoissent-ils Dieu par leurs facultés naturelles?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 56 a. 1",
+   "titre": {
+    "la": "Utrum Angelus cognoscat seipsum",
+    "fr": "Les anges se connoissent-ils eux-mêmes?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod Angelus seipsum non cognoscat. Dicit enim Dionysius, VI cap. Angel. Hier., quod Angeli ignorant proprias virtutes. Cognita autem substantia, cognoscitur virtus. Ergo Angelus non cognoscit suam essentiam.",
+     "fr": "Il paroît que les anges ne se connoissent pas eux-mêmes. 1° L’Aréopagite dit, Cœl. Hier., VI, 4 : « Les anges ignorent leurs propriétés. » Or on ne peut connoître la substance sans en connoître les propriétés : donc les anges ne connoissent pas leur substance."
+    },
+    {
+     "la": "Praeterea, Angelus est quaedam substantia singularis, alioquin non ageret, cum actus sint singularium subsistentium. Sed nullum singulare est intelligibile. Ergo non potest intelligi. Et ita, cum Angelo non adsit nisi intellectiva cognitio, non poterit aliquis Angelus cognoscere seipsum.",
+     "fr": "2° L’ange est une substance individuelle; autrement il ne pourroit agir, puisque l’acte est le propre des êtres existant individuellement en eux-mêmes. Or les choses individuelles, n’étant point intelligibles, ne peuvent être connues par l’intellection. Puis donc que les anges ont seulement la connoissance intellectuelle, ils ne peuvent se connoître."
+    },
+    {
+     "la": "Praeterea, intellectus movetur ab intelligibili, quia intelligere est quoddam pati, ut dicitur in III de anima. Sed nihil movetur aut patitur a seipso; ut in rebus corporalibus apparet. Ergo Angelus non potest intelligere seipsum.",
+     "fr": "3° L’intelligence est mue par l’objet intelligible; car connoître c’est en quelque sorte subir une action, suivant la remarque du Philosophe. Or rien ne se meut soi-même, rien ne subit sa propre action, comme on le voit dans les choses corporelles. Donc les anges ne peuvent se connoître eux-mêmes."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, II super Gen. ad Litt., quod *Angelus in ipsa sua conformatione, hoc est illustratione veritatis, cognovit seipsum*.",
+    "fr": "Mais saint Augustin dit, Super Gen. ad lit., II, 8 : « L’ange se connoît lui-même dans sa confirmation, c’est-à-dire dans la lumière de la vérité. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut ex supra dictis patet, obiectum aliter se habet in actione quae manet in agente, et in actione quae transit in aliquid exterius. Nam in actione quae transit in aliquid exterius, obiectum sive materia in quam transit actus, est separata ab agente, sicut calefactum a calefaciente, et aedificatum ab aedificante. Sed in actione quae manet in agente, oportet ad hoc quod procedat actio, quod obiectum uniatur agenti, sicut oportet quod sensibile uniatur sensui, ad hoc quod sentiat actu. Et ita se habet obiectum unitum potentiae ad huiusmodi actionem, sicut forma quae est principium actionis in aliis agentibus, sicut enim calor est principium formale calefactionis in igne, ita species rei visae est principium formale visionis in oculo. Sed considerandum est quod huiusmodi species obiecti quandoque est in potentia tantum in cognoscitiva virtute, et tunc est cognoscens in potentia tantum; et ad hoc quod actu cognoscat, requiritur quod potentia cognoscitiva reducatur in actum speciei. Si autem semper eam actu habeat, nihilominus per eam cognoscere potest absque aliqua mutatione vel receptione praecedenti. Ex quo patet quod moveri ab obiecto non est de ratione cognoscentis inquantum est cognoscens, sed inquantum est potentia cognoscens. Nihil autem differt, ad hoc quod forma sit principium actionis, quod ipsa forma sit alii inhaerens, et quod sit per se subsistens, non enim minus calor calefaceret si esset per se subsistens, quam calefacit inhaerens. Sic igitur et si aliquid in genere intelligibilium se habeat ut forma intelligibilis subsistens, intelliget seipsum. Angelus autem, cum sit immaterialis, est quaedam forma subsistens, et per hoc intelligibilis actu. Unde sequitur quod per suam formam, quae est sua substantia, seipsum intelligat.",
+    "fr": "Il faut dire ceci : l’objet ne suit pas la même loi dans l’action immanente et dans la transitive, dans l’action qui ne sort pas de l’agent et dans celle qui passe à quelque chose d’extérieur. En effet, dans l’action transitive, l’objet ou la matière qui reçoit l’acte est séparé de l’agent, comme le fer chauffé l’est du feu, l’édifice de l’architecte. Mais dans l’action immanente, pour que l’effet se produise, il faut que l’objet soit uni à l’agent : ainsi la chose sensible doit être unie au sens, pour que la sensation s’opère. Dans ce dernier cas, l’objet uni à la puissance est à l’action comme la forme qui est le principe actif dans les autres agents; car de même que la chaleur est dans le feu le principe formel de la caléfaction, ainsi l’espèce représentative de la chose vue est dans l’œil le principe formel de la vision. Mais, il faut le remarquer, l’espèce de l’objet peut être seulement en puissance dans la faculté cognitive : l’intelligence alors ne connoît que potentiellement; et pour qu’elle ait la connoissance actuelle, il faut qu’elle passe à l’acte renfermé dans l’espèce intelligible. Mais supposé que l’intelligence ait toujours l’espèce en acte, elle pourra connoître par elle sans subir aucun changement, sans recevoir aucune perception préalable. On voit donc que l’entendement n’est pas mû par l’objet comme connoissant réellement, mais comme puissance qui peut connoître. Au surplus, la forme peut avoir un sujet d’adhésion ou subsister en elle-même, être une modalité accidentelle ou former une entité substantielle : elle reste toujours au même degré principe d’action; car si la chaleur étoit une substance, elle ne chaufferoit pas moins qu’elle chauffe comme accident. Qu’un être donc soit une forme intelligible existant en elle-même, constituant une substance, cela n’importe : il se connoîtra. Or l’ange, étant immatériel, est une forme existant en elle-même, substantielle et partant intelligible en acte; il se connoît donc par sa forme, qui est la substance."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod littera illa est antiquae translationis, quae corrigitur per novam, in qua dicitur, praeterea et ipsos, scilicet Angelos, cognovisse proprias virtutes; loco cuius habebatur in alia translatione, et adhuc et eos ignorare proprias virtutes. Quamvis etiam littera antiquae translationis salvari possit quantum ad hoc, quod Angeli non perfecte cognoscunt suam virtutem, secundum quod procedit ab ordine divinae sapientiae, quae est Angelis incomprehensibilis.",
+     "fr": "Je réponds aux arguments : 1° Le texte de saint Denis, tel que l’objection le formule, est altéré. Voici comment le traduit une version : « En outre ils connoissent (les anges) leurs propriétés. » Au lieu de cela, une version plus ancienne portoit : « De plus ils ignorent leurs propriétés. » On pourroit, à la rigueur, justifier la dernière leçon; car les esprits célestes ne connoissent point parfaitement leurs propriétés en tant qu’elles procèdent de l’ordre de la sagesse divine, qu’ils ne sauroient comprendre."
+    },
+    {
+     "la": "Ad secundum dicendum quod singularium quae sunt in rebus corporalibus, non est intellectus, apud nos, non ratione singularitatis, sed ratione materiae, quae est in eis individuationis principium. Unde si aliqua singularia sunt sine materia subsistentia, sicut sunt Angeli, illa nihil prohibet intelligibilia esse actu.",
+     "fr": "2° Si nous ne pouvons connoître intellectuellement les individus corporels, cela vient non de leur individualité, mais de la matière qui est le principe de leur individualisation. Eh bien, les êtres individuels qui existent sans matière, comme les anges, qu’est-ce qui pourroit empêcher de les connoître par intellection? Absolument rien."
+    },
+    {
+     "la": "Ad tertium dicendum quod moveri et pati convenit intellectui secundum quod est in potentia. Unde non habet locum in intellectu angelico; maxime quantum ad hoc quod intelligit seipsum. Actio etiam intellectus non est eiusdem rationis cum actione quae in corporalibus invenitur, in aliam materiam transeunte.",
+     "fr": "3° L’intelligence potentielle peut seule être mue, excitée, mise en jeu par l’objet intelligible. L’intelligence angélique ne subit donc point cette impulsion, surtout quand elle se connoît elle-même. D’une autre part, l’action de l’esprit diffère essentiellement de l’action que les corps exercent sur une matière extérieure."
+    }
+   ],
+   "pages": {
+    "fr": [
+     505,
+     508
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 56 a. 2",
+   "titre": {
+    "la": "Utrum unus Angelus alium cognoscat",
+    "fr": "Les anges se connoissent-ils les uns les autres?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod unus Angelus alium non cognoscat. Dicit enim philosophus, in III de anima, quod si intellectus humanus haberet in se aliquam naturam de numero naturarum rerum sensibilium, illa natura interius existens prohiberet apparere extranea, sicut etiam si pupilla esset colorata aliquo colore, non posset videre omnem colorem. Sed sicut se habet intellectus humanus ad cognoscendas res corporeas, ita se habet intellectus angelicus ad cognoscendas res immateriales. Cum igitur intellectus angelicus habeat in se aliquam naturam determinatam de numero illarum naturarum, videtur quod alias cognoscere non possit.",
+     "fr": "Il paroît que les anges ne se connoissent pas les uns les autres : 1° Le Philosophe dit à peu près ceci, De anim., III, 4 : Si une substance appartenant à la nature sensible existoit dans l’intelligence humaine, elle l’empêcheroit de percevoir les choses extérieures : ainsi la pupile, colorée soit en blanc, soit en rouge, soit en noir, ôteroit à l’œil la faculté de saisir les autres couleurs. Or les mêmes lois fondamentales qui gouvernent l’intelligence humaine dans la connoissance des choses corporelles, régissent l’intelligence angélique dans la connoissance des choses immatérielles. Puis donc que l’ange renferme dans son intelligence une substance appartenant à la nature immatérielle, il ne peut connoître les autres anges."
+    },
+    {
+     "la": "Praeterea, in libro de causis dicitur quod *omnis intelligentia scit quod est supra se, inquantum est causata ab eo; et quod est sub se, inquantum est causa eius*. Sed unus Angelus non est causa alterius. Ergo unus Angelus non cognoscit alium.",
+     "fr": "2° Nous lisons dans le Livre des Causes, VIII : « Toute intelligence connoît ce qui est au-dessus d’elle, parce qu’elle en est l’effet, et ce qui est au-dessous, parce qu’elle en est la cause. » Or un ange ne produit pas un autre ange : donc ces esprits célestes ne se connoissent pas les uns les autres."
+    },
+    {
+     "la": "Praeterea, unus Angelus non potest cognoscere alium per essentiam ipsius Angeli cognoscentis, cum omnis cognitio sit secundum rationem similitudinis, essentia autem Angeli cognoscentis non est similis essentiae Angeli cogniti nisi in genere, ut ex supra dictis patet; unde sequeretur quod unus Angelus non haberet de alio cognitionem propriam, sed generalem tantum. Similiter etiam non potest dici quod unus Angelus cognoscat alium per essentiam Angeli cogniti, quia illud quo intellectus intelligit, est intrinsecum intellectui; sola autem Trinitas illabitur menti. Similiter etiam dici non potest quod unus cognoscat alium per speciem, quia illa species non differret ab Angelo intellecto, cum utrumque sit immateriale. Nullo igitur modo videtur quod unus Angelus possit intelligere alium.",
+     "fr": "3° Un ange ne peut connoître un autre ange, ni par sa propre essence, ni par l’essence de cet ange, ni par une espèce. D’abord il ne peut le connoître par sa propre essence : en effet, la connoissance est en raison directe de la similitude; or l’essence d’un ange ne ressemble à l’essence d’un autre ange que dans le genre, d’après ce que nous avons vu plus haut; donc il ne pourroit en avoir par ce moyen qu’une connoissance générale, et non pas une connoissance particulière. Ensuite il ne peut le connoître par l’essence de cet ange : car le moyen de la connoissance doit être intrinsèquement dans l’intelligence; or Dieu seul peut pénétrer et résider au fond des esprits. Enfin il ne peut le connoître par une espèce, pourquoi? parce que l’espèce ne diffère pas de l’ange, puisqu’ils sont pareillement immatériels. Donc les anges ne peuvent se connoître les uns les autres d’aucune manière."
+    },
+    {
+     "la": "Praeterea, si unus Angelus intelligit alium, aut hoc esset per speciem innatam, et sic sequeretur quod, si Deus nunc de novo crearet aliquem Angelum, quod non posset cognosci ab his qui nunc sunt. Aut per speciem acquisitam a rebus, et sic sequeretur quod Angeli superiores non possent cognoscere inferiores, a quibus nihil accipiunt. Nullo igitur modo videtur quod unus Angelus alium cognoscat.",
+     "fr": "4° Si les anges se connoissoient les uns les autres, ils se connoîtroient ou par des espèces innées, ou par des espèces reçues des êtres. Or s’ils se connoissoient par des espèces innées, un ange qui seroit créé aujourd’hui ne pourroit être connu par ceux qui existent dès l’origine : s’ils se connoissoient par des espèces reçues des êtres, les anges supérieurs ne pourroient connoître les anges inférieurs, parce qu’ils n’en reçoivent rien. Donc les anges ne peuvent par aucun moyen se connoître les uns les autres."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur in libro de causis, quod *omnis intelligentia scit res quae non corrumpuntur*.",
+    "fr": "Mais le Livre des Causes dit, VIII : « Toute intelligence connoît les choses incorruptibles. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut Augustinus dicit, II super Gen. ad Litt., ea quae in verbo Dei ab aeterno praeextiterunt, dupliciter ab eo effluxerunt, uno modo, in intellectum angelicum; alio modo, ut subsisterent in propriis naturis. In intellectum autem angelicum processerunt per hoc, quod Deus menti angelicae impressit rerum similitudines, quas in esse naturali produxit. In verbo autem Dei ab aeterno extiterunt non solum rationes rerum corporalium, sed etiam rationes omnium spiritualium creaturarum. Sic igitur unicuique spiritualium creaturarum a verbo Dei impressae sunt omnes rationes rerum omnium, tam corporalium quam spiritualium. Ita tamen quod unicuique Angelo impressa est ratio suae speciei secundum esse naturale et intelligibile simul, ita scilicet quod in natura suae speciei subsisteret, et per eam se intelligeret, aliarum vero naturarum, tam spiritualium quam corporalium, rationes sunt ei impressae secundum esse intelligibile tantum, ut videlicet per huiusmodi species impressas, tam creaturas corporales quam spirituales cognosceret.",
+    "fr": "Il faut dire ceci : comme le remarque saint Augustin, les choses que le Verbe de Dieu renfermoit de toute éternité ont découlé de lui, par une double émanation, d’abord dans l’intelligence angélique, ensuite dans la nature des choses. Elles ont découlé dans l’intelligence angélique, en ce que le Créateur a imprimé dans les esprits célestes les similitudes de toutes les choses qu’il a produites à l’être naturel. Et le Verbe de Dieu renfermoit non-seulement les types rationnels des choses corporelles, mais encore ceux des choses spirituelles. Le Verbe de Dieu a donc imprimé dans les esprits célestes les types de toutes les choses, soit corporelles, soit spirituelles : il a imprimé dans eux le type de leur espèce en lui donnant tout ensemble et l’être naturel et l’être intellectuel, de sorte que chaque ange existe dans la nature de son espèce et se connoît par elle; il a imprimé dans eux les types des choses spirituelles et corporelles en donnant à ces types seulement l’être intellectuel, si bien que l’ange connoît toutes les choses par ces espèces."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod naturae spirituales Angelorum ab invicem distinguuntur ordine quodam, sicut supra dictum est. Et sic natura unius Angeli non prohibet intellectum ipsius a cognoscendis aliis naturis Angelorum, cum tam superiores quam inferiores habeant affinitatem cum natura eius, differentia existente tantum secundum diversos gradus perfectionis.",
+     "fr": "Je réponds aux arguments : 1° Les esprits célestes gardent, comme nous l’avons vu, des rapports d’ordre et de similitude dans leur distinction. La nature d’un ange ne peut donc l’empêcher de connoître un autre ange; car toutes ces intelligences sont unies par des liens naturels d’affinité, et ne diffèrent que par des degrés différents de perfection."
+    },
+    {
+     "la": "Ad secundum dicendum quod ratio causae et causati non facit ad hoc quod unus Angelus alium cognoscat, nisi ratione similitudinis, inquantum causa et causatum sunt similia. Et ideo, si inter Angelos ponatur similitudo absque causalitate, remanebit in uno cognitio alterius.",
+     "fr": "2° Si l’idée de cause et d’effet donnoit à un ange la connoissance d’un autre ange, elle la lui donneroit par voie de similitude, en vertu du principe que l’effet et la cause se ressemblent. Vous pouvez donc ôter aux anges la causalité : pourvu que vous leur laissiez la similitude, ils se connoîtront les uns les autres."
+    },
+    {
+     "la": "Ad tertium dicendum quod unus Angelus cognoscit alium per speciem eius in intellectu suo existentem, quae differt ab Angelo cuius similitudo est, non secundum esse materiale et immateriale, sed secundum esse naturale et intentionale. Nam ipse Angelus est forma subsistens in esse naturali, non autem species eius quae est in intellectu alterius Angeli, sed habet ibi esse intelligibile tantum. Sicut etiam et forma coloris in pariete habet esse naturale, in medio autem deferente habet esse intentionale tantum.",
+     "fr": "3° Les anges se connoissent réciproquement par les espèces qu’ils ont les uns des autres. Ces espèces diffèrent de leur objet, non par l’être matériel et immatériel, mais par l’être naturel et intelligible. En effet, l’ange même est une forme subsistante dans l’être naturel, mais son espèce dans un autre ange n’offre que l’être intelligible : ainsi la forme de la couleur a l’être naturel sur la muraille, mais elle n’a que l’être perceptible dans le milieu qu’elle traverse."
+    },
+    {
+     "la": "Ad quartum dicendum quod Deus unamquamque creaturam fecit proportionatam universo quod facere disposuit. Et ideo, si Deus instituisset facere plures Angelos vel plures naturas rerum, plures species intelligibiles mentibus angelicis impressisset. Sicut si aedificator voluisset facere maiorem domum, fecisset maius fundamentum. Unde eiusdem rationis est quod Deus adderet aliquam creaturam universo, et aliquam speciem intelligibilem Angelo.",
+     "fr": "4° Dieu fait tous les êtres sur le plan général qu’il s’est proposé de remplir. Si donc il avoit voulu créer un plus grand nombre d’anges ou d’autres espèces d’êtres, il auroit imprimé dans les intelligences angéliques un plus grand nombre d’espèces : ainsi l’architecte qui construit auroit jeté des fondements plus larges, s’il avoit eu le dessein de donner à l’édifice des proportions plus étendues. On voit que la création de nouveaux anges rentre dans l’ordre universel, qui a présidé à la formation des espèces angéliques."
+    }
+   ],
+   "pages": {
+    "fr": [
+     508,
+     512
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 56 a. 3",
+   "titre": {
+    "la": "Utrum Angeli per sua naturalia Deum cognoscere possint",
+    "fr": "Les anges peuvent-ils connoître Dieu par leurs facultés naturelles?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod Angeli per sua naturalia Deum cognoscere non possint. Dicit enim Dionysius, I cap. de Div. Nom., quod *Deus est super omnes caelestes mentes incomprehensibili virtute collocatus*. Et postea subdit quod, *quia est supra omnem substantiam, ab omni cognitione est segregatus*.",
+     "fr": "Il paroît que les anges ne peuvent connoître Dieu par leurs facultés naturelles. 1° Saint Denis dit, De div. Nom., I, 4 : « Dieu est au-dessus des esprits célestes par sa vertu incompréhensible; » et ensuite : « Et parce qu’il est au-dessus de tous les êtres, il est en dehors de toute connoissance. »"
+    },
+    {
+     "la": "Praeterea, Deus in infinitum distat ab intellectu Angeli. Sed in infinitum distantia non possunt attingi. Ergo videtur quod Angelus per sua naturalia non possit Deum cognoscere.",
+     "fr": "2° Dieu est séparé de l’intelligence angélique par une distance infinie. Or une intelligence infinie ne peut être franchie : donc les anges ne peuvent connoître Dieu par leurs facultés naturelles."
+    },
+    {
+     "la": "Praeterea, I Cor. XIII dicitur, *videmus nunc per speculum in aenigmate, tunc autem facie ad faciem*. Ex quo videtur quod sit duplex Dei cognitio, una, qua videtur per sui essentiam, secundum quam dicitur videri facie ad faciem; alia, secundum quod videtur in speculo creaturarum. Sed primam Dei cognitionem Angelus habere non potuit per sua naturalia, ut supra ostensum est. Visio autem specularis Angelis non convenit, quia non accipiunt divinam cognitionem e rebus sensibilibus, ut dicit Dionysius, VII cap. de Div. Nom. Ergo Angeli per sua naturalia Deum cognoscere non possunt.",
+     "fr": "3° Saint Paul dit I Cor. XIII, 12 : « Nous voyons maintenant à travers un miroir et en énigme, mais alors nous verrons face à face. » D’après cette parole, on peut connoître Dieu de deux manières; d’abord par son essence, face à face; ensuite par les créatures, à travers un miroir. Or les anges ne peuvent connoître Dieu naturellement de la première manière, nous l’avons prouvé dans une autre occasion; ils ne le connoissent pas non plus de la seconde, car ils ne reçoivent point son idée des choses sensibles, saint Denis l’enseigne formellement. Donc les anges ne peuvent connoître Dieu par leurs facultés naturelles."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, Angeli sunt potentiores in cognoscendo quam homines. Sed homines per sua naturalia Deum cognoscere possunt; secundum illud Rom. I, *quod notum est Dei, manifestum est in illis*. Ergo multo magis Angeli.",
+    "fr": "Mais l’intelligence des anges est plus pénétrante et plus vigoureuse que celle de l’homme. Or l’homme peut connoître Dieu par ses facultés naturelles; car saint Paul disoit des Gentils, Rom., I, 19 : « Ce qui est connu de Dieu est manifeste en eux. » Donc, à plus forte raison, les anges peuvent-ils connoître naturellement leur divin Auteur."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod Angeli aliquam cognitionem de Deo habere possunt per sua naturalia. Ad cuius evidentiam, considerandum est quod aliquid tripliciter cognoscitur. Uno modo, per praesentiam suae essentiae in cognoscente, sicut si lux videatur in oculo, et sic dictum est quod Angelus intelligit seipsum. Alio modo, per praesentiam suae similitudinis in potentia cognoscitiva, sicut lapis videtur ab oculo per hoc quod similitudo eius resultat in oculo. Tertio modo, per hoc quod similitudo rei cognitae non accipitur immediate ab ipsa re cognita, sed a re alia, in qua resultat, sicut cum videmus hominem in speculo. Primae igitur cognitioni assimilatur divina cognitio, qua per essentiam suam videtur. Et haec cognitio Dei non potest adesse creaturae alicui per sua naturalia, ut supra dictum est. Tertiae autem cognitioni assimilatur cognitio qua nos cognoscimus Deum in via, per similitudinem eius in creaturis resultantem; secundum illud Rom. I, *invisibilia Dei per ea quae facta sunt, intellecta, conspiciuntur*. Unde et dicimur Deum videre in speculo. Cognitio autem qua Angelus per sua naturalia cognoscit Deum, media est inter has duas; et similatur illi cognitioni qua videtur res per speciem ab ea acceptam. Quia enim imago Dei est in ipsa natura Angeli impressa per suam essentiam, Angelus Deum cognoscit, inquantum est similitudo Dei. Non tamen ipsam essentiam Dei videt, quia nulla similitudo creata est sufficiens ad repraesentandam divinam essentiam. Unde magis ista cognitio tenet se cum speculari, quia et ipsa natura angelica est quoddam speculum divinam similitudinem repraesentans.",
+    "fr": "Il faut dire ceci : les anges peuvent avoir quelque connoissance de Dieu par leurs lumières naturelles. Pour comprendre cette doctrine, il faut considérer qu’une chose peut être connue de trois manières. D’abord par la présence de son essence dans l’esprit, comme l’œil voit la lumière dans son orbite, ainsi que l’ange se connoît lui-même. Ensuite par la présence de sa similitude aussi dans l’intelligence, comme l’œil voit la pierre par l’image qui la représente en lui. Enfin par la similitude reçue, non pas immédiatement de la chose connue, mais d’un autre objet qui la réfléchit, comme nous voyons un homme dans un miroir. Or nous avons prouvé, dans une discussion précédente, qu’aucune créature ne peut naturellement connoître Dieu de la première manière, par son essence. Après cela nous connoissons dans cette vie terrestre Dieu de la troisième manière, par sa similitude qui se reflète dans les créatures, selon cette parole, Rom., I, 20 : « Les perfections invisibles de Dieu sont devenues visibles par les choses qui ont été faites, » et voilà pourquoi saint Paul dit que nous voyons notre divin Auteur dans un miroir. Quant aux anges, ils connoissent naturellement Dieu de la deuxième manière, à l’aide d’un procédé qui tient le milieu entre le premier et le troisième : ils le connoissent par une espèce qu’ils ont reçue de sa main charitable. Puisque l’image de Dieu est empreinte dans l’essence même de l’ange, c’est par son essence que l’ange connoît Dieu, par son essence qui est l’image de Dieu. Cependant il ne voit pas dans son être l’essence même de Dieu, parce qu’aucune image créée ne suffit pour la représenter. Sa connoissance se rapproche donc plus de la connoissance à travers un miroir, que de la connoissance face à face, car la nature angélique est comme un miroir qui offre l’image divine."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Dionysius loquitur de cognitione comprehensionis, ut expresse eius verba ostendunt. Et sic a nullo intellectu creato cognoscitur.",
+     "fr": "Je réponds aux arguments : 1° Saint Denis parle, dans le passage objecté, de la connoissance compréhensive : ses paroles le montrent clairement. Or aucune créature ne connoît Dieu compréhensivement, totalement."
+    },
+    {
+     "la": "Ad secundum dicendum quod propter hoc quod intellectus et essentia Angeli in infinitum distant a Deo, sequitur quod non possit ipsum comprehendere, nec per suam naturam eius essentiam videre. Non tamen sequitur propter hoc, quod nullam eius cognitionem habere possit, quia sicut Deus in infinitum distat ab Angelo, ita cognitio quam Deus habet de seipso, in infinitum distat a cognitione quam Angelus habet de eo.",
+     "fr": "2° De ce que l’ange est séparé de Dieu par une distance infinie, il s’ensuit qu’il ne peut ni le comprendre ni voir naturellement son essence, mais il ne s’ensuit pas qu’il ne puisse le connoître d’aucune manière. De même que Dieu est infiniment éloigné de l’ange, ainsi la connoissance que Dieu a de lui-même est infiniment éloignée de la connoissance qu’en a l’ange."
+    },
+    {
+     "la": "Ad tertium dicendum quod cognitio quam naturaliter Angelus habet de Deo, est media inter utramque cognitionem, et tamen magis se tenet cum una, ut supra dictum est.",
+     "fr": "3° La connoissance que l’ange a de Dieu est entre la connoissance par essence ou face à face, et la connoissance par les créatures ou à travers un miroir; mais elle se rapproche plus, comme nous l’avons dit, de ce dernier mode de connoissance que du premier."
+    }
+   ],
+   "pages": {
+    "fr": [
+     512,
+     515
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   504,
+   515
+  ]
+ },
+ "revision": 1
+}
