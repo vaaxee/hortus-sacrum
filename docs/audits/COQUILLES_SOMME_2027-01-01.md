@@ -428,6 +428,30 @@ Mots qui semblent pris l'un pour l'autre, les mêmes dans les deux éditions, ga
 
 Aucun écart de mots entre 1880 et 1855 dans ces pages.
 
+## Questions 75 à 78
+
+Lues le 2 janvier 2027 (l'ame, son union avec le corps, ses puissances), avec la même règle.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 77 | III, 204 | De Dogm eccl. | De Dogm. eccl. |
+| 78 | III, 215 | du froid et du chaud de l'humide | du froid et du chaud, de l'humide |
+
+Laissées, 1855 les porte aussi (page du scan) : 130 « on exclut la l'idée » ; 137 « dans Arioste » (pour « Aristote ») ; 139 « comme est un l'acte
+premier », « ily a » ; 140 « De div. Nom, » ; 169 « cemme » ; 173 « ormes des éléments » ; 176 « De anima., » ; 178 « Volà » ; 181 « imposslble » ; 182 « regit » ;
+183 « resulte » ; 184 « amimaux » ; 189 « la partie du corps qui est prédisposé » ; 190 « De Trin., IX, 42 » ; 192 « aucucune » ; 195 « subtantielles » ;
+197 « au-dessous l'homme » ; 211 « leparfait » ; 214 « retracte-t-il » ; 215 « les seules qui se lient la vertu » ; 220 « doitpas » ; 229 « admetttre » ;
+230 « XII, 6. établit » ; 233 « spontané et subit des choses passées ».
+
+Écarts de mots entre les deux éditions, 1880 gardé :
+
+| Page du scan | 1880 | 1855 |
+| --- | --- | --- |
+| 126 | dit au contraire De Trin., VI : | dit au contraire : |
+| 127 | le Philosophe Physic., VIII, | le Philosophe (Physic., VIII), |
+| 132 | tribuoient l'une et l'autre | tribuoient l'une à l'autre |
+| 133 | Dans un être quelconque, en effet, l'être et l'action sont toujours de même nature. | Tous les individus de la même espèce ont, encore une fois, le même être et la même action. |
+
 ## Écarts de mots : 1880 gardé
 
 Déjà relevés pour les q. 14 à 43 dans `A_REPRENDRE.txt`. Vus en plus aux q. 1 à 11 (page du scan ; 1880 / 1855) : 48 « s'explique » / « s'exprime » ;
