@@ -10,10 +10,12 @@
 3. Aucun renvoi DO non résolu (« &psalm », « $Pater », « @Commune ») ni balise HTML ne reste dans le texte, et aucun titre n'est
    fait d'une seule lettre (lettrine ou « N. » détachés de leur ligne).
 4. Chaque passage de corrections_latin.json est donné une fois dans l'année, comme au bréviaire imprimé, et jamais comme chez DO.
+5. Un jour dans l'octave dont on fait mémoire ne donne jamais la IXe leçon (Rubriques générales, tit. IX, n. 10).
 """
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 import unicodedata
@@ -22,7 +24,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 ANNEE = int(sys.argv[1]) if len(sys.argv) > 1 else 2026
 DOSSIER = ROOT / "data" / "office" / "breviaire" / f"{ANNEE}-{ANNEE + 1}"
-LATIN = ROOT / "vendor" / "do" / "web" / "www" / "horas" / "Latin"
+LATIN = Path(os.environ.get("HEBDO_DO_DEPOT", ROOT / "vendor" / "do")) / "web" / "www" / "horas" / "Latin"
 CONNUS: dict[str, str] = {}
 
 
@@ -55,6 +57,8 @@ def oraison(fichier: str) -> str | None:
 
 
 def main() -> int:
+    if not LATIN.is_dir():
+        raise SystemExit(f"{LATIN} absent : sans le dépôt de Divinum Officium, aucune oraison ne peut être comparée")
     communs = json.loads((DOSSIER / "communs.json").read_text(encoding="utf-8"))
     cal = json.loads((ROOT / "data" / "calendar" / f"{ANNEE}-{ANNEE + 1}.json").read_text(encoding="utf-8"))
     P = communs["paragraphes"]
@@ -88,6 +92,10 @@ def main() -> int:
         # une lettre seule (lettrine « O » d'une strophe, « N. » pour un nom) n'est pas un titre
         for t in re.findall(r"^#+ (\S{1,2})$", tout, re.M):
             fautes.append(f"{j['date']} : titre d'une seule lettre, « {t} »")
+        # sous une fête, une IXe leçon « Commemoratio Dominica / Feriae » demande un dimanche, une férie ou une vigile en mémoire
+        neuvieme = heures[0].split("### Lectio 9")[-1][:60]
+        if re.search(r"Commemoratio (Dominica|Feri)", neuvieme) and j["commemoraisons"] and "octave" in j["commemoraisons"][0].lower():
+            fautes.append(f"{j['date']} : IXe leçon prise à un jour dans l'octave")
         o = oraison(j.get("fichier_divinum_officium") or "")
         if o:
             # jusqu'au premier « N. » (le nom du saint, que DO remplace), huit mots au plus

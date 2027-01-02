@@ -20,15 +20,15 @@ function aLaSuite(faire: () => Promise<void>): Promise<void> {
 	return suite;
 }
 
-/** Le temps de chaque jour : ses cases remplacent celles d'avant. Les réglages faits à la main restent. */
-export const choisirNiveau = (n: Niveau): Promise<void> =>
+/** Le temps de chaque jour : ses cases remplacent celles d'avant. Les réglages faits à la main restent. `neuf` : à la première ouverture. */
+export const choisirNiveau = (n: Niveau, neuf = false): Promise<void> =>
 	aLaSuite(async () => {
 		// un temps choisi avant d'être une réponse datée : les jours passés le gardent
 		const ancien = niveauDuRang(seuilHabituel());
 		if (ancien && !(await lireReponses())?.reponses?.[CLE_TEMPS]) await repondreTout({ [CLE_TEMPS]: ancien }, false, new Date(0));
 		poserSeuilHabituel(rangDuNiveau(n));
 		accorderLeJour(iso(new Date()), rangDuNiveau(n));
-		await repondreTout(aEcrire(n), true);
+		await repondreTout(aEcrire(n, neuf), true);
 		// « l'essentiel et ce que je choisis » (avant janvier 2027) gardait ces lignes par leur rang : les cases le disent désormais
 		for (const r of await db.programme.bulkGet(GARDEES)) if (r?.rang === 'praecipua') await oublier(r.id, ['rang']);
 		await suiteDesReponses();
@@ -42,9 +42,9 @@ export const cocher = (c: Choix, oui: boolean): Promise<void> =>
 		const reponses = reponsesDu(p, date);
 		const depart = duDepart(p, date);
 		const etat = { programme, reglages: await db.programme.toArray(), reponses: { ...depart, ...reponses }, seuil: seuilSansChoixDuJour() };
-		const { reponse, aOublier } = basculer(c, oui, etat, depart);
+		const { reponse, aOublier, suites } = basculer(c, oui, etat, depart);
 		for (const r of aOublier) await oublier(r.id, ['actif', 'rang']);
-		await repondreTout({ [cleDuChoix(c.id)]: reponse });
+		await repondreTout({ [cleDuChoix(c.id)]: reponse, ...suites });
 		await suiteDesReponses();
 	});
 

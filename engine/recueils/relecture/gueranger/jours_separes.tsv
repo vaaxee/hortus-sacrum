@@ -1,0 +1,118 @@
+tome	lecture où il était	clé	titre	intitulé du livre, ôté du texte
+1	T:Adv1-2	—	(répété dans la lecture voisine, ôté)	Le Roi qui doit venir, le Seigneur, venez, adorons-le.
+1	T:Adv1-2	—	(répété dans la lecture voisine, ôté)	## Le mercredi de la première semaine de l'avent
+1	T:Adv1-4	T:Adv1-3	Le Mercredi de la Première Semaine de l'Avent	
+1	T:Adv1-4	T:Adv1-5	Le Vendredi de la Première Semaine de l'Avent	LE VENDREDI DE LA PREMIERE SEMAINE DE L'AVENT.
+1	T:Adv1-6	T:Adv2-0	Le Deuxième Dimanche de l'Avent	LE DEUXIÈME DIMANCHE DE L'AVENT.
+1	T:Adv1-6	T:Adv2-1	Le Lundi de la Deuxième Semaine de l'Avent	LE LUNDI DE LA DEUXIÈME SEMAINE DE L'AVENT.
+1	T:Adv1-6	T:Adv2-2	Le Mardi de la Deuxième Semaine de l'Avent	LE MARDI DE LA DEUXIÈME SEMAINE DE L'AVENT.
+1	T:Adv1-6	T:Adv2-3	Le Mercredi de la Deuxième Semaine de l'Avent	LE MERCREDI DE LA DEUXIÈME SEMAINE DE L'AVENT.
+1	T:Adv1-6	T:Adv2-4	Le Jeudi de la Deuxième Semaine de l'Avent	LE JEUDI DE LA DEUXIÈME SEMAINE DE L'AVENT.
+1	T:Adv2-5	—	(répété dans la lecture voisine, ôté)	Le Roi qui doit venir, le Seigneur, venez, adorons-le.
+1	T:Adv2-5	T:Adv2-6	Le Samedi de la Deuxième Semaine de l'Avent	LE SAMEDI DE LA DEUXIÈME SEMAINE DE L'AVENT.
+1	T:Adv3-0	T:Adv3-1	Le Lundi de la Troisième Semaine de l'Avent	LE LUNDI DE LA TROISIÈME SEMAINE DE L'AVENT.
+1	T:Adv3-2	T:Adv3-3	Le Mercredi des Quatre-Temps de l'Avent	LE MERCREDI DES QUATRE-TEMPS.
+1	T:Adv3-2	T:Adv3-4	Le Jeudi de la Troisième Semaine de l'Avent	LE JEUDI DE LA TROISIEME SEMAINE DE L'AVENT.
+1	T:Adv3-2	T:Adv3-5	Le Vendredi des Quatre-Temps de l'Avent	LE VENDREDI DES QUATRE-TEMPS.
+1	T:Adv3-2	T:Adv3-6	Le Samedi des Quatre-Temps de l'Avent	LE SAMEDI DES QUATRE-TEMPS.
+1	T:Adv3-2	T:Adv4-0	Le Quatrième Dimanche de l'Avent	LE QUATRIÈME DIMANCHE DE L'AVENT
+1	T:Adv4-2	—	(répété dans la lecture voisine, ôté)	Le Seigneur est déjà proche : venez, adorons-le.
+1	T:Adv4-3	T:Adv4-4	Le Jeudi de la Quatrième Semaine de l'Avent	LE JEUDI DE LA QUATRIEME SEMAINE DE L'AVENT.
+3	D:01-06	T:Epi1-0	Le Dimanche dans l'Octave de l'Épiphanie	LE DIMANCHE DANS L'OCTAVE DE L'ÉPIPHANIE.
+3	D:01-13	T:Epi2-0	Le Deuxième Dimanche après l'Épiphanie. La Fête du Très Saint Nom de Jésus	LE DEUXIEME DIMANCHE APRES L'ÉPIPHANIE. LA FÊTE DU TRÈS SAINT NOM DE JÉSUS.
+3	D:01-31	D:02-06	Saint Tite, évêque et confesseur	LE 1 JOUR LIBRE APRES LE XIII JANVIER. SAINT TITE, ÉVÊQUE ET CONFESSEUR .
+3	D:01-31	D:02-01	Saint Ignace, évêque et martyr	Ier FEVRIER. SAINT IGNACE, EVEQUE ET MARTYR.
+3	D:01-31	D:02-02	La Purification de la Très Sainte Vierge	II Février LA PURIFICATION DE LA TRÈS SAINTE VIERGE.
+4	T:Epi5-0	T:Epi6-0	Le Sixième Dimanche après l'Épiphanie	LE SIXIÈME DIMANCHE APRÈS L'ÉPIPHANIE.
+4	T:Epi5-0	T:Quadp1-0	Le Samedi avant le Dimanche de la Septuagésime. Suspension de l'Alleluia	LE SAMEDI AVANT LE DIMANCHE DE LA SEPTUAGÉSIME.
+4	T:Epi5-0	T:Quadp1-0	Le Dimanche de la Septuagésime	LE DIMANCHE DE LA SEPTUAGÉSIME
+4	T:Epi5-0	T:Quadp1-1	Le Lundi de la Septuagésime	LE LUNDI DE LA SEPTUAGÉSIME.
+4	T:Quadp1-2	T:Quadp1-3	Le Mercredi de la Septuagésime	LE MERCREDI DE LA SEPTUAGÉSIME.
+4	T:Quadp2-0	T:Quadp2-1	Le Lundi de la Sexagésime	LE LUNDI DE LA SEXAGESIME.
+4	T:Quadp3-0	T:Quadp3-1	Le Lundi de la Quinquagésime	LE LUNDI DE LA QUINQUAGÉSIME.
+4	D:03-08	D:03-09	Sainte Françoise, veuve romaine	LE IX MARS. SAINTE FRANÇOISE, VEUVE ROMAINE.
+5	T:Quad1-4	T:Quad1-5	Le Vendredi des Quatre-Temps de Carême	LE VENDREDI DES QUATRE-TEMPS DE CARÊME.
+5	T:Quad1-4	T:Quad1-6	Le Samedi des Quatre-Temps de Carême	LE SAMEDI DES QUATRE-TEMPS DE CARÊME.
+5	T:Quad1-4	T:Quad2-0	Le Deuxième Dimanche de Carême	LE DEUXIÈME DIMANCHE DE CARÊME.
+5	T:Quad2-3	T:Quad2-4	Le Jeudi de la Deuxième Semaine de Carême	LE JEUDI DE LA DEUXIÈME SEMAINE DE CARÊME
+5	T:Quad2-6	T:Quad3-0	Le Troisième Dimanche de Carême	LE TROISIÈME DIMANCHE DE CARÊME.
+5	T:Quad3-6	T:Quad4-0	Le Quatrième Dimanche de Carême	LE QUATRIÈME DIMANCHE DE CARÊME.
+6	T:Quad5-0	T:Quad5-1	Le Lundi de la Semaine de la Passion	LE LUNDI DE LA SEMAINE DE LA PASSION.
+6	T:Quad5-0	T:Quad5-2	Le Mardi de la Semaine de la Passion	LE MARDI DE LA SEMAINE DE LA PASSION.
+6	T:Quad5-0	T:Quad5-3	Le Mercredi de la Semaine de la Passion	LE MERCREDI DE LA SEMAINE DE LA PASSION.
+6	T:Quad6-1	T:Quad6-2	Le Mardi Saint	LE MARDI SAINT.
+8	T:Pasc2-0	T:Pasc2-1	Le Lundi de la Troisième Semaine après Pâques	LE LUNDI DE LA TROISIÈME SEMAINE APRÈS PAQUES.
+8	T:Pasc2-0	T:Pasc2-2	Le Mardi de la Troisième Semaine après Pâques	LE MARDI DE LA TROISIÈME SEMAINE APRÈS PAQUES.
+8	T:Pasc2-0	T:Pasc2-3	Le Mercredi de la Troisième Semaine après Pâques	LE MERCREDI DE LA TROISIÈME SEMAINE APRÈS PAQUES.
+8	T:Pasc2-0	T:Pasc2-4	Le Jeudi de la Troisième Semaine après Pâques	LE JEUDI DE LA TROISIÈME SEMAINE APRÈS PAQUES.
+8	T:Pasc2-0	T:Pasc2-5	Le Vendredi de la Troisième Semaine après Pâques	LE VENDREDI DE LA TROISIÈME SEMAINE APRÈS PAQUES.
+8	T:Pasc2-0	T:Pasc2-6	Le Samedi de la Troisième Semaine après Pâques	LE SAMEDI DE LA TROISIÈME SEMAINE APRÈS PAQUES.
+8	T:Pasc2-0	T:Pasc3-0	Le Troisième Dimanche après Pâques. Le Patronage de saint Joseph	LE TROISIÈME DIMANCHE APRÈS PAQUES.
+8	T:Pasc2-0	T:Pasc3-1	Le Lundi de la Quatrième Semaine après Pâques	LE LUNDI DE LA QUATRIÈME SEMAINE APRÈS PAQUES.
+8	T:Pasc2-0	T:Pasc3-2	Le Mardi de la Quatrième Semaine après Pâques	LE MARDI DE LA QUATRIÈME SEMAINE APRÈS PAQUES.
+8	T:Pasc2-0	T:Pasc3-3	Le Mercredi de la Quatrième Semaine après Pâques	LE MERCREDI DE LA QUATRIÈME SEMAINE APRÈS PAQUES.
+8	T:Pasc2-0	T:Pasc3-4	Le Jeudi de la Quatrième Semaine après Pâques	LE JEUDI DE LA QUATRIÈME SEMAINE APRÈS PAQUES.
+8	T:Pasc2-0	T:Pasc3-5	Le Vendredi de la Quatrième Semaine après Pâques	LE VENDREDI DE LA QUATRIÈME SEMAINE APRÈS PAQUES.
+8	T:Pasc2-0	T:Pasc3-6	Le Samedi de la Quatrième Semaine après Pâques	LE SAMEDI DE LA QUATRIÈME SEMAINE APRÈS PAQUES.
+8	T:Pasc2-0	T:Pasc4-0	Le Quatrième Dimanche après Pâques	LE QUATRIÈME DIMANCHE APRÈS PAQUES.
+8	T:Pasc2-0	T:Pasc4-1	Le Lundi de la Cinquième Semaine après Pâques	LE LUNDI DE LA CINQUIÈME SEMAINE APRÈS PAQUES.
+8	T:Pasc2-0	T:Pasc4-2	Le Mardi de la Cinquième Semaine après Pâques	LE MARDI DE LA CINQUIÈME SEMAINE APRÈS PAQUES.
+8	T:Pasc2-0	T:Pasc4-3	Le Mercredi de la Cinquième Semaine après Pâques	LE MERCREDI DE LA CINQUIÈME SEMAINE APRÈS PAQUES.
+8	T:Pasc2-0	T:Pasc4-4	Le Jeudi de la Cinquième Semaine après Pâques	LE JEUDI DE LA CINQUIÈME SEMAINE APRÈS PAQUES.
+8	T:Pasc2-0	T:Pasc4-5	Le Vendredi de la Cinquième Semaine après Pâques	LE VENDREDI DE LA CINQUIÈME SEMAINE APRÈS PAQUES.
+8	T:Pasc2-0	T:Pasc4-6	Le Samedi de la Cinquième Semaine après Pâques	LE SAMEDI DE LA CINQUIÈME SEMAINE APRÈS PAQUES.
+8	D:04-24	D:04-25	Saint Marc, évangéliste	LE XXV AVRIL. SAINT MARC, ÉVANGÉLISTE.
+8	D:05-02	D:05-03	L'Invention de la Sainte Croix	LE III MAI. L'INVENTION DE LA SAINTE CROIX.
+8	D:05-17	D:05-18	Saint Venant, martyr	LE XVIII MAI. SAINT VENANT, MARTYR.
+9	T:Pasc5-0	T:Pasc5-1	Le Lundi des Rogations	## Le lundi des Rogations
+9	T:Pasc5-0	T:Pasc5-2	Le Mardi des Rogations	## Le mardi des Rogations
+9	T:Pasc5-0	T:Pasc5-3	Le Mercredi des Rogations. La Vigile de l'Ascension	## Le mercredi des Rogations La vigile de l'Ascension
+9	T:Pasc5-4	T:Pasc5-5	Le Vendredi dans l'Octave de l'Ascension	## Le vendredi dans l'octave de l'Ascension[1]
+9	T:Pasc5-4	T:Pasc5-6	Le Samedi dans l'Octave de l'Ascension	## Le samedi dans l'octave de l'Ascension
+9	T:Pasc5-4	T:Pasc6-0	Le Dimanche dans l'Octave de l'Ascension	## Le dimanche dans l'octave de l'Ascension
+9	T:Pasc5-4	T:Pasc6-1	Le Lundi dans l'Octave de l'Ascension	## Le lundi dans l'octave de l'Ascension
+9	T:Pasc5-4	T:Pasc6-2	Le Mardi dans l'Octave de l'Ascension	## Le mardi dans l'octave de l'Ascension
+9	T:Pasc5-4	T:Pasc6-3	Le Mercredi dans l'Octave de l'Ascension	## Le mercredi dans l'octave de l'Ascension
+9	T:Pasc5-4	T:Pasc6-4	Le Jeudi dans l'Octave de l'Ascension	## Le jeudi dans l'octave de l'Ascension
+9	T:Pasc5-4	T:Pasc6-5	Le Vendredi après l'Octave de l'Ascension	## Le vendredi après l'octave de l'Ascension
+9	T:Pasc7-1	T:Pasc7-2	Le Mardi de la Pentecôte	## Le mardi de la Pentecôte
+10	T:Pent01-0	T:Pent01-1	Le Lundi après la Trinité	LE LUNDI APRÈS LA TRINITÉ
+10	T:Pent01-0	T:Pent01-2	Le Mardi après la Trinité	LE MARDI APRÈS LA TRINITÉ.
+10	T:Pent01-0	T:Pent01-3	Le Mercredi après la Trinité	LE MERCREDI APRÈS LA TRINITÉ.
+11	T:Pent04-0	T:Pent05-0	Le Cinquième Dimanche après la Pentecôte	LE CINQUIÈME DIMANCHE APRÈS LA PENTECÔTE.
+11	T:Pent04-0	T:Pent06-0	Le Sixième Dimanche après la Pentecôte	LE SIXIÈME DIMANCHE APRÈS LA PENTECÔTE.
+11	T:Pent04-0	T:Pent07-0	Le Septième Dimanche après la Pentecôte	LE SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE.
+11	T:Pent10-0	T:Pent11-0	Le Onzième Dimanche après la Pentecôte	LE ONZIÈME DIMANCHE APRÈS LA PENTECÔTE.
+11	T:Pent23-0	T:Pent24-0	Le Vingt-Quatrième et dernier Dimanche après la Pentecôte	LE VINGT-QUATRIÈME LE DERNIER DIMANCHE APRÈS LA PENTECÔTE.
+11	T:Pent23-0	T:Epi3-0	Le Troisième Dimanche après l'Épiphanie	LE TROISIÈME DIMANCHE APRÈS L'ÉPIPHANIE
+11	T:Epi4-0	T:Epi5-0	Le Cinquième Dimanche après l'Épiphanie	LE CINQUIÈME DIMANCHE APRÈS L'ÉPIPHANIE.
+11	T:Epi4-0	T:Epi6-0	Le Sixième Dimanche après l'Épiphanie	LE SIXIÈME DIMANCHE APRÈS L'ÉPIPHANIE.
+12	D:06-21	D:06-22	Saint Paulin, évêque et confesseur	LE XXII JUIN. SAINT PAULIN, ÉVÈQUE ET CONFESSEUR.
+12	D:06-30	D:07-01	La Fête du Précieux Sang de Notre-Seigneur Jésus-Christ	LE 1er DIMANCHE DE JUILLET. LA FETE DU PRECIEUX SANG DE NOTRE-SEIGNEUR JÉSUS-CHRIST.
+12	D:06-30	D:07-01	L'Octave de saint Jean-Baptiste	LE Ier JUILLET. l'octave DE SAINT JEAN-BAPTISTE.
+13	D:08-09	D:08-10	Saint Laurent, diacre et martyr	PR -t: s T A, X AOOT- SAINT LAUREiNT, DIACRE et MARTYR. wmm
+13	D:08-15	D:08-16	Saint Joachim, confesseur, père de la bienheureuse Vierge Marie	LE DIMANCHE DANS L'OCTAVE DE L'ASSOMPTION. SAINT JOACHIM, CONFESSEUR. PÈRE DE LA BIENHEUREUSE VIERGE MARIE.
+13	D:08-15	D:08-17	Saint Hyacinthe, confesseur	LE XVI AOUT. SAINT HYACINTHE, CONFESSEUR.
+13	D:08-21	D:08-22	L'Octave de l'Assomption	L'OCTAVE DE L'ASSOMPTION.
+14	D:08-24	D:08-25	Saint Louis, roi de France, confesseur	LK XXV AOUT. SAINT LOUIS, ROI DE FRANCfe;^ CONFESSEUR.
+14	D:08-31	D:09-01	Saint Gilles, abbé	LE Ier SEPTEMBRE. SAINT GILLES, ABBÉ.
+14	D:08-31	D:09-02	Saint Étienne, roi de Hongrie, confesseur	LE II SEPTEMBRE. SAINT ÉTIENNE, ROI DE HONGRIE, CONFESSEUR.
+14	D:09-08	D:09-12	La Fête du Très Saint Nom de Marie	LE DIMANCHE DANS l'octave DE LA NATIVITÉ. LA FÊTE DU TRÈS SAINT NOM DE MARIE.
+14	D:09-12	D:09-13	Sixième Jour dans l'Octave de la Nativité	LE XIII SEPTEMBRE SIXIÈME JOUR DANS L'OCTAVE DE LA NATIVITÉ.
+14	D:09-12	D:09-14	L'Exaltation de la Sainte Croix	LE XIV SEPTEMBRE L'EXALTATION DE LA SAINTE CROIX
+14	D:09-15	D:09-15	La Fête des Sept Douleurs de la bienheureuse Vierge Marie	LE IIIe DIMANCHE DE SEPTEMBRE. LA FÊTE DES SEPT DOULEURS DE LA BIENHEUREUSE VIERGE MARIE
+14	D:09-18	D:09-19	Saint Janvier, évêque et martyr, et ses compagnons, martyrs	LE XIX SEPTEMBRE. SAINT JANVIER, ÉVÊQUE ET MARTYR ET SES COMPAGNONS, MARTYRS.
+14	D:09-18	D:09-20	Saint Eustache et ses compagnons, martyrs	LE XX SEPTEMBRE. SAINT EUSTACHE ET SES COMPAGNONS MARTYRS.
+14	D:09-18	D:09-21	Saint Matthieu, apôtre et évangéliste	LE XXI SEPTEMBRE SAINT MATTHIEU, APÔTRE ET ÉVANGÉLISTE.
+14	D:09-23	D:09-24	Notre-Dame de la Merci	LE XXIV SEPTEMBRE NOTRE-DAME DE LA MERCI.
+14	D:09-29	D:09-30	Saint Jérôme, prêtre, confesseur et docteur de l'Église	LE XXX SEPTEMBRE, SAINT GÉROME, PRÈTRE, CONFESSEUR ET DOCTEUR DE L'ÉGLISE.
+14	D:09-29	D:10-07	La Solennité du Très Saint Rosaire	LE Ier DIMANCHE D'OCTOBRE, LA SOLENNITÉ DU TRÈS SAINT ROSAIRE
+14	D:09-29	D:10-01	Saint Rémi, évêque et confesseur, apôtre des Francs	LE Ier OCTOBRE. SAINT RÉMI, ÉVÊQUE ET CONFESSEUR. APÔTRE DES FRANCS.
+14	D:10-15	D:10-16	Saint Michel au péril de la mer	LE XVI OCTOBRE. SAINT MICHEL AU PÉRIL DE LA MER
+15	D:11-09	D:11-10	Saint André Avellino, confesseur	LE X NOVEMBRE. SAINT ANDRÉ AVELLINO, CONFESSEUR.
+15	D:11-09	D:11-11	Saint Martin, évêque et confesseur	LE XI NOVEMBRE. SAINT MARTIN, ÉVÊQUE ET CONFESSEUR.
+15	D:11-13	D:11-14	Saint Josaphat, évêque et martyr	LE XIV NOVEMBRE. SAINT JOSAPHAT. ÉVÊQUE ET MARTYR.
+15	D:11-19	D:11-20	Saint Félix de Valois, confesseur	LE XX NOVEMBRE. SAINT FÉLIX DE VALOIS, CONFESSEUR.
+15	D:11-24	D:11-25	Sainte Catherine, vierge et martyre	LE XXV NOVEMBRE. SAINTE CATHERINE, VIERGE ET MARTYRE.
+15	D:11-24	D:11-26	Saint Silvestre, abbé	LE XXVI NOVEMBRE. SAINT SILVESTRE, ABBÉ.
+15	D:11-24	D:11-29	La Vigile de saint André. Saint Saturnin, martyr	LE XXIX NOVEMBRE. LA VIGILE DE SAINT ANDRÉ. SAINT SATURNIN, MARTYR.

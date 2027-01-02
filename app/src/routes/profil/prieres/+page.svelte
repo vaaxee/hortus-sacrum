@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { couronnesDeLaBase } from '#lib/couronnes.ts';
+	import { couronnesDeLaBase, objetsDe } from '#lib/couronnes.ts';
 	import { db } from '#lib/db.ts';
 	import { jourCourant } from '#lib/jour.svelte.ts';
 	import PageProfil from '#lib/profil/PageProfil.svelte';
@@ -11,7 +11,7 @@
 	$effect(() => {
 		const date = jourCourant.date;
 		const { debut, fin } = anneeDuJour(date);
-		couronnesDeLaBase(date).then((c) => (recues = c.length));
+		couronnesDeLaBase(date).then((c) => (recues = objetsDe(c).length));
 		Promise.all([db.coches.toArray(), db.faits.toArray()]).then(
 			([c, f]) => (jours = new Set([...c, ...f].map((x) => x.date).filter((d) => d >= debut && d <= fin)).size)
 		);

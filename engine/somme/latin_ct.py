@@ -34,6 +34,8 @@ def main():
     P = lire(d)
     out = {}
     for t, body in P.items():
+        # question d'un seul article (q. 71, 72) : « I q. 71 arg. 1 » ; sa première phrase annonce la question
+        t = re.sub(r'^(I q\. \d+) (?=arg|s\. c|co|ad)', r'\1 a. 1 ', t)
         m = re.match(r'I q\. (\d+) (pr\.|a\. (\d+) (arg\. (\d+)|s\. c\.(?: \d)?|co\.|ad (\d+)|ad arg\.|ad))$', t)
         if not m:
             print('?', t, file=sys.stderr)
@@ -56,6 +58,11 @@ def main():
             A['co'] = (A['co'] + '\n\n' + body).strip()
         else:
             A['ad'].append(body)
+    for Q in out.values():
+        a = Q['articles']['1']['arg']
+        m = re.match(r'(.+?\.) (Et videtur .*)$', a[0], re.S)
+        if not Q['pr'] and m:
+            Q['pr'], a[0] = m.groups()
     json.dump(out, open(dest, 'w'), ensure_ascii=False, indent=1)
     for q in sorted(out, key=int):
         print(q, {a: (len(x['arg']), len(x['ad'])) for a, x in out[q]['articles'].items()})

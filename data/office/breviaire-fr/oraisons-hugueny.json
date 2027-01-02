@@ -72,6 +72,12 @@
     "edition": "Bruges, Desclée De Brouwer, sans date (1942 ou peu après), relié avec le Sanctoral des diocèses de France, quelques offices propres (1936)",
     "titre": "cote archive.org france-offices-fr-1936-2",
     "url": "https://archive.org/details/france-offices-fr-1936-2"
+   },
+   "france": {
+    "ouvrage": "Sanctoral des diocèses de France, quelques offices propres",
+    "edition": "Desclée De Brouwer, imprimatur du 19 septembre 1936",
+    "titre": "cote archive.org france-offices-fr-1936-2",
+    "url": "https://archive.org/details/france-offices-fr-1936-2"
    }
   }
  },
@@ -753,6 +759,17 @@
    "corps": "O Dieu, qui avez élevé le bienheureux Philippe, votre Confesseur, à la gloire de vos Saints, accordez-nous miséricordieusement, que nous réjouissant de sa fête, nous progressions par l'exemple de ses vertus. Par Notre-Seigneur Jésus-Christ, votre Fils qui vit et règne avec vous, dans l'unité du Saint-Esprit, Dieu, dans tous les siècles des siècles.",
    "source": "s5",
    "page": "124"
+  },
+  {
+   "jours": [
+    "06-07"
+   ],
+   "office": "Ste Jeanne d’Arc, Vierge",
+   "latin": "Deus, qui beátam Joánnam Vírginem ad fidem ac pátriam tuéndam mirabíliter suscitásti: da, quǽsumus, ejus intercessióne; ut Ecclésia tua, hóstium superátis insídiis, perpétua pace fruátur.",
+   "corps": "O Dieu, qui avez suscité, d'une façon merveilleuse, la bienheureuse Jeanne, pour protéger la foi et la patrie, nous vous en prions, faites que, par son intercession, votre Église triomphe des embûches des ennemis, et jouisse d'une paix perpétuelle. Par Notre-Seigneur Jésus-Christ, votre Fils qui vit et règne avec vous, dans l'unité du Saint-Esprit, Dieu, dans tous les siècles des siècles.",
+   "source": "france",
+   "page": "[2]",
+   "accord": "la conclusion, que le livre abrège (« Par N.-S. J.-C. »), écrite en entier"
   },
   {
    "jours": [
@@ -1504,6 +1521,16 @@
   },
   {
    "jours": [
+    "10-03"
+   ],
+   "office": "Ste Thérèse de l’Enfant Jésus, Vierge",
+   "latin": "Dómine, qui dixísti: Nisi efficiámini sicut párvuli, non intrábitis in regnum cælórum: da nobis, quǽsumus; ita sanctæ Terésiæ Vírginis in humilitáte et simplicitáte cordis vestígia sectári, ut prǽmia consequámur ætérna:",
+   "corps": "Seigneur qui avez dit : A moins que vous ne deveniez comme de petits enfants, vous n'entrerez pas dans le royaume des cieux, donnez-nous, nous vous le demandons, de si bien suivre les traces de la Vierge sainte Thérèse, en son humilité et simplicité de cœur, que nous obtenions les récompenses éternelles. Vous qui vivez et régnez avec Dieu le Père, dans l'unité du Saint-Esprit, Dieu, dans tous les siècles des siècles.",
+   "source": "s11",
+   "page": "86-87"
+  },
+  {
+   "jours": [
     "10-04"
    ],
    "office": "S. François d’Assise, Confesseur",
@@ -1541,6 +1568,16 @@
    "corps": "Seigneur notre Dieu qui, par votre Fils unique, avez révélé à la bienheureuse Brigitte les secrets du ciel, accordez-nous, par sa pieuse intercession, à nous, vos serviteurs, d'exulter joyeusement en la révélation de votre gloire éternelle. Par Notre-Seigneur Jésus-Christ, votre Fils qui vit et règne avec vous, dans l'unité du Saint-Esprit, Dieu, dans tous les siècles des siècles.",
    "source": "s12",
    "page": "4"
+  },
+  {
+   "jours": [
+    "10-09"
+   ],
+   "office": "Ss. Denis, Évêque, Rustique et Éleuthère, Martyrs",
+   "latin": "Deus, qui hodiérna die beátum Dionýsium, Mártyrem tuum atque Pontíficem, virtúte constántiæ in passióne roborásti, quique illi, ad prædicándum Géntibus glóriam tuam, Rústicum et Eleuthérium sociáre dignátus es: tríbue nobis, quǽsumus; eórum imitatióne, pro amóre tuo próspera mundi despícere, et nulla ejus advérsa formidáre.",
+   "corps": "O Dieu qui, en ce jour, avez fortifié le bienheureux Denys, votre Martyr et Pontife, par la vertu de constance dans les tourments, et avez daigné, pour prêcher votre gloire aux Gentils, lui associer Rustique et Éleuthère, faites-nous la grâce, nous vous en prions, de mépriser à leur exemple et pour votre amour, les biens de ce monde et de ne craindre aucune de ses adversités. Par Notre-Seigneur Jésus-Christ, votre Fils qui vit et règne avec vous, dans l'unité du Saint-Esprit, Dieu, dans tous les siècles des siècles.",
+   "source": "s12",
+   "page": "6"
   },
   {
    "jours": [

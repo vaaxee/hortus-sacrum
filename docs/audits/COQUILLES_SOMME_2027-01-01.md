@@ -375,6 +375,128 @@ Petites singularités, les mêmes dans les deux éditions : q. 45 a. 7 « le ver
 (majuscules) ; q. 46 a. 3 « Ps. CIII, 14 » (pour 24) ; q. 47 a. 1 « l'ont attribué » ; q. 48 a. 1 « l'être et la perfection constitue » ; q. 48 a. 2
 « degrés de bontés ».
 
+## Questions 50 à 64
+
+Livrées le 1er janvier 2027 (traité des anges, fin du tome II), avec la même règle dès le départ.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 52 | II, 465 | à la fois dans le même lieu. (titre) | à la fois dans le même lieu? |
+| 53 | II, 476 | hors de toute proportiou | hors de toute proportion |
+| 54 | II, 481 | De la connoissance des anges (sans point) | De la connoissance des anges. |
+| 54 | II, 493 | similitude de l'objet et non | similitude de l'objet, et non |
+| 56 | II, 512 | a présidé à la format on | a présidé à la formation |
+| 57 | II, 530 | Dieu seul les connoît, Or, que | Dieu seul les connoît. Or, que |
+| 58 | II, 538 | 3 Le Livre des Causes | 3° Le Livre des Causes |
+| 58 | II, 542 | qu'un seul objet (sans point) | qu'un seul objet. |
+| 58 | II, 544 | qu'elle connoissoient | qu'elles connoissoient |
+| 58 | II, 545 | quaud je connois | quand je connois |
+| 61 | II, 590 | existant en elle-meme | existant en elle-même |
+
+Laissées, 1855 les porte aussi (page du scan) : 444 « paroit » ; 448 « convainquant » ; 449 « la dernière différence qui les constituent » ;
+463 « refléchir » ; 482 « ils ne peuvent », « atoujours » ; 485 « 'unité » ; 487 « précèdent » ; 490 « de ce qui concernent » ; 491 « creature » ;
+495 « Je reponds », « 3° » après « 1° » ; 499 « perçoi » ; 501 « l'avous » ; 503 « superieurs », « inferieurs » ; 504 « intelligenc » ;
+506 « un connoissance » ; 508 « naturedes » ; 510 titre fini par un point ; 517 « pupile » ; 542 « revéler », « genéral » ; 544 « Davit » ;
+550 « séparement » ; 557 « verités » ; 558 « attribue au démons » ; 564 « verpertinale » ; 568 « l'appetit » ; 574 « delibération » ; 582 « ce quit suit » ;
+591 « qu'eux-mêmes? » ; 607 « beatification » ; 608 « créés bienheureux? » ; 616 et 691 guillemets ; 627 « connoisance » ; 637 « doiture » ;
+639 « La mal » ; 642 « conçoît » ; 686 « épouve » ; 690 « episcopal ».
+
+Mots qui semblent pris l'un pour l'autre, les mêmes dans les deux éditions, gardés : 521 « une intelligence infinie ne peut être franchie » (pour
+« distance ») ; 582 « connoissance naturelle » (pour « dilection ») ; 584 « l'intelligence veut les principes » (pour « connoît ») ; 652 « dès le premier
+instant de sa volonté » (pour « création »).
+
+Écarts de mots entre 1880 et 1855, 1880 gardé : 526 « matérielles » / « immatérielles » ; 553 « reçu » / « perçu » ; 564 « est du soir » / « est du matin ».
+
+## Questions 65 à 74
+
+Lues le 1er et le 2 janvier 2027 (l'œuvre des six jours, début du tome III), avec la même règle.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 65 | III, 11 | par degrès uccessifs | par degrès successifs |
+| 67 | III, 38 | des Noms divins (sans point) | des Noms divins. |
+| 69 | III, 69 | dû être rappele | dû être rappelé |
+| 70 | III, 76 | rapport dessens | rapport des sens |
+
+Laissées, 1855 les porte aussi (page du scan) : 20 « degrès » ; 22 « De Trin, » ; 25 « eté » ; 26 question finie par un point ; 35 « non pas rapport » ;
+37 « un partie diaphane » ; 38 « le terre » ; 40 « a du être », « permiers » ; 41 « a t-il », « 12,dit » ; 46 « fai » ; 65 « pissance » ; 75 « autres,il » ;
+79 « aparition », « parusent » ; 86 « utilitédes », « et aisse pas » ; 88 « l'homme Et », « parfaitprécède », « cependan », « naturesur » ; 89 « ile ne sont » ;
+94 « résultede » ; 98 et 119 guillemet fermant seul ; 103 « Gal., IV, 84 » ; 104 « siégeait » ; 107 « ui-même » ; 121 « puis qu'il » ; 122 « S. Jean., ».
+
+Mots qui semblent pris l'un pour l'autre, les mêmes dans les deux éditions, gardés : 11 « des eaux qui étoient au-dessus » (pour « au-dessous ») ;
+32 « que le feu ait été représenté par le feu ».
+
+Aucun écart de mots entre 1880 et 1855 dans ces pages.
+
+## Questions 75 à 78
+
+Lues le 2 janvier 2027 (l'ame, son union avec le corps, ses puissances), avec la même règle.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 77 | III, 204 | De Dogm eccl. | De Dogm. eccl. |
+| 78 | III, 215 | du froid et du chaud de l'humide | du froid et du chaud, de l'humide |
+
+Laissées, 1855 les porte aussi (page du scan) : 130 « on exclut la l'idée » ; 137 « dans Arioste » (pour « Aristote ») ; 139 « comme est un l'acte
+premier », « ily a » ; 140 « De div. Nom, » ; 169 « cemme » ; 173 « ormes des éléments » ; 176 « De anima., » ; 178 « Volà » ; 181 « imposslble » ; 182 « regit » ;
+183 « resulte » ; 184 « amimaux » ; 189 « la partie du corps qui est prédisposé » ; 190 « De Trin., IX, 42 » ; 192 « aucucune » ; 195 « subtantielles » ;
+197 « au-dessous l'homme » ; 211 « leparfait » ; 214 « retracte-t-il » ; 215 « les seules qui se lient la vertu » ; 220 « doitpas » ; 229 « admetttre » ;
+230 « XII, 6. établit » ; 233 « spontané et subit des choses passées ».
+
+Écarts de mots entre les deux éditions, 1880 gardé :
+
+| Page du scan | 1880 | 1855 |
+| --- | --- | --- |
+| 126 | dit au contraire De Trin., VI : | dit au contraire : |
+| 127 | le Philosophe Physic., VIII, | le Philosophe (Physic., VIII), |
+| 132 | tribuoient l'une et l'autre | tribuoient l'une à l'autre |
+| 133 | Dans un être quelconque, en effet, l'être et l'action sont toujours de même nature. | Tous les individus de la même espèce ont, encore une fois, le même être et la même action. |
+
+## Questions 79 à 83
+
+Lues le 2 janvier 2027 (l'intelligence, l'appétit, la volonté, le libre arbitre), avec la même règle.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 79 | III, 259 | aux choses jugées (sans point) | aux choses jugées. |
+| 79 | III, 267 | egalement | également |
+| 80 | III, 270 | comme en deux diverses puissances (sans signe) | puissances? |
+| 83 | III, 302 | du libre arbitre (sans point) | du libre arbitre. |
+
+Laissées, 1855 les porte aussi (page du scan) : 242 « en ce que il obéit » ; 243 « Si l'en objecte » ; 244, 270 « en actes » ; 264 « II, 22., dit » ; 265 « la voix de déduction » ;
+271 « le même acteur » ; 273 numéro « 2° » omis ; 274 « semblant former », « était » ; 279 « genéral » ; 283 « quel es êtres » ; 284 « réthorique » ; 290 « conservation inhérente » ;
+302 « qne », « connnoissance » ; 308 « raisonnnable » ; 310 « QUESTION LXXIII » (pour LXXXIII) ; 316 « facultédé signe » ; 318 guillemet jamais fermé ; 320 « il ait une autre », « sauroît ».
+
+Aucun écart de mots entre 1880 et 1855 dans ces pages.
+
+## Questions 84 à 86
+
+Lues le 2 janvier 2027 (comment l'ame connoît les choses matérielles), avec la même règle.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 86 | III, 383 | elle n'est plus inaccessibie | elle n'est plus inaccessible |
+
+Laissées, 1855 les porte aussi (page du scan) : 322 « an-dessous » ; 337 « en ce que Avicenne » ; 345 « impresssion » ; 353 « De sumno » ; 357 « des êtres individuels, lesquelles » ;
+360 « les propriétés… être considérés » ; 364 « le chose connue » ; 370 « ont les premières » (pour sont) ; 372 « tous les homme père » ; 375 « à celle de effets » ;
+376 « comme un homme une maison » ; 386 « des for es » (formes, lettre tombée) ; 388 « sensés savoir » ; 389 « definit » ; 393 « materielles » ; 398 « Quand il s'agit, toutefois ».
+
+Écart de ponctuation, 1880 gardé : 360 « réellement abstraites, » (1855 : point-virgule). Aucun écart de mots entre 1880 et 1855 dans ces pages.
+
+## Questions 87 à 89
+
+Lues le 2 janvier 2027 (l'ame se connoît, ce qui est au-dessus d'elle, l'ame séparée du corps), avec la même règle.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 87 | III, 399 | aussi bien que les puissances (sans point) | les puissances. |
+| 89 | III, 435 | il s'ensuit bue l'ame séparée | il s'ensuit que l'ame séparée |
+
+Laissées, 1855 les porte aussi (page du scan) : 405 « Un chose » ; 407, 414 « connoit » (titres) ; 408 « un habitude » ; 409 « l'odre des objets » ; 422 « Il paroît qne » ;
+434, 444 « acquièrt » ; 439 « particuler » ; 446 « separée », « agît » ; 451 « l'autoritédu livre ».
+
+Aucun écart de mots entre 1880 et 1855 dans ces pages.
+
 ## Écarts de mots : 1880 gardé
 
 Déjà relevés pour les q. 14 à 43 dans `A_REPRENDRE.txt`. Vus en plus aux q. 1 à 11 (page du scan ; 1880 / 1855) : 48 « s'explique » / « s'exprime » ;

@@ -4,12 +4,15 @@
  */
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import {
+	aEcrire,
+	nonDemandee,
 	appliquerChoix,
 	basculer,
 	CHOIX,
 	cleDuChoix,
 	DEMANDEES,
 	ECARTES,
+	ECARTES_NEUF,
 	estPris,
 	GROUPES,
 	LONGUES,
@@ -99,6 +102,22 @@ describe('sans case, rien ne change pour qui a déjà l’app', () => {
 	});
 });
 
+describe('« Les petites prières » coupées en deux : rien ne change pour qui avait répondu', () => {
+	const [COURTES, PARTICULIERES] = ['courtes', 'particulieres'].map(cleDuChoix);
+	it('sans réponse à elle, la seconde moitié suit la première, toute l’année', () => {
+		for (const v of ['oui', 'non']) {
+			const base: Record<string, string> = { ...reponsesDuNiveau('plus'), [COURTES]: v };
+			expect(annee(base)).toEqual(annee({ ...base, [PARTICULIERES]: v }));
+			expect(estPris(choix('particulieres'), etat('plus', { [COURTES]: v }))).toBe(v === 'oui');
+		}
+		expect(estPris(choix('particulieres'), etat('tout'))).toBe(true);
+	}, 20_000);
+	it('sa propre réponse l’emporte', () => {
+		expect(estPris(choix('particulieres'), etat('tout', { [COURTES]: 'non', [PARTICULIERES]: 'oui' }))).toBe(true);
+		expect(estPris(choix('courtes'), etat('tout', { [COURTES]: 'non', [PARTICULIERES]: 'oui' }))).toBe(false);
+	});
+});
+
 describe('les trois temps, toute l’année', () => {
 	it('l’essentiel : les quatre, sans ajout, sans annotation du plan, sans lecture', () => {
 		const fournies = new Set(Object.keys(DEMANDEES));
@@ -135,13 +154,22 @@ describe('les trois temps, toute l’année', () => {
 	it('aucun doublon, aucune insertion sans hôte', () => {
 		for (const { id } of NIVEAUX) enOrdre(auNiveau(id), id);
 	});
+	it('à la première ouverture : « Un peu plus » et « Tout » sans les cases de goût, sans doublon', () => {
+		const neuf = (n: Niveau) => ({ ...etat(n), reponses: reponsesDuNiveau(n, undefined, true) });
+		const decochees = (n: Niveau) => CHOIX.filter((c) => !c.ajoutee && !pris(neuf(n)).has(c.id)).map((c) => c.id);
+		expect(reponsesDuNiveau('essentiel', undefined, true)).toEqual(reponsesDuNiveau('essentiel'));
+		expect([...pris(neuf('plus'))]).toEqual(['semaine', 'neuvaines', 'mois', 'courtes', 'evangile', 'meditation']);
+		expect(decochees('tout')).toEqual(['brigitte', 'particulieres', 'somme', 'breviaire']);
+		expect(Object.keys(ECARTES_NEUF.tout)).toHaveLength(4);
+		for (const n of ['plus', 'tout'] as const) enOrdre(annee(reponsesDuNiveau(n, undefined, true)), `${n}, nouveau`);
+	});
 });
 
 describe('chaque case seule, sur les quatre', () => {
 	for (const c of CHOIX)
 		it(`${c.nom} : elle paraît, sans rien d’autre ni doublon`, () => {
-			const { reponse } = basculer(c, true, etat('essentiel'));
-			const r = { ...(reponse && { [cleDuChoix(c.id)]: reponse }) };
+			const { reponse, suites } = basculer(c, true, etat('essentiel'));
+			const r = { ...(reponse && { [cleDuChoix(c.id)]: reponse }), ...suites };
 			const base = { ...ECARTES.essentiel, ...r };
 			if (!reponse) delete base[cleDuChoix(c.id)];
 			const jours = annee(base);
@@ -160,12 +188,103 @@ describe('chaque case seule, sur les quatre', () => {
 		}, 20_000);
 });
 
+describe('les prières qu’on ajoute soi-même', () => {
+	const ajoutees = CHOIX.filter((c) => c.ajoutee);
+	const oui = Object.fromEntries(ajoutees.map((c) => [cleDuChoix(c.id), 'oui']));
+	const DE_SOI = {
+		'apostolat-de-la-priere': 'oui',
+		'confrerie-du-rosaire': 'oui',
+		'tiers-ordre-saint-francois': 'oui',
+		'garde-d-honneur': 'oui',
+		'medaille-saint-benoit': 'oui',
+		'scapulaire-autre': 'oui',
+		'medaille-scapulaire': 'oui',
+		'cordon-autre': 'oui'
+	};
+	it('aucun temps ne les coche, ni pour un nouveau ni au Profil ; sans elles, aucune n’entre dans la journée', () => {
+		expect(ajoutees).toHaveLength(12);
+		const siennes = new Set(ajoutees.flatMap((c) => c.entrees));
+		for (const { id } of NIVEAUX)
+			for (const neuf of [true, false]) {
+				const r = reponsesDuNiveau(id, undefined, neuf);
+				for (const c of ajoutees) {
+					expect(r[cleDuChoix(c.id)]).toBeUndefined();
+					expect(estPris(c, { ...etat(id), reponses: r })).toBe(false);
+				}
+			}
+		for (const jr of annee()) for (const l of jr.lignes) for (const i of [l.id, ...l.invites]) expect(siennes.has(i), jr.date).toBe(false);
+	});
+	it('« Régler le programme » ne montre que celles qu’on a demandées, et toujours les autres lignes', () => {
+		const attente = PROGRAMME.entrees.map((e) => e.id).filter((id) => nonDemandee(id, {}));
+		expect(attente.sort()).toEqual(
+			[...ajoutees.flatMap((c) => c.entrees), 'prog:offrande-apostolat', 'prog:douze-pater', 'prog:heure-de-garde'].sort()
+		);
+		expect(attente.filter((id) => nonDemandee(id, { ...oui, ...DE_SOI }))).toEqual([]);
+	});
+	it('changer de temps les garde, et ne les efface pas de la base', () => {
+		const avant = { ...reponsesDuNiveau('tout'), [cleDuChoix('famille')]: 'oui', [cleDuChoix('semaine')]: 'non' };
+		const apres = reponsesDuNiveau('essentiel', avant);
+		expect(apres[cleDuChoix('famille')]).toBe('oui');
+		expect(apres[cleDuChoix('semaine')]).toBeUndefined();
+		for (const c of ajoutees) expect(Object.keys(aEcrire('plus'))).not.toContain(cleDuChoix(c.id));
+	});
+	it('toutes ensemble, avec les confréries, à chaque temps : aucun doublon, aucune garde déclenchée', () => {
+		for (const { id } of NIVEAUX) {
+			const jours = auNiveau(id, { ...oui, ...DE_SOI });
+			enOrdre(jours, id);
+			expect(jours.flatMap((j) => j.conflits)).toEqual([]);
+		}
+	}, 30_000);
+	it('le De profundis une fois chaque jour, le lundi aussi', () => {
+		for (const n of ['essentiel', 'tout'] as const)
+			for (const jr of auNiveau(n, { [cleDuChoix('defunts')]: 'oui' }))
+				expect(
+					vues(jr, n)
+						.filter((l) => l.sections.some((s) => s.texte === 'paroissien:de-profundis'))
+						.map((l) => l.id),
+					jr.date
+				).toEqual(['prog:priere-du-soir']);
+	});
+	it('le chemin de la Croix : le vendredi, jamais au temps pascal ni à Noël', () => {
+		const jours = auNiveau('essentiel', { [cleDuChoix('chemin-de-croix')]: 'oui' }).flatMap((jr, i) =>
+			jr.lignes.some((l) => l.id === 'prog:chemin-de-croix') ? [CALENDRIER[i]] : []
+		);
+		expect(jours.every((j) => new Date(j.date + 'T12:00:00').getDay() === 5 && j.temps !== 'Temps pascal')).toBe(true);
+		expect(jours.map((j) => j.date)).toContain('2027-03-26');
+		expect(jours.map((j) => j.date)).not.toContain('2026-12-25');
+		expect(jours.length).toBeGreaterThan(35);
+	});
+	it('la famille chaque soir, sauf quand la Sainte Famille est priée ; saint Antoine le mardi, hors des treize mardis', () => {
+		const origines = (jr: Journee) => new Set(jr.lignes.flatMap((l) => l.sections.map((s) => s.origine)));
+		for (const n of NIVEAUX)
+			for (const jr of auNiveau(n.id, oui)) {
+				const o = origines(jr);
+				expect([o.has('prog:pour-votre-famille'), o.has('prog:sainte-famille')].filter(Boolean), jr.date).toHaveLength(1);
+				const mardi = new Date(jr.date + 'T12:00:00').getDay() === 2;
+				const treize = jr.lignes.some((l) => l.id.endsWith('treize-mardis-de-s-antoine'));
+				expect(o.has('prog:saint-antoine-du-mardi'), jr.date).toBe(mardi && !treize);
+			}
+	});
+	it('Apostolat de la prière : une offrande de plus seulement les jours sans acte d’abandon ni recommandation', () => {
+		const matin = (jr: Journee) => jr.lignes.find((l) => l.id === 'prog:priere-du-matin')!.sections.map((s) => s.texte);
+		const sans = annee();
+		annee({ 'apostolat-de-la-priere': 'oui' }).forEach((jr, i) => {
+			const t = matin(jr);
+			expect(t.filter((x) => x === 'ramiere:offrande-quotidienne')).toHaveLength(1);
+			expect(t).not.toContain('thesaurisons:suscipe');
+			expect(t).not.toContain('ench1952:entre-vos-mains-saint-edmond');
+			const communion = t.includes('jardin:acte-d-intention-de-communion-spirituelle-perpetuelle');
+			expect(t.filter(Boolean).length - matin(sans[i]).filter(Boolean).length, jr.date).toBe(communion ? 1 : 0);
+		});
+	});
+});
+
 describe('l’état des cases', () => {
 	it('rien à l’essentiel, tout au dernier ; au milieu, les rangs décident', () => {
 		expect([...pris(etat('essentiel'))]).toEqual([]);
-		expect(pris(etat('tout')).size).toBe(CHOIX.length);
+		expect([...pris(etat('tout'))]).toEqual(CHOIX.filter((c) => !c.ajoutee).map((c) => c.id));
 		const milieu = pris(etat('plus'));
-		for (const c of CHOIX.filter((x) => !x.horsRang)) {
+		for (const c of CHOIX.filter((x) => !x.horsRang && !x.ajoutee)) {
 			const rangs = PROGRAMME.entrees.filter((e) => c.entrees.includes(e.id)).map((e) => e.rang ?? 'pia');
 			expect(milieu.has(c.id), c.id).toBe(rangs.includes('pia'));
 		}
@@ -189,7 +308,7 @@ describe('l’état des cases', () => {
 			}
 	});
 	it('cocher une ligne à l’essentiel la montre : elle prend le premier rang', () => {
-		expect(basculer(choix('brigitte'), true, etat('essentiel'))).toEqual({ reponse: 'oui', aOublier: [] });
+		expect(basculer(choix('brigitte'), true, etat('essentiel'))).toEqual({ reponse: 'oui', aOublier: [], suites: {} });
 		expect(basculer(choix('neuvaines'), true, etat('essentiel')).reponse).toBe('oui');
 		expect(basculer(choix('courtes'), true, etat('essentiel')).reponse).toBeNull();
 	});

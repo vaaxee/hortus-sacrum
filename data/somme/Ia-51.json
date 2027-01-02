@@ -1,0 +1,207 @@
+{
+ "ref": "Iª q. 51",
+ "partie": "Ia",
+ "question": 51,
+ "titre": {
+  "la": "De comparatione Angelorum ad corpora",
+  "fr": "Des anges considérés relativement aux corps."
+ },
+ "prooemium": {
+  "la": "Deinde quaeritur de Angelis per comparationem ad corporalia. Et primo, de comparatione Angelorum ad corpora; secundo, de comparatione Angelorum ad loca corporalia; tertio, de comparatione Angelorum ad motum localem. Circa primum quaeruntur tria. Primo, utrum Angeli habeant corpora naturaliter sibi unita. Secundo, utrum assumant corpora. Tertio, utrum in corporibus assumptis exerceant opera vitae.",
+  "fr": "Après ce qui précède, nous allons considérer les anges à l’égard du monde physique, d’abord relativement aux corps, ensuite relativement au lieu, puis relativement au mouvement.\n\nOn demande trois choses sur le premier point : 1° Les anges ont-ils des corps qui leur soient unis par des liens naturels? 2° Peuvent-ils prendre des corps accidentellement? 3° Exercent-ils les fonctions de la vie dans les corps qu’ils prennent?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 51 a. 1",
+   "titre": {
+    "la": "Utrum Angeli habeant corpora naturaliter sibi unita",
+    "fr": "Les anges ont-ils des corps qui leur soient naturellement unis?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod Angeli habeant corpora naturaliter sibi unita. Dicit enim Origenes, in libro peri archon, *solius Dei, idest patris et filii et spiritus sancti, naturae illud proprium est, ut sine materiali substantia et absque ulla corporeae adiectionis societate, intelligatur existere*. Bernardus etiam dicit, in VI homilia super Cant., *demus Deo soli, sicut immortalitatem sic incorporeitatem, cuius natura sola neque propter se neque propter alium, solatio indiget instrumenti corporei. Liquet autem omnem spiritum creatum corporeo indigere solatio*. Augustinus etiam dicit, super Gen. ad Litt., *Daemones aerea dicuntur animalia, quia corporum aereorum natura vigent*. Eadem autem est natura Daemonis et Angeli. Ergo Angeli habent corpora naturaliter sibi unita.",
+     "fr": "Il paroît que les anges ont des corps qui leur sont naturellement unis. 1° Origène dit, De Princ., I, 6 : « Dieu seul a le privilége propre d’exister sans substance matérielle, indépendamment de tout organe, hors de tout corps qui lui soit naturellement uni. » On lit aussi dans saint Bernard, Hom. VI, in Cant. : « Comme nous n’accordons qu’à Dieu l’immortalité, de même nous ne reconnoissons qu’en lui la propriété de n’avoir pas de corps; son être ne réclame ni essentiellement, ni accidentellement, le secours d’aucun instrument matériel; mais il est évident que ce secours est nécessaire à tous les esprits créés. » Saint Augustin dit pareillement, super Gen. ad litt., III, 10 : « Les démons sont appelés des animaux aériens, parce qu’ils vivent dans des corps composés d’air, » et les bons anges n’ont pas une autre nature que les démons. Donc les anges ont des corps qui leur sont naturellement unis."
+    },
+    {
+     "la": "Praeterea, Gregorius, in homilia Epiphaniae, nominat Angelum rationale animal. Omne autem animal componitur ex corpore et anima. Ergo Angeli habent corpora naturaliter sibi unita.",
+     "fr": "2° Saint Epiphane, Homilia X, in Epiph., appelle l’ange un animal raisonnable. Or tout animal est composé d’un corps et d’une ame : donc les anges ont un corps par leur nature."
+    },
+    {
+     "la": "Praeterea, perfectior est vita in Angelis quam in animabus. Sed anima non solum vivit, sed etiam vivificat corpus. Ergo Angeli vivificant corpora naturaliter sibi unita.",
+     "fr": "3° La vie est plus parfaite dans l’ange que dans l’animal. Or non-seulement l’ame vit, mais encore elle vivifie un corps. Donc les anges vivifient des corps qui leur sont unis."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Dionysius, IV cap. de Div. Nom., quod *Angeli sicut incorporales intelliguntur*.",
+    "fr": "Mais saint Denis dit, De div. Nom., IV : « Les anges sont incorporels, de même qu’ils sont immatériels. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod Angeli non habent corpora sibi naturaliter unita. Quod enim accidit alicui naturae, non invenitur universaliter in natura illa, sicut habere alas, quia non est de ratione animalis, non convenit omni animali. Cum autem intelligere non sit actus corporis nec alicuius virtutis corporeae, ut infra patebit, habere corpus unitum non est de ratione substantiae intellectualis inquantum huiusmodi, sed accidit alicui substantiae intellectuali propter aliquid aliud; sicut humanae animae competit uniri corpori, quia est imperfecta et in potentia existens in genere intellectualium substantiarum, non habens in sui natura plenitudinem scientiae, sed acquirens eam per sensus corporeos a sensibilibus rebus, ut infra dicetur. In quocumque autem genere invenitur aliquid imperfectum, oportet praeexistere aliquid perfectum in genere illo. Sunt igitur aliquae substantiae perfectae intellectuales in natura intellectuali, non indigentes acquirere scientiam a sensibilibus rebus. Non igitur omnes substantiae intellectuales sunt unitae corporibus; sed aliquae sunt a corporibus separatae. Et has dicimus Angelos.",
+    "fr": "Il faut dire ceci : les anges n’ont pas de corps qui leur soient naturellement unis. Ce qu’une nature, un genre d’êtres a par accident, ne se trouve pas dans tout ce genre, dans toute cette nature : ainsi tous les animaux n’ont pas d’ailes, parce qu’il n’est pas dans l’essence de l’animal d’en avoir. Or puisque l’intellection, la pensée n’est l’acte ni du corps, ni d’une faculté corporelle, comme nous le verrons plus tard, les substances intellectuelles n’ont pas de corps comme telles, en vertu de leur essence; mais certaines de ces substances en ont un pour une autre raison : l’ame humaine est revêtue d’un corps parce qu’elle est imparfaite dans le genre des intelligences, parce qu’elle se développe par un long perfectionnement; ne possédant point dans sa nature la plénitude de la science, elle la puise à l’aide des sens corporels dans les choses sensibles : nous prouverons cela plus tard. Eh bien, quand des êtres imparfaits se montrent dans un genre quelconque, il se trouve nécessairement dans ce même genre des êtres parfaits. Il y a donc dans la nature intellectuelle des substances parfaites, qui n’ont pas besoin de puiser la science dans les choses sensibles. Toutes les substances intellectuelles ne sont donc point unies à des corps; il y en a donc qui n’en ont pas. Or ces dernières substances, nous les appelons du nom d’anges."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, sicut supra dictum est, quorundam opinio fuit quod omne ens esset corpus. Et ex hac existimatione derivatum videtur, quod aliqui existimaverunt nullas substantias incorporeas esse nisi corporibus unitas; adeo quod quidam etiam posuerunt Deum esse animam mundi, ut Augustinus narrat in VII de Civ. Dei. Sed quia hoc fidei Catholicae repugnat, quae ponit Deum super omnia exaltatum, secundum illud Psalmi VIII, *elevata est magnificentia tua super caelos*, Origenes, hoc de Deo dicere recusans, de aliis secutus est aliorum opinionem; sicut et in multis aliis deceptus fuit, sequens antiquorum philosophorum opiniones. Verbum autem Bernardi potest exponi, quod spiritus creati indigeant corporali instrumento, non naturaliter unito, sed ad aliquid assumpto, ut infra dicetur. Augustinus autem loquitur non asserendo, sed opinione Platonicorum utens, qui ponebant esse quaedam animalia aerea, quae Daemones nominabant.",
+     "fr": "Je réponds aux arguments : 1° Nous l’avons déjà dit : quelques-uns des anciens philosophes croyoient qu’il n’y a point d’êtres hors de la matière; de là l’opinion reçue parmi leurs adeptes, que toutes les substances spirituelles sont revêtues d’un corps; de là le sentiment rapporté par saint Augustin, que Dieu est l’ame du monde. Comme la foi catholique combat cette erreur; comme l’Ecriture sainte met le souverain Seigneur de toutes choses au-dessus de tout, par exemple dans ce passage, Ps. VIII, 3 : « Votre magnificence est élevée par-delà les cieux, » Origène n’a point adopté l’antique opinion sur la nature de Dieu, mais il l’a suivie relativement aux autres substances, se laissant tromper dans cela comme dans beaucoup d’autres choses par les philosophes. Ensuite on peut entendre le mot de saint Bernard dans ce sens que les esprits célestes ont besoin, pour accomplir certaines fonctions, non pas d’un corps naturel, faisant partie de leur essence, mais d’un corps qu’ils prennent accidentellement. Quant à l’évêque d’Hippone, il ne parle pas d’après sa propre conviction; mais il rapporte le sentiment des platoniciens qui croyoient à l’existence de certains animaux formés d’air, animaux qu’ils appeloient démons."
+    },
+    {
+     "la": "Ad secundum dicendum quod Gregorius nominat Angelum rationale animal metaphorice, propter similitudinem rationis.",
+     "fr": "2° Saint Grégoire appelle les anges des animaux raisonnables, parce qu’ils ont l’intelligence, de même que l’homme. C’est une figure."
+    },
+    {
+     "la": "Ad tertium dicendum quod vivificare effective simpliciter perfectionis est. Unde et Deo convenit secundum illud I Reg. II, *dominus mortificat et vivificat*. Sed vivificare formaliter est substantiae quae est pars alicuius naturae, et non habentis in se integram naturam speciei. Unde substantia intellectualis quae non est unita corpori, est perfectior quam ea quae est corpori unita.",
+     "fr": "3° Vivifier effectivement dénonce une puissance qui appartient à Dieu seul, d’après cette parole, I Rois, II, 6 : « C’est le Seigneur qui donne la mort et la vie; » mais vivifier formellement constitue l’acte d’une substance qui fait partie d’une autre nature, parce qu’elle n’a pas en elle-même son dernier complément. Ainsi la substance intellectuelle qui n’a pas de corps, est plus parfaite que celle qui est enfermée dans une enveloppe corporelle."
+    }
+   ],
+   "pages": {
+    "fr": [
+     446,
+     450
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 51 a. 2",
+   "titre": {
+    "la": "Utrum Angeli assumant corpora",
+    "fr": "Les anges prennent-ils des corps?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod Angeli non assumant corpora. In opere enim Angeli nihil est superfluum; sicut neque in opere naturae. Sed superfluum esset quod Angeli corpora assumerent, Angelus enim non indiget corpore, cum eius virtus omnem virtutem corporis excedat. Ergo Angelus non assumit corpus.",
+     "fr": "Il paroît que les anges ne prennent pas de corps. 1° Les anges n’emploient dans leurs opérations, non plus que la nature, aucun moyen inutile. Or ils emploieroient des moyens inutiles, s’ils prenoient des corps; car ils n’en ont pas besoin, puisque leur vertu surpasse celle de la matière. Donc les anges ne prennent pas de corps."
+    },
+    {
+     "la": "Praeterea, omnis assumptio ad aliquam unionem terminatur, quia assumere dicitur quasi ad se sumere. Sed corpus non unitur Angelo ut formae, sicut dictum est. Ex eo autem quod unitur sibi ut motori, non dicitur assumi, alioquin sequeretur quod omnia corpora mota ab Angelis, essent ab eis assumpta. Ergo Angeli non assumunt corpora.",
+     "fr": "2° Prendre un corps, c’est se l’unir. Or les anges ne s’unissent pas les corps comme formes, nous l’avons vu dans une question précédente; et quand ils se les unissent comme moteurs, on ne dit pas qu’ils les prennent, car autrement il faudroit leur attribuer tous les corps auxquels ils impriment le mouvement. Donc les anges ne prennent pas de corps."
+    },
+    {
+     "la": "Praeterea, Angeli non assumunt corpora de terra vel aqua, quia non subito disparerent; neque iterum de igne, quia comburerent ea quae contingerent; neque iterum ex aere, quia aer infigurabilis est et incolorabilis. Ergo Angeli corpora non assumunt.",
+     "fr": "3° Les anges ne prennent, ni des corps de terre ou d’eau, car ils ne pourroient les faire disparoître tout-à-coup; ni des corps de feu, parce qu’ils brûleroient ce qu’ils toucheroient; ni des corps d’air, parce que cet élément est privé de formes et de couleurs. Donc les anges ne prennent pas de corps."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, XVI de Civ. Dei, quod Angeli in assumptis corporibus Abrahae apparuerunt.",
+    "fr": "Mais, d’après saint Augustin, De Civit. Dei, XVI, 20, des anges apparurent à Abraham avec des corps qu’ils avoient revêtus."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod quidam dixerunt Angelos nunquam corpora assumere, sed omnia quae in Scripturis divinis leguntur de apparitionibus Angelorum, contigisse in visione prophetiae, hoc est secundum imaginationem. Sed hoc repugnat intentioni Scripturae. Illud enim quod imaginaria visione videtur, est in sola imaginatione videntis, unde non videtur indifferenter ab omnibus. Scriptura autem divina sic introducit interdum Angelos apparentes, ut communiter ab omnibus viderentur; sicut Angeli apparentes Abrahae, visi sunt ab eo et tota familia eius, et a Loth, et a civibus Sodomorum. Similiter Angelus qui apparuit Tobiae, ab omnibus videbatur. Ex quo manifestum fit huiusmodi contigisse secundum corpoream visionem, qua videtur id quod positum est extra videntem, unde ab omnibus videri potest. Tali autem visione non videtur nisi corpus. Cum igitur Angeli neque corpora sint, neque habeant corpora naturaliter sibi unita, ut ex dictis patet, relinquitur quod interdum corpora assumant.",
+    "fr": "Il faut dire ceci : certains prétendent que les anges ne prennent jamais de corps, qu’ainsi toutes leurs apparitions mentionnées dans l’Ecriture ont eu lieu par la vision prophétique, dans l’imagination. Le texte sacré repousse directement cette erreur. Les choses qui sont l’objet de la vision imaginaire n’existent que dans l’imagination de tel et tel homme; dès lors elles ne sont point vues par tous. Eh bien, les Livres saints parlent d’apparitions d’anges qui ont été vus par tous : ainsi les anges qui apparurent à Abraham furent vus par lui, par toute sa famille et par Loth et par les habitants de Sodome; ainsi l’ange qui accompagna Tobie étoit vu par tous. Ces apparitions se sont donc opérées manifestement par la vision corporelle, qui saisit les choses extérieures, accessibles à tous les yeux. Or cette sorte de vision a nécessairement les corps pour objet. Puis donc que les anges ne sont pas des corps et qu’ils n’en ont point qui leur soient unis naturellement, il faut conclure qu’ils prennent quelquefois une enveloppe matérielle."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Angeli non indigent corpore assumpto propter seipsos, sed propter nos; ut familiariter cum hominibus conversando, demonstrent intelligibilem societatem quam homines expectant cum eis habendam in futura vita. Hoc etiam quod Angeli corpora assumpserunt in veteri testamento, fuit quoddam figurale indicium quod verbum Dei assumpturum esset corpus humanum, omnes enim apparitiones veteris testamenti ad illam apparitionem ordinatae fuerunt, qua filius Dei apparuit in carne.",
+     "fr": "Je réponds aux arguments : 1° Les anges n’ont pas besoin de prendre des corps pour eux-mêmes, mais pour les hommes. Sous la nouvelle alliance, en conversant familièrement avec nous dans cette vallée de misères, ils nous apprennent à connoître la société intellectuelle que nous formerons avec eux dans la bienheureuse patrie. Sous l’ancienne alliance, ils apprenoient à la terre, par un fait sensible, en se montrant visiblement, que le Fils du Très-Haut devoit prendre un corps humain; toutes les apparitions des anciens jours se rapportoient à l’apparition du Verbe dans la chair."
+    },
+    {
+     "la": "Ad secundum dicendum quod corpus assumptum unitur Angelo, non quidem ut formae, neque solum ut motori; sed sicut motori repraesentato per corpus mobile assumptum. Sicut enim in sacra Scriptura proprietates rerum intelligibilium sub similitudinibus rerum sensibilium describuntur, ita corpora sensibilia divina virtute sic formantur ab Angelis, ut congruant ad repraesentandum Angeli intelligibiles proprietates. Et hoc est Angelum assumere corpus.",
+     "fr": "2° Le corps assumé n’est pas à l’ange ce que la matière est à la forme, mais ce que le mobile est au moteur et le signe à la chose signifiée. Comme les propriétés des choses spirituelles sont figurées dans l’Ecriture sainte par les propriétés des choses sensibles, ainsi les anges forment par la vertu divine des corps propres à représenter leurs propriétés spirituelles. Voilà ce qu’on entend, quand on dit que les anges prennent des corps."
+    },
+    {
+     "la": "Ad tertium dicendum quod, licet aer, in sua raritate manens, non retineat figuram neque colorem; quando tamen condensatur, et figurari et colorari potest, sicut patet in nubibus. Et sic Angeli assumunt corpora ex aere, condensando ipsum virtute divina, quantum necesse est ad corporis assumendi formationem.",
+     "fr": "3° Dans son état naturel, dilaté, l’air ne présente ni formes ni couleurs; mais il peut, quand il est condensé, revêtir différentes formes et refléchir les couleurs : on le voit dans les nuages. Les anges forment donc des corps, avec l’assistance divine, en solidifiant l’air par la condensation."
+    }
+   ],
+   "pages": {
+    "fr": [
+     450,
+     454
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 51 a. 3",
+   "titre": {
+    "la": "Utrum Angeli in corporibus assumptis opera vitae exerceant",
+    "fr": "Les anges exercent-ils les fonctions de la vie dans les corps qu’ils prennent?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod Angeli in corporibus assumptis opera vitae exerceant. Angelos enim veritatis non decet aliqua fictio. Esset autem fictio, si corpus ab eis assumptum, quod vivum videtur et opera vitae habens, non haberet huiusmodi. Ergo Angeli in assumpto corpore opera vitae exercent.",
+     "fr": "Il paroît que les anges exercent les fonctions de la vie dans les corps qu’ils prennent. 1° Les anges ne doivent pas tromper les hommes par de fausses apparences. Or les anges tromperoient les hommes, s’ils leur faisoient apparoître comme vivants des corps qui n’accompliroient pas les opérations de la vie. Donc ils exercent les fonctions de la vie dans les corps dont ils se revêtent."
+    },
+    {
+     "la": "Praeterea, in operibus Angeli non sunt aliqua frustra. Frustra autem in corpore assumpto per Angelum formarentur oculi et nares et alia sensuum instrumenta, nisi per ea Angelus sentiret. Ergo Angelus sentit per corpus assumptum. Quod est propriissimum opus vitae.",
+     "fr": "2° Les anges ne font rien d’inutile dans leurs ouvrages. Or ils feroient des choses inutiles, s’ils formoient dans leurs corps des yeux, des narines et d’autres organes qui n’accomplissent pas leurs fonctions naturelles. Donc les anges voient, entendent, sentent par leurs corps, et c’est en cela que consistent les principales fonctions de la vie."
+    },
+    {
+     "la": "Praeterea, moveri motu processivo est unum de operibus vitae, ut patet in II de anima. Manifeste autem Angeli apparent in assumptis corporibus moveri. Dicitur enim Gen. XVIII, quod Abraham simul gradiebatur, deducens Angelos qui ei apparuerant. Et Angelus Tobiae quaerenti, nosti viam quae ducit in civitatem Medorum? Respondit, *novi, et omnia itinera eius frequenter ambulavi*. Ergo Angeli in corporibus assumptis frequenter exercent opera vitae.",
+     "fr": "3° Le mouvement de la marche est un des actes de la vie. Or des anges ont apparu, qui marchoient dans leurs corps; car il est écrit, Gen., XVIII, 16 : « Abraham marchoit avec eux en les conduisant (les anges qui l’avoient visité); » et comme Tobie avoit demandé à l’ange Raphaël, Tob., V, 7 : « Savez-vous le chemin qui conduit au pays des Mèdes, » le citoyen du ciel répondit : « Je le sais, et j’ai parcouru souvent tous ces chemins. » Donc les anges exercent les fonctions de la vie dans les corps dont ils se revêtent."
+    },
+    {
+     "la": "Praeterea, locutio est opus viventis, fit enim per vocem, quae est sonus ab ore animalis prolatus ut dicitur in II de anima. Manifestum est autem ex multis locis Scripturae, Angelos in assumptis corporibus locutos fuisse. Ergo in corporibus assumptis exercent opera vitae.",
+     "fr": "4° La parole est une action de l’être vivant; car elle forme, comme le dit le Philosophe, un son qui sort de la bouche de l’animal. Or on voit dans plusieurs endroits de l’Ecriture que des anges ont parlé dans les corps qui les manifestoient aux regards. Donc les anges exercent les fonctions de la vie dans les corps dont ils se revêtent."
+    },
+    {
+     "la": "Praeterea, comedere est proprium opus animalis, unde dominus post resurrectionem, in argumentum resumptae vitae, cum discipulis manducavit, ut habetur Lucae ultimo. Sed Angeli in assumptis corporibus apparentes comederunt, et Abraham eis cibos obtulit, quos tamen prius adoraverat, ut habetur Gen. XVIII. Ergo Angeli in assumptis corporibus exercent opera vitae.",
+     "fr": "5° Manger est une fonction propre de l’être animé; aussi le Seigneur, après la résurrection, mangea-t-il avec ses disciples pour leur prouver qu’il avoit repris la vie. Or on a vu des anges manger dans des corps, et Abraham offrit de la nourriture à ceux qu’il reçut dans sa tente, bien qu’il les eût adorés auparavant. Donc les anges exercent les fonctions de la vie dans les corps qui leur servent d’enveloppe matérielle."
+    },
+    {
+     "la": "Praeterea, generare hominem est actus vitae. Sed hoc competit Angelis in assumptis corporibus dicitur enim Gen. VI, *postquam ingressi sunt filii Dei ad filias hominum, illaeque genuerunt, isti sunt potentes a saeculo viri famosi*. Ergo Angeli exercent opera vitae in corporibus assumptis.",
+     "fr": "6° La génération est une fonction vitale. Or les anges ont accompli cette fonction dans des corps; car il est écrit, Gen., VI, 4 : « Après que les fils de Dieu eurent approché des filles des hommes, elles mirent au monde des hommes puissants et fameux dans le siècle. » Donc les anges exercent les fonctions de la vie dans les corps qu’ils revêtent."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, corpora assumpta ab Angelis non vivunt, ut supra dictum est. Ergo nec opera vitae per ea exerceri possunt.",
+    "fr": "Mais les corps pris par les anges ne vivent pas, comme nous l’avons dit précédemment : ils ne peuvent donc remplir les fonctions de la vie."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod quaedam opera viventium habent aliquid commune cum aliis operibus, ut locutio, quae est opus viventis, convenit cum aliis sonis inanimatorum, inquantum est sonus; et progressio cum aliis motibus, inquantum est motus. Quantum ergo ad id quod est commune utrisque operibus, possunt opera vitae fieri ab Angelis per corpora assumpta. Non autem quantum ad id quod est proprium viventium, quia secundum philosophum, in libro de Somn. et Vig., cuius est potentia, eius est actio; unde nihil potest habere opus vitae, quod non habet vitam, quae est potentiale principium talis actionis.",
+    "fr": "Il faut dire ceci : certaines actions des êtres vivants ont quelque chose de commun avec les effets des êtres non vivants : ainsi la parole, action de la vie, est un son comme le bruit causé par les corps privés de la vie; ainsi la marche est un mouvement comme toute autre locomotion. Les anges peuvent donc exercer, par leurs corps, les actions vitales dans ce qu’elles ont de commun avec les effets des êtres non vivants; mais ils ne peuvent les accomplir dans ce qu’elles ont de propre aux actes des êtres vivants. Qui a la puissance peut seul sortir l’action, comme le remarque le Philosophe; or la vie est la puissance qui produit les actions vitales : ce donc qui n’a pas la vie, comme le corps des anges, ne peut en accomplir les actes."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, sicut non est contra veritatem quod in Scriptura intelligibilia sub figuris sensibilibus describuntur, quia hoc non dicitur ad adstruendum quod intelligibilia sint sensibilia, sed per figuras sensibilium proprietates intelligibilium secundum similitudinem quandam dantur intelligi; ita non repugnat veritati sanctorum Angelorum quod corpora ab eis assumpta videntur homines viventes, licet non sint. Non enim assumuntur nisi ut per proprietates hominis et operum hominis. Spirituales proprietates Angelorum et eorum spiritualia opera designentur. Quod non ita congrue fieret, si veros homines assumerent, quia proprietates eorum ducerent in ipsos homines, non in Angelos.",
+     "fr": "Je réponds aux arguments : 1° De même que l’Ecriture sainte ne blesse pas la vérité en représentant les choses intelligibles sous l’image des choses sensibles, parce que cette représentation n’a pas pour but de faire confondre ces deux sortes de choses, mais de manifester les premières par les secondes : de même les saints anges ne pèchent pas contre la vérité, quand ils se montrent dans des corps ce qu’ils ne sont pas, des hommes vivants; car ils se couvrent d’une enveloppe matérielle pour faire connoître leurs propriétés et leurs actions spirituelles par celles de l’homme; et si leur corps ressembloit entièrement au corps humain, on les prendroit pour de foibles mortels, et non pour des anges."
+    },
+    {
+     "la": "Ad secundum dicendum quod sentire est totaliter opus vitae, unde nullo modo est dicendum quod Angeli per organa assumptorum corporum sentiant. Nec tamen superflue sunt formata. Non enim ad hoc sunt formata, ut per ea sentiatur, sed ad hoc ut per huiusmodi organa virtutes spirituales Angelorum designentur; sicut per oculum designatur virtus cognitiva Angeli, et per alia membra aliae eius virtutes, ut Dionysius docet, ult. cap. Cael. Hier.",
+     "fr": "2° La sensation est tout entière, exclusivement l’acte de l’être vivant. Nous ne devons donc pas l’accorder aux corps angéliques. Cependant ces corps ne sont pas inutiles; car les célestes intelligences ne les prennent pas pour sentir, mais pour manifester leurs propriétés spirituelles : ainsi, comme on peut le voir dans saint Denis, l’œil représente leurs facultés intellectuelles et les autres organes leurs autres facultés."
+    },
+    {
+     "la": "Ad tertium dicendum quod motus qui est a motore coniuncto, est proprium opus vitae. Sic autem non moventur corpora assumpta ab eis, quia Angeli non sunt eorum formae. Moventur tamen Angeli per accidens, motis huiusmodi corporibus, cum sint in eis sicut motores in mobilibus, et ita sunt hic quod non alibi, quod de Deo dici non potest. Unde licet Deus non moveatur, motis his in quibus est, quia ubique est; Angeli tamen moventur per accidens ad motum corporum assumptorum. Non autem ad motum corporum caelestium, etiamsi sint in eis sicut motores in mobilibus, quia corpora caelestia non recedunt de loco secundum totum; nec determinatur spiritui moventi orbem locus secundum aliquam determinatam partem substantiae orbis, quae nunc est in oriente, nunc in occidente; sed secundum determinatum situm, quia semper est in oriente virtus movens, ut dicitur in VIII Physic.",
+     "fr": "3° Le mouvement qui a son principe en lui-même est, à la vérité, l’acte propre de la vie; mais les corps angéliques n’ont pas cette sorte de mouvement, puisque les esprits célestes ne sont pas leur forme. Cependant les anges se meuvent, accidentellement, avec les corps qu’ils se sont donnés; car ils sont dans cette enveloppe matérielle comme le moteur est dans le mobile, ils y sont puisqu’ils ne sont pas ailleurs; mais Dieu ne se meut pas avec les choses où il est, parce qu’il est partout. Toutefois si les anges se meuvent, comme nous venons de le dire, avec les corps qu’ils habitent, ils ne suivent pas le mouvement des corps célestes, bien qu’ils soient aussi dans ces globes comme moteurs. C’est que les corps célestes ne changent pas de lieu dans toute leur masse; puis les anges ne sont point, sur leur surface, dans un point qui se trouve tantôt à l’Orient, tantôt à l’Occident; mais ils occupent une place fixe et stable, car la vertu motrice est toujours à l’Orient, comme le dit le Philosophe."
+    },
+    {
+     "la": "Ad quartum dicendum quod Angeli proprie non loquuntur per corpora assumpta, sed est aliquid simile locutioni, inquantum formant sonos in aere similes vocibus humanis.",
+     "fr": "4° Les anges ne parlent pas, selon le sens propre du mot, dans les corps qui les montrent aux regards; ils produisent des effets qui ressemblent à la parole, ils forment des sons qui imitent la voix humaine."
+    },
+    {
+     "la": "Ad quintum dicendum quod nec etiam comedere, proprie loquendo, Angelis convenit, quia comestio importat sumptionem cibi convertibilis in substantiam comedentis. Et quamvis in corpus Christi post resurrectionem cibus non converteretur, sed resolveretur in praeiacentem materiam, tamen Christus habebat corpus talis naturae in quod posset cibus converti, unde fuit vera comestio. Sed cibus assumptus ab Angelis neque convertebatur in corpus assumptum, neque corpus illud talis erat naturae in quod posset alimentum converti, unde non fuit vera comestio, sed figurativa spiritualis comestionis. Et hoc est quod Angelus dixit, Tob. XII, *cum essem vobiscum, videbar quidem manducare et bibere, sed ego potu invisibili et cibo utor*. Abraham autem obtulit eis cibos, existimans eos homines esse; in quibus tamen Deum venerabatur, sicut solet Deus esse in prophetis, ut Augustinus dicit, XVI de Civ. Dei.",
+     "fr": "5° Les anges qui apparoissent corporellement n’accomplissent pas non plus la manducation proprement dite. Qu’est-ce que manger? C’est prendre de la nourriture qu’on peut convertir en sa propre substance. Après la résurrection, quand il s’asseyoit à la table de ses disciples, Jésus-Christ ne s’assimiloit point les aliments, cela est vrai; mais il avoit un corps de telle nature qu’il auroit pu le faire, il mangeoit donc véritablement. Il n’en est point ainsi des anges cachés sous la forme humaine : non-seulement ils ne convertissent point la nourriture en eux-mêmes, mais leurs corps sont tels qu’ils ne pourroient accomplir cette transformation. Ils ne mangent donc pas réellement, effectivement; leur action figure l’alimentation spirituelle. Aussi l’ange Raphaël dit-il à Tobie, XII, 18 et 19 : « Lorsque j’étois avec vous,... il vous paroissoit que je buvois et mangeois; mais je me nourris d’une viande invisible, et je me sers d’un breuvage qui ne peut être vu des hommes. » Si Abraham offrit des aliments à ses hôtes célestes, c’est qu’il les regardoit comme des hommes; et quand il s’étoit prosterné à leurs pieds, il adoroit le souverain Maître dans leur personne, car le Seigneur est ordinairement avec les prophètes : voilà ce qu’enseigne saint Augustin."
+    },
+    {
+     "la": "Ad sextum dicendum quod, sicut Augustinus dicit, XV de Civ. Dei, *multi se expertos, vel ab expertis audisse confirmant, Silvanos et Faunos, quos vulgus incubos vocat, improbos saepe extitisse mulieribus et earum expetisse atque peregisse concubitum. Unde hoc negare impudentiae videtur. Sed Angeli Dei sancti nullo modo sic labi ante diluvium potuerunt. Unde per filios Dei intelliguntur filii Seth, qui boni erant, filias autem hominum nominat Scriptura eas quae natae erant de stirpe Cain. Neque mirandum est quod de eis gigantes nasci potuerunt, neque enim omnes gigantes fuerunt, sed multo plures ante diluvium quam post*. Si tamen ex coitu Daemonum aliqui interdum nascuntur, hoc non est per semen ab eis decisum, aut a corporibus assumptis, sed per semen alicuius hominis ad hoc acceptum, utpote quod idem Daemon qui est succubus ad virum, fiat incubus ad mulierem; sicut et aliarum rerum semina assumunt ad aliquarum rerum generationem, ut Augustinus dicit, III de Trin.; ut sic ille qui nascitur non sit filius Daemonis, sed illius hominis cuius est semen acceptum.",
+     "fr": "6° Comme le dit saint Augustin, « nombre de personnes, parlant d’après leur propre expérience ou d’après celle des autres, affirment que les sylvains et les faunes, appelés vulgairement incubes, ont souvent assouvi sur les femmes leurs criminels instincts; et les témoignages sont si graves et si nombreux, que l’impudence seule peut les contredire. » Mais jamais les saints anges, à aucune époque, ne sont tombés dans cet excès de honte; il faut donc entendre, par fils de Dieu, les fils de Seth, qui étoient justes; et sous le nom de filles des hommes, l’Ecriture désigne les descendantes de la race de Caïn. Que des géants soient nés de ces unions, personne ne s’en étonnera; car, si tous les hommes, avant le déluge, n’étoient pas des géants, il y en avoit plus que dans les temps postérieurs. « Si tamen, poursuit notre saint auteur, ex coitu dæmonum aliqui interdum nascuntur, hoc non est per semen ab eis decisum aut à corporibus assumptis, sed per semen alicujus hominis ad hoc acceptum; utpote quòd idem dæmon, qui est succubus ad virum, fiat incubus ad mulierem; sicut et aliquarum rerum semina assumunt ad aliquarum rerum generationem, ut Augustinus dicit, III de Trin.; ut sic ille qui nascitur, non sit filius dæmonis, sed illius hominis cujus est semen acceptum."
+    }
+   ],
+   "pages": {
+    "fr": [
+     454,
+     459
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   446,
+   460
+  ]
+ },
+ "revision": 1
+}

@@ -1,0 +1,492 @@
+{
+ "ref": "Iª q. 77",
+ "partie": "Ia",
+ "question": 77,
+ "titre": {
+  "la": "De his quae pertinent ad potentias animae in generali",
+  "fr": "De ce qui regarde les puissances de l’ame en général."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de his quae pertinent ad potentias animae. Et primo, in generali; secundo, in speciali. Circa primum quaeruntur octo. Primo, utrum essentia animae sit eius potentia. Secundo, utrum sit una tantum potentia animae, vel plures. Tertio, quomodo potentiae animae distinguantur. Quarto, de ordine ipsarum ad invicem. Quinto, utrum anima sit subiectum omnium potentiarum. Sexto, utrum potentiae fluant ab essentia animae. Septimo, utrum potentia una oriatur ex alia. Octavo, utrum omnes potentiae animae remaneant in ea post mortem.",
+  "fr": "Nous avons à étudier maintenant ce qui concerne les puissances de l’ame; et d’abord les puissances de l’ame en général, puis en particulier.\n\nHuit questions se présentent sur le premier point : 1° L’essence de l’ame est-elle sa puissance? 2° N’y a-t-il qu’une seule puissance dans l’ame, ou y en a-t-il plusieurs? 3° Comment distingue-t-on les puissances de l’ame? 4° Quel est l’ordre de ces puissances entre elles? 5° L’ame est-elle le sujet de toutes ces puissances? 6° Les puissances proviennent-elles de l’essence de l’ame? 7° Une puissance découle-t-elle d’une autre puissance? 8° Toutes les puissances de l’ame demeurent-elles en elle après la mort?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 77 a. 1",
+   "titre": {
+    "la": "Utrum ipsa essentia animae sit eius potentia",
+    "fr": "L’essence même de l’ame est-elle sa puissance?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod ipsa essentia animae sit eius potentia. Dicit enim Augustinus, in IX de Trin., quod *mens, notitia et amor sunt substantialiter in anima, vel, ut idem dicam, essentialiter*. Et in X dicit quod *memoria, intelligentia et voluntas sunt una vita, una mens, una essentia*.",
+     "fr": "Il paroît que l’essence même de l’ame est sa puissance. 1° Saint Augustin dit en effet, De Trin., IX, 42 : « L’esprit, l’entendement et l’amour sont substantiellement ou bien essentiellement dans l’ame. » Et il ajoute, X, 1 : « La mémoire, l’intelligence et la volonté sont une même vie, un même esprit, une même essence. »"
+    },
+    {
+     "la": "Praeterea, anima est nobilior quam materia prima. Sed materia prima est sua potentia. Ergo multo magis anima.",
+     "fr": "2° L’ame est plus noble que la matière première; or la matière première est elle-même sa propre puissance; donc à plus forte raison l’ame."
+    },
+    {
+     "la": "Praeterea, forma substantialis est simplicior quam accidentalis, cuius signum est, quod forma substantialis non intenditur vel remittitur, sed in indivisibili consistit. Forma autem accidentalis est ipsa sua virtus. Ergo multo magis forma substantialis, quae est anima.",
+     "fr": "3° La forme substantielle est plus simple que la forme accidentelle; et la preuve en est que la forme substantielle n’est pas susceptible de plus ou moins d’intensité, elle consiste en un point indivisible. Or la forme accidentelle est elle-même sa propre vertu ou puissance. Donc à plus forte raison la forme substantielle, c’est-à-dire l’ame est-elle sa propre puissance."
+    },
+    {
+     "la": "Praeterea, potentia sensitiva est qua sentimus, et potentia intellectiva qua intelligimus. Sed id quo primo sentimus et intelligimus est anima, secundum philosophum, in II de anima. Ergo anima est suae potentiae.",
+     "fr": "4° La puissance sensitive est celle par laquelle nous sentons, et la puissance intellective celle par laquelle nous comprenons. Or ce par quoi nous sentons et comprenons, c’est l’ame (Aristote, De anima, II). Donc l’ame est sa propre puissance."
+    },
+    {
+     "la": "Praeterea, omne quod non est de essentia rei, est accidens. Si ergo potentia animae est praeter essentiam eius, sequitur quod sit accidens. Quod est contra Augustinum, in IX de Trin., ubi dicit quod *praedicta non sunt in anima sicut in subiecto, ut color aut figura in corpore, aut ulla alia qualitas aut quantitas, quidquid enim tale est, non excedit subiectum in quo est; mens autem potest etiam alia amare et cognoscere*.",
+     "fr": "5° Ce qui n’est pas de l’essence d’une chose n’en est que l’accident. Si donc la puissance de l’ame est en dehors de son essence, il s’ensuit qu’elle n’en est que l’accident. Ce qui est contre la doctrine de saint Augustin, De Trin., IX, 4; car ce docteur dit que « les facultés énoncées plus haut ne sont pas dans l’ame comme dans leur sujet, ainsi que la couleur, la figure, et toute autre qualité ou quantité sont dans le corps; car les choses de cette nature ne sortent pas du sujet qu’elles affectent; tandis que l’ame peut aimer et connoître d’autres êtres qu’elle-même. »"
+    },
+    {
+     "la": "Praeterea, forma simplex subiectum esse non potest. Anima autem est forma simplex, cum non sit composita ex materia et forma, ut supra dictum est. Non ergo potentia animae potest esse in ipsa sicut in subiecto.",
+     "fr": "6° La forme simple ne peut pas être un sujet. Or l’ame est une forme simple, puisqu’elle n’est pas composée de matière et de forme, ainsi qu’il a été démontré plus haut. La puissance de l’ame ne peut donc pas être en elle comme dans un sujet."
+    },
+    {
+     "la": "Praeterea, accidens non est principium substantialis differentiae. Sed sensibile et rationale sunt substantiales differentiae, et sumuntur a sensu et ratione, quae sunt potentiae animae. Ergo potentiae animae non sunt accidentia. Et ita videtur quod potentia animae sit eius essentia.",
+     "fr": "7° L’accident ne sauroit être le principe de la différence substantielle. Mais les facultés de sentir et de raisonner sont des différences substantielles; elles se prennent néanmoins du sens et de la raison, qui sont des puissances de l’ame. Donc les puissances de l’ame ne sont pas des accidents; et il résulte de là que l’essence de l’ame est sa propre puissance."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Dionysius dicit, XI cap. Caelest. Hier., quod *caelestes spiritus dividuntur in essentiam, virtutem et operationem*. Multo igitur magis in anima aliud est essentia, et aliud virtus sive potentia.",
+    "fr": "Mais saint Denis dit au contraire, De cœl. Hier., XI : « dans les esprits célestes, il faut distinguer essence, vertu, et opération. » Donc à plus forte raison, faut-il distinguer dans l’ame l’essence et la vertu, c’est-à-dire la puissance."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod impossibile est dicere quod essentia animae sit eius potentia; licet hoc quidam posuerint. Et hoc dupliciter ostenditur, quantum ad praesens. Primo quia, cum potentia et actus dividant ens et quodlibet genus entis, oportet quod ad idem genus referatur potentia et actus. Et ideo, si actus non est in genere substantiae, potentia quae dicitur ad illum actum, non potest esse in genere substantiae. Operatio autem animae non est in genere substantiae; sed in solo Deo, cuius operatio est eius substantia. Unde Dei potentia, quae est operationis principium, est ipsa Dei essentia. Quod non potest esse verum neque in anima, neque in aliqua creatura; ut supra etiam de Angelo dictum est. Secundo, hoc etiam impossibile apparet in anima. Nam anima secundum suam essentiam est actus. Si ergo ipsa essentia animae esset immediatum operationis principium, semper habens animam actu haberet opera vitae; sicut semper habens animam actu est vivum. Non enim, inquantum est forma, est actus ordinatus ad ulteriorem actum, sed est ultimus terminus generationis. Unde quod sit in potentia adhuc ad alium actum, hoc non competit ei secundum suam essentiam, inquantum est forma; sed secundum suam potentiam. Et sic ipsa anima, secundum quod subest suae potentiae, dicitur actus primus, ordinatus ad actum secundum. Invenitur autem habens animam non semper esse in actu operum vitae. Unde etiam in definitione animae dicitur quod est actus corporis potentia vitam habentis, quae tamen potentia non abiicit animam. Relinquitur ergo quod essentia animae non est eius potentia. Nihil enim est in potentia secundum actum, inquantum est actus.",
+    "fr": "Il faut donc établir que l’essence de l’ame ne peut nullement être confondue avec sa puissance, quoique certains docteurs l’aient ainsi pensé. Et cela peut être démontré de deux manières, relativement à la question présente. Et d’abord, comme tout être et toute espèce d’être se divisent en puissance et en acte, il faut que la puissance et l’acte se rapportent au même genre d’être; voilà pourquoi si l’acte ne se rapporte pas au genre de la substance, la puissance qui est en rapport avec cet acte ne sauroit non plus se rapporter à ce même genre. Or l’opération de l’ame n’est pas renfermée dans le genre de la substance; ce n’est qu’en Dieu que l’opération est la substance même; d’où il suit que la puissance de Dieu qui est le principe de son opération, est aussi l’essence même de Dieu. Et cela ne sauroit avoir lieu ni dans l’ame ni dans aucune autre créature, comme nous l’avons déjà démontré en parlant des anges. Cette impossibilité ressort en second lieu de l’essence même de l’ame : l’ame, en effet, est essentiellement un acte; si donc l’essence même de l’ame étoit le principe immédiat de son opération, un être qui possède constamment une ame produiroit aussi constamment les opérations qui manifestent la vie, de la même manière que l’être qui possède toujours une ame est aussi toujours vivant. Ce n’est pas en effet comme forme que l’ame est un acte prédisposé à un acte ultérieur; comme forme, elle est le dernier terme de la formation de l’être. La puissance qu’elle a, par conséquent, de produire un autre acte, ne résulte pas précisément de son essence, en tant qu’elle est une forme; cette puissance est purement une faculté ou vertu; et c’est ainsi que l’ame, considérée comme sujet de sa propre puissance, est appelée acte premier par rapport à sa disposition pour l’acte second ou ultérieur. Or l’être qui possède une ame ne se trouve pas toujours en acte, relativement aux œuvres qui manifestent la vie; ce qui nous a fait définir l’ame, l’acte d’un corps qui a la vie en puissance, puissance qui toutefois ne repousse pas l’ame. Il résulte donc de tout ce que nous avons dit que l’essence de l’ame n’en est pas la puissance, puisqu’aucucune chose ne sauroit, en tant qu’elle est un acte, être en puissance par rapport à un acte même."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Augustinus loquitur de mente secundum quod noscit se et amat se. Sic ergo notitia et amor, inquantum referuntur ad ipsam ut cognitam et amatam, substantialiter vel essentialiter sunt in anima, quia ipsa substantia vel essentia animae cognoscitur et amatur. Et similiter intelligendum est quod alibi dicit, quod sunt una vita, una mens, una essentia. Vel, sicut quidam dicunt, haec locutio verificatur secundum modum quo totum potestativum praedicatur de suis partibus, quod medium est inter totum universale et totum integrale. Totum enim universale adest cuilibet parti secundum totam suam essentiam et virtutem, ut animal homini et equo, et ideo proprie de singulis partibus praedicatur. Totum vero integrale non est in qualibet parte, neque secundum totam essentiam, neque secundum totam virtutem. Et ideo nullo modo de singulis partibus praedicatur; sed aliquo modo, licet improprie, praedicatur de omnibus simul, ut si dicamus quod paries, tectum et fundamentum sunt domus. Totum vero potentiale adest singulis partibus secundum totam suam essentiam, sed non secundum totam virtutem. Et ideo quodammodo potest praedicari de qualibet parte; sed non ita proprie sicut totum universale. Et per hunc modum Augustinus dicit quod memoria, intelligentia et voluntas sunt una animae essentia.",
+     "fr": "Je réponds aux arguments : 1° Saint Augustin parle de l’ame en tant qu’elle se connoît et s’aime elle-même. De la sorte, la connoissance et l’amour ayant pour objet l’ame même qui connoît et est connue, qui aime et est aimée, sont substantiellement et essentiellement dans cette ame; car c’est la substance ou essence même de l’ame qui est connue et aimée. C’est dans le même sens que saint Augustin dit ailleurs que les diverses facultés de l’ame ne « forment qu’une vie, un esprit, une essence. » Ou bien, pourroit-on dire encore avec quelques-uns, cette locution se vérifie dans ce sens, que le tout potentiel s’entend des diverses puissances, c’est-à-dire de chacune de ses parties; et ce tout, ainsi compris, tient le milieu entre le tout universel et le tout intégral. Le tout universel, en effet, est présent à chacune de ses parties selon son essence et sa vertu tout entière, comme quand on applique le mot animal à l’homme et au cheval; et c’est ainsi qu’on entend ce tout de chacune de ses parties. Le tout intégral, au contraire, n’est dans chacune de ses parties ni selon toute son essence, ni selon toute sa vertu. Aussi ne peut-on nullement l’appliquer à chacune de ses parties; on peut seulement l’entendre d’une certaine manière, et encore d’une manière impropre, de toutes les parties ensemble, comme quand nous disons que le mur, le toit et le fondement sont la maison. Mais le tout potentiel est dans chacune de ses parties selon toute son essence, et non selon toute sa vertu. Voilà pourquoi on peut d’une certaine façon l’appliquer à chaque partie, mais non d’une manière aussi exacte que le tout universel. C’est dans ce sens que saint Augustin dit que « la mémoire, l’intelligence et la volonté sont l’essence même de l’ame. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod actus ad quem est in potentia materia prima, est substantialis forma. Et ideo potentia materiae non est aliud quam eius essentia.",
+     "fr": "2° L’acte par rapport auquel la matière première est en puissance, est une forme substantielle; et voilà pourquoi la puissance de la matière n’est autre chose que son essence."
+    },
+    {
+     "la": "Ad tertium dicendum quod actio est compositi, sicut et esse, existentis enim est agere. Compositum autem per formam substantialem habet esse substantialiter; per virtutem autem quae consequitur formam substantialem, operatur. Unde sic se habet forma accidentalis activa ad formam substantialem agentis (ut calor ad formam ignis), sicut se habet potentia animae ad animam.",
+     "fr": "3° L’action appartient à l’être composé comme l’être même; car c’est à celui qui existe qu’il appartient d’agir. Or l’être composé tient de sa forme substantielle son être substantiel; mais c’est par sa vertu, conséquence de sa forme substantielle, qu’il agit. D’où il suit qu’une forme accidentelle active est par rapport à la forme substantielle de l’agent, (ainsi la chaleur par rapport à la forme du feu), comme une puissance de l’ame est par rapport à l’ame."
+    },
+    {
+     "la": "Ad quartum dicendum quod hoc ipsum quod forma accidentalis est actionis principium, habet a forma substantiali. Et ideo forma substantialis est primum actionis principium, sed non proximum. Et secundum hoc philosophus dicit quod *id quo intelligimus et sentimus, est anima*.",
+     "fr": "4° Si la forme accidentelle est un principe d’action, ce n’est que de la forme substantielle qu’elle tient cette propriété. Aussi la forme substantielle est-elle le premier principe de l’action, non le principe immédiat. Et c’est ainsi que le Philosophe dit : « ce par quoi nous comprenons et sentons, c’est l’ame. »"
+    },
+    {
+     "la": "Ad quintum dicendum quod, si accidens accipiatur secundum quod dividitur contra substantiam, sic nihil potest esse medium inter substantiam et accidens, quia dividuntur secundum affirmationem et negationem, scilicet secundum esse in subiecto et non esse in subiecto. Et hoc modo, cum potentia animae non sit eius essentia, oportet quod sit accidens, et est in secunda specie qualitatis. Si vero accipiatur accidens secundum quod ponitur unum quinque universalium, sic aliquid est medium inter substantiam et accidens. Quia ad substantiam pertinet quidquid est essentiale rei, non autem quidquid est extra essentiam, potest sic dici accidens, sed solum id quod non causatur ex principiis essentialibus speciei. Proprium enim non est de essentia rei, sed ex principiis essentialibus speciei causatur, unde medium est inter essentiam et accidens sic dictum. Et hoc modo potentiae animae possunt dici mediae inter substantiam et accidens, quasi proprietates animae naturales. Quod autem Augustinus dicit, quod notitia et amor non sunt in anima sicut accidentia in subiecto, intelligitur secundum modum praedictum, prout comparantur ad animam, non sicut ad amantem et cognoscentem; sed prout comparantur ad eam sicut ad amatam et cognitam. Et hoc modo procedit sua probatio, quia si amor esset in anima amata sicut in subiecto, sequeretur quod accidens transcenderet suum subiectum; cum etiam alia sint amata per animam.",
+     "fr": "5° Si l’on comprend le mot accident en tant qu’il est opposé à celui de substance, il ne sauroit y avoir de milieu entre la substance et l’accident, par la raison que ces deux choses sont séparées par l’affirmation et la négation; car c’est comme si l’on disoit ce qui est dans le sujet, et ce qui n’est pas dans le sujet. De cette manière, la puissance de l’ame n’étant pas son essence, il faut bien reconnoître qu’elle est un accident et qu’elle rentre dans l’espèce de la qualité. Mais si l’on entend par accident l’un des cinq universaux, il existe alors un milieu entre l’accident et la substance; car à la substance appartient tout ce qui est essentiel à une chose, mais non ce qui est en dehors de l’essence. Dans ce sens, il est permis encore de parler d’accident, mais quand on parle uniquement de ce qui ne découle pas des principes essentiels de l’espèce. Une chose propre à un être n’est pas en effet de l’essence de cet être, mais elle découle des principes essentiels de l’espèce; et c’est ainsi qu’elle tient le milieu entre l’essence et l’accident, comme nous l’avons dit. Ainsi comprises, les puissances de l’ame peuvent être dites tenir le milieu entre la substance et l’accident, comme des propriétés naturelles de l’ame. Quand donc saint Augustin affirme que « l’entendement et l’amour ne sont pas dans l’ame comme des accidents dans le sujet, » il faut entendre cette parole dans le sens exposé plus haut, dans ce sens que l’entendement et l’amour ne se rapportent pas à l’ame en tant qu’elle aime et connoît, mais bien en tant qu’elle est aimée et connue. Et la force de l’argument gît en ce que si l’amour, par exemple, étoit dans l’ame aimée comme dans un sujet, il s’ensuivroit que le sujet seroit dépassé par l’accident, puisqu’il est d’autres objets que l’ame peut aimer."
+    },
+    {
+     "la": "Ad sextum dicendum quod anima, licet non sit composita ex materia et forma, habet tamen aliquid de potentialitate admixtum ut supra dictum est. Et ideo potest esse subiectum accidentis. Propositio autem inducta locum habet in Deo, qui est actus purus, in qua materia Boetius eam introducit.",
+     "fr": "6° Bien que l’ame ne soit pas composée de matière et de forme, elle a néanmoins dans ses facultés ou puissances une sorte de composition improprement dite. Et c’est ainsi qu’on peut la considérer comme sujet d’un accident. Du reste, la proposition qui nous est objectée ne s’applique qu’à Dieu qui est un acte pur; c’est en parlant sur ce sujet que Boèce l’énonce."
+    },
+    {
+     "la": "Ad septimum dicendum quod rationale et sensibile, prout sunt differentiae, non sumuntur a potentiis sensus et rationis; sed ab ipsa anima sensitiva et rationali. Quia tamen formae substantiales, quae secundum se sunt nobis ignotae, innotescunt per accidentia; nihil prohibet interdum accidentia loco differentiarum substantialium poni.",
+     "fr": "7° Les facultés de raisonner et de sentir, considérées comme différences spécifiques, ne sont pas prises pour ces facultés elles-mêmes, mais bien pour l’ame sensible et raisonnable. Or comme les formes substantielles qui ne se révèlent pas à nous par elles-mêmes, nous sont connues par les accidents, rien n’empêche que ces accidents ne soient pris quelquefois pour les différences spécifiques et subtantielles."
+    }
+   ],
+   "pages": {
+    "fr": [
+     181,
+     186
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 77 a. 2",
+   "titre": {
+    "la": "Utrum sint plures potentiae animae",
+    "fr": "Y a-t-il dans l’ame plusieurs puissances?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod non sint plures potentiae animae. Anima enim intellectiva maxime ad divinam similitudinem accedit. Sed in Deo est una et simplex potentia. Ergo et in anima intellectiva.",
+     "fr": "Il paroît qu’il n’y a pas plusieurs puissances dans l’ame. 1° L’ame intellective, en effet, est celui de tous les êtres qui se rapproche le plus de la ressemblance divine. Or il n’y a qu’une seule puissance en Dieu. Donc il n’y en a qu’une également dans l’ame intellective."
+    },
+    {
+     "la": "Praeterea, quanto virtus est superior, tanto est magis unita. Sed anima intellectiva excedit omnes alias formas in virtute. Ergo maxime debet habere unam virtutem seu potentiam.",
+     "fr": "2° Plus une vertu est élevée et plus elle tend à devenir une. Or l’ame surpasse toutes les autres formes en vertu. Donc elle ne doit posséder qu’une vertu ou puissance."
+    },
+    {
+     "la": "Praeterea, operari est existentis in actu. Sed per eandem essentiam animae homo habet esse secundum diversos gradus perfectionis, ut supra habitum est. Ergo per eandem potentiam animae operatur diversas operationes diversorum graduum.",
+     "fr": "3° L’action est le propre d’un être en acte. Or c’est par la même essence de l’ame que l’homme possède l’être et tous les différents degrés de l’être, ainsi que nous l’avons expliqué plus haut. C’est donc par la même puissance de l’ame qu’il accomplit les diverses opérations inhérentes à chaque degré."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus, in II de anima ponit plures animae potentias.",
+    "fr": "Mais le Philosophe au contraire établit directement, De anima, II, qu’il y a dans l’ame humaine plusieurs puissances."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est ponere plures animae potentias. Ad cuius evidentiam, considerandum est quod, sicut philosophus dicit in II de caelo, quae sunt in rebus infima, non possunt consequi perfectam bonitatem, sed aliquam imperfectam consequuntur paucis motibus; superiora vero his adipiscuntur perfectam bonitatem motibus multis; his autem superiora sunt quae adipiscuntur perfectam bonitatem motibus paucis; summa vero perfectio invenitur in his quae absque motu perfectam possident bonitatem. Sicut infime est ad sanitatem dispositus qui non potest perfectam consequi sanitatem, sed aliquam modicam consequitur paucis remediis; melius autem dispositus est qui potest perfectam consequi sanitatem, sed remediis multis; et adhuc melius, qui remediis paucis; optime autem, qui absque remedio perfectam sanitatem habet. Dicendum est ergo quod res quae sunt infra hominem, quaedam particularia bona consequuntur, et ideo quasdam paucas et determinatas operationes habent et virtutes. Homo autem potest consequi universalem et perfectam bonitatem, quia potest adipisci beatitudinem. Est tamen in ultimo gradu, secundum naturam, eorum quibus competit beatitudo, et ideo multis et diversis operationibus et virtutibus indiget anima humana. Angelis vero minor diversitas potentiarum competit. In Deo vero non est aliqua potentia vel actio, praeter eius essentiam. Est et alia ratio quare anima humana abundat diversitate potentiarum, videlicet quia est in confinio spiritualium et corporalium creaturarum, et ideo concurrunt in ipsa virtutes utrarumque creaturarum.",
+    "fr": "Il faut donc établir qu’il existe plusieurs puissances dans notre ame. Pour mettre cette proposition dans toute son évidence, disons avec le Philosophe, De cœlo, II, que « les créatures les plus infimes ne peuvent atteindre à la parfaite bonté; elles en atteignent une très-imparfaite au moyen d’un petit nombre de mouvements. Les créatures plus élevées que celles-là acquièrent avec un grand nombre de mouvements la parfaite bonté. Les créatures encore plus élevées que celles-ci acquièrent la parfaite bonté au moyen d’un petit nombre de mouvements. La suprême perfection se trouve dans celle qui, sans aucun mouvement, possède la parfaite bonté. Ainsi, par exemple, celui-là est très-foiblement disposé à la santé, qui ne peut jamais acquérir une santé parfaite, et n’en obtient qu’une bien languissante au moyen d’un petit nombre de remèdes; celui-là est mieux disposé qui peut recouvrer une santé parfaite au moyen d’un grand nombre de remèdes; celui-là l’est encore mieux qui n’a besoin que d’un petit nombre de remèdes; mais celui qui, sans aucun remède, jouit d’une santé parfaite, est parfaitement disposé. » Disons, par conséquent, que les êtres qui se trouvent au-dessous l’homme peuvent seulement obtenir ou réaliser certains biens particuliers, et ne possèdent par là même qu’un certain nombre d’opérations ou de vertus; que l’homme peut acquérir une bonté universelle et parfaite, par la raison qu’il peut atteindre à la béatitude. L’homme cependant, d’après l’ordre de la nature, est placé au plus bas degré des êtres auxquels la béatitude peut appartenir. Et voilà pourquoi l’ame humaine a besoin d’un grand nombre d’opérations et de vertus. Les anges n’ont pas besoin d’un aussi grand nombre de puissances; et en Dieu il n’est d’autre puissance, il n’est d’autre action que sa propre essence. On peut donner une autre raison pour laquelle l’ame humaine doit posséder plusieurs puissances diverses : c’est que l’ame humaine se trouve placée sur les confins de la nature spirituelle et de la nature corporelle; en elle donc se réunissent les vertus des deux créations."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod in hoc ipso magis ad similitudinem Dei accedit anima intellectiva quam creaturae inferiores, quod perfectam bonitatem consequi potest; licet per multa et diversa; in quo deficit a superioribus.",
+     "fr": "Je réponds aux arguments : 1° L’ame intellective se rapproche de la ressemblance divine plus que les créatures inférieures, par cela même qu’elle peut s’élever à la parfaite bonté, quoiqu’avec le secours de plusieurs moyens; ce qui la place au-dessous des êtres supérieurs."
+    },
+    {
+     "la": "Ad secundum dicendum quod virtus unita est superior, si ad aequalia se extendat. Sed virtus multiplicata est superior, si plura ei subiiciantur.",
+     "fr": "2° Une vertu douée de l’unité est par là même supérieure, si elle s’étend à un égal nombre d’objets; mais la supériorité appartient au contraire à la vertu multiple, quand elle embrasse de la sorte une plus grande étendue."
+    },
+    {
+     "la": "Ad tertium dicendum quod unius rei est unum esse substantiale, sed possunt esse operationes plures. Et ideo est una essentia animae, sed potentiae plures.",
+     "fr": "3° Une chose ne peut en effet avoir qu’un être substantiel, mais elle peut exercer plusieurs opérations; et c’est pour cela que l’essence de l’ame est une, tandis que ces puissances sont multiples."
+    }
+   ],
+   "pages": {
+    "fr": [
+     186,
+     188
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 77 a. 3",
+   "titre": {
+    "la": "Utrum potentiae distinguantur per actus et obiecta",
+    "fr": "Les puissances de l’ame se distinguent-elles par les actes et les objets?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod potentiae non distinguantur per actus et obiecta. Nihil enim determinatur ad speciem per illud quod posterius, vel extrinsecum est. Actus autem est posterior potentia; obiectum autem est extrinsecum. Ergo per ea potentiae non distinguuntur secundum speciem.",
+     "fr": "Il paroît que les puissances de l’ame ne se distinguent pas par les actes et les objets. 1° L’espèce d’une chose ne peut en effet être déterminée par ce qui est postérieur ou extrinsèque à cette chose. Or l’acte est postérieur à la puissance, et l’objet est extrinsèque au sujet. Ce n’est donc point par là que les puissances de l’ame peuvent être distinguées quant à leur espèce."
+    },
+    {
+     "la": "Praeterea, contraria sunt quae maxime differunt. Si igitur potentiae distinguerentur penes obiecta, sequeretur quod contrariorum non esset eadem potentia. Quod patet esse falsum fere in omnibus, nam potentia visiva eadem est albi et nigri, et gustus idem est dulcis et amari.",
+     "fr": "2° Les contraires sont les choses qui diffèrent le plus entre elles. Si donc les puissances de l’ame se distinguoient par leur objet, il s’ensuivroit que la même puissance ne peut s’étendre aux contraires; conséquence dont la fausseté se manifeste presqu’en toutes choses; car la puissance de la vue, par exemple, s’applique également au blanc et au noir, celle du goût au doux et à l’amer."
+    },
+    {
+     "la": "Praeterea, remota causa, removetur effectus. Si igitur potentiarum differentia esset ex differentia obiectorum, idem obiectum non pertineret ad diversas potentias. Quod patet esse falsum, nam idem est quod potentia cognoscitiva cognoscit, et appetitiva appetit.",
+     "fr": "3° Quand la cause disparoît, l’effet disparoît aussi. Si la différence des puissances de l’ame se prenoit donc de la différence de leurs objets, le même objet ne pourroit appartenir à diverses puissances. Or cela est évidemment faux; car il arrive que la même chose qui est connue par la puissance intellectuelle, est aimée ou désirée par la puissance appétitive."
+    },
+    {
+     "la": "Praeterea, id quod per se est causa alicuius, in omnibus causat illud. Sed quaedam obiecta diversa, quae pertinent ad diversas potentias, pertinent etiam ad aliquam unam potentiam, sicut sonus et color pertinent ad visum et auditum, quae sunt diversae potentiae; et tamen pertinent ad unam potentiam sensus communis. Non ergo potentiae distinguuntur secundum differentiam obiectorum.",
+     "fr": "4° Ce qui est de soi la cause d’une chose, doit la produire partout et toujours. Mais il est des objets divers appartenant à diverses puissances, et qui appartiennent en même temps à une seule puissance particulière. Ainsi le son et la couleur appartiennent à l’ouïe et à la vue, qui sont des puissances diverses, et néanmoins appartiennent à une seule et même puissance, qui est la puissance sensitive. Les puissances de l’ame ne se distinguent donc pas d’après la différence des objets."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, posteriora distinguuntur secundum priora. Sed philosophus dicit II de anima, quod *priores potentiis actus et operationes secundum rationem sunt*; et adhuc his priora sunt opposita, sive obiecta. Ergo potentiae distinguuntur secundum actus et obiecta.",
+    "fr": "Mais il faut dire au contraire que les choses qui sont logiquement postérieures à d’autres, se distinguent d’après celles-ci. Or, le Philosophe établit, De anima, II, que les actes et les opérations sont, dans l’ordre rationnel, antérieurs aux puissances; et les contraires, c’est-à-dire les objets, sont encore antérieurs à tout. Voilà pourquoi les puissances se distinguent d’après leurs actes et leurs objets."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod potentia, secundum illud quod est potentia, ordinatur ad actum. Unde oportet rationem potentiae accipi ex actu ad quem ordinatur, et per consequens oportet quod ratio potentiae diversificetur, ut diversificatur ratio actus. Ratio autem actus diversificatur secundum diversam rationem obiecti. Omnis enim actio vel est potentiae activae, vel passivae. Obiectum autem comparatur ad actum potentiae passivae, sicut principium et causa movens, color enim inquantum movet visum, est principium visionis. Ad actum autem potentiae activae comparatur obiectum ut terminus et finis, sicut augmentativae virtutis obiectum est quantum perfectum, quod est finis augmenti. Ex his autem duobus actio speciem recipit, scilicet ex principio, vel ex fine seu termino, differt enim calefactio ab infrigidatione, secundum quod haec quidem a calido, scilicet activo, ad calidum; illa autem a frigido ad frigidum procedit. Unde necesse est quod potentiae diversificentur secundum actus et obiecta. Sed tamen considerandum est quod ea quae sunt per accidens, non diversificant speciem. Quia enim coloratum accidit animali, non diversificantur species animalis per differentiam coloris, sed per differentiam eius quod per se accidit animali, per differentiam scilicet animae sensitivae, quae quandoque invenitur cum ratione, quandoque sine ratione. Unde rationale et irrationale sunt differentiae divisivae animalis, diversas eius species constituentes. Sic igitur non quaecumque diversitas obiectorum diversificat potentias animae; sed differentia eius ad quod per se potentia respicit. Sicut sensus per se respicit passibilem qualitatem, quae per se dividitur in colorem, sonum et huiusmodi, et ideo alia potentia sensitiva est coloris, scilicet visus, et alia soni, scilicet auditus. Sed passibili qualitati, ut colorato accidit esse musicum vel grammaticum, vel magnum et parvum, aut hominem vel lapidem. Et ideo penes huiusmodi differentias potentiae animae non distinguuntur.",
+    "fr": "Il faut en effet dire que la puissance, en tant que puissance, se trouve ordonnée par rapport à son acte; d’où il suit que la manière d’être de cette puissance doit être prise de l’acte par rapport auquel elle est ordonnée, et par conséquent que le caractère de la puissance soit diversifié d’après le caractère même de l’acte. Or l’acte lui-même se diversifie suivant la nature de l’objet. Toute action, en effet, appartient à une puissance active, ou bien se rapporte à une puissance passive; et l’objet, par rapport à la puissance passive, est comme son principe ou sa puissance motrice; ainsi la couleur, en excitant la vue, est comme le principe de la vision; l’objet, par rapport à la puissance active, est son terme et sa fin; ainsi l’accroissement est l’objet de la puissance qui le produit en nous, en tant que cet objet est parfait, puisque c’est en cela que consiste la fin de l’accroissement. Eh bien, c’est de ces deux choses, du principe et de la fin ou terme, que l’action prend son espèce. Ainsi l’action échauffante diffère de l’action réfrigérante, en ce que l’une est poussée vers le chaud par un calorique actif, tandis que l’autre va au froid en vertu du froid même. Il faut donc conclure de tout cela que les puissances se distinguent ou diversifient d’après les actes et les objets. Il faut néanmoins remarquer que « les choses qui ne sont que par accident ne peuvent pas diversifier les espèces. » La couleur étant, par exemple, un accident dans l’animal, les espèces des animaux ne sont pas diversifiées par la différence de leur couleur; la différence spécifique tient à ce qui est de soi dans l’animal, ainsi à la différence que présente l’ame sensitive, qui tantôt est unie à la raison, et tantôt en est dépourvue. La faculté de raisonner, par conséquent, et l’absence de cette faculté sont des différences qui divisent le genre animal et constituent ses diverses espèces. D’où il suit que toute diversité dans les objets n’établit pas une diversité dans les puissances de l’ame; cela n’a lieu que dans les objets auxquels la puissance s’applique par elle-même. Ainsi c’est par elle-même que la sensibilité s’applique à cette sorte de qualité passive qui se divise par elle-même en couleur, son, et autres phénomènes de ce genre; et voilà pourquoi la puissance sensitive est par rapport à la couleur différente de ce qu’elle est par rapport au son; elle se nomme vue dans le premier cas, ouïe dans le second. Mais il peut arriver à l’objet qui présente cette qualité passive, à l’objet coloré, par exemple, d’être en même temps musical, grammatical, grand ou petit, homme ou pierre. C’est pour cela qu’une telle différence ne sauroit être le principe d’après lequel sont distinguées les puissances de l’ame."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod actus, licet sit posterior potentia in esse, est tamen prior in intentione et secundum rationem, sicut finis agente. Obiectum autem, licet sit extrinsecum, est tamen principium vel finis actionis. Principio autem et fini proportionantur ea quae sunt intrinseca rei.",
+     "fr": "Je réponds aux arguments : 1° L’acte, bien que postérieur à la puissance quant à l’être, est néanmoins antérieur quant à la pensée et dans l’ordre rationnel, comme la fin est antérieure à l’action. Or l’objet, tout extrinsèque qu’il est, doit être considéré comme le principe ou la fin de l’action; et c’est au principe ou à la fin que sont subordonnées les qualités constitutives d’un être."
+    },
+    {
+     "la": "Ad secundum dicendum quod, si potentia aliqua per se respiceret unum contrariorum sicut obiectum, oporteret quod contrarium ad aliam potentiam pertineret. Sed potentia animae non per se respicit propriam rationem contrarii, sed communem rationem utriusque contrariorum, sicut visus non respicit per se rationem albi, sed rationem coloris. Et hoc ideo, quia unum contrariorum est quodammodo ratio alterius, cum se habeant sicut perfectum et imperfectum.",
+     "fr": "2° Si quelque puissance s’appliquoit par elle-même à l’un des contraires comme à son objet, il faudroit sans doute que l’autre contraire fût l’objet d’une autre puissance; mais une puissance de l’ame ne saisit pas précisément un contraire comme tel, elle a pour objet ce qu’il y a de commun dans les contraires; ainsi la vue ne s’applique pas par elle-même au blanc considéré comme tel, elle s’applique à la couleur : et cela par la raison que l’un des contraires est en quelque sorte la raison d’être de l’autre, puisqu’ils sont l’un par rapport à l’autre comme le parfait et l’imparfait."
+    },
+    {
+     "la": "Ad tertium dicendum quod nihil prohibet id quod est subiecto idem esse diversum secundum rationem. Et ideo potest ad diversas potentias animae pertinere.",
+     "fr": "3° Rien n’empêche que ce qui demeure le même comme sujet soit saisi sous plusieurs rapports comme objet; et voilà pourquoi il peut être du ressort de plusieurs puissances de l’ame."
+    },
+    {
+     "la": "Ad quartum dicendum quod potentia superior per se respicit universaliorem rationem obiecti, quam potentia inferior, quia quanto potentia est superior, tanto ad plura se extendit. Et ideo multa conveniunt in una ratione obiecti, quam per se respicit superior potentia, quae tamen differunt secundum rationes quas per se respiciunt inferiores potentiae. Et inde est quod diversa obiecta pertinent ad diversas inferiores potentias, quae tamen uni superiori potentiae subduntur.",
+     "fr": "4° Une puissance supérieure doit par cela même saisir son objet sous un rapport plus général que ne peut le faire une puissance inférieure; car plus une puissance est élevée, et plus elle embrasse d’étendue. Voilà pourquoi le rapport qu’une puissance supérieure considère dans un objet renferme plusieurs autres rapports auxquels s’appliquent les puissances inférieures. Et de là vient que différents objets appartenant à diverses puissances inférieures, se trouvent néanmoins soumis à une seule puissance supérieure."
+    }
+   ],
+   "pages": {
+    "fr": [
+     189,
+     192
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 77 a. 4",
+   "titre": {
+    "la": "Utrum in potentiis animae sit ordo",
+    "fr": "Existe-t-il un ordre entre les puissances de l’ame?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod in potentiis animae non sit ordo. In his enim quae cadunt sub una divisione, non est prius et posterius, sed sunt naturaliter simul. Sed potentiae animae contra se invicem dividuntur. Ergo inter eas non est ordo.",
+     "fr": "Il paroît qu’entre les puissances de l’ame il n’existe aucun ordre. 1° Entre les choses, en effet, qui sont l’objet d’une division, il ne sauroit y avoir de priorité, elles sont naturellement confondues ensemble. Or les puissances de l’ame se distinguent ou divisent entre elles. Donc elles ne sauroient admettre un ordre."
+    },
+    {
+     "la": "Praeterea, potentiae animae comparantur ad obiecta, et ad ipsam animam. Sed ex parte animae, inter eas non est ordo, quia anima est una. Similiter etiam nec ex parte obiectorum, cum sint diversa et penitus disparata, ut patet de colore et sono. In potentiis ergo animae non est ordo.",
+     "fr": "2° Les puissances de l’ame doivent être considérées, et par rapport à leur objet, et par rapport à l’ame elle-même. Or il ne sauroit y avoir un ordre entre elles de la part de l’ame, par la raison que l’ame est une; il ne sauroit y en avoir non plus de la part des objets, par la raison qu’ils sont entièrement divers et disparates, comme, par exemple, la couleur et le son. Donc il ne peut y avoir un ordre entre les puissances de l’ame."
+    },
+    {
+     "la": "Praeterea, in potentiis ordinatis hoc invenitur, quod operatio unius dependet ab operatione alterius. Sed actus unius potentiae animae non dependet ab actu alterius, potest enim visus exire in actum absque auditu, et e converso. Non ergo inter potentias animae est ordo.",
+     "fr": "3° Dans des puissances coordonnées entre elles il se trouve que l’opération de l’une dépend de l’opération de l’autre. Mais l’acte d’une puissance de l’ame ne dépend pas de l’acte d’une autre puissance : ainsi la vue peut être en exercice sans l’ouïe, et réciproquement. Il n’existe donc pas un ordre entre les puissances de l’ame."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus, in II de anima, comparat partes sive potentias animae figuris. Sed figurae habent ordinem ad invicem. Ergo et potentiae animae.",
+    "fr": "Mais le contraire résulte des principes établis par le Philosophe, De anima, II, quand il compare les différentes parties ou puissances de l’ame à des figures géométriques; car ces figures ont un ordre entre elles. Donc les puissances de l’ame en ont également un."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, cum anima sit una, potentiae vero plures; ordine autem quodam ab uno in multitudinem procedatur; necesse est inter potentias animae ordinem esse. Triplex autem ordo inter eas attenditur. Quorum duo considerantur secundum dependentiam unius potentiae ab altera, tertius autem accipitur secundum ordinem obiectorum. Dependentia autem unius potentiae ab altera dupliciter accipi potest, uno modo, secundum naturae ordinem, prout perfecta sunt naturaliter imperfectis priora; alio modo, secundum ordinem generationis et temporis, prout ex imperfecto ad perfectum venitur. Secundum igitur primum potentiarum ordinem, potentiae intellectivae sunt priores potentiis sensitivis, unde dirigunt eas et imperant eis. Et similiter potentiae sensitivae hoc ordine sunt priores potentiis animae nutritivae. Secundum vero ordinem secundum, e converso se habet. Nam potentiae animae nutritivae sunt priores, in via generationis, potentiis animae sensitivae, unde ad earum actiones praeparant corpus. Et similiter est de potentiis sensitivis respectu intellectivarum. Secundum autem ordinem tertium, ordinantur quaedam vires sensitivae ad invicem, scilicet visus, auditus et olfactus. Nam visibile est prius naturaliter, quia est commune superioribus et inferioribus corporibus. Sonus autem audibilis fit in aere, qui est naturaliter prior commixtione elementorum, quam consequitur odor.",
+    "fr": "Il faut donc établir que l’ame étant une et ses puissances, multiples, comme c’est toujours d’après un certain ordre que la nature procède de l’unité au nombre, il doit nécessairement y avoir un ordre entre les puissances de l’ame. Cet ordre s’offre à nous sous trois différents aspects : les deux premiers tiennent au rapport de dépendance de ces puissances entre elles, et le troisième tient à l’ordre même de leurs objets. Or la dépendance d’une puissance par rapport à l’autre peut être conçue de deux manières : d’abord selon l’ordre même de la nature, en ce sens que les choses parfaites sont naturellement placées avant les choses imparfaites; puis selon l’ordre de formation et de temps, en tant qu’on s’élève de l’imparfait au parfait. Selon le premier ordre les puissances intellectives passent avant les puissances sensitives, et par cela même les dirigent et leur commandent; les puissances sensitives à leur tour passent avant les puissances de l’ame nutritive. D’après le second ordre, c’est le contraire qui a lieu; car les puissances de l’ame nutritive précèdent par voie de formation les puissances de l’ame sensitive, elles disposent le corps à l’action de ces dernières; il en est de même des puissances sensitives par rapport aux puissances intellectives. D’après le troisième ordre enfin, certaines vertus sensitives, la vue, l’ouïe et l’odorat, se trouvent coordonnées entre elles; la vue doit, en effet, être naturellement la première, comme étant commune aux corps supérieurs et inférieurs; le son perçu se produit dans l’air qui est naturellement supérieur au mélange des éléments, mélange d’où résulte l’odeur."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod alicuius generis species se habent secundum prius et posterius, sicut numeri et figurae, quantum ad esse; licet simul esse dicantur inquantum suscipiunt communis generis praedicationem.",
+     "fr": "Je réponds aux arguments : 1° Certaines espèces ont entre elles des rapports de priorité quant à leur être, ainsi les nombres et les figures; et cependant elles sont conçues comme existant à la fois, puisqu’elles sont comprises sous une dénomination commune, celle de leur genre."
+    },
+    {
+     "la": "Ad secundum dicendum quod ordo iste potentiarum animae est et ex parte animae, quae secundum ordinem quendam habet aptitudinem ad diversos actus, licet sit una secundum essentiam; et ex parte obiectorum; et etiam ex parte actuum, ut dictum est.",
+     "fr": "2° L’ordre des puissances de l’ame prend sa source, ou bien dans l’ame elle-même qui, malgré l’unité de son essence, est régulièrement prédisposée à des actes divers, ou bien dans les objets, ou bien dans les actes eux-mêmes, ainsi qu’il a été dit."
+    },
+    {
+     "la": "Ad tertium dicendum quod ratio illa procedit de illis potentiis in quibus attenditur ordo solum secundum tertium modum. Illae autem potentiae quae ordinantur secundum alios duos modos, ita se habent quod actus unius dependet ab altera.",
+     "fr": "3° La raison sur laquelle cet argument s’appuie ne considère l’ordre dans les puissances de l’ame que selon le troisième mode signalé plus haut. Mais les puissances qui se trouvent coordonnées d’après les deux autres modes sont ainsi disposées, que l’acte de l’une dépend de l’autre."
+    }
+   ],
+   "pages": {
+    "fr": [
+     192,
+     194
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 77 a. 5",
+   "titre": {
+    "la": "Utrum omnes potentiae animae sint in anima sicut in subiecto",
+    "fr": "Toutes les puissances de l’ame sont-elles dans l’ame même comme dans leur sujet?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod omnes potentiae animae sint in anima sicut in subiecto. Sicut enim se habent potentiae corporis ad corpus, ita se habent potentiae animae ad animam. Sed corpus est subiectum corporalium potentiarum. Ergo anima est subiectum potentiarum animae.",
+     "fr": "Il paroît que toutes les puissances de l’ame sont dans l’ame même comme dans leur sujet. 1° Telles sont, en effet, les puissances corporelles par rapport au corps, telles doivent être les puissances de l’ame par rapport à l’ame. Or le corps est le sujet des puissances corporelles. Donc l’ame est aussi le sujet de ses propres puissances."
+    },
+    {
+     "la": "Praeterea, operationes potentiarum animae attribuuntur corpori propter animam, quia, ut dicitur in II de anima, *anima est quo sentimus et intelligimus primum*. Sed propria principia operationum animae sunt potentiae. Ergo potentiae per prius sunt in anima.",
+     "fr": "2° Les opérations des puissances de l’ame sont attribuées au corps, mais à cause de l’ame; car comme nous l’avons dit, à la suite d’Aristote, « c’est par l’ame avant tout que nous sentons et comprenons. » Mais les premiers principes des opérations de l’ame sont assurément ses puissances. Donc les puissances de l’ame résident essentiellement en elle."
+    },
+    {
+     "la": "Praeterea, Augustinus dicit, XII super Gen. ad Litt., quod anima quaedam sentit non per corpus, immo sine corpore, ut est timor et huiusmodi; quaedam vero sentit per corpus. Sed si potentia sensitiva non esset in sola anima sicut in subiecto, nihil posset sine corpore sentire. Ergo anima est subiectum potentiae sensitivae; et pari ratione, omnium aliarum potentiarum.",
+     "fr": "3° Saint Augustin dans son traité sur la Genèse, XII, 19 et 20, dit : « il est des choses que l’ame sent non par le moyen du corps, mais même sans le secours des organes corporels, » ainsi la crainte et autres impressions de ce genre; mais il est des choses que « l’ame sent par le moyen du corps. » Or si la puissance n’étoit pas dans l’ame seule comme dans son sujet, l’ame ne pourroit rien sentir que par le moyen du corps. Donc l’ame est le sujet de la puissance sensitive, et par la même raison de toutes les autres puissances."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, in libro de somno et vigilia quod *sentire non est proprium animae neque corporis, sed coniuncti*. Potentia ergo sensitiva est in coniuncto sicut in subiecto. Non ergo sola anima est subiectum omnium potentiarum suarum.",
+    "fr": "Mais le Philosophe dit, au contraire, dans son livre du Sommeil et de la Veille, I : « Sentir n’est le propre ni de l’ame ni du corps, mais bien du tout » qui résulte de leur union. Donc la puissance sensitive est dans ce tout comme dans son sujet. Donc encore l’ame seule n’est pas le sujet de toutes ses puissances."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod illud est subiectum operativae potentiae, quod est potens operari, omne enim accidens denominat proprium subiectum. Idem autem est quod potest operari, et quod operatur. Unde oportet quod eius sit potentia sicut subiecti, cuius est operatio; ut etiam philosophus dicit, in principio de somno et vigilia. Manifestum est autem ex supra dictis quod quaedam operationes sunt animae, quae exercentur sine organo corporali, ut intelligere et velle. Unde potentiae quae sunt harum operationum principia, sunt in anima sicut in subiecto. Quaedam vero operationes sunt animae, quae exercentur per organa corporalia; sicut visio per oculum, et auditus per aurem. Et simile est de omnibus aliis operationibus nutritivae et sensitivae partis. Et ideo potentiae quae sunt talium operationum principia, sunt in coniuncto sicut in subiecto, et non in anima sola.",
+    "fr": "Il faut donc répondre que cela est le sujet de la puissance agissante, qui peut opérer ou agir; car tout accident doit être énoncé en s’appliquant à son propre sujet. Or ce qui peut agir est ce qui agit en réalité. Il faut donc que « la puissance appartienne au sujet auquel appartient l’action; » c’est encore là ce qu’établit le Philosophe au commencement de son livre sur le Sommeil et la Veille. Il est cependant manifeste, d’après ce que nous avons déjà dit, que certaines opérations ayant leur exercice indépendamment d’un organe corporel appartiennent à l’ame, ainsi comprendre et vouloir; les puissances dès lors qui sont les principes de ces opérations, résident dans l’ame comme dans leur sujet. Mais il est d’autres opérations de l’ame qui s’accomplissent au moyen des divers organes du corps, comme la vision au moyen de l’œil, et l’ouïe au moyen de l’oreille; ce qu’on doit dire également de toutes les autres opérations qui tiennent à la partie sensitive et nutritive de l’ame. Et voilà pourquoi les puissances qui sont les principes de semblables opérations, résident dans le tout composé comme dans leur sujet, et non dans l’ame seule."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod omnes potentiae dicuntur esse animae, non sicut subiecti, sed sicut principii, quia per animam coniunctum habet quod tales operationes operari possit.",
+     "fr": "Je réponds aux arguments : 1° Toutes les puissances sont dites appartenir à l’ame, non comme à leur sujet, mais comme à leur principe; car c’est par l’ame que le composé a le pouvoir d’accomplir de telles opérations."
+    },
+    {
+     "la": "Ad secundum dicendum quod omnes huiusmodi potentiae per prius sunt in anima quam in coniuncto, non sicut in subiecto, sed sicut in principio.",
+     "fr": "2° Toutes ces puissances sont à la vérité dans l’ame avant d’être dans le composé; mais elles y sont comme dans leur principe et non comme dans leur sujet."
+    },
+    {
+     "la": "Ad tertium dicendum quod opinio Platonis fuit quod sentire est operatio animae propria, sicut et intelligere. In multis autem quae ad philosophiam pertinent, Augustinus utitur opinionibus Platonis, non asserendo, sed recitando. Tamen, quantum ad praesens pertinet, hoc quod dicitur anima quaedam sentire cum corpore et quaedam sine corpore, dupliciter potest intelligi. Uno modo, quod hoc quod dico cum corpore vel sine corpore, determinet actum sentiendi secundum quod exit a sentiente. Et sic nihil sentit sine corpore, quia actio sentiendi non potest procedere ab anima nisi per organum corporale. Alio modo potest intelligi ita quod praedicta determinent actum sentiendi ex parte obiecti quod sentitur. Et sic quaedam sentit cum corpore, idest in corpore existentia, sicut cum sentit vulnus vel aliquid huiusmodi, quaedam vero sentit sine corpore, idest non existentia in corpore, sed solum in apprehensione animae, sicut cum sentit se tristari vel gaudere de aliquo audito.",
+     "fr": "3° Dans l’opinion de Platon, sentir est une opération propre de l’ame, aussi bien que comprendre. Mais souvent, en ce qui concerne la philosophie, saint Augustin se sert des opinions de Platon, en les rappelant uniquement et sans prétendre les affirmer. Du reste, dans le cas présent, cette proposition : « l’ame sent certaines choses avec le corps et d’autres sans le corps, » peut être entendue de deux manières : dans ce sens, en premier lieu, que les mots avec le corps ou sans le corps déterminent l’acte de sentir en tant qu’il est produit par l’être sensible; et dans ce sens l’ame ne sent rien sans le corps, par la raison que l’action de sentir ne peut être produite par l’ame qu’au moyen d’un organe corporel. Ces mêmes mots peuvent être compris, en second lieu, dans ce sens qu’ils déterminent l’acte de sentir comme provenant de l’objet senti; et dans ce sens l’ame sent en effet certaines choses avec le corps, par exemple les choses qui existent dans son corps, comme quand elle sent une blessure ou autre impression de ce genre. Elle sent également certaines choses sans le corps, c’est-à-dire des choses qui n’existent pas dans son corps et ne sont saisies que par l’ame, comme quand elle se sent ou triste ou joyeuse à l’occasion d’une chose qu’elle a entendue."
+    }
+   ],
+   "pages": {
+    "fr": [
+     195,
+     197
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 77 a. 6",
+   "titre": {
+    "la": "Utrum potentiae animae fluant ab eius essentia",
+    "fr": "Les puissances de l’ame découlent-elles de son essence?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod potentiae animae non fluant ab eius essentia. Ab uno enim simplici non procedunt diversa. Essentia autem animae est una et simplex. Cum ergo potentiae animae sint multae et diversae, non possunt procedere ab eius essentia.",
+     "fr": "Il paroît que les puissances de l’ame ne découlent pas de son essence. 1° D’un être simple, en effet, ne sauroient découler des choses diverses. Or l’essence de l’ame est une et simple. Donc ses puissances qui sont multiples et diverses ne peuvent découler de cette essence."
+    },
+    {
+     "la": "Praeterea, illud a quo aliud procedit, est causa eius. Sed essentia animae non potest dici causa potentiarum; ut patet discurrenti per singula causarum genera. Ergo potentiae animae non fluunt ab eius essentia.",
+     "fr": "2° La chose dont une autre chose procède est la cause de celle-ci. Or l’essence de l’ame ne peut être regardée comme la cause de ses puissances, ainsi qu’on pourroit le démontrer en parcourant les différents genres de causes. Donc les puissances de l’ame ne découlent pas de son essence."
+    },
+    {
+     "la": "Praeterea, emanatio quendam motum nominat. Sed nihil movetur a seipso, ut probatur in VII libro Physic.; nisi forte ratione partis, sicut animal dicitur moveri a seipso, quia una pars eius est movens et alia mota. Neque etiam anima movetur, ut probatur in I de anima. Non ergo anima causat in se suas potentias.",
+     "fr": "3° L’émanation désigne un certain mouvement. Mais « rien n’est mû par soi-même, » à moins que ce ne soit comme partie d’un tout; c’est ainsi que l’animal est dit se mouvoir lui-même, parce que l’une de ses parties est le principe et l’autre le sujet du mouvement. L’ame d’ailleurs ne peut être mue. Donc elle n’est pas la cause de ses propres puissances."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, potentiae animae sunt quaedam proprietates naturales ipsius. Sed subiectum est causa propriorum accidentium, unde et ponitur in definitione accidentis, ut patet in VII Metaphys. Ergo potentiae animae procedunt ab eius essentia sicut a causa.",
+    "fr": "Mais c’est le contraire qu’il faut établir. Les puissances de l’ame, en effet, sont ses propriétés naturelles. Or le sujet est la cause de ses propres accidents; ce que le Philosophe fait rentrer dans la définition même de l’accident, Métaph., VII. Donc les puissances de l’ame découlent de son essence comme de leur cause."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod forma substantialis et accidentalis partim conveniunt, et partim differunt. Conveniunt quidem in hoc, quod utraque est actus, et secundum utramque est aliquid quodammodo in actu. Differunt autem in duobus. Primo quidem, quia forma substantialis facit esse simpliciter, et eius subiectum est ens in potentia tantum. Forma autem accidentalis non facit esse simpliciter; sed esse tale, aut tantum, aut aliquo modo se habens, subiectum enim eius est ens in actu. Unde patet quod actualitas per prius invenitur in forma substantiali quam in eius subiecto, et quia primum est causa in quolibet genere, forma substantialis causat esse in actu in suo subiecto. Sed e converso, actualitas per prius invenitur in subiecto formae accidentalis, quam in forma accidentali, unde actualitas formae accidentalis causatur ab actualitate subiecti. Ita quod subiectum, inquantum est in potentia, est susceptivum formae accidentalis, inquantum autem est in actu, est eius productivum. Et hoc dico de proprio et per se accidente, nam respectu accidentis extranei, subiectum est susceptivum tantum; productivum vero talis accidentis est agens extrinsecum. Secundo autem differunt substantialis forma et accidentalis, quia, cum minus principale sit propter principalius, materia est propter formam substantialem; sed e converso, forma accidentalis est propter completionem subiecti. Manifestum est autem ex dictis quod potentiarum animae subiectum est vel ipsa anima sola, quae potest esse subiectum accidentis secundum quod habet aliquid potentialitatis, ut supra dictum est; vel compositum. Compositum autem est in actu per animam. Unde manifestum est quod omnes potentiae animae, sive subiectum earum sit anima sola, sive compositum, fluunt ab essentia animae sicut a principio, quia iam dictum est quod accidens causatur a subiecto secundum quod est actu, et recipitur in eo inquantum est in potentia.",
+    "fr": "Je réponds d’abord que la forme substantielle et la forme accidentelle se ressemblent sous un rapport et diffèrent sous un autre. Elles se ressemblent en ce que l’une et l’autre sont un acte, et en ce que par l’une comme par l’autre une chose est d’une certaine façon également en acte. Elles diffèrent en deux points : d’abord en ce que la forme substantielle donne l’être simplement, et son sujet est un être seulement en puissance; tandis que la forme accidentelle ne donne pas l’être simplement, mais fait que l’être est tel, ou de telle grandeur, ou revêt tel mode d’existence; car son sujet est un être en acte. D’où il suit que l’actualité ou réalité actuelle se trouve rationnellement dans la forme substantielle avant d’être dans le sujet. Et comme « la cause est conçue la première en toutes choses, » la forme substantielle produit l’être en acte dans son sujet. L’actualité au contraire se trouve dans le sujet d’une forme accidentelle avant d’être dans cette même forme accidentelle. D’où il résulte que l’actualité de la forme accidentelle est causée par l’actualité du sujet; en sorte que le sujet, en tant qu’il est en puissance, est capable de recevoir la forme accidentelle, et en tant qu’il est en acte, il la produit. Nous disons cela de l’accident propre, de l’accident par lui-même; car par rapport à l’accident extrinsèque, le sujet est uniquement propre à le recevoir; la cause productive d’un tel accident, c’est l’agent extérieur. La forme substantielle et la forme accidentelle diffèrent, en second lieu, en ce qu’une chose moins principale n’existant que par rapport à celle qui l’est davantage, la matière existe par rapport à la forme substantielle; tandis qu’au contraire la forme accidentelle existe pour le complément du sujet. Or il est évident, d’après ce que nous avons dit, que les puissances de l’ame ont pour sujet, ou bien l’ame elle-même, qui peut en effet être le sujet d’un accident en tant qu’elle a une puissance spéciale, dans le sens expliqué plus haut, ou bien l’être humain dans sa composition. Or cet être composé est en acte par l’ame; d’où il suit évidemment que toutes les puissances de l’ame, qu’elles aient pour sujet l’ame elle-même ou l’être composé, émanent de l’essence de l’ame comme de leur principe; et cela par la raison que « l’accident, comme nous l’avons déjà dit, est causé par le sujet, en tant que celui-ci est en acte, et reçu par lui, en tant qu’il est en puissance. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ab uno simplici possunt naturaliter multa procedere ordine quodam. Et iterum propter diversitatem recipientium. Sic igitur ab una essentia animae procedunt multae et diversae potentiae, tum propter ordinem potentiarum, tum etiam secundum diversitatem organorum corporalium.",
+     "fr": "Je réponds aux arguments : 1° D’un être simple peuvent naturellement procéder des choses multiples, d’abord suivant un certain ordre inhérent à ces choses mêmes, et puis suivant la diversité des sujets qu’elles affectent. C’est ainsi que de l’essence de l’ame qui est une, procèdent des puissances multiples et diverses, soit à cause de l’ordre qui règne entre ces puissances, soit à cause de la diversité des organes corporels."
+    },
+    {
+     "la": "Ad secundum dicendum quod subiectum est causa proprii accidentis et finalis, et quodammodo activa; et etiam ut materialis, inquantum est susceptivum accidentis. Et ex hoc potest accipi quod essentia animae est causa omnium potentiarum sicut finis et sicut principium activum; quarundam autem sicut susceptivum.",
+     "fr": "2° Le sujet est la cause finale de son propre accident, il en est même dans un sens la cause active, et de plus la cause matérielle, puisque c’est en lui que l’accident réside. Et voilà pourquoi on peut dire que l’essence de l’ame est la cause de toutes ses puissances comme étant leur fin et leur principe actif, et qu’elle est même le sujet de quelques-unes."
+    },
+    {
+     "la": "Ad tertium dicendum quod emanatio propriorum accidentium a subiecto non est per aliquam transmutationem; sed per aliquam naturalem resultationem, sicut ex uno naturaliter aliud resultat, ut ex luce color.",
+     "fr": "3° L’émanation des accidents propres à un sujet n’entraîne pas dans ce sujet l’idée d’une transformation, mais uniquement celle d’une conséquence logique et naturelle. C’est ainsi qu’une chose résulte naturellement d’une autre, comme, par exemple, la couleur résulte de la lumière."
+    }
+   ],
+   "pages": {
+    "fr": [
+     197,
+     200
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 77 a. 7",
+   "titre": {
+    "la": "Utrum una potentia animae oriatur ab alia",
+    "fr": "Une des puissances de l’ame découle-t-elle d’une autre?"
+   },
+   "objections": [
+    {
+     "la": "Ad septimum sic proceditur. Videtur quod una potentia animae non oriatur ab alia. Eorum enim quae simul esse incipiunt, unum non oritur ab alio. Sed omnes potentiae animae sunt simul animae concreatae. Ergo una earum ab alia non oritur.",
+     "fr": "Il paroît qu’une puissance de l’ame ne découle pas d’une autre. 1° Des choses, en effet, qui commencent en même temps ne peuvent découler l’une de l’autre. Or toutes les puissances de l’ame ont été créées en même temps que l’ame elle-même. Donc l’une d’elles ne sauroit découler de l’autre."
+    },
+    {
+     "la": "Praeterea, potentia animae oritur ab anima sicut accidens a subiecto. Sed una potentia animae non potest esse subiectum alterius, quia accidentis non est accidens. Ergo una potentia non oritur ab alia.",
+     "fr": "2° Une puissance de l’ame émane de l’ame elle-même comme un accident de son sujet. Mais une puissance de l’ame ne peut pas être le sujet d’une autre puissance, par la raison « qu’il n’y a pas un accident d’accident. » Donc une puissance de l’ame ne découle pas d’une autre puissance."
+    },
+    {
+     "la": "Praeterea, oppositum non oritur a suo opposito, sed unumquodque oritur ex simili secundum speciem. Potentiae autem animae ex opposito dividuntur, sicut diversae species. Ergo una earum non procedit ab alia.",
+     "fr": "3° « Un contraire ne sauroit venir de son contraire, mais chaque chose naît de son semblable selon son espèce. » Or les puissances de l’ame se distinguent par la raison des contraires, comme les diverses espèces. Donc l’une ne sauroit venir de l’autre."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, potentiae cognoscuntur per actus. Sed actus unius potentiae causatur ab alio; sicut actus phantasiae ab actu sensus. Ergo una potentia animae causatur ab alia.",
+    "fr": "Mais c’est le contraire qu’il faut dire. Les puissances, en effet, se connoissent par leurs actes. Or l’acte d’une puissance est causé par celui d’une autre, comme l’acte de l’imagination par l’acte de la sensibilité. Donc une puissance de l’ame émane d’une autre puissance."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod in his quae secundum ordinem naturalem procedunt ab uno, sicut primum est causa omnium, ita quod est primo propinquius, est quodammodo causa eorum quae sunt magis remota. Ostensum est autem supra quod inter potentias animae est multiplex ordo. Et ideo una potentia animae ab essentia animae procedit mediante alia. Sed quia essentia animae comparatur ad potentias et sicut principium activum et finale, et sicut principium susceptivum, vel seorsum per se vel simul cum corpore; agens autem et finis est perfectius, susceptivum autem principium, inquantum huiusmodi, est minus perfectum, consequens est quod potentiae animae quae sunt priores secundum ordinem perfectionis et naturae, sint principia aliarum per modum finis et activi principii. Videmus enim quod sensus est propter intellectum, et non e converso. Sensus etiam est quaedam deficiens participatio intellectus, unde secundum naturalem originem quodammodo est ab intellectu, sicut imperfectum a perfecto. Sed secundum viam susceptivi principii, e converso potentiae imperfectiores inveniuntur principia respectu aliarum, sicut anima, secundum quod habet potentiam sensitivam, consideratur sicut subiectum et materiale quoddam respectu intellectus. Et propter hoc, imperfectiores potentiae sunt priores in via generationis, prius enim animal generatur quam homo.",
+    "fr": "Disons que dans les choses qui procèdent d’un être d’après un ordre naturel, comme la première est la cause de toutes les autres, de même la plus rapprochée de la première est en quelque sorte la cause de celles qui en sont plus éloignées. Or nous avons montré plus haut qu’entre les puissances de l’ame il existe plusieurs sortes d’ordre; et il suit de là qu’une puissance procède de l’essence de l’ame au moyen d’une autre puissance. Mais comme l’essence de l’ame est par rapport à ses puissances un principe actif et final, et encore un principe subjectif ou par elle-même ou par son union avec le corps; comme en outre l’agent et la fin sont quelque chose de plus parfait, et que le principe subjectif est moins parfait comme tel, il suit de là que celles des puissances de l’ame qui l’emportent dans l’ordre de la perfection et de la nature, sont le principe des autres comme fin et comme agent. Nous voyons en effet que les sens sont pour l’intelligence, et non l’intelligence pour les sens. On peut dire aussi que les sens sont en quelque sorte une émanation éloignée de l’intelligence; d’où il suit que selon l’ordre de la nature ils semblent venir de l’intelligence, comme l’imparfait vient du parfait. Mais dans l’ordre du sujet propre à recevoir un accident, ce sont au contraire les puissances les moins parfaites qui sont placées comme principes avant les plus parfaites. Ainsi l’ame, en tant qu’elle possède la puissance sensitive, doit être considérée comme le sujet et en quelque sorte le récipient par rapport à l’intelligence. Et voilà pourquoi les puissances les moins parfaites précèdent les autres par voie de formation : l’animal est formé avant l’homme."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, sicut potentia animae ab essentia fluit, non per transmutationem, sed per naturalem quandam resultationem, et est simul cum anima; ita est etiam de una potentia respectu alterius.",
+     "fr": "Je réponds aux arguments : 1° Comme la puissance de l’ame découle de son essence, non par manière de transformation, mais par une sorte de conséquence naturelle, ce qui fait que cette puissance réside dans l’ame; il en est de même d’une puissance par rapport à l’autre."
+    },
+    {
+     "la": "Ad secundum dicendum quod accidens per se non potest esse subiectum accidentis; sed unum accidens per prius recipitur in substantia quam aliud, sicut quantitas quam qualitas. Et hoc modo unum accidens dicitur esse subiectum alterius, ut superficies coloris, inquantum substantia uno accidente mediante recipit aliud. Et similiter potest dici de potentiis animae.",
+     "fr": "2° Un accident, à la vérité, ne peut être par lui-même le sujet d’un autre accident, mais un accident peut être reçu dans une substance avant un autre accident, comme la quantité avant la qualité. Et c’est ainsi qu’un accident peut être appelé le sujet d’un autre, comme la surface, par exemple, est le sujet de la couleur; ce qui veut dire que la substance reçoit un accident par l’intermédiaire ou le moyen d’un autre. Et la même chose peut être dite des puissances de l’ame."
+    },
+    {
+     "la": "Ad tertium dicendum quod potentiae animae opponuntur ad invicem oppositione perfecti et imperfecti; sicut etiam species numerorum et figurarum. Haec autem oppositio non impedit originem unius ab alio, quia imperfecta naturaliter a perfectis procedunt.",
+     "fr": "3° Les puissances de l’ame sont opposées entre elles, il est vrai, comme leparfait et l’imparfait, ou bien encore comme les diverses espèces de nombres et de figures. Mais une telle opposition n’empêche pas que l’un ne tire son origine de l’autre; car les choses imparfaites procèdent naturellement des choses parfaites."
+    }
+   ],
+   "pages": {
+    "fr": [
+     200,
+     202
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 77 a. 8",
+   "titre": {
+    "la": "Utrum omnes potentiae animae remaneant in anima a corpore separata",
+    "fr": "Toutes les puissances de l’ame demeurent-elles dans l’ame après qu’elle s’est séparée du corps?"
+   },
+   "objections": [
+    {
+     "la": "Ad octavum sic proceditur. Videtur quod omnes potentiae animae remaneant in anima a corpore separata. Dicitur enim in libro de spiritu et anima, quod *anima recedit a corpore, secum trahens sensum et imaginationem, rationem et intellectum et intelligentiam, concupiscibilitatem et irascibilitatem*.",
+     "fr": "Il paroît que toutes les puissances de l’ame demeurent en elle après qu’elle a été séparée du corps. 1° Il est dit, en effet, dans le Livre de l’esprit et de l’ame, XV, que « l’ame en se retirant du corps emporte avec elle la sensibilité, l’imagination, la raison, l’intellect, l’intelligence, ses appétits et son irascibilité. »"
+    },
+    {
+     "la": "Praeterea, potentiae animae sunt eius naturales proprietates. Sed proprium semper inest, et nunquam separatur ab eo cuius est proprium. Ergo potentiae animae sunt in ea etiam post mortem.",
+     "fr": "2° Les puissances de l’ame sont ses propriétés naturelles. Or ce qui est propre à une chose est toujours inhérent à cette chose et ne peut jamais en être séparé. Donc les puissances de l’ame demeurent en elle après la mort."
+    },
+    {
+     "la": "Praeterea, potentiae animae, etiam sensitivae, non debilitantur debilitato corpore, quia, ut dicitur in I de anima, *si senex accipiat oculum iuvenis, videbit utique sicut et iuvenis*. Sed debilitas est via ad corruptionem. Ergo potentiae animae non corrumpuntur corrupto corpore, sed manent in anima separata.",
+     "fr": "3° Les puissances de l’ame, et les puissances même sensitives, ne s’affoiblissent pas quand le corps s’affoiblit; car comme il est dit, De anima, I : « Donnez au vieillard l’œil du jeune homme, et le vieillard verra aussi bien que le jeune homme. » Or la débilité est le chemin qui conduit à la corruption. Donc les puissances de l’ame ne se détruisent pas avec le corps, mais demeurent dans l’ame séparée du corps."
+    },
+    {
+     "la": "Praeterea, memoria est potentia animae sensitivae, ut philosophus probat. Sed memoria manet in anima separata, dicitur enim, Luc. XVI, diviti epuloni in Inferno secundum animam existenti, *recordare quia recepisti bona in vita tua*. Ergo memoria manet in anima separata; et per consequens aliae potentiae sensitivae partis.",
+     "fr": "4° La mémoire est une puissance de l’ame sensitive, comme le Philosophe l’a prouvé. Or la mémoire reste dans l’ame séparée du corps, puisqu’il est dit au mauvais riche, plongé dans l’enfer seulement quant à son ame : « Souviens-toi que tu as reçu tes biens durant la vie, » S. Luc, XVI. Donc la mémoire reste dans l’ame séparée du corps, et par conséquent toutes les autres puissances de l’ame sensitive."
+    },
+    {
+     "la": "Praeterea, gaudium et tristitia sunt in concupiscibili, quae est potentia sensitivae partis. Manifestum est autem animas separatas tristari et gaudere de praemiis vel poenis quas habent. Ergo vis concupiscibilis manet in anima separata.",
+     "fr": "5° La joie et la tristesse résident dans la puissance appétitive, laquelle rentre évidemment dans la partie sensitive de l’ame. Or il est manifeste que les ames séparées du corps se réjouissent ou s’attristent des récompenses ou des peines qu’elles ont reçues. Donc la puissance appétitive demeure dans l’ame après qu’elle a été séparée du corps."
+    },
+    {
+     "la": "Praeterea, Augustinus dicit, XII super Gen. ad Litt., quod sicut anima, cum corpus iacet sine sensu nondum penitus mortuum, videt quaedam secundum imaginariam visionem; ita cum fuerit a corpore penitus separata per mortem. Sed imaginatio est potentia sensitivae partis. Ergo potentia sensitivae partis manet in anima separata; et per consequens omnes aliae potentiae.",
+     "fr": "6° Saint Augustin professe la même doctrine, Super Gen. ad litt., XII : « De même que l’ame, dit-il, quand le corps est privé de sentiment sans être entièrement mort, voit certaines choses par les yeux de l’imagination, de même les verra-t-elle encore après que par la mort elle aura été entièrement séparée de son corps. » Or l’imagination est une puissance qui tient à la partie sensitive de l’ame. Donc les puissances sensitives demeurent dans l’ame après qu’elle a été séparée du corps, et par conséquent toutes les autres puissances."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur in libro de Eccles. Dogmat., *ex duabus tantum substantiis constat homo, anima cum ratione sua, et carne cum sensibus suis*. Ergo, defuncta carne, potentiae sensitivae non manent.",
+    "fr": "Mais à cela s’oppose ce qui est dit dans le livre intitulé De Dogm. eccl. : « L’homme se compose de deux substances seulement, de l’ame avec sa raison, et de la chair avec ses sens. » Donc après la destruction de la chair, les puissances sensitives ne restent plus dans l’ame."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut iam dictum est, omnes potentiae animae comparantur ad animam solam sicut ad principium. Sed quaedam potentiae comparantur ad animam solam sicut ad subiectum, ut intellectus et voluntas. Et huiusmodi potentiae necesse est quod maneant in anima, corpore destructo. Quaedam vero potentiae sunt in coniuncto sicut in subiecto, sicut omnes potentiae sensitivae partis et nutritivae. Destructo autem subiecto, non potest accidens remanere. Unde, corrupto coniuncto, non manent huiusmodi potentiae actu; sed virtute tantum manent in anima, sicut in principio vel radice. Et sic falsum est, quod quidam dicunt huiusmodi potentias in anima remanere etiam corpore corrupto. Et multo falsius, quod dicunt etiam actus harum potentiarum remanere in anima separata, quia talium potentiarum nulla est actio nisi per organum corporeum.",
+    "fr": "Disons d’abord que toutes les puissances de l’ame, ainsi que nous l’avons établi dans les articles 6 et 7, se rapportent à l’ame seule comme à leur principe; mais quelques-unes de ces puissances se rapportent aussi à l’ame seule comme à leur sujet, ainsi l’intellect et la volonté; et les puissances de cette nature doivent nécessairement rester dans l’ame après la destruction du corps. D’autres puissances au contraire ont pour sujet l’être composé; ainsi toutes les puissances de la partie sensitive et de la partie nutritive. Or le sujet étant détruit l’accident ne peut subsister; l’être composé venant donc à être détruit, les puissances de cette nature ne peuvent persévérer en acte, elles ne restent dans l’ame que virtuellement, comme dans leur principe ou leur source. Il est donc faux de dire avec quelques-uns que de telles puissances demeurent dans l’ame après que le corps est détruit, beaucoup plus faux encore de prétendre que les actes de ces puissances demeurent dans l’ame après sa séparation, par la raison que ces puissances ne peuvent avoir d’exercice que par le moyen d’un organe corporel."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod liber ille auctoritatem non habet. Unde quod ibi scriptum est, eadem facilitate contemnitur, qua dicitur. Tamen potest dici quod trahit secum anima huiusmodi potentias, non actu, sed virtute.",
+     "fr": "Je réponds aux arguments : 1° Le livre d’où cet argument est tiré n’a aucune autorité. Ce qu’il renferme dès lors peut être repoussé aussi bien qu’affirmé. On pourroit dire néanmoins que l’ame emporte avec elle ses puissances, non actuellement, mais virtuellement."
+    },
+    {
+     "la": "Ad secundum dicendum quod huiusmodi potentiae quas dicimus actu in anima separata non manere, non sunt proprietates solius animae, sed coniuncti.",
+     "fr": "2° Les puissances dont nous disons qu’elles ne subsistent plus actuellement dans l’ame après sa séparation d’avec le corps, ne sont pas les propriétés de l’ame seule, mais du tout composé."
+    },
+    {
+     "la": "Ad tertium dicendum quod dicuntur non debilitari huiusmodi potentiae debilitato corpore, quia anima manet immutabilis, quae est virtuale principium huiusmodi potentiarum.",
+     "fr": "3° Si les puissances dont il est ici question sont tenues pour ne pas s’affoiblir quand le corps s’affoiblit, c’est parce que l’ame demeure immuable et que l’ame est le principe virtuel des puissances de ce genre."
+    },
+    {
+     "la": "Ad quartum dicendum quod illa recordatio accipitur eo modo quo Augustinus ponit memoriam in mente; non eo modo quo ponitur pars animae sensitivae.",
+     "fr": "4° Le souvenir dont il est parlé est compris dans le sens qui permet à saint Augustin de placer la mémoire dans l’esprit, et non dans ce sens que la mémoire est une partie de l’ame sensitive."
+    },
+    {
+     "la": "Ad quintum dicendum quod tristitia et gaudium sunt in anima separata, non secundum appetitum sensitivum, sed secundum appetitum intellectivum; sicut etiam in Angelis.",
+     "fr": "5° La tristesse et la joie se trouvent dans l’ame séparée du corps, non selon l’appétit sensitif, mais selon l’appétit intellectif, conformément à ce qui a lieu dans les anges."
+    },
+    {
+     "la": "Ad sextum dicendum quod Augustinus loquitur ibi inquirendo, non asserendo. Unde quaedam ibi dicta retractat.",
+     "fr": "6° Saint Augustin dans l’endroit cité parle par manière d’interrogation, et non par manière d’affirmation; aussi retracte-t-il plusieurs des choses dites à cet endroit."
+    }
+   ],
+   "pages": {
+    "fr": [
+     203,
+     205
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome troisième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique03thom",
+   "controle": "https://archive.org/details/sommetheologique0003thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   180,
+   205
+  ]
+ },
+ "revision": 1
+}

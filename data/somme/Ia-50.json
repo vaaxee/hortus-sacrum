@@ -1,0 +1,305 @@
+{
+ "ref": "Iª q. 50",
+ "partie": "Ia",
+ "question": 50,
+ "titre": {
+  "la": "De substantia Angelorum absolute",
+  "fr": "De la substance des anges."
+ },
+ "prooemium": {
+  "la": "Post haec considerandum est de distinctione corporalis et spiritualis creaturae. Et primo, de creatura pure spirituali, quae in Scriptura sacra Angelus nominatur; secundo, de creatura pure corporali; tertio, de creatura composita ex corporali et spirituali, quae est homo. Circa vero Angelos, considerandum est primo de his quae pertinent ad eorum substantiam; secundo, de his quae pertinent ad eorum intellectum; tertio, de his quae pertinent ad eorum voluntatem; quarto, de his quae pertinent ad eorum creationem. De substantia autem eorum considerandum est et absolute, et per comparationem ad corporalia. Circa substantiam vero eorum absolute, quinque quaeruntur. Primo, utrum sit aliqua creatura omnino spiritualis, et penitus incorporea. Secundo, supposito quod Angelus sit talis, quaeritur utrum Angelus sit compositus ex materia et forma. Tertio, quaeritur de multitudine eorum. Quarto, de differentia ipsorum ab invicem. Quinto, de immortalitate, seu incorruptibilitate ipsorum.",
+  "fr": "Vient maintenant la distinction des choses spirituelles et des choses corporelles.\n\nIci nous parlerons : premièrement, de la créature purement spirituelle, qui est appelée ange dans l’Ecriture sainte; deuxièmement, de la créature purement corporelle; troisièmement, de la créature composée d’un esprit et d’un corps, c’est-à-dire de l’homme.\n\nSur le premier point, nous traiterons : premièrement, de la substance des anges; deuxièmement, de leur intelligence; troisièmement, de leur volonté; quatrièmement, de leur création.\n\nNous considérerons la substance des anges d’une manière absolue, comparativement aux substances corporelles. On demande cinq choses à cet égard : 1° Les anges sont-ils entièrement incorporels? 2° Sont-ils composés d’une matière et d’une forme? 3° Sont-ils en grand nombre? 4° Diffèrent-ils d’espèce? 5° Enfin sont-ils incorruptibles?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 50 a. 1",
+   "titre": {
+    "la": "Utrum Angelus sit omnino incorporeus",
+    "fr": "Les Anges sont-ils entièrement incorporels?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod Angelus non sit omnino incorporeus. Illud enim quod est incorporeum solum quoad nos, et non quoad Deum, non est incorporeum simpliciter. Sed Damascenus dicit, in libro II, quod *Angelus incorporeus et immaterialis dicitur quantum ad nos, sed comparatus ad Deum, corporeus et materialis invenitur*. Non ergo est incorporeus simpliciter.",
+     "fr": "Il paroît que les anges ne sont pas entièrement incorporels. 1° Ce qui n’est incorporel que par rapport à l’homme, et non par rapport à Dieu, ne l’est point d’une manière absolue, purement et simplement. Or saint Jean Damascène dit, De Fide orthod., II, 3 : « Les anges sont incorporels et immatériels relativement à nous, mais ils sont corporels et matériels relativement à Dieu. » Donc les anges ne sont pas entièrement incorporels."
+    },
+    {
+     "la": "Praeterea, nihil movetur nisi corpus, ut probatur in VI Physic. Sed Damascenus dicit ibidem quod Angelus est substantia intellectualis semper mobilis. Angelus ergo est substantia corporea.",
+     "fr": "2° Les corps seuls peuvent, comme le prouve le Philosophe, subir le mouvement. Or le Père que nous citions tout à l’heure, saint Jean Damascène dit, ibid. : « L’ange est une substance intellectuelle, qui est toujours en mouvement. » Donc l’ange est un corps."
+    },
+    {
+     "la": "Praeterea, Ambrosius dicit, in libro de spiritu sancto, *omnis creatura certis suae naturae circumscripta est limitibus*. Circumscribi autem proprium est corporum. Ergo omnis creatura est corporea. Angeli autem sunt Dei creaturae, ut patet in Psalmo CXLVIII, laudate dominum, omnes Angeli eius; et postea subditur, *quoniam ipse dixit, et facta sunt, ipse mandavit, et creata sunt*. Ergo Angeli sunt corporei.",
+     "fr": "3° Nous lisons dans saint Ambroise, De Spirit. sancto, I, 7 : « Toute créature est circonscrite par les limites de sa nature. » Or les corps seuls peuvent être circonscrits : donc toutes les créatures sont corporelles. Mais les anges sont des créatures de Dieu; car David dit, Ps. CXLVIII, 2 : « Louez le Seigneur, vous tous qui êtes ses anges; » et plus bas : « Parce qu’il a dit et tout a été fait, il a commandé et tout a été créé. » Donc les anges sont corporels."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur in Psalmo CIII, *qui facit Angelos suos spiritus*.",
+    "fr": "Mais nous lisons dans le même prophète, Ps., CIII, 4 : « Il a fait ses anges esprits. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est ponere aliquas creaturas incorporeas. Id enim quod praecipue in rebus creatis Deus intendit est bonum quod consistit in assimilatione ad Deum. Perfecta autem assimilatio effectus ad causam attenditur, quando effectus imitatur causam secundum illud per quod causa producit effectum; sicut calidum facit calidum. Deus autem creaturam producit per intellectum et voluntatem, ut supra ostensum est. Unde ad perfectionem universi requiritur quod sint aliquae creaturae intellectuales. Intelligere autem non potest esse actus corporis, nec alicuius virtutis corporeae, quia omne corpus determinatur ad hic et nunc. Unde necesse est ponere, ad hoc quod universum sit perfectum, quod sit aliqua incorporea creatura. Antiqui autem, ignorantes vim intelligendi, et non distinguentes inter sensum et intellectum, nihil esse existimaverunt in mundo, nisi quod sensu et imaginatione apprehendi potest. Et quia sub imaginatione non cadit nisi corpus, existimaverunt quod nullum ens esset nisi corpus; ut philosophus dicit in IV Physic. Et ex his processit Sadducaeorum error, dicentium non esse spiritum. Sed hoc ipsum quod intellectus est altior sensu, rationabiliter ostendit esse aliquas res incorporeas, a solo intellectu comprehensibiles.",
+    "fr": "Il faut dire ceci : nous devons admettre des créatures incorporelles. Le but principal que Dieu se propose dans les choses créées, c’est le bien consistant dans la ressemblance de son être. D’une autre part, l’effet ressemble à la cause d’autant plus parfaitement, qu’il la représente dans la forme qui l’a produit, comme le froid produit le froid. Eh bien, Dieu a tiré les créatures du néant, nous le savons, par l’intelligence et par la volonté; la perfection de l’univers exige donc qu’il y ait des créatures intelligentes. Mais l’intellection ne peut être l’acte d’un corps ni d’une faculté corporelle, parce que tout corps est borné dans les limites du temps et du lieu; il faut donc qu’il existe, pour la perfection de l’univers, des créatures incorporelles. — Les anciens philosophes, confondant les sens et l’intelligence, parce qu’ils ne comprenoient point la force de la pensée, croyoient que tout ce qui existe dans le monde peut être perçu par les sens et par l’imagination; et comme les choses incorporelles ne tombent point sous le domaine de cette partie de nous-mêmes, ils les rejetèrent, ainsi que nous le voyons dans Aristote. L’erreur des Sadducéens, qui nioient l’existence des esprits, n’a pas eu d’autre cause. Illusion grossière : car si l’intelligence est au-dessus des sens, ne doit-il pas exister des choses qu’elle seule peut saisir, percevoir, connoître?"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod substantiae incorporeae medium sunt inter Deum et creaturas corporeas. Medium autem comparatum ad unum extremum, videtur alterum extremum; sicut tepidum comparatum calido, videtur frigidum. Et hac ratione dicitur quod Angeli, Deo comparati, sunt materiales et corporei, non quod in eis sit aliquid de natura corporea.",
+     "fr": "Je réponds aux arguments : 1° Les substances incorporelles sont comme un intermédiaire entre Dieu et les choses corporelles. Eh bien, considéré à côté d’un extrême, l’intermédiaire paroît l’extrême opposé : c’est ainsi que le tiède procure la sensation du froid auprès du chaud. Cela explique suffisamment les paroles de saint Jean Damascène : les anges sont corporels relativement à Dieu, bien qu’ils n’aient rien de matériel en eux-mêmes."
+    },
+    {
+     "la": "Ad secundum dicendum quod motus ibi accipitur prout intelligere et velle motus quidam dicuntur. Dicitur ergo Angelus substantia semper mobilis, quia semper est actu intelligens, non quandoque actu et quandoque potentia, sicut nos. Unde patet quod ratio procedit ex aequivoco.",
+     "fr": "2° Le vouloir et l’intellection sont une sorte de mouvement. Pourquoi donc le même saint Jean Damascène appelle-t-il l’ange « une substance intellectuelle qui est toujours en mouvement? » Parce que l’ange agit sans cesse intellectuellement, parce que son esprit n’est pas tantôt en acte, tantôt en puissance, comme celui de l’homme. L’objection repose donc sur une pure équivoque."
+    },
+    {
+     "la": "Ad tertium dicendum quod circumscribi terminis localibus est proprium corporum, sed circumscribi terminis essentialibus est commune cuilibet creaturae, tam corporali quam spirituali. Unde dicit Ambrosius, in libro de Spir. Sanct., quod licet quaedam locis corporalibus non contineantur, circumscriptione tamen substantiae non carent.",
+     "fr": "3° De même que les corps sont circonscrits par les limites de l’espace, ainsi les créatures, soit corporelles, soit spirituelles, le sont par les limites de leur nature. C’est là précisément ce que dit saint Ambroise à l’endroit indiqué plus haut, De Spir. sancto., I, 7 : « Bien que certaines créatures ne soient pas renfermées localement par la matière, elles sont néanmoins circonscrites par leur propre substance. »"
+    }
+   ],
+   "pages": {
+    "fr": [
+     427,
+     430
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 50 a. 2",
+   "titre": {
+    "la": "Utrum Angelus sit compositus ex materia et forma",
+    "fr": "Les anges sont-ils composés d’une matière et d’une forme?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod Angelus sit compositus ex materia et forma. Omne enim quod continetur sub aliquo genere, est compositum ex genere et differentia, quae, adveniens generi, constituit speciem. Sed genus sumitur ex materia, differentia vero ex forma, ut patet in VIII Metaphys. Ergo omne quod est in genere, est compositum ex materia et forma. Sed Angelus est in genere substantiae. Ergo est compositus ex materia et forma.",
+     "fr": "Il paroît que les anges sont composés d’une matière et d’une forme. 1° Tout ce qui est renfermé dans un genre est composé du genre et de la différence, laquelle constitue l’espèce. Or le genre est formé par la matière et la différence par la forme, comme le dit le Philosophe. Mais l’ange est dans le genre de la substance : donc il est composé d’une matière et d’une forme."
+    },
+    {
+     "la": "Praeterea, in quocumque inveniuntur proprietates materiae, ibi invenitur materia. Proprietates autem materiae sunt recipere et substare; unde dicit Boetius, in libro de Trin., quod *forma simplex subiectum esse non potest*. Haec autem inveniuntur in Angelo. Ergo Angelus est compositus ex materia et forma.",
+     "fr": "2° Où se trouvent les propriétés de la matière, là est la matière elle-même. Or les propriétés de la matière sont de recevoir et de servir de sujet; ce qui fait dire à Boèce, De Trin. : « La forme simple ne peut être le sujet de quoi que ce soit. » Eh bien, les anges peuvent recevoir et servir de sujet : donc ils sont composés d’une matière et d’une forme."
+    },
+    {
+     "la": "Praeterea, forma est actus. Quod ergo est forma tantum, est actus purus. Sed Angelus non est actus purus, hoc enim solius Dei est. Ergo non est forma tantum, sed habet formam in materia.",
+     "fr": "3° La forme est un acte : donc ce qui est forme seulement, est un acte pur. Mais les anges ne sont pas un acte pur, puisque c’est là le propre de Dieu. Donc les anges ne sont pas une forme purement et simplement, mais une forme reçue dans une matière."
+    },
+    {
+     "la": "Praeterea, forma proprie limitatur et finitur per materiam. Forma ergo quae non est in materia, est forma infinita. Sed forma Angeli non est infinita, quia omnis creatura finita est. Ergo forma Angeli est in materia.",
+     "fr": "4° La forme est proprement déterminée, limitée, définie par la matière : donc toute forme qui n’est pas reçue dans une matière est infinie. Mais la forme de l’ange n’est pas infinie, puisqu’aucune créature ne possède cet attribut : donc la forme de l’ange a une matière pour sujet."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Dionysius dicit, IV cap. de Div. Nom., quod *primae creaturae sicut incorporales et immateriales intelliguntur*.",
+    "fr": "Mais saint Denis dit, De div. Nom., IV : « Comme les premières créatures sont incorporelles, de même elles sont immatérielles. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod quidam ponunt Angelos esse compositos ex materia et forma. Et hanc opinionem astruere nititur Avicebron in libro fontis vitae. Supponit enim quod quaecumque distinguuntur secundum intellectum, sint etiam in rebus distincta. In substantia autem incorporea intellectus apprehendit aliquid per quod distinguitur a substantia corporea, et aliquid per quod cum ea convenit. Unde ex hoc vult concludere quod illud per quod differt substantia incorporea a corporea, sit ei quasi forma, et illud quod subiicitur huic formae distinguenti quasi commune, sit materia eius. Et propter hoc ponit quod eadem est materia universalis spiritualium et corporalium, ut intelligatur quod forma incorporeae substantiae sic sit impressa in materia spiritualium, sicut forma quantitatis est impressa in materia corporalium. Sed primo aspectu apparet esse impossibile unam esse materiam spiritualium et corporalium. Non enim est possibile quod forma spiritualis et corporalis recipiatur in una parte materiae, quia sic una et eadem res numero esset corporalis et spiritualis. Unde relinquitur quod alia pars materiae sit quae recipit formam corporalem, et alia quae recipit formam spiritualem. Materiam autem dividi in partes non contingit nisi secundum quod intelligitur sub quantitate, qua remota, remanet substantia indivisibilis, ut dicitur in I Physic. Sic igitur relinquitur quod materia spiritualium sit subiecta quantitati, quod est impossibile. Impossibile est ergo quod una sit materia corporalium et spiritualium. Sed adhuc ulterius impossibile est quod substantia intellectualis habeat qualemcumque materiam. Operatio enim cuiuslibet rei est secundum modum substantiae eius. Intelligere autem est operatio penitus immaterialis. Quod ex eius obiecto apparet, a quo actus quilibet recipit speciem et rationem, sic enim unumquodque intelligitur, inquantum a materia abstrahitur; quia formae in materia sunt individuales formae, quas intellectus non apprehendit secundum quod huiusmodi. Unde relinquitur quod omnis substantia intellectualis est omnino immaterialis. Non est autem necessarium quod ea quae distinguuntur secundum intellectum, sint distincta in rebus, quia intellectus non apprehendit res secundum modum rerum, sed secundum modum suum. Unde res materiales, quae sunt infra intellectum nostrum, simpliciori modo sunt in intellectu nostro, quam sint in seipsis. Substantiae autem angelicae sunt supra intellectum nostrum. Unde intellectus noster non potest attingere ad apprehendendum eas secundum quod sunt in seipsis; sed per modum suum, secundum quod apprehendit res compositas. Et sic etiam apprehendit Deum, ut supra dictum est.",
+    "fr": "Il faut dire ceci : quelques-uns croient que les anges sont composés d’une matière et d’une forme. C’est l’opinion que s’efforce d’établir Avicebron dans la Fontaine de Vie. Cet auteur suppose que les choses distinctes dans l’idée le sont aussi dans la réalité; puis il dit : L’esprit perçoit dans les substances incorporelles des choses qui les séparent des substances corporelles et des choses qui les en rapprochent. Ce qui sépare ces deux sortes de substances, c’est la forme; ce qui les rapproche en leur servant de sujet commun, c’est la matière. Il existe donc une matière universelle qui se retrouve dans tous les êtres : si bien que la forme des substances incorporelles est imprimée dans la matière des choses spirituelles, comme la forme des substances quantitatives l’est dans la matière des choses corporelles.\n\nMais l’existence de cette matière universelle rencontre d’inextricables difficultés. La forme spirituelle et la forme corporelle ne peuvent avoir pour sujet une même portion de matière, car la même chose seroit alors corporelle et spirituelle tout à la fois; il faudroit donc que la forme corporelle fût reçue dans une portion de matière, et la forme incorporelle dans une autre. Mais la matière quantitative a seule des parties, car si vous la supprimez, vous n’aurez plus, comme le remarque le Philosophe, que des substances indivisibles : dès lors la matière des choses spirituelles seroit soumise à la quantité, ce qui ne peut être. Donc il n’existe pas une matière générale qui serve de sujet commun aux êtres corporels et aux êtres spirituels. Il y a plus encore : les substances intellectuelles ne peuvent renfermer aucune espèce de matière. Les choses agissent d’après le mode de leur essence. Or l’intellection, la connoissance est un acte immatériel. En effet, les actes reçoivent leur espèce et leur nature de l’objet sur lequel ils s’exercent. Eh bien, l’objet de la connoissance, c’est l’idée simple, séparée de la matière; car les formes existant dans la matière constituent des entités individuelles, que l’esprit ne perçoit point comme telles. Reste donc à conclure que les substances intellectuelles sont entièrement immatérielles. D’une autre part, les choses distinctes dans l’idée ne le sont point nécessairement dans la réalité. Nous percevons les choses, non pas selon leur mode d’être, mais conformément à notre nature; aussi les choses matérielles, qui sont au-dessous de notre intelligence, ont-elles une existence plus simple dans nos idées qu’en elles-mêmes. Semblablement, comme les substances angéliques sont au-dessus de notre intelligence, nous ne pouvons les percevoir telles qu’elles sont en elles-mêmes; mais nous les percevons selon notre nature, comme les choses composées. C’est ainsi que nous concevons Dieu lui-même : on l’a vu précédemment."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod differentia est quae constituit speciem. Unumquodque autem constituitur in specie, secundum quod determinatur ad aliquem specialem gradum in entibus, quia species rerum sunt sicut numeri, qui differunt per additionem et subtractionem unitatis, ut dicitur in VIII Metaphys. In rebus autem materialibus aliud est quod determinat ad specialem gradum, scilicet forma, et aliud quod determinatur, scilicet materia, unde ab alio sumitur genus, et ab alio differentia. Sed in rebus immaterialibus non est aliud determinans et determinatum, sed unaquaeque earum secundum seipsam tenet determinatum gradum in entibus. Et ideo genus et differentia in eis non accipitur secundum aliud et aliud, sed secundum unum et idem. Quod tamen differt secundum considerationem nostram, inquantum enim intellectus noster considerat illam rem ut indeterminate, accipitur in eis ratio generis; inquantum vero considerat ut determinate, accipitur ratio differentiae.",
+     "fr": "Je réponds aux arguments : 1° Il est vrai que la différence constitue l’espèce, et les choses sont établies dans cette catégorie par leur limitation à tel ou tel degré de l’être; car les espèces sont, d’après Aristote, comme des nombres qui se différencient par l’addition ou la soustraction de l’unité. Dans les choses matérielles, c’est la forme qui limite, et la matière qui est limitée à un degré spécial de l’être; de sorte que le genre et la différence sont formés par des entités distinctes. Au contraire, dans les choses immatérielles, ce qui limite ne diffère pas de ce qui est limité, mais chaque substance renferme dans elle-même un degré déterminé de l’être; le genre et la différence n’impliquent donc point, ici, deux entités distinctes, mais une seule. Néanmoins nous les séparons dans notre esprit : lorsque nous considérons un être spirituel d’une manière absolue, nous le concevons sous l’idée de genre; et quand nous l’envisageons dans un point de vue déterminé, nous nous le représentons sous l’idée de différence."
+    },
+    {
+     "la": "Ad secundum dicendum quod ratio illa ponitur in libro fontis vitae. Et esset necessaria, si idem esset modus quo recipit intellectus, et quo recipit materia. Sed hoc patet esse falsum. Materia enim recipit formam, ut secundum ipsam constituatur in esse alicuius speciei, vel aeris, vel ignis, vel cuiuscumque alterius. Sic autem intellectus non recipit formam, alioquin verificaretur opinio Empedoclis, qui posuit quod terram terra cognoscimus, et ignem igne. Sed forma intelligibilis est in intellectu secundum ipsam rationem formae, sic enim cognoscitur ab intellectu. Unde talis receptio non est receptio materiae, sed est receptio substantiae immaterialis.",
+     "fr": "2° Développé dans la Fontaine de Vie, l’argument seroit concluant, si l’esprit et la matière recevoient de la même façon; mais il n’en est point ainsi. Quand la matière reçoit la forme, elle est constituée dans une espèce particulière des choses, soit de l’air, soit du feu, soit de toute autre substance; mais l’esprit ne subit point une modification pareille, quand il reçoit la forme : autrement Empédocle auroit eu raison de dire que nous connoissons la terre par la terre, le feu par le feu. La forme intelligible est dans l’esprit comme forme simple, car nous ne connoissons pas les choses autrement; quand donc nous la recevons, nous recevons non pas une entité corporelle, mais une substance spirituelle."
+    },
+    {
+     "la": "Ad tertium dicendum quod, licet in Angelo non sit compositio formae et materiae, est tamen in eo actus et potentia. Quod quidem manifestum potest esse ex consideratione rerum materialium, in quibus invenitur duplex compositio. Prima quidem formae et materiae, ex quibus constituitur natura aliqua. Natura autem sic composita non est suum esse, sed esse est actus eius. Unde ipsa natura comparatur ad suum esse sicut potentia ad actum. Subtracta ergo materia, et posito quod ipsa forma subsistat non in materia, adhuc remanet comparatio formae ad ipsum esse ut potentiae ad actum. Et talis compositio intelligenda est in Angelis. Et hoc est quod a quibusdam dicitur, quod Angelus est compositus ex quo est et quod est, vel ex esse et quod est, ut Boetius dicit, nam quod est est ipsa forma subsistens; ipsum autem esse est quo substantia est, sicut cursus est quo currens currit. Sed in Deo non est aliud esse et quod est, ut supra ostensum est. Unde solus Deus est actus purus.",
+     "fr": "3° Bien que l’ange ne soit pas composé d’une matière et d’une forme, il renferme néanmoins la puissance et l’acte. Il est facile de s’en convaincre. Les choses matérielles ont en elles-mêmes une double composition. D’abord elles comprennent la forme et la matière, qui constituent la nature; puis la nature ainsi composée n’est pas son être à elle-même, mais elle est l’être de son acte; si bien que la nature est à son être, ce que la puissance est à l’acte. Si donc nous retranchons la matière pour n’avoir plus que la forme subsistant en elle-même, cette dernière entité conservera toujours avec son être les mêmes rapports qui existent entre la puissance et l’acte. Voilà la composition qu’il faut admettre dans les substances spirituelles; voilà ce qu’entendent quelques auteurs dans les formules suivantes : L’ange est composé de ce par quoi il est et de ce qu’il est ou, comme s’exprime Boèce, de son être et de ce qu’il est. Car ce qui est, c’est la forme subsistante; l’être même, c’est ce par quoi la substance existe; comme la course est ce par quoi l’animal court. Mais, en Dieu, l’être et ce qui est forment une seule et même chose, comme nous l’avons vu; il n’y a donc d’acte pur qu’en Dieu."
+    },
+    {
+     "la": "Ad quartum dicendum quod omnis creatura est finita simpliciter, inquantum esse eius non est absolutum subsistens, sed limitatur ad naturam aliquam cui advenit. Sed nihil prohibet aliquam creaturam esse secundum quid infinitam. Creaturae autem materiales habent infinitatem ex parte materiae, sed finitatem ex parte formae, quae limitatur per materiam in qua recipitur. Substantiae autem immateriales creatae sunt finitae secundum suum esse, sed infinitae secundum quod eorum formae non sunt receptae in alio. Sicut si diceremus albedinem separatam existentem esse infinitam quantum ad rationem albedinis, quia non contrahitur ad aliquod subiectum; esse tamen eius esset finitum, quia determinatur ad aliquam naturam specialem. Et propter hoc dicitur in libro de causis, quod intelligentia est finita superius, inquantum scilicet recipit esse a suo superiori; sed est infinita inferius, inquantum non recipitur in aliqua materia.",
+     "fr": "4° Les créatures sont finies simplement, car leur être ne subsiste pas d’une manière absolue, puisqu’il est limité à une nature particulière; mais rien n’empêche que les créatures ne soient infinies relativement. Voyez plutôt : les créatures matérielles ont l’infinité du côté de la matière, mais elles ne l’ont point sous le rapport de la forme qui est bornée dans le sujet; pareillement les créatures immatérielles ont des limites dans leur être, mais elles n’en ont point dans leur forme libre de tout suppôt : ainsi quand nous dirions que la blancheur abstraite est infinie comme blancheur, son être n’en seroit pas moins fini, parce qu’il est déterminé à tel et tel corps. Nous comprendrons maintenant cette parole du Livre des Causes : « L’intelligence est finie par en haut, » car elle a reçu l’être d’une cause supérieure; mais « elle est infinie par en bas, » parce qu’elle n’est pas reçue dans la matière."
+    }
+   ],
+   "pages": {
+    "fr": [
+     430,
+     435
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 50 a. 3",
+   "titre": {
+    "la": "Utrum Angeli sint in aliquo magno numero",
+    "fr": "Les anges sont-ils en grand nombre?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod Angeli non sint in aliquo magno numero. Numerus enim species quantitatis est, et sequitur divisionem continui. Hoc autem non potest esse in Angelis cum sint incorporei, ut supra ostensum est. Ergo Angeli non possunt esse in aliquo magno numero.",
+     "fr": "Il paroit que les anges ne sont pas en grand nombre. 1° Le nombre est une espèce de la quantité, et prend sa source dans la division du continu. Or les anges n’ont ni le continu, ni la quantité, puisque nous avons prouvé qu’ils sont incorporels : donc ils ne sont pas en grand nombre."
+    },
+    {
+     "la": "Praeterea, quanto aliquid est magis propinquum uni, tanto minus est multiplicatum, ut in numeris apparet. Natura autem angelica inter alias naturas creatas est Deo propinquior. Cum ergo Deus sit maxime unus, videtur quod in natura angelica inveniatur minimum de multitudine.",
+     "fr": "2° Plus une chose est près de l’unité, moins elle est multipliée : cela se voit clairement dans les nombres. Or, de toutes les créatures, l’ange est la plus près de Dieu, qui est l’unité suprême. Donc les anges sont moins multipliés que les autres créatures."
+    },
+    {
+     "la": "Praeterea, proprius effectus separatarum substantiarum videtur esse motus corporum caelestium. Sed motus corporum caelestium sunt secundum aliquem determinatum numerum paucum, qui a nobis comprehendi potest. Ergo Angeli non sunt in maiori multitudine, quam motus corporum caelestium.",
+     "fr": "3° L’effet propre des substances séparées, ce sont les mouvements des corps célestes. Or ces mouvements forment un nombre restreint, que nous pouvons supputer aisément. Donc les anges ne sont pas en grand nombre."
+    },
+    {
+     "la": "Praeterea, Dionysius dicit, IV cap. de Div. Nom., quod *propter radios divinae bonitatis subsistunt intelligibiles et intellectuales omnes substantiae*. Sed radius non multiplicatur nisi secundum diversitatem recipientium. Non autem potest dici quod materia sit receptiva intelligibilis radii, cum substantiae intellectuales sint immateriales, ut supra ostensum est. Ergo videtur quod multiplicatio substantiarum intellectualium non possit esse nisi secundum exigentiam primorum corporum, scilicet caelestium, ut ad ea quodammodo processus praedictorum radiorum terminetur. Et sic idem quod prius.",
+     "fr": "4° Saint Denis dit, De div. Nom., IV, 1 : « Les substances intelligibles et les substances intellectuelles existent à cause des rayons de la bonté divine. » Or les rayons lumineux ne se multiplient qu’autant qu’ils sont reçus dans des sujets différents. Mais la matière ne peut recevoir les rayons intelligibles, puisque les substances intellectuelles sont immatérielles, comme nous l’avons vu. Donc les substances intellectuelles ne sont multipliées qu’autant que l’exigent les corps célestes, où se terminent les rayons de la lumière divine."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Dan. VII, *millia millium ministrabant ei, et decies millies centena millia assistebant ei*.",
+    "fr": "Mais le Prophète dit, Daniel, VII, 11 : « Mille fois mille anges le servoient, et dix fois cent mille assistoient devant lui. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod circa numerum substantiarum separatarum, diversi diversis viis processerunt. Plato enim posuit substantias separatas esse species rerum sensibilium, utpote si poneremus ipsam naturam humanam esse separatam. Et secundum hoc oportebat dicere quod substantiae separatae sint secundum numerum specierum sensibilium. Sed hanc positionem improbat Aristoteles, ex eo quod materia est de ratione speciei horum sensibilium. Unde substantiae separatae non possunt esse species exemplares horum sensibilium, sed habent quasdam naturas altiores naturis rerum sensibilium. Posuit tamen Aristoteles quod illae naturae perfectiores habent ordinem ad sensibilia ista, secundum rationem moventis et finis. Et ideo secundum numerum primorum motuum, conatus est adinvenire numerum substantiarum separatarum. Sed quia hoc videtur repugnare documentis sacrae Scripturae, Rabbi Moyses, Iudaeus, volens utrumque concordare, posuit quod Angeli, secundum quod dicuntur substantiae immateriales, multiplicantur secundum numerum motuum vel corporum caelestium, secundum Aristotelem. Sed posuit quod Angeli in Scriptura dicuntur etiam homines divina annuntiantes; et iterum virtutes rerum naturalium, quae Dei omnipotentiam manifestant. Sed hoc est alienum a consuetudine Scripturae, quod virtutes rerum irrationabilium Angeli nominentur. Unde dicendum est quod etiam Angeli secundum quod sunt immateriales substantiae, in quadam multitudine maxima sunt, omnem materialem multitudinem excedentes. Et hoc est quod dicit Dionysius, XIV cap. Caelest. Hierarch., *multi sunt beati exercitus supernarum mentium, infirmam et constrictam excedentes nostrorum materialium numerorum commensurationem*. Et huius ratio est quia, cum perfectio universi sit illud quod praecipue Deus intendit in creatione rerum, quanto aliqua sunt magis perfecta tanto in maiori excessu sunt creata a Deo. Sicut autem in corporibus attenditur excessus secundum magnitudinem, ita in rebus incorporeis potest attendi excessus secundum multitudinem. Videmus autem quod corpora incorruptibilia, quae sunt perfectiora inter corpora, excedunt quasi incomparabiliter secundum magnitudinem corpora corruptibilia, nam tota sphaera activorum et passivorum est aliquid modicum respectu corporum caelestium. Unde rationabile est quod substantiae immateriales excedant secundum multitudinem substantias materiales, quasi incomparabiliter.",
+    "fr": "Il faut dire ceci : divers auteurs ont pris des routes diverses pour arriver au nombre des substances séparées. Platon, réalisant les idées abstraites, celle de la nature humaine par exemple, dit que les intelligences pures sont les espèces et les exemplaires des choses sensibles, qu’ainsi le même nombre suppute les êtres spirituels et les êtres corporels. Aristote réfute ce système : Les choses sensibles renferment nécessairement, dit-il, l’idée de la matière; elles ne peuvent donc avoir leurs types dans les essences immatérielles. Néanmoins le chef des péripatéticiens croit, pour son compte, que les natures supérieures sont les causes motrices et les causes finales des natures inférieures; il s’efforce, en conséquence, de fixer le nombre des essences spirituelles d’après les mouvements célestes. Comme ses calculs vont directement contre la révélation, le juif Moïse tente de concilier la doctrine du Philosophe avec les oracles de l’Esprit saint : Il est vrai, dit-il, que le Stagyrite compte par le même nombre et les substances immatérielles et les mouvements des corps célestes; mais les Livres saints ne donnent pas le nom d’ange seulement aux intelligences pures, ils le décernent aux hommes qui annoncent les choses célestes, puis aux vertus des choses naturelles qui révèlent la puissance de Dieu. Cela ne supporte pas le moindre examen : jamais l’Ecriture sainte n’appelle ange les propriétés des agents physiques.\n\nIl faut donc enseigner que les anges, étant des substances immatérielles, forment un très-grand nombre, qui dépasse le nombre des choses matérielles. C’est ce que nous apprend saint Denis, Cœl. Hier., XIII : « Les esprits supérieurs composent, dit-il, beaucoup d’armées, qui vont au-delà des foibles et des étroites proportions de nos nombres matériels. » Il est facile d’en découvrir la raison. Comme le Créateur se propose avant tout la perfection de l’univers, plus les êtres sont parfaits, plus est grande la place qu’ils occupent dans le monde. Or si la grandeur résulte des proportions dans les choses corporelles, c’est le nombre qui la constitue dans les choses incorporelles. Aussi voyons-nous que les plus parfaits des corps, les corps incorruptibles dépassent pour ainsi dire incomparablement en grandeur les corps corruptibles; car les êtres qui peuplent notre planète sont peu de chose à côté des globes célestes. Il est donc raisonnable d’admettre que les substances immatérielles surpassent, comme au-delà de toute comparaison, le nombre des substances matérielles."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod in Angelis non est numerus qui est quantitas discreta, causatus ex divisione continui, sed causatus ex distinctione formarum, prout multitudo est de transcendentibus, ut supra dictum est.",
+     "fr": "Je réponds aux arguments : 1° Les anges n’ont pas le nombre prédicamental, composé de la quantité discrète, qui est produit par la division du continu; mais ils renferment le nombre transcendantal, qui résulte de la distinction des formes."
+    },
+    {
+     "la": "Ad secundum dicendum quod ex hoc quod natura angelica est Deo propinqua, oportet quod habeat minimum de multitudine in sui compositione, non autem ita quod in paucis salvetur.",
+     "fr": "2° De ce que la nature angélique est rapprochée de Dieu, il s’ensuit qu’elle est moins multiple dans sa composition; mais on n’en peut conclure qu’elle existe dans un moins grand nombre de sujets."
+    },
+    {
+     "la": "Ad tertium dicendum quod ratio illa est Aristotelis in XII Metaphys. Et ex necessitate concluderet, si substantiae separatae essent propter substantias corporales, sic enim frustra essent immateriales substantiae, nisi ex eis aliquis motus in rebus corporalibus appareret. Non est autem hoc verum, quod substantiae immateriales sint propter corporales, quia finis nobilior est his quae sunt ad finem. Unde etiam Aristoteles dicit ibidem quod haec ratio non est necessaria, sed probabilis. Coactus autem fuit hac ratione uti, quia ad cognoscendum intelligibilia non possumus pervenire nisi per sensibilia.",
+     "fr": "3° Ce raisonnement, développé par Aristote, seroit concluant, si les substances immatérielles existoient à cause des substances matérielles; car elles ne pourroient avoir, dans cette hypothèse, d’autre but que de mouvoir les corps. Mais il n’est pas vrai de dire que les êtres spirituels ont leur raison dans les êtres corporels, puisque la fin est plus noble que le moyen. Aussi le Philosophe reconnoît-il que son raisonnement n’est pas convainquant, mais seulement probable. Cependant il étoit obligé de s’en servir, parce que nous ne parvenons à la connoissance des choses intelligibles que par les choses sensibles."
+    },
+    {
+     "la": "Ad quartum dicendum quod ratio illa procedit secundum opinionem eorum qui causam distinctionis rerum ponebant esse materiam. Hoc autem improbatum est. Unde multiplicatio Angelorum neque secundum materiam, neque secundum corpora est accipienda, sed secundum divinam sapientiam, diversos ordines immaterialium substantiarum excogitantem.",
+     "fr": "4° L’objection prouve contre ceux qui mettent dans la matière la cause de la distinction des choses; mais nous avons réfuté ces auteurs dans une question précédente. Nous ne devons donc chercher le nombre des anges ni dans la matière, ni dans les corps; nous ne pouvons le trouver que dans la sagesse divine, qui a établi les divers ordres des substances immatérielles."
+    }
+   ],
+   "pages": {
+    "fr": [
+     435,
+     440
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 50 a. 4",
+   "titre": {
+    "la": "Utrum Angeli differant specie",
+    "fr": "Les anges diffèrent-ils d’espèce?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod Angeli non differant specie. Cum enim differentia sit nobilior genere, quaecumque conveniunt secundum id quod est nobilissimum in eis, conveniunt in ultima differentia constitutiva; et ita sunt eadem secundum speciem. Sed omnes Angeli conveniunt in eo quod est nobilissimum in eis, scilicet in intellectualitate. Ergo omnes Angeli sunt unius speciei.",
+     "fr": "Il paroît que les anges ne diffèrent pas d’espèce. 1° La différence est plus noble que le genre : donc les choses qui se rencontrent dans ce qu’elles ont de plus noble, se rencontrent dans la dernière différence qui les constituent, et dès lors elles appartiennent à la même espèce. Or tous les anges se rencontrent dans ce qu’ils ont de plus noble, c’est-à-dire dans la qualité d’êtres intellectuels : donc tous les anges appartiennent à la même espèce."
+    },
+    {
+     "la": "Praeterea, magis et minus non diversificant speciem. Sed Angeli non videntur differre ad invicem nisi secundum magis et minus; prout scilicet unus alio est simplicior, et perspicacioris intellectus. Ergo Angeli non differunt specie.",
+     "fr": "2° Le plus et le moins ne changent pas l’espèce. Or les anges ne diffèrent que du plus au moins : ils sont plus simples dans leur nature ou plus pénétrants dans leur intelligence les uns que les autres, voilà tout. Donc les anges ne diffèrent pas d’espèce."
+    },
+    {
+     "la": "Praeterea, anima et Angelus ex opposito dividuntur. Sed omnes animae sunt unius speciei. Ergo et Angeli.",
+     "fr": "3° L’âme et l’ange sont les deux termes opposés qui forment la division de la substance intellectuelle. Or les âmes appartiennent toutes à la même espèce : donc les anges aussi."
+    },
+    {
+     "la": "Praeterea, quanto aliquid est perfectius in natura, tanto magis debet multiplicari. Hoc autem non esset, si in una specie esset unum tantum individuum. Ergo multi Angeli sunt unius speciei.",
+     "fr": "4° Plus une chose est parfaite dans sa nature, plus elle doit être multipliée. Or les anges seroient peu nombreux, s’il n’y en avoit qu’un dans chaque espèce : donc il y en a plusieurs."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod in his quae sunt unius speciei, non est invenire prius et posterius, ut dicitur in III Metaphys. Sed in Angelis, etiam unius ordinis, sunt primi et medii et ultimi, ut dicit Dionysius, X cap. Ang. Hier. Ergo Angeli non sunt eiusdem speciei.",
+    "fr": "Mais, comme le dit le Philosophe, il ne peut y avoir, parmi les choses appartenant à la même espèce, de premier ni de dernier. Or il y a dans le même ordre d’anges des premiers et des derniers : saint Denis l’enseigne formellement dans la Hiérarchie angélique. Donc les anges n’appartiennent pas tous à la même espèce."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod quidam dixerunt omnes substantias spirituales esse unius speciei, etiam animas. Alii vero quod omnes Angeli sunt unius speciei, sed non animae. Quidam vero quod omnes Angeli unius hierarchiae, aut etiam unius ordinis. Sed hoc est impossibile. Ea enim quae conveniunt specie et differunt numero, conveniunt in forma, et distinguuntur materialiter. Si ergo Angeli non sunt compositi ex materia et forma, ut dictum est supra, sequitur quod impossibile sit esse duos Angelos unius speciei. Sicut etiam impossibile esset dicere quod essent plures albedines separatae, aut plures humanitates; cum albedines non sint plures nisi secundum quod sunt in pluribus substantiis. Si tamen Angeli haberent materiam, nec sic possent esse plures Angeli unius speciei. Sic enim oporteret quod principium distinctionis unius ab alio esset materia, non quidem secundum divisionem quantitatis, cum sint incorporei, sed secundum diversitatem potentiarum. Quae quidem diversitas materiae causat diversitatem non solum speciei, sed generis.",
+    "fr": "Il faut dire ceci : les uns pensent que les substances spirituelles, avec les ames humaines, ne constituent qu’une espèce; les autres mettent également tous les anges dans la même espèce, mais ils refusent d’y faire entrer les ames; d’autres enfin n’étendent l’identité spécifique qu’aux anges de la même hiérarchie ou du même ordre. Ces trois opinions sont pareillement fausses. Les choses qui diffèrent numériquement dans une même espèce, sont unes par la forme et multiples par la matière. Or les anges ne sont pas composés d’une matière et d’une forme, comme nous l’avons vu précédemment : deux anges ne peuvent donc être de la même espèce, de même qu’il ne peut y avoir deux blancheurs ou deux humanités abstraites, séparées de la matière, puisque ces entités ne deviennent multiples que dans plusieurs sujets. Et quand nous admettrions que les anges renferment une certaine matière, encore ne pourrions-nous en mettre plusieurs dans la même espèce : car la matière les distingueroit non par la division de la quantité, puisqu’ils n’ont pas de corps, mais par la diversité de leurs potences; diversité qui change non-seulement l’espèce, mais le genre."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod differentia est nobilior genere, sicut determinatum indeterminato et proprium communi; non autem sicut alia et alia natura. Alioquin oporteret quod omnia animalia irrationalia essent unius speciei; vel quod esset in eis aliqua alia perfectior forma quam anima sensibilis. Differunt ergo specie animalia irrationalia secundum diversos gradus determinatos naturae sensitivae. Et similiter omnes Angeli differunt specie secundum diversos gradus naturae intellectivae.",
+     "fr": "Je réponds aux arguments : 1° La différence est plus noble que le genre, non pas que ces deux choses forment deux natures différentes, mais parce qu’elles sont l’une à l’autre ce que le déterminé est à l’indéterminé, le particulier au général. Si l’on voyoit deux essences distinctes dans le genre et dans la différence, il faudroit dire ou que les animaux privés de la raison appartiennent tous à la même espèce, ou qu’ils renferment une forme plus parfaite que l’ame sensible. De même donc que les simples animaux diffèrent par différents degrés de la nature sensitive, ainsi les anges diffèrent spécifiquement par des degrés divers de la nature intellective."
+    },
+    {
+     "la": "Ad secundum dicendum quod magis et minus, secundum quod causantur ex intensione et remissione unius formae, non diversificant speciem. Sed secundum quod causantur ex formis diversorum graduum, sic diversificant speciem, sicut si dicamus quod ignis est perfectior aere. Et hoc modo Angeli diversificantur secundum magis et minus.",
+     "fr": "2° Quand ils résultent de l’intensité ou du relâchement d’une même forme, le plus et le moins ne diversifient pas l’espèce; mais ils la changent, quand ils ont leur principe dans des formes d’inégal degré. Or c’est par cette dernière différence que les anges diffèrent du plus au moins."
+    },
+    {
+     "la": "Ad tertium dicendum quod bonum speciei praeponderat bono individui. Unde multo melius est quod multiplicentur species in Angelis, quam quod multiplicentur individua in una specie.",
+     "fr": "3° Le bien de l’espèce l’emporte sur le bien de l’individu. Il est donc meilleur que les anges se multiplient dans les espèces que dans les individus."
+    },
+    {
+     "la": "Ad quartum dicendum quod multiplicatio secundum numerum, cum in infinitum protendi possit, non intenditur ab agente, sed sola multiplicatio secundum speciem, ut supra dictum est. Unde perfectio naturae angelicae requirit multiplicationem specierum, non autem multiplicationem individuorum in una specie.",
+     "fr": "4° L’agent ne se propose pas pour fin la multiplication numérique, parce qu’elle peut s’étendre indéfiniment; il se propose la multiplication spécifique, comme nous l’avons vu dans une question précédente. La perfection demande donc que les anges se multiplient dans les espèces, et non dans les individus."
+    }
+   ],
+   "pages": {
+    "fr": [
+     440,
+     443
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 50 a. 5",
+   "titre": {
+    "la": "Utrum Angeli sint incorruptibiles",
+    "fr": "Les anges sont-ils incorruptibles?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod Angeli non sint incorruptibiles. Dicit enim Damascenus de Angelo, quod *est substantia intellectualis, gratia et non natura immortalitatem suscipiens*.",
+     "fr": "Il paroît que les anges ne sont pas incorruptibles. 1° Saint Jean Damascène dit, De Fide orthod., II, 2 : « L’ange est une substance intellectuelle, qui a l’immortalité par grace, et non par nature. »"
+    },
+    {
+     "la": "Praeterea, Plato dicit, in Timaeo, *o dii deorum, quorum opifex idem paterque ego, opera siquidem vos mea, dissolubilia natura, me tamen ita volente indissolubilia*. Hos autem deos non aliud quam Angelos intelligere potest. Ergo Angeli natura sua sunt corruptibiles.",
+     "fr": "2° Platon fait dire au souverain Maître du monde, dans le Timée : « O dieux des dieux, dont je suis le père et l’auteur, vous êtes mon ouvrage; dissolubles par nature, je vous rends indissolubles par ma volonté? » Or qu’est-ce que c’est que ces dieux, sinon les anges? Donc les anges sont corruptibles de leur nature."
+    },
+    {
+     "la": "Praeterea, secundum Gregorium, *omnia in nihilum deciderent, nisi ea manus omnipotentis conservaret*. Sed quod in nihilum redigi potest, est corruptibile. Ergo, cum Angeli sint a Deo facti, videtur quod sint corruptibiles secundum suam naturam.",
+     "fr": "3° Nous lisons dans saint Grégoire, Mor., XVI, 18 : « Tous les êtres rentreroient dans le néant, si la main du Tout-Puissant ne les conservoit à l’existence. » Or ce qui peut rentrer dans le néant est corruptible. Donc les anges sont corruptibles par leur nature."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Dionysius dicit, IV cap. de Div. Nom., quod intellectuales substantiae *vitam habent indeficientem, ab universa corruptione, morte et materia et generatione mundae existentes*.",
+    "fr": "Mais l’Aréopagite dit, De div. Nom., IV : « Les anges ne peuvent perdre l’existence, car ils sont exempts de toute corruption, de la mort, de la matière et de la génération. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est dicere Angelos secundum suam naturam esse incorruptibiles. Cuius ratio est, quia nihil corrumpitur nisi per hoc, quod forma eius a materia separatur, unde, cum Angelus sit ipsa forma subsistens, ut ex dictis patet, impossibile est quod eius substantia sit corruptibilis. Quod enim convenit alicui secundum se, nunquam ab eo separari potest, ab eo autem cui convenit per aliud, potest separari, separato eo secundum quod ei conveniebat. Rotunditas enim a circulo separari non potest, quia convenit ei secundum seipsum, sed aeneus circulus potest amittere rotunditatem per hoc, quod circularis figura separatur ab aere. Esse autem secundum se competit formae, unumquodque enim est ens actu secundum quod habet formam. Materia vero est ens actu per formam. Compositum igitur ex materia et forma desinit esse actu per hoc, quod forma separatur a materia. Sed si ipsa forma subsistat in suo esse, sicut est in Angelis, ut dictum est, non potest amittere esse. Ipsa igitur immaterialitas Angeli est ratio quare Angelus est incorruptibilis secundum suam naturam. Et huius incorruptibilitatis signum accipi potest ex eius intellectuali operatione, quia enim unumquodque operatur secundum quod est actu, operatio rei indicat modum esse ipsius. Species autem et ratio operationis ex obiecto comprehenditur. Obiectum autem intelligibile, cum sit supra tempus, est sempiternum. Unde omnis substantia intellectualis est incorruptibilis secundum suam naturam.",
+    "fr": "Il faut dire ceci : les anges sont incorruptibles de leur nature. On peut donner en deux mots la raison de cette vérité : rien ne se corrompt, rien ne cesse d’exister que par la séparation de la forme et de la matière; or les anges sont, comme nous l’avons vu, des formes subsistantes en elles-mêmes, sans matière; il est donc impossible que leur substance soit corruptible. En effet, quand une chose est unie à une chose par elle-même, elle ne peut jamais s’en séparer; mais quand elle lui est unie par une autre, elle peut s’en séparer avec ce qui l’y rattache : ainsi la rondeur ne peut être séparée du cercle, parce qu’elle lui est unie par elle-même; mais le cercle d’airain peut perdre la rondeur par la séparation de la figure circulaire et de l’airain. Eh bien, l’être est uni à la forme par lui-même; car les choses ont ou n’ont pas l’être selon qu’elles renferment ou ne renferment pas la forme, et nous devons en dire autant de la matière. En conséquence les choses composées d’une matière et d’une forme, cessent d’être par la séparation de la forme et de la matière. Mais quand la forme a son être même pour sujet, comme dans la nature angélique, elle ne peut perdre cet être : l’immatérialité des anges est la raison de leur incorruptibilité. Nous pourrions trouver une nouvelle preuve dans les actes qui les caractérisent. Comme les choses agissent selon ce qu’elles sont, leurs opérations révèlent le mode de leur être. Or, d’une part, l’opération a la même espèce et la même nature que son objet; d’une autre part, l’objet intelligible est perpétuel, puisqu’il dépasse le temps : toutes les substances intellectuelles sont donc incorruptibles par leur nature."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Damascenus accipit immortalitatem perfectam, quae includit omnimodam immutabilitatem, quia omnis mutatio est quaedam mors, ut Augustinus dicit. Perfectam autem immutabilitatem Angeli non nisi per gratiam assequuntur, ut infra patebit.",
+     "fr": "Je réponds aux arguments : 1° Saint Jean Damascène parle de l’immortalité parfaite, qui exclut la mutabilité; car « tout changement est une sorte de mort, » comme le dit saint Augustin. Il est vrai que les anges n’ont que par la grace cette immortalité parfaite : nous le prouverons nous-même dans la suite."
+    },
+    {
+     "la": "Ad secundum dicendum quod Plato per deos intelligit corpora caelestia, quae existimabat esse ex elementis composita, et ideo secundum suam naturam dissolubilia, sed voluntate divina semper conservantur in esse.",
+     "fr": "2° Par dieux des dieux, Platon entend les corps célestes. Comme il croyoit ces corps composés des premiers éléments, il disoit qu’ils sont dissolubles de leur nature, mais que Dieu les conserve par sa volonté."
+    },
+    {
+     "la": "Ad tertium dicendum quod, sicut supra dictum est, quoddam necessarium est quod habet causam suae necessitatis. Unde non repugnat necessario nec incorruptibili, quod esse eius dependeat ab alio sicut a causa. Per hoc ergo quod dicitur quod omnia deciderent in nihilum nisi continerentur a Deo, et etiam Angeli, non datur intelligi quod in Angelis sit aliquod corruptionis principium, sed quod esse Angeli dependeat a Deo sicut a causa. Non autem dicitur aliquid esse corruptibile, per hoc quod Deus possit illud in non esse redigere, subtrahendo suam conservationem, sed per hoc quod in seipso aliquod principium corruptionis habet, vel contrarietatem vel saltem potentiam materiae.",
+     "fr": "3° Il est des choses nécessaires, comme nous l’avons vu précédemment, qui ont une cause de leur nécessité; il ne répugne donc pas au nécessaire, ni par conséquent à l’incorruptible, que leur être trouve son principe dans une cause extérieure. Quand donc saint Grégoire dit de tous les êtres, et partant des anges : « Ils rentreroient dans le néant si Dieu ne les conservoit à l’existence, » cela ne veut pas dire que les esprits célestes renferment en eux-mêmes un principe de corruption, mais que leur être dépend de Dieu comme de sa cause. Pourquoi disons-nous telle ou telle chose corruptible? Parce que Dieu peut l’anéantir en lui retirant son action conservatrice? Non; mais parce qu’elle recèle une cause de ruine, soit dans la contrariété de ses éléments, soit au moins dans la possibilité qu’a la matière d’être détruite."
+    }
+   ],
+   "pages": {
+    "fr": [
+     443,
+     446
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   426,
+   446
+  ]
+ },
+ "revision": 1
+}

@@ -502,3 +502,73 @@ mots changent, rien d'autre. `vendor/do` n'est pas touché.
 | Septuagésime, leçon VI | *Mélius enim judicáre* | *judicávit* | IV, 125 |
 | Sexagésime, leçon VIII | *cum illæ pugnant* | *pungant* | IV, 166 |
 | Quinquagésime, leçon VI | *quadam commemoratióne égredi* | *commoratióne* | V, 10 |
+
+**Saints du 14 au 31 janvier** (1er janvier 2027), `hugueny/saints-janvier.json`, 235 pièces (Propre des saints, fascicule II, pp. 4-82). Même
+méthode ; contre-lecture à part de **toutes** les pages où un texte est pris : aucune faute. « alléluia » imprimé à la fin de la 1re antienne
+de Laudes de la Conversion de S. Paul (p. 62), absent de notre latin : omis, dit dans la `lecture`.
+
+**Coquilles des saints de janvier : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+
+| N° | Imprimé | Proposé | Page | Raison |
+|---|---|---|---|---|
+| 1 | Martin qui, plus tard fut préposé au siège | Martin qui, plus tard, fut | 5 | ponctuation |
+| 2 | C'est d'après ses exhortations que, Lucine, matrone Romaine | que Lucine, matrone | 12 | ponctuation |
+| 3 | Nous ne pensons pas que ce fut celui | que ce fût | 24 | subjonctif |
+| 4 | jusqu'à ce qu'il rendit son âme | rendît | 30 | subjonctif |
+| 5 | dont les chants raisonnent pour moi | résonnent | 34 | latin *modulátis vócibus cantant* |
+| 6 | C'est à lui seul, que je garde ma foi | à lui seul que | 35 | sans virgule p. 39 |
+| 7 | J'ai reçu de sa bouche, le miel et le lait | bouche le miel | 35 | sans virgule p. 36 |
+| 8 | un nom prophétique de Martyre. qui présageait | Martyre, qui | 35 | point pour une virgule |
+| 9 | Ecoutez, Seigneur, nos supplications | Écoutez | 43 | lettrine sans accent |
+| 10 | il les conduisit enchaînés à Jérusalem | conduisît | 55 | « conduisît » p. 53 |
+| 11 | Seigneur que voulez-vous que je fasse ? | Seigneur, que | 55 | ponctuation ; latin *Dómine, quid* |
+| 12 | était prédit ce qui arrive en Paul | arriva | 57 | latin *cóntigit* ; peut être un présent voulu |
+| 13 | aux prêtres pour être punis. (guillemet ouvert à « Saul, dit l'Écriture », jamais fermé) | punis. » | 58 | fin de la citation dans la leçon |
+| 14 | sous le règne de Marc Antoine | Marc Antonin | 65 | latin *Marco Antoníno* |
+| 15 | le dix des Calendes de Février | le six | 69 | latin *sexto Kaléndas* ; 27 janvier |
+
+Douteux : p. 45, « frappé de la hache » : un trait partiel au-dessus du *a* (accent ou tache) ; transcrit « hache », comme p. 46 ; p. 57, « le trône des douze » pour *thronum duodécimum*
+(le douzième) : peut être une traduction libre.
+
+**Latin à vérifier** (rien de changé). Différences entre le latin du livre et le latin livré (Divinum Officium), vues sur l'image :
+
+| Jour | Livre | Livré |
+|---|---|---|
+| 18 janvier, leçon V | *turbulentíssimæ profunditátis* | *turbullentíssimæ* |
+| 18 janvier, leçon VII | *quem se hómines esse dícerent ; et adjécit* | *ut adjécit* |
+| 18 janvier, leçon VII | *quid de se ipsi séntiant quærit* | *ipse* |
+| 18 janvier, leçon VIII | *sit in cælo ; ut quæ in terris aut ligáta sint aut solúta, statúti ejúsdem conditiónem obtíneant et in cælo.* | la leçon finit à *sit in cælo !* |
+| 28 janvier, leçon VI | *Cujus festivitátem Alexánder séptimus die trigésima prima Januárii celebrári præcépit.* | *Ejus autem festum Alexánder séptimus ad univérsam exténdit Ecclésiam.* |
+| 29 janvier, leçon VI | *cœpítque statim miráculis claréscere* | *statis* |
+| 30 janvier, hymne de Vêpres | *sánguinis hóstium* | *hósticum* |
+
+Le français suit son latin. La fin de la leçon VIII du 18 janvier n'est donc pas donnée en français non plus (dit dans la `lecture`).
+
+**Épiphanie et temps après l'Épiphanie** (2 janvier 2027), `hugueny/epiphanie-temps.json`, 637 pièces (fascicules III, pp. 4-191, et IV, pp. 6-22 et
+116). Même méthode ; contre-lecture à part de **toutes** les pages de la liste : aucune faute. Quatre pièces ajoutées après elle (pp. 101, 157 et 177 ; IV, 116),
+avec deux antiennes abrégées : lues une seule fois, sur l'image. Quand un texte revient avec un autre français (pp. 14, 41, 59, 66, 70 ; IV, 22), le premier est donné, l'autre est dit dans la `lecture`.
+
+**Coquilles de l'Épiphanie : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+
+| N° | Imprimé | Proposé | Fasc., page | Raison |
+|---|---|---|---|---|
+| 1 | apportetont | apporteront | III, 6 | lettre |
+| 2 | les Mages vénus l'adorer | venus | III, 23 | accent |
+| 3 | ofrent | offrent | III, 38 | lettre ; coupé « of-/rent » |
+| 4 | apportant l'or, de l'encens | l'or, l'encens | III, 41 | latin *aurum et thus* ; « l'or et l'encens » p. 24 |
+| 5 | que Dieu lui à départie | lui a départie | III, 83 | accent |
+| 6 | Soyez aimant sans dissimulation | aimants | III, 85 | « vous » pluriel dans tout le passage |
+| 7 | de ne pas retourner près d'Hérode ils sont retournés | d'Hérode, ils | III, 129 | ponctuation |
+| 8 | Le Baptiste ne veut par le recevoir | ne veut pas | III, 132 | lettre |
+| 9 | J'ai besoin, dit-il d'être par toi baptisé | dit-il, d'être | III, 132 | ponctuation |
+| 10 | une femme paienne | païenne | III, 154 | tréma quelques lignes plus bas |
+| 11 | un mari paien | païen | III, 154 | tréma quelques lignes plus bas |
+| 12 | l'avait intitué | institué | III, 170 | latin *diábolus eas fecísset* ; « a institué » plus haut |
+
+Douteux, **non proposés** : « nous » suivi d'un singulier, pour un seul homme qui parle (« consolé », « encouragé », III, 164 ; « accablé » et « nous-même », III, 165 ; « délivré »,
+III, 166 ; « attaché », III, 167 ; « nous-même », IV, 7) : paraît voulu, mais « en nous-mêmes » est au pluriel III, 165 ; « détruira l'un comme les autres » (III, 150) ;
+« Béni soit Dieu et Père » (III, 164) ; « Apollon » pour *Apóllo* (III, 139) ; « salut » (IV, 6), sans mot latin.
+
+**Latin à vérifier** (rien de changé) : Sainte Famille, répons bref de None (III, 68-69). Le livre a *Pauper sum ego, et in labóribus * A juventúte mea* ; le
+latin livré a l'étoile après *ego,*. La reprise change de même (*A juventúte mea* au livre, *Et in labóribus a juventúte mea* chez nous). Le français suit la place imprimée de l'étoile ;
+la reprise suit le latin livré, avec les mots du répons entier.
