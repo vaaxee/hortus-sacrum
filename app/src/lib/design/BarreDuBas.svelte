@@ -44,7 +44,8 @@
 		lecture: () => [
 			{ nom: 'Office du jour', href: '/lecture/office' },
 			{ nom: 'Méditation du jour', href: '/meditation' },
-			{ nom: 'Doctrine', href: '/lecture/doctrine' }
+			{ nom: 'Doctrine', href: '/lecture/doctrine' },
+			{ nom: 'La roue symbolique', href: '/roue' }
 		],
 		prieres: () => [
 			{ nom: 'Chercher une prière', href: '/prieres', puis: chercher },
@@ -58,8 +59,8 @@
 			{ nom: 'Régler le programme', href: '/programme' }
 		],
 		devotions: () => [
-			{ nom: 'Ajouter une pratique', href: '/devotions/nouvelle' },
-			{ nom: 'La roue symbolique', href: '/roue' },
+			{ nom: 'Ajouter une dévotion', href: '/devotions/nouvelle' },
+			{ nom: 'Mon jardin', href: '/jardin' },
 			{ nom: 'L’examen particulier', href: '/examen' }
 		],
 		calendrier: () => [

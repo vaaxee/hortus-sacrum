@@ -6,6 +6,7 @@
 	import { dansLAnnee, jourDu, RANG, type Jour, type JourDeLAnnee } from '#lib/calendrier.ts';
 	import { lendemainDe } from '#lib/oraison.ts';
 	import { manquesDuBreviaire, officeAVenir } from '#lib/propre-de-france.ts';
+	import { siegeVacant } from '#lib/siege-vacant.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
@@ -79,6 +80,7 @@
 		if (breviaire !== 'romain') return;
 		const d = date;
 		void essai;
+		void $siegeVacant;
 		romain = undefined;
 		breviaireDuJour(d).then(async (j) => {
 			const hors = !j && (await horsDuBreviaire(d));
@@ -134,7 +136,14 @@
 		jourDu(d).then((j) => d === date && (jour = j));
 		dansLAnnee(lendemainDe(d)).then((j) => d === date && (demain = j));
 	});
-	const manques = $derived(manquesDuBreviaire(jour, demain, (r) => RANG[r] ?? r));
+	const manques = $derived(
+		manquesDuBreviaire(
+			jour,
+			demain,
+			(r) => RANG[r] ?? r,
+			(romain?.deFrance ?? []).map((m) => m.nom)
+		)
+	);
 	const office = $derived(
 		breviaire === 'romain'
 			? { corps: romain?.corps, heures: heuresRomain }
@@ -211,7 +220,14 @@
 							><em>Le Bréviaire romain, textes latins et français</em></a
 						>, Paris, Labergerie, 1934. Psaumes et cantiques : L.-Cl. Fillion,
 						<a href={fillion.source.url}><em>Le nouveau psautier du Bréviaire romain</em></a>, 7<sup>e</sup> éd., Paris, Lecoffre-Gabalda,
-						1917 (<em>imprimatur</em> Paris, 1912).{/if} La traduction des leçons est sur
+						1917 (<em>imprimatur</em> Paris, 1912).{/if}
+					{#each romain.deFrance ?? [] as m (m.fete)}
+						<span data-test="source-de-france"
+							>Mémoire de la France ({m.nom})&nbsp;: <a href={m.source.url}><em>{m.source.ouvrage}</em></a>, {m.source.edition}, p. {m
+								.source.page}.</span
+						>
+					{/each}
+					La traduction des leçons est sur
 					<a href="/saint{q}">la page du saint</a>.
 				</p>
 			{:else if romain === null && !horsCalcul && officeAVenir(jour)}

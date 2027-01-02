@@ -48,6 +48,22 @@ test('le Bréviaire romain : rien le jour de la fête, un mot la veille, les heu
 	expect(erreurs).toEqual([]);
 });
 
+test('sainte Geneviève : sa mémoire aux vêpres du 2 janvier et à Laudes du 3, avec son livre', async ({ page }) => {
+	const erreurs = ecouter(page);
+	for (const [date, heure] of [
+		['2027-01-02', 'vepres'],
+		['2027-01-03', 'laudes'],
+		['2027-01-03', 'matines']
+	]) {
+		await page.goto(`/lecture/office?date=${date}&breviaire=romain&heure=${heure}`);
+		await expect(page.getByText(/S\. Genovefæ Virginis/).first()).toBeVisible({ timeout: 45_000 });
+		await expect(page.locator('[data-test="source-de-france"]')).toContainText('Rotomagensis');
+		await expect(page.locator('[data-test="manque-de-france"]')).toHaveCount(0);
+		expect(await tient(page)).toBe(true);
+	}
+	expect(erreurs).toEqual([]);
+});
+
 test('le réglage : une case, et le calendrier universel revient, puis la France', async ({ page }) => {
 	const erreurs = ecouter(page);
 	await page.goto('/profil/application');

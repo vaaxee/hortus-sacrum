@@ -98,15 +98,15 @@ for (const modifiee of [false, true])
 	}) => {
 		await page.clock.setFixedTime(new Date('2026-12-26T09:00:00'));
 		await page.goto('/devotions');
-		// rangées sous « Plus tard », replié : le texte se lit sans l'ouvrir
-		const merci = page.locator(`main a[href="/devotions/${encodeURIComponent('plan:2026:sept-samedis-de-n-d-de-la-merci')}"]`);
+		// « Toutes les dévotions », repliée : la règle se lit sans l'ouvrir
+		const merci = page.locator(`.toutes a[href="/devotions/${encodeURIComponent('plan:2026:sept-samedis-de-n-d-de-la-merci')}"]`);
 		await expect(merci).toContainText('à partir du 7 août 2027');
-		const vendredi = page.locator(`main a[href="/devotions/${encodeURIComponent('plan:2026:premier-vendredi-du-mois')}"]`);
+		const vendredi = page.locator(`.toutes a[href="/devotions/${encodeURIComponent('plan:2026:premier-vendredi-du-mois')}"]`);
 		await expect(vendredi).toContainText('puis chaque mois jusqu’en novembre 2027');
 		await remettreAnciennesDates(page, modifiee);
 		await page.reload();
 		await expect(vendredi).toContainText('9 mois de suite à partir de décembre 2026, puis chaque mois jusqu’en novembre 2027');
-		await expect(page.locator(`main a[href="/devotions/${encodeURIComponent('plan:neuvaine-a-s-joseph')}"]`)).toContainText(
+		await expect(page.locator(`.toutes a[href="/devotions/${encodeURIComponent('plan:neuvaine-a-s-joseph')}"]`)).toContainText(
 			'les années paires'
 		);
 		await expect(merci).toContainText(modifiee ? 'à partir du 31 juillet 2027' : 'à partir du 7 août 2027');
