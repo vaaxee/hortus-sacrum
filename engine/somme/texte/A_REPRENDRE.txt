@@ -162,3 +162,9 @@ t. III 603, 608, 612, 624 (bord droit), 630, 631, 638, 650 ; t. IV 22, 30 et 50 
 Traits d'union sans espaces : t. IV 52, 53, 58. Blanc remis d'après 1855 : t. IV 22 « ange à un ».
 Fautes corrigées dans l'app d'après 1855 : t. III 634 ; t. IV 45, 55, 57, 60. Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 103 à 110 ».
 Marques : « ¤ » t. III 606, 650 ; t. IV 28, 33, 44 (réponse sans numéro), 15, 34, 43, 51, 57, 66, 77, 79 (Sed contra).
+
+Iª q. 111-119, pages 81 à 203 du tome IV (texte/t4/). Rien d'illisible. Lettres abîmées ou rognées en 1880, lues sur 1855 : 97, 133 (bord droit), 134 (bord gauche), 185 (bord droit), 201.
+Traits d'union sans espaces : 82, 83, 98, 101, 104. Blanc ôté, imprimé ainsi dans les deux éditions : 153 « ré sulte ». Mots composés coupés en fin de ligne : 97 « aveugle-né », 189 « en-haut ».
+Fautes corrigées dans l'app d'après 1855 : 93, 107, 110, 176, 202. Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 111 à 119 ».
+Marques : « ¤ » 82, 85, 88, 96, 159 (Sed contra), 100, 119, 123, 128, 130, 136, 161, 165 (réponse sans numéro) ; « § » 128 (réponse 2 sans numéro).
+203 : q. 119 a. 2 non traduit, dit par Lachat. 204 et 205 : latin seul. La Iª-IIæ commence page 206.

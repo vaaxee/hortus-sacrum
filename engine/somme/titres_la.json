@@ -1203,5 +1203,99 @@
    "3": "Utrum corpora obediant angelis ad motum localem",
    "4": "Utrum angeli possint facere miracula"
   }
+ },
+ "111": {
+  "titre": "De actione angelorum in homines",
+  "page_scan": 524,
+  "articles": {
+   "1": "Utrum angelus possit illuminare hominem",
+   "2": "Utrum angeli possint immutare voluntatem hominis",
+   "3": "Utrum angelus possit immutare imaginationem hominis",
+   "4": "Utrum angelus possit immutare sensum humanum"
+  }
+ },
+ "112": {
+  "titre": "De missione angelorum",
+  "page_scan": 529,
+  "articles": {
+   "1": "Utrum angeli in ministerium mittantur",
+   "2": "Utrum omnes angeli in ministerium mittantur",
+   "3": "Utrum angeli qui mittuntur, assistant",
+   "4": "Utrum angeli secundae hierarchiae omnes mittantur"
+  }
+ },
+ "113": {
+  "titre": "De custodia bonorum angelorum",
+  "page_scan": 534,
+  "articles": {
+   "1": "Utrum homines custodiantur ab angelis",
+   "2": "Utrum singuli homines a singulis angelis custodiantur",
+   "3": "Utrum custodire homines pertineat solum ad infimum ordinem angelorum",
+   "4": "Utrum omnibus hominibus angeli ad custodiam deputentur",
+   "5": "Utrum angelus deputetur homini ad custodiam a sua nativitate",
+   "6": "Utrum angelus custos quandoque deserat hominem",
+   "7": "Utrum angeli doleant de malis eorum quos custodiunt",
+   "8": "Utrum inter angelos possit esse pugna seu discordia"
+  }
+ },
+ "114": {
+  "titre": "De daemonum impugnatione",
+  "page_scan": 542,
+  "articles": {
+   "1": "Utrum homines impugnentur a daemonibus",
+   "2": "Utrum tentare sit proprium diaboli",
+   "3": "Utrum omnia peccata procedant ex tentatione diaboli",
+   "4": "Utrum daemones possint homines seducere per aliqua miracula vera",
+   "5": "Utrum daemon qui superatur ab aliquo, propter hoc ab impugnatione arceatur"
+  }
+ },
+ "115": {
+  "titre": "De actione corporalis creaturae",
+  "page_scan": 547,
+  "articles": {
+   "1": "Utrum aliquod corpus sit activum",
+   "2": "Utrum in materia corporali sint aliquae rationes seminales",
+   "3": "Utrum corpora caelestia sint causa eorum quae hic in inferioribus corporibus fiunt",
+   "4": "Utrum corpora caelestia sint causa humanorum actuum",
+   "5": "Utrum corpora caelestia possint imprimere in ipsos daemones",
+   "6": "Utrum corpora caelestia imponant necessitatem his quae eorum actioni subduntur"
+  }
+ },
+ "116": {
+  "titre": "De fato",
+  "page_scan": 561,
+  "articles": {
+   "1": "Utrum fatum sit aliquid",
+   "2": "Utrum fatum sit in rebus creatis",
+   "3": "Utrum fatum sit immobile",
+   "4": "Utrum omnia fato subdantur"
+  }
+ },
+ "117": {
+  "titre": "De his quae pertinent ad actionem hominis",
+  "page_scan": 566,
+  "articles": {
+   "1": "Utrum unus homo possit alium docere",
+   "2": "Utrum homines possint docere angelos",
+   "3": "Utrum homo per virtutem animae possit corporalem materiam immutare",
+   "4": "Utrum anima hominis separata possit corpora saltem localiter movere"
+  }
+ },
+ "118": {
+  "titre": "De traductione hominis ex homine quantum ad animam",
+  "page_scan": 572,
+  "articles": {
+   "1": "Utrum anima sensitiva traducatur cum semine",
+   "2": "Utrum anima intellectiva causetur ex semine",
+   "3": "Utrum animae humanae fuerint creatae simul a principio mundi"
+  }
+ },
+ "119": {
+  "titre": "De propagatione hominis quantum ad corpus",
+  "page_scan": 580,
+  "articles": {
+   "1": "Utrum aliquid de alimento convertatur in veritatem humanae naturae",
+   "2": "Utrum semen sit de superfluo alimento"
+  }
  }
 }

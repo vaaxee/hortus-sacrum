@@ -33,7 +33,7 @@ GARDE_TRAIT = {'elle', 'elles', 'il', 'ils', 'on', 'même', 'mêmes', 'dessus', 
                'Christ', 'Esprit', 'Saint', 'dire'}
 
 # mots composés coupés à leur trait d'union : « non-/seulement », « tout-/puissant »
-COMPOSES = {('non', 'être'), ('non', 'êtres'), ('non', 'engendr'), ('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'imparfa'), ('très', 'simple'), ('soixante', 'quinziè')}
+COMPOSES = {('aveugle', 'né'), ('en', 'haut'), ('non', 'être'), ('non', 'êtres'), ('non', 'engendr'), ('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'imparfa'), ('très', 'simple'), ('soixante', 'quinziè')}
 
 # plusieurs réponses du latin que Lachat fond en un seul alinéa, numéros compris : (première, dernière)
 REUNIES = {'Iª q. 85 a. 6': (1, 3), 'Iª q. 85 a. 7': (1, 2), 'Iª q. 89 a. 1': (1, 2)}
@@ -153,6 +153,9 @@ def paragraphes(lignes, marques=False):
 
 
 NUM = re.compile(r'^\d+(°|\. | (?=[A-ZÀ-Ý]))')  # « 2. » (q. 3 a. 4), « 3 » sans « ° » (q. 20 a. 2) : fautes d'impression
+
+
+NON_TRADUIT = 'Lachat n’a pas traduit cet article : le latin est donné seul.'
 
 
 def decouper_article(ps, ref, sans_numero=None):
@@ -350,6 +353,19 @@ def main():
             ref = f'Iª q. {q} a. {k}'
             la = Q['articles'][str(k)]
             titre = bloc[0]
+            if len(bloc) == 2 and bloc[1].startswith('(Nous n’avons jugé'):  # q. 119 a. 2 : laissé en latin, Lachat dit pourquoi
+                articles.append({
+                    'ref': ref,
+                    'titre': {'la': tq['articles'][str(k)], 'fr': titre},
+                    'objections': [{'la': a, 'fr': ''} for a in la['arg']],
+                    'sed_contra': {'la': la['sc'], 'fr': ''},
+                    'respondeo': {'la': la['co'], 'fr': ''},
+                    'reponses': [{'la': a, 'fr': ''} for a in la['ad']],
+                    'pages': {'fr': pages_art[k]},
+                    'notes': [f'{NON_TRADUIT} Il écrit : « {bloc[1]} »'],
+                })
+                index.append({'ref': ref, 'fichier': f'Ia-{int(q):02d}.json', 'question': int(q), 'article': k})
+                continue
             sans_numero = []
             obj, sc, co, rep = decouper_article(bloc[1:], ref, sans_numero)
             if not co and la['co']:

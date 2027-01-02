@@ -39,3 +39,11 @@ test('Somme : là où le livre et le latin diffèrent, une note le dit sous le t
 	// le mot du livre reste dans le texte, et la note suit sans qu'on affiche le latin
 	await expect(page.locator('.bloc .fr', { has: note }).locator('p').first()).toContainText('que Moïse les avertisse');
 });
+
+test('Somme : l’article que Lachat laisse en latin se lit en latin, et la note le dit avant le texte', async ({ page }) => {
+	await page.goto('/lecture/doctrine?ref=' + encodeURIComponent('Iª q. 119 a. 2'));
+	await expect(page.getByText('Lachat n’a pas traduit cet article')).toBeVisible();
+	await expect(page.locator('.bloc .fr')).toHaveCount(0);
+	// quatre objections, le Sed contra, le corps, quatre réponses
+	await expect(page.locator('.bloc [lang="la"]')).toHaveCount(10);
+});

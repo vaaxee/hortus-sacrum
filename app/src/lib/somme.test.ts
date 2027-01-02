@@ -69,6 +69,14 @@ describe('Somme : données', () => {
 			for (const a of q.articles) {
 				expect(a.titre.la && a.titre.fr, a.ref).toBeTruthy();
 				expect(a.objections.length, a.ref).toBeGreaterThan(0);
+				// Iª q. 119 a. 2 : Lachat le laisse en latin et dit pourquoi ; seul cas, rien n'est traduit à sa place
+				if (a.ref === 'Iª q. 119 a. 2') {
+					for (const p of [...a.objections, a.sed_contra, a.respondeo, ...a.reponses]) expect([!!p.la, p.fr]).toEqual([true, '']);
+					expect(a.notes?.join(' ')).toMatch(
+						/^Lachat n’a pas traduit cet article : .* « \(Nous n’avons jugé ni utile ni convenable de traduire/
+					);
+					continue;
+				}
 				// Iª q. 10 a. 1 n'a pas de « Sed contra » dans la léonine : les deux langues sont vides, et la note le dit
 				if (!a.sed_contra.la && !a.sed_contra.fr) expect(a.notes?.join(' '), a.ref).toMatch(/n’a pas de « Sed contra »/);
 				// Iª q. 29 a. 1 : Lachat en traduit un que la léonine n'a pas
@@ -111,7 +119,7 @@ describe('Somme : données', () => {
 							: /^(Mais,?|D’une autre part,|A tout cela nous opposons|Saint Augustin,? (prouve )?au contraire,?) /
 					);
 				expect(a.reponses[0].fr, a.ref).toMatch(
-					/^(Je r[ée]ponds? aux |Il est facile maintenant de répondre aux objections|On peut répondre aux arguments de deux manières|Ces principes renferment la réponse aux objections|Je réponds arguments |Ces observations|Restent quelques appropriations|De là résulte (clairement )?la réponse |De ce que nous avons dit résulte clairement la réponse |Ainsi s’évanouissent les difficultés |Ce que nous avons dit renferme clairement la réponse |La réponse au premier argument ressort évidemment |A ces arguments, je réponds : |1° Le jour même |Par cette démonstration se trouvent résolues |Ces réflexions (donnent|renferment) la réponse)/
+					/^(Je r[ée]ponds? aux |Il est facile maintenant de répondre aux objections|On peut répondre aux arguments de deux manières|Ces principes renferment la réponse aux objections|Je réponds arguments |Ces observations|Restent quelques appropriations|De là résulte (clairement )?la réponse |Et de là résulte clairement la réponse |La réponse aux objections est renfermée |De ce que nous avons dit résulte clairement la réponse |Ainsi s’évanouissent les difficultés |Ce que nous avons dit renferme clairement la réponse |La réponse au premier argument ressort évidemment |A ces arguments, je réponds : |1° Le jour même |Par cette démonstration se trouvent résolues |Ces réflexions (donnent|renferment) la réponse)/
 				);
 				expect(a.objections.length, a.ref).toBe(a.objections.filter((o) => o.la).length);
 				expect(a.pages.fr[0]).toBeLessThanOrEqual(a.pages.fr[1]);
@@ -148,7 +156,7 @@ describe('Somme : données', () => {
 	});
 
 	it("fautes d'impression : chaque correction est faite une fois, à sa page, et la forme de 1880 n'est plus dans le texte", () => {
-		expect(coquilles).toHaveLength(319);
+		expect(coquilles).toHaveLength(324);
 		for (const c of coquilles) {
 			const q = questions[c.question - 1];
 			const ou = `t. ${c.tome}, p. ${c.page} : ${c.f1880}`;
@@ -256,7 +264,16 @@ describe('Somme : données', () => {
 			107: '32d91aad2c71543d',
 			108: '72702d0b6b3b3ae8',
 			109: 'ea84c4efffe01ebc',
-			110: '00678ce5251bee0c'
+			110: '00678ce5251bee0c',
+			111: 'a447a35a25b20762',
+			112: 'e629c2759578ac7a',
+			113: '0fea5c2cd37935dc',
+			114: 'd0d016b7e4e78d20',
+			115: 'f458b459cea87aa4',
+			116: '0ff4d5c77d68b295',
+			117: 'fc00941dfe411f9c',
+			118: 'd8ed7db43dc5e4b6',
+			119: '1972a883d1ff4e63'
 		};
 		for (const q of questions.filter((x) => parties(x).some((p) => p.notes_latin))) {
 			const t = parties(q)

@@ -102,6 +102,10 @@
 
 <svelte:head><title>{entree?.ref ?? 'Somme théologique'} — Hortus Sacrum</title></svelte:head>
 
+{#snippet notesArticle(a: Article)}
+	{#each a.notes ?? [] as n (n)}<p class="note petit">{n}</p>{/each}
+{/snippet}
+
 {#snippet notesDuLatin(p: Bilingue)}
 	{#each p.notes_latin ?? [] as n (n.livre)}
 		<aside class="note-latin petit">
@@ -157,10 +161,12 @@
 					{@render notesDuLatin(article.titre)}
 				</header>
 
+				<!-- article laissé en latin (Iª q. 119 a. 2) : la note vient avant le texte -->
+				{#if !article.respondeo.fr && article.respondeo.la}{@render notesArticle(article)}{/if}
 				{#each article.objections as o, i (i)}
 					<section class="bloc">
-						<div class="fr">{@html rendre(o.fr)}{@render notesDuLatin(o)}</div>
-						{#if latin}<div class="la" lang="la">{@html rendre(o.la)}</div>{/if}
+						{#if o.fr}<div class="fr">{@html rendre(o.fr)}{@render notesDuLatin(o)}</div>{/if}
+						{#if latin || !o.fr}<div class="la" lang="la">{@html rendre(o.la)}</div>{/if}
 					</section>
 				{/each}
 				{#if article.sed_contra.fr || article.sed_contra.la}
@@ -173,10 +179,14 @@
 							</div>{/if}
 					</section>
 				{/if}
-				{#if article.respondeo.fr}
+				{#if article.respondeo.fr || article.respondeo.la}
 					<section class="bloc corps">
-						<div class="fr">{@html rendre(article.respondeo.fr)}{@render notesDuLatin(article.respondeo)}</div>
-						{#if latin}<div class="la" lang="la">{@html rendre(article.respondeo.la)}</div>{/if}
+						{#if article.respondeo.fr}<div class="fr">
+								{@html rendre(article.respondeo.fr)}{@render notesDuLatin(article.respondeo)}
+							</div>{/if}
+						{#if article.respondeo.la && (latin || !article.respondeo.fr)}<div class="la" lang="la">
+								{@html rendre(article.respondeo.la)}
+							</div>{/if}
 					</section>
 				{/if}
 				{#each article.reponses as r, i (i)}
@@ -185,7 +195,7 @@
 						{#if latin || !r.fr}<div class="la" lang="la">{@html rendre(r.la)}</div>{/if}
 					</section>
 				{/each}
-				{#each article.notes ?? [] as n (n)}<p class="note petit">{n}</p>{/each}
+				{#if article.respondeo.fr || !article.respondeo.la}{@render notesArticle(article)}{/if}
 
 				<p class="lu">
 					{#if luCeJour}<span class="petit">✠ Article lu aujourd’hui</span>
@@ -197,8 +207,9 @@
 				<p class="source petit">
 					Traduction : <a href={question.source.fr.url} rel="noopener" target="_blank">{question.source.fr.ouvrage}</a>, {question.source.fr
 						.edition}, p. {article.pages.fr[0]}{article.pages.fr[1] !== article.pages.fr[0] ? `-${article.pages.fr[1]}` : ''}.
-					{#if latin}Latin : <a href={question.source.la.url} rel="noopener" target="_blank">{question.source.la.ouvrage}</a>, {question
-							.source.la.edition}.{/if}
+					{#if latin || !article.respondeo.fr}Latin : <a href={question.source.la.url} rel="noopener" target="_blank"
+							>{question.source.la.ouvrage}</a
+						>, {question.source.la.edition}.{/if}
 				</p>
 			</article>
 		{:else if manque}

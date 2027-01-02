@@ -1,4 +1,4 @@
-# Somme, Iª q. 50 à 110 : le français relu face au latin (2 janvier 2027)
+# Somme, Iª q. 50 à 119 : le français relu face au latin (2 janvier 2027)
 
 Chaque paragraphe du français de Lachat a été relu face au latin léonin (un lecteur, puis un contrôleur).
 Chaque point signalé a ensuite été vu sur l'image des deux éditions, 1880 et 1855.
@@ -89,6 +89,23 @@ Une nouvelle ligne du tableau demande sa note : l'essai `somme.test.ts` le véri
 | q. 108 a. 6, corps | IV, 52 | au-dessous des Puissances et au-dessus des Anges | au-dessous des Puissances et au-dessus des Archanges |
 | q. 109 a. 1, obj. 3 | IV, 63 | ils ne sont pas non plus dans les autres ordres | ils ne sont dans aucun ordre |
 | q. 110 a. 2, obj. 3 | IV, 75 | qu'il prenne la forme du bois coupé | qu'il prenne la forme d'un lit |
+| q. 111 a. 1, rép. 3 | IV, 84 | quiconque comprend une vérité ne connoît pas l'intelligence | qui comprend une vérité ne connoît pas toujours ce qu'est l'intelligence |
+| q. 112 a. 2, corps | IV, 97 | l'ordre angélique ne doit pas être considéré selon les dons gratuits | l'ordre des anges se considère selon les dons de la grace |
+| q. 113 a. 3, rép. 1 | IV, 112 | des anges qui sont les premiers dans leur ordre | des premiers dans le dernier ordre des anges |
+| q. 113 a. 7, rép. 3 | IV, 121 | Dans le châtiment infligé aux hommes | dans la pénitence des hommes |
+| q. 114 a. 3, corps | IV, 129 | l'homme qui coupe du bois | celui qui sèche du bois |
+| q. 115 a. 1, rép. 3 | IV, 141 | la quantité ajoutée n'est pas toujours une cause de pesanteur | la quantité ajoutée n'est pas une cause de pesanteur |
+| q. 115 a. 1, rép. 5 | IV, 142 | Un accident peut même agir par sa propre vertu | sur un accident, elle agit par sa propre vertu |
+| q. 115 a. 3, rép. 4 | IV, 148 | que les générations humaines sont à peu près partagées entre les deux sexes | que la matière d'une conception n'est pas toute disposée au sexe masculin |
+| q. 115 a. 4, corps | IV, 149 | ils n'exercent qu'une influence indirecte et accidentelle sur les puissances de l'ame | sur ces puissances de l'ame, l'influence est directe, mais accidentelle |
+| q. 115 a. 4, corps | IV, 150 | contraire même à la conservation de l'espèce humaine | contraire à la vie des hommes entre eux |
+| q. 116 a. 3, corps | IV, 165 | que la condition à laquelle il est soumis est vraie ou nécessaire | que cette proposition conditionnelle est vraie ou nécessaire |
+| q. 116 a. 4, obj. 1 | IV, 166 | les actes et les idées des hommes | les actes et les fortunes des hommes |
+| q. 117 a. 1, rép. 2 | IV, 173 | elle est un principe par lequel l'homme est dirigé dans ses opérations | elle est un principe qui dirige l'homme quand il enseigne |
+| q. 117 a. 3, rép. 1 | IV, 178 | Ceux qui procèdent de la puissance du Fils de Dieu | ceux qui ont le pouvoir d'être fils de Dieu |
+| q. 117 a. 3, rép. 3 | IV, 179 | pour que l'ame puisse percevoir certains objets, que l'appétit sensitif soit excité | qu'à la suite de ce que l'ame perçoit, l'appétit sensitif soit excité |
+| q. 118 a. 1, rép. 4 | IV, 185 | L'ame végétative et l'ame sensitive ne se trouvent d'abord dans l'animal qu'en puissance | l'ame végétative est là dès le commencement, en acte premier |
+| q. 118 a. 2, rép. 5 | IV, 191 | le désordre de la volonté | le désordre de la volupté |
 
 ## Autres fautes du livre, gardées
 
@@ -168,3 +185,23 @@ Sans faute, après examen : q. 54 a. 1 rép. 3, « il l'est seulement dans l'exp
   rép. 5 « activité pénétrante » (latin : acuité) ; a. 6 corps « distinction » (latin : définition) ; q. 110 a. 4 obj. 2, guillemet fermé trop loin.
 - **Phrase du latin que Lachat n'a pas traduite** : q. 110 a. 4 obj. 3, l'exemple « puta cum aliquis sanatur a febre, non per operationem naturae ».
 - **Réponse sans numéro**, ou qui en réunit plusieurs : q. 103 a. 4, q. 105 a. 8, q. 107 a. 2 et a. 5, q. 108 a. 4, rendue comme dans le livre.
+
+### Questions 111 à 119
+
+- **Article laissé en latin** : q. 119 a. 2. Lachat dit pourquoi dans une parenthèse, reproduite en note avant le texte. Rien n'est traduit à sa place (`A_FOURNIR.md`).
+- **Renvois** : q. 111 a. 3 obj. 1, De anim. II (le latin ne donne pas de livre) ; q. 112 a. 1 obj. 4, Luc XII → XXII ; a. 2 corps, Homil. XLIV (l'a. 3 cite la XXXIV) ;
+  a. 3 sed contra, Job V (latin sans chapitre ; sans doute XXV) ; q. 113 a. 4 rép. 2, « question 85, article 4 » (le latin dit seulement : plus haut ; sans doute 95) ;
+  q. 114 a. 1 rép. 2, IV Reg. VII, 15 (sans doute VI, 16) ; a. 4 obj. 2, De Civ. Dei XVIII, 8 (la rép. 2 cite XVIII, 18) ; q. 116 a. 1 corps, De Civit. Dei VI → V ;
+  a. 3 corps, « question onzième, art. 5 et 6 » (le latin dit seulement : plus haut) ; q. 117 a. 1 obj. 1, « Glose interlinéaire » (latin : Glose de saint Jérôme) ;
+  q. 118 a. 2 sed contra, saint Augustin nommé (le latin cite seulement le livre).
+- **Mots** : q. 111 a. 2 obj. 2 « avec plus de vérité » (latin : de plus) ; a. 3 corps « souvent » (latin : parfois) ; q. 112 a. 1 corps « il retourne à Dieu » (latin : l'action) ;
+  a. 2 corps « un des plus grands » (latin : le plus grand) ; a. 3 corps « les premières hiérarchies » (latin : la première) ; a. 4 rép. 2 « milles » ; q. 113 a. 2 rép. 2 « qu'il transmet » (latin : qu'ils) ;
+  a. 3 corps « ou bien aux Dominations » (absent du latin) ; a. 5 rép. 1 « ultérieure » (latin : dernière) ; q. 114 a. 1 corps « bonheur » (latin : progrès) ;
+  q. 115 a. 1 obj. 1 « une action » (latin : une chose mue) ; corps « substances séparées » (latin : formes substantielles séparées) ; a. 5 corps, « et » ajouté entre les nécromanciens et les corps célestes ;
+  q. 116 a. 1 obj. 1 « réunion » (latin : cœurs) ; corps « n'est pas à proprement parler » (latin : n'est pas proprement un être) ; q. 117 a. 2 corps « enfants des hommes » (latin : des femmes) ;
+  q. 118 a. 1 corps, fin, « ne doivent pas non plus être séparées » (latin : il est indifférent de dire) ; a. 2 rép. 2 « altération » (latin : corruption) ; a. 3 corps « en agissant sur les impressions des sens » (latin : en recevant des sens) ;
+  q. 119 a. 1 corps « quelque chose » (latin : quelque chose d'autre) ; rép. 3 « sensé » (pour « censé »).
+- **Ponctuation** : q. 112 a. 2 obj. 2 et 3, point d'interrogation sur une conclusion.
+- **Phrases du latin que Lachat n'a pas traduites** : q. 115 a. 2 rép. 3, la fin ; q. 118 a. 1 rép. 3, depuis « Et ideo non oportet quod ista vis activa » ; rép. 4, abrégée en grande partie.
+  À l'inverse, q. 119 a. 1 sed contra, il ajoute une citation des Confessions.
+- **Réponse sans numéro**, ou qui en réunit plusieurs : q. 112 a. 3, q. 113 a. 6 et a. 8, q. 114 a. 2, a. 3 et a. 5, q. 116 a. 1 et a. 3, rendue comme dans le livre ; q. 114 a. 2, réponse 2, une note le dit.
