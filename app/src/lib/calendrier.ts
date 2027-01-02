@@ -18,7 +18,8 @@ export interface Jour {
 	commemoraisons: string[];
 	est_fete_sanctorale: boolean;
 	introit_incipit: string | null;
-	introit: { la: string[]; fr: string[] | null } | null;
+	/** `source` : le livre, quand ce n'est pas Divinum Officium (propre de France). */
+	introit: { la: string[]; fr: string[] | null; source?: string } | null;
 	station: string | null;
 	notice_martyrologe: string | null;
 	jeune_abstinence: { code: string; libelle: string } | null;

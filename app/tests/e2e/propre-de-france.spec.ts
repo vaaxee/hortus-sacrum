@@ -17,7 +17,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 for (const theme of ['jour', 'nuit'])
-	test(`7 juin 2027, ${theme} : sainte Jeanne d’Arc, et ce qui manque est dit`, async ({ page }) => {
+	test(`7 juin 2027, ${theme} : sainte Jeanne d’Arc, et l’Introït de sa messe avec son livre`, async ({ page }) => {
 		const erreurs = ecouter(page);
 		await page.addInitScript((t) => localStorage.setItem('hs-theme', t), theme);
 		await page.addInitScript(() => localStorage.setItem('hs-theme-heure', 'non'));
@@ -25,9 +25,18 @@ for (const theme of ['jour', 'nuit'])
 			await page.goto(chemin);
 			await expect(titre(page)).toHaveText(JEANNE, { timeout: 45_000 });
 			await expect(page.getByText('cet ordre n’est pas certain')).toHaveCount(1);
-			await expect(page.getByText('La messe de cette fête n’est pas encore dans l’app')).toHaveCount(1);
+			await expect(page.getByText('n’est pas encore dans l’app')).toHaveCount(0);
 			expect(await tient(page)).toBe(true);
 		}
+		await page.goto('/?date=2027-06-07');
+		const introit = page.locator('details.introit');
+		await introit.locator('summary').click({ timeout: 45_000 });
+		await expect(introit).toContainText('glorióse enim magnificátus est');
+		await introit.getByRole('button', { name: 'Français' }).click();
+		await expect(introit.getByText('Le Seigneur est ma force et ma louange').first()).toBeVisible();
+		await expect(introit).toContainText('Ecclesiæ Carnutensis, 1921, p. 31 ; français : Propre du diocèse de Strasbourg');
+		await expect(introit).not.toContainText('Divinum Officium');
+		expect(await tient(page)).toBe(true);
 		expect(erreurs).toEqual([]);
 	});
 

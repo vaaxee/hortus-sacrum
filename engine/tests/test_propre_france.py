@@ -142,6 +142,26 @@ class PropreDeFrance(unittest.TestCase):
             noms = [j["office"], *j["commemoraisons"]]
             self.assertEqual(len(noms), len(set(noms)), d)
 
+    def test_introits_des_fetes_absentes_de_do(self):
+        # lus sur l'image (engine/messe/france.json) ; le même latin se lit au propre de Strasbourg, p. 19, 50 et 56-57
+        debuts = {"France/01-03": ("Venerémur omnes in Dómino voce", "p. 10 ;", "p. 19."),
+                  "France/05-30": ("Cantémus Dómino", "p. 31 ;", "p. 50."),
+                  "France/06-03": ("Vivit Dóminus", "p. 34 ;", "p. 56-57.")}
+        vus = set()
+        for d, j in self.jours.items():
+            if not j.get("fete_propre") or j["fichier_divinum_officium"]:
+                continue
+            debut, la, fr = debuts[j["fete_propre"]]
+            vus.add(j["fete_propre"])
+            self.assertEqual(j["introit_incipit"], debut, d)
+            self.assertIn(la, j["introit"]["source"], d)
+            self.assertTrue(j["introit"]["source"].endswith(fr), d)
+            for langue in ("la", "fr"):
+                lignes = j["introit"][langue]
+                antiennes = [x for x in lignes if x.startswith("v. ")]
+                self.assertEqual((len(antiennes), len(set(antiennes)), lignes.count("&Gloria")), (2, 1, 1), d)
+        self.assertEqual(vus, set(debuts))
+
     def test_rien_d_autre_ne_change(self):
         permis = {"office", "rang", "couleur", "commemoraisons", "est_fete_sanctorale", "propre", "fete_propre", "titre_propre",
                   "fichier_divinum_officium", "introit_incipit", "introit", "notice_martyrologe", "mentions"}

@@ -10,8 +10,24 @@
    "propre": "France",
    "fete_propre": "France/01-03",
    "fichier_divinum_officium": null,
-   "introit_incipit": null,
-   "introit": null
+   "introit_incipit": "Venerémur omnes in Dómino voce",
+   "introit": {
+    "la": [
+     "v. Venerémur omnes in Dómino voce, corde, nisu toto sanctitátem Genovéfæ Vírginis, de cujus solemnitáte cum Angelis gaudent pópuli, et colláudant Fílium Dei.",
+     "!Ps 44:2",
+     "Eructávit cor meum verbum bonum: dico ego ópera mea regi.",
+     "&Gloria",
+     "v. Venerémur omnes in Dómino voce, corde, nisu toto sanctitátem Genovéfæ Vírginis, de cujus solemnitáte cum Angelis gaudent pópuli, et colláudant Fílium Dei."
+    ],
+    "fr": [
+     "v. Vénérons tous dans le Seigneur par la voix, le cœur et la volonté la sainteté de la vierge Geneviève ; en la célébrant, les peuples se réjouissent avec les anges et louent le Fils de Dieu.",
+     "!Ps 44:2",
+     "De mon cœur a jailli un beau cantique : je chanterai mes hymnes au Roi.",
+     "&Gloria",
+     "v. Vénérons tous dans le Seigneur par la voix, le cœur et la volonté la sainteté de la vierge Geneviève ; en la célébrant, les peuples se réjouissent avec les anges et louent le Fils de Dieu."
+    ],
+    "source": "Missæ propriæ ad usum insignis Ecclesiæ Carnutensis, 1921, p. 10 ; français : Propre du diocèse de Strasbourg, sans date, p. 19."
+   }
   },
   "2026-05-15": {
    "propre": "France",
@@ -28,8 +44,26 @@
    "fete_propre": "France/05-30",
    "titre_propre": "Patronne secondaire de la France",
    "fichier_divinum_officium": null,
-   "introit_incipit": null,
-   "introit": null,
+   "introit_incipit": "Cantémus Dómino",
+   "introit": {
+    "la": [
+     "!Exod 15:1-2",
+     "v. Cantémus Dómino: glorióse enim magnificátus est. Fortitúdo mea et laus mea Dóminus, et factus est mihi in salútem. (T. P. Allelúja, allelúja.)",
+     "!Ps 97:1",
+     "Cantáte Dómino cánticum novum, quia mirabília fecit.",
+     "&Gloria",
+     "v. Cantémus Dómino: glorióse enim magnificátus est. Fortitúdo mea et laus mea Dóminus, et factus est mihi in salútem. (T. P. Allelúja, allelúja.)"
+    ],
+    "fr": [
+     "!Exod 15:1-2",
+     "v. Chantons le Seigneur : car il a manifesté sa grande gloire. Le Seigneur est ma force et ma louange : c’est lui qui m’a sauvé. (T. P. Alleluja, alleluja.)",
+     "!Ps 97:1",
+     "Chantez au Seigneur un cantique nouveau : car il a opéré des merveilles.",
+     "&Gloria",
+     "v. Chantons le Seigneur : car il a manifesté sa grande gloire. Le Seigneur est ma force et ma louange : c’est lui qui m’a sauvé. (T. P. Alleluja, alleluja.)"
+    ],
+    "source": "Missæ propriæ ad usum insignis Ecclesiæ Carnutensis, 1921, p. 31 ; français : Propre du diocèse de Strasbourg, sans date, p. 50."
+   },
    "notice_martyrologe": "À Rouen, sainte Jeanne d’Arc, Vierge, nommée la “Pucelle d’Orléans”. Après avoir courageusement combattu pour sa patrie, elle fut livrée au pouvoir des ennemis, condamnée par un jugement inique et brûlée vive. […]"
   },
   "2026-06-03": {
@@ -40,8 +74,26 @@
    "propre": "France",
    "fete_propre": "France/06-03",
    "fichier_divinum_officium": null,
-   "introit_incipit": null,
-   "introit": null
+   "introit_incipit": "Vivit Dóminus",
+   "introit": {
+    "la": [
+     "!Ps 17:47; 17:51",
+     "v. Vivit Dóminus, et benedíctus Deus meus, magníficans salútes regis ejus, et fáciens misericórdiam Christo suo, et sémini ejus usque in sǽculum. (T. P. Allelúja, allelúja.)",
+     "!Ps 17:2-3",
+     "Díligam te, Dómine, fortitúdo mea: Dóminus firmaméntum meum et refúgium meum, et liberátor meus.",
+     "&Gloria",
+     "v. Vivit Dóminus, et benedíctus Deus meus, magníficans salútes regis ejus, et fáciens misericórdiam Christo suo, et sémini ejus usque in sǽculum. (T. P. Allelúja, allelúja.)"
+    ],
+    "fr": [
+     "!Ps 17:47; 17:51",
+     "v. Le Seigneur est vivant, et béni soit mon Dieu ! Car il rend éclatant le salut de son Roi, et il répand sa miséricorde sur son Christ et sur sa race à tout jamais.",
+     "!Ps 17:2-3",
+     "Je T’aime, Seigneur ; Tu es ma force ; Tu es mon rempart, mon refuge et mon libérateur.",
+     "&Gloria",
+     "v. Le Seigneur est vivant, et béni soit mon Dieu ! Car il rend éclatant le salut de son Roi, et il répand sa miséricorde sur son Christ et sur sa race à tout jamais."
+    ],
+    "source": "Missæ propriæ ad usum insignis Ecclesiæ Carnutensis, 1921, p. 34 ; français : Propre du diocèse de Strasbourg, sans date, p. 56-57."
+   }
   },
   "2026-08-15": {
    "propre": "France",

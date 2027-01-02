@@ -54,7 +54,17 @@ celle du 12 novembre 2026 (« pas de propre de France, calendrier romain univers
     pour les autres années.
   - Français : Hugueny (1934) pour l'oraison et les leçons IV-IX. Hymnes, antiennes, capitules, répons et leçons I-III, propres à la
     France, restent en latin : aucun livre d'avant 1955 trouvé en français (`A_FOURNIR.md`).
-- **Messe et office absents** (Ste Geneviève, Ste Clotilde ; pour Ste Jeanne d'Arc, la messe seulement en 2027) : la page du jour et celle du saint le disent.
+- **Messes** : l'app montre l'Introït, et le dimanche les deux lectures. DO a la messe de toutes les fêtes de France sauf trois ; leur Introït
+  est dans `engine/messe/france.json`, et `propres.py` le pose dans `data/calendar-france` avec la ligne de source à afficher.
+  - Latin : missel propre de Chartres (Mame, imprimatur du 11 avril 1921), p. 10 (Ste Geneviève), 31 (Ste Jeanne d'Arc), 34 (Ste Clotilde).
+    Français et second témoin du latin : propre de Strasbourg (Le Roux, sans date ; 1949 selon archive.org), p. 19, 50 et 56-57. Lus sur l'image.
+  - Ste Clotilde : deux usages. « Vivit Dóminus » à Chartres, à Strasbourg et à Paris ; « Cognóvi », du Commun, à Nîmes (1937) et à Versailles (1948).
+    Avignon (1949) renvoie au propre de France, donc à une messe propre. « Vivit Dóminus » est retenu.
+  - Ste Geneviève : Versailles imprime « commemoratióne » là où Chartres et Strasbourg ont « solemnitáte ».
+  - « (T. P. Allelúja, allelúja.) » reste entre parenthèses, comme dans les livres : Ste Jeanne d'Arc tombe après le temps pascal en 2027.
+  - Confirmés sur Chartres, et déjà dans l'app : S. Remi (p. 50, « Ut in Missali »), S. Denis (« Sapiéntiam Sanctórum »).
+  - Ste Thérèse tombe un dimanche en 2027 : `engine/messe/lectures.py` lit aussi les fêtes de France (Is 66, 12-14 ; Mt 18, 1-4).
+- **Office absent** (Ste Geneviève, Ste Clotilde, les années où elles ont leur office) : la page du jour et celle du saint le disent.
 - **Fêtes personnelles** : celle qui porte le nom du saint de France fêté ce jour ne fait pas une seconde ligne (`sansDoublon`) ; elle
   n'est jamais effacée, et les dates du profil restent.
 - **Gardes** : `propre-de-france.test.ts` essaie les 49 jours changés (journée de prière identique et sans conflit, Bréviaire, veilles,
