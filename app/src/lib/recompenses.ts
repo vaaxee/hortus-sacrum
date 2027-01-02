@@ -27,7 +27,10 @@ const MEDAILLONS: Record<string, Carre> = {
 	'resurrection-seghers': [0.5, 0.3, 0.62],
 	'emmaus-velazquez': [0.3, 0.37, 0.58],
 	'jean-baptiste-murillo': [0.5, 0.35, 0.8],
-	'presentation-champaigne': [0.5, 0.45, 0.8]
+	'presentation-champaigne': [0.5, 0.45, 0.8],
+	'couronnement-velazquez': [0.5, 0.36, 1],
+	'benoit-zurbaran': [0.5, 0.2, 0.9],
+	'dormition-saraceni': [0.5, 0.5, 0.7]
 };
 /** Au milieu des fleurs : aucune tête sous le feuillage, vérifié mois par mois sur l'image. */
 const DANS_LES_FLEURS: Record<string, Carre> = {
@@ -42,7 +45,9 @@ const DANS_LES_FLEURS: Record<string, Carre> = {
 	'pieta-bouguereau': [0.5, 0.33, 0.8],
 	'rosaire-murillo': [0.52, 0.35, 0.9],
 	'carmel-aguilera': [0.5, 0.34, 1],
-	'immaculee-murillo-prado': [0.5, 0.27, 0.9]
+	'immaculee-murillo-prado': [0.5, 0.27, 0.9],
+	'joseph-kupelwieser': [0.5, 0.42, 1],
+	'couronnement-velazquez': [0.5, 0.36, 1]
 };
 
 /** Place de l'image dans son rond, en % du rond : largeur, gauche, haut. L'œuvre le remplit toujours. */
@@ -55,11 +60,19 @@ export function rond(o: Pick<Oeuvre, 'id' | 'l' | 'h'>, forme: 'medaille' | 'cou
 	return { largeur: pc(o.l), gauche: -pc(a) || 0, haut: -pc(b) || 0 };
 }
 
-/** La monture de la médaille s'enrichit avec le palier : perles à quarante jours, laurier à l'année. */
-export const monture = (c: Pick<Couronne, 'id'>) => (/:365:/.test(c.id) ? 'laurier' : 'perlee');
-/** Émail de la médaille : lapis pour Notre-Dame, vert pour le soir, rubis ailleurs. */
-export const email = (c: Pick<Couronne, 'id'>) =>
-	/angelus|chapelet|petite-couronne/.test(c.id) ? 'lapis' : /priere-du-(matin|soir)/.test(c.id) ? 'vert' : 'rubis';
+/** La monture de la médaille s'enrichit avec le palier : perles, laurier, rayons, pierres. */
+const MONTURES = ['perlee', 'laurier', 'rayons', 'gemmes'] as const;
+export const monture = (c: Pick<Couronne, 'id' | 'niveau'>) => MONTURES[(c.niveau ?? (/:365:/.test(c.id) ? 2 : 1)) - 1];
+/** Émail de la médaille : lapis pour Notre-Dame, vert pour les saints et le soir, violet pour les défunts, rubis ailleurs. */
+export const email = (c: Pick<Couronne, 'id' | 'objet' | 'email'>) =>
+	c.email ??
+	(c.objet ? 'rubis' : /angelus|chapelet|petite-couronne/.test(c.id) ? 'lapis' : /priere-du-(matin|soir)/.test(c.id) ? 'vert' : 'rubis');
+/** La marge de l'enluminure se remplit de même : un côté, deux, puis la page entière. Un livre lu en entier l'a toute. */
+export const marge = (c: Pick<Couronne, 'niveau'>) => (c.niveau && c.niveau < 3 ? `marge-${c.niveau}` : 'marge');
+/** Papier dentelle : doré pour une image cachée. */
+export const dentelle = (c: Pick<Couronne, 'cachee'>) => (c.cachee ? 'dentelle-or' : 'dentelle');
+/** Les fleurs d'une couronne : celles de son mois ; les douze pour l'année entière. */
+export const fleurs = (c: Pick<Couronne, 'date' | 'objet'>) => (c.objet === 'medaille:annee' ? 'couronne-annee' : `couronne-${moisDe(c)}`);
 /** Le mois d'une couronne de mois (« mois:2026-12 »). */
 export const moisDe = (c: Pick<Couronne, 'date'>) => Number(c.date.slice(5, 7));
 

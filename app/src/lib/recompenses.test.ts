@@ -19,6 +19,8 @@ describe('versets des couronnes', () => {
 		const texte = p!.fr.map((v) => v[1]).join(' ');
 		const montre = enExergue(texte);
 		expect(montre).toMatch(/^(«\s)?\p{Lu}/u);
+		// ni la lettre hébraïque d'un poème alphabétique (« CAPH. »)
+		expect(montre).not.toMatch(/^\p{Lu}{3,}\./u);
 		expect(montre).toMatch(/[.!?](\s»)?$/);
 		expect(montre.split('«').length).toBe(montre.split('»').length);
 		// rien n'est ajouté ni changé : le verset montré est un morceau du texte, guillemet seul excepté
@@ -45,7 +47,16 @@ describe('tableaux et cadres', () => {
 		}
 	});
 	it('chaque cadre est dans l’app, en grand et en petit', () => {
-		const noms = ['monture-perlee', 'monture-laurier', 'dentelle', 'marge', ...Array.from({ length: 12 }, (_, i) => `couronne-${i + 1}`)];
+		const noms = ['perlee', 'laurier', 'rayons', 'gemmes'].map((m) => `monture-${m}`);
+		noms.push(
+			'dentelle',
+			'dentelle-or',
+			'marge-1',
+			'marge-2',
+			'marge',
+			'couronne-annee',
+			...Array.from({ length: 12 }, (_, i) => `couronne-${i + 1}`)
+		);
 		for (const f of [...noms.flatMap((n) => [n, `${n}-s`]), 'retable-grand', 'retable-petit-s'])
 			expect(existsSync(new URL(`../../static/recompenses/${f}.webp`, import.meta.url)), f).toBe(true);
 	});
@@ -73,7 +84,7 @@ describe('la forme suit ce que l’on a prié', () => {
 		],
 		liste: [ligne('prog:chapelet', 'Chapelet'), ligne('m', 'Dévotion du mois')],
 		coches: [
-			...coches('prog:chapelet', suite('2026-02-01', 365)),
+			...coches('prog:chapelet', suite('2026-01-01', 365)),
 			...coches('m', suite('2027-05-01', 31)),
 			...Array.from({ length: 16 }, (_, i) => coches(`lecture:Mc ${i + 1}`, ['2027-06-01'])).flat()
 		],
@@ -93,7 +104,7 @@ describe('la forme suit ce que l’on a prié', () => {
 			['Colonne du temple', 'medaille'],
 			['Compagnon du désert', 'medaille']
 		]);
-		expect(toutes.filter((c) => c.genre === 'constance').map((c: Couronne) => monture(c))).toEqual(['laurier', 'perlee']);
+		expect(toutes.filter((c) => c.id.startsWith('constance:')).map((c: Couronne) => monture(c))).toEqual(['laurier', 'perlee']);
 	});
 	it('aucune forme n’est oubliée par la page', () => {
 		const noms = FORMES.map(([f]) => f);
