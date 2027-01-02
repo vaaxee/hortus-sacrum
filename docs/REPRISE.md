@@ -1059,3 +1059,9 @@ Remarque de l'utilisateur : la dévotion des premiers samedis ne se voyait pas d
 sous le Chapelet. Elle a maintenant sa ligne, comme le premier vendredi (`programme.json › plan › premier-samedi-du-mois`),
 avec `jardin:premiers-samedis-du-mois` : la demande de Notre-Dame à Pontevedra, les quatre exercices, la promesse. Le texte
 et le compte de la série ne changent pas ; la ligne se coche à part du Chapelet.
+
+## Le questionnaire pour tous (2 janv. 2027, branche `claude/questions-pour-tous`)
+
+Les cases de goût ne se cochent plus chez un nouveau ; « Les petites prières » sont deux cases ; les prières plus particulières attendent
+derrière « En voir d'autres » ; une seule question sur ce que l'on porte. Rien ne change pour qui a déjà l'app, même après reprise ou
+synchronisation. Détail et mécanisme : `docs/conception/QUESTIONNAIRE_2027-01.md`, § 6. La suite (nouvelles prières) : seconde PR.

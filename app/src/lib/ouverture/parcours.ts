@@ -15,12 +15,12 @@ export interface Choix {
 }
 export interface Question {
 	id: string;
-	/** Rang de la question pour qui la lit (« 2 sur 6 ») ; une sous-question garde celui de sa question. */
+	/** Rang de la question pour qui la lit (« 2 sur 3 ») ; une sous-question garde celui de sa question. */
 	numero: number;
 	/** Œuvre ancienne déjà livrée (data/programme/illustrations.json). */
 	oeuvre: string;
 	titre: string;
-	genre: 'choix' | 'bapteme' | 'sacrements';
+	genre: 'choix' | 'objets' | 'bapteme' | 'sacrements';
 	/** Clé de la réponse (`Quand.reponses`). */
 	cle?: string;
 	choix?: Choix[];
@@ -33,33 +33,80 @@ export interface Question {
 /** Espaces insécables du français : devant « ? », « ; », « : », et dans les guillemets. Rien d'autre ne change. */
 export const typo = (s: string): string => s.replace(/ ([?;:»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
 
-const LISTE: Question[] = [
+/** Un objet bénit que l'on porte : une case, qui écrit la même réponse que « Vos réponses » (Profil). */
+export interface Objet {
+	/** Clé de la réponse (`Quand.reponses`). */
+	id: string;
+	nom: string;
+	/** Ce que la case écrit ; `imposition` : une seconde case dit qu'un prêtre l'a imposé (`impose`). */
+	v: string;
+	imposition?: true;
+	effet: string;
+	/** Ce qu'il est, d'après le livre. */
+	quoi: string;
+	source: string;
+	oeuvre: string;
+	derriere?: string;
+}
+const OBJETS_LIVRES: Objet[] = [
 	{
-		id: 'carmel',
-		numero: 1,
+		id: 'scapulaire-carmel',
+		nom: 'Scapulaire brun du Mont-Carmel',
+		v: 'porte',
+		imposition: true,
 		oeuvre: 'therese-rubens',
-		titre: 'Portez-vous le scapulaire brun du Mont-Carmel ?',
-		genre: 'choix',
-		cle: 'scapulaire-carmel',
-		choix: [
-			{
-				v: 'impose',
-				nom: 'Oui, un prêtre me l’a imposé',
-				effet:
-					'À la fin du chapelet, une invocation s’ajoute, une fois : « Reine, parure du Carmel, priez pour nous ». Elle est conseillée, non obligatoire. Le 16 juillet, la prière de saint Simon Stock, Flos Carmeli, s’ajoute à la prière du matin.'
-			},
-			{
-				v: 'porte',
-				nom: 'Je le porte, sans imposition',
-				effet:
-					'À la fin du chapelet, une invocation s’ajoute, une fois : « Reine, parure du Carmel, priez pour nous ». Elle est conseillée, non obligatoire. Le 16 juillet, la prière de saint Simon Stock, Flos Carmeli, s’ajoute à la prière du matin. Demandez l’imposition à un prêtre.'
-			},
-			{ v: 'non', nom: 'Non', effet: 'Rien ne change dans votre journée.' },
-			{ v: 'inconnu', nom: 'Je ne sais pas', effet: 'Rien ne change dans votre journée.' }
-		],
-		aide: 'Deux morceaux de laine brune reliés par des cordons : l’habit du Carmel en petit. « Imposé » veut dire qu’un prêtre autorisé l’a béni et vous l’a remis. Aucune prière quotidienne n’est exigée pour être de la confrérie.',
+		effet:
+			'À la fin du chapelet, une invocation s’ajoute, une fois : « Reine, parure du Carmel, priez pour nous ». Elle est conseillée, non obligatoire. Le 16 juillet, la prière de saint Simon Stock, Flos Carmeli, s’ajoute à la prière du matin.',
+		quoi: 'Deux morceaux de laine brune reliés par des cordons : l’habit du Carmel en petit. « Imposé » veut dire qu’un prêtre autorisé l’a béni et vous l’a remis. Aucune prière quotidienne n’est exigée pour être de la confrérie.',
 		source:
 			'Beringer, Les Indulgences, 1925, t. II, n° 239, p. 187-190 ; Enchiridion de 1952, n° 405 ; Flos Carmeli : missel des Carmes, 1953, et La Porte Latine.'
+	},
+	{
+		id: 'medaille-miraculeuse',
+		nom: 'Médaille miraculeuse',
+		v: 'oui',
+		oeuvre: 'immaculee-murillo',
+		effet: 'La supplique du 27 de chaque mois est dans votre journée, à son jour.',
+		quoi: 'Aucune prière n’est obligatoire ; on conseille de redire souvent son invocation. Faites-la bénir : ses indulgences le demandent.',
+		source: 'Beringer, t. I, n° 911-912, p. 475-477.'
+	},
+	{
+		id: 'cordon-saint-joseph',
+		nom: 'Cordon de saint Joseph',
+		v: 'oui',
+		oeuvre: 'joseph-kupelwieser',
+		effet: 'Les sept Gloria Patri de chaque jour sont dans votre journée.',
+		quoi: 'Un cordon bénit, porté pour honorer la pureté de saint Joseph. Sept Gloria par jour sont conseillés, non obligatoires.',
+		source: 'Beringer, t. II, n° 266, p. 256-257.'
+	},
+	{
+		id: 'scapulaire-saint-michel',
+		nom: 'Scapulaire de saint Michel',
+		v: 'oui',
+		oeuvre: 'michel-lathem',
+		effet:
+			'Chaque soir, à la fin de la prière du soir, une courte prière à saint Michel s’ajoute. C’est un choix, non une obligation ; elle n’a pas d’indulgence.',
+		quoi: 'Deux petits écussons, un bleu et un noir, avec les mots Quis ut Deus ?, « Qui est comme Dieu ? ». Aucune prière n’est obligatoire.',
+		source: 'Beringer, t. II, n° 264 et 264 a, p. 251-253 ; prière : La Porte Latine, « Prières à Saint Michel ».'
+	}
+];
+export const OBJETS: Objet[] = OBJETS_LIVRES.map((o) => ({ ...o, effet: typo(o.effet), quoi: typo(o.quoi) }));
+const PORTE = ['impose', 'porte', 'oui'];
+export const porte = (v: string | undefined): boolean => PORTE.includes(v ?? '');
+/**
+ * Ce qu'écrit la case d'un objet. Décocher n'est pas dire « non » : la réponse s'efface, ou redevient celle d'avant (`avant`, lue à
+ * l'ouverture du parcours), pour qu'un toucher par erreur ne perde ni un « non » ni une imposition déjà dite.
+ */
+export const reponseObjet = (o: Objet, oui: boolean, avant: string): string => (porte(avant) === oui ? avant : oui ? o.v : '');
+
+const LISTE: Question[] = [
+	{
+		id: 'porte',
+		numero: 1,
+		oeuvre: 'therese-rubens',
+		titre: 'Portez-vous l’un de ces objets bénits ?',
+		genre: 'objets',
+		aide: 'Cochez seulement ce que vous portez. Porter l’un d’eux n’oblige à aucune prière de plus.'
 	},
 	{
 		id: 'carmel-office',
@@ -79,68 +126,8 @@ const LISTE: Question[] = [
 		source: 'Beringer, t. II, p. 190-192.'
 	},
 	{
-		id: 'medaille',
-		numero: 2,
-		oeuvre: 'immaculee-murillo',
-		titre: 'Portez-vous la médaille miraculeuse ?',
-		genre: 'choix',
-		cle: 'medaille-miraculeuse',
-		choix: [
-			{
-				v: 'oui',
-				nom: 'Oui',
-				effet: 'La supplique du 27 de chaque mois est dans votre journée, à son jour.'
-			},
-			{
-				v: 'non',
-				nom: 'Non',
-				effet: 'La supplique du 27 et son rappel de 17 h 30 ne vous sont pas proposés.'
-			}
-		],
-		aide: 'Aucune prière n’est obligatoire ; on conseille de redire souvent son invocation. Faites-la bénir : ses indulgences le demandent.',
-		source: 'Beringer, t. I, n° 911-912, p. 475-477.'
-	},
-	{
-		id: 'michel',
-		numero: 3,
-		oeuvre: 'michel-lathem',
-		titre: 'Portez-vous le scapulaire de saint Michel ?',
-		genre: 'choix',
-		cle: 'scapulaire-saint-michel',
-		choix: [
-			{
-				v: 'oui',
-				nom: 'Oui',
-				effet:
-					'Chaque soir, à la fin de la prière du soir, une courte prière à saint Michel s’ajoute. C’est un choix, non une obligation ; elle n’a pas d’indulgence.'
-			},
-			{ v: 'non', nom: 'Non', effet: 'Rien ne change dans votre journée.' }
-		],
-		aide: 'Deux petits écussons, un bleu et un noir, avec les mots Quis ut Deus ?, « Qui est comme Dieu ? ». Aucune prière n’est obligatoire.',
-		source: 'Beringer, t. II, n° 264 et 264 a, p. 251-253 ; prière : La Porte Latine, « Prières à Saint Michel ».'
-	},
-	{
-		id: 'cordon',
-		numero: 4,
-		oeuvre: 'joseph-kupelwieser',
-		titre: 'Portez-vous le cordon de saint Joseph ?',
-		genre: 'choix',
-		cle: 'cordon-saint-joseph',
-		choix: [
-			{ v: 'oui', nom: 'Oui', effet: 'Les sept Gloria Patri de chaque jour sont dans votre journée.' },
-			{
-				v: 'non',
-				nom: 'Non',
-				effet:
-					'Les sept Gloria Patri et le renouvellement du mercredi ne vous sont pas proposés. Si vous avez coché saint Joseph, une courte prière pour la pureté prend leur place.'
-			}
-		],
-		aide: 'Un cordon bénit, porté pour honorer la pureté de saint Joseph. Sept Gloria par jour sont conseillés, non obligatoires.',
-		source: 'Beringer, t. II, n° 266, p. 256-257.'
-	},
-	{
 		id: 'bapteme',
-		numero: 5,
+		numero: 2,
 		oeuvre: 'bapteme-flandes',
 		titre: 'Quand avez-vous été baptisé ?',
 		genre: 'bapteme',
@@ -150,7 +137,7 @@ const LISTE: Question[] = [
 	},
 	{
 		id: 'sacrements',
-		numero: 6,
+		numero: 3,
 		oeuvre: 'communion-heures',
 		titre: 'Et vos autres sacrements ?',
 		genre: 'sacrements',
