@@ -13,7 +13,7 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
 | 2 | Prières du matin et du soir | ***Paroissien romain*, Tours, A. Mame, 1890** (approuvé par l'archevêque de Tours), archive.org `paroissienromain00tour`. Identifiant vérifié. Le texte contient aussi les litanies du saint Nom de Jésus (p. 13), de la sainte Vierge (p. 23) et des Saints (p. 61), ainsi que l'Angélus. | **Fait** (13 nov.) : prière du matin p. 7-12, Angélus p. 16-17, prière du soir p. 18-23, relus sur le scan. Restent les litanies (saint Nom p. 13, sainte Vierge p. 23, Saints p. 61). |
 | 3 | Cordon de saint Joseph | Pratique de l'utilisateur : **7 Gloria Patri par jour**. À mettre comme pratique quotidienne **optionnelle**. **Aucune autre prière à saint Joseph chaque jour** ; précisé le 13 nov. : le **mercredi** reçoit ses litanies et une prière liée au cordon. | **Fait** (13 nov.) : Beringer 1925, t. II, n° 266, p. 256-257 : les sept *Gloria Patri* sont une pratique **conseillée, non obligatoire** ; 50 jours chaque jour pour les associés. Reste : contrôler dans l'*Enchiridion* 1952. |
 | 4 | Couronne des 50 Requiem | Remplacée par le **chapelet des Morts** (Pie IX, bref du 13 juin 1873 ; Beringer 1925, t. II, archiconfrérie N.-D. du Suffrage, Nîmes). Le lundi. | **Fait** (13 nov.) : Beringer 1925, t. II, n° 306 a, p. 322-323, avec le *De profundis* du Paroissien 1890 (p. 26-27). Indulgences réservées aux associés et au chapelet spécial, mentionné dans la fiche. |
-| 5 | Litanies et dons du Saint-Esprit | La proposition est mise telle quelle ; l'utilisateur l'ajustera dans l'app, où tout sera modifiable. | **Litanies faites** (13 nov.) : saint Nom, sainte Vierge, Saints (Paroissien 1890) ; Sacré-Cœur (Beringer, n° 377). Une ligne « Litanies du jour » par jour de la semaine, en alternance selon la semaine du mois. **Restent** : litanies des défunts (lundi), des saints Anges (mardi), du Saint-Sacrement (jeudi) à trouver ; saint Joseph (mercredi) : **fait** (Beringer, n° 487). Dons : la *Neuvaine du Saint-Esprit* authentique de S. Alphonse (*Œuvres*, trad. française, 1876, t. XIV, p. 373-391, archive.org `07430208.1657.emory.edu`) est faite de dix méditations sur l'amour divin, **sans prière par don** ; les prières par don qui circulent sous son nom lui sont attribuées à tort. **Fait** (13 nov., choix de l'utilisateur) : une invocation par jour tirée de « En l'honneur du Cœur affligé de Marie » (Beringer 1925, n° 450), dont chacune demande un don. |
+| 5 | Litanies et dons du Saint-Esprit | La proposition est mise telle quelle ; l'utilisateur l'ajustera dans l'app, où tout sera modifiable. | **Litanies faites** (13 nov.) : saint Nom, sainte Vierge, Saints (Paroissien 1890) ; Sacré-Cœur (Beringer, n° 377). Une ligne « Litanies du jour » par jour de la semaine, en alternance selon la semaine du mois. Litanies des défunts, des saints Anges et du Saint-Sacrement : **textes trouvés depuis** (voir `SOURCES_UTILISEES.md`) ; saint Joseph (mercredi) : **fait** (Beringer, n° 487). Dons : la *Neuvaine du Saint-Esprit* authentique de S. Alphonse (*Œuvres*, trad. française, 1876, t. XIV, p. 373-391, archive.org `07430208.1657.emory.edu`) est faite de dix méditations sur l'amour divin, **sans prière par don** ; les prières par don qui circulent sous son nom lui sont attribuées à tort. **Fait** (13 nov., choix de l'utilisateur) : une invocation par jour tirée de « En l'honneur du Cœur affligé de Marie » (Beringer 1925, n° 450), dont chacune demande un don. |
 | 6 | Mois | **Février : Sainte Famille**, par coutume. Mention dans l'app : aucune indulgence propre au mois dans l'*Enchiridion* 1952. **Avril : mois eucharistique** (Ench. 1952, n° 175). | Trouver un recueil ancien de « mois de la Sainte Famille » (étape méditations). |
 | 7 | Propre de France | **Oui, sans diocèse particulier** (décision du 1er janvier 2027, qui remplace l'abandon du 12 novembre). `docs/conception/PROPRE_DE_FRANCE.md`. | Montré dans l'app. Textes manquants : voir « Propre de France », plus bas. |
 
@@ -31,7 +31,9 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   L'heure de l'apparition (27 nov. 1830, cinq heures et demie du soir) a, elle, une source : Aladel, *La Médaille
   miraculeuse*, 1881, p. 74.
 - **Neuvaine du Rosaire et neuvaine de la Toussaint (25 déc.)** : aucun livre ancien dans l'app pour ces neuvaines ; dites
-  « programme de l’app ».
+  « programme de l’app ». **Piste trouvée le 2 janv. 2027** pour la Toussaint : *L'Âme sainte embrasée d'un ardent amour pour
+  Jésus et Marie*, imprimatur d'Arras 1891 (archive.org `DevotionEnversLeursCoeursSacres`), « Fervente neuvaine en l'honneur de
+  tous les Saints », du 23 au 31 octobre : à lire sur l'image. Rosaire : recherche en plein texte, sans résultat.
 - **Promesses à récitation quotidienne (4 déc.)** — audit `docs/audits/PROMESSES_QUOTIDIENNES_2026-12-04.md`. À
   trouver dans une édition ancienne, mot pour mot, avant de compter la promesse ou d'étendre la pratique à chaque jour :
   les « sept grâces » promises à qui médite chaque jour les douleurs de Marie (notice de `jardin:les-sept-douleurs-de-marie`,
@@ -39,6 +41,8 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   saint Michel (point plus bas). Conditions du privilège sabbatin (Office de la sainte Vierge chaque jour, ou ce qui
   le remplace) : la note de Chaignon (16 juillet, note 8) est désormais complète, relue sur le scan (29 déc.) ; la pratique
   reste à décider par l'utilisateur.
+  Les « sept grâces » : cherché le 2 janv. 2027 (recherche en plein texte d'archive.org, en français et en italien, mot pour
+  mot), sans résultat.
 - **Chaignon, parcours ordinaire (29 déc.)** — un mot brisé sur le scan `lamditationoulef02chai`, à lire sur un autre exemplaire de 1872 :
   t. II, p. 235, note « Clem. Alex. 7. Strom. », « convers[…]s ». Préambule de l'année liturgique (t. II, p. 253) :
   **fait** (30 déc., `L:141`).
@@ -223,7 +227,8 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   français transcrit le 26 déc. pour 175 des 177 fêtes de saints de 2026-2027 (Hugueny, et un feuillet de Bruges)
   (`data/office/breviaire-fr/oraisons-hugueny.json`). **Manquent deux oraisons**, affichées en latin : S. Pie X
   (3 sept., canonisé en 1954, après le livre) et S. Jean Léonardi (9 oct., absent du fascicule 12) ; recherche du
-  26 déc. plus bas. Reste d'Hugueny : **Prime et Complies de l'Ordinaire, *Quicumque*
+  26 déc. plus bas. Cherché de nouveau le 2 janv. 2027 (archive.org : missels de 1941 à 1955, dont deux en accès restreint,
+  et Propre de Strasbourg de 1949), sans résultat. Reste d'Hugueny : **Prime et Complies de l'Ordinaire, *Quicumque*
   compris, transcrits** (31 déc., `data/office/breviaire-fr/hugueny/ordinaire.json`). **Manque** le *Misereátur nostri* de la
   récitation privée : le livre n'en imprime que la forme « vous » du chœur (p. LV). **Ordinaire de Laudes, Tierce, Sexte,
   None et Vêpres transcrit** (`hugueny/ordinaire-jour.json`) ; **manquent** les conclusions « Per eúmdem », « Qui vivis »
@@ -532,6 +537,8 @@ Dans ce même n° 477, l'édition imprime « ô puissances ennemies », sans ver
   `gtu_32400002703050` : une paraphrase en vers, et la variante latine « vitis frugifera ») ; recherche en plein texte
   d'archive.org (« Fleur du Carmel » « vigne ») ; Gallica non interrogeable depuis cet environnement. Pistes : *Manuel du
   Tiers-Ordre de Notre-Dame du Mont-Carmel*, missel ou paroissien carmélitain latin-français.
+  Cherché de nouveau le 2 janv. 2027 (Brocard 1845, *Petits Bollandistes*, *Le Scapulaire*, 1898, recherche en plein texte
+  d'archive.org) : toujours des citations dans un récit, pas la prière imprimée à part.
   **Forme longue non reprise** : la séquence entière en huit strophes (« … Carmelitis esto propitia, Stella maris. Radix
   Jesse germinans flosculum… Paradisi clavis et janua… »), que donnent des sites récents ; le missel des Carmes de 1953
   n'imprime que les deux strophes, avec « da privilegia », au 16 mai comme au 16 juillet. Aucun livre ancien lu ne porte la
@@ -599,21 +606,28 @@ droite est coupée, reste aussi à contrôler.
 
 ## Martyrologe romain : éloges sans français ou sans texte (29 déc. 2026)
 
-- **Traduction ancienne à trouver** (Martyrologe romain en français, avant 1955) : 6 juillet, octave des saints Pierre et Paul ; 29 juillet,
-  S. Félix II. L'app les montre en latin seul.
-- **Texte à voir sur un Martyrologe romain imprimé, édition en usage en 1954** : quatorze clés que la liste latine de Divinum Officium appelle
-  et dont la section est vide, en latin comme en français : 18 avril, 27 avril, 16 mai, 29 mai, 15 juin, 17 juin, 9 juillet, 9 septembre,
-  25 septembre, 3 octobre, 23 octobre, 14 novembre, 27 novembre, 26 décembre (noms dans `docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`).
-  Dire si l'éloge y est lu ce jour-là, et son texte.
+- ~~6 juillet et 29 juillet en latin seul~~ **Fait le 2 janvier 2027** : français d'un *Martyrologe romain* de Paris, Poussielgue, 1878
+  (`data/source/martyrologe_francais.json`, voir `SOURCES_UTILISEES.md`).
+- **Quatorze éloges vides** (clés que la liste latine de Divinum Officium appelle, sans texte ni en latin ni en français) : cherché le
+  2 janvier 2027 dans le texte OCR des Martyrologes latins imprimés de 1902 et de 1928 (archive.org `gtu_32400004276022`,
+  `bwb_C0-CEZ-272`) : ces saints n'y sont pas lus à ces dates. L'app n'a rien à montrer. Reste à voir : une édition de 1930 à 1954
+  (aucune lisible trouvée).
 
-## Itinéraire (prière du départ en voyage) : livré, un passage sans français
+## Itinéraire (prière du départ en voyage) : livré
 
-Livré en latin (Bréviaire romain, 1888) et en français (Heures du cardinal de Noailles, 1762), choix de l'utilisateur. Le livre de 1762
-renvoie, pour le **Cantique de Zacharie**, à l'Office de la Vierge, que le volume numérisé n'a pas : ce français de 1762 manque (le latin est
-entier). Il ne donne pas non plus le *Kyrie*, *Dominus vobiscum* ni *Procedamus in pace*. Une édition des mêmes Heures avec l'Office de la
-Vierge est à trouver.
+Latin (Bréviaire romain, 1888) et français (Heures du cardinal de Noailles, 1762), choix de l'utilisateur. Le livre de 1762
+renvoie pour le **Cantique de Zacharie** à l'Office de la Vierge sans l'imprimer (l'édition de 1716, archive.org
+`bub_gb_4nR7wBIAq30C`, de même) : **fait le 2 janvier 2027** avec le français du *Petit office* de Montréal, 1905, dit sous le
+cantique. Le livre de 1762 ne donne pas non plus le *Kyrie*, *Dominus vobiscum* ni *Procedamus in pace* : ces trois-là restent
+en latin.
 
 ## Chant grégorien : Introïts sans partition (1er janv. 2027)
+
+2 janv. 2027 : Marie Reine, la recherche en plein texte d'archive.org ne la donne qu'en texte, dans des publications de 1956
+et après. S. Pie X : **non cherché, serveur en erreur**. Vigile de la Pentecôte : le *Graduale* aux signes de Solesmes
+(Desclée, tirage de 1924, `gradualesacrosan0000vari`, p. 269, lu en OCR) ne donne pas d'Introït à la messe chantée, qui
+commence au Kyrie après les litanies ; il n'y a donc pas de partition à chercher pour ce texte, et l'app montre le
+« Dum sanctificátus » voisin avec l'écart dit.
 
 - **Livre de chant d'avant 1955 à trouver** : Marie Reine, « Gaudeámus… Regínæ » (fête de 1954) ; saint Pie X, « Éxtuli eléctum »
   (canonisé en 1954). Cherché : GregoBase, *Graduale* de 1908, *Liber usualis* vers 1949. Piste : feuillets Desclée de 1954-1955.
@@ -637,6 +651,11 @@ Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1
 - Tesnière et Monsabré sur le Rosaire : trouvés en anglais seulement ; l'original français est à fournir. Gallica n'a pas pu être consulté (accès refusé).
 - **Pistes du 1er janv. 2027** (`docs/audits/BIBLIOTHEQUE_CATHOLIQUE_2027-01-01.md`) : *Livre d'or des âmes du purgatoire*, 1925, p. 31-40 (joyeux « lundi et jeudi ») ; Gay, *Entretiens sur les mystères du
   Saint Rosaire*, 1887 (les quinze mystères). Rien pour saint Joseph ni pour les Anges.
+- **2 janv. 2027** : *Livre d'or* lu (archive.org `livre-d-or-des-ames-du-purgatoire-000001152`) : cinq courtes méditations
+  joyeuses « lundi et jeudi », p. 31-34 ; elles ne nomment pas les âmes, le livre est pour elles. Non ajoutées : droits de
+  l'auteur (J.-S. Benoit, prêtre) à décider. *Les trois confréries dominicaines* (Ottawa, 1902, `cihm_78783`) : quinze mystères
+  sans thème. Monsabré, original français : la recherche en plein texte répond (des revues et des catalogues en tête, non
+  dépouillés), Wikisource n'a rien. Tesnière, et les méditations avec les saints Anges : **non cherché, serveur en erreur**.
 
 ## Propre de France (1er janv. 2027)
 
@@ -645,10 +664,14 @@ Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1
   de la fin de sa VIe leçon (patronne secondaire) : le livre de 1936 ne l'a pas. Manque le français de la IXe leçon abrégée de Ste Geneviève : le livre de 1936 n'a que les trois leçons entières. Latin repéré dans
   les propres de Lille 1950, Rouen 1951, Versailles 1945 et 1948, Paris 1953, Chartres et Strasbourg 1949 (archive.org). Le français
   d'un livre d'avant 1955 est à trouver. Rien n'est traduit par nous.
+  Cherché de nouveau le 2 janv. 2027 (catalogue d'archive.org : propres et suppléments du Bréviaire de 1850 à 1955), aucun
+  propre français nouveau ; paroissiens de 1920 à 1950 : aucun en français. Sainte Jeanne d'Arc et sainte Geneviève en plein
+  texte : **non cherché, serveur en erreur**.
 - **Office de Ste Thérèse de l'Enfant-Jésus en français** (3 octobre, propre à la France, 1944) : hymnes « Nomen decúsque cóncinant »,
   « Imménsa Christi cáritas », « Luce divína rutilántis », antiennes, capitules, répons, leçons I-III. Cherché sur archive.org (texte
   entier) et sur le web le 2 janv. 2027 : seulement le *Missel biblique* de 1957 (`misselbibleque0000tard`) et le propre de 1962
   (`propre-de-belgique-de-suisse-de-france-et-du-canada-1962-breviaire`), trop récents. Piste : livrets du Carmel de Lisieux, 1925-1950.
+  Cherché de nouveau le 2 janv. 2027 par les trois incipits : seulement le propre de 1962 en français.
 - **Ordo français de 1954 à 1959** : pour vérifier l'ordre entre Marie Reine et Ste Jeanne d'Arc quand les deux sont remises (2027).
 - **Parties de printemps et d'automne** des fascicules « Officia propria pro Gallia » (Mame, 1949) : absentes du volume d'Avignon.
 - **Pièce nationale d'avant 1955** donnant la liste entière : rescrit du 14 janvier 1914 et décret du 2 mai 1941, connus par
@@ -658,15 +681,19 @@ Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1
 
 - **Prière des époux** (Enchiridion de 1952, n° 769, p. 586-587) et **prière des parents pour leurs enfants** (n° 770-771, p. 588-589) :
   latin seul. Il manque un français d'un livre d'avant 1955. Rien n'est traduit par nous ; aucune case ne les propose.
+  Cherché le 2 janv. 2027 (recherche en plein texte d'archive.org), sans résultat.
 - **Prière d'un père de famille** : rien trouvé dans les livres du projet. La prière d'une mère (Desgenettes, 1852) est proposée.
 
 ## Siège apostolique vacant : français de la collecte (2 janv. 2027)
 
 - **Collecte « Súpplici, Dómine, humilitáte depóscimus »** (messe « Pro eligendo Summo Pontifice ») : latin seul à la carte de communion. Il
-  manque un français d'un missel d'avant 1955. Pas encore cherché dans les missels des fidèles ; rien n'est traduit par nous.
+  manque un français d'un missel d'avant 1955. Cherché le 2 janv. 2027 (48 paroissiens, eucologes et missels français
+  d'archive.org, dont 8 illisibles ; recherche en plein texte), sans résultat : seulement des paraphrases dans des mandements
+  canadiens de 1878. Rien n'est traduit par nous.
 
 ## Premiers samedis du mois : second acte de réparation (2 janv. 2027)
 
 - **« Gloriosissima Vergine, Madre di Dio e Madre nostra Maria »** (Enchiridion de 1952, n° 328, p. 209-210, « Actus reparationis contra
   blasphemias in B. M. Virginem ») : italien seul. Absent de *Thésaurisons pour le ciel* (1941). Il manque un français d'un livre d'avant 1955.
   En attendant, la page dit la prière voisine, n° 329. Rien n'est traduit par nous.
+  Cherché le 2 janv. 2027 (recherche en plein texte d'archive.org), sans résultat.

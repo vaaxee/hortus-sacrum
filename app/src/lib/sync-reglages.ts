@@ -108,7 +108,9 @@ export const LOCAL_APPAREIL = [
 	'confession-notes',
 	'confession-derniere',
 	'intime-de-cote:',
-	'intention-attente'
+	'intention-attente',
+	'prieres-ouvertes',
+	'prieres-favorites'
 ] as const;
 
 /** Valeur actuelle d'un réglage local, ou ce que vaut son absence. */

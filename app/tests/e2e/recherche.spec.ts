@@ -4,7 +4,7 @@ import { expect, test, type Page } from '@playwright/test';
 const champ = (page: Page) => page.getByRole('searchbox', { name: 'Chercher une prière' });
 async function ouvrir(page: Page) {
 	await page.goto('/prieres');
-	await expect(page.locator('details.partie').first()).toBeVisible({ timeout: 60_000 });
+	await expect(champ(page)).toBeVisible({ timeout: 60_000 });
 }
 
 test('sans accents ni ligatures, avec l’apostrophe courbe, et par auteur', async ({ page }) => {
@@ -46,6 +46,5 @@ test('venue d’ailleurs, la page s’ouvre sans recherche', async ({ page }) =>
 	await page.getByRole('link', { name: 'Lecture', exact: true }).first().click();
 	await expect(page).toHaveURL(/\/lecture/);
 	await page.getByRole('link', { name: 'Prières', exact: true }).first().click();
-	await expect(page.locator('details.partie').first()).toBeVisible();
 	await expect(champ(page)).toHaveValue('');
 });

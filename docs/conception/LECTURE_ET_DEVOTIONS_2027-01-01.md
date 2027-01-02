@@ -1,4 +1,4 @@
-# Lecture et Dévotions en galerie (1er janvier 2027)
+# Lecture, Dévotions et Prières en galerie (1er et 2 janvier 2027)
 
 Décision de l'utilisateur du 1er janvier 2027, sur captures de trois directions : « Page Lecture : la deuxième, la galerie. Page
 Dévotions : la deuxième, la galerie. Autres lectures du jour : derrière une ligne. » But : ouvrir la page sans y voir une liste
@@ -40,6 +40,30 @@ Les titres perdent leurs abréviations (« S. Joseph » → « saint Joseph ») 
 quitté cette page : on y va par la pensée du jour, et par l'appui long sur Lecture.
 
 `lib/galerie-devotions.ts` range et nomme ; `etat()` et les règles du plan ne changent pas.
+
+## Prières (`/prieres`)
+
+Demande de l'utilisateur du 2 janvier 2027, sur une capture du téléphone : « pareil pour la page "prière" faudrait faire comme pour
+les pages lectures et dévotions ». La page s'ouvrait sur trois filtres, deux rangées de pastilles et la liste de toutes les parties.
+
+1. **La recherche**, seule. La toucher montre Toutes, Favoris, Mes ajouts et, derrière une ligne, les thèmes et les types. Une
+   recherche ou un filtre remplace la galerie par sa liste ; « Fermer la recherche » la ramène.
+2. **Pour ce moment** : trois prières au plus, par une règle fixe (`pourCeMoment`) : l'heure ; la fête, sinon l'objet du jour de la
+   semaine ; le temps liturgique qui a sa fin (Carême, Passion, temps pascal), sinon l'objet du mois (`cycles.json`). Sous chacune,
+   ce qui la fait venir. Ni case ni compte. Aucune n'est au programme, donc aucune n'est déjà sur Aujourd'hui (testé).
+3. **Vos prières** : favoris, dernières ouvertes, ajouts, neuf arches au plus ; rien si elles sont vides. Les dernières ouvertes
+   restent sur l'appareil (`lib/prieres-vues.ts`), et ne se montrent pas à un autre compte.
+4. **Dix portes** en trois rayons : « Au fil des jours », « Vers qui se tourner », « Pour qui prier ». Une porte (`?porte=…`) est une
+   recherche toute faite, par parties, dimensions relues, type ou mots du titre (`RAYONS`, `lib/galerie-prieres.ts`) : pas un second
+   classement. Une dimension seulement devinée n'ouvre aucune porte. Chaque porte garde toujours la même œuvre : on la reconnaît.
+5. **Toutes les prières**, derrière une ligne : chaque partie, avec son nombre, lu dans la base.
+6. L'examen particulier, ajouter une prière, **les œuvres de cette page**.
+
+Dans les listes, la source se lit sous le titre et non plus dans un cartouche : au téléphone, un nom d'ouvrage un peu long écrasait le
+titre sur une colonne d'un mot. L'usage y tient en deux lignes ; il est entier sur la fiche.
+
+La bibliothèque entière (6 Mo) n'est lue que pour une liste. Première arche à l'écran, téléphone ralenti quatre fois : environ 1 s,
+contre 3,4 s pour la liste d'avant.
 
 ## Les rayons
 

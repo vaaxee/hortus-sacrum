@@ -74,8 +74,9 @@ class Martyrologe(unittest.TestCase):
             self.assertTrue(any(mot in fr and la for _, fr, la in do.martyrologe_1954(2027, md)), f"{md} {mot}")
 
     def test_eloges_sans_francais(self):
-        """La liste de 1954 appelle seize clés que le français n'a pas : deux ont leur latin, les autres sont vides dans la
-        source, en latin aussi. Un texte qui y paraîtrait un jour ferait échouer cet essai, pour qu'il soit montré."""
+        """La liste de 1954 appelle seize clés que le français de DO n'a pas : deux ont leur latin et reçoivent leur
+        français d'un Martyrologe de 1878 (data/source/martyrologe_francais.json), les autres sont vides dans la source, en
+        latin aussi. Un texte qui y paraîtrait un jour ferait échouer cet essai, pour qu'il soit montré."""
         seuls, vides = set(), set()
         for md in JOURS:
             if md == "02-29":
@@ -86,7 +87,11 @@ class Martyrologe(unittest.TestCase):
                     vides.add((md, k))
                 elif not rendus[k][0]:
                     seuls.add((md, k))
-        self.assertEqual(seuls, {("07-06", "Petri-Pauli"), ("07-29", "Felicis-Secundi")})
+        self.assertEqual(seuls, set())
+        # un complément ne sert que là où DO n'a pas de français
+        for (jour, cle), texte in do.martyrologe_complements().items():
+            self.assertFalse(dict(do.martyrology(jour, "Francais")).get(cle), f"{jour} {cle}")
+            self.assertIn((cle, texte), [(k, fr) for k, fr, _ in do.martyrologe_1954(2027, jour)])
         self.assertEqual(vides, {
             ("04-18", "Anthiae"), ("04-27", "Egberti-Presbyteri"), ("05-16", "Simonis-Stock"),
             ("05-29", "Mille-Quingentorum-Viginti-Quinque-Martyrum"), ("06-15", "Philippi-Nerii"),

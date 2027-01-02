@@ -185,6 +185,8 @@ class Appareil {
 	usine = new IDBFactory();
 	stockage = new Stockage();
 	uid: string | null = null;
+	/** Ce que l'utilisateur fait quand le compte vient d'être lu, juste avant que l'app l'applique. */
+	pendantLecture?: () => unknown;
 	rappel: (evt: string, s: unknown) => void = () => undefined;
 	db!: typeof import('./db.ts').db;
 	base!: typeof import('./db.ts');
@@ -209,7 +211,11 @@ class Appareil {
 				select: () => q,
 				order: () => q,
 				gte: (_c: string, v: string) => ((depuis = v), q),
-				range: async (a: number, b: number) => serveur.lire(this.uid!, depuis, a, b),
+				range: async (a: number, b: number) => {
+					const lu = serveur.lire(this.uid!, depuis, a, b);
+					await this.pendantLecture?.();
+					return lu;
+				},
 				upsert: (l: Doc[]) => ({ select: async () => serveur.upsert(this.uid!, l) }),
 				// comme la règle du serveur : jamais que ses propres lignes, quoi que demande l'app
 				eq: (c: string, v: unknown) => filtrer([[c, v]]),
@@ -968,6 +974,57 @@ describe('curseur', () => {
 		await course;
 		await a.fini();
 		expect(serveur.doc(U, 'coches:2027-01-10|pendant|0')).toBeTruthy();
+	});
+	// L'app relit la dernière minute du compte (RECUL) : ce qu'elle y retrouve est souvent la version d'avant.
+	describe.each([
+		['l’écriture n’est pas finie', false],
+		['l’écriture est finie, pas encore en file', true]
+	])('un changement fait quand l’ancienne version revient du compte n’est pas perdu : %s', (_nom, finie) => {
+		const pendant = async (a: Appareil, faire: () => Promise<unknown>) => {
+			let ecriture: Promise<unknown> | undefined;
+			a.pendantLecture = async () => {
+				if (ecriture) return;
+				ecriture = faire();
+				if (finie) await ecriture;
+			};
+			await a.sync.synchroniser();
+			expect(ecriture).toBeTruthy();
+			await ecriture;
+			a.pendantLecture = undefined;
+			await a.fini(3);
+		};
+		it('une réponse', async () => {
+			const a = await (await neuf()).connecter(U);
+			const cle = 'profil-reponses';
+			const rep = (reponses: Ligne) => a.db.meta.put({ cle, valeur: { date: '2027-01-10', reponses } });
+			const cordon = { 'cordon-saint-joseph': { valeur: 'non', depuis: '2027-01-10' } };
+			const temps = { 'choix:temps': { valeur: 'tout', depuis: '2027-01-10' } };
+			await rep(cordon);
+			await a.fini();
+			expect(JSON.stringify(serveur.doc(U, `reglages:meta:${cle}`))).toContain('cordon');
+			await pendant(a, () => rep({ ...cordon, ...temps }));
+			const ici = (await a.db.meta.get(cle))!.valeur as { reponses: Ligne };
+			expect(Object.keys(ici.reponses).sort()).toEqual(['choix:temps', 'cordon-saint-joseph']);
+			expect(JSON.stringify(serveur.doc(U, `reglages:meta:${cle}`))).toContain('choix:temps');
+		});
+		it('une prière décochée', async () => {
+			const a = await (await neuf()).connecter(U);
+			await a.cocher('x');
+			await a.fini();
+			await pendant(a, () => a.db.coches.clear());
+			expect(await a.db.coches.count()).toBe(0);
+			expect(serveur.doc(U, 'coches:2027-01-10|x|0')?.efface).toBe(true);
+		});
+		it('une prière cochée de nouveau', async () => {
+			const a = await (await neuf()).connecter(U);
+			await a.cocher('x');
+			await a.fini();
+			await a.db.coches.clear();
+			await a.fini();
+			await pendant(a, () => a.cocher('x'));
+			expect(await a.db.coches.count()).toBe(1);
+			expect(serveur.doc(U, 'coches:2027-01-10|x|0')?.efface).toBe(false);
+		});
 	});
 });
 
