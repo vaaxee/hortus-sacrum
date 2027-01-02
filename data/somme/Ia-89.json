@@ -305,7 +305,14 @@
     },
     {
      "la": "Ad tertium dicendum quod actus per quos acquiritur habitus, sunt similes actibus quos habitus causant, quantum ad speciem actus, non autem quantum ad modum agendi. Nam operari iusta, sed non iuste, idest delectabiliter, causat habitum iustitiae politicae, per quem delectabiliter operamur.",
-     "fr": "3° Les actes par lesquels une habitude se forme sont semblables aux actes que cette habitude produit, sous le rapport de l’espèce de l’acte, mais non quant au mode d’action. Car faire des choses justes, par exemple, mais non d’une manière juste, c’est-à-dire, purement par plaisir, produit en nous l’habitude de la justice civile, laquelle nous fait opérer par plaisir."
+     "fr": "3° Les actes par lesquels une habitude se forme sont semblables aux actes que cette habitude produit, sous le rapport de l’espèce de l’acte, mais non quant au mode d’action. Car faire des choses justes, par exemple, mais non d’une manière juste, c’est-à-dire, purement par plaisir, produit en nous l’habitude de la justice civile, laquelle nous fait opérer par plaisir.",
+     "notes_latin": [
+      {
+       "livre": "non d’une manière juste, c’est-à-dire, purement par plaisir",
+       "latin": "non iuste, idest delectabiliter",
+       "sens": "non justement, c’est-à-dire avec plaisir (ce qui manque, c’est le plaisir)"
+      }
+     ]
     }
    ],
    "pages": {
@@ -373,7 +380,14 @@
    "objections": [
     {
      "la": "Ad octavum sic proceditur. Videtur quod animae separatae cognoscant ea quae hic aguntur. Nisi enim ea cognoscerent, de eis curam non haberent. Sed habent curam de his quae hic aguntur; secundum illud Luc. XVI, *habeo quinque fratres, ut testificetur illis, ne et ipsi veniant in hunc locum tormentorum*. Ergo animae separatae cognoscunt ea quae hic aguntur.",
-     "fr": "Il paroît que les ames séparées connoissent les choses qui se passent ici-bas. 1° Si elles ne les connoissoient pas, en effet, elles n’en auroient aucun souci. Or elles ont souci des choses qui se passent dans ce monde, comme nous le voyons par ces paroles du mauvais riche : « J’ai cinq frères, et que Moïse les avertisse de ne pas tomber, eux aussi, dans ce lieu de tourment. » Donc les ames séparées connoissent les choses qui se passent ici-bas."
+     "fr": "Il paroît que les ames séparées connoissent les choses qui se passent ici-bas. 1° Si elles ne les connoissoient pas, en effet, elles n’en auroient aucun souci. Or elles ont souci des choses qui se passent dans ce monde, comme nous le voyons par ces paroles du mauvais riche : « J’ai cinq frères, et que Moïse les avertisse de ne pas tomber, eux aussi, dans ce lieu de tourment. » Donc les ames séparées connoissent les choses qui se passent ici-bas.",
+     "notes_latin": [
+      {
+       "livre": "que Moïse les avertisse",
+       "latin": "ut testificetur illis",
+       "sens": "pas de nom ; dans l’Evangile, c’est Lazare"
+      }
+     ]
     },
     {
      "la": "Praeterea, frequenter mortui vivis apparent, vel dormientibus vel vigilantibus, et eos admonent de iis quae hic aguntur; sicut Samuel apparuit Sauli, ut habetur I Reg. XXVIII. Sed hoc non esset si ea quae hic sunt non cognoscerent. Ergo ea quae hic aguntur cognoscunt.",
@@ -434,5 +448,5 @@
    442
   ]
  },
- "revision": 1
+ "revision": 2
 }

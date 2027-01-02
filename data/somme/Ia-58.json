@@ -310,7 +310,14 @@
     },
     {
      "la": "Praeterea, impossibile est unam potentiam simul duas operationes habere. Sed Angeli semper sunt in actu cognitionis matutinae, quia semper vident Deum et res in Deo, secundum illud Matth. XVIII, *Angeli eorum semper vident faciem patris mei* etc. Ergo, si cognitio vespertina esset alia a matutina, nullo modo Angelus posset esse in actu cognitionis vespertinae.",
-     "fr": "2° La même faculté ne peut avoir dans le même temps deux opérations. Or les anges ont toujours la connoissance matutinale; car ils voient toujours Dieu et les choses en Dieu, conformément à cette parole, Matth., XVIII, 10 : « Les anges voient toujours la face de mon Père qui est dans les cieux. » Si donc la connoissance vespertinale ne différoit pas de la connoissance matutinale, les anges ne pourroient l’avoir."
+     "fr": "2° La même faculté ne peut avoir dans le même temps deux opérations. Or les anges ont toujours la connoissance matutinale; car ils voient toujours Dieu et les choses en Dieu, conformément à cette parole, Matth., XVIII, 10 : « Les anges voient toujours la face de mon Père qui est dans les cieux. » Si donc la connoissance vespertinale ne différoit pas de la connoissance matutinale, les anges ne pourroient l’avoir.",
+     "notes_latin": [
+      {
+       "livre": "Si donc la connoissance vespertinale ne différoit pas de la connoissance matutinale",
+       "latin": "si cognitio vespertina esset alia a matutina",
+       "sens": "si elle en différoit"
+      }
+     ]
     },
     {
      "la": "Praeterea, apostolus dicit, I Cor. XIII, *cum venerit quod perfectum est, evacuabitur quod ex parte est*. Sed si cognitio vespertina sit alia a matutina, comparatur ad ipsam sicut imperfectum ad perfectum. Ergo non poterit simul vespertina cognitio esse cum matutina.",
@@ -367,5 +374,5 @@
    558
   ]
  },
- "revision": 1
+ "revision": 2
 }

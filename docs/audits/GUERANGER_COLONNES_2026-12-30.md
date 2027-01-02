@@ -65,8 +65,8 @@ qui en a refusé deux.
 - T. IX : « Contorbéry », « tenant la place Christ », « aujourdh'ui ».
 - T. X : « petioso », « imcommensurable », « syriennne », « un seule Dieu », « faiblssee ».
 - T. XI : « cujut », « solicito », « ce tempe-là », « catulolorum leonum », « blicanus Jejuno », « lui dît » ; points finals absents.
-- T. XII à XIV, **à soumettre** : « posséde », « vètement », « lorqu'en » (XII) ; « Commé Salomon », « l'eternelle Sagesse »,
-  « Seignenr », « confeecrat », « gestentibus », « cœii » (XIII) ; « ramenes », « mensen », « Lovi », « résultals », « toulez » (XIV).
+- T. XII à XIV, et « pourre passer » (IV) : **corrigées** le 2 janvier 2027 avec l'accord de l'utilisateur (« tout corriger ») ; le mot du livre et
+  le mot rendu : `engine/recueils/relecture/gueranger/coquilles_du_livre.tsv`.
 - T. XV : « obervasti », « anplexus », « veneratioa neet », « allégrese », « effors », « relliquias », « judica sua », « pemières », « Dédicaec »,
   « Apotolorum », « chuchottaient », « duqeul », « Josaphatum », « Clément, and his basilica », « Jésus Christ », « hic pauper et medicus » (p. 350 ;
   « modicus » p. 351).

@@ -28,7 +28,14 @@
     },
     {
      "la": "Praeterea, perfectior est vita in Angelis quam in animabus. Sed anima non solum vivit, sed etiam vivificat corpus. Ergo Angeli vivificant corpora naturaliter sibi unita.",
-     "fr": "3° La vie est plus parfaite dans l’ange que dans l’animal. Or non-seulement l’ame vit, mais encore elle vivifie un corps. Donc les anges vivifient des corps qui leur sont unis."
+     "fr": "3° La vie est plus parfaite dans l’ange que dans l’animal. Or non-seulement l’ame vit, mais encore elle vivifie un corps. Donc les anges vivifient des corps qui leur sont unis.",
+     "notes_latin": [
+      {
+       "livre": "que dans l’animal",
+       "latin": "quam in animabus",
+       "sens": "que dans l’ame"
+      }
+     ]
     }
    ],
    "sed_contra": {
@@ -203,5 +210,5 @@
    460
   ]
  },
- "revision": 1
+ "revision": 2
 }

@@ -107,7 +107,14 @@
     },
     {
      "la": "Ad secundum dicendum quod animalia perfecta, quae generantur ex semine, non possunt generari per solam virtutem caelestis corporis, ut Avicenna fingit; licet ad eorum generationem naturalem cooperetur virtus caelestis corporis, prout philosophus dicit, in II Physic., quod *homo generat hominem ex materia, et sol*. Et exinde est quod exigitur locus temperatus ad generationem hominum et aliorum animalium perfectorum. Sufficit autem virtus caelestium corporum ad generandum quaedam animalia imperfectiora ex materia disposita, manifestum est enim quod plura requiruntur ad productionem rei perfectae, quam ad productionem rei imperfectae.",
-     "fr": "2° Les animaux parfaits, dont la génération provient d’un germe, ne peuvent pas, comme le prétend Avicenne, être engendrés par l’influence d’un corps céleste, quoique cette influence concoure à leur génération, ainsi que l’admet Aristote, Physic., II : « L’homme engendre l’homme de la matière et par l’action du soleil. » Voilà pourquoi ce n’est que dans les climats tempérés que l’homme et les autres animaux parfaits sont engendrés, tandis qu’il suffit de l’action des corps célestes pour engendrer ou faire sortir certains animaux imparfaits d’une matière prédisposée. Il est évident, en effet, qu’il faut plus de conditions pour la production d’un être parfait que pour celle d’un être imparfait."
+     "fr": "2° Les animaux parfaits, dont la génération provient d’un germe, ne peuvent pas, comme le prétend Avicenne, être engendrés par l’influence d’un corps céleste, quoique cette influence concoure à leur génération, ainsi que l’admet Aristote, Physic., II : « L’homme engendre l’homme de la matière et par l’action du soleil. » Voilà pourquoi ce n’est que dans les climats tempérés que l’homme et les autres animaux parfaits sont engendrés, tandis qu’il suffit de l’action des corps célestes pour engendrer ou faire sortir certains animaux imparfaits d’une matière prédisposée. Il est évident, en effet, qu’il faut plus de conditions pour la production d’un être parfait que pour celle d’un être imparfait.",
+     "notes_latin": [
+      {
+       "livre": "être engendrés par l’influence d’un corps céleste",
+       "latin": "generari per solam virtutem caelestis corporis",
+       "sens": "par la seule vertu d’un corps céleste"
+      }
+     ]
     },
     {
      "la": "Ad tertium dicendum quod motus caeli est causa transmutationum naturalium, non tamen transmutationum quae fiunt praeter naturae ordinem, et sola virtute divina, sicut quod mortui resuscitantur, quod caeci illuminantur. Quibus est simile quod homo ex limo terrae formatur.",
@@ -199,7 +206,14 @@
     },
     {
      "la": "Praeterea, sexus masculinus et femininus pertinent ad corpus, imago vero Dei ad animam. Sed anima, secundum Augustinum, fuit facta ante corpus. Inconvenienter ergo cum dixisset, *ad imaginem suam fecit illum*, addidit, *masculum et feminam creavit eos*.",
-     "fr": "5° Le sexe masculin et le sexe féminin appartiennent au corps, tandis que l’image se trouve dans l’ame. Or l’ame, d’après saint Augustin, ne fut pas faite avant le corps. Donc, après avoir dit : « Dieu le fit à son image, » il ne falloit pas ajouter : « il les créa homme et femme. »"
+     "fr": "5° Le sexe masculin et le sexe féminin appartiennent au corps, tandis que l’image se trouve dans l’ame. Or l’ame, d’après saint Augustin, ne fut pas faite avant le corps. Donc, après avoir dit : « Dieu le fit à son image, » il ne falloit pas ajouter : « il les créa homme et femme. »",
+     "notes_latin": [
+      {
+       "livre": "ne fut pas faite avant le corps",
+       "latin": "fuit facta ante corpus",
+       "sens": "fut faite avant le corps"
+      }
+     ]
     }
    ],
    "sed_contra": {
@@ -263,5 +277,5 @@
    468
   ]
  },
- "revision": 1
+ "revision": 2
 }

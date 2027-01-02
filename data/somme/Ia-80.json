@@ -95,7 +95,14 @@
     },
     {
      "la": "Ad secundum dicendum quod appetitus intellectivus, etsi feratur in res quae sunt extra animam singulares, fertur tamen in eas secundum aliquam rationem universalem; sicut cum appetit aliquid quia est bonum. Unde philosophus dicit in sua rhetorica, quod odium potest esse de aliquo universali, puta cum odio habemus omne latronum genus. Similiter etiam per appetitum intellectivum appetere possumus immaterialia bona, quae sensus non apprehendit; sicut scientiam, virtutes, et alia huiusmodi.",
-     "fr": "2° L’appétit naturel, bien qu’il se porte vers les choses particulières extérieures à l’ame, se les propose néanmoins dans un sens universel; ainsi il se porte vers un objet, parce que cet objet a le caractère de la bonté. Voilà pourquoi le Philosophe dit dans sa réthorique, que la haine peut s’appliquer à une idée universelle, comme, par exemple, quand nous haïssons tous les genres de voleurs. De même par l’appétit intellectif nous pouvons désirer des biens immatériels qui ne tombent pas sous le sens, comme la science, la vertu et autres choses du même genre."
+     "fr": "2° L’appétit naturel, bien qu’il se porte vers les choses particulières extérieures à l’ame, se les propose néanmoins dans un sens universel; ainsi il se porte vers un objet, parce que cet objet a le caractère de la bonté. Voilà pourquoi le Philosophe dit dans sa réthorique, que la haine peut s’appliquer à une idée universelle, comme, par exemple, quand nous haïssons tous les genres de voleurs. De même par l’appétit intellectif nous pouvons désirer des biens immatériels qui ne tombent pas sous le sens, comme la science, la vertu et autres choses du même genre.",
+     "notes_latin": [
+      {
+       "livre": "L’appétit naturel",
+       "latin": "appetitus intellectivus",
+       "sens": "l’appétit intellectif"
+      }
+     ]
     },
     {
      "la": "Ad tertium dicendum quod, sicut dicitur in III de anima, opinio universalis non movet nisi mediante particulari, et similiter appetitus superior movet mediante inferiori. Et ideo non est alia vis motiva consequens intellectum et sensum.",
@@ -130,5 +137,5 @@
    275
   ]
  },
- "revision": 1
+ "revision": 2
 }

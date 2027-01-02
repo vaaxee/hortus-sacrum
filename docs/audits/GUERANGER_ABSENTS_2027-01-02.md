@@ -37,4 +37,4 @@ Comme ailleurs dans ces transcriptions : les psaumes et l'Ordinaire de la messe 
 
 ## Ce qui reste
 - Environ 80 lectures des tomes XII à XIV gardent des mots abîmés (`GUERANGER_COLONNES_2026-12-30.md`).
-- T. IV, Septuagésime : le livre imprime « pourre passer » pour « pour repasser ». Laissé, à trancher.
+- T. IV, Septuagésime : le livre imprime « pourre passer » pour « pour repasser ». Corrigé le 2 janvier 2027 (accord de l'utilisateur).
