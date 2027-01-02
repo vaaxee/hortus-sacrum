@@ -361,3 +361,9 @@ Vêpres de la Trinité comprises. Rien à changer dans l'application.
 - Restent en latin : les litanies des Rogations et leurs oraisons (Laudes des 3 au 5 mai), le psaume 94, et l'oraison des papes du 25 mai (*Deus, qui Ecclésiam tuam*),
   qui n'est pas au livre.
 - Suite : la Trinité, la Fête-Dieu et la fin de mai (Propre du temps, fascicule X, pp. 60-217 ; Propre des saints, fascicule VI).
+
+## 28. Propre du temps : Trinité et Fête-Dieu (en cours, 2 janvier 2027)
+
+Branche `claude/hugueny-trinite`, fichier prévu `data/office/breviaire-fr/hugueny/trinite-temps.json` (Propre du temps, fascicule X, `t10`, pp. 60-217 : de la Trinité au
+jeudi octave du Saint-Sacrement, 22 mai au soir - 3 juin 2027). Même méthode que les lots précédents : inventaire des lignes du latin livré sans français, lecture sur
+l'image, comparaison à deux lectures de machine, contre-lecture à part, garde-fou `engine/office/test_hugueny.py`, coquilles listées dans l'audit et non corrigées.
