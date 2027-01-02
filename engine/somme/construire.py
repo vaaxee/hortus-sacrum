@@ -461,6 +461,12 @@ def main():
                     # faute d'impression vue sur l'image (q. 10 a. 2 : « 5° » pour « 3° »), gardée telle quelle
                     notes.append(f'Lachat imprime « {m.group(1)}° » au lieu de « {j}° » devant l’objection {j} ; '
                                  'le numéro est rendu tel quel.')
+            for j, r in enumerate(reponses, 1):
+                m = re.match(r'(\d+)°', r['fr'])
+                if m and int(m.group(1)) != j and not reunies:
+                    # même faute dans une réponse (Iª-IIæ q. 17 a. 5 : « 2° » pour « 3° »)
+                    notes.append(f'Lachat imprime « {m.group(1)}° » au lieu de « {j}° » devant la réponse {j} ; '
+                                 'le numéro est rendu tel quel.')
             articles.append({
                 'ref': ref,
                 'titre': {'la': tq['articles'][str(k)], 'fr': titre},
