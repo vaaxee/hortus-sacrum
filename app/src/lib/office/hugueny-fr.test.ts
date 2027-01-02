@@ -103,7 +103,7 @@ describe('coquilles du livre : cent onze corrigées à l’écran (accords des 1
 		['convoîté', 'convoité', '[157]'],
 		['célèbrerai', 'célébrerai', '[188]'],
 		['croyez-en la', 'croyez en la', '[12]'],
-		['toute entière', 'tout entière', '[17],[140],[230]'],
+		['toute entière', 'tout entière', '[17],[140],[230] ; VIII, 134'],
 		['o très simple', 'ô très simple', 'LXXXVI'],
 		['Fais nous', 'Fais-nous', '55'],
 		['délivrez nous', 'délivrez-nous', 'XCIII'],
@@ -227,7 +227,7 @@ describe('coquilles du livre : cent onze corrigées à l’écran (accords des 1
 		const changees = pieces.filter((p) =>
 			p.a_l_ecran?.some(([a]) => COQUILLES.some(([c]) => a.includes(c.replace(/.*(?=votre Martyre)/, ''))))
 		);
-		expect(changees).toHaveLength(128);
+		expect(changees).toHaveLength(129);
 		const sansAlleluia = (p: (typeof pieces)[number]) =>
 			!/allel/i.test(p.la) && p.a_l_ecran!.every(([a, b]) => a.replace(', alléluia', '') === b && a !== b);
 		const reste = pieces.filter((x) => !changees.includes(x) && x.a_l_ecran);
