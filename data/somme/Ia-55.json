@@ -1,0 +1,183 @@
+{
+ "ref": "Iª q. 55",
+ "partie": "Ia",
+ "question": 55,
+ "titre": {
+  "la": "De medio cognitionis angelicae",
+  "fr": "Du moyen de la connoissance des anges."
+ },
+ "prooemium": {
+  "la": "Consequenter quaeritur de medio cognitionis angelicae. Et circa hoc quaeruntur tria. Primo, utrum Angeli cognoscant omnia per suam substantiam, vel per aliquas species. Secundo, si per species, utrum per species connaturales, vel per species a rebus acceptas. Tertio, utrum Angeli superiores cognoscant per species magis universales, quam inferiores.",
+  "fr": "Il faut maintenant rechercher par quel moyen les anges connoissent les choses.\n\nOn demande sur ce point : 1° Les anges connoissent-ils tout par leur substance? 2° Les anges connoissent-ils par des espèces reçues des choses? 3° Les anges superieurs connoissent-ils par des images plus générales que les anges inferieurs?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 55 a. 1",
+   "titre": {
+    "la": "Utrum Angeli cognoscant omnia per suam substantiam",
+    "fr": "Les anges connoissent-ils tout par leur substance?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod Angeli cognoscant omnia per suam substantiam. Dicit enim Dionysius, VII cap. de Div. Nom., quod *Angeli sciunt ea quae sunt in terra, secundum propriam naturam mentis*. Sed natura Angeli est eius essentia. Ergo Angelus per suam essentiam res cognoscit.",
+     "fr": "Il paroît que les anges connoissent tout par leur substance. 1° Saint Denis dit, De div. Nom., VII : « Les anges connoissent, selon la propre nature de leur esprit, les choses de la terre. » Or la nature des anges ne diffère pas de leur essence : donc les anges connoissent les choses par leur essence."
+    },
+    {
+     "la": "Praeterea, secundum philosophum, in XII Metaphys., et in III de anima, *in his quae sunt sine materia, idem est intellectus et quod intelligitur*. Id autem quod intelligitur est idem intelligenti ratione eius quo intelligitur. Ergo in his quae sunt sine materia, sicut sunt Angeli, id quo intelligitur est ipsa substantia intelligentis.",
+     "fr": "2° Le Philosophe écrit cette parole, Meth., XII : « Dans les êtres immatériels, le connoissant est la même chose que le connu. » Or le connu ne diffère pas du moyen de la connoissance. Donc dans les êtres immatériels, tels que sont les anges, le moyen de la connoissance est la substance même du connoissant."
+    },
+    {
+     "la": "Praeterea, omne quod est in altero, est in eo per modum eius in quo est. Sed Angelus habet naturam intellectualem. Ergo quidquid est in ipso, est in eo per modum intelligibilem. Sed omnia sunt in eo, quia inferiora in entibus sunt in superioribus essentialiter, superiora vero sunt in inferioribus participative; et ideo dicit Dionysius, IV cap. de Div. Nom., quod Deus tota in totis congregat, idest omnia in omnibus. Ergo Angelus omnia in sua substantia cognoscit.",
+     "fr": "3° Le contenant donne au contenu son mode d’être. Or les anges ont une nature intellectuelle : donc tout ce qui est en eux y est d’une manière intelligible. Mais tout est dans les anges; car les êtres inférieurs sont dans les êtres supérieurs essentiellement, et les êtres supérieurs sont dans les êtres inférieurs par participation; ce qui fait dire à l’Aréopagite que « Dieu rassemble les êtres dans les êtres, » que « tout est en tout. » Donc les anges connoissent tout par leur substance."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Dionysius dicit, in eodem capite, quod Angeli illuminantur rationibus rerum. Ergo cognoscunt per rationes rerum, et non per propriam substantiam.",
+    "fr": "Mais l’auteur que nous venons de nommer, saint Denis écrit, De div. Nom., IV : « Les anges sont éclairés par les espèces des choses. » Donc ils connoissent par ces espèces, et non par leurs substances."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod illud quo intellectus intelligit, comparatur ad intellectum intelligentem ut forma eius, quia forma est quo agens agit. Oportet autem, ad hoc quod potentia perfecte compleatur per formam, quod omnia contineantur sub forma, ad quae potentia se extendit. Et inde est quod in rebus corruptibilibus forma non perfecte complet potentiam materiae, quia potentia materiae ad plura se extendit quam sit continentia formae huius vel illius. Potentia autem intellectiva Angeli se extendit ad intelligendum omnia, quia obiectum intellectus est ens vel verum commune. Ipsa autem essentia Angeli non comprehendit in se omnia, cum sit essentia determinata ad genus et ad speciem. Hoc autem proprium est essentiae divinae, quae infinita est, ut in se simpliciter omnia comprehendat perfecte. Et ideo solus Deus cognoscit omnia per suam essentiam. Angelus autem per suam essentiam non potest omnia cognoscere; sed oportet intellectum eius aliquibus speciebus perfici ad res cognoscendas.",
+    "fr": "Il faut dire ceci : le moyen de la connoissance n’est autre chose que la forme de l’intelligenc; car la forme est ce par quoi l’agent opère. Et pour que la puissance soit parfaitement remplie par la forme, il faut que la forme renferme toutes les choses auxquelles s’étend la puissance : ainsi la forme ne remplit pas, dans les choses corruptibles, la puissance de la matière parfaitement, parce que la puissance de la matière s’étend à plus de choses que n’en contient la forme de tel ou tel être corporel. Or la puissance intellective de l’ange s’étend à l’intellection de toutes les choses, car l’entendement a pour objet le vrai ou l’être universel; mais l’essence de l’ange ne renferme pas toutes choses en elle, puisqu’elle est bornée par le genre et par l’espèce. L’essence divine seule a le privilége, parce qu’elle est seule infinie, de renfermer parfaitement toutes les choses; Dieu peut donc seul tout connoître par son essence, mais l’ange ne peut connoître tout de cette manière : il faut que son intelligence soit complétée par les espèces dans la connoissance des choses."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, cum dicitur Angelum secundum suam naturam res cognoscere, ly secundum non determinat medium cognitionis, quod est similitudo cogniti; sed virtutem cognoscitivam, quae convenit Angelo secundum suam naturam.",
+     "fr": "Je réponds aux arguments : 1° Lorsque l’Aréopagite dit : « Les anges connoissent selon leur nature, » le mot selon n’annonce pas le moyen, mais le principe de la connoissance; il ne dénote pas les espèces intelligibles, mais l’intelligence, que l’ange possède selon sa nature."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut sensus in actu est sensibile in actu, ut dicitur in III de anima, non ita quod ipsa vis sensitiva sit ipsa similitudo sensibilis quae est in sensu, sed quia ex utroque fit unum sicut ex actu et potentia; ita et intellectus in actu dicitur esse intellectum in actu, non quod substantia intellectus sit ipsa similitudo per quam intelligit, sed quia illa similitudo est forma eius. Idem est autem quod dicitur, in his quae sunt sine materia, idem est intellectus et quod intelligitur, ac si diceretur quod intellectus in actu est intellectum in actu, ex hoc enim aliquid est intellectum in actu quod est immateriale.",
+     "fr": "2° Si, d’après le Philosophe, le sens en acte est le sensible en acte, ce n’est pas que la faculté sensitive soit elle-même l’image sensible qui est en elle, mais c’est que ces deux choses n’en font qu’une, comme l’acte et la puissance. De même on dit que le connoissant en acte est le connu en acte, non pas que la substance de l’intelligence soit elle-même l’image par laquelle elle connoît, mais parce que cette image est sa forme. Or quand le Stagyrite dit : « Dans les êtres immatériels, le connoissant est la même chose que le connu, » c’est comme s’il disoit : « Le connoissant en acte est le connu en acte. » Car lorsqu’une chose est connue en acte, elle a une forme immatérielle."
+    },
+    {
+     "la": "Ad tertium dicendum quod ea quae sunt infra Angelum, et ea quae sunt supra ipsum, sunt quodammodo in substantia eius, non quidem perfecte, neque secundum propriam rationem, cum Angeli essentia, finita existens, secundum propriam rationem ab aliis distinguatur; sed secundum quandam rationem communem. In essentia autem Dei sunt omnia perfecte et secundum propriam rationem, sicut in prima et universali virtute operativa, a qua procedit quidquid est in quacumque re vel proprium vel commune. Et ideo Deus per essentiam suam habet propriam cognitionem de rebus omnibus, non autem Angelus, sed solam communem.",
+     "fr": "3° Les choses qui sont inférieures ou supérieures à l’ange sont dans sa substance d’une certaine façon : elles n’y sont point parfaitement par leurs similitudes particulières, car l’essence angélique, étant limitée, se distingue individuellement de toute autre; mais elles y sont par leur similitude générale. Au contraire, toutes les choses sont dans l’essence divine parfaitement, par leurs similitudes particulières; elles y sont comme dans la cause première et universelle, de laquelle procède tout ce qu’il y a de particulier et de général dans tous les êtres. Dieu a donc par son essence un connoissance spéciale de toutes les choses; mais l’ange ne les connoît par sa substance que d’une manière générale."
+    }
+   ],
+   "pages": {
+    "fr": [
+     494,
+     497
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 55 a. 2",
+   "titre": {
+    "la": "Utrum Angeli intelligant per species a rebus acceptas",
+    "fr": "Les anges connoissent-ils par des espèces reçues des choses?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod Angeli intelligant per species a rebus acceptas. Omne enim quod intelligitur, per aliquam sui similitudinem in intelligente intelligitur. Similitudo autem alicuius in altero existens, aut est ibi per modum exemplaris, ita quod illa similitudo sit causa rei, aut est ibi per modum imaginis, ita quod sit causata a re. Oportet igitur quod omnis scientia intelligentis vel sit causa rei intellectae, vel causata a re. Sed scientia Angeli non est causa rerum existentium in natura, sed sola divina scientia. Ergo oportet quod species per quas intelligit intellectus angelicus, sint a rebus acceptae.",
+     "fr": "Il paroît que les anges connoissent par des espèces reçues des choses. 1° Les choses ne peuvent être connues que par leurs similitudes existant dans l’intelligence. Or les similitudes existant dans l’intelligence sont, ou l’exemplaire qui produit son objet, ou l’image représentative qui est au contraire produite par son objet; car la connoissance est nécessairement ou la cause ou l’effet du connu. Or la connoissance des anges n’est pas la cause des choses qui existent dans la nature : la connoissance de Dieu seule les produit. Donc les espèces par lesquelles connoissent les anges sont reçues des choses."
+    },
+    {
+     "la": "Praeterea, lumen angelicum est fortius quam lumen intellectus agentis in anima. Sed lumen intellectus agentis abstrahit species intelligibiles a phantasmatibus. Ergo lumen intellectus angelici potest abstrahere species etiam ab ipsis rebus sensibilibus. Et ita nihil prohibet dicere quod Angelus intelligat per species a rebus acceptas.",
+     "fr": "2° L’intelligence de l’ange a plus de pénétration et d’efficace que l’intelligence de l’homme. Or l’homme tire les espèces intelligibles des images sensibles. Donc les anges peuvent tirer des espèces même des choses corporelles; donc rien ne nous empêche de dire qu’ils connoissent par des espèces reçues des choses."
+    },
+    {
+     "la": "Praeterea, species quae sunt in intellectu, indifferenter se habent ad praesens et distans, nisi quatenus a rebus sensibilibus accipiuntur. Si ergo Angelus non intelligit per species a rebus acceptas, eius cognitio indifferenter se haberet ad propinqua et distantia, et ita frustra secundum locum moveretur.",
+     "fr": "3° Quand les espèces ne proviennent pas des objets sensibles, elles se rapportent indifféremment aux choses présentes et aux choses éloignées. Si donc les anges ne connoissoient point par des espèces reçues des objets, leur connoissance se rapporteroit aux choses éloignées tout aussi bien qu’aux choses présentes; et dès-lors, qu’on nous le dise, à quoi leur serviroit le mouvement local?"
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Dionysius dicit, VII cap. de Div. Nom., quod *Angeli non congregant divinam cognitionem a rebus divisibilibus, aut a sensibilibus*.",
+    "fr": "Mais l’Aréopagite dit, De div. Nom., VII : « Les anges ne reçoivent la connoissance ni des choses matérielles, ni des sens. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod species per quas Angeli intelligunt, non sunt a rebus acceptae, sed eis connaturales. Sic enim oportet intelligere distinctionem et ordinem spiritualium substantiarum, sicut est distinctio et ordo corporalium. Suprema autem corpora habent potentiam in sui natura totaliter perfectam per formam, in corporibus autem inferioribus potentia materiae non totaliter perficitur per formam, sed accipit nunc unam, nunc aliam formam, ab aliquo agente. Similiter et inferiores substantiae intellectivae, scilicet animae humanae, habent potentiam intellectivam non completam naturaliter; sed completur in eis successive, per hoc quod accipiunt species intelligibiles a rebus. Potentia vero intellectiva in substantiis spiritualibus superioribus, idest in Angelis, naturaliter completa est per species intelligibiles, inquantum habent species intelligibiles connaturales ad omnia intelligenda quae naturaliter cognoscere possunt. Et hoc etiam ex ipso modo essendi huiusmodi substantiarum apparet. Substantiae enim spirituales inferiores, scilicet animae, habent esse affine corpori, inquantum sunt corporum formae, et ideo ex ipso modo essendi competit eis ut a corporibus, et per corpora suam perfectionem intelligibilem consequantur, alioquin frustra corporibus unirentur. Substantiae vero superiores, idest Angeli, sunt a corporibus totaliter absolutae, immaterialiter et in esse intelligibili subsistentes, et ideo suam perfectionem intelligibilem consequuntur per intelligibilem effluxum, quo a Deo species rerum cognitarum acceperunt simul cum intellectuali natura. Unde Augustinus dicit, II super Gen. ad Litt., quod *cetera, quae infra Angelos sunt, ita creantur, ut prius fiant in cognitione rationalis creaturae, ac deinde in genere suo*.",
+    "fr": "Il faut dire ceci : les espèces par lesquelles connoissent les anges ne proviennent pas des choses, mais elles leur sont naturelles. Il faut distinguer les substances spirituelles de la même manière et dans le même ordre que se distinguent les substances matérielles. Les corps supérieurs ont, par le fait de la nature, leur puissance entièrement développée par la forme; mais, dans les corps inférieurs, la puissance de la matière n’est pas totalement développée par la forme, puisqu’elle en change incessamment sous l’action des causes multiples. Semblablement les intelligences inférieures, c’est-à-dire les ames humaines n’ont pas leur puissance complétée naturellement; elles vont la complétant par des progrès successifs en empruntant aux choses des espèces intelligibles. Mais dans les intelligences supérieures, je veux dire dans les anges, la puissance est naturellement complétée par des espèces innées; car elles ont dans leur constitution des espèces intelligibles représentant tout ce qu’elles peuvent connoître par leurs facultés naturelles. Et ce que nous disons là trouve sa preuve dans le mode d’être qui distingue ces deux sortes de substances. Les esprits inférieurs (les ames) ont un être sujet à la matière, puisqu’ils sont les formes des organes; ils doivent donc recevoir des corps et par les corps leur perfection intellectuelle; car, s’il en étoit autrement, pourquoi seroient-ils enveloppés de cette enveloppe grossière? Mais les esprits supérieurs (les anges) sont dégagés de tout corps, ils sont affranchis de toute matière, ils subsistent dans un être spirituel; ils acquièrent donc leur perfection intellectuelle par l’effusion des espèces qui représentent les êtres et que Dieu leur a données avec leur nature. Voilà ce qui fait dire à saint Augustin, Sup. Gen. ad lit., II, 8 : « Les choses inférieures aux anges ont été créées dans la connoissance de ces esprits célestes, avant qu’elles le fussent en elles-mêmes, dans la naturedes êtres. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod in mente Angeli sunt similitudines creaturarum, non quidem ab ipsis creaturis acceptae, sed a Deo, qui est creaturarum causa, et in quo primo similitudines rerum existunt. Unde Augustinus dicit, in eodem libro, quod *sicut ratio qua creatura conditur, prius est in verbo Dei quam ipsa creatura quae conditur, sic et eiusdem rationis cognitio prius fit in creatura intellectuali, ac deinde est ipsa conditio creaturae*.",
+     "fr": "Je réponds aux arguments : 1° Effectivement les similitudes des choses existent dans l’intelligence des esprits célestes, mais d’où viennent-elles? Des créatures? Non, sans doute; elles viennent de Dieu, qui est la cause des êtres et qui renferme leurs types exemplaires dès le commencement. C’est pour cela que saint Augustin dit encore, à l’endroit cité : « Comme l’idée par laquelle les choses sont faites existe dans le Verbe de Dieu avant que ces choses soient créées, ainsi la même idée est connue par les intelligences célestes avant qu’elle soit réalisée dans la créature. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod de extremo ad extremum non pervenitur nisi per medium. Esse autem formae in imaginatione, quod est quidem sine materia, non tamen sine materialibus conditionibus, medium est inter esse formae quae est in materia, et esse formae quae est in intellectu per abstractionem a materia et a conditionibus materialibus. Unde quantumcumque sit potens intellectus angelicus, non posset formas materiales reducere ad esse intelligibile, nisi prius reduceret eas ad esse formarum imaginatarum. Quod est impossibile, cum careat imaginatione, ut dictum est. Dato etiam quod posset abstrahere species intelligibiles a rebus materialibus, non tamen abstraheret, quia non indigeret eis, cum habeat species intelligibiles connaturales.",
+     "fr": "2° On ne peut aller d’un extrême à l’autre que par le milieu. Or l’être de la forme existant dans l’imagination est sans matière, mais elle n’est pas affranchie des conditions matérielles; elle forme le milieu entre l’être de la forme qui est dans la matière, et l’être de la forme qui est dans l’entendement dégagée par l’abstraction de la matière et des conditions matérielles. Si grande donc que soit l’énergie de leur intelligence, les anges ne pourroient amener les formes matérielles à l’être intelligible, sans les amener d’abord à l’être des formes imaginaires; mais cela leur est impossible, puisqu’ils n’ont pas l’imagination, comme nous l’avons vu. Et quand ils auroient le pouvoir de saisir les choses matérielles pour en abstraire des espèces intelligibles, ils ne le feroient pas; car ils n’ont pas besoin d’aller chercher les images représentatives dans les corps, puisqu’ils les possèdent dans leur nature."
+    },
+    {
+     "la": "Ad tertium dicendum quod cognitio Angeli indifferenter se habet ad distans et propinquum secundum locum. Non tamen propter hoc motus eius localis est frustra, non enim movetur localiter ad cognitionem accipiendam, sed ad operandum aliquid in loco.",
+     "fr": "3° Il est vrai que la connoissance des anges se rapporte aussi bien aux choses éloignées qu’aux choses présentes; mais il ne s’ensuit pas que leur mouvement soit inutile. Pourquoi donc se transportent-ils d’un lieu dans un autre? Pour acquérir des connoissances? Non, mais pour agir là où ils n’étoient pas auparavant."
+    }
+   ],
+   "pages": {
+    "fr": [
+     497,
+     501
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 55 a. 3",
+   "titre": {
+    "la": "Utrum superiores Angeli intelligant per species magis universales quam inferiores",
+    "fr": "Les anges supérieurs connoissent-ils par des espèces plus générales que les anges inférieurs."
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod superiores Angeli non intelligant per species magis universales quam inferiores. Universale enim esse videtur quod a particularibus abstrahitur. Sed Angeli non intelligunt per species a rebus abstractas. Ergo non potest dici quod species intellectus angelici sint magis vel minus universales.",
+     "fr": "Il paroît que les anges supérieurs ne connoissent pas par des espèces plus générales que les anges inférieurs. 1° Le général est abstrait des choses particulières. Or les anges ne connoissent point par des espèces abstraites des choses : donc on ne peut dire que leurs espèces intelligibles sont plus ou moins générales."
+    },
+    {
+     "la": "Praeterea, quod cognoscitur in speciali, perfectius cognoscitur quam quod cognoscitur in universali, quia cognoscere aliquid in universali est quodammodo medium inter potentiam et actum. Si ergo Angeli superiores cognoscunt per formas magis universales quam inferiores, sequitur quod Angeli superiores habeant scientiam magis imperfectam quam inferiores. Quod est inconveniens.",
+     "fr": "2° Ce qui est connu en particulier est plus parfaitement connu que ce qui l’est en général; car la connoissance en général est comme un moyen terme entre la puissance et l’acte. Si donc les anges supérieurs connoissoient par des espèces plus générales que celles qui produisent la connoissance dans les anges inférieurs, il s’ensuivroit que la science des premiers est moins parfaite que la science des derniers, ce qui ne peut s’admettre."
+    },
+    {
+     "la": "Praeterea, idem non potest esse propria ratio multorum. Sed si Angelus superior cognoscat per unam formam universalem diversa, quae inferior Angelus cognoscit per plures formas speciales, sequitur quod Angelus superior utitur una forma universali ad cognoscendum diversa. Ergo non poterit habere propriam cognitionem de utroque. Quod videtur inconveniens.",
+     "fr": "3° La même chose ne peut être la similitude propre de plusieurs. Or si l’ange supérieur connoissoit, par une seule forme générale, des choses différentes que l’ange inférieur connoît par plusieurs formes particulières, il n’emploieroit qu’une seule forme générale pour connoître des choses diverses. Donc il ne pourroit les connoître toutes d’une manière propre, spéciale : conséquence qui doit être rejetée."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Dionysius, XII cap. Angel. Hier., quod superiores Angeli participant scientiam magis in universali quam inferiores. Et in libro de causis dicitur quod Angeli superiores habent formas magis universales.",
+    "fr": "Mais on lit dans saint Denis, Cœlest. Hierarchia, XII : « La science des anges supérieurs est plus générale que celle des anges inférieurs; » et dans le Livre des Causes, X : « Les anges supérieurs ont des formes intelligibles plus générales. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod ex hoc sunt in rebus aliqua superiora, quod sunt uni primo, quod est Deus, propinquiora et similiora. In Deo autem tota plenitudo intellectualis cognitionis continetur in uno, scilicet in essentia divina, per quam Deus omnia cognoscit. Quae quidem intelligibilis plenitudo in intellectibus creatis inferiori modo et minus simpliciter invenitur. Unde oportet quod ea quae Deus cognoscit per unum, inferiores intellectus cognoscant per multa, et tanto amplius per plura, quanto amplius intellectus inferior fuerit. Sic igitur quanto Angelus fuerit superior, tanto per pauciores species universitatem intelligibilium apprehendere poterit. Et ideo oportet quod eius formae sint universaliores, quasi ad plura se extendentes unaquaeque earum. Et de hoc exemplum aliqualiter in nobis perspici potest. Sunt enim quidam, qui veritatem intelligibilem capere non possunt, nisi eis particulatim per singula explicetur, et hoc quidem ex debilitate intellectus eorum contingit. Alii vero, qui sunt fortioris intellectus, ex paucis multa capere possunt.",
+    "fr": "Il faut dire ceci : il y a des êtres supérieurs parce qu’ils sont plus près de l’unité suprême. Dieu a la plénitude de la connoissance dans une seule chose, savoir dans son essence infinie, par laquelle il connoît tout. Cette plénitude intellectuelle a moins de perfection, moins de simplicité, moins d’unité dans les créatures. Ce donc que Dieu connoît par une seule chose, les intelligences inférieures le connoissent par plusieurs, par un nombre d’autant plus grand qu’elles sont plus inférieures. Plus donc un ange est supérieur, plus il peut connoître par un petit nombre d’espèces l’universalité des choses; il faut donc que ses formes intelligibles soient plus générales, il faut qu’elles embrassent un plus grand nombre d’objets. La loi que nous venons de constater s’observe dans l’homme. Il y en a qui ne peuvent saisir la vérité que lorsqu’elle leur est expliquée minutieusement, en détail, cela vient de la foiblesse de leur esprit; mais il en est d’autres qui, ayant plus d’énergie dans l’intelligence, saisissent un grand nombre de choses par un seul aperçu."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod accidit universali ut a singularibus abstrahatur, inquantum intellectus illud cognoscens a rebus cognitionem accipit. Si vero sit aliquis intellectus a rebus cognitionem non accipiens, universale ab eo cognitum non erit abstractum a rebus, sed quodammodo ante res praeexistens, vel secundum ordinem causae, sicut universales rerum rationes sunt in verbo Dei; vel saltem ordine naturae, sicut universales rerum rationes sunt in intellectu angelico.",
+     "fr": "Je réponds aux arguments : 1° Le général est abstrait des choses particulières, quand l’intelligence reçoit la connoissance de ces choses. Au contraire, lorsque l’intelligence ne reçoit pas la connoissance des choses particulières, le général n’en est point abstrait; mais il les précède à certain égard, soit selon l’ordre des causes, comme les types universels dans le Verbe de Dieu, soit au moins selon l’ordre des essences, comme les espèces universelles dans l’intelligence angélique."
+    },
+    {
+     "la": "Ad secundum dicendum quod cognoscere aliquid in universali, dicitur dupliciter. Uno modo, ex parte rei cognitae, ut scilicet cognoscatur solum universalis natura rei. Et sic cognoscere aliquid in universali est imperfectius, imperfecte enim cognosceret hominem, qui cognosceret de eo solum quod est animal. Alio modo, ex parte medii cognoscendi. Et sic perfectius est cognoscere aliquid in universali, perfectior enim est intellectus qui per unum universale medium potest singula propria cognoscere, quam qui non potest.",
+     "fr": "2° On peut envisager la connoissance en général sous une double face : du côté de l’objet, comme n’embrassant que l’essence universelle des choses; puis du côté du moyen, comme percevant à l’aide d’une seule espèce universelle plusieurs choses. Sous le premier rapport, la connoissance en général est imparfaite, car celui qui, par exemple, sait seulement que l’homme est un animal le connoît imparfaitement; sous le second point de vue, la connoissance en général est plus parfaite, car celui qui connoît en particulier plusieurs choses par un seul moyen les connoît plus parfaitement que celui qui ne peut les percevoir que par un grand nombre d’espèces."
+    },
+    {
+     "la": "Ad tertium dicendum quod idem non potest esse plurium propria ratio adaequata. Sed si sit excellens, potest idem accipi ut propria ratio et similitudo diversorum. Sicut in homine est universalis prudentia quantum ad omnes actus virtutum; et potest accipi ut propria ratio et similitudo particularis prudentiae quae est in leone ad actus magnanimitatis, et eius quae est in vulpe ad actus cautelae, et sic de aliis. Similiter essentia divina accipitur, propter sui excellentiam, ut propria ratio singulorum, quia est in ea unde sibi singula similentur secundum proprias rationes. Et eodem modo dicendum est de ratione universali quae est in mente Angeli, quod per eam, propter eius excellentiam, multa cognosci possunt propria cognitione.",
+     "fr": "3° La même chose ne peut être la similitude adéquate de plusieurs choses, cela est vrai; mais elle peut en être, par sa perfection, la similitude propre. Ainsi la prudence universelle qui règle dans l’homme les actes de vertu, peut être regardée comme le modèle de la prudence particulière qui dirige dans le lion les actes de courage, et dans le renard les actes de précaution. Ainsi l’essence divine est le type propre de toutes les choses, si bien que les êtres lui ressemblent par leur nature. Il faut en dire autant des espèces universelles que renferme l’intelligence angélique; elles peuvent donner, grace à leur perfection, la connoissance particulière d’une foule de choses."
+    }
+   ],
+   "pages": {
+    "fr": [
+     501,
+     504
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   494,
+   504
+  ]
+ },
+ "revision": 1
+}

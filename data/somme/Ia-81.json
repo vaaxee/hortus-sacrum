@@ -1,0 +1,183 @@
+{
+ "ref": "Iª q. 81",
+ "partie": "Ia",
+ "question": 81,
+ "titre": {
+  "la": "De sensualitate",
+  "fr": "De la sensualité."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de sensualitate. Circa quam quaeruntur tria. Primo, utrum sensualitas sit vis appetitiva tantum. Secundo, utrum dividatur sensualitas in irascibilem et concupiscibilem, sicut in diversas potentias. Tertio, utrum irascibilis et concupiscibilis obediant rationi.",
+  "fr": "Nous avons maintenant à traiter de la sensualité. Trois questions se présentent sur ce sujet : 1° La sensualité est-elle uniquement une puissance appétitive? 2° Doit-on diviser la sensualité en irascible ou concupiscible, de sorte que ce soient là deux puissances différentes? 3° La sensualité irascible et la sensualité concupiscible sont-elles soumises à la raison?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 81 a. 1",
+   "titre": {
+    "la": "Utrum sensualitas solum sit appetitiva",
+    "fr": "La sensualité est-elle uniquement appétitive?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod sensualitas non solum sit appetitiva, sed etiam cognitiva. Dicit enim Augustinus, XII de Trin., quod *sensualis animae motus, qui in corporis sensus intenditur, nobis pecoribusque communis est*. Sed corporis sensus sub vi cognitiva continentur. Ergo sensualitas est vis cognitiva.",
+     "fr": "Il paroît que la sensualité n’est pas seulement appétitive, mais qu’elle est encore intellective. 1° Saint Augustin dit, De Trin., XII, que « le mouvement sensuel de l’ame qui se confond avec les impressions des sens corporels, nous est commun avec les bêtes. » Or les sens corporels sont compris dans la puissance intellective. Donc la sensualité est elle-même une puissance intellective."
+    },
+    {
+     "la": "Praeterea, quae cadunt sub una divisione, videntur esse unius generis. Sed Augustinus, in XII de Trin., dividit sensualitatem contra rationem superiorem et inferiorem; quae ad cognitionem pertinent. Ergo sensualitas etiam est vis cognitiva.",
+     "fr": "2° Les choses qui constituent les membres d’une division doivent être du même genre. Or saint Augustin, dans le livre que nous venons de citer, établit une division où la sensualité est opposée à la raison supérieure et à la raison inférieure, lesquelles appartiennent évidemment à l’intelligence. La sensualité par conséquent est, elle aussi, une puissance intellective."
+    },
+    {
+     "la": "Praeterea, sensualitas in tentatione hominis tenet locum serpentis. Sed serpens in tentatione primorum parentum se habuit ut nuntians et proponens peccatum; quod est vis cognitivae. Ergo sensualitas est vis cognitiva.",
+     "fr": "3° La sensualité, dans la tentation de l’homme, tient la place du serpent. Or le serpent, dans la chute de nos premiers pères, s’offrit comme le révélateur du mal, ce qui en fait une puissance intellective. Donc la sensualité est également une puissance du même genre."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod sensualitas definitur esse *appetitus rerum ad corpus pertinentium*.",
+    "fr": "Mais nous opposons à cela la définition même de la sensualité; car « la sensualité est l’appétit des choses qui tiennent au corps. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod nomen sensualitatis sumptum videtur a sensuali motu, de quo Augustinus loquitur XII de Trin., sicut ab actu sumitur nomen potentiae, ut a visione visus. Motus autem sensualis est appetitus apprehensionem sensitivam consequens. Actus enim apprehensivae virtutis non ita proprie dicitur motus, sicut actio appetitus, nam operatio virtutis apprehensivae perficitur in hoc, quod res apprehensae sunt in apprehendente; operatio autem virtutis appetitivae perficitur in hoc, quod appetens inclinatur in rem appetibilem. Et ideo operatio apprehensivae virtutis assimilatur quieti, operatio autem virtutis appetitivae magis assimilatur motui. Unde per sensualem motum intelligitur operatio appetitivae virtutis. Et sic sensualitas est nomen appetitus sensitivi.",
+    "fr": "Ma réponse est d’abord que le nom même de sensualité semble avoir été pris, suivant la remarque de saint Augustin, des impressions des sens; ainsi il arrive que le nom de la puissance est emprunté à l’acte, le nom de vue, par exemple, à celui de vision. Or l’impression sensuelle est un appétit qui résulte de la perception des sens; car l’acte de la perception ne sauroit être appelé mouvement aussi bien que l’action même de l’appétit. L’opération, en effet, de la puissance de perception s’accomplit en ce que les choses perçues sont en quelque manière dans celui qui les perçoit; tandis que l’opération de la puissance appétitive consiste en ce que le sujet de l’appétit se trouve porté vers son objet. Voilà pourquoi l’opération de la puissance de perception est assimilée au repos, et l’opération de la puissance appétitive au mouvement. Donc par mouvement sensuel on entend l’opération de la puissance appétitive; et la sensualité est dès lors le nom même de l’appétit sensuel."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod per hoc quod dicit Augustinus quod sensualis animae motus intenditur in corporis sensus, non datur intelligi quod corporis sensus sub sensualitate comprehendantur, sed magis quod motus sensualitatis sit inclinatio quaedam ad sensus corporis, dum scilicet appetimus ea quae per corporis sensus apprehenduntur. Et sic corporis sensus pertinent ad sensualitatem quasi praeambuli.",
+     "fr": "Je réponds aux arguments : 1° Saint Augustin en disant que « le mouvement sensuel de l’ame se confond avec les impressions des sens corporels, » ne veut pas nous donner à entendre que les sens de notre corps soient soumis à la sensualité; mais bien que ce mouvement sensuel est une inclination qui porte l’ame vers les sens extérieurs, alors que nous désirons les choses perçues au moyen de nos organes. Les sens extérieurs appartiennent de la sorte à la sensualité, comme disposition préalable."
+    },
+    {
+     "la": "Ad secundum dicendum quod sensualitas dividitur contra rationem superiorem et inferiorem, inquantum communicant in actu motionis, vis enim cognitiva, ad quam pertinet ratio superior et inferior, est motiva, sicut et appetitiva, ad quam pertinet sensualitas.",
+     "fr": "2° La sensualité forme avec la raison supérieure et la raison inférieure une même division, dans ce sens qu’elle est comme elles une force d’impulsion; car la puissance intellective à laquelle appartiennent ces deux sortes de raison, est une force motrice ou d’impulsion, tout comme la puissance appétitive à laquelle appartient la sensualité."
+    },
+    {
+     "la": "Ad tertium dicendum quod serpens non solum ostendit et proposuit peccatum, sed etiam, inclinavit in effectum peccati. Et quantum ad hoc, sensualitas per serpentem significatur.",
+     "fr": "3° Le serpent ne se contenta pas de révéler et de proposer le péché, il poussa de plus à l’affection du péché; et c’est à cause de cela que la sensualité est représentée par le serpent."
+    }
+   ],
+   "pages": {
+    "fr": [
+     276,
+     277
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 81 a. 2",
+   "titre": {
+    "la": "Utrum appetitus sensitivus distinguatur in irascibilem et concupiscibilem, sicut in potentias diversas",
+    "fr": "L’appétit sensitif se divise-t-il en appétit irascible et appétit concupiscible, comme en deux puissances différentes?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod appetitus sensitivus non distinguatur in irascibilem et concupiscibilem, sicut in potentias diversas. Eadem enim potentia animae est unius contrarietatis, ut visus albi et nigri, ut dicitur in II de anima. Sed conveniens et nocivum sunt contraria. Cum ergo concupiscibilis respiciat conveniens, irascibilis vero nocivum, videtur quod eadem potentia animae sit irascibilis et concupiscibilis.",
+     "fr": "Il paroît que l’appétit sensitif ne se divise pas en appétit irascible et appétit concupiscible, comme en deux puissances différentes. 1° C’est la même puissance de l’ame, en effet, qui s’applique aux deux termes d’une opposition, comme la vue au blanc et au noir, ainsi que l’explique le Philosophe, De anima, II. Mais ce qui convient et ce qui nuit sont deux contraires. L’appétit concupiscible s’appliquant donc à ce qui convient, et l’appétit irascible à ce qui nuit, il semble que ces deux appétits ne constituent qu’une même puissance de l’ame."
+    },
+    {
+     "la": "Praeterea, appetitus sensitivus non est nisi convenientium secundum sensum. Sed conveniens secundum sensum est obiectum concupiscibilis. Ergo nullus appetitus sensitivus est a concupiscibili differens.",
+     "fr": "2° L’appétit sensitif ne s’applique qu’à ce qui convient selon les sens. Or ce qui convient selon les sens est l’objet de l’appétit concupiscible. Donc il n’est pas d’autre appétit sensitif que l’appétit concupiscible."
+    },
+    {
+     "la": "Praeterea, odium est in irascibili, dicit enim Hieronymus, super Matth., *possideamus in irascibili odium vitiorum*. Sed odium, cum contrarietur amori, est in concupiscibili. Ergo eadem vis est concupiscibilis et irascibilis.",
+     "fr": "3° La haine réside dans l’appétit irascible. Saint Jérôme, dans son commentaire sur saint Matthieu, nous exhorte à « garder la haine du vice dans la partie irascible de notre ame. » Or la haine étant l’opposé de l’amour se trouve par là même dans l’appétit concupiscible. Donc l’irascible et le concupiscible ne sont qu’une même puissance."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Gregorius Nyssenus et Damascenus ponunt duas vires, irascibilem et concupiscibilem, partes appetitus sensitivi.",
+    "fr": "Mais tout cela est contredit par saint Grégoire de Nysse et saint Jean Damascène qui posent également en principe que l’irascible et le concupiscible sont les deux puissances de l’appétit sensitif."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod appetitus sensitivus est una vis in genere, quae sensualitas dicitur; sed dividitur in duas potentias, quae sunt species appetitus sensitivi, scilicet in irascibilem et concupiscibilem. Ad cuius evidentiam, considerari oportet quod in rebus naturalibus corruptibilibus, non solum oportet esse inclinationem ad consequendum convenientia et refugiendum nociva; sed etiam ad resistendum corrumpentibus et contrariis, quae convenientibus impedimentum praebent et ingerunt nocumenta. Sicut ignis habet naturalem inclinationem non solum ut recedat ab inferiori loco, qui sibi non convenit, et tendat in locum superiorem sibi convenientem; sed etiam quod resistat corrumpentibus et impedientibus. Quia igitur appetitus sensitivus est inclinatio consequens apprehensionem sensitivam, sicut appetitus naturalis est inclinatio consequens formam naturalem; necesse est quod in parte sensitiva sint duae appetitivae potentiae. Una, per quam anima simpliciter inclinatur ad prosequendum ea quae sunt convenientia secundum sensum, et ad refugiendum nociva, et haec dicitur concupiscibilis. Alia vero, per quam animal resistit impugnantibus, quae convenientia impugnant et nocumenta inferunt, et haec vis vocatur irascibilis. Unde dicitur quod eius obiectum est arduum, quia scilicet tendit ad hoc quod superet contraria, et superemineat eis. Hae autem duae inclinationes non reducuntur in unum principium, quia interdum anima tristibus se ingerit, contra inclinationem concupiscibilis, ut secundum inclinationem irascibilis impugnet contraria. Unde etiam passiones irascibilis repugnare videntur passionibus concupiscibilis, nam concupiscentia accensa minuit iram, et ira accensa minuit concupiscentiam, ut in pluribus. Patet etiam ex hoc, quod irascibilis est quasi propugnatrix et defensatrix concupiscibilis, dum insurgit contra ea quae impediunt convenientia, quae concupiscibilis appetit, et ingerunt nociva, quae concupiscibilis refugit. Et propter hoc, omnes passiones irascibilis incipiunt a passionibus concupiscibilis, et in eas terminantur; sicut ira nascitur ex illata tristitia, et vindictam inferens, in laetitiam terminatur. Propter hoc etiam pugnae animalium sunt de concupiscibilibus, scilicet de cibis et venereis, ut dicitur in VIII de animalibus.",
+    "fr": "Ma réponse est que l’appétit sensitif forme un genre de puissance appelé sensualité, mais qu’il se divise en deux espèces de puissance qui sont l’irascible et la concupiscible.\n\nPour mettre cette proposition dans tout son jour, il faut considérer que dans les choses naturelles et corruptibles il est nécessaire d’admettre, non-seulement une inclination pour acquérir ce qui convient et repousser ce qui nuit, mais encore une résistance contre toutes les choses qui corrompent et détruisent, et qui font de la sorte obstacle à ce qui convient, en secondant l’action de ce qui nuit. Ainsi le feu tend naturellement, non-seulement à s’élever d’un lieu inférieur qui ne lui convient pas vers une région supérieure qui lui convient, mais encore à repousser tout ce qui peut le comprimer ou le détruire. Comme donc l’appétit sensitif est une inclination qui résulte de la perception sensitive, de même que l’appétit naturel est une inclination qui résulte de la forme naturelle, il faut nécessairement que dans la partie sensitive se trouvent deux sortes de puissances appétitives : l’une par laquelle l’homme est simplement incliné à poursuivre ce qui lui convient selon le sens et à fuir ce qui lui nuit, c’est la puissance appelée concupiscible; et l’autre par laquelle nous résistons aux choses contraires, aux choses qui repoussent loin de nous ce qui convient et nous attirent ce qui nuit, et c’est la puissance appelée irascible. De là vient que l’objet de celle-ci est regardé comme difficile et sublime; car elle doit pour l’atteindre triompher des choses contraires et s’élever au-dessus de tout. Or ces deux inclinations ne peuvent être ramenées à un même principe; car parfois l’ame se dévoue à des choses pénibles contre l’inclination concupiscible, afin de pouvoir combattre, suivant l’inspiration de l’irascible, les choses qui lui sont contraires. D’où il suit encore que les passions de la partie irascible semblent opposées à celles de la partie concupiscible, « puisque le feu de la concupiscence a souvent pour effet d’amoindrir la colère, et que le feu de la colère, amoindrit la concupiscence. » Il suit enfin de là que la puissance irascible est comme la défense et le boulevart de la puissance concupiscible, puisqu’elle s’élève contre les choses qui empêchent ce qui convient, objet de la puissance concupiscible, ou contre les choses qui favorisent ce qui nuit et répugne par conséquent à cette même puissance. Voilà pourquoi toutes les passions de la partie irascible commencent par les passions de la partie concupiscible, pour y retourner à la fin. Ainsi la colère naît d’une peine supportée et par là même du sentiment de la tristesse, puis elle revient à la joie par le fait et le sentiment de la vengeance. Voilà pourquoi les combats des animaux ont toujours pour objet les choses concupiscibles, la satisfaction d’un appétit grossier, ainsi qu’il est dit dans le livre huitième des Animaux, ou dans le chapitre premier de l’Histoire naturelle."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod vis concupiscibilis est et convenientis et inconvenientis. Sed irascibilis est ad resistendum inconvenienti quod impugnat.",
+     "fr": "Je réponds aux arguments : 1° La puissance concupiscible a pour objet ce qui convient et ce qui ne convient pas, tandis que la puissance irascible a pour objet de résister à toutes choses luttant contre la première."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut in apprehensivis virtutibus in parte sensitiva est aliqua vis aestimativa, scilicet quae est perceptiva eorum quae sensum non immutant, ut supra dictum est; ita etiam in appetitu sensitivo est aliqua vis appetens aliquid quod non est conveniens secundum delectationem sensus, sed secundum quod est utile animali ad suam defensionem. Et haec est vis irascibilis.",
+     "fr": "2° De même qu’il y a dans la partie sensitive de l’ame une certaine vertu d’appréciation qui est comme un reflet des puissances intellectives et par laquelle on perçoit, comme nous l’avons dit ailleurs, ce qui n’opère aucune modification dans les sens; de même il y a dans l’appétit sensitif une vertu qui s’applique à ce qui convient non-seulement d’après l’impression faite sur les sens, mais encore d’après l’instinct de conservation inhérente à tout être animé. Et telle est la puissance que nous appelons irascible."
+    },
+    {
+     "la": "Ad tertium dicendum quod odium simpliciter pertinet ad concupiscibilem; sed ratione impugnationis quae ex odio causatur, potest ad irascibilem pertinere.",
+     "fr": "3° La haine proprement dite tient à la puissance concupiscible; mais en tant que la haine est une force de résistance et d’attaque, elle peut appartenir à la puissance irascible."
+    }
+   ],
+   "pages": {
+    "fr": [
+     278,
+     281
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 81 a. 3",
+   "titre": {
+    "la": "Utrum irascibilis et concupiscibilis obediant rationi",
+    "fr": "La puissance irascible et la puissance concupiscible sont-elles soumises à la raison?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod irascibilis et concupiscibilis non obediant rationi. Irascibilis enim et concupiscibilis sunt partes sensualitatis. Sed sensualitas non obedit rationi, unde per serpentem significatur, ut dicit Augustinus, XII de Trin. Ergo irascibilis et concupiscibilis non obediunt rationi.",
+     "fr": "Il paroît que la puissance irascible et la puissance concupiscible ne sont pas soumises à la raison. 1° Ces deux puissances, en effet, appartiennent à la sensualité. Or, la sensualité n’obéit pas à la raison; et c’est pour cela qu’elle est comparée au serpent, suivant la remarque de saint Augustin. Donc la puissance irascible et la puissance concupiscible ne sont pas soumises à la raison."
+    },
+    {
+     "la": "Praeterea, quod obedit alicui, non repugnat ei. Sed irascibilis et concupiscibilis repugnant rationi; secundum illud apostoli, ad Rom. VII, *video aliam legem in membris meis, repugnantem legi mentis meae*. Ergo irascibilis et concupiscibilis non obediunt rationi.",
+     "fr": "2° Ce qui obéit à une puissance ne résiste pas à cette puissance. Or, la partie irascible et la concupiscible résistent à la raison, suivant cette parole de l’Apôtre, Rom., VII, 23 : « Je vois dans mes membres une autre loi qui résiste à la loi de mon ame. » Donc la partie irascible et la concupiscible ne sont pas soumises à la raison."
+    },
+    {
+     "la": "Praeterea, sicut rationali parte animae inferior est vis appetitiva, ita etiam et vis sensitiva. Sed sensitiva pars animae non obedit rationi, non enim audimus nec videmus quando volumus. Ergo similiter neque vires sensitivi appetitus, scilicet irascibilis et concupiscibilis, obediunt rationi.",
+     "fr": "3° La puissance sensitive est, aussi bien que la force appétitive, inférieure à la partie raisonnable de l’ame. Or la partie sensitive n’obéit pas à la raison; car nous n’entendons pas, nous ne voyons pas, quand nous voulons. Donc les puissances de la partie sensitive, à savoir l’irascible et la concupiscible, n’obéissent pas à la raison."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Damascenus dicit, quod *obediens et persuasibile rationi dividitur in concupiscentiam et iram*.",
+    "fr": "Mais c’est le contraire qu’il faut dire avec saint Jean Damascène. Voici comment s’exprime ce docteur, De fide orth., II, 12 : « La partie de l’ame qui obéit à la raison et peut s’inspirer de ses conseils, se divise en concupiscence et colère. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod irascibilis et concupiscibilis obediunt superiori parti, in qua est intellectus sive ratio et voluntas, dupliciter, uno modo quidem, quantum ad rationem; alio vero modo, quantum ad voluntatem. Rationi quidem obediunt quantum ad ipsos suos actus. Cuius ratio est, quia appetitus sensitivus in aliis quidem animalibus natus est moveri ab aestimativa virtute; sicut ovis aestimans lupum inimicum, timet. Loco autem aestimativae virtutis est in homine, sicut supra dictum est, vis cogitativa; quae dicitur a quibusdam ratio particularis, eo quod est collativa intentionum individualium. Unde ab ea natus est moveri in homine appetitus sensitivus. Ipsa autem ratio particularis nata est moveri et dirigi secundum rationem universalem, unde in syllogisticis ex universalibus propositionibus concluduntur conclusiones singulares. Et ideo patet quod ratio universalis imperat appetitui sensitivo, qui distinguitur per concupiscibilem et irascibilem, et hic appetitus ei obedit. Et quia deducere universalia principia in conclusiones singulares, non est opus simplicis intellectus, sed rationis; ideo irascibilis et concupiscibilis magis dicuntur obedire rationi, quam intellectui. Hoc etiam quilibet experiri potest in seipso, applicando enim aliquas universales considerationes, mitigatur ira aut timor aut aliquid huiusmodi, vel etiam instigatur. Voluntati etiam subiacet appetitus sensitivus, quantum ad executionem, quae fit per vim motivam. In aliis enim animalibus statim ad appetitum concupiscibilis et irascibilis sequitur motus sicut ovis, timens lupum statim fugit, quia non est in eis aliquis superior appetitus qui repugnet. Sed homo non statim movetur secundum appetitum irascibilis et concupiscibilis; sed expectatur imperium voluntatis, quod est appetitus superior. In omnibus enim potentiis motivis ordinatis, secundum movens non movet nisi virtute primi moventis, unde appetitus inferior non sufficit movere, nisi appetitus superior consentiat. Et hoc est quod philosophus dicit, in III de anima, quod *appetitus superior movet appetitum inferiorem, sicut sphaera superior inferiorem*. Hoc ergo modo irascibilis et concupiscibilis rationi subduntur.",
+    "fr": "Ma réponse est que la partie irascible et la partie concupiscible de l’ame obéissent à la partie supérieure dans laquelle se trouve l’intellect, c’est-à-dire la raison et la volonté; et cela par conséquent de deux manières : d’abord en ce qui concerne la raison, et ensuite en ce qui concerne la volonté. Elles obéissent à la raison par rapport à leurs actes mêmes. Et cela s’explique parce que l’appétit sensitif dans les animaux privés de raison doit être mû par la puissance appréciative; comme, par exemple, la brebis sentant que le loup est son ennemi, tremble à son approche. Mais à la place de cette appréciation purement instinctive, se trouve dans l’homme, comme nous l’avons déjà dit, une puissance intellective appelée par quelques-uns raison particulière, parce qu’elle est comme la source de chaque intention individuelle, et c’est par elle que l’appétit sensitif doit naturellement être mû dans l’homme. Or cette même raison particulière doit à son tour être mue et dirigée par la raison universelle; et voilà pourquoi dans l’argumentation on va des propositions universelles aux conclusions particulières. D’où il résulte évidemment que la raison universelle commande à l’appétit sensitif dans sa double puissance irascible et concupiscible, et que cet appétit lui reste soumis. En outre, comme déduire des principes universels certaines conclusions particulières n’est pas simplement l’œuvre de l’intellect, comme c’est là l’œuvre de la raison, nous disons que les puissances irascible et concupiscible obéissent à la raison, et non précisément à l’intellect. Le fait de cette soumission est prouvé par l’expérience personnelle : certaines considérations universelles servent en effet souvent à calmer la colère, à dissiper la crainte et autres sentiments de même nature, ou servent également à les exciter. L’appétit sensitif est encore soumis à la volonté par rapport à l’impulsion qui conduit aux actes. Dans les animaux privés de raison, aussitôt que l’appétit irascible ou concupiscible est excité, le mouvement se produit; ainsi la brebis craignant le loup fuit immédiatement, par la raison qu’il n’y a pas dans les animaux d’appétit supérieur qui résiste à celui-là. L’homme, au contraire, n’est pas immédiatement mû par l’appétit irascible ou concupiscible, il faut auparavant l’ordre de la volonté qui est l’appétit supérieur; car dans toutes les puissances motrices bien ordonnées le second moteur n’imprime le mouvement que sous l’impulsion du premier moteur. L’appétit inférieur ne suffit donc pas à déterminer le mouvement, à moins que l’appétit supérieur n’y consente. Et voilà ce que le Philosophe, De anima, III, explique en ces termes : « L’appétit supérieur meut l’appétit inférieur comme la sphère supérieure meut la sphère inférieure. » C’est ainsi que l’appétit irascible et l’appétit concupiscible sont soumis à la raison."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod sensualitas significatur per serpentem, quantum ad id quod est proprium sibi ex parte sensitivae partis. Irascibilis autem et concupiscibilis magis nominant sensitivum appetitum ex parte actus, ad quem inducuntur ex ratione, ut dictum est.",
+     "fr": "Je réponds aux arguments : 1° La sensualité est représentée par le serpent en ce qui lui est le plus propre, en ce qui tient à la partie sensitive; mais les dénominations d’irascible et de concupiscible s’appliquent à l’appétit sensitif en tant surtout qu’il agit, ce à quoi il est déterminé par la raison, ainsi que nous venons de l’expliquer."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut philosophus dicit in I politicorum, *est quidem in animali contemplari et despoticum principatum, et politicum, anima quidem enim corpori dominatur despotico principatu; intellectus autem appetitui, politico et regali*. Dicitur enim despoticus principatus, quo aliquis principatur servis, qui non habent facultatem in aliquo resistendi imperio praecipientis, quia nihil sui habent. Principatus autem politicus et regalis dicitur, quo aliquis principatur liberis, qui, etsi subdantur regimini praesidentis, tamen habent aliquid proprium, ex quo possunt reniti praecipientis imperio. Sic igitur anima dicitur dominari corpori despotico principatu, quia corporis membra in nullo resistere possunt imperio animae, sed statim ad appetitum animae movetur manus et pes, et quodlibet membrum quod natum est moveri voluntario motu. Intellectus autem, seu ratio, dicitur principari irascibili et concupiscibili politico principatu, quia appetitus sensibilis habet aliquid proprium, unde potest reniti imperio rationis. Natus est enim moveri appetitus sensitivus, non solum ab aestimativa in aliis animalibus, et cogitativa in homine, quam dirigit universalis ratio; sed etiam ab imaginativa et sensu. Unde experimur irascibilem vel concupiscibilem rationi repugnare, per hoc quod sentimus vel imaginamur aliquod delectabile quod ratio vetat, vel triste quod ratio praecipit. Et sic per hoc quod irascibilis et concupiscibilis in aliquo rationi repugnant, non excluditur quin ei obediant.",
+     "fr": "2° D’après le principe posé par Aristote, Politic., I, 3, « on peut voir dans l’animal le gouvernement despotique et le gouvernement politique. » L’ame, en effet, exerce sur le corps une puissance despotique; mais l’intellect commande à l’appétit avec une autorité purement politique et royale. On appelle gouvernement despotique celui que l’homme exerce sur des esclaves qui n’ont aucun pouvoir de résister à la tyrannie, par la raison qu’ils ne possèdent rien en propre. On appelle gouvernement politique et royal celui qu’on exerce sur des hommes libres, lesquels, quoique soumis à l’autorité d’un chef, possèdent néanmoins quelque chose en propre sur quoi ils peuvent baser une résistance aux ordres du chef. Ainsi l’ame règne sur le corps en vertu d’un pouvoir despotique, car les membres du corps ne peuvent aucunement résister aux ordres de l’ame; la main, le pied ou tout autre membre capable d’être mû par la volonté, obéissent au moindre mouvement de l’ame. L’intellect ou la raison n’exerce au contraire sur l’appétit irascible et concupiscible qu’un pouvoir politique; car l’appétit sensitif possède quelque chose en propre, en vertu de quoi il peut résister aux ordres de la raison. L’appétit sensitif, en effet, peut être excité, non-seulement par l’appréciation instinctive dans les animaux, par la puissance intellective soumise à la raison universelle, dans l’homme, mais encore par la puissance imaginative et par le sens. De là vient que nous sentons en nous une résistance de la partie irascible et concupiscible contre la raison; car nous sentons ou imaginons une chose agréable que la raison nous défend, ou bien une chose pénible que la raison nous commande. Mais cette résistance de la partie irascible et concupiscible envers la raison n’empêche pas qu’elle lui soit soumise."
+    },
+    {
+     "la": "Ad tertium dicendum quod sensus exteriores indigent ad suos actus exterioribus sensibilibus, quibus immutentur, quorum praesentia non est in potestate rationis. Sed vires interiores, tam appetitivae quam apprehensivae, non indigent exterioribus rebus. Et ideo subduntur imperio rationis, quae potest non solum instigare vel mitigare affectus appetitivae virtutis, sed etiam formare imaginativae virtutis phantasmata.",
+     "fr": "3° Les sens extérieurs ont besoin pour leurs actes de choses extérieures et sensibles par lesquelles ils soient modifiés et dont la présence ne dépend pas de la raison. Mais les puissances intérieures, soit appétitives, soit perceptives, n’ont pas besoin des objets extérieurs; et voilà pourquoi elles sont soumises à l’empire de la raison, laquelle peut non-seulement exciter ou calmer les mouvements de la puissance appétitive, mais encore former les images de la puissance imaginative."
+    }
+   ],
+   "pages": {
+    "fr": [
+     281,
+     285
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome troisième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique03thom",
+   "controle": "https://archive.org/details/sommetheologique0003thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   275,
+   285
+  ]
+ },
+ "revision": 1
+}

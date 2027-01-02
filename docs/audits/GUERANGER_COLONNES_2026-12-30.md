@@ -1,7 +1,8 @@
 # Guéranger : latin et français mêlés ligne à ligne (30 décembre 2026)
 
-Branche `claude/gueranger-colonnes-melees`. **Première tranche : tomes I à XI et XV, et saint Alban au t. XII.** Les tomes XII à XIV suivent dans
-une seconde PR.
+Branche `claude/gueranger-colonnes-melees` : tomes I à XI et XV, et saint Alban au t. XII. Branche `claude/gueranger-tomes-12-14`
+(2 janvier 2027) : tomes XII à XIV, et les neuf pages du tome XV qui restaient. Toutes les
+lectures **signalées** des quinze tomes sont faites ; voir « Ce qui n'a pas été relu ».
 
 ## Le défaut
 *L'Année liturgique* imprime les textes de l'Eglise sur deux colonnes, latin et français. La lecture automatique de certains tomes a lu
@@ -37,13 +38,24 @@ en entier sur l'image (lecture 4 du même fichier), puis chaque correction propo
 corrections de mots, de ponctuation ou de titres, et 30 suites d'alinéas remises dans l'ordre du livre, dans 40 lectures. Une correction que le
 second lecteur refusait n'a pas été faite. Les notes de bas de page restées dans le texte du tome XV y sont laissées, à leur place.
 
+## Tomes XII à XIV (2 janvier 2027)
+49 lectures, 810 pages, lues en entier sur l'image (lecture 5 du même fichier) ; chaque correction est contrôlée sur l'image par un second lecteur,
+qui en a refusé deux.
+
+- 356 suites d'alinéas récrites d'après le livre (colonnes mêlées, latin d'abord), 1 693 corrections de mots, 205 notes sorties du texte.
+- Notes de bas de page de 28 lectures : 283 pages recopiées par deux lecteurs séparés ; six écarts, tranchés sur l'image.
+- Contrôle par la machine : chaque mot comparé à une lecture automatique neuve. Aucun passage perdu, aucun mot sans trace dans le livre.
+- T. XV, neuf pages (image du scan n231, 240, 259, 265, 283, 338, 341-343) : lues en entier, conformes.
+- Appels de note restés dans ces textes : ôtés, comme dans les autres tomes.
+
 ## Ce qui n'a pas été relu
 - Un lecteur peut laisser passer une faute : il reste sans doute quelques coquilles de lecture automatique, bien moins qu'avant.
-- **T. XV** : neuf pages du scan (page du livre = n − 15) n'ont été vues qu'en bas de page au premier passage, et aucune trace ne dit
-  qu'elles ont été lues en entier depuis : n231, 240, 259, 265, 283, 338, 341-343. À lire avec les tomes XII à XIV.
-  Contrôle au hasard : six pages par le relecteur (aucun mot faux, deux notes absentes, reprises), six autres ensuite (p. 217, 250, 327, 364,
-  443, 482 : aucun mot faux).
+- Environ 80 lectures des tomes XII à XIV n'étaient **pas signalées** par le compte ; elles n'ont eu que la relecture du 26 décembre
+  (`RELECTURE_GUERANGER_2026-12-26.md`). Il y reste des bouts de colonnes mêlées et des mots abîmés (vus : saint Laurent au t. XIII, saint Louis
+  au t. XIV). À relire sur l'image.
+- T. XIV, p. 270 : le bord de la page est caché par la reliure ; les mots perdus sont marqués […] (`A_FOURNIR.md`).
 - Quelques points mis pour des virgules peuvent rester, là où les deux lectures automatiques s'accordaient.
+- Jours collés à la veille : séparés le 2 janvier 2027 (`GUERANGER_JOURS_2027-01-02.md`).
 
 ## Coquilles imprimées, gardées telles quelles (choix)
 - T. III et IV : « cemplex », « alaciter ».
@@ -53,6 +65,8 @@ second lecteur refusait n'a pas été faite. Les notes de bas de page restées d
 - T. IX : « Contorbéry », « tenant la place Christ », « aujourdh'ui ».
 - T. X : « petioso », « imcommensurable », « syriennne », « un seule Dieu », « faiblssee ».
 - T. XI : « cujut », « solicito », « ce tempe-là », « catulolorum leonum », « blicanus Jejuno », « lui dît » ; points finals absents.
+- T. XII à XIV, **à soumettre** : « posséde », « vètement », « lorqu'en » (XII) ; « Commé Salomon », « l'eternelle Sagesse »,
+  « Seignenr », « confeecrat », « gestentibus », « cœii » (XIII) ; « ramenes », « mensen », « Lovi », « résultals », « toulez » (XIV).
 - T. XV : « obervasti », « anplexus », « veneratioa neet », « allégrese », « effors », « relliquias », « judica sua », « pemières », « Dédicaec »,
   « Apotolorum », « chuchottaient », « duqeul », « Josaphatum », « Clément, and his basilica », « Jésus Christ », « hic pauper et medicus » (p. 350 ;
   « modicus » p. 351).
@@ -64,7 +78,8 @@ Le fichier portait déjà le mot juste ; il n'a pas été remplacé par la faute
 
 ## Coquilles imprimées, mises en forme
 Espace ou lettre manifestement déplacée : « hon nêtes », « pro noncé », « d emon », « sut l'autel » (sur), « sois gnéri » (guéri), « Qu'ilsse lève »,
-« les tempétes », « otez » (ôtez).
+« les tempétes », « otez » (ôtez), « la prie r » (XIII) ; t. XII, p. 251-252, deux fins de ligne interverties par l'imprimeur : « son épouse l'an /
+que-là stérile, lorqu'en jus- / mil deux cent » rendu par « son épouse jusque-là stérile, lorqu'en l'an mil deux cent ».
 
 ## Lettres usées ou tachées, rendues d'après leur trace
 « Dimanche », « qu'on », « elle ne suit point », « HONOREZ de votre bien le Seigneur », « substitué » (XI, pp. 101, 103, 227, 320) ;
@@ -73,16 +88,16 @@ Espace ou lettre manifestement déplacée : « hon nêtes », « pro noncé », 
 « est huic : », « deprecamur : », « d'affliction », « in cœlis est : », « Je vous le dis » (XI), et au t. XV : « trépas », « à ce point »,
 « regarde », « travail », « aujourd'hui », « purifie », « simpliciter », « l'enfer », « SEIGNEUR », « membres. », « éclatante », « litori »,
 « défenseur », « solennellement », « céleste », « Tantôt », « jouir », « la famille surtout », « Où en serions-nous », « l'Epoux. »,
-« saint Epiphane », « firent voir », « l'année 1739 », « la vanité. Enseignez », « décembre. Léon XIII ».
+« vivendi rationem » (XIII), « redevable à » (XII), « saint Epiphane », « firent voir », « l'année 1739 », « la vanité. Enseignez », « décembre. Léon XIII ».
 
 ## Manques et doublons du scan
 - T. XI, p. 232-233 : absentes ; une oraison s'arrête au milieu d'un mot, en latin et en français (`A_FOURNIR.md`).
 - T. XI, p. 130-131 : numérisées deux fois ; la répétition est ôtée.
 
 ## Empêcher le retour
-`app/src/lib/gueranger-colonnes.test.ts` compte, dans chaque alinéa des tomes relus, les changements de langue rapprochés. Avant : 125 alinéas
-signalés ; après : 9, tous connus et nommés dans l'essai (quatre leçons latines d'une seule langue, cinq alinéas français qui citent du latin). Il
-vérifie aussi trois passages mot pour mot. Il ne voit pas un mélange court ou isolé.
+`app/src/lib/gueranger-colonnes.test.ts` compte, dans chaque alinéa des quinze tomes, les changements de langue rapprochés. Avant : 125 alinéas
+signalés aux tomes I à XI et XV ; après, pour les quinze tomes : 10, tous connus et nommés dans l'essai (quatre leçons latines d'une seule langue, six alinéas français qui citent du latin). Il
+vérifie aussi cinq passages mot pour mot. Il ne voit pas un mélange court ou isolé.
 
 ## Les 68 lectures
 | Tome | Lecture | Pages du livre | Changements |

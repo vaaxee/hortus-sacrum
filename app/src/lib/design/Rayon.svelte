@@ -90,7 +90,7 @@
 	.rayon.grand {
 		--largeur: 14.75rem;
 	}
-	.rayon.unique {
+	.rayon.grand.unique {
 		justify-content: center;
 	}
 	li {

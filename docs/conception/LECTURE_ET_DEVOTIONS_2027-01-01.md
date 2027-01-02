@@ -21,6 +21,26 @@ Ce qui a changé exprès : le compte « n / N » a quitté la page (il reste sur
 
 Rien d'autre n'est retiré : mêmes liens, mêmes cases, mêmes coches en base, même suffixe de date.
 
+## Dévotions (`/devotions`)
+
+1. **En ce moment** : les trois dévotions au plus proche jour, en grandes arches.
+2. **Un rayon par mois**, pour ce mois-ci et les deux suivants. Une dévotion inscrite pour deux années n'y est qu'une fois.
+3. **Toutes les dévotions**, derrière une ligne : chacune avec sa règle, son prochain jour et, commencée, son compte ; une recherche.
+4. **Pages explicatives**, puis **Passées, masquées et corbeille**, derrière une ligne, sans changement.
+5. **Mon jardin**, l'examen particulier, rejoindre une neuvaine, Mes défunts, le carnet de grâces ; puis ajouter une dévotion et
+   reprendre le plan de l'année.
+6. **Les œuvres de cette page**.
+
+Sous une arche : le prochain jour, et « 2 sur 9 » dès que la série est commencée. Une série ouverte que l'on n'a pas commencée est
+dite « à commencer si vous voulez », dans la liste seulement. Une série interrompue garde son compte, suivi de « à recommencer si
+vous voulez », sous son arche et dans la liste ; les jours sans coche ne se disent que sur sa fiche, avec « Recommencer aujourd'hui ».
+
+Le premier vendredi et le premier samedi du mois sont toujours dans les arches, avec leur prochaine date, tant que leur série court.
+Les titres perdent leurs abréviations (« S. Joseph » → « saint Joseph ») ; les données et la fiche gardent les leurs. La roue a
+quitté cette page : on y va par la pensée du jour, et par l'appui long sur Lecture.
+
+`lib/galerie-devotions.ts` range et nomme ; `etat()` et les règles du plan ne changent pas.
+
 ## Les rayons
 
 `lib/design/Rayon.svelte` : des arches à double filet, que l'on fait glisser au téléphone et qui passent à la ligne dès 700 px.

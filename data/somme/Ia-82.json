@@ -1,0 +1,281 @@
+{
+ "ref": "Iª q. 82",
+ "partie": "Ia",
+ "question": 82,
+ "titre": {
+  "la": "De voluntate",
+  "fr": "De la volonté."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de voluntate. Circa quam quaeruntur quinque. Primo, utrum voluntas aliquid ex necessitate appetat. Secundo, utrum omnia ex necessitate appetat. Tertio, utrum sit eminentior potentia quam intellectus. Quarto, utrum voluntas moveat intellectum. Quinto, utrum voluntas distinguatur per irascibilem et concupiscibilem.",
+  "fr": "Nous avons maintenant à traiter de la volonté, touchant laquelle cinq questions se présentent : 1° La volonté subit-elle dans quelqu’un de ses actes le joug de la nécessité? 2° Est-elle nécessitée dans tous ses actes? 3° Est-elle une puissance plus élevée que l’intellect? 4° La volonté agit-elle sur l’intellect? 5° La volonté doit-elle être distinguée en irascible et concupiscible."
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 82 a. 1",
+   "titre": {
+    "la": "Utrum voluntas aliquid ex necessitate appetat",
+    "fr": "La volonté désire-t-elle quelque chose par nécessité?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod voluntas nihil ex necessitate appetat. Dicit enim Augustinus, in V de Civ. Dei, quod si aliquid est necessarium, non est voluntarium. Sed omne quod voluntas appetit, est voluntarium. Ergo nihil quod voluntas appetit, est necessario desideratum.",
+     "fr": "Il paroît que la volonté ne désire rien par nécessité. 1° Saint Augustin, De Civitat. Dei, V, 10, dit : « Une chose nécessaire ne sauroit être volontaire. » Or tout ce que la volonté désire est sans doute volontaire. Donc rien de ce que la volonté désire n’est désiré par nécessité."
+    },
+    {
+     "la": "Praeterea, potestates rationales, secundum philosophum, se habent ad opposita. Sed voluntas est potestas rationalis, quia, ut dicitur in III de anima, voluntas in ratione est. Ergo voluntas se habet ad opposita. Ad nihil ergo de necessitate determinatur.",
+     "fr": "2° Les puissances rationnelles, dit Aristote, Metaph., IX, « se rapportent à des objets opposés. » Or la volonté est une puissance rationnelle, puisque le même philosophe, De anima, III, dit que « la volonté est dans la raison. » Donc la volonté se rapporte à des choses opposées; donc elle n’est déterminée à rien par nécessité."
+    },
+    {
+     "la": "Praeterea, secundum voluntatem sumus domini nostrorum actuum. Sed eius quod ex necessitate est, non sumus domini. Ergo actus voluntatis non potest de necessitate esse.",
+     "fr": "3° C’est par la volonté que nous sommes maîtres de nos actions. Or nous ne sommes pas maîtres de ce qui se fait par nécessité. Donc un acte de la volonté ne peut pas être soumis à la nécessité."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, in XIII de Trin., quod *beatitudinem omnes una voluntate appetunt*. Si autem non esset necessarium sed contingens, deficeret ad minus in paucioribus. Ergo voluntas ex necessitate aliquid vult.",
+    "fr": "Mais saint Augustin établit le contraire, De Trin., XII; il dit « que tous les hommes désirent le bonheur d’une volonté uniforme. » Or si ce désir étoit contingent, et non nécessaire, il y auroit quelques hommes qui ne l’éprouveroient pas. Donc la volonté désire quelque chose par nécessité."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necessitas dicitur multipliciter. Necesse est enim quod non potest non esse. Quod quidem convenit alicui, uno modo ex principio intrinseco, sive materiali, sicut cum dicimus quod omne compositum ex contrariis necesse est corrumpi; sive formali, sicut cum dicimus quod necesse est triangulum habere tres angulos aequales duobus rectis. Et haec est necessitas naturalis et absoluta. Alio modo convenit alicui quod non possit non esse, ex aliquo extrinseco, vel fine vel agente. Fine quidem, sicut cum aliquis non potest sine hoc consequi, aut bene consequi finem aliquem, ut cibus dicitur necessarius ad vitam, et equus ad iter. Et haec vocatur necessitas finis; quae interdum etiam utilitas dicitur. Ex agente autem hoc alicui convenit, sicut cum aliquis cogitur ab aliquo agente, ita quod non possit contrarium agere. Et haec vocatur necessitas coactionis. Haec igitur coactionis necessitas omnino repugnat voluntati. Nam hoc dicimus esse violentum, quod est contra inclinationem rei. Ipse autem motus voluntatis est inclinatio quaedam in aliquid. Et ideo sicut dicitur aliquid naturale quia est secundum inclinationem naturae, ita dicitur aliquid voluntarium quia est secundum inclinationem voluntatis. Sicut ergo impossibile est quod aliquid simul sit violentum et naturale; ita impossibile est quod aliquid simpliciter sit coactum sive violentum, et voluntarium. Necessitas autem finis non repugnat voluntati, quando ad finem non potest perveniri nisi uno modo, sicut ex voluntate transeundi mare, fit necessitas in voluntate ut velit navem. Similiter etiam nec necessitas naturalis repugnat voluntati. Quinimmo necesse est quod, sicut intellectus ex necessitate inhaeret primis principiis, ita voluntas ex necessitate inhaereat ultimo fini, qui est beatitudo, finis enim se habet in operativis sicut principium in speculativis, ut dicitur in II Physic. Oportet enim quod illud quod naturaliter alicui convenit et immobiliter, sit fundamentum et principium omnium aliorum, quia natura rei est primum in unoquoque, et omnis motus procedit ab aliquo immobili.",
+    "fr": "Il faut dire d’abord qu’il existe plusieurs sortes de nécessité : une chose est nécessaire quand elle ne peut pas ne pas être; nécessité qui peut venir d’abord d’un principe intrinsèque, ou bien matériel, comme quand nous disons que toute chose composée d’éléments contraires est nécessairement sujette à la corruption, ou bien formel, comme quand nous disons qu’un triangle est nécessairement formé de trois angles égaux à deux droits; et cette nécessité est naturelle ou absolue. La nécessité subie par un être qui ne peut pas ne pas être, peut venir en second lieu d’un principe extrinsèque, que ce soit la fin ou l’agent de cet être : la fin, si cet être, par exemple, ne peut pas sans cela atteindre à sa fin, ou du moins y atteindre d’une manière convenable; c’est dans ce sens qu’on dit que la nourriture est nécessaire à la vie, un cheval nécessaire pour voyager; et c’est ce qu’on appelle nécessité de la fin, et parfois aussi utilité. Le principe extrinsèque de la nécessité peut aussi être un agent, ainsi quand un homme est poussé à une action par une force étrangère, de manière à ne pouvoir pas agir autrement; et telle est la nécessité de coaction. Or, c’est cette nécessité de coaction qui répugne absolument à la volonté, car nous appelons violent ce qui est contraire à l’inclination d’une chose; et le mouvement de la volonté est une sorte d’inclination vers un objet. De même qu’on appelle naturel ce qui est conforme à l’inclination de la nature, de même on appelle volontaire ce qui est seulement conforme à l’inclination de la volonté. Mais comme il est impossible qu’une chose soit à la fois violente et naturelle, il est également impossible qu’une chose soit le simple résultat de la coaction, c’est-à-dire une chose violente, et en même temps volontaire. La nécessité de la fin, au contraire, ne répugne pas à la volonté, quand la fin ne peut être obtenue que d’une seule manière; ainsi de la volonté de traverser la mer résulte la nécessité de vouloir un vaisseau. La nécessité naturelle ne répugne pas non plus à la volonté; bien plus, comme il y a nécessité pour l’intellect d’adhérer aux premiers principes, il y a aussi nécessité pour la volonté de s’attacher à sa dernière fin qui n’est autre que le bonheur; car « la fin est par rapport aux œuvres ce que les principes sont par rapport à la théorie, » ainsi que le dit Aristote, Physic., II. Il faut, en effet, que ce qui convient à une chose d’une manière naturelle et immobile, soit le fondement et le principe de tout le reste, parce que la nature de la chose est ce que l’on conçoit avant tout dans chaque être, et de plus parce que tout mouvement procède d’une chose immobile."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod verbum Augustini est intelligendum de necessario necessitate coactionis. Necessitas autem naturalis non aufert libertatem voluntatis, ut ipsemet in eodem libro dicit.",
+     "fr": "Je réponds aux arguments : 1° La parole de saint Augustin doit être entendue de la nécessité de coaction; car la nécessité naturelle ne détruit pas la liberté de la volonté, comme ce même docteur le dit dans le même livre."
+    },
+    {
+     "la": "Ad secundum dicendum quod voluntas secundum quod aliquid naturaliter vult, magis respondet intellectui naturalium principiorum, quam rationi, quae ad opposita se habet. Unde secundum hoc, magis est intellectualis quam rationalis potestas.",
+     "fr": "2° La volonté par laquelle quelqu’un veut naturellement une chose tient beaucoup plus à l’intelligence des premiers principes qu’à la raison elle-même, laquelle se rapporte, en effet, aux choses opposées. Et d’après cela il faut dire que c’est là une puissance plus intellectuelle que rationnelle."
+    },
+    {
+     "la": "Ad tertium dicendum quod sumus domini nostrorum actuum secundum quod possumus hoc vel illud eligere. Electio autem non est de fine, sed de his quae sunt ad finem, ut dicitur in III Ethic. Unde appetitus ultimi finis non est de his quorum domini sumus.",
+     "fr": "3° Nous sommes les maîtres de nos actions, en tant que nous pouvons choisir une chose ou une autre. Or, le choix ne peut s’appliquer à la fin, et ne s’applique qu’aux moyens qui conduisent à la fin, suivant ce que dit le Philosophe, Ethic., III. Le désir de la fin dernière n’est donc pas une des choses dont nous soyons les maîtres."
+    }
+   ],
+   "pages": {
+    "fr": [
+     285,
+     288
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 82 a. 2",
+   "titre": {
+    "la": "Utrum voluntas ex necessitate omnia velit quaecumque vult",
+    "fr": "La volonté est-elle soumise à la nécessité dans tout ce qu’elle veut?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod voluntas ex necessitate omnia velit quaecumque vult. Dicit enim Dionysius, IV de Div. Nom., quod malum est praeter voluntatem. Ex necessitate ergo voluntas tendit in bonum sibi propositum.",
+     "fr": "Il paroît que la volonté obéit à la nécessité dans tout ce qu’elle veut. 1° Saint Denis, De div. Nom., IV, dit que « le mal est en dehors de la volonté. » Donc c’est par nécessité que la volonté tend au bien qui lui est proposé."
+    },
+    {
+     "la": "Praeterea, obiectum voluntatis comparatur ad ipsam sicut movens ad mobile. Sed motus mobilis necessario consequitur ex movente. Ergo videtur quod obiectum voluntatis ex necessitate moveat ipsam.",
+     "fr": "2° L’objet de la volonté est par rapport à elle comme le moteur par rapport au mobile. Or, le mouvement du mobile résulte nécessairement du moteur. Donc l’objet de la volonté la meut nécessairement."
+    },
+    {
+     "la": "Praeterea, sicut apprehensum secundum sensum est obiectum appetitus sensitivi, ita apprehensum secundum intellectum est obiectum intellectivi appetitus, qui dicitur voluntas. Sed apprehensum secundum sensum ex necessitate movet appetitum sensitivum, dicit enim Augustinus, super Gen. ad Litt., quod animalia moventur visis. Ergo videtur quod apprehensum secundum intellectum ex necessitate moveat voluntatem.",
+     "fr": "3° De même qu’une chose perçue par le sens est l’objet de l’appétit sensitif, de même une chose perçue par l’intellect est l’objet de l’appétit intellectif appelé volonté. Or, l’objet perçu par le sens meut nécessairement l’appétit sensitif; « les animaux sont mûs par les objets qu’ils voient, » dit saint Augustin, Sup. Gen. ad lit. Donc l’objet perçu par l’intellect meut aussi nécessairement la volonté."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, quod *voluntas est qua peccatur et recte vivitur*, et sic se habet ad opposita. Non ergo ex necessitate vult quaecumque vult.",
+    "fr": "Mais saint Augustin lui-même établit formellement le contraire en s’exprimant de la sorte : « La volonté est ce par quoi l’on pèche et ce par quoi l’on vit bien. » La volonté se rapporte par conséquent à des choses opposées; ce n’est donc pas nécessairement qu’elle veut tout ce qu’elle veut."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod voluntas non ex necessitate vult quaecumque vult. Ad cuius evidentiam, considerandum est quod sicut intellectus naturaliter et ex necessitate inhaeret primis principiis, ita voluntas ultimo fini, ut iam dictum est. Sunt autem quaedam intelligibilia quae non habent necessariam connexionem ad prima principia; sicut contingentes propositiones, ad quarum remotionem non sequitur remotio primorum principiorum. Et talibus non ex necessitate assentit intellectus. Quaedam autem propositiones sunt necessariae, quae habent connexionem necessariam cum primis principiis; sicut conclusiones demonstrabiles, ad quarum remotionem sequitur remotio primorum principiorum. Et his intellectus ex necessitate assentit, cognita connexione necessaria conclusionum ad principia per demonstrationis deductionem, non autem ex necessitate assentit antequam huiusmodi necessitatem connexionis per demonstrationem cognoscat. Similiter etiam est ex parte voluntatis. Sunt enim quaedam particularia bona, quae non habent necessariam connexionem ad beatitudinem, quia sine his potest aliquis esse beatus, et huiusmodi voluntas non de necessitate inhaeret. Sunt autem quaedam habentia necessariam connexionem ad beatitudinem, quibus scilicet homo Deo inhaeret, in quo solo vera beatitudo consistit. Sed tamen antequam per certitudinem divinae visionis necessitas huiusmodi connexionis demonstretur, voluntas non ex necessitate Deo inhaeret, nec his quae Dei sunt. Sed voluntas videntis Deum per essentiam, de necessitate inhaeret Deo, sicut nunc ex necessitate volumus esse beati. Patet ergo quod voluntas non ex necessitate vult quaecumque vult.",
+    "fr": "Ma réponse est que la volonté ne veut pas nécessairement tout ce qu’elle veut. Pour rendre cette proposition évidente, observons d’abord que comme l’intellect adhère naturellement et nécessairement aux premiers principes, la volonté s’attache de même à sa dernière fin, ainsi que nous l’avons expliqué. Mais il est des choses intelligibles qui n’ont pas une connexion nécessaire avec les premiers principes, comme, par exemple, les propositions contingentes, dont la négation n’implique pas la négation des premiers principes, et auxquelles, par conséquent, l’intellect ne donne pas un assentiment nécessaire. Il est, au contraire, des propositions nécessairement admises, et ce sont celles qui ont une connexion nécessaire avec les premiers principes, comme, par exemple, les conclusions susceptibles d’être démontrées et qu’on ne sauroit nier sans que les premiers principes soient niés en même temps par voie de conséquence; et l’intellect adhère nécessairement à ces propositions du moment où leur connexion nécessaire avec les premiers principes lui a été démontrée; car il n’y adhère pas nécessairement tant qu’il n’a pas vu avec évidence la nécessité de cette connexion. Or il en est de même en ce qui regarde la volonté. Il est certains biens particuliers, en effet, qui n’ont pas une connexion nécessaire avec le bonheur, et sans lesquels un homme peut être heureux; la volonté ne s’attache pas nécessairement à ces sortes de biens. Il est, au contraire, des biens qui ont une connexion nécessaire avec le bonheur, et ce sont ceux qui rattachent l’homme à Dieu, en qui seul consiste le bonheur véritable. Et cependant, avant que la céleste vision ait mis en évidence pour nous la nécessité de cette connexion, la volonté ne s’attache pas à Dieu nécessairement, ni aux choses qui sont de Dieu. Mais la volonté de celui qui voit Dieu dans son essence s’attache nécessairement à Dieu, comme dans ce monde nous voulons nécessairement le bonheur. Il résulte évidemment de tout cela que la volonté ne veut pas nécessairement tout ce qu’elle veut."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod voluntas in nihil potest tendere nisi sub ratione boni. Sed quia bonum est multiplex, propter hoc non ex necessitate determinatur ad unum.",
+     "fr": "Je réponds aux arguments : 1° La volonté ne peut se porter vers aucun objet qui ne soit conçu comme un bien. Or comme le bien est multiple, la volonté n’est pas nécessairement déterminée pour un bien ou pour un autre."
+    },
+    {
+     "la": "Ad secundum dicendum quod movens tunc ex necessitate causat motum in mobili, quando potestas moventis excedit mobile, ita quod tota eius possibilitas moventi subdatur. Cum autem possibilitas voluntatis sit respectu boni universalis et perfecti, non subiicitur eius possibilitas tota alicui particulari bono. Et ideo non ex necessitate movetur ab illo.",
+     "fr": "2° Le moteur imprime nécessairement le mouvement à l’objet mobile quand le pouvoir du moteur dépasse le mobile de telle sorte que toute la possibilité d’être de ce dernier soit soumise au premier. Or comme la possibilité de la volonté s’élève jusqu’aux biens universels et parfaits, elle ne peut être soumise tout entière à un bien particulier; et par conséquent elle n’est pas nécessairement mue par lui."
+    },
+    {
+     "la": "Ad tertium dicendum quod vis sensitiva non est vis collativa diversorum, sicut ratio, sed simpliciter aliquid unum apprehendit. Et ideo secundum illud unum determinate movet appetitum sensitivum. Sed ratio est collativa plurium, et ideo ex pluribus moveri potest appetitus intellectivus, scilicet voluntas, et non ex uno ex necessitate.",
+     "fr": "3° La puissance sensitive n’est pas une force qui agisse par comparaison sur différents objets, comme la raison, par exemple; elle s’attache simplement à une chose. Aussi est-ce en vertu de cette chose déterminée qu’elle meut l’appétit sensitif. Mais comme la raison a le pouvoir de comparer plusieurs objets, elle peut agir sous plusieurs rapports à la fois sur l’appétit intellectif, c’est-à-dire sur la volonté, et celle-ci n’est pas soumise nécessairement à un seul objet."
+    }
+   ],
+   "pages": {
+    "fr": [
+     288,
+     291
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 82 a. 3",
+   "titre": {
+    "la": "Utrum voluntas sit altior potentia quam intellectus",
+    "fr": "La volonté est-elle une puissance plus élevée que l’intellect?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod voluntas sit altior potentia quam intellectus. Bonum enim et finis est obiectum voluntatis. Sed finis est prima et altissima causarum. Ergo voluntas est prima et altissima potentiarum.",
+     "fr": "Il paroît que la volonté est une puissance plus élevée que l’intellect. 1° Le bien et la fin sont l’objet de la volonté. Or la fin est la première et la plus élevée des causes. Donc la volonté est la première et la plus élevée des puissances."
+    },
+    {
+     "la": "Praeterea, res naturales inveniuntur procedere de imperfectis ad perfecta. Et hoc etiam in potentiis animae apparet, proceditur enim de sensu ad intellectum, qui est nobilior. Sed naturalis processus est de actu intellectus in actum voluntatis. Ergo voluntas est perfectior et nobilior potentia quam intellectus.",
+     "fr": "2° Les choses naturelles vont du moins parfait au plus parfait. Et c’est ce qu’on peut voir aussi dans les puissances de l’ame, dont les opérations vont du sens à l’intellect qui est évidemment plus noble. Or, la marche naturelle est que de l’acte de l’intelligence on passe à l’acte de la volonté. Donc la volonté est une puissance plus parfaite et plus noble que l’intellect."
+    },
+    {
+     "la": "Praeterea, habitus sunt proportionati potentiis, sicut perfectiones perfectibilibus. Sed habitus quo perficitur voluntas, scilicet caritas, est nobilior habitibus quibus perficitur intellectus, dicitur enim I ad Cor. XIII, *si noverim mysteria omnia, et si habuero omnem fidem, caritatem autem non habeam, nihil sum*. Ergo voluntas est altior potentia quam intellectus.",
+     "fr": "3° Les habitudes sont par rapport aux puissances comme les perfections par rapport aux objets perfectibles. Or l’habitude qui perfectionne la volonté, habitude qui n’est autre que la charité, est plus noble que toutes les habitudes qui perfectionnent l’intellect. Il est dit, en effet, Corinth., II, 13 : « Lors même que je connoîtrois tous les mystères et que j’aurois une foi complète, si je n’ai pas la charité, je ne suis rien. » Donc la volonté est une plus haute puissance que l’intellect."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus, in X Ethic., ponit altissimam potentiam animae esse intellectum.",
+    "fr": "Mais le Philosophe dit au contraire, Ethic., X, que « l’intellect est la plus haute puissance de l’ame. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod eminentia alicuius ad alterum potest attendi dupliciter, uno modo, simpliciter; alio modo, secundum quid. Consideratur autem aliquid tale simpliciter, prout est secundum seipsum tale, secundum quid autem, prout dicitur tale secundum respectum ad alterum. Si ergo intellectus et voluntas considerentur secundum se, sic intellectus eminentior invenitur. Et hoc apparet ex comparatione obiectorum ad invicem. Obiectum enim intellectus est simplicius et magis absolutum quam obiectum voluntatis, nam obiectum intellectus est ipsa ratio boni appetibilis; bonum autem appetibile, cuius ratio est in intellectu, est obiectum voluntatis. Quanto autem aliquid est simplicius et abstractius, tanto secundum se est nobilius et altius. Et ideo obiectum intellectus est altius quam obiectum voluntatis. Cum ergo propria ratio potentiae sit secundum ordinem ad obiectum, sequitur quod secundum se et simpliciter intellectus sit altior et nobilior voluntate. Secundum quid autem, et per comparationem ad alterum, voluntas invenitur interdum altior intellectu; ex eo scilicet quod obiectum voluntatis in altiori re invenitur quam obiectum intellectus. Sicut si dicerem auditum esse secundum quid nobiliorem visu, inquantum res aliqua cuius est sonus, nobilior est aliqua re cuius est color, quamvis color sit nobilior et simplicior sono. Ut enim supra dictum est, actio intellectus consistit in hoc quod ratio rei intellectae est in intelligente; actus vero voluntatis perficitur in hoc quod voluntas inclinatur ad ipsam rem prout in se est. Et ideo philosophus dicit, in VI Metaphys., quod bonum et malum, quae sunt obiecta voluntatis, sunt in rebus; verum et falsum, quae sunt obiecta intellectus, sunt in mente. Quando igitur res in qua est bonum, est nobilior ipsa anima, in qua est ratio intellecta; per comparationem ad talem rem, voluntas est altior intellectu. Quando vero res in qua est bonum, est infra animam; tunc etiam per comparationem ad talem rem, intellectus est altior voluntate. Unde melior est amor Dei quam cognitio, e contrario autem melior est cognitio rerum corporalium quam amor. Simpliciter tamen intellectus est nobilior quam voluntas.",
+    "fr": "Disons en premier lieu que la supériorité d’une chose par rapport à une autre peut être considérée de deux manières : ou bien simplement et en soi, ou bien sous un rapport seulement. On dit qu’une chose est simplement telle, quand elle est telle, en effet, par elle-même; dans le second cas, elle est toujours considérée comparativement à une autre. Si l’on considère en eux-mêmes l’intellect et la volonté, le premier est plus noble. Notre proposition devient évidente si l’on met en présence l’objet de l’intellect et celui de la volonté : le premier, en effet, est plus simple et plus absolu que le second; car l’objet de l’intellect, c’est la notion même du bien que l’on désire, et c’est ce bien, dont la notion est dans l’intellect, qui est l’objet de la volonté. Or, plus une chose est simple et abstraite ou absolue, plus elle est noble et élevée par elle-même. Voilà pourquoi l’objet de l’intellect est plus noble que l’objet de la volonté. Et comme la nature d’une puissance est en rapport avec son objet, il s’ensuit que l’intellect en lui-même est plus noble et plus élevé que la volonté. Mais sous certains rapports et par comparaison avec une autre chose, il se trouve parfois que la volonté est plus noble que l’intellect; quand, par exemple, l’objet de la volonté est placé dans une plus haute sphère que celui de l’intellect. C’est comme si l’on disoit qne l’ouïe est parfois plus noble que la vue; ce qui arrive quand la chose qui produit le son est plus noble que celle qui présente la couleur, quoique la couleur soit plus noble et plus simple que le son. Comme nous l’avons en effet observé plus haut, l’action de l’intellect consiste en ce que la notion de la chose comprise se trouve dans l’être intelligent, tandis que l’action de la volonté consiste en ce que la volonté se porte vers la chose comprise telle qu’elle est en elle-même. Et voilà pourquoi le Philosophe, Metaph., VI, dit que « le bien et le mal, » objets de la volonté, « sont dans les choses; » que « le vrai et le faux, » objets de l’intellect, « sont dans l’esprit. » Quand donc la chose où se trouve le bien est plus noble que l’ame elle-même où se trouve la pure notion de l’objet, la volonté est dite sous ce rapport plus noble que l’intellect. Mais quand la chose où se trouve le bien est inférieure à l’ame, l’intellect reste, même sous ce rapport, supérieur à la volonté. C’est pour cela que l’amour de Dieu vaut mieux que sa connnoissance, tandis qu’au contraire à l’égard des choses matérielles, la connoissance vaut mieux que l’amour. L’intellect est donc simplement et en lui-même plus noble que la volonté."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ratio causae accipitur secundum comparationem unius ad alterum, et in tali comparatione ratio boni principalior invenitur, sed verum dicitur magis absolute, et ipsius boni rationem significat. Unde et bonum quoddam verum est. Sed rursus et ipsum verum est quoddam bonum; secundum quod intellectus res quaedam est, et verum finis ipsius. Et inter alios fines iste finis est excellentior; sicut intellectus inter alias potentias.",
+     "fr": "Je réponds aux arguments : 1° L’idée de cause se tire de la comparaison d’une chose avec une autre, et dans une telle comparaison, c’est toujours l’idée de bien qui est la première. Mais le vrai se prend d’une manière plus absolue, il exprime la raison même du bien; d’où il suit que le bien n’est au fond que le vrai même. Réciproquement le vrai est toujours un bien, dans ce sens que l’intellect est une chose réelle, et que le vrai est sa fin. Or, parmi toutes les fins celle-là est la plus éminente, comme l’intellect est la plus éminente de toutes les puissances."
+    },
+    {
+     "la": "Ad secundum dicendum quod illud quod est prius generatione et tempore, est imperfectius, quia in uno et eodem potentia tempore praecedit actum, et imperfectio perfectionem. Sed illud quod est prius simpliciter et secundum naturae ordinem, est perfectius, sic enim actus est prior potentia. Et hoc modo intellectus est prior voluntate, sicut motivum mobili, et activum passivo, bonum enim intellectum movet voluntatem.",
+     "fr": "2° La première chose dans l’ordre de la génération et du temps est la moins parfaite, parce que dans un seul et même sujet la puissance est toujours antérieure à l’acte, et l’imperfection antérieure à la perfection; mais la chose qui est la première simplement et selon l’ordre de la nature est la plus parfaite; dans ce sens l’acte passe avant la puissance. Ainsi compris l’intellect est antérieur à la volonté, comme le moteur au mobile, l’actif au passif; car c’est le bien intellectif qui meut la volonté."
+    },
+    {
+     "la": "Ad tertium dicendum quod illa ratio procedit de voluntate secundum comparationem ad id quod supra animam est. Virtus enim caritatis est qua Deum amamus.",
+     "fr": "3° La perfection dont il est parlé dans cette objection procède de la volonté en tant qu’elle est en rapport avec quelque chose de supérieur à l’ame; car c’est par la vertu de charité que nous aimons Dieu."
+    }
+   ],
+   "pages": {
+    "fr": [
+     291,
+     294
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 82 a. 4",
+   "titre": {
+    "la": "Utrum voluntas moveat intellectum",
+    "fr": "La volonté meut-elle l’intellect?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod voluntas non moveat intellectum. Movens enim est nobilius et prius moto, quia movens est agens; agens autem est nobilius patiente, ut Augustinus dicit XII super Gen. ad Litt., et philosophus in III de anima. Sed intellectus est prior et nobilior voluntate, ut supra dictum est. Ergo voluntas non movet intellectum.",
+     "fr": "Il paroît que la volonté ne meut pas l’intellect. 1° Le moteur, en effet, est supérieur et antérieur à l’objet mû, par la raison que le moteur est un agent et que « l’agent est toujours plus noble que l’objet sur lequel il agit, » suivant la pensée de saint Augustin, Super Gen. ad litt., XII, et celle du Philosophe, De anima, III. Or, l’intellect est antérieur et supérieur à la volonté, comme nous l’avons dit. Donc la volonté ne meut pas l’intellect."
+    },
+    {
+     "la": "Praeterea, movens non movetur a moto, nisi forte per accidens. Sed intellectus movet voluntatem, quia appetibile apprehensum per intellectum est movens non motum; appetitus autem movens motum. Ergo intellectus non movetur a voluntate.",
+     "fr": "2° Le moteur n’est pas mû par l’objet mû lui-même, à moins que ce ne soit par accident. Or, l’intellect meut la volonté; car l’objet de l’appétit perçu par l’intelligence est un moteur non mû, et l’appétit un moteur mû. Donc l’intellect n’est pas mû par la volonté."
+    },
+    {
+     "la": "Praeterea, nihil velle possumus nisi sit intellectum. Si igitur ad intelligendum movet voluntas volendo intelligere, oportebit quod etiam illud velle praecedat aliud intelligere, et illud intelligere aliud velle, et sic in infinitum, quod est impossibile. Non ergo voluntas movet intellectum.",
+     "fr": "3° Nous ne pouvons rien vouloir que nous ne l’ayons perçu. Si donc la volonté nous pousse à percevoir ou comprendre, il faudra que cet acte de la volonté précède un autre acte de l’intelligence, et ce dernier acte de l’intelligence un autre acte de la volonté, et ainsi de suite à l’infini, ce qui est impossible. La volonté ne meut donc pas l’intellect."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Damascenus dicit, quod *in nobis est percipere quamcumque volumus artem, et non percipere*. In nobis autem est aliquid per voluntatem; percipimus autem artes per intellectum. Voluntas ergo movet intellectum.",
+    "fr": "Mais c’est le contraire qu’il faut dire, suivant saint Jean Damascène. « Nous avons le pouvoir, dit ce docteur, De fide orth., II, 26, d’apprendre ou de ne pas apprendre tel art que nous voulons. » Il y a donc en nous quelque chose qui vient de la volonté, quoique nous n’apprenions que par l’intellect. Donc la volonté meut l’intellect."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod aliquid dicitur movere dupliciter. Uno modo, per modum finis; sicut dicitur quod finis movet efficientem. Et hoc modo intellectus movet voluntatem, quia bonum intellectum est obiectum voluntatis, et movet ipsam ut finis. Alio modo dicitur aliquid movere per modum agentis; sicut alterans movet alteratum, et impellens movet impulsum. Et hoc modo voluntas movet intellectum, et omnes animae vires; ut Anselmus dicit in libro de similitudinibus. Cuius ratio est, quia in omnibus potentiis activis ordinatis, illa potentia quae respicit finem universalem, movet potentias quae respiciunt fines particulares. Et hoc apparet tam in naturalibus quam in politicis. Caelum enim, quod agit ad universalem conservationem generabilium et corruptibilium, movet omnia inferiora corpora, quorum unumquodque agit ad conservationem propriae speciei, vel etiam individui. Rex etiam, qui intendit bonum commune totius regni, movet per suum imperium singulos praepositos civitatum, qui singulis civitatibus curam regiminis impendunt. Obiectum autem voluntatis est bonum et finis in communi. Quaelibet autem potentia comparatur ad aliquod bonum proprium sibi conveniens; sicut visus ad perceptionem coloris, intellectus ad cognitionem veri. Et ideo voluntas per modum agentis movet omnes animae potentias ad suos actus, praeter vires naturales vegetativae partis, quae nostro arbitrio non subduntur.",
+    "fr": "On peut dire qu’une chose en meut une autre de deux manières : d’abord comme fin, ainsi quand on dit que la fin détermine l’action; et c’est de cette manière que l’intellect meut la volonté, parce que le bien perçu par l’intellect est l’objet de la volonté, et la meut comme fin. Une chose peut en second lieu en mouvoir une autre comme agent; c’est ainsi que l’être qui en altère un autre meut celui-ci, et que le moteur meut l’objet mis en mouvement; et c’est de cette manière que la volonté meut l’intellect et toutes les autres puissances de l’ame, comme le dit saint Anselme dans son Traité des Similitudes. La raison de cela est que dans toutes les puissances actives bien ordonnées, celles qui se proposent une fin universelle donnent le mouvement à celles qui n’envisagent que des fins particulières. Et cela paroît clairement, tant dans la nature que dans la société. Le ciel, par exemple, dont l’action a pour fin ou pour objet l’universalité des êtres sujets à la naissance et à la mort, imprime le mouvement à tous les corps inférieurs dont chacun n’agit que pour la conservation d’une espèce ou même d’un individu. Ainsi encore, le roi dont le but doit toujours être le bien commun de tout son royaume, donne par son commandement l’impulsion aux chefs des différentes cités, lesquels ne donnent leurs soins qu’à la cité qui leur est confiée. Or, l’objet de la volonté, c’est le bien envisagé comme fin générale; tandis que chaque puissance se propose un bien particulier, celui qui convient à sa nature; comme la vue, par exemple, a pour objet la perception de la couleur, et l’intellect la connoissance de la vérité. La volonté est donc comme un agent qui pousse toutes les puissances de l’ame vers leurs actes propres, moins toutefois les forces naturelles de la partie végétative, car celles-là ne sont pas soumises à notre volonté."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod intellectus dupliciter considerari potest, uno modo, secundum quod intellectus est apprehensivus entis et veri universalis; alio modo, secundum quod est quaedam res, et particularis potentia habens determinatum actum. Et similiter voluntas dupliciter considerari potest, uno modo, secundum communitatem sui obiecti, prout scilicet est appetitiva boni communis; alio modo, secundum quod est quaedam determinata animae potentia habens determinatum actum. Si ergo comparentur intellectus et voluntas secundum rationem communitatis obiectorum utriusque, sic dictum est supra quod intellectus est simpliciter altior et nobilior voluntate. Si autem consideretur intellectus secundum communitatem sui obiecti, et voluntas secundum quod est quaedam determinata potentia, sic iterum intellectus est altior et prior voluntate, quia sub ratione entis et veri, quam apprehendit intellectus, continetur voluntas ipsa, et actus eius, et obiectum ipsius. Unde intellectus intelligit voluntatem, et actum eius, et obiectum ipsius, sicut et alia specialia intellecta, ut lapidem aut lignum, quae continentur sub communi ratione entis et veri. Si vero consideretur voluntas secundum communem rationem sui obiecti, quod est bonum, intellectus autem secundum quod est quaedam res et potentia specialis; sic sub communi ratione boni continetur, velut quoddam speciale, et intellectus ipse, et ipsum intelligere, et obiectum eius, quod est verum, quorum quodlibet est quoddam speciale bonum. Et secundum hoc voluntas est altior intellectu, et potest ipsum movere. Ex his ergo apparet ratio quare hae potentiae suis actibus invicem se includunt, quia intellectus intelligit voluntatem velle, et voluntas vult intellectum intelligere. Et simili ratione bonum continetur sub vero, inquantum est quoddam verum intellectum; et verum continetur sub bono, inquantum est quoddam bonum desideratum.",
+     "fr": "Je réponds aux arguments : 1° L’intellect peut être considéré sous un double rapport : d’abord en tant que l’intellect est capable de percevoir l’être et le vrai d’une manière universelle; puis en tant que l’intellect est une chose particulière, une puissance spéciale ayant un acte déterminé. La volonté peut également être considérée sous un double aspect : d’abord comme ayant un objet commun, en tant qu’elle désire le bien en général; puis comme étant une puissance spéciale de l’ame, et comme ayant ainsi un acte déterminé. Si donc on compare l’intellect et la volonté comme pouvant avoir des objets communs, c’est dans ce sens que l’intellect est simplement et en lui-même plus noble et plus élevé que la volonté. Si l’on considère, au contraire, l’intellect comme ayant un objet général, et la volonté comme étant une puissance particulière et déterminée, l’intellect est encore dans ce sens plus noble et plus élevé que la volonté, par la raison que dans l’idée d’être et de vrai perçue par l’intellect se trouvent compris en même temps la volonté elle-même, son acte et son objet. L’intellect, en effet, comprend la volonté, l’acte et l’objet de cette même volonté, comme toute autre chose particulière, la pierre, le bois, et tout ce qui est généralement compris sous le nom d’être et de vrai. Si au contraire la volonté est considérée comme ayant un objet commun ou général qui est le bien, et l’intellect comme étant une chose particulière, une puissance spéciale, l’intellect est ainsi compris sous le nom commun de bien, ainsi que tout être particulier; et non-seulement l’intellect lui-même, mais encore son acte et son objet, qui est le vrai; car chacune de ces choses est un bien particulier. Dans ce sens la volonté est supérieure à l’intellect et peut le mouvoir. On voit clairement par là comment ces puissances s’excluent réciproquement dans leurs actes; car l’intellect comprend que la volonté veut, et la volonté veut que l’intellect comprenne. On peut encore voir par ce qui précède comment le bien est renfermé dans le vrai, en tant que le bien est un vrai compris, et comment le vrai est renfermé dans le bien, en tant que le vrai est l’objet d’un désir légitime."
+    },
+    {
+     "la": "Ad secundum dicendum quod intellectus alio modo movet voluntatem, quam voluntas intellectum, ut iam dictum est.",
+     "fr": "2° L’intellect meut la volonté d’une autre manière que la volonté ne meut l’intellect, ainsi que nous l’avons déjà dit."
+    },
+    {
+     "la": "Ad tertium dicendum quod non oportet procedere in infinitum, sed statur in intellectu sicut in primo. Omnem enim voluntatis motum necesse est quod praecedat apprehensio, sed non omnem apprehensionem praecedit motus voluntatis; sed principium consiliandi et intelligendi est aliquod intellectivum principium altius intellectu nostro, quod est Deus, ut etiam Aristoteles dicit in VII Ethicae Eudemicae, et per hunc modum ostendit quod non est procedere in infinitum.",
+     "fr": "3° Il n’y a pas là une série de termes à l’infini; il faut s’arrêter à l’intellect comme formant le premier terme. Il est nécessaire, en effet, que tout mouvement de la volonté soit précédé d’une perception, mais il ne l’est pas que toute perception soit précédée d’un mouvement de la volonté. Toutefois le principe de tout acte intellectuel est quelque chose de supérieur à notre intellect, c’est-à-dire Dieu même, comme le Philosophe le reconnoît, Ethic., VII. Nous voyons par là que l’esprit n’est pas lancé dans une série sans limite."
+    }
+   ],
+   "pages": {
+    "fr": [
+     294,
+     297
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 82 a. 5",
+   "titre": {
+    "la": "Utrum irascibilis et concupiscibilis distingui debeant in appetitu superiori",
+    "fr": "La puissance irascible et la puissance concupiscible peuvent-elles être distinguées dans l’appétit supérieur?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod irascibilis et concupiscibilis distingui debeant in appetitu superiori, qui est voluntas. Vis enim concupiscibilis dicitur a concupiscendo; et irascibilis ab irascendo. Sed aliqua concupiscentia est quae non potest pertinere ad appetitum sensitivum, sed solum ad intellectivum, qui est voluntas; sicut concupiscentia sapientiae, de qua dicitur Sap. VI, *concupiscentia sapientiae perducit ad regnum perpetuum*. Est etiam quaedam ira quae non potest pertinere ad appetitum sensitivum, sed intellectivum tantum; sicut cum irascimur contra vitia. Unde et Hieronymus, super Matth., monet ut *odium vitiorum possideamus in irascibili*. Ergo irascibilis et concupiscibilis distingui debent in appetitu intellectivo, sicut et in sensitivo.",
+     "fr": "Il paroît qu’on doit distinguer dans l’appétit supérieur, c’est-à-dire dans la volonté, la puissance irascible et la puissance concupiscible. 1° Celle-ci prend son nom de la concupiscence, et l’autre de la colère. Or, il est une concupiscence qui n’appartient pas à l’appétit sensitif et qui ne dépend que de l’appétit intellectif ou de la volonté, comme, par exemple, la concupiscence ou désir de la sagesse; c’est de celle-là que parle le Livre de la Sagesse, VI, quand il dit : « Le désir de la sagesse conduit à une éternelle royauté. » Il est également une colère qui n’appartient pas à l’appétit sensitif; et c’est de celle-là que parle saint Jérôme quand il nous exhorte à « conserver la haine du vice dans la partie irascible de notre ame. » Donc il faut distinguer la puissance irascible et la puissance concupiscible dans l’appétit intellectif aussi bien que dans l’appétit sensitif."
+    },
+    {
+     "la": "Praeterea, secundum quod communiter dicitur, caritas est in concupiscibili, spes autem in irascibili. Non autem possunt esse in appetitu sensitivo, quia non sunt sensibilium obiectorum, sed intelligibilium. Ergo concupiscibilis et irascibilis sunt ponenda in parte intellectiva.",
+     "fr": "2° Suivant l’opinion commune, la charité est dans la puissance concupiscible, et l’espérance dans la puissance irascible. Or ces deux vertus ne peuvent pas être dans l’appétit sensitif, puisqu’elles ont pour objet, non des choses sensibles, mais des choses intelligibles. Donc le concupiscible et l’irascible se trouvent aussi dans la partie intellective de l’ame."
+    },
+    {
+     "la": "Praeterea, in libro de spiritu et anima dicitur quod has potentias (scilicet irascibilem et concupiscibilem, et rationalem) *habet anima antequam corpori misceatur*. Sed nulla potentia sensitivae partis est animae tantum, sed coniuncti, ut supra dictum est. Ergo irascibilis et concupiscibilis sunt in voluntate, quae est appetitus intellectivus.",
+     "fr": "3° Dans le livre De l’esprit et de l’ame, XIII, il est dit que « l’ame possède les puissances irascible, concupiscible et rationnelle avant même d’être unie au corps. » Mais aucune puissance de la partie sensitive n’appartient à l’ame seule; les puissances de cette nature appartiennent à l’être entier, comme nous l’avons expliqué ailleurs. Donc l’irascible et le concupiscible se trouvent dans la volonté qui est l’appétit intellectif."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Gregorius Nyssenus, dicit, quod irrationalis pars animae dividitur in desiderativum et irascitivum; et idem dicit Damascenus, in libro II. Et philosophus dicit, in III de anima quod *voluntas in ratione est, in irrationali autem parte animae concupiscentia et ira, vel desiderium et animus*.",
+    "fr": "Mais le contraire résulte de cette parole de saint Grégoire de Nysse : « Dans la partie irrationnelle de l’ame il faut distinguer la force du désir et celle de la colère. » Saint Jean Damascène et le Philosophe disent la même chose : l’un, lib. II; l’autre, De anima, III : « la volonté, suivant eux, est dans la partie raisonnnable de l’ame, et dans la partie non raisonnable se trouvent la concupiscence et la colère, c’est-à-dire le désir et le ressentiment. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod irascibilis et concupiscibilis non sunt partes intellectivi appetitus, qui dicitur voluntas. Quia, sicut supra dictum est, potentia quae ordinatur ad aliquod obiectum secundum communem rationem, non diversificatur per differentias speciales sub illa ratione communi contentas. Sicut quia visus respicit visibile secundum rationem colorati, non multiplicantur visivae potentiae secundum diversas species colorum, si autem esset aliqua potentia quae esset albi inquantum est album, et non inquantum est coloratum, diversificaretur a potentia quae esset nigri inquantum est nigrum. Appetitus autem sensitivus non respicit communem rationem boni, quia nec sensus apprehendit universale. Et ideo secundum diversas rationes particularium bonorum, diversificantur partes appetitus sensitivi, nam concupiscibilis respicit propriam rationem boni, inquantum est delectabile secundum sensum, et conveniens naturae; irascibilis autem respicit rationem boni, secundum quod est repulsivum et impugnativum eius quod infert nocumentum. Sed voluntas respicit bonum sub communi ratione boni. Et ideo non diversificantur in ipsa, quae est appetitus intellectivus, aliquae potentiae appetitivae, ut sit in appetitu intellectivo alia potentia irascibilis, et alia concupiscibilis, sicut etiam ex parte intellectus non multiplicantur vires apprehensivae, licet multiplicentur ex parte sensus.",
+    "fr": "Ma réponse est donc que l’irascible et le concupiscible ne forment pas deux parties de l’appétit intellectif que nous appelons volonté. Et cela pour la raison déjà donnée plus haut, que la puissance qui se propose un objet compris sous une idée générale ne doit pas être divisée à cause des différences spéciales que cette idée comprend. Ainsi la vue se proposant la chose visible sous l’idée générale de couleur, on ne sauroit distinguer autant de puissances visuelles qu’il y a de couleurs différentes. S’il y avoit une puissance qui n’eût pour objet que le blanc, en tant qu’il est tel, et non en tant qu’il est coloré, cette puissance différeroit de celle qui auroit pour objet le noir, en tant qu’il est noir. Or, l’appétit sensitif ne se propose pas le bien compris sous sa notion générale, parce que le sens ne s’élève pas à l’universel. Voilà pourquoi l’appétit sensitif se divise en autant de parties qu’il y a de notions particulières de bien. Ainsi l’appétit concupiscible se propose le bien en tant qu’il est agréable au sens et conforme à la nature; et l’irascible se propose le bien en tant que ce bien repousse et combat ce qui porte un dommage. Mais la volonté envisage le bien sous sa notion même de bien. D’où il suit qu’on ne sauroit distinguer en elle, c’est-à-dire dans l’appétit intellectif, différentes puissances appétitives, de telle sorte que l’on ait une puissance irascible et une puissance concupiscible dans l’appétit intellectif. On voit de même que l’on ne multiplie pas dans l’intellect les puissances de perception, quoiqu’elles soient réellement multiples dans les sens."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod amor, concupiscentia, et huiusmodi, dupliciter accipiuntur. Quandoque quidem secundum quod sunt quaedam passiones, cum quadam scilicet concitatione animi provenientes. Et sic communiter accipiuntur, et hoc modo sunt solum in appetitu sensitivo. Alio modo significant simplicem affectum, absque passione vel animi concitatione. Et sic sunt actus voluntatis. Et hoc etiam modo attribuuntur Angelis et Deo. Sed prout sic accipiuntur, non pertinent ad diversas potentias, sed ad unam tantum potentiam, quae dicitur voluntas.",
+     "fr": "Je réponds aux arguments : 1° Les mots amour, concupiscence, et autres du même genre peuvent être pris dans deux sens : d’abord comme exprimant des passions réelles qui impliquent une certaine excitation de l’ame; c’est le sens dans lequel on les prend ordinairement, et ces passions résident alors dans l’appétit sensitif. Ces mots, en second lieu, peuvent désigner une simple affection de l’ame sans passion et sans excitation; ce sont alors des actes de la volonté, et dans ce sens on peut les attribuer aux anges et à Dieu. Sous ce dernier rapport, on ne sauroit les attribuer à diverses puissances, ils sont tous les actes d’une seule puissance appelée volonté."
+    },
+    {
+     "la": "Ad secundum dicendum quod ipsa voluntas potest dici irascibilis, prout vult impugnare malum, non ex impetu passionis, sed ex iudicio rationis. Et eodem modo potest dici concupiscibilis, propter desiderium boni. Et sic in irascibili et concupiscibili sunt caritas et spes; idest in voluntate secundum quod habet ordinem ad huiusmodi actus. Sic etiam potest intelligi quod dicitur in libro de spiritu et anima, quod irascibilis et concupiscibilis sunt animae antequam uniatur corpori (ut tamen intelligatur ordo naturae, et non temporis), licet non sit necessarium verbis illius libri fidem adhibere.",
+     "fr": "2° La volonté elle-même peut être appelée irascible en tant qu’elle veut s’opposer au mal, non pour céder aux mouvements de la passion, mais pour obéir aux lumières de la raison. Et de cette manière on peut dire encore que la volonté est concupiscible, puisqu’elle a le désir du bien. Voilà comment la charité et l’espérance se trouvent dans l’irascible et le concupiscible, c’est-à-dire dans la volonté en tant qu’elle s’applique à des actes de ces différents genres. On pourroit comprendre de la même manière ce qui est dit dans le livre De l’esprit et de l’ame, à savoir que « l’irascible et le concupiscible se trouvent dans l’ame avant qu’elle soit unie au corps, » pourvu qu’on entende par là une antériorité de nature et non de temps; bien qu’il ne soit pas nécessaire d’ajouter une grande foi aux paroles de ce livre."
+    },
+    {
+     "la": "Unde patet solutio ad tertium.",
+     "fr": "De ce que nous venons de dire résulte clairement la réponse au troisième argument."
+    }
+   ],
+   "pages": {
+    "fr": [
+     298,
+     300
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome troisième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique03thom",
+   "controle": "https://archive.org/details/sommetheologique0003thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   285,
+   300
+  ]
+ },
+ "revision": 1
+}
