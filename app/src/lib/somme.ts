@@ -10,6 +10,15 @@ import { db } from './db.ts';
 export interface Bilingue {
 	la: string;
 	fr: string;
+	/** Là où le livre imprime autre chose que le latin : le mot imprimé reste, la note le dit (engine/somme/notes_latin.tsv). */
+	notes_latin?: NoteLatin[];
+}
+export interface NoteLatin {
+	/** Mots du livre, tels quels dans « fr ». */
+	livre: string;
+	/** Mots du latin, tels quels dans « la » (sans les astérisques de l'italique). */
+	latin: string;
+	sens: string;
 }
 export interface Article {
 	ref: string;
@@ -32,6 +41,8 @@ export interface Question {
 	ref: string;
 	partie: string;
 	question: number;
+	/** Prologue de saint Thomas en tête d'une partie (Iª-IIæ), sur sa première question. */
+	prologue_partie?: { titre: Bilingue; texte: Bilingue; page_fr: number };
 	titre: Bilingue;
 	prooemium: Bilingue;
 	articles: Article[];
@@ -41,6 +52,8 @@ export interface Question {
 export interface EntreeIndex {
 	ref: string;
 	fichier: string;
+	/** Absente : première partie. « Ia-IIae » : première partie de la seconde. */
+	partie?: string;
 	question: number;
 	article: number;
 }
@@ -75,6 +88,14 @@ export function articleDuJour(index: IndexSomme, marque: Marque | undefined, dat
 export function voisins(index: IndexSomme, ref: string): { avant?: EntreeIndex; apres?: EntreeIndex } {
 	const i = index.articles.findIndex((x) => x.ref === ref);
 	return i < 0 ? {} : { avant: index.articles[i - 1], apres: index.articles[i + 1] };
+}
+
+/** Numéro de question ou d'article en chiffres romains, comme dans le livre (« Question XXIII »). */
+export function romain(n: number): string {
+	const dizaines = ['', 'X', 'XX', 'XXX', 'XL', 'L', 'LX', 'LXX', 'LXXX', 'XC'];
+	const unites = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX'];
+	const centaines = Math.floor(n / 100);
+	return 'C'.repeat(centaines) + dizaines[Math.floor(n / 10) % 10] + unites[n % 10];
 }
 
 const caches = new Map<string, Promise<unknown>>();

@@ -1,20 +1,35 @@
 <script lang="ts">
+	import { direction } from '#lib/apparence.ts';
 	import { jourCourant } from '#lib/jour.svelte.ts';
+	import { jourDu, type Jour } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
-	import { lirePratiques, suitLeJardin } from '#lib/jardin.ts';
-	import Ornement from '#lib/design/Ornement.svelte';
+	import { lirePratiques } from '#lib/jardin.ts';
+	import Icone from '#lib/design/Icone.svelte';
+	import OeuvresDeLaPage from '#lib/design/OeuvresDeLaPage.svelte';
+	import Rayon, { type Piece } from '#lib/design/Rayon.svelte';
+	import { laissee, oeuvresDesRayons, rayons, sousTitre, titreCourt, type Ligne } from '#lib/galerie-devotions.ts';
+	import { chargerIllustrations, selonDirection, type DonneesIllustrations } from '#lib/illustrations.ts';
 	import { vivant } from '#lib/live.ts';
+	import { vivantSelon } from '#lib/vivant.svelte.ts';
 	import { etat, regleEnClair, type Etat } from '#lib/pratiques.ts';
+	import { motsDe, normaliser } from '#lib/recherche.ts';
 	import { importerPlan } from '#lib/seed.ts';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
 	import type { Programme } from '#lib/programme/types.ts';
+	import { lireTreves, treveDu } from '#lib/treve.ts';
 	import type { Fait, Pratique, Texte } from '#lib/types.ts';
 
+	/**
+	 * Dévotions en galerie (docs/conception/LECTURE_ET_DEVOTIONS_2027-01-01.md) : les trois plus proches, puis un rayon par mois ;
+	 * toutes les autres, avec leur règle, derrière une ligne. Une série laissée y est « à recommencer », sans reproche.
+	 */
 	// les roues symboliques ont leur page (/roue)
 	const pratiques = vivant(async () => (await lirePratiques()).filter((p) => p.type !== 'roue'), [] as Pratique[]);
 	const faits = vivant(() => db.faits.toArray(), [] as Fait[]);
 	const aujourdhui = $derived(jourCourant.date);
 
+	/** Jours de maladie ou de voyage : jamais dits manqués. */
+	const treves = lireTreves();
 	const parPratique = $derived.by(() => {
 		const m = new Map<string, Set<string>>();
 		for (const f of $faits) m.set(f.pratiqueId, (m.get(f.pratiqueId) ?? new Set()).add(f.date));
@@ -23,30 +38,57 @@
 	const lignes = $derived(
 		$pratiques
 			.filter((p) => !p.supprimeLe && p.active)
-			.map((p) => ({ p, e: etat(p, aujourdhui, parPratique.get(p.id) ?? new Set()) }))
+			.map((p) => ({ p, e: etat(p, aujourdhui, parPratique.get(p.id) ?? new Set(), (d) => !!treveDu(d, treves)) }))
 			.sort((a, b) => (a.e.prochaine?.date ?? '9').localeCompare(b.e.prochaine?.date ?? '9'))
 	);
-	// En cours ; ce mois-ci (prochain jour avant la fin du mois) ; plus tard, groupé par mois (REFONTE § 4.6)
-	const finDuMois = $derived(aujourdhui.slice(0, 8) + '31');
-	const enCours = $derived(lignes.filter((l) => l.e.phase === 'en_cours'));
-	// ouvertes à une date passée sans aucune coche : pas « en cours » (audit du 20 nov.)
-	const nonCommencees = $derived(lignes.filter((l) => l.e.phase === 'non_commencee'));
-	const aVenir = $derived(lignes.filter((l) => (l.e.phase === 'a_venir' || l.e.phase === 'permanente') && l.e.prochaine));
-	const ceMois = $derived(aVenir.filter((l) => l.e.prochaine!.date <= finDuMois));
-	const plusTard = $derived.by(() => {
-		const m = new Map<string, typeof lignes>();
-		for (const l of aVenir.filter((x) => x.e.prochaine!.date > finDuMois)) {
-			const k = l.e.prochaine!.date.slice(0, 7);
-			m.set(k, [...(m.get(k) ?? []), l]);
-		}
-		return [...m.entries()];
+	const vue = $derived(rayons(lignes, aujourdhui));
+	const montrees = $derived([...vue.moment, ...vue.mois.flatMap(([, l]) => l)]);
+
+	let livrees = $state.raw<DonneesIllustrations | null>(null);
+	chargerIllustrations().then((d) => (livrees = d));
+	let jour = $state.raw<Jour | undefined>();
+	$effect(() => {
+		const d = aujourdhui;
+		jourDu(d).then((j) => d === aujourdhui && (jour = j));
 	});
-	const nomDuMois = (k: string) => new Date(k + '-15T12:00:00').toLocaleDateString('fr-FR', { month: 'long', year: 'numeric' });
+	/** Ces prières-là seulement, et non toute la bibliothèque (6 Mo) : la page s'ouvre sans l'attendre. */
+	const lireTextes = async (ids: string[]) => (await db.textes.bulkGet(ids)).filter((t): t is Texte => !!t);
+	const idsDesPrieres = $derived([...new Set(montrees.flatMap((l) => l.p.textes))].join('\n'));
+	const prieres = vivantSelon<Texte[] | undefined>(() => {
+		const ids = idsDesPrieres.split('\n').filter(Boolean);
+		return () => lireTextes(ids);
+	}, undefined);
+	// la première prière décide seulement une fois lue : l'œuvre ne change pas sous les yeux
+	const oeuvres = $derived(
+		livrees && jour && prieres.v ? oeuvresDesRayons(selonDirection(livrees, $direction), jour, montrees, prieres.v) : undefined
+	);
+	const pieces = (l: Ligne[]): Piece[] =>
+		l.map((x) => ({
+			id: x.p.id,
+			href: `/devotions/${encodeURIComponent(x.p.id)}`,
+			titre: titreCourt(x.p.titre),
+			sous: sousTitre(x, aujourdhui),
+			oeuvre: oeuvres?.get(x.p.id)
+		}));
+	const nomDuMois = (k: string) => {
+		const m = new Date(k + '-15T12:00:00').toLocaleDateString('fr-FR', { month: 'long' });
+		return m[0].toUpperCase() + m.slice(1) + (k.slice(0, 4) === aujourdhui.slice(0, 4) ? '' : ` ${k.slice(0, 4)}`);
+	};
+
+	// toutes, avec leur règle en clair ; cherchées sans accents
+	let recherche = $state('');
+	const mots = $derived(motsDe(recherche));
+	const toutes = $derived(lignes.filter((l) => l.e.phase !== 'terminee'));
+	const trouvees = $derived(
+		toutes.filter(({ p }) => {
+			const t = ` ${normaliser(`${p.titre} ${titreCourt(p.titre)}`)}`;
+			return mots.every((m) => t.includes(` ${m}`));
+		})
+	);
 
 	// pages explicatives : pratiques qui se lisent (règles, port d'un scapulaire, confréries) et non des prières du jour
 	let programme = $state.raw<Programme | null>(null);
 	chargerProgramme().then((x) => (programme = x));
-	const textes = vivant(() => db.textes.toArray(), [] as Texte[]);
 	const EXPLICATIVES = [
 		'beringer:cordon-saint-joseph',
 		'jardin:heure-sainte',
@@ -61,11 +103,11 @@
 		'jardin:douze-samedis-avant-l-immaculee-conception',
 		'jardin:quinze-samedis-du-rosaire'
 	];
-	const explicatives = $derived.by(() => {
+	const pagesLues = vivantSelon(() => {
 		const ids = [...new Set([...(programme?.entrees.flatMap((e) => e.explication ?? []) ?? []), ...EXPLICATIVES])];
-		const par = new Map($textes.filter((t) => !t.supprimeLe).map((t) => [t.id, t]));
-		return ids.flatMap((id) => (par.get(id) ? [par.get(id)!] : []));
-	});
+		return () => lireTextes(ids);
+	}, [] as Texte[]);
+	const explicatives = $derived(pagesLues.v.filter((t) => !t.supprimeLe));
 	const terminees = $derived(lignes.filter((l) => l.e.phase === 'terminee'));
 	const masquees = $derived($pratiques.filter((p) => !p.supprimeLe && !p.active));
 	const corbeille = $derived($pratiques.filter((p) => p.supprimeLe));
@@ -89,86 +131,48 @@
 <main class="page entree">
 	<div class="tete-page">
 		<h1>Dévotions</h1>
-		<Ornement nom="fleuron" />
 	</div>
-	{#snippet ligne(p: Pratique, e: Etat)}
-		<li>
-			<a href="/devotions/{encodeURIComponent(p.id)}">
-				<span class="titre">{p.titre}</span>
-				<span class="detail">{regleEnClair(p.regle)}{quand(e) ? ` ; ${quand(e)}` : ''}</span>
-				{#if e.manquees.length && !suitLeJardin(p.id)}
-					<span class="alerte">Série interrompue : {e.manquees.length} jour{e.manquees.length > 1 ? 's' : ''} sans coche</span>
-				{/if}
-			</a>
-			{#if e.serie.length}
-				<span class="medaillon" class:plein={e.faites === e.serie.length} title="{e.faites} sur {e.serie.length}">
-					<Ornement nom="medaillon" taille={40} />
-					<span class="chiffres-alignes">{e.faites}<i>/</i>{e.serie.length}</span>
-				</span>
-			{/if}
-		</li>
-	{/snippet}
 
-	<section>
-		<div class="tete-section">
-			<Ornement nom="grecque" />
-			<h2>En cours</h2>
-		</div>
-		<ul class="reglee">
-			{#each enCours as { p, e } (p.id)}
-				{@render ligne(p, e)}
-			{:else}
-				<li class="vide petit">Aucune série en cours.</li>
-			{/each}
-		</ul>
-	</section>
-
-	{#if nonCommencees.length}
-		<section>
-			<div class="tete-section">
-				<Ornement nom="grecque" />
-				<h2>Ouvertes, pas commencées</h2>
-			</div>
-			<p class="petit">Ces séries ont commencé sans vous : rien n’est coché. Vous pouvez les commencer aujourd’hui.</p>
-			<ul class="reglee">
-				{#each nonCommencees as { p, e } (p.id)}
-					{@render ligne(p, e)}
-				{/each}
-			</ul>
+	{#if vue.moment.length}
+		<section aria-labelledby="t-moment">
+			<h2 id="t-moment">En ce moment</h2>
+			<Rayon pieces={pieces(vue.moment)} grand />
 		</section>
 	{/if}
+	{#each vue.mois as [mois, l] (mois)}
+		<section aria-labelledby="t-{mois}">
+			<h2 id="t-{mois}">{nomDuMois(mois)}</h2>
+			<Rayon pieces={pieces(l)} />
+		</section>
+	{/each}
 
-	<section>
-		<div class="tete-section">
-			<Ornement nom="grecque" />
-			<h2>Ce mois-ci</h2>
-		</div>
+	<details class="reste toutes">
+		<summary>Toutes les dévotions<Icone nom="chevron" taille={18} /></summary>
+		<label><span>Chercher</span><input type="search" bind:value={recherche} autocomplete="off" /></label>
 		<ul class="reglee">
-			{#each ceMois as { p, e } (p.id)}
-				{@render ligne(p, e)}
+			{#each trouvees as l (l.p.id)}
+				<li>
+					<a href="/devotions/{encodeURIComponent(l.p.id)}">
+						<span class="titre">{l.p.titre}</span>
+						<span class="detail">{regleEnClair(l.p.regle)}{quand(l.e) ? ` ; ${quand(l.e)}` : ''}</span>
+						{#if l.e.phase === 'non_commencee'}
+							<span class="detail">à commencer si vous voulez</span>
+						{:else if l.e.faites}
+							<span class="detail chiffres-alignes"
+								>{l.e.faites} sur {l.e.serie.length}{laissee(l) ? ', à recommencer si vous voulez' : ''}</span
+							>
+						{/if}
+					</a>
+				</li>
 			{:else}
-				<li class="vide petit">Rien d’autre ce mois-ci.</li>
+				<li class="vide">{mots.length ? 'Aucune dévotion à ce nom.' : 'Aucune dévotion pour l’instant.'}</li>
 			{/each}
 		</ul>
-	</section>
-
-	{#if plusTard.length}
-		<details class="reste">
-			<summary>Plus tard ({plusTard.reduce((a, [, l]) => a + l.length, 0)})</summary>
-			{#each plusTard as [mois, groupe] (mois)}
-				<h3 class="mois">{nomDuMois(mois)}</h3>
-				<ul class="reglee">
-					{#each groupe as { p, e } (p.id)}
-						{@render ligne(p, e)}
-					{/each}
-				</ul>
-			{/each}
-		</details>
-	{/if}
+	</details>
 
 	{#if explicatives.length}
 		<details class="reste">
-			<summary>Pages explicatives ({explicatives.length})</summary>
+			<summary>Pages explicatives<Icone nom="chevron" taille={18} /></summary>
 			<p class="petit">
 				Ce qui se lit et se règle une fois : conditions des séries, scapulaire, confréries. Ce ne sont pas des prières du jour.
 			</p>
@@ -184,7 +188,7 @@
 
 	{#if terminees.length || masquees.length || corbeille.length}
 		<details class="reste">
-			<summary>Passées, masquées et corbeille ({terminees.length + masquees.length + corbeille.length})</summary>
+			<summary>Passées, masquées et corbeille<Icone nom="chevron" taille={18} /></summary>
 			<ul class="reglee">
 				{#each [...terminees.map((l) => l.p), ...masquees, ...corbeille] as p (p.id)}
 					<li>
@@ -206,33 +210,42 @@
 		</details>
 	{/if}
 
+	<ul class="reglee liens">
+		<li><a href="/jardin"><span class="titre">Mon jardin</span></a></li>
+		<li><a href="/examen"><span class="titre">L’examen particulier</span></a></li>
+		<li><a href="/neuvaine"><span class="titre">Rejoindre une neuvaine</span></a></li>
+		<li><a href="/profil/moi/defunts"><span class="titre">Mes défunts</span></a></li>
+		<li><a href="/profil/moi/graces"><span class="titre">Carnet de grâces</span></a></li>
+	</ul>
 	<div class="rangee administration">
-		<a class="bouton principal" href="/devotions/nouvelle">Ajouter une pratique</a>
+		<a class="bouton principal" href="/devotions/nouvelle">Ajouter une dévotion</a>
 		<button onclick={reprendrePlan}>Reprendre le plan de l’année</button>
-		<a class="bouton" href="/jardin">Mon jardin</a>
-		<a class="bouton" href="/roue">La roue symbolique</a>
-		<a class="bouton" href="/examen">L’examen particulier</a>
 	</div>
 	{#if message}<p class="petit" role="status">{message}</p>{/if}
+
+	<OeuvresDeLaPage oeuvres={montrees.map((l) => oeuvres?.get(l.p.id))} />
 </main>
 
 <style>
-	.administration {
+	section {
 		margin-top: var(--hs-e6);
 	}
-	.mois {
-		margin: var(--hs-e4) 0 0;
-		font-size: var(--hs-t1, 1rem);
-		color: var(--hs-encre-douce);
-		text-transform: capitalize;
+	.tete-page + section {
+		margin-top: 0;
 	}
-	.tete-page :global(.trait-fleuron) {
-		max-width: 16rem;
+	h2 {
+		margin: 0 0 var(--hs-e2);
+	}
+	.liens,
+	.administration {
+		margin-top: var(--hs-e6);
 	}
 	li a {
 		flex: 1;
 		min-width: 0;
 		display: grid;
+		align-content: center;
+		min-height: 44px;
 		padding: 10px 0;
 		text-decoration: none;
 		color: var(--hs-encre);
@@ -247,51 +260,37 @@
 		color: var(--hs-encre-douce);
 		line-height: 1.35;
 	}
-	.alerte {
-		font-size: 1rem;
-		color: var(--hs-rubrique);
-		font-variant-caps: all-small-caps;
-		letter-spacing: var(--hs-chasse-petites-cap);
-	}
-	.medaillon {
-		position: relative;
-		flex: none;
-		width: 40px;
-		height: 40px;
-		color: var(--hs-or);
-		line-height: 0;
-	}
-	.medaillon span {
-		position: absolute;
-		inset: 0;
-		display: grid;
-		grid-auto-flow: column;
-		place-items: center;
-		justify-content: center;
-		color: var(--hs-encre);
-		font-family: var(--hs-interface);
-		font-size: 0.6875rem;
-		line-height: 1;
-	}
-	.medaillon i {
-		font-style: normal;
-		color: var(--hs-encre-douce);
-		margin: 0 1px;
-	}
-	.medaillon.plein {
-		color: var(--hs-vert);
-	}
 	li.vide {
 		padding: 12px 0;
 	}
 	.reste {
-		margin-top: var(--hs-e7);
 		border-top: var(--hs-cheveu) solid var(--hs-filet);
 	}
-	.reste summary {
-		padding: 12px 0;
+	.toutes {
+		margin-top: var(--hs-e7);
+	}
+	label {
+		margin-block: var(--hs-e2) var(--hs-e3);
+	}
+	summary {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		min-height: 52px;
+		font-size: 1.1875rem;
+	}
+	summary :global(svg) {
+		flex: none;
+		transform: rotate(90deg);
+		transition: transform var(--hs-duree) var(--hs-courbe);
 		color: var(--hs-encre-douce);
-		font-variant-caps: all-small-caps;
-		letter-spacing: var(--hs-chasse-petites-cap);
+	}
+	details[open] > summary :global(svg) {
+		transform: rotate(-90deg);
+	}
+	@media (prefers-reduced-motion: reduce) {
+		summary :global(svg) {
+			transition: none;
+		}
 	}
 </style>

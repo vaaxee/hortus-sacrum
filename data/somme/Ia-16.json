@@ -1,0 +1,424 @@
+{
+ "ref": "Iª q. 16",
+ "partie": "Ia",
+ "question": 16,
+ "titre": {
+  "la": "De veritate",
+  "fr": "De la vérité."
+ },
+ "prooemium": {
+  "la": "Quoniam autem scientia verorum est, post considerationem scientiae Dei, de veritate inquirendum est. Circa quam quaeruntur octo. Primo, utrum veritas sit in re, vel tantum in intellectu. Secundo, utrum sit tantum in intellectu componente et dividente. Tertio, de comparatione veri ad ens. Quarto, de comparatione veri ad bonum. Quinto, utrum Deus sit veritas. Sexto, utrum omnia sint vera veritate una, vel pluribus. Septimo, de aeternitate veritatis. Octavo, de incommutabilitate ipsius.",
+  "fr": "Après avoir parlé de la science de Dieu, nous devons traiter de la vérité, car la science a le vrai pour objet.\n\nHuit questions se présentent ici : 1° La vérité est-elle dans les choses ou dans l’intelligence? 2° La vérité est-elle seulement dans l’intelligence qui procède par voie de composition et de division? 3° Le vrai et l’être s’impliquent-ils réciproquement? 4° Le bon précède-t-il le vrai rationnellement? 5° Dieu est-il la vérité? 6° N’y a-t-il qu’une seule vérité qui rende toutes les choses vraies? 7° La vérité créée est-elle éternelle? 8° La vérité est-elle immuable?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 16 a. 1",
+   "titre": {
+    "la": "Utrum veritas sit tantum in intellectu",
+    "fr": "La vérité est-elle seulement dans l’intelligence ou dans les choses aussi?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod veritas non sit tantum in intellectu, sed magis in rebus. Augustinus enim, in libro Soliloq., reprobat hanc notificationem veri, verum est id quod videtur, quia secundum hoc, lapides qui sunt in abditissimo terrae sinu, non essent veri lapides, quia non videntur. Reprobat etiam istam, verum est quod ita se habet ut videtur cognitori, si velit et possit cognoscere, quia secundum hoc sequeretur quod nihil esset verum, si nullus posset cognoscere. Et definit sic verum, verum est id quod est. Et sic videtur quod veritas sit in rebus, et non in intellectu.",
+     "fr": "Il paroît que la vérité est non-seulement dans l’intelligence, mais encore et surtout dans les choses. 1° Saint Augustin, Sol., II, 5, rejette cette définition : « Le vrai est ce qu’on voit; » car si on l’admettoit, dit-il, les pierres cachées dans le sein de la terre ne seroient pas de vraies pierres, parce qu’on ne les voit pas. Il refuse également de reconnoître cette autre définition : « Le vrai est ce qui est tel qu’il paroît à celui qui le connoît; » parce qu’il s’ensuivroit que toutes les choses seroient fausses, s’il n’y avoit personne pour les connoître. Quant à lui, le grand évêque définit le vrai « ce qui est. » Or quelle est la conséquence de tout cela? C’est que la vérité existe dans les choses, et non dans l’intelligence."
+    },
+    {
+     "la": "Praeterea, quidquid est verum, veritate verum est. Si igitur veritas est in intellectu solo, nihil erit verum nisi secundum quod intelligitur, quod est error antiquorum philosophorum, qui dicebant omne quod videtur, esse verum. Ad quod sequitur contradictoria simul esse vera, cum contradictoria simul a diversis vera esse videantur.",
+     "fr": "2° Tout ce qui est vrai, l’est par la vérité. Si donc la vérité n’existe que dans l’intelligence, une chose ne sera vraie que parce qu’elle est connue. Or qu’est-ce que cela, sinon l’erreur soutenue par d’anciens philosophes, que tout ce qui paroît vrai l’est réellement? Mais si l’on admettoit cette doctrine, le pour et le contre, le oui et le non seroient également vrais, également faux, puisque les hommes portent les jugements les plus contradictoires sur les mêmes choses. Donc, etc."
+    },
+    {
+     "la": "*Praeterea, propter quod unumquodque, et illud magis*, ut patet I Poster. *Sed ex eo quod res est vel non est, est opinio vel oratio vera vel falsa*, secundum philosophum in praedicamentis. Ergo veritas magis est in rebus quam in intellectu.",
+     "fr": "3° Aristote dit : « Le principe qui donne une qualité la possède éminemment. » Or les choses donnent la vérité aux propositions, puisque les propositions sont vraies ou fausses suivant que les choses existent ou n’existent pas. Donc la vérité est éminemment dans les choses."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, VI Metaphys., quod *verum et falsum non sunt in rebus, sed in intellectu*.",
+    "fr": "Mais le Philosophe dit, Métaph. VI, 8 : « Le vrai et le faux ne sont pas dans les choses, mais dans l’entendement. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut bonum nominat id in quod tendit appetitus, ita verum nominat id in quod tendit intellectus. Hoc autem distat inter appetitum et intellectum, sive quamcumque cognitionem, quia cognitio est secundum quod cognitum est in cognoscente, appetitus autem est secundum quod appetens inclinatur in ipsam rem appetitam. Et sic terminus appetitus, quod est bonum, est in re appetibili, sed terminus cognitionis, quod est verum, est in ipso intellectu. Sicut autem bonum est in re, inquantum habet ordinem ad appetitum; et propter hoc ratio bonitatis derivatur a re appetibili in appetitum, secundum quod appetitus dicitur bonus, prout est boni, ita, cum verum sit in intellectu secundum quod conformatur rei intellectae, necesse est quod ratio veri ab intellectu ad rem intellectam derivetur, ut res etiam intellecta vera dicatur, secundum quod habet aliquem ordinem ad intellectum. Res autem intellecta ad intellectum aliquem potest habere ordinem vel per se, vel per accidens. Per se quidem habet ordinem ad intellectum a quo dependet secundum suum esse, per accidens autem ad intellectum a quo cognoscibilis est. Sicut si dicamus quod domus comparatur ad intellectum artificis per se, per accidens autem comparatur ad intellectum a quo non dependet. Iudicium autem de re non sumitur secundum id quod inest ei per accidens, sed secundum id quod inest ei per se. Unde unaquaeque res dicitur vera absolute, secundum ordinem ad intellectum a quo dependet. Et inde est quod res artificiales dicuntur verae per ordinem ad intellectum nostrum, dicitur enim domus vera, quae assequitur similitudinem formae quae est in mente artificis; et dicitur oratio vera, inquantum est signum intellectus veri. Et similiter res naturales dicuntur esse verae, secundum quod assequuntur similitudinem specierum quae sunt in mente divina, dicitur enim verus lapis, qui assequitur propriam lapidis naturam, secundum praeconceptionem intellectus divini. Sic ergo veritas principaliter est in intellectu; secundario vero in rebus, secundum quod comparantur ad intellectum ut ad principium. Et secundum hoc, veritas diversimode notificatur. Nam Augustinus, in libro de vera Relig., dicit quod *veritas est, qua ostenditur id quod est*. Et Hilarius dicit quod *verum est declarativum aut manifestativum esse*. Et hoc pertinet ad veritatem secundum quod est in intellectu. Ad veritatem autem rei secundum ordinem ad intellectum, pertinet definitio Augustini in libro de vera Relig., *veritas est summa similitudo principii, quae sine ulla dissimilitudine est*. Et quaedam definitio Anselmi, *veritas est rectitudo sola mente perceptibilis*; nam rectum est, quod principio concordat. Et quaedam definitio Avicennae, *veritas uniuscuiusque rei est proprietas sui esse quod stabilitum est ei*. Quod autem dicitur quod veritas est adaequatio rei et intellectus potest ad utrumque pertinere.",
+    "fr": "Il faut dire ceci : Comme le bon est le but de l’appétit, ainsi le vrai est l’objet de l’intelligence. Or l’appétit et l’intelligence diffèrent en ce que l’intelligence appelle à soi l’intelligible, tandis que l’appétit se porte vers l’appétible : en sorte que le terme de l’appétit, le bon, est dans les choses, et que le terme de l’intelligence, le vrai, est dans l’intelligence même. Et comme le bon est dans les choses en raison de ses rapports avec l’appétit, l’idée qui le constitue passe de l’objet dans l’âme appétitive; mais le vrai étant dans l’intelligence par sa conformité avec les choses, l’idée qui en exprime la nature passe de l’esprit intelligent dans l’objet, et voilà pourquoi les êtres sont vrais par leurs rapports avec l’intelligence.\n\nMais les choses ont deux sortes de rapports avec cette faculté de l’âme raisonnable : des rapports essentiels, quand elles en dépendent dans leur être; des rapports accidentels, quand elles en sont connues; ainsi l’édifice a des rapports essentiels avec l’esprit de l’architecte, et des rapports accidentels avec l’observateur qui le contemple. Or la nature des choses se fonde sur les propriétés essentielles des êtres, et non sur leurs propriétés accidentelles. Les choses sont donc vraies par les rapports essentiels qu’elles ont avec l’intelligence. En conséquence, les choses artificielles sont vraies par leurs rapports avec l’intelligence de l’artisan : une maison est vraie, quand elle reproduit l’idée typique de l’architecte; un discours est vrai, quand il est la fidèle expression d’un esprit juste. Semblablement les choses naturelles sont vraies par leur ressemblance avec les exemplaires qui sont dans l’entendement divin : une pierre est vraie, quand elle renferme la nature que Dieu a donnée à ce corps.\n\nAinsi la vérité est primitivement dans l’intelligence et secondairement dans les choses; l’esprit en est le principe, et les objets en sont comme le reflet. Partant de ce double point de vue, les auteurs ont donné deux sortes de définitions de la vérité, suivant qu’ils l’ont considérée dans l’entendement ou dans les choses. Saint Augustin la définit, De verâ relig., XXXVI, « ce qui montre ce qui est; » et saint Hilaire, De Trin., V, « ce qui déclare et manifeste l’être. » Ces définitions placent la vérité dans l’intelligence. D’une autre part, l’évêque d’Hippone dit, ubi supra : « La vérité est la parfaite similitude, sans aucune dissemblance, de la chose avec son principe; » et saint Anselme, Dial. de Ver., I : « Elle est une rectitude qui n’est perceptible qu’à l’esprit, » car la rectitude consiste dans la conformité à la règle; et Avicenne : « Elle est la propriété qu’ont les choses d’être ce qu’on les a faites. » Ces définitions mettent la vérité dans les choses. Enfin celle-ci : « La vérité est une équation entre les choses et l’intelligence, » fait résider la vérité dans les choses et dans l’esprit."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Augustinus loquitur de veritate rei; et excludit a ratione huius veritatis, comparationem ad intellectum nostrum. Nam id quod est per accidens, ab unaquaque definitione excluditur.",
+     "fr": "Je réponds aux arguments : 1° Saint Augustin considère la vérité dans les choses, et fait abstraction de ses rapports avec l’intelligence; car les propriétés accidentelles ne doivent pas entrer dans la définition."
+    },
+    {
+     "la": "Ad secundum dicendum quod antiqui philosophi species rerum naturalium non dicebant procedere ab aliquo intellectu, sed eas provenire a casu, et quia considerabant quod verum importat comparationem ad intellectum, cogebantur veritatem rerum constituere in ordine ad intellectum nostrum. Ex quo inconvenientia sequebantur quae philosophus prosequitur in IV Metaphys. Quae quidem inconvenientia non accidunt, si ponamus veritatem rerum consistere in comparatione ad intellectum divinum.",
+     "fr": "2° Les philosophes dont il est question dans l’argument disoient que les choses naturelles n’ont pas un être intelligent pour auteur, mais qu’elles proviennent du hasard; et comme ils remarquoient qu’elles ont des rapports nécessaires avec l’esprit humain, ils étoient contraints de soutenir qu’elles sont vraies par ces rapports. De là découloient des conséquences absurdes, que le Philosophe met en lumière dans la Métaphysique. Mais nous ne tombons pas, nous, dans ces absurdités, car nous faisons consister la vérité des choses dans leur conformité avec l’entendement divin."
+    },
+    {
+     "la": "Ad tertium dicendum quod, licet veritas intellectus nostri a re causetur, non tamen oportet quod in re per prius inveniatur ratio veritatis, sicut neque in medicina per prius invenitur ratio sanitatis quam in animali; virtus enim medicinae, non sanitas eius, causat sanitatem, cum non sit agens univocum. Et similiter esse rei, non veritas eius, causat veritatem intellectus. Unde philosophus dicit quod opinio et oratio vera est *ex eo quod res est, non ex eo quod res vera est*.",
+     "fr": "3° Bien que les choses produisent, dans les propositions, la vérité de notre intelligence, il ne s’ensuit pas que la vérité soit primitivement dans les choses : ainsi le remède est dit sain, bien qu’il ne possède point la santé; car il la donne par sa vertu, et non comme la renfermant en lui-même, puisqu’il n’est pas un agent univoque. Il en est de même pour les choses dans le point dont il s’agit : c’est leur existence, et non leur vérité, qui constitue notre intelligence dans le vrai. Aussi le Philosophe dit-il que le discours renferme la vérité parce que les choses sont, et non parce qu’elles sont vraies."
+    }
+   ],
+   "pages": {
+    "fr": [
+     330,
+     334
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 16 a. 2",
+   "titre": {
+    "la": "Utrum veritas sit in intellectu componente et dividente",
+    "fr": "La vérité est-elle seulement dans l’intelligence qui procède par voie de composition et de division?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod veritas non sit solum in intellectu componente et dividente. Dicit enim philosophus, in III de anima, quod sicut sensus propriorum sensibilium semper veri sunt, ita et intellectus eius quod quid est. Sed compositio et divisio non est neque in sensu, neque in intellectu cognoscente quod quid est. Ergo veritas non solum est in compositione et divisione intellectus.",
+     "fr": "Il paroît que la vérité n’est pas seulement dans l’intelligence qui procède par voie de composition et de division. 1° Aristote dit, De Animâ, III, 26 : « Les sens qui perçoivent les formes extérieures et le concept qui perçoit les essences des êtres sont toujours dans le vrai. Or ni les sens ni le concept ne procèdent par voie de composition et de division. Donc la vérité n’est pas seulement dans l’intelligence qui compose et divise les idées."
+    },
+    {
+     "la": "Praeterea, Isaac dicit, in libro de definitionibus, quod veritas est adaequatio rei et intellectus. Sed sicut intellectus complexorum potest adaequari rebus, ita intellectus incomplexorum, et etiam sensus sentiens rem ut est. Ergo veritas non est solum in compositione et divisione intellectus.",
+     "fr": "2° Nous trouvons cette définition dans le philosophe Isaac : « La vérité est une équation entre les choses et l’intelligence. Or, comme cette équation a lieu pour l’intelligence qui forme les idées composées, de même elle peut avoir lieu pour les sens et pour le concept qui perçoivent les formes extérieures et les essences des choses. Donc la vérité n’est pas seulement dans l’intelligence qui accouple et sépare les idées."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit philosophus, in VI Metaphys., quod circa simplicia et quod quid est non est veritas, nec in intellectu neque in rebus.",
+    "fr": "Mais Aristote dit, dans la Métaph., VI, 8 : « La vérité n’existe, à l’égard des formes et des essences, ni dans l’intelligence ni dans les choses."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod verum, sicut dictum est, secundum sui primam rationem est in intellectu. Cum autem omnis res sit vera secundum quod habet propriam formam naturae suae, necesse est quod intellectus, inquantum est cognoscens, sit verus inquantum habet similitudinem rei cognitae, quae est forma eius inquantum est cognoscens. Et propter hoc per conformitatem intellectus et rei veritas definitur. Unde conformitatem istam cognoscere, est cognoscere veritatem. Hanc autem nullo modo sensus cognoscit, licet enim visus habeat similitudinem visibilis, non tamen cognoscit comparationem quae est inter rem visam et id quod ipse apprehendit de ea. Intellectus autem conformitatem sui ad rem intelligibilem cognoscere potest, sed tamen non apprehendit eam secundum quod cognoscit de aliquo quod quid est; sed quando iudicat rem ita se habere sicut est forma quam de re apprehendit, tunc primo cognoscit et dicit verum. Et hoc facit componendo et dividendo, nam in omni propositione aliquam formam significatam per praedicatum, vel applicat alicui rei significatae per subiectum, vel removet ab ea. Et ideo bene invenitur quod sensus est verus de aliqua re, vel intellectus cognoscendo quod quid est, sed non quod cognoscat aut dicat verum. Et similiter est de vocibus complexis aut incomplexis. Veritas quidem igitur potest esse in sensu, vel in intellectu cognoscente quod quid est, ut in quadam re vera, non autem ut cognitum in cognoscente, quod importat nomen veri; perfectio enim intellectus est verum ut cognitum. Et ideo, proprie loquendo, veritas est in intellectu componente et dividente, non autem in sensu, neque in intellectu cognoscente quod quid est.",
+    "fr": "Il faut dire ceci : Le vrai, comme nous l’avons vu, réside primitivement, essentiellement dans l’intelligence. Mais, comme les choses sont vraies par cela qu’elles ont la forme spéciale de leur nature, l’intelligence sera vraie dans la connoissance quand elle aura sa forme propre, c’est-à-dire la similitude de la chose connue; et voilà pourquoi la vérité consiste, fondamentalement, dans la conformité de l’intelligence avec les choses. Connoître cette conformité, c’est donc connoître la vérité. Or les sens ne la connoissent pas : vainement l’œil, par exemple, a-t-il la ressemblance des objets visibles, il ne pénètre pas les rapports qui existent entre les choses et l’image qu’il en a. Au contraire, l’intelligence connoît sa conformité avec l’objet intelligible : elle la connoît, non par le concept qui perçoit la nature ou la simple idée des êtres, mais par la comparaison, par le jugement; quand elle prononce que la chose est semblable à la forme qu’elle en a conçue, alors, mais alors seulement, elle connoît et exprime la vérité. Voilà ce qu’elle fait par la composition et par la division : dans chaque proposition, elle prend une forme désignée par l’attribut pour la prêter ou pour la refuser à une chose qu’exprime le sujet; en un mot, elle unit ou sépare les idées. Les sens et le concept peuvent bien être vrais dans la perception des formes et de l’essence des choses; mais ils ne connoissent ni n’affirment cette vérité. La vérité sera donc dans les sens et dans le concept comme dans une chose vraie; mais elle n’y sera pas comme le connu est dans le connoissant : condition nécessaire de la vérité, car elle n’informe et ne perfectionne l’intelligence que lorsqu’elle est connue. Disons donc que, proprement parlant, la vérité n’est ni dans les sens ni dans le concept, mais seulement dans l’intelligence qui compose et divise les idées."
+   },
+   "reponses": [
+    {
+     "la": "Et per hoc patet solutio ad obiecta.",
+     "fr": "Ces réflexions donnent la réponse aux arguments."
+    }
+   ],
+   "pages": {
+    "fr": [
+     335,
+     337
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 16 a. 3",
+   "titre": {
+    "la": "Utrum verum et ens convertantur",
+    "fr": "Le vrai et l’être s’impliquent-ils réciproquement?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod verum et ens non convertantur. Verum enim est proprie in intellectu, ut dictum est. Ens autem proprie est in rebus. Ergo non convertuntur.",
+     "fr": "Il paroît que le vrai et l’être ne s’impliquent pas réciproquement. 1° Le vrai est proprement dans l’intelligence et l’être dans les choses : donc ils ne s’impliquent pas réciproquement."
+    },
+    {
+     "la": "Praeterea, id quod se extendit ad ens et non ens, non convertitur cum ente. Sed verum se extendit ad ens et non ens, nam verum est quod est esse, et quod non est non esse. Ergo verum et ens non convertuntur.",
+     "fr": "2° Ce qui embrasse le non-être aussi bien que l’être, n’implique pas toujours cette dernière entité. Or le vrai embrasse le non-être aussi bien que l’être; car il est vrai que ce qui est est, et que ce qui n’est pas n’est pas. Donc le vrai et l’être ne s’impliquent pas comme termes corrélatifs."
+    },
+    {
+     "la": "Praeterea, quae se habent secundum prius et posterius, non videntur converti. Sed verum videtur prius esse quam ens, nam ens non intelligitur nisi sub ratione veri. Ergo videtur quod non sint convertibilia.",
+     "fr": "3° Quand deux choses se précèdent l’une l’autre, elles ne s’impliquent pas réciproquement. Or le vrai précède l’être, car l’être n’est connu que par le vrai. Donc le vrai et l’être ne s’impliquent point comme corrélatifs."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit philosophus, II Metaphys., quod eadem est dispositio rerum in esse et veritate.",
+    "fr": "Mais Aristote dit, Mét., II, 4 : « Les choses sont comme être ce qu’elles sont comme vérité. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut bonum habet rationem appetibilis, ita verum habet ordinem ad cognitionem. Unumquodque autem inquantum habet de esse, intantum est cognoscibile. Et propter hoc dicitur in III de anima, quod anima est quodammodo omnia secundum sensum et intellectum. Et ideo, sicut bonum convertitur cum ente, ita et verum. Sed tamen, sicut bonum addit rationem appetibilis supra ens, ita et verum comparationem ad intellectum.",
+    "fr": "Il faut dire ceci : Comme le bon éveille l’idée d’appétibilité, ainsi le vrai dit rapport à la connoissance. Or les choses sont connoissables en raison directe de l’être qu’elles ont en partage, et voilà pourquoi le philosophe de Stagyre dit que « l’âme est en quelque sorte toute chose (par les sens et par l’intelligence). » Ainsi, comme le bon renferme l’être, le vrai l’implique nécessairement : de manière, toutefois, qu’il y attache un rapport à l’intelligence, de même que le bon y ajoute l’idée d’appétibilité."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod verum est in rebus et in intellectu, ut dictum est. Verum autem quod est in rebus, convertitur cum ente secundum substantiam. Sed verum quod est in intellectu, convertitur cum ente, ut manifestativum cum manifestato. Hoc enim est de ratione veri, ut dictum est. Quamvis posset dici quod etiam ens est in rebus et in intellectu, sicut et verum; licet verum principaliter in intellectu, ens vero principaliter in rebus. Et hoc accidit propter hoc, quod verum et ens differunt ratione.",
+     "fr": "Je réponds aux arguments : 1° Le vrai est dans les choses et dans l’intelligence, comme nous l’avons vu : dans les choses, il est substantiellement la même entité que l’être; dans l’intelligence, il est l’être connu, manifesté, révélé. On pourroit dire aussi que l’être et le vrai, considérés réellement, sont tous deux dans les choses et dans l’intelligence; mais comme ils diffèrent rationnellement, le vrai réside principalement dans l’intelligence et l’être dans les choses."
+    },
+    {
+     "la": "Ad secundum dicendum quod non ens non habet in se unde cognoscatur, sed cognoscitur inquantum intellectus facit illud cognoscibile. Unde verum fundatur in ente, inquantum non ens est quoddam ens rationis, apprehensum scilicet a ratione.",
+     "fr": "2° Le non-être n’est pas connoissable en lui-même, c’est l’intelligence qui le rend tel en en faisant un être de raison. Le vrai n’embrasse donc le non-être que comme être."
+    },
+    {
+     "la": "Ad tertium dicendum quod, cum dicitur quod ens non potest apprehendi sine ratione veri, hoc potest dupliciter intelligi. Uno modo, ita quod non apprehendatur ens, nisi ratio veri assequatur apprehensionem entis. Et sic locutio habet veritatem. Alio modo posset sic intelligi, quod ens non posset apprehendi, nisi apprehenderetur ratio veri. Et hoc falsum est. Sed verum non potest apprehendi, nisi apprehendatur ratio entis, quia ens cadit in ratione veri. Et est simile sicut si comparemus intelligibile ad ens. Non enim potest intelligi ens, quin ens sit intelligibile, sed tamen potest intelligi ens, ita quod non intelligatur eius intelligibilitas. Et similiter ens intellectum est verum, non tamen intelligendo ens, intelligitur verum.",
+     "fr": "3° Nous ne pouvons concevoir l’être sans l’idée du vrai : cette proposition présente un double sens. Si l’on veut dire que nous ne pouvons concevoir l’être sans que l’idée du vrai s’ensuive nécessairement, on a raison; mais si l’on prétend que nous ne pouvons concevoir l’être sans avoir en même temps l’idée du vrai, on a tort; car c’est l’idée du vrai qui implique, au contraire, l’idée de l’être. L’être est intelligible, puisque nous le comprenons, mais nous pouvons le comprendre sans avoir l’idée de son intelligibilité; ainsi l’être compris est vrai, mais sa vérité n’entre pas nécessairement dans l’idée que nous en avons."
+    }
+   ],
+   "pages": {
+    "fr": [
+     337,
+     339
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 16 a. 4",
+   "titre": {
+    "la": "Utrum bonum secundum rationem sit prius quam verum",
+    "fr": "Le bon précède-t-il le vrai rationnellement?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod bonum secundum rationem sit prius quam verum. Quod enim est universalius, secundum rationem prius est, ut patet ex I Physic. Sed bonum est universalius quam verum, nam verum est quoddam bonum, scilicet intellectus. Ergo bonum prius est secundum rationem quam verum.",
+     "fr": "Il paroît que le bon précède le vrai rationnellement. 1° Ce qui est plus général précède rationnellement ce qui l’est moins, comme on le voit dans Aristote. Or le bon est plus général que le vrai, car le vrai est le bien particulier de l’intelligence. Donc le bon précède le vrai rationnellement."
+    },
+    {
+     "la": "Praeterea, bonum est in rebus, verum autem in compositione et divisione intellectus, ut dictum est. Sed ea quae sunt in re, sunt priora his quae sunt in intellectu. Ergo prius est secundum rationem bonum quam verum.",
+     "fr": "2° Comme nous l’avons vu, le bon est dans les choses et le vrai dans l’intelligence qui compose et divise les idées. Or ce qui est dans les choses précède rationnellement ce qui est dans l’intelligence; donc le bon précède le vrai dans l’idée que nous en avons."
+    },
+    {
+     "la": "Praeterea, veritas est quaedam species virtutis, ut patet in IV Ethic. Sed virtus continetur sub bono, est enim bona qualitas mentis, ut dicit Augustinus. Ergo bonum est prius quam verum.",
+     "fr": "3° La vérité est une vertu, comme le dit le Philosophe. Or la vertu est une espèce du bon, car saint Augustin la définit « une bonne qualité de l’esprit. » Donc le bon précède le vrai intellectuellement."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, quod est in pluribus, est prius secundum rationem. Sed verum est in quibusdam in quibus non est bonum, scilicet in mathematicis. Ergo verum est prius quam bonum.",
+    "fr": "Mais ce qui est dans un plus grand nombre de choses a la priorité rationnelle. Or le vrai est dans les choses où n’est pas le bon, par exemple dans les mathématiques. Donc le vrai a la priorité rationnelle sur le bon."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, licet bonum et verum supposito convertantur cum ente, tamen ratione differunt. Et secundum hoc verum, absolute loquendo, prius est quam bonum. Quod ex duobus apparet. Primo quidem ex hoc, quod verum propinquius se habet ad ens, quod est prius, quam bonum. Nam verum respicit ipsum esse simpliciter et immediate, ratio autem boni consequitur esse, secundum quod est aliquo modo perfectum; sic enim appetibile est. Secundo apparet ex hoc, quod cognitio naturaliter praecedit appetitum. Unde, cum verum respiciat cognitionem, bonum autem appetitum, prius erit verum quam bonum secundum rationem.",
+    "fr": "Il faut dire ceci : Quoique le vrai et le bon se rencontrent dans l’être comme dans leur sujet commun, ils ne diffèrent pas moins rationnellement l’un de l’autre; et le premier précède, rigoureusement parlant, le second dans l’ordre des idées pour deux raisons. D’abord l’être a la priorité sur le bon; or le vrai se trouve plus près de l’être : car l’être est vrai directement, sans intermédiaire, au lieu qu’il devient bon en acquérant une perfection, par l’appétibilité. Ensuite la connoissance précède naturellement l’appétit; or la vérité se rapporte à la connoissance, et la bonté à l’appétit; donc la première est antérieure à la seconde rationnellement."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod voluntas et intellectus mutuo se includunt, nam intellectus intelligit voluntatem, et voluntas vult intellectum intelligere. Sic ergo inter illa quae ordinantur ad obiectum voluntatis, continentur etiam ea quae sunt intellectus; et e converso. Unde in ordine appetibilium, bonum se habet ut universale, et verum ut particulare, in ordine autem intelligibilium est e converso. Ex hoc ergo quod verum est quoddam bonum, sequitur quod bonum sit prius in ordine appetibilium, non autem quod sit prius simpliciter.",
+     "fr": "Je réponds aux arguments : 1° La volonté et l’intelligence se croisent et se pénètrent dans leurs opérations; car l’intelligence connoît ce que veut la volonté, et la volonté veut ce que l’intelligence connoît. Ainsi les choses qui appartiennent à la volonté rentrent dans le domaine de l’intelligence, et réciproquement. Quand nous sommes dans l’ordre de l’appétible, le bon est général et le vrai particulier; mais les rôles changent, dès que nous passons sur le terrain de l’intelligible. Comme le vrai est un bien particulier, le bon se présente avant lui dans la sphère qu’il domine; mais personne n’en conclura qu’il le devance dans tous les ordres d’idées."
+    },
+    {
+     "la": "Ad secundum dicendum quod secundum hoc est aliquid prius ratione, quod prius cadit in intellectu. Intellectus autem per prius apprehendit ipsum ens; et secundario apprehendit se intelligere ens; et tertio apprehendit se appetere ens. Unde primo est ratio entis, secundo ratio veri, tertio ratio boni, licet bonum sit in rebus.",
+     "fr": "2° Ce qui a l’antériorité rationnelle, n’est-ce pas ce que l’intelligence perçoit avant tout? Or l’intelligence perçoit d’abord l’être, puis la connoissance qu’elle en a, puis l’affection qu’elle y porte : premièrement donc, l’idée de l’être; deuxièmement, l’idée du vrai; troisièmement, l’idée du bien."
+    },
+    {
+     "la": "Ad tertium dicendum quod virtus quae dicitur veritas, non est veritas communis, sed quaedam veritas secundum quam homo in dictis et factis ostendit se ut est. Veritas autem vitae dicitur particulariter, secundum quod homo in vita sua implet illud ad quod ordinatur per intellectum divinum, sicut etiam dictum est veritatem esse in ceteris rebus. Veritas autem iustitiae est secundum quod homo servat id quod debet alteri secundum ordinem legum. Unde ex his particularibus veritatibus non est procedendum ad veritatem communem.",
+     "fr": "3° La vérité considérée comme vertu n’est pas la vérité en général, mais une vérité particulière, par laquelle l’homme se montre dans ses paroles et dans ses actions tel qu’il est. Et cette sorte de vérité se dédouble en plusieurs : vérité de la vie, qui remplit dans nos actions les desseins de l’intelligence suprême; vérité de la justice, qui rend à chacun ce qui lui est dû. On ne doit donc pas fonder la notion de la vérité en général sur ces sortes de vérités particulières."
+    }
+   ],
+   "pages": {
+    "fr": [
+     339,
+     341
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 16 a. 5",
+   "titre": {
+    "la": "Utrum Deus sit veritas",
+    "fr": "Dieu est-il la vérité?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod Deus non sit veritas. Veritas enim consistit in compositione et divisione intellectus. Sed in Deo non est compositio et divisio. Ergo non est ibi veritas.",
+     "fr": "Il paroît que Dieu n’est pas la vérité. 1° La vérité consiste dans la composition et la division des idées. Or il n’y a ni composition ni division en Dieu : donc la vérité n’est pas en lui."
+    },
+    {
+     "la": "Praeterea, veritas, secundum Augustinum, in libro de vera Relig., est similitudo principii. Sed Dei non est similitudo ad principium. Ergo in Deo non est veritas.",
+     "fr": "2° « La vérité, dit saint Augustin, De ver. Rel., XXXVI, c’est la ressemblance des choses avec leur principe. » Or Dieu n’a pas de principe auquel il puisse ressembler : donc la vérité n’est pas en Dieu."
+    },
+    {
+     "la": "Praeterea, quidquid dicitur de Deo, dicitur de eo ut de prima causa omnium, sicut esse Dei est causa omnis esse, et bonitas eius est causa omnis boni. Si ergo in Deo sit veritas, ergo omne verum erit ab ipso. Sed aliquem peccare est verum. Ergo hoc erit a Deo. Quod patet esse falsum.",
+     "fr": "3° Tout ce que Dieu est, il l’est comme cause première de toute chose : il est être comme cause de tout être, bon comme cause de toute bonté. Si donc Dieu est vérité, il est la cause de tout ce qui est vrai. Or il est vrai que l’homme pèche; donc Dieu en est la cause, ce qui est faux."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit dominus, Ioan. XIV, *ego sum via, veritas et vita*.",
+    "fr": "Mais il est dit, Jean, XIV, 6 : « Je suis la voie, la vérité et la vie. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut dictum est, veritas invenitur in intellectu secundum quod apprehendit rem ut est, et in re secundum quod habet esse conformabile intellectui. Hoc autem maxime invenitur in Deo. Nam esse suum non solum est conforme suo intellectui, sed etiam est ipsum suum intelligere; et suum intelligere est mensura et causa omnis alterius esse, et omnis alterius intellectus; et ipse est suum esse et intelligere. Unde sequitur quod non solum in ipso sit veritas, sed quod ipse sit ipsa summa et prima veritas.",
+    "fr": "Il faut dire ceci : L’intelligence est vraie par la ressemblance de ses conceptions avec les choses, et les choses le sont par la conformité de leur être avec l’intelligence. Or Dieu réunit ces deux sortes de similitudes, ce double genre de vérité; d’abord son être est conforme à son intelligence, ou plutôt il ne forme avec elle qu’une seule entité; ensuite son intelligence est la mesure et la cause de tout autre être et de toute intelligence. Ainsi Dieu est, non-seulement vérité, mais la vérité première et suprême."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, licet in intellectu divino non sit compositio et divisio, tamen secundum suam simplicem intelligentiam iudicat de omnibus, et cognoscit omnia complexa. Et sic in intellectu eius est veritas.",
+     "fr": "Je réponds aux arguments : 1° Bien que Dieu ne compose ni ne divise les idées, il connoît et juge par un acte indivisible toutes les choses, qu’elles soient simples ou composées. La vérité est donc dans son intelligence."
+    },
+    {
+     "la": "Ad secundum dicendum quod verum intellectus nostri est secundum quod conformatur suo principio, scilicet rebus, a quibus cognitionem accipit. Veritas etiam rerum est secundum quod conformantur suo principio, scilicet intellectui divino. Sed hoc, proprie loquendo, non potest dici in veritate divina, nisi forte secundum quod veritas appropriatur filio, qui habet principium. Sed si de veritate essentialiter dicta loquamur, non potest intelligi, nisi resolvatur affirmativa in negativam, sicut cum dicitur, pater est a se, quia non est ab alio. Et similiter dici potest similitudo principii veritas divina, inquantum esse suum non est suo intellectui dissimile.",
+     "fr": "2° La vérité intellectuelle est la conformité de l’intelligence avec son principe, c’est-à-dire avec les choses dont elle reçoit la connoissance; puis la vérité réelle consiste dans la conformité des choses avec leur principe, c’est-à-dire avec l’intelligence suprême. Mais cette intelligence infinie n’a point de principe, si ce n’est d’une manière négative, comme lorsque nous disons : « Le Père est par soi parce qu’il n’est point par un autre. » La vérité divine n’admet donc point le mot principe dans sa définition, à moins qu’on ne l’approprie au Fils qui procède du Père. On pourroit dire aussi que cette vérité est conforme à son principe, en ce sens que l’être de Dieu ne diffère pas de son essence."
+    },
+    {
+     "la": "Ad tertium dicendum quod non ens et privationes non habent ex seipsis veritatem, sed solum ex apprehensione intellectus. Omnis autem apprehensio intellectus a Deo est, unde quidquid est veritatis in hoc quod dico, istum fornicari est verum, totum est a Deo. Sed si arguatur, ergo istum fornicari est a Deo, est fallacia accidentis.",
+     "fr": "3° Le non-être n’a point, non plus que les privations, la vérité par lui-même, mais seulement par la conception de l’esprit. Or la vérité des conceptions intellectuelles vient primitivement de Dieu. Ainsi cette proposition : « Il est vrai que l’homme pèche, » tire sa vérité de Dieu; mais si l’on inféroit de là que le péché vient du souverain Etre, on concluroit du particulier au général, de l’accident à l’essence."
+    }
+   ],
+   "pages": {
+    "fr": [
+     341,
+     343
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 16 a. 6",
+   "titre": {
+    "la": "Utrum sit una sola veritas, secundum quam omnia sunt vera",
+    "fr": "N’y a-t-il qu’une seule vérité qui rende toutes les choses vraies?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod una sola sit veritas, secundum quam omnia sunt vera. Quia, secundum Augustinum, nihil est maius mente humana, nisi Deus. Sed veritas est maior mente humana, alioquin mens iudicaret de veritate; nunc autem omnia iudicat secundum veritatem, et non secundum seipsam. Ergo solus Deus est veritas. Ergo non est alia veritas quam Deus.",
+     "fr": "Il paroît qu’il n’y a qu’une vérité qui rend toutes les choses vraies. 1° Saint Augustin dit, De Trin., XIV, 8 : « Dieu seul est plus grand que l’esprit humain. » Or la vérité est plus grande que l’esprit humain, car il ne juge pas la vérité, mais par la vérité. Donc la vérité est Dieu, donc il n’y a qu’une vérité."
+    },
+    {
+     "la": "Praeterea, Anselmus dicit, in libro de veritate, quod sicut tempus se habet ad temporalia, ita veritas ad res veras. Sed unum est tempus omnium temporalium. Ergo una est veritas, qua omnia vera sunt.",
+     "fr": "2° Nous lisons dans saint Anselme, De ver., XIV : « Ce que le temps est aux choses temporelles, la vérité l’est aux choses vraies. » Or il n’y a qu’un temps pour toutes les choses temporelles; donc il n’y a non plus qu’une vérité pour toutes les choses vraies."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod in Psalmo XI dicitur, *diminutae sunt veritates a filiis hominum*.",
+    "fr": "Mais le Prophète dit, Ps. XII, 4 : « Les vérités sont devenues moins nombreuses parmi les hommes. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod quodammodo una est veritas, qua omnia sunt vera, et quodammodo non. Ad cuius evidentiam, sciendum est quod, quando aliquid praedicatur univoce de multis, illud in quolibet eorum secundum propriam rationem invenitur, sicut animal in qualibet specie animalis. Sed quando aliquid dicitur analogice de multis, illud invenitur secundum propriam rationem in uno eorum tantum, a quo alia denominantur. Sicut sanum dicitur de animali et urina et medicina, non quod sanitas sit nisi in animali tantum, sed a sanitate animalis denominatur medicina sana, inquantum est illius sanitatis effectiva, et urina, inquantum est illius sanitatis significativa. Et quamvis sanitas non sit in medicina neque in urina, tamen in utroque est aliquid per quod hoc quidem facit, illud autem significat sanitatem. Dictum est autem quod veritas per prius est in intellectu, et per posterius in rebus, secundum quod ordinantur ad intellectum divinum. Si ergo loquamur de veritate prout existit in intellectu, secundum propriam rationem, sic in multis intellectibus creatis sunt multae veritates; etiam in uno et eodem intellectu, secundum plura cognita. Unde dicit Glossa super illud Psalmi XI, *diminutae sunt veritates a filiis hominum* etc., quod sicut ab una facie hominis resultant plures similitudines in speculo, sic ab una veritate divina resultant plures veritates. Si vero loquamur de veritate secundum quod est in rebus, sic omnes sunt verae una prima veritate, cui unumquodque assimilatur secundum suam entitatem. Et sic, licet plures sint essentiae vel formae rerum, tamen una est veritas divini intellectus, secundum quam omnes res denominantur verae.",
+    "fr": "Il faut dire ceci : La vérité est une sous un rapport et multiple sous un autre : deux mots vont mettre en lumière cette proposition. Quand un attribut s’affirme univoquement de plusieurs choses, la nature qu’il exprime se trouve dans toutes ces choses : tel est le qualificatif animal, pour toutes les espèces du genre qu’il constitue; mais quand l’attribut s’énonce analogiquement, la nature exprimée ne se trouve que dans la chose qui a fourni la dénomination : tel est l’adjectif sain dit de l’animal, de l’urine et du médicament; car la santé qui prête le dénominatif commun, existe essentiellement dans l’animal, mais le médicament et l’urine, qui en sont la cause et le signe, n’en renferment qu’une idée accessoire. Or nous avons dit que la vérité est primordialement dans l’intelligence, puis secondairement dans les choses. Si donc nous considérons la vérité sous le premier rapport, comme existant dans la faculté de connoître, elle se multiplie par la multiplicité des intelligences créées et par le nombre des choses qu’elles connoissent. C’est dans ce sens que la Glose, commentant ces paroles du Psalmiste : « Les vérités sont devenues moins nombreuses, » dit : « Comme la face de l’homme produit plusieurs images dans une glace, de même la vérité divine enfante plusieurs vérités. » Mais si nous envisageons la vérité sous le premier point de vue, comme existant dans les choses par leur conformité avec l’entendement suprême, il n’y en a qu’une seule, qui donne naissance à toutes les autres, et qui communique sa similitude aux êtres dans la détermination de leur nature. Ainsi, bien que les choses aient plusieurs essences ou plusieurs formes, il n’existe pourtant qu’une vérité première, celle de l’entendement divin, qui donne à toutes les autres leur dénomination."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod anima non secundum quamcumque veritatem iudicat de rebus omnibus; sed secundum veritatem primam, inquantum resultat in ea sicut in speculo, secundum prima intelligibilia. Unde sequitur quod veritas prima sit maior anima. Et tamen etiam veritas creata, quae est in intellectu nostro, est maior anima, non simpliciter, sed secundum quid, inquantum est perfectio eius; sicut etiam scientia posset dici maior anima. Sed verum est quod nihil subsistens est maius mente rationali, nisi Deus.",
+     "fr": "Je réponds aux arguments : 1° L’esprit ne juge pas des choses selon n’importe quelle vérité, mais il en juge d’après la vérité première, qui se reflète en lui comme dans un miroir par les premiers principes. La vérité première est donc plus grande que l’esprit humain. Il y a plus : la vérité créée le surpasse elle-même, non pas absolument, mais sous un rapport, comme forme qui lui donne sa perfection. On pourroit en dire autant de la science; mais il est vrai qu’aucune chose subsistante n’est plus grande que l’âme raisonnable, si ce n’est Dieu seul."
+    },
+    {
+     "la": "Ad secundum dicendum quod dictum Anselmi veritatem habet, secundum quod res dicuntur verae per comparationem ad intellectum divinum.",
+     "fr": "2° Le mot de saint Anselme est exact; mais il faut l’entendre de la vérité qui existe dans les choses par leurs rapports avec l’intelligence divine."
+    }
+   ],
+   "pages": {
+    "fr": [
+     343,
+     345
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 16 a. 7",
+   "titre": {
+    "la": "Utrum veritas creata sit aeterna",
+    "fr": "La vérité créée est-elle éternelle?"
+   },
+   "objections": [
+    {
+     "la": "Ad septimum sic proceditur. Videtur quod veritas creata sit aeterna. Dicit enim Augustinus, in libro de libero arbitrio, quod nihil est magis aeternum quam ratio circuli, et duo et tria esse quinque. Sed horum veritas est veritas creata. Ergo veritas creata est aeterna.",
+     "fr": "Il paroît que la vérité créée est éternelle. 1° Saint Augustin dit, De lib. Arb., XI, 8 : L’idée du cercle et cette proposition : « Deux et trois font cinq, » sont éternelles. Or la vérité de ces choses est créée : donc la vérité créée est éternelle."
+    },
+    {
+     "la": "Praeterea, omne quod est semper, est aeternum. Sed universalia sunt ubique et semper. Ergo sunt aeterna. Ergo et verum, quod est maxime universale.",
+     "fr": "2° Ce qui est toujours est éternel. Or l’universel est partout et toujours : donc il est éternel; donc le vrai l’est aussi, puisqu’il est éminemment universel."
+    },
+    {
+     "la": "Praeterea, id quod est verum in praesenti, semper fuit verum esse futurum. Sed sicut veritas propositionis de praesenti est veritas creata, ita veritas propositionis de futuro. Ergo aliqua veritas creata est aeterna.",
+     "fr": "3° Quand une chose est vraie dans le présent, il a toujours été vrai qu’elle seroit un jour. Or les propositions énoncées au présent renferment, comme celles qui s’énoncent au futur, une vérité créée : donc il est des vérités créées qui sont éternelles."
+    },
+    {
+     "la": "Praeterea, omne quod caret principio et fine, est aeternum. Sed veritas enuntiabilium caret principio et fine. Quia, si veritas incoepit cum ante non esset, verum erat veritatem non esse, et utique aliqua veritate verum erat, et sic veritas erat antequam inciperet. Et similiter si ponatur veritatem habere finem, sequitur quod sit postquam desierit, verum enim erit veritatem non esse. Ergo veritas est aeterna.",
+     "fr": "4° Ce qui n’a ni commencement ni fin est éternel. Or la vérité des propositions n’a ni commencement ni fin. En effet, si nous donnons un commencement à cette vérité, il étoit vrai de dire qu’elle n’étoit pas avant qu’elle fût, et dès lors elle auroit existé avant d’avoir commencé; et si nous disons qu’elle doit avoir une fin, il sera vrai qu’elle n’est point quand elle aura disparu, et dès lors elle existeroit après avoir cessé d’exister."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod solus Deus est aeternus, ut supra habitum est.",
+    "fr": "Mais nous avons prouvé, dans une discussion précédente, que Dieu seul est éternel."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod veritas enuntiabilium non est aliud quam veritas intellectus. Enuntiabile enim et est in intellectu, et est in voce. Secundum autem quod est in intellectu, habet per se veritatem. Sed secundum quod est in voce, dicitur verum enuntiabile, secundum quod significat aliquam veritatem intellectus; non propter aliquam veritatem in enuntiabili existentem sicut in subiecto. Sicut urina dicitur sana, non a sanitate quae in ipsa sit, sed a sanitate animalis, quam significat. Similiter etiam supra dictum est quod res denominantur verae a veritate intellectus. Unde si nullus intellectus esset aeternus, nulla veritas esset aeterna. Sed quia solus intellectus divinus est aeternus, in ipso solo veritas aeternitatem habet. Nec propter hoc sequitur quod aliquid aliud sit aeternum quam Deus, quia veritas intellectus divini est ipse Deus, ut supra ostensum est.",
+    "fr": "Il faut dire ceci : La vérité des propositions n’est autre chose que la vérité de l’intelligence. En effet, les propositions sont dans la pensée ou dans la parole : dans la pensée, elles appartiennent à l’intelligence et sont vraies par elles-mêmes : dans la parole, elles sont vraies comme signes d’une vérité de l’intelligence, et non comme expression d’une vérité résidant en elles, dont elles seroient le sujet. Ainsi l’urine est dite saine, non pas qu’elle renferme la santé, mais parce qu’elle la signifie. Nous avons dit aussi, dans un article précédent, que la vérité de l’intelligence donne seule aux choses la qualification de vraies. Donc, si aucune intelligence n’étoit éternelle, aucune vérité ne le seroit non plus. Or l’intelligence divine possède seule cet attribut; elle le confère donc seule à la vérité. Au reste, il n’y a rien d’éternel hors de Dieu, parce que la vérité de son intelligence n’est autre chose que lui-même, comme nous l’avons démontré."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ratio circuli, et duo et tria esse quinque, habent aeternitatem in mente divina.",
+     "fr": "Je réponds aux arguments : 1° L’idée du cercle et cette vérité : « Deux et trois font cinq, » sont éternelles dans l’entendement divin. Voilà tout."
+    },
+    {
+     "la": "Ad secundum dicendum quod aliquid esse semper et ubique, potest intelligi dupliciter. Uno modo, quia habet in se unde se extendat ad omne tempus et ad omnem locum, sicut Deo competit esse ubique et semper. Alio modo, quia non habet in se quo determinetur ad aliquem locum vel tempus, sicut materia prima dicitur esse una, non quia habet unam formam, sicut homo est unus ab unitate unius formae, sed per remotionem omnium formarum distinguentium. Et per hunc modum, quodlibet universale dicitur esse ubique et semper, inquantum universalia abstrahunt ab hic et nunc. Sed ex hoc non sequitur ea esse aeterna, nisi in intellectu, si quis sit aeternus.",
+     "fr": "2° Une chose peut être partout et toujours de deux manières : positivement, quand elle possède la vertu de s’étendre à tous les lieux et à tous les temps, et voilà comment Dieu existe dans tous les points de l’espace et de la durée; négativement, pour ainsi dire, quand elle ne renferme rien qui l’attache à tel ou tel temps ni à tel ou tel lieu : ainsi la matière première est une, non pas qu’elle ait comme l’homme une forme qui la constitue dans l’unité, mais parce qu’elle n’a aucune forme qui porte la distinction et la pluralité dans son sein. Pourquoi donc les choses universelles existent-elles partout et toujours? Parce qu’elles sont dégagées, grâce à l’abstraction, de tout ce qui pourroit les attacher au temps et à l’espace. Suit-il de là qu’elles renferment l’éternité dans elles-mêmes? Non sans doute; elles ne l’ont que dans l’intelligence divine."
+    },
+    {
+     "la": "Ad tertium dicendum quod illud quod nunc est, ex eo futurum fuit antequam esset, quia in causa sua erat ut fieret. Unde, sublata causa, non esset futurum illud fieri. Sola autem causa prima est aeterna. Unde ex hoc non sequitur quod ea quae sunt, semper fuerit verum ea esse futura, nisi quatenus in causa sempiterna fuit ut essent futura. Quae quidem causa solus Deus est.",
+     "fr": "3° Si les choses qui existent à cette heure étoient dans la catégorie des choses à venir avant qu’elles fussent, c’est qu’une cause étrangère assuroit l’existence qui devoit les produire à la lumière du jour. Supposez donc qu’on eût enlevé cette cause, leur futurition cessoit à l’instant même. Pourquoi donc a-t-il toujours été vrai que ces choses devoient être un jour? Parce qu’une cause perdurable, seule éternelle, les rendoit futures. Eh bien, cette cause, c’est Dieu."
+    },
+    {
+     "la": "Ad quartum dicendum quod, quia intellectus noster non est aeternus, nec veritas enuntiabilium quae a nobis formantur, est aeterna, sed quandoque incoepit. Et antequam huiusmodi veritas esset, non erat verum dicere veritatem talem non esse, nisi ab intellectu divino, in quo solum veritas est aeterna. Sed nunc verum est dicere veritatem tunc non fuisse. Quod quidem non est verum nisi veritate quae nunc est in intellectu nostro, non autem per aliquam veritatem ex parte rei. Quia ista est veritas de non ente; non ens autem non habet ex se ut sit verum, sed solummodo ex intellectu apprehendente ipsum. Unde intantum est verum dicere veritatem non fuisse, inquantum apprehendimus non esse ipsius ut praecedens esse eius.",
+     "fr": "4° Puisque notre intelligence n’est pas éternelle, la vérité des propositions que nous formons ne renferme pas non plus cet attribut. Avant donc que cette vérité fût, il n’étoit pas vrai de dire qu’elle existât, si ce n’est dans l’intelligence divine. Il est donc vrai de dire maintenant qu’elle n’étoit pas; mais ce vrai-là n’a d’existence que dans notre esprit, il ne trouve aucune réalité dans les choses. En effet, il repose sur un non-être, et le non-être n’a pas la vérité par lui-même, mais par la conception de l’intelligence. Si donc il est vrai de dire que la vérité n’existoit pas avant qu’elle fût, c’est que nous concevons sa non-existence comme antérieure à son existence."
+    }
+   ],
+   "pages": {
+    "fr": [
+     345,
+     348
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 16 a. 8",
+   "titre": {
+    "la": "Utrum veritas sit immutabilis",
+    "fr": "La vérité est-elle immuable?"
+   },
+   "objections": [
+    {
+     "la": "Ad octavum sic proceditur. Videtur quod veritas sit immutabilis. Dicit enim Augustinus, in libro II de libero arbitrio, quod veritas non est aequalis menti, quia esset mutabilis, sicut et mens.",
+     "fr": "Il paroît que la vérité est immuable. 1° Saint Augustin dit, De lib. Arb., II, 12 : « La vérité n’est point semblable à notre esprit; car, autrement, elle changeroit comme nous. »"
+    },
+    {
+     "la": "Praeterea, id quod remanet post omnem mutationem, est immutabile, sicut prima materia est ingenita et incorruptibilis, quia remanet post omnem generationem et corruptionem. Sed veritas remanet post omnem mutationem, quia post omnem mutationem verum est dicere esse vel non esse. Ergo veritas est immutabilis.",
+     "fr": "2° Ce qui survit à tout changement est immuable : ainsi la matière première est incorruptible, parce qu’elle reste après toute corruption. Or la vérité survit à tous les changements; car il est toujours vrai de dire, par exemple : « Telle ou telle chose est ou n’est pas. » Donc la vérité est immuable."
+    },
+    {
+     "la": "Praeterea, si veritas enuntiationis mutatur, maxime mutatur ad mutationem rei. Sed sic non mutatur. Veritas enim, secundum Anselmum, est rectitudo quaedam, inquantum aliquid implet id quod est de ipso in mente divina. Haec autem propositio, Socrates sedet, accipit a mente divina ut significet Socratem sedere, quod significat etiam eo non sedente. Ergo veritas propositionis nullo modo mutatur.",
+     "fr": "3° Si la vérité des propositions changeoit, elle changeroit surtout avec les changements des choses; mais elle reste immuable au milieu de toutes les vicissitudes qui s’opèrent autour d’elle. En effet, la vérité, d’après saint Anselme, est une certaine rectitude qui fait que les choses remplissent les desseins de Dieu. Eh bien, cette énonciation : « Socrate est assis, » doit signifier dans le dessein de Dieu que le personnage représenté par le sujet du verbe est sur son séant, et voilà précisément ce qu’elle exprime, alors même qu’il est debout. Donc la vérité des propositions ne change d’aucune manière."
+    },
+    {
+     "la": "Praeterea, ubi est eadem causa, et idem effectus. Sed eadem res est causa veritatis harum trium propositionum Socrates sedet, sedebit, et sedit. Ergo eadem est harum veritas. Sed oportet quod alterum horum sit verum. Ergo veritas harum propositionum immutabiliter manet. Et eadem ratione cuiuslibet alterius propositionis.",
+     "fr": "4° La même cause produit toujours le même effet. Or ces trois propositions : « Socrate est, a été et sera assis, » ont la même cause; donc elles signifient la même chose. Mais une de ces propositions est nécessairement vraie; donc elles le sont toutes les trois, puisqu’elles renferment la même signification; donc elles sont toujours vraies, puisqu’elles contiennent les trois parties de la durée; donc la vérité est immuable."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur in Psalmo XI, *diminutae sunt veritates a filiis hominum*.",
+    "fr": "Mais le Prophète royal dit, Ps. XI, 1 : « Les vérités sont amoindries parmi les hommes. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra dictum est, veritas proprie est in solo intellectu, res autem dicuntur verae a veritate quae est in aliquo intellectu. Unde mutabilitas veritatis consideranda est circa intellectum. Cuius quidem veritas in hoc consistit, quod habeat conformitatem ad res intellectas. Quae quidem conformitas variari potest dupliciter, sicut et quaelibet alia similitudo, ex mutatione alterius extremi. Unde uno modo variatur veritas ex parte intellectus, ex eo quod de re eodem modo se habente aliquis aliam opinionem accipit, alio modo si, opinione eadem manente, res mutetur. Et utroque modo fit mutatio de vero in falsum. Si ergo sit aliquis intellectus in quo non possit esse alternatio opinionum, vel cuius acceptionem non potest subterfugere res aliqua, in eo est immutabilis veritas. Talis autem est intellectus divinus, ut ex superioribus patet. Unde veritas divini intellectus est immutabilis. Veritas autem intellectus nostri mutabilis est. Non quod ipsa sit subiectum mutationis, sed inquantum intellectus noster mutatur de veritate in falsitatem; sic enim formae mutabiles dici possunt. Veritas autem intellectus divini est secundum quam res naturales dicuntur verae, quae est omnino immutabilis.",
+    "fr": "Il faut dire ceci : La vérité est, comme nous l’avons vu, primordialement dans l’intelligence et secondairement dans les choses, de manière que les choses sont vraies par la vérité de l’intelligence. C’est donc là qu’il faut chercher la nature de la vérité, c’est dans l’intelligence qu’il faut trouver sa mutabilité ou son immutabilité. Qu’est-ce donc que la vérité de l’intelligence? C’est la conformité de la connoissance avec les choses connues. Or cette conformité change, comme tout rapport, comme toute ressemblance, par le changement d’un de ses termes, c’est-à-dire de deux manières : quand l’intelligence adopte une autre opinion et que la chose reste la même, ou quand la chose devient autre et que l’intelligence conserve la même opinion. Si donc il existoit une intelligence qui ne pût changer de sentiment, ou qui connût toute chose au commencement, à la fin et toujours, la vérité seroit immuable en elle. Or telle est l’intelligence divine; donc la vérité qui lui est propre est immuable. La vérité de notre intelligence n’a pas la même prérogative : elle subit l’empire de la variation, non pas qu’elle change elle-même, mais parce que nous changeons en tombant du vrai dans le faux; c’est ainsi que les formes sont muables. Concluons donc que la vérité de l’intelligence divine, vérité qui donne aux choses naturelles la qualification de vraies, ne suit point la loi du changement."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Augustinus loquitur de veritate divina.",
+     "fr": "Je réponds aux arguments : 1° Saint Augustin parle, dans l’objection, de la vérité divine."
+    },
+    {
+     "la": "Ad secundum dicendum quod verum et ens sunt convertibilia. Unde, sicut ens non generatur neque corrumpitur per se, sed per accidens, inquantum hoc vel illud ens corrumpitur vel generatur, ut dicitur in I Physic.; ita veritas mutatur, non quod nulla veritas remaneat, sed quia non remanet illa veritas quae prius erat.",
+     "fr": "2° Le vrai et l’être, s’impliquant par une corrélation nécessaire, échangent leurs prérogatives. Puis donc que l’être n’est point sujet à la corruption en lui-même, essentiellement, mais par accident, dans tel ou tel être particulier : ainsi la vérité ne change point radicalement, de manière qu’il ne reste plus aucune vérité; mais elle change accidentellement, partiellement, de manière que telle ou telle vérité cesse d’exister."
+    },
+    {
+     "la": "Ad tertium dicendum quod propositio non solum habet veritatem sicut res aliae veritatem habere dicuntur, inquantum implent id quod de eis est ordinatum ab intellectu divino; sed dicitur habere veritatem quodam speciali modo, inquantum significat veritatem intellectus. Quae quidem consistit in conformitate intellectus et rei. Qua quidem subtracta, mutatur veritas opinionis, et per consequens veritas propositionis. Sic igitur haec propositio, Socrates sedet, eo sedente vera est et veritate rei, inquantum est quaedam vox significativa; et veritate significationis, inquantum significat opinionem veram. Socrate vero surgente, remanet prima veritas, sed mutatur secunda.",
+     "fr": "3° Non-seulement les propositions sont vraies, comme les autres choses, en tant qu’elles sont conformes aux idées de Dieu, qu’elles remplissent les vues de la Providence; mais elles sont encore vraies d’une manière spéciale, en tant qu’elles expriment la vérité de l’intelligence. Or cette vérité consiste, répétons-le, dans la conformité de la connoissance avec la chose connue. Détruisez donc ce rapport, cette similitude, cette conformité : vous détruisez du même coup la vérité de l’intelligence, et par suite nécessaire la vérité de la proposition. Ainsi l’énonciation : « Socrate est assis, » renferme une double vérité tant que ce personnage est sur son siége : d’abord une vérité réelle, parce qu’elle est composée d’éléments conformes aux vues de Dieu; ensuite une vérité de signification, parce qu’elle énonce une opinion fondée sur un fait existant; mais lorsque les circonstances changent, que Socrate se lève et quitte son siége, la proposition perd la seconde vérité et ne conserve que la première."
+    },
+    {
+     "la": "Ad quartum dicendum quod sessio Socratis, quae est causa veritatis huius propositionis, Socrates sedet, non eodem modo se habet dum Socrates sedet, et postquam sederit, et antequam sederet. Unde et veritas ab hoc causata, diversimode se habet; et diversimode significatur propositionibus de praesenti, praeterito et futuro. Unde non sequitur quod, licet altera trium propositionum sit vera, quod eadem veritas invariabilis maneat.",
+     "fr": "4° La vérité de cette proposition : « Socrate est assis, » trouve sa cause dans la posture du philosophe, nous l’accordons; mais cette posture n’est pas la même pendant qu’il est assis, après qu’il l’a été et avant qu’il le soit. Puis donc que cette cause change, elle produit des vérités différentes qui s’expriment au présent, au passé et au futur. Ainsi, de ce que l’une de ces propositions est vraie dans une circonstance donnée, il ne s’ensuit pas qu’elle le soit toujours, invariablement."
+    }
+   ],
+   "pages": {
+    "fr": [
+     348,
+     351
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome premier (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique01thom",
+   "controle": "https://archive.org/details/sommetheologique0001thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   330,
+   351
+  ]
+ },
+ "revision": 2
+}

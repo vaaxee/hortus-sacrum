@@ -27,6 +27,7 @@
 	} from '#lib/examen/carnet.ts';
 	import Compteur from '#lib/examen/Compteur.svelte';
 	import { ancreNote, chargerExamens, pagesMethode, rendreExamen, parGroupe, type ExamenLivre } from '#lib/examen/donnees.ts';
+	import CarnetIci from '#lib/examen/CarnetIci.svelte';
 	import { commencerCombat, compter, prolongerCombat, reglerCombat, terminerCombat } from '#lib/examen/stockage.ts';
 	import { dateCourte, dateLongue, enClair } from '#lib/examen/textes.ts';
 	import { lireTemperament, NOMS, NOTE_TEMPERAMENT, suggestions } from '#lib/examen/temperaments.ts';
@@ -68,7 +69,8 @@
 	$effect(() => {
 		if (livresDemandes || !methode.v.length || methode.v.every(Boolean)) return;
 		livresDemandes = true;
-		fetch('/data/prieres/sources.json')
+		// nommés ici, ils sont du lot du jour (scripts/lots.mjs)
+		fetch('/data/prieres/textes/jour.json')
 			.then((r) => (r.ok ? (r.json() as Promise<{ pieces: Texte[] }>) : { pieces: [] }))
 			.then((d) => (livresMethode = d.pieces.filter((t) => METHODE.includes(t.id))))
 			.catch(() => {});
@@ -371,6 +373,8 @@
 					</p>
 				{/if}
 
+				<p class="petit"><a href="/examen/confession">Préparer ma confession</a></p>
+
 				{#if passes.length}
 					<details class="reste">
 						<summary>Archives ({passes.length})</summary>
@@ -404,6 +408,8 @@
 					</details>
 				{/each}
 			</section>
+
+			<CarnetIci />
 
 			<!-- ------------------------------------------------------------ les examens -->
 			<section id="choisir">

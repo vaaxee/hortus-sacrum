@@ -1,6 +1,174 @@
+Depuis le 1er janvier 2027, les fautes évidentes ci-dessous que l'exemplaire de 1855 permet de corriger le sont dans l'app : coquilles_1855.tsv,
+coquilles.py, docs/audits/COQUILLES_SOMME_2027-01-01.md. Les pages de ce dossier restent telles que 1880 les imprime ; « gardées » s'entend d'elles.
+
 Iª q. 12-13, pages 184 à 271 du scan de 1880 : relues sur l'image, une ligne par ligne imprimée. Reste : porter dans corrections_fr.txt, construire, second regard, tests, PR.
 Marquées ⟦?⟧ (absentes des deux exemplaires) : p. 244 dernière ligne ; p. 247 l. 1 « dépendanc⟦?⟧ ».
 Fautes d'impression gardées : 191 connoisance, veront ; 184 esence ; 192 dependant ; 203 « qui'l dit », « de même afin, que vous » ; 205 « cette lumière. » ;
 206 « a même manière » ; 209 parenthèse non ouverte ; 211 parenthèse non fermée ; 214 « XXV, 16 » ; 219 « parce nous recevons » ; 220 manisfesté ;
 221 « Je réponds arguments » ; 222, 229, 248, 262, 263 guillemets non fermés ; 227 abs-raits ; 232 « ;) » ; 241 « le point vue » ; 244 et 271 « pour » ;
 245 réçoivent ; 249 « choses Ainsi » ; 253 « de la Foi, orth. », grec effacé ; 258 « l'emploi », « le nom cité » (1874 : l'emploie, le mot cité) ; 270 phrase sans verbe.
+
+Iª q. 14-18, pages 271 à 380 du scan de 1880 : pages transcrites à l'œil, comparées à quatre lectures de machine (1880 et 1855), désaccords vus sur
+l'image. Rien d'illisible. Marques : « ¶ » alinéa, « § » numéro omis par Lachat, « ¤ » raison du « Sed contra » qui ne commence pas par « Mais ».
+Trait d'union de coupure non imprimé, rétabli en fin de ligne (le mot n'en est pas changé) : 318 im-, 328 sim-, res-, 329 nécessaire-, 347 intelli-,
+350 rési-, 364 l'in-. Blanc rétabli : 347 « sain dit ».
+Fautes d'impression gardées : 271, 277 « « » pour « » » ; 281 « VII : » Etre » ; 296 « non êtres » ; 299 point absent ; 302 « XVI, 2; » ; 306 « quelques uns »,
+« au delà », « ètres » ; 307 points absents, « composé de parties » ; 308 point absent ; 311 « connoit » ; 312 « « Cette solution » ; 313 « suivent Malgré » ;
+314 guillemets mal appariés ; 317 « choses crées », « naitre » ; 318 « vint » ; 326 « D une autre part » ; 328 « types du tout », « detruit » ;
+330 « ARTICLES III. » ; 334 « : » Le vrai » ; 338 « procèdent » ; 340 « ctete » ; 341 « non être » ; 343 « l'intelligenee » ; 344 « comsidérée » ; 345 « 1 Bien » ;
+346 « XIV., 8 » ; 348 « l homme », « vérite » ; 349 « dor » (donc), « un jour Or » ; 351 « à l'instan », « futures Eh bien », « fût il », « Arb , » ;
+354 « verité » ; 355 « apparences Donc », « XXXIV ; » ; 358 « 6 : » », « disje » ; 361 « rompés » (trompés), « n'exsistent » ; 362 « done » (donc) ;
+364 « ne perçoit rien » sans point ; 377 « moteur Puis », « Vainenent », « Tout est-il vie en Dieu. » ; 379 « connoi-sance ».
+Écarts de mots avec 1855 (1880 gardé) : 277 soient / soit ; 313 « ne voit pas ceux » / « ne voit qu'une partie de ceux » ; 319 nominaux / nominalistes ; 326 celle /
+celles ; 349-350 « deux et trois font cinq » / « deux et deux font quatre » ; 354 « avant qu'il le soit » / « ne le soit » ; 358 « le fiel est du miel faux et », absent
+de 1855 ; 366 noir / rouge, et la dernière phrase du corps, absente de 1855 ; 378 « à l'exception de Dieu », absent de 1855.
+
+Iª q. 19-26, pages 381 à 542 du scan de 1880 (fin du tome I) : même méthode. Rien d'illisible.
+Trait d'union de coupure rétabli : 385 l'im-, 440 conve-.
+Fautes d'impression gardées : 381 « veut il » ; 394 « essence. il » (virgule cassée ?), « liv des » ; 400 « antécédemmeut » ; 403 « prévoquoit », guillemet
+non fermé ; 404 « arguments : La parole » sans « 1° » ; 415 « nons » ; 417 « 3° » absent, « promet » (1855 : permet) ; 418 « on » (ou) ; 419 « maniéres » ;
+425 « volonté Sous » ; 428 « nons-mêmes », « 3 On » ; 429 « qu'une a son origine » (autre manque) ; 431 « prit », « Hébr, » ; 432 « pénitenee » ; 433 « e'est » ;
+434 « Jésus Christ » ; 435 guillemet non fermé, « ct », « Cepcndant », « ordiuairement » ; 437 guillemet non fermé ; 440 « créatures Le » ; 441 « meritent » ;
+445 « il les livres », « aecorde », « donné. « On », « misércorde » ; 446 « conversation » (conversion), « dant » ; 447 « misércorde », « D abord » ; 448 « des mais »
+(mains), « Si l on », « les unes des autres » ; 449 « VII 47 » ; 450 « concernant » (concernent), « l'Étre » ; 451 guillemet non fermé, « les chose » ; 452 « précisement » ;
+454 « nons » ; 455 « Ethic , », guillemets inversés, « individuellemeut » ; 461 « 11 « », « qu'il l'a créé » (qui) ; 464 « rend nécessaire les choses », « hommes. « » ;
+465 « quelque-unes », « Je répond » ; 467 « peuvent-elle », « fid , » ; 469 « préexistance », « Je répond » ; 470 « dit » manque ; 473 « dans » manque ; 476 et 480 points
+absents ; 482 guillemet inversé, « répouve » ; 485 « drenier », guillemets ; 486 « prépestination » ; 487 « predestination » ; 488 « Tract », « celui-la » ; 489 « etoit » ;
+490 « lesquelles », « liberte » ; 492 « concidère », « est il », « prédestines » ; 493 « éternels, », guillemet non fermé ; 495 « reprouvés » ; 496 « peut » (peu) ;
+503, 504, 509 guillemets inversés ; 506 « répouvés » ; 507 « regarde t-il » ; 508 « auguments » ; 511 « nouvau », « elle même » ; 512 « Apres », « puissauce » ; 516
+« approuve » (prouve) ; 520 « Dieu à convaincu » ; 525 « accident Mais », « soi, même rendre » (comme), « contradition » ; 526 « (1). « Et », « 2 De même » ; 527
+« ce qu'il est bon », « ni bon convenable » ; 528 point absent ; 529 « l'une ou l'autre » ; 530 « surbordonnée », « fause » ; 531 guillemets ; 532 « Marie es » ;
+534 « susbstantivement » ; 539 « iutelligence » ; 540 « qu elle ».
+Écarts de mots avec 1855 (1880 gardé) : 393 « elle produit » / « il les produit » ; 397 « les causes » / « des causes » ; 428 « qu'on aime » / « qu'on n'aime » ;
+431-432 « toujours », absent de 1855 (q. 20 a. 4) ; 461 « accomplir une loi » / « remplir un but » ; 485 « pas dans notre être » / « pas, dans » ; 491 « leurs ruines » /
+« leur ruine » ; 506 « les faits » / « les hauts faits » ; 517 « moment » / « instant ».
+
+TOME II (scan sommetheologique02thom ; page imprimée = page du scan moins 9 ; pages dans texte/t2/ ; contrôle : 0002thom).
+Le contrôle de 1855 est de la même composition ; jusque vers la page 105 il diffère par quelques mots, ensuite les deux tirages sont identiques.
+
+Iª q. 27-32, pages 10 à 127. Rien d'illisible. Bords de page abîmés en 1880 lus sur 1855 (59, 90, 92, 95, 99, 101, 103, 105, 122).
+Trait d'union de coupure rétabli : 110 puis-.
+Fautes d'impression gardées : 10 « processionem Dieu » (1855 : procession en) ; 11 « appeller » ; 12 guillemet non ouvert ; 18 « i faut » ; 19 « 'acte » ; 26 « divines Voilà » ;
+29 « De Trin, » ; 34, 135 « ACTICLE » ; 37 « opposé Il » ; 42 « 2° » absent, « 4° Légalité » ; 43 « s'avoir » ; 49 « l ne falloit », « précédement » ; 52 « est-telle » ;
+53 « géréral » ; 54 « toute substances » ; 61 « il n'y point » ; 65, 66 « Quest-ce » ; 69 guillemets, « qn'elles », « distingnent » ; 81 « l'aplique », « quantité Cette »,
+« suffisament » ; 82 « Saint-Esprit 1° », « en Dieu. tandis » ; 86 « Il paroît… ? » ; 88 « divine Donc », « pluralité de personne » ; 89 « social Or », « n y a » ; 95 « mêmr »,
+« Oe » (Or) ; 99 « ces remplacer » ; 100 « un aute » ; 109 « I Cor., 7 et 8 » ; 117 « propriétes » ; 119 guillemet non fermé ; 125 « direc eci » ; 126 « s'en suivroit ».
+Écarts de mots avec 1855 (1880 gardé) : 12 « il n'a pas » / « il n'y a pas » ; 18 « la barbe, les » / « la barbe et les » ; 19 « excipe la » / « excipe de la » ; 22 « XVI » / « XIV » ;
+24 « autrement » / « car, autrement » ; 25 « de Dieu » / « en Dieu », « mais on trouvera » / « on le trouvera » ; 53 « donc ces » / « donc tous ces » ; 80 « la qualité » / « la quantité ».
+
+Iª q. 33-38, pages 127 à 211 du tome II. Rien d'illisible. Lettres non venues en 1880, lues sur 1855 : 138, 156 « manifeste », 158 « désignent », 170, 185, 189, 192, 203, 208, 209.
+Trait d'union de coupure rétabli : 207 per-.
+Fautes d'impression gardées : 137 « grcae » ; 142 « circonstanccs » ; 151 « n'entraìne » ; 161 « attributif » ; 166 « notionelles » ; 182 « ACTICLE » ;
+192 « nom propre du Saint-Esprit? » ; 198 guillemet non fermé, « mais comme un effet qu'il sortit », « bien qu'il ne la soit pas ».
+Lachat ne traduit pas la réponse 3 de la q. 33 a. 3 (« Et per hoc patet solutio ad tertium ») : vu sur l'image, p. 129.
+
+Iª q. 39-43, pages 211 à 329 du tome II. Rien d'illisible. Lettres non venues en 1880, lues sur 1855 : 213, 215, 243, 268, 273, 291, 299, 304, 305, 307.
+Traits d'union de coupure rétablis : 238 appropria- (imprimé « approprias »), 267 en-.
+Fautes d'impression gardées : 223 « ? » absent du titre, « l'emploi-t-il » ; 227 « s'unit le mot Dieu » ; 233 « un adjectifs » ; 239 « par quiet au » (Conclusion, non reprise) ;
+242 « vivent le l'âme » ; 244 « s'aproprier » ; 245 « pronon », « hyposthases », « notionels » ; 247 « naitre » ; 248 « proprietés » ; 251 « denote » ; 256 « précédent-ils » ;
+259 « De Trin., : », guillemet inversé, « attibuer » ; 262 guillemet non ouvert, « Augustion » ; 269 « XV, 131 » ; 272 « puissanee » ; 276 guillemet non fermé, « le père engendre » ;
+281-282 « 3° » imprimé deux fois (q. 42 a. 1) ; 288 « plus on moins » ; 295 « II. 6 » ; 309 « ACTICLE » ; 310 « IV. 20 » ; 312 « mais nous ne le possédons, mais il n'habite » (un mot manque) ; 320 « se fait â l'égard ».
+Écart avec 1855 : 319 « tous ceux » / « à tous ceux » (Conclusion, non reprise).
+
+Iª q. 44-49, pages 330 à 434 du tome II (fin du tome IV de l'édition léonine). Rien d'illisible. Lettres abîmées en 1880, lues sur 1855 : 349, 394, 398, 402, 407.
+Trait d'union de coupure rétabli : 386 pré-. Blancs rétablis : 351 « estdans la cr éature », 430 « défectueuse,comme », 433 « perfectionnement?De ».
+Fautes d'impression des pages, corrigées dans l'app d'après 1855 : 340, 373, 374, 430 points absents ; 355 « composees » ; 379 « pas que le corps », « n'on pas » ; 425 « devonsdonc ».
+Fautes gardées (1855 les porte aussi) : 341 « tautôt » ; 344 « Il paraît » ; 376 « pour mesure, Donc » ; 387 « les uns le autres » ; 398 « suprème » ;
+403, 404 « une essence? » ; 407 « être on non-être » ; 412 « 2. » ; 416 titre fini par un point ; 423 question finie par un point ; 427 « Amos., » ;
+429 « 4° » après « 2° » ; 430 « 5° » pour « 4° ».
+Marque « ¤ » : 417 « Mais, d'une autre part » (Sed contra de la q. 48 a. 5), 419 « Pour répondre à l'argument contraire » (sa réponse, sans numéro).
+
+Iª q. 50-55, pages 435 à 513 du tome II (latin : tome V de l'édition léonine, 1889). Rien d'illisible. Trait d'union de coupure rétabli : 486 ins-.
+Fautes d'impression des pages, corrigées dans l'app d'après 1855 : 474 titre fini par un point ; 485 « proportiou » ; 490 titre sans point ;
+502 virgule tombée (« l'objet et non »).
+Fautes gardées (1855 les porte aussi) : 444 « Il paroit » ; 448 « convainquant » ; 449 « la dernière différence qui les constituent » ; 463 « refléchir » ;
+482 « ils ne peuvent » et « atoujours » ; 485 « 'unité » ; 487 « précèdent » ; 490 « de ce qui concernent » ; 491 « creature » ;
+495 « Je reponds », et « 3° » après « 1° » ; 499 « perçoi » ; 501 « l'avous » ; 503 « superieurs », « inferieurs » ; 504 « intelligenc » ;
+506 « un connoissance » ; 508 « naturedes » (1855 « natured es ») ; 510 titre fini par un point.
+Écart gardé : 475 « L'âme » (1855 « L'ame »).
+Marque « ¤ » : 449 et 460 « Mais, … » (Sed contra) ; 474 « Il est facile maintenant » et 502 « On peut répondre aux arguments » (réponses sans numéro).
+
+Iª q. 56-60, pages 513 à 595 du tome II. Rien d'illisible. Blancs rétablis : 578 « chose squ'elles ».
+Fautes d'impression des pages, corrigées dans l'app d'après 1855 : 521 « format on » ; 539 « les connoît, Or, » ; 547 « 3 » sans « ° » ;
+551 point absent ; 553 « qu'elle connoissoient » ; 554 « quaud ».
+Fautes gardées (1855 les porte aussi) : 517 « pupile » ; 521 « une intelligence infinie ne peut être franchie » (pour « distance ») ;
+542 « revéler », « genéral » ; 544 « Davit » ; 550 « séparement » ; 557 « verités » ; 558 « attribue au démons » ;
+564 « verpertinale » ; 568 « l'appetit » ; 574 « delibération » ; 582 « ce quit suit », « connoissance naturelle » (pour « dilection ») ;
+584 « l'intelligence veut les principes » (pour « connoît ») ; 591 « qu'eux-mêmes? » dans une phrase affirmative.
+Écarts de mots, 1880 gardé : 526 « matérielles » (1855 « immatérielles ») ; 553 « reçu » (1855 « perçu ») ; 564 « est du soir » (1855 « du matin »).
+Écarts de graphie gardés : 539, 540 « grâce », « âmes », « âme » (1855 sans accent) ; 540 « appétits » ; 549 « très facilement ».
+Marque « ¤ » : 560 « Ces principes renferment la réponse ».
+
+Iª q. 61-64, pages 595 à 691 du tome II (fin du tome). Rien d'illisible. Lettres abîmées ou non venues en 1880, lues sur 1855 : 596, 601, 605, 614, 616, 617,
+625, 627, 631, 635, 636, 645, 648, 657, 667, 674, 690 ; 668 quatre fins de ligne (« que », « les », « de », « l'homme »).
+Traits d'union de coupure rétablis : 648 natu-, 657 créa-, 679 immuable-. Blanc rétabli : 613 « ceci :les ».
+Faute d'impression des pages, corrigée dans l'app d'après 1855 : 599 « elle-meme ».
+Fautes gardées (1855 les porte aussi) : 607 « beatification » ; 608 « créés bienheureux? » ; 616 guillemet non fermé ; 627 « connoisance » ;
+637 « doiture » ; 639 « La mal » ; 642 « conçoît » ; 652 « dès le premier instant de sa volonté » (pour « création ») ; 686 « épouve » ; 690 « episcopal » ;
+691 guillemet avant « conjurent ». Conclusions, non reprises : 617 « Ils est » ; 649 virgule absente ; 668 « plusgrand ».
+
+Iª q. 65-74, pages 10 à 124 du tome III (texte/t3/). Rien d'illisible. Lettres abîmées en 1880, lues sur 1855 : 52, 60, 62, 77, 81, 98, 99, 113, 117.
+Blancs rétablis : 64 « lune ,soit » ; 101 « trouved ans » ; 106 « maintenanteng endrés » ; 110 « il ya ».
+Fautes d'impression des pages, corrigées dans l'app d'après 1855 : 20 « uccessifs » ; 47 « Noms divins » sans point ; 78 « rappele » ; 85 « dessens ».
+Fautes gardées (1855 les porte aussi) : 11 « des eaux qui étoient au-dessus » (pour « au-dessous ») ; 20 « degrès » ; 22 « r » renversé dans « matériels » (transcrit « r »),
+« De Trin, » ; 25 « eté » ; 26 question finie par un point ; 32 « représenté par le feu » ; 35 « non pas rapport » ; 37 « un partie diaphane » ; 38 « le terre » ;
+40 « a du être », « permiers » ; 41 « a t-il », « 12,dit » ; 46 « fai » ; 65 « pissance » ; 68, 75 minuscule après « 1° » ; 75 « autres,il » ; 79 « aparition », « parusent » ;
+81 « inanimation » ; 86 « utilitédes », « et aisse pas » ; 88 « l'homme Et », « parfaitprécède », « cependan », « naturesur » ; 89 « ile ne sont » ; 94 « résultede » (1855 « résulted e ») ;
+98, 119 guillemet fermant seul ; 103 « Gal., IV, 84 » ; 104 « siégeait » ; 107 « ui-même » ; 121 « puis qu'il » ; 122 « S. Jean., ». Conclusion, non reprise : 86 « était ».
+Marque « ¤ » : 27 « 4° » et 112 « 4° », « 5° » (raisons du Sed contra, numérotées à la suite) ; 31 les deux réponses aux raisons contraires ; 46 « De là résulte » ;
+62 « La solution du deuxième » ; 104 « Mais, le contraire » ; 117 « 1° Le jour même » (réponses sans formule).
+Q. 71 et 72 : un seul article, sans intitulé. Q. 74 a. 3 : ni Sed contra ni corps (latin vu sur l'image, léonine t. V, scan n201).
+
+Iª q. 75-78, pages 124 à 235 du tome III (texte/t3/). Rien d'illisible. Lettres abîmées en 1880, lues sur 1855 : 161, 169, 195, 196, 218, 219, 222, 227, 235.
+Blancs rétablis : 133 « genredes » ; 210 « de lan ature ». Trait d'union de fin de ligne absent, rétabli : 230 « ces deux der / nières ». 234 « que l'homme, » : virgule abîmée en 1880.
+Faute d'impression des pages, corrigée dans l'app d'après 1855 : 213 « De Dogm » sans point.
+Fautes gardées (1855 les porte aussi) et écarts de mots entre les deux éditions : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 75 à 78 ».
+Marque « ¤ » : 132 « A tout cela nous opposons », 135 « Saint Augustin, au contraire », 138 « Saint Augustin prouve au contraire » (Sed contra) ;
+156 « Et cette réponse fait disparoître » et 219 « Par cette démonstration » (une seule réponse pour deux objections, comme en latin).
+224 « du chaud de l'humide » : virgule absente en 1880, corrigée dans l'app d'après 1855.
+
+Iª q. 79-83, pages 235 à 321 du tome III (texte/t3/). Rien d'illisible. Lettres abîmées en 1880, lues sur 1855 : 245, 247, 248, 253, 292, 293, 298, 299, 313, 316, 319.
+Blancs rétablis : 295 « rationnelle,puisque » ; 301 « bien,dont » ; 303, 310, 319 traits d'union sans espaces ; 314 « selonles » ; 318 « faitde », « choseet ».
+Trait d'union de fin de ligne absent, rétabli : 302 « con / siste ».
+Fautes corrigées dans l'app d'après 1855 : 268, 276, 279, 311. Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 79 à 83 ».
+Marques : « § » 273 (numéro omis) ; « ¤ » 309 « De ce que nous venons de dire » (réponse sans numéro).
+
+Iª q. 84-86, pages 322 à 401 du tome III (texte/t3/). Rien d'illisible. Lettres abîmées en 1880, lues sur 1855 : 333, 341, 354, 369, 373, 375, 380, 392, 393.
+Blancs rétablis d'après 1855 : 324 « sanceim matérielle » ; 340 « Ep ître », « Romains,il » ; 347 « etqu'elles ». Trait d'union de fin de ligne absent, rétabli : 345 « saint Au / gustin ».
+Traits d'union sans espaces : 328, 333, 337, 343-362, 394, 399, 401.
+Faute corrigée dans l'app d'après 1855 : 392. Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 84 à 86 ».
+Marques : « ¤ » 343, 385, 391, 397 (réponse sans numéro ou qui en réunit plusieurs).
+
+Iª q. 87-89, pages 401 à 451 du tome III (texte/t3/). Rien d'illisible. Lettres abîmées ou rognées en 1880, lues sur 1855 : 404 (bord gauche), 407, 415.
+Traits d'union sans espaces : 449, 450, 451.
+Fautes corrigées dans l'app d'après 1855 : 408, 444. 451 « production de l'homme » sans point en 1880 (q. 90, prochain lot ; 1855 a le point).
+Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 87 à 89 ».
+Marques : « ¤ » 436 (Sed contra numéroté 3° et 4°).
+
+Iª q. 90-95, pages 451 à 542 du tome III (texte/t3/). Rien d'illisible. Lettres abîmées ou rognées en 1880, lues sur 1855 : 459, 461, 467, 469, 474, 498, 524 (bord gauche), 537, 538.
+501 « comme » : m usé dans les deux exemplaires (on croit voir « rn »), lu « comme ». 529 « opération » : accent très pâle.
+Blancs remis d'après 1855 : 479 « le sexe », 492 « C'est dans ». Fautes corrigées dans l'app d'après 1855 : 451, 530, 531.
+Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 90 à 95 ».
+Marques : « ¤ » 458, 481, 485, 497, 499, 523 (réponse sans numéro, ou qui suit une réponse imprimée dans le corps).
+
+Iª q. 96-102, pages 543 à 597 du tome III (texte/t3/). Rien d'illisible. Lettres abîmées ou rognées en 1880, lues sur 1855 : 543, 570, 571, 580, 581, 584 (bord gauche), 593, 596, 597.
+569 : quatre fins de ligne effacées en 1880, rétablies d'après 1855 (« pas », « résurrection, », « quant », « primitif »).
+Blanc remis d'après 1855 : 573 « en revenir à dire ». Faute corrigée dans l'app d'après 1855 : 564.
+Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 96 à 102 ».
+Marques : « ¤ » 547, 552, 563, 578, 595 (réponse sans numéro) ; « § » 586 (objection 2 sans numéro).
+
+Iª q. 103-110, pages 597 à 650 du tome III (texte/t3/), puis 10 à 81 du tome IV (texte/t4/). Rien d'illisible. Lettres abîmées ou rognées en 1880, lues sur 1855 :
+t. III 603, 608, 612, 624 (bord droit), 630, 631, 638, 650 ; t. IV 22, 30 et 50 (bord gauche), 46, 52 (fins de ligne 4 à 6), 59, 80.
+Traits d'union sans espaces : t. IV 52, 53, 58. Blanc remis d'après 1855 : t. IV 22 « ange à un ».
+Fautes corrigées dans l'app d'après 1855 : t. III 634 ; t. IV 45, 55, 57, 60. Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 103 à 110 ».
+Marques : « ¤ » t. III 606, 650 ; t. IV 28, 33, 44 (réponse sans numéro), 15, 34, 43, 51, 57, 66, 77, 79 (Sed contra).
+
+Iª q. 111-119, pages 81 à 203 du tome IV (texte/t4/). Rien d'illisible. Lettres abîmées ou rognées en 1880, lues sur 1855 : 97, 133 (bord droit), 134 (bord gauche), 185 (bord droit), 201.
+Traits d'union sans espaces : 82, 83, 98, 101, 104. Blanc ôté, imprimé ainsi dans les deux éditions : 153 « ré sulte ». Mots composés coupés en fin de ligne : 97 « aveugle-né », 189 « en-haut ».
+Fautes corrigées dans l'app d'après 1855 : 93, 107, 110, 176, 202. Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 111 à 119 ».
+Marques : « ¤ » 82, 85, 88, 96, 159 (Sed contra), 100, 119, 123, 128, 130, 136, 161, 165 (réponse sans numéro) ; « § » 128 (réponse 2 sans numéro).
+203 : q. 119 a. 2 non traduit, dit par Lachat. 204 et 205 : latin seul. La Iª-IIæ commence page 206.
+
+Iª-IIæ, prologue et q. 1-5, pages 206 à 322 du tome IV (texte/t4/). Rien d'illisible. Lettres abîmées ou rognées en 1880, lues sur 1855 : 209 (« contraire »), 226 (guillemet), 322 (bord gauche).
+304 : le trait d'union de « souil-/lure » manque en 1855. Faute corrigée dans l'app d'après 1855 : 212. Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Iª-IIæ, questions 1 à 5 ».
+Marques : « ¤ » 227, 258, 321 (réponse sans numéro), 237, 297 (Sed contra). La q. 6 commence page 323.

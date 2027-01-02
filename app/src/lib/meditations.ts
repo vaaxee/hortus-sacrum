@@ -39,17 +39,31 @@ export function chargerRecueil(id: string, fetchFn: typeof fetch = fetch): Promi
 	return cache.get(id)!;
 }
 
+/** Ce que les clés demandent au calendrier : le temporal, et la messe dite (elle montre une fête reportée). */
+type JourDesCles = Pick<Jour, 'tempora'> & Partial<Pick<Jour, 'fichier_divinum_officium'>>;
+
+/**
+ * Date propre (« MM-JJ ») d'une fête reportée à ce jour : l'Annonciation le 5 avril 2027, saint Matthias le 25 février d'une
+ * année bissextile ; la vigile de la Toussaint (« 10-31v ») le 30 octobre, quand le 31 est un dimanche. Le 31 mai ne compte pas : la Vierge Reine est de 1954, les livres y ont un autre saint.
+ */
+function feteReportee(date: string, jour?: JourDesCles | null): string | undefined {
+	const md = /^Sancti\/(\d\d-\d\d)v?$/.exec(jour?.fichier_divinum_officium ?? '')?.[1];
+	return md && md !== date.slice(5) && md !== '05-31' ? md : undefined;
+}
+
 /**
  * Clés à essayer pour un jour, de la plus propre à la plus générale :
- * fête mobile, dimanche d'octobre, date fixe, puis jour du temporal.
+ * fête mobile, dimanche d'octobre, fête reportée, date fixe, puis jour du temporal.
  */
-export function clesDuJour(date: string, jour?: Pick<Jour, 'tempora'> | null): string[] {
+export function clesDuJour(date: string, jour?: JourDesCles | null): string[] {
 	const d = new Date(date + 'T12:00:00');
 	const md = date.slice(5);
 	const cles: string[] = [];
 	const t = jour?.tempora ?? null;
 	if (t === 'Pent02-5') cles.push('F:sacre-coeur');
 	if (d.getMonth() === 9 && d.getDay() === 0) cles.push(`O:10-${Math.ceil(d.getDate() / 7)}`);
+	const reportee = feteReportee(date, jour);
+	if (reportee) cles.push(`D:${reportee}`);
 	cles.push(`D:${md}`);
 	if (t) cles.push(`T:${t}`);
 	// 12 et 13 janvier, sans clé du temporal : semaine après le premier dimanche de l'Épiphanie
@@ -150,7 +164,7 @@ export function choisirAvecMois(
 }
 
 /** Le jour, avec ce que le calendrier dit de son office (`est_fete_sanctorale` : c'est l'office d'une fête de saint). */
-type JourOffice = Pick<Jour, 'tempora'> & Partial<Pick<Jour, 'est_fete_sanctorale'>>;
+type JourOffice = JourDesCles & Partial<Pick<Jour, 'est_fete_sanctorale'>>;
 
 /**
  * Clés du jour, l'office d'abord. Quand une date fixe tombe un dimanche ou un jour du temporal qui a aussi la sienne, les
@@ -283,7 +297,7 @@ export async function lecturesDuJour(
 }
 
 /** Les méditations du recueil pour ce jour (plusieurs quand une fête en a plusieurs), dans l'ordre du livre. */
-export function entreesDuJour(r: Recueil, date: string, jour?: Pick<Jour, 'tempora'> | null): EntreeRecueil[] {
+export function entreesDuJour(r: Recueil, date: string, jour?: JourDesCles | null): EntreeRecueil[] {
 	for (const c of clesDuJour(date, jour)) {
 		const trouvees = r.entrees.filter((e) => e.cle === c);
 		if (trouvees.length) return trouvees;

@@ -13,6 +13,7 @@
 	import { page } from '$app/state';
 	import { couleurDeLApp, initialiserApparence, direction } from '#lib/apparence.ts';
 	import { jourDu } from '#lib/calendrier.ts';
+	import { franceActive } from '#lib/propre-de-france.ts';
 	import { apercuDemande, chargerHabits, habit, habitDuJour, habitsActifs, initialiserHabits, parure } from '#lib/habits.ts';
 	import { deployer } from '#lib/deploiement.ts';
 	import BarreDuBas from '#lib/design/BarreDuBas.svelte';
@@ -20,18 +21,36 @@
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { changerDePage, pageSure, suivreLesMisesAJour } from '#lib/mise-a-jour.ts';
 	import { aNavigue, rechargee } from '#lib/reprise.ts';
-	import { amorcer } from '#lib/seed.ts';
+	import { amorcer, livrerLaSuite, toutEstLa } from '#lib/seed.ts';
+	import PasEncoreLa from '#lib/PasEncoreLa.svelte';
 	import { initialiserCompte } from '#lib/sync.ts';
 	import AvisRappels from '#lib/AvisRappels.svelte';
 	import { suivreRappels } from '#lib/rappels.ts';
 	import { reprendreBrouillons } from '#lib/brouillons.ts';
 	import { memoirePleine, surveillerLaPlace } from '#lib/place.ts';
-	import { leverLAttente } from '#lib/attente.ts';
+	import { leverLAttente, premierEcran } from '#lib/attente.ts';
 	import { installerHorsLigne } from '#lib/hors-ligne.ts';
 
 	let { children } = $props();
 	let pret = $state(false);
 	let erreur = $state('');
+	// textes sourcés que la journée ne montre pas : livrés juste après le premier écran (seed.ts). La liste du jour et ses
+	// prières s'ouvrent sans eux ; toute autre page les attend, pour ne jamais montrer une liste incomplète comme entière.
+	let suite = $state<'attente' | 'la' | 'manque'>('attente');
+	const sansLaSuite = (chemin: string) => chemin === '/' || chemin.startsWith('/pratique/');
+	const demanderLaSuite = () =>
+		livrerLaSuite().then(
+			() => void (suite = 'la'),
+			async (e) => {
+				// un appareil déjà servi garde ses pages : seules des nouveautés manquent, elles seront redemandées
+				suite = (await toutEstLa().catch(() => false)) ? 'la' : 'manque';
+				console.error('textes', e);
+			}
+		);
+	/** La page demandée est à l'écran. */
+	const montree = $derived(pret && (suite === 'la' || sansLaSuite(page.url.pathname)));
+	// livret non reçu au lancement : tout est à reprendre du début
+	const reessayer = $derived(erreur ? undefined : () => void demanderLaSuite());
 	let nouvelleVersion = $state(false);
 
 	const PLACE = 'place-page';
@@ -83,6 +102,7 @@
 		const demande = apercuDemande(page.url);
 		if (demande) return habit.set(demande === 'aucun' ? null : demande);
 		const actif = $habitsActifs;
+		void $franceActive;
 		const date = page.url.searchParams.get('date') ?? jourCourant.date;
 		let courant = true;
 		Promise.all([chargerHabits(), jourDu(date)]).then(([table, jour]) => {
@@ -113,6 +133,8 @@
 		installerHorsLigne(new Promise<void>((r) => (ouvrir = r))).catch((e) => console.error('hors ligne', e));
 		try {
 			await amorcer();
+			// déjà servi, l'appareil n'attend rien : d'éventuelles nouveautés arrivent ensuite, sous ses yeux
+			if (await toutEstLa()) suite = 'la';
 			// le compte et la synchronisation ne retiennent jamais l'ouverture : sans réseau, la session Supabase peut
 			// attendre jusqu'à 30 s le serveur ; la prière, elle, est déjà sur l'appareil
 			initialiserCompte().catch((e) => console.error('compte', e));
@@ -125,6 +147,10 @@
 		// « / » lève l'attente elle-même, son premier écran prêt ; ici, au plus tard cinq secondes après
 		if (page.url.pathname !== '/' || erreur) leverLAttente();
 		else setTimeout(leverLAttente, 5000);
+		// les prières avant l'app hors ligne : elles se partageraient la ligne
+		// et pas avant le premier écran : leur écriture ferait attendre ce qu'il lit encore dans la base
+		await premierEcran;
+		await demanderLaSuite();
 		ouvrir();
 	});
 
@@ -136,11 +162,13 @@
 		{ icone: 'calendrier', nom: 'Calendrier', href: '/calendrier' }
 	] as const;
 	// le Profil n'est plus un onglet : une icône en haut à droite (SPEC § 11, navigation)
-	const profilActif = $derived(['/reglages', '/profil', '/historique', '/fetes', '/imprimer'].some((h) => page.url.pathname.startsWith(h)));
+	const profilActif = $derived(
+		['/reglages', '/profil', '/historique', '/fetes', '/imprimer', '/recollection'].some((h) => page.url.pathname.startsWith(h))
+	);
 	const actif = (href: string) => (href === '/' ? page.url.pathname === '/' : page.url.pathname.startsWith(href));
 </script>
 
-<svelte:window onpagehide={garderLaPlace} />
+<svelte:window onpagehide={garderLaPlace} ononline={() => suite === 'manque' && !erreur && demanderLaSuite()} />
 
 <div class="hs">
 	<!-- bandeau du haut, sous la zone de l'encoche ; propre à chaque direction artistique -->
@@ -172,7 +200,10 @@
 				</p>
 			{/if}
 			{#if pret && page.url.pathname === '/'}<AvisRappels />{/if}
-			{#if pret}{@render children()}{/if}
+			{#if montree}{@render children()}
+			{:else if pret && suite === 'manque'}
+				<PasEncoreLa quoi="Une partie des prières" {reessayer} />
+			{:else if pret}<p class="page suite" role="status">Les prières arrivent…</p>{/if}
 		</div>
 	</div>
 
@@ -189,13 +220,18 @@
 		</div>
 	{/if}
 
-	<BarreDuBas {onglets} {actif} {pret} />
+	<!-- l'avancée du jour se calcule après l'affichage de la page, pour ne pas lui prendre ses premiers gestes -->
+	<BarreDuBas {onglets} {actif} pret={montree} />
 </div>
 
 <style>
 	.nouvelle-version {
 		font-family: var(--hs-interface);
 		font-size: var(--hs-t0);
+	}
+	.suite {
+		text-align: center;
+		color: var(--hs-encre-douce);
 	}
 	.nouvelle-version button {
 		text-decoration: underline;

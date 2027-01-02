@@ -236,7 +236,7 @@ des saints 3). Toutes portent « LABERGERIE, PARIS » et la mention « © Biblio
 | `…-propre-du-temps-fascicule-5-000001184` | V : de la Quinquagésime au samedi avant le IVe dimanche de Carême |
 | `…-propre-du-temps-fascicule-6-000001185` | VI : du samedi avant le IVe dimanche de Carême au mercredi de la Semaine sainte |
 | `…-propre-du-temps-fascicule-7-000001186` | VII : du Jeudi saint au samedi de la semaine de Pâques |
-| — | **VIII : absent d'archive.org** (par déduction : du dimanche *in albis* au samedi avant le IVe dimanche après Pâques) |
+| — | **VIII : absent d'archive.org**, retrouvé le 29 déc. sur canadienfrancais.org (par déduction : du dimanche *in albis* au samedi avant le IVe dimanche après Pâques) |
 | `…-propre-du-temps-fascicule-9-000001188` | IX : du IVe dimanche après Pâques au samedi, vigile de la Pentecôte |
 | `…-propre-du-temps-fascicule-10-000001189` | X : du dimanche de la Pentecôte au jeudi, octave du Saint-Sacrement |
 | `…-propre-du-temps-fascicule-11-000001190` | XI : de la fête du Sacré-Cœur au samedi de la VIe semaine après la Pentecôte |
@@ -371,10 +371,11 @@ venus au tirage (« souvenir. et », « facon », p. 102 ; « vigne. dont », p.
 pris p. 125 (« postérité ») et non p. 107, où le livre imprime « prospérité ». Syllabe répétée au bout d'une ligne
 (« re- / recommandons », p. 49) : non reprise, dite dans la `lecture` de la pièce.
 
-**Coquilles du Carême, à soumettre** (relevé du 1er janvier 2027, **rien de corrigé**). Retenues seulement si le latin du livre ou l'usage
-les rend certaines ; les treize le sont. Après accord : `a_l_ecran`, `fr` inchangé.
+**Coquilles du Carême : corrigé, accord du 1er janvier 2027** (« 19 coquilles du Carême et de la Passion : tout corriger. », rapporté par la
+session principale). Retenues seulement si le latin du livre ou l'usage les rend certaines ; les treize le sont. Forme juste dans
+`a_l_ecran`, `fr` inchangé.
 
-| N° | Imprimé | Proposé | Fasc., page | Raison |
+| N° | Imprimé | Montré | Fasc., page | Raison |
 |---|---|---|---|---|
 | 1 | tu hairas ton ennemi | haïras | V, 37 | usage |
 | 2 | ne pas hair les ennemis | haïr | V, 38 | usage |
@@ -389,3 +390,320 @@ les rend certaines ; les treize le sont. Après accord : `a_l_ecran`, `fr` incha
 | 11 | vêtu de pourpre de byssus | pourpre et de byssus | V, 127 | latin *púrpura et bysso* ; bien imprimé p. 126 |
 | 12 | Voici ce dit le Seigneur | Voici ce que dit le Seigneur | VI, 8 | le même répons est bien imprimé p. 39 |
 | 13 | dans les ténètres | ténèbres | VI, 47 | latin *in ténebris* |
+
+**Propre du temps, Passion** (1er janvier 2027), `hugueny/passion-temps.json`, 358 pièces. Contre-lecture à part de **toutes** les pages,
+en deux moitiés : aucun mot à changer. Parce que c'était peu, chaque texte a été recomparé signe à signe à la lecture de machine : aucun mot
+ne diffère, et les ponctuations divergentes ont été revues sur l'image (elles y sont comme transcrites). Un verset que le livre traduit
+autrement le dimanche des Rameaux (p. 108) a été ajouté. Lu autrement qu'imprimé : p. 105, « ℟. » pour « ℣. » devant « Souvenez-vous »
+(dit dans la `lecture`). Guillemets sans vis-à-vis pp. 102-105 : gardés. Non rendus par le livre, dits dans la `lecture` : *éripe me* (p. 65), *profíciunt et fáciunt
+fructum* (p. 127).
+
+**Coquilles de la Passion : corrigé, accord du 1er janvier 2027** (même réponse). Forme juste dans `a_l_ecran`, `fr` inchangé.
+
+| N° | Imprimé | Montré | Fasc., page | Raison |
+|---|---|---|---|---|
+| 1 | à l'Église toute entière | tout entière | VI, 60 | usage ; déjà corrigé ailleurs (n° 13 des vingt-deux) |
+| 2 | Notre Seigneur Jésus Christ | Jésus-Christ | VI, 78 | trait d'union ailleurs dans les propres ; l'Ordinaire (pp. CVIII, CX, 33) et le Psautier (p. 50) l'impriment aussi sans lui : corrigés ensuite (n° 17 des saints) |
+| 3 | toux ceux qui croient | tous ceux | VI, 98 | usage |
+| 4 | qui espérent en lui | espèrent | VI, 98 | usage |
+| 5 | celui auquel frappe ceux qui entrent | frappent | VI, 112 | sujet « ceux qui entrent » ; latin *pulsátur ab ingrediéntibus* |
+| 6 | ce bois […] avaient été aussi la chaire | avait été | VI, 176 | sujet « ce bois » ; latin *lignum illud… cáthedra fúerit* |
+
+**Propre des saints, février et mars** (1er janvier 2027), `hugueny/saints-fevrier-mars.json`, 633 pièces. Première lecture sur l'image, comparée
+mot à mot à deux lectures de machine ; écarts tranchés sur l'image (une virgule, p. 9). Contre-lecture à part de **toutes** les pages : un écart,
+corrigé, le verset *Accípiens Símeon* de la Purification, que le livre traduit de deux façons (pp. 95 et 100). Puis chaque français revu face au
+début et à la fin de son latin. Non rendus par le livre, dits dans la `lecture` : l'année et l'âge de la mort de S. Gabriel (p. 62), *a Galilǽa*
+(p. 111).
+
+**Coquilles des saints de février et mars : corrigé, accord du 1er janvier 2027** (« 17 coquilles des saints de février et mars : tout
+corriger. », rapporté par la session principale). Forme juste dans `a_l_ecran`, `fr` inchangé.
+
+| N° | Imprimé | Montré | Fasc., page | Raison |
+|---|---|---|---|---|
+| 1 | aux enfants d'Israel ; joie d'Israel | d'Israël | II, 97 ; III, 13 | tréma partout ailleurs |
+| 2 | de remèdit humain | remède | II, 115 | bien imprimé p. 114 |
+| 3 | Jésus-Christ que d'une seule parole | qui, d'une seule parole, | II, 115 | latin *qui* ; bien imprimé p. 114 |
+| 4 | la Vierge immaculée (sans point) | immaculée. | III, 17 | point à la reprise |
+| 5 | Qu'elle est celle-ci | Quelle | III, 27 | latin *Quæ est ista* ; bien imprimé p. 19 ; deux pièces |
+| 6 | Fréderic II | Frédéric | III, 32 | usage |
+| 7 | Bonajuneta Manetto | Bonajuncta | III, 32 | bien imprimé p. 34 |
+| 8 | mont Senar | Sénar | III, 33 | bien imprimé pp. 31 et 37 |
+| 9 | pendant quelques temps | quelque temps | III, 53 | usage |
+| 10 | la prison destinée aux aux fous | aux fous | III, 79 | mot répété d'une ligne à l'autre |
+| 11 | jusqu'à ce qu'il eut arraché | eût | III, 79 | usage |
+| 12 | Gregoire le Grand | Grégoire | III, 90 | petites capitales sans accent |
+| 13 | tant que vécut Constantin | Constance | III, 98 | latin *Constantius* ; « l'empereur Constance » à la leçon suivante. Erreur du livre plutôt que coquille |
+| 14 | Léon XIII1 | Léon XIII | III, 99 | signe parasite |
+| 15 | saint Athanase, Evêque | Évêque | III, 99 | usage |
+| 16 | de toute le terre d'Égypte | la terre | III, 107 | latin *terræ* |
+| 17 | Notre Seigneur Jésus Christ | Jésus-Christ | Ordinaire, CVIII, CX et 33 ; Psautier, 50 | trait d'union ailleurs ; même cas que la n° 2 de la Passion |
+
+**Triduum et octave de Pâques** (1er janvier 2027), `hugueny/paques-temps.json`, 497 pièces (fascicule VII, pp. 4-175). Première lecture sur
+l'image, comparée mot à mot à deux lectures de machine ; écarts tranchés sur l'image. Contre-lecture à part de **toutes** les
+pages où un texte est pris : aucun écart. Puis chaque
+français revu en entier, ou au début et à la fin pour les longues leçons, face à son latin. Le livre glisse « ne discernant pas le corps du
+Seigneur » un verset trop tôt (p. 40, I Cor. 11, 27) et le redit à sa place : gardé, dit dans la `lecture`. De même, revus sur
+l'image après relecture face au latin et gardés tels quels : p. 19, « nos iniquités » pour *dolóres nostros* ; p. 89, *et éfficax* non rendu ; p. 157,
+« d'après Jean, ils auraient reçu l'ordre de rester dans la ville », où le livre saute *Spíritum Sanctum accéperint* et donne à Jean ce que
+le latin dit de Luc.
+
+**Coquilles du Triduum et de Pâques : corrigé, accord du 1er janvier 2027** (« 14 coquilles de Pâques : tout corriger. », rapporté par la
+session principale). Forme juste dans `a_l_ecran`, `fr` inchangé.
+
+| N° | Imprimé | Montré | Fasc., page | Raison |
+|---|---|---|---|---|
+| 1 | il a alourdi ma chaine | chaîne | VII, 68 | usage |
+| 2 | s'ils ne les avait pas fortifiés | s'il ne les avait | VII, 77 | sujet « le Seigneur » |
+| 3 | Hatons-nous d'entrer | Hâtons-nous | VII, 89 | petites capitales sans accent |
+| 4 | par ce qu'ils a souffert | qu'il a souffert | VII, 92 | latin *passus est* |
+| 5 | à la mort de la Croix (sans point) | Croix. | VII, 94 | point à la reprise |
+| 6 | ces desseins mèmes | mêmes | VII, 109 | usage |
+| 7 | toi qui […] en es arrivé à cette défaite | arrivée | VII, 112 | s'adresse à « ô malheureuse astuce » ; « tu t'es endormie » juste avant |
+| 8 | et du jugement. il a été enlevé | jugement, il | VII, 112 | point pour une virgule |
+| 9 | Moise, en effet | Moïse | VII, 119 | petites capitales sans tréma |
+| 10 | lorsqu'il s'agit d'un testament ; il est nécessaire | testament, il | VII, 119 | ponctuation |
+| 11 | Un Ange du Seigneur, descendit du ciel | du Seigneur descendit | VII, 133 | ponctuation ; deux pièces |
+| 12 | vos concitoyens ? (guillemet ouvert à « Qu'ils s'effraient », jamais fermé) | vos concitoyens ? » | VII, 136 | fin des paroles de l'Ange |
+| 13 | jusqu'à ce qu'ils aient revêtus de la force d'en haut | soient revêtus | VII, 157 | latin *induántur* |
+| 14 | les fêtes pascales nous méritions | pascales, nous | VII, 175 | ponctuation |
+
+**Septuagésime** (1er janvier 2027), `hugueny/septuagesime-temps.json`, 437 pièces (fascicules IV, pp. 116-192, et V, pp. 4-27). Même
+méthode ; contre-lecture à part de **toutes** les pages où un texte est pris : aucun écart. Le livre ne rend pas *Et factum est ita* (p. 119), *meritóque exívit, quemádmodum locútus est illi Dóminus* (V, 9-10) ni
+*qui creávit cælum et terram* (V, 27) ; p. 176, il nomme Cham avant Sem ; p. 174, il imprime et traduit *Dixit Dóminus ad Noë* : gardé, dit dans la
+`lecture`.
+
+**Coquilles de la Septuagésime : n° 1 à 14 corrigées à l'écran** (accord du 1er janvier 2027, chaque endroit revu sur l'image) ; `fr` garde la forme imprimée,
+`a_l_ecran` donne la forme montrée. **Le n° 15 est laissé tel quel.**
+
+| N° | Imprimé | Montré | Fasc., page | Raison |
+|---|---|---|---|---|
+| 1 | il entretient la vicacité de leurs sens | vivacité | IV, 125 | latin *vegetáre sensus* |
+| 2 | comme un maître a ses serviteurs | à ses serviteurs | IV, 126 | accent |
+| 3 | maudit sur la terre. qui a ouvert sa bouche | la terre, qui | IV, 148 | point pour une virgule |
+| 4 | Cain sera vengé sept fois | Caïn | IV, 151 | tréma partout ailleurs |
+| 5 | trois cent coudées | trois cents | IV, 160 | accord |
+| 6 | vous désirez êtres riches | être riches | IV, 172 | verbe |
+| 7 | le six-septième jour du mois | dix-septième | IV, 175 | latin *séptimo décimo* |
+| 8 | il couvrirent la nudité | ils couvrirent | IV, 184 | sujet « Sem et Japhet » |
+| 9 | ce qu'on dit les sages | ce qu'ont dit | V, 10 | latin *sapiéntum dicta* |
+| 10 | le chemin par oû il était descendu | où | V, 21 | accent |
+| 11 | comme la poussière de la terre. (guillemet ouvert à « Lève les yeux », jamais fermé) | de la terre. » | V, 23 | fin des paroles du Seigneur dans la leçon |
+| 12 | les ennemis en tes mains .» | en tes mains. » | V, 27 | point détaché |
+| 13 | engendra Heber (deux fois) | Héber | IV, 189 | « Héber » quelques lignes plus bas |
+| 14 | Arioch roi d'Ellasor | Ellasar | V, 25 | nom de la ville (Genèse 14, 1) ; la Vulgate dit *regem Ponti* |
+| 15 | au faîte du véritable bonheur | (inchangé ; « honneur » proposé) | IV, 167 | latin *veri honóris* ; peut aussi être une traduction libre |
+
+**Latin corrigé d'après le livre** (même accord). Le bréviaire imprimé diffère à trois endroits de Divinum Officium ; son français suit son
+latin. Table versionnée `engine/office/corrections_latin.json`, appliquée par `breviaire.py` dans ce passage seul ; année régénérée : ces trois
+mots changent, rien d'autre. `vendor/do` n'est pas touché.
+
+| Jour, leçon | Avant (Divinum Officium) | Après (livre) | Fasc., page |
+|---|---|---|---|
+| Septuagésime, leçon VI | *Mélius enim judicáre* | *judicávit* | IV, 125 |
+| Sexagésime, leçon VIII | *cum illæ pugnant* | *pungant* | IV, 166 |
+| Quinquagésime, leçon VI | *quadam commemoratióne égredi* | *commoratióne* | V, 10 |
+
+**Saints du 14 au 31 janvier** (1er janvier 2027), `hugueny/saints-janvier.json`, 235 pièces (Propre des saints, fascicule II, pp. 4-82). Même
+méthode ; contre-lecture à part de **toutes** les pages où un texte est pris : aucune faute. « alléluia » imprimé à la fin de la 1re antienne
+de Laudes de la Conversion de S. Paul (p. 62), absent de notre latin : omis, dit dans la `lecture`.
+
+**Coquilles des saints de janvier : n° 1 à 11 et 13 à 15 corrigées à l'écran** (accord du 2 janvier 2027 : « Coquilles du bréviaire et de Guéranger : tout
+corriger. ») ; `fr` garde la forme imprimée, `a_l_ecran` donne la forme montrée. **Le n° 12 est laissé tel quel** : il n'a pas été soumis.
+
+| N° | Imprimé | Montré | Page | Raison |
+|---|---|---|---|---|
+| 1 | Martin qui, plus tard fut préposé au siège | Martin qui, plus tard, fut | 5 | ponctuation |
+| 2 | C'est d'après ses exhortations que, Lucine, matrone Romaine | que Lucine, matrone | 12 | ponctuation |
+| 3 | Nous ne pensons pas que ce fut celui | que ce fût | 24 | subjonctif |
+| 4 | jusqu'à ce qu'il rendit son âme | rendît | 30 | subjonctif |
+| 5 | dont les chants raisonnent pour moi | résonnent | 34 | latin *modulátis vócibus cantant* |
+| 6 | C'est à lui seul, que je garde ma foi | à lui seul que | 35 | sans virgule p. 39 |
+| 7 | J'ai reçu de sa bouche, le miel et le lait | bouche le miel | 35 | sans virgule p. 36 |
+| 8 | un nom prophétique de Martyre. qui présageait | Martyre, qui | 35 | point pour une virgule |
+| 9 | Ecoutez, Seigneur, nos supplications | Écoutez | 43 | lettrine sans accent |
+| 10 | il les conduisit enchaînés à Jérusalem | conduisît | 55 | « conduisît » p. 53 |
+| 11 | Seigneur que voulez-vous que je fasse ? | Seigneur, que | 55 | ponctuation ; latin *Dómine, quid* |
+| 12 | était prédit ce qui arrive en Paul | (inchangé ; « arriva » possible) | 57 | latin *cóntigit* ; peut être un présent voulu |
+| 13 | aux prêtres pour être punis. (guillemet ouvert à « Saul, dit l'Écriture », jamais fermé) | punis. » | 58 | fin de la citation dans la leçon |
+| 14 | sous le règne de Marc Antoine | Marc Antonin | 65 | latin *Marco Antoníno* |
+| 15 | le dix des Calendes de Février | le six | 69 | latin *sexto Kaléndas* ; 27 janvier |
+
+Douteux : p. 45, « frappé de la hache » : un trait partiel au-dessus du *a* (accent ou tache) ; transcrit « hache », comme p. 46 ; p. 57, « le trône des douze » pour *thronum duodécimum*
+(le douzième) : peut être une traduction libre.
+
+**Latin vérifié** (2 janvier 2027, branche `claude/latin-janvier`). Sept différences entre le latin du livre et le latin livré (Divinum Officium),
+contrôlées sur l'image d'un second bréviaire : *Breviarium Romanum*, editio juxta typicam amplificata, *Pars hiemalis*, Rome-Tournai-Paris, Desclée
+(approbation de Tournai, 6 juin 1942 ; archive.org, `breviarium-romanum-1942-pars-hiemalis`).
+
+| Jour | Hugueny | Livré jusqu'ici | Bréviaire de 1942 | Suite |
+|---|---|---|---|---|
+| 18 janvier, leçon V | *turbulentíssimæ profunditátis* | *turbullentíssimæ* | p. 768, comme Hugueny | corrigé |
+| 18 janvier, leçon VII | *dícerent ; et adjécit* | *ut adjécit* | p. 769, comme Hugueny | corrigé |
+| 18 janvier, leçon VII | *quid de se ipsi séntiant quærit* | *ipse* | p. 769, comme Hugueny | corrigé |
+| 18 janvier, leçon VIII | *sit in cælo ; ut quæ in terris aut ligáta sint aut solúta, statúti ejúsdem conditiónem obtíneant et in cælo.* | la leçon finit à *sit in cælo !* | p. 769-770, comme Hugueny | fin ajoutée, avec son français (Hugueny, p. 25) |
+| 28 janvier, leçon VI | *Cujus festivitátem Alexánder séptimus die trigésima prima Januárii celebrári præcépit.* | *Ejus autem festum Alexánder séptimus ad univérsam exténdit Ecclésiam.* | p. 821, comme le livré | laissé : Hugueny garde la phrase d'avant le transfert de la fête |
+| 29 janvier, leçon VI | *cœpítque statim miráculis claréscere* | *statis* | p. 824, comme Hugueny | corrigé |
+| 30 janvier, hymne | *sánguinis hóstium* | *hósticum* | p. 829, comme le livré (*hósticum robur*) | laissé |
+
+Les cinq corrections passent par `engine/office/corrections_latin.json` ; accord de l'utilisateur le 2 janvier 2027 (champ `accord`).
+Les leçons IV à VI de `data/recueils/breviaire.json` suivent la même table.
+
+**Épiphanie et temps après l'Épiphanie** (2 janvier 2027), `hugueny/epiphanie-temps.json`, 637 pièces (fascicules III, pp. 4-191, et IV, pp. 6-22 et
+116). Même méthode ; contre-lecture à part de **toutes** les pages de la liste : aucune faute. Quatre pièces ajoutées après elle (pp. 101, 157 et 177 ; IV, 116),
+avec deux antiennes abrégées : lues une seule fois, sur l'image. Quand un texte revient avec un autre français (pp. 14, 41, 59, 66, 70 ; IV, 22), le premier est donné, l'autre est dit dans la `lecture`.
+
+**Coquilles de l'Épiphanie : n° 1 à 12 corrigées à l'écran** (même accord du 2 janvier 2027) ; `fr` garde la forme imprimée, `a_l_ecran` donne la forme
+montrée.
+
+| N° | Imprimé | Montré | Fasc., page | Raison |
+|---|---|---|---|---|
+| 1 | apportetont | apporteront | III, 6 | lettre |
+| 2 | les Mages vénus l'adorer | venus | III, 23 | accent |
+| 3 | ofrent | offrent | III, 38 | lettre ; coupé « of-/rent » |
+| 4 | apportant l'or, de l'encens | l'or, l'encens | III, 41 | latin *aurum et thus* ; « l'or et l'encens » p. 24 |
+| 5 | que Dieu lui à départie | lui a départie | III, 83 | accent |
+| 6 | Soyez aimant sans dissimulation | aimants | III, 85 | « vous » pluriel dans tout le passage |
+| 7 | de ne pas retourner près d'Hérode ils sont retournés | d'Hérode, ils | III, 129 | ponctuation |
+| 8 | Le Baptiste ne veut par le recevoir | ne veut pas | III, 132 | lettre |
+| 9 | J'ai besoin, dit-il d'être par toi baptisé | dit-il, d'être | III, 132 | ponctuation |
+| 10 | une femme paienne | païenne | III, 154 | tréma quelques lignes plus bas |
+| 11 | un mari paien | païen | III, 154 | tréma quelques lignes plus bas |
+| 12 | l'avait intitué | institué | III, 170 | latin *diábolus eas fecísset* ; « a institué » plus haut |
+
+Douteux, **non proposés** : « nous » suivi d'un singulier, pour un seul homme qui parle (« consolé », « encouragé », III, 164 ; « accablé » et « nous-même », III, 165 ; « délivré »,
+III, 166 ; « attaché », III, 167 ; « nous-même », IV, 7) : paraît voulu, mais « en nous-mêmes » est au pluriel III, 165 ; « détruira l'un comme les autres » (III, 150) ;
+« Béni soit Dieu et Père » (III, 164) ; « Apollon » pour *Apóllo* (III, 139) ; « salut » (IV, 6), sans mot latin.
+
+**Latin à vérifier** (rien de changé) : Sainte Famille, répons bref de None (III, 68-69). Le livre a *Pauper sum ego, et in labóribus * A juventúte mea* ; le
+latin livré a l'étoile après *ego,*. La reprise change de même (*A juventúte mea* au livre, *Et in labóribus a juventúte mea* chez nous). Le français suit la place imprimée de l'étoile ;
+la reprise suit le latin livré, avec les mots du répons entier.
+
+**1er-5 janvier** (2 janvier 2027), `hugueny/circoncision-temps.json`, 344 pièces (fascicule II du temps, pp. 43-239). Double lecture et contre-lecture de
+toutes les pages, sans écart de texte ; doutes tranchés sur l'image.
+
+**Coquilles des 1er-5 janvier : n° 1 à 13 corrigées à l'écran**
+(accord de l'utilisateur du 2 janvier 2027, rapporté par la session principale : « Coquilles du bréviaire : tout corriger. ») ; `fr` garde la forme imprimée, `a_l_ecran` donne la forme montrée.
+
+1. P. 206, hymne de Laudes du Saint Nom : « Seigneur, baignez-vous de votre lumière » (*nos illústra lúmine*) → « baignez-nous ».
+2. P. 213, antienne de l'octave de saint Jean : « Celui-ci. est Jean » → « Celui-ci est Jean ».
+3. P. 207, capitule de Sexte : « Dieu le Pére » → « Dieu le Père ».
+4. P. 233, évangile de la vigile : « En ce temps là » → « En ce temps-là ».
+5. P. 169, leçon de saint Léon : « Celui-la seul » → « Celui-là seul ».
+6. P. 169, même leçon : « et que, nos yeux illuminés par la foi, rejettent » → « et que nos yeux, illuminés par la foi, rejettent ».
+7. P. 169, verset : « les fils de l'homme » → avec le point final.
+8. P. 161, répons : « la courroie de sa chaussure, » → point final.
+9. Pp. 202-203, leçon VIII, de saint Bernard : « ne nous atteste-t-il pas (…) avant même la conception. » → point d'interrogation ; et, à la fin, « dans l'Évangile, » → point.
+10. P. 181, antienne : « Jacob ; La Vierge » → « la Vierge ».
+11. P. 207, verset de Tierce : « alléluia, alléluia. » → un seul « alléluia », comme le latin en regard.
+12. P. 189 et 207, versets : « à jamais alléluia », « avec moi alléluia » → virgule avant « alléluia ».
+13. Pp. 194-195, discours de saint Pierre : guillemet ouvert, jamais refermé → le refermer à la fin.
+
+
+**Temps pascal, 1. De Quasimodo au samedi de la IIIe semaine après Pâques** (2 janvier 2027), `hugueny/quasimodo-temps.json`, 565 pièces (fascicule VIII du
+temps, pp. 5-193). Double lecture et contre-lecture de toutes les pages, sans écart de texte ; doutes tranchés sur l'image.
+
+**Coquilles du fascicule VIII : n° 1 à 19 corrigées à l'écran** (même accord du 2 janvier 2027).
+
+| n° | imprimé | proposé | page | raison |
+| --- | --- | --- | --- | --- |
+| 1 | en laquelle nous prégrinons | pérégrinons | 12-13 | lettre |
+| 2 | aux pieds des Apôtres Mais Pierre | Apôtres. Mais | 35 | point absent |
+| 3 | Saint Esprit | Saint-Esprit | 51 | trait d'union ailleurs |
+| 4 | non d'une fois chancelante | foi | 53-54 | lettre |
+| 5 | morts au péché ; nous vivions pour la justice | péché, nous | 59 | latin *ut peccátis mórtui, justítiæ vivámus* |
+| 6 | je fait paître mes brebis | je fais | 60 | lettre |
+| 7 | à tout égards | à tous égards | 64-65 | lettre |
+| 8 | votre Dieu règnera | régnera | 89 | accent ; « régnera » p. 104 |
+| 9 | tu es calomniée par ceux | calomnié | 102 | l'ange de Smyrne ; « tu es riche » |
+| 10 | Dieu tout puissant | tout-puissant | 113 | trait d'union |
+| 11 | des cheveaux blancs | chevaux | 119 | lettre |
+| 12 | le premier et le dernier. le commencement et la fin, Heureux | le dernier, le commencement et la fin. Heureux | 122 | point et virgule intervertis |
+| 13 | quelque condition élevé | élevée | 133 | accord |
+| 14 | la sainte Église toute entière | tout entière | 134 | **déjà corrigé à l'écran** : même coquille qu'aux n° 13 des vingt-deux et n° 1 de la Passion, accord du 1er janvier |
+| 15 | Trés-Haute | Très-Haute | 142 | accent |
+| 16 | ayant la connaissance du mystère | avant | 158 | latin *ante notítiam* |
+| 17 | Jacob (…), fils de Nathan | Mathat | 178 | latin *fílium Mathat*, au livre aussi |
+| 18 | à la renvoyer, Pierre fut effrayé | renvoyer. Pierre | 181 | point en latin |
+| 19 | Voila donc pourquoi | Voilà | 182 | accent, sur des capitales |
+
+Douteux, **non proposés** : « nous serions bien aise » (81) ; « contre le Temple » pour *advérsus plebem* (80) ; *aut argénto* (66) et *quátuor animália* (110) non
+rendus ; « sans l'ouvrir, du sein de la Vierge. » (14), point pour un « ? » latin ; « là le Dieu de majesté (…) tandis qu'ici c'est Joseph » (193), à l'inverse
+de *hic* et *illic*.
+
+**Latin vérifié** : 14 avril, leçon IV, saint Bernardin. Le livre a *ad áliquam grátiam **singulárem, seu ad áliquem** sublímem statum* (p. 133) ;
+Divinum Officium n'a pas les mots en gras, et la phrase ne tient pas sans eux.
+Seconde attestation : *Breviarium Romanum*, Pars verna, Ratisbonne, Pustet, approbation de janvier 1927, p. 835, mêmes mots qu'au livre, vus sur l'image
+(archive.org, `breviarium_romanum_pars_verna_1927`, vue n444). Corrigé le 2 janvier 2027 par `engine/office/corrections_latin.json` : faute de la transcription, non du livre.
+
+**Saints d'avril** (2 janvier 2027), `hugueny/saints-avril.json`, 149 pièces (fascicule IV des saints, pp. 26-114). Double lecture et contre-lecture de toutes les pages ; la
+contre-lecture a retrouvé un verset sauté (Isaïe, XI, 3-4, à cheval sur les pp. 27-28) et un guillemet fermant, ajoutés d'après l'image.
+
+**Coquilles des saints d'avril : n° 1 à 9 corrigées à l'écran** (même accord du 2 janvier 2027).
+
+| n° | imprimé | proposé | page | raison |
+| --- | --- | --- | --- | --- |
+| 1 | Isaie | Isaïe | 27 | tréma, présent dans le titre |
+| 2 | il règnera éternellement | régnera | 27, 33, 35 | accent ; même cas que VIII, 89 |
+| 3 | il possèdera son royaume | possédera | 29 | accent |
+| 4 | les prémisses des Martyrs | prémices | 88 | **déjà corrigé à l'écran** : même coquille que p. LXXIV, accord du 1er janvier |
+| 5 | quatre-vingt dix-sept ; soixante dix-septième | quatre-vingt-dix-sept ; soixante-dix-septième | 98 | traits d'union |
+| 6 | la joie en Notre-Seigneur | la foi | 100-101 | latin *fidem* |
+| 7 | la Passion de son fils | Fils | 104 | majuscule, comme ailleurs |
+| 8 | d'un feu insupportable. » et, poussé | insupportable », et, poussé | 106 | la phrase continue |
+| 9 | On l'a vu quelques fois jeûner | On l'a vue quelquefois | 110 | accord et orthographe |
+
+Douteux, **non proposés** : « l'héritage paternel » (103) et « par son père » (107), où le latin dit *pátrui*, *a pátruo* (l'oncle) : traduction, non coquille.
+
+**Du IVe dimanche après Pâques à la veille de l'Ascension** (2 janvier 2027), `hugueny/rogations-temps.json`, 203 pièces (fascicule IX du temps, pp. 4-66). Double
+lecture et contre-lecture de toutes les pages : aucun écart. Les versets de saint Pierre et de saint Jacques déjà transcrits ailleurs gardent le français de leur
+première place.
+
+**Coquilles du fascicule IX, pp. 4-66 : n° 1 à 4 corrigées à l'écran** (même accord du 2 janvier 2027).
+
+| n° | imprimé | proposé | page | raison |
+| --- | --- | --- | --- | --- |
+| 1 | D'ou viennent les guerres | D'où | 29 | accent, sur des petites capitales |
+| 2 | les gloires postérieures du Chirst | Christ | 38 | lettres |
+| 3 | Jusqu'a présent | Jusqu'à | 47 | accent, sur des petites capitales |
+| 4 | qu'il glorifie Dieu en ce monde | en ce nom | 59 | latin *in isto nómine* |
+
+**De l'Ascension à la vigile de la Pentecôte** (2 janvier 2027), `hugueny/ascension-temps.json`, 311 pièces (fascicule IX du temps, pp. 64-203). Double lecture et
+contre-lecture de toutes les pages : aucun écart de mot. Un répons pris p. 107 avec deux *alléluia* a été remplacé par celui de la p. 85, qui en a trois comme le latin.
+
+**Coquilles du fascicule IX, pp. 64-203 : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+
+| n° | imprimé | proposé | page | raison |
+| --- | --- | --- | --- | --- |
+| 1 | le monde créé (…) fléchissent le genou | fléchisse | 67 | accord |
+| 2 | toute vérité, alléluia, | alléluia. | 133 | fin du répons, point p. 202 |
+| 3 | Par la se font connaître | Par là | 142 | accent |
+| 4 | nous obtiendront plus tard | obtiendrons | 174 | accord |
+| 5 | mes bien aimés | bien-aimés | 184 | trait d'union, comme ailleurs |
+| 6 | cent-vingt personnes | cent vingt | 188 | trait d'union |
+
+**Mêmes formes que celles déjà accordées, à d'autres endroits : à soumettre, rien de corrigé** : « par le Saint Esprit envoyé du Ciel » (IX, 38) ;
+« le Père et le Saint Esprit » (III, 5) ; « Dieu tout puissant » (Carême, 116). « Saint Esprit » dans les hymnes en vers (XIV et 3) n'est pas proposé.
+
+Douteux, **non proposés** : « il vous enverra » (84) pour *dabit* ; « du Père » (122), que le latin n'a pas à cet endroit. P. 97, « ℟. Vous qui montez » est un
+verset : le signe suit le latin.
+
+**Latin corrigé** : deux fautes de Divinum Officium, et non du livre, par `engine/office/corrections_latin.json`. Jour octave de l'Ascension, leçon V : *interúntur*
+pour *inferúntur* (Hugueny, p. 175 ; Pustet, 1927, p. 602). Le lendemain, leçon V : *In illo ítaque (…) impósuit* donné deux fois de suite (Hugueny, p. 185 ; Pustet,
+1927, p. 606). Les deux livres sont vus sur l'image.
+
+**Pentecôte et son octave** (2 janvier 2027), `hugueny/pentecote-temps.json`, 190 pièces (fascicule X du temps, pp. 4-62). Double lecture et contre-lecture de toutes
+les pages : aucun écart.
+
+**Coquilles du fascicule X, pp. 4-62 : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+
+| n° | imprimé | proposé | page | raison |
+| --- | --- | --- | --- | --- |
+| 1 | quelqu'ami | quelque ami | 24 | élision fautive |
+| 2 | le jour où l'esprit Paraclet | l'Esprit | 26 | majuscule, comme ailleurs |
+| 3 | nous les avons entendu célébrer | entendus | 29 | accord |
+| 4 | puisque le Christ lui-même attire. | attire ? | 42 | latin *trahat?* |
+
+Douteux, **non proposés** : « une multitude s'assembla, qui disaient » (23), accord selon le sens ; « mon Père vous enverra » (32) pour *Pater*.
+
+**Latin corrigé** : mercredi des Quatre-Temps de la Pentecôte, antienne du *Magnificat*. Divinum Officium y répète *dicit Dóminus*, qui n'est qu'à celle du *Benedictus*.
+Hugueny (fascicule X, p. 45) et Pustet (1927, p. 631) ne l'ont pas, vus sur l'image. Corrigé par `engine/office/corrections_latin.json`.

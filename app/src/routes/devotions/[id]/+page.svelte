@@ -22,12 +22,15 @@
 	import Ornement from '#lib/design/Ornement.svelte';
 	import Ouverture from '#lib/design/Ouverture.svelte';
 	import FichePratique from '#lib/FichePratique.svelte';
+	import { envoyer, type Suite } from '#lib/envoyer.ts';
 	import { oeuvreDePriere, sujetsDeLaDevotion } from '#lib/illustrations.ts';
 	import { vivant } from '#lib/live.ts';
+	import { lienDe, neuvaineAEnvoyer } from '#lib/neuvaine-a-plusieurs.ts';
 	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
 	import { etat, recommencer, regleEnClair } from '#lib/pratiques.ts';
 	import { pages } from '#lib/sources.ts';
 	import { basculerFait, marquerFaits } from '#lib/suivi.ts';
+	import { lireTreves, treveDu } from '#lib/treve.ts';
 	import { SOURCE_VIDE, type Fait, type Pratique, type Texte } from '#lib/types.ts';
 
 	const id = $derived(decodeURIComponent(page.params.id ?? ''));
@@ -46,9 +49,20 @@
 	const textes = vivant(() => db.textes.toArray(), [] as Texte[]);
 	const aujourdhui = $derived(jourCourant.date);
 
+	/** Jours de maladie ou de voyage : jamais dits manqués. */
+	const treves = lireTreves();
 	const dates = $derived(new Set(faits.v.map((f) => f.date)));
-	const e = $derived(pratique.v ? etat(pratique.v, aujourdhui, dates) : undefined);
+	const e = $derived(pratique.v ? etat(pratique.v, aujourdhui, dates, (d) => !!treveDu(d, treves)) : undefined);
 	const liees = $derived(pratique.v ? pratique.v.textes.map((t) => $textes.find((x) => x.id === t)).filter((x): x is Texte => !!x) : []);
+
+	/** Neuvaine à plusieurs : le lien ne porte que la prière livrée et le premier jour. */
+	const aPlusieurs = $derived(pratique.v ? neuvaineAEnvoyer(pratique.v, e, liees) : null);
+	const lien = $derived(aPlusieurs ? lienDe(aPlusieurs, page.url.origin) : '');
+	let suite = $state<Suite | null>(null);
+	async function inviter() {
+		suite = null;
+		suite = await envoyer({ title: 'Neuvaine à plusieurs', url: lien });
+	}
 
 	let edition = $state(false);
 	let brouillon: Pratique | undefined = $state();
@@ -275,6 +289,18 @@
 				</section>
 			{/if}
 
+			{#if aPlusieurs}
+				<section class="a-plusieurs">
+					<button onclick={inviter}>Prier à plusieurs</button>
+					<p class="petit">
+						Un lien à envoyer&nbsp;: il dit la prière et les jours, rien d’autre. Ni votre nom, ni votre titre, ni votre intention.
+						{#if liees.some((t) => t.origine === 'personnel')}Votre prière personnelle n’est pas envoyée.{/if}
+					</p>
+					<p class="petit" role="status">{suite === 'copie' ? 'Lien copié.' : ''}</p>
+					{#if suite === 'echec'}<label><span>Lien à copier</span><input type="text" readonly value={lien} /></label>{/if}
+				</section>
+			{/if}
+
 			{#if p.promesses}
 				<section class="texte">
 					<h3>Promesses</h3>
@@ -368,6 +394,10 @@
 		color: var(--hs-encre);
 	}
 	.prochain {
+		text-align: center;
+	}
+	.a-plusieurs {
+		margin-top: var(--hs-e5);
 		text-align: center;
 	}
 	.texte {

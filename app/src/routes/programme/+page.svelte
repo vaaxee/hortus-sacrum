@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { iso } from '#lib/calendrier.ts';
-	import { appliquerChoix } from '#lib/choix.ts';
+	import { appliquerChoix, nonDemandee } from '#lib/choix.ts';
 	import { db, nouvelId } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
-	import type { EntreeProgramme, Moment, Programme, ReglageProgramme } from '#lib/programme/types.ts';
+	import { AUJOURDHUI, type EntreeProgramme, type Moment, type Programme, type ReglageProgramme } from '#lib/programme/types.ts';
 	import { lireReponses, reponsesDuJour, type ProfilReponses } from '#lib/reponses.ts';
 	import { ORDRE_RANG, RANGS } from '#lib/rangs.ts';
 	import type { Rang, Texte } from '#lib/types.ts';
@@ -34,7 +34,9 @@
 	/** Les pratiques réglables : pages et petites pratiques insérées, puis les ajouts personnels. */
 	const entrees = $derived.by(() => {
 		if (!programme) return [];
-		const livrees = programme.entrees.filter((e) => e.page || e.insertions).map((e) => parId.get(e.id)?.entree ?? e);
+		const livrees = programme.entrees
+			.filter((e) => (e.page || e.insertions) && !nonDemandee(e.id, reponses))
+			.map((e) => parId.get(e.id)?.entree ?? e);
 		const perso = reglages.v.filter((r) => r.entree && !programme!.entrees.some((e) => e.id === r.id)).map((r) => r.entree!);
 		return [...livrees, ...perso];
 	});
@@ -147,10 +149,18 @@
 							{#if hote(e)}<p class="aide">Dite dans «&nbsp;{hote(e)}&nbsp;»</p>{/if}
 							{#if e.page?.propose_dans}
 								<p class="aide">
-									Facultative, jamais une ligne d’Aujourd’hui : un bouton dans «&nbsp;{titreDe(e.page.propose_dans)}&nbsp;»
+									{#if e.page.propose_dans === AUJOURDHUI}
+										Facultative, seulement les jours choisis dans <a href="/recollection">Récollection du mois</a>
+									{:else}
+										Facultative, jamais une ligne d’Aujourd’hui : un bouton dans «&nbsp;{titreDe(e.page.propose_dans)}&nbsp;»
+									{/if}
 								</p>
 							{/if}
-							{#if selonReponses(e)}<p class="aide">Selon <a href="/profil/moi/reponses">vos réponses</a></p>{/if}
+							{#if selonReponses(e) && e.page?.propose_dans !== AUJOURDHUI}<p class="aide">
+									{#if JSON.stringify([e.quand, e.insertions]).includes('"choix:')}Ajoutée dans <a href="/profil/prieres/choisir"
+											>Choisir mes prières</a
+										>{:else}Selon <a href="/profil/moi/reponses">vos réponses</a>{/if}
+								</p>{/if}
 							{#if actif(e)}
 								{@const dit = e.page && !e.page.propose_dans ? `Régler · ${simple(rangDe(e)).toLowerCase()}` : 'Régler'}
 								<details class="plus interface">

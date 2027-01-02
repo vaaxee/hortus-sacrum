@@ -1,0 +1,452 @@
+{
+ "ref": "Iª q. 89",
+ "partie": "Ia",
+ "question": 89,
+ "titre": {
+  "la": "De cognitione animae separatae",
+  "fr": "De la connoissance dans l’ame séparée du corps."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de cognitione animae separatae. Et circa hoc quaeruntur octo. Primo, utrum anima separata a corpore possit intelligere. Secundo, utrum intelligat substantias separatas. Tertio, utrum intelligat omnia naturalia. Quarto, utrum cognoscat singularia. Quinto, utrum habitus scientiae hic acquisitae remaneat in anima separata. Sexto, utrum possit uti habitu scientiae hic acquisitae. Septimo, utrum distantia localis impediat cognitionem animae separatae. Octavo, utrum animae separatae a corporibus cognoscant ea quae hic aguntur.",
+  "fr": "Nous avons à rechercher maintenant la manière dont peut connoître l’ame séparée du corps; et sur cela huit questions à faire : 1° L’ame séparée du corps peut-elle avoir l’intelligence? 2° Connoît-elle les substances séparées? 3° Connoît-elle tous les êtres naturels? 4° Connoît-elle chaque être en particulier? 5° La science habituelle acquise ici-bas demeure-t-elle dans l’ame séparée? 6° Peut-elle mettre en usage cette science habituelle acquise ici-bas? 7° La distance des lieux est-elle un obstacle à la connoissance de l’ame séparée? 8° Les ames séparées des corps connoissent-elles ce qui se passe sur la terre?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 89 a. 1",
+   "titre": {
+    "la": "Utrum anima separata aliquid intelligere possit",
+    "fr": "L’ame séparée du corps peut-elle connoître quelque chose?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod anima separata nihil omnino intelligere possit. Dicit enim philosophus, in I de anima, quod *intelligere corrumpitur, interius quodam corrupto*. Sed omnia interiora hominis corrumpuntur per mortem. Ergo et ipsum intelligere corrumpitur.",
+     "fr": "Il paroît que l’ame séparée du corps ne peut absolument rien connoître. 1° D’après le Philosophe, l’acte de l’intellect se détruit quand une chose se détruit intérieurement dans l’homme. Or tout l’intérieur de l’homme est corrompu ou détruit par la mort. Donc l’acte même de l’intelligence est également détruit."
+    },
+    {
+     "la": "Praeterea, anima humana impeditur ab intelligendo per ligamentum sensus, et perturbata imaginatione, sicut supra dictum est. Sed morte totaliter sensus et imaginatio corrumpuntur, ut ex supra dictis patet. Ergo anima post mortem nihil intelligit.",
+     "fr": "2° L’ame humaine est privée de l’usage de l’intelligence par la suspension des sens, elle l’est également par le désordre de l’imagination, ainsi que nous l’avons expliqué dans la question quatre-vingt-quatrième. Mais par la mort le sens et l’imagination sont entièrement corrompus, comme nous l’avons également dit plus haut. Donc après la mort l’ame ne connoît rien."
+    },
+    {
+     "la": "Praeterea, si anima separata intelligit, oportet quod per aliquas species intelligat. Sed non intelligit per species innatas, quia a principio est sicut tabula in qua nihil est scriptum. Neque per species quas abstrahat a rebus, quia non habet organa sensus et imaginationis, quibus mediantibus species intelligibiles abstrahuntur a rebus. Neque etiam per species prius abstractas, et in anima conservatas, quia sic anima pueri nihil intelligeret post mortem. Neque etiam per species intelligibiles divinitus influxas, haec enim cognitio non esset naturalis, de qua nunc agitur, sed gratiae. Ergo anima separata a corpore nihil intelligit.",
+     "fr": "3° Si l’ame séparée connoît encore, il faut que ce soit au moyen de certaines espèces. Or elle ne connoît pas au moyen des espèces innées, puisque au commencement elle est comme une table où rien n’est écrit; elle ne connoît pas non plus par des espèces qu’elle puisse abstraire des choses, puisqu’elle n’a plus ni les organes des sens ni ceux de l’imagination, au moyen desquels les espèces intelligibles sont abstraites des choses; ce n’est pas non plus par des espèces d’abord abstraites et puis conservées dans l’ame, puisque dans ce cas l’ame d’un enfant ne connoîtroit rien après la mort; ce n’est pas enfin par des espèces intelligibles venant de Dieu, puisque ce ne seroit plus là une connoissance naturelle, la seule dont il s’agit ici, mais bien une connoissance de grâce. Donc l’ame séparée du corps ne peut rien connoître."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, in I de anima, quod *si non est aliqua operationum animae propria, non contingit ipsam separari*. Contingit autem ipsam separari. Ergo habet aliquam operationem propriam; et maxime eam quae est intelligere. Intelligit ergo sine corpore existens.",
+    "fr": "Mais le contraire résulte clairement de ces paroles du Philosophe, De anima, I, 13 : « S’il n’est pas quelque opération qui soit propre à l’ame, l’ame ne sauroit être séparée. » Or il arrive à l’ame d’être séparée. Donc l’ame a une opération propre, et son opération la plus propre est l’intelligence. Donc l’ame connoît quand elle est séparée du corps."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod ista quaestio difficultatem habet ex hoc quod anima, quandiu est corpori coniuncta, non potest aliquid intelligere nisi convertendo se ad phantasmata, ut per experimentum patet. Si autem hoc non est ex natura animae, sed per accidens hoc convenit ei ex eo quod corpori alligatur, sicut Platonici posuerunt, de facili quaestio solvi posset. Nam remoto impedimento corporis, rediret anima ad suam naturam, ut intelligeret intelligibilia simpliciter, non convertendo se ad phantasmata, sicut est de aliis substantiis separatis. Sed secundum hoc, non esset anima corpori unita propter melius animae, si peius intelligeret corpori unita quam separata; sed hoc esset solum propter melius corporis, quod est irrationabile, cum materia sit propter formam, et non e converso. Si autem ponamus quod anima ex sua natura habeat ut intelligat convertendo se ad phantasmata, cum natura animae per mortem corporis non mutetur, videtur quod anima naturaliter nihil possit intelligere, cum non sint ei praesto phantasmata ad quae convertatur. Et ideo ad hanc difficultatem tollendam, considerandum est quod, cum nihil operetur nisi inquantum est actu, modus operandi uniuscuiusque rei sequitur modum essendi ipsius. Habet autem anima alium modum essendi cum unitur corpori, et cum fuerit a corpore separata, manente tamen eadem animae natura; non ita quod uniri corpori sit ei accidentale, sed per rationem suae naturae corpori unitur; sicut nec levis natura mutatur cum est in loco proprio, quod est ei naturale, et cum est extra proprium locum, quod est ei praeter naturam. Animae igitur secundum illum modum essendi quo corpori est unita, competit modus intelligendi per conversionem ad phantasmata corporum, quae in corporeis organis sunt, cum autem fuerit a corpore separata, competit ei modus intelligendi per conversionem ad ea quae sunt intelligibilia simpliciter, sicut et aliis substantiis separatis. Unde modus intelligendi per conversionem ad phantasmata est animae naturalis, sicut et corpori uniri, sed esse separatum a corpore est praeter rationem suae naturae, et similiter intelligere sine conversione ad phantasmata est ei praeter naturam. Et ideo ad hoc unitur corpori, ut sit et operetur secundum naturam suam. Sed hoc rursus habet dubitationem. Cum enim natura semper ordinetur ad id quod melius est; est autem melior modus intelligendi per conversionem ad intelligibilia simpliciter, quam per conversionem ad phantasmata, debuit sic a Deo institui animae natura, ut modus intelligendi nobilior ei esset naturalis, et non indigeret corpori propter hoc uniri. Considerandum est igitur quod, etsi intelligere per conversionem ad superiora sit simpliciter nobilius quam intelligere per conversionem ad phantasmata; tamen ille modus intelligendi, prout erat possibilis animae, erat imperfectior. Quod sic patet. In omnibus enim substantiis intellectualibus invenitur virtus intellectiva per influentiam divini luminis. Quod quidem in primo principio est unum et simplex; et quanto magis creaturae intellectuales distant a primo principio, tanto magis dividitur illud lumen et diversificatur, sicut accidit in lineis a centro egredientibus. Et inde est quod Deus per unam suam essentiam omnia intelligit; superiores autem intellectualium substantiarum, etsi per plures formas intelligant, tamen intelligunt per pauciores, et magis universales, et virtuosiores ad comprehensionem rerum, propter efficaciam virtutis intellectivae quae est in eis; in inferioribus autem sunt formae plures, et minus universales, et minus efficaces ad comprehensionem rerum, inquantum deficiunt a virtute intellectiva superiorum. Si ergo inferiores substantiae haberent formas in illa universalitate in qua habent superiores, quia non sunt tantae efficaciae in intelligendo, non acciperent per eas perfectam cognitionem de rebus, sed in quadam communitate et confusione. Quod aliqualiter apparet in hominibus, nam qui sunt debilioris intellectus, per universales conceptiones magis intelligentium non accipiunt perfectam cognitionem, nisi eis singula in speciali explicentur. Manifestum est autem inter substantias intellectuales, secundum naturae ordinem, infimas esse animas humanas. Hoc autem perfectio universi exigebat, ut diversi gradus in rebus essent. Si igitur animae humanae sic essent institutae a Deo ut intelligerent per modum qui competit substantiis separatis, non haberent cognitionem perfectam, sed confusam in communi. Ad hoc ergo quod perfectam et propriam cognitionem de rebus habere possent, sic naturaliter sunt institutae ut corporibus uniantur, et sic ab ipsis rebus sensibilibus propriam de eis cognitionem accipiant; sicut homines rudes ad scientiam induci non possunt nisi per sensibilia exempla. Sic ergo patet quod propter melius animae est ut corpori uniatur, et intelligat per conversionem ad phantasmata; et tamen esse potest separata, et alium modum intelligendi habere.",
+    "fr": "Ce qui fait la difficulté de cette question, c’est que l’ame, tant qu’elle est unie avec le corps, ne peut rien connoître qu’avec le secours des images, comme nous le savons par expérience. Or si ce n’étoit pas là une condition naturelle de l’ame, si elle ne subissoit une telle dépendance que par accident et parce qu’elle est liée au corps, comme le veulent les platoniciens, la question seroit aisément résolue. Car une fois les entraves du corps brisées, l’ame reviendroit à sa nature qui seroit de connoître directement les choses intelligibles, sans le secours des images, comme le font les autres substances séparées. Mais dans cette opinion, ce n’est pas pour son bien que l’ame seroit unie au corps, puisque son intelligence seroit avec le corps de pire condition que sans le corps, c’est seulement pour le bien du corps que cette union auroit lieu; ce qui est contre la raison, puisque la matière est pour la forme, et non la forme pour la matière. Si nous disons au contraire qu’il est dans la nature de l’ame de connoître au moyen des images, la nature de l’ame n’étant pas changée par la ruine du corps, il semblera que l’ame ne pourra plus dès lors rien connoître naturellement, n’ayant plus à son aide les images corporelles. Pour faire disparoître cette difficulté, il faut rappeler ce principe, qu’un être n’opérant jamais qu’autant qu’il est en acte, le mode d’opération suit toujours le mode d’être. Or l’ame humaine a, pendant qu’elle est unie au corps, un mode d’être différent de celui qu’elle a quand elle est séparée du corps, quoique sa nature demeure toujours la même; ce qui ne veut pas dire néanmoins qu’elle soit unie au corps d’une manière accidentelle, car c’est dans sa nature même que cette union a sa raison d’être. Ainsi, par exemple, un corps léger ne change pas de nature quand il occupe successivement la place qui lui est propre ou naturelle, et celle qui est contraire à sa nature. Par conséquent, tant que notre ame est unie au corps, de ce mode d’être résulte pour elle un mode de connoissance qui implique le concours des images imprimées par les corps dans nos organes corporels. Mais quand notre ame sera séparée du corps, il lui appartiendra de connoître en s’appliquant simplement aux choses intelligibles, comme cela convient aux autres substances séparées des corps. Il suit de là que la connoissance produite par l’application de l’ame aux images est naturelle à l’ame, comme il lui est naturel d’être unie au corps; tandis qu’être séparée du corps est une chose en dehors de sa nature, et, pour la même raison, il est en dehors de sa nature de connoître sans avoir recours aux images. Voilà pourquoi elle est unie à un corps, afin qu’elle puisse agir ainsi selon les lois de la nature.\n\nIl reste cependant un doute à cet égard. Une chose étant en effet toujours ordonnée par rapport à ce qu’il y a de plus parfait, et le mode de connoissance qui consiste à saisir immédiatement les choses intelligibles étant plus parfait que celui qui réclame le concours des images, la nature de notre ame a dû être ainsi instituée par Dieu, pour que le mode de connoissance le plus parfait lui fût naturel et qu’elle n’eût pas besoin pour l’exercer d’être unie à un corps. Mais nous devons remarquer ici que si la connoissance provenant des choses supérieures est absolument plus parfaite que celle qui provient des images, ce premier mode de connoissance étant simplement possible pour l’ame, étoit par là même moins parfait; et voici comment on le prouve : Dans toutes les substances intellectuelles la puissance intellective ou cognitive est un effet produit par la lumière divine. Or cette lumière, une et simple dans son premier principe, se divise et se diversifie à mesure que les créatures intellectuelles se trouvent plus éloignées de ce premier principe, comme cela a lieu dans les lignes qui partent du centre, à mesure qu’elles s’en éloignent. De là vient que Dieu connoît tout par sa seule essence. Parmi les substances intellectuelles, les plus élevées, quoique ayant besoin de plusieurs formes pour connoître, connoissent néanmoins par un petit nombre de formes, lesquelles sont plus universelles et plus puissantes pour embrasser les êtres, à cause de la grandeur même de la vertu intellective renfermée dans ces esprits supérieurs. Les esprits inférieurs, au contraire, ont besoin d’un plus grand nombre de formes, car en eux elles sont moins universelles et moins efficaces pour embrasser les êtres, à raison de l’infériorité même de la puissance intellective de ces esprits par rapport aux premiers. Si donc les substances inférieures possédoient des formes aussi universelles que les possèdent les substances supérieures, ces formes, n’ayant pas la même efficacité intellective ou cognitive, ne transmettroient pas aux esprits une parfaite connoissance des choses, il y auroit dans les idées du vague et de la confusion. C’est ce qu’on peut remarquer jusqu’à un certain point parmi les hommes. Ceux en effet dont l’intelligence est plus foible, n’acquièrent pas une parfaite connoissance des choses au moyen des idées générales émises par les esprits élevés, il faut qu’on leur explique chaque chose en particulier. Or il est évident que, parmi les substances intellectuelles, les plus humbles dans l’ordre de la nature sont les ames humaines. La perfection de l’univers exigeoit qu’il y eût différents degrés dans les êtres. Si donc les ames humaines étoient ainsi faites par Dieu, qu’elles dussent connoître de la manière qui convient aux substances séparées, elles n’auroient pas une connoissance parfaite, mais bien une connoissance vague et confuse. Pour qu’elles pussent donc avoir des différents objets une connoissance relativement parfaite, elles ont été créées pour être unies à des corps, et pour recevoir ainsi des objets sensibles une connoissance propre et distincte. De même que les hommes grossiers ne peuvent acquérir quelque instruction que par des exemples sensibles; de même le bien de notre ame exige qu’elle soit unie à un corps et qu’elle obtienne la connoissance au moyen des images, quoiqu’elle puisse être séparée du corps et posséder un autre mode d’intelligence."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, si diligenter verba philosophi discutiantur, philosophus hoc dixit ex quadam suppositione prius facta, scilicet quod intelligere sit quidam motus coniuncti, sicut et sentire, nondum enim differentiam ostenderat inter intellectum et sensum. Vel potest dici quod loquitur de illo modo intelligendi qui est per conversionem ad phantasmata.\n\nDe quo etiam procedit secunda ratio.",
+     "fr": "Je réponds aux arguments : 1° Si l’on examine de près les paroles citées du Philosophe, on verra qu’il ne les prononce que dans une hypothèse qu’il avoit déjà énoncée, dans l’hypothèse que connoître fût le résultat de l’être composé, aussi bien que sentir. Jusque là il n’avoit pas montré la différence qui existe entre l’intellect et le sens. On pourroit dire encore que le Philosophe parle de ce mode d’intelligence ou de connoissance qui a lieu par le concours des images. De là résulte la réponse au second argument."
+    },
+    {
+     "la": "Ad tertium dicendum quod anima separata non intelligit per species innatas; nec per species quas tunc abstrahit; nec solum per species conservatas, ut obiectio probat, sed per species ex influentia divini luminis participatas, quarum anima fit particeps sicut et aliae substantiae separatae, quamvis inferiori modo. Unde tam cito cessante conversione ad corpus, ad superiora convertitur. Nec tamen propter hoc cognitio non est naturalis, quia Deus est auctor non solum influentiae gratuiti luminis, sed etiam naturalis.",
+     "fr": "3° L’ame séparée du corps ne connoît, ni par les espèces innées, ni par des espèces abstraites au moment même, ni même uniquement par des espèces conservées, comme on le prouve dans l’objection; elle connoît par des espèces qui lui viennent de la lumière divine, à laquelle notre ame participe alors comme les autres substances séparées, quoique d’une manière moins abondante. Aussitôt donc qu’elle cesse d’être appliquée au corps, elle se tourne vers les choses supérieures. Mais pour cela sa connoissance ou sa puissance ne laisse pas que d’être naturelle, puisque Dieu est également l’auteur de l’influence gratuite et de la communication naturelle de sa propre clarté."
+    }
+   ],
+   "pages": {
+    "fr": [
+     419,
+     424
+    ]
+   },
+   "notes": [
+    "Lachat rend en un seul alinéa les réponses 1 et 2 du latin."
+   ]
+  },
+  {
+   "ref": "Iª q. 89 a. 2",
+   "titre": {
+    "la": "Utrum anima separata intelligat substantias separatas",
+    "fr": "L’ame séparée du corps connoît-elle les substances séparées?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod anima separata non intelligat substantias separatas. Perfectior enim est anima corpori coniuncta, quam a corpore separata, cum anima sit naturaliter pars humanae naturae; quaelibet autem pars perfectior est in suo toto. Sed anima coniuncta corpori non intelligit substantias separatas, ut supra habitum est. Ergo multo minus cum fuerit a corpore separata.",
+     "fr": "Il paroît que l’ame séparée du corps ne connoît pas les substances séparées. 1° L’ame unie au corps est plus parfaite que l’ame séparée du corps, par la raison que l’ame est de sa nature une partie de l’être humain, et que la partie est plus parfaite quand elle est unie à son tout. Or l’ame unie au corps ne connoît pas les substances séparées, ainsi que nous l’avons dit. Encore moins les connoîtra-t-elle par conséquent quand elle sera séparée du corps."
+    },
+    {
+     "la": "Praeterea, omne quod cognoscitur, vel cognoscitur per sui praesentiam, vel per suam speciem. Sed substantiae separatae non possunt cognosci ab anima per suam praesentiam, quia nihil illabitur animae nisi solus Deus. Neque etiam per aliquas species quas anima ab Angelo abstrahere possit, quia Angelus simplicior est quam anima. Ergo nullo modo anima separata potest cognoscere substantias separatas.",
+     "fr": "2° Une chose ne peut être connue que par sa présence réelle ou par son espèce. Or les substances séparées ne peuvent être connues de l’ame par leur présence, puisque rien ne se communique à notre ame que Dieu seul; elles ne peuvent non plus nous être connues par des espèces que l’ame abstrait de l’ange, puisque l’ange est un être encore plus simple que l’ame. Donc l’ame séparée ne peut en aucune manière connoître les substances séparées."
+    },
+    {
+     "la": "Praeterea, quidam philosophi posuerunt in cognitione separatarum substantiarum consistere ultimam hominis felicitatem. Si ergo anima separata potest intelligere substantias separatas, ex sola sua separatione consequitur felicitatem. Quod est inconveniens.",
+     "fr": "3° Certains philosophes ont placé la félicité dernière de l’homme dans la connoissance des substances séparées. Si donc l’ame séparée du corps peut connoître les substances séparées, elle acquièrt la félicité par le fait seul de sa séparation; ce qui répugne."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod animae separatae cognoscunt alias animas separatas; sicut dives in Inferno positus vidit Lazarum et Abraham, Luc. XVI. Ergo vident etiam et Daemones et Angelos animae separatae.",
+    "fr": "Mais c’est le contraire qu’il faut dire; car les ames séparées connoissent les autres ames séparées, comme le riche dans l’enfer vit Lazare dans le sein d’Abraham. Donc également les ames séparées voient les démons et les anges."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut Augustinus dicit in IX de Trin., *mens nostra cognitionem rerum incorporearum per seipsam accipit*, idest cognoscendo seipsam, sicut supra dictum est. Per hoc ergo quod anima separata cognoscit seipsam, accipere possumus qualiter cognoscit alias substantias separatas. Dictum est autem quod quandiu anima corpori est unita, intelligit convertendo se ad phantasmata. Et ideo nec seipsam potest intelligere nisi inquantum fit actu intelligens per speciem a phantasmatibus abstractam, sic enim per actum suum intelligit seipsam, ut supra dictum est. Sed cum fuerit a corpore separata, intelliget non convertendo se ad phantasmata, sed ad ea quae sunt secundum se intelligibilia, unde seipsam per seipsam intelliget. Est autem commune omni substantiae separatae quod intelligat id quod est supra se, et id quod est infra se, per modum suae substantiae, sic enim intelligitur aliquid secundum quod est in intelligente; est autem aliquid in altero per modum eius in quo est. Modus autem substantiae animae separatae est infra modum substantiae angelicae, sed est conformis modo aliarum animarum separatarum. Et ideo de aliis animabus separatis perfectam cognitionem habet; de Angelis autem imperfectam et deficientem, loquendo de cognitione naturali animae separatae. De cognitione autem gloriae est alia ratio.",
+    "fr": "Le sentiment de saint Augustin est que notre ame recevra la connoissance des choses immatérielles par elle-même, c’est-à-dire, en se connoissant elle-même, ainsi que nous l’avons dit plus haut. Par cela seul que l’ame séparée se connoît elle-même, nous pouvons savoir de quelle manière elle connoît les autres substances séparées. Or tant qu’elle est unie au corps elle connoît, nous l’avons dit, en s’appliquant aux images. Aussi ne peut-elle se connoître elle-même qu’autant qu’elle devient intelligente en acte au moyen d’une espèce abstraite des images; car c’est ainsi qu’elle peut se connoître elle-même par son propre acte, ainsi que nous l’avons également dit plus haut. Mais une fois séparée du corps, elle connoîtra, non en s’appliquant aux images, mais en se tournant vers les choses intelligibles de soi; et par conséquent elle se connoîtra elle-même par elle-même. Or une condition commune à toute substance séparée, c’est de connoître ce qui est au-dessus et ce qui est au-dessous d’elle par le mode même de sa propre substance; car une chose est connue suivant ce qu’elle est dans l’intelligence qui la perçoit, et toujours elle emprunte quelque chose au mode d’être de son sujet. Le mode substantiel de l’ame séparée étant inférieur à celui de la substance angélique et conforme à celui des autres substances séparées, l’ame doit avoir une connoissance parfaite des autres ames séparées, et seulement imparfaite et défectueuse des anges. Nous ne parlons ici que de la connoissance naturelle de l’ame séparée; il en est autrement de la connoissance qui vient de la gloire."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod anima separata est quidem imperfectior, si consideretur natura qua communicat cum natura corporis, sed tamen quodammodo est liberior ad intelligendum, inquantum per gravedinem et occupationem corporis a puritate intelligentiae impeditur.",
+     "fr": "Je réponds aux arguments : 1° L’ame séparée est sans doute moins parfaite si l’on considère la nature du corps; mais d’un autre côté son intelligence devient plus libre, puisqu’ici-bas elle est obscurcie par la pesanteur et les ténèbres du corps."
+    },
+    {
+     "la": "Ad secundum dicendum quod anima separata intelligit Angelos per similitudines divinitus impressas. Quae tamen deficiunt a perfecta repraesentatione eorum, propter hoc quod animae natura est inferior quam Angeli.",
+     "fr": "2° L’ame séparée connoît les anges par des espèces qui lui viennent de Dieu, et qui ne sont néanmoins qu’une représentation imparfaite de ces purs esprits, par la raison que la nature de l’ame est inférieure à la nature de l’ange."
+    },
+    {
+     "la": "Ad tertium dicendum quod in cognitione substantiarum separatarum non quarumcumque, consistit ultima hominis felicitas, sed solius Dei, qui non potest videri nisi per gratiam. In cognitione vero aliarum substantiarum separatarum est magna felicitas, etsi non ultima, si tamen perfecte intelligantur. Sed anima separata naturali cognitione non perfecte eas intelligit, ut dictum est.",
+     "fr": "3° Ce n’est pas dans la connoissance des substances séparées, quelles qu’elles soient, que l’on fixe le dernier bonheur de l’homme, c’est dans la connoissance de Dieu, qui ne peut être vu que par un effet de la grâce. Il y a sans doute un grand bonheur à connoître les autres substances séparées, si toutefois cette connoissance étoit parfaite; mais ce n’est pas là la dernière félicité; et puis, comme nous venons de le dire, l’ame séparée ne peut avoir naturellement de ces esprits supérieurs une connoissance parfaite."
+    }
+   ],
+   "pages": {
+    "fr": [
+     424,
+     426
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 89 a. 3",
+   "titre": {
+    "la": "Utrum anima separata omnia naturalia cognoscat",
+    "fr": "L’ame séparée connoît-elle toutes les choses naturelles?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod anima separata omnia naturalia cognoscat. In substantiis enim separatis sunt rationes omnium rerum naturalium. Sed animae separatae cognoscunt substantias separatas. Ergo cognoscunt omnia naturalia.",
+     "fr": "Il paroît que l’ame séparée connoît toutes les choses naturelles. 1° Dans les substances séparées se trouvent les raisons de toutes les choses naturelles. Or les ames séparées des corps connoissent les substances séparées. Donc elles connoissent toutes les choses naturelles."
+    },
+    {
+     "la": "Praeterea, qui intelligit magis intelligibile, multo magis potest intelligere minus intelligibile. Sed anima separata intelligit substantias separatas, quae sunt maxima intelligibilium. Ergo multo magis potest intelligere omnia naturalia, quae sunt minus intelligibilia.",
+     "fr": "2° Qui connoît un intelligible plus élevé doit beaucoup mieux connoître un intelligible moins élevé. Mais l’ame séparée connoît les substances séparées, qui sont éminemment intelligibles. Donc elle doit connoître beaucoup mieux les choses naturelles, qui sont moins intelligibles."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, in Daemonibus magis viget naturalis cognitio quam in anima separata. Sed Daemones non omnia naturalia cognoscunt; sed multa addiscunt per longi temporis experientiam, ut Isidorus dicit. Ergo neque animae separatae omnia naturalia cognoscunt.\n\nPraeterea, si anima statim cum est separata, omnia naturalia cognosceret, frustra homines studerent ad rerum scientiam capessendam. Hoc autem est inconveniens. Non ergo anima separata omnia naturalia cognoscit.",
+    "fr": "3° La connoissance naturelle est plus grande dans les démons que dans l’ame séparée. Or les démons ne connoissent pas toutes les choses naturelles, ils en apprennent beaucoup par leur longue expérience, comme le remarque saint Isidore. Donc les ames séparées ne connoissent pas non plus toutes les choses naturelles.\n\n4° Si l’ame, aussitôt après sa séparation, connoissoit toutes les choses naturelles, le travail des hommes, pour acquérir la science de ces choses, seroit un travail inutile. Or cela est contraire au bon sens. Donc l’ame séparée ne connoît pas toutes les choses naturelles."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra dictum est, anima separata intelligit per species quas recipit ex influentia divini luminis, sicut et Angeli, sed tamen, quia natura animae est infra naturam Angeli, cui iste modus cognoscendi est connaturalis, anima separata per huiusmodi species non accipit perfectam rerum cognitionem, sed quasi in communi et confusam. Sicut igitur se habent Angeli ad perfectam cognitionem rerum naturalium per huiusmodi species, ita animae separatae ad imperfectam et confusam. Angeli autem per huiusmodi species cognoscunt cognitione perfecta omnia naturalia, quia omnia quae Deus fecit in propriis naturis, fecit in intelligentia angelica, ut dicit Augustinus, super Gen. ad Litt. Unde et animae separatae de omnibus naturalibus cognitionem habent, non certam et propriam, sed communem et confusam.",
+    "fr": "Ainsi que nous l’avons dit plus haut, l’ame séparée connoît par des espèces qui lui sont communiquées par l’influence de la lumière divine; c’est ainsi que les anges connoissent; mais comme la nature de l’ame est inférieure à la nature de l’ange, à qui ce mode de connoissance est naturel, l’ame séparée ne sauroit, par de telles espèces, acquérir une parfaite connoissance des choses; elle ne les connoît ainsi que d’une manière vague et confuse. Or ce que sont les anges par rapport à cette connoissance parfaite des choses naturelles, les ames séparées le sont par rapport à une connoissance imparfaite et confuse. Mais les anges, au moyen des espèces venues de la lumière divine, connoissent parfaitement toutes les choses naturelles, par la raison que Dieu a fait dans l’intelligence angélique tout ce qu’il a fait réellement dans la nature des choses; c’est la pensée de saint Augustin, Super Gen. ad litt. Aussi les ames séparées ont-elles de toutes les choses naturelles, non une connoissance propre et sûre, mais seulement une connoissance vague et commune."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod nec ipse Angelus per suam substantiam cognoscit omnia naturalia, sed per species quasdam, ut supra dictum est. Et ideo non propter hoc sequitur quod anima cognoscat omnia naturalia, quia cognoscit quoquo modo substantiam separatam.",
+     "fr": "Je réponds aux arguments : 1° L’ange lui-même ne connoît pas les choses naturelles par sa propre substance, il les connoît par certaines espèces, dans le sens que nous l’avons déjà expliqué. Ainsi, de ce que l’ame connoîtra la substance séparée, il ne s’ensuit pas qu’elle connoisse toutes les choses naturelles."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut anima separata non perfecte intelligit substantias separatas ita nec omnia naturalia perfecte cognoscit, sed sub quadam confusione, ut dictum est.",
+     "fr": "2° De même que l’ame séparée du corps ne connoît pas parfaitement les substances séparées, elle ne sauroit connoître parfaitement non plus les choses naturelles; ces perceptions, avons-nous dit, seront vagues et confuses."
+    },
+    {
+     "la": "Ad tertium dicendum quod Isidorus loquitur de cognitione futurorum; quae nec Angeli nec Daemones nec animae separatae cognoscunt, nisi vel in suis causis, vel per revelationem divinam. Nos autem loquimur de cognitione naturalium.",
+     "fr": "3° Saint Isidore parle de la connoissance des choses futures, connoissance que ni les anges, ni les démons, ni les ames séparées ne peuvent avoir, si ce n’est par la relation des causes avec leurs effets, ou par une révélation divine. Mais nous parlons ici d’une connoissance naturelle."
+    },
+    {
+     "la": "Ad quartum dicendum quod cognitio quae acquiritur hic per studium, est propria et perfecta; illa autem est confusa. Unde non sequitur quod studium addiscendi sit frustra.",
+     "fr": "4° La connoissance qui s’acquiert par l’étude est une connoissance propre et vraie, tandis que l’autre est une connoissance confuse. On ne sauroit donc prétendre que le travail de la science soit un travail inutile."
+    }
+   ],
+   "pages": {
+    "fr": [
+     427,
+     428
+    ]
+   },
+   "notes": [
+    "Lachat numérote les raisons du « Sed contra » à la suite des objections ; les numéros sont rendus tels quels."
+   ]
+  },
+  {
+   "ref": "Iª q. 89 a. 4",
+   "titre": {
+    "la": "Utrum anima separata cognoscat singularia",
+    "fr": "L’ame séparée connoît-elle chaque chose en particulier?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod anima separata non cognoscat singularia. Nulla enim potentia cognoscitiva remanet in anima separata nisi intellectus, ut ex supra dictis patet. Sed intellectus non est cognoscitivus singularium, ut supra habitum est. Ergo anima separata singularia non cognoscit.",
+     "fr": "Il paroît que l’ame séparée ne connoît pas chaque chose en particulier. 1° Aucune puissance cognitive ne demeure dans l’ame séparée, si ce n’est l’intellect, comme cela résulte clairement de ce que nous avons dit dans la question soixante-dix-septième, article premier. Or l’intellect n’est pas apte à connoître chaque chose en particulier, comme il a été dit dans la question quatre-vingt-sixième, article premier. Donc l’ame séparée ne connoît point chaque chose en particulier."
+    },
+    {
+     "la": "Praeterea, magis est determinata cognitio qua cognoscitur aliquid in singulari, quam illa qua cognoscitur aliquid in universali. Sed anima separata non habet determinatam cognitionem de speciebus rerum naturalium. Multo igitur minus cognoscit singularia.",
+     "fr": "2° La connoissance qu’on a d’une chose en particulier, est plus précise et mieux déterminée que celle que l’on a d’une chose en général. Or l’ame séparée ne connoît pas d’une manière précise et déterminée les espèces des choses naturelles. Bien moins encore, dès-lors, peut-elle connoître chaque chose en particulier."
+    },
+    {
+     "la": "Praeterea, si cognoscit singularia, et non per sensum, pari ratione omnia singularia cognosceret. Sed non cognoscit omnia singularia. Ergo nulla cognoscit.",
+     "fr": "3° Si elle connoît certaines choses en particulier sans le secours des sens, elle doit par là même les connoître toutes. Or elle ne connoît pas toutes les choses en particulier; donc elle n’en connoît aucune."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dives in Inferno positus dixit, habeo quinque fratres, ut habetur Luc. XVI.",
+    "fr": "Mais le contraire résulte de ce que dit le mauvais riche dans l’enfer, S. Luc, XVI, 28 : « J’ai cinq frères, etc. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod animae separatae aliqua singularia cognoscunt, sed non omnia, etiam quae sunt praesentia. Ad cuius evidentiam, considerandum est quod duplex est modus intelligendi. Unus per abstractionem a phantasmatibus, et secundum istum modum singularia per intellectum cognosci non possunt directe, sed indirecte, sicut supra dictum est. Alius modus intelligendi est per influentiam specierum a Deo, et per istum modum intellectus potest singularia cognoscere. Sicut enim ipse Deus per suam essentiam, inquantum est causa universalium et individualium principiorum, cognoscit omnia et universalia et singularia, ut supra dictum est; ita substantiae separatae per species, quae sunt quaedam participatae similitudines illius divinae essentiae, possunt singularia cognoscere. In hoc tamen est differentia inter Angelos et animas separatas, quia Angeli per huiusmodi species habent perfectam et propriam cognitionem de rebus, animae vero separatae confusam. Unde Angeli, propter efficaciam sui intellectus per huiusmodi species non solum naturas rerum in speciali cognoscere possunt, sed etiam singularia sub speciebus contenta. Animae vero separatae non possunt cognoscere per huiusmodi species nisi solum singularia illa ad quae quodammodo determinantur, vel per praecedentem cognitionem, vel per aliquam affectionem, vel per naturalem habitudinem, vel per divinam ordinationem, quia omne quod recipitur in aliquo, determinatur in eo secundum modum recipientis.",
+    "fr": "Les ames séparées connoissent, il est vrai, certaines choses en particulier; mais elles ne les connoissent pas toutes, pas même celles qui sont présentes. Pour mettre cette proposition dans toute son évidence, il faut remarquer qu’il existe deux modes de connoissance : l’un qui se produit par l’abstraction des images ou fantômes; et, de cette manière, les choses en particulier ne peuvent être connues par l’intellect d’une manière directe, mais bien d’une manière indirecte, comme nous l’avons dit plus haut. L’autre se produit par la communication des espèces venues de Dieu; et par ce moyen notre intellect peut connoître toutes les choses en particuler. Comme Dieu lui-même doit en effet par son essence, étant la cause des principes universels et des choses individuelles, tout connoître en général et en particulier, ainsi que nous l’avons dit dans la question quatorzième; de même les substances séparées peuvent, au moyen des espèces, qui sont comme des images de cette divine essence, connoître les choses en particulier. Il y a néanmoins cette différence entre les anges et les ames séparées, que les anges, par le moyen de ces espèces, ont une connoissance propre et parfaite des choses, tandis que les ames séparées n’en ont qu’une connoissance confuse. Aussi les anges peuvent-ils, à cause de la force de leur intellect, connoître par ces sortes d’espèces, non-seulement la nature spéciale des choses, mais encore chaque être particulier compris dans une espèce. Les ames séparées ne peuvent connoître, par ce même moyen, que les êtres particuliers dont elles ont en quelque sorte l’impression, soit par une connoissance antérieure, soit par une affection plus grande, soit par une habitude naturelle, soit par une volonté spéciale de Dieu; et cela par la raison que, « ce qui est reçu dans un être est reçu d’après le mode du récipient. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod intellectus per viam abstractionis non est cognoscitivus singularium. Sic autem anima separata non intelligit, sed sicut dictum est.",
+     "fr": "Je réponds aux arguments : 1° Ce n’est pas par abstraction que notre intellect connoît les choses en particulier. Ce n’est donc pas par ce moyen que l’ame séparée les connoîtra, mais par le moyen que nous avons indiqué."
+    },
+    {
+     "la": "Ad secundum dicendum quod ad illarum rerum species vel individua cognitio animae separatae determinatur, ad quae anima separata habet aliquam determinatam habitudinem, sicut dictum est.",
+     "fr": "2° L’ame séparée reçoit la connoissance spéciale ou individuelle des choses par rapport auxquelles elle a une habitude déterminée et dont les espèces viennent ainsi modifier son intellect, comme nous l’avons dit."
+    },
+    {
+     "la": "Ad tertium dicendum quod anima separata non se habet aequaliter ad omnia singularia, sed ad quaedam habet aliquam habitudinem quam non habet ad alia. Et ideo non est aequalis ratio ut omnia singularia cognoscat.",
+     "fr": "3° L’ame séparée n’est pas également disposée à connoître toutes les choses en particulier; nous avons dit qu’elle avoit pour quelques-uns une habitude spéciale qu’elle n’avoit pas pour les autres. Il n’y a donc pas de raison pour qu’elle connoisse également toutes les choses en particulier."
+    }
+   ],
+   "pages": {
+    "fr": [
+     429,
+     431
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 89 a. 5",
+   "titre": {
+    "la": "Utrum habitus scientiae hic acquisitae remaneat in anima separata",
+    "fr": "La science habituelle acquise ici-bas reste-t-elle dans l’ame séparée?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod habitus scientiae hic acquisitae non remaneat in anima separata. Dicit enim apostolus, I ad Cor. XIII, scientia destruetur.",
+     "fr": "Il paroît que la science habituelle acquise ici-bas ne reste pas dans l’ame séparée. 1° L’Apôtre dit, I Corinth., XIII, 8 : « La science sera détruite. »"
+    },
+    {
+     "la": "Praeterea, quidam minus boni in hoc mundo scientia pollent, aliis magis bonis carentibus scientia. Si ergo habitus scientiae permaneret etiam post mortem in anima, sequeretur quod aliqui minus boni etiam in futuro statu essent potiores aliquibus magis bonis. Quod videtur inconveniens.",
+     "fr": "2° Les hommes inférieurs par la bonté possèdent souvent en ce monde une grande science, tandis que des hommes meilleurs en sont dépourvus. Si donc la science habituelle restoit dans l’ame après la mort, il s’ensuivroit que des hommes moins bons seroient, dans la vie future, supérieurs à des hommes meilleurs qu’eux; ce qui répugne."
+    },
+    {
+     "la": "Praeterea, animae separatae habebunt scientiam per influentiam divini luminis. Si igitur scientia hic acquisita in anima separata remaneat, sequetur quod duae erunt formae unius speciei in eodem subiecto. Quod est impossibile.",
+     "fr": "3° Les ames séparées obtiennent la science par l’influence de la lumière divine. Si donc la science acquise ici-bas demeure dans l’ame séparée, il y aura deux formes d’une même espèce dans le même sujet; ce qui est impossible."
+    },
+    {
+     "la": "Praeterea, philosophus dicit, in libro Praedicament., quod *habitus est qualitas difficile mobilis; sed ab aegritudine, vel ab aliquo huiusmodi, quandoque corrumpitur scientia*. Sed nulla est ita fortis immutatio in hac vita, sicut immutatio quae est per mortem. Ergo videtur quod habitus scientiae per mortem corrumpatur.",
+     "fr": "4° Le Philosophe dit que « l’habitude est une qualité difficile à changer; » la science au contraire change ou se détruit par l’effet d’une maladie ou par un autre accident semblable. Or il ne peut survenir dans la vie de changements aussi violents que celui dont la mort est la cause. Il semble donc que l’habitude de la science doive être détruite par la mort."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Hieronymus dicit, in epistola ad Paulinum, *discamus in terris, quorum scientia nobis perseveret in caelo*.",
+    "fr": "Mais le contraire est exprimé par saint Jérôme dans sa lettre à saint Paulin : « Apprenons sur la terre des choses dont la science doive persévérer en nous dans le ciel. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod quidam posuerunt habitum scientiae non esse in ipso intellectu, sed in viribus sensitivis, scilicet imaginativa, cogitativa et memorativa; et quod species intelligibiles non conservantur in intellectu possibili. Et si haec opinio vera esset, sequeretur quod, destructo corpore, totaliter habitus scientiae hic acquisitae destrueretur. Sed quia scientia est in intellectu, qui est locus specierum, ut dicitur in III de anima; oportet quod habitus scientiae hic acquisitae partim sit in praedictis viribus sensitivis, et partim in ipso intellectu. Et hoc potest considerari ex ipsis actibus ex quibus habitus scientiae acquiritur, nam *habitus sunt similes actibus ex quibus acquiruntur*, ut dicitur in II Ethic. Actus autem intellectus ex quibus in praesenti vita scientia acquiritur, sunt per conversionem intellectus ad phantasmata, quae sunt in praedictis viribus sensitivis. Unde per tales actus et ipsi intellectui possibili acquiritur facultas quaedam ad considerandum per species susceptas; et in praedictis inferioribus viribus acquiritur quaedam habilitas ut facilius per conversionem ad ipsas intellectus possit intelligibilia speculari. Sed sicut actus intellectus principaliter quidem et formaliter est in ipso intellectu, materialiter autem et dispositive in inferioribus viribus, idem etiam dicendum est de habitu. Quantum ergo ad id quod aliquis praesentis scientiae habet in inferioribus viribus, non remanebit in anima separata, sed quantum ad id quod habet in ipso intellectu, necesse est ut remaneat. Quia, ut dicitur in libro de longitudine et brevitate vitae, dupliciter corrumpitur aliqua forma, uno modo, per se, quando corrumpitur a suo contrario, ut calidum a frigido; alio modo, per accidens, scilicet per corruptionem subiecti. Manifestum est autem quod per corruptionem subiecti, scientia quae est in intellectu humano, corrumpi non potest, cum intellectus sit incorruptibilis, ut supra ostensum est. Similiter etiam nec per contrarium corrumpi possunt species intelligibiles quae sunt in intellectu possibili, quia intentioni intelligibili nihil est contrarium; et praecipue quantum ad simplicem intelligentiam, qua intelligitur quod quid est. Sed quantum ad operationem qua intellectus componit et dividit, vel etiam ratiocinatur, sic invenitur contrarietas in intellectu, secundum quod falsum in propositione vel in argumentatione est contrarium vero. Et hoc modo interdum scientia corrumpitur per contrarium, dum scilicet aliquis per falsam argumentationem abducitur a scientia veritatis. Et ideo philosophus, in libro praedicto, ponit duos modos quibus scientia per se corrumpitur, scilicet oblivionem, ex parte memorativae, et deceptionem, ex parte argumentationis falsae. Sed hoc non habet locum in anima separata. Unde dicendum est quod habitus scientiae, secundum quod est in intellectu manet in anima separata.",
+    "fr": "Quelques-uns ont prétendu que l’habitude de la science ne résidoit pas dans l’intellect, mais se trouvoit dans les facultés sensitives, dans celles de l’imagination, de la réflexion et de la mémoire; les espèces intelligibles ne sont pas, suivant cette opinion, conservées dans l’intellect possible. Si cette opinion étoit vraie, il seroit également vrai de dire qu’après la ruine du corps, l’habitude de la science acquise ici-bas seroit entièrement détruite. Mais comme la science réside dans l’intellect, qui est le lieu des espèces, selon la belle expression d’Aristote, il faut nécessairement que l’habitude de la science acquise ici-bas se trouve en partie dans les facultés sensitives que nous venons de nommer, et en partie dans l’intellect même. Et cela résulte de la notion même des actes par lesquels s’acquiert l’habitude de la science. « Les habitudes, en effet, ressemblent aux actes par lesquels elles s’acquièrent, » comme le dit encore Aristote, Ethic. II. Or les actes de l’intellect par lesquels la science s’acquiert dans la vie présente, se produisent par l’application de l’intellect aux images ou fantômes qui se trouvent dans les puissances sensitives. Donc, par de tels actes, l’intellect possible acquiert, d’une part, une certaine facilité de penser et de connoître par les espèces reçues; et, d’autre part, les puissances inférieures dont nous venons de parler deviennent des auxiliaires plus habiles et servent mieux à l’intellect pour qu’il voie les choses intelligibles par leur concours. Mais comme l’acte intellectuel est principalement sans doute, et même formellement dans l’intellect, tandis qu’il n’est dans les puissances inférieures que par la matière et la disposition; il en est de même de l’habitude. Ainsi quant à la partie de la science actuelle qui réside dans les puissances inférieures, cette science ne doit pas rester dans l’ame séparée; mais en tant que cette science réside dans l’intellect même, il faut nécessairement qu’elle y persiste. Une forme en effet, comme il est dit dans le Traité de la longueur et de la brièveté de la vie, se corrompt de deux manières : d’abord par elle-même, ainsi quand elle est corrompue ou détruite par son contraire, comme le chaud par le froid; ensuite par accident, c’est-à-dire par la corruption de son sujet. Or il est manifeste que la science résidant dans l’intellect humain ne peut pas se corrompre par la corruption de son sujet, puisque l’intellect est incorruptible, comme nous l’avons démontré ailleurs. Les espèces intelligibles qui se trouvent dans l’intellect possible, ne peuvent pas non plus être corrompues par leur contraire; car l’application des intelligibles n’a pas de contraire, surtout quand il s’agit de l’acte intellectuel simple, de celui qui saisit simplement ce qu’une chose est. Mais quand il s’agit de l’opération par laquelle l’intellect compose et divise, quand il s’agit même du raisonnement, la contrariété reparoît alors dans l’intellect, puisque le faux, dans la proposition ou dans l’argument, est le contraire du vrai. Et, de cette manière, il arrive souvent que la science se corrompt ou se détruit par le contraire; c’est quand un homme, par un faux raisonnement, s’éloigne de la science de la vérité. Voilà pourquoi le Philosophe, dans le livre que nous venons de nommer, établit que la science se corrompt de deux manières, à savoir, par oubli de la part de la faculté mémorative, et par illusion de la part d’un faux raisonnement. Mais cela n’a pas lieu dans l’ame séparée. Donc il faut dire que l’habitude de la science, en tant qu’elle est dans l’intellect, demeure dans l’ame séparée."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod apostolus non loquitur ibi de scientia quantum ad habitum, sed quantum ad cognitionis actum. Unde ad huius probationem inducit, nunc cognosco ex parte.",
+     "fr": "Je réponds aux arguments : 1° L’Apôtre ne parle pas, dans le texte cité, de l’habitude de la science; il parle de l’acte même par lequel l’ame connoît. Aussi ajoute-t-il pour montrer la vérité de sa parole : « Maintenant je connois seulement en partie, etc. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut secundum staturam corporis aliquis minus bonus erit maior aliquo magis bono; ita nihil prohibet aliquem minus bonum habere aliquem scientiae habitum in futuro, quem non habet aliquis magis bonus. Sed tamen hoc quasi nullius momenti est in comparatione ad alias praerogativas quas meliores habebunt.",
+     "fr": "2° De même que, par rapport au corps, un homme moins bon sera plus grand qu’un homme meilleur; rien n’empêche également qu’un homme moins bon n’ait, dans la vie future, une habitude de science supérieure à celle d’un homme meilleur que lui. Mais cela est de nulle valeur en comparaison des autres prérogatives qui seront accordées à un degré supérieur de bonté."
+    },
+    {
+     "la": "Ad tertium dicendum quod utraque scientia non est unius rationis. Unde nullum inconveniens sequitur.",
+     "fr": "3° Les deux sortes de science indiquées dans l’objection ne sont pas du même ordre. Il n’en résulte donc aucune difficulté."
+    },
+    {
+     "la": "Ad quartum dicendum quod ratio illa procedit de corruptione scientiae quantum ad id quod habet ex parte sensitivarum virium.",
+     "fr": "4° La raison donnée ici ne porte que sur la corruption de la science, en tant qu’elle réside dans les facultés sensitives."
+    }
+   ],
+   "pages": {
+    "fr": [
+     431,
+     434
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 89 a. 6",
+   "titre": {
+    "la": "Utrum actus scientiae hic acquisitae maneat in anima separata",
+    "fr": "L’acte de la science acquise ici-bas reste-t-il dans l’ame séparée?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod actus scientiae hic acquisitae non maneat in anima separata. Dicit enim philosophus, in I de anima, quod corrupto corpore, anima neque reminiscitur neque amat. Sed considerare ea quae prius aliquis novit, est reminisci. Ergo anima separata non potest habere actum scientiae quam hic acquisivit.",
+     "fr": "Il paroît que l’acte de la science acquise ici-bas ne reste pas dans l’ame séparée. 1° Le Philosophe dit, De anima, I, 66 : « Le corps étant corrompu, l’ame n’a plus ni réminiscence ni amour. » Mais percevoir ce que l’on a d’abord connu, c’est se souvenir. Donc l’ame séparée ne peut pas avoir l’acte de la science acquise ici-bas."
+    },
+    {
+     "la": "Praeterea, species intelligibiles non erunt potentiores in anima separata quam sint in anima corpori unita. Sed per species intelligibiles non possumus modo intelligere, nisi convertendo nos super phantasmata, sicut supra habitum est. Ergo nec anima separata hoc poterit. Et ita nullo modo per species intelligibiles hic acquisitas anima separata intelligere poterit.",
+     "fr": "2° Les espèces intelligibles n’auront pas plus de puissance dans l’ame séparée qu’elles n’en ont dans l’ame unie au corps. Mais nous ne pouvons maintenant connoître au moyen des espèces intelligibles, qu’en nous tournant vers les images, comme nous l’avons souvent dit. C’est ce que l’ame séparée ne pourra faire. Elle ne pourra donc pas connoître au moyen des espèces intelligibles acquises ici-bas."
+    },
+    {
+     "la": "Praeterea, philosophus dicit, in II Ethic., quod *habitus similes actus reddunt actibus per quos acquiruntur*. Sed habitus scientiae hic acquiritur per actus intellectus convertentis se supra phantasmata. Ergo non potest alios actus reddere. Sed tales actus non competunt animae separatae. Ergo anima separata non habebit aliquem actum scientiae hic acquisitae.",
+     "fr": "3° D’après le Philosophe, les habitudes donnent naissance à des actes semblables aux actes par lesquels elles ont été formées. Or l’habitude de la science s’acquièrt ici-bas par les actes de l’intellect s’appliquant lui-même aux images; cette habitude ne pourroit donc produire des actes différents. Mais de tels actes ne pourroient convenir à l’ame séparée. Celle-ci ne pourra donc avoir un acte quelconque de la science acquise ici-bas."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Luc. XVI, dicitur ad divitem in Inferno positum, *recordare quia recepisti bona in vita tua*.",
+    "fr": "Mais le contraire résulte de ce qui est dit, dans la parabole, au mauvais riche descendu dans l’enfer : « Souviens-toi que tu as reçu des biens durant ta vie. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod in actu est duo considerare, scilicet speciem actus, et modum ipsius. Et species quidem actus consideratur ex obiecto in quod actus cognoscitivae virtutis dirigitur per speciem, quae est obiecti similitudo, sed modus actus pensatur ex virtute agentis. Sicut quod aliquis videat lapidem, contingit ex specie lapidis quae est in oculo, sed quod acute videat, contingit ex virtute visiva oculi. Cum igitur species intelligibiles maneant in anima separata, sicut dictum est; status autem animae separatae non sit idem sicut modo est, sequitur quod secundum species intelligibiles hic acquisitas, anima separata intelligere possit quae prius intellexit; non tamen eodem modo, scilicet per conversionem ad phantasmata, sed per modum convenientem animae separatae. Et ita manet quidem in anima separata actus scientiae hic acquisitae, sed non secundum eundem modum.",
+    "fr": "Dans un acte, il y a deux choses à considérer, l’espèce et le mode de cet acte. D’abord l’espèce se prend de l’objet vers lequel se dirige l’acte de la puissance intellective, au moyen de l’espèce ou forme, qui est la ressemblance de cet objet. Mais le mode de l’acte se prend de la puissance même de l’esprit. Ainsi quand un homme voit une pierre, cela a lieu par l’espèce ou forme de la pierre, qui est dans son œil; mais que cet homme voie cet objet avec plus ou moins de clarté, cela vient de la puissance visuelle de son œil. Par conséquent, les espèces intelligibles demeurant dans l’ame séparée, ainsi que nous l’avons déjà dit, et l’état de l’ame séparée n’étant pas le même que son état actuel, il s’ensuit que l’ame séparée pourra, au moyen des espèces intelligibles acquises ici-bas, continuer à connoître ce qu’elle avoit d’abord connu, non toutefois de la même manière, c’est-à-dire par l’application de l’intellect aux images, mais d’une manière convenable à l’état de l’ame séparée. Ainsi donc l’acte de la science acquise ici-bas demeure dans l’ame séparée, mais suivant un mode différent."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod philosophus loquitur de reminiscentia, secundum quod memoria pertinet ad partem sensitivam, non autem secundum quod memoria est quodammodo in intellectu, ut dictum est.",
+     "fr": "Je réponds aux arguments : 1° Le Philosophe parle ici de la réminiscence en tant que la mémoire appartient à la partie sensitive de l’ame, et non en tant qu’elle appartient à l’intellect, comme nous l’avons déjà expliqué."
+    },
+    {
+     "la": "Ad secundum dicendum quod diversus modus intelligendi non provenit ex diversa virtute specierum, sed ex diverso statu animae intelligentis.",
+     "fr": "2° La différence de mode, dans la connoissance, ne provient pas de la différence des espèces, mais bien de l’état différent de l’ame qui connoît."
+    },
+    {
+     "la": "Ad tertium dicendum quod actus per quos acquiritur habitus, sunt similes actibus quos habitus causant, quantum ad speciem actus, non autem quantum ad modum agendi. Nam operari iusta, sed non iuste, idest delectabiliter, causat habitum iustitiae politicae, per quem delectabiliter operamur.",
+     "fr": "3° Les actes par lesquels une habitude se forme sont semblables aux actes que cette habitude produit, sous le rapport de l’espèce de l’acte, mais non quant au mode d’action. Car faire des choses justes, par exemple, mais non d’une manière juste, c’est-à-dire, purement par plaisir, produit en nous l’habitude de la justice civile, laquelle nous fait opérer par plaisir.",
+     "notes_latin": [
+      {
+       "livre": "non d’une manière juste, c’est-à-dire, purement par plaisir",
+       "latin": "non iuste, idest delectabiliter",
+       "sens": "non justement, c’est-à-dire avec plaisir (ce qui manque, c’est le plaisir)"
+      }
+     ]
+    }
+   ],
+   "pages": {
+    "fr": [
+     434,
+     436
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 89 a. 7",
+   "titre": {
+    "la": "Utrum distantia localis impediat cognitionem animae separatae",
+    "fr": "La distance des lieux est-elle un obstacle à la connoissance de l’ame séparée?"
+   },
+   "objections": [
+    {
+     "la": "Ad septimum sic proceditur. Videtur quod distantia localis impediat cognitionem animae separatae. Dicit enim Augustinus, in libro de cura pro mortuis agenda, quod *animae mortuorum ibi sunt, ubi ea quae hic fiunt scire non possunt*. Sciunt autem ea quae apud eos aguntur. Ergo distantia localis impedit cognitionem animae separatae.",
+     "fr": "Il paroît que la distance des lieux est un obstacle à la connoissance de l’ame séparée. 1° Saint Augustin, dans son Traité sur le soin que nous devons avoir des morts, s’exprime ainsi : « Les ames des morts sont là où elles ne peuvent plus savoir les choses qui se passent ici. » Or ces ames connoissent ce qui se passe auprès d’elles. Donc la distance des lieux est un obstacle à la connoissance de l’ame séparée."
+    },
+    {
+     "la": "Praeterea, Augustinus dicit, in libro de divinatione Daemonum, quod *Daemones, propter celeritatem motus, aliqua nobis ignota denuntiant*. Sed agilitas motus ad hoc nihil faceret, si distantia localis cognitionem Daemonis non impediret. Multo igitur magis distantia localis impedit cognitionem animae separatae, quae est inferior secundum naturam quam Daemon.",
+     "fr": "2° Le même saint Augustin dit, De div. dæmon., III : « Les démons, à cause de la rapidité de leurs mouvements, peuvent annoncer des choses qui nous sont inconnues. » Mais cette rapidité de mouvements seroit inutile pour cela, si la distance des lieux n’étoit pas un obstacle à la connoissance des démons. A plus forte raison, par conséquent, la distance des lieux est-elle un obstacle à la connoissance de l’ame separée, puisque celle-ci est, par sa nature, inférieure au démon."
+    },
+    {
+     "la": "Praeterea, sicut distat aliquis secundum locum, ita secundum tempus sed distantia temporis impedit cognitionem animae separatae, non enim cognoscunt futura. Ergo videtur quod etiam distantia secundum locum animae separatae cognitionem impediat.",
+     "fr": "3° Comme une chose est éloignée par les lieux, elle l’est aussi par le temps. Or l’éloignement du temps est un obstacle à la connoissance de l’ame séparée, puisqu’elle ne connoît pas les choses futures. Donc, de la même manière, l’éloignement de lieu paroît devoir être un obstacle à la connoissance de l’ame séparée."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Luc. XVI, quod *dives cum esset in tormentis, elevans oculos suos, vidit Abraham a longe*. Ergo distantia localis non impedit animae separatae cognitionem.",
+    "fr": "Mais le contraire est exprimé dans la parabole, quand elle nous représente le mauvais riche levant les yeux du milieu de ses tortures et voyant de loin le père Abraham. Donc la distance des lieux n’est pas un obstacle à la connoissance de l’ame séparée."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod quidam posuerunt quod anima separata cognosceret singularia abstrahendo a sensibilibus. Quod si esset verum, posset dici quod distantia localis impediret animae separatae cognitionem, requireretur enim quod vel sensibilia agerent in animam separatam, vel anima separata in sensibilia; et quantum ad utrumque, requireretur distantia determinata. Sed praedicta positio est impossibilis, quia abstractio specierum a sensibilibus fit mediantibus sensibus et aliis potentiis sensitivis, quae in anima separata actu non manent. Intelligit autem anima separata singularia per influxum specierum ex divino lumine, quod quidem lumen aequaliter se habet ad propinquum et distans. Unde distantia localis nullo modo impedit animae separatae cognitionem.",
+    "fr": "Quelques-uns ont prétendu que l’ame séparée connoissoit les choses en particulier, en faisant abstraction des objets sensibles. Si cela étoit vrai, on pourroit dire, en effet, que la distance des lieux seroit un obstacle à la connoissance de l’ame séparée; car il faudroit alors, ou bien que les objets sensibles agissent sur l’ame séparée, ou bien que l’ame séparée agît sur les objets sensibles; et dans l’un comme dans l’autre cas, il faudroit une distance déterminée. Mais cette hypothèse ne sauroit être admise; car il n’est pas possible d’abstraire les espèces des objets sensibles sans l’intermédiaire des sens et le secours des autres puissances sensitives, lesquelles ne sont plus en acte dans l’ame séparée. L’ame séparée connoît les êtres en particulier, par la communication des espèces qui lui viennent de la lumière divine, et cette lumière embrasse également ce qui est loin et ce qui est près. Donc la distance des lieux n’est pas un obstacle à la connoissance de l’ame séparée."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Augustinus non dicit quod propter hoc quod ibi sunt animae mortuorum, ea quae hic sunt videre non possunt, ut localis distantia huius ignorantiae causa esse credatur, sed hoc potest propter aliquid aliud contingere, ut infra dicetur.",
+     "fr": "Je réponds aux arguments : 1° Quand saint Augustin dit que les ames des morts sont dans un lieu d’où elles ne peuvent plus voir les choses qui se passent ici, il ne fait nullement entendre que la distance des lieux soit la cause de cette ignorance; cela peut tenir à d’autres causes, comme nous aurons à le dire plus tard."
+    },
+    {
+     "la": "Ad secundum dicendum quod Augustinus ibi loquitur secundum opinionem illam qua aliqui posuerunt quod Daemones habent corpora naturaliter sibi unita, secundum quam positionem, etiam potentias sensitivas habere possunt, ad quarum cognitionem requiritur determinata distantia. Et hanc opinionem etiam in eodem libro Augustinus expresse tangit, licet eam magis recitando quam asserendo tangere videatur, ut patet per ea quae dicit XXI libro de Civ. Dei.",
+     "fr": "2° Saint Augustin parle ainsi dans l’opinion de ceux qui ont prétendu que les démons possèdent un corps qui leur est naturellement uni; et dans cette hypothèse, ils peuvent sans doute avoir des puissances sensitives, pour l’exercice desquelles il faut une distance déterminée. Saint Augustin dit quelque chose de cette opinion dans le cours du même livre, plutôt pour l’exposer que pour la soutenir, comme cela résulte clairement de ce qu’il en dit encore, De Civit. Dei, XXI, 19."
+    },
+    {
+     "la": "Ad tertium dicendum quod futura, quae distant secundum tempus, non sunt entia in actu. Unde in seipsis non sunt cognoscibilia, quia sicut deficit aliquid ab entitate, ita deficit a cognoscibilitate. Sed ea quae sunt distantia secundum locum, sunt entia in actu, et secundum se cognoscibilia. Unde non est eadem ratio de distantia locali, et de distantia temporis.",
+     "fr": "3° Les choses futures, qui sont éloignées par la distance du temps, ne sont pas des êtres en acte, et ne peuvent, par conséquent, être connues d’elles-mêmes; car autant une chose est privée d’être ou d’entité, autant il est impossible de la connoître. Les choses, au contraire, séparées de nous par la distance des lieux, sont des êtres en acte, et par là même intelligibles de soi. Ainsi, on ne sauroit appliquer le même raisonnement à la distance des lieux et à la distance du temps."
+    }
+   ],
+   "pages": {
+    "fr": [
+     436,
+     438
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 89 a. 8",
+   "titre": {
+    "la": "Utrum animae separatae cognoscant ea quae hic aguntur",
+    "fr": "Les ames séparées connoissent-elles ce qui se passe ici-bas?"
+   },
+   "objections": [
+    {
+     "la": "Ad octavum sic proceditur. Videtur quod animae separatae cognoscant ea quae hic aguntur. Nisi enim ea cognoscerent, de eis curam non haberent. Sed habent curam de his quae hic aguntur; secundum illud Luc. XVI, *habeo quinque fratres, ut testificetur illis, ne et ipsi veniant in hunc locum tormentorum*. Ergo animae separatae cognoscunt ea quae hic aguntur.",
+     "fr": "Il paroît que les ames séparées connoissent les choses qui se passent ici-bas. 1° Si elles ne les connoissoient pas, en effet, elles n’en auroient aucun souci. Or elles ont souci des choses qui se passent dans ce monde, comme nous le voyons par ces paroles du mauvais riche : « J’ai cinq frères, et que Moïse les avertisse de ne pas tomber, eux aussi, dans ce lieu de tourment. » Donc les ames séparées connoissent les choses qui se passent ici-bas.",
+     "notes_latin": [
+      {
+       "livre": "que Moïse les avertisse",
+       "latin": "ut testificetur illis",
+       "sens": "pas de nom ; dans l’Evangile, c’est Lazare"
+      }
+     ]
+    },
+    {
+     "la": "Praeterea, frequenter mortui vivis apparent, vel dormientibus vel vigilantibus, et eos admonent de iis quae hic aguntur; sicut Samuel apparuit Sauli, ut habetur I Reg. XXVIII. Sed hoc non esset si ea quae hic sunt non cognoscerent. Ergo ea quae hic aguntur cognoscunt.",
+     "fr": "2° Souvent les morts apparoissent aux vivants, soit que ceux-ci dorment, soit qu’ils veillent, et les instruisent des choses qui se passent dans ce monde; ainsi Samuel apparut à Saül, comme il est raconté I Reg., XXVIII. Or cela ne pourroit avoir lieu si les morts ignoroient ce qui se passe ici-bas. Donc ils le connoissent."
+    },
+    {
+     "la": "Praeterea, animae separatae cognoscunt ea quae apud eas aguntur. Si ergo quae apud nos aguntur non cognoscerent, impediretur earum cognitio per localem distantiam. Quod supra negatum est.",
+     "fr": "3° Les ames séparées connoissent les choses qui se passent auprès d’elles. Si donc elles ignoroient ce qui se passe parmi nous, c’est que la distance des lieux seroit un obstacle à cette connoissance; et nous avons dit plus haut qu’il n’en étoit pas ainsi."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Iob XIV, *sive fuerint filii eius nobiles, sive ignobiles, non intelliget*.",
+    "fr": "Mais le contraire est énoncé dans l’Ecriture, Job, XIV, 21 : « Que ses enfants soient dignes ou indignes, il ne le saura pas. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, secundum naturalem cognitionem, de qua nunc hic agitur, animae mortuorum nesciunt quae hic aguntur. Et huius ratio ex dictis accipi potest. Quia anima separata cognoscit singularia per hoc quod quodammodo determinata est ad illa, vel per vestigium alicuius praecedentis cognitionis seu affectionis, vel per ordinationem divinam. Animae autem mortuorum, secundum ordinationem divinam, et secundum modum essendi, segregatae sunt a conversatione viventium, et coniunctae conversationi spiritualium substantiarum quae sunt a corpore separatae. Unde ea quae apud nos aguntur ignorant. Et hanc rationem assignat Gregorius in XII Moralium, dicens, *mortui vita in carne viventium post eos, qualiter disponatur, nesciunt, quia vita spiritus longe est a vita carnis; et sicut corporea atque incorporea diversa sunt genere, ita sunt distincta cognitione*. Et hoc etiam Augustinus videtur tangere in libro de cura pro mortuis agenda, dicens quod *animae mortuorum rebus viventium non intersunt*. Sed quantum ad animas beatorum, videtur esse differentia inter Gregorium et Augustinum. Nam Gregorius ibidem subdit, *quod tamen de animabus sanctis sentiendum non est, quia quae intus omnipotentis Dei claritatem vident, nullo modo credendum est quod sit foris aliquid quod ignorent*. Augustinus vero, in libro de cura pro mortuis agenda, expresse dicit quod *nesciunt mortui, etiam sancti, quid agant vivi et eorum filii*, ut habetur in Glossa, super illud, *Abraham nescivit nos*, Isaiae LXIII. Quod quidem confirmat per hoc quod a matre sua non visitabatur, nec in tristitiis consolabatur, sicut quando vivebat; nec est probabile ut sit facta vita feliciore crudelior. Et per hoc quod dominus promisit Iosiae regi quod prius moreretur ne videret mala quae erant populo superventura, ut habetur IV Reg. XXII. Sed Augustinus hoc dubitando dicit, unde praemittit, *ut volet, accipiat quisque quod dicam*. Gregorius autem assertive, quod patet per hoc quod dicit, *nullo modo credendum est*. Magis tamen videtur, secundum sententiam Gregorii, quod animae sanctorum Deum videntes, omnia praesentia quae hic aguntur cognoscant. Sunt enim Angelis aequales, de quibus etiam Augustinus asserit quod ea quae apud vivos aguntur non ignorant. Sed quia sanctorum animae sunt perfectissime iustitiae divinae coniunctae, nec tristantur, nec rebus viventium se ingerunt, nisi secundum quod iustitiae divinae dispositio exigit.",
+    "fr": "Les ames des morts ne savent pas d’une science naturelle, la seule dont il soit ici question, les choses qui se passent ici-bas. Et la raison de ceci résulte des principes que nous avons déjà posés. L’ame séparée connoît, en effet, les choses en particulier, parce que sa connoissance est déterminée à cet égard, ou bien par les traces d’une connoissance ou d’une impression antérieure, ou bien par un ordre de la volonté divine. Or les ames des morts, selon l’ordre établi par Dieu et le mode de leur être, sont séparées de la conversation des vivants et réunies à la société des substances spirituelles qui sont séparées des corps. Voilà pourquoi elles ignorent ce qui se passe ici-bas. Saint Grégoire, Moral. XII, en donne cette raison : « Les morts ignorent ce qui a lieu par rapport à ceux qui vivent après eux de la vie du corps, car la vie de l’esprit est très-loin de la vie corporelle. » Ainsi, comme les choses corporelles et les choses incorporelles diffèrent de genres, de même elles diffèrent de manière de connoître. Saint Augustin indique la même raison dans son Traité des devoirs que nous avons à rendre aux morts, quand il dit que « les ames des morts ne se mêlent pas aux choses des vivants. » Saint Grégoire et saint Augustin ne sont pas néanmoins de la même opinion touchant les ames des bienheureux; après les paroles citées, le premier ajoute : « On ne doit pas raisonner ainsi toutefois des ames saintes; car comme elles voient au-dedans d’elles-mêmes la suprême clarté de Dieu, on ne sauroit en aucune façon admettre qu’il y ait au-dehors quelque chose qu’elles ignorent. » Saint Augustin, au contraire, dans le même livre que nous venons de nommer, dit expressément : « Les morts, même saints, ignorent ce que font les vivants, sans en excepter leurs propres fils. » C’est ce qui est dit aussi dans la Glose, sur ces mots d’Isaïe : « Abraham ne nous a pas connus. » Saint Augustin trouve une confirmation de son sentiment dans ce que sa mère ne le visitoit pas, ne le consoloit pas dans ses tristesses, comme du temps qu’elle vivoit; et il n’est pas probable, dit-il, qu’elle soit devenue moins tendre en passant à une vie plus heureuse. Il en donne encore pour raison la promesse faite par le Seigneur au roi Josias, qu’il le retireroit de ce monde pour lui épargner la vue des maux qui alloient tomber sur son peuple. Saint Augustin toutefois ne laisse pas que d’avoir quelques doutes à cet égard. Aussi dit-il en commençant : « Que chacun prenne comme il voudra ce que je vais dire. » Mais saint Grégoire parle d’une manière affirmative; ce qui se voit clairement par ces mots : « On ne sauroit en aucune façon admettre. » Il est donc plus probable, conformément à l’opinion de saint Grégoire, que les ames des saints voyant Dieu connoissent toutes les choses présentes qui se passent ici-bas, puisque ces ames sont égales aux anges, dont saint Augustin lui-même a dit qu’ils n’ignorent pas les choses qui se passent parmi les vivants. Mais comme les ames des Saints sont unies de la manière la plus parfaite à la justice de Dieu, elles n’éprouvent aucune tristesse à l’occasion des choses d’ici-bas, elles ne s’y mêlent que selon les dispositions de la justice divine."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod animae mortuorum possunt habere curam de rebus viventium, etiam si ignorent eorum statum; sicut nos curam habemus de mortuis, eis suffragia impendendo, quamvis eorum statum ignoremus. Possunt etiam facta viventium non per seipsos cognoscere, sed vel per animas eorum qui hinc ad eos accedunt; vel per Angelos seu Daemones; vel etiam spiritu Dei revelante, sicut Augustinus in eodem libro dicit.",
+     "fr": "Je réponds aux arguments : 1° Les ames des morts peuvent s’intéresser aux choses des vivants, lors même qu’elles ignorent leur état, comme nous nous intéressons au sort des morts en leur accordant le secours de nos suffrages, quoique nous ignorions leur état. Il se peut aussi qu’elles connoissent ce qui se passe dans la vie, non par elles-mêmes, mais par les ames de ceux qui quittent la terre pour aller vers elles, par les anges ou les démons, ou bien encore par une révélation de l’esprit de Dieu, comme saint Augustin l’admet dans le livre cité."
+    },
+    {
+     "la": "Ad secundum dicendum quod hoc quod mortui viventibus apparent qualitercumque, vel contingit per specialem Dei dispensationem, ut animae mortuorum rebus viventium intersint, et est inter divina miracula computandum. Vel huiusmodi apparitiones fiunt per operationes Angelorum bonorum vel malorum, etiam ignorantibus mortuis, sicut etiam vivi ignorantes aliis viventibus apparent in somnis, ut Augustinus dicit in libro praedicto. Unde et de Samuele dici potest quod ipse apparuit per revelationem divinam; secundum hoc quod dicitur Eccli. XLVI, quod *dormivit, et notum fecit regi finem vitae suae*. Vel illa apparitio fuit procurata per Daemones, si tamen Ecclesiastici auctoritas non recipiatur, propter hoc quod inter canonicas Scripturas apud Hebraeos non habetur.",
+     "fr": "2° Que les morts apparoissent aux vivants d’une manière quelconque, cela peut avoir lieu par une permission spéciale de Dieu, qui veut ainsi que certaines ames se mêlent aux intérêts des vivants, et cela doit être rangé dans l’ordre des prodiges; ou bien ces apparitions sont produites par les anges bons ou mauvais, à l’insu même des morts, comme il arrive quelquefois que des personnes vivantes se montrent en songe, sans le savoir, à d’autres personnes vivantes, ainsi que le remarque saint Augustin lui-même. On peut dire, par conséquent, que l’apparition de Samuel fut comme un moyen de révélation divine, selon cette parole, Eccles., XLVI, 23 : « Il s’endormit et fit connoître au roi la fin de sa vie. » On peut dire encore que cette apparition fut l’œuvre des démons, si l’on n’admet pas l’autoritédu livre de l’Ecclésiastique, par la raison qu’il n’est pas reçu chez les Hébreux parmi les livres canoniques."
+    },
+    {
+     "la": "Ad tertium dicendum quod ignorantia huiusmodi non contingit ex locali distantia, sed propter causam praedictam.",
+     "fr": "3° L’ignorance dont il est ici question ne provient pas de la distance des lieux, mais bien de la cause que nous lui avons assignée."
+    }
+   ],
+   "pages": {
+    "fr": [
+     438,
+     442
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome troisième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique03thom",
+   "controle": "https://archive.org/details/sommetheologique0003thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   418,
+   442
+  ]
+ },
+ "revision": 2
+}

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import PasEncoreLa from '#lib/PasEncoreLa.svelte';
 	import BoutonLangue from '#lib/BoutonLangue.svelte';
 	import { page } from '$app/state';
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
@@ -15,8 +16,10 @@
 		chargerQuestion,
 		lireMarque,
 		marquerLu,
+		romain,
 		voisins,
 		type Article,
+		type Bilingue,
 		type IndexSomme,
 		type Marque,
 		type Question
@@ -34,26 +37,41 @@
 	let marque = $state<Marque | undefined>();
 	let question = $state<Question | null>(null);
 	let charge = $state(false);
+	/** Ni sur l'appareil, ni par le réseau : l'index, ou la question de cet article. */
+	let manque = $state(false);
+	let essai = $state(0);
 
 	$effect(() => {
-		chargerIndex().then((i) => (index = i));
+		void essai;
+		chargerIndex().then((i) => {
+			index = i;
+			manque = !i;
+		});
 		lireMarque().then((m) => (marque = m));
 	});
 	const duJour = $derived(index && index.articles.length ? articleDuJour(index, marque, date) : null);
 	const entree = $derived(index ? (demande && index.articles.find((a) => a.ref === demande)) || duJour?.entree : undefined);
 	$effect(() => {
 		const e = entree;
+		void essai;
 		if (!e) return;
+		let vivant = true;
 		charge = false;
+		manque = false;
 		chargerQuestion(e.fichier).then((q) => {
+			if (!vivant) return;
 			question = q;
+			manque = !q;
 			charge = true;
 		});
+		return () => {
+			vivant = false;
+		};
 	});
 	const article = $derived<Article | undefined>(question?.articles.find((a) => a.ref === entree?.ref));
 	const vue = oeuvreDePage(
 		() => date,
-		(d, j) => (entree ? oeuvreDeLecture(d, sujetsDeLaSomme(d, entree.question), j, 'doctrine', entree.question) : null)
+		(d, j) => (entree ? oeuvreDeLecture(d, sujetsDeLaSomme(d, entree.question, entree.partie), j, 'doctrine', entree.question) : null)
 	);
 	const proches = $derived(index && entree ? voisins(index, entree.ref) : {});
 	const premierDeLaQuestion = $derived(entree?.article === 1);
@@ -80,11 +98,21 @@
 		marque = await lireMarque();
 	}
 	const lien = (ref: string) => `/lecture/doctrine?ref=${encodeURIComponent(ref)}`;
-	const romain = (n: number) =>
-		['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV'][n] ?? String(n);
 </script>
 
 <svelte:head><title>{entree?.ref ?? 'Somme théologique'} — Hortus Sacrum</title></svelte:head>
+
+{#snippet notesArticle(a: Article)}
+	{#each a.notes ?? [] as n (n)}<p class="note petit">{n}</p>{/each}
+{/snippet}
+
+{#snippet notesDuLatin(p: Bilingue)}
+	{#each p.notes_latin ?? [] as n (n.livre)}
+		<aside class="note-latin petit">
+			<span class="pc">Note.</span> Le livre imprime « {n.livre.replace(/[;,]$/, '')} ». Le latin dit « <i lang="la">{n.latin}</i> » : {n.sens}.
+		</aside>
+	{/each}
+{/snippet}
 
 <main class="page entree" class:livre={!latin}>
 	<div class="page-gauche">
@@ -114,6 +142,17 @@
 	<div class="page-droite">
 		{#if question && article && entree}
 			<article class="texte" class:bilingue={latin}>
+				{#if premierDeLaQuestion && question.prologue_partie}
+					{@const p = question.prologue_partie}
+					<header class="intitule">
+						<p class="pc rub">{p.titre.fr}</p>
+						{#if latin}<p class="la" lang="la">{p.titre.la}</p>{/if}
+					</header>
+					<section class="bloc prologue" aria-label="Prologue de la partie">
+						<div class="fr">{@html rendre(p.texte.fr)}</div>
+						{#if latin}<div class="la" lang="la">{@html rendre(p.texte.la)}</div>{/if}
+					</section>
+				{/if}
 				<header class="intitule">
 					<p class="pc rub">Question {romain(question.question)}. {question.titre.fr.replace(/\.$/, '')}</p>
 					{#if latin}<p class="la" lang="la">{question.titre.la}</p>{/if}
@@ -121,7 +160,7 @@
 
 				{#if premierDeLaQuestion}
 					<section class="bloc prologue" aria-label="Prologue de la question">
-						<div class="fr">{@html rendre(question.prooemium.fr)}</div>
+						<div class="fr">{@html rendre(question.prooemium.fr)}{@render notesDuLatin(question.prooemium)}</div>
 						{#if latin}<div class="la" lang="la">{@html rendre(question.prooemium.la)}</div>{/if}
 					</section>
 				{/if}
@@ -130,31 +169,44 @@
 					<h2 class="pc">Article {romain(entree.article)}</h2>
 					<p class="titre-article">{article.titre.fr}</p>
 					{#if latin}<p class="la" lang="la">{article.titre.la}</p>{/if}
+					{@render notesDuLatin(article.titre)}
 				</header>
 
+				<!-- article laissé en latin (Iª q. 119 a. 2) : la note vient avant le texte -->
+				{#if !article.respondeo.fr && article.respondeo.la}{@render notesArticle(article)}{/if}
 				{#each article.objections as o, i (i)}
 					<section class="bloc">
-						<div class="fr">{@html rendre(o.fr)}</div>
-						{#if latin}<div class="la" lang="la">{@html rendre(o.la)}</div>{/if}
+						{#if o.fr}<div class="fr">{@html rendre(o.fr)}{@render notesDuLatin(o)}</div>{/if}
+						{#if latin || !o.fr}<div class="la" lang="la">{@html rendre(o.la)}</div>{/if}
 					</section>
 				{/each}
 				{#if article.sed_contra.fr || article.sed_contra.la}
 					<section class="bloc">
-						{#if article.sed_contra.fr}<div class="fr">{@html rendre(article.sed_contra.fr)}</div>{/if}
-						{#if latin || !article.sed_contra.fr}<div class="la" lang="la">{@html rendre(article.sed_contra.la)}</div>{/if}
+						{#if article.sed_contra.fr}<div class="fr">
+								{@html rendre(article.sed_contra.fr)}{@render notesDuLatin(article.sed_contra)}
+							</div>{/if}
+						{#if article.sed_contra.la && (latin || !article.sed_contra.fr)}<div class="la" lang="la">
+								{@html rendre(article.sed_contra.la)}
+							</div>{/if}
 					</section>
 				{/if}
-				<section class="bloc corps">
-					<div class="fr">{@html rendre(article.respondeo.fr)}</div>
-					{#if latin}<div class="la" lang="la">{@html rendre(article.respondeo.la)}</div>{/if}
-				</section>
+				{#if article.respondeo.fr || article.respondeo.la}
+					<section class="bloc corps">
+						{#if article.respondeo.fr}<div class="fr">
+								{@html rendre(article.respondeo.fr)}{@render notesDuLatin(article.respondeo)}
+							</div>{/if}
+						{#if article.respondeo.la && (latin || !article.respondeo.fr)}<div class="la" lang="la">
+								{@html rendre(article.respondeo.la)}
+							</div>{/if}
+					</section>
+				{/if}
 				{#each article.reponses as r, i (i)}
 					<section class="bloc">
-						<div class="fr">{@html rendre(r.fr)}</div>
-						{#if latin}<div class="la" lang="la">{@html rendre(r.la)}</div>{/if}
+						{#if r.fr}<div class="fr">{@html rendre(r.fr)}{@render notesDuLatin(r)}</div>{/if}
+						{#if latin || !r.fr}<div class="la" lang="la">{@html rendre(r.la)}</div>{/if}
 					</section>
 				{/each}
-				{#each article.notes ?? [] as n (n)}<p class="note petit">{n}</p>{/each}
+				{#if article.respondeo.fr || !article.respondeo.la}{@render notesArticle(article)}{/if}
 
 				<p class="lu">
 					{#if luCeJour}<span class="petit">✠ Article lu aujourd’hui</span>
@@ -166,10 +218,13 @@
 				<p class="source petit">
 					Traduction : <a href={question.source.fr.url} rel="noopener" target="_blank">{question.source.fr.ouvrage}</a>, {question.source.fr
 						.edition}, p. {article.pages.fr[0]}{article.pages.fr[1] !== article.pages.fr[0] ? `-${article.pages.fr[1]}` : ''}.
-					{#if latin}Latin : <a href={question.source.la.url} rel="noopener" target="_blank">{question.source.la.ouvrage}</a>, {question
-							.source.la.edition}.{/if}
+					{#if latin || !article.respondeo.fr}Latin : <a href={question.source.la.url} rel="noopener" target="_blank"
+							>{question.source.la.ouvrage}</a
+						>, {question.source.la.edition}.{/if}
 				</p>
 			</article>
+		{:else if manque}
+			<PasEncoreLa quoi="Cet article de la Somme" reessayer={() => essai++} />
 		{:else if charge || (index && !index.articles.length)}
 			<p class="centre">Cet article n’est pas dans l’app.</p>
 		{/if}
@@ -237,6 +292,19 @@
 	.note {
 		color: var(--hs-encre-douce);
 		font-style: italic;
+	}
+	/* une note de l'app, jamais confondue avec le texte de saint Thomas : encadrée, petite, droite */
+	.note-latin {
+		margin: var(--hs-e2) 0 0;
+		padding: var(--hs-e2) var(--hs-e3);
+		border: var(--hs-cheveu) solid var(--hs-or-trait);
+		color: var(--hs-encre-douce);
+		font-style: normal;
+		text-align: left;
+		hyphens: manual;
+	}
+	.note-latin .pc {
+		color: var(--hs-or-texte);
 	}
 	.lu {
 		text-align: center;

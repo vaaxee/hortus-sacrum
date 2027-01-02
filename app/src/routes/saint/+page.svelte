@@ -14,6 +14,7 @@
 	import PasEncoreLa from '#lib/PasEncoreLa.svelte';
 	import { chargerRecueil, type EntreeRecueil, type Recueil } from '#lib/meditations.ts';
 	import NoteDuReport from '#lib/NoteDuReport.svelte';
+	import NoteDeFrance from '#lib/NoteDeFrance.svelte';
 	import { breviaireDuJour, leconsDeMatines, type LeconsDeMatines } from '#lib/office/breviaire.ts';
 	import OraisonEnLatin from '#lib/OraisonEnLatin.svelte';
 	import { priereDuSaintVivante } from '#lib/priere-du-saint.svelte.ts';
@@ -47,10 +48,19 @@
 	);
 	// un jour sans leçons du IIe nocturne traduites (férie, dimanche, saint simple) : celles que Matines donne, en latin
 	let matines = $state<LeconsDeMatines | null>(null);
+	// une fête de France transcrite : ses leçons sont à Matines, avec le français d'un livre ancien
+	let leconsDeFrance = $state(false);
 	$effect(() => {
 		const d = date;
+		const fete = jour?.fete_propre;
 		matines = null;
-		if (charge && !lecons) breviaireDuJour(d).then((b) => d === date && (matines = b && leconsDeMatines(b)));
+		leconsDeFrance = false;
+		if (charge && !lecons)
+			breviaireDuJour(d).then((b) => {
+				if (d !== date) return;
+				matines = b && leconsDeMatines(b);
+				leconsDeFrance = !!fete && b?.officeDeFrance?.fete === fete && !!b.officeDeFrance.francais;
+			});
 	});
 	// à la fin des lectures : la prière de sainte Gertrude propre à la catégorie du saint, avec son nom (SPEC § 11), où
 	// l'oraison de sa messe est fondue (demande du 26 déc.)
@@ -74,6 +84,7 @@
 					<em>{rangAffiche(jour)}{jour.commemoraisons.length ? ` ; mémoire : ${jour.commemoraisons.join(', ')}` : ''}</em>
 				</p>
 				<NoteDuReport {jour} />
+				<NoteDeFrance {jour} />
 			{/if}
 			<Pourquoi id="lec:saint" {date} />
 			<Ornement nom="fleuron" />
@@ -100,7 +111,12 @@
 			<div class="cul"><Ornement nom="pampre" taille={30} /></div>
 		{:else if charge && !breviaire}
 			<PasEncoreLa quoi="Le livre des leçons" reessayer={() => essai++} />
-		{:else if charge}
+		{:else if charge && leconsDeFrance}
+			<p class="centre sans-lecons">
+				Ses leçons propres se lisent à Matines, en latin et en français.
+				<a href="/lecture/office{laDate.suffixe}{laDate.suffixe ? '&' : '?'}breviaire=romain&heure=matines">Ouvrir Matines</a>
+			</p>
+		{:else if charge && !(jour?.fete_propre && !jour.fichier_divinum_officium)}
 			<div class="centre sans-lecons">
 				<p>Les leçons de ce jour n’ont pas ici de traduction française.</p>
 				{#if matines}

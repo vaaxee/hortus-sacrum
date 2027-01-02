@@ -145,7 +145,10 @@ def controle(missel: str, rs: list) -> tuple[float, bool, bool]:
 def construire(relire: bool = False) -> dict:
     messes: dict[str, dict] = {}
     for f in sorted((R / "data" / "calendar").glob("*.json")):
-        for j in json.load(open(f)):
+        # le dimanche qu'une fête de France prend (Ste Thérèse, 3 octobre 2027) a les lectures de cette fête
+        france = json.load(open(f.parent.with_name("calendar-france") / f.name))["jours"]
+        jours = [x for j in json.load(open(f)) for x in (j, {**j, **france.get(j["date"], {})})]
+        for j in jours:
             p = j["fichier_divinum_officium"]
             if j["jour"] != "dimanche" or p in messes:
                 continue

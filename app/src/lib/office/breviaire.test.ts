@@ -36,6 +36,14 @@ describe('Bréviaire romain 2026-2027', () => {
 		expect(communs.jours).toEqual({ debut: '2026-11-29', fin: '2027-11-27' });
 	});
 
+	it('aucune lettre seule n’est un titre (lettrine « O Crux, ave », « N. » pour un nom), de toute l’année', () => {
+		const jours = readdirSync(racine).filter((f) => /^\d\d-\d\d\.json$/.test(f));
+		const textes = [...communs.paragraphes, ...jours.flatMap((f) => lire<FichierJour>(f).propres)].join('\n');
+		expect(textes.match(/^#+ \S{1,2}$/gm) ?? []).toEqual([]);
+		expect(textes).toContain('\nO Crux, ave, spes única,\n');
+		expect(textes).toContain('Orémus pro beatíssimo Papa nostro N.\n');
+	});
+
 	it('1er dimanche de l’Avent : huit heures, l’oraison « Excita » à Laudes', () => {
 		const j = jourDuBreviaire(communs, lire<FichierJour>('11-29.json'));
 		expect(j.office).toBe('Dominica I Adventus');
@@ -44,6 +52,13 @@ describe('Bréviaire romain 2026-2027', () => {
 		const laudes = j.corps.split('## Laudes')[1].split('## Prime')[0];
 		expect(laudes).toContain('Excita, quǽsumus, Dómine, poténtiam tuam, et veni');
 		expect(laudes).toContain('[r]Psalmus 92[/r]');
+	});
+
+	it('5 juin : la IXe leçon est de S. Boniface, non du jour dans l’octave du Sacré-Cœur (Rubriques, tit. IX, n. 10)', () => {
+		const matines = jourDuBreviaire(communs, lire<FichierJour>('06-05.json')).corps.split('## Laudes')[0];
+		const neuvieme = matines.split('### Lectio 9')[1];
+		expect(neuvieme).toContain('[r]Commemoratio: S. Bonifatii Episcopi et Martyris[/r]\nBonifátius, ántea Winfrídus appellátus');
+		expect(neuvieme).not.toContain('Joannes 19:31-37');
 	});
 
 	it('un échec passager du chargement n’est pas gardé : la demande suivante réessaie', async () => {

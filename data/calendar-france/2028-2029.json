@@ -1,0 +1,169 @@
+{
+ "propre": "France",
+ "jours": {
+  "2029-01-03": {
+   "office": "Ste Geneviève, Vierge",
+   "rang": "dbl",
+   "commemoraisons": [
+    "Octave de saint Jean, Apôtre et Évangéliste"
+   ],
+   "propre": "France",
+   "fete_propre": "France/01-03",
+   "fichier_divinum_officium": null,
+   "introit_incipit": "Venerémur omnes in Dómino voce",
+   "introit": {
+    "la": [
+     "v. Venerémur omnes in Dómino voce, corde, nisu toto sanctitátem Genovéfæ Vírginis, de cujus solemnitáte cum Angelis gaudent pópuli, et colláudant Fílium Dei.",
+     "!Ps 44:2",
+     "Eructávit cor meum verbum bonum: dico ego ópera mea regi.",
+     "&Gloria",
+     "v. Venerémur omnes in Dómino voce, corde, nisu toto sanctitátem Genovéfæ Vírginis, de cujus solemnitáte cum Angelis gaudent pópuli, et colláudant Fílium Dei."
+    ],
+    "fr": [
+     "v. Vénérons tous dans le Seigneur par la voix, le cœur et la volonté la sainteté de la vierge Geneviève ; en la célébrant, les peuples se réjouissent avec les anges et louent le Fils de Dieu.",
+     "!Ps 44:2",
+     "De mon cœur a jailli un beau cantique : je chanterai mes hymnes au Roi.",
+     "&Gloria",
+     "v. Vénérons tous dans le Seigneur par la voix, le cœur et la volonté la sainteté de la vierge Geneviève ; en la célébrant, les peuples se réjouissent avec les anges et louent le Fils de Dieu."
+    ],
+    "source": "Missæ propriæ ad usum insignis Ecclesiæ Carnutensis, 1921, p. 10 ; français : Propre du diocèse de Strasbourg, 1949, p. 19."
+   }
+  },
+  "2029-01-07": {
+   "mentions": [
+    {
+     "fete": "France/solennite-epiphanie",
+     "texte": "En France, solennité de l’Épiphanie, remise à ce dimanche"
+    }
+   ]
+  },
+  "2029-05-13": {
+   "mentions": [
+    {
+     "fete": "France/solennite-jeanne-d-arc",
+     "texte": "En France, solennité de sainte Jeanne d’Arc, célébrée ce dimanche"
+    }
+   ]
+  },
+  "2029-05-15": {
+   "propre": "France",
+   "fete_propre": "France/05-15"
+  },
+  "2029-05-30": {
+   "office": "Ste Jeanne d’Arc, Vierge",
+   "rang": "2e cl.",
+   "couleur": "blanc",
+   "commemoraisons": [
+    "S. Félix Ier, Pape et Martyr"
+   ],
+   "propre": "France",
+   "fete_propre": "France/05-30",
+   "titre_propre": "Patronne secondaire de la France",
+   "fichier_divinum_officium": null,
+   "introit_incipit": "Cantémus Dómino",
+   "introit": {
+    "la": [
+     "!Exod 15:1-2",
+     "v. Cantémus Dómino: glorióse enim magnificátus est. Fortitúdo mea et laus mea Dóminus, et factus est mihi in salútem. (T. P. Allelúja, allelúja.)",
+     "!Ps 97:1",
+     "Cantáte Dómino cánticum novum, quia mirabília fecit.",
+     "&Gloria",
+     "v. Cantémus Dómino: glorióse enim magnificátus est. Fortitúdo mea et laus mea Dóminus, et factus est mihi in salútem. (T. P. Allelúja, allelúja.)"
+    ],
+    "fr": [
+     "!Exod 15:1-2",
+     "v. Chantons le Seigneur : car il a manifesté sa grande gloire. Le Seigneur est ma force et ma louange : c’est lui qui m’a sauvé. (T. P. Alleluja, alleluja.)",
+     "!Ps 97:1",
+     "Chantez au Seigneur un cantique nouveau : car il a opéré des merveilles.",
+     "&Gloria",
+     "v. Chantons le Seigneur : car il a manifesté sa grande gloire. Le Seigneur est ma force et ma louange : c’est lui qui m’a sauvé. (T. P. Alleluja, alleluja.)"
+    ],
+    "source": "Missæ propriæ ad usum insignis Ecclesiæ Carnutensis, 1921, p. 31 ; français : Propre du diocèse de Strasbourg, 1949, p. 50."
+   },
+   "notice_martyrologe": "À Rouen, sainte Jeanne d’Arc, Vierge, nommée la “Pucelle d’Orléans”. Après avoir courageusement combattu pour sa patrie, elle fut livrée au pouvoir des ennemis, condamnée par un jugement inique et brûlée vive. […]"
+  },
+  "2029-06-03": {
+   "commemoraisons": [
+    "Ste Clotilde, Reine, Veuve",
+    "Octave du Saint-Sacrement"
+   ],
+   "mentions": [
+    {
+     "fete": "France/solennite-fete-dieu",
+     "texte": "En France, solennité de la Fête-Dieu, remise à ce dimanche"
+    }
+   ]
+  },
+  "2029-07-19": {
+   "rang": "dbl maj.",
+   "propre": "France",
+   "fete_propre": "France/07-19",
+   "notice_martyrologe": "Saint Vincent de Paul, Prêtre et Confesseur, fondateur des Prêtres de la Mission et des Filles de la Charité, patron céleste de toutes les sociétés de charité. […]"
+  },
+  "2029-08-09": {
+   "propre": "France",
+   "fete_propre": "France/08-09"
+  },
+  "2029-08-15": {
+   "propre": "France",
+   "fete_propre": "France/08-15",
+   "titre_propre": "Patronne principale de la France"
+  },
+  "2029-08-25": {
+   "rang": "dbl maj.",
+   "propre": "France",
+   "fete_propre": "France/08-25",
+   "notice_martyrologe": "Près de Carthage, saint Louis IX, roi de France et Confesseur, illustre par la sainteté de sa vie et l’éclat de ses miracles. Ses ossements furent plus tard rapportés à Paris."
+  },
+  "2029-10-01": {
+   "rang": "dbl maj.",
+   "propre": "France",
+   "fete_propre": "France/10-01",
+   "notice_martyrologe": "Saint Rémi, Évêque de Reims et Confesseur, qui s’endormit dans le Seigneur le jour des ides de janvier (13 janvier), mais dont la fête principale a lieu en ce jour en raison de la translation de son corps."
+  },
+  "2029-10-03": {
+   "rang": "2e cl.",
+   "propre": "France",
+   "fete_propre": "France/10-03",
+   "titre_propre": "Patronne secondaire de la France",
+   "notice_martyrologe": "Sainte Thérèse de l’Enfant-Jésus et de la Sainte Face, Vierge de l’Ordre des Carmes déchaussés, patronne spéciale de toutes les Missions. […]"
+  },
+  "2029-10-09": {
+   "office": "Ss. Denis, Évêque, Rustique et Éleuthère, Martyrs",
+   "couleur": "rouge",
+   "commemoraisons": [
+    "S. Jean Léonardi, Confesseur"
+   ],
+   "propre": "France",
+   "fete_propre": "France/10-09",
+   "fichier_divinum_officium": "Sancti/10-09t",
+   "introit_incipit": "Sapiéntiam Sanctórum narrent populi",
+   "introit": {
+    "la": [
+     "!Eccli 44:15; 44:14",
+     "v. Sapiéntiam Sanctórum narrent populi, et laudes eórum núntiet ecclésia: nómina autem eórum vivent in sǽculum sǽculi.",
+     "!Ps 32:1",
+     "Exsultáte, justi, in Dómino: rectos decet collaudátio.",
+     "&Gloria",
+     "v. Sapiéntiam Sanctórum narrent populi, et laudes eórum núntiet ecclésia: nómina autem eórum vivent in sǽculum sǽculi."
+    ],
+    "fr": [
+     "!Eccli 44:15; 44:14",
+     "v. Que les peuples racontent la sagesse des saints, et que l’assemblée publie leurs louanges : leurs noms vi­vront à jamais.",
+     "!Ps 32:1",
+     "Justes, tressaillez de joie dans le Seigneur ; c’est aux hommes droits que convient la louange.",
+     "&Gloria",
+     "v. Que les peuples racontent la sagesse des saints, et que l’assemblée publie leurs louanges : leurs noms vi­vront à jamais."
+    ]
+   }
+  },
+  "2029-11-06": {
+   "mentions": [
+    {
+     "fete": "France/11-06",
+     "texte": "Dans les églises consacrées, hors cathédrales : Dédicace de l’église propre, double de 1re classe avec octave"
+    }
+   ]
+  }
+ }
+}

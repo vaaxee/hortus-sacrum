@@ -1,32 +1,38 @@
 <script lang="ts">
-	import { dateDeLaPage } from '#lib/jour.svelte.ts';
+	import { direction } from '#lib/apparence.ts';
+	import { niveauDuRang } from '#lib/choix.ts';
 	import { db } from '#lib/db.ts';
-	import Case from '#lib/design/Case.svelte';
-	import Ornement from '#lib/design/Ornement.svelte';
-	import Ouverture from '#lib/design/Ouverture.svelte';
-	import { ecrireRef, enClair, lectureDu } from '#lib/ecriture.ts';
+	import Icone from '#lib/design/Icone.svelte';
+	import OeuvresDeLaPage from '#lib/design/OeuvresDeLaPage.svelte';
+	import PenseeDuJour from '#lib/design/PenseeDuJour.svelte';
+	import Rayon, { type Piece } from '#lib/design/Rayon.svelte';
+	import { ecrireRef, lectureDu, LIVRES, type Ref } from '#lib/ecriture.ts';
+	import { galerieDeLecture } from '#lib/galerie-lecture.ts';
+	import { chargerIllustrations, selonDirection, type DonneesIllustrations } from '#lib/illustrations.ts';
+	import { dateDeLaPage, jourCourant } from '#lib/jour.svelte.ts';
+	import { chargerIndexLivres, enClairChapitre, lireMarques, type FicheLivre, type MarquesLivres } from '#lib/livres.ts';
+	import { meditationDuJour } from '#lib/oraison.ts';
 	import { etatDesLectures } from '#lib/programme/lectures.ts';
-	import { oeuvreDePage } from '#lib/oeuvre-de-page.svelte.ts';
-	import { oeuvreDeLecture } from '#lib/illustrations.ts';
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
 	import { elementDu } from '#lib/roues-calcul.ts';
-	import { articleDuJour, chargerIndex, chargerQuestion, lireMarque } from '#lib/somme.ts';
+	import { seuilHabituel } from '#lib/seuil.ts';
+	import { articleDuJour, chargerIndex, lireMarque } from '#lib/somme.ts';
 	import type { Coche, Pratique } from '#lib/types.ts';
 	import { vivantSelon } from '#lib/vivant.svelte.ts';
 
 	/**
-	 * Lecture (SPEC § 11) : ce qui se lit sort de la liste du jour. Quatre sections : Office, Écriture, Doctrine, Spirituel.
-	 * « Lectures du jour (n/N) » se calcule ici comme sur Aujourd'hui (programme/lectures.ts) ; chaque lecture se coche,
-	 * l'office heure par heure.
+	 * Lecture en galerie (docs/conception/LECTURE_ET_DEVOTIONS_2027-01-01.md) : l'Évangile du jour en grand ; les autres lectures du
+	 * jour derrière une ligne ; puis la pensée du jour, les livres, l'office, le saint et la messe, en rayons.
+	 * Ce qui est lu se coche ici comme ailleurs (programme/lectures.ts) ; rien n'est compté ni dit en retard.
 	 */
 	const laDate = dateDeLaPage({ priere: true });
 	const date = $derived(laDate.date);
 	const q = $derived(laDate.suffixe);
 	const vie = journeeVivante(() => date);
-	const vue = oeuvreDePage(
-		() => date,
-		(d, j) => oeuvreDeLecture(d, [], j)
-	);
+
+	let livrees = $state.raw<DonneesIllustrations | null>(null);
+	chargerIllustrations().then((d) => (livrees = d));
+	const illustrations = $derived(livrees && selonDirection(livrees, $direction));
 
 	const cochesDuJour = vivantSelon(() => {
 		const k = date;
@@ -39,197 +45,299 @@
 	});
 	const etat = $derived(vie.jr ? etatDesLectures(vie.jr, coches, vie.corps) : null);
 	const de = (id: string) => etat?.lectures.find((x) => x.lecture.id === id);
-	/** Autres lectures spirituelles du programme (méditation de l'Avent de S. Alphonse…), titrées par leur section du jour. */
-	const autresSpirituel = $derived(
-		(etat?.lectures ?? []).filter((x) => x.lecture.section === 'spirituel' && !['lec:meditation', 'lec:saint'].includes(x.lecture.id))
-	);
-	const sousTitre = (l: { sections: { extrait?: { section?: string } }[] }) =>
-		l.sections.find((s) => s.extrait?.section)?.extrait?.section?.replace(/^#+\s*/, '') ?? '';
+	const lu = (id: string) => de(id)?.lu ?? !!coches[id];
+	const coche = (id: string, libelle: string, mot = 'Lu') => ({ libelle, mot, cochee: lu(id), basculer: () => lire(id) });
 	async function lire(id: string) {
 		if (coches[id]) await db.coches.where('[date+elementId]').equals([date, id]).delete();
 		else await db.coches.add({ date, elementId: id, rang: 0, horodatage: new Date().toISOString() });
 	}
+	const toutLu = $derived(!!etat?.total && etat.lues === etat.total);
+	/** Le temps choisi dans le Profil : à « L'essentiel », rien n'est demandé ; à « Tout », les autres lectures sont ouvertes. */
+	const niveau = $derived((void vie.reponses, niveauDuRang(seuilHabituel())));
+	/** Repliées, les autres lectures n'existent pas encore dans la page : aucune image n'est prise pour elles. */
+	let touchees = $state<boolean | undefined>();
+	const depliees = $derived(touchees ?? niveau === 'tout');
+	const autreJour = $derived(
+		date === jourCourant.date
+			? ''
+			: new Date(date + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
+	);
 
-	const office = $derived.by(() => {
-		const id = vie.jr?.lectures.find((l) => l.id === 'lec:office')?.sections.find((s) => s.texte)?.texte;
-		return id ? vie.textes.get(id) : undefined;
+	/** Rangé avec sa date : ce qui arrive en retard, pour un jour que l'on a quitté, ne s'affiche pas. */
+	function duJour<T>(chercher: (d: string) => Promise<T>) {
+		let v = $state.raw<{ date: string; valeur: T | undefined } | undefined>();
+		$effect(() => {
+			const d = date;
+			chercher(d).then(
+				(valeur) => d === date && (v = { date: d, valeur }),
+				() => d === date && (v = { date: d, valeur: undefined })
+			);
+		});
+		return {
+			get v() {
+				return v?.date === date ? v.valeur : undefined;
+			},
+			get su() {
+				return v?.date === date;
+			}
+		};
+	}
+	const evangile = duJour(async (d): Promise<Ref | undefined> => {
+		const r: Pratique | undefined = await db.pratiques.get('roue:lecture-evangiles');
+		return r && !r.supprimeLe ? lectureDu(r, d, elementDu(r, d)) : undefined;
 	});
 	/** Article du jour de la Somme (marque-page de l'appareil). */
-	let somme = $state<{ ref: string; titre: string } | undefined>();
-	$effect(() => {
-		const d = date;
-		Promise.all([chargerIndex(), lireMarque()]).then(async ([ix, m]) => {
-			if (!ix?.articles.length) return;
-			const e = articleDuJour(ix, m, d).entree;
-			const qn = await chargerQuestion(e.fichier);
-			somme = { ref: e.ref, titre: qn?.articles.find((a) => a.ref === e.ref)?.titre.fr ?? '' };
-		});
+	const somme = duJour(async (d) => {
+		const [ix, m] = await Promise.all([chargerIndex(), lireMarque()]);
+		return ix?.articles.length ? articleDuJour(ix, m, d).entree : undefined;
 	});
-	let evangile = $state<{ href: string; libelle: string } | undefined>();
-	$effect(() => {
-		const d = date;
-		db.pratiques.get('roue:lecture-evangiles').then((r: Pratique | undefined) => {
-			const ref = r && !r.supprimeLe ? lectureDu(r, d, elementDu(r, d)) : undefined;
-			evangile = ref ? { href: `/ecriture?ref=${encodeURIComponent(ecrireRef(ref))}`, libelle: enClair(ref) } : undefined;
-		});
+	const meditation = duJour(meditationDuJour);
+	/** Rien tant que la bibliothèque n'est pas lue : son rayon s'ouvre d'un coup, à son début. */
+	let livres = $state.raw<FicheLivre[] | undefined>();
+	let marques = $state.raw<MarquesLivres>({});
+	Promise.all([chargerIndexLivres(), lireMarques()]).then(([x, m]) => {
+		marques = m;
+		livres = x?.livres ?? [];
 	});
+
+	const autresSpirituelles = $derived(
+		(etat?.lectures ?? []).filter((x) => x.lecture.section === 'spirituel' && !['lec:meditation', 'lec:saint'].includes(x.lecture.id))
+	);
+	const oeuvres = $derived(
+		illustrations && vie.jour && livres && evangile.su && somme.su && meditation.su
+			? galerieDeLecture(illustrations, vie.jour, {
+					evangile: evangile.v,
+					question: somme.v?.question,
+					partie: somme.v?.partie,
+					meditation: meditation.v,
+					autres: autresSpirituelles.map((x) => x.lecture.id),
+					livres: livres.map((l) => l.id)
+				})
+			: {}
+	);
+
+	const sousTitre = (l: { sections: { extrait?: { section?: string } }[] }) =>
+		l.sections.find((s) => s.extrait?.section)?.extrait?.section?.replace(/^#+\s*/, '') ?? '';
+	const premier: Piece[] = $derived([
+		{
+			id: 'evangile',
+			href: evangile.v ? `/ecriture?ref=${encodeURIComponent(ecrireRef(evangile.v))}` : '/ecriture',
+			titre: evangile.v ? LIVRES[evangile.v.livre].nom : 'Évangile',
+			sous: evangile.v ? `chapitre ${evangile.v.chapitre}` : evangile.su ? 'les quatre Évangiles, à la suite' : '\u00a0',
+			oeuvre: oeuvres.evangile,
+			coche: coche('lec:ecriture', 'Évangile : lu')
+		}
+	]);
+	const autres: Piece[] = $derived([
+		{
+			id: 'meditation',
+			href: `/meditation${q}`,
+			titre: 'Méditation du jour',
+			sous: meditation.v && `${meditation.v.titre} (${meditation.v.livre})`,
+			oeuvre: oeuvres.meditation,
+			coche: coche('lec:meditation', 'Méditation du jour : lue', 'Lue')
+		},
+		...autresSpirituelles.map((x) => ({
+			id: x.lecture.id,
+			href: `${x.lecture.route}${q}`,
+			titre: x.lecture.titre,
+			sous: sousTitre(x.lecture),
+			oeuvre: oeuvres[x.lecture.id],
+			coche: coche(x.lecture.id, `${x.lecture.titre} : lue`, 'Lue')
+		})),
+		{
+			id: 'somme',
+			href: `/lecture/doctrine${q}`,
+			titre: 'Somme théologique',
+			sous: somme.v ? somme.v.ref : 'un article par jour',
+			oeuvre: oeuvres.somme,
+			coche: coche('lec:doctrine', 'Somme théologique : article lu')
+		}
+	]);
+	/** Le livre ouvert en dernier d'abord, à sa page ; les autres ensuite, dans l'ordre de la bibliothèque. */
+	const rayonLivres: Piece[] = $derived([
+		...[...(livres ?? [])]
+			.sort((a, b) => (marques[b.id]?.le ?? '').localeCompare(marques[a.id]?.le ?? ''))
+			.slice(0, 4)
+			.map((l) => {
+				const m = marques[l.id];
+				return {
+					id: l.id,
+					href: `/lecture/bibliotheque/${l.id}${m ? `?ch=${m.cle}` : ''}`,
+					titre: l.titre,
+					sous: m ? `Reprendre : ${enClairChapitre(l, m.cle)}` : 'à lire à votre pas',
+					oeuvre: oeuvres[l.id]
+				};
+			}),
+		{ id: 'recueils', href: '/recueils', titre: 'Méditations', sous: 'Hamon, Chaignon, les mois', oeuvre: oeuvres.recueils }
+	]);
+	const heures = $derived(de('lec:office')?.faites ?? 0);
+	const bref = $derived(q ? `${q}&` : '?');
+	const office: Piece[] = $derived([
+		{
+			id: 'sacre-coeur',
+			href: `/lecture/office${q}`,
+			titre: 'Sacré-Cœur',
+			sous: heures
+				? `${heures} heure${heures > 1 ? 's' : ''} sur ${de('lec:office')?.total ?? 8}, dite${heures > 1 ? 's' : ''}`
+				: 'petit bréviaire',
+			oeuvre: oeuvres['sacre-coeur']
+		},
+		{
+			id: 'romain',
+			href: `/lecture/office${bref}breviaire=romain`,
+			titre: 'Bréviaire romain',
+			sous: 'les heures complètes',
+			oeuvre: oeuvres.romain
+		},
+		{
+			id: 'parvum',
+			href: `/lecture/office${bref}breviaire=parvum`,
+			titre: 'Sainte Vierge',
+			sous: 'le petit office',
+			oeuvre: oeuvres.parvum
+		}
+	]);
+	const avril = $derived(date.slice(5, 7) === '04');
+	const jourEtMesse: Piece[] = $derived([
+		{
+			id: 'saint',
+			href: `/saint${q}`,
+			titre: vie.jour?.est_fete_sanctorale === false ? 'L’office du jour' : 'Le saint du jour',
+			sous: vie.jour?.office,
+			oeuvre: oeuvres.saint
+		},
+		{ id: 'messe', href: `/messe${q}`, titre: 'La messe du dimanche', sous: 'à lire la veille', oeuvre: oeuvres.messe },
+		...(avril
+			? [
+					{
+						id: 'visites',
+						href: '/recueils?r=liguori-visites',
+						titre: 'Visites au Saint-Sacrement',
+						sous: `la visite du ${Number(date.slice(8, 10))}`,
+						oeuvre: oeuvres.visites
+					}
+				]
+			: []),
+		{
+			id: 'spirituel',
+			href: `/lecture/spirituel${q}`,
+			titre: 'Tout le spirituel',
+			sous: 'saint, méditations, roues',
+			oeuvre: oeuvres.spirituel
+		}
+	]);
+	const montrees = $derived([...premier, ...(depliees ? autres : []), ...rayonLivres, ...office, ...jourEtMesse].map((p) => p.oeuvre));
 </script>
 
 <svelte:head><title>Lecture — Hortus Sacrum</title></svelte:head>
 
-<main class="ecran entree livre">
-	<div class="page-gauche">
-		<header class="portique">
-			<p class="etiquette">Lecture</p>
-			<h1>Lectures du jour</h1>
-			<Ornement nom="fleuron" />
-		</header>
-		<Ouverture oeuvre={vue.oeuvre} sans={vue.sans}>
-			{#if etat}<p class="compte pc chiffres-alignes">{etat.lues} / {etat.total}</p>{/if}
-		</Ouverture>
+<main class="page entree galerie">
+	<div class="tete-page">
+		<h1>Lecture</h1>
+		{#if autreJour}<p class="date pc chiffres-alignes">{autreJour}</p>{/if}
 	</div>
-	<div class="page-droite">
-		<section aria-labelledby="t-office">
-			<h2 id="t-office" class="pc rub">Office</h2>
-			<ul class="lectures">
-				<li class:lu={de('lec:office')?.lu}>
-					<span class="avancement pc chiffres-alignes" aria-hidden="true"
-						>{de('lec:office')?.faites ?? 0}/{de('lec:office')?.total ?? 8}</span
-					>
-					<a href="/lecture/office{q}">
-						<strong>Petit bréviaire du Sacré-Cœur</strong>
-						<span
-							>{office ? office.titre.replace('Petit bréviaire du Sacré-Cœur — ', '') : 'office du jour'} · une heure à la fois ; {de(
-								'lec:office'
-							)?.faites ?? 0} heure{(de('lec:office')?.faites ?? 0) > 1 ? 's' : ''} dite{(de('lec:office')?.faites ?? 0) > 1
-								? 's'
-								: ''}</span
-						>
-					</a>
-				</li>
-				<li class="sans-case">
-					<a href="/lecture/office{q}{q ? '&' : '?'}breviaire=romain"
-						><strong>Bréviaire romain</strong><span>les heures complètes, en latin ; psaumes en français en regard</span></a
-					>
-				</li>
-				<li class="sans-case">
-					<a href="/lecture/office{q}{q ? '&' : '?'}breviaire=parvum"
-						><strong>Officium parvum de la sainte Vierge</strong><span>le petit office, en latin</span></a
-					>
-				</li>
-			</ul>
-		</section>
 
-		<section aria-labelledby="t-ecriture">
-			<h2 id="t-ecriture" class="pc rub">Sainte Écriture</h2>
-			<ul class="lectures">
-				<li class:lu={de('lec:ecriture')?.lu}>
-					<Case libelle="Évangile : lu" bind:cochee={() => !!de('lec:ecriture')?.lu, () => lire('lec:ecriture')} />
-					<a href={evangile?.href ?? '/ecriture'}>
-						<strong>Évangile</strong><span>{evangile?.libelle ?? 'les quatre Évangiles, à la suite'}</span>
-					</a>
-				</li>
-				<li class="sans-case">
-					<a href="/messe{q}"><strong>La messe du dimanche</strong><span>l’Introït, l’épître et l’évangile, à lire la veille</span></a>
-				</li>
-			</ul>
-		</section>
+	<section aria-labelledby="t-jour">
+		<h2 id="t-jour" class="milieu">{niveau === 'essentiel' ? 'Si vous voulez lire' : 'Pour aujourd’hui'}</h2>
+		<Rayon pieces={premier} grand />
+		{#if toutLu}<p class="faites" role="status">Lectures du jour faites.</p>{/if}
+		<details class="autres" open={depliees} ontoggle={(e) => (touchees = e.currentTarget.open)}>
+			<summary>Autres lectures du jour<Icone nom="chevron" taille={18} /></summary>
+			{#if depliees}<div class="deplie"><Rayon pieces={autres} /></div>{/if}
+		</details>
+	</section>
 
-		<section aria-labelledby="t-doctrine">
-			<h2 id="t-doctrine" class="pc rub">Doctrine</h2>
-			<ul class="lectures">
-				<li class:lu={de('lec:doctrine')?.lu}>
-					<Case libelle="Somme théologique : article lu" bind:cochee={() => !!de('lec:doctrine')?.lu, () => lire('lec:doctrine')} />
-					<a href="/lecture/doctrine{q}">
-						<strong>Somme théologique</strong><span
-							>{somme ? `${somme.ref} · ${somme.titre}` : 'un article par jour, à la suite ; latin en regard'}</span
-						>
-					</a>
-				</li>
-			</ul>
-		</section>
+	<PenseeDuJour {date} roue="/roue{q}" />
 
-		<section aria-labelledby="t-spirituel">
-			<h2 id="t-spirituel" class="pc rub">Spirituel</h2>
-			<ul class="lectures">
-				<li class:lu={de('lec:meditation')?.lu}>
-					<Case libelle="Méditation du jour : lue" bind:cochee={() => !!de('lec:meditation')?.lu, () => lire('lec:meditation')} />
-					<a href="/meditation{q}"><strong>Méditation du jour</strong><span>selon le mois et le temps</span></a>
-				</li>
-				{#each autresSpirituel as x (x.lecture.id)}
-					<li class:lu={x.lu}>
-						<Case libelle="{x.lecture.titre} : lue" bind:cochee={() => x.lu, () => lire(x.lecture.id)} />
-						<a href="{x.lecture.route}{q}"><strong>{x.lecture.titre}</strong><span>{sousTitre(x.lecture)}</span></a>
-					</li>
-				{/each}
-				<li class="sans-case">
-					<a href="/lecture/spirituel{q}"><strong>Tout le spirituel du jour</strong><span>office et vie du saint, Guéranger, roues</span></a
-					>
-				</li>
-			</ul>
-		</section>
-	</div>
+	<section aria-labelledby="t-livres">
+		<div class="tete">
+			<h2 id="t-livres">Livres</h2>
+			<a href="/lecture/bibliotheque" aria-label="Tous les livres">Tous</a>
+		</div>
+		{#if livres}<Rayon pieces={rayonLivres} />{/if}
+	</section>
+	<section aria-labelledby="t-office">
+		<h2 id="t-office">Office</h2>
+		<Rayon pieces={office} />
+	</section>
+	<section aria-labelledby="t-messe">
+		<h2 id="t-messe">Le jour et la messe</h2>
+		<Rayon pieces={jourEtMesse} />
+	</section>
+
+	<OeuvresDeLaPage oeuvres={montrees} />
 </main>
 
 <style>
-	.ecran {
-		max-width: 760px;
-		margin: 0 auto;
-		padding: var(--hs-e5) var(--hs-marge-mobile) var(--hs-e7);
+	.tete-page {
+		margin-bottom: var(--hs-e4);
 	}
-	header {
-		text-align: center;
-		margin-bottom: var(--hs-e5);
-	}
-	.compte {
+	.date {
 		margin: 0;
 		color: var(--hs-encre-douce);
 	}
 	section {
-		margin-top: var(--hs-e5);
+		margin-top: var(--hs-e6);
+	}
+	.tete-page + section {
+		margin-top: 0;
 	}
 	h2 {
 		margin: 0 0 var(--hs-e2);
 	}
-	.lectures {
-		list-style: none;
-		margin: 0;
-		padding: 0;
-		border-top: var(--hs-cheveu) solid var(--hs-filet);
+	.milieu {
+		text-align: center;
 	}
-	.lectures li {
+	.tete {
+		display: flex;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: 12px;
+	}
+	.tete a {
+		display: inline-flex;
+		align-items: center;
+		justify-content: flex-end;
+		min-width: 44px;
+		min-height: 44px;
+	}
+	.faites {
+		margin: var(--hs-e2) 0 0;
+		text-align: center;
+		color: var(--hs-encre-douce);
+	}
+	/* jusqu'aux bords de l'écran, pour que le rayon déplié y glisse comme les autres */
+	.autres {
+		margin: var(--hs-e3) calc(-1 * var(--hs-marge-mobile)) 0;
+	}
+	.deplie {
+		padding-inline: var(--hs-marge-mobile);
+	}
+	/* un seul filet entre la ligne et la pensée du jour */
+	.galerie > :global(.pensee) {
+		margin-top: 0;
+	}
+	summary {
 		display: flex;
 		align-items: center;
-		gap: 14px;
-		border-bottom: var(--hs-cheveu) solid var(--hs-filet);
+		justify-content: space-between;
+		min-height: 52px;
+		margin-inline: var(--hs-marge-mobile);
+		border-top: var(--hs-cheveu) solid var(--hs-filet);
+		font-size: 1.1875rem;
 	}
-	.lectures li.sans-case {
-		padding-left: 40px;
-	}
-	.lectures a {
-		flex: 1;
-		display: grid;
-		gap: 2px;
-		padding: 12px 4px;
-		min-height: 44px;
-		text-decoration: none;
-		color: var(--hs-encre);
-	}
-	.lectures li.lu strong {
+	summary :global(svg) {
+		transform: rotate(90deg);
+		transition: transform var(--hs-duree) var(--hs-courbe);
 		color: var(--hs-encre-douce);
 	}
-	.lectures span {
-		color: var(--hs-encre-douce);
-		font-style: italic;
+	details[open] > summary :global(svg) {
+		transform: rotate(-90deg);
 	}
-	.avancement {
-		flex: none;
-		width: 26px;
-		text-align: center;
-		font-size: 0.8125rem;
-		color: var(--hs-or-texte);
-	}
-	.lectures li.lu .avancement {
-		color: var(--hs-vert);
+	@media (prefers-reduced-motion: reduce) {
+		summary :global(svg) {
+			transition: none;
+		}
 	}
 </style>

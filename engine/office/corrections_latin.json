@@ -1,0 +1,96 @@
+{
+ "note": "Endroits où le latin de Divinum Officium (dépôt épinglé) est remplacé par celui du bréviaire imprimé, vu sur l'image, après accord de l'utilisateur. Appliqué par engine/office/breviaire.py au texte produit, dans ce passage seul ; contrôlé par test_breviaire.py. Jamais de retouche à la main des fichiers produits ni de vendor/do.",
+ "corrections": [
+  {
+   "jour": "Dimanche de la Septuagésime, Matines, leçon VI (S. Augustin, Enchiridion)",
+   "do": "Mélius enim judicáre de malis bene fácere",
+   "livre": "Mélius enim judicávit de malis bene fácere",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule IV, p. 125",
+   "accord": "2027-01-01"
+  },
+  {
+   "jour": "Dimanche de la Sexagésime, Matines, leçon VIII (S. Grégoire, homélie 15 sur l'Évangile)",
+   "do": "máxime cum illæ pugnant, istæ deléctent",
+   "livre": "máxime cum illæ pungant, istæ deléctent",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule IV, p. 166",
+   "accord": "2027-01-01"
+  },
+  {
+   "jour": "Dimanche de la Quinquagésime, Matines, leçon VI (S. Ambroise, Abraham, livre 1, ch. 2)",
+   "do": "de córporis nostri quadam commemoratióne égredi",
+   "livre": "de córporis nostri quadam commoratióne égredi",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule V, p. 10",
+   "accord": "2027-01-01"
+  },
+  {
+   "jour": "18 janvier, Chaire de S. Pierre à Rome, Matines, leçon V (S. Léon, sermon 1)",
+   "do": "et turbullentíssimæ profunditátis",
+   "livre": "et turbulentíssimæ profunditátis",
+   "source": "Breviarium Romanum, éd. juxta typicam, Pars hiemalis, Rome-Tournai-Paris, Desclée, 1942, p. 768 ; Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre des saints, fascicule II, p. 22",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "18 janvier, Matines, leçon VII (S. Hilaire, sur S. Matthieu, can. 16)",
+   "do": "esse dícerent; ut adjécit, hóminis fílium",
+   "livre": "esse dícerent; et adjécit, hóminis fílium",
+   "source": "Breviarium Romanum, éd. juxta typicam, Pars hiemalis, Rome-Tournai-Paris, Desclée, 1942, p. 769 ; Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre des saints, fascicule II, p. 24",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "18 janvier, Matines, leçon VII (S. Hilaire, sur S. Matthieu, can. 16)",
+   "do": "quid de se ipse séntiant quærit",
+   "livre": "quid de se ipsi séntiant quærit",
+   "source": "Breviarium Romanum, éd. juxta typicam, Pars hiemalis, Rome-Tournai-Paris, Desclée, 1942, p. 769 ; Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre des saints, fascicule II, p. 24",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "18 janvier, Matines, leçon VIII (S. Hilaire, sur S. Matthieu, can. 16) : fin de la phrase, absente de Divinum Officium",
+   "do": "præjudicáta auctóritas sit in cælo!",
+   "livre": "præjudicáta auctóritas sit in cælo; ut quæ in terris aut ligáta sint aut solúta, statúti ejúsdem conditiónem obtíneant et in cælo.",
+   "source": "Breviarium Romanum, éd. juxta typicam, Pars hiemalis, Rome-Tournai-Paris, Desclée, 1942, p. 769-770 ; Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre des saints, fascicule II, p. 25",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "29 janvier, S. François de Sales, Matines, leçon VI",
+   "do": "cœpitque statis miraculis claréscere",
+   "livre": "cœpitque statim miraculis claréscere",
+   "source": "Breviarium Romanum, éd. juxta typicam, Pars hiemalis, Rome-Tournai-Paris, Desclée, 1942, p. 824 ; Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre des saints, fascicule II, p. 75",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "14 avril 2027, solennité de S. Joseph, Matines, leçon IV (S. Bernardin de Sienne, sermon 1 sur S. Joseph) : mots sautés",
+   "do": "éligit áliquem ad áliquam grátiam sublímem statum",
+   "livre": "éligit áliquem ad áliquam grátiam singulárem, seu ad áliquem sublímem statum",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule VIII, p. 133 ; Breviarium Romanum, Pars verna, Ratisbonne, Pustet, 1927, p. 835",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Jour octave de l'Ascension, Matines, leçon V (S. Augustin, sermon 176 du temps)",
+   "do": "Angelórum cœ́tibus interúntur",
+   "livre": "Angelórum cœ́tibus inferúntur",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule IX, p. 175 ; Breviarium Romanum, Pars verna, Ratisbonne, Pustet, 1927, p. 602",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Vendredi après l'octave de l'Ascension, Matines, leçon V (même sermon) : passage donné deux fois de suite",
+   "do": "nos resurréctio eréxit, nos ascénsio consecrávit. In illo nostræ oríginis córpore cæléstibus regnis arrham nostræ conditiónis impósuit. In illo ítaque nostri géneris córpore nos Christi mors vivificávit, nos resurréctio eréxit, nos ascénsio consecrávit. In illo nostræ oríginis córpore cæléstibus regnis arrham nostræ conditiónis impósuit.",
+   "livre": "nos resurréctio eréxit, nos ascénsio consecrávit. In illo nostræ oríginis córpore cæléstibus regnis arrham nostræ conditiónis impósuit.",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule IX, p. 185 ; Breviarium Romanum, Pars verna, Ratisbonne, Pustet, 1927, p. 606",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "Mercredi des Quatre-Temps de la Pentecôte, antienne du Magnificat : deux mots de trop, pris à celle du Benedictus",
+   "do": "Ego sum panis vivus, dicit Dóminus, qui de cælo descéndi: si quis manducáverit ex hoc pane, vivet in ætérnum: et panis, quem ego dabo, caro mea est pro mundi vita, allelúja.",
+   "livre": "Ego sum panis vivus, qui de cælo descéndi: si quis manducáverit ex hoc pane, vivet in ætérnum: et panis, quem ego dabo, caro mea est pro mundi vita, allelúja.",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule X, p. 45 ; Breviarium Romanum, Pars verna, Ratisbonne, Pustet, 1927, p. 631",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "S. Jérôme, 30 septembre, titre de l'office et de sa mémoire aux vêpres du 29",
+   "do": "S. Hieronymi Presbyteris Confessoris",
+   "livre": "S. Hieronymi Presbyteri Confessoris",
+   "source": "Breviarium Romanum, Pars autumnalis, Tournai, Desclée, 1942, Index festorum, p. [289] ; Hugueny, Propre des saints, fascicule 11, p. 71",
+   "accord": "2027-01-02"
+  }
+ ]
+}

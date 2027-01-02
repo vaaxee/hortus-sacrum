@@ -1,0 +1,354 @@
+{
+ "ref": "Iª q. 25",
+ "partie": "Ia",
+ "question": 25,
+ "titre": {
+  "la": "De divina potentia",
+  "fr": "De la puissance de Dieu."
+ },
+ "prooemium": {
+  "la": "Post considerationem divinae scientiae et voluntatis, et eorum quae ad hoc pertinent, restat considerandum de divina potentia. Et circa hoc quaeruntur sex. Primo, utrum in Deo sit potentia. Secundo, utrum eius potentia sit infinita. Tertio, utrum sit omnipotens. Quarto, utrum possit facere quod ea quae sunt praeterita, non fuerint. Quinto, utrum Deus possit facere quae non facit, vel praetermittere quae facit. Sexto, utrum quae facit, possit facere meliora.",
+  "fr": "Après avoir parlé des choses qui se rapportent à la prescience et à la volonté de Dieu, nous devons traiter de sa puissance.\n\nOn demande six choses sur ce dernier point : 1° Y a-t-il puissance en Dieu? 2° La puissance de Dieu est-elle infinie? 3° Dieu est-il tout-puissant? 4° Dieu peut-il faire que les choses passées n’aient pas été? 5° Dieu peut-il faire ce qu’il ne fait pas, ou ne pas faire ce qu’il fait? 6° Dieu peut-il faire meilleures les choses qu’il ne les fait?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 25 a. 1",
+   "titre": {
+    "la": "Utrum in Deo sit potentia",
+    "fr": "Y a-t-il puissance en Dieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod in Deo non sit potentia. Sicut enim prima materia se habet ad potentiam, ita Deus, qui est agens primum, se habet ad actum. Sed prima materia, secundum se considerata, est absque omni actu. Ergo agens primum, quod est Deus, est absque potentia.",
+     "fr": "Il paroît qu’il n’y a pas puissance en Dieu. 1° Ce que la matière première est à l’acte, Dieu, le premier agent, l’est à la puissance. Or la matière première, considérée en elle-même, est sans acte : donc Dieu est sans puissance."
+    },
+    {
+     "la": "Praeterea, secundum philosophum, in IX Metaphys., qualibet potentia melior est eius actus, nam forma est melior quam materia, et actio quam potentia activa; est enim finis eius. Sed nihil est melius eo quod est in Deo, quia quidquid est in Deo, est Deus, ut supra ostensum est. Ergo nulla potentia est in Deo.",
+     "fr": "2° D’après le Philosophe, l’acte est meilleur que la puissance, pourquoi? parce que la forme l’emporte sur la matière, et l’action sur la faculté d’agir. Or ce qui est en Dieu n’admet rien de meilleur; car tout ce qui est en lui est lui-même, comme nous l’avons vu. Donc la puissance n’est pas en Dieu."
+    },
+    {
+     "la": "Praeterea, potentia est principium operationis. Sed operatio divina est eius essentia, cum in Deo nullum sit accidens. Essentiae autem divinae non est aliquod principium. Ergo ratio potentiae Deo non convenit.",
+     "fr": "3° La puissance est le principe de l’opération. Or, d’une part, l’opération de Dieu est son essence, puisqu’il ne renferme rien d’accidentel; d’une autre part, l’essence de Dieu n’admet pas de principe, puisqu’elle est nécessaire, éternelle, parfaite. Donc l’attribut de puissance ne convient pas à Dieu."
+    },
+    {
+     "la": "Praeterea, supra ostensum est quod scientia Dei et voluntas eius sunt causa rerum. Causa autem et principium idem sunt. Ergo non oportet in Deo assignare potentiam, sed solum scientiam et voluntatem.",
+     "fr": "4° Nous avons montré que la science et la volonté de Dieu sont la cause de tout ce qui existe. Or cause et principe sont une même chose : donc il ne faut pas admettre en Dieu la puissance, mais seulement la science et la volonté."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur in Psalmo LXXXVIII, *potens es, domine, et veritas tua in circuitu tuo*.",
+    "fr": "Mais il est dit, Ps. LXXXVIII, 9 : « Vous êtes puissant, Seigneur, et votre vérité est autour de vous. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod duplex est potentia, scilicet passiva, quae nullo modo est in Deo; et activa, quam oportet in Deo summe ponere. Manifestum est enim quod unumquodque, secundum quod est actu et perfectum, secundum hoc est principium activum alicuius, patitur autem unumquodque, secundum quod est deficiens et imperfectum. Ostensum est autem supra quod Deus est purus actus, et simpliciter et universaliter perfectus; neque in eo aliqua imperfectio locum habet. Unde sibi maxime competit esse principium activum, et nullo modo pati. Ratio autem activi principii convenit potentiae activae. Nam potentia activa est principium agendi in aliud, potentia vero passiva est principium patiendi ab alio, ut philosophus dicit, V Metaphys. Relinquitur ergo quod in Deo maxime sit potentia activa.",
+    "fr": "Il faut dire ceci : On distingue deux sortes de puissance : l’une passive, que Dieu ne renferme d’aucune manière; l’autre active, qu’il possède suréminemment. Plus un être est en acte et parfait, plus il est principe actif; et par la raison contraire, plus il est imparfait et défectueux, plus il est soumis à la passivité. Or nous avons prouvé deux choses : d’abord que Dieu est souverainement en acte et souverainement parfait, ensuite qu’il repousse toute imperfection et tout défaut; donc il est suréminemment principe actif, et n’admet point la passivité. Mais qui dit principe actif dit puissance active; car la puissance active est la puissance qui agit sur un autre être, comme la puissance passive est pour ainsi dire la subjectivité qui reçoit cette action. Concluons donc que la puissance active est en Dieu suréminemment."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod potentia activa non dividitur contra actum, sed fundatur in eo, nam unumquodque agit secundum quod est actu. Potentia vero passiva dividitur contra actum, nam unumquodque patitur secundum quod est in potentia. Unde haec potentia excluditur a Deo, non autem activa.",
+     "fr": "Je réponds aux arguments : 1° La puissance active n’est pas opposée à l’acte, mais elle a son fondement dans cette entité, car un être a le principe d’action dans la même mesure qu’il est actuel. Au contraire, la puissance passive est opposée à l’acte, car un être subit la passivité selon qu’il est en puissance. Ainsi la puissance passive ne peut se trouver en Dieu; mais il n’en est point ainsi de la puissance active."
+    },
+    {
+     "la": "Ad secundum dicendum quod, quandocumque actus est aliud a potentia, oportet quod actus sit nobilior potentia. Sed actio Dei non est aliud ab eius potentia, sed utrumque est essentia divina, quia nec esse eius est aliud ab eius essentia. Unde non oportet quod aliquid sit nobilius quam potentia Dei.",
+     "fr": "2° Toutes les fois que l’acte diffère de la puissance, il l’emporte sur elle en excellence, en dignité. Mais, en Dieu, l’acte ne diffère pas de la puissance; l’une et l’autre de ces entités appartiennent à son essence infinie, puisque cette essence n’est autre chose que l’être divin. L’argument ne prouve donc pas qu’il y ait, en Dieu, quelque chose de plus noble que sa puissance."
+    },
+    {
+     "la": "Ad tertium dicendum quod potentia in rebus creatis non solum est principium actionis, sed etiam effectus. Sic igitur in Deo salvatur ratio potentiae quantum ad hoc, quod est principium effectus, non autem quantum ad hoc, quod est principium actionis, quae est divina essentia. Nisi forte secundum modum intelligendi, prout divina essentia, quae in se simpliciter praehabet quidquid perfectionis est in rebus creatis, potest intelligi et sub ratione actionis, et sub ratione potentiae; sicut etiam intelligitur et sub ratione suppositi habentis naturam, et sub ratione naturae.",
+     "fr": "3° Dans les choses créées, la puissance est le principe de l’action tout ensemble et le principe de l’effet. Il est vrai que, dans Dieu, la puissance n’est pas le principe de l’action, puisque ce principe est son essence; elle est en lui le principe de l’effet. Au reste, comme l’essence infinie renferme éminemment toutes les perfections des créatures, on peut la concevoir et sous l’idée d’action et sous l’idée de puissance, de même que nous nous la représentons et comme suppôt et comme nature. A cet égard encore, la puissance se trouve en Dieu comme principe de l’effet."
+    },
+    {
+     "la": "Ad quartum dicendum quod potentia non ponitur in Deo ut aliquid differens a scientia et voluntate secundum rem, sed solum secundum rationem; inquantum scilicet potentia importat rationem principii exequentis id quod voluntas imperat, et ad quod scientia dirigit; quae tria Deo secundum idem conveniunt. Vel dicendum quod ipsa scientia vel voluntas divina, secundum quod est principium effectivum, habet rationem potentiae. Unde consideratio scientiae et voluntatis praecedit in Deo considerationem potentiae, sicut causa praecedit operationem et effectum.",
+     "fr": "4° Quand nous mettons la puissance en Dieu, nous ne la distinguons pas dans la réalité, mais dans l’idée seulement, de la science et de la volonté; nous la concevons comme un principe qui exécute les commandements de la volonté et les prescriptions de la science : trois choses qui n’en font qu’une dans l’Etre infiniment simple. On peut dire aussi que la science et la volonté, quand on les conçoit comme principe d’action, renferment la notion de la puissance; et l’idée de ces deux premiers attributs précède l’idée du troisième, comme la cause précède l’acte et l’effet."
+    }
+   ],
+   "pages": {
+    "fr": [
+     509,
+     512
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 25 a. 2",
+   "titre": {
+    "la": "Utrum potentia Dei sit infinita",
+    "fr": "La puissance de Dieu est-elle infinie?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod potentia Dei non sit infinita. Omne enim infinitum est imperfectum, secundum philosophum, in III Physic. Sed potentia Dei non est imperfecta. Ergo non est infinita.",
+     "fr": "Il paroît que la puissance de Dieu n’est pas infinie. 1° Selon le Philosophe, tout infini est imparfait. Or la puissance de Dieu n’est pas imparfaite : donc elle n’est pas infinie."
+    },
+    {
+     "la": "Praeterea, omnis potentia manifestatur per effectum, alias frustra esset. Si igitur potentia Dei esset infinita, posset facere effectum infinitum. Quod est impossibile.",
+     "fr": "2° La puissance se manifeste tout entière par son effet, car l’énergie qui resteroit en elle sans manifestation seroit inutile. Si donc la puissance de Dieu étoit infinie, elle pourroit produire des effets pareillement infinis. Or cela n’est pas, donc, etc."
+    },
+    {
+     "la": "Praeterea, philosophus probat in VIII Physic., quod si potentia alicuius corporis esset infinita, moveret in instanti. Deus autem non movet in instanti, sed movet creaturam spiritualem *per tempus, creaturam vero corporalem per locum et tempus*, secundum Augustinum, VIII super Genesim ad litteram. Non ergo est eius potentia infinita.",
+     "fr": "3° Aristote prouve que, supposé un corps doué d’une puissance infinie, il mouveroit les choses dans un moment indivisible, sans succession, hors des conditions du temps. Or Dieu ne meut pas ainsi les êtres; selon saint Augustin, il meut les créatures spirituelles dans le temps, et les créatures corporelles dans le temps et dans le lieu. Donc sa puissance n’est pas infinie."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Hilarius, VIII de Trin., quod Deus est immensae virtutis, vivens, potens. Omne autem immensum est infinitum. Ergo virtus divina est infinita.",
+    "fr": "Mais saint Hilaire dit, De Trin., VIII : « Dieu, vivant et puissant, est d’une force immense. » Or tout ce qui est immense, sans bornes, est infini."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut iam dictum est, secundum hoc potentia activa invenitur in Deo, secundum quod ipse actu est. Esse autem eius est infinitum, inquantum non est limitatum per aliquid recipiens; ut patet per ea quae supra dicta sunt, cum de infinitate divinae essentiae ageretur. Unde necesse est quod activa potentia Dei sit infinita. In omnibus enim agentibus hoc invenitur, quod quanto aliquod agens perfectius habet formam qua agit, tanto est maior eius potentia in agendo. Sicut quanto est aliquid magis calidum, tanto habet maiorem potentiam ad calefaciendum, et haberet utique potentiam infinitam ad calefaciendum, si eius calor esset infinitus. Unde, cum ipsa essentia divina, per quam Deus agit, sit infinita, sicut supra ostensum est, sequitur quod eius potentia sit infinita.",
+    "fr": "Il faut dire ceci : Dieu a la puissance active dans la même mesure qu’il a l’être actuel. Or l’être de Dieu est infini; car il n’est limité par rien qui le comprenne, le renferme, le circonscrive; sa puissance est donc aussi sans bornes, sans limites. D’ailleurs, et nous le voyons dans toute la nature, plus l’agent possède parfaitement la forme par laquelle il opère, plus est grande son énergie dans l’action : ainsi plus un corps est chaud, plus il a de puissance pour échauffer les autres corps; ce pouvoir iroit même jusqu’à l’infini, si sa chaleur dépassoit toute mesure. Or la forme par laquelle Dieu agit, son essence adorable est infinie, comme nous l’avons montré précédemment : donc sa puissance l’est aussi."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod philosophus loquitur de infinito quod est ex parte materiae non terminatae per formam; cuiusmodi est infinitum quod congruit quantitati. Sic autem non est infinita divina essentia, ut supra ostensum est; et per consequens nec eius potentia. Unde non sequitur quod sit imperfecta.",
+     "fr": "Je réponds aux arguments : 1° L’infini dont parle le Philosophe, c’est-à-dire l’infini qu’engendre la matière non déterminée par la forme, tel qu’il convient à la quantité, est imparfait, tout le monde en convient; mais ce n’est pas cette sorte d’infini que renferme l’essence ni par conséquent la puissance de Dieu. Cette puissance peut donc être infinie sans être imparfaite : l’objection ne prouve pas le contraire."
+    },
+    {
+     "la": "Ad secundum dicendum quod potentia agentis univoci tota manifestatur in suo effectu, potentia enim generativa hominis nihil potest plus quam generare hominem. Sed potentia agentis non univoci non tota manifestatur in sui effectus productione, sicut potentia solis non tota manifestatur in productione alicuius animalis ex putrefactione generati. Manifestum est autem quod Deus non est agens univocum, nihil enim aliud potest cum eo convenire neque in specie, neque in genere, ut supra ostensum est. Unde relinquitur quod effectus eius semper est minor quam potentia eius. Non ergo oportet quod manifestetur infinita potentia Dei in hoc, quod producat effectum infinitum. Et tamen, etiam si nullum effectum produceret, non esset Dei potentia frustra. Quia frustra est quod ordinatur ad finem, quem non attingit, potentia autem Dei non ordinatur ad effectum sicut ad finem, sed magis ipsa est finis sui effectus.",
+     "fr": "2° La puissance de l’agent univoque se manifeste tout entière, il est vrai, dans son effet : ainsi la puissance génératrice de l’homme ne peut aller au delà de la génération de l’homme; mais la puissance de l’agent équivoque ne se révèle pas tout entière dans la production de son effet : ainsi le soleil ne déploie pas toute son énergie en faisant naître l’animalcule au sein de la corruption. Or Dieu n’est pas un agent univoque; car il ne se trouve, comme on l’a prouvé plus haut, ni dans l’espèce, ni dans le genre des êtres créés : sa puissance est donc toujours plus grande que son effet, de sorte qu’elle peut être infinie sans produire l’infini. Et quand elle resteroit immobile, sans action, sans effet, nous n’aurions pas le droit de la dire inutile. Que faut-il pour qu’une chose mérite cette qualification? Il faut qu’elle ait une fin et qu’elle ne puisse l’atteindre. Or la puissance divine n’a pas les effets pour fin; ce sont, au contraire, les effets qui ont pour fin la puissance divine."
+    },
+    {
+     "la": "Ad tertium dicendum quod philosophus in VIII Physic., probat, quod si aliquod corpus haberet potentiam infinitam, quod moveret in non tempore. Et tamen ostendit, quod potentia motoris caeli est infinita, quia movere potest tempore infinito. Relinquitur ergo secundum eius intentionem, quod potentia infinita corporis si esset, moveret in non tempore, non autem potentia incorporei motoris. Cuius ratio est, quia corpus movens aliud corpus, est agens univocum. Unde oportet quod tota potentia agentis manifestetur in motu. Quia igitur quanto moventis corporis potentia est maior, tanto velocius movet, necesse est quod si fuerit infinita, moveat improportionabiliter citius, quod est movere in non tempore. Sed movens incorporeum est agens non univocum. Unde non oportet, quod tota virtus eius manifestetur in motu ita, quod moveat in non tempore. Et praesertim, quia movet secundum dispositionem suae voluntatis.",
+     "fr": "3° Aristote prouve, il est vrai, qu’un corps doué d’une puissance infinie mouveroit les choses instantanément, sans succession, hors des conditions du temps; mais il prouve aussi que le moteur du ciel possède une puissance infinie, parce qu’il peut le mouvoir pendant un temps sans bornes. La pensée du philosophe est donc que, supposé deux moteurs infiniment puissants, l’un corporel et l’autre incorporel, le premier mouveroit les choses dans un point indivisible de la durée, hors du temps, mais non le dernier. Il est facile d’en comprendre la raison. Le corps mouvant un autre corps est agent univoque; il manifeste donc nécessairement toute sa puissance dans l’effet. Plus donc cette puissance est grande, plus rapide est le mouvement qu’il imprime; de sorte que, si l’on augmentait la force d’impulsion indéfiniment, la vitesse croîtroit dans la même proportion et le mouvement finiroit par échapper à la mesure du temps. Il en est autrement dans la seconde hypothèse : comme le moteur incorporel n’est point agent univoque, il ne déploie pas nécessairement toute son énergie dans l’effet; il ne meut donc pas les choses hors de la succession du temps, d’autant moins qu’il agit selon le conseil de sa volonté."
+    }
+   ],
+   "pages": {
+    "fr": [
+     513,
+     517
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 25 a. 3",
+   "titre": {
+    "la": "Utrum Deus sit omnipotens",
+    "fr": "Dieu est-il tout-puissant?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod Deus non sit omnipotens. Moveri enim et pati aliquid omnium est. Sed hoc Deus non potest, est enim immobilis, ut supra dictum est. Non igitur est omnipotens.",
+     "fr": "Il paroît que Dieu n’est pas tout-puissant. 1° Toutes les choses peuvent recevoir le mouvement et subir l’action. Or Dieu ne le peut pas, vu qu’il est immobile et impassible. Donc il n’est pas tout-puissant."
+    },
+    {
+     "la": "Praeterea, peccare aliquid agere est. Sed Deus non potest peccare, neque seipsum negare, ut dicitur II Tim. II. Ergo Deus non est omnipotens.",
+     "fr": "2° Pécher, c’est agir. Or Dieu ne peut pas pécher, non plus que se nier lui-même, comme l’enseigne l’apôtre saint Paul, II Timoth., II, 13. Donc il n’est pas tout-puissant."
+    },
+    {
+     "la": "Praeterea, de Deo dicitur quod *omnipotentiam suam parcendo maxime et miserando manifestat*. Ultimum igitur quod potest divina potentia, est parcere et misereri. Aliquid autem est multo maius quam parcere et misereri; sicut creare alium mundum, vel aliquid huiusmodi. Ergo Deus non est omnipotens.",
+     "fr": "3° Il est dit de Dieu, qu’il « manifeste son pouvoir surtout en pardonnant et en faisant miséricorde; » donc pardonner et faire miséricorde, c’est le dernier effort de sa puissance. Cependant il est des choses beaucoup plus grandes, par exemple créer un monde nouveau ou produire d’autres effets pareils. Donc Dieu n’est pas tout-puissant."
+    },
+    {
+     "la": "Praeterea, super illud I Cor. I, *stultam fecit Deus sapientiam huius mundi*, dicit Glossa, *sapientiam huius mundi fecit Deus stultam, ostendendo possibile, quod illa impossibile iudicabat*. Unde videtur quod non sit aliquid iudicandum possibile vel impossibile secundum inferiores causas, prout sapientia huius mundi iudicat; sed secundum potentiam divinam. Si igitur Deus sit omnipotens, omnia erunt possibilia. Nihil ergo impossibile. Sublato autem impossibili, tollitur necessarium, nam quod necesse est esse, impossibile est non esse. Nihil ergo erit necessarium in rebus, si Deus est omnipotens. Hoc autem est impossibile. Ergo Deus non est omnipotens.",
+     "fr": "4° Commentant ces paroles de saint Paul, I Cor. I, 20 : « Dieu a convaincu de folie la sagesse de ce monde, » saint Ambroise dit : « Il l’a convaincue de folie en montrant la possibilité de ce qu’elle croyoit impossible. » D’après cela, quand nous voulons juger de la possibilité ou de l’impossibilité d’une chose, nous ne devons pas, comme la sagesse du monde, prendre pour base de notre jugement la puissance des causes inférieures, mais la puissance de Dieu. Dès lors, rien n’est impossible, si Dieu est tout-puissant. Mais si rien n’est impossible, rien n’est nécessaire; car une chose, pour avoir ce dernier caractère, doit impliquer l’impossibilité de ne pas être. Si donc vous professez la toute-puissance de Dieu, vous dites par cela même que rien n’est nécessaire dans le monde. Or cette assertion est fausse : donc Dieu n’est pas tout-puissant."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Luc. I, *non erit impossibile apud Deum omne verbum*.",
+    "fr": "Mais on lit dans saint Luc, I, 37 : « Aucune parole n’est impossible à Dieu. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod communiter confitentur omnes Deum esse omnipotentem. Sed rationem omnipotentiae assignare videtur difficile. Dubium enim potest esse quid comprehendatur sub ista distributione, cum dicitur omnia posse Deum. Sed si quis recte consideret, cum potentia dicatur ad possibilia, cum Deus omnia posse dicitur, nihil rectius intelligitur quam quod possit omnia possibilia, et ob hoc omnipotens dicatur. Possibile autem dicitur dupliciter, secundum philosophum, in V Metaphys. Uno modo, per respectum ad aliquam potentiam, sicut quod subditur humanae potentiae, dicitur esse possibile homini. Non autem potest dici quod Deus dicatur omnipotens, quia potest omnia quae sunt possibilia naturae creatae, quia divina potentia in plura extenditur. Si autem dicatur quod Deus sit omnipotens, quia potest omnia quae sunt possibilia suae potentiae, erit circulatio in manifestatione omnipotentiae, hoc enim non erit aliud quam dicere quod Deus est omnipotens, quia potest omnia quae potest. Relinquitur igitur quod Deus dicatur omnipotens, quia potest omnia possibilia absolute, quod est alter modus dicendi possibile. Dicitur autem aliquid possibile vel impossibile absolute, ex habitudine terminorum, possibile quidem, quia praedicatum non repugnat subiecto, ut Socratem sedere; impossibile vero absolute, quia praedicatum repugnat subiecto, ut hominem esse asinum. Est autem considerandum quod, cum unumquodque agens agat sibi simile, unicuique potentiae activae correspondet possibile ut obiectum proprium, secundum rationem illius actus in quo fundatur potentia activa, sicut potentia calefactiva refertur, ut ad proprium obiectum, ad esse calefactibile. Esse autem divinum, super quod ratio divinae potentiae fundatur, est esse infinitum, non limitatum ad aliquod genus entis, sed praehabens in se totius esse perfectionem. Unde quidquid potest habere rationem entis, continetur sub possibilibus absolutis, respectu quorum Deus dicitur omnipotens. Nihil autem opponitur rationi entis, nisi non ens. Hoc igitur repugnat rationi possibilis absoluti, quod subditur divinae omnipotentiae, quod implicat in se esse et non esse simul. Hoc enim omnipotentiae non subditur, non propter defectum divinae potentiae; sed quia non potest habere rationem factibilis neque possibilis. Quaecumque igitur contradictionem non implicant, sub illis possibilibus continentur, respectu quorum dicitur Deus omnipotens. Ea vero quae contradictionem implicant, sub divina omnipotentia non continentur, quia non possunt habere possibilium rationem. Unde convenientius dicitur quod non possunt fieri, quam quod Deus non potest ea facere. Neque hoc est contra verbum Angeli dicentis, *non erit impossibile apud Deum omne verbum*. Id enim quod contradictionem implicat, verbum esse non potest, quia nullus intellectus potest illud concipere.",
+    "fr": "Il faut dire ceci : On professe généralement que Dieu est tout-puissant; mais il reste à définir en quoi consiste la toute-puissance. Cette proposition : « Dieu peut tout, » jusqu’où va-t-elle? quelles sont les choses qu’elle embrasse? Puisque le mot puissance est relatif à possible, quand on dit que Dieu peut tout, l’on entend qu’il peut tout ce qui est possible, et c’est pour cela qu’on l’appelle tout-puissant. Mais il y a, suivant le Philosophe, deux sortes de possible : le possible relatif et le possible absolu. Une chose est possible relativement, par rapport à la puissance de tel ou tel être, comme lorsqu’on dit que les choses soumises au pouvoir de l’homme sont possibles à l’homme. Le mot possible ne se prend pas ainsi dans la question présente. En effet, quand on dit que le souverain Etre peut tout, que signifie cette proposition? Qu’il peut tout ce qui est possible aux créatures? Non, car sa puissance s’étend au delà de ces limites. Qu’il peut tout ce qui est possible à sa puissance? pas davantage; car cette proposition tourneroit dans un cercle vicieux, puisqu’elle se réduiroit à dire que Dieu peut tout ce qu’il peut. La phrase que nous commentons prend donc le mot possible dans le dernier sens que nous avons indiqué, c’est-à-dire absolument.\n\nOr une chose est possible ou impossible absolument, d’après les rapports des termes qui l’expriment dans la proposition : elle est possible quand l’attribut ne répugne pas au sujet, comme lorsque je dis « Socrate est assis; » elle est impossible quand l’attribut répugne au sujet, comme dans cette énonciation : « L’homme est un âne. » D’une autre part, comme l’agent produit toujours un effet semblable à lui, la puissance se rapporte au possible considéré comme son objet, par l’acte, par la nature, par les propriétés fondamentales qui la constituent : ainsi la puissance calorifique se rapporte à tout ce qui peut recevoir la chaleur. Or l’acte qui forme la nature de la souveraine puissance, l’être divin est l’être infini, qui renferme non pas tel et tel degré de l’être, mais toute la plénitude et toute la perfection de l’être; de manière que tout ce qui peut avoir la nature de l’être rentre dans les possibles absolus qui tombent sous le domaine de la toute-puissance. Et comme rien n’est contraire à la nature de l’être que le non-être, il ne se trouve hors de ces possibles que ce qui implique l’être et le non-être en même temps; et si ces choses-là sortent de la sphère de la toute-puissance, c’est qu’elles ne sont pas faisables, pas possibles, mais ce n’est pas que l’énergie suprême ait des limites. Ainsi tout ce qui n’implique pas contradiction rentre, nous devons le répéter, dans les possibles à l’égard desquels on dit Dieu tout-puissant; mais ce qui implique contradiction n’est pas soumis à sa puissance, parce qu’il ne peut avoir la nature du possible. Si donc nous voulons parler exactement, nous dirons que cela ne peut être fait, et non pas que Dieu ne peut le faire. Cette doctrine n’est pas contraire à la parole de l’Evangile, Luc, I, 37 : « Aucune parole n’est impossible à Dieu; » car les choses contradictoires ne peuvent être parole, puisque l’intelligence ne sauroit les concevoir."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Deus dicitur omnipotens secundum potentiam activam, non secundum potentiam passivam, ut dictum est. Unde, quod non potest moveri et pati, non repugnat omnipotentiae.",
+     "fr": "Je réponds aux arguments. 1° Quand nous disons que Dieu est puissant, nous entendons qu’il possède la puissance active, et non pas la puissance passive. Ainsi, qu’il ne puisse ni recevoir le mouvement, ni subir l’action, cela ne prouve rien contre sa puissance."
+    },
+    {
+     "la": "Ad secundum dicendum quod peccare est deficere a perfecta actione, unde posse peccare est posse deficere in agendo, quod repugnat omnipotentiae. Et propter hoc, Deus peccare non potest, qui est omnipotens. Quamvis philosophus dicat, in IV Topic., quod potest Deus et studiosus prava agere. Sed hoc intelligitur vel sub conditione cuius antecedens sit impossibile, ut puta si dicamus quod potest Deus prava agere si velit, nihil enim prohibet conditionalem esse veram, cuius antecedens et consequens est impossibile; sicut si dicatur, si homo est asinus, habet quatuor pedes. Vel ut intelligatur quod Deus potest aliqua agere, quae nunc prava videntur; quae tamen si ageret, bona essent. Vel loquitur secundum communem opinionem gentilium, qui homines dicebant transferri in deos, ut Iovem vel Mercurium.",
+     "fr": "2° Le péché est un défaut de perfection dans l’acte; en sorte que pécher, c’est défaillir dans l’action, ce qui répugne à la toute-puissance. Pourquoi donc Dieu ne peut-il pas pécher? Précisément parce qu’il est tout-puissant. Aristote écrit quelque part, il est vrai, que « le Dieu bon peut faire le mal; » mais il parle dans une hypothèse irréalisable, comme si nous disions : « Dieu pourroit pécher s’il le vouloit. » Car rien n’empêche qu’une proposition, renfermant un antécédent et un conséquent impossibles, ne soit vraie dans son ensemble : vous pouvez dire, par exemple : « L’homme auroit quatre pieds s’il étoit un âne. » Il est aussi possible que le Philosophe ait voulu dire : Dieu peut faire des choses qui nous paroissent mauvaises maintenant, mais que nous jugerions bonnes s’il les faisoit; ou bien il parloit d’après les idées des païens, qui mettoient les hommes, comme Jupiter et Mercure, au rang des dieux."
+    },
+    {
+     "la": "Ad tertium dicendum quod Dei omnipotentia ostenditur maxime in parcendo et miserando, quia per hoc ostenditur Deum habere summam potestatem, quod libere peccata dimittit, eius enim qui superioris legi astringitur, non est libere peccata condonare. Vel quia, parcendo hominibus et miserando, perducit eos ad participationem infiniti boni, qui est ultimus effectus divinae virtutis. Vel quia, ut supra dictum est, effectus divinae misericordiae est fundamentum omnium divinorum operum, nihil enim debetur alicui nisi propter id quod est datum ei a Deo non debitum. In hoc autem maxime divina omnipotentia manifestatur, quod ad ipsam pertinet prima institutio omnium bonorum.",
+     "fr": "3° Il est vrai que Dieu manifeste sa toute-puissance surtout en pardonnant et en faisant miséricorde, pourquoi? Parce qu’il montre dans cet acte qu’il possède l’autorité souveraine, car le subalterne ne peut remettre lui-même les transgressions commises contre la loi de son supérieur; ensuite parce que sa clémence, en réconciliant l’homme avec la justice, le met en possession des biens infinis, qui sont le dernier effet de sa vertu suprême; enfin parce qu’il ne doit rien à l’homme qu’en vertu des dons qu’il lui a donnés gratuitement, qu’ainsi la miséricorde est le fondement de toutes les opérations divines et que poser la première base de tous les biens, c’est la plus haute manifestation de la puissance."
+    },
+    {
+     "la": "Ad quartum dicendum quod possibile absolutum non dicitur neque secundum causas superiores, neque secundum causas inferiores sed secundum seipsum. Possibile vero quod dicitur secundum aliquam potentiam, nominatur possibile secundum proximam causam. Unde ea quae immediate nata sunt fieri a Deo solo, ut creare, iustificare, et huiusmodi, dicuntur possibilia secundum causam superiorem, quae autem nata sunt fieri a causis inferioribus, dicuntur possibilia secundum causas inferiores. Nam secundum conditionem causae proximae, effectus habet contingentiam vel necessitatem, ut supra dictum est. In hoc autem reputatur stulta mundi sapientia, quod ea quae sunt impossibilia naturae, etiam Deo impossibilia iudicabat. Et sic patet quod omnipotentia Dei impossibilitatem et necessitatem a rebus non excludit.",
+     "fr": "4° Le possible absolu tient sa nature de lui-même, et non des causes inférieures ou supérieures; mais le possible relatif emprunte son caractère à sa cause prochaine; car c’est cette cause qui rend, comme nous l’avons vu dans une autre discussion, les effets contingents ou nécessaires; et selon que les choses doivent être faites par Dieu ou par les créatures, on les dit possibles à la cause suprême ou aux causes inférieures. En quoi consistoit donc la folie de la sagesse du siècle? Elle consistoit en ce qu’elle jugeoit impossible à Dieu ce qu’elle croyoit impossible à la nature. On voit donc que la toute-puissance de Dieu ne détruit ni l’impossible ni le nécessaire dans les choses de ce monde."
+    }
+   ],
+   "pages": {
+    "fr": [
+     517,
+     521
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 25 a. 4",
+   "titre": {
+    "la": "Utrum Deus possit facere quod praeterita non fuerint",
+    "fr": "Dieu peut-il faire que les choses passées n’aient pas été?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod Deus possit facere quod praeterita non fuerint. Quod enim est impossibile per se, magis est impossibile quam quod est impossibile per accidens. Sed Deus potest facere id quod est impossibile per se, ut caecum illuminare, vel mortuum resuscitare. Ergo multo magis potest Deus facere illud quod est impossibile per accidens. Sed praeterita non fuisse, est impossibile per accidens, accidit enim Socratem non currere esse impossibile, ex hoc quod praeteriit. Ergo Deus potest facere quod praeterita non fuerint.",
+     "fr": "Il paroît que Dieu peut faire que les choses passées n’aient pas été. 1° Ce qui est impossible par soi est plus impossible que ce qui l’est par accident. Or Dieu peut faire ce qui est impossible par soi, comme rendre la vue aux aveugles, la vie aux morts; donc il peut, à plus forte raison, faire ce qui est impossible par accident. Mais que les choses passées n’aient pas été cela n’est impossible que par accident; car s’il est impossible, par exemple, que Socrate n’ait pas vécu, n’est-ce pas uniquement parce qu’il a existé? Donc Dieu peut faire que les choses passées n’aient pas été."
+    },
+    {
+     "la": "Praeterea, quidquid Deus facere potuit, potest, cum eius potentia non minuatur. Sed Deus potuit facere, antequam Socrates curreret, quod non curreret. Ergo, postquam cucurrit, potest Deus facere quod non cucurrerit.",
+     "fr": "2° Tout ce que Dieu a pu faire, il le peut toujours; car sa puissance ne souffre point d’amoindrissement. Or, avant que Socrate ait existé, Dieu pouvoit faire qu’il n’existât pas : donc il peut faire, après son existence qu’il n’ait pas existé."
+    },
+    {
+     "la": "Praeterea, caritas est maior virtus quam virginitas. Sed Deus potest reparare caritatem amissam. Ergo et virginitatem. Ergo potest facere quod illa quae corrupta fuit, non fuerit corrupta.",
+     "fr": "3° La charité est une plus grande vertu que la virginité. Or Dieu peut rallumer la charité éteinte dans les cœurs : donc il peut aussi rendre la virginité perdue; donc il peut faire que la vierge flétrie ne l’ait pas été."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Hieronymus dicit, *cum Deus omnia possit, non potest de corrupta facere incorruptam*. Ergo eadem ratione non potest facere de quocumque alio praeterito quod non fuerit.",
+    "fr": "Mais saint Jérôme dit, Epist. XXII : « Quoiqu’il puisse tout, Dieu ne peut pas faire que la vertu une fois corrompue soit restée intacte. » Donc, etc."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra dictum est, sub omnipotentia Dei non cadit aliquid quod contradictionem implicat. Praeterita autem non fuisse, contradictionem implicat. Sicut enim contradictionem implicat dicere quod Socrates sedet et non sedet, ita, quod sederit et non sederit. Dicere autem quod sederit, est dicere quod sit praeteritum, dicere autem quod non sederit, est dicere quod non fuerit. Unde praeterita non fuisse, non subiacet divinae potentiae. Et hoc est quod Augustinus dicit, contra Faustum, *quisquis ita dicit, si Deus omnipotens est, faciat ut quae facta sunt, facta non fuerint, non videt hoc se dicere, si Deus omnipotens est, faciat ut ea quae vera sunt, eo ipso quod vera sunt, falsa sint*. Et philosophus dicit, in VI Ethic., quod *hoc solo privatur Deus, ingenita facere quae sunt facta*.",
+    "fr": "Il faut dire ceci : Les choses contradictoires ne tombent pas, comme nous l’avons vu, sous la puissance de Dieu. Or il est contradictoire que les choses passées n’aient pas été. En effet, comme on ne pourroit avancer sans contradiction que Socrate est assis et qu’il ne l’est pas, de même on se contrediroit en avançant qu’il a été assis et qu’il ne l’a pas été. Mais dire, d’une part, que Socrate a été assis, c’est dire qu’il a été; affirmer, d’une autre part, qu’il n’a pas été assis, c’est affirmer qu’il n’a pas été : donc Dieu ne peut faire que ce qui a été n’ait pas été. C’est ce que l’évêque d’Hippone écrit, Contra Faustum, XXIX, 5 : « Quand on dit : Si Dieu est tout-puissant, qu’il fasse que ce qui a existé n’ait pas existé, c’est comme si l’on disoit : Qu’il fasse que les choses vraies soient fausses par cela même qu’elles sont vraies. » Et le Philosophe, Ethic., II : « Une seule chose échappe au pouvoir de Dieu, c’est d’empêcher que les choses faites n’aient pas été faites. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, licet praeterita non fuisse sit impossibile per accidens, si consideretur id quod est praeteritum, idest cursus Socratis; tamen, si consideretur praeteritum sub ratione praeteriti, ipsum non fuisse est impossibile non solum per se, sed absolute, contradictionem implicans. Et sic est magis impossibile quam mortuum resurgere, quod non implicat contradictionem, quod dicitur impossibile secundum aliquam potentiam, scilicet naturalem. Talia enim impossibilia divinae potentiae subduntur.",
+     "fr": "Je réponds aux arguments : 1° Quand on considère les choses passées en elles-mêmes, hors du temps, il y a seulement impossibilité accidentelle, cela est vrai, qu’elles n’aient pas été; mais quand on les envisage dans le temps, comme passées, il est essentiellement impossible, disons plus encore, absolument contradictoire qu’elles n’aient pas existé. La résurrection d’un mort n’offre point une pareille impossibilité : car elle n’implique pas contradiction; et si elle est au-dessus des forces naturelles, elle est dans la puissance de Dieu."
+    },
+    {
+     "la": "Ad secundum dicendum quod sicut Deus, quantum est ad perfectionem divinae potentiae, omnia potest, sed quaedam non subiacent eius potentiae, quia deficiunt a ratione possibilium; ita, si attendatur immutabilitas divinae potentiae, quidquid Deus potuit, potest; aliqua tamen olim habuerunt rationem possibilium, dum erant fienda, quae iam deficiunt a ratione possibilium, dum sunt facta. Et sic dicitur Deus ea non posse, quia ea non possunt fieri.",
+     "fr": "2° De même que Dieu peut, par la perfection de sa puissance, tout ce qui est possible, de même il peut toujours, par l’immutabilité de cette même puissance, ce qu’il a pu jamais. Mais il est des choses qui sont possibles avant tel ou tel événement et qui ne le sont plus après; et l’on dit que Dieu ne peut faire ces choses-là, parce qu’elles ne peuvent être faites."
+    },
+    {
+     "la": "Ad tertium dicendum quod omnem corruptionem mentis et corporis Deus auferre potest a muliere corrupta, hoc tamen ab ea removeri non poterit, quod corrupta non fuerit. Sicut etiam ab aliquo peccatore auferre non potest quod non peccaverit, et quod caritatem non amiserit.",
+     "fr": "3° Dieu peut enlever la corruption du corps et de l’esprit; mais il ne peut pas faire que la personne une fois flétrie ne l’ait pas été. Semblablement il peut ôter les péchés; mais il ne peut pas faire que le pécheur n’ait point prévariqué et perdu la charité."
+    }
+   ],
+   "pages": {
+    "fr": [
+     521,
+     524
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 25 a. 5",
+   "titre": {
+    "la": "Utrum Deus possit facere quae non facit",
+    "fr": "Dieu peut-il faire ce qu’il ne fait pas?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod Deus non possit facere nisi ea quae facit. Deus enim non potest facere quae non praescivit et praeordinavit se facturum. Sed non praescivit neque praeordinavit se facturum, nisi ea quae facit. Ergo non potest facere nisi ea quae facit.",
+     "fr": "Il paroît que Dieu ne peut faire ce qu’il ne fait pas. 1° Dieu ne peut faire que ce qu’il a décrété de faire dans sa prescience. Or Dieu n’a décrété de faire que les choses qu’il fait : donc il ne peut faire que ce qu’il fait."
+    },
+    {
+     "la": "Praeterea, Deus non potest facere nisi quod debet, et quod iustum est fieri. Sed Deus non debet facere quae non facit, nec iustum est ut faciat quae non facit. Ergo Deus non potest facere nisi quae facit.",
+     "fr": "2° Dieu ne peut faire que les choses qu’il doit faire et qu’il est juste qu’il fasse. Or Dieu ne doit faire et il n’est juste qu’il fasse que ce qu’il fait : donc il ne peut faire que ce qu’il fait."
+    },
+    {
+     "la": "Praeterea, Deus non potest facere nisi quod bonum est, et conveniens rebus factis. Sed rebus factis a Deo non est bonum nec conveniens aliter esse quam sint. Ergo Deus non potest facere nisi quae facit.",
+     "fr": "3° Dieu ne peut faire que ce qui est bon et convenable aux choses qu’il a faites. Or il ne seroit ni bon ni convenable aux choses faites par Dieu d’être autrement qu’elles ne sont : donc Dieu ne peut faire que ce qu’il fait."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Matt. XXVI, *an non possum rogare patrem meum, et exhibebit mihi modo plus quam duodecim legiones Angelorum?* Neque autem ipse rogabat, neque pater exhibebat ad repugnandum Iudaeis. Ergo Deus potest facere quod non facit.",
+    "fr": "Mais Jésus-Christ dit, Matth. XXVI, 53 : « Pensez-vous que je ne puisse pas prier mon Père, et il m’enverroit aussitôt plus de douze légions d’anges? » Or le Fils n’a pas fait cette prière et le Père n’a pas envoyé ces anges; donc Dieu peut faire des choses qu’il ne fait pas."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod circa hoc quidam dupliciter erraverunt. Quidam enim posuerunt Deum agere quasi ex necessitate naturae; ut sicut ex actione rerum naturalium non possunt alia provenire nisi quae eveniunt, utpote ex semine hominis homo, ex semine olivae oliva; ita ex operatione divina non possint aliae res, vel alius ordo rerum effluere, nisi sicut nunc est. Sed supra ostendimus Deum non agere quasi ex necessitate naturae, sed voluntatem eius esse omnium rerum causam; neque etiam ipsam voluntatem naturaliter et ex necessitate determinari ad has res. Unde nullo modo iste cursus rerum sic ex necessitate a Deo provenit, quod alia provenire non possent. Alii vero dixerunt quod potentia divina determinatur ad hunc cursum rerum, propter ordinem sapientiae et iustitiae divinae, sine quo Deus nihil operatur. Cum autem potentia Dei, quae est eius essentia, non sit aliud quam Dei sapientia, convenienter quidem dici potest quod nihil sit in Dei potentia, quod non sit in ordine divinae sapientiae, nam divina sapientia totum posse potentiae comprehendit. Sed tamen ordo a divina sapientia rebus inditus, in quo ratio iustitiae consistit, ut supra dictum est, non adaequat divinam sapientiam, sic ut divina sapientia limitetur ad hunc ordinem. Manifestum est enim quod tota ratio ordinis, quam sapiens rebus a se factis imponit, a fine sumitur. Quando igitur finis est proportionatus rebus propter finem factis, sapientia facientis limitatur ad aliquem determinatum ordinem. Sed divina bonitas est finis improportionabiliter excedens res creatas. Unde divina sapientia non determinatur ad aliquem certum ordinem rerum, ut non possit alius cursus rerum ab ipsa effluere. Unde dicendum est simpliciter quod Deus potest alia facere quam quae facit.",
+    "fr": "Il faut dire ceci : Il y a eu deux erreurs sur la question présente. Quelques philosophes ont dit que Dieu agit par la nécessité de sa nature. Comme les causes physiques ne peuvent produire que ce qu’elles produisent; comme l’animal donne forcément naissance à un animal, la plante à une plante : ainsi l’Artisan suprême ne pouvoit, dans ce sentiment, faire d’autres choses que celles qu’il a faites, former un autre monde que celui qu’il a formé. Mais nous avons prouvé plus haut que Dieu ne subit pas l’empire de la nécessité, que sa volonté est la cause des choses et qu’elle se détermine spontanément, librement; l’Être indépendant pourroit donc faire jaillir une nouvelle création du néant.\n\nD’autres pensent que la sagesse et la justice, présidant à toutes les œuvres de Dieu, bornent sa puissance au monde actuel et ne lui permettent pas d’en créer un nouveau. Il est vrai, comme la puissance de Dieu se confond avec son essence, et par conséquent avec sa sagesse, rien n’est dans le domaine de la toute-puissance qui ne soit dans l’ordre de la sagesse infinie, puisque ce dernier attribut comprend tout l’être du premier; mais le plan réalisé par la toute-puissance conformément aux lois de la justice n’égale pas la science divine, n’en remplit pas l’idéal, n’en épuise pas les inventions de telle sorte que l’intelligence suprême ne puisse concevoir un autre monde. L’artisan règle l’ordre des choses qu’il fait sur la fin qu’il veut atteindre; et quand la fin est dans une proportion rigoureuse avec les choses, il ne peut sortir, cela est vrai, des combinaisons d’un ordre déterminé : mais la bonté divine, qui est la fin universelle, dépasse infiniment les êtres créés; la sagesse infinie n’est donc pas bornée à l’ordre actuel des choses; elle peut concevoir une autre terre, d’autres cieux, d’autres mondes. Concluons donc, sans crainte d’erreur, que Dieu peut faire autre chose que ce qu’il fait."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod in nobis, in quibus est aliud potentia et essentia a voluntate et intellectu, et iterum intellectus aliud a sapientia, et voluntas aliud a iustitia, potest esse aliquid in potentia, quod non potest esse in voluntate iusta, vel in intellectu sapiente. Sed in Deo est idem potentia et essentia et voluntas et intellectus et sapientia et iustitia. Unde nihil potest esse in potentia divina, quod non possit esse in voluntate iusta ipsius, et in intellectu sapiente eius. Tamen, quia voluntas non determinatur ex necessitate ad haec vel illa, nisi forte ex suppositione, ut supra dictum est; neque sapientia Dei et iustitia determinantur ad hunc ordinem, ut supra dictum est; nihil prohibet esse aliquid in potentia Dei, quod non vult, et quod non continetur sub ordine quem statuit rebus. Et quia potentia intelligitur ut exequens, voluntas autem ut imperans, et intellectus et sapientia ut dirigens, quod attribuitur potentiae secundum se consideratae, dicitur Deus posse secundum potentiam absolutam. Et huiusmodi est omne illud in quo potest salvari ratio entis, ut supra dictum est. Quod autem attribuitur potentiae divinae secundum quod exequitur imperium voluntatis iustae, hoc dicitur Deus posse facere de potentia ordinata. Secundum hoc ergo, dicendum est quod Deus potest alia facere, de potentia absoluta, quam quae praescivit et praeordinavit se facturum, non tamen potest esse quod aliqua faciat, quae non praesciverit et praeordinaverit se facturum. Quia ipsum facere subiacet praescientiae et praeordinationi, non autem ipsum posse, quod est naturale. Ideo enim Deus aliquid facit, quia vult, non tamen ideo potest, quia vult, sed quia talis est in sua natura.",
+     "fr": "Je réponds aux arguments : 1° Comme, dans l’homme, la puissance diffère de la volonté et de l’intelligence et qu’à son tour l’intelligence se distingue de la sagesse, et la volonté de la justice : une chose peut être dans sa puissance sans qu’elle soit, selon les lois de la justice et de la sagesse, dans sa volonté et dans son intelligence. Mais, en Dieu, la puissance et l’essence, la volonté et l’intelligence, la sagesse et la justice ne diffèrent pas réellement l’une de l’autre; une chose ne peut donc être dans sa puissance sans qu’elle soit dans sa volonté et dans son intelligence dirigées par la justice et par la sagesse. Cependant, comme la volonté de Dieu ne peut être déterminée nécessairement, si ce n’est d’une nécessité hypothétique, à tel ou tel objet; comme sa sagesse et sa justice ne sont pas non plus restreintes à l’ordre actuel : rien n’empêche qu’il n’y ait dans le ressort de sa puissance des choses qui ne se trouvent pas dans sa volonté et qui sortent du plan réalisé par lui. Et comme nous attribuons à la puissance l’exécution, à la volonté le commandement, à la sagesse la direction, les choses qui sont dans sa puissance considérée en elle-même, les possibles qui ont la nature de l’être, nous disons qu’il les peut de puissance absolue; et ce qui appartient à cette puissance envisagée comme force exécutive de la volonté, nous disons qu’il les peut de puissance ordonnée. Ainsi Dieu pourroit faire, de puissance absolue, d’autres choses que celles qu’il a décrété de faire dans sa prescience; mais il ne peut être qu’il fasse autre chose que ce qu’il a décrété : car, tandis que l’action est subordonnée à sa prescience et à ses décrets, le pouvoir est inhérent à son essence; il peut parce qu’il est, mais il fait parce qu’il veut."
+    },
+    {
+     "la": "Ad secundum dicendum quod Deus non debet aliquid alicui nisi sibi. Unde, cum dicitur quod Deus non potest facere nisi quod debet nihil aliud significatur nisi quod Deus non potest facere nisi quod ei est conveniens et iustum. Sed hoc quod dico conveniens et iustum, potest intelligi dupliciter. Uno modo, sic quod hoc quod dico conveniens et iustum, prius intelligatur coniungi cum hoc verbo est, ita quod restringatur ad standum pro praesentibus; et sic referatur ad potentiam. Et sic falsum est quod dicitur, est enim sensus, Deus non potest facere nisi quod modo conveniens est et iustum. Si vero prius coniungatur cum hoc verbo potest, quod habet vim ampliandi, et postmodum cum hoc verbo est, significabitur quoddam praesens confusum, et erit locutio vera, sub hoc sensu, Deus non potest facere nisi id quod, si faceret, esset conveniens et iustum.",
+     "fr": "2° Dieu ne doit rien à personne qu’à lui-même. Ainsi quand on dit : « Dieu ne peut faire que ce qu’il doit, » c’est comme si l’on disoit qu’il ne peut faire que ce qui lui est convenable et juste. Or cette dernière phrase peut se prendre de deux manières. D’abord on peut rapporter immédiatement au verbe est les qualificatifs convenable et juste, les restreindre par-là même à l’ordre actuel des choses et les appliquer au terme pouvoir dans ce sens limité; alors la proposition est fausse; car elle signifie : « Dieu ne peut faire que ce qui est convenable et juste maintenant, dans l’ordre établi par la providence. » Ensuite on peut joindre directement au verbe pouvoir les deux mots convenable et juste, les prendre dans un sens illimité et les appliquer au verbe est dans toute l’étendue de leur signification; alors la proposition ne se rapporte plus à l’ordre actuel que d’une manière vague et confuse; elle signifie : « Dieu ne peut rien faire qui ne fût convenable et juste, s’il le faisoit. «"
+    },
+    {
+     "la": "Ad tertium dicendum quod, licet iste cursus rerum sit determinatus istis rebus quae nunc sunt, non tamen ad hunc cursum limitatur divina sapientia et potestas. Unde, licet istis rebus quae nunc sunt, nullus alius cursus esset bonus et conveniens, tamen Deus posset alias res facere, et alium eis imponere ordinem.",
+     "fr": "3° L’ordre actuel est calqué sur les choses existantes, mais il ne limite ni la sagesse ni la puissance divine : il ne seroit ni bon ni convenable de constituer cet univers sur un plan différent, mais Dieu pourroit créer un autre monde et lui donner d’autres lois."
+    }
+   ],
+   "pages": {
+    "fr": [
+     524,
+     528
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 25 a. 6",
+   "titre": {
+    "la": "Utrum Deus possit meliora facere ea quae facit",
+    "fr": "Dieu pourroit-il faire les choses meilleures qu’il ne les fait?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod Deus non possit meliora facere ea quae facit. Quidquid enim Deus facit, potentissime et sapientissime facit. Sed tanto fit aliquid melius, quanto fit potentius et sapientius. Ergo Deus non potest aliquid facere melius quam facit.",
+     "fr": "Il paroît que Dieu ne pourroit pas faire les choses meilleures qu’il ne les fait. 1° Tout ce que Dieu fait, il le fait avec la plus grande sagesse et la plus grande puissance. Or une chose est d’autant meilleure qu’elle est faite avec plus de sagesse et plus de puissance. Donc Dieu ne peut faire les choses meilleures qu’il ne les fait."
+    },
+    {
+     "la": "Praeterea, Augustinus, contra Maximinum, sic argumentatur, *si Deus potuit, et noluit, gignere filium sibi aequalem, invidus fuit*. Eadem ratione, si Deus potuit res meliores facere quam fecerit, et noluit, invidus fuit. Sed invidia est omnino relegata a Deo. Ergo Deus unumquodque fecit optimum. Non ergo Deus potest aliquid facere melius quam fecit.",
+     "fr": "2° On lit dans saint Augustin, Contra Maxim., III, 7 : « Si Dieu avoit pu engendrer un Fils égal à lui et qu’il ne l’eût pas fait, il auroit été guidé par l’envie. » Ne pouvons-nous pas dire de même : Si Dieu avoit pu faire les créatures meilleures et qu’il ne l’eût pas fait, il en auroit été pareillement empêché par la jalousie. Or Dieu ne peut se laisser conduire par la jalousie : donc il a fait tout ce qu’il pouvoit faire de mieux, donc il ne peut faire rien de meilleur que ce qu’il a fait."
+    },
+    {
+     "la": "Praeterea, id quod est maxime et valde bonum, non potest melius fieri, quia maximo nihil est maius. Sed, sicut Augustinus dicit in Enchirid., *bona sunt singula quae Deus fecit, sed simul universa valde bona, quia ex omnibus consistit universitatis admirabilis pulchritudo*. Ergo bonum universi non potest melius fieri a Deo.",
+     "fr": "3° On ne peut rien faire de meilleur que ce qui est très-bon, parce qu’il n’y a rien au delà du suprême degré. Or saint Augustin dit, Enchir., X : « Les choses sont bonnes en elles-mêmes et très-bonnes dans leur ensemble, » car elles forment l’admirable beauté de l’univers. Donc Dieu ne pourroit rien faire de meilleur que ce qu’il a fait."
+    },
+    {
+     "la": "Praeterea, homo Christus est plenus gratia et veritate, et spiritum habet non ad mensuram, et sic non potest esse melior. Beatitudo etiam creata dicitur esse summum bonum, et sic non potest esse melius. Beata etiam virgo Maria est super omnes choros Angelorum exaltata, et sic non potest esse melior. Non igitur omnia quae fecit Deus, potest facere meliora.",
+     "fr": "4° Le Dieu-Homme est « plein de grâce et de vérité, » et « Dieu ne lui donne pas l’Esprit avec mesure; » dès lors il ne pourroit être meilleur. — La béatitude, même créée, est appelée le souverain bien : elle ne pourroit donc être meilleure. — La bienheureuse Vierge Marie est exaltée au-dessus de tous les chœurs des anges : elle non plus ne sauroit être meilleure. Donc Dieu ne peut faire de meilleures choses que celles qu’il a faites."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur ad Ephes. III, quod *Deus potens est omnia facere abundantius quam petimus aut intelligimus*.",
+    "fr": "Mais saint Paul dit, Ephés., III, 20 : « Dieu peut faire infiniment plus que tout ce que nous demandons ou pensons. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod bonitas alicuius rei est duplex. Una quidem, quae est de essentia rei; sicut esse rationale est de essentia hominis. Et quantum ad hoc bonum, Deus non potest facere aliquam rem meliorem quam ipsa sit, licet possit facere aliquam aliam ea meliorem. Sicut etiam non potest facere quaternarium maiorem, quia, si esset maior, iam non esset quaternarius, sed alius numerus. Sic enim se habet additio differentiae substantialis in definitionibus, sicut additio unitatis in numeris, ut dicitur in VIII Metaphys. Alia bonitas est, quae est extra essentiam rei; sicut bonum hominis est esse virtuosum vel sapientem. Et secundum tale bonum, potest Deus res a se factas facere meliores. Simpliciter autem loquendo, qualibet re a se facta potest Deus facere aliam meliorem.",
+    "fr": "Il faut dire ceci : On distingue dans chaque objet deux sortes de bonté. Il y a d’abord la bonté qui tient à l’essence des choses, comme d’être raisonnable dans l’homme. Sous ce rapport, Dieu peut bien faire une chose meilleure qu’une autre; mais il ne peut pas faire que la même chose soit meilleure qu’elle n’est. Comme Dieu ne sauroit rendre le nombre quatre plus grand, puisqu’il en changeroit l’espèce en y ajoutant, de même Dieu ne sauroit rendre, sans la changer, une chose meilleure dans son essence; car l’addition d’une qualité substantielle est dans les êtres, selon la remarque d’Aristote, ce que l’addition de l’unité est dans les nombres. Ensuite il y a la bonté accidentelle, qui n’appartient point à l’essence des choses, comme la sagesse, la justice dans l’homme. Sous ce point de vue, Dieu peut améliorer les choses existantes. Disons donc, pour conclusion générale, que Dieu peut faire de meilleures choses que celles qu’il a faites."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, cum dicitur Deum posse aliquid facere melius quam facit, si ly melius sit nomen, verum est, qualibet enim re potest facere aliam meliorem. Eandem vero potest facere meliorem quodammodo, et quodammodo non, sicut dictum est. Si vero ly melius sit adverbium, et importet modum ex parte facientis, sic Deus non potest facere melius quam sicut facit, quia non potest facere ex maiori sapientia et bonitate. Si autem importet modum ex parte facti, sic potest facere melius, quia potest dare rebus a se factis meliorem modum essendi quantum ad accidentalia, licet non quantum ad essentialia.",
+     "fr": "Je réponds aux arguments : 1° La proposition : « Dieu peut faire mieux qu’il ne fait, » présente plus d’une signification. Si l’on prend le terme mieux substantivement, dans le sens d’objet meilleur, la phrase est vraie; car Dieu peut, comme nous le disions à l’instant même, et rendre meilleures les choses qui existent, et faire de meilleures choses que celles qu’il a faites. Ensuite si l’on prend le mot mieux dans un sens adverbial, en lui faisant signifier d’une manière plus parfaite, on le rapporte ou à l’agent ou aux choses faites : dans le premier cas, Dieu ne peut faire mieux qu’il ne fait, car il ne sauroit opérer ni avec plus de sagesse ni avec plus de puissance; dans le second cas, Dieu pourroit faire mieux, car il est en son pouvoir d’améliorer les choses, sinon dans leur essence du moins dans leurs accidents."
+    },
+    {
+     "la": "Ad secundum dicendum quod de ratione filii est quod aequetur patri, cum ad perfectum venerit, non est autem de ratione creaturae alicuius, quod sit melior quam a Deo facta est. Unde non est similis ratio.",
+     "fr": "2° Il est de la nature du fils d’être égal au père, quand il est parvenu à sa perfection; mais il n’est pas de la nature des créatures d’être meilleures que Dieu ne les a faites. Il n’y a donc point parité entre les deux termes de l’objection."
+    },
+    {
+     "la": "Ad tertium dicendum quod universum, suppositis istis rebus, non potest esse melius; propter decentissimum ordinem his rebus attributum a Deo, in quo bonum universi consistit. Quorum si unum aliquod esset melius, corrumperetur proportio ordinis, sicut, si una chorda plus debito intenderetur, corrumperetur citharae melodia. Posset tamen Deus alias res facere, vel alias addere istis rebus factis, et sic esset illud universum melius.",
+     "fr": "3° Les êtres actuels étant donnés, ce monde est le meilleur possible; car les lois de l’ordre établi par la sagesse infinie répondent admirablement à la nature des êtres et font de l’univers un tout parfait; si l’on élevoit l’essence d’une seule créature dans l’échelle du bien, l’on briseroit les proportions de l’ensemble, de même qu’on détruit l’accord de la lyre en tendant trop une corde. Sans doute Dieu pourroit ajouter de nouvelles choses à celles qui existent, ou créer des êtres différents; mais, alors, nous aurions un autre monde meilleur que celui-ci."
+    },
+    {
+     "la": "Ad quartum dicendum quod humanitas Christi ex hoc quod est unita Deo, et beatitudo creata ex hoc quod est fruitio Dei, et beata virgo ex hoc quod est mater Dei, habent quandam dignitatem infinitam, ex bono infinito quod est Deus. Et ex hac parte non potest aliquid fieri melius eis, sicut non potest aliquid melius esse Deo.",
+     "fr": "4° Comme l’humanité du Christ est unie à Dieu, que la béatitude est la jouissance de Dieu, et Marie la Mère de Dieu, elles empruntent, au bien infini qui est Dieu, comme une dignité pareillement infinie; sous ce rapport, il ne pourroit y avoir rien de meilleur, car rien ne l’emporte en bonté sur Dieu."
+    }
+   ],
+   "pages": {
+    "fr": [
+     528,
+     532
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome premier (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique01thom",
+   "controle": "https://archive.org/details/sommetheologique0001thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   509,
+   532
+  ]
+ },
+ "revision": 2
+}

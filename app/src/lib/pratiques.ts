@@ -137,9 +137,9 @@ export interface Etat {
 
 /**
  * État d'une pratique à la date du jour : série en cours, compteur, jours manqués.
- * « faits » : dates déjà cochées pour cette pratique.
+ * « faits » : dates déjà cochées pour cette pratique ; « excuse » : jours de trêve (treve.ts), jamais dits manqués.
  */
-export function etat(p: Pratique, aujourdhui: string, faits: Set<string>): Etat {
+export function etat(p: Pratique, aujourdhui: string, faits: Set<string>, excuse: (date: string) => boolean = () => false): Etat {
 	const t = versDate(aujourdhui);
 	// une pratique dite une année sur deux revient dans deux ans au plus : elle est à venir, non passée
 	const loin = p.regle.genre === 'avant_fete' && p.regle.annees ? 770 : 400;
@@ -167,7 +167,10 @@ export function etat(p: Pratique, aujourdhui: string, faits: Set<string>): Etat 
 	// on ne compte un jour comme manqué qu'après le premier jour coché de la série :
 	// une série commencée avant l'installation, ou jamais suivie, n'est pas « interrompue »
 	const premierFait = enCours?.find((o) => faits.has(o.date))?.date;
-	const manquees = enCours && premierFait ? enCours.filter((o) => o.date > premierFait && o.date < aujourdhui && !faits.has(o.date)) : [];
+	const manquees =
+		enCours && premierFait
+			? enCours.filter((o) => o.date > premierFait && o.date < aujourdhui && !faits.has(o.date) && !excuse(o.date))
+			: [];
 	// ouverte depuis un jour passé, sans aucune coche : pas « en cours » (le premier jour lui-même compte encore)
 	const jamaisCommencee = enCours && faites === 0 && enCours[0].date < aujourdhui;
 	const phase = enCours ? (jamaisCommencee ? 'non_commencee' : 'en_cours') : aVenir ? 'a_venir' : prochaine ? 'permanente' : 'terminee';

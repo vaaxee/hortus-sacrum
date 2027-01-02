@@ -672,6 +672,14 @@
       "forme": ["chapelet", "meditation"],
       "releve": "2026-11-22"
     },
+    "jardin:premiers-samedis-du-mois": {
+      "fin": ["reparation"],
+      "objet": ["sainte-vierge", "coeur-immacule"],
+      "grace": ["salut", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "releve": "2027-01-01"
+    },
     "jardin:premiers-vendredis-du-mois": {
       "fin": ["reparation", "propitiation", "demande"],
       "objet": ["eucharistie", "sacre-coeur"],
@@ -1322,11 +1330,12 @@
       "devinee": ["fin", "objet", "grace", "personne", "forme"]
     },
     "desgenettes:priere-salut-de-la-france": {
-      "fin": ["demande"],
+      "fin": ["demande", "intercession"],
       "objet": ["jesus-christ", "coeur-immacule"],
-      "grace": ["salut"],
+      "grace": ["salut", "perseverance-finale"],
+      "personne": ["dirigeants"],
       "forme": ["oraison"],
-      "devinee": ["fin", "objet", "grace", "forme"]
+      "releve": "2027-01-02"
     },
     "garde1886:priere-reparatrice": {
       "fin": ["reparation"],
@@ -1942,6 +1951,482 @@
       "personne": ["soi-meme"],
       "forme": ["acte"],
       "releve": "2026-12-26"
+    },
+    "chaignon:retraite-du-mois": {
+      "fin": ["demande", "propitiation"],
+      "objet": ["trinite", "jesus-christ"],
+      "grace": ["perseverance-finale", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation", "examen", "acte", "litanie"],
+      "releve": "2027-01-01"
+    },
+    "eudes1905:exercice-pour-le-bapteme": {
+      "fin": ["adoration", "action-de-graces", "propitiation", "demande"],
+      "objet": ["jesus-christ"],
+      "grace": ["sanctification", "vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-01"
+    },
+    "eudes1905:renouveler-la-profession-du-bapteme": {
+      "fin": ["adoration", "demande", "reparation", "propitiation"],
+      "objet": ["jesus-christ"],
+      "grace": ["sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["acte", "oraison"],
+      "releve": "2027-01-01"
+    },
+    "liguori1841:jesus-souffrant-dimanche": {
+      "fin": ["demande"],
+      "objet": ["passion"],
+      "grace": ["charite"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation", "oraison"],
+      "releve": "2027-01-01"
+    },
+    "liguori1841:jesus-souffrant-lundi": {
+      "fin": ["propitiation", "demande"],
+      "objet": ["passion"],
+      "grace": ["perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation", "oraison"],
+      "releve": "2027-01-01"
+    },
+    "liguori1841:jesus-souffrant-mardi": {
+      "fin": ["propitiation", "demande", "action-de-graces"],
+      "objet": ["passion"],
+      "grace": ["vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation", "oraison"],
+      "releve": "2027-01-01"
+    },
+    "liguori1841:jesus-souffrant-mercredi": {
+      "fin": ["demande", "action-de-graces"],
+      "objet": ["passion"],
+      "grace": ["charite", "preservation-du-peche"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation", "oraison"],
+      "releve": "2027-01-01"
+    },
+    "liguori1841:jesus-souffrant-jeudi": {
+      "fin": ["propitiation", "demande"],
+      "objet": ["passion"],
+      "grace": ["preservation-du-peche"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation", "oraison"],
+      "releve": "2027-01-01"
+    },
+    "liguori1841:jesus-souffrant-vendredi": {
+      "fin": ["demande"],
+      "objet": ["passion"],
+      "grace": ["charite"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation", "oraison"],
+      "releve": "2027-01-01"
+    },
+    "liguori1841:jesus-souffrant-samedi": {
+      "fin": ["demande"],
+      "objet": ["passion"],
+      "grace": ["charite", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation", "oraison"],
+      "releve": "2027-01-01"
+    },
+    "liguori1841:chemin-de-croix": {
+      "fin": ["demande", "propitiation", "adoration"],
+      "objet": ["passion"],
+      "grace": ["charite", "preservation-du-peche", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation", "oraison"],
+      "releve": "2027-01-01"
+    },
+    "bonaventure1846:exercice-du-culte-de-la-sainte-vierge": {
+      "fin": ["louange", "demande"],
+      "objet": ["sainte-vierge"],
+      "grace": ["vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "releve": "2027-01-01"
+    },
+    "eudes1905:elevations-mysteres-de-la-vierge": {
+      "fin": ["adoration", "louange", "propitiation", "demande"],
+      "objet": ["sainte-vierge", "jesus-christ"],
+      "grace": ["charite", "vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-01"
+    },
+    "olier1856:chapelet-grandeurs-de-notre-seigneur": {
+      "fin": ["adoration", "louange", "reparation"],
+      "objet": ["jesus-christ", "trinite", "sainte-vierge"],
+      "grace": ["sanctification", "vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["chapelet", "meditation"],
+      "releve": "2027-01-02"
+    },
+    "olier1856:chapelet-grandeurs-de-la-sainte-vierge": {
+      "fin": ["louange", "adoration", "action-de-graces", "intercession"],
+      "objet": ["sainte-vierge", "trinite", "ames-du-purgatoire"],
+      "grace": ["sanctification"],
+      "personne": ["eglise-et-pretres", "defunts", "soi-meme"],
+      "forme": ["chapelet", "meditation"],
+      "releve": "2027-01-01"
+    },
+    "bonaventure1846:exercice-de-foi": {
+      "fin": ["adoration", "demande"],
+      "objet": ["trinite"],
+      "grace": ["vertus", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "releve": "2027-01-01"
+    },
+    "bonaventure1846:exercice-d-esperance": {
+      "fin": ["demande"],
+      "objet": ["trinite"],
+      "grace": ["vertus", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "releve": "2027-01-01"
+    },
+    "bonaventure1846:exercice-d-amour-de-dieu": {
+      "fin": ["adoration", "demande"],
+      "objet": ["trinite"],
+      "grace": ["charite"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "releve": "2027-01-01"
+    },
+    "bonaventure1846:exercice-d-adoration": {
+      "fin": ["adoration", "demande"],
+      "objet": ["trinite"],
+      "grace": ["vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "releve": "2027-01-01"
+    },
+    "bonaventure1846:exercice-de-soumission": {
+      "fin": ["adoration", "demande"],
+      "objet": ["trinite"],
+      "grace": ["vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "releve": "2027-01-01"
+    },
+    "bonaventure1846:exercice-d-amour-envers-jesus-christ": {
+      "fin": ["demande", "louange"],
+      "objet": ["jesus-christ"],
+      "grace": ["charite"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "releve": "2027-01-01"
+    },
+    "eudes1905:preparation-a-la-mort-01": {
+      "fin": ["adoration", "demande"],
+      "objet": ["jesus-christ", "sainte-vierge"],
+      "grace": ["perseverance-finale", "charite"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-01"
+    },
+    "eudes1905:preparation-a-la-mort-02": {
+      "fin": ["action-de-graces", "louange"],
+      "objet": ["jesus-christ", "sainte-vierge"],
+      "grace": [],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-01"
+    },
+    "eudes1905:preparation-a-la-mort-03": {
+      "fin": ["reparation", "propitiation"],
+      "objet": ["jesus-christ"],
+      "grace": [],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-01"
+    },
+    "eudes1905:preparation-a-la-mort-04": {
+      "fin": ["adoration", "action-de-graces", "reparation", "demande"],
+      "objet": ["eucharistie", "jesus-christ"],
+      "grace": ["perseverance-finale", "vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["lecture"],
+      "releve": "2027-01-01"
+    },
+    "eudes1905:preparation-a-la-mort-05": {
+      "fin": ["adoration", "propitiation", "demande"],
+      "objet": ["jesus-christ"],
+      "grace": ["perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-01"
+    },
+    "eudes1905:preparation-a-la-mort-06": {
+      "fin": ["adoration", "intercession", "demande"],
+      "objet": ["jesus-christ"],
+      "grace": ["salut"],
+      "personne": ["soi-meme", "ennemis"],
+      "forme": ["oraison", "acte"],
+      "releve": "2027-01-01"
+    },
+    "eudes1905:preparation-a-la-mort-07": {
+      "fin": ["adoration", "demande"],
+      "objet": ["jesus-christ", "sainte-vierge", "saints"],
+      "grace": ["perseverance-finale", "charite"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation", "oraison"],
+      "releve": "2027-01-01"
+    },
+    "eudes1905:preparation-a-la-mort-08": {
+      "fin": ["adoration", "propitiation", "reparation", "demande"],
+      "objet": ["jesus-christ"],
+      "grace": ["salut"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-01"
+    },
+    "eudes1905:preparation-a-la-mort-09": {
+      "fin": ["adoration", "demande"],
+      "objet": ["jesus-christ", "passion"],
+      "grace": ["sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-01"
+    },
+    "eudes1905:preparation-a-la-mort-10": {
+      "fin": ["adoration", "louange", "action-de-graces", "demande"],
+      "objet": ["jesus-christ", "trinite", "sainte-vierge", "saints"],
+      "grace": ["charite", "perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-01"
+    },
+    "eudes1905:exercice-de-louange": {
+      "fin": ["louange", "adoration", "reparation"],
+      "objet": ["jesus-christ"],
+      "grace": ["charite", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison", "meditation"],
+      "releve": "2027-01-01"
+    },
+    "eudes1905:elevations-fin-annee": {
+      "fin": ["adoration", "action-de-graces", "propitiation", "reparation", "demande"],
+      "objet": ["jesus-christ", "sainte-vierge"],
+      "grace": ["perseverance-finale", "charite"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-01"
+    },
+    "eudes1905:reparer-manquements-chapelet-gloire-de-jesus": {
+      "fin": ["reparation", "adoration", "propitiation", "louange"],
+      "objet": ["jesus-christ"],
+      "grace": ["sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["chapelet", "oraison"],
+      "releve": "2027-01-01"
+    },
+    "eudes1905:exercice-d-amour": {
+      "fin": ["demande", "adoration", "propitiation"],
+      "objet": ["jesus-christ"],
+      "grace": ["charite"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "releve": "2027-01-01"
+    },
+    "gautrelet1855:vie-d-adoration": {
+      "fin": ["adoration", "reparation"],
+      "objet": ["eucharistie", "sacre-coeur"],
+      "grace": ["sanctification", "charite"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation"],
+      "releve": "2027-01-01"
+    },
+    "gautrelet1855:consecration": {
+      "fin": ["reparation", "demande"],
+      "objet": ["sacre-coeur", "eucharistie"],
+      "grace": ["vertus", "charite"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "releve": "2027-01-01"
+    },
+    "gautrelet1855:amende-honorable": {
+      "fin": ["reparation", "propitiation", "intercession"],
+      "objet": ["sacre-coeur", "eucharistie"],
+      "grace": ["perseverance-finale", "salut"],
+      "personne": ["soi-meme", "pecheurs"],
+      "forme": ["acte"],
+      "releve": "2027-01-01"
+    },
+    "ignace1913:fondement": {
+      "fin": [],
+      "objet": ["trinite"],
+      "grace": [],
+      "personne": [],
+      "forme": ["meditation"],
+      "releve": "2027-01-01"
+    },
+    "ignace1913:premier-exercice": {
+      "fin": ["demande"],
+      "objet": ["trinite", "jesus-christ"],
+      "grace": ["sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation"],
+      "releve": "2027-01-01"
+    },
+    "ignace1913:deuxieme-exercice": {
+      "fin": ["demande", "action-de-graces"],
+      "objet": ["trinite"],
+      "grace": ["vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation", "examen"],
+      "releve": "2027-01-01"
+    },
+    "ignace1913:deux-etendards": {
+      "fin": ["demande"],
+      "objet": ["jesus-christ"],
+      "grace": ["vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation"],
+      "releve": "2027-01-01"
+    },
+    "ignace1913:trois-classes": {
+      "fin": ["demande"],
+      "objet": ["trinite"],
+      "grace": ["vertus", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation"],
+      "releve": "2027-01-01"
+    },
+    "ignace1913:contemplation-amour": {
+      "fin": ["demande", "action-de-graces"],
+      "objet": ["trinite"],
+      "grace": ["charite"],
+      "personne": ["soi-meme"],
+      "forme": ["meditation"],
+      "releve": "2027-01-01"
+    },
+    "beringer:communion-spirituelle-saint-alphonse": {
+      "fin": ["adoration", "demande"],
+      "objet": ["eucharistie", "jesus-christ"],
+      "grace": ["charite"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "releve": "2027-01-02"
+    },
+    "weber:souvenez-vous": {
+      "fin": ["demande"],
+      "objet": ["sainte-vierge"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-02"
+    },
+    "beringer:priere-de-la-famille-chretienne": {
+      "fin": ["demande", "intercession"],
+      "objet": ["trinite", "jesus-christ", "sainte-vierge", "saint-joseph", "anges", "saints"],
+      "grace": ["protection-et-sante", "perseverance-finale"],
+      "personne": ["soi-meme", "famille"],
+      "forme": ["oraison"],
+      "releve": "2027-01-02"
+    },
+    "weber:priere-notre-dame-de-lourdes": {
+      "fin": ["demande"],
+      "objet": ["sainte-vierge"],
+      "grace": ["protection-et-sante", "vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-02"
+    },
+    "beringer:saint-antoine-grace-determinee": {
+      "fin": ["demande"],
+      "objet": ["saints"],
+      "grace": ["graces-temporelles"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-02"
+    },
+    "ench1952:sainte-therese-de-l-enfant-jesus": {
+      "fin": ["demande"],
+      "objet": ["trinite", "saints"],
+      "grace": ["charite"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-02"
+    },
+    "ench1952:sainte-jeanne-d-arc": {
+      "fin": ["demande"],
+      "objet": ["saints"],
+      "personne": ["soi-meme"],
+      "forme": ["jaculatoire"],
+      "releve": "2027-01-02"
+    },
+    "alcantara1867:pour-un-malade": {
+      "fin": ["intercession"],
+      "objet": ["jesus-christ"],
+      "grace": ["vertus", "salut"],
+      "personne": ["pauvres-et-affliges"],
+      "forme": ["oraison"],
+      "releve": "2027-01-02"
+    },
+    "ench1952:marie-reine-du-clerge": {
+      "fin": ["intercession"],
+      "objet": ["sainte-vierge"],
+      "grace": ["sanctification"],
+      "personne": ["eglise-et-pretres"],
+      "forme": ["jaculatoire"],
+      "releve": "2027-01-02"
+    },
+    "desgenettes:priere-d-une-mere": {
+      "fin": ["demande", "intercession"],
+      "objet": ["sainte-vierge"],
+      "grace": ["devoir-d-etat", "vertus", "salut"],
+      "personne": ["soi-meme", "famille"],
+      "forme": ["oraison"],
+      "releve": "2027-01-02"
+    },
+    "ramiere:offrande-quotidienne": {
+      "fin": ["adoration", "intercession"],
+      "objet": ["jesus-christ", "sacre-coeur"],
+      "grace": ["salut"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "releve": "2027-01-02"
+    },
+    "garde1886:offrande-heure-de-garde": {
+      "fin": ["reparation", "adoration"],
+      "objet": ["sacre-coeur"],
+      "grace": ["charite"],
+      "personne": ["soi-meme"],
+      "forme": ["acte"],
+      "releve": "2027-01-02"
+    },
+    "beringer:douze-pater-tiers-ordre": {
+      "fin": ["adoration", "demande"],
+      "objet": ["trinite", "sainte-vierge"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-02"
+    },
+    "liguori1862:adoration-saint-esprit": {
+      "fin": ["adoration", "louange", "action-de-graces", "demande"],
+      "objet": ["saint-esprit"],
+      "grace": ["preservation-du-peche"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-02"
+    },
+    "missel1939:collecte-pour-l-election-d-un-pape": {
+      "fin": ["intercession"],
+      "objet": ["trinite"],
+      "personne": ["eglise-et-pretres"],
+      "forme": ["oraison"],
+      "releve": "2027-01-02"
+    },
+    "thesaurisons:reparation-injures-sainte-vierge": {
+      "fin": ["reparation", "louange", "intercession"],
+      "objet": ["sainte-vierge"],
+      "grace": ["salut"],
+      "personne": ["soi-meme", "pecheurs"],
+      "forme": ["oraison"],
+      "releve": "2027-01-02"
     }
   }
 }

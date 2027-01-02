@@ -29,6 +29,8 @@ Rubriques : catechisme 96, mariologie 87, oeuvres-de-monseigneur-de-ségur 86, o
 
 ## Ce qui comble un manque d'`A_FOURNIR.md`
 
+Les points 1 à 3 sont entrés dans l'app le 2 janvier 2027 (PR #429).
+
 1. **Olier, *La Journée chrétienne*, col. 215-218.** Les deux pages absentes de l'autre scan sont ici, entières et nettes (PDF p. 113-114). Le
    chapelet de Notre-Seigneur va de la col. 216 à la col. 219 ; celui de la sainte Vierge suit, jusqu'à la col. 222.
    Aucune approbation n'est imprimée en tête du volume.

@@ -1,5 +1,5 @@
 {
- "_note": "Intitulés latins de l'édition léonine (t. IV, Rome 1888 ; archive.org operaomniaiussui04thom), relus sur l'image (planche_leo.py). Imprimés en capitales ; transcrits ici en minuscules, majuscules aux noms propres (Deus, Scriptura) comme dans le corps du texte léonin. La mention « in … articulos divisa » n'est pas reprise.",
+ "_note": "Intitulés latins de l'édition léonine (t. IV, Rome 1888, archive.org operaomniaiussui04thom ; depuis la q. 50, t. V, Rome 1889, operaomniaiussu05thom), relus sur l'image (planche_leo.py). Imprimés en capitales ; transcrits ici en minuscules, majuscules aux noms propres (Deus, Scriptura) comme dans le corps du texte léonin. La mention « in … articulos divisa » n'est pas reprise. Questions d’un seul article (q. 71, 72 : « Articulus unicus ») : le titre de la question.",
  "1": {
   "titre": "De sacra doctrina, qualis sit, et ad quae se extendat",
   "page_scan": 23,
@@ -155,6 +155,1217 @@
    "10": "Utrum hoc nomen Deus univoce dicatur de Deo per participationem, secundum naturam, et secundum opinionem",
    "11": "Utrum hoc nomen Qui est sit maxime nomen Dei proprium",
    "12": "Utrum propositiones affirmativae possint formari de Deo"
+  }
+ },
+ "14": {
+  "titre": "De scientia Dei",
+  "page_scan": 183,
+  "articles": {
+   "1": "Utrum in Deo sit scientia",
+   "2": "Utrum Deus intelligat se",
+   "3": "Utrum Deus comprehendat seipsum",
+   "4": "Utrum ipsum intelligere Dei sit eius substantia",
+   "5": "Utrum Deus cognoscat alia a se",
+   "6": "Utrum Deus cognoscat alia a se propria cognitione",
+   "7": "Utrum scientia Dei sit discursiva",
+   "8": "Utrum scientia Dei sit causa rerum",
+   "9": "Utrum Deus habeat scientiam non entium",
+   "10": "Utrum Deus cognoscat mala",
+   "11": "Utrum Deus cognoscat singularia",
+   "12": "Utrum Deus possit cognoscere infinita",
+   "13": "Utrum scientia Dei sit futurorum contingentium",
+   "14": "Utrum Deus cognoscat enuntiabilia",
+   "15": "Utrum scientia Dei sit variabilis",
+   "16": "Utrum Deus de rebus habeat scientiam speculativam"
+  }
+ },
+ "15": {
+  "titre": "De ideis",
+  "page_scan": 216,
+  "articles": {
+   "1": "Utrum ideae sint",
+   "2": "Utrum sint plures ideae",
+   "3": "Utrum omnium quae cognoscit Deus, sint ideae"
+  }
+ },
+ "16": {
+  "titre": "De veritate",
+  "page_scan": 223,
+  "articles": {
+   "1": "Utrum veritas sit tantum in intellectu",
+   "2": "Utrum veritas sit in intellectu componente et dividente",
+   "3": "Utrum verum et ens convertantur",
+   "4": "Utrum bonum secundum rationem sit prius quam verum",
+   "5": "Utrum Deus sit veritas",
+   "6": "Utrum sit una sola veritas, secundum quam omnia sunt vera",
+   "7": "Utrum veritas creata sit aeterna",
+   "8": "Utrum veritas sit immutabilis"
+  }
+ },
+ "17": {
+  "titre": "De falsitate",
+  "page_scan": 235,
+  "articles": {
+   "1": "Utrum falsitas sit in rebus",
+   "2": "Utrum in sensu sit falsitas",
+   "3": "Utrum falsitas sit in intellectu",
+   "4": "Utrum verum et falsum sint contraria"
+  }
+ },
+ "18": {
+  "titre": "De vita Dei",
+  "page_scan": 242,
+  "articles": {
+   "1": "Utrum omnium naturalium rerum sit vivere",
+   "2": "Utrum vita sit quaedam operatio",
+   "3": "Utrum Deo conveniat vita",
+   "4": "Utrum omnia sint vita in Deo"
+  }
+ },
+ "19": {
+  "titre": "De voluntate Dei",
+  "page_scan": 248,
+  "articles": {
+   "1": "Utrum in Deo sit voluntas",
+   "2": "Utrum Deus velit alia a se",
+   "3": "Utrum quidquid Deus vult, ex necessitate velit",
+   "4": "Utrum voluntas Dei sit causa rerum",
+   "5": "Utrum voluntatis divinae sit assignare aliquam causam",
+   "6": "Utrum voluntas Dei semper impleatur",
+   "7": "Utrum voluntas Dei sit mutabilis",
+   "8": "Utrum voluntas Dei necessitatem rebus volitis imponat",
+   "9": "Utrum voluntas Dei sit malorum",
+   "10": "Utrum Deus habeat liberum arbitrium",
+   "11": "Utrum sit distinguenda in Deo voluntas signi",
+   "12": "Utrum convenienter circa divinam voluntatem ponantur quinque signa"
+  }
+ },
+ "20": {
+  "titre": "De amore Dei",
+  "page_scan": 269,
+  "articles": {
+   "1": "Utrum amor sit in Deo",
+   "2": "Utrum Deus omnia amet",
+   "3": "Utrum Deus aequaliter diligat omnia",
+   "4": "An Deus semper magis diligat meliora"
+  }
+ },
+ "21": {
+  "titre": "De iustitia et misericordia Dei",
+  "page_scan": 275,
+  "articles": {
+   "1": "Utrum in Deo sit iustitia",
+   "2": "Utrum iustitia Dei sit veritas",
+   "3": "Utrum misericordia competat Deo",
+   "4": "Utrum in omnibus operibus Dei sit misericordia et iustitia"
+  }
+ },
+ "22": {
+  "titre": "De providentia Dei",
+  "page_scan": 280,
+  "articles": {
+   "1": "Utrum providentia Deo conveniat",
+   "2": "Utrum omnia sint subiecta divinae providentiae",
+   "3": "Utrum Deus immediate omnibus provideat",
+   "4": "Utrum providentia rebus provisis necessitatem imponat"
+  }
+ },
+ "23": {
+  "titre": "De praedestinatione",
+  "page_scan": 288,
+  "articles": {
+   "1": "Utrum homines praedestinentur a Deo",
+   "2": "Utrum praedestinatio aliquid ponat in praedestinato",
+   "3": "Utrum Deus aliquem hominem reprobet",
+   "4": "Utrum praedestinati eligantur a Deo",
+   "5": "Utrum praescientia meritorum sit causa praedestinationis",
+   "6": "Utrum praedestinatio sit certa",
+   "7": "Utrum numerus praedestinatorum sit certus",
+   "8": "Utrum praedestinatio possit iuvari precibus sanctorum"
+  }
+ },
+ "24": {
+  "titre": "De libro vitae",
+  "page_scan": 303,
+  "articles": {
+   "1": "Utrum liber vitae sit idem quod praedestinatio",
+   "2": "Utrum liber vitae sit solum respectu vitae gloriae praedestinatorum",
+   "3": "Utrum aliquis deleatur de libro vitae"
+  }
+ },
+ "25": {
+  "titre": "De divina potentia",
+  "page_scan": 307,
+  "articles": {
+   "1": "Utrum in Deo sit potentia",
+   "2": "Utrum potentia Dei sit infinita",
+   "3": "Utrum Deus sit omnipotens",
+   "4": "Utrum Deus possit facere quod praeterita non fuerint",
+   "5": "Utrum Deus possit facere quae non facit",
+   "6": "Utrum Deus possit meliora facere ea quae facit"
+  }
+ },
+ "26": {
+  "titre": "De divina beatitudine",
+  "page_scan": 318,
+  "articles": {
+   "1": "Utrum beatitudo Deo competat",
+   "2": "Utrum Deus dicatur beatus secundum intellectum",
+   "3": "Utrum Deus sit beatitudo cuiuslibet beati",
+   "4": "Utrum in Dei beatitudine omnis beatitudo includatur"
+  }
+ },
+ "27": {
+  "titre": "De processione divinarum Personarum",
+  "page_scan": 322,
+  "articles": {
+   "1": "Utrum processio sit in divinis",
+   "2": "Utrum aliqua processio in divinis generatio dici possit",
+   "3": "Utrum sit in divinis alia processio a generatione Verbi",
+   "4": "Utrum processio amoris in divinis sit generatio",
+   "5": "Utrum sint plures processiones in divinis quam duae"
+  }
+ },
+ "28": {
+  "titre": "De relationibus divinis",
+  "page_scan": 335,
+  "articles": {
+   "1": "Utrum in Deo sint aliquae relationes reales",
+   "2": "Utrum relatio in Deo sit idem quod sua essentia",
+   "3": "Utrum relationes quae sunt in Deo, realiter ab invicem distinguantur",
+   "4": "Utrum in Deo sint tantum quatuor relationes reales, scilicet paternitas, filiatio, spiratio et processio"
+  }
+ },
+ "29": {
+  "titre": "De Personis divinis",
+  "page_scan": 344,
+  "articles": {
+   "1": "De definitione personae",
+   "2": "Utrum persona sit idem quod hypostasis, subsistentia et essentia",
+   "3": "Utrum nomen personae sit ponendum in divinis",
+   "4": "Utrum hoc nomen persona significet relationem"
+  }
+ },
+ "30": {
+  "titre": "De pluralitate Personarum in divinis",
+  "page_scan": 353,
+  "articles": {
+   "1": "Utrum sit ponere plures Personas in divinis",
+   "2": "Utrum in Deo sint plures Personae quam tres",
+   "3": "Utrum termini numerales ponant aliquid in divinis",
+   "4": "Utrum hoc nomen persona possit esse commune tribus Personis"
+  }
+ },
+ "31": {
+  "titre": "De his quae ad unitatem vel pluralitatem pertinent in divinis",
+  "page_scan": 360,
+  "articles": {
+   "1": "Utrum sit trinitas in divinis",
+   "2": "Utrum Filius sit alius a Patre",
+   "3": "Utrum dictio exclusiva solus sit addenda termino essentiali in divinis",
+   "4": "Utrum dictio exclusiva possit adiungi termino personali"
+  }
+ },
+ "32": {
+  "titre": "De divinarum Personarum cognitione",
+  "page_scan": 366,
+  "articles": {
+   "1": "Utrum Trinitas divinarum Personarum possit per naturalem rationem cognosci",
+   "2": "Utrum sint ponendae notiones in divinis",
+   "3": "Utrum sint quinque notiones",
+   "4": "Utrum liceat contrarie opinari de notionibus"
+  }
+ },
+ "33": {
+  "titre": "De Persona Patris",
+  "page_scan": 375,
+  "articles": {
+   "1": "Utrum competat Patri esse principium",
+   "2": "Utrum hoc nomen Pater sit nomen proprie divinae Personae",
+   "3": "Utrum hoc nomen Pater dicatur in divinis per prius secundum quod personaliter sumitur",
+   "4": "Utrum esse ingenitum sit Patri proprium"
+  }
+ },
+ "34": {
+  "titre": "De Persona Filii",
+  "page_scan": 382,
+  "articles": {
+   "1": "Utrum Verbum in divinis sit nomen personale",
+   "2": "Utrum Verbum sit proprium nomen Filii",
+   "3": "Utrum in nomine Verbi importetur respectus ad creaturam"
+  }
+ },
+ "35": {
+  "titre": "De Imagine",
+  "page_scan": 389,
+  "articles": {
+   "1": "Utrum Imago in divinis dicatur personaliter",
+   "2": "Utrum nomen Imaginis sit proprium Filii"
+  }
+ },
+ "36": {
+  "titre": "De Persona Spiritus Sancti",
+  "page_scan": 392,
+  "articles": {
+   "1": "Utrum hoc nomen Spiritus Sanctus sit proprium nomen alicuius divinae Personae",
+   "2": "Utrum Spiritus Sanctus procedat a Filio",
+   "3": "Utrum Spiritus Sanctus procedat a Patre per Filium",
+   "4": "Utrum Pater et Filius sint unum principium Spiritus Sancti"
+  }
+ },
+ "37": {
+  "titre": "De nomine Spiritus Sancti quod est Amor",
+  "page_scan": 404,
+  "articles": {
+   "1": "Utrum Amor sit proprium nomen Spiritus Sancti",
+   "2": "Utrum Pater et Filius diligant se Spiritu Sancto"
+  }
+ },
+ "38": {
+  "titre": "De nomine Spiritus Sancti quod est Donum",
+  "page_scan": 409,
+  "articles": {
+   "1": "Utrum Donum sit nomen personale",
+   "2": "Utrum Donum sit proprium nomen Spiritus Sancti"
+  }
+ },
+ "39": {
+  "titre": "De Personis ad essentiam relatis",
+  "page_scan": 413,
+  "articles": {
+   "1": "Utrum in divinis essentia sit idem quod Persona",
+   "2": "Utrum sit dicendum tres Personas esse unius essentiae",
+   "3": "Utrum nomina essentialia praedicentur singulariter de tribus Personis",
+   "4": "Utrum nomina essentialia concreta possint supponere pro Persona",
+   "5": "Utrum nomina essentialia in abstracto significata possint supponere pro Persona",
+   "6": "Utrum Personae possint praedicari de nominibus essentialibus",
+   "7": "Utrum nomina essentialia sint approprianda Personis",
+   "8": "Utrum convenienter a sacris doctoribus sint essentialia Personis attributa"
+  }
+ },
+ "40": {
+  "titre": "De Personis in comparatione ad relationes sive proprietates",
+  "page_scan": 428,
+  "articles": {
+   "1": "Utrum relatio sit idem quod Persona",
+   "2": "Utrum Personae distinguantur per relationes",
+   "3": "Utrum, abstractis per intellectum relationibus a Personis, adhuc remaneant hypostases",
+   "4": "Utrum actus notionales praeintelligantur proprietatibus"
+  }
+ },
+ "41": {
+  "titre": "De Personis in comparatione ad actus notionales",
+  "page_scan": 438,
+  "articles": {
+   "1": "Utrum actus notionales sint attribuendi Personis",
+   "2": "Utrum actus notionales sint voluntarii",
+   "3": "Utrum actus notionales sint de aliquo",
+   "4": "Utrum in divinis sit potentia respectu actuum notionalium",
+   "5": "Utrum potentia generandi significet relationem, et non essentiam",
+   "6": "Utrum actus notionalis ad plures Personas terminari possit"
+  }
+ },
+ "42": {
+  "titre": "De aequalitate et similitudine divinarum Personarum ad invicem",
+  "page_scan": 452,
+  "articles": {
+   "1": "Utrum aequalitas locum habeat in divinis",
+   "2": "Utrum Persona procedens sit coaeterna suo principio, ut Filius Patri",
+   "3": "Utrum in divinis Personis sit ordo naturae",
+   "4": "Utrum Filius sit aequalis Patri secundum magnitudinem",
+   "5": "Utrum Filius sit in Patre, et e converso",
+   "6": "Utrum Filius sit aequalis Patri secundum potentiam"
+  }
+ },
+ "43": {
+  "titre": "De missione divinarum Personarum",
+  "page_scan": 462,
+  "articles": {
+   "1": "Utrum alicui Personae divinae conveniat mitti",
+   "2": "Utrum missio sit aeterna, vel temporalis tantum",
+   "3": "Utrum missio invisibilis divinae Personae sit solum secundum donum gratiae gratum facientis",
+   "4": "Utrum Patri conveniat mitti",
+   "5": "Utrum Filio conveniat invisibiliter mitti",
+   "6": "Utrum missio invisibilis fiat ad omnes qui sunt participes gratiae",
+   "7": "Utrum Spiritui Sancto conveniat visibiliter mitti",
+   "8": "Utrum nulla Persona divina mittatur nisi ab ea a qua procedit aeternaliter"
+  }
+ },
+ "44": {
+  "titre": "De processione creaturarum a Deo, et de omnium entium prima causa",
+  "page_scan": 472,
+  "articles": {
+   "1": "Utrum sit necessarium omne ens esse creatum a Deo",
+   "2": "Utrum materia prima sit creata a Deo",
+   "3": "Utrum causa exemplaris sit aliquid praeter Deum",
+   "4": "Utrum Deus sit causa finalis omnium"
+  }
+ },
+ "45": {
+  "titre": "De modo emanationis rerum a primo principio",
+  "page_scan": 481,
+  "articles": {
+   "1": "Utrum creare sit ex nihilo aliquid facere",
+   "2": "Utrum Deus possit aliquid creare",
+   "3": "Utrum creatio sit aliquid in creatura",
+   "4": "Utrum creari sit proprium compositorum et subsistentium",
+   "5": "Utrum solius Dei sit creare",
+   "6": "Utrum creare sit proprium alicuius Personae",
+   "7": "Utrum in creaturis sit necesse inveniri vestigium Trinitatis",
+   "8": "Utrum creatio admisceatur in operibus naturae et artis"
+  }
+ },
+ "46": {
+  "titre": "De principio durationis rerum creatarum",
+  "page_scan": 495,
+  "articles": {
+   "1": "Utrum universitas creaturarum semper fuerit",
+   "2": "Utrum mundum incoepisse sit articulus fidei",
+   "3": "Utrum creatio rerum fuerit in principio temporis"
+  }
+ },
+ "47": {
+  "titre": "De distinctione rerum in communi",
+  "page_scan": 502,
+  "articles": {
+   "1": "Utrum rerum multitudo et distinctio sit a Deo",
+   "2": "Utrum inaequalitas rerum sit a Deo",
+   "3": "Utrum sit unus mundus tantum"
+  }
+ },
+ "48": {
+  "titre": "De distinctione rerum in speciali",
+  "page_scan": 507,
+  "articles": {
+   "1": "Utrum malum sit natura quaedam",
+   "2": "Utrum malum inveniatur in rebus",
+   "3": "Utrum malum sit in bono sicut in subiecto",
+   "4": "Utrum malum corrumpat totum bonum",
+   "5": "Utrum malum sufficienter dividatur per poenam et culpam",
+   "6": "Utrum habeat plus de ratione mali poena quam culpa"
+  }
+ },
+ "49": {
+  "titre": "De causa mali",
+  "page_scan": 516,
+  "articles": {
+   "1": "Utrum bonum possit esse causa mali",
+   "2": "Utrum summum bonum, quod est Deus, sit causa mali",
+   "3": "Utrum sit unum summum malum, quod sit causa omnis mali"
+  }
+ },
+ "50": {
+  "titre": "De substantia Angelorum absolute",
+  "page_scan": 12,
+  "articles": {
+   "1": "Utrum Angelus sit omnino incorporeus",
+   "2": "Utrum Angelus sit compositus ex materia et forma",
+   "3": "Utrum Angeli sint in aliquo magno numero",
+   "4": "Utrum Angeli differant specie",
+   "5": "Utrum Angeli sint incorruptibiles"
+  }
+ },
+ "51": {
+  "titre": "De comparatione Angelorum ad corpora",
+  "page_scan": 23,
+  "articles": {
+   "1": "Utrum Angeli habeant corpora naturaliter sibi unita",
+   "2": "Utrum Angeli assumant corpora",
+   "3": "Utrum Angeli in corporibus assumptis opera vitae exerceant"
+  }
+ },
+ "52": {
+  "titre": "De comparatione Angelorum ad loca",
+  "page_scan": 29,
+  "articles": {
+   "1": "Utrum Angelus sit in loco",
+   "2": "Utrum Angelus possit esse in pluribus locis simul",
+   "3": "Utrum plures Angeli possint simul esse in eodem loco"
+  }
+ },
+ "53": {
+  "titre": "De motu locali Angelorum",
+  "page_scan": 39,
+  "articles": {
+   "1": "Utrum Angelus possit moveri localiter",
+   "2": "Utrum Angelus transeat per medium",
+   "3": "Utrum motus Angeli sit in instanti"
+  }
+ },
+ "54": {
+  "titre": "De cognitione Angelorum",
+  "page_scan": 48,
+  "articles": {
+   "1": "Utrum intelligere Angeli sit eius substantia",
+   "2": "Utrum intelligere Angeli sit eius esse",
+   "3": "Utrum potentia intellectiva Angeli sit eius essentia",
+   "4": "Utrum in Angelo sit intellectus agens et possibilis",
+   "5": "Utrum in Angelis sit sola intellectiva cognitio"
+  }
+ },
+ "55": {
+  "titre": "De medio cognitionis angelicae",
+  "page_scan": 63,
+  "articles": {
+   "1": "Utrum Angeli cognoscant omnia per suam substantiam",
+   "2": "Utrum Angeli intelligant per species a rebus acceptas",
+   "3": "Utrum superiores Angeli intelligant per species magis universales quam inferiores"
+  }
+ },
+ "56": {
+  "titre": "De cognitione Angelorum ex parte rerum immaterialium",
+  "page_scan": 71,
+  "articles": {
+   "1": "Utrum Angelus cognoscat seipsum",
+   "2": "Utrum unus Angelus alium cognoscat",
+   "3": "Utrum Angeli per sua naturalia Deum cognoscere possint"
+  }
+ },
+ "57": {
+  "titre": "De Angelorum cognitione respectu rerum materialium",
+  "page_scan": 78,
+  "articles": {
+   "1": "Utrum Angeli cognoscant res materiales",
+   "2": "Utrum Angelus cognoscat singularia",
+   "3": "Utrum Angeli cognoscant futura",
+   "4": "Utrum Angeli cognoscant cogitationes cordium",
+   "5": "Utrum Angeli cognoscant mysteria gratiae"
+  }
+ },
+ "58": {
+  "titre": "De modo cognitionis angelicae",
+  "page_scan": 89,
+  "articles": {
+   "1": "Utrum intellectus Angeli quandoque sit in potentia, quandoque in actu",
+   "2": "Utrum Angelus simul possit multa intelligere",
+   "3": "Utrum Angelus cognoscat discurrendo",
+   "4": "Utrum Angeli intelligant componendo et dividendo",
+   "5": "Utrum in intellectu Angeli possit esse falsitas",
+   "6": "Utrum in Angelis sit cognitio matutina et vespertina",
+   "7": "Utrum una sit cognitio matutina et vespertina"
+  }
+ },
+ "59": {
+  "titre": "De voluntate Angelorum",
+  "page_scan": 101,
+  "articles": {
+   "1": "Utrum in Angelis sit voluntas",
+   "2": "Utrum in Angelis voluntas differat ab intellectu et natura",
+   "3": "Utrum in Angelis sit liberum arbitrium",
+   "4": "Utrum in Angelis sit irascibilis et concupiscibilis"
+  }
+ },
+ "60": {
+  "titre": "De amore seu dilectione Angelorum",
+  "page_scan": 107,
+  "articles": {
+   "1": "Utrum in Angelo sit amor seu dilectio naturalis",
+   "2": "Utrum in Angelis sit dilectio electiva",
+   "3": "Utrum Angelus diligat seipsum dilectione naturali et electiva",
+   "4": "Utrum unus Angelus naturali dilectione diligat alium sicut seipsum",
+   "5": "Utrum Angelus naturali dilectione diligat Deum plus quam seipsum"
+  }
+ },
+ "61": {
+  "titre": "De productione Angelorum in esse naturae",
+  "page_scan": 115,
+  "articles": {
+   "1": "Utrum Angeli habeant causam sui esse",
+   "2": "Utrum Angelus sit productus a Deo ab aeterno",
+   "3": "Utrum Angeli sint creati ante mundum corporeum",
+   "4": "Utrum Angeli sint creati in caelo Empyreo"
+  }
+ },
+ "62": {
+  "titre": "De perfectione Angelorum in esse gratiae et gloriae",
+  "page_scan": 119,
+  "articles": {
+   "1": "Utrum Angeli fuerint in sua creatione beati",
+   "2": "Utrum Angelus indiguerit gratia ad hoc quod converteretur in Deum",
+   "3": "Utrum Angeli sint creati in gratia",
+   "4": "Utrum Angelus beatus suam beatitudinem meruerit",
+   "5": "Utrum Angelus statim post unum actum meriti beatitudinem habuerit",
+   "6": "Utrum Angeli sint consecuti gratiam et gloriam secundum quantitatem suorum naturalium",
+   "7": "Utrum in Angelis beatis remaneat cognitio et dilectio naturalis",
+   "8": "Utrum Angelus beatus peccare possit",
+   "9": "Utrum Angeli beati in beatitudine possint proficere"
+  }
+ },
+ "63": {
+  "titre": "De Angelorum malitia quoad culpam",
+  "page_scan": 130,
+  "articles": {
+   "1": "Utrum malum culpae possit esse in Angelis",
+   "2": "Utrum in Angelis possit esse tantum peccatum superbiae et invidiae",
+   "3": "Utrum Diabolus appetierit esse ut Deus",
+   "4": "Utrum aliqui Daemones sint naturaliter mali",
+   "5": "Utrum Diabolus fuerit malus in primo instanti suae creationis per culpam propriae voluntatis",
+   "6": "Utrum aliqua mora fuerit inter creationem et lapsum Angeli",
+   "7": "Utrum Angelus supremus inter peccantes, fuerit supremus inter omnes",
+   "8": "Utrum peccatum primi Angeli fuerit aliis causa peccandi",
+   "9": "Utrum tot peccaverunt, quot permanserunt"
+  }
+ },
+ "64": {
+  "titre": "De poena Daemonum",
+  "page_scan": 148,
+  "articles": {
+   "1": "Utrum intellectus Daemonis sit obtenebratus per privationem cognitionis omnis veritatis",
+   "2": "Utrum voluntas Daemonum sit obstinata in malo",
+   "3": "Utrum dolor sit in Daemonibus",
+   "4": "Utrum aer iste sit locus poenalis Daemonum"
+  }
+ },
+ "65": {
+  "titre": "De opere creationis creaturae corporalis",
+  "page_scan": 157,
+  "articles": {
+   "1": "Utrum creatura corporalis sit a Deo",
+   "2": "Utrum creatura corporalis sit facta propter Dei bonitatem",
+   "3": "Utrum creatura corporalis sit producta a Deo mediantibus Angelis",
+   "4": "Utrum formae corporum sint ab Angelis"
+  }
+ },
+ "66": {
+  "titre": "De ordine creationis ad distinctionem",
+  "page_scan": 163,
+  "articles": {
+   "1": "Utrum informitas materiae tempore praecesserit formationem ipsius",
+   "2": "Utrum una sit materia informis omnium corporalium",
+   "3": "Utrum caelum empyreum sit concreatum materiae informi",
+   "4": "Utrum tempus sit concreatum materiae informi"
+  }
+ },
+ "67": {
+  "titre": "De opere distinctionis secundum se",
+  "page_scan": 172,
+  "articles": {
+   "1": "Utrum lux proprie in spiritualibus dicatur",
+   "2": "Utrum lux sit corpus",
+   "3": "Utrum lux sit qualitas",
+   "4": "Utrum convenienter lucis productio in prima die ponatur"
+  }
+ },
+ "68": {
+  "titre": "De opere secundae diei",
+  "page_scan": 177,
+  "articles": {
+   "1": "Utrum firmamentum sit factum secunda die",
+   "2": "Utrum aquae sint supra firmamentum",
+   "3": "Utrum firmamentum dividat aquas ab aquis",
+   "4": "Utrum sit unum caelum tantum"
+  }
+ },
+ "69": {
+  "titre": "De opere tertiae diei",
+  "page_scan": 183,
+  "articles": {
+   "1": "Utrum aquarum congregatio convenienter dicatur facta tertia die",
+   "2": "Utrum plantarum productio convenienter tertia die facta legatur"
+  }
+ },
+ "70": {
+  "titre": "De opere ornatus, quantum ad quartam diem",
+  "page_scan": 186,
+  "articles": {
+   "1": "Utrum luminaria debuerint produci quarta die",
+   "2": "Utrum convenienter causa productionis luminarium describatur",
+   "3": "Utrum luminaria caeli sint animata"
+  }
+ },
+ "71": {
+  "titre": "De opere quintae diei",
+  "page_scan": 191,
+  "articles": {
+   "1": "De opere quintae diei"
+  }
+ },
+ "72": {
+  "titre": "De opere sextae diei",
+  "page_scan": 193,
+  "articles": {
+   "1": "De opere sextae diei"
+  }
+ },
+ "73": {
+  "titre": "De iis quae pertinent ad septimum diem",
+  "page_scan": 195,
+  "articles": {
+   "1": "Utrum completio divinorum operum debeat septimo diei adscribi",
+   "2": "Utrum Deus septima die requievit ab omni opere suo",
+   "3": "Utrum benedictio et sanctificatio debeatur diei septimae"
+  }
+ },
+ "74": {
+  "titre": "De omnibus septem diebus in communi",
+  "page_scan": 198,
+  "articles": {
+   "1": "Utrum sufficienter isti dies enumerentur",
+   "2": "Utrum omnes isti dies sint unus dies",
+   "3": "Utrum Scriptura utatur convenientibus verbis ad exprimendum opera sex dierum"
+  }
+ },
+ "75": {
+  "titre": "De homine, qui ex spirituali et corporali substantia componitur. Et primo, quantum ad essentiam animae",
+  "page_scan": 203,
+  "articles": {
+   "1": "Utrum anima sit corpus",
+   "2": "Utrum anima humana sit aliquid subsistens",
+   "3": "Utrum animae brutorum animalium sint subsistentes",
+   "4": "Utrum anima sit homo",
+   "5": "Utrum anima sit composita ex materia et forma",
+   "6": "Utrum anima humana sit corruptibilis",
+   "7": "Utrum anima et Angelus sint unius speciei"
+  }
+ },
+ "76": {
+  "titre": "De unione animae ad corpus",
+  "page_scan": 217,
+  "articles": {
+   "1": "Utrum intellectivum principium uniatur corpori ut forma",
+   "2": "Utrum intellectivum principium multiplicetur secundum multiplicationem corporum",
+   "3": "Utrum praeter animam intellectivam sint in homine aliae animae per essentiam differentes",
+   "4": "Utrum in homine sit alia forma praeter animam intellectivam",
+   "5": "Utrum anima intellectiva convenienter tali corpori uniatur",
+   "6": "Utrum anima intellectiva uniatur corpori mediantibus dispositionibus accidentalibus",
+   "7": "Utrum anima uniatur corpori animalis mediante aliquo corpore",
+   "8": "Utrum anima sit tota in qualibet parte corporis"
+  }
+ },
+ "77": {
+  "titre": "De his quae pertinent ad potentias animae in generali",
+  "page_scan": 245,
+  "articles": {
+   "1": "Utrum ipsa essentia animae sit eius potentia",
+   "2": "Utrum sint plures potentiae animae",
+   "3": "Utrum potentiae distinguantur per actus et obiecta",
+   "4": "Utrum in potentiis animae sit ordo",
+   "5": "Utrum omnes potentiae animae sint in anima sicut in subiecto",
+   "6": "Utrum potentiae animae fluant ab eius essentia",
+   "7": "Utrum una potentia animae oriatur ab alia",
+   "8": "Utrum omnes potentiae animae remaneant in anima a corpore separata"
+  }
+ },
+ "78": {
+  "titre": "De potentiis animae in speciali",
+  "page_scan": 259,
+  "articles": {
+   "1": "Utrum quinque genera potentiarum animae sint distinguenda",
+   "2": "Utrum convenienter partes vegetativae assignentur, scilicet nutritivum, augmentativum, et generativum",
+   "3": "Utrum convenienter distinguantur quinque sensus exteriores",
+   "4": "Utrum interiores sensus convenienter distinguantur"
+  }
+ },
+ "79": {
+  "titre": "De potentiis intellectivis",
+  "page_scan": 267,
+  "articles": {
+   "1": "Utrum intellectus sit aliqua potentia animae",
+   "2": "Utrum intellectus sit potentia passiva",
+   "3": "Utrum sit ponere intellectum agentem",
+   "4": "Utrum intellectus agens sit aliquid animae",
+   "5": "Utrum intellectus agens sit unus in omnibus",
+   "6": "Utrum memoria sit in parte intellectiva animae",
+   "7": "Utrum alia potentia sit memoria intellectiva, et alia intellectus",
+   "8": "Utrum ratio sit alia potentia ab intellectu",
+   "9": "Utrum ratio superior et inferior sint diversae potentiae",
+   "10": "Utrum intelligentia sit alia potentia ab intellectu",
+   "11": "Utrum intellectus speculativus et practicus sint diversae potentiae",
+   "12": "Utrum synderesis sit quaedam specialis potentia ab aliis distincta",
+   "13": "Utrum conscientia sit quaedam potentia"
+  }
+ },
+ "80": {
+  "titre": "De potentiis appetitivis in communi",
+  "page_scan": 291,
+  "articles": {
+   "1": "Utrum appetitus sit aliqua specialis animae potentia",
+   "2": "Utrum appetitus sensitivus et intellectivus sint diversae potentiae"
+  }
+ },
+ "81": {
+  "titre": "De sensualitate",
+  "page_scan": 297,
+  "articles": {
+   "1": "Utrum sensualitas solum sit appetitiva",
+   "2": "Utrum appetitus sensitivus distinguatur in irascibilem et concupiscibilem, sicut in potentias diversas",
+   "3": "Utrum irascibilis et concupiscibilis obediant rationi"
+  }
+ },
+ "82": {
+  "titre": "De voluntate",
+  "page_scan": 302,
+  "articles": {
+   "1": "Utrum voluntas aliquid ex necessitate appetat",
+   "2": "Utrum voluntas ex necessitate omnia velit quaecumque vult",
+   "3": "Utrum voluntas sit altior potentia quam intellectus",
+   "4": "Utrum voluntas moveat intellectum",
+   "5": "Utrum irascibilis et concupiscibilis distingui debeant in appetitu superiori"
+  }
+ },
+ "83": {
+  "titre": "De libero arbitrio",
+  "page_scan": 316,
+  "articles": {
+   "1": "Utrum homo sit liberi arbitrii",
+   "2": "Utrum liberum arbitrium sit potentia",
+   "3": "Utrum liberum arbitrium sit potentia appetitiva",
+   "4": "Utrum liberum arbitrium sit alia potentia a voluntate"
+  }
+ },
+ "84": {
+  "titre": "Quomodo anima coniuncta intelligat corporalia, quae sunt infra ipsam",
+  "page_scan": 322,
+  "articles": {
+   "1": "Utrum anima cognoscat corpora per intellectum",
+   "2": "Utrum anima per essentiam suam corporalia intelligat",
+   "3": "Utrum anima intelligat omnia per species sibi naturaliter inditas",
+   "4": "Utrum species intelligibiles effluant in animam ab aliquibus formis separatis",
+   "5": "Utrum anima intellectiva cognoscat res materiales in rationibus aeternis",
+   "6": "Utrum intellectiva cognitio accipiatur a rebus sensibilibus",
+   "7": "Utrum intellectus possit actu intelligere per species intelligibiles quas penes se habet, non convertendo se ad phantasmata",
+   "8": "Utrum iudicium intellectus impediatur per ligamentum sensus"
+  }
+ },
+ "85": {
+  "titre": "De modo et ordine intelligendi",
+  "page_scan": 339,
+  "articles": {
+   "1": "Utrum intellectus noster intelligat res corporeas et materiales per abstractionem a phantasmatibus",
+   "2": "Utrum species intelligibiles a phantasmatibus abstractae, se habeant ad intellectum nostrum sicut id quod intelligitur",
+   "3": "Utrum magis universalia sint priora in nostra cognitione intellectuali",
+   "4": "Utrum possimus multa simul intelligere",
+   "5": "Utrum intellectus noster intelligat componendo et dividendo",
+   "6": "Utrum intellectus possit esse falsus",
+   "7": "Utrum unam et eandem rem unus alio melius intelligere possit",
+   "8": "Utrum intellectus per prius intelligat indivisibile quam divisibile"
+  }
+ },
+ "86": {
+  "titre": "Quid intellectus noster in rebus materialibus cognoscat",
+  "page_scan": 356,
+  "articles": {
+   "1": "Utrum intellectus noster cognoscat singularia",
+   "2": "Utrum intellectus noster possit cognoscere infinita",
+   "3": "Utrum intellectus sit cognoscitivus contingentium",
+   "4": "Utrum intellectus noster cognoscat futura"
+  }
+ },
+ "87": {
+  "titre": "Quomodo anima intellectiva seipsam, et ea quae sunt in ipsa, cognoscat",
+  "page_scan": 364,
+  "articles": {
+   "1": "Utrum anima intellectiva seipsam cognoscat per suam essentiam",
+   "2": "Utrum intellectus noster cognoscat habitus animae per essentiam eorum",
+   "3": "Utrum intellectus cognoscat proprium actum",
+   "4": "Utrum intellectus intelligat actum voluntatis"
+  }
+ },
+ "88": {
+  "titre": "Quomodo anima humana cognoscat ea quae supra se sunt",
+  "page_scan": 373,
+  "articles": {
+   "1": "Utrum anima humana, secundum statum vitae praesentis, possit intelligere substantias immateriales per seipsas",
+   "2": "Utrum intellectus noster per cognitionem rerum materialium possit pervenire ad intelligendum substantias immateriales",
+   "3": "Utrum Deus sit primum quod a mente humana cognoscitur"
+  }
+ },
+ "89": {
+  "titre": "De cognitione animae separatae",
+  "page_scan": 379,
+  "articles": {
+   "1": "Utrum anima separata aliquid intelligere possit",
+   "2": "Utrum anima separata intelligat substantias separatas",
+   "3": "Utrum anima separata omnia naturalia cognoscat",
+   "4": "Utrum anima separata cognoscat singularia",
+   "5": "Utrum habitus scientiae hic acquisitae remaneat in anima separata",
+   "6": "Utrum actus scientiae hic acquisitae maneat in anima separata",
+   "7": "Utrum distantia localis impediat cognitionem animae separatae",
+   "8": "Utrum animae separatae cognoscant ea quae hic aguntur"
+  }
+ },
+ "90": {
+  "titre": "De prima hominis productione quantum ad animam",
+  "page_scan": 394,
+  "articles": {
+   "1": "Utrum anima sit facta, vel sit de substantia Dei",
+   "2": "Utrum anima sit producta in esse per creationem",
+   "3": "Utrum anima rationalis sit producta a Deo immediate",
+   "4": "Utrum anima humana fuerit producta ante corpus"
+  }
+ },
+ "91": {
+  "titre": "De productione corporis primi hominis",
+  "page_scan": 399,
+  "articles": {
+   "1": "Utrum corpus primi hominis sit factum de limo terrae",
+   "2": "Utrum corpus humanum sit immediate a Deo productum",
+   "3": "Utrum corpus hominis habuerit convenientem dispositionem",
+   "4": "Utrum convenienter corporis humani productio in Scriptura describatur"
+  }
+ },
+ "92": {
+  "titre": "De productione mulieris",
+  "page_scan": 405,
+  "articles": {
+   "1": "Utrum mulier debuerit produci in prima rerum productione",
+   "2": "Utrum mulier debuerit fieri ex viro",
+   "3": "Utrum mulier debuerit formari de costa viri",
+   "4": "Utrum mulier fuerit immediate formata a Deo"
+  }
+ },
+ "93": {
+  "titre": "De fine sive termino productionis hominis",
+  "page_scan": 410,
+  "articles": {
+   "1": "Utrum imago Dei sit in homine",
+   "2": "Utrum imago Dei inveniatur in irrationalibus creaturis",
+   "3": "Utrum angelus sit magis ad imaginem Dei quam homo",
+   "4": "Utrum imago Dei inveniatur in quolibet homine",
+   "5": "Utrum in homine sit imago Dei quantum ad Trinitatem Personarum",
+   "6": "Utrum imago Dei sit in homine solum secundum mentem",
+   "7": "Utrum imago Dei inveniatur in anima secundum actus",
+   "8": "Utrum imago divinae Trinitatis sit in anima solum per comparationem ad obiectum quod est Deus",
+   "9": "Utrum similitudo ab imagine convenienter distinguatur"
+  }
+ },
+ "94": {
+  "titre": "De statu et conditione primi hominis quantum ad intellectum",
+  "page_scan": 422,
+  "articles": {
+   "1": "Utrum primus homo per essentiam Deum viderit",
+   "2": "Utrum Adam in statu innocentiae angelos per essentiam viderit",
+   "3": "Utrum primus homo habuerit scientiam omnium",
+   "4": "Utrum homo in primo statu decipi potuisset"
+  }
+ },
+ "95": {
+  "titre": "De his quae attinent ad voluntatem primi hominis, gratia scilicet et iustitia",
+  "page_scan": 429,
+  "articles": {
+   "1": "Utrum primus homo fuerit creatus in gratia",
+   "2": "Utrum in primo homine fuerint animae passiones",
+   "3": "Utrum Adam habuerit omnes virtutes",
+   "4": "Utrum opera primi hominis fuerint minus efficacia ad merendum quam opera nostra"
+  }
+ },
+ "96": {
+  "titre": "De dominio quod homini in statu innocentiae competebat",
+  "page_scan": 435,
+  "articles": {
+   "1": "Utrum Adam in statu innocentiae animalibus dominaretur",
+   "2": "Utrum homo habuisset dominium super omnes alias creaturas",
+   "3": "Utrum homines in statu innocentiae fuissent aequales",
+   "4": "Utrum homo in statu innocentiae homini dominabatur"
+  }
+ },
+ "97": {
+  "titre": "De his quae pertinent ad statum primi hominis quantum ad individui conservationem",
+  "page_scan": 440,
+  "articles": {
+   "1": "Utrum homo in statu innocentiae esset immortalis",
+   "2": "Utrum homo in statu innocentiae fuisset passibilis",
+   "3": "Utrum homo in statu innocentiae indigebat cibis",
+   "4": "Utrum homo in statu innocentiae per lignum vitae immortalitatem consecutus fuisset"
+  }
+ },
+ "98": {
+  "titre": "De pertinentibus ad conservationem speciei",
+  "page_scan": 445,
+  "articles": {
+   "1": "Utrum in statu innocentiae fuisset generatio",
+   "2": "Utrum in statu innocentiae fuisset generatio per coitum"
+  }
+ },
+ "99": {
+  "titre": "De conditione prolis generandae quantum ad corpus",
+  "page_scan": 449,
+  "articles": {
+   "1": "Utrum pueri in statu innocentiae, mox nati, virtutem perfectam habuissent ad motum membrorum",
+   "2": "Utrum in primo statu feminae natae fuissent"
+  }
+ },
+ "100": {
+  "titre": "De conditione prolis generandae quantum ad iustitiam",
+  "page_scan": 452,
+  "articles": {
+   "1": "Utrum homines fuissent nati cum iustitia",
+   "2": "Utrum pueri in statu innocentiae nati fuissent in iustitia confirmati"
+  }
+ },
+ "101": {
+  "titre": "De conditione prolis generandae quantum ad scientiam",
+  "page_scan": 455,
+  "articles": {
+   "1": "Utrum in statu innocentiae pueri nati fuissent in scientia perfecti",
+   "2": "Utrum pueri mox nati habuissent perfectum usum rationis"
+  }
+ },
+ "102": {
+  "titre": "De loco hominis, qui est Paradisus",
+  "page_scan": 457,
+  "articles": {
+   "1": "Utrum Paradisus sit locus corporeus",
+   "2": "Utrum Paradisus fuerit locus conveniens habitationi humanae",
+   "3": "Utrum homo sit positus in Paradiso ut operaretur et custodiret illum",
+   "4": "Utrum homo factus fuerit in Paradiso"
+  }
+ },
+ "103": {
+  "titre": "De gubernatione rerum in communi",
+  "page_scan": 462,
+  "articles": {
+   "1": "Utrum mundus gubernetur ab aliquo",
+   "2": "Utrum finis gubernationis mundi sit aliquid extra mundum",
+   "3": "Utrum mundus gubernetur ab uno",
+   "4": "Utrum effectus gubernationis sit unus tantum, et non plures",
+   "5": "Utrum omnia divinae gubernationi subdantur",
+   "6": "Utrum omnia immediate gubernentur a Deo",
+   "7": "Utrum aliquid praeter ordinem divinae gubernationis contingere possit",
+   "8": "Utrum aliquid possit reniti contra ordinem gubernationis divinae"
+  }
+ },
+ "104": {
+  "titre": "De effectibus divinae gubernationis in speciali",
+  "page_scan": 472,
+  "articles": {
+   "1": "Utrum creaturae indigeant ut a Deo conserventur",
+   "2": "Utrum Deus immediate omnem creaturam conservet",
+   "3": "Utrum Deus possit aliquid in nihilum redigere",
+   "4": "Utrum aliquid in nihilum redigatur"
+  }
+ },
+ "105": {
+  "titre": "De mutatione creaturarum a Deo",
+  "page_scan": 480,
+  "articles": {
+   "1": "Utrum Deus possit immediate movere materiam ad formam",
+   "2": "Utrum Deus possit immediate movere aliquod corpus",
+   "3": "Utrum Deus moveat immediate intellectum creatum",
+   "4": "Utrum Deus possit movere voluntatem creatam",
+   "5": "Utrum Deus operetur in omni operante",
+   "6": "Utrum Deus possit facere aliquid praeter ordinem rebus inditum",
+   "7": "Utrum omnia quae Deus facit praeter ordinem naturalem rerum, sint miracula",
+   "8": "Utrum unum miraculum sit maius alio"
+  }
+ },
+ "106": {
+  "titre": "Quomodo una creatura moveat aliam",
+  "page_scan": 490,
+  "articles": {
+   "1": "Utrum unus angelus illuminet alium",
+   "2": "Utrum unus angelus possit movere voluntatem alterius",
+   "3": "Utrum angelus inferior superiorem illuminare possit",
+   "4": "Utrum angelus superior illuminet inferiorem de omnibus sibi notis"
+  }
+ },
+ "107": {
+  "titre": "De locutionibus angelorum",
+  "page_scan": 497,
+  "articles": {
+   "1": "Utrum unus angelus alteri loquatur",
+   "2": "Utrum inferior angelus superiori loquatur",
+   "3": "Utrum angelus Deo loquatur",
+   "4": "Utrum localis distantia operetur aliquid in locutione angelica",
+   "5": "Utrum locutionem unius angeli ad alterum omnes cognoscant"
+  }
+ },
+ "108": {
+  "titre": "De ordinatione angelorum secundum hierarchias et ordines",
+  "page_scan": 503,
+  "articles": {
+   "1": "Utrum omnes angeli sint unius hierarchiae",
+   "2": "Utrum in una hierarchia sint plures ordines",
+   "3": "Utrum in uno ordine sint plures angeli",
+   "4": "Utrum distinctio hierarchiarum et ordinum sit a natura in angelis",
+   "5": "Utrum ordines angelorum convenienter nominentur",
+   "6": "Utrum convenienter gradus ordinum assignentur",
+   "7": "Utrum ordines remanebunt post diem iudicii",
+   "8": "Utrum homines assumantur ad ordines angelorum"
+  }
+ },
+ "109": {
+  "titre": "De ordinatione malorum angelorum",
+  "page_scan": 515,
+  "articles": {
+   "1": "Utrum ordines sint in daemonibus",
+   "2": "Utrum in daemonibus sit praelatio",
+   "3": "Utrum in daemonibus sit illuminatio",
+   "4": "Utrum boni angeli habeant praelationem super malos"
+  }
+ },
+ "110": {
+  "titre": "De praesidentia angelorum super creaturam corporalem",
+  "page_scan": 519,
+  "articles": {
+   "1": "Utrum creatura corporalis administretur per angelos",
+   "2": "Utrum materia corporalis obediat angelis ad nutum",
+   "3": "Utrum corpora obediant angelis ad motum localem",
+   "4": "Utrum angeli possint facere miracula"
+  }
+ },
+ "111": {
+  "titre": "De actione angelorum in homines",
+  "page_scan": 524,
+  "articles": {
+   "1": "Utrum angelus possit illuminare hominem",
+   "2": "Utrum angeli possint immutare voluntatem hominis",
+   "3": "Utrum angelus possit immutare imaginationem hominis",
+   "4": "Utrum angelus possit immutare sensum humanum"
+  }
+ },
+ "112": {
+  "titre": "De missione angelorum",
+  "page_scan": 529,
+  "articles": {
+   "1": "Utrum angeli in ministerium mittantur",
+   "2": "Utrum omnes angeli in ministerium mittantur",
+   "3": "Utrum angeli qui mittuntur, assistant",
+   "4": "Utrum angeli secundae hierarchiae omnes mittantur"
+  }
+ },
+ "113": {
+  "titre": "De custodia bonorum angelorum",
+  "page_scan": 534,
+  "articles": {
+   "1": "Utrum homines custodiantur ab angelis",
+   "2": "Utrum singuli homines a singulis angelis custodiantur",
+   "3": "Utrum custodire homines pertineat solum ad infimum ordinem angelorum",
+   "4": "Utrum omnibus hominibus angeli ad custodiam deputentur",
+   "5": "Utrum angelus deputetur homini ad custodiam a sua nativitate",
+   "6": "Utrum angelus custos quandoque deserat hominem",
+   "7": "Utrum angeli doleant de malis eorum quos custodiunt",
+   "8": "Utrum inter angelos possit esse pugna seu discordia"
+  }
+ },
+ "114": {
+  "titre": "De daemonum impugnatione",
+  "page_scan": 542,
+  "articles": {
+   "1": "Utrum homines impugnentur a daemonibus",
+   "2": "Utrum tentare sit proprium diaboli",
+   "3": "Utrum omnia peccata procedant ex tentatione diaboli",
+   "4": "Utrum daemones possint homines seducere per aliqua miracula vera",
+   "5": "Utrum daemon qui superatur ab aliquo, propter hoc ab impugnatione arceatur"
+  }
+ },
+ "115": {
+  "titre": "De actione corporalis creaturae",
+  "page_scan": 547,
+  "articles": {
+   "1": "Utrum aliquod corpus sit activum",
+   "2": "Utrum in materia corporali sint aliquae rationes seminales",
+   "3": "Utrum corpora caelestia sint causa eorum quae hic in inferioribus corporibus fiunt",
+   "4": "Utrum corpora caelestia sint causa humanorum actuum",
+   "5": "Utrum corpora caelestia possint imprimere in ipsos daemones",
+   "6": "Utrum corpora caelestia imponant necessitatem his quae eorum actioni subduntur"
+  }
+ },
+ "116": {
+  "titre": "De fato",
+  "page_scan": 561,
+  "articles": {
+   "1": "Utrum fatum sit aliquid",
+   "2": "Utrum fatum sit in rebus creatis",
+   "3": "Utrum fatum sit immobile",
+   "4": "Utrum omnia fato subdantur"
+  }
+ },
+ "117": {
+  "titre": "De his quae pertinent ad actionem hominis",
+  "page_scan": 566,
+  "articles": {
+   "1": "Utrum unus homo possit alium docere",
+   "2": "Utrum homines possint docere angelos",
+   "3": "Utrum homo per virtutem animae possit corporalem materiam immutare",
+   "4": "Utrum anima hominis separata possit corpora saltem localiter movere"
+  }
+ },
+ "118": {
+  "titre": "De traductione hominis ex homine quantum ad animam",
+  "page_scan": 572,
+  "articles": {
+   "1": "Utrum anima sensitiva traducatur cum semine",
+   "2": "Utrum anima intellectiva causetur ex semine",
+   "3": "Utrum animae humanae fuerint creatae simul a principio mundi"
+  }
+ },
+ "119": {
+  "titre": "De propagatione hominis quantum ad corpus",
+  "page_scan": 580,
+  "articles": {
+   "1": "Utrum aliquid de alimento convertatur in veritatem humanae naturae",
+   "2": "Utrum semen sit de superfluo alimento"
+  }
+ },
+ "Ia-IIae 1": {
+  "titre": "De ultimo fine hominis",
+  "page_scan": 17,
+  "articles": {
+   "1": "Utrum homini conveniat agere propter finem",
+   "2": "Utrum agere propter finem sit proprium rationalis naturae",
+   "3": "Utrum actus hominis recipiant speciem ex fine",
+   "4": "Utrum sit aliquis ultimus finis humanae vitae",
+   "5": "Utrum unius hominis possint esse plures ultimi fines",
+   "6": "Utrum homo omnia quae vult, velit propter ultimum finem",
+   "7": "Utrum sit unus ultimus finis omnium hominum",
+   "8": "Utrum in illo ultimo fine aliae creaturae conveniant"
+  }
+ },
+ "Ia-IIae 2": {
+  "titre": "De his in quibus hominis beatitudo consistit",
+  "page_scan": 28,
+  "articles": {
+   "1": "Utrum beatitudo hominis consistat in divitiis",
+   "2": "Utrum beatitudo hominis consistat in honoribus",
+   "3": "Utrum beatitudo hominis consistat in fama, sive gloria",
+   "4": "Utrum beatitudo hominis consistat in potestate",
+   "5": "Utrum beatitudo hominis consistat in aliquo corporis bono",
+   "6": "Utrum beatitudo hominis consistat in voluptate",
+   "7": "Utrum beatitudo hominis consistat in aliquo bono animae",
+   "8": "Utrum beatitudo hominis consistat in aliquo bono creato"
+  }
+ },
+ "Ia-IIae 3": {
+  "titre": "Quid sit beatitudo",
+  "page_scan": 37,
+  "articles": {
+   "1": "Utrum beatitudo sit aliquid increatum",
+   "2": "Utrum beatitudo sit operatio",
+   "3": "Utrum beatitudo sit operatio sensitivae partis, aut intellectivae tantum",
+   "4": "Utrum, si beatitudo est intellectivae partis, sit operatio intellectus, an voluntatis",
+   "5": "Utrum beatitudo sit operatio intellectus speculativi, an practici",
+   "6": "Utrum beatitudo consistat in consideratione scientiarum speculativarum",
+   "7": "Utrum beatitudo consistat in cognitione substantiarum separatarum, scilicet angelorum",
+   "8": "Utrum beatitudo hominis sit in visione divinae essentiae"
+  }
+ },
+ "Ia-IIae 4": {
+  "titre": "De his quae ad beatitudinem exiguntur",
+  "page_scan": 48,
+  "articles": {
+   "1": "Utrum delectatio requiratur ad beatitudinem",
+   "2": "Utrum in beatitudine sit principalius visio quam delectatio",
+   "3": "Utrum ad beatitudinem requiratur comprehensio",
+   "4": "Utrum ad beatitudinem requiratur rectitudo voluntatis",
+   "5": "Utrum ad beatitudinem hominis requiratur corpus",
+   "6": "Utrum ad beatitudinem requiratur aliqua perfectio corporis",
+   "7": "Utrum ad beatitudinem requirantur aliqua exteriora bona",
+   "8": "Utrum ad beatitudinem requiratur societas amicorum"
+  }
+ },
+ "Ia-IIae 5": {
+  "titre": "De adeptione beatitudinis",
+  "page_scan": 58,
+  "articles": {
+   "1": "Utrum homo possit consequi beatitudinem",
+   "2": "Utrum unus homo possit esse beatior altero",
+   "3": "Utrum aliquis in hac vita possit esse beatus",
+   "4": "Utrum beatitudo habita possit amitti",
+   "5": "Utrum homo per sua naturalia possit acquirere beatitudinem",
+   "6": "Utrum homo consequatur beatitudinem per actionem alicuius superioris creaturae",
+   "7": "Utrum requirantur aliqua opera bona ad hoc quod homo beatitudinem consequatur a Deo",
+   "8": "Utrum omnis homo appetat beatitudinem"
   }
  }
 }

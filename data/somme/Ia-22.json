@@ -1,0 +1,248 @@
+{
+ "ref": "Iª q. 22",
+ "partie": "Ia",
+ "question": 22,
+ "titre": {
+  "la": "De providentia Dei",
+  "fr": "De la providence de Dieu."
+ },
+ "prooemium": {
+  "la": "Consideratis autem his quae ad voluntatem absolute pertinent, procedendum est ad ea quae respiciunt simul intellectum et voluntatem. Huiusmodi autem est providentia quidem respectu omnium; praedestinatio vero et reprobatio, et quae ad haec consequuntur, respectu hominum specialiter, in ordine ad aeternam salutem. Nam et post morales virtutes, in scientia morali, consideratur de prudentia, ad quam providentia pertinere videtur. Circa providentiam autem Dei quaeruntur quatuor. Primo, utrum Deo conveniat providentia. Secundo, utrum omnia divinae providentiae subsint. Tertio, utrum divina providentia immediate sit de omnibus. Quarto, utrum providentia divina imponat necessitatem rebus provisis.",
+  "fr": "Après avoir parlé des choses qui regardent uniquement la volonté, nous devons parler de celles qui concernent tout ensemble la volonté et l’intelligence. Ici se présentent, d’abord la providence qui a tous les êtres pour objet, puis la prédestination et la réprobation qui s’appliquent à l’homme spécialement dans l’ordre du salut. Une autre raison de l’ordre que nous adoptons, c’est que le traité des vertus morales est ordinairement suivi, dans la science, du traité de la prudence qui est relative à la providence.\n\nOn demande quatre choses sur ce dernier point : 1° La providence convient-elle à Dieu? 2° Tout est-il soumis à la providence de Dieu? 3° La providence de Dieu s’exerce-t-elle immédiatement sur tout? 4° La providence de Dieu rend-elle nécessaire ce qu’elle préordonne?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 22 a. 1",
+   "titre": {
+    "la": "Utrum providentia Deo conveniat",
+    "fr": "La Providence convient-elle à Dieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod providentia Deo non conveniat. Providentia enim, secundum Tullium, est pars prudentiae. Prudentia autem, cum sit bene consiliativa, secundum philosophum in VI Ethic., Deo competere non potest, qui nullum dubium habet, unde eum consiliari oporteat. Ergo providentia Deo non competit.",
+     "fr": "Il paroît que la providence ne convient pas à Dieu. 1° La providence est, d’après la remarque de Cicéron, comme une partie de la prudence. Or la prudence ne convient pas à Dieu, puisqu’elle remplit le rôle de conseillère selon le Philosophe, et que l’Etre infiniment sage n’a pas besoin de conseils pour dissiper ses doutes. Donc la providence ne convient pas à Dieu."
+    },
+    {
+     "la": "Praeterea, quidquid est in Deo, est aeternum. Sed providentia non est aliquid aeternum, est enim circa existentia, quae non sunt aeterna, secundum Damascenum. Ergo providentia non est in Deo.",
+     "fr": "2° Tout ce qui est en Dieu est éternel. Or la providence n’est pas éternelle; car elle a pour objet les choses créées, qui ont commencé dans le temps. Donc la providence n’est pas en Dieu."
+    },
+    {
+     "la": "Praeterea, nullum compositum est in Deo. Sed providentia videtur esse aliquid compositum, quia includit in se voluntatem et intellectum. Ergo providentia non est in Deo.",
+     "fr": "3° Dieu n’a rien de composé. Or la providence implique composition, puisqu’elle renferme l’intelligence et la volonté. Donc la providence n’est pas en Dieu."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Sap. XIV, *tu autem, pater, gubernas omnia providentia*.",
+    "fr": "Mais on lit dans la Sagesse, XIV, 3 : « Vous gouvernez, ô Père, par votre providence. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est ponere providentiam in Deo. Omne enim bonum quod est in rebus, a Deo creatum est, ut supra ostensum est. In rebus autem invenitur bonum, non solum quantum ad substantiam rerum, sed etiam quantum ad ordinem earum in finem, et praecipue in finem ultimum, qui est bonitas divina, ut supra habitum est. Hoc igitur bonum ordinis in rebus creatis existens, a Deo creatum est. Cum autem Deus sit causa rerum per suum intellectum, et sic cuiuslibet sui effectus oportet rationem in ipso praeexistere, ut ex superioribus patet; necesse est quod ratio ordinis rerum in finem in mente divina praeexistat. Ratio autem ordinandorum in finem, proprie providentia est. Est enim principalis pars prudentiae, ad quam aliae duae partes ordinantur, scilicet memoria praeteritorum, et intelligentia praesentium; prout ex praeteritis memoratis, et praesentibus intellectis, coniectamus de futuris providendis. Prudentiae autem proprium est, secundum philosophum in VI Ethic., ordinare alia in finem; sive respectu sui ipsius, sicut dicitur homo prudens, qui bene ordinat actus suos ad finem vitae suae; sive respectu aliorum sibi subiectorum in familia vel civitate vel regno, secundum quem modum dicitur Matt. XXIV, *fidelis servus et prudens, quem constituit dominus super familiam suam*. Secundum quem modum prudentia vel providentia Deo convenire potest, nam in ipso Deo nihil est in finem ordinabile, cum ipse sit finis ultimus. Ipsa igitur ratio ordinis rerum in finem, providentia in Deo nominatur. Unde Boetius, IV de Consol., dicit quod *providentia est ipsa divina ratio in summo omnium principe constituta, quae cuncta disponit*. Dispositio autem potest dici tam ratio ordinis rerum in finem, quam ratio ordinis partium in toto.",
+    "fr": "Il faut dire ceci : La providence est nécessairement en Dieu. Tout ce qu’il y a de bon dans les choses est créé, comme nous l’avons vu plus haut, par le souverain Etre. Or les choses sont bonnes, non-seulement dans leur substance, mais encore dans l’ordre qui les met en rapport avec leur fin, surtout avec leur fin dernière, qui est la bonté suprême. Cet ordre, ces rapports ont donc été créés de Dieu. Mais comme Dieu est la cause de tout par son intelligence et qu’il renferme en conséquence l’idée type de ses effets, il a nécessairement la connoissance de l’ordre qui rapporte les choses à leur fin. Or c’est là précisément ce qu’on appelle providence. En effet, la providence est la partie principale de la prudence qui, à l’aide de la mémoire du passé et de la connoissance du présent, pourvoit à l’avenir.\n\nAu reste, l’homme prudent peut, selon la remarque du Philosophe, préordonner les choses à leur fin sous deux points de vue : d’abord pour lui, comme le sage qui règle ses actions sur le but de sa vie; ensuite pour le bien de ceux qui lui sont confiés dans une famille, dans une société, dans un Etat, comme l’administrateur dont parle l’Evangile, Matth., XXIV, 45 : « Le serviteur fidèle et prudent, à qui son maître a donné l’administration de sa maison. » C’est de cette manière que Dieu dispose et gouverne les choses; car rien en lui ne peut être soumis à une fin, mais il est la fin dernière de tout. Sa providence est donc la connoissance de l’ordre qui met les choses en rapport avec leur fin. Aussi Boëce dit-il, De Consol., VI : « La providence est la raison divine par laquelle le suprême Administrateur dispose tout. » Par disposer, nous devons entendre ici mettre les parties en rapport avec le tout, subordonner les choses à leur fin."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, secundum philosophum in VI Ethic., prudentia proprie est praeceptiva eorum, de quibus eubulia recte consiliatur, et synesis recte iudicat. Unde, licet consiliari non competat Deo, secundum quod consilium est inquisitio de rebus dubiis; tamen praecipere de ordinandis in finem, quorum rectam rationem habet, competit Deo, secundum illud Psalmi, *praeceptum posuit, et non praeteribit*. Et secundum hoc competit Deo ratio prudentiae et providentiae. Quamvis etiam dici possit, quod ipsa ratio rerum agendarum consilium in Deo dicitur; non propter inquisitionem, sed propter certitudinem cognitionis, ad quam consiliantes inquirendo perveniunt. Unde dicitur Ephes. I, *qui operatur omnia secundum consilium voluntatis suae*.",
+     "fr": "Je réponds aux arguments : 1° Le Philosophe dit dans l’endroit cité plus haut : « La prudence prescrit les choses qu’elle conseille et que l’intelligence approuve. » Si donc Dieu n’a pas le conseil qui dissipe les doutes, éclaire l’esprit, il prescrit et fixe l’ordre qui mène les choses à leur fin; ainsi le Prophète royal dit, Ps. CXLVIII, 6 : « Il a posé un ordre qui ne passera pas; » et voilà comment la prudence lui appartient, de même que la providence. On peut dire aussi que l’ordonnance des choses s’appelle conseil en Dieu, non pas qu’elle admette l’examen qui résout les doutes, mais parce qu’elle implique toute la certitude que peuvent donner le conseil, la délibération. C’est dans ce sens que saint Paul dit, Ephés., I, 11 : « Il opère toute chose selon le conseil de sa volonté. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod ad curam duo pertinent, scilicet ratio ordinis, quae dicitur providentia et dispositio; et executio ordinis, quae dicitur gubernatio. Quorum primum est aeternum, secundum temporale.",
+     "fr": "2° L’exercice de la providence embrasse deux choses : l’idée de l’ordre, qui est la connoissance des rapports des êtres; puis l’exécution de cet ordre, que l’on peut appeler le gouvernement universel. Or la première de ces choses est éternelle, mais la seconde est temporelle."
+    },
+    {
+     "la": "Ad tertium dicendum quod providentia est in intellectu, sed praesupponit voluntatem finis, nullus enim praecipit de agendis propter finem, nisi velit finem. Unde et prudentia praesupponit virtutes morales, per quas appetitus se habet ad bonum, ut dicitur in VI Ethic. Et tamen si providentia ex aequali respiceret voluntatem et intellectum divinum, hoc esset absque detrimento divinae simplicitatis; cum voluntas et intellectus in Deo sint idem, ut supra dictum est.",
+     "fr": "3° La providence est dans l’intelligence, mais elle suppose la volonté de la fin : car celui qui préordonne les causes veut obtenir l’effet; et voilà pourquoi la prudence implique les vertus morales qui dirigent l’appétit, selon le Philosophe, vers le bien. Et quand il seroit vrai que la providence regarde au même titre l’intelligence et la volonté, cela ne nuiroit point à la simplicité de Dieu, puisque sa volonté et son intelligence ne forment, comme nons l’avons vu, qu’une seule et même chose."
+    }
+   ],
+   "pages": {
+    "fr": [
+     447,
+     451
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 22 a. 2",
+   "titre": {
+    "la": "Utrum omnia sint subiecta divinae providentiae",
+    "fr": "Tout est-il soumis à la providence de Dieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod non omnia sint subiecta divinae providentiae. Nullum enim provisum est fortuitum. Si ergo omnia sunt provisa a Deo, nihil erit fortuitum, et sic perit casus et fortuna. Quod est contra communem opinionem.",
+     "fr": "Il paroît que tout n’est pas soumis à la providence de Dieu. 1° Ce qui est préordonné par un être provident n’est pas fortuit. Si donc toutes les choses sont préordonnées par la providence divine, rien n’est fortuit dans le monde, et dès lors plus de hasard ni de fortune aveugle; conséquence directement contraire à l’opinion universelle."
+    },
+    {
+     "la": "Praeterea, omnis sapiens provisor excludit defectum et malum, quantum potest, ab his quorum curam gerit. Videmus autem multa mala in rebus esse. Aut igitur Deus non potest ea impedire, et sic non est omnipotens, aut non de omnibus curam habet.",
+     "fr": "2° L’ordonnateur provident écarte, autant qu’il lui est possible, les maux de ceux qui lui sont confiés. Or le mal existe dans le monde : donc, ou Dieu n’a pu l’écarter, et dès lors sa toute-puissance disparoît; ou il n’a pas voulu l’écarter, et dans ce cas sa providence ne s’étend pas à tous les êtres."
+    },
+    {
+     "la": "Praeterea, quae ex necessitate eveniunt, providentiam seu prudentiam non requirunt, unde, secundum philosophum in VI Ethic., prudentia est recta ratio contingentium, de quibus est consilium et electio. Cum igitur multa in rebus ex necessitate eveniant, non omnia providentiae subduntur.",
+     "fr": "3° Les choses qui arrivent nécessairement ne peuvent être dirigées par un être provident; car le Philosophe dit, Ethic., VI, 9 : « La prudence règle les événements qui dépendent du conseil et de l’élection. » Or bien des choses arrivent nécessairement; donc la providence de Dieu ne concerne pas toutes les choses."
+    },
+    {
+     "la": "Praeterea, quicumque dimittitur sibi, non subest providentiae alicuius gubernantis. Sed homines sibi ipsis dimittuntur a Deo, secundum illud Eccli. XV, *Deus ab initio constituit hominem, et reliquit eum in manu consilii sui*; et specialiter mali, secundum illud, *dimisit illos secundum desideria cordis eorum*. Non igitur omnia divinae providentiae subsunt.",
+     "fr": "4° L’être abandonné à lui-même n’est point soumis à la providence d’un autre être. Or l’homme est abandonné à lui-même; car nous lisons, Eccli., XV, 14 : « Dieu dès le commencement a créé l’homme, et il l’a laissé dans la main de son conseil. » Cela est vrai surtout des méchants, puisque Dieu dit, Ps. LXXX, 13 : « Je les ai abandonnés aux désirs de leur cœur. » Donc toutes les choses ne sont pas soumises à la providence divine."
+    },
+    {
+     "la": "Praeterea, apostolus, I Cor. IX, dicit quod *non est Deo cura de bobus*, et eadem ratione, de aliis creaturis irrationalibus. Non igitur omnia subsunt divinae providentiae.",
+     "fr": "5° L’Apôtre dit, I Cor., IX, 9 : « Dieu n’a pas souci des bœufs. » Or nous devons en dire autant des autres créatures privées de raison."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Sap. VIII, de divina sapientia, quod *attingit a fine usque ad finem fortiter, et disponit omnia suaviter*.",
+    "fr": "Mais il est écrit, Sag., VIII, 1 : « Il atteint avec force d’une extrémité à l’autre, et dispose tout avec douceur. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod quidam totaliter providentiam negaverunt, sicut Democritus et Epicurei, ponentes mundum factum esse casu. Quidam vero posuerunt incorruptibilia tantum providentiae subiacere; corruptibilia vero, non secundum individua, sed secundum species; sic enim incorruptibilia sunt. Ex quorum persona dicitur Iob XXII, *nubes latibulum eius, et circa cardines caeli perambulat, neque nostra considerat*. A corruptibilium autem generalitate excepit Rabbi Moyses homines, propter splendorem intellectus, quem participant, in aliis autem individuis corruptibilibus, aliorum opinionem est secutus. Sed necesse est dicere omnia divinae providentiae subiacere, non in universali tantum, sed etiam in singulari. Quod sic patet. Cum enim omne agens agat propter finem, tantum se extendit ordinatio effectuum in finem, quantum se extendit causalitas primi agentis. Ex hoc enim contingit in operibus alicuius agentis aliquid provenire non ad finem ordinatum, quia effectus ille consequitur ex aliqua alia causa, praeter intentionem agentis. Causalitas autem Dei, qui est primum agens, se extendit usque ad omnia entia, non solum quantum ad principia speciei, sed etiam quantum ad individualia principia, non solum incorruptibilium, sed etiam corruptibilium. Unde necesse est omnia quae habent quocumque modo esse, ordinata esse a Deo in finem, secundum illud apostoli, ad Rom. XIII, *quae a Deo sunt, ordinata sunt*. Cum ergo nihil aliud sit Dei providentia quam ratio ordinis rerum in finem, ut dictum est, necesse est omnia, inquantum participant esse, intantum subdi divinae providentiae. Similiter etiam supra ostensum est quod Deus omnia cognoscit, et universalia et particularia. Et cum cognitio eius comparetur ad res sicut cognitio artis ad artificiata, ut supra dictum est, necesse est quod omnia supponantur suo ordini, sicut omnia artificiata subduntur ordini artis.",
+    "fr": "Il faut dire ceci : Quelques philosophes, comme Démocrite et les disciples d’Epicure, nient toute providence et font du monde l’œuvre du hasard. D’autres reconnoissent que l’action providentielle embrasse les êtres incorruptibles et les êtres corruptibles considérés dans les espèces, qui sont elles-mêmes impérissables; mais ils prétendent que l’Etre souverainement sage, infiniment bon, livre au caprice du sort les individus qui composent ces espèces, disant avec l’impie dans Job, XXII, 14 : « Les nuées sont sa demeure, il se promène sur la voûte du ciel sans se soucier des choses d’ici-bas. » Le rabbin Moïse excepte l’homme, à cause de la sublimité de son intelligence, de la sentence portée contre les individus corruptibles; mais il condamne à l’oubli de Dieu tous les autres individus qui finissent par la dissolution de leurs parties.\n\nEtablissons donc que la providence divine embrasse non-seulement toutes les créatures en général, mais chacune d’elles en particulier. Comme l’agent opère pour une fin et que tous ses actes concourent au but général de l’œuvre, la coordination des effets dans le monde s’étend aussi loin que la causalité du premier agent. Or la causalité de Dieu, qui est le premier agent, embrasse tous les êtres, soit incorruptibles, soit corruptibles, et dans leur généralité et dans leur individualité. Donc toutes les choses qui ont l’être, à quelque titre qu’elles l’aient, sont ordonnées par rapport à une fin; c’est ce que nous apprend l’apôtre saint Paul quand il dit, Rom. XIII, 1 : « Les choses qui sont de Dieu sont ordonnées par lui. » Mais la providence est, comme nous l’avons vu, la subordination des choses à une fin; donc tout ce qui a l’être tombe par cela même sous le domaine de la providence divine. D’une autre part, nous avons montré que Dieu connoît tous les êtres, soit dans les espèces, soit dans les individus. Or la connoissance de Dieu, nous l’avons prouvé de même, est aux choses ce que la connoissance de l’artisan est à ses ouvrages; donc toutes les choses sont soumises à l’ordonnation de Dieu, c’est-à-dire à sa providence, de même que les œuvres artificielles le sont à la disposition de l’artisan."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod aliter est de causa universali, et de causa particulari. Ordinem enim causae particularis aliquid potest exire, non autem ordinem causae universalis. Non enim subducitur aliquid ab ordine causae particularis, nisi per aliquam aliam causam particularem impedientem, sicut lignum impeditur a combustione per actionem aquae. Unde, cum omnes causae particulares concludantur sub universali causa, impossibile est aliquem effectum ordinem causae universalis effugere. Inquantum igitur aliquis effectus ordinem alicuius causae particularis effugit, dicitur esse casuale vel fortuitum, respectu causae particularis, sed respectu causae universalis, a cuius ordine subtrahi non potest, dicitur esse provisum. Sicut et concursus duorum servorum, licet sit casualis quantum ad eos, est tamen provisus a domino, qui eos scienter sic ad unum locum mittit, ut unus de alio nesciat.",
+     "fr": "Je réponds aux arguments : 1° Il n’en est pas de la cause particulière comme de la cause universelle : la première ne retient pas toujours les effets dans son domaine; mais la dernière les circonscrit tous invariablement dans l’ordre qui lui appartient. Quand la cause particulière voit une chose se soustraire à son empire, c’est qu’une autre cause de même nature est venue paralyser son énergie, comme lorsque l’eau empêche la combustion du bois; mais puisque la cause universelle a sous ses lois toutes les causes particulières, rien ne peut échapper à sa domination. Lorsqu’un effet sort de l’ordre d’une cause particulière, nous l’attribuons au hasard, au sort aveugle; mais il rentre dans les voies de la providence à l’égard de la cause universelle, puisque rien ne peut dépasser les limites de son domaine : ainsi quand deux serviteurs, envoyés l’un d’un côté, l’autre d’un autre, arrivent au même lieu, ils regardent leur rencontre comme l’effet du hasard; mais cette éventualité se trouvoit prévue dans le plan de leur maître, qui avoit donné le même but à leur course."
+    },
+    {
+     "la": "Ad secundum dicendum quod aliter de eo est qui habet curam alicuius particularis, et de provisore universali. Quia provisor particularis excludit defectum ab eo quod eius curae subditur, quantum potest, sed provisor universalis permittit aliquem defectum in aliquo particulari accidere, ne impediatur bonum totius. Unde corruptiones et defectus in rebus naturalibus, dicuntur esse contra naturam particularem; sed tamen sunt de intentione naturae universalis, inquantum defectus unius cedit in bonum alterius, vel etiam totius universi; nam corruptio unius est generatio alterius, per quam species conservatur. Cum igitur Deus sit universalis provisor totius entis, ad ipsius providentiam pertinet ut permittat quosdam defectus esse in aliquibus particularibus rebus, ne impediatur bonum universi perfectum. Si enim omnia mala impedirentur, multa bona deessent universo, non enim esset vita leonis, si non esset occisio animalium; nec esset patientia martyrum, si non esset persecutio tyrannorum. Unde dicit Augustinus in Enchirid. *Deus omnipotens nullo modo sineret malum aliquod esse in operibus suis, nisi usque adeo esset omnipotens et bonus, ut bene faceret etiam de malo*. Ex his autem duabus rationibus quas nunc solvimus, videntur moti fuisse, qui divinae providentiae subtraxerunt corruptibilia, in quibus inveniuntur casualia et mala.",
+     "fr": "2° Nous devons répéter ici ce que nous venons de dire des causes, il y a une grande différence entre l’ordonnateur particulier et l’ordonnateur universel : le premier écarte, autant qu’il lui est possible, les défauts du domaine qu’il régit; le dernier souffre, pour ne pas compromettre l’harmonie de l’ensemble, certains défauts dans les choses particulières; car les imperfections des parties concourent à la perfection du tout; et si la destruction dans les choses de la nature est nuisible aux individus, elle procure le bien général; la corruption de l’un est, selon l’axiome, la génération de l’autre, et c’est par cette admirable économie que les espèces se conservent. Puis donc que Dieu est l’ordonnateur universel de toute chose, il appartient à sa providence, pour assurer la perfection de l’univers, de souffrir certains défauts dans les êtres particuliers; car bannissez les maux de ce monde, vous réduisez la somme des biens; la vie du lion, par exemple, trouve sa source dans la mort d’autres animaux, et point de constance des martyrs sans la cruauté des persécuteurs. « Dieu ne laisseroit point le mal dans ses ouvrages, dit saint Augustin, Enchir. XI, s’il n’étoit assez puissant et assez bon pour en faire sortir le bien. » — Au demeurant, les deux objections que nous venons de résoudre, tirées l’une du hasard et l’autre du mal, n’ont pas été sans influence sur certains esprits; ce sont elles qui ont décidé quelques philosophes de soustraire à la providence les choses corruptibles, parce qu’ils croyaient remarquer dans cette région des êtres la fortune aveugle et de choquantes imperfections."
+    },
+    {
+     "la": "Ad tertium dicendum quod homo non est institutor naturae, sed utitur in operibus artis et virtutis, ad suum usum, rebus naturalibus. Unde providentia humana non se extendit ad necessaria, quae ex natura proveniunt. Ad quae tamen se extendit providentia Dei, qui est auctor naturae. Et ex hac ratione videntur moti fuisse, qui cursum rerum naturalium subtraxerunt divinae providentiae, attribuentes ipsum necessitati materiae; ut Democritus, et alii naturales antiqui.",
+     "fr": "3° L’homme n’a pas établi la nature; seulement il se sert dans ses ouvrages des matières qu’elle lui fournit; il ne peut donc disposer, préordonner les choses qui arrivent nécessairement en vertu de ses lois. Il n’en est point ainsi de Dieu : comme il est l’auteur de la nature, il la gouverne souverainement dans les desseins de sa providence. — Cette troisième difficulté a, comme les deux précédentes, enfanté l’erreur; dans l’impuissance de la résoudre, quelques philosophes anciens, comme Démocrite, ont dérobé les choses naturelles à la providence divine pour les attribuer à la nécessité de la matière."
+    },
+    {
+     "la": "Ad quartum dicendum quod in hoc quod dicitur Deum hominem sibi reliquisse, non excluditur homo a divina providentia, sed ostenditur quod non praefigitur ei virtus operativa determinata ad unum, sicut rebus naturalibus; quae aguntur tantum, quasi ab altero directae in finem, non autem seipsa agunt, quasi se dirigentia in finem, ut creaturae rationales per liberum arbitrium, quo consiliantur et eligunt. Unde signanter dicit, *in manu consilii sui*. Sed quia ipse actus liberi arbitrii reducitur in Deum sicut in causam, necesse est ut ea quae ex libero arbitrio fiunt, divinae providentiae subdantur, providentia enim hominis continetur sub providentia Dei, sicut causa particularis sub causa universali. Hominum autem iustorum quodam excellentiori modo Deus habet providentiam quam impiorum, inquantum non permittit contra eos evenire aliquid, quod finaliter impediat salutem eorum, nam *diligentibus Deum omnia cooperantur in bonum*, ut dicitur Rom. VIII. Sed ex hoc ipso quod impios non retrahit a malo culpae, dicitur eos dimittere. Non tamen ita, quod totaliter ab eius providentia excludantur, alioquin in nihilum deciderent, nisi per eius providentiam conservarentur. Et ex hac ratione videtur motus fuisse Tullius, qui res humanas, de quibus consiliamur, divinae providentiae subtraxit.",
+     "fr": "4° La parole : « Dieu a laissé l’homme à lui-même, » ne signifie pas que Dieu l’a exclu des soins de sa providence, mais qu’il ne l’a pas soumis à une force produisant nécessairement tel ou tel effet; l’Ecriture veut seulement nous apprendre que, si les choses naturelles sont poussées vers leur fin par une cause étrangère, si elles n’ont pas en elles-mêmes le mobile de leurs actions, les créatures raisonnables agissent en vertu du libre arbitre, avec délibération, par choix. Il suffit de lire en entier la phrase du texte sacré pour s’en convaincre : « Dieu a laissé l’homme, dit la Sagesse, dans la main de son conseil. » Mais puisque le libre arbitre revient à Dieu comme à sa cause, tout ce qui procède de cette noble prérogative est soumis nécessairement à la providence; car l’acte de l’homme est sous l’acte de Dieu, comme la cause particulière sous la cause universelle. Toutefois Dieu veille spécialement sur le juste; il ne permet rien qui puisse empêcher finalement son salut; car, Rom., VIII, 28, « tout contribue au bien de ceux qui aiment Dieu. » Quant aux méchants, comme il ne les retire pas du péché, l’Ecriture sainte dit qu’il les abandonne à eux-mêmes; mais il n’écarte pas entièrement d’eux son action providentielle; car, autrement, ils retomberoient dans le néant. — La difficulté que nous venons de résoudre faisoit une si grande impression sur l’esprit de Cicéron, qu’il enlevoit au gouvernement de la providence les choses qui dépendent de la libre détermination."
+    },
+    {
+     "la": "Ad quintum dicendum quod, quia creatura rationalis habet per liberum arbitrium dominium sui actus, ut dictum est, speciali quodam modo subditur divinae providentiae; ut scilicet ei imputetur aliquid ad culpam vel ad meritum, et reddatur ei aliquid ut poena vel praemium. Et quantum ad hoc curam Dei apostolus a bobus removet. Non tamen ita quod individua irrationalium creaturarum ad Dei providentiam non pertineant, ut Rabbi Moyses existimavit.",
+     "fr": "5° Comme le libre arbitre rend les êtres raisonnables maîtres de leurs actions, Dieu les gouverne par une disposition spéciale de sa providence; il impute leurs actes à mérite ou à démérite, et leur décerne des récompenses ou des châtiments. Cette sorte de justice ne peut s’exercer envers les créatures privées de raison, et voilà pourquoi saint Paul écrit que Dieu « n’a pas souci des bœufs; » mais qui dira que le grand Apôtre les met, comme le rabbin Moïse, hors des voies de la providence?"
+    }
+   ],
+   "pages": {
+    "fr": [
+     451,
+     458
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 22 a. 3",
+   "titre": {
+    "la": "Utrum Deus immediate omnibus provideat",
+    "fr": "La providence de Dieu s’exerce-t-elle immédiatement sur tout?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod Deus non immediate omnibus provideat. Quidquid enim est dignitatis, Deo est attribuendum. Sed ad dignitatem alicuius regis pertinet, quod habeat ministros, quibus mediantibus subditis provideat. Ergo multo magis Deus non immediate omnibus providet.",
+     "fr": "Il paroît que la providence de Dieu ne s’exerce pas immédiatement sur tout. 1° Il faut accorder à Dieu tout ce que la dignité réclame. Or il est de la dignité d’un roi de gouverner ses sujets par des ministres. Donc Dieu ne gouverne pas immédiatement tous les êtres."
+    },
+    {
+     "la": "Praeterea, ad providentiam pertinet res in finem ordinare. Finis autem cuiuslibet rei est eius perfectio et bonum. Ad quamlibet autem causam pertinet effectum suum perducere ad bonum. Quaelibet igitur causa agens est causa effectus providentiae. Si igitur Deus omnibus immediate providet, subtrahuntur omnes causae secundae.",
+     "fr": "2° L’objet de la providence, c’est d’ordonner les choses à leur fin. Or qu’est-ce que la fin d’une chose, sinon son bien et sa perfection? Mais, d’un autre côté, toute cause doit produire le bien, et partant accomplir une loi de la providence. Donc, si la providence s’exerce immédiatement sur tout, les causes secondes n’ont plus de raison d’être et s’évanouissent sans retour."
+    },
+    {
+     "la": "Praeterea, Augustinus dicit, in Enchirid., quod *melius est quaedam nescire quam scire, ut vilia*, et idem dicit philosophus, in XII Metaphys. Sed omne quod est melius, Deo est attribuendum. Ergo Deus non habet immediate providentiam quorundam vilium et malorum.",
+     "fr": "3° L’évêque d’Hippone écrit, Enchir., XVII : « Il vaut mieux ne pas savoir les choses basses et viles que de les savoir, » et le Philosophe dit aussi la même chose. Or nous devons attribuer à Dieu tout ce qu’il y a de mieux : donc la providence de Dieu ne s’exerce pas immédiatement sur les choses viles et de peu d’importance."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Iob XXXIV, *quem constituit alium super terram? Aut quem posuit super orbem quem fabricatus est?* Super quo dicit Gregorius, *mundum per seipsum regit, quem per seipsum condidit*.",
+    "fr": "Mais nous lisons dans Job, XXXIV, 13 : « Quel autre que lui Dieu a-t-il chargé de veiller sur la terre? Qui a-t-il établi pour gouverner le monde qu’il a créé? » Sur quoi saint Grégoire dit, Moral. XXIV, 11 : « Celui-là gouverne le monde par lui-même, qui l’a créé par lui-même. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod ad providentiam duo pertinent, scilicet ratio ordinis rerum provisarum in finem; et executio huius ordinis, quae gubernatio dicitur. Quantum igitur ad primum horum, Deus immediate omnibus providet. Quia in suo intellectu habet rationem omnium, etiam minimorum, et quascumque causas aliquibus effectibus praefecit, dedit eis virtutem ad illos effectus producendos. Unde oportet quod ordinem illorum effectuum in sua ratione praehabuerit. Quantum autem ad secundum, sunt aliqua media divinae providentiae. Quia inferiora gubernat per superiora; non propter defectum suae virtutis, sed propter abundantiam suae bonitatis, ut dignitatem causalitatis etiam creaturis communicet. Et secundum hoc excluditur opinio Platonis, quam narrat Gregorius Nyssenus, triplicem providentiam ponentis. Quarum prima est summi Dei, qui primo et principaliter providet rebus spiritualibus; et consequenter toti mundo, quantum ad genera, species et causas universales. Secunda vero providentia est, qua providetur singularibus generabilium et corruptibilium, et hanc attribuit diis qui circumeunt caelos, idest substantiis separatis, quae movent corpora caelestia circulariter. Tertia vero providentia est rerum humanarum, quam attribuebat Daemonibus, quos Platonici ponebant medios inter nos et deos, ut narrat Augustinus IX de Civ. Dei.",
+    "fr": "Il faut dire ceci : Il y a deux choses à considérer dans la providence : la connoissance de l’ordre qui met les choses en rapport avec leur fin; puis l’exécution de cet ordre, que l’on peut appeler le gouvernement universel. Sous le premier rapport, Dieu exerce immédiatement sa providence sur le monde entier : car il connoît dans le fond de leur nature toutes les choses, jusqu’aux plus infimes; puis il donne à toutes les causes la vertu de produire leurs effets, si bien qu’il a dans son intelligence l’idée de l’ordre qui les enchaîne. Sous le dernier rapport, au contraire, Dieu exerce sa providence médiatement; il gouverne les êtres inférieurs à l’aide des êtres supérieurs, non par défaut de puissance, mais par excès de bonté, pour donner aux créatures la dignité de cause.\n\nAinsi disparoît le système de Platon. Ce philosophe admettoit, comme nous l’apprend saint Grégoire de Nysse, trois providences; il disoit à peu près ceci : Le Dieu suprême gouverne principalement les choses spirituelles, les genres, les espèces et les causes universelles qui existent dans le monde; ensuite les dieux qui habitent l’espace, les substances immatérielles qui meuvent les corps célestes, dirigent les êtres corruptibles; enfin les génies, qui tiennent le milieu entre ces dieux et nous, président aux choses humaines."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod habere ministros executores suae providentiae, pertinet ad dignitatem regis, sed quod non habeat rationem eorum quae per eos agenda sunt, est ex defectu ipsius. Omnis enim scientia operativa tanto perfectior est, quanto magis particularia considerat, in quibus est actus.",
+     "fr": "Je réponds aux arguments : 1° Que le souverain ait des ministres pour exécuter ses ordres, cela convient à sa dignité; mais qu’il ignore les objets de leur administration, c’est un défaut : car la science pratique est d’autant plus parfaite, qu’elle approfondit mieux les détails de son objet."
+    },
+    {
+     "la": "Ad secundum dicendum quod per hoc quod Deus habet immediate providentiam de rebus omnibus, non excluduntur causae secundae, quae sunt executrices huius ordinis, ut ex supra dictis patet.",
+     "fr": "2° La providence immédiate n’exclut point les causes secondes; au contraire, elle les a chargées, comme nous l’avons vu précédemment, d’exécuter l’ordre qu’elle a établi."
+    },
+    {
+     "la": "Ad tertium dicendum quod nobis melius est non cognoscere mala et vilia, inquantum per ea impedimur a consideratione meliorum, quia non possumus simul multa intelligere, et inquantum cogitatio malorum pervertit interdum voluntatem in malum. Sed hoc non habet locum in Deo, qui simul omnia uno intuitu videt, et cuius voluntas ad malum flecti non potest.",
+     "fr": "3° Il vaut mieux pour nous ignorer que de connoître les choses viles et mauvaises : car elles peuvent détourner notre esprit de la considération des vérités utiles, parce que nous ne pouvons nous occuper de plusieurs objets en même temps, et puis la pensée du mal pervertit quelquefois la volonté. Mais ces deux inconvénients n’existent pas pour Dieu, qui connoît tout par un seul regard de son intelligence et dont la volonté ne peut se détourner du bien."
+    }
+   ],
+   "pages": {
+    "fr": [
+     458,
+     460
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 22 a. 4",
+   "titre": {
+    "la": "Utrum providentia rebus provisis necessitatem imponat",
+    "fr": "La providence rend-elle nécessaires les choses qu’elle préordonne?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod divina providentia necessitatem rebus provisis imponat. Omnis enim effectus qui habet aliquam causam per se, quae iam est vel fuit, ad quam de necessitate sequitur, provenit ex necessitate, ut philosophus probat in VI Metaphys. Sed providentia Dei, cum sit aeterna, praeexistit; et ad eam sequitur effectus de necessitate; non enim potest divina providentia frustrari. Ergo providentia divina necessitatem rebus provisis imponit.",
+     "fr": "Il paroît que la providence rend nécessaires les choses qu’elle préordonne. 1° L’effet qui a une cause préexistante et qui en dérive toujours est nécessaire, comme le prouve le Philosophe. Or, d’une part, la providence est une cause préexistante, puisqu’elle est éternelle; d’une autre part, elle produit toujours son effet, puisqu’elle ne peut être trompée dans ses desseins. Donc la providence rend nécessaires les choses qu’elle préordonne."
+    },
+    {
+     "la": "Praeterea, unusquisque provisor stabilit opus suum quantum potest, ne deficiat. Sed Deus est summe potens. Ergo necessitatis firmitatem rebus a se provisis tribuit.",
+     "fr": "2° L’ordonnateur fait tous ses efforts pour affermir son ouvrage, de peur qu’il ne cesse d’exister. Or Dieu est tout-puissant : donc il affermit ses ouvrages à tel point qu’ils ne peuvent pas ne pas être, qu’ils sont nécessaires."
+    },
+    {
+     "la": "Praeterea, Boetius dicit, IV de Consol., quod fatum, *ab immobilis providentiae proficiscens exordiis, actus fortunasque hominum indissolubili causarum connexione constringit*. Videtur ergo quod providentia necessitatem rebus provisis imponat.",
+     "fr": "3° Boëce dit, De Consol., IV, 6 : « La fatalité, dérivant des ordres immuables de la providence enchaîne dans une indissoluble connexion de causes les actes et les destinées des hommes. » Donc la providence courbe tout sous le poids de la nécessité."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Dionysius, IV cap. de Div. Nom., quod *corrumpere naturam non est providentiae*. Hoc autem habet quarundam rerum natura, quod sint contingentia. Non igitur divina providentia necessitatem rebus imponit, contingentiam excludens.",
+    "fr": "Mais l’Aréopagite dit, De div. Nom., IV : « La corruption dans la nature n’est pas l’œuvre de la providence; » elle prend sa source dans la contingence de certaines choses. Donc la providence n’entraîne pas la nécessité de toutes les choses qu’elle gouverne."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod providentia divina quibusdam rebus necessitatem imponit, non autem omnibus, ut quidam crediderunt. Ad providentiam enim pertinet ordinare res in finem. Post bonitatem autem divinam, quae est finis a rebus separatus, principale bonum in ipsis rebus existens, est perfectio universi, quae quidem non esset, si non omnes gradus essendi invenirentur in rebus. Unde ad divinam providentiam pertinet omnes gradus entium producere. Et ideo quibusdam effectibus praeparavit causas necessarias, ut necessario evenirent; quibusdam vero causas contingentes, ut evenirent contingenter, secundum conditionem proximarum causarum.",
+    "fr": "Il faut dire ceci : La providence rend nécessaires certaines choses, mais non pas toutes, comme quelques-uns l’ont cru. La providence a pour objet, nous le savons, de coordonner les êtres à leur fin. Qu’est-ce donc que la fin des êtres? Après la bonté divine qui n’est pas dans les choses, leur principale fin, leur plus grand bien, c’est la perfection de l’univers. Or cette perfection demande que le monde renferme tous les degrés de l’être; il appartient donc à la providence de les produire tous. Aussi le suprême Ordonnateur a-t-il établi des causes nécessaires qui sortissent leurs effets nécessairement, et des causes contingentes qui les sortissent contingemment."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod effectus divinae providentiae non solum est aliquid evenire quocumque modo; sed aliquid evenire vel contingenter vel necessario. Et ideo evenit infallibiliter et necessario, quod divina providentia disponit evenire infallibiliter et necessario, et evenit contingenter, quod divinae providentiae ratio habet ut contingenter eveniat.",
+     "fr": "Je réponds aux arguments : 1° Non-seulement la providence préordonne les événements, mais elle détermine la manière dont ils doivent se produire à la lumière du jour : quand Dieu a décrété qu’une chose arrivera nécessairement, elle arrive nécessairement; et quand il a voulu qu’elle se fît contingemment, elle se fait contingemment."
+    },
+    {
+     "la": "Ad secundum dicendum quod in hoc est immobilis et certus divinae providentiae ordo, quod ea quae ab ipso providentur, cuncta eveniunt eo modo quo ipse providet, sive necessario sive contingenter.",
+     "fr": "2° La stabilité, la permanence de l’ordre établi par la providence consiste en ce que tout arrive comme elle l’a décidé, d’une manière contingente ou nécessaire."
+    },
+    {
+     "la": "Ad tertium dicendum quod indissolubilitas illa et immutabilitas quam Boetius tangit, pertinet ad certitudinem providentiae, quae non deficit a suo effectu, neque a modo eveniendi quem providit, non autem pertinet ad necessitatem effectuum. Et considerandum est quod necessarium et contingens proprie consequuntur ens, inquantum huiusmodi. Unde modus contingentiae et necessitatis cadit sub provisione Dei, qui est universalis provisor totius entis, non autem sub provisione aliquorum particularium provisorum.",
+     "fr": "3° L’enchaînement indissoluble et l’immutabilité dont parle Boëce expriment la certitude et l’infaillibilité de la providence, qui voit arriver tout ce qu’elle veut et comme elle veut; mais ces deux paroles ne proclament pas la nécessité de ses effets. La contingence et la nécessité sont des qualités inhérentes aux êtres; elles tombent donc sous la disposition souveraine, puisque Dieu est l’Ordonnateur de tout l’être des choses."
+    }
+   ],
+   "pages": {
+    "fr": [
+     461,
+     463
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome premier (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique01thom",
+   "controle": "https://archive.org/details/sommetheologique0001thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   447,
+   463
+  ]
+ },
+ "revision": 2
+}

@@ -6,6 +6,12 @@
  * le texte d'un jour avec un titre de niveau 2 par heure, pour le composant Office (une heure à la fois).
  */
 
+import { get } from 'svelte/store';
+import { dansLAnnee, type Jour } from '../calendrier.ts';
+import { memoiresDeFrance, officeAVenir } from '../propre-de-france.ts';
+import { chargerMemoires, officeDeFrance, poserMemoires, type MemoireDeFrance, type OfficeDeFrance } from './breviaire-france.ts';
+import { officeDuSiegeVacant, siegeVacant } from '../siege-vacant.ts';
+
 export interface CommunsBreviaire {
 	titre: string;
 	source: { depot: string; commit: string; version: string; langue: string; note: string };
@@ -28,6 +34,10 @@ export interface JourBreviaire {
 	office: string;
 	/** « ## Matines · Ad Matutinum », puis chaque heure. */
 	corps: string;
+	/** Mémoires du propre de France ajoutées à ces heures, avec leur livre. */
+	deFrance?: MemoireDeFrance[];
+	/** Office entier du propre de France, ce jour ou dès les vêpres de ce soir, avec son livre. */
+	officeDeFrance?: OfficeDeFrance;
 }
 
 /** Années liturgiques calculées (année du premier dimanche de l'Avent). */
@@ -39,11 +49,16 @@ export function paragraphe(c: CommunsBreviaire, j: FichierJour, ref: number): st
 	return p;
 }
 
-export function jourDuBreviaire(c: CommunsBreviaire, j: FichierJour): JourBreviaire {
-	const corps = c.heures
-		.map((h, i) => `## ${h.nom} · ${h.latin}\n\n${(j.heures[i] ?? []).map((r) => paragraphe(c, j, r)).join('\n\n')}`)
-		.join('\n\n');
-	return { date: j.date, office: j.office, corps };
+const heuresDuJour = (c: CommunsBreviaire, j: FichierJour) => c.heures.map((_, i) => (j.heures[i] ?? []).map((r) => paragraphe(c, j, r)));
+/** Les huit heures d'un jour ; le Siège tenu pour vacant, sans le verset pour le pape (siege-vacant.ts). */
+export function jourDuBreviaire(
+	c: CommunsBreviaire,
+	j: FichierJour,
+	vacant = get(siegeVacant),
+	heures = heuresDuJour(c, j)
+): JourBreviaire {
+	const corps = c.heures.map((h, i) => `## ${h.nom} · ${h.latin}\n\n${heures[i].join('\n\n')}`).join('\n\n');
+	return { date: j.date, office: j.office, corps: vacant ? officeDuSiegeVacant(corps) : corps };
 }
 
 export interface LeconsDeMatines {
@@ -99,16 +114,40 @@ export function chargerCommuns(annee: number, fetchFn: typeof fetch = fetch): Pr
 	return communs.get(annee)!;
 }
 
-/** L'office d'un jour (AAAA-MM-JJ), ou null hors des années calculées. */
-export async function breviaireDuJour(date: string, fetchFn: typeof fetch = fetch): Promise<JourBreviaire | null> {
+const lendemain = (date: string) => new Date(Date.parse(date + 'T12:00:00Z') + 864e5).toISOString().slice(0, 10);
+/**
+ * Le fichier d'un jour : celui de la France quand elle fait un autre office (ou le commence ce soir) et qu'il est transcrit,
+ * sinon celui de l'universel, qui se tait le jour où la France fait un autre office.
+ */
+async function fichierDuJour(date: string, fetchFn: typeof fetch) {
 	if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return null;
+	const [jour, demain] = await Promise.all([dansLAnnee(date, fetchFn), dansLAnnee(lendemain(date), fetchFn)]);
 	for (const annee of ANNEES_CALCULEES) {
 		const c = await chargerCommuns(annee, fetchFn);
 		if (!c || date < c.jours.debut || date > c.jours.fin) continue;
-		const j = await lire<FichierJour>(`${dossier(annee)}/${date.slice(5)}.json`, fetchFn);
-		return j ? jourDuBreviaire(c, j) : null;
+		const france = await officeDeFrance<FichierJour>(annee, date, jour, demain, fetchFn);
+		if (!france && officeAVenir(jour)) return null;
+		const j = france?.fichier ?? (await lire<FichierJour>(`${dossier(annee)}/${date.slice(5)}.json`, fetchFn));
+		return j && { c, j, jour, demain, office: france?.office };
 	}
 	return null;
+}
+
+/** L'office de cette fête de France est-il transcrit pour ce jour ? (sans charger le Bréviaire) */
+export async function officeTranscrit(jour: Jour, fetchFn: typeof fetch = fetch): Promise<boolean> {
+	const annee = ANNEES_CALCULEES.find((a) => jour.date > `${a}-12-03` && jour.date < `${a + 1}-11-27`);
+	return !!annee && !!(await officeDeFrance(annee, jour.date, jour, undefined, fetchFn));
+}
+
+/** L'office d'un jour (AAAA-MM-JJ), ou null hors des années calculées et quand celui de la France manque encore. */
+export async function breviaireDuJour(date: string, fetchFn: typeof fetch = fetch): Promise<JourBreviaire | null> {
+	const f = await fichierDuJour(date, fetchFn);
+	if (!f) return null;
+	const { c, j, jour, demain, office } = f;
+	if (!memoiresDeFrance(jour).length && !memoiresDeFrance(demain).length)
+		return { ...jourDuBreviaire(c, j), ...(office && { officeDeFrance: office }) };
+	const { heures, memoires } = poserMemoires(heuresDuJour(c, j), jour, demain, await chargerMemoires(fetchFn));
+	return { ...jourDuBreviaire(c, j, undefined, heures), deFrance: memoires, ...(office && { officeDeFrance: office }) };
 }
 
 /**
@@ -126,14 +165,8 @@ export async function horsDuBreviaire(date: string, fetchFn: typeof fetch = fetc
 
 /** L'oraison du jour (AAAA-MM-JJ) prise à Laudes, ou null hors des années calculées. */
 export async function oraisonDuJour(date: string, fetchFn: typeof fetch = fetch): Promise<string | null> {
-	if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return null;
-	for (const annee of ANNEES_CALCULEES) {
-		const c = await chargerCommuns(annee, fetchFn);
-		if (!c || date < c.jours.debut || date > c.jours.fin) continue;
-		const j = await lire<FichierJour>(`${dossier(annee)}/${date.slice(5)}.json`, fetchFn);
-		return j ? oraisonDe(c, j) : null;
-	}
-	return null;
+	const f = await fichierDuJour(date, fetchFn);
+	return f && oraisonDe(f.c, f.j);
 }
 
 /** Précharge les jours qui suivent (le service worker les garde pour la lecture hors ligne). */

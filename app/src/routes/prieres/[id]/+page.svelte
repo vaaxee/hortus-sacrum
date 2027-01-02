@@ -4,6 +4,7 @@
 	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
 	import FicheTexte from '#lib/FicheTexte.svelte';
+	import SignalerFaute from '#lib/SignalerFaute.svelte';
 	import {
 		db,
 		dupliquer,
@@ -27,8 +28,11 @@
 	import { ANTIENNES } from '#lib/chant.ts';
 	import Partition from '#lib/Partition.svelte';
 	import { depliees, plierMorceaux, premiereLangue } from '#lib/langues.ts';
+	import NoteDesIntentions from '#lib/NoteDesIntentions.svelte';
+	import { selonLeSiege, siegeVacant, TEXTES_DES_INTENTIONS } from '#lib/siege-vacant.ts';
 	import { langueDuLatin, lierSignes, rendre, type Renvoi } from '#lib/markup.ts';
 	import { apparier, genreDe, paragraphes, type Bloc } from '#lib/regard.ts';
+	import { reperes } from '#lib/reperes.ts';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
 	import { etiquetteSource, pages } from '#lib/sources.ts';
 	import { envoiDe, envoyer, type Suite } from '#lib/envoyer.ts';
@@ -134,8 +138,9 @@
 	const titreVersion = (v: Version) => (JSON.parse(v.contenu) as Texte).titre;
 
 	/** Le latin en regard du français, paragraphe contre paragraphe ; null si l'appariement n'est pas sûr. */
-	const paires = $derived(texte.v ? apparier(texte.v.corps, texte.v.latin) : null);
-	const blocs = $derived<Bloc[]>(paires ?? (texte.v ? paragraphes(texte.v.corps).map((p) => ({ genre: genreDe(p), fr: p })) : []));
+	const corps = $derived(texte.v ? selonLeSiege(id, texte.v.corps, $siegeVacant) : '');
+	const paires = $derived(texte.v ? apparier(corps, texte.v.latin) : null);
+	const blocs = $derived<Bloc[]>(paires ?? (texte.v ? paragraphes(corps).map((p) => ({ genre: genreDe(p), fr: p })) : []));
 	const aDuLatin = $derived(!!texte.v?.latin.trim());
 	const montreLatin = $derived(aDuLatin && (premiere === 'la' || ouvert));
 	const montreFrancais = $derived(!aDuLatin || premiere === 'fr' || ouvert);
@@ -146,6 +151,13 @@
 		);
 		return aDuLatin ? rendus.map((html, k) => ({ k, html })) : plierMorceaux(rendus, id, premiere);
 	});
+	/** Prière en famille : qui parle, là où la voix change. */
+	const voix = $derived(
+		reperes(
+			id,
+			blocs.map((b) => b.fr)
+		)
+	);
 	const vers = $derived(blocs.some((b) => b.la && b.fr.includes('\n')));
 	const ORIGINE = {
 		livret: ['livret', 'Livret'],
@@ -253,6 +265,7 @@
 					{/if}
 					{#snippet bloc(k: number, html: string)}
 						{@const b = blocs[k]}
+						{#if voix.has(k)}<p class="voix pc">{voix.get(k)}</p>{/if}
 						{#if b.genre === 'rubrique'}
 							<p class="rubrique rub">{@html html}</p>
 						{:else if b.la}
@@ -276,6 +289,7 @@
 							{/if}
 						{/each}
 					{/if}
+					{#if TEXTES_DES_INTENTIONS.includes(id)}<NoteDesIntentions />{/if}
 				</article>
 
 				<aside class="marge" aria-label="Indulgence et source">
@@ -318,6 +332,7 @@
 					{#if estModifie(t)}<p class="petit">Le lien donne la prière d’origine, sans vos changements.</p>{/if}
 				</div>
 			{/if}
+			{#if t.origine !== 'personnel' && !estModifie(t) && !t.supprimeLe}<SignalerFaute {id} titre={t.titre} />{/if}
 			{#if voirHistorique}
 				<section class="historique">
 					<h3>Versions précédentes</h3>
@@ -337,6 +352,12 @@
 {/if}
 
 <style>
+	/* « Le lecteur », « Tous » : notre repère, au-dessus du texte du livre */
+	.voix {
+		margin: var(--hs-e4) 0 0;
+		color: var(--hs-encre-douce);
+		font-size: var(--hs-t1);
+	}
 	.indulgence-jour {
 		max-width: 34rem;
 		margin: var(--hs-e3) auto 0;

@@ -1,0 +1,240 @@
+{
+ "ref": "Iª q. 18",
+ "partie": "Ia",
+ "question": 18,
+ "titre": {
+  "la": "De vita Dei",
+  "fr": "De la vie de Dieu."
+ },
+ "prooemium": {
+  "la": "Quoniam autem intelligere viventium est, post considerationem de scientia et intellectu divino, considerandum est de vita ipsius. Et circa hoc quaeruntur quatuor. Primo, quorum sit vivere. Secundo, quid sit vita. Tertio, utrum vita Deo conveniat. Quarto, utrum omnia in Deo sint vita.",
+  "fr": "Comme connoître est le propre des êtres vivants, après avoir parlé de la science de Dieu, nous devons parler de sa vie.\n\nOn demande ici quatre choses : 1° Toutes les choses naturelles ont-elles la vie? 2° La vie est-elle une opération? 3° Dieu a-t-il la vie? 4° Tout est-il vie en Dieu."
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 18 a. 1",
+   "titre": {
+    "la": "Utrum omnium naturalium rerum sit vivere",
+    "fr": "Toutes les choses naturelles ont-elles la vie?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod omnium rerum naturalium sit vivere. Dicit enim philosophus, in VIII Physic., quod motus est ut vita quaedam natura existentibus omnibus. Sed omnes res naturales participant motum. Ergo omnes res naturales participant vitam.",
+     "fr": "Il paroît que toutes les choses naturelles ont la vie. 1° Aristote dit, Phys., VIII, 1 : « Le mouvement est une sorte de vie répandue dans toutes les choses naturelles. » Or toutes les choses naturelles ont le mouvement : donc elles ont la vie."
+    },
+    {
+     "la": "Praeterea, plantae dicuntur vivere, inquantum habent in seipsis principium motus augmenti et decrementi. Sed motus localis est perfectior et prior secundum naturam quam motus augmenti et decrementi, ut probatur in VIII Physic. Cum igitur omnia corpora naturalia habeant aliquod principium motus localis, videtur quod omnia corpora naturalia vivant.",
+     "fr": "2° On dit que les plantes ont la vie, parce qu’elles renferment le principe du mouvement qui leur donne l’accroissement et le décroissement. Or le mouvement local surpasse en perfection et précède dans la nature, comme le montre le Philosophe, le mouvement d’accroissement et de décroissement. Donc tous les corps naturels renferment le principe du mouvement local; donc ils ont la vie."
+    },
+    {
+     "la": "Praeterea, inter corpora naturalia imperfectiora sunt elementa. Sed eis attribuitur vita, dicuntur enim aquae vivae. Ergo multo magis alia corpora naturalia vitam habent.",
+     "fr": "3° Les éléments sont les plus imparfaits des corps naturels. Or on attribue la vie aux éléments, car on dit des eaux vives. Donc, à plus forte raison, les autres corps naturels ont la vie."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Dionysius, VI cap. de Div. Nom., quod *plantae secundum ultimam resonantiam vitae habent vivere*, ex quo potest accipi quod ultimum gradum vitae obtinent plantae. Sed corpora inanimata sunt infra plantas. Ergo eorum non est vivere.",
+    "fr": "Mais Denys le Philosophe dit, Div. Nom., VI : « Les plantes vivent, pour ainsi dire, de la dernière vibration de la vie; » c’est-à-dire, les plantes sont au dernier degré dans l’échelle des êtres vivants. Mais les corps inanimés sont au-dessous des plantes; donc ils n’ont pas la vie."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod ex his quae manifeste vivunt, accipere possumus quorum sit vivere, et quorum non sit vivere. Vivere autem manifeste animalibus convenit, dicitur enim in libro de vegetabilibus, quod *vita in animalibus manifesta est*. Unde secundum illud oportet distinguere viventia a non viventibus secundum quod animalia dicuntur vivere. Hoc autem est in quo primo manifestatur vita, et in quo ultimo remanet. Primo autem dicimus animal vivere, quando incipit ex se motum habere; et tandiu iudicatur animal vivere, quandiu talis motus in eo apparet; quando vero iam ex se non habet aliquem motum, sed movetur tantum ab alio tunc dicitur animal mortuum, per defectum vitae. Ex quo patet quod illa proprie sunt viventia, quae seipsa secundum aliquam speciem motus movent; sive accipiatur motus proprie, sicut motus dicitur actus imperfecti, idest existentis in potentia; sive motus accipiatur communiter, prout motus dicitur actus perfecti, prout intelligere et sentire dicitur moveri, ut dicitur in III de anima. Ut sic viventia dicantur quaecumque se agunt ad motum vel operationem aliquam, ea vero in quorum natura non est ut se agant ad aliquem motum vel operationem, viventia dici non possunt, nisi per aliquam similitudinem.",
+    "fr": "Il faut dire ceci : Nous devons chercher la nature de la vie, le critère qui la distingue dans les êtres qui vivent manifestement. Or les animaux vivent, selon le Philosophe, d’une manière visible et palpable; c’est donc là, c’est dans cette sphère de la création que nous trouverons le signe caractéristique de la vie, le trait distinctif qui trace la ligne de démarcation entre les êtres vivants et les êtres non vivants. Etudions donc la vie de l’animal; tâchons de la saisir à son commencement et à sa fin. On dit que l’animal commence ou cesse de vivre, quand il cesse ou commence de se mouvoir lui-même; et dès qu’il a perdu le principe du mouvement pour le recevoir d’une cause étrangère, on dit que la mort a pris dans lui la place de la vie. Les êtres vivants sont donc ceux qui ont le mouvement spontané, soit qu’on prenne cette dernière expression dans le sens propre, pour l’acte de l’être imparfait, c’est-à-dire potentiel; soit qu’on l’entende dans le sens large, pour l’acte de l’être parfait, comme sentir, connoître, penser. Ainsi l’on appelle proprement vivant l’être qui se meut de lui-même ou se porte spontanément à l’opération; mais l’être qui ne renferme pas le premier principe du mouvement ou de l’action, on ne peut l’appeler vivant que métaphoriquement, par analogie."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod verbum illud philosophi potest intelligi vel de motu primo, scilicet corporum caelestium; vel de motu communiter. Et utroque modo motus dicitur quasi vita corporum naturalium, per similitudinem; et non per proprietatem. Nam motus caeli est in universo corporalium naturarum, sicut motus cordis in animali, quo conservatur vita. Similiter etiam quicumque motus naturalis hoc modo se habet ad res naturales, ut quaedam similitudo vitalis operationis. Unde, si totum universum corporale esset unum animal, ita quod iste motus esset a movente intrinseco, ut quidam posuerunt, sequeretur quod motus esset vita omnium naturalium corporum.",
+     "fr": "Je réponds aux arguments : 1° Le mot du Philosophe peut s’entendre ou du premier mouvement, propre aux corps célestes; ou du mouvement commun, qui appartient à tous les corps. Pris dans ces deux sens, le mouvement s’appelle figurément la vie des corps naturels; car le mouvement céleste est répandu dans l’univers entier, de même que le mouvement du cœur porte la vie dans tous les organes de l’animal. Et, de fait, le mouvement ne semble-t-il pas exercer, dans la nature, pour ainsi dire des fonctions vitales? S’il trouvoit en lui-même son propre principe et que le monde entier fût un animal, comme quelques-uns l’ont pensé, ne devroit-on pas dire qu’il est la vie de tous les corps?"
+    },
+    {
+     "la": "Ad secundum dicendum quod corporibus gravibus et levibus non competit moveri, nisi secundum quod sunt extra dispositionem suae naturae, utpote cum sunt extra locum proprium, cum enim sunt in loco proprio et naturali, quiescunt. Sed plantae et aliae res viventes moventur motu vitali, secundum hoc quod sunt in sua dispositione naturali, non autem in accedendo ad eam vel in recedendo ab ea, imo secundum quod recedunt a tali motu, recedunt a naturali dispositione. Et praeterea, corpora gravia et levia moventur a motore extrinseco, vel generante, qui dat formam, vel removente prohibens, ut dicitur in VIII Physic., et ita non movent seipsa, sicut corpora viventia.",
+     "fr": "2° Les corps graves ne se meuvent que lorsqu’ils sont hors de leur position naturelle, pour regagner leur centre de gravité, car ils restent en repos dès qu’ils l’ont atteint; mais les plantes et les corps animés se meuvent dans leur centre naturel; bien plus, ils perdent de leur mouvement à mesure qu’ils s’en éloignent. Outre cela, les corps graves sont mus, comme on le voit dans Aristote, par un moteur étranger, soit par le principe qui leur a donné l’existence, soit par la cause qui les conserve. Ces corps n’ont donc pas, comme les corps vivants, le mouvement spontané."
+    },
+    {
+     "la": "Ad tertium dicendum quod aquae vivae dicuntur, quae habent continuum fluxum, aquae enim stantes, quae non continuantur ad principium continue fluens, dicuntur mortuae, ut aquae cisternarum et lacunarum. Et hoc dicitur per similitudinem, inquantum enim videntur se movere, habent similitudinem vitae. Sed tamen non est in eis vera ratio vitae, quia hunc motum non habent a seipsis, sed a causa generante eas; sicut accidit circa motum aliorum gravium et levium.",
+     "fr": "3° Les eaux courantes sont appelées vives, et l’on dit mortes celles qui ne coulent pas, comme les eaux des citernes et des étangs. On voit que ces expressions sont empruntées, par métaphore, aux êtres vivants; mais l’élément liquide n’a pas la vie; car il reçoit le mouvement, de même que les autres corps, d’une cause étrangère."
+    }
+   ],
+   "pages": {
+    "fr": [
+     364,
+     367
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 18 a. 2",
+   "titre": {
+    "la": "Utrum vita sit quaedam operatio",
+    "fr": "La vie est-elle une opération?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod vita sit quaedam operatio. Nihil enim dividitur nisi per ea quae sunt sui generis. Sed vivere dividitur per operationes quasdam, ut patet per philosophum in II libro de anima, qui distinguit vivere per quatuor, scilicet alimento uti, sentire, moveri secundum locum, et intelligere. Ergo vita est operatio quaedam.",
+     "fr": "Il paroît que la vie est une opération. 1° La chose divisée est du même genre que les choses dans lesquelles elle se divise. Or, d’après Aristote, la vie se divise en quatre opérations, savoir la nutrition, la sensation, la locomotion et la connoissance. Donc la vie est une opération."
+    },
+    {
+     "la": "Praeterea, vita activa dicitur alia esse a contemplativa. Sed contemplativi ab activis non diversificantur nisi secundum operationes quasdam. Ergo vita est quaedam operatio.",
+     "fr": "2° On distingue la vie active de la vie contemplative. Or ces deux sortes de vie ne se spécialisent que par certaines actions. Donc la vie est une opération."
+    },
+    {
+     "la": "Praeterea, cognoscere Deum est operatio quaedam. Haec autem est vita, ut patet per illud Ioan. XVII, *haec est autem vita aeterna, ut cognoscant te solum verum Deum*. Ergo vita est operatio.",
+     "fr": "3° Connoître Dieu est une action. Or cette action est la vie; car saint Jean dit XVII, 3 : « La vie éternelle est de vous connoître, vous seul vrai Dieu. » Donc la vie est une opération."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit philosophus, in II de anima, *vivere viventibus est esse*.",
+    "fr": "Mais le Philosophe dit, De Animâ, IV, 37 : « Vivre c’est être. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut ex dictis patet, intellectus noster, qui proprie est cognoscitivus quidditatis rei ut proprii obiecti, accipit a sensu, cuius propria obiecta sunt accidentia exteriora. Et inde est quod ex his quae exterius apparent de re, devenimus ad cognoscendam essentiam rei. Et quia sic nominamus aliquid sicut cognoscimus illud, ut ex supradictis patet, inde est quod plerumque a proprietatibus exterioribus imponuntur nomina ad significandas essentias rerum. Unde huiusmodi nomina quandoque accipiuntur proprie pro ipsis essentiis rerum, ad quas significandas principaliter sunt imposita, aliquando autem sumuntur pro proprietatibus a quibus imponuntur, et hoc minus proprie. Sicut patet quod hoc nomen corpus impositum est ad significandum quoddam genus substantiarum, ex eo quod in eis inveniuntur tres dimensiones, et ideo aliquando ponitur hoc nomen corpus ad significandas tres dimensiones, secundum quod corpus ponitur species quantitatis. Sic ergo dicendum est et de vita. Nam vitae nomen sumitur ex quodam exterius apparenti circa rem, quod est movere seipsum, non tamen est impositum hoc nomen ad hoc significandum, sed ad significandam substantiam cui convenit secundum suam naturam movere seipsam, vel agere se quocumque modo ad operationem. Et secundum hoc, vivere nihil aliud est quam esse in tali natura, et vita significat hoc ipsum, sed in abstracto; sicut hoc nomen cursus significat ipsum currere in abstracto. Unde vivum non est praedicatum accidentale, sed substantiale. Quandoque tamen vita sumitur minus proprie pro operationibus vitae, a quibus nomen vitae assumitur; sicut dicit philosophus, IX Ethic., quod *vivere principaliter est sentire vel intelligere*.",
+    "fr": "Il faut dire ceci : Notre intelligence, qui a les essences pour objet propre, reçoit ses connoissances des sens qui tombent directement sur les accidents extérieurs; de telle sorte que nous arrivons, par les apparences des choses, à la notion qui nous révèle leur essence fondamentale. Et comme nous nommons les êtres d’après la connoissance que nous en avons, nous empruntons le plus souvent à leurs propriétés extérieures les noms que nous donnons à leur essence. Aussi ces noms se prennent-ils, tantôt dans le sens propre, pour désigner les essences auxquelles nous les avons appliquées; tantôt dans un sens moins propre, pour signifier les propriétés qui nous les ont fournis : ainsi le mot corps a été créé pour représenter dans le langage les substances qui ont la longueur, la largeur et la profondeur; mais il dénonce quelquefois les trois dimensions, en faisant de son objet une espèce de la quantité.\n\nAppliquons ces principes à notre sujet. Le langage a emprunté le mot vie au signe apparent de la chose qu’il exprime, c’est-à-dire au mouvement spontané; mais il n’a pas voulu qu’il désignât cette manifestation sensible, cet acte extérieur; il lui a donné pour mission de signifier la substance qui a la faculté naturelle de se mouvoir elle-même, de se porter spontanément à l’opération. Qu’est-ce donc que vivre? C’est exister dans une nature qui possède en elle-même le principe du mouvement, et la vie n’est autre chose que cette existence considérée d’une manière abstraite, tout comme la course est l’action de courir séparée de son sujet. Vivant n’est donc pas un attribut accidentel, mais un attribut substantiel. Toutefois le mot vie se prend aussi, dans un sens moins propre, pour désigner les opérations extérieures de l’être dont il présente l’idée; c’est ainsi que le Philosophe dit, Eth., IX, 9 : « Vivre, c’est principalement sentir ou connoître. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod philosophus ibi accipit vivere pro operatione vitae. Vel dicendum est melius, quod sentire et intelligere, et huiusmodi, quandoque sumuntur pro quibusdam operationibus; quandoque autem pro ipso esse sic operantium. Dicitur enim IX Ethic., quod *esse est sentire vel intelligere*, idest habere naturam ad sentiendum vel intelligendum. Et hoc modo distinguit philosophus vivere per illa quatuor. Nam in istis inferioribus quatuor sunt genera viventium. Quorum quaedam habent naturam solum ad utendum alimento, et ad consequentia, quae sunt augmentum et generatio; quaedam ulterius ad sentiendum, ut patet in animalibus immobilibus, sicut sunt ostrea; quaedam vero, cum his, ulterius ad movendum se secundum locum, sicut animalia perfecta, ut quadrupedia et volatilia et huiusmodi; quaedam vero ulterius ad intelligendum, sicut homines.",
+     "fr": "Je réponds aux arguments : 1° Aristote prend le mot vie, dans le passage cité, pour opérations vitales. On pourroit dire également, et mieux, que les termes sentir, connoître et les autres semblables désignent tantôt les actes qu’ils impliquent, tantôt l’être des agents qui produisent ces actes; Aristote écrit lui-même les mots que nous venons de lire : « Vivre, c’est sentir ou connoître, » c’est avoir les facultés qui donnent la connoissance ou perçoivent les sensations. Voilà comment le même philosophe distingue, dans la vie, les quatre opérations signalées plus haut. Les êtres vivants qui habitent sur la terre se divisent, par les fonctions de leur nature, en quatre classes : les uns ont la nutrition et par suite l’accroissement et la faculté de se reproduire; les autres ont de plus la sensibilité, comme les animaux privés du mouvement local, tel que l’huître; plusieurs jouissent de la locomotion, comme les animaux parfaits, tels que les quadrupèdes, les volatiles; enfin quelques-uns possèdent la faculté de connoître, comme l’homme."
+    },
+    {
+     "la": "Ad secundum dicendum quod opera vitae dicuntur, quorum principia sunt in operantibus, ut seipsos inducant in tales operationes. Contingit autem aliquorum operum inesse hominibus non solum principia naturalia, ut sunt potentiae naturales; sed etiam quaedam superaddita, ut sunt habitus inclinantes ad quaedam operationum genera quasi per modum naturae, et facientes illas operationes esse delectabiles. Et ex hoc dicitur, quasi per quandam similitudinem, quod illa operatio quae est homini delectabilis, et ad quam inclinatur, et in qua conversatur, et ordinat vitam suam ad ipsam, dicitur vita hominis, unde quidam dicuntur agere vitam luxuriosam, quidam vitam honestam. Et per hunc modum vita contemplativa ab activa distinguitur. Et per hunc etiam modum cognoscere Deum dicitur vita aeterna.",
+     "fr": "2° On appelle vie la série des actes qui ont leurs principes dans les êtres qui les produisent. Ces principes, ce ne sont pas seulement les facultés natives, mais encore d’autres causes, comme l’habitude qui, semblable à une seconde nature, attache à certains actes, les fait aimer, les rend agréables. Et ces actes, qui appellent les désirs de l’homme, qui font sa délectation, qui semblent être le mobile de sa conduite, on les nomme vie, comme lorsque l’on dit : « Tel mène une vie honnête, tel autre une vie déréglée. » C’est d’après cela qu’on distingue la vie contemplative de la vie active; et cette expression : « Connoître Dieu c’est la vie éternelle, » n’a pas d’autre fondement."
+    },
+    {
+     "la": "Unde patet solutio ad tertium.",
+     "fr": "3° Les réflexions précédentes donnent la réponse au troisième argument."
+    }
+   ],
+   "pages": {
+    "fr": [
+     367,
+     370
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 18 a. 3",
+   "titre": {
+    "la": "Utrum Deo conveniat vita",
+    "fr": "Dieu a-t-il la vie?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod Deo non conveniat vita. Vivere enim dicuntur aliqua secundum quod movent seipsa, ut dictum est. Sed Deo non competit moveri. Ergo neque vivere.",
+     "fr": "Il paroît que Dieu n’a pas la vie. 1° La vie implique le mouvement spontané, comme nous l’avons vu. Or Dieu n’a aucune espèce de mouvement : donc il n’a pas la vie."
+    },
+    {
+     "la": "Praeterea, in omnibus quae vivunt, est accipere aliquod vivendi principium, unde dicitur in II de anima, quod *anima est viventis corporis causa et principium*. Sed Deus non habet aliquod principium. Ergo sibi non competit vivere.",
+     "fr": "2° Tous les êtres vivants ont un principe de vie; voilà pourquoi le Philosophe dit que « l’âme est la cause et le principe de la vie du corps. » Or Dieu n’a pas de principe : donc il n’a pas la vie."
+    },
+    {
+     "la": "Praeterea, principium vitae in rebus viventibus quae apud nos sunt, est anima vegetabilis, quae non est nisi in rebus corporalibus. Ergo rebus incorporalibus non competit vivere.",
+     "fr": "3° L’âme végétative est le principe de la vie dans tous les êtres vivants qui sont sur la terre. Or l’âme végétative n’est que dans les êtres corporels : donc les êtres spirituels ne peuvent avoir la vie; donc Dieu ne l’a pas."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur in Psalmo LXXXIII, *cor meum et caro mea exultaverunt in Deum vivum*.",
+    "fr": "Mais le Prophète royal dit, Ps. LXXXIII, 2 : « Mon cœur et ma chair ont tressailli en présence du Dieu vivant. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod vita maxime proprie in Deo est. Ad cuius evidentiam, considerandum est quod, cum vivere dicantur aliqua secundum quod operantur ex seipsis, et non quasi ab aliis mota; quanto perfectius competit hoc alicui, tanto perfectius in eo invenitur vita. In moventibus autem et motis tria per ordinem inveniuntur. Nam primo, finis movet agentem; agens vero principale est quod per suam formam agit; et hoc interdum agit per aliquod instrumentum, quod non agit ex virtute suae formae, sed ex virtute principalis agentis; cui instrumento competit sola executio actionis. Inveniuntur igitur quaedam, quae movent seipsa, non habito respectu ad formam vel finem, quae inest eis a natura, sed solum quantum ad executionem motus, sed forma per quam agunt, et finis propter quem agunt, determinantur eis a natura. Et huiusmodi sunt plantae, quae secundum formam inditam eis a natura, movent seipsas secundum augmentum et decrementum. Quaedam vero ulterius movent seipsa, non solum habito respectu ad executionem motus, sed etiam quantum ad formam quae est principium motus, quam per se acquirunt. Et huiusmodi sunt animalia, quorum motus principium est forma non a natura indita, sed per sensum accepta. Unde quanto perfectiorem sensum habent, tanto perfectius movent seipsa. Nam ea quae non habent nisi sensum tactus, movent solum seipsa motu dilatationis et constrictionis, ut ostrea, parum excedentia motum plantae. Quae vero habent virtutem sensitivam perfectam, non solum ad cognoscendum coniuncta et tangentia, sed etiam ad cognoscendum distantia, movent seipsa in remotum motu processivo. Sed quamvis huiusmodi animalia formam quae est principium motus, per sensum accipiant, non tamen per seipsa praestituunt sibi finem suae operationis, vel sui motus; sed est eis inditus a natura, cuius instinctu ad aliquid agendum moventur per formam sensu apprehensam. Unde supra talia animalia sunt illa quae movent seipsa, etiam habito respectu ad finem, quem sibi praestituunt. Quod quidem non fit nisi per rationem et intellectum, cuius est cognoscere proportionem finis et eius quod est ad finem, et unum ordinare in alterum. Unde perfectior modus vivendi est eorum quae habent intellectum, haec enim perfectius movent seipsa. Et huius est signum, quod in uno et eodem homine virtus intellectiva movet potentias sensitivas; et potentiae sensitivae per suum imperium movent organa, quae exequuntur motum. Sicut etiam in artibus, videmus quod ars ad quam pertinet usus navis, scilicet ars gubernatoria, praecipit ei quae inducit formam navis, et haec praecipit illi quae habet executionem tantum, in disponendo materiam. Sed quamvis intellectus noster ad aliqua se agat, tamen aliqua sunt ei praestituta a natura; sicut sunt prima principia, circa quae non potest aliter se habere, et ultimus finis, quem non potest non velle. Unde, licet quantum ad aliquid moveat se, tamen oportet quod quantum ad aliqua ab alio moveatur. Illud igitur cuius sua natura est ipsum eius intelligere, et cui id quod naturaliter habet, non determinatur ab alio, hoc est quod obtinet summum gradum vitae. Tale autem est Deus. Unde in Deo maxime est vita. Unde philosophus, in XII Metaphys., ostenso quod Deus sit intelligens, concludit quod habeat vitam perfectissimam et sempiternam, quia intellectus eius est perfectissimus, et semper in actu.",
+    "fr": "Il faut dire ceci : Dieu a la vie dans le degré le plus parfait. Un être est vivant, nous l’avons dit, selon qu’il agit lui-même, sans recevoir le mouvement d’une cause étrangère; et plus il possède éminemment cette spontanéité d’action, plus la vie est parfaite en lui. Or trois choses se succèdent, à l’égard du mouvement, dans l’action : d’abord la fin meut l’agent; puis l’agent opère par sa forme et communique son efficacité à l’instrument; puis enfin l’instrument, qui n’agit point par sa forme, mais par une force étrangère, accomplit le mouvement.\n\nCela posé, disons que certains êtres ne se meuvent pas eux-mêmes à l’égard de la forme et de la fin, car ces deux choses leur sont données par la nature, mais seulement dans l’exécution du mouvement : telles sont les plantes qui ne se meuvent elles-mêmes, selon leur forme naturelle, que dans l’exécution du mouvement de croissance et de décroissance.\n\nD’autres êtres se meuvent eux-mêmes, non-seulement dans l’exécution du mouvement, mais à l’égard de la forme qui est en eux le principe de l’action et qu’ils acquièrent par leur propre énergie : tels sont les animaux, dont le mouvement a son principe dans la forme qui leur est donnée non par la nature, mais par les sens. Aussi, plus le système sensitif a de développement dans les animaux, plus leur mouvement est parfait. Ceux qui n’ont que le sens du toucher sont bornés au mouvement d’extension et de rétraction, comme l’huître, qui n’est guère au-dessus de la plante; ceux qui, doués de tous les sens, peuvent connoître les objets éloignés comme les choses qui les touchent, ont le mouvement local.\n\nMais si ces animaux reçoivent par les sens la forme qui est en eux le principe du mouvement, ils ne se fixent point à eux-mêmes la fin de leur action; la nature leur marque impérieusement le but qu’ils doivent atteindre, et l’instinct les pousse à agir selon les impressions qu’ils reçoivent du dehors. Nous devons donc placer au-dessus de ces animaux ceux qui se meuvent eux-mêmes à l’égard de la fin qu’ils se proposent. Ce mouvement délibéré implique la raison; car elle peut seule connoître les rapports de la cause avec l’effet, seule proportionner les moyens à la fin; si bien que la vie la plus développée est où se trouve l’intelligence, pourquoi? parce que là est le mouvement le plus parfait. Voyez l’homme : dans lui l’esprit meut les facultés sensitives, et les facultés sensitives meuvent les organes qui exécutent le mouvement : ainsi l’art prescrit la forme du palais, par exemple, et l’architecte commande aux ouvriers qui exécutent la construction.\n\nToutefois, si notre intelligence trouve le plus souvent en elle-même le principe de ses actions, elle subit quelquefois l’impulsion de la nature : ainsi les premiers principes entraînent son assentiment, et notre fin dernière nécessite sa volonté : elle se meut elle-même sous certains rapports, mais elle est mue sous d’autres par un agent étranger. Si donc il existoit un être dont la nature fût sa connoissance et qui eût par soi tout ce qu’il a essentiellement, cet être posséderoit la vie au suprême degré. Or tel est Dieu; donc Dieu a la vie suréminemment. Aussi le Philosophe, après avoir montré que Dieu est intelligent, conclut qu’il a la vie parfaite et éternelle, parce que son intelligence est toujours en acte et qu’elle renferme toute perfection."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, sicut dicitur in IX Metaphys., duplex est actio, una, quae transit in exteriorem materiam, ut calefacere et secare; alia, quae manet in agente, ut intelligere, sentire et velle. Quarum haec est differentia, quia prima actio non est perfectio agentis quod movet, sed ipsius moti; secunda autem actio est perfectio agentis. Unde, quia motus est actus mobilis, secunda actio, inquantum est actus operantis, dicitur motus eius; ex hac similitudine, quod, sicut motus est actus mobilis, ita huiusmodi actio est actus agentis; licet motus sit actus imperfecti, scilicet existentis in potentia, huiusmodi autem actio est actus perfecti, idest existentis in actu, ut dicitur in III de anima. Hoc igitur modo quo intelligere est motus, id quod se intelligit, dicitur se movere. Et per hunc modum etiam Plato posuit quod Deus movet seipsum, non eo modo quo motus est actus imperfecti.",
+     "fr": "Je réponds aux arguments : 1° Il y a deux sortes d’actions, d’après la remarque d’Aristote : les actions transitives qui passent à une matière extérieure, comme chauffer et couper; les actions immanentes qui restent dans le sujet, comme connoître, sentir et vouloir. Ces deux sortes d’actions diffèrent en ceci, que les premières appartiennent à l’agent mu, les secondes à l’agent moteur. Puis donc que l’acte transitif est mouvement, on donne le même nom de mouvement à l’acte immanent, pourquoi? parce qu’il devroit y avoir, ce semble, mouvement comme il y a acte dans les deux cas. Vainement remarqueroit-on que le premier acte est d’un être imparfait et le second d’un être parfait : cette observation ne détruiroit point l’analogie que nous venons de signaler. Ainsi, d’après cette façon de parler, la connoissance est mouvement : pourquoi donc ne diroit-on pas aussi que se connoître c’est se mouvoir? Effectivement Platon se sert de cette expression; il dit que Dieu se meut, non pas sans doute comme l’être imparfait, c’est-à-dire en puissance, mais comme l’être parfait, c’est-à-dire en acte."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut Deus est ipsum suum esse et suum intelligere, ita est suum vivere. Et propter hoc, sic vivit, quod non habet vivendi principium.",
+     "fr": "2° Comme Dieu est son être et son intelligence à lui-même, il est aussi sa propre vie : il n’a donc pas de principe qui lui donne le mouvement et l’action."
+    },
+    {
+     "la": "Ad tertium dicendum quod vita in istis inferioribus recipitur in natura corruptibili, quae indiget et generatione ad conservationem speciei, et alimento ad conservationem individui. Et propter hoc, in istis inferioribus non invenitur vita sine anima vegetabili. Sed hoc non habet locum in rebus incorruptibilibus.",
+     "fr": "3° La vie, sur la terre, a pour sujet des natures corruptibles qui se conservent par la génération dans l’espèce, et par la nutrition dans l’individu. Voilà pourquoi l’on ne trouve jamais, dans les êtres inférieurs d’ici-bas, la vie sans l’âme végétative; mais il en est autrement dans les êtres incorruptibles."
+    }
+   ],
+   "pages": {
+    "fr": [
+     371,
+     374
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 18 a. 4",
+   "titre": {
+    "la": "Utrum omnia sint vita in Deo",
+    "fr": "Tout est-il vie en Dieu."
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod non omnia sint vita in Deo. Dicitur enim Act. XVII, *in ipso vivimus, movemur et sumus*. Sed non omnia in Deo sunt motus. Ergo non omnia in ipso sunt vita.",
+     "fr": "Il paroît que tout n’est pas vie en Dieu. 1° Il est écrit, Act., XVII, 28 : « En lui nous vivons, nous nous mouvons et nous sommes, » d’où il suit que les choses vivent en Dieu comme elles s’y meuvent. Or toutes les choses ne se meuvent pas en Dieu; donc elles n’y vivent pas toutes non plus."
+    },
+    {
+     "la": "Praeterea, omnia sunt in Deo sicut in primo exemplari. Sed exemplata debent conformari exemplari. Cum igitur non omnia vivant in seipsis, videtur quod non omnia in Deo sint vita.",
+     "fr": "2° Toutes les choses sont en Dieu comme dans leur prototype. Or l’empreinte doit ressembler au prototype, la copie à l’original. Puis donc que toutes les choses ne vivent pas en elles-mêmes, elles ne vivent pas non plus en Dieu."
+    },
+    {
+     "la": "Praeterea, sicut Augustinus dicit in libro de vera Relig., substantia vivens est melior qualibet substantia non vivente. Si igitur ea quae in seipsis non vivunt, in Deo sunt vita, videtur quod verius sint res in Deo quam in seipsis. Quod tamen videtur esse falsum, cum in seipsis sint in actu, in Deo vero in potentia.",
+     "fr": "3° Saint Augustin dit, De ver. Rel., XXIX : « Les substances qui ont la vie l’emportent en bonté sur celles qui ne l’ont pas. » Si donc les choses qui ne vivent pas en elles-mêmes vivoient en Dieu, elles seroient plus véritablement en Dieu qu’elles ne sont en elles-mêmes. Or cette conséquence est fausse; car les choses sont en acte dans elles-mêmes, tandis qu’elles sont seulement en puissance dans Dieu. Donc, etc."
+    },
+    {
+     "la": "Praeterea, sicut sciuntur a Deo bona, et ea quae fiunt secundum aliquod tempus; ita mala, et ea quae Deus potest facere, sed nunquam fiunt. Si ergo omnia sunt vita in Deo, inquantum sunt scita ab ipso, videtur quod etiam mala, et quae nunquam fiunt, sunt vita in Deo, inquantum sunt scita ab eo. Quod videtur inconveniens.",
+     "fr": "4° Dieu connoît non-seulement le bien et les choses qu’il fait, mais encore le mal et les choses qu’il ne fait pas. Si donc les choses vivoient en Dieu par cela seul qu’il les connoît, il s’ensuivroit que le mal et les choses qu’il ne fait pas vivent en lui. Or cela ne peut être : donc, etc."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Ioan. I, *quod factum est, in ipso vita erat*. Sed omnia praeter Deum facta sunt. Ergo omnia in Deo sunt vita.",
+    "fr": "Mais on lit dans saint Jean, 1, 3 et 4 : « Ce qui a été fait étoit vie en lui. » Or toutes les choses, à l’exception de Dieu, ont été faites : donc elles vivent toutes en Dieu."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut dictum est, vivere Dei est eius intelligere. In Deo autem est idem intellectus et quod intelligitur, et ipsum intelligere eius. Unde quidquid est in Deo ut intellectum, est ipsum vivere vel vita eius. Unde, cum omnia quae facta sunt a Deo, sint in ipso ut intellecta, sequitur quod omnia in ipso sunt ipsa vita divina.",
+    "fr": "Il faut dire ceci : La vie de Dieu, comme nous l’avons vu, c’est sa connoissance. Or la connoissance, le connu et l’acte même de connoître sont en Dieu la même chose; donc tout ce qui est en Dieu comme connoissance est sa vie : et puisque tout ce qu’il a fait se trouve en lui de cette manière, il suit que tout vit en lui de sa vie divine."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod creaturae in Deo esse dicuntur dupliciter. Uno modo, inquantum continentur et conservantur virtute divina, sicut dicimus ea esse in nobis, quae sunt in nostra potestate. Et sic creaturae dicuntur esse in Deo, etiam prout sunt in propriis naturis. Et hoc modo intelligendum est verbum apostoli dicentis, *in ipso vivimus, movemur et sumus*, quia et nostrum vivere, et nostrum esse, et nostrum moveri causantur a Deo. Alio modo dicuntur res esse in Deo sicut in cognoscente. Et sic sunt in Deo per proprias rationes, quae non sunt aliud in Deo ab essentia divina. Unde res, prout sic in Deo sunt, sunt essentia divina. Et quia essentia divina est vita, non autem motus, inde est quod res, hoc modo loquendi, in Deo non sunt motus, sed vita.",
+     "fr": "Je réponds aux arguments : 1° On dit dans deux sens que les choses sont en Dieu. D’abord elles sont en lui parce qu’elles sont contenues et conservées par sa vertu divine : ainsi nous disons que ce que nous avons en notre pouvoir est en nous. De cette manière les choses sont en Dieu tout en étant dans leur propre nature, et l’on ne doit point entendre autrement l’oracle de l’Apôtre : « En lui nous vivons, nous nous mouvons et nous sommes, » d’autant plus que Dieu est la cause première de notre vie, de nos mouvements et de notre être. Ensuite les choses sont en Dieu de même que le connu est dans le connoissant, par leurs idées propres; et comme ces idées ne diffèrent point, en Dieu, de l’essence infinie, elles sont ainsi cette essence elle-même. Or l’essence adorable est vie et non mouvement; donc les choses sont vie en Dieu."
+    },
+    {
+     "la": "Ad secundum dicendum quod exemplata oportet conformari exemplari secundum rationem formae, non autem secundum modum essendi. Nam alterius modi esse habet quandoque forma in exemplari et in exemplato, sicut forma domus in mente artificis habet esse immateriale et intelligibile, in domo autem quae est extra animam, habet esse materiale et sensibile. Unde et rationes rerum quae in seipsis non vivunt, in mente divina sunt vita, quia in mente divina habent esse divinum.",
+     "fr": "2° « La copie doit ressembler à l’original : » dans la forme, oui; dans le mode d’être, non; car les formes n’ont pas toujours le même être dans l’original et dans la copie : ainsi la forme de la maison est immatérielle et intelligible dans l’esprit de l’architecte; mais elle est matérielle et sensible hors de l’âme, dans l’édifice. Les idées des choses qui ne vivent pas en elles-mêmes sont vie dans l’intelligence suprême, parce qu’elles ont là un être divin."
+    },
+    {
+     "la": "Ad tertium dicendum quod, si de ratione rerum naturalium non esset materia, sed tantum forma, omnibus modis veriori modo essent res naturales in mente divina per suas ideas, quam in seipsis. Propter quod et Plato posuit quod homo separatus erat verus homo, homo autem materialis est homo per participationem. Sed quia de ratione rerum naturalium est materia, dicendum quod res naturales verius esse habent simpliciter in mente divina, quam in seipsis, quia in mente divina habent esse increatum, in seipsis autem esse creatum. Sed esse hoc, utpote homo vel equus, verius habent in propria natura quam in mente divina, quia ad veritatem hominis pertinet esse materiale, quod non habent in mente divina. Sicut domus nobilius esse habet in mente artificis, quam in materia, sed tamen verius dicitur domus quae est in materia, quam quae est in mente; quia haec est domus in actu, illa autem domus in potentia.",
+     "fr": "3° Si les choses naturelles ne renfermoient dans leur essence que la forme et non la matière, elles seroient plus véritablement en Dieu par l’idée qu’elles ne sont en elles-mêmes : aussi Platon dit-il que l’homme séparé du corps est l’homme vrai, tandis que l’homme avec le corps est l’homme représenté. Mais comme la matière appartient à l’essence des choses naturelles, leur être absolu est plus véritablement dans l’intelligence divine qu’en elles-mêmes, car elles ont un être incréé dans ce premier sujet et un être créé dans le second; mais leur être relatif, comme l’être particulier de l’homme ou du cheval, est plus véritablement dans leur nature que dans l’intelligence divine; car l’être matériel, qui n’est point en Dieu, appartient à la vérité des individus. Ainsi la maison a un être plus noble dans l’esprit que dans la matière; mais elle est plus véritablement dans la matière que dans l’esprit, parce que là elle est en acte, tandis qu’ici elle est en puissance."
+    },
+    {
+     "la": "Ad quartum dicendum quod, licet mala sint in Dei scientia, inquantum sub Dei scientia comprehenduntur, non tamen sunt in Deo sicut creata a Deo vel conservata ab ipso, neque sicut habentia rationem in Deo, cognoscuntur enim a Deo per rationes bonorum. Unde non potest dici quod mala sint vita in Deo. Ea vero quae secundum nullum tempus sunt, possunt dici esse vita in Deo, secundum quod vivere nominat intelligere tantum, inquantum intelliguntur a Deo, non autem secundum quod vivere importat principium operationis.",
+     "fr": "4° Le mal est dans l’intelligence de Dieu en ce sens qu’il est compris sous sa science; mais il n’y est pas comme créé de Dieu, comme conservé par lui, comme ayant sa raison en lui. Et puisque Dieu connoît les choses mauvaises par l’idée du bien, elles n’ont pas vie en lui; mais on peut dire que les choses qu’il fait vivent en lui, en prenant ce mot dans le sens de connoissance, et non pour principe d’opération."
+    }
+   ],
+   "pages": {
+    "fr": [
+     374,
+     377
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome premier (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique01thom",
+   "controle": "https://archive.org/details/sommetheologique0001thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   364,
+   377
+  ]
+ },
+ "revision": 2
+}

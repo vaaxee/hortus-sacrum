@@ -1,0 +1,18 @@
+{
+	"revision": 2,
+	"passage": "chapitre",
+	"titre": "Le Combat spirituel",
+	"auteur": "Laurent Scupoli, traduit par le P. Jean Brignon, S. J.",
+	"source": {
+		"ouvrage": "Le Combat spirituel, par le R. P. D. Laurent Scupoli, traduit par le P. J. Brignon",
+		"edition": "Montréal, Librairie Notre-Dame, 1912",
+		"url": "https://archive.org/details/cihm_81034",
+		"approbation": "Imprimatur : Tournai, 18 avril 1912 (V. Cantineau, chanoine, censeur des livres).",
+		"relecture": "Recopié page par page sur l’image, contrôlé mot à mot contre trois lectures automatiques ; deux éditions anciennes de la même traduction (1774 et 1818) ont servi pour les lettres effacées. La préface de l’éditeur n’est pas reprise. Les notes de bas de page, qui sont des renvois, sont mises entre parenthèses dans le texte. Les fautes évidentes de l’imprimé sont corrigées."
+	},
+	"parties": [
+		{ "code": "avant", "titre": "En tête du livre" },
+		{ "code": "I", "titre": "Le Combat spirituel" },
+		{ "code": "II", "titre": "De la paix de l’âme" }
+	]
+}

@@ -56,7 +56,7 @@ describe('couronnes', () => {
 			});
 		}
 		const c = couronnes({ pratiques: [], faits: [], liste: [mois], coches: jours, aujourdhui: '2027-07-01' });
-		expect(c.map((x) => x.titre).sort()).toEqual(['Compagnon du désert', 'Fleur du mois de Marie']);
+		expect(c.map((x) => x.titre).sort()).toEqual(['Fleur du mois de Marie', 'Quarantaine au désert']);
 	});
 	it('un Évangile lu en entier', () => {
 		const coches = Array.from({ length: 16 }, (_, i) => ({
@@ -81,6 +81,8 @@ describe('quêtes en cours', () => {
 	} as unknown as Pratique;
 	const jours = (de: number, a: number) => Array.from({ length: a - de + 1 }, (_, i) => fait(`2026-12-${de + i}`, 'n'));
 	const coche = (elementId: string, date: string) => ({ elementId, date, rang: 0, horodatage: '' }) as Coche;
+	/** Les quêtes elles-mêmes ; les médailles de chaque dévotion ont leur essai (medailles.test.ts). */
+	const quetes = (h: Parameters<typeof quetesEnCours>[0]) => quetesEnCours(h).filter((q) => !q.id.startsWith('medaille:'));
 	const vide = { pratiques: [], faits: [], liste: [], coches: [], aujourdhui: '2026-12-20' };
 
 	it('une série sans faute, que le jour même soit déjà fait ou non', () => {
@@ -99,7 +101,7 @@ describe('quêtes en cours', () => {
 			[jours(17, 20), '2026-12-20'],
 			[jours(16, 24), '2026-12-24']
 		] as [Fait[], string][])
-			expect(quetesEnCours({ ...vide, pratiques: [neuvaine], faits, aujourdhui })).toEqual([]);
+			expect(quetes({ ...vide, pratiques: [neuvaine], faits, aujourdhui })).toEqual([]);
 	});
 	it('le mois commencé, une seule fois même s’il est suivi par deux lignes ; un jour manqué l’efface', () => {
 		const ligne = (id: string) => ({ id, titre: 'Dévotion du mois', jours: Array(7).fill(true) }) as ElementListe;
@@ -108,8 +110,8 @@ describe('quêtes en cours', () => {
 			coche('b', d)
 		]);
 		const p = { ...vide, liste: [ligne('a'), ligne('b')] };
-		expect(quetesEnCours({ ...p, coches: c })).toMatchObject([{ genre: 'mois', titre: 'Servant de l’Immaculée', fait: 19, total: 31 }]);
-		expect(quetesEnCours({ ...p, coches: c.filter((x) => x.date !== '2026-12-07') })).toEqual([]);
+		expect(quetes({ ...p, coches: c })).toMatchObject([{ genre: 'mois', titre: 'Servant de l’Immaculée', fait: 19, total: 31 }]);
+		expect(quetes({ ...p, coches: c.filter((x) => x.date !== '2026-12-07') })).toEqual([]);
 	});
 	it('un Évangile entamé, compté en chapitres distincts ; la plus avancée d’abord', () => {
 		const coches = [1, 2, 2, 3].map((n, i) => coche(`lecture:Mc ${n}`, `2026-12-0${i + 1}`));

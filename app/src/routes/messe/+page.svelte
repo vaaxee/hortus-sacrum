@@ -1,4 +1,5 @@
 <script lang="ts">
+	import PasEncoreLa from '#lib/PasEncoreLa.svelte';
 	import BoutonLangue from '#lib/BoutonLangue.svelte';
 	import { introitVersCorps, jourDu, rangLisible, type Jour } from '#lib/calendrier.ts';
 	import Icone from '#lib/design/Icone.svelte';
@@ -29,31 +30,39 @@
 	let jour = $state.raw<Jour | undefined>();
 	let lectures = $state.raw<Lecture[]>([]);
 	let charge = $state(false);
-	const lire = async (refs: string[]) =>
+	/** Un livre de la Bible n'est pas encore sur l'appareil : l'épître ou l'évangile manque. */
+	let manque = $state(false);
+	let essai = $state(0);
+	const lire = async (refs: string[], absent: () => void) =>
 		(
 			await Promise.all(
 				refs.map(async (x) => {
 					const r = lireRef(x);
 					const p = r && (await passage(r));
+					if (p === null) absent();
 					return p ? [{ ...p, lieu: enClair(r) }] : [];
 				})
 			)
 		).flat();
 	$effect(() => {
+		void essai;
 		const d = dimanche;
 		charge = false;
+		let absents = 0;
+		const absent = () => void absents++;
 		Promise.all([jourDu(d), chargerLectures()])
 			.then(async ([j, donnees]) => {
 				const l = j && donnees ? lecturesDe(donnees, j) : undefined;
 				const lues = l
 					? [
-							{ cle: 'messe-epitre', nom: 'Épître', passages: await lire(l.epitre) },
-							{ cle: 'messe-evangile', nom: 'Évangile', passages: await lire(l.evangile) }
+							{ cle: 'messe-epitre', nom: 'Épître', passages: await lire(l.epitre, absent) },
+							{ cle: 'messe-evangile', nom: 'Évangile', passages: await lire(l.evangile, absent) }
 						]
 					: [];
 				if (d !== dimanche) return;
 				jour = j;
 				lectures = lues.filter((x) => x.passages.length);
+				manque = absents > 0;
 			})
 			.catch((e) => console.error(e))
 			.finally(() => (charge = true));
@@ -113,11 +122,13 @@
 					</div>
 				</section>
 			{/each}
-			{#if charge && !lectures.length}<p class="petit centre">L’épître et l’évangile ne sont pas encore sur cet appareil.</p>{/if}
+			{#if manque}<PasEncoreLa quoi="Une des lectures de cette messe" reessayer={() => essai++} />
+			{:else if charge && !lectures.length}<p class="petit centre">L’épître et l’évangile ne sont pas encore sur cet appareil.</p>{/if}
 			<div class="cul"><Ornement nom="pampre" /></div>
 			<p class="source petit">
-				Introït et choix des lectures : Missel romain d’avant 1955, d’après Divinum Officium.{#if source}&#32;Texte suivi de la Bible : {source
-						.fr.ouvrage}, {source.fr.edition} ; latin : {source.la.ouvrage}. Au missel, les premiers mots diffèrent parfois.{/if}
+				Introït et choix des lectures : Missel romain d’avant 1955, d’après Divinum Officium.
+				{#if source}Texte suivi de la Bible : {source.fr.ouvrage}, {source.fr.edition} ; latin : {source.la.ouvrage}. Au missel, les
+					premiers ou les derniers mots diffèrent parfois.{/if}
 			</p>
 			<label class="case rappel"
 				><input type="checkbox" checked={rappel} onchange={(e) => regler(e.currentTarget.checked)} />

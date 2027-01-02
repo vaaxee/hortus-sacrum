@@ -8,6 +8,7 @@ Demande de l'utilisateur : « ce serait bien d'avoir plus d'illustrations, sur l
   illustrations bichromiques, genre en noir et blanc ou en rouge et blanc, parce qu'on voit rien. Le but, c'est de mettre de la
   couleur ». Donc **des œuvres en couleur seulement**. Retirées : les 68 gravures, et 15 peintures ou enluminures presque sans couleur
   ou trop sombres en petit. Ajoutées : 182. Total : 231 (124 tableaux, 107 enluminures).
+  **Seule exception** (1er janvier 2027) : cinq gravures de Doré, cinq jours par an ; voir « Gustave Doré ».
 - **Où** : cartes de communion ; écran d'accueil et Aujourd'hui ; pages de prière et méditation ; saint, mois et calendrier.
 - **Discrétion** : une image par page, en tête, jamais au milieu du texte. **Deux exceptions : les pages d'Aujourd'hui qui réunissent
   plusieurs prières** (décision du 26 déc., voir « Pages aérées ») **et les trois bréviaires** (décision de
@@ -189,6 +190,108 @@ sujet, avec un décalage par prière ; jamais celle d'Aujourd'hui, toujours en h
 
 Sans œuvre : les listes (Prières, Dévotions), les pages d'outil (réglages, import, édition, impression, historique, programme, fêtes) et
 la roue, dont la rosace est déjà l'image. Une fiche en cours de modification n'en a pas non plus.
+
+## Le tableau d'abord (1er janvier 2027)
+
+Demande de l'utilisateur : « des beaux tableaux, des trucs purs » ; il y avait trop de médiéval. 75 tableaux, de Raphaël à
+Bouguereau, montrés sur planche puis tous gardés. Ses choix :
+
+- **Le tableau d'abord** sur les grandes images (accueil, Aujourd'hui, prières, lectures), en direction latine et française. Le
+  médiéval reste d'abord dans les bréviaires ; les fonds d'or restent d'abord en grecque.
+- **Aucune image de plus par jour** : les tableaux prennent la place d'œuvres là où il y avait déjà une image.
+- **Peintres catholiques seulement** pour ce lot : Rembrandt et Carl Bloch écartés ; Le Greco aussi, car sa religion est discutée
+  (deux œuvres de lui, entrées avant, restent).
+
+`classique` marque ces tableaux et 33 plus anciens dans l'app (haute Renaissance, baroque, classique, romantique). `ORDRES`, dans
+`illustrations.ts`, donne le rang de chaque œuvre selon la direction ; `pourLeBreviaire()` l'ordre des bréviaires. En française, le
+tableau fait en France passe avant les autres tableaux.
+
+**Un sujet qui revient** (octave, temps, dévotion de la semaine, prières) et qui a moins de trois tableaux les alterne, un jour sur
+deux, avec ses autres œuvres : sinon le même tableau resterait huit jours. Le jour même de la fête, c'est toujours le tableau.
+
+**L'Ascension de Gustave Doré** (1879, Petit Palais), ajoutée le même jour sur la réponse de l'utilisateur. Doré était catholique :
+« Je suis catholique, j'ai été baptisé dans l'église catholique », à son ami le chanoine Harford ; obsèques à Sainte-Clotilde,
+Paris, le 25 janvier 1883 (BnF, *Les Essentiels*, « Gustave Doré, peintre religieux » et chronologie). Dans ce même propos, il
+met sa « véritable religion » dans la charité de saint Paul (1 Co 13), et se dit peu attaché aux rites (Jerrold, *Life of
+Gustave Doré*, 1891, ch. XVI). Les marques de pinceau, en haut à gauche, sont sur la toile : rien n'est retouché.
+
+### Gustave Doré : trois autres peintures et cinq gravures (1er janvier 2027)
+
+Réponse de l'utilisateur, sur planche : « Peintures de Doré : ajouter les trois. Gravures de Doré : oui, cinq jours par an. »
+
+- **Peintures** : *Le Christ quittant le prétoire* (Jésus devant Pilate), *Le Christ condamné* (flagellation et couronnement
+  d'épines), *La Vallée de larmes* (« Venez à moi », S. Matthieu, 11, 25-30, et six prières de confiance ou de peine). Le prétoire
+  et la Vallée sont très larges : leurs côtés sont rognés pour tenir dans les pages de lecture, et le titre dit « détail ».
+- **Gravures** : la règle « en couleur seulement » reçoit cette seule exception. Cinq planches de *La Sainte Bible* de 1866 :
+  Transfiguration (6 août), Jeudi saint, Vendredi saint, Pâques, lundi de Pâques. **Sur la page Lecture du jour seulement**, à la
+  place de son image, jamais en plus ; l'accueil, Aujourd'hui et toutes les autres pages gardent leur tableau en couleur.
+- **Code** : liste à part `gravures` (`quand` : l'office du jour), lue par `gravureDuJour`. Ces œuvres n'ont pas de sujet : aucune
+  autre règle ne peut les choisir. Les planches viennent du PDF de la BnF, redressées et rognées à la main, sans retouche :
+  `construire.py` les garde telles quelles.
+
+Sujets nouveaux : `carmel`, `emmaus`, `apparitions`, `bon-pasteur`, `saint-basile`, `saint-ignace`, `saint-louis`.
+
+Provenance : Wikimedia Commons en plus des musées, domaine public seulement, jamais un fichier sous licence de photographe.
+Ce serveur refuse depuis le 1er janvier 2027 un robot qui ne donne pas d'adresse de contact : `construire.py` se nomme, ne demande
+qu'une vignette à la fois et s'arrête au refus ; les fichiers déjà livrés ne sont jamais redemandés. Vingt-neuf tableaux
+n'ont que 960 points de large, ce qui suffit au téléphone.
+
+**Poids** : téléchargement d'avance + 2,3 Mo (petites images, 31,6 → 33,8 Mo) ; grandes, prises une à une quand on les voit,
+109,9 → 117,6 Mo sur le serveur. Rien de plus avant l'accueil que dix kilo-octets de données.
+
+### Peinture réaliste seulement (2 janvier 2027)
+
+Réponse de l'utilisateur à la planche des saints de France : « non certaines images sont hideuses, en trouver d'autres dans
+les styles un peu réalistes ». Règle pour toute nouvelle image de saint, en latine et en française : une peinture réaliste,
+corps et visages modelés, lumière, profondeur (XVIe-XIXe siècle, à la manière de Doré, Champaigne ou Delaroche). Plus
+d'enluminure plate, de vitrail, de statue photographiée ni de dessin en aplats. Chaque image est regardée en grand : si elle
+ne donne pas envie de prier, elle n'entre pas ; mieux vaut un saint sans image. Le style grec garde ses icônes.
+
+Écartées : Geneviève (Boucicaut), Louis et Denis (Bourdichon), le vitrail de saint Louis, Jeanne d'Arc de Boutet de Monvel, la
+statue du curé d'Ars, la photographie de sainte Bernadette.
+
+Planche de vingt-cinq peintures montrée à l'utilisateur ; sa réponse : « Tableaux refusés : 11. » Le n° 11 est la Jeanne d'Arc
+de Bastien-Lepage : elle n'entre pas (sa remplaçante : plus bas). Les vingt-quatre autres sont dans l'app (liens et
+inventaires : `docs/notes_sources/illustrations.md`) :
+
+- `matthieu-dolci` : Saint Matthieu écrit son Évangile, Carlo Dolci, XVIIe siècle
+- `matthieu-cantarini` : Saint Matthieu et l’Ange, Simone Cantarini, v. 1645-1648
+- `marc-vasari` : Saint Marc, Giorgio Vasari, 1570-1571
+- `luc-vasari` : Saint Luc, Giorgio Vasari, 1570-1571
+- `luc-carpi` : Saint Luc dessine la Vierge et l’Enfant, Girolamo da Carpi, v. 1535
+- `jean-maratta` : Saint Jean à Patmos (détail), Entourage de Carlo Maratta, v. 1680-1720
+- `jean-ingres` : Tête de saint Jean l’Évangéliste, Jean-Auguste-Dominique Ingres, v. 1818-1820
+- `circoncision-amsterdam` : La Circoncision (détail d’un volet d’autel), Pays-Bas du Nord, v. 1570
+- `louis-champaigne` : Saint Louis, sous les traits de Vincent Voiture, Philippe de Champaigne, milieu du XVIIe siècle
+- `remi-helart` : Le Baptême de Clovis, Jean Hélart, 1676
+- `vincent-de-paul-delaroche` : Saint Vincent de Paul prêchant à la cour de Louis XIII pour les enfants abandonnés, Paul Delaroche, 1823
+- `bruno-mola` : La Vision de saint Bruno, Pier Francesco Mola, v. 1660
+- `bruno-marchesi` : Saint Bruno, Girolamo Marchesi, v. 1525
+- `hilaire-gueniot` : Saint Lienne assistant saint Hilaire mourant, Arthur Guéniot, 1897
+- `claire-coda` : Sainte Claire d’Assise, Benedetto Coda, 1515-1520
+- `nicolas-poindre` : Saint Nicolas, Jacques de Poindre, 1563
+- `bernard-puligo` : La Vision de saint Bernard, Domenico Puligo, v. 1520
+- `barthelemy-ribera` : Le Martyre de saint Barthélemy, Jusepe de Ribera, 1634
+- `jacques-coypel` : Les Miracles de saint Jacques le Majeur (détail), Noël-Nicolas Coypel, 1726
+- `catherine-lotto` : Sainte Catherine, Lorenzo Lotto, 1522
+- `sebastien-tanzio` : Saint Sébastien (détail), Tanzio da Varallo, v. 1620-1630
+- `agathe-turchi` : Sainte Agathe visitée en prison par saint Pierre et un ange (détail), Alessandro Turchi, v. 1640-1645
+- `raphael-strozzi` : Tobie guérit son père, avec l’archange Raphaël (détail), Bernardo Strozzi, 1630-1635
+- `salomon-francken` : Salomon reçoit la reine de Saba, Frans Francken le Jeune, 1620-1629
+
+Comment elles passent :
+
+- **`peints`** (`illustrations.json`) : les dix-sept sujets qui ont maintenant leur peinture. En latine et en française, leurs
+  images plates ne sortent plus, même un jour sur deux. En grecque, rien ne change pour eux : ces peintures n'y paraissent pas.
+  Les bréviaires gardent l'œuvre médiévale d'abord. Aucune image livrée n'est retirée.
+- **Saints nouveaux** : Vincent de Paul, Bruno, Hilaire, Remi ; Clotilde dans ses prières et les années où elle a son office
+  au propre de France (2026, 2030). Louis a une seconde peinture.
+- **À savoir** : le saint Louis de Champaigne a le visage du poète Vincent Voiture, et le titre le dit. Clotilde, à gauche du
+  Baptême de Clovis, est nommée par la notice de Reims. Les photographies de Reims n'existent, sans formulaire, qu'en 1024
+  points de haut : elles restent à cette taille.
+- **Jeanne d'Arc** : deux autres peintures montrées ; réponse de l'utilisateur : « Sainte Jeanne d'Arc : l'étendard. »
+  `jeanne-matejko`, détail d'une esquisse de Jan Matejko, 1883. Elle paraît le jour de son office et dans ses prières. Le
+  dimanche de sa solennité garde l'image de son propre office : le calendrier n'y met qu'une note.
 
 ## Hors ligne
 

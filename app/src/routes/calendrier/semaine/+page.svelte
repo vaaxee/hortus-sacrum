@@ -8,6 +8,7 @@
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { vivant } from '#lib/live.ts';
 	import { occurrenceDu } from '#lib/pratiques.ts';
+	import { sansDoublon } from '#lib/propre-de-france.ts';
 	import type { FetePerso, Pratique } from '#lib/types.ts';
 
 	/** Semaine liturgique, du dimanche au samedi, comme le calendrier papier. */
@@ -92,7 +93,7 @@
 							<a href="/?date={d}" class="office" class:fete={voir.fetes && classe(j.rang) > 0}>{j.office}</a>
 							<span class="r pc">{rangLisible(j)} · {j.couleur}</span>
 							{#if j.report}<span class="ligne">{noteDuReport(j)}</span>{/if}
-							{#if voir.fetes && j.commemoraisons.length}<span class="ligne">Comm. {j.commemoraisons.join(' ; ')}</span>{/if}
+							{#if voir.fetes && j.commemoraisons.length}<span class="ligne">Comm. {j.commemoraisons.join('\u00a0; ')}</span>{/if}
 							{#if voir.jeunes && j.jeune_abstinence}<span class="ligne jeune">{j.jeune_abstinence.libelle}</span>{/if}
 							{#if voir.devotions}
 								{#each duJour(d) as { p, o } (p.id)}
@@ -102,7 +103,7 @@
 								{/each}
 							{/if}
 							{#if voir.perso}
-								{#each persoDu(d) as f (f.id)}<span class="ligne perso"
+								{#each sansDoublon(persoDu(d), j) as f (f.id)}<span class="ligne perso"
 										><span class="signe-perso" aria-hidden="true">✦</span> {f.titre}</span
 									>{/each}
 							{/if}

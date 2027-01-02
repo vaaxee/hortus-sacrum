@@ -8,7 +8,10 @@
 	 */
 	import { lireIntentions } from '#lib/intentions.ts';
 	import MesIntentions from '#lib/MesIntentions.svelte';
+	import NoteDesIntentions from '#lib/NoteDesIntentions.svelte';
+	import { siegeVacant } from '#lib/siege-vacant.ts';
 	import { onMount } from 'svelte';
+	import { get } from 'svelte/store';
 	import type { Jour } from '../calendrier.ts';
 	import {
 		chargerCommunion,
@@ -19,6 +22,7 @@
 		motifsDuJour,
 		passageDuMotif,
 		plenieresDuJour,
+		pourLeSiege,
 		prieresDuJour,
 		type DonneesCommunion,
 		type GenreDeCarte,
@@ -72,7 +76,7 @@
 
 	let donnees = $state.raw<DonneesCommunion | null>(null);
 	let cycles = $state.raw<Cycles | null>(null);
-	chargerCommunion().then((d) => (donnees = d));
+	chargerCommunion().then((d) => (donnees = d && pourLeSiege(d, get(siegeVacant))));
 	chargerCycles().then((c) => (cycles = c));
 	const fetes = vivantSelon(() => () => db.fetes.toArray(), [] as FetePerso[]);
 	const motifs = $derived(motifsDuJour({ jour, jr, programme, pratiques, cycles, fetes: fetes.v }));
@@ -270,6 +274,7 @@
 		<ol class="conditions">
 			{#each donnees.conditions.ordinaires as c (c)}<li>{c} ;</li>{/each}
 		</ol>
+		<NoteDesIntentions />
 		<p class="source imprime">{donnees.conditions.source}.</p>
 	{/if}
 {/snippet}
@@ -335,7 +340,7 @@
 							<div class="lecture priere">{@html lecturePliee(priere.corps, 'communion')}</div>
 							<p class="a-ces">
 								<span class="pc rub">Aux intentions du jour</span>
-								{[...motifs.map((m) => m.texte), ...miennes.v].join(' ; ')}.
+								{[...motifs.map((m) => m.texte), ...miennes.v].join('\u00a0; ')}.
 							</p>
 							{#if priere.p.texte}
 								<p class="source"><a href="/prieres/{encodeURIComponent(priere.p.texte)}">Le texte entier et sa source</a></p>
@@ -431,6 +436,12 @@
 		color: var(--hs-encre);
 		background: radial-gradient(ellipse at 50% 38%, color-mix(in srgb, var(--hs-or) 14%, var(--hs-fond)), var(--hs-fond) 68%);
 		font-size: var(--hs-t1);
+	}
+	/* `hidden` laisse encore défiler par programme : un bouton touché pendant qu'un volet tourne faisait remonter la carte */
+	@supports (overflow: clip) {
+		.carte-communion {
+			overflow: clip;
+		}
 	}
 	.carte-communion[open] {
 		animation: paraitre 500ms var(--hs-courbe);

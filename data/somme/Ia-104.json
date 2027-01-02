@@ -1,0 +1,261 @@
+{
+ "ref": "Iª q. 104",
+ "partie": "Ia",
+ "question": 104,
+ "titre": {
+  "la": "De effectibus divinae gubernationis in speciali",
+  "fr": "Des effets du gouvernement divin considérés en particulier."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de effectibus divinae gubernationis in speciali. Et circa hoc quaeruntur quatuor. Primo, utrum creaturae indigeant ut conserventur in esse a Deo. Secundo, utrum conserventur a Deo immediate. Tertio, utrum Deus possit aliquid redigere in nihilum. Quarto, utrum aliquid in nihilum redigatur.",
+  "fr": "Nous avons maintenant à traiter des effets du gouvernement divin, considérés en particulier. Sur cela, quatre questions se présentent : 1° Les créatures ont-elles besoin que Dieu les conserve dans leur être? 2° Sont-elles conservées immédiatement par Dieu? 3° Dieu peut-il réduire quelque chose au néant? 4° Est-il quelque chose qui soit réduit au néant?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 104 a. 1",
+   "titre": {
+    "la": "Utrum creaturae indigeant ut a Deo conserventur",
+    "fr": "Les créatures ont-elles besoin que Dieu les conserve dans leur être?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod creaturae non indigeant ut a Deo conserventur in esse. Quod enim non potest non esse, non indiget ut conservetur in esse, sicut quod non potest abscedere, non indiget ut conservetur ne abscedat. Sed quaedam creaturae sunt quae secundum sui naturam non possunt non esse. Ergo non omnes creaturae indigent ut a Deo conserventur in esse. Probatio mediae. Quod per se inest alicui, necesse est ei inesse, et oppositum eius impossibile est ei inesse, sicut necessarium est binarium esse parem, et impossibile est eum esse imparem. Esse autem per se consequitur ad formam, quia unumquodque secundum hoc est ens actu, quod habet formam. Quaedam autem creaturae sunt, quae sunt formae quaedam subsistentes, sicut de Angelis dictum est; et sic per se inest eis esse. Et eadem ratio est de illis quorum materia non est in potentia nisi ad unam formam, sicut supra dictum est de corporibus caelestibus. Huiusmodi ergo creaturae secundum suam naturam ex necessitate sunt, et non possunt non esse, potentia enim ad non esse non potest fundari neque in forma, quam per se sequitur esse; neque in materia existente sub forma quam non potest amittere, cum non sit in potentia ad aliam formam.",
+     "fr": "Il paroît que les créatures n’ont pas besoin que Dieu les conserve dans leur être. 1° Ce qui ne peut pas ne pas être, n’a pas besoin d’être conservé dans son être, comme ce qui ne peut pas venir à disparoître n’a pas besoin d’être maintenu présent. Or, il y a des créatures qui, par leur nature même, ne peuvent pas ne pas être. Donc toutes les créatures n’ont pas besoin que Dieu les conserve dans leur être.\n\nJe prouve la mineure : ce qui, de soi, est inhérent à une chose, lui est toujours inhérent, et le contraire ne peut pas exister en elle; ainsi, le nombre deux est nécessairement pair, et il est impossible qu’il soit impair. Or, l’être est une conséquence nécessaire de la forme; car c’est selon sa forme que chaque chose a son être en acte. Mais il y a des créatures qui sont des formes subsistantes, comme nous l’avons dit des anges. Pour celles-là, l’être leur est donc essentiellement inhérent. Il faut dire la même chose, concernant les êtres dont la matière n’est en puissance que par rapport à une forme, ce qui a lieu, comme nous l’avons remarqué plus haut, dans les corps célestes. Ces sortes de créatures existent donc nécessairement en vertu de leur nature, elles ne peuvent pas ne pas être. Car, en elles, la puissance, par rapport au non-être, ne peut reposer ni dans la forme, puisque la forme est, de soi, unie à l’être, ni dans la matière existant sous cette forme, puisqu’elle ne peut en être séparée, n’étant pas en puissance par rapport à une autre forme."
+    },
+    {
+     "la": "Praeterea, Deus est potentior quolibet creato agente. Sed aliquod creatum agens potest communicare suo effectui ut conservetur in esse, etiam eius operatione cessante, sicut cessante actione aedificatoris, remanet domus; et cessante actione ignis, remanet aqua calefacta per aliquod tempus. Ergo multo magis Deus potest suae creaturae conferre quod conservetur in esse, sua operatione cessante.",
+     "fr": "2° Dieu est plus puissant qu’un agent créé quelconque. Mais il est des agents créés qui peuvent communiquer à leurs effets le pouvoir de persévérer dans l’être, même après que leur opération a cessé; ainsi la maison demeure, quand l’ouvrier a cessé de la bâtir; l’eau demeure chaude pendant un certain temps, après qu’elle ne reçoit plus l’action du feu. Donc, à bien plus forte raison, Dieu peut-il conférer à sa créature le pouvoir de persévérer dans l’être, après que l’opération divine a cessé."
+    },
+    {
+     "la": "Praeterea, nullum violentum potest contingere absque aliqua causa agente. Sed tendere ad non esse est innaturale et violentum cuilibet creaturae, quia quaelibet creatura naturaliter appetit esse. Ergo nulla creatura potest tendere in non esse, nisi aliquo agente ad corruptionem. Sed quaedam sunt ad quorum corruptionem nihil agere potest; sicut spirituales substantiae, et corpora caelestia. Ergo huiusmodi creaturae non possunt tendere in non esse, etiam Dei operatione cessante.",
+     "fr": "3° Rien de violent ne peut arriver sans l’intervention d’une cause. Mais tendre au non-être, est une chose violente et contraire à la nature de tout être créé, car toute créature appelle naturellement l’être. Donc aucune créature ne peut tendre au non-être, s’il n’intervient un agent qui la pousse à sa destruction. Mais il est des êtres dont la destruction ne peut être amenée par aucun agent, ainsi les êtres spirituels et les corps célestes. Donc ces sortes de créatures ne peuvent pas tendre au non-être, alors même qu’a cessé l’opération de Dieu."
+    },
+    {
+     "la": "Praeterea, si Deus conservat res in esse, hoc erit per aliquam actionem. Per quamlibet autem actionem agentis, si sit efficax, aliquid fit in effectu. Oportet igitur quod per actionem Dei conservantis aliquid fiat in creatura. Sed hoc non videtur. Non enim per huiusmodi actionem fit ipsum esse creaturae, quia quod iam est, non fit. Neque iterum aliquid aliud superadditum, quia vel non continue Deus conservaret creaturam in esse, vel continue aliquid adderetur creaturae, quod est inconveniens. Non igitur creaturae conservantur in esse a Deo.",
+     "fr": "4° Si Dieu conserve les choses dans leur être, cela ne se conçoit que par une certaine action. Or, toute action, si elle est efficace, doit produire quelque chose de réel. Il faudra donc que, par l’action conservatrice de Dieu, il se produise quelque chose de réel dans la créature. Mais c’est ce qui ne se peut comprendre. Car, par cette action divine, ce n’est pas l’être même de la créature qui est produit, puisqu’il existe déjà; ce n’est pas autre chose qui lui est ajouté, puisque Dieu cesseroit, d’après cela, de conserver la créature, s’il n’y ajoutoit incessamment quelque chose; ce qui est absurde. Donc les créatures ne sont pas conservées par Dieu dans leur être."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Heb. I, *portans omnia verbo virtutis suae*.",
+    "fr": "Mais c’est le contraire qu’il faut dire, selon cette parole de saint Paul, Heb., I, 3 : « Il soutient tout par le verbe de sa puissance. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est dicere, et secundum fidem et secundum rationem, quod creaturae conservantur in esse a Deo. Ad cuius evidentiam, considerandum est quod aliquid conservatur ab altero dupliciter. Uno modo, indirecte et per accidens, sicut ille dicitur rem conservare, qui removet corrumpens; puta si aliquis puerum custodiat ne cadat in ignem, dicitur eum conservare. Et sic etiam Deus dicitur aliqua conservare, sed non omnia, quia quaedam sunt quae non habent corrumpentia, quae necesse sit removere ad rei conservationem. Alio modo dicitur aliquid rem aliquam conservare per se et directe, inquantum scilicet illud quod conservatur, dependet a conservante, ut sine eo esse non possit. Et hoc modo omnes creaturae indigent divina conservatione. Dependet enim esse cuiuslibet creaturae a Deo, ita quod nec ad momentum subsistere possent, sed in nihilum redigerentur, nisi operatione divinae virtutis conservarentur in esse, sicut Gregorius dicit. Et hoc sic perspici potest. Omnis enim effectus dependet a sua causa, secundum quod est causa eius. Sed considerandum est quod aliquod agens est causa sui effectus secundum fieri tantum, et non directe secundum esse eius. Quod quidem contingit et in artificialibus, et in rebus naturalibus. Aedificator enim est causa domus quantum ad eius fieri, non autem directe quantum ad esse eius. Manifestum est enim quod esse domus consequitur formam eius, forma autem domus est compositio et ordo, quae quidem forma consequitur naturalem virtutem quarundam rerum. Sicut enim coquus coquit cibum adhibendo aliquam virtutem naturalem activam, scilicet ignis; ita aedificator facit domum adhibendo caementum, lapides et ligna, quae sunt susceptiva et conservativa talis compositionis et ordinis. Unde esse domus dependet ex naturis harum rerum, sicut fieri domus dependet ex actione aedificatoris. Et simili ratione est considerandum in rebus naturalibus. Quia si aliquod agens non est causa formae inquantum huiusmodi, non erit per se causa esse quod consequitur ad talem formam, sed erit causa effectus secundum fieri tantum. Manifestum est autem quod, si aliqua duo sunt eiusdem speciei, unum non potest esse per se causa formae alterius, inquantum est talis forma, quia sic esset causa formae propriae, cum sit eadem ratio utriusque. Sed potest esse causa huiusmodi formae secundum quod est in materia, idest quod haec materia acquirat hanc formam. Et hoc est esse causa secundum fieri; sicut cum homo generat hominem, et ignis ignem. Et ideo quandocumque naturalis effectus est natus impressionem agentis recipere secundum eandem rationem secundum quam est in agente, tunc fieri effectus dependet ab agente, non autem esse ipsius. Sed aliquando effectus non est natus recipere impressionem agentis secundum eandem rationem secundum quam est in agente, sicut patet in omnibus agentibus quae non agunt simile secundum speciem; sicut caelestia corpora sunt causa generationis inferiorum corporum dissimilium secundum speciem. Et tale agens potest esse causa formae secundum rationem talis formae, et non solum secundum quod acquiritur in hac materia, et ideo est causa non solum fiendi, sed essendi. Sicut igitur fieri rei non potest remanere, cessante actione agentis quod est causa effectus secundum fieri; ita nec esse rei potest remanere, cessante actione agentis quod est causa effectus non solum secundum fieri, sed etiam secundum esse. Et haec est ratio quare aqua calefacta retinet calorem, cessante actione ignis; non autem remanet aer illuminatus, nec ad momentum, cessante actione solis. Quia scilicet materia aquae susceptiva est caloris ignis secundum eandem rationem qua est in igne, unde si perfecte perducatur ad formam ignis, retinebit calorem semper; si autem imperfecte participet aliquid de forma ignis secundum quandam inchoationem, calor non semper remanebit, sed ad tempus, propter debilem participationem principii caloris. Aer autem nullo modo natus est recipere lumen secundum eandem rationem secundum quam est in sole, ut scilicet recipiat formam solis, quae est principium luminis, et ideo, quia non habet radicem in aere, statim cessat lumen, cessante actione solis. Sic autem se habet omnis creatura ad Deum, sicut aer ad solem illuminantem. Sicut enim sol est lucens per suam naturam, aer autem fit luminosus participando lumen a sole, non tamen participando naturam solis; ita solus Deus est ens per essentiam suam, quia eius essentia est suum esse; omnis autem creatura est ens participative, non quod sua essentia sit eius esse. Et ideo, ut Augustinus dicit IV super Gen. ad Litt., *virtus Dei ab eis quae creata sunt regendis si cessaret aliquando, simul et illorum cessaret species, omnisque natura concideret*. Et in VIII eiusdem libri dicit quod, *sicut aer praesente lumine fit lucidus, sic homo, Deo sibi praesente, illuminatur, absente autem, continuo tenebratur*.",
+    "fr": "La foi et la raison nous font également un devoir de dire que les créatures sont conservées dans leur être par Dieu. Pour rendre cette proposition évidente, il faut remarquer qu’une chose peut être conservée par une autre, de deux manières : d’abord d’une manière indirecte et par accident; et c’est ainsi qu’un homme est dit conserver une chose, quand il éloigne d’elle ce qui pourroit la détruire; celui, par exemple, qui veille sur un enfant pour l’empêcher de tomber dans le feu, le conserve réellement. On dit aussi que Dieu conserve certaines choses de cette manière, mais non toutes les choses en général, puisqu’il en est qui ne sont pas sujettes à des influences destructives dont il faille les préserver pour leur conservation. En second lieu, une chose est dite en conserver une autre, directement et de soi; ainsi, quand la chose conservée dépend de celle qui la conserve, de telle sorte qu’elle ne puisse exister sans elle. Et, dans ce sens, toutes les créatures, sans exception, ont besoin que Dieu les conserve. L’être de chaque créature dépend, en effet, tellement de Dieu, qu’aucune d’elles ne pourroit subsister, même un instant, et retomberoit aussitôt dans le néant, si l’opération de la vertu divine ne la conservoit dans son être; c’est ce que dit également saint Grégoire. Et ce qui nous le fait encore mieux comprendre, c’est que tout effet dépend de sa cause, dans tout ce qui est embrassé par cette cause. Mais il faut remarquer que certains agents n’ont la propriété de cause que par rapport à la production de leurs effets, et n’influent pas directement sur l’être même de ces effets; et c’est ce qui a lieu dans les œuvres d’art et dans les choses naturelles. Celui qui bâtit une maison, par exemple, est sans doute la cause de cette maison, quant à sa formation, mais non directement quant à son être. L’être d’une maison est évidemment la conséquence immédiate de sa forme; et sa forme consiste dans l’arrangement et l’ordre des matériaux; d’où il suit que cette forme dépend des propriétés naturelles de certaines choses déterminées. Car, de même qu’un cuisinier fait cuire les aliments par l’emploi d’une puissance naturelle, c’est-à-dire du feu, de même l’ouvrier fait une maison, en employant le ciment, les pierres et le bois, toutes choses capables de recevoir et de conserver tel arrangement et tel ordre. Ainsi donc, l’être de la maison dépend de la nature même de ces choses, et sa formation seule dépend de l’action de l’ouvrier. La même observation s’applique aux choses naturelles : un agent qui n’est pas la cause de la forme, considérée comme telle, n’est pas non plus la cause de l’être qui résulte de cette forme; son action, comme cause, tombe uniquement sur la production de l’effet. Il est évident que de deux êtres de la même espèce, l’un ne peut pas être de soi la cause de la forme de l’autre, en tant que cette forme est telle, car il seroit alors la cause de sa propre forme, puisque l’une et l’autre sont de même nature; il peut être uniquement la cause de cette forme, en tant qu’elle réside dans la matière, c’est-à-dire en tant qu’une telle matière acquiert cette forme. Et c’est là être une cause de production seulement; c’est ainsi que l’homme engendre l’homme, et que le feu produit le feu. Et voilà pourquoi tout effet naturel propre à recevoir l’impression d’un agent, selon la nature même qui réside dans cet agent, dépend de celui-ci, quant à sa production seulement, mais non quant à son être. Quelquefois l’effet n’est pas propre à recevoir l’impression d’un agent, selon la nature même qui réside dans cet agent; et cela a lieu dans tous les agents qui ne produisent pas un effet semblable à eux et de même espèce, comme dans les corps célestes, par exemple, qui sont une cause de génération par rapport aux corps inférieurs, et qui produisent ainsi des effets différents d’eux-mêmes, et d’une autre espèce. Un tel agent peut être la cause d’une forme, en tant même que cette forme est telle, et non pas seulement en tant qu’elle est reçue par une telle matière; d’où il suit que cet agent est, en même temps, la cause de la production et celle de l’être. De même donc que la production d’une chose ne sauroit avoir lieu, quand cesse l’influence de l’agent qui est la cause de cette production, de même l’être d’une chose ne sauroit persévérer, quand cesse l’influence de l’agent qui est en même temps la cause de la production et celle de l’être. Et c’est là la raison pour laquelle l’eau chauffée garde encore sa chaleur quand l’action du feu a cessé, et que l’air ne demeure pas illuminé, pas même un instant, quand a cessé l’action du soleil; car la matière de l’eau est apte à recevoir la chaleur du feu, selon la nature même de cette chaleur résidant dans le feu. D’où il suit que si elle pouvoit arriver complètement à la forme même du feu, elle garderoit toujours sa chaleur, et que, participant seulement d’une manière imparfaite et incomplète à la forme du feu, cette chaleur ne demeure pas toujours dans l’eau, et n’y demeure qu’un certain temps en rapport avec la participation plus ou moins grande au principe du feu. L’air, au contraire, n’est pas naturellement apte à recevoir la lumière, selon la nature même de cette lumière résidant dans le soleil, c’est-à-dire que l’air ne peut pas recevoir la forme du soleil, principe de la lumière. Et voilà pourquoi la lumière n’ayant pas sa base dans l’air, disparoît aussitôt que cesse l’action du soleil. Eh bien, toute créature est, par rapport à Dieu, comme l’air par rapport au soleil qui l’illumine. De même, en effet, que le soleil est lumineux de sa nature, tandis que l’air ne le devient qu’en participant à la lumière du soleil, sans toutefois participer à sa nature; de même Dieu seul est l’être par essence, parce que son essence même est son être, tandis que toute créature participe uniquement à l’être, son essence n’étant pas son être. C’est pour cela que saint Augustin a dit, Super Gen. ad lit., IV, 12 : « Si la puissance de Dieu cessoit un instant de gouverner les choses qu’elle a créées, leur beauté se flétriroit aussitôt, et leur nature même seroit anéantie. » Le même docteur ajoute, Ibid., VIII, 14 : « Comme l’air est rendu lumineux par la présence de la lumière, ainsi l’homme est illuminé par la présence de Dieu; et quand Dieu se retire de lui, il tombe aussitôt dans les ténèbres. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod esse per se consequitur formam creaturae, supposito tamen influxu Dei, sicut lumen sequitur diaphanum aeris, supposito influxu solis. Unde potentia ad non esse in spiritualibus creaturis et corporibus caelestibus, magis est in Deo, qui potest subtrahere suum influxum, quam in forma vel in materia talium creaturarum.",
+     "fr": "Je réponds aux arguments : 1° L’être est, de soi, la conséquence nécessaire de la forme dans une créature, en supposant toutefois l’action de Dieu; ainsi la lumière suppose la transparence de l’air, mais ne peut exister sans l’influence du soleil. Aussi la puissance par rapport au non-être, quand il s’agit des créatures spirituelles et des corps célestes, réside-t-elle plutôt en Dieu, maître de retirer son action, que dans la forme ou la matière de semblables créatures."
+    },
+    {
+     "la": "Ad secundum dicendum quod Deus non potest communicare alicui creaturae ut conservetur in esse, sua operatione cessante; sicut non potest ei communicare quod non sit causa esse illius. Intantum enim indiget creatura conservari a Deo, inquantum esse effectus dependet a causa essendi. Unde non est simile de agente quod non est causa essendi, sed fieri tantum.",
+     "fr": "2° Dieu ne peut pas donner à une créature la faculté de persévérer dans son être, alors même que Dieu lui retireroit son action, pas plus qu’il ne peut donner à une créature de n’être pas un effet de sa toute-puissance. Une créature a besoin d’être conservée par Dieu, de la même façon que l’effet dans son être dépend de la cause de cet être; ce qu’on ne peut pas dire d’un agent qui est simplement une cause de production, et non la cause de l’être."
+    },
+    {
+     "la": "Ad tertium dicendum quod ratio illa procedit de conservatione quae est per remotionem corrumpentis; qua non indigent omnes creaturae, ut dictum est.",
+     "fr": "3° Cet argument repose sur l’idée de la conservation, qui consiste à écarter tout principe de corruption; et celle-là n’est pas nécessaire à toutes les créatures, ainsi que nous l’avons dit."
+    },
+    {
+     "la": "Ad quartum dicendum quod conservatio rerum a Deo non est per aliquam novam actionem; sed per continuationem actionis qua dat esse, quae quidem actio est sine motu et tempore. Sicut etiam conservatio luminis in aere est per continuatum influxum a sole.",
+     "fr": "4° Dieu ne conserve pas les êtres par une action nouvelle; il leur continue seulement l’action par laquelle il leur a donné l’être; et cette action n’implique ni mouvement, ni durée : la conservation de la lumière dans l’air se fait également par l’influence continue du soleil."
+    }
+   ],
+   "pages": {
+    "fr": [
+     607,
+     613
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 104 a. 2",
+   "titre": {
+    "la": "Utrum Deus immediate omnem creaturam conservet",
+    "fr": "Dieu conserve-t-il immédiatement toutes les créatures?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod Deus immediate omnem creaturam conservet. Eadem enim actione Deus est conservator rerum, qua et creator, ut dictum est. Sed Deus immediate est creator omnium. Ergo immediate est etiam conservator.",
+     "fr": "Il paroît que Dieu conserve immédiatement toutes les créatures. 1° L’action par laquelle Dieu conserve les créatures, est la même que celle par laquelle il les a créées, comme nous venons de le dire. Or, Dieu est immédiatement le créateur de toutes choses. Donc il en est le conservateur de la même manière."
+    },
+    {
+     "la": "Praeterea, unaquaeque res magis est proxima sibi, quam rei alteri. Sed non potest communicari alicui creaturae quod conservet seipsam. Ergo multo minus potest ei communicari quod conservet aliam. Ergo Deus omnia conservat absque aliqua media causa conservante.",
+     "fr": "2° Une chose est, sans doute, plus intimement unie à elle-même qu’à une autre. Or, il ne peut être donné à une créature de se conserver elle-même; encore moins, par conséquent, peut-il lui être donné d’en conserver une autre. Donc Dieu conserve toutes choses sans avoir recours à des causes intermédiaires."
+    },
+    {
+     "la": "Praeterea, effectus conservatur in esse ab eo quod est causa eius non solum secundum fieri, sed etiam secundum esse. Sed omnes causae creatae, ut videtur, non sunt causae suorum effectuum nisi secundum fieri, non sunt enim causae nisi movendo, ut supra habitum est. Ergo non sunt causae conservantes suos effectus in esse.",
+     "fr": "3° L’effet est conservé dans son être par l’agent qui est sa cause, non-seulement quant à sa formation, mais quant à son être même. Or, les causes créées ne semblent être simplement que des causes de formation; car c’est uniquement par impulsion qu’elles produisent leurs effets, ainsi que nous l’avons dit plus haut. Donc ce ne sont pas là des causes qui conservent les effets dans leur être."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod per idem conservatur res, per quod habet esse. Sed Deus dat esse rebus mediantibus aliquibus causis mediis. Ergo etiam res in esse conservat mediantibus aliquibus causis.",
+    "fr": "Mais c’est le contraire qu’il faut dire. Une chose est conservée dans son être par ce qui le lui a donné. Or, Dieu donne l’être aux choses, en employant certaines causes intermédiaires. Donc c’est par les mêmes causes qu’il conserve les choses dans leur être."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut dictum est, dupliciter aliquid rem aliquam in esse conservat, uno modo, indirecte et per accidens, per hoc quod removet vel impedit actionem corrumpentis; alio modo, directe et per se, quia ab eo dependet esse alterius, sicut a causa dependet esse effectus. Utroque autem modo aliqua res creata invenitur esse alterius conservativa. Manifestum est enim quod etiam in rebus corporalibus multa sunt quae impediunt actiones corrumpentium, et per hoc dicuntur rerum conservativa; sicut sal impedit carnes a putrefactione, et simile est in multis aliis. Invenitur etiam quod ab aliqua creatura dependet aliquis effectus secundum suum esse. Cum enim sunt multae causae ordinatae, necesse est quod effectus dependeat primo quidem et principaliter a causa prima; secundario vero ab omnibus causis mediis. Et ideo principaliter quidem prima causa est effectus conservativa; secundario vero omnes mediae causae, et tanto magis quanto causa fuerit altior et primae causae proximior. Unde superioribus causis, etiam in corporalibus rebus, attribuitur conservatio et permanentia rerum, sicut philosophus dicit, in XII Metaphys., quod primus motus, scilicet diurnus, est causa continuitatis generationis; secundus autem motus, qui est per zodiacum, est causa diversitatis quae est secundum generationem et corruptionem. Et similiter astrologi, attribuunt Saturno, qui est supremus planetarum; res fixas et permanentes. Sic igitur dicendum est quod Deus conservat res quasdam in esse, mediantibus aliquibus causis.",
+    "fr": "Ainsi que nous l’avons déjà dit, il y a deux manières de conserver une chose dans son être : d’abord indirectement et par accident, quand on ne fait qu’éloigner ou empêcher un principe de corruption; puis directement et de soi, quand l’être d’une chose dépend d’une autre, comme l’effet dépend de la cause de son être. Or, il se trouve des choses créées qui en conservent d’autres sous ces deux rapports. Il est manifeste, en effet, que dans les choses matérielles elles-mêmes, il en est beaucoup qui empêchent l’action des éléments corrupteurs, et qui sont ainsi regardées comme des agents de conservation; ainsi le sel empêche les viandes de se corrompre, et un semblable phénomène se retrouve en beaucoup d’autres choses. On voit également que certains effets dépendent d’une créature, même quant à leur être. Quand il existe un grand nombre de causes ordonnées entre elles, l’effet doit nécessairement dépendre principalement et avant tout de la cause première; et secondairement, de toutes les causes intermédiaires. Ainsi donc, la cause première est celle qui possède principalement la faculté de conserver l’effet; cette faculté n’existe que d’une manière secondaire dans les causes moyennes; elles y participent plus ou moins, suivant qu’elles sont plus ou moins élevées et rapprochées de la cause première. C’est pour cela qu’on attribue aux causes supérieures, dans l’ordre même des existences matérielles, la conservation des choses et leur permanence dans l’être, comme le dit le Philosophe, Metaph., XII, 14; car le premier mouvement, le mouvement divin, est la cause par laquelle les êtres continuent à se multiplier; et le second mouvement, celui du zodiaque, est la cause qui produit les diverses alternatives de génération et de corruption. C’est ainsi que les astrologues attribuent à Saturne, qui est la plus élevée des planètes, les choses fixes et permanentes. Il faut conclure de tout cela que Dieu conserve certaines choses dans leur être, par le moyen des causes intermédiaires.",
+    "notes_latin": [
+     {
+      "livre": "le mouvement divin",
+      "latin": "motus, scilicet diurnus",
+      "sens": "le mouvement diurne"
+     }
+    ]
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Deus immediate omnia creavit, sed in ipsa rerum creatione ordinem in rebus instituit, ut quaedam ab aliis dependerent, per quas secundario conservarentur in esse; praesupposita tamen principali conservatione, quae est ab ipso.",
+     "fr": "Je réponds aux arguments : 1° Dieu sans doute a créé immédiatement tous les êtres; mais, pour ce qui est de leur conservation, il a établi entre eux un ordre tel que les uns dépendent des autres et sont ainsi conservés dans leur être; ce qui suppose toujours néanmoins que la source première de cette conservation vient de lui."
+    },
+    {
+     "la": "Ad secundum dicendum quod, cum propria causa sit conservativa effectus ab ea dependentis; sicut nulli effectui praestari potest quod sit causa sui ipsius, potest tamen ei praestari quod sit causa alterius; ita etiam nulli effectui praestari potest quod sit sui ipsius conservativus, potest tamen ei praestari quod sit conservativus alterius.",
+     "fr": "2° Comme la cause possède à proprement parler la vertu de conserver l’effet qui dépend d’elle, on comprend qu’il ne soit pas donné à un effet d’être lui-même sa cause, et qu’il puisse néanmoins être la cause d’un autre; on comprend également qu’il ne soit pas donné à un effet de se conserver lui-même, tandis qu’il lui est donné d’en conserver un autre."
+    },
+    {
+     "la": "Ad tertium dicendum quod nulla creatura potest esse causa alterius, quantum ad hoc quod acquirat novam formam vel dispositionem, nisi per modum alicuius mutationis, quia semper agit praesupposito aliquo subiecto. Sed postquam formam vel dispositionem induxit in effectu, absque alia immutatione effectus, huiusmodi formam vel dispositionem conservat. Sicut in aere, prout illuminatur de novo, intelligitur quaedam mutatio; sed conservatio luminis est absque aeris immutatione, ex sola praesentia illuminantis.",
+     "fr": "3° Aucune créature ne peut être la cause d’une autre au point de lui donner une nouvelle forme ou disposition, à moins que ce ne soit par manière de transformation; car une telle cause n’agit que sur un sujet déjà existant. Mais quand une fois elle a donné à son effet une forme ou disposition, cette forme persiste dans l’effet sans autre changement produit; ainsi quand l’air est illuminé de nouveau, cela implique sans doute un changement, mais la lumière se conserve indépendamment du changement survenu dans l’air et par la seule présence du corps lumineux."
+    }
+   ],
+   "pages": {
+    "fr": [
+     613,
+     616
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 104 a. 3",
+   "titre": {
+    "la": "Utrum Deus possit aliquid in nihilum redigere",
+    "fr": "Dieu peut-il réduire quelque chose au néant?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod Deus non possit aliquid in nihilum redigere. Dicit enim Augustinus, in libro octoginta trium quaest., quod *Deus non est causa tendendi in non esse*. Hoc autem contingeret, si aliquam creaturam redigeret in nihilum. Ergo Deus non potest aliquid in nihilum redigere.",
+     "fr": "Il paroît que Dieu ne peut rien réduire au néant. 1° Saint Augustin dit, Quæst. LXXXIII, 21 : « Dieu n’est pas la cause d’une tendance au non-être. » Mais cela auroit lieu si Dieu anéantissoit quelques créatures. Donc Dieu ne peut rien anéantir."
+    },
+    {
+     "la": "Praeterea, Deus est causa rerum ut sint, per suam bonitatem, quia, ut Augustinus dicit in libro de Doct. Christ., *inquantum Deus bonus est, sumus*. Sed Deus non potest non esse bonus. Ergo non potest facere ut res non sint. Quod faceret, si eas in nihilum redigeret.",
+     "fr": "2° Dieu est la cause de l’existence des êtres par sa bonté; car, ainsi que le dit saint Augustin, De doct. Christ., XXXII : « C’est parce que Dieu est bon, que nous sommes. » Mais Dieu ne peut pas ne pas être bon. Donc il ne peut pas faire que les êtres ne soient pas; ce qui auroit cependant lieu s’il les anéantissoit."
+    },
+    {
+     "la": "Praeterea, si Deus in nihilum aliqua redigeret, oporteret quod hoc fieret per aliquam actionem. Sed hoc non potest esse, quia omnis actio terminatur ad aliquod ens; unde etiam actio corrumpentis terminatur ad aliquid generatum, quia generatio unius est corruptio alterius. Ergo Deus non potest aliquid in nihilum redigere.",
+     "fr": "3° Si Dieu réduisoit quelque chose au néant, ce ne pourroit être que par une action directe. Or cela ne peut avoir lieu, puisque toute action a pour terme ou pour objet un être quelconque. Voilà pourquoi l’action qui consiste à corrompre se termine, par une transformation, à la génération d’un autre être; car « la génération de l’un est la corruption de l’autre. » Donc Dieu ne peut rien réduire au néant."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Ierem. X, *corripe me, domine, verumtamen in iudicio, et non in furore tuo, ne forte ad nihilum redigas me*.",
+    "fr": "Mais c’est le contraire qu’il faut dire, d’après cette parole de l’Ecriture, Jerem., X, 24 : « Corrigez-moi, Seigneur, mais dans votre sagesse et non dans votre colère, de peur que vous ne me réduisiez au néant. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod quidam posuerunt quod Deus res in esse produxit agendo de necessitate naturae. Quod si esset verum, Deus non posset rem aliquam in nihilum redigere; sicut non potest a sua natura mutari. Sed, sicut supra est habitum, haec positio est falsa, et a fide Catholica penitus aliena, quae confitetur Deum res libera voluntate produxisse in esse, secundum illud Psalmi, *omnia quaecumque voluit dominus, fecit*. Hoc igitur quod Deus creaturae esse communicat, ex Dei voluntate dependet. Nec aliter res in esse conservat, nisi inquantum eis continue influit esse. Ut dictum est. Sicut ergo antequam res essent, potuit eis non communicare esse, et sic eas non facere; ita postquam iam factae sunt, potest eis non influere esse, et sic esse desisterent. Quod est eas in nihilum redigere.",
+    "fr": "Quelques-uns ont prétendu que Dieu avoit amené les choses à l’être par nécessité de nature. Si cela étoit vrai, Dieu ne pourroit pas en effet anéantir une chose, puisqu’il ne peut pas changer de nature. Mais cette hypothèse est fausse et complètement opposée à la foi catholique, d’après laquelle Dieu a volontairement et librement créé les êtres, selon cette parole de nos livres saints, Psalm. CXXXIV, 6 : « Le Seigneur a fait tout ce qu’il a voulu. » Par conséquent, si Dieu a donné l’être à sa créature, cela vient uniquement de sa volonté; et c’est de la même manière qu’il les conserve, puisqu’il leur communique incessamment l’être, ainsi que nous l’avons dit plus haut. De même donc qu’il eût pu, avant que les choses fussent, ne pas leur donner l’être, c’est-à-dire, ne pas les créer; de même, après qu’elles ont été faites, il peut ne pas leur continuer l’être; ce qui suffiroit pour qu’elles ne fussent plus, et pour les réduire par là même au néant."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod non esse non habet causam per se, quia nihil potest esse causa nisi inquantum est ens; ens autem, per se loquendo, est causa essendi. Sic igitur Deus non potest esse causa tendendi in non esse; sed hoc habet creatura ex seipsa, inquantum est de nihilo. Sed per accidens Deus potest esse causa quod res in nihilum redigantur, subtrahendo scilicet suam actionem a rebus.",
+     "fr": "Je réponds aux arguments : 1° Le non-être n’a pas de cause proprement dite; car toute cause est nécessairement un être; et l’être ne peut, à proprement parler, produire que l’être. Ainsi Dieu ne peut pas être la cause d’une tendance vers le non-être; c’est la créature qui porte cela avec elle, en tant qu’elle vient du néant. Mais par accident Dieu peut être la cause par laquelle les choses peuvent être anéanties; il n’a pour cela qu’à leur retirer son action."
+    },
+    {
+     "la": "Ad secundum dicendum quod bonitas Dei est causa rerum, non quasi ex necessitate naturae, quia divina bonitas non dependet ex rebus creatis; sed per liberam voluntatem. Unde sicut potuit sine praeiudicio bonitatis suae, res non producere in esse; ita absque detrimento suae bonitatis, potest res in esse non conservare.",
+     "fr": "2° La bonté de Dieu est la cause des êtres, non par nécessité de nature; car autrement la bonté de Dieu seroit dépendante des choses créées, mais par sa volonté libre. Ainsi donc, comme il a pu sans nuire à sa bonté ne pas créer les êtres, il peut également ne pas les conserver, sans porter atteinte à cette même bonté."
+    },
+    {
+     "la": "Ad tertium dicendum quod, si Deus rem aliquam redigeret in nihilum, hoc non esset per aliquam actionem; sed per hoc quod ab agendo cessaret.",
+     "fr": "3° Si Dieu réduisoit une chose au néant, cela n’auroit pas lieu par une action directe, mais au contraire par la cessation même de son action."
+    }
+   ],
+   "pages": {
+    "fr": [
+     616,
+     618
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 104 a. 4",
+   "titre": {
+    "la": "Utrum aliquid in nihilum redigatur",
+    "fr": "Est-il des choses qui rentrent dans le néant?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod aliquid in nihilum redigatur. Finis enim respondet principio. Sed a principio nihil erat nisi Deus. Ergo ad hunc finem res perducentur, ut nihil sit nisi Deus. Et ita creaturae in nihilum redigentur.",
+     "fr": "Il paroît qu’il y a des choses qui sont anéanties. 1° La fin répond toujours au commencement. Mais au commencement il n’y avoit rien que Dieu. Donc les choses retourneront à cet état où il n’y aura rien que Dieu. Les créatures seront par conséquent anéanties."
+    },
+    {
+     "la": "Praeterea, omnis creatura habet potentiam finitam. Sed nulla potentia finita se extendit ad infinitum, unde in VIII Physic. probatur quod potentia finita non potest movere tempore infinito. Ergo nulla creatura potest durare in infinitum. Et ita quandoque in nihilum redigetur.",
+     "fr": "2° Toute créature a une puissance finie. Or, une puissance finie ne peut pas évidemment atteindre à l’infini; ce qui a fait dire au Philosophe, Physic., VIII : « Une puissance finie ne peut pas se mouvoir pendant un temps infini. » Donc aucune créature ne peut durer éternellement; toutes doivent être, par conséquent, tôt ou tard anéanties.",
+     "notes_latin": [
+      {
+       "livre": "ne peut pas se mouvoir pendant un temps infini",
+       "latin": "non potest movere tempore infinito",
+       "sens": "ne peut pas mouvoir pendant un temps infini"
+      }
+     ]
+    },
+    {
+     "la": "Praeterea, forma et accidentia non habent materiam partem sui. Sed quandoque desinunt esse. Ergo in nihilum rediguntur.",
+     "fr": "3° Les formes et les accidents n’ont pas de matière qui les constitue, et parfois ils cessent d’être. Donc ils sont réduits au néant."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Eccle. III. *Didici quod omnia opera quae fecit Deus, perseverant in aeternum*.",
+    "fr": "Mais le contraire est ainsi exprimé dans l’Ecriture, Eccli., III, 14 : « J’ai appris que toutes les œuvres que Dieu a faites demeurent à jamais. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod eorum quae a Deo fiunt circa creaturam, quaedam proveniunt secundum naturalem cursum rerum; quaedam vero miraculose operatur praeter ordinem naturalem creaturis inditum, ut infra dicetur. Quae autem facturus est Deus secundum ordinem naturalem rebus inditum, considerari possunt ex ipsis rerum naturis, quae vero miraculose fiunt, ordinantur ad gratiae manifestationem, secundum illud apostoli I ad Cor. XII, *unicuique datur manifestatio spiritus ad utilitatem*; et postmodum, inter cetera, subdit de miraculorum operatione. Creaturarum autem naturae hoc demonstrant, ut nulla earum in nihilum redigatur, quia vel sunt immateriales, et sic in eis non est potentia ad non esse; vel sunt materiales, et sic saltem remanent semper secundum materiam, quae incorruptibilis est, utpote subiectum existens generationis et corruptionis. Redigere etiam aliquid in nihilum, non pertinet ad gratiae manifestationem, cum magis per hoc divina potentia et bonitas ostendatur, quod res in esse conservat. Unde simpliciter dicendum est quod nihil omnino in nihilum redigetur.",
+    "fr": "Les œuvres de Dieu dans la création s’accomplissent ou selon le cours naturel des choses, ou d’une manière miraculeuse et contrairement à l’ordre de la nature. (Il sera question plus tard de ces dernières œuvres.) Or, ce que Dieu accomplit conformément à l’ordre de la nature doit être jugé d’après la nature même des choses; et ce qu’il accomplit d’une manière miraculeuse a pour objet la manifestation de sa grace, selon cette parole de saint Paul, I Corinth., XII, 17 : « A chacun est donnée la manifestation de l’esprit pour l’utilité de tous; » et à la suite l’Apôtre énumère entre autres choses le don de faire des miracles. D’une part, les diverses natures des choses montrent bien qu’aucune d’elles n’est réduite au néant. Ces créatures sont en effet ou immatérielles, et dès lors elles ne sont pas en puissance par rapport au non-être; ou corporelles, et alors elles restent du moins quant à leur matière, laquelle est incorruptible comme servant de sujet à la génération et à la corruption. D’autre part, réduire une chose au néant ne sauroit être une manifestation de la grace; car la puissance et la bonté divines trouvent au contraire leur exercice et leur gloire dans la conservation des êtres. Donc il faut dire sans restriction que rien absolument n’est anéanti."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod hoc quod res in esse productae sunt, postquam non fuerunt, declarat potentiam producentis. Sed quod in nihilum redigerentur, huiusmodi manifestationem impediret, cum Dei potentia in hoc maxime ostendatur, quod res in esse conservat, secundum illud apostoli Heb. I, *portans omnia verbo virtutis suae*.",
+     "fr": "Je réponds aux arguments : 1° La création des choses, alors que rien n’existoit encore, manifeste la puissance du créateur; mais l’anéantissement des choses seroit, dès lors, un obstacle à la manifestation de cette même puissance, puisqu’elle éclate surtout dans la conservation des êtres, selon cette parole de saint Paul, Hebr., I, 3 : « Il porte toutes choses par le verbe de sa puissance. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod potentia creaturae ad essendum est receptiva tantum; sed potentia activa est ipsius Dei, a quo est influxus essendi. Unde quod res in infinitum durent, sequitur infinitatem divinae virtutis. Determinatur tamen quibusdam rebus virtus ad manendum tempore determinato, inquantum impediri possunt ne percipiant influxum essendi qui est ab eo, ex aliquo contrario agente, cui finita virtus non potest resistere tempore infinito, sed solum tempore determinato. Et ideo ea quae non habent contrarium, quamvis habeant finitam virtutem, perseverant in aeternum.",
+     "fr": "2° La puissance de la créature par rapport à l’être n’est qu’une puissance passive, uniquement propre à recevoir; la puissance active réside en Dieu, c’est en lui qu’est la source de l’être. Si donc les choses subsistent à l’infini, cela vient de la puissance infinie de Dieu. Cette puissance néanmoins est comme restreinte dans certaines choses à un temps déterminé, en ce sens que, par un agent contraire, ces choses peuvent être privées de recevoir l’influx de l’être, qui vient de celui à qui une puissance finie ne peut résister pour un temps infini et n’offre qu’un obstacle passager. Voilà pourquoi les choses qui n’ont pas de contraire demeurent à jamais, quoique ne possédant qu’une puissance finie.",
+     "notes_latin": [
+      {
+       "livre": "qui vient de celui à qui une puissance finie ne peut résister",
+       "latin": "ex aliquo contrario agente, cui finita virtus non potest resistere",
+       "sens": "c’est à l’agent contraire que la puissance finie ne peut résister"
+      }
+     ]
+    },
+    {
+     "la": "Ad tertium dicendum quod formae et accidentia non sunt entia completa, cum non subsistant, sed quodlibet eorum est aliquid entis, sic enim ens dicitur, quia eo aliquid est. Et tamen eo modo quo sunt, non omnino in nihilum rediguntur; non quia aliqua pars eorum remaneat, sed remanent in potentia materiae vel subiecti.",
+     "fr": "3° Les formes et les accidents ne sont pas des êtres complets, n’étant pas des êtres subsistants; il y a seulement en eux quelque chose de l’être; car on peut appeler être ce par quoi une chose est. Et même, en tant qu’ils existent, ils ne sont pas absolument réduits au néant, non qu’une partie de leur être demeure, mais parce qu’ils sont en puissance dans leur matière ou leur sujet."
+    }
+   ],
+   "pages": {
+    "fr": [
+     618,
+     620
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome troisième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique03thom",
+   "controle": "https://archive.org/details/sommetheologique0003thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   607,
+   620
+  ]
+ },
+ "revision": 1
+}

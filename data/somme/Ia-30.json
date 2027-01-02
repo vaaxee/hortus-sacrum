@@ -1,0 +1,256 @@
+{
+ "ref": "Iª q. 30",
+ "partie": "Ia",
+ "question": 30,
+ "titre": {
+  "la": "De pluralitate Personarum in divinis",
+  "fr": "De la pluralité des personnes en Dieu."
+ },
+ "prooemium": {
+  "la": "Deinde quaeritur de pluralitate personarum. Et circa hoc quaeruntur quatuor. Primo, utrum sint plures personae in divinis. Secundo, quot sunt. Tertio, quid significent termini numerales in divinis. Quarto, de communitate huius nominis persona.",
+  "fr": "Nous devons parler maintenant de la pluralité des personnes divines.\n\nOn demande quatre choses sur cette question. 1° Y a-t-il plusieurs personnes en Dieu? 2° Combien y en a-t-il? 3° Que signifient les termes numériques en Dieu? Le nom de personne est-il commun au Père, au Fils et au Saint-Esprit?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 30 a. 1",
+   "titre": {
+    "la": "Utrum sit ponere plures Personas in divinis",
+    "fr": "Devons-nous admettre plusieurs personnes en Dieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod non sit ponere plures personas in divinis. Persona enim est rationalis naturae individua substantia. Si ergo sunt plures personae in divinis, sequitur quod sint plures substantiae, quod videtur haereticum.",
+     "fr": "Il paroît que nous ne devons pas admettre plusieurs personnes en Dieu. 1° La personne est une substance individuelle de nature raisonnable. Si donc il y avoit plusieurs personnes en Dieu, il y auroit plusieurs substances : ce qui est une hérésie."
+    },
+    {
+     "la": "Praeterea, pluralitas proprietatum absolutarum non facit distinctionem personarum, neque in Deo neque in nobis, multo igitur minus pluralitas relationum. Sed in Deo non est alia pluralitas nisi relationum, ut supra dictum est. Ergo non potest dici quod in Deo sint plures personae.",
+     "fr": "2° La pluralité des propriétés absolues n’amène pas la pluralité des personnes ni dans Dieu ni dans l’homme; donc la pluralité des relations ne peut, à plus forte raison, produire ce résultat. Or il n’y a dans Dieu, comme nous l’avons dit plus haut, d’autre pluralité que celle des relations : donc il n’y a pas plusieurs personnes."
+    },
+    {
+     "la": "Praeterea, Boetius dicit, de Deo loquens, quod hoc vere unum est, in quo nullus est numerus. Sed pluralitas importat numerum. Ergo non sunt plures personae in divinis.",
+     "fr": "3° Boèce dit, De Trin. : « L’être véritablement un ne renferme pas le nombre. » Or la pluralité implique le nombre : donc il n’y a pas plusieurs personnes en Dieu."
+    },
+    {
+     "la": "Praeterea, ubicumque est numerus, ibi est totum et pars. Si igitur in Deo sit numerus personarum, erit in Deo ponere totum et partem, quod simplicitati divinae repugnat.",
+     "fr": "4° Où se trouve le nombre, là se rencontrent un tout et des parties. Si donc vous dites que Dieu renferme un certain nombre de personnes, vous devez dire aussi qu’il renferme un tout et des parties, ce qui répugne à sa simplicité suprême."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Athanasius, *alia est persona patris, alia filii, alia spiritus sancti*. Ergo pater et filius et spiritus sanctus sunt plures personae.",
+    "fr": "Mais le Symbole de saint Athanase dit : « Autre est la personne du Père, autre celle du Fils, autre celle du Saint-Esprit. » Donc le Père, le Fils et le Saint-Esprit sont plusieurs personnes."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod plures esse personas in divinis, sequitur ex praemissis. Ostensum est enim supra quod hoc nomen persona significat in divinis relationem, ut rem subsistentem in natura divina. Supra autem habitum est quod sunt plures relationes reales in divinis. Unde sequitur quod sint plures res subsistentes in divina natura. Et hoc est esse plures personas in divinis.",
+    "fr": "Il faut dire ceci : La pluralité des personnes en Dieu résulte manifestement des vérités établies dans les discussions précédentes. D’une part, nous avons prouvé que le mot personne, appliqué à Dieu, désigne une relation prise comme réalité subsistante dans la nature divine; d’une autre part, nous avons démontré que Dieu renferme plusieurs relations réelles; il y a donc plusieurs réalités subsistantes dans la nature divine, c’est-à-dire il y a plusieurs personnes en Dieu."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod substantia non ponitur in definitione personae secundum quod significat essentiam, sed secundum quod significat suppositum, quod patet ex hoc quod additur individua. Ad significandum autem substantiam sic dictam, habent Graeci nomen hypostasis, unde sicut nos dicimus tres personas, ita ipsi dicunt tres hypostases. Nos autem non consuevimus dicere tres substantias, ne intelligerentur tres essentiae, propter nominis aequivocationem.",
+     "fr": "Je réponds aux arguments : « Le mot substance ne présente pas, dans la définition de la personne, le sens d’essence, mais celui de suppôt : l’adjectif qui l’accompagne, individuelle, le montre jusqu’à l’évidence. Quand ils veulent exprimer la substance prise comme suppôt dans la nature divine, les Grecs se servent du mot correspondant dans leur idiome; ils disent : « Il y a trois hypostases en Dieu. » Nous ne disons pas, nous : « Il y a trois substances dans la Trinité, » mais « trois personnes; » car le mot substance, équivoque de sa nature, pourroit s’entendre dans le sens d’essence."
+    },
+    {
+     "la": "Ad secundum dicendum quod proprietates absolutae in divinis, ut bonitas et sapientia, non opponuntur ad invicem, unde neque realiter distinguuntur. Quamvis ergo eis conveniat subsistere, non tamen sunt plures res subsistentes, quod est esse plures personas. Proprietates autem absolutae in rebus creatis non subsistunt, licet realiter ab invicem distinguantur, ut albedo et dulcedo. Sed proprietates relativae in Deo et subsistunt, et realiter ab invicem distinguuntur, ut supra dictum est. Unde pluralitas talium proprietatum sufficit ad pluralitatem personarum in divinis.",
+     "fr": "2° Les propriétés absolues, telles que la sagesse, la bonté, ne forment pas, dans la nature divine, opposition relative, de sorte qu’elles ne se distinguent point réellement les unes des autres. Bien donc qu’elles subsistent, elles ne constituent pas plusieurs réalités subsistantes, plusieurs substances distinctes, en d’autres termes, plusieurs personnes. Dans les choses créées, nous le savons, les propriétés absolues, comme la blancheur et la douceur, ne subsistent pas, quoiqu’elles soient véritablement distinctes; mais, en Dieu, les propriétés relatives elles-mêmes subsistent tout ensemble et se distinguent réellement les unes des autres; leur pluralité suffit donc pour produire la pluralité des personnes."
+    },
+    {
+     "la": "Ad tertium dicendum quod a Deo, propter summam unitatem et simplicitatem, excluditur omnis pluralitas absolute dictorum; non autem pluralitas relationum. Quia relationes praedicantur de aliquo ut ad alterum; et sic compositionem in ipso de quo dicuntur non important, ut Boetius in eodem libro docet.",
+     "fr": "3° Dieu repousse, par son unité souveraine, par sa simplicité parfaite, la pluralité d’attributs absolus; mais il admet la pluralité d’attributs relatifs : car les relations, ne s’affirmant d’un être que pour se rapporter à un autre, n’entraînent pas composition, comme le remarque Boèce, dans le sujet de l’affirmation."
+    },
+    {
+     "la": "Ad quartum dicendum quod numerus est duplex, scilicet numerus simplex vel absolutus, ut duo et tria et quatuor; et numerus qui est in rebus numeratis, ut duo homines et duo equi. Si igitur in divinis accipiatur numerus absolute sive abstracte, nihil prohibet in eo esse totum et partem, et sic non est nisi in acceptione intellectus nostri; non enim numerus absolutus a rebus numeratis est nisi in intellectu. Si autem accipiamus numerum prout est in rebus numeratis, sic in rebus quidem creatis, unum est pars duorum, et duo trium, ut unus homo duorum, et duo trium, sed non est sic in Deo, quia tantus est pater quanta tota Trinitas, ut infra patebit.",
+     "fr": "4° Il y a deux sortes de nombre : le nombre abstrait, absolu, séparé des choses, comme deux, trois, quatre; puis le nombre concret, relatif, considéré dans les choses. Prend-on le nombre abstrait, rien n’empêche de le mettre en Dieu, ni de dire qu’il y forme un tout et des parties, car tout cela n’existe que dans les idées de notre esprit : fixe-t-on sa pensée sur le nombre concret, il est vrai que, dans les choses créées, deux est une partie de trois; mais il n’en est pas de même en Dieu; car le Père est, comme nous le verrons plus tard, autant que toute la Trinité."
+    }
+   ],
+   "pages": {
+    "fr": [
+     58,
+     61
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 30 a. 2",
+   "titre": {
+    "la": "Utrum in Deo sint plures Personae quam tres",
+    "fr": "Y a-t-il plus de trois personnes en Dieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod in Deo sint plures personae quam tres. Pluralitas enim personarum in divinis est secundum pluralitatem proprietatum relativarum, ut dictum est. Sed quatuor sunt relationes in divinis, ut supra dictum est, scilicet paternitas, filiatio, communis spiratio et processio. Ergo quatuor personae sunt in divinis.",
+     "fr": "Il paroît qu’il y a plus de trois personnes en Dieu. 1° La pluralité des personnes est produite en Dieu, comme nous l’avons montré, par les propriétés relatives. Or il existe en Dieu, nous l’avons prouvé de même, quatre relations, savoir : la paternité, la filiation, l’aspiration et la procession. Donc il y a quatre personnes en Dieu."
+    },
+    {
+     "la": "Praeterea, non plus differt natura a voluntate in Deo, quam natura ab intellectu. Sed in divinis est alia persona quae procedit per modum voluntatis, ut amor; et alia quae procedit per modum naturae, ut filius. Ergo est etiam alia quae procedit per modum intellectus, ut verbum; et alia quae procedit per modum naturae, ut filius. Et sic iterum sequitur quod non sunt tantum tres personae in divinis.",
+     "fr": "2° Dans l’Etre infiniment un, la nature ne diffère pas plus de la volonté que de l’intelligence. Or une personne procède de la volonté comme amour, puis une autre procède de la nature comme Fils. Donc il y a aussi, dans Dieu, une personne qui procède de l’intelligence comme Verbe, puis une autre personne qui procède de la nature comme Fils. Donc il n’y a pas seulement trois personnes en Dieu."
+    },
+    {
+     "la": "Praeterea, in rebus creatis quod excellentius est, plures habet operationes intrinsecas, sicut homo supra alia animalia habet intelligere et velle. Sed Deus in infinitum excedit omnem creaturam. Ergo non solum est ibi persona procedens per modum voluntatis et per modum intellectus, sed infinitis aliis modis. Ergo sunt infinitae personae in divinis.",
+     "fr": "3° Parmi les créatures, les êtres supérieurs ont plus d’opérations intrinsèques que les êtres inférieurs : ainsi l’homme a, de plus que les animaux purs, l’intellection et le vouloir. Or Dieu surpasse infiniment toutes les créatures : donc il n’y a pas en lui seulement deux personnes qui procèdent, l’une par voie d’intelligence et l’autre par voie de volonté, mais il y en a une infinité d’autres qui procèdent d’une infinité d’autres manières; donc il y a un nombre infini de personnes en Dieu."
+    },
+    {
+     "la": "Praeterea, ex infinita bonitate patris est, quod infinite seipsum communicet, producendo personam divinam. Sed etiam in spiritu sancto est infinita bonitas. Ergo spiritus sanctus producit divinam personam, et illa aliam, et sic in infinitum.",
+     "fr": "4° La bonté infinie du Père devoit se communiquer infiniment en produisant une personne divine. Or le Saint-Esprit a pareillement une bonté infinie : donc il doit aussi produire une personne divine, puis celle-ci une autre, ainsi de suite, toujours, à l’infini."
+    },
+    {
+     "la": "Praeterea, omne quod continetur sub determinato numero, est mensuratum, numerus enim mensura quaedam est. Sed personae divinae sunt immensae, ut patet per Athanasium, *immensus pater, immensus filius, immensus spiritus sanctus*. Non ergo sub numero ternario continentur.",
+     "fr": "5° Tout ce qui est compris dans le nombre est mesuré, car le nombre est une mesure. Or les personnes divines ne sont pas mesurées; car saint Athanase dit : « Immense est le Père, immense le Fils, immense le Saint-Esprit. » Donc les personnes adorables ne sont pas comprises dans le nombre trois."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur I Ioan. ult., *tres sunt qui testimonium dant in caelo, pater, verbum et spiritus sanctus*. Quaerentibus autem, quid tres? Respondetur, tres personae, ut Augustinus dicit, in VII de Trin. Sunt igitur tres personae tantum in divinis.",
+    "fr": "Mais il est écrit, I Jean, V, 7 : « Ils sont trois qui rendent témoignage dans le ciel : le Père, le Verbe et le Saint-Esprit. » Or, si vous demandez : « Que sont ces trois? » tout le monde vous répondra : « Trois personnes, » comme le remarque saint Augustin, De Trin., VII, 4. Donc il y a trois personnes en Dieu, ni plus ni moins."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, secundum praemissa, necesse est ponere tantum tres personas in divinis. Ostensum est enim quod plures personae sunt plures relationes subsistentes, ab invicem realiter distinctae. Realis autem distinctio inter relationes divinas non est nisi in ratione oppositionis relativae. Ergo oportet duas relationes oppositas ad duas personas pertinere, si quae autem relationes oppositae non sunt, ad eandem personam necesse est eas pertinere. Paternitas ergo et filiatio, cum sint oppositae relationes, ad duas personas ex necessitate pertinent. Paternitas igitur subsistens est persona patris, et filiatio subsistens est persona filii. Aliae autem duae relationes ad neutram harum oppositionem habent, sed sibi invicem opponuntur. Impossibile est igitur quod ambae uni personae conveniant. Oportet ergo quod vel una earum conveniat utrique dictarum personarum, aut quod una uni, et alia alii. Non autem potest esse quod processio conveniat patri et filio, vel alteri eorum, quia sic sequeretur quod processio intellectus, quae est generatio in divinis, secundum quam accipitur paternitas et filiatio, prodiret ex processione amoris, secundum quam accipitur spiratio et processio, si persona generans et genita procederent a spirante, quod est contra praemissa. Relinquitur ergo quod spiratio conveniat et personae patris et personae filii, utpote nullam habens oppositionem relativam nec ad paternitatem nec ad filiationem. Et per consequens oportet quod conveniat processio alteri personae, quae dicitur persona spiritus sancti, quae per modum amoris procedit, ut supra habitum est. Relinquitur ergo tantum tres personas esse in divinis, scilicet patrem et filium et spiritum sanctum.",
+    "fr": "Il faut dire ceci : On doit admettre, d’après les vérités établies précédemment, trois personnes en Dieu, ni plus ni moins. Nous avons montré que plusieurs personnes ne sont autre chose, dans leur nature même, que plusieurs relations subsistantes et distinguées les unes des autres. Or les relations divines se distinguent par l’opposition relative : donc deux relations opposées appartiennent nécessairement à deux personnes; et les relations non opposées, s’il en existe, n’appartiennent qu’à une seule. D’après ces principes, la paternité et la filiation, qui forment des relations opposées, constituent deux personnes : la paternité subsistante est la personne du Père, et la filiation pareillement subsistante est la personne du Fils. Les deux autres processions divines, la spiration et la procession, ne sont point opposées aux précédentes, mais elles forment opposition à l’égard l’une de l’autre; elles ne peuvent donc se rencontrer à la fois dans la même personne. En conséquence il faut qu’une de ces relations soit dans le Père et dans le Fils en même temps, ou que les deux soient dans le Père ou dans le Fils séparément. Or, la dernière, la procession ne peut appartenir au Père et au Fils ni en même temps, ni séparément : car, dans le cas contraire, la procession intellectuelle (génération qui produit en Dieu la paternité et la filiation) trouveroit sa source dans la procession de l’amour, qui détermine la spiration et la procession; la personne engendrant et la personne engendrée dériveroient du principe qui aspire, ce qui heurte de front les principes établis dans les discussions précédentes. Reste donc à dire que la spiration se rapporte tout ensemble à la personne du Père et à la personne du Fils, d’autant plus qu’elle ne renferme aucune opposition relative ni à la paternité ni à la filiation; dès lors la procession appartient nécessairement à une autre personne, à celle de l’Esprit-Saint, qui procède par voie d’amour, comme nous l’avons exposé plus haut. Concluons donc qu’il y a trois personnes en Dieu : le Père, le Fils et le Saint-Esprit."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, licet sint quatuor relationes in divinis, tamen una earum, scilicet spiratio, non separatur a persona patris et filii, sed convenit utrique. Et sic, licet sit relatio, non tamen dicitur proprietas, quia non convenit uni tantum personae, neque est relatio personalis, idest constituens personam. Sed hae tres relationes, paternitas, filiatio et processio, dicuntur proprietates personales, quasi personas constituentes, nam paternitas est persona patris, filiatio persona filii, processio persona spiritus sancti procedentis.",
+     "fr": "Je réponds aux arguments : 1° Il y a bien quatre relations dans la nature divine; mais une de ces relations n’appartient pas exclusivement à une personne; la spiration est commune au Père et au Fils. En conséquence cette relation ne forme pas, toute relation qu’elle est, une propriété dans le sens rigoureux du mot, parce qu’elle n’appartient pas à un sujet unique; elle n’est point une relation personnelle, c’est-à-dire constituant une personne. Au contraire, les trois autres relations, la paternité, la filiation et la procession, sont des propriétés personnelles, des propriétés qui forment des personnes; car la paternité est la personne du Père, la filiation la personne du Fils et la procession la personne du Saint-Esprit."
+    },
+    {
+     "la": "Ad secundum dicendum quod id quod procedit per modum intellectus, ut verbum, procedit secundum rationem similitudinis, sicut etiam id quod procedit per modum naturae, et ideo supra dictum est quod processio verbi divini est ipsa generatio per modum naturae. Amor autem, inquantum huiusmodi, non procedit ut similitudo illius a quo procedit (licet in divinis amor sit coessentialis inquantum est divinus), et ideo processio amoris non dicitur generatio in divinis.",
+     "fr": "2° L’être qui procède par voie d’intelligence emporte, comme l’être qui procède par voie de nature, la ressemblance du principe; voilà pourquoi nous avons dit, dans un article précédent, que la procession du Verbe divin est une génération véritable, conforme à celle de la nature. L’amour, au contraire, quoiqu’il soit divin, consubstantiel dans l’essence infinie, ne procède point, comme amour, avec la similitude de son principe; et c’est pour cela que sa procession ne s’appelle pas génération en Dieu."
+    },
+    {
+     "la": "Ad tertium dicendum quod homo, cum sit perfectior aliis animalibus, habet plures operationes intrinsecas quam alia animalia, quia eius perfectio est per modum compositionis. Unde in Angelis, qui sunt perfectiores et simpliciores, sunt pauciores operationes intrinsecae quam in homine, quia in eis non est imaginari, sentire, et huiusmodi. Sed in Deo, secundum rem, non est nisi una operatio, quae est sua essentia. Sed quomodo sunt duae processiones, supra ostensum est.",
+     "fr": "3° L’homme, plus parfait que les purs animaux, voit s’accomplir dans son sein plus d’opérations intrinsèques, parce que sa perfection résulte de la composition; mais les anges, qui sont plus parfaits tout ensemble et plus simples que l’homme, ont moins d’opérations intérieures; car ils ne trouvent en eux-mêmes ni l’imagination, ni la sensation, ni d’autres actes semblables. Par la même raison, l’être infiniment simple n’a, dans la réalité, qu’une opération, qui est son essence. Comment donc renferme-t-il deux processions? nous l’avons dit plus haut."
+    },
+    {
+     "la": "Ad quartum dicendum quod ratio illa procederet, si spiritus sanctus haberet aliam numero bonitatem a bonitate patris, oporteret enim quod, sicut pater per suam bonitatem producit personam divinam, ita et spiritus sanctus. Sed una et eadem bonitas patris est et spiritus sancti. Neque etiam est distinctio nisi per relationes personarum. Unde bonitas convenit spiritui sancto quasi habita ab alio, patri autem, sicut a quo communicatur alteri. Oppositio autem relationis non permittit ut cum relatione spiritus sancti sit relatio principii respectu divinae personae, quia ipse procedit ab aliis personis quae in divinis esse possunt.",
+     "fr": "4° L’objection seroit fondée, si la bonté du Saint-Esprit différoit numériquement de la bonté du Père; car elle devroit alors produire, comme sa sœur, une subsistance divine. Mais la bonté de la première et de la troisième personne adorable est une seule et même chose; elle se distingue uniquement par les relations d’origine, en ce qu’elle est dans le Saint-Esprit comme dans le suppôt qui la reçoit, et dans le Père comme dans le principe qui la communique; et puisque l’Esprit-Saint procède du Père et du Fils, la relation qui lui appartient ne sauroit, en vertu de l’opposition relative, se trouver dans le même sujet que la relation de principe à l’égard d’une personne divine."
+    },
+    {
+     "la": "Ad quintum dicendum quod numerus determinatus, si accipiatur numerus simplex, qui est tantum in acceptione intellectus, per unum mensuratur. Si vero accipiatur numerus rerum in divinis personis, sic non competit ibi ratio mensurati, quia eadem est magnitudo trium personarum, ut infra patebit; idem autem non mensuratur per idem.",
+     "fr": "5° Le nombre déterminé, quand on le considère abstractivement, comme existant dans l’intelligence, est mesuré par l’unité; mais quand on l’envisage dans les propriétés divines, il n’est mesuré par rien; car les trois personnes adorables ont la même grandeur, et rien ne peut être à soi-même sa propre mesure."
+    }
+   ],
+   "pages": {
+    "fr": [
+     62,
+     68
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 30 a. 3",
+   "titre": {
+    "la": "Utrum termini numerales ponant aliquid in divinis",
+    "fr": "Les noms numériques ont-ils un sens positif en Dieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod termini numerales ponant aliquid in divinis. Unitas enim divina est eius essentia. Sed omnis numerus est unitas repetita. Ergo omnis terminus numeralis in divinis significat essentiam. Ergo ponit aliquid in Deo.",
+     "fr": "Il paroît que les noms numériques ont un sens positif en Dieu. 1° L’unité de Dieu n’est autre chose que son essence. Or tout nombre est l’unité répétée : donc les termes numériques signifient l’essence de Dieu : donc ils ont un sens positif en Dieu."
+    },
+    {
+     "la": "Praeterea, quidquid dicitur de Deo et creaturis, eminentius convenit Deo quam creaturis. Sed termini numerales in creaturis aliquid ponunt. Ergo multo magis in Deo.",
+     "fr": "2° Tout ce qu’on dit des créatures et de Dieu, convient plus éminemment à Dieu qu’aux créatures. Or les termes numériques ont un sens positif dans les créatures : donc ils ont, à plus forte raison, cette sorte de signification dans Dieu."
+    },
+    {
+     "la": "Praeterea, si termini numerales non ponunt aliquid in divinis, sed inducuntur ad removendum tantum, ut per pluralitatem removeatur unitas, et per unitatem pluralitas; sequitur quod sit circulatio in ratione, confundens intellectum et nihil certificans; quod est inconveniens. Relinquitur ergo quod termini numerales aliquid ponunt in divinis.",
+     "fr": "3° Si les termes numéraux perdoient, en Dieu, toute signification positive pour ne conserver qu’un sens négatif; si, par exemple, la pluralité nioit l’unité et l’unité la pluralité : le langage, n’exprimant plus rien de fixe, rien de déterminé, nous engageroit dans un cercle vicieux et confondroit toutes les idées. Donc les termes numériques affirment de Dieu des entités positives."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Hilarius dicit, in IV de Trin., *sustulit singularitatis ac solitudinis intelligentiam professio consortii*, quod est professio pluralitatis. Et Ambrosius dicit, in libro de fide *cum unum Deum dicimus, unitas pluralitatem excludit deorum, non quantitatem in Deo ponimus*. Ex quibus videtur quod huiusmodi nomina sunt inducta in divinis ad removendum, non ad ponendum aliquid.",
+    "fr": "Mais saint Hilaire dit, De Trin. IV : « La pluralité affirmée de Dieu écarte de son être la singularité et la solitude. » Et saint Ambroise, De Fide, II : « Lorsque nous disons Dieu un, l’unité exclut la pluralité des dieux, mais elle ne met pas la quantité dans l’essence infinie. » Les termes numéraux se disent donc de Dieu dans un sens négatif, et non dans un sens positif."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod Magister, in sententiis, ponit quod termini numerales non ponunt aliquid in divinis, sed removent tantum. Alii vero dicunt contrarium. Ad evidentiam igitur huius, considerandum est quod omnis pluralitas consequitur aliquam divisionem. Est autem duplex divisio. Una materialis, quae fit secundum divisionem continui, et hanc consequitur numerus qui est species quantitatis. Unde talis numerus non est nisi in rebus materialibus habentibus quantitatem. Alia est divisio formalis, quae fit per oppositas vel diversas formas, et hanc divisionem sequitur multitudo quae non est in aliquo genere, sed est de transcendentibus, secundum quod ens dividitur per unum et multa. Et talem multitudinem solam contingit esse in rebus immaterialibus. Quidam igitur, non considerantes nisi multitudinem quae est species quantitatis discretae, quia videbant quod quantitas discreta non habet locum in divinis, posuerunt quod termini numerales non ponunt aliquid in Deo, sed removent tantum. Alii vero, eandem multitudinem considerantes, dixerunt quod, sicut scientia ponitur in Deo secundum rationem propriam scientiae, non autem secundum rationem sui generis, quia in Deo nulla est qualitas; ita numerus in Deo ponitur secundum propriam rationem numeri, non autem secundum rationem sui generis, quod est quantitas. Nos autem dicimus quod termini numerales, secundum quod veniunt in praedicationem divinam, non sumuntur a numero qui est species quantitatis; quia sic de Deo non dicerentur nisi metaphorice, sicut et aliae proprietates corporalium, sicut latitudo, longitudo, et similia, sed sumuntur a multitudine secundum quod est transcendens. Multitudo autem sic accepta hoc modo se habet ad multa de quibus praedicatur, sicut unum quod convertitur cum ente ad ens. Huiusmodi autem unum, sicut supra dictum est, cum de Dei unitate ageretur, non addit aliquid supra ens nisi negationem divisionis tantum, unum enim significat ens indivisum. Et ideo de quocumque dicatur unum, significatur illa res indivisa, sicut unum dictum de homine, significat naturam vel substantiam hominis non divisam. Et eadem ratione, cum dicuntur res multae, multitudo sic accepta significat res illas cum indivisione circa unamquamque earum. Numerus autem qui est species quantitatis, ponit quoddam accidens additum supra ens, et similiter unum quod est principium numeri. Termini ergo numerales significant in divinis illa de quibus dicuntur, et super hoc nihil addunt nisi negationem, ut dictum est, et quantum ad hoc, veritatem dixit Magister in sententiis. Ut, cum dicimus, essentia est una, unum significat essentiam indivisam, cum dicimus, persona est una, significat personam indivisam, cum dicimus, personae sunt plures, significantur illae personae, et indivisio circa unamquamque earum; quia de ratione multitudinis est, quod ex unitatibus constet.",
+    "fr": "Il faut dire ceci : Pierre Lombard enseigne que les noms numériques, appliqués à Dieu, n’expriment aucune idée positive, mais seulement des négations; d’autres disent le contraire.\n\nPour éclaircir cette controverse, il faut considérer que la pluralité dérive de la division. Or la division est de deux sortes. L’une, appelée matérielle, n’est autre chose que la distribution du continu; elle produit le nombre qui est une espèce de la quantité, et qui réside pour cela même dans les choses matérielles comprises sous ce prédicament. L’autre, dite formelle, trouve sa source dans les formes diverses ou opposées; elle enfante la multiplicité transcendantale, qui n’est contenue dans aucun prédicament, qui fait que l’être se divise en être un ou multiple et qui réside dans les choses immatérielles. Or quelques docteurs ont considéré seulement la multiplicité qui est une espèce de la quantité discrète; et comme la quantité ne peut se trouver en Dieu, ils ont dit que les termes numériques n’affirment rien de son être, mais qu’ils en nient certains attributs. D’autres, n’envisageant non plus que la même multiplicité, ont dit : Comme la science est en Dieu substantiellement, selon son essence propre, et non d’une manière accidentelle, dans sa nature prédicamentale (car la qualité ne se trouve pas dans l’Etre infiniment simple) : ainsi le nombre est en Dieu comme nombre, dans son essence propre, et non dans son caractère prédicamental, qui est la quantité.\n\nPour nous, nous disons que les termes numériques, quand ils s’affirment de l’Être suprême, n’impliquent pas le nombre quantitatif; car, autrement, ils se diroient de Dieu figurément, comme la longueur, la largeur et les autres propriétés des corps : ils renferment dans leur signification la multiplicité transcendantale. Cette sorte de multiplicité est aux choses multiples, ce qu’est à l’être le un qui porte le nom de transcendantal. Or, nous l’avons vu dans une autre circonstance, ce un n’ajoute à l’être que la négation de la division; car un veut dire être indivisé. Ce mot donc, joint à une chose quelconque, signifie cette chose non divisée; avec homme, par exemple, il exprime la nature ou la substance indivise de l’homme. Pour la même raison, quand on dit choses multiples, la multiplicité désigne ces choses avec indivision relative à chacune d’elles. Il en est autrement du nombre quantitatif, il dénonce une qualité modale surajoutée à l’être; et nous devons en dire autant du un qui porte le même nom, et qui est le principe de ce nombre. En conséquence les termes numéraux signifient en Dieu les choses dont on les affirme, en y ajoutant seulement une négation, et le Maître des Sentences ne s’est pas trompé sous ce rapport. Ainsi, quand nous disons essence une, personne une, cela veut dire essence et personne indivisée; et quand nous déclinons ces mots : Personnes multiples, nous exprimons ces personnes avec indivision propre à chacune d’elles; car la multiplicité se compose nécessairement d’unités."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod unum, cum sit de transcendentibus, est communius quam substantia et quam relatio, et similiter multitudo. Unde potest stare in divinis et pro substantia et pro relatione, secundum quod competit his quibus adiungitur. Et tamen per huiusmodi nomina, supra essentiam vel relationem, additur, ex eorum significatione propria, negatio quaedam divisionis, ut dictum est.",
+     "fr": "Je réponds aux arguments : 1° Puisque l’unité transcendantale s’étend dans toutes les catégories, elle est plus générale que la substance et que la relation. Un peut donc signifier en Dieu, selon les choses auxquelles on l’applique, la substance et la relation; mais il n’ajoute à ces entités, comme nous l’avons dit, que la négation de la division. On peut en dire autant de la multiplicité à l’égard des personnes et des relations."
+    },
+    {
+     "la": "Ad secundum dicendum quod multitudo quae ponit aliquid in rebus creatis, est species quantitatis; quae non transumitur in divinam praedicationem; sed tantum multitudo transcendens, quae non addit supra ea de quibus dicitur, nisi indivisionem circa singula. Et talis multitudo dicitur de Deo.",
+     "fr": "2° La multiplicité qui affirme dans les choses créées des idées positives, est une espèce de la quantité. Cette sorte de multiplicité ne peut donc s’attribuer à Dieu, mais seulement la multiplicité transcendantale, qui se borne à nier la division dans les choses dont on l’affirme. C’est cette dernière sorte de multiplicité qu’on dit de Dieu."
+    },
+    {
+     "la": "Ad tertium dicendum quod unum non est remotivum multitudinis, sed divisionis, quae est prior, secundum rationem, quam unum vel multitudo. Multitudo autem non removet unitatem, sed removet divisionem circa unumquodque eorum ex quibus constat multitudo. Et haec supra exposita sunt, cum de divina unitate ageretur. Sciendum tamen est quod auctoritates in oppositum inductae, non probant sufficienter propositum. Licet enim pluralitate excludatur solitudo, et unitate deorum pluralitas, non tamen sequitur quod his nominibus hoc solum significetur. Albedine enim excluditur nigredo, non tamen nomine albedinis significatur sola nigredinis exclusio.",
+     "fr": "3° Un ne nie pas la multiplicité, mais la division, qui précède rationnellement ces deux entités. Réciproquement la multiplicité ne nie pas l’unité, mais la division dans chacune des choses qui la composent. Déjà nous avons expliqué tout cela, en parlant de l’unité de Dieu.\n\nToutefois, nous devons le reconnoître, les témoignages que nous avons cités, de saint Hilaire et de saint Ambroise, ne prouvent pas suffisamment la thèse de notre article. De ce que la multiplicité exclut la solitude des personnes, et l’unité la pluralité des dieux, il ne s’ensuit pas que ces termes n’ajoutent au sujet aucune entité positive; ainsi le blanc nie le noir, mais le mot blancheur fait plus que de nier la couleur opposée."
+    }
+   ],
+   "pages": {
+    "fr": [
+     68,
+     72
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 30 a. 4",
+   "titre": {
+    "la": "Utrum hoc nomen persona possit esse commune tribus Personis",
+    "fr": "Le mot personne est-il commun au Père, au Fils et au Saint-Esprit?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod hoc nomen persona non possit esse commune tribus personis. Nihil enim est commune tribus personis nisi essentia. Sed hoc nomen persona non significat essentiam in recto. Ergo non est commune tribus.",
+     "fr": "Il paroît que le mot personne n’est pas commun au Père, au Fils et au Saint-Esprit. 1° Ces trois personnes divines n’ont de commun que l’essence. Or le mot personne ne signifie pas l’essence dans le sens propre, direct : donc il n’est pas commun au Père, au Fils et au Saint-Esprit."
+    },
+    {
+     "la": "Praeterea, commune opponitur incommunicabili. Sed de ratione personae est quod sit incommunicabilis, ut patet ex definitione Ricardi de s. Victore supra posita. Ergo hoc nomen persona non est commune tribus.",
+     "fr": "2° Ce qui est commun est opposé à ce qui est incommunicable. Or la personne est essentiellement incommunicable, comme on le voit par la définition que Richard de Saint-Victor nous en a donnée plus haut. Donc le nom de personne n’est pas commun au Père, au Fils et au Saint-Esprit."
+    },
+    {
+     "la": "Praeterea, si est commune tribus, aut ista communitas attenditur secundum rem, aut secundum rationem. Sed non secundum rem, quia sic tres personae essent una persona. Nec iterum secundum rationem tantum, quia sic persona esset universale, in divinis autem non est universale et particulare, neque genus neque species, ut supra ostensum est. Non ergo hoc nomen persona est commune tribus.",
+     "fr": "3° Si le nom personne étoit commun dans la Trinité, cette communauté seroit réelle ou rationnelle. Or elle n’est pas réelle; car, autrement, les trois personnes adorables n’en feroient qu’une. Elle n’est pas rationnelle non plus; car, dans l’hypothèse contraire, la personne seroit générale en Dieu, tandis qu’il n’y a dans lui ni général ni particulier, ni genre ni espèce. Donc le mot personne n’est pas commun dans la Trinité."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Augustinus, VII de Trin., quod cum quaereretur, quid tres? Responsum est, tres personae; quia commune est eis id quod est persona.",
+    "fr": "Mais, comme le dit saint Augustin, De Trin., VII, 4, quand on demande du Père, et du Fils et du Saint-Esprit : « Que sont ces trois? » on répond : « Trois personnes; » pourquoi? Manifestement parce que ce nom est commun dans la Trinité."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod ipse modus loquendi ostendit hoc nomen persona tribus esse commune, cum dicimus tres personas, sicut cum dicimus tres homines, ostendimus hominem esse commune tribus. Manifestum est autem quod non est communitas rei, sicut una essentia communis est tribus, quia sic sequeretur unam esse personam trium, sicut essentia est una. Qualis autem sit communitas, investigantes diversimode locuti sunt. Quidam enim dixerunt quod est communitas negationis; propter hoc, quod in definitione personae ponitur incommunicabile. Quidam autem dixerunt quod est communitas intentionis, eo quod in definitione personae ponitur individuum; sicut si dicatur quod esse speciem est commune equo et bovi. Sed utrumque horum excluditur per hoc, quod hoc nomen persona non est nomen negationis neque intentionis, sed est nomen rei. Et ideo dicendum est quod etiam in rebus humanis hoc nomen persona est commune communitate rationis, non sicut genus vel species, sed sicut individuum vagum. Nomina enim generum vel specierum, ut homo vel animal, sunt imposita ad significandum ipsas naturas communes; non autem intentiones naturarum communium, quae significantur his nominibus genus vel species. Sed individuum vagum, ut aliquis homo, significat naturam communem cum determinato modo existendi qui competit singularibus, ut scilicet sit per se subsistens distinctum ab aliis. Sed in nomine singularis designati, significatur determinatum distinguens, sicut in nomine Socratis haec caro et hoc os. Hoc tamen interest, quod aliquis homo significat naturam, vel individuum ex parte naturae, cum modo existendi qui competit singularibus, hoc autem nomen persona non est impositum ad significandum individuum ex parte naturae, sed ad significandum rem subsistentem in tali natura. Hoc autem est commune secundum rationem omnibus personis divinis, ut unaquaeque earum subsistat in natura divina distincta ab aliis. Et sic hoc nomen persona, secundum rationem, est commune tribus personis divinis.",
+    "fr": "Il faut dire ceci : Quand nous disons trois personnes en Dieu, le langage montre à lui seul que ce nom est commun au Père, au Fils et au Saint-Esprit; tout comme il déclare que la dénomination d’homme appartient à trois suppôts, quand nous disons trois hommes. Il est manifeste, d’une autre part, que cette communauté ne repose pas, comme celle de l’essence divine, sur la réalité des choses; car, autrement, il n’y auroit qu’une personne en Dieu, de même qu’il n’y a qu’une essence : en quoi consiste donc la communauté du mot personne dans la sainte Trinité?\n\nLes docteurs sont partagés de sentiments sur cette question. Les uns, considérant la qualification incommunicable qui se trouve dans la définition de la personne donnée par Richard de Saint-Victor, disent qu’elle est une communauté négative; les autres, envisageant le connotatif individuelle qui figure dans la définition donnée par Boèce, enseignent qu’elle est une communauté abstraite, semblable à celle qui réunit le bœuf et le cheval dans le genre animal. Ces deux opinions sont fausses; car le nom de personne n’est ni un nom négatif, ni un nom abstrait, mais un nom réel.\n\nVoici donc ce qu’il faut enseigner. Le nom de personne est commun, même parmi les hommes, d’une communauté rationnelle; non pas qu’il dénonce le genre ou l’espèce, mais l’individu vague. Or les noms d’espèce et de genre, comme homme ou animal, signifient les natures générales elles-mêmes, et non les êtres qu’elles constituent; les noms d’individus vagues, comme un homme, expriment la nature générale avec l’être singulier, subsistant par soi, distinct de tout autre; enfin les noms des individus désignés marquent les principes qui distinguent l’être singulier : ainsi Socrate rappelle telles et telles chairs, tels et tels os, telle et telle ame. Mais si le nom de l’individu vague et le nom personne se rapprochent par une grande analogie, il y a pourtant une différence entre l’un et l’autre : le premier signale d’abord la nature, puis l’individu subsistant; le dernier, au contraire, dénote avant tout l’individu subsistant, puis la nature. Maintenant, les trois personnes adorables ont ceci de commun, que chacune subsiste distinguée des autres dans la nature divine. Voilà comment le nom personne est rationnellement commun au Père, au Fils et au Saint-Esprit."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ratio illa procedit de communitate rei.",
+     "fr": "Je réponds aux arguments : 1° Partant de l’essence infinie, l’objection suppose la communauté réelle, que nous n’admettons pas dans le nom de personne appliqué à la Trinité."
+    },
+    {
+     "la": "Ad secundum dicendum quod, licet persona sit incommunicabilis, tamen ipse modus existendi incommunicabiliter, potest esse pluribus communis.",
+     "fr": "2° Bien que la personne soit incommunicable, le mode d’exister incommunicablement peut appartenir à plusieurs."
+    },
+    {
+     "la": "Ad tertium dicendum quod, licet sit communitas rationis et non rei tamen non sequitur quod in divinis sit universale et particulare, vel genus vel species. Tum quia neque in rebus humanis communitas personae est communitas generis vel speciei. Tum quia personae divinae habent unum esse, genus autem et species, et quodlibet universale, praedicatur de pluribus secundum esse differentibus.",
+     "fr": "3° De ce que la communauté du nom personne repose sur la conception de l’esprit et non sur la réalité des choses, il ne s’ensuit pas que l’on doive admettre en Dieu le général ou le particulier, le genre ou l’espèce; car, d’abord, la communauté de la personne n’est, même parmi les hommes, ni générique ni spécifique; ensuite les personnes divines ont un être un, tandis que le genre, l’espèce et tout universel appartient à une foule de choses différant par l’être."
+    }
+   ],
+   "pages": {
+    "fr": [
+     73,
+     76
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   58,
+   76
+  ]
+ },
+ "revision": 2
+}

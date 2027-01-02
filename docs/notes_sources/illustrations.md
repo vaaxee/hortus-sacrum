@@ -1,7 +1,7 @@
 # Illustrations livrées
 
 Données : `data/programme/illustrations.json`. Fichiers : `app/static/illustrations/` (560 px) et `app/static/oeuvres/` (1200 px au plus), recadrés et réduits, sans retouche. Peintures et
-enluminures en couleur seulement (décision de l'utilisateur, 24 déc. 2026).
+enluminures en couleur seulement (décision de l'utilisateur, 24 déc. 2026), hors cinq gravures de Gustave Doré (1er janvier 2027, en fin de page).
 
 | Fichier | Œuvre | Auteur, date | Musée, inventaire | Droits |
 |---|---|---|---|---|
@@ -621,3 +621,136 @@ gravures, les grisailles, et la gouache de Boucher du Metropolitan (1997.95), qu
 | `resurrection-paris-1410` | La Résurrection | Paris, v. 1410 | [J. Paul Getty Museum, Los Angeles, 89.ML.3.32v](https://www.getty.edu/art/collection/object/103RY5) | CC0 |
 | `resurrection-paris-1400` | La Résurrection | Paris, v. 1400-1410 | [J. Paul Getty Museum, Los Angeles, 83.ML.100.73v](https://www.getty.edu/art/collection/object/105VF4) | CC0 |
 | `michel-luxembourg` | Saint Michel terrassant le démon | Maître de Jacques de Luxembourg, France, v. 1466-1470 | [J. Paul Getty Museum, Los Angeles, 83.ML.107.128](https://www.getty.edu/art/collection/object/105VRE) | CC0 |
+
+## Tableaux baroques, classiques et romantiques (1er janvier 2027)
+
+79 tableaux choisis par l'utilisateur (75 sur planche, puis quatre de Gustave Doré), tous du domaine public ; peintres catholiques. Le lien mène à la notice du musée,
+ou à la page du fichier sur Wikimedia Commons quand le musée ne donne pas l'image librement.
+
+| Fichier | Titre | Auteur, date | Musée, inventaire | Licence |
+|---|---|---|---|---|
+| `annonciation-gentileschi` | L’Annonciation | Orazio Gentileschi, 1623 | [Galerie de Savoie, Turin, sans numéro](https://commons.wikimedia.org/wiki/File:Annunciazione%20%281623%20circa%29%20-%20Orazio%20Gentileschi.jpg) | domaine public |
+| `annonciation-murillo` | L’Annonciation | Bartolomé Esteban Murillo, v. 1660 | [Musée du Prado, Madrid, P000970](https://commons.wikimedia.org/wiki/File:La%20anunciaci%C3%B3n%20%28Murillo%2C%20h.%201660%29.jpg) | domaine public |
+| `immaculee-reni` | L’Immaculée Conception | Guido Reni, 1627 | [The Metropolitan Museum of Art, New York, 59.32](https://www.metmuseum.org/art/collection/search/437423) | domaine public |
+| `immaculee-murillo-prado` | L’Immaculée Conception | Bartolomé Esteban Murillo, v. 1660 | [Musée du Prado, Madrid, P002809](https://commons.wikimedia.org/wiki/File:Murillo%20immaculate%20conception.jpg) | domaine public |
+| `visitation-champaigne` | La Visitation | Philippe de Champaigne, v. 1643-1648 | [Princeton University Art Museum, y1994-17](https://commons.wikimedia.org/wiki/File:Philippe%20de%20Champaigne%20-%20The%20Visitation%20-%20y1994-17%20-%20Princeton%20University%20Art%20Museum.jpg) | domaine public |
+| `nativite-barocci` | La Nativité | Federico Barocci, 1597 | [Musée du Prado, Madrid, P000018](https://commons.wikimedia.org/wiki/File:Federico%20Barocci%2C%20Nativity%20%28Prado%29.jpg) | domaine public |
+| `bergers-mengs` | L’Adoration des bergers | Anton Raphael Mengs, v. 1764-1765 | [National Gallery of Art, Washington, 2014.136.114](https://www.nga.gov/artworks/195461) | CC0 |
+| `bergers-murillo` | L’Adoration des bergers | Bartolomé Esteban Murillo, v. 1650 | [Musée du Prado, Madrid, P000961](https://commons.wikimedia.org/wiki/File:Adoraci%C3%B3n%20de%20los%20pastores%20%28Murillo%29.jpg) | domaine public |
+| `nouveau-ne-la-tour` | Le Nouveau-né | Georges de La Tour, v. 1645 | [Musée des Beaux-Arts, Rennes, 794.2.6](https://commons.wikimedia.org/wiki/File:Georges%20de%20La%20Tour%20-%20Newlyborn%20infant%20-%20Mus%C3%A9e%20des%20Beaux-Arts%20de%20Rennes.jpg) | domaine public |
+| `etienne-carracci` | La Lapidation de saint Étienne | Annibale Carracci, v. 1603-1604 | [Musée du Louvre, Paris, MR 122](https://commons.wikimedia.org/wiki/File:Annibale%20Carracci%20-%20The%20Martyrdom%20of%20St%20Stephen%20-%20WGA4450.jpg) | domaine public |
+| `innocents-cogniet` | Scène du massacre des Innocents | Léon Cogniet, 1824 | [Musée des Beaux-Arts, Rennes, 1988.6.1](https://commons.wikimedia.org/wiki/File:L%C3%A9on%20Cogniet%20-%20Massacre%20of%20the%20Innocents.jpg) | domaine public |
+| `mages-tiepolo` | L’Adoration des mages | Giambattista Tiepolo, fin des années 1750 | [The Metropolitan Museum of Art, New York, 37.165.1](https://www.metmuseum.org/art/collection/search/437789) | domaine public |
+| `famille-murillo` | Les Deux Trinités | Bartolomé Esteban Murillo, XVIIe siècle | [National Gallery, Londres, NG13](https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9%20Esteban%20Murillo%20-%20The%20Heavenly%20and%20Earthly%20Trinities%20-%201681-82.jpg) | domaine public |
+| `nazareth-zurbaran` | Le Christ et la Vierge dans la maison de Nazareth | Francisco de Zurbarán, v. 1640 | [Cleveland Museum of Art, 1960.117](https://clevelandart.org/art/1960.117) | CC0 |
+| `docteurs-ingres` | Jésus parmi les docteurs | Jean-Auguste-Dominique Ingres, 1862 | [Musée Ingres-Bourdelle, Montauban, MI.867.71](https://commons.wikimedia.org/wiki/File:Mus%C3%A9e%20Ingres-Bourdelle%20-%20J%C3%A9sus%20parmi%20les%20docteurs%20-%20Ingres%20-%20Joconde06070001450.jpg) | domaine public |
+| `fuite-maratta` | La Fuite en Égypte | Carlo Maratta, v. 1664 | [The Metropolitan Museum of Art, New York, 2020.263.8](https://www.metmuseum.org/art/collection/search/816629) | domaine public |
+| `bapteme-reni` | Le Baptême du Christ | Guido Reni, 1623 | [Musée d’Histoire de l’art, Vienne, GG_222](https://commons.wikimedia.org/wiki/File:Guido%20Reni%20-%20The%20Baptism%20of%20Christ%20-%20Google%20Art%20Project.jpg) | domaine public |
+| `presentation-champaigne` | La Présentation au Temple | Philippe de Champaigne, 1648 | [Musées royaux des Beaux-Arts, Bruxelles, 25](https://commons.wikimedia.org/wiki/File:Philippe%20de%20Champaigne-Pr%C3%A9sentation%20au%20temple.jpg) | domaine public |
+| `transfiguration-raphael` | La Transfiguration | Raphaël, v. 1518-1520 | [Pinacothèque vaticane, MV.40333](https://commons.wikimedia.org/wiki/File:Rapha%C3%ABl%2C%20La%20Transfiguration%2C%201518%E2%80%931520%2C%20huile%20sur%20bois%2C%20405%20%C3%97%20278%20cm%2C%20Mus%C3%A9es%20du%20Vatican%2C%20Pinacoth%C3%A8que%2C%20inv.%204.jpg) | domaine public |
+| `agonie-delacroix` | Le Christ au jardin des Oliviers | Eugène Delacroix, v. 1824-1827 | [Église Saint-Paul-Saint-Louis, Paris, sans numéro](https://commons.wikimedia.org/wiki/File:Delacroix%20-%20Le%20Christ%20au%20Jardin%20des%20Oliviers%20%281827%29.jpg) | domaine public |
+| `agonie-chasseriau` | Le Christ au jardin des Oliviers | Théodore Chassériau, 1840 | [Musée des Beaux-Arts, Lyon, D 2002-1](https://commons.wikimedia.org/wiki/File:Chass%C3%A9riau%20-%20Le%20Christ%20au%20Jardin%20des%20Oliviers%2C%201840%2C%20D%202002-1.jpg) | domaine public |
+| `flagellation-caravage` | La Flagellation | Caravage, 1607 | [Musée de Capodimonte, Naples, sans numéro](https://commons.wikimedia.org/wiki/File:The%20Flagellation%20of%20Christ-Caravaggio%20%281607%29.jpg) | domaine public |
+| `epines-reni` | Le Christ au roseau | Guido Reni, v. 1639 | [Musée du Louvre, Paris, INV 528](https://commons.wikimedia.org/wiki/File:Reni%20-%20Le%20Christ%20au%20roseau%2C%20dit%20aussi%20Ecce%20Homo%2C%20INV%20528%20%3B%20MR%20280.jpg) | domaine public |
+| `ecce-homo-ciseri` | Ecce Homo | Antonio Ciseri, XIXe siècle | [Galerie d’Art moderne, Florence, Depositi GAM 5](https://commons.wikimedia.org/wiki/File:Antonio%20Ciseri%20-%20Ecce%20Homo.jpg) | domaine public |
+| `portement-raphael` | Le Portement de croix | Raphaël, v. 1515 | [Musée du Prado, Madrid, P000298](https://commons.wikimedia.org/wiki/File:Christ%20Falling%20on%20the%20Way%20to%20Calvary%20-%20Raphael.jpg) | domaine public |
+| `cene-champaigne` | La Cène | Philippe de Champaigne, XVIIe siècle | [Musée du Louvre, Paris, MR 613](https://commons.wikimedia.org/wiki/File:Philippe%20de%20Champaigne%20-%20The%20Last%20Supper%20-%20WGA4710.jpg) | domaine public |
+| `crucifixion-velazquez` | Le Christ en croix | Diego Velázquez, v. 1632 | [Musée du Prado, Madrid, P001167](https://commons.wikimedia.org/wiki/File:Cristo%20crucificado.jpg) | domaine public |
+| `crucifixion-zurbaran` | La Crucifixion | Francisco de Zurbarán, 1627 | [Art Institute of Chicago, 1954.15](https://www.artic.edu/artworks/80084) | CC0 |
+| `crucifixion-murillo` | La Crucifixion | Bartolomé Esteban Murillo, v. 1675 | [The Metropolitan Museum of Art, New York, 1976.100.17](https://www.metmuseum.org/art/collection/search/437172) | domaine public |
+| `descente-rubens` | La Descente de croix | Pierre Paul Rubens, v. 1612-1614 | [Cathédrale Notre-Dame, Anvers, 315](https://commons.wikimedia.org/wiki/File:Peter%20Paul%20Rubens%20-%20Descent%20from%20the%20Cross%20-%20WGA20212.jpg) | domaine public |
+| `pieta-bouguereau` | Pietà | William Bouguereau, 1876 | [Lieu actuel non indiqué, sans numéro](https://commons.wikimedia.org/wiki/File:William-Adolphe%20Bouguereau%20%281825-1905%29%20-%20Pieta%20%281876%29.jpg) | domaine public |
+| `deploration-dominiquin` | La Déploration du Christ | Le Dominiquin, 1603 | [The Metropolitan Museum of Art, New York, 2008.72](https://www.metmuseum.org/art/collection/search/439553) | domaine public |
+| `tombeau-caravage` | La Mise au tombeau | Caravage, v. 1603 | [Pinacothèque vaticane, MV.40386](https://commons.wikimedia.org/wiki/File:The%20Entombment%20of%20Christ-Caravaggio%20%28c.1602-3%29.jpg) | domaine public |
+| `tombeau-ciseri` | Le Christ porté au tombeau | Antonio Ciseri, 1883 | [Sanctuaire de la Madonna del Sasso, Orselina, SIAR 57335](https://commons.wikimedia.org/wiki/File:The%20Entombment%20by%20Antonio%20Ciseri.jpg) | domaine public |
+| `resurrection-seghers` | La Résurrection | Gérard Seghers, v. 1620 | [Musée du Louvre, Paris, sans numéro](https://commons.wikimedia.org/wiki/File:Seghers-R%C3%A9surrection-Louvre.jpg) | domaine public |
+| `saintes-femmes-bouguereau` | Les Saintes Femmes au tombeau | William Bouguereau, 1890 | [Musée royal des Beaux-Arts, Anvers, 1580](https://commons.wikimedia.org/wiki/File:William-Adolphe%20Bouguereau%20%281825-1905%29%20-%20Le%20saintes%20femmes%20au%20tombeau%20%281890%29%20img%202.jpg) | domaine public |
+| `emmaus-velazquez` | Le Souper à Emmaüs | Diego Velázquez, 1622-1623 | [The Metropolitan Museum of Art, New York, 14.40.631](https://www.metmuseum.org/art/collection/search/437871) | domaine public |
+| `thomas-caravage` | L’Incrédulité de saint Thomas | Caravage, v. 1601 | [Palais de Sanssouci, Potsdam, GK I 5438](https://commons.wikimedia.org/wiki/File:Caravaggio%20incredulity.jpg) | domaine public |
+| `ascension-dore` | L’Ascension | Gustave Doré, 1879 | [Petit Palais, Paris, PDUT1438](https://commons.wikimedia.org/wiki/File:Gustave%20Dor%C3%A9%20-%20L%27Ascension%20-%20PDUT1438%20-%20mus%C3%A9e%20des%20Beaux-Arts%20de%20la%20ville%20de%20Paris.jpg) | domaine public |
+| `pretoire-dore` | Le Christ quittant le prétoire (détail) | Gustave Doré, 1867-1872 | [Musée d’art moderne et contemporain, Strasbourg, 55.988.4.1](https://www.navigart.fr/mamcs/artwork/gustave-dore-le-christ-quittant-le-pretoire-250000000002062) | domaine public |
+| `condamne-dore` | Le Christ condamné | Gustave Doré, 1877 | [Musée d’art moderne et contemporain, Strasbourg, 55.2017.13.1](https://www.navigart.fr/mamcs/artwork/gustave-dore-le-christ-condamne-250000000138878) | domaine public |
+| `vallee-dore` | La Vallée de larmes (détail) | Gustave Doré, 1883 | [Petit Palais, Paris, PDUT1437](https://www.petitpalais.paris.fr/oeuvre/la-vallee-de-larmes) | CC0 |
+| `pentecote-maino` | La Pentecôte | Juan Bautista Maíno, années 1610 | [Musée du Prado, Madrid, P003018](https://commons.wikimedia.org/wiki/File:Maino%20Pentecost%C3%A9s.%20Lienzo.%20285%20x%20163%20cm.%20Museo%20del%20Prado.jpg) | domaine public |
+| `trinite-ribera` | La Sainte Trinité | José de Ribera, v. 1635 | [Musée du Prado, Madrid, P001069](https://commons.wikimedia.org/wiki/File:Jos%C3%A9%20de%20Ribera%20047.jpg) | domaine public |
+| `hostie-ingres` | La Vierge adorant l’hostie | Jean-Auguste-Dominique Ingres, 1852 | [The Metropolitan Museum of Art, New York, 2005.186](https://www.metmuseum.org/art/collection/search/438434) | domaine public |
+| `bon-pasteur-murillo` | Le Bon Pasteur | Bartolomé Esteban Murillo, v. 1660 | [Musée du Prado, Madrid, P000962](https://commons.wikimedia.org/wiki/File:BuenPastorMurillo1660.jpg) | domaine public |
+| `prodigue-batoni` | Le Retour du fils prodigue | Pompeo Batoni, 1773 | [Musée d’Histoire de l’art, Vienne, GG_148](https://commons.wikimedia.org/wiki/File:Pompeo%20Batoni%20003.jpg) | domaine public |
+| `assomption-reni` | L’Assomption | Guido Reni, v. 1638-1639 | [Alte Pinakothek, Munich, 446](https://commons.wikimedia.org/wiki/File:Guido%20Reni%20-%20Die%20Himmelfahrt%20Mariae%20-%20446%20-%20Bavarian%20State%20Painting%20Collections.jpg) | domaine public |
+| `dormition-saraceni` | La Dormition de la Vierge | Carlo Saraceni, v. 1612 | [The Metropolitan Museum of Art, New York, 2019.406](https://www.metmuseum.org/art/collection/search/438690) | domaine public |
+| `couronnement-velazquez` | Le Couronnement de la Vierge | Diego Velázquez, v. 1635 | [Musée du Prado, Madrid, P001168](https://commons.wikimedia.org/wiki/File:Diego%20Vel%C3%A1zquez%20-%20Coronation%20of%20the%20Virgin%20-%20Prado.jpg) | domaine public |
+| `rosaire-murillo` | La Vierge du Rosaire | Bartolomé Esteban Murillo, v. 1650 | [Musée du Prado, Madrid, P000975](https://commons.wikimedia.org/wiki/File:Virgen%20del%20Rosario%20%28Murillo%29.jpg) | domaine public |
+| `vierge-sassoferrato` | La Vierge en prière | Sassoferrato, XVIIe siècle | [National Gallery, Londres, NG200](https://commons.wikimedia.org/wiki/File:Sassoferrato%20-%20Jungfrun%20i%20b%C3%B6n.jpg) | domaine public |
+| `vierge-bouguereau` | La Vierge aux anges | William Bouguereau, 1900 | [Petit Palais, Paris, PPP3766](https://commons.wikimedia.org/wiki/File:William-Adolphe%20Bouguereau%20The%20Virgin%20With%20Angels.jpg) | domaine public |
+| `vierge-sixtine-raphael` | La Madone Sixtine | Raphaël, v. 1512 | [Gemäldegalerie Alte Meister, Dresde, Gal.-Nr. 93](https://commons.wikimedia.org/wiki/File:Raphael%20-%20The%20Sistine%20Madonna%20-%20Google%20Arts%20%26%20Culture.jpg) | domaine public |
+| `vierge-murillo` | La Vierge à l’Enfant | Bartolomé Esteban Murillo, années 1670 | [The Metropolitan Museum of Art, New York, 43.13](https://www.metmuseum.org/art/collection/search/437175) | domaine public |
+| `anne-murillo` | Sainte Anne apprend à lire à la Vierge | Bartolomé Esteban Murillo, v. 1655 | [Musée du Prado, Madrid, P000968](https://commons.wikimedia.org/wiki/File:Santa%20Ana%20y%20la%20Virgen.jpg) | domaine public |
+| `carmel-aguilera` | Notre-Dame du Carmel et les âmes du Purgatoire | Juan Francisco de Aguilera, v. 1720 | [The Metropolitan Museum of Art, New York, 2017.234](https://www.metmuseum.org/art/collection/search/747199) | domaine public |
+| `joseph-reni` | Saint Joseph et l’Enfant Jésus | Guido Reni, années 1620 | [Musée de l’Ermitage, Saint-Pétersbourg, ГЭ-58](https://commons.wikimedia.org/wiki/File:Guido%20Reni%20-%20St%20Joseph%20with%20the%20Infant%20Jesus%20-%20WGA19304.jpg) | domaine public |
+| `paul-caravage` | La Conversion de saint Paul | Caravage, v. 1600-1601 | [Église Santa Maria del Popolo, Rome, sans numéro](https://commons.wikimedia.org/wiki/File:Conversion%20on%20the%20Way%20to%20Damascus-Caravaggio%20%28c.1600-1%29.jpg) | domaine public |
+| `pierre-reni` | Le Christ remet les clés à saint Pierre | Guido Reni, années 1620 | [Musée du Louvre, Paris, MR 279](https://commons.wikimedia.org/wiki/File:Consegna%20delle%20chiavi%20-%20Reni.jpg) | domaine public |
+| `thomas-aquin-zurbaran` | L’Apothéose de saint Thomas d’Aquin | Francisco de Zurbarán, 1631 | [Musée des Beaux-Arts, Séville, 170](https://commons.wikimedia.org/wiki/File:Francisco%20de%20Zurbar%C3%A1n%20001.jpg) | domaine public |
+| `benoit-zurbaran` | Saint Benoît | Francisco de Zurbarán, v. 1640-1645 | [The Metropolitan Museum of Art, New York, 1976.100.21](https://www.metmuseum.org/art/collection/search/437970) | domaine public |
+| `philippe-neri-dolci` | Saint Philippe Neri | Carlo Dolci, 1645 ou 1646 | [The Metropolitan Museum of Art, New York, 2016.507](https://www.metmuseum.org/art/collection/search/712539) | domaine public |
+| `antoine-padoue-murillo` | Saint Antoine de Padoue et l’Enfant Jésus | Bartolomé Esteban Murillo, v. 1668 | [Musée des Beaux-Arts, Séville, CE0128P](https://commons.wikimedia.org/wiki/File:San%20Antonio%20de%20Padua%20con%20Ni%C3%B1o%20%28Murillo%29.jpg) | domaine public |
+| `basile-subleyras` | La Messe de saint Basile | Pierre Subleyras, 1746 | [The Metropolitan Museum of Art, New York, 2007.166](https://www.metmuseum.org/art/collection/search/439120) | domaine public |
+| `louis-gonzague-guerchin` | La Vocation de saint Louis de Gonzague | Le Guerchin, v. 1650 | [The Metropolitan Museum of Art, New York, 1973.311.3](https://www.metmuseum.org/art/collection/search/436604) | domaine public |
+| `jean-baptiste-murillo` | Saint Jean-Baptiste enfant | Bartolomé Esteban Murillo, v. 1670 | [Musée du Prado, Madrid, P000963](https://commons.wikimedia.org/wiki/File:Bartolom%C3%A9%20Esteban%20Perez%20Murillo%20-%20St%20John%20the%20Baptist%20as%20a%20Boy%20-%20WGA16373.jpg) | domaine public |
+| `madeleine-la-tour` | La Madeleine pénitente | Georges de La Tour, v. 1640 | [The Metropolitan Museum of Art, New York, 1978.517](https://www.metmuseum.org/art/collection/search/436839) | domaine public |
+| `ignace-rubens` | Les Miracles de saint Ignace de Loyola | Pierre Paul Rubens, v. 1618 | [Musée d’Histoire de l’art, Vienne, GG_517](https://commons.wikimedia.org/wiki/File:Peter%20Paul%20Rubens%2C%20%2C%20Kunsthistorisches%20Museum%20Wien%2C%20Gem%C3%A4ldegalerie%20-%20Wunder%20des%20Hl.%20Ignatius%20von%20Loyola%20-%20GG%20517%20-%20Kunsthistorisches%20Museum.jpg) | domaine public |
+| `dominique-coello` | Saint Dominique | Claudio Coello, v. 1685 | [Musée du Prado, Madrid, P000662](https://commons.wikimedia.org/wiki/File:SaintDominic.jpg) | domaine public |
+| `louis-signol` | Saint Louis | Émile Signol, 1844 | [Château de Versailles, sans numéro](https://commons.wikimedia.org/wiki/File:Emile%20Signol%20-%20Louis%20IX%2C%20dit%20Saint%20Louis%2C%20Roi%20de%20France%20%281215-1270%29.jpg) | domaine public |
+| `augustin-coello` | Le Triomphe de saint Augustin | Claudio Coello, 1664 | [Musée du Prado, Madrid, P000664](https://commons.wikimedia.org/wiki/File:Claudio%20Coello%20-%20The%20Triumph%20of%20St%20Augustine%20-%20WGA5127.jpg) | domaine public |
+| `matthieu-caravage` | Saint Matthieu et l’Ange | Caravage, 1602 | [Église Saint-Louis-des-Français, Rome, sans numéro](https://commons.wikimedia.org/wiki/File:Caravaggio%20-%20La%20inspiraci%C3%B3n%20de%20San%20Mateo%20%28San%20Luigi%20dei%20Francesi%2C%20Roma%29.jpg) | domaine public |
+| `michel-reni` | Saint Michel terrassant le démon | Guido Reni, v. 1630 | [Église Santa Maria della Concezione, Rome, sans numéro](https://commons.wikimedia.org/wiki/File:GuidoReni%20MichaelDefeatsSatan.jpg) | domaine public |
+| `ange-gardien-murillo` | L’Ange gardien | Bartolomé Esteban Murillo, v. 1665 | [Cathédrale, Séville, sans numéro](https://commons.wikimedia.org/wiki/File:El%20%C3%81ngel%20de%20la%20Guarda%2C%20de%20Bartolom%C3%A9%20Esteban%20Murillo%20%28Catedral%20de%20Sevilla%29.jpg) | domaine public |
+| `francois-carracci` | La Vision de saint François | Ludovico Carracci, v. 1602 | [Art Institute of Chicago, 2010.274](https://www.artic.edu/artworks/203330) | CC0 |
+| `martin-van-dyck` | Saint Martin et le mendiant | Antoine van Dyck, v. 1621 | [Église Saint-Martin, Zaventem, sans numéro](https://commons.wikimedia.org/wiki/File:Anthony%20van%20Dyck%20-%20Saint%20Martin%20sharing%20his%20cloak%20with%20a%20beggar.jpg) | domaine public |
+| `cecile-raphael` | L’Extase de sainte Cécile | Raphaël, v. 1514 | [Pinacothèque nationale, Bologne, 577](https://commons.wikimedia.org/wiki/File:Bologna%20Pinacoteca%20Nazionale%20-%20Rafa%C3%ABl%20Santi%20%281483-1520%29%20-%20Heilige%20Cecilia%20in%20extase%20met%20Paulus%2C%20Johannes%20%28evangelist%29%2C%20Augustinus%20en%20Maria%20Magdalena%20-%2026-04-2012%209-13-18.jpg) | domaine public |
+| `andre-batoni` | Saint André | Pompeo Batoni, 1740-1743 | [Art Institute of Chicago, 1960.50](https://www.artic.edu/artworks/11575) | CC0 |
+
+## Saints en peinture réaliste (2 janvier 2027)
+
+Acceptées une à une par l'utilisateur. Règle et usage : `docs/conception/ILLUSTRATIONS_2026-12-24.md`.
+
+| Fichier | Œuvre | Auteur, date | Musée, inventaire | Droits |
+|---|---|---|---|---|
+| `matthieu-dolci` | Saint Matthieu écrit son Évangile | Carlo Dolci, XVIIe siècle | [J. Paul Getty Museum, Los Angeles, 69.PA.29](https://www.getty.edu/art/collection/object/103RA9) | CC0 |
+| `matthieu-cantarini` | Saint Matthieu et l’Ange | Simone Cantarini, v. 1645-1648 | [National Gallery of Art, Washington, 1972.44.1](https://www.nga.gov/artworks/53376) | CC0 |
+| `marc-vasari` | Saint Marc | Giorgio Vasari, 1570-1571 | [National Gallery of Art, Washington, 2012.79.1](https://www.nga.gov/artworks/159063) | CC0 |
+| `luc-vasari` | Saint Luc | Giorgio Vasari, 1570-1571 | [National Gallery of Art, Washington, 2012.79.2](https://www.nga.gov/artworks/159064) | CC0 |
+| `luc-carpi` | Saint Luc dessine la Vierge et l’Enfant | Girolamo da Carpi, v. 1535 | [Art Institute of Chicago, 2007.246](https://www.artic.edu/artworks/190405) | CC0 |
+| `jean-maratta` | Saint Jean à Patmos (détail) | Entourage de Carlo Maratta, v. 1680-1720 | [Rijksmuseum, Amsterdam, SK-A-727](https://id.rijksmuseum.nl/20028245) | CC0 |
+| `jean-ingres` | Tête de saint Jean l’Évangéliste | Jean-Auguste-Dominique Ingres, v. 1818-1820 | [Metropolitan Museum of Art, New York, 1985.118](https://www.metmuseum.org/art/collection/search/436705) | domaine public |
+| `circoncision-amsterdam` | La Circoncision (détail d’un volet d’autel) | Pays-Bas du Nord, v. 1570 | [Rijksmuseum, Amsterdam, SK-A-1599-1](https://id.rijksmuseum.nl/20025870) | CC0 |
+| `louis-champaigne` | Saint Louis, sous les traits de Vincent Voiture | Philippe de Champaigne, milieu du XVIIe siècle | [Saint Louis Art Museum, 719:1961](https://www.slam.org/collection/objects/4830) | domaine public |
+| `remi-helart` | Le Baptême de Clovis | Jean Hélart, 1676 | [Musée des Beaux-Arts, Reims, 943.3.1](https://musees-reims.fr/oeuvre/le-bapteme-de-clovis) | domaine public, photographie de Christian Devleeschauwer |
+| `vincent-de-paul-delaroche` | Saint Vincent de Paul prêchant à la cour de Louis XIII pour les enfants abandonnés | Paul Delaroche, 1823 | [Yale University Art Gallery, New Haven, 2017.65.1](https://artgallery.yale.edu/collections/objects/220005) | CC0 |
+| `bruno-mola` | La Vision de saint Bruno | Pier Francesco Mola, v. 1660 | [J. Paul Getty Museum, Los Angeles, 89.PA.4](https://www.getty.edu/art/collection/object/103RJF) | CC0 |
+| `bruno-marchesi` | Saint Bruno | Girolamo Marchesi, v. 1525 | [Walters Art Museum, Baltimore, 37.423](https://art.thewalters.org/object/37.423/) | CC0 |
+| `hilaire-gueniot` | Saint Lienne assistant saint Hilaire mourant | Arthur Guéniot, 1897 | [Musée des Beaux-Arts, Reims, 973.1.52](https://musees-reims.fr/oeuvre/saint-lienne-assistant-saint-hilaire-mourant) | domaine public, photographie de Corentin Le Goff |
+| `claire-coda` | Sainte Claire d’Assise | Benedetto Coda, 1515-1520 | [Walters Art Museum, Baltimore, 37.1084](https://art.thewalters.org/object/37.1084/) | CC0 |
+| `nicolas-poindre` | Saint Nicolas | Jacques de Poindre, 1563 | [Walters Art Museum, Baltimore, 37.2615](https://art.thewalters.org/object/37.2615/) | CC0 |
+| `bernard-puligo` | La Vision de saint Bernard | Domenico Puligo, v. 1520 | [Walters Art Museum, Baltimore, 37.652](https://art.thewalters.org/object/37.652/) | CC0 |
+| `barthelemy-ribera` | Le Martyre de saint Barthélemy | Jusepe de Ribera, 1634 | [National Gallery of Art, Washington, 1990.137.1](https://www.nga.gov/artworks/72037) | CC0 |
+| `jacques-coypel` | Les Miracles de saint Jacques le Majeur (détail) | Noël-Nicolas Coypel, 1726 | [Cleveland Museum of Art, 1929.96](https://clevelandart.org/art/1929.96) | CC0 |
+| `catherine-lotto` | Sainte Catherine | Lorenzo Lotto, 1522 | [National Gallery of Art, Washington, 1939.1.117](https://www.nga.gov/artworks/258) | CC0 |
+| `sebastien-tanzio` | Saint Sébastien (détail) | Tanzio da Varallo, v. 1620-1630 | [National Gallery of Art, Washington, 1939.1.191](https://www.nga.gov/artworks/332) | CC0 |
+| `agathe-turchi` | Sainte Agathe visitée en prison par saint Pierre et un ange (détail) | Alessandro Turchi, v. 1640-1645 | [Walters Art Museum, Baltimore, 37.552](https://art.thewalters.org/object/37.552/) | CC0 |
+| `raphael-strozzi` | Tobie guérit son père, avec l’archange Raphaël (détail) | Bernardo Strozzi, 1630-1635 | [Metropolitan Museum of Art, New York, 57.23](https://www.metmuseum.org/art/collection/search/437763) | domaine public |
+| `salomon-francken` | Salomon reçoit la reine de Saba | Frans Francken le Jeune, 1620-1629 | [Walters Art Museum, Baltimore, 37.2746](https://art.thewalters.org/object/37.2746/) | CC0 |
+| `jeanne-matejko` | Jeanne d’Arc entre à Reims (détail d’une esquisse) | Jan Matejko, 1883 | [Musée national, Cracovie, MNK II-a-383](https://zbiory.mnk.pl/en/search-result/advance/catalog/360437) | CC0 |
+
+## Gravures de Gustave Doré (1er janvier 2027)
+
+Seule exception à la couleur, décidée par l'utilisateur : cinq jours par an, sur la page Lecture du jour seulement. *La Sainte Bible selon la
+Vulgate. Traduction nouvelle avec les dessins de Gustave Doré*, Tours, Mame, 1866, tome II ; exemplaire de la Bibliothèque nationale de
+France, [copie sur archive.org](https://archive.org/details/bnf-bpt6k10443187). Domaine public. « Vue » : page du fichier PDF.
+
+| Fichier | Planche | Vue | Jour |
+|---|---|---|---|
+| `transfiguration-dore` | La Transfiguration | 369 | Transfiguration, 6 août |
+| `oliviers-dore` | Jésus au jardin des Oliviers | 467 | Jeudi saint |
+| `mort-dore` | Mort du Christ | 533 | Vendredi saint |
+| `sepulcre-dore` | L’ange et les saintes femmes | 559 | Pâques |
+| `emmaus-dore` | Jésus et les disciples d’Emmaüs | 565 | Lundi de Pâques |

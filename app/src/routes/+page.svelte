@@ -10,6 +10,7 @@
 	import { db } from '#lib/db.ts';
 	import { appNeuve } from '#lib/sync.ts';
 	import { seuilDu, seuilHabituel, seuilSansChoixDuJour } from '#lib/seuil.ts';
+	import { NOM_DE_LA_TREVE, treveDu } from '#lib/treve.ts';
 	import { aReprendre, jamaisVu } from '#lib/ouverture/etat.ts';
 	import { lireReponses, type ProfilReponses } from '#lib/reponses.ts';
 	import { leverLAttente } from '#lib/attente.ts';
@@ -44,15 +45,19 @@
 		type DonneesIllustrations
 	} from '#lib/illustrations.ts';
 	import NoteDuReport from '#lib/NoteDuReport.svelte';
+	import NoteDeFrance from '#lib/NoteDeFrance.svelte';
+	import { sansDoublon } from '#lib/propre-de-france.ts';
 	import SaintDuJour from '#lib/SaintDuJour.svelte';
 	import { actif, avancement, type CombatExamen } from '#lib/examen/carnet.ts';
 	import { chargerExamens } from '#lib/examen/donnees.ts';
-	import { actionsDeGraces } from '#lib/anniversaires.ts';
+	import { gracesIlYAUnAn } from '#lib/graces.ts';
+	import { actionsDeGraces, memoireDuDefunt, nomDuDefunt, prieresPour } from '#lib/anniversaires.ts';
 	import Accueil from '#lib/design/Accueil.svelte';
 	import CarteCouronne from '#lib/design/CarteCouronne.svelte';
+	import CarteResume from '#lib/design/CarteResume.svelte';
 	import CarteCommunion from '#lib/design/CarteCommunion.svelte';
 	import { cartesDuJour, type GenreDeCarte } from '#lib/communion.ts';
-	import { couronnesDeLaBase, marquerVue, vues, type Couronne } from '#lib/couronnes.ts';
+	import { annonceDuJour, recevoir, type Annonce } from '#lib/couronnes.ts';
 	import { estSamedi, rappelDuSamedi } from '#lib/messe.ts';
 	import { enMinutes } from '#lib/durees.ts';
 	import { chargerIndulgences, enClair, enJours, type Indulgences } from '#lib/indulgences.ts';
@@ -71,7 +76,7 @@
 	import { etatDesLectures } from '#lib/programme/lectures.ts';
 	import { cocher, direJaculatoire } from '#lib/programme/suivi.ts';
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
-	import { DIMENSIONS, type Ligne, type Moment } from '#lib/programme/types.ts';
+	import { AUJOURDHUI, DIMENSIONS, type Ligne, type Moment } from '#lib/programme/types.ts';
 	import TitreLie from '#lib/design/TitreLie.svelte';
 
 	/**
@@ -133,6 +138,10 @@
 	// le choix du jour, sinon le choix habituel (« Vos réponses »), sinon tout
 	// relu quand les réponses changent : un temps choisi sur un autre appareil arrive avec elles
 	let seuil = $derived<Rang>((void vie.reponses, seuilDu(date)));
+	/** Malade ou en voyage ce jour-là : l'essentiel suffit. */
+	const treve = $derived(seuil === 'praecipua' ? treveDu(date) : undefined);
+	/** Récollection du mois, les jours choisis ; jamais un jour de trêve, quel que soit le temps affiché. */
+	const proposees = $derived(treveDu(date) ? [] : (jr?.proposees.filter((l) => l.dans === AUJOURDHUI) ?? []));
 	// retour d'une pratique marquée « faite » (/?#ligne-<id>) : la liste se calcule après coup, on y va une fois rendue
 	// (de même au retour d'une prière quittée sans la cocher : on retrouve sa ligne)
 	let ancreFaite = '';
@@ -292,7 +301,13 @@
 		const md = [d.getMonth() + 1, d.getDate()];
 		return () => db.fetes.where('[mois+jour]').equals(md).toArray();
 	}, [] as FetePerso[]);
-	const fetesDuJour = $derived(fetes.v.filter((f) => !f.supprimeLe));
+	const graceDUnAn = $derived(gracesIlYAUnAn(date).length > 0);
+	const fetesDuJour = $derived(
+		sansDoublon(
+			fetes.v.filter((f) => !f.supprimeLe && (f.profil !== 'defunt' || memoireDuDefunt(f, d.getFullYear()))),
+			jour
+		)
+	);
 	const elogesDuJour = $derived(eloges(jour?.martyrologe ?? []));
 
 	// note du jour : dépliée quand elle est écrite
@@ -420,15 +435,24 @@
 	function ouvrirCarte(g: GenreDeCarte) {
 		pushState('', { carte: g });
 	}
-	// couronnes : une quête achevée s'annonce une fois, par une carte (recalculée quand on coche)
-	let nouvelle = $state<Couronne | null>(null);
+	// couronnes : une quête achevée s'annonce une fois, par une carte, une au plus par jour (recalculée quand on coche)
+	let nouvelle = $state<Annonce | null>(null);
+	let tour = 0;
+	async function annoncer() {
+		const moi = ++tour;
+		const a = await annonceDuJour(date);
+		// une demande plus récente est partie : elle seule répond, une carte déjà reçue ne revient pas
+		if (moi === tour) nouvelle = a;
+	}
+	const listeAffichee = $derived(!!jr);
 	$effect(() => {
 		void cochesDuJour.v.length;
 		void faitsDuJour.v.length;
-		if (!estAujourdhui) return;
-		Promise.all([couronnesDeLaBase(date), vues()]).then(([cs, v]) => {
-			nouvelle = [...cs].reverse().find((c) => !v.has(c.id)) ?? null;
-		});
+		void date;
+		// l'historique se lit après l'affichage de la liste, sans la retarder
+		if (!estAujourdhui || !listeAffichee) return;
+		const attente = setTimeout(() => annoncer().catch((e) => console.error(e)), 50);
+		return () => clearTimeout(attente);
 	});
 	// la barre d'onglets se retire derrière la carte, comme pour l'écran d'accueil
 	$effect(() => {
@@ -437,9 +461,8 @@
 		return () => document.documentElement.classList.remove('accueil-ouvert');
 	});
 	async function rendreGrace() {
-		if (nouvelle) await marquerVue(nouvelle.id);
-		const [cs, v] = await Promise.all([couronnesDeLaBase(date), vues()]);
-		nouvelle = [...cs].reverse().find((c) => !v.has(c.id)) ?? null;
+		if (nouvelle) await recevoir(nouvelle, date);
+		await annoncer();
 	}
 </script>
 
@@ -472,8 +495,14 @@
 		{invite}
 	/>
 {:else if nouvelle && estAujourdhui}
-	<div class="voile-couronne" role="dialog" aria-modal="true" aria-label="Couronne achevée : {nouvelle.titre}">
-		{#key nouvelle.id}<CarteCouronne c={nouvelle} fermer={rendreGrace} />{/key}
+	<div
+		class="voile-couronne"
+		role="dialog"
+		aria-modal="true"
+		aria-label={'une' in nouvelle ? `Couronne achevée : ${nouvelle.une.titre}` : 'Ce que vous avez reçu'}
+	>
+		{#if 'une' in nouvelle}{#key nouvelle.une.id}<CarteCouronne c={nouvelle.une} fermer={rendreGrace} annonce />{/key}
+		{:else}<CarteResume recues={nouvelle.resume} fermer={rendreGrace} />{/if}
 	</div>
 {/if}
 {#if jour && carte && offertes?.cartes.includes(carte)}
@@ -512,8 +541,9 @@
 				<h1 class:fete class:etendu={jour.office.length > 40}><TitreLie texte={jour.office} /></h1>
 				<p class="rang pc" title="Couleur liturgique : {jour.couleur}">{rangLisible(jour)} · {jour.couleur}</p>
 				<NoteDuReport {jour} />
+				<NoteDeFrance {jour} />
 				{#if jour.commemoraisons.length}
-					<p class="comm"><span class="pc">Comm.</span> {jour.commemoraisons.join(' ; ')}</p>
+					<p class="comm"><span class="pc">Comm.</span> {jour.commemoraisons.join('\u00a0; ')}</p>
 				{/if}
 				{#if jour.jeune_abstinence}<p class="jeune rub pc">{jour.jeune_abstinence.libelle}</p>{/if}
 			</Arche>
@@ -537,16 +567,34 @@
 			{#if offertes?.regle}<p class="regle-communion">{offertes.regle}</p>{/if}
 
 			{#each fetesDuJour as f (f.id)}
-				<p class="perso"><span class="signe-perso" aria-hidden="true">✦</span> {f.titre}{quantieme(f, d.getFullYear())}</p>
+				{#if f.profil === 'defunt'}
+					<p class="perso">
+						<span class="signe-perso" aria-hidden="true">†</span>
+						{nomDuDefunt(f)}&nbsp;: {memoireDuDefunt(f, d.getFullYear())}
+					</p>
+					<p class="graces petit">
+						<span class="pc rub">Pour son âme :</span>
+						{#each prieresPour(f.profil) as [id, nom], i (id)}{i ? ' · ' : ''}<a href="/prieres/{encodeURIComponent(id)}">{nom}</a>{/each}
+					</p>
+				{:else}
+					<p class="perso"><span class="signe-perso" aria-hidden="true">✦</span> {f.titre}{quantieme(f, d.getFullYear())}</p>
+				{/if}
 				{#if actionsDeGraces(f.profil, jr?.textes).length}
 					<p class="graces petit">
 						<span class="pc rub">En action de grâces :</span>
-						{#each actionsDeGraces(f.profil, jr?.textes) as [id, nom], i (id)}{#if i}
-								·
-							{/if}<a href="/prieres/{encodeURIComponent(id)}">{nom}</a>{/each}
+						{#each actionsDeGraces(f.profil, jr?.textes) as [id, nom], i (id)}{i ? ' · ' : ''}<a href="/prieres/{encodeURIComponent(id)}"
+								>{nom}</a
+							>{/each}
 					</p>
 				{/if}
 			{/each}
+
+			{#if graceDUnAn}
+				<p class="perso">
+					<span class="signe-perso" aria-hidden="true">✦</span> Il y a un an, vous avez noté une grâce.
+					<a href="/profil/moi/graces">La relire</a>
+				</p>
+			{/if}
 
 			{#if jour.introit_incipit}
 				<details class="introit" ontoggle={(e) => (introitOuvert ||= e.currentTarget.open)}>
@@ -567,7 +615,7 @@
 								</div>
 							{/if}
 						</div>
-						<p class="source imprime">Missel romain, d’après Divinum Officium.</p>
+						<p class="source imprime">{jour.introit.source ?? 'Missel romain, d’après Divinum Officium.'}</p>
 						{#if introitOuvert}{#key jour.date}<Partition {jour} />{/key}{/if}
 					{/if}
 				</details>
@@ -667,6 +715,14 @@
 				{#if !jr}
 					<p class="aide attente">Le programme du jour se prépare…</p>
 				{/if}
+				{#each proposees as x (x.id)}
+					<aside class="proposee" aria-labelledby="proposee-{x.id}">
+						<p class="etiquette">Si vous le souhaitez</p>
+						<h2 id="proposee-{x.id}">{x.titre}</h2>
+						<p class="petit">≈ {enMinutes(minutesDUneRecitation(x, vie.corps))} de lecture{finie(x) ? ' · faite' : ''}</p>
+						<p><a class="bouton" href="/pratique/{encodeURIComponent(x.id)}{laDate.suffixe}">Ouvrir : {x.titre}</a></p>
+					</aside>
+				{/each}
 				{#each MOMENTS as [moment, nom] (moment)}
 					{@const elements = lignes.filter((l) => l.moment === moment)}
 					{#if elements.length || (moment === 'journee' && lectures.length)}
@@ -744,8 +800,9 @@
 				{/each}
 				{#if laissees > 0}
 					<div class="laissees">
-						{#if seuil === seuilSansChoixDuJour()}
-							<!-- le choix de chaque jour : rien n'est compté comme laissé, le reste se propose -->
+						{#if treve}<p>{NOM_DE_LA_TREVE[treve.genre]}&nbsp;: l’essentiel suffit. <a href="/treve">Changer</a></p>{/if}
+						{#if treve || seuil === seuilSansChoixDuJour()}
+							<!-- le choix de chaque jour, ou la maladie, ou le voyage : rien n'est compté comme laissé, le reste se propose -->
 							<p>D’autres prières se proposent aussi.</p>
 						{:else}
 							<p>
@@ -1396,6 +1453,19 @@
 	}
 	.bilan[open] summary {
 		margin-bottom: var(--hs-e2);
+	}
+	.proposee {
+		margin: var(--hs-e4) 0 var(--hs-e5);
+		padding: var(--hs-e4) 0;
+		border-block: var(--hs-cheveu) solid var(--hs-or-trait);
+		text-align: center;
+	}
+	.proposee h2 {
+		margin: 0;
+		font-size: var(--hs-t3);
+	}
+	.proposee p {
+		margin: 0 0 var(--hs-e2);
 	}
 	.attente {
 		margin-top: var(--hs-e5);

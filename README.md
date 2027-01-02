@@ -26,6 +26,7 @@ git fetch --depth 1 --filter=blob:none origin 454a86ea && git checkout 454a86ea 
 cd engine && python -m hebdo.build 2027 2028
 python tests/compare_2026.py      # doit afficher « 0 écart(s) »
 python tests/test_martyrologe_1954.py   # éloges dans l'état de 1954
+python -m hebdo.propres 2027 2028 && python tests/test_propre_france.py   # propre de France : différences seules
 cd .. && python3 engine/office/breviaire.py 2026   # Bréviaire romain (Perl + libcgi-pm-perl ; web/cgi-bin dans vendor/do)
 python3 engine/office/test_breviaire.py           # 0 faute, 0 écart d'oraison
 ```

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { couronnesDeLaBase } from '#lib/couronnes.ts';
+	import { couronnesDeLaBase, objetsDe } from '#lib/couronnes.ts';
 	import { db } from '#lib/db.ts';
 	import { jourCourant } from '#lib/jour.svelte.ts';
 	import PageProfil from '#lib/profil/PageProfil.svelte';
@@ -11,7 +11,7 @@
 	$effect(() => {
 		const date = jourCourant.date;
 		const { debut, fin } = anneeDuJour(date);
-		couronnesDeLaBase(date).then((c) => (recues = c.length));
+		couronnesDeLaBase(date).then((c) => (recues = objetsDe(c).length));
 		Promise.all([db.coches.toArray(), db.faits.toArray()]).then(
 			([c, f]) => (jours = new Set([...c, ...f].map((x) => x.date).filter((d) => d >= debut && d <= fin)).size)
 		);
@@ -25,6 +25,8 @@
 		rangs={[
 			{ href: '/profil/prieres/choisir', titre: 'Choisir mes prières', note: 'le temps de chaque jour, et quoi prier' },
 			{ href: '/programme', titre: 'Régler le programme', note: 'l’ordre, les jours, les heures' },
+			{ href: '/recollection', titre: 'Récollection du mois', note: 'un ou deux jours, si vous le souhaitez' },
+			{ href: '/treve', titre: 'Malade ou en voyage', note: 'quelques jours à l’essentiel' },
 			{
 				href: '/historique',
 				titre: 'Mon année de prière',

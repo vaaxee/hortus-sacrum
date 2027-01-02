@@ -17,13 +17,14 @@
 		temps,
 		type GrandeFete
 	} from '#lib/annee.ts';
-	import { abstinenceDeLAnnee, anneeLiturgique, classe, MOIS_DEVOTION, NOMS_MOIS, teinte, type Jour } from '#lib/calendrier.ts';
+	import { abstinenceDeLAnnee, anneeLiturgique, classe, MOIS_DEVOTION, NOMS_MOIS, teinte, type JourDeLAnnee } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import { lirePratiques } from '#lib/jardin.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { vivant } from '#lib/live.ts';
 	import { debutAnnee } from '#lib/roues-calcul.ts';
+	import { sansDoublon } from '#lib/propre-de-france.ts';
 	import type { FetePerso, Pratique } from '#lib/types.ts';
 
 	/**
@@ -34,7 +35,7 @@
 	 */
 	const aujourdhui = $derived(jourCourant.date);
 	const an = $derived(Number(page.url.searchParams.get('a') ?? debutAnnee(aujourdhui).getFullYear()));
-	let jours = $state.raw<Jour[]>([]);
+	let jours = $state.raw<JourDeLAnnee[]>([]);
 	let charge = $state(false);
 	$effect(() => {
 		const a = an;
@@ -57,7 +58,9 @@
 	const lesSeries = $derived(debut ? series(pratiques, debut, fin) : []);
 	const couloirs = $derived(Math.max(0, ...lesSeries.map((s) => s.couloir + 1)));
 	const doubles = $derived(superpositions(lesSeries));
-	const dates = $derived(debut ? datesPerso(fetes, debut, fin) : []);
+	/** Une fête de France déjà nommée parmi les grandes fêtes du mois ne revient pas dans les dates personnelles. */
+	const nommee = (d: string) => jours.find((j) => j.date === d && j.fete_propre && classe(j.rang) > 0);
+	const dates = $derived(debut ? datesPerso(fetes, debut, fin).filter((x) => sansDoublon([x], nommee(x.date)).length) : []);
 	/** La plage d'un temps blanc est teintée d'or pâle : blanche sur la page, elle passerait pour vide. */
 	const champ = (couleur = 'vert') =>
 		couleur === 'blanc' ? 'color-mix(in srgb, var(--hs-lit-or) 60%, var(--hs-lit-blanc))' : `var(--hs-lit-${couleur})`;
@@ -237,7 +240,7 @@
 		f.debut === f.fin
 			? `${quantieme(f.debut)}`
 			: `${quantieme(f.debut)}${f.debut.slice(5, 7) === f.fin.slice(5, 7) ? '' : ` ${moisCourt(f.debut)}`} – ${quantieme(f.fin)}`;
-	const libelle = (j: Jour, perso: string[]) =>
+	const libelle = (j: JourDeLAnnee, perso: string[]) =>
 		[
 			`${dateCourte(j.date)} : ${j.office}`,
 			j.couleur,

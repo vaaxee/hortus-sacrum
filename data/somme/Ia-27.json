@@ -1,0 +1,281 @@
+{
+ "ref": "Iª q. 27",
+ "partie": "Ia",
+ "question": 27,
+ "titre": {
+  "la": "De processione divinarum Personarum",
+  "fr": "De la Procession des personnes divines."
+ },
+ "prooemium": {
+  "la": "Consideratis autem his quae ad divinae essentiae unitatem pertinent, restat considerare de his quae pertinent ad Trinitatem personarum in divinis. Et quia personae divinae secundum relationes originis distinguuntur, secundum ordinem doctrinae prius considerandum est de origine, sive de processione, secundo, de relationibus originis; tertio, de personis. Circa processionem quaeruntur quinque. Primo, utrum processio sit in divinis. Secundo, utrum aliqua processio in divinis generatio dici possit. Tertio, utrum praeter generationem aliqua alia processio possit esse in divinis. Quarto, utrum illa alia processio possit dici generatio. Quinto, utrum in divinis sint plures processiones quam duae.",
+  "fr": "Après avoir considéré Dieu dans l’unité de son essence, nous devons l’envisager dans la trinité des personnes. Et comme les personnes divines se distinguent par les relations d’origine, l’ordre de la science veut que nous traitions : premièrement, de leur origine ou de leur procession; secondement, de leurs relations d’origine; troisièmement, des personnes divines elles-mêmes.\n\nOn demande cinq choses sur la procession : 1° Y a-t-il procession en Dieu? 2° Y a-t-il en Dieu une procession qu’on puisse appeler génération? 3° Y a-t-il une autre procession que celle-là? 4° Cette deuxième procession est-elle une génération? 5° Y a-t-il plus de deux processions en Dieu?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 27 a. 1",
+   "titre": {
+    "la": "Utrum processio sit in divinis",
+    "fr": "Y a-t-il procession en Dieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod in Deo non possit esse aliqua processio. Processio enim significat motum ad extra. Sed in divinis nihil est mobile, neque extraneum. Ergo neque processio.",
+     "fr": "Il paroît qu’il n’y a pas de procession en Dieu? 1° La procession est un mouvement à l’extérieur. Or il n’y a en Dieu ni mouvement, ni rien d’extérieur : donc il n’y a pas de procession."
+    },
+    {
+     "la": "Praeterea, omne procedens est diversum ab eo a quo procedit. Sed in Deo non est aliqua diversitas, sed summa simplicitas. Ergo in Deo non est processio aliqua.",
+     "fr": "2° Tout être procédant diffère de l’être dont il procède. Or il n’y a pas de diversité en Dieu, puisqu’il est absolument simple : donc il n’y a pas non plus de procession."
+    },
+    {
+     "la": "Praeterea, procedere ab alio videtur rationi primi principii repugnare. Sed Deus est primum principium, ut supra ostensum est. Ergo in Deo processio locum non habet.",
+     "fr": "3° Procéder d’un autre répugne à la nature du premier principe. Or Dieu, nous l’avons prouvé, est le premier principe : donc il ne peut y avoir de procession en Dieu."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit dominus, Ioan. VIII, *ego ex Deo processi*.",
+    "fr": "Mais Notre-Seigneur dit de lui-même, Jean, VIII, 42 : « Je procède de Dieu. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod divina Scriptura, in rebus divinis, nominibus ad processionem pertinentibus utitur. Hanc autem processionem diversi diversimode acceperunt. Quidam enim acceperunt hanc processionem secundum quod effectus procedit a causa. Et sic accepit Arius, dicens filium procedere a patre sicut primam eius creaturam, et spiritum sanctum procedere a patre et filio sicut creaturam utriusque. Et secundum hoc, neque filius neque spiritus sanctus esset verus Deus. Quod est contra id quod dicitur de filio, I Ioan. ult., *ut simus in vero filio eius, hic est verus Deus*. Et de spiritu sancto dicitur, I Cor. VI, *nescitis quia membra vestra templum sunt spiritus sancti?* Templum autem habere solius Dei est. Alii vero hanc processionem acceperunt secundum quod causa dicitur procedere in effectum, inquantum vel movet ipsum, vel similitudinem suam ipsi imprimit. Et sic accepit Sabellius, dicens ipsum Deum patrem filium dici, secundum quod carnem assumpsit ex virgine. Et eundem dicit spiritum sanctum, secundum quod creaturam rationalem sanctificat, et ad vitam movet. Huic autem acceptioni repugnant verba domini de se dicentis, Ioan. V, *non potest facere a se filius quidquam*; et multa alia, per quae ostenditur quod non est ipse pater qui filius. Si quis autem diligenter consideret, uterque accepit processionem secundum quod est ad aliquid extra, unde neuter posuit processionem in ipso Deo. Sed, cum omnis processio sit secundum aliquam actionem, sicut secundum actionem quae tendit in exteriorem materiam, est aliqua processio ad extra; ita secundum actionem quae manet in ipso agente, attenditur processio quaedam ad intra. Et hoc maxime patet in intellectu, cuius actio, scilicet intelligere, manet in intelligente. Quicumque enim intelligit, ex hoc ipso quod intelligit, procedit aliquid intra ipsum, quod est conceptio rei intellectae, ex vi intellectiva proveniens, et ex eius notitia procedens. Quam quidem conceptionem vox significat, et dicitur verbum cordis, significatum verbo vocis. Cum autem Deus sit super omnia, ea quae in Deo dicuntur, non sunt intelligenda secundum modum infimarum creaturarum, quae sunt corpora; sed secundum similitudinem supremarum creaturarum, quae sunt intellectuales substantiae; a quibus etiam similitudo accepta deficit a repraesentatione divinorum. Non ergo accipienda est processio secundum quod est in corporalibus, vel per motum localem, vel per actionem alicuius causae in exteriorem effectum, ut calor a calefaciente in calefactum; sed secundum emanationem intelligibilem, utpote verbi intelligibilis a dicente, quod manet in ipso. Et sic fides Catholica processionem ponit in divinis.",
+    "fr": "Il faut dire ceci : L’Ecriture sainte emploie, relativement à la Trinité, des termes qui indiquent clairement la procession; mais divers auteurs les interprètent diversement.\n\nPlusieurs ont vu, sous le mot procession, l’acte par lequel l’effet sort de la cause : ainsi Arius disoit que le Fils procède du Père comme sa première créature, et que le Saint-Esprit procède du Père et du Fils comme la créature de l’un et de l’autre. Cette doctrine, on le voit, sapoit par le fondement la divinité des deux dernières personnes divines, et contredisoit le témoignage formel des Livres saints; car il est écrit du Fils, I Jean., V, 20 : « ..... Afin que nous soyons en son vrai Fils, qui est le vrai Dieu; » et du Saint-Esprit, I Cor., VI, 19 : « Ne savez-vous pas que vos membres sont le temple de l’Esprit-Saint? » et Dieu seul peut légitimement avoir un temple. D’autres ont vu, dans la procession, l’acte par lequel la cause entre en quelque sorte dans l’effet, soit pour l’animer, soit pour y imprimer sa ressemblance : ainsi Sabellius disoit que le Père s’appelle Fils en tant qu’il a pris chair dans le sein de la Vierge, et Saint-Esprit en tant qu’il sanctifie et vivifie la créature raisonnable. Cette interprétation heurte de front ces paroles, Jean, VI, 19 : « Le Fils ne peut rien faire de lui-même, » et plusieurs autres passages établissant que le Père n’est pas le Fils. Si l’on y regarde de près, on verra que nos deux novateurs ont conçu la procession comme quelque chose d’extérieur, hors du souverain Être, qu’ils ne la plaçoient point dans son sein.\n\nMais il est une procession interne, immanente. Toute procession est déterminée par une action : or quand l’action passe hors de l’agent, la procession qui en résulte est transitive, extérieure; quand l’action reste dans l’agent, la procession est immanente, intérieure. Les opérations de l’entendement nous offrent un exemple de cette seconde espèce de procession. Lorsque l’esprit pense et féconde la perception, quelque chose naît ou procède en lui, savoir la conception qui provient de l’intelligence et sort de la connoissance de l’objet; et cette conception, que la parole articulée exprime et réalise au dehors, s’appelle le verbe intérieur, le verbe du cœur. Eh bien, puisque Dieu est au-dessus de tout par la perfection de sa nature intellectuelle, sans doute on n’assimilera pas les opérations internes que la foi lui attribue à ce qui se passe dans le monde inférieur des corps. Pour s’en faire une idée, il faut s’élever aux régions supérieures de la création et interroger les substances intellectuelles; je dis pour s’en faire une idée, car les images de la Trinité empruntées au monde intellectuel lui-même sont défectueuses et imparfaites. Nous ne devons donc pas comparer la procession des personnes divines à celle qui résulte, dans les créatures corporelles, du mouvement local ou de l’action d’une cause sur un objet étranger, comme dans la communication de la chaleur. La procession qu’il faut admettre en Dieu, c’est une procession analogue à l’émanation intellectuelle du verbe intérieur qui, tout en procédant de l’entendement, demeure en lui. Telle est la nature de la procession que la foi catholique reconnoît en Dieu."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod obiectio illa procedit de processione quae est motus localis, vel quae est secundum actionem tendentem in exteriorem materiam, vel in exteriorem effectum, talis autem processio non est in divinis, ut dictum est.",
+     "fr": "Je réponds aux arguments : 1° La procession prise dans le sens de l’argument résulte du mouvement local ou de l’action qui a pour terme une matière ou un effet extérieur. Or cette sorte de procession n’existe pas, comme nous le disions tout à l’heure, dans les personnes divines."
+    },
+    {
+     "la": "Ad secundum dicendum quod id quod procedit secundum processionem quae est ad extra, oportet esse diversum ab eo a quo procedit. Sed id quod procedit ad intra processu intelligibili, non oportet esse diversum, imo, quanto perfectius procedit, tanto magis est unum cum eo a quo procedit. Manifestum est enim quod quanto aliquid magis intelligitur, tanto conceptio intellectualis est magis intima intelligenti, et magis unum, nam intellectus secundum hoc quod actu intelligit, secundum hoc fit unum cum intellecto. Unde, cum divinum intelligere sit in fine perfectionis, ut supra dictum est, necesse est quod verbum divinum sit perfecte unum cum eo a quo procedit, absque omni diversitate.",
+     "fr": "2° L’être qui doit son origine à la procession transitive, extérieure, diffère nécessairement de l’être dont il dérive; mais quand il tient l’existence de la procession intellectuelle, immanente, il n’en diffère pas; bien plus, il forme avec son principe une unité d’autant plus étroite que la procession est plus parfaite. Il est clair, en effet, que plus l’intellection est profonde, intime, efficace, plus la conception intellectuelle qui en résulte s’unit au sujet intelligent, car l’entendement s’identifie avec son concept en raison de la perfection de l’acte intellectif. Puis donc que l’intelligence en Dieu est souverainement parfaite, le Verbe divin est parfaitement un avec le principe qui le produit, il n’en diffère aucunement."
+    },
+    {
+     "la": "Ad tertium dicendum quod procedere a principio ut extraneum et diversum, repugnat rationi primi principii, sed procedere ut intimum et absque diversitate, per modum intelligibilem, includitur in ratione primi principii. Cum enim dicimus aedificatorem principium domus, in ratione huius principii includitur conceptio suae artis, et includeretur in ratione primi principii, si aedificator esset primum principium. Deus autem, qui est primum principium rerum, comparatur ad res creatas ut artifex ad artificiata.",
+     "fr": "3° Procéder extérieurement, comme effet différent et séparé de la cause, cela répugne à la nature du premier principe; mais procéder intérieurement, d’une manière intellectuelle et sans diversité ni division, c’est une chose qu’implique la nature du premier principe. Puisque l’architecte est le principe de l’édifice, n’en renferme-t-il pas comme tel la conception? Et s’il étoit le premier principe, ne la renfermeroit-il pas encore en cette qualité? Or Dieu, le premier principe des choses, est à la création ce que l’artisan est à son ouvrage."
+    }
+   ],
+   "pages": {
+    "fr": [
+     2,
+     6
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 27 a. 2",
+   "titre": {
+    "la": "Utrum aliqua processio in divinis generatio dici possit",
+    "fr": "Y a-t-il en Dieu une procession qu’on puisse appeler génération?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod processio quae est in divinis, non possit dici generatio. Generatio enim est mutatio de non esse in esse, corruptioni opposita; et utriusque subiectum est materia. Sed nihil horum competit divinis. Ergo non potest generatio esse in divinis.",
+     "fr": "Il paroît qu’il n’y a pas en Dieu de procession qu’on puisse appeler génération. 1° Opposée à la corruption, la génération est le passage du non-être à l’être, deux choses qui ont la matière pour sujet. Or rien de tout cela ne se trouve en Dieu : donc il n’y a point en lui de génération."
+    },
+    {
+     "la": "Praeterea, in Deo est processio secundum modum intelligibilem, ut dictum est. Sed in nobis talis processio non dicitur generatio. Ergo neque in Deo.",
+     "fr": "2° La procession s’opère en Dieu, comme nous l’avons dit, par la voie de l’intelligence. Or la procession intellectuelle ne s’appelle pas en nous génération : donc nous ne devons pas lui donner ce nom en Dieu."
+    },
+    {
+     "la": "Praeterea, omne genitum accipit esse a generante. Esse ergo cuiuslibet geniti est esse receptum. Sed nullum esse receptum est per se subsistens. Cum igitur esse divinum sit esse per se subsistens, ut supra probatum est, sequitur quod nullius geniti esse sit esse divinum. Non est ergo generatio in divinis.",
+     "fr": "3° Le terme engendré reçoit l’être du principe engendrant, et n’a par cela même qu’un être reçu. Or l’être reçu ne subsiste pas par soi. Puis donc que l’être de Dieu subsiste par soi, il n’est pas l’être d’un terme engendré : donc il n’y a pas de génération en Dieu."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur in Psalmo II, *ego hodie genui te*.",
+    "fr": "Mais il est écrit, Ps., II, 7 : « Je vous ai engendré aujourd’hui. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod processio verbi in divinis dicitur generatio. Ad cuius evidentiam, sciendum est quod nomine generationis dupliciter utimur. Uno modo, communiter ad omnia generabilia et corruptibilia, et sic generatio nihil aliud est quam mutatio de non esse ad esse. Alio modo, proprie in viventibus, et sic generatio significat originem alicuius viventis a principio vivente coniuncto. Et haec proprie dicitur nativitas. Non tamen omne huiusmodi dicitur genitum, sed proprie quod procedit secundum rationem similitudinis. Unde pilus vel capillus non habet rationem geniti et filii, sed solum quod procedit secundum rationem similitudinis, non cuiuscumque, nam vermes qui generantur in animalibus, non habent rationem generationis et filiationis, licet sit similitudo secundum genus, sed requiritur ad rationem talis generationis, quod procedat secundum rationem similitudinis in natura eiusdem speciei, sicut homo procedit ab homine, et equus ab equo. In viventibus autem quae de potentia in actum vitae procedunt, sicut sunt homines et animalia, generatio utramque generationem includit. Si autem sit aliquod vivens cuius vita non exeat de potentia in actum, processio, si qua in tali vivente invenitur, excludit omnino primam rationem generationis; sed potest habere rationem generationis quae est propria viventium. Sic igitur processio verbi in divinis habet rationem generationis. Procedit enim per modum intelligibilis actionis, quae est operatio vitae, et a principio coniuncto, ut supra iam dictum est, et secundum rationem similitudinis, quia conceptio intellectus est similitudo rei intellectae, et in eadem natura existens, quia in Deo idem est intelligere et esse, ut supra ostensum est. Unde processio verbi in divinis dicitur generatio, et ipsum verbum procedens dicitur filius.",
+    "fr": "Il faut dire ceci : La génération du Verbe est, dans la nature divine, une génération : quelques mots suffiront pour le faire comprendre. Le terme génération se prend de deux manières : dit dans le sens large de ce qui est susceptible d’être engendré et de se corrompre, il signifie le passage du non-être à l’être; employé dans le sens propre de ce qui a la vie, il désigne l’origine d’un être vivant qui procède d’un principe également vivant et conjoint, c’est ici la naissance proprement dite. Cependant cette dernière sorte de procession ne constitue pas toujours une génération véritable; il faut, de plus, qu’il y ait similitude entre le terme et le principe : ainsi la barbe, les cheveux ne sont pas le fruit de la génération. Encore ne suffit-il pas d’une similitude quelconque (car les vers produits dans les animaux ne sont pas engendrés, bien qu’ils ressemblent à leur principe dans le genre); mais, pour qu’il y ait génération proprement dite, il faut que l’être procédant offre dans sa nature la similitude de l’espèce dont il dérive, comme lorsque l’homme sort de l’homme, le cheval du cheval.\n\nAinsi les êtres qui passent de la vie potentielle à la vie actuelle, comme l’homme et l’animal, ont les deux sortes de générations que nous venons d’expliquer; mais supposez un être qui ne passe pas de la puissance à ’acte dans la région de la vie, s’il procède, il aura la seconde sorte de génération sans qu’il puisse avoir la première. Aussi le Verbe divin renferme-t-il, dans sa procession, tous les caractères de la génération prise dans le sens propre : il procède par un acte intelligible, qui est une opération vitale; il sort d’un principe conjoint, comme nous l’avons déjà dit; il renferme la ressemblance de ce principe, car la conception est l’image de la chose conçue; enfin il partage la nature de l’être dont il tire son origine, puisque l’essence et l’intelligence sont en Dieu la même chose. C’est de là que la procession du Verbe est appelée génération dans la sainte Trinité, et que le Verbe lui-même prend le nom de Fils."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod obiectio illa procedit de generatione secundum rationem primam, prout importat exitum de potentia in actum. Et sic non invenitur in divinis, ut supra dictum est.",
+     "fr": "Je réponds aux arguments : 1° L’objection excipe la génération prise dans le sens large, considérée comme le passage du non-être à l’être. Or il n’y a pas en Dieu, nous l’avons reconnu, de génération semblable."
+    },
+    {
+     "la": "Ad secundum dicendum quod intelligere in nobis non est ipsa substantia intellectus, unde verbum quod secundum intelligibilem operationem procedit in nobis, non est eiusdem naturae cum eo a quo procedit. Unde non proprie et complete competit sibi ratio generationis. Sed intelligere divinum est ipsa substantia intelligentis, ut supra ostensum est, unde verbum procedens procedit ut eiusdem naturae subsistens. Et propter hoc proprie dicitur genitum et filius. Unde et his quae pertinent ad generationem viventium, utitur Scriptura ad significandam processionem divinae sapientiae, scilicet conceptione et partu, dicitur enim ex persona divinae sapientiae, Proverb. VIII, *nondum erant abyssi, et ego iam concepta eram; ante colles ego parturiebar*. Sed in intellectu nostro utimur nomine conceptionis, secundum quod in verbo nostri intellectus invenitur similitudo rei intellectae, licet non inveniatur naturae identitas.",
+     "fr": "2° L’intellection dans l’homme n’est pas la substance intelligente elle-même : voilà pourquoi le verbe qui naît en nous de l’acte intime de l’entendement n’a pas la même nature que son principe; voilà pourquoi l’on ne peut appliquer ici proprement, sans réserve, le nom de génération. Au contraire, dans Dieu, l’intellection est la substance intelligente elle-même : aussi le Verbe en procède-t-il avec la même nature, et c’est dans toute l’exactitude du mot qu’on le dit engendré et qu’on l’appelle Fils. Et l’Ecriture sainte exprime la procession de la Sagesse éternelle par des termes qui dénotent une vraie génération; elle la nomme conception et enfantement, comme dans ce passage, Prov., VIII, 24 : « Les abîmes n’étoient pas encore, et j’étois déjà conçue.....; j’étois enfantée avant les collines. » Si nous donnons à notre pensée le nom de conception, c’est que le verbe de notre esprit ressemble à son objet, bien qu’il n’ait pas la même nature."
+    },
+    {
+     "la": "Ad tertium dicendum quod non omne acceptum est receptum in aliquo subiecto, alioquin non posset dici quod tota substantia rei creatae sit accepta a Deo, cum totius substantiae non sit aliquod subiectum receptivum. Sic igitur id quod est genitum in divinis, accipit esse a generante, non tanquam illud esse sit receptum in aliqua materia vel subiecto (quod repugnat subsistentiae divini esse); sed secundum hoc dicitur esse acceptum, inquantum procedens ab alio habet esse divinum, non quasi aliud ab esse divino existens. In ipsa enim perfectione divini esse continetur et verbum intelligibiliter procedens, et principium verbi; sicut et quaecumque ad eius perfectionem pertinent, ut supra dictum est.",
+     "fr": "3° Tout l’être communiqué, procédant de l’être, n’est pas reçu dans un sujet; autrement, on ne pourroit dire que la substance entière, complète des choses créées, vient de Dieu, puisqu’elle n’a pas de sujet d’adhésion. Quand nous disons que la personne engendrée reçoit l’être de la personne engendrant, nous ne voulons pas dire qu’elle recueille cet être dans une matière ou sujet (car cela répugneroit à la nature de Dieu qui subsiste par lui-même); nous entendons que le Fils tient du Père l’être divin par procession immanente, et non comme substance autre que ce principe, existant hors de lui. La perfection de l’Être par excellence comprend, comme nous l’avons vu plus haut, et le Verbe procédant intellectuellement, et le principe générateur du Verbe, et tout ce qui appartient à la nature suprême."
+    }
+   ],
+   "pages": {
+    "fr": [
+     7,
+     12
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 27 a. 3",
+   "titre": {
+    "la": "Utrum sit in divinis alia processio a generatione Verbi",
+    "fr": "Y a-t-il en Dieu une autre procession que la génération du Verbe?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod non sit in divinis alia processio a generatione verbi. Eadem enim ratione erit aliqua alia processio ab illa alia processione, et sic procederetur in infinitum, quod est inconveniens. Standum est igitur in primo, ut sit una tantum processio in divinis.",
+     "fr": "Il paroît qu’il n’y a pas en Dieu d’autre procession que la génération du Verbe. 1° Si l’on admettoit une deuxième procession dans les personnes divines, on auroit la même raison d’en admettre une troisième, puis une quatrième, ainsi de suite, toujours, à l’infini. Donc il faut s’en tenir à la première, et ne reconnoître que la génération du Verbe."
+    },
+    {
+     "la": "Praeterea, in omni natura invenitur tantum unus modus communicationis illius naturae, et hoc ideo est, quia operationes secundum terminos habent unitatem et diversitatem. Sed processio in divinis non est nisi secundum communicationem divinae naturae. Cum igitur sit una tantum natura divina, ut supra ostensum est, relinquitur quod una sit tantum processio in divinis.",
+     "fr": "2° Toute nature n’a qu’une manière de se communiquer elle-même, et cela parce que les opérations sont unes ou diverses par leur terme. Or la procession dans Dieu n’a d’autre résultat que la communication de la nature divine. Puis donc qu’il n’y a dans Dieu qu’une nature, comme nous l’avons prouvé plus haut, il n’y a non plus qu’une procession."
+    },
+    {
+     "la": "Praeterea, si sit in divinis alia processio ab intelligibili processione verbi, non erit nisi processio amoris, quae est secundum voluntatis operationem. Sed talis processio non potest esse alia a processione intellectus intelligibili, quia voluntas in Deo non est aliud ab intellectu, ut supra ostensum est. Ergo in Deo non est alia processio praeter processionem verbi.",
+     "fr": "3° S’il y avoit dans la nature divine une autre procession que la génération du Verbe, ce ne pourroit être que la procession de l’amour, résultant d’un acte de la volonté. Or cette seconde procession ne différeroit pas réellement de la première, puisque la volonté dans Dieu n’est pas autre chose que l’intelligence. Donc il n’y a pas en Dieu d’autre procession que la génération du Verbe."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod spiritus sanctus procedit a patre, ut dicitur Ioan. XV. Ipse autem est alius a filio, secundum illud Ioan. XIV, *rogabo patrem meum, et alium Paracletum dabit vobis*. Ergo in divinis est alia processio praeter processionem verbi.",
+    "fr": "Mais d’une part, le Saint-Esprit procède du Père comme nous le voyons dans saint Jean, XV, 26; d’une autre part, le Saint-Esprit n’est pas la même personne que le Fils, ainsi que nous l’apprend encore le disciple bien-aimé, XIV, 16 : « Je prierai le Père et il vous donnera un autre Paraclet. » Donc il y a dans la nature divine une autre procession que celle du Verbe."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod in divinis sunt duae processiones, scilicet processio verbi, et quaedam alia. Ad cuius evidentiam, considerandum est quod in divinis non est processio nisi secundum actionem quae non tendit in aliquid extrinsecum, sed manet in ipso agente. Huiusmodi autem actio in intellectuali natura est actio intellectus et actio voluntatis. Processio autem verbi attenditur secundum actionem intelligibilem. Secundum autem operationem voluntatis invenitur in nobis quaedam alia processio, scilicet processio amoris, secundum quam amatum est in amante, sicut per conceptionem verbi res dicta vel intellecta, est in intelligente. Unde et praeter processionem verbi, ponitur alia processio in divinis, quae est processio amoris.",
+    "fr": "Il faut dire ceci : Il y a dans la Trinité deux processions distinctes, celle du Verbe et celle de l’amour. Rappelons-nous que, dans la nature suprême, la procession n’est pas déterminée par un acte transitif passant à une matière étrangère, mais par un acte immanent qui reste dans sa cause. Or deux actions immanentes se déploient dans les êtres spirituels : l’action de l’intelligence et l’action de la volonté. De là résultent deux processions : celle du Verbe produite par l’intelligence, puis celle de l’amour déterminée par la volonté. En vertu de la procession de l’amour, l’objet aimé est dans le sujet aimant, tout comme la chose conçue est par la conception du verbe dans l’esprit qui conçoit. Voilà pourquoi l’on admet dans l’essence adorable, non-seulement la procession du Verbe, mais celle de l’amour."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod non est necessarium procedere in divinis processionibus in infinitum. Processio enim quae est ad intra in intellectuali natura, terminatur in processione voluntatis.",
+     "fr": "Je réponds aux arguments : 1° Rien n’oblige d’admettre une série de processions dans la nature divine; car la procession se termine, dans les substances spirituelles, à la procession de la volonté."
+    },
+    {
+     "la": "Ad secundum dicendum quod quidquid est in Deo, est Deus, ut supra ostensum est, quod non contingit in aliis rebus. Et ideo per quamlibet processionem quae non est ad extra, communicatur divina natura, non autem aliae naturae.",
+     "fr": "2° Tout ce qui est en Dieu est Dieu, mais tout ce qui est dans les autres êtres n’est pas ces êtres. De là toute procession immanente emporte communication de la nature dans l’essence infinie, mais non dans les autres essences."
+    },
+    {
+     "la": "Ad tertium dicendum quod, licet in Deo non sit aliud voluntas et intellectus, tamen de ratione voluntatis et intellectus est, quod processiones quae sunt secundum actionem utriusque, se habeant secundum quendam ordinem. Non enim est processio amoris nisi in ordine ad processionem verbi, nihil enim potest voluntate amari, nisi sit in intellectu conceptum. Sicut igitur attenditur quidam ordo verbi ad principium a quo procedit, licet in divinis sit eadem substantia intellectus et conceptio intellectus; ita, licet in Deo sit idem voluntas et intellectus, tamen, quia de ratione amoris est quod non procedat nisi a conceptione intellectus, habet ordinis distinctionem processio amoris a processione verbi in divinis.",
+     "fr": "3° La volonté et l’intelligence en Dieu ne sont qu’une seule et même chose, cela est vrai; mais les processions déterminées par leurs actes se correspondent dans un certain ordre qui les distingue : la procession de l’amour dépend par des rapports nécessaires de la procession du Verbe, car la volonté ne peut aimer que ce qui est connu par l’intelligence. Ainsi, comme il existe une relation distinctive entre le Verbe et son principe, quoique l’intelligence divine ne diffère pas substantiellement de sa conception : pareillement on trouve, malgré l’identité substantielle de la volonté et de l’intelligence dans la nature infiniment simple, un rapport de distinction entre la procession de l’amour et celle du Verbe, parce que la première dérive de la dernière."
+    }
+   ],
+   "pages": {
+    "fr": [
+     12,
+     14
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 27 a. 4",
+   "titre": {
+    "la": "Utrum processio amoris in divinis sit generatio",
+    "fr": "La procession de l’amour en Dieu est-elle une génération?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod processio amoris in divinis sit generatio. Quod enim procedit in similitudine naturae in viventibus, dicitur generatum et nascens. Sed id quod procedit in divinis per modum amoris, procedit in similitudine naturae, alias esset extraneum a natura divina, et sic esset processio ad extra. Ergo quod procedit in divinis per modum amoris, procedit ut genitum et nascens.",
+     "fr": "Il paroît que la procession de l’amour en Dieu est une génération. 1° Toute procession qui emporte ressemblance de nature s’appelle, dans la sphère des êtres vivants, génération, naissance. Or la procession de l’amour emporte, en Dieu, ressemblance de nature; autrement, elle seroit hors de l’essence divine et partant extérieure. Donc la procession de l’amour en Dieu est génération, naissance."
+    },
+    {
+     "la": "Praeterea, sicut similitudo est de ratione verbi, ita est etiam de ratione amoris, unde dicitur Eccli. XIII, quod *omne animal diligit simile sibi*. Si igitur ratione similitudinis verbo procedenti convenit generari et nasci, videtur etiam quod amori procedenti convenit generari.",
+     "fr": "2° L’amour procède nécessairement, de même que le Verbe, avec la ressemblance de son principe; et c’est pour cela que l’Ecclésiastique dit, XIII, 19 : « Tout animal aime son semblable. » Si donc l’on appelle génération la procession du Verbe à cause de sa ressemblance avec son principe, on doit donner le même nom à la procession de l’amour."
+    },
+    {
+     "la": "Praeterea, non est in genere quod non est in aliqua eius specie. Si igitur in divinis sit quaedam processio amoris, oportet quod, praeter hoc nomen commune, habeat aliquod nomen speciale. Sed non est aliud nomen dare nisi generatio. Ergo videtur quod processio amoris in divinis sit generatio.",
+     "fr": "3° Ce qui est dans le genre est aussi dans l’espèce. Si donc la procession de l’amour se trouve dans la nature divine, elle doit avoir non-seulement le nom de procession qui désigne le genre, mais encore une dénomination particulière qui caractérise l’espèce. Or le nom de génération est le seul qui existe : donc il n’y a pas d’autre procession que la génération."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quia secundum hoc sequeretur quod spiritus sanctus, qui procedit ut amor, procederet ut genitus. Quod est contra illud Athanasii, *spiritus sanctus a patre et filio non factus nec creatus nec genitus, sed procedens*.",
+    "fr": "Mais si l’on admettoit cette doctrine, il s’ensuivroit que le Saint-Esprit procède comme fils engendré, et non comme amour. Or saint Athanase dit : « Le Saint-Esprit n’a été ni fait, ni créé, ni engendré; mais il procède du Père et du Fils. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod processio amoris in divinis non debet dici generatio. Ad cuius evidentiam, sciendum est quod haec est differentia inter intellectum et voluntatem, quod intellectus fit in actu per hoc quod res intellecta est in intellectu secundum suam similitudinem, voluntas autem fit in actu, non per hoc quod aliqua similitudo voliti sit in voluntate, sed ex hoc quod voluntas habet quandam inclinationem in rem volitam. Processio igitur quae attenditur secundum rationem intellectus, est secundum rationem similitudinis, et intantum potest habere rationem generationis, quia omne generans generat sibi simile. Processio autem quae attenditur secundum rationem voluntatis, non consideratur secundum rationem similitudinis, sed magis secundum rationem impellentis et moventis in aliquid. Et ideo quod procedit in divinis per modum amoris, non procedit ut genitum vel ut filius, sed magis procedit ut spiritus, quo nomine quaedam vitalis motio et impulsio designatur, prout aliquis ex amore dicitur moveri vel impelli ad aliquid faciendum.",
+    "fr": "Il faut dire ceci : La procession de l’amour de Dieu ne peut être appelée génération; il suffit, pour le comprendre, de bien saisir le caractère qui distingue l’intelligence et la volonté. L’intelligence se met en acte en attirant dans son sein les objets par l’impression intime de leur ressemblance; mais la volonté passe à l’acte par un mouvement d’aspiration qui la porte et l’entraîne vers les objets, sans impression de ressemblance. La procession déterminée par l’intelligence implique donc l’idée de similitude et forme une génération, car l’être engendre son semblable; mais la procession produite par la volonté ne trouve pas son caractère propre dans la similitude, elle dénonce un mouvement qui porte vers un objet; et voilà pourquoi son terme procède non comme engendré, non comme fils, mais plutôt comme esprit : nom qui révèle une impulsion vitale, un mouvement analogue à celui qui s’opère dans notre ame lorsque l’amour nous excite et nous pousse à faire quelque chose."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod quidquid est in divinis, est unum cum divina natura. Unde ex parte huius unitatis non potest accipi propria ratio huius processionis vel illius, secundum quam una distinguatur ab alia, sed oportet quod propria ratio huius vel illius processionis accipiatur secundum ordinem unius processionis ad aliam. Huiusmodi autem ordo attenditur secundum rationem voluntatis et intellectus. Unde secundum horum propriam rationem sortitur in divinis nomen utraque processio, quod imponitur ad propriam rationem rei significandam. Et inde est quod procedens per modum amoris et divinam naturam accipit, et tamen non dicitur natum.",
+     "fr": "Je réponds aux arguments : 1° Tout ce qui est en Dieu forme unité avec la nature divine. Ce n’est donc pas dans cette unité indivisible qu’il faut chercher le caractère propre qui distingue telle ou telle procession de telle ou telle autre; mais on trouvera dans les processions elles-mêmes, ou plutôt dans les rapports qu’elles ont entre elles. Or ces rapports dérivent de la volonté et de l’intelligence, et c’est d’après la nature différente de ces deux facultés qu’on nomme différemment les processions divines. Voilà pourquoi la procession de l’amour, bien qu’elle emporte la communication de la nature infinie, ne s’appelle pas génération."
+    },
+    {
+     "la": "Ad secundum dicendum quod similitudo aliter pertinet ad verbum, et aliter ad amorem. Nam ad verbum pertinet inquantum ipsum est quaedam similitudo rei intellectae, sicut genitum est similitudo generantis, sed ad amorem pertinet, non quod ipse amor sit similitudo, sed inquantum similitudo est principium amandi. Unde non sequitur quod amor sit genitus, sed quod genitum sit principium amoris.",
+     "fr": "2° Le verbe et l’amour possèdent diversement la ressemblance de leur principe : le verbe la possède en ce qu’il est lui-même la similitude de la chose connue, car l’être engendré ressemble à l’être engendrant; l’amour la possède, non en ce qu’il est la similitude de la chose aimée, mais en ce qu’il trouve dans la similitude son origine et sa cause. L’amour n’est donc pas le fils engendré, mais le fils engendré est le principe de l’amour."
+    },
+    {
+     "la": "Ad tertium dicendum quod Deum nominare non possumus nisi ex creaturis, ut dictum est supra. Et quia in creaturis communicatio naturae non est nisi per generationem, processio in divinis non habet proprium vel speciale nomen nisi generationis. Unde processio quae non est generatio, remansit sine speciali nomine. Sed potest nominari spiratio, quia est processio spiritus.",
+     "fr": "3° Nous ne pouvons parler de Dieu, comme nous l’avons exposé précédemment, qu’en lui prêtant les dénominations des créatures. Or, comme la communication de la nature ne s’opère dans les êtres créés que par voie de génération, ce nom commun nous tient lieu de nom propre pour désigner la procession des personnes divines. Voilà comment la procession qui n’est pas une génération, la procession du Saint-Esprit, reste sans dénomination spéciale. Cependant, on peut l’appeler spiration."
+    }
+   ],
+   "pages": {
+    "fr": [
+     14,
+     17
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 27 a. 5",
+   "titre": {
+    "la": "Utrum sint plures processiones in divinis quam duae",
+    "fr": "Y a-t-il plus de deux processions en Dieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod sint plures processiones in divinis quam duae. Sicut enim scientia et voluntas attribuitur Deo, ita et potentia. Si igitur secundum intellectum et voluntatem accipiuntur in Deo duae processiones, videtur quod tertia sit accipienda secundum potentiam.",
+     "fr": "Il paroît qu’il y a plus de deux processions en Dieu. 1° La puissance est un attribut de Dieu, tout aussi bien que l’intelligence et la volonté. Si donc l’intelligence et la volonté enfantent deux processions en Dieu, la puissance doit en produire une troisième."
+    },
+    {
+     "la": "Praeterea, bonitas maxime videtur esse principium processionis, cum bonum dicatur diffusivum sui esse. Videtur igitur quod secundum bonitatem aliqua processio in divinis accipi debeat.",
+     "fr": "2° La bonté est par excellence principe de procession, puisqu’elle tend naturellement à se communiquer. Donc il faut admettre, dans la nature divine, une procession correspondant à la bonté."
+    },
+    {
+     "la": "Praeterea, maior est fecunditatis virtus in Deo quam in nobis. Sed in nobis non est tantum una processio verbi, sed multae, quia ex uno verbo in nobis procedit aliud verbum; et similiter ex uno amore alius amor. Ergo et in Deo sunt plures processiones quam duae.",
+     "fr": "3° La puissance de fécondité est plus grande dans Dieu que dans l’homme. Or il y a dans l’homme, non pas une, mais plusieurs processions du verbe et de l’amour; car d’un verbe procède un autre verbe, d’un amour un autre amour. Donc il y a plus de deux processions en Dieu."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod in Deo non sunt nisi duo procedentes, scilicet filius et spiritus sanctus. Ergo sunt ibi tantum duae processiones.",
+    "fr": "Mais il n’y a dans Dieu que deux personnes procédant, le Fils et le Saint-Esprit; donc il n’y a non plus que deux processions."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod processiones in divinis accipi non possunt nisi secundum actiones quae in agente manent. Huiusmodi autem actiones in natura intellectuali et divina non sunt nisi duae, scilicet intelligere et velle. Nam sentire, quod etiam videtur esse operatio in sentiente, est extra naturam intellectualem, neque totaliter est remotum a genere actionum quae sunt ad extra; nam sentire perficitur per actionem sensibilis in sensum. Relinquitur igitur quod nulla alia processio possit esse in Deo, nisi verbi et amoris.",
+    "fr": "Il faut dire ceci : Il ne peut y avoir en Dieu plus de processions qu’il n’y a d’actions immanentes, restant dans l’être qui les produit. Or il n’y a dans l’essence intellectuelle du souverain Être que deux actions de cette nature, connoître et vouloir; car la sensation, qui paroît être une opération interne, ne se trouve pas dans les substances spirituelles; elle a, d’ailleurs, une très-grande affinité avec les actes extérieurs, puisqu’elle ne devient parfaite que par l’impression des objets sur les sens. Reste donc à conclure qu’il n’y a pas, en Dieu, d’autre procession que celle du verbe et celle de l’amour."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod potentia est principium agendi in aliud, unde secundum potentiam accipitur actio ad extra. Et sic secundum attributum potentiae non accipitur processio divinae personae, sed solum processio creaturarum.",
+     "fr": "Je réponds aux arguments : 1° La puissance est la faculté d’agir sur un objet extérieur, de sorte que ses actes sont transitifs, ad extra. Cet attribut ne détermine donc pas la procession intrinsèque des personnes divines, mais seulement la procession extrinsèque des créatures."
+    },
+    {
+     "la": "Ad secundum dicendum quod bonum, sicut dicit Boetius in libro de Hebd., pertinet ad essentiam et non ad operationem, nisi forte sicut obiectum voluntatis. Unde, cum processiones divinas secundum aliquas actiones necesse sit accipere, secundum bonitatem et huiusmodi alia attributa non accipiuntur aliae processiones nisi verbi et amoris, secundum quod Deus suam essentiam, veritatem et bonitatem intelligit et amat.",
+     "fr": "2° Le bon concerne, à moins qu’on ne l’envisage comme l’objet de la volonté, l’essence et non l’opération. Puis donc que les processions trouvent leur source et leur principe dans l’action, la bonté et les attributs semblables n’en peuvent enfanter aucune. Il n’y a donc en Dieu, répétonsle, que les processions par lesquelles il connoît et aime son essence, sa vérité, sa justice; il n’y a que la procession du verbe et celle de l’amour."
+    },
+    {
+     "la": "Ad tertium dicendum quod, sicut supra habitum est, Deus uno simplici actu omnia intelligit, et similiter omnia vult. Unde in eo non potest esse processio verbi ex verbo, neque amoris ex amore, sed est in eo solum unum verbum perfectum, et unus amor perfectus. Et in hoc eius perfecta fecunditas manifestatur.",
+     "fr": "3° Dieu connoît et veut toute chose, comme nous l’avons montré plus haut, par un acte pur et simple. Il ne se forme donc pas en lui un verbe d’un autre verbe, un amour d’un autre amour; les profondeurs de son être ne renferment donc qu’un seul verbe et qu’un seul amour parfaits, et c’est en cela même que se révèle la perfection de sa fécondité."
+    }
+   ],
+   "pages": {
+    "fr": [
+     17,
+     19
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   1,
+   19
+  ]
+ },
+ "revision": 3
+}

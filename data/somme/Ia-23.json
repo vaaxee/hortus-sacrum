@@ -1,0 +1,444 @@
+{
+ "ref": "Iª q. 23",
+ "partie": "Ia",
+ "question": 23,
+ "titre": {
+  "la": "De praedestinatione",
+  "fr": "De la prédestination."
+ },
+ "prooemium": {
+  "la": "Post considerationem divinae providentiae, agendum est de praedestinatione, et de libro vitae. Et circa praedestinationem quaeruntur octo. Primo, utrum Deo conveniat praedestinatio. Secundo, quid sit praedestinatio; et utrum ponat aliquid in praedestinato. Tertio, utrum Deo competat reprobatio aliquorum hominum. Quarto, de comparatione praedestinationis ad electionem; utrum scilicet praedestinati eligantur. Quinto, utrum merita sint causa vel ratio praedestinationis, vel reprobationis, aut electionis. Sexto, de certitudine praedestinationis; utrum scilicet praedestinati infallibiliter salventur. Septimo, utrum numerus praedestinatorum sit certus. Octavo, utrum praedestinatio possit iuvari precibus sanctorum.",
+  "fr": "Après avoir parlé de la providence divine, nous devons traiter de la prédestination et du livre de vie.\n\nOn demande huit choses sur le premier point : 1° Les hommes sont-ils prédestinés de Dieu? 2° La prédestination met-elle quelque chose dans le prédestiné? 3° Dieu réprouve-t-il quelques-uns d’entre les hommes? 4° Les prédestinés sont-ils élus de Dieu? 5° La prescience des mérites est-elle la cause de la prédestination? 6° La prédestination est-elle certaine dans son effet? 7° Le nombre des prédestinés est-il certain? 8° Enfin les prières des saints peuvent-elles contribuer à l’effet de la prédestination?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 23 a. 1",
+   "titre": {
+    "la": "Utrum homines praedestinentur a Deo",
+    "fr": "Les hommes sont-ils prédestinés de Dieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod homines non praedestinentur a Deo. Dicit enim Damascenus, in II libro, *oportet cognoscere quod omnia quidem praecognoscit Deus, non autem omnia praedeterminat. Praecognoscit enim ea quae in nobis sunt; non autem praedeterminat ea*. Sed merita et demerita humana sunt in nobis, inquantum sumus nostrorum actuum domini per liberum arbitrium. Ea ergo quae pertinent ad meritum vel demeritum, non praedestinantur a Deo. Et sic hominum praedestinatio tollitur.",
+     "fr": "Il paroît que les hommes ne sont pas prédestinés de Dieu. 1° Saint Jean Damascène dit, De orth. fid., II, 30 : « Dieu prévoit toutes les choses, mais il ne les prédétermine pas toutes : ainsi il prévoit celles qui sont en notre pouvoir, mais il ne les prédétermine pas. » Or le mérite et le démérite sont en notre pouvoir, puisque le libre arbitre nous constitue maîtres de nos actions. Donc Dieu ne prédétermine pas le mérite et le démérite, qui sont la cause de notre sort éternel; donc il ne prédestine pas l’homme."
+    },
+    {
+     "la": "Praeterea, omnes creaturae ordinantur ad suos fines per divinam providentiam, ut supra dictum est. Sed aliae creaturae non dicuntur praedestinari a Deo. Ergo nec homines.",
+     "fr": "2° La prédestination, si elle existoit, devroit, comme la providence, embrasser toutes les créatures. Or toutes les créatures ne sont pas prédestinées de Dieu : donc l’homme ne l’est pas non plus."
+    },
+    {
+     "la": "Praeterea, Angeli sunt capaces beatitudinis, sicut et homines. Sed Angelis non competit praedestinari, ut videtur, cum in eis nunquam fuerit miseria; praedestinatio autem est propositum miserendi, ut dicit Augustinus. Ergo homines non praedestinantur.",
+     "fr": "3° Les anges sont capables, ainsi que l’homme, de la béatitude. Or les anges ne sont pas prédestinés; car, d’une part, ils n’ont jamais éprouvé la misère, l’infortune; d’une autre part, la prédestination n’est autre chose, selon saint Augustin, que le projet d’exercer la miséricorde, qui a pour but de soulager le malheur. Donc les hommes ne sont pas prédestinés."
+    },
+    {
+     "la": "Praeterea, beneficia hominibus a Deo collata, per spiritum sanctum viris sanctis revelantur, secundum illud apostoli, I Cor. II, *nos autem non spiritum huius mundi accepimus, sed spiritum qui ex Deo est, ut sciamus quae a Deo donata sunt nobis*. Si ergo homines praedestinarentur a Deo, cum praedestinatio sit Dei beneficium, esset praedestinatis nota sua praedestinatio. Quod patet esse falsum.",
+     "fr": "4° L’Esprit-Saint révèle à l’homme les bienfaits que Dieu lui accorde; car l’Apôtre écrit, I Cor., II, 12 : « Pour nous, nous n’avons pas reçu l’esprit de ce monde, mais l’Esprit qui est de Dieu, afin que nous connoissions les dons que Dieu nous a faits. » Donc si le suprême Ordonnateur prédestinoit les hommes, il leur feroit connoître ce bienfait. Mais cela n’a pas lieu : donc, etc."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Rom. VIII, *quos praedestinavit, hos et vocavit*.",
+    "fr": "Mais nous lisons, Rom. VIII, 30 : « Ceux qu’il a prédestinés, il les a aussi appelés. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod Deo conveniens est homines praedestinare. Omnia enim divinae providentiae subiacent, ut supra ostensum est. Ad providentiam autem pertinet res in finem ordinare, ut dictum est. Finis autem ad quem res creatae ordinantur a Deo, est duplex. Unus, qui excedit proportionem naturae creatae et facultatem, et hic finis est vita aeterna, quae in divina visione consistit, quae est supra naturam cuiuslibet creaturae, ut supra habitum est. Alius autem finis est naturae creatae proportionatus, quem scilicet res creata potest attingere secundum virtutem suae naturae. Ad illud autem ad quod non potest aliquid virtute suae naturae pervenire, oportet quod ab alio transmittatur; sicut sagitta a sagittante mittitur ad signum. Unde, proprie loquendo, rationalis creatura, quae est capax vitae aeternae, perducitur in ipsam quasi a Deo transmissa. Cuius quidem transmissionis ratio in Deo praeexistit; sicut et in eo est ratio ordinis omnium in finem, quam diximus esse providentiam. Ratio autem alicuius fiendi in mente actoris existens, est quaedam praeexistentia rei fiendae in eo. Unde ratio praedictae transmissionis creaturae rationalis in finem vitae aeternae, praedestinatio nominatur, nam destinare est mittere. Et sic patet quod praedestinatio, quantum ad obiecta, est quaedam pars providentiae.",
+    "fr": "Il faut dire ceci : La prédestination se trouve en Dieu. Nous avons vu deux choses dans la dernière question : Que la providence embrasse tous les êtres, et qu’elle a pour but de les coordonner à leur fin. Or les êtres ont deux fins : l’une dépasse leur proportion naturelle et leurs facultés; c’est la vie éternelle consistant dans la vision divine, que la créature ne peut atteindre par ses propres forces : l’autre ne dépasse point la mesure naturelle des êtres, et la créature peut l’atteindre par ses propres efforts. Eh bien, quand un être ne peut de lui-même, par son propre essor, atteindre le terme qui lui est prescrit, il faut qu’il y soit conduit par un autre être, comme la flèche est conduite au but par la main de l’archer. La créature raisonnable, qui est capable de la suprême béatitude, arrive donc à la vie éternelle conduite, portée, pour ainsi dire transmise par Dieu. L’idée de cette sorte de transmission se trouve dans le souverain Ordonnateur; car il renferme la connoissance, et c’est là ce que nous appelons sa providence infinie, des rapports qui unissent les êtres à leur fin. Or l’existence intelligible d’un acte dans l’esprit de son auteur, c’est comme la préexistence de la chose que cet acte doit produire; d’une autre part, destiner veut dire disposer, diriger, conduire, envoyer à une fin : voilà la double raison du mot prédestination. Au reste, tout le monde voit que cette opération divine est, quant à son objet, comme une partie de la providence."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Damascenus nominat praedeterminationem impositionem necessitatis; sicut est in rebus naturalibus, quae sunt praedeterminatae ad unum. Quod patet ex eo quod subdit, *non enim vult malitiam, neque compellit virtutem*. Unde praedestinatio non excluditur.",
+     "fr": "Je réponds aux arguments : 1° Prédéterminer, dans le sens que saint Jean Damascène donne à ce mot, c’est assujettir à la nécessité, soumettre à des lois irrésistibles, comme celles qui gouvernent le monde physique. Le saint docteur dit dans un autre endroit : « Dieu ne veut point le mal et ne nécessite pas la vertu. » Si donc il enseigne que cet Etre infini ne prédétermine ni le mérite ni le démérite, il veut dire qu’il ne les nécessite point. Sa doctrine n’exclut donc pas la prédestination."
+    },
+    {
+     "la": "Ad secundum dicendum quod creaturae irrationales non sunt capaces illius finis qui facultatem humanae naturae excedit. Unde non proprie dicuntur praedestinari, etsi aliquando abusive praedestinatio nominetur respectu cuiuscumque alterius finis.",
+     "fr": "2° Les créatures privées de raison ne sont pas capables de cette fin qui dépasse les forces de la nature humaine : elles ne peuvent donc être prédestinées dans le sens propre du mot. On appelle quelquefois prédestination, cela est vrai, l’acte qui assigne aux choses une fin quelconque; mais c’est un abus de langage."
+    },
+    {
+     "la": "Ad tertium dicendum quod praedestinari convenit Angelis, sicut et hominibus, licet nunquam fuerint miseri. Nam motus non accipit speciem a termino a quo, sed a termino ad quem, nihil enim refert, quantum ad rationem dealbationis, utrum ille qui dealbatur, fuerit niger aut pallidus vel rubeus. Et similiter nihil refert ad rationem praedestinationis, utrum aliquis praedestinetur in vitam aeternam a statu miseriae, vel non. Quamvis dici possit quod omnis collatio boni supra debitum eius cui confertur, ad misericordiam pertineat, ut supra dictum est.",
+     "fr": "3° Quoique les anges n’aient jamais éprouvé le malheur, ils peuvent être prédestinés tout aussi bien que l’homme. L’acte ne reçoit point sa dénomination, son caractère, son espèce de son sujet, mais de son effet. Quand on blanchit un objet, qu’il soit noir, jaune ou rouge, l’opération reste essentiellement l’action de blanchir. Ainsi le bonheur ou le malheur de l’être prédestiné ne change point la nature de la prédestination. D’ailleurs, nous pouvons aussi donner cette réponse, quand Dieu accorde un bienfait qu’il ne doit pas, c’est un acte de miséricorde, comme nous l’avons vu."
+    },
+    {
+     "la": "Ad quartum dicendum quod, etiam si aliquibus ex speciali privilegio sua praedestinatio reveletur, non tamen convenit ut reveletur omnibus, quia sic illi qui non sunt praedestinati, desperarent; et securitas in praedestinatis negligentiam pareret.",
+     "fr": "4° Dieu a révélé à quelques saints personnages, par une faveur particulière, qu’il les avoit comptés parmi ses élus; mais cette révélation ne doit point être accordée à tous les hommes, car elle enfanteroit le désespoir dans les réprouvés et le relâchement dans les prédestinés."
+    }
+   ],
+   "pages": {
+    "fr": [
+     464,
+     468
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 23 a. 2",
+   "titre": {
+    "la": "Utrum praedestinatio aliquid ponat in praedestinato",
+    "fr": "La prédestination met-elle quelque chose dans le prédestiné?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod praedestinatio ponat aliquid in praedestinato. Omnis enim actio ex se passionem infert. Si ergo praedestinatio actio est in Deo, oportet quod praedestinatio passio sit in praedestinatis.",
+     "fr": "Il paroît que la prédestination met quelque chose dans le prédestiné. 1° L’action implique passion dans son sujet. Donc, si la prédestination est action en Dieu, elle est passion, et partant quelque chose dans le prédestiné."
+    },
+    {
+     "la": "Praeterea, Origenes dicit, super illud Rom. I, *qui praedestinatus est etc., praedestinatio est eius qui non est, sed destinatio eius est qui est*. Sed Augustinus dicit, in libro de praedestinatione sanctorum, *quid est praedestinatio, nisi destinatio alicuius?* Ergo praedestinatio non est nisi alicuius existentis. Et ita ponit aliquid in praedestinato.",
+     "fr": "2° Commentant cette parole, Rom. 1, 4 : « Il a été prédestiné, » Origène dit : « La prédestination regarde la créature qui n’est pas, et la destination regarde la créature qui est; » et saint Augustin ajoute, De prædest. Sanctorum, VII : « La prédestination n’est autre chose que la destination de l’être existant. » Donc la prédestination suppose l’existence de son objet : donc elle met une entité, une qualité, quelque chose dans le prédestiné."
+    },
+    {
+     "la": "Praeterea, praeparatio est aliquid in praeparato. Sed praedestinatio est praeparatio beneficiorum Dei, ut dicit Augustinus, in libro de Praedest. Sanct. Ergo praedestinatio est aliquid in praedestinatis.",
+     "fr": "3° La préparation met quelque chose dans l’objet préparé. Or la prédestination est, comme le dit saint Augustin, De Bono persev., XIV, « la préparation des bienfaits de Dieu. » Donc la prédestination affecte intérieurement le prédestiné."
+    },
+    {
+     "la": "Praeterea, temporale non ponitur in definitione aeterni. Sed gratia, quae est aliquid temporale, ponitur in definitione praedestinationis, nam praedestinatio dicitur esse *praeparatio gratiae in praesenti, et gloriae in futuro*. Ergo praedestinatio non est aliquid aeternum. Et ita oportet quod non sit in Deo, sed in praedestinatis, nam quidquid est in Deo, est aeternum.",
+     "fr": "4° Rien de temporel ne doit entrer dans la définition d’une chose éternelle. Or la grâce, qui est temporelle, entre dans la définition de la prédestination, car on la définit « la préparation de la grâce dans le présent et de la gloire dans l’avenir. » Donc la prédestination n’est pas éternelle, donc elle n’est pas en Dieu, donc elle est dans le prédestiné et met quelque chose en lui."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, quod praedestinatio est praescientia beneficiorum Dei. Sed praescientia non est in praescitis, sed in praesciente. Ergo nec praedestinatio est in praedestinatis, sed in praedestinante.",
+    "fr": "Mais saint Augustin dit, De Bono persev., XIV : « La prédestination est la prescience des bienfaits divins. » Or la prescience n’est pas dans le connu mais dans le connoissant; donc la prédestination n’est pas non plus dans l’être prédestiné, mais dans celui qui prédestine."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod praedestinatio non est aliquid in praedestinatis, sed in praedestinante tantum. Dictum est enim quod praedestinatio est quaedam pars providentiae providentia autem non est in rebus provisis; sed est quaedam ratio in intellectu provisoris, ut supra dictum est. Sed executio providentiae, quae gubernatio dicitur, passive quidem est in gubernatis; active autem est in gubernante. Unde manifestum est quod praedestinatio est quaedam ratio ordinis aliquorum in salutem aeternam, in mente divina existens. Executio autem huius ordinis est passive quidem in praedestinatis; active autem est in Deo. Est autem executio praedestinationis vocatio et magnificatio, secundum illud apostoli, ad Rom. VIII, *quos praedestinavit, hos et vocavit; et quos vocavit, hos et magnificavit*.",
+    "fr": "Il faut dire ceci : La prédestination n’est pas quelque chose dans la créature qui est prédestinée, mais dans Dieu qui prédestine. Nous avons vu que cette opération divine est comme une partie de la providence. Or la providence n’est pas une entité dans les choses ordonnées, mais elle est une idée dans l’intelligence de l’ordonnateur; puis son exercice, c’est-à-dire le gouvernement des choses, se trouve passivement dans les êtres gouvernés, et activement dans celui qui les gouverne. De là dérive deux conséquences : l’une, que la prédestination même est l’idée, existant dans l’intelligence divine, de l’ordre qui met certaines créatures en rapport avec le salut éternel; l’autre, que l’exécution de cet ordre est passivement dans le prédestiné et activement en Dieu. Au demeurant, cet exercice, effet de la prédestination, s’appelle vocation et glorification selon le mot de saint Paul, Rom., VIII, 30 : « Ceux qu’il a prédestinés, il les a appelés; et ceux qu’il a appelés, il les a glorifiés. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod actiones in exteriorem materiam transeuntes, inferunt ex se passionem, ut calefactio et secatio, non autem actiones in agente manentes, ut sunt intelligere et velle, ut supra dictum est. Et talis actio est praedestinatio. Unde praedestinatio non ponit aliquid in praedestinato. Sed executio eius, quae transit in exteriores res, ponit in eis aliquem effectum.",
+     "fr": "Je réponds aux arguments : 1° Les actes qui passent à une matière extérieure, comme l’action de chauffer, de couper, impliquent passion dans le sujet; mais les actes qui restent dans l’agent, comme connoître, vouloir, n’emportent point cette sorte d’affection subjective. Or la prédestination se range dans cette dernière catégorie d’actes : elle ne met donc rien dans le prédestiné; mais son exécution, qui passe aux choses extérieures, fait naître un effet dans la créature."
+    },
+    {
+     "la": "Ad secundum dicendum quod destinatio aliquando sumitur pro reali missione alicuius ad aliquem terminum, et sic destinatio non est nisi eius quod est. Alio modo sumitur destinatio pro missione quam aliquis mente concipit, secundum quod dicimur destinare, quod mente firmiter proponimus, et hoc secundo modo dicitur II Machab. cap. VI, *Eleazarus destinavit non admittere illicita propter vitae amorem*. Et sic destinatio potest esse eius quod non est. Tamen praedestinatio, ratione antecessionis quam importat, potest esse eius quod non est, qualitercumque destinatio sumatur.",
+     "fr": "2° Le mot destination signifie souvent le but que l’on donne réellement à une chose, et dans ce cas, il implique l’existence de l’objet : mais il exprime aussi le but que l’on se propose seulement, la résolution que l’on forme en soi-même, comme dans ce passage de l’Ecriture, II Mach. VI, 20 : « Il résolut de ne rien faire contre la loi par amour de la vie. » Dans ce sens, le mot dont nous parlons ne suppose point un objet existant. D’ailleurs, comme la prédestination marque antériorité, elle peut avoir pour terme, quelque sens qu’on donne à destination, des choses qui ne sont pas encore."
+    },
+    {
+     "la": "Ad tertium dicendum quod duplex est praeparatio. Quaedam patientis, ut patiatur, et haec praeparatio est in praeparato. Quaedam alia est agentis, ut agat, et haec est in agente. Et talis praeparatio est praedestinatio; prout aliquod agens per intellectum dicitur se praeparare ad agendum, inquantum praeconcipit rationem operis fiendi. Et sic Deus ab aeterno praeparavit praedestinando, concipiens rationem ordinis aliquorum in salutem.",
+     "fr": "3° Il y a deux sortes de préparation : l’une que l’on fait subir à un être passif, et celle-là est dans l’objet préparé; l’autre que l’être actif fait en lui-même, et celle-ci est dans l’agent. Or la prédestination est une préparation de ce dernier genre; car l’agent se prépare à une œuvre, quand il en trace le plan dans son esprit. Or Dieu a, par la prédestination, conçu de toute éternité l’ordre selon lequel certaines créatures doivent arriver au bonheur éternel."
+    },
+    {
+     "la": "Ad quartum dicendum quod gratia non ponitur in definitione praedestinationis, quasi aliquid existens de essentia eius, sed inquantum praedestinatio importat respectum ad gratiam, ut causae ad effectum, et actus ad obiectum. Unde non sequitur quod praedestinatio sit aliquid temporale.",
+     "fr": "4° La grâce n’entre pas comme un élément essentiel dans la définition de la prédestination; car elle n’appartient point à la nature de cette opération divine; elle s’y rapporte comme la cause se rapporte à l’effet, l’acte à l’objet."
+    }
+   ],
+   "pages": {
+    "fr": [
+     469,
+     473
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 23 a. 3",
+   "titre": {
+    "la": "Utrum Deus aliquem hominem reprobet",
+    "fr": "Dieu réprouve-t-il quelques-uns d’entre les hommes?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod Deus nullum hominem reprobet. Nullus enim reprobat quem diligit. Sed Deus omnem hominem diligit, secundum illud Sap. XI, *diligis omnia quae sunt, et nihil odisti eorum quae fecisti*. Ergo Deus nullum hominem reprobat.",
+     "fr": "Il paroît que Dieu ne réprouve aucun homme. 1° On ne réprouve pas celui qu’on aime. Or Dieu aime tous les hommes d’après cette parole de la Sagesse, XI, 25 : « Vous aimez tout ce qui est et vous ne haïssez rien de ce que vous avez fait. » Donc Dieu ne réprouve aucun homme."
+    },
+    {
+     "la": "Praeterea, si Deus aliquem hominem reprobat, oportet quod sic se habeat reprobatio ad reprobatos, sicut praedestinatio ad praedestinatos. Sed praedestinatio est causa salutis praedestinatorum. Ergo reprobatio erit causa perditionis reproborum. Hoc autem est falsum, dicitur enim Osee XIII, *perditio tua, Israel, ex te est; tantummodo ex me auxilium tuum*. Non ergo Deus aliquem reprobat.",
+     "fr": "2° Si Dieu réprouvoit tel ou tel homme, la réprobation seroit aux réprouvés ce que la prédestination est aux élus. Or la prédestination est la cause du salut des élus; donc la réprobation seroit aussi la cause de la perte des réprouvés. Mais cette conséquence est fausse; car il est écrit, Osée, XIII, 9 : « Ta perte, Israël, ne vient que de toi, et tu ne peux attendre de secours que de moi seul. » Donc Dieu ne réprouve personne."
+    },
+    {
+     "la": "Praeterea, nulli debet imputari quod vitare non potest. Sed si Deus aliquem reprobat, non potest vitare quin ipse pereat, dicitur enim Eccle. VII, *considera opera Dei, quod nemo possit corrigere quem ipse despexerit*. Ergo non esset hominibus imputandum quod pereunt. Hoc autem est falsum. Non ergo Deus aliquem reprobat.",
+     "fr": "3° On ne doit pas imputer à l’homme ce qu’il ne peut éviter. Or, si l’homme est réprouvé, il ne peut éviter sa perte éternelle; car on lit dans l’Ecclésiastique, VII, 14 : « Considérez les œuvres de Dieu, remarquez que nul ne peut corriger ce qu’il méprise. » Donc on ne devroit pas imputer à l’homme, s’il étoit réprouvé, sa perte éternelle. Mais on ne sauroit admettre cette conséquence; donc Dieu ne réprouve pas l’homme."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Malach. I, *Iacob dilexi, Esau autem odio habui*.",
+    "fr": "Mais il est écrit dans le prophète Malachie, 1, 2 et 3 : « J’ai aimé Jacob et j’ai haï Esaü. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod Deus aliquos reprobat. Dictum enim est supra quod praedestinatio est pars providentiae. Ad providentiam autem pertinet permittere aliquem defectum in rebus quae providentiae subduntur, ut supra dictum est. Unde, cum per divinam providentiam homines in vitam aeternam ordinentur, pertinet etiam ad divinam providentiam, ut permittat aliquos ab isto fine deficere. Et hoc dicitur reprobare. Sic igitur, sicut praedestinatio est pars providentiae respectu eorum qui divinitus ordinantur in aeternam salutem; ita reprobatio est pars providentiae respectu illorum qui ab hoc fine decidunt. Unde reprobatio non nominat praescientiam tantum, sed aliquid addit secundum rationem, sicut et providentia, ut supra dictum est. Sicut enim praedestinatio includit voluntatem conferendi gratiam et gloriam, ita reprobatio includit voluntatem permittendi aliquem cadere in culpam, et inferendi damnationis poenam pro culpa.",
+    "fr": "Il faut dire ceci : Dieu réprouve certains hommes. La prédestination est, comme nous l’avons dit, une partie de la providence. Or la providence peut, nous l’avons également prouvé, laisser quelque défaut dans les choses qui lui sont soumises : donc elle peut permettre, dans l’ordre qui met les hommes en rapport avec la vie éternelle, que quelques-uns n’arrivent pas à cette fin, et c’est là ce qu’on appelle réprouver. Ainsi, comme la prédestination est une partie de la providence à l’égard de ceux qui obtiennent la vie éternelle, de même la réprobation rentre dans la providence à l’égard de ceux qui ne l’obtiennent pas. La réprobation n’est donc pas la prescience purement et simplement, mais elle y ajoute une idée, comme nous l’avons dit pour la providence : de même que la prédestination renferme la volonté de donner la grâce et le bonheur éternel, ainsi la réprobation renferme aussi la volonté de permettre que certains hommes tombent dans le péché et de les punir par la peine de la damnation."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Deus omnes homines diligit, et etiam omnes creaturas, inquantum omnibus vult aliquod bonum, non tamen quodcumque bonum vult omnibus. Inquantum igitur quibusdam non vult hoc bonum quod est vita aeterna, dicitur eos habere odio, vel reprobare.",
+     "fr": "Je réponds aux arguments : 1° Dieu aime tous les hommes et même toutes les créatures, en ce sens qu’il leur veut à toutes du bien, mais non pas tout bien. Or, quand il ne veut pas à certains hommes le bien qui est la vie éternelle, on dit qu’il les hait et les réprouve."
+    },
+    {
+     "la": "Ad secundum dicendum quod aliter se habet reprobatio in causando, quam praedestinatio. Nam praedestinatio est causa et eius quod expectatur in futura vita a praedestinatis, scilicet gloriae; et eius quod percipitur in praesenti, scilicet gratiae. Reprobatio vero non est causa eius quod est in praesenti, scilicet culpae; sed est causa derelictionis a Deo. Est tamen causa eius quod redditur in futuro, scilicet poenae aeternae. Sed culpa provenit ex libero arbitrio eius qui reprobatur et a gratia deseritur. Et secundum hoc verificatur dictum prophetae, scilicet, *perditio tua, Israel, ex te*.",
+     "fr": "2° La réprobation n’est pas cause de la même manière que la prédestination. En effet, la prédestination est la cause et de ce que les prédestinés attendent dans la vie future, de la gloire, et de ce qu’ils reçoivent dans la vie présente, de la grâce : mais la réprobation n’est pas cause de ce que fait le réprouvé dans cette vie, du péché; elle l’est seulement de l’abandon de Dieu, puis de la peine dans l’autre vie. Le péché vient donc du libre arbitre, il a sa source dans la volonté de l’homme réprouvé et délaissé de la grâce. Voilà comment se vérifie la parole du Prophète : « Ta perte, Israël, ne vient que de toi. »"
+    },
+    {
+     "la": "Ad tertium dicendum quod reprobatio Dei non subtrahit aliquid de potentia reprobati. Unde, cum dicitur quod reprobatus non potest gratiam adipisci, non est hoc intelligendum secundum impossibilitatem absolutam, sed secundum impossibilitatem conditionatam, sicut supra dictum est quod praedestinatum necesse est salvari, necessitate conditionata, quae non tollit libertatem arbitrii. Unde, licet aliquis non possit gratiam adipisci qui reprobatur a Deo, tamen quod in hoc peccatum vel illud labatur, ex eius libero arbitrio contingit. Unde et merito sibi imputatur in culpam.",
+     "fr": "3° La réprobation n’ôte rien au pouvoir qu’a le réprouvé de faire son salut. Si donc l’on dit qu’il ne peut obtenir la grâce, il faut l’entendre non d’une impossibilité absolue, mais d’une impossibilité conditionnelle; de même qu’il s’agit d’une nécessité relative, qui ne détruit point la liberté, quand on dit que le prédestiné parvient nécessairement au salut. Si donc le réprouvé ne peut obtenir la grâce, il n’en tombe pas moins librement dans tel ou tel péché, ce qui suffit pour le rendre coupable."
+    }
+   ],
+   "pages": {
+    "fr": [
+     473,
+     476
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 23 a. 4",
+   "titre": {
+    "la": "Utrum praedestinati eligantur a Deo",
+    "fr": "Les prédestinés sont-ils élus de Dieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod praedestinati non eligantur a Deo. Dicit enim Dionysius, IV cap. de Div. Nom., quod, sicut sol corporeus non eligendo omnibus corporibus lumen immittit, ita et Deus suam bonitatem. Sed bonitas divina communicatur praecipue aliquibus secundum participationem gratiae et gloriae. Ergo Deus absque electione gratiam et gloriam communicat. Quod ad praedestinationem pertinet.",
+     "fr": "Il paroît que les prédestinés ne sont pas élus de Dieu. 1° Denys le Philosophe dit, De Div. Nom., IV : « Comme le soleil répand sans choix, sans élection, sa lumière sur tous les corps, de même Dieu communique sa bonté à toutes les créatures. » Or la communication de la bonté divine consiste principalement dans un double don qui appartient à la prédestination, dans le don de la grâce et de la gloire éternelle. Donc la prédestination n’implique pas l’élection."
+    },
+    {
+     "la": "Praeterea, electio est eorum quae sunt. Sed praedestinatio ab aeterno est etiam eorum quae non sunt. Ergo praedestinantur aliqui absque electione.",
+     "fr": "2° L’élection suppose un objet existant. Or la prédestination n’a point un objet existant, puisqu’elle est éternelle. Donc la prédestination se fait sans élection."
+    },
+    {
+     "la": "Praeterea, electio quandam discretionem importat. *Sed Deus vult omnes homines salvos fieri*, ut dicitur I Tim. II. Ergo praedestinatio, quae praeordinat homines in salutem, est absque electione.",
+     "fr": "3° Qui dit élection dit choix, discernement, préférence. Or l’apôtre saint Paul écrit, I Timoth., II, 4 : « Dieu veut que tous les hommes soient sauvés. » Donc Dieu prédestine les hommes sans choix, sans élection."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Ephes. I, *elegit nos in ipso ante mundi constitutionem*.",
+    "fr": "Mais le même Apôtre dit, Ephés., I, 4 : « Il nous a élus en lui avant la constitution du monde. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod praedestinatio, secundum rationem, praesupponit electionem; et electio dilectionem. Cuius ratio est, quia praedestinatio, ut dictum est, est pars providentiae. Providentia autem, sicut et prudentia, est ratio in intellectu existens, praeceptiva ordinationis aliquorum in finem, ut supra dictum est. Non autem praecipitur aliquid ordinandum in finem, nisi praeexistente voluntate finis. Unde praedestinatio aliquorum in salutem aeternam, praesupponit, secundum rationem, quod Deus illorum velit salutem. Ad quod pertinet electio et dilectio. Dilectio quidem, inquantum vult eis hoc bonum salutis aeternae, nam diligere est velle alicui bonum, ut supra dictum est. Electio autem, inquantum hoc bonum aliquibus prae aliis vult, cum quosdam reprobet, ut supra dictum est. Electio tamen et dilectio aliter ordinantur in nobis et in Deo, eo quod in nobis voluntas diligendo non causat bonum; sed ex bono praeexistente incitamur ad diligendum. Et ideo eligimus aliquem, quem diligamus, et sic electio dilectionem praecedit in nobis. In Deo autem est e converso. Nam voluntas eius, qua vult bonum alicui diligendo, est causa quod illud bonum ab eo prae aliis habeatur. Et sic patet quod dilectio praesupponitur electioni, secundum rationem; et electio praedestinationi. Unde omnes praedestinati sunt electi et dilecti.",
+    "fr": "Il faut dire ceci : La prédestination suppose rationnellement l’élection et l’élection suppose la dilection : en voici la preuve. La prédestination, nous devons toujours le redire, forme une partie de la providence. Eh bien, la providence est, de même que la prudence, l’idée qui prescrit dans l’entendement d’ordonner telle ou telle chose à sa fin. Et lorsqu’on prescrit d’ordonner une chose à sa fin, on veut l’obtenir, cette fin; d’où il suit que la prédestination de certains hommes au bonheur éternel suppose, rationnellement, que Dieu veut leur salut. Mais cette volonté renferme à son tour, dans le souverain Etre, l’élection et la dilection : je dis la dilection, car Dieu veut aux prédestinés le bien de la vie éternelle et vouloir du bien c’est aimer, comme nous l’avons vu : je dis aussi l’élection, car Dieu veut la félicité éternelle aux uns de préférence aux autres, puisqu’il ne les prédestine pas tous. Cependant, nous devons le remarquer, l’élection et la dilection ne sont pas dans l’homme ce qu’elles sont en Dieu. Dans l’homme, l’amour ne produit pas le bien qu’il veut, mais c’est au contraire le bien existant qui produit l’amour; nous choisissons celui que nous voulons aimer, de sorte que l’élection précède en nous la dilection. L’inverse a lieu dans Dieu : son amour, en voulant du bien, produit la bonté qui lui fait préférer une créature à une autre; de manière qu’en lui la dilection précède l’élection, et l’élection la prédestination. Ainsi tous les prédestinés sont, pour le souverain Etre, un objet d’élection et de dilection."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, si consideretur communicatio bonitatis divinae in communi, absque electione bonitatem suam communicat; inquantum scilicet nihil est, quod non participet aliquid de bonitate eius, ut supra dictum est. Sed si consideretur communicatio istius vel illius boni, non absque electione tribuit, quia quaedam bona dat aliquibus, quae non dat aliis. Et sic in collatione gratiae et gloriae attenditur electio.",
+     "fr": "Je réponds aux arguments : 1° Si l’on envisage la bonté divine en général, Dieu la communique sans élection, car toutes les créatures y participent, comme nous l’avons vu; mais si on la considère sous un point de vue particulier, Dieu ne la communique pas sans choix, car il donne aux uns les biens qu’il refuse aux autres. Il y a donc élection dans le don de la grâce et de la gloire."
+    },
+    {
+     "la": "Ad secundum dicendum quod, quando voluntas eligentis provocatur ad eligendum a bono in re praeexistente, tunc oportet quod electio sit eorum quae sunt; sicut accidit in electione nostra. Sed in Deo est aliter, ut dictum est. Et ideo, sicut dicit Augustinus, *eliguntur a Deo qui non sunt, neque tamen errat qui eligit*.",
+     "fr": "2° Lorsque la volonté de choisir est déterminée par la bonté des choses, l’élection suppose un objet existant. Mais, nous le remarquions tout à l’heure, ce n’est pas la bonté des choses qui provoque le choix de Dieu; et voilà pourquoi saint Augustin dit, Serm. XI : « Il choisit ceux qui ne sont pas encore, et cependant il ne se trompe pas dans son choix. »"
+    },
+    {
+     "la": "Ad tertium dicendum quod, sicut supra dictum est, Deus vult omnes homines salvos fieri antecedenter, quod non est simpliciter velle, sed secundum quid, non autem consequenter, quod est simpliciter velle.",
+     "fr": "3° Dieu veut d’une volonté antécédente, et non pas conséquente, que tous les hommes se sauvent; c’est-à-dire il le veut relativement, non pas absolument."
+    }
+   ],
+   "pages": {
+    "fr": [
+     476,
+     478
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 23 a. 5",
+   "titre": {
+    "la": "Utrum praescientia meritorum sit causa praedestinationis",
+    "fr": "La prescience des mérites est-elle la cause de la prédestination?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod praescientia meritorum sit causa praedestinationis. Dicit enim apostolus, Rom. VIII, *quos praescivit, hos et praedestinavit*. Et Glossa Ambrosii, super illud Rom. IX, *miserebor cui miserebor* etc., dicit, *misericordiam illi dabo, quem praescio toto corde reversurum ad me*. Ergo videtur quod praescientia meritorum sit causa praedestinationis.",
+     "fr": "Il paroît que la prescience des mérites est la cause de la prédestination. 1° Saint Paul dit, Rom., VIII, 29 : « Ceux qu’il a connus par sa prescience, il les a prédestinés. » Et saint Ambroise, commentant cette parole aux Romains, IX, 15 : « J’aurai pitié de qui j’ai pitié, » fait dire au Seigneur : « Je ferai miséricorde à celui dont je prévois la conversion sincère. » Donc la prescience des mérites est la cause de la prédestination."
+    },
+    {
+     "la": "Praeterea, praedestinatio divina includit divinam voluntatem, quae irrationabilis esse non potest, cum praedestinatio sit propositum miserendi, ut Augustinus dicit. Sed nulla alia ratio potest esse praedestinationis nisi praescientia meritorum. Ergo praescientia meritorum est causa vel ratio praedestinationis.",
+     "fr": "2° Puisque la prédestination est, selon saint Augustin, « le propos de faire miséricorde, » elle renferme la volonté divine, qui ne peut être sans raison. Or la prédestination ne peut avoir une autre raison que la prescience des mérites. Donc cette prescience est la cause ou la raison de la prédestination."
+    },
+    {
+     "la": "Praeterea, *non est iniquitas apud Deum*, ut dicitur Rom. IX. Iniquum autem esse videtur, ut aequalibus inaequalia dentur. Omnes autem homines sunt aequales et secundum naturam, et secundum peccatum originale, attenditur autem in eis inaequalitas secundum merita vel demerita propriorum actuum. Non igitur inaequalia praeparat Deus hominibus, praedestinando et reprobando, nisi propter differentium meritorum praescientiam.",
+     "fr": "3° Saint Paul dit, Rom., XI, 14 : « Y a-t-il en Dieu de l’injustice? qu’ainsi ne soit. » Cependant il y auroit injustice en Dieu s’il préparoit un sort inégal à des êtres égaux. Or le mérite et le démérite établissent seuls l’inégalité parmi les hommes, car ils sont égaux par la nature et par le péché originel. Si donc Dieu leur prépare un sort inégal, c’est qu’il les prédestine et les réprouve d’après la prescience de leur mérite et de leur démérite."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit apostolus, ad Tit. III, *non ex operibus iustitiae, quae fecimus nos, sed secundum suam misericordiam salvos nos fecit*. Sicut autem salvos nos fecit, ita et praedestinavit nos salvos fieri. Non ergo praescientia meritorum est causa vel ratio praedestinationis.",
+    "fr": "Mais nous lisons, Tit., III, 5 : « Il nous a sauvés, non à cause des œuvres de justice que nous avions faites, mais selon sa miséricorde. » Or Dieu nous sauve et nous prédestine pour le même motif; donc la prescience n’est pas la cause de la prédestination."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, cum praedestinatio includat voluntatem, ut supra dictum est, sic inquirenda est ratio praedestinationis, sicut inquiritur ratio divinae voluntatis. Dictum est autem supra quod non est assignare causam divinae voluntatis ex parte actus volendi; sed potest assignari ratio ex parte volitorum, inquantum scilicet Deus vult esse aliquid propter aliud. Nullus ergo fuit ita insanae mentis, qui diceret merita esse causam divinae praedestinationis, ex parte actus praedestinantis. Sed hoc sub quaestione vertitur, utrum ex parte effectus, praedestinatio habeat aliquam causam. Et hoc est quaerere, utrum Deus praeordinaverit se daturum effectum praedestinationis alicui, propter merita aliqua. Fuerunt igitur quidam, qui dixerunt quod effectus praedestinationis praeordinatur alicui propter merita praeexistentia in alia vita. Et haec fuit positio Origenis, qui posuit animas humanas ab initio creatas, et secundum diversitatem suorum operum, diversos status eas sortiri in hoc mundo corporibus unitas. Sed hanc opinionem excludit apostolus, Rom. IX, dicens, *cum nondum nati fuissent, aut aliquid egissent boni vel mali, non ex operibus, sed ex vocante dictum est, quia maior serviet minori*. Fuerunt ergo alii, qui dixerunt quod merita praeexistentia in hac vita sunt ratio et causa effectus praedestinationis. Posuerunt enim Pelagiani quod initium benefaciendi sit ex nobis, consummatio autem a Deo. Et sic, ex hoc contingit quod alicui datur praedestinationis effectus, et non alteri, quia unus initium dedit se praeparando, et non alius. Sed contra hoc est quod dicit apostolus, II Cor. III, quod *non sumus sufficientes cogitare aliquid a nobis, quasi ex nobis*. Nullum autem anterius principium inveniri potest quam cogitatio. Unde non potest dici quod aliquod in nobis initium existat, quod sit ratio effectus praedestinationis. Unde fuerunt alii, qui dixerunt quod merita sequentia praedestinationis effectum, sunt ratio praedestinationis, ut intelligatur quod ideo Deus dat gratiam alicui, et praeordinavit se ei daturum, quia praescivit eum bene usurum gratia; sicut si rex det alicui militi equum, quem scit eo bene usurum. Sed isti videntur distinxisse inter id quod est ex gratia, et id quod est ex libero arbitrio, quasi non possit esse idem ex utroque. Manifestum est autem quod id quod est gratiae, est praedestinationis effectus, et hoc non potest poni ut ratio praedestinationis, cum hoc sub praedestinatione concludatur. Si igitur aliquid aliud ex parte nostra sit ratio praedestinationis, hoc erit praeter effectum praedestinationis. Non est autem distinctum quod est ex libero arbitrio, et ex praedestinatione; sicut nec est distinctum quod est ex causa secunda, et causa prima, divina enim providentia producit effectus per operationes causarum secundarum, ut supra dictum est. Unde et id quod est per liberum arbitrium, est ex praedestinatione. Dicendum est ergo quod effectum praedestinationis considerare possumus dupliciter. Uno modo, in particulari. Et sic nihil prohibet aliquem effectum praedestinationis esse causam et rationem alterius, posteriorem quidem prioris, secundum rationem causae finalis; priorem vero posterioris, secundum rationem causae meritoriae, quae reducitur ad dispositionem materiae. Sicut si dicamus quod Deus praeordinavit se daturum alicui gloriam ex meritis; et quod praeordinavit se daturum alicui gratiam, ut mereretur gloriam. Alio modo potest considerari praedestinationis effectus in communi. Et sic impossibile est quod totus praedestinationis effectus in communi habeat aliquam causam ex parte nostra. Quia quidquid est in homine ordinans ipsum in salutem, comprehenditur totum sub effectu praedestinationis, etiam ipsa praeparatio ad gratiam, neque enim hoc fit nisi per auxilium divinum, secundum illud Thren. ultimi, *converte nos, domine, ad te, et convertemur*. Habet tamen hoc modo praedestinatio, ex parte effectus, pro ratione divinam bonitatem; ad quam totus effectus praedestinationis ordinatur ut in finem, et ex qua procedit sicut ex principio primo movente.",
+    "fr": "Il faut dire ceci : La prédestination a la même raison que la volonté divine, puisqu’elle la renferme, comme on l’a vu dans la discussion précédente. Or la volonté divine, et nous avons pareillement expliqué cela, peut être envisagée de deux manières : en Dieu comme action de vouloir, et sous ce point de vue elle n’a point de cause; puis dans ses effets, comme objet voulu, et sous ce rapport elle a une raison, car Dieu veut une chose pour en obtenir une autre. D’après ce principe, tous conviennent, et nul n’a la folie de le nier, que la prédestination considérée dans Dieu, comme décret suprême, n’a pas sa cause dans les mérites de l’homme : mais on agite la question de savoir si elle ne la trouve pas dans cette source quand on l’envisage comme effet; on demande si Dieu n’a pas résolu de donner, à cause des mérites, telle et telle grâce dérivant du premier acte de la prédestination.\n\nQuelques docteurs ont dit que ces grâces sont destinées à l’homme, en considération des mérites qu’il s’est acquis dans une vie antérieure à la vie présente. C’est là ce que soutenoit Origène; il prétendoit que les âmes humaines ont été créées dès l’origine des choses, et qu’elles obtiennent ici-bas les grâces et la condition qu’elles ont méritées avant leur union avec le corps. Saint Paul exclut cette opinion quand il dit de Jacob et d’Esaü, Rom., IX, 11-13 : « Avant qu’ils fussent nés, ou qu’ils eussent fait ni aucun bien ni aucun mal..., non à cause de leurs œuvres, mais par la volonté de celui qui appelle, il lui fut dit (à Rebecca) : « L’aîné servira sous le plus jeune. »\n\nD’autres ont pensé que les effets de la prédestination trouvent leur cause et leur origine dans les mérites que chacun acquiert non plus dans une vie antérieure à celle-ci, mais sur cette terre. D’après les pélagiens, le commencement des bonnes œuvres est dans l’homme, et leur consommation dans Dieu; et si tel et tel obtient, à l’exclusion de tel et tel autre, les grâces qui suivent l’élection d’en haut, c’est que le premier, et non pas le dernier, s’est préparé à les recevoir en commençant à faire le bien. Saint Paul s’oppose également à cette erreur; écrivant aux Corinthiens, il dit, II Epît., III, 5 : « Nous ne sommes pas capables de former aucune pensée par nous-mêmes. » Or le premier principe de nos actions, c’est la pensée; donc il n’y a pas dans notre être, un principe de bien qui mérite les effets de la prédestination.\n\nFrappés de ce raisonnement, d’autres ont dit que la prédestination prend son origine dans les mérites qui suivent son premier effet; qu’ainsi Dieu a résolu de donner la grâce et qu’il la donne à ceux dont il a prévu qu’ils en feront un bon usage, comme un général donne un cheval au soldat qu’il sait bon écuyer. Cette théorie pèche en ce qu’elle attribue, séparément à la grâce et à la liberté, des choses qui viennent tout à la fois de l’une et de l’autre. Il est clair, d’abord que ce qui provient de la grâce est un effet de la prédestination; puis que cet effet ne peut être la cause de la même prédestination, vu qu’il en dérive. Lors donc que nous voulons trouver la cause de la prédestination, il faut la chercher hors des effets de cette opération divine. Mais ce qui vient de la liberté n’est pas distinct de ce qui vient de la prédestination, pas plus que les effets de la cause seconde ne le sont des effets de la cause première; car la providence opère, comme nous l’avons vu, par le moyen des causes intermédiaires. Ainsi, les œuvres qui viennent du libre arbitre viennent aussi de la prédestination.\n\nVoici donc ce qu’il faut dire. On peut considérer les effets de la prédestination sous deux aspects différents. D’abord en particulier. Sous ce point de vue, rien n’empêche qu’un effet de la prédestination ne soit la raison d’un autre; le dernier le sera du premier comme cause finale; le premier le sera du dernier comme cause méritoire, en préparant l’âme à recevoir une nouvelle faveur : ainsi Dieu donnera la gloire à l’homme, parce qu’il l’a méritée en coopérant à la grâce, puis il lui donnera la grâce pour qu’il mérite la gloire. On peut ensuite considérer les effets de la prédestination en général. Sous ce rapport, la prédestination ne peut avoir sa cause dans l’homme, car tout ce qui nous dispose au salut, tout ce qui nous approche de cette fin, même la préparation à la grâce, est un effet de l’élection divine; nous ne pouvons rien sans le secours d’en haut : « Convertissez-nous à vous, Seigneur, dit Jérémie, Lament., V, 21, et nous nous convertirons. » Dans ce point de vue général, la prédestination a pour cause la volonté divine, qui en dirige les effets, et dont elle procède comme de son premier principe."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod usus gratiae praescitus, non est ratio collationis gratiae, nisi secundum rationem causae finalis, ut dictum est.",
+     "fr": "Je réponds aux arguments : 1° L’usage prévu de la grâce n’est pas la cause première du don qui nous en est fait; elle n’en est que la cause finale, comme nous le disions tout à l’heure."
+    },
+    {
+     "la": "Ad secundum dicendum quod praedestinatio habet rationem ex parte effectus, in communi, ipsam divinam bonitatem. In particulari autem, unus effectus est ratio alterius, ut dictum est.",
+     "fr": "2° Quand on considère la prédestination en général, elle a sa cause dans la bonté divine; mais quand on l’envisage en particulier, ses effets prennent leur cause les uns dans les autres."
+    },
+    {
+     "la": "Ad tertium dicendum quod ex ipsa bonitate divina ratio sumi potest praedestinationis aliquorum, et reprobationis aliorum. Sic enim Deus dicitur omnia propter suam bonitatem fecisse, ut in rebus divina bonitas repraesentetur. Necesse est autem quod divina bonitas, quae in se est una et simplex, multiformiter repraesentetur in rebus; propter hoc quod res creatae ad simplicitatem divinam attingere non possunt. Et inde est quod ad completionem universi requiruntur diversi gradus rerum, quarum quaedam altum, et quaedam infimum locum teneant in universo. Et ut multiformitas graduum conservetur in rebus, Deus permittit aliqua mala fieri, ne multa bona impediantur, ut supra dictum est. Sic igitur consideremus totum genus humanum, sicut totam rerum universitatem. Voluit igitur Deus in hominibus, quantum ad aliquos, quos praedestinat, suam repraesentare bonitatem per modum misericordiae, parcendo; et quantum ad aliquos, quos reprobat, per modum iustitiae, puniendo. Et haec est ratio quare Deus quosdam eligit, et quosdam reprobat. Et hanc causam assignat apostolus, ad Rom. IX, dicens, volens Deus ostendere iram (idest vindictam iustitiae), et notam facere potentiam suam, sustinuit (idest permisit) *in multa patientia, vasa irae apta in interitum, ut ostenderet divitias gloriae suae in vasa misericordiae, quae praeparavit in gloriam*. Et II Tim. II dicit, *in magna autem domo non solum sunt vasa aurea et argentea, sed etiam lignea et fictilia; et quaedam quidem in honorem, quaedam in contumeliam*. Sed quare hos elegit in gloriam, et illos reprobavit, non habet rationem nisi divinam voluntatem. Unde Augustinus dicit, super Ioannem, *quare hunc trahat, et illum non trahat, noli velle diiudicare, si non vis errare*. Sicut etiam in rebus naturalibus potest assignari ratio, cum prima materia tota sit in se uniformis, quare una pars eius est sub forma ignis, et alia sub forma terrae, a Deo in principio condita, ut scilicet sit diversitas specierum in rebus naturalibus. Sed quare haec pars materiae est sub ista forma, et illa sub alia, dependet ex simplici divina voluntate. Sicut ex simplici voluntate artificis dependet, quod ille lapis est in ista parte parietis, et ille in alia, quamvis ratio artis habeat quod aliqui sint in hac, et aliqui sint in illa. Neque tamen propter hoc est iniquitas apud Deum, si inaequalia non inaequalibus praeparat. Hoc enim esset contra iustitiae rationem, si praedestinationis effectus ex debito redderetur, et non daretur ex gratia. In his enim quae ex gratia dantur, potest aliquis pro libito suo dare cui vult, plus vel minus, dummodo nulli subtrahat debitum, absque praeiudicio iustitiae. Et hoc est quod dicit paterfamilias, Matt. XX, *tolle quod tuum est, et vade. An non licet mihi quod volo, facere?*",
+     "fr": "3° La bonté divine est aussi la raison qui motive la prédestination des uns et la réprobation des autres. Nous l’avons déjà dit plusieurs fois : Dieu a tout fait en vue de sa bonté; il a voulu la représenter dans les choses. Or la bonté divine, quoiqu’elle soit une et simple en elle-même, est nécessairement représentée dans les choses d’une manière multiple et divisée; car les êtres créés ne peuvent atteindre la simplicité suprême. Il faut donc, et cela d’ailleurs complète l’univers, que les choses aient divers degrés, que les unes soient placées pour ainsi dire au sommet, et les autres au dernier échelon de la création. C’est pour établir cette graduation des êtres, et aussi pour ne pas empêcher le bien, que Dieu a permis, comme nous l’avons vu plus haut, le mal dans le monde. Or le genre humain forme à lui seul un ordre de choses, une universalité d’êtres. Dieu donc a voulu manifester ses perfections dans les hommes, sa miséricorde dans ceux qu’il prédestine, et sa justice dans ceux qu’il réprouve. Voilà pourquoi l’Etre infiniment parfait choisit les uns et rejette les autres : « Dieu, dit saint Paul, Rom., IX, 22, 23 : Dieu, voulant manifester sa colère (sa justice par la punition du mal) et signaler sa puissance, a supporté (permis) en grande patience les vases de colère préparés pour la perdition, afin de manifester les richesses de sa gloire dans les vases de miséricorde qu’il a préparés pour la gloire. » Et encore, II Timoth., II, 20 : « Dans une grande maison ne sont pas seulement des vases d’or et d’argent, mais aussi de bois et d’argile; et les uns pour l’honneur, les autres pour l’ignominie. »\n\nMais pourquoi Dieu a-t-il prédestiné tel et tel, et réprouvé tel et tel autre? On n’en peut donner d’autre raison que sa volonté. Commentant cette parole de saint Jean, XII, 32 : « Quand je serai élevé de terre, j’attirerai tout à moi, » l’évêque d’Hippone dit, Tract. XXVI : « Ne cherchez point à savoir, si vous ne voulez pas vous tromper, pourquoi Dieu attire celui-ci et non pas celui-là. » Dans les choses naturelles, si l’on nous disoit : La matière a partout la même nature : pourquoi Dieu a-t-il donc donné la forme du feu à une partie de cet élément et la forme de la terre à une autre partie? Nous répondrions tout d’abord : Pour qu’il y eût variété, diversité dans la création; mais si, poursuivant, l’on nous demandoit encore : Pourquoi a-t-il donné telle forme à telle portion de matière et non pas à telle autre? Nous n’aurions plus qu’une chose à répondre : Parce qu’il l’a voulu. De même l’art et les lois de la nature demandent qu’il y ait des pierres à la base comme au sommet du mur; mais pourquoi cette pierre est-elle ici et non pas là? n’est-ce pas aussi parce que telle a été la volonté de l’artisan? Au surplus, quand Dieu réserve un sort inégal à des êtres égaux, il ne pèche point contre la justice, pourquoi? Parce qu’il ne doit pas les bienfaits de la prédestination; parce que ses dons sont purement gratuits; et ce qu’on donne par grâce, on peut sans injustice, (pourvu qu’on ne refuse à personne ce qu’on lui doit,) le donner à qui l’on veut, comme on veut, avec plus ou moins de libéralité. C’est ce que dit le père de famille dans saint Matthieu, XX, 14 : « Prenez ce qui est à vous, et allez;... est-ce qu’il ne m’est pas permis de faire ce que je veux? »"
+    }
+   ],
+   "pages": {
+    "fr": [
+     479,
+     486
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 23 a. 6",
+   "titre": {
+    "la": "Utrum praedestinatio sit certa",
+    "fr": "La prédestination est-elle certaine dans son effet."
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod praedestinatio non sit certa. Quia super illud Apoc. III, *tene quod habes, ne alius accipiat coronam tuam*, dicit Augustinus, quod *alius non est accepturus, nisi iste perdiderit*. Potest ergo et acquiri et perdi corona, quae est praedestinationis effectus. Non est igitur praedestinatio certa.",
+     "fr": "Il paroît que la prédestination n’est pas certaine dans son effet. 1° Commentant cette parole de l’Apocalypse, III. 11 : « Retenez ce que vous avez, afin qu’un autre ne reçoive votre couronne, » saint Augustin dit, De correct. et gratiâ, XIII : « Un autre ne la recevroit pas, cette couronne, si le premier ne la perdoit. » Donc on peut gagner ou perdre la couronne de gloire; donc la prédestination n’en dispose pas irrévocablement; donc elle n’est pas certaine dans ses décrets."
+    },
+    {
+     "la": "Praeterea, posito possibili, nullum sequitur impossibile. Possibile est autem aliquem praedestinatum, ut Petrum, peccare, et tunc occidi. Hoc autem posito, sequitur praedestinationis effectum frustrari. Hoc igitur non est impossibile. Non ergo est praedestinatio certa.",
+     "fr": "2° Si la prédestination étoit certaine, elle ne pourroit être privée de son effet. Or il est possible que le prédestiné pèche mortellement et meure dans son péché. Donc la prédestination peut être privée de son effet; donc elle n’est pas certaine."
+    },
+    {
+     "la": "Praeterea, quidquid Deus potuit, potest. Sed potuit non praedestinare quem praedestinavit. Ergo nunc potest non praedestinare. Ergo praedestinatio non est certa.",
+     "fr": "3° Tout ce que Dieu a pu, il le peut encore. Or Dieu pouvoit ne pas prédestiner ceux qu’il a réservés à la vie éternelle : donc il peut encore ne pas les prédestiner aujourd’hui; donc la prédestination n’est pas certaine, irrévocable."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod super illud Rom. VIII, *quos praescivit, et praedestinavit* etc., dicit Glossa, *praedestinatio est praescientia et praeparatio beneficiorum Dei, qua certissime liberantur quicumque liberantur*.",
+    "fr": "Mais la Glose, dans le commentaire de ces paroles, Rom., VIII, 29 : « Ceux qu’il a connus par sa prescience, il les a prédestinés, » dit ce qui suit : « La prédestination est la prescience et la préparation des bienfaits par lesquels sont certainement délivrés ceux que Dieu délivre. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod praedestinatio certissime et infallibiliter consequitur suum effectum, nec tamen imponit necessitatem, ut scilicet effectus eius ex necessitate proveniat. Dictum est enim supra quod praedestinatio est pars providentiae. Sed non omnia quae providentiae subduntur, necessaria sunt, sed quaedam contingenter eveniunt, secundum conditionem causarum proximarum, quas ad tales effectus divina providentia ordinavit. Et tamen providentiae ordo est infallibilis, ut supra ostensum est. Sic igitur et ordo praedestinationis est certus; et tamen libertas arbitrii non tollitur, ex qua contingenter provenit praedestinationis effectus. Ad hoc etiam consideranda sunt quae supra dicta sunt de divina scientia et de divina voluntate, quae contingentiam a rebus non tollunt, licet certissima et infallibilia sint.",
+    "fr": "Il faut dire ceci : La prédestination obtient son effet certainement, infailliblement, mais non pas d’une manière nécessaire, en détruisant la liberté de l’homme. Nous avons vu que la prédestination est pour ainsi dire une branche de la providence. Or toutes les choses soumises à la providence ne sont pas nécessaires; mais beaucoup sont contingentes par les causes prochaines, que Dieu a chargées d’agir dans le domaine du libre arbitre. Cependant l’ordre de la providence est fondé sur des lois certaines, inflexibles, qui obtiennent toujours leur accomplissement. Voilà ce que nous devons dire de la prédestination : rien ne peut détourner les décrets qu’elle porte, renverser l’ordre qu’elle établit; mais elle ne détruit pas la liberté humaine, qui en produit les effets. Qu’on se rappelle, en outre, ce que nous avons dit plus haut de la science et de la volonté divine; ces deux attributs suprêmes, pour être infaillibles dans leurs opérations, n’entravent point le libre arbitre et n’ôtent rien aux choses de leur contingence."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod corona dicitur esse alicuius, dupliciter. Uno modo, ex praedestinatione divina, et sic nullus coronam suam amittit. Alio modo, ex merito gratiae, quod enim meremur, quodammodo nostrum est. Et sic suam coronam aliquis amittere potest per peccatum mortale sequens. Alius autem illam coronam amissam accipit, inquantum loco eius subrogatur. Non enim permittit Deus aliquos cadere, quin alios erigat, secundum illud Iob XXXIV, *conteret multos et innumerabiles, et stare faciet alios pro eis*. Sic enim in locum Angelorum cadentium substituti sunt homines; et in locum Iudaeorum, gentiles. Substitutus autem in statum gratiae, etiam quantum ad hoc coronam cadentis accipit, quod de bonis quae alius fecit, in aeterna vita gaudebit, in qua unusquisque gaudebit de bonis tam a se quam ab aliis factis.",
+     "fr": "Je réponds aux arguments : 1° On peut considérer sous deux aspects la couronne de justice : comme promise et réservée par Dieu, et sous ce rapport nous ne pouvons la perdre; comme méritée par la grâce et par la liberté, et sous ce point de vue nous pouvons la perdre par le péché mortel. Or, quand l’un perd cette couronne, un autre la reçoit en ce sens qu’il est mis à sa place; car Dieu ne laisse jamais tomber le juste sans relever un pécheur; c’est là ce que nous voyons dans Job, XXXIV, 24 : « Il en abattra plusieurs, une multitude innombrable, et en élèvera d’autres sur leurs ruines. » Ainsi les hommes ont obtenu la place des anges déchus, et les Gentils celle des Juifs. On peut dire aussi que le pécheur relevé reçoit la couronne du juste tombé, dans ce sens qu’il se réjouira de ses bonnes œuvres; car les habitants de la patrie céleste ont joie dans tout bien, qu’il ait été fait par eux-mêmes ou par les autres."
+    },
+    {
+     "la": "Ad secundum dicendum quod, licet sit possibile eum qui est praedestinatus, mori in peccato mortali, secundum se consideratum; tamen hoc est impossibile, posito (prout scilicet ponitur) eum esse praedestinatum. Unde non sequitur quod praedestinatio falli possit.",
+     "fr": "2° Que le prédestiné meure dans le péché mortel, cela se peut quand on envisage la chose en elle-même, du côté de l’homme; mais cela n’est plus possible quand on considère la chose au point de vue de la prédestination, du côté des décrets divins. L’argument ne prouve donc pas que la prédestination peut être trompée dans son effet."
+    },
+    {
+     "la": "Ad tertium dicendum quod, cum praedestinatio includat divinam voluntatem, sicut supra dictum est quod Deum velle aliquid creatum est necessarium ex suppositione, propter immutabilitatem divinae voluntatis, non tamen absolute; ita dicendum est hic de praedestinatione. Unde non oportet dicere quod Deus possit non praedestinare quem praedestinavit, in sensu composito accipiendo; licet, absolute considerando, Deus possit praedestinare vel non praedestinare. Sed ex hoc non tollitur praedestinationis certitudo.",
+     "fr": "3° Cette opération divine renferme la volonté. Or nous avons vu plus haut que Dieu pouvoit dans l’origine, absolument parlant, ne pas vouloir les choses créées; mais qu’il est nécessaire hypothétiquement, à raison de son immutabilité, qu’il les veuille maintenant. Nous devons dire la même chose à l’égard de la prédestination. Dieu pouvoit, dans le point de vue absolu, prédestiner ou ne pas prédestiner tel ou tel homme; mais il est hypothétiquement impossible, en prenant la chose dans le sens composé, que Dieu ne prédestine pas aujourd’hui celui qu’il a réservé dans les siècles éternels au bonheur des élus. On voit donc que rien ne détruit la certitude de la prédestination."
+    }
+   ],
+   "pages": {
+    "fr": [
+     486,
+     489
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 23 a. 7",
+   "titre": {
+    "la": "Utrum numerus praedestinatorum sit certus",
+    "fr": "Le nombre des prédestinés est-il certain?"
+   },
+   "objections": [
+    {
+     "la": "Ad septimum sic proceditur. Videtur quod numerus praedestinatorum non sit certus. Numerus enim cui potest fieri additio, non est certus. Sed numero praedestinatorum potest fieri additio, ut videtur, dicitur enim Deut. I, *dominus Deus noster addat ad hunc numerum multa millia*; Glossa, *idest definitum apud Deum, qui novit qui sunt eius*. Ergo numerus praedestinatorum non est certus.",
+     "fr": "Il paroît que le nombre des prédestinés n’est pas certain. 1° Un nombre qui peut s’augmenter n’a pas le caractère de la certitude, n’est point fixé irrévocablement. Or le nombre des prédestinés peut s’augmenter; car il est dit dans le Deutéronome, I, 11 : « Que le Seigneur ajoute à ce nombre plusieurs milliers. » Sur quoi la Glose dit : « Le nombre auquel on doit ajouter est le nombre arrêté primitivement dans l’esprit de Dieu, qui connoît ceux qui lui appartiennent. » Donc le nombre des prédestinés n’est pas certain, fixé primitivement, de toute éternité."
+    },
+    {
+     "la": "Praeterea, non potest assignari ratio quare magis in hoc numero quam in alio, Deus homines praeordinet ad salutem. Sed nihil a Deo sine ratione disponitur. Ergo non est certus numerus salvandorum praeordinatus a Deo.",
+     "fr": "2° Dieu n’avoit aucune raison, dans la prédestination des hommes, de s’arrêter à tel nombre plutôt qu’à tel autre. Or Dieu ne fait rien sans raison. Donc le nombre des prédestinés n’est pas arrêté définitivement."
+    },
+    {
+     "la": "Praeterea, operatio Dei est perfectior quam operatio naturae. Sed in operibus naturae bonum invenitur ut in pluribus, defectus autem et malum ut in paucioribus. Si igitur a Deo institueretur numerus salvandorum, plures essent salvandi quam damnandi. Cuius contrarium ostenditur Matt. VII, ubi dicitur, *lata et spatiosa est via quae ducit ad perditionem, et multi sunt qui intrant per eam, angusta est porta, et arcta via, quae ducit ad vitam, et pauci sunt qui inveniunt eam*. Non ergo est praeordinatus a Deo numerus salvandorum.",
+     "fr": "3° Les œuvres de Dieu sont plus parfaites que celles de la nature. Or quand on considère les œuvres de la nature, on voit que le bien est dans un plus grand nombre de choses que le mal. Si donc le nombre des prédestinés étoit fixé définitivement, il y auroit plus d’élus que de réprouvés. Mais cette conséquence est fausse; car on lit dans saint Matthieu, VII, 13 : « La porte large et la voie spacieuse est celle qui conduit à la perdition, et nombreux sont ceux qui entrent par elle; mais étroite est la porte et resserrée la voie qui conduit à la vie, et il en est peu qui la trouvent. » Donc le nombre des prédestinés n’est pas arrêté dans les conseils éternels."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, in libro de correptione et gratia, *certus est praedestinatorum numerus, qui neque augeri potest, neque minui*.",
+    "fr": "Mais saint Augustin dit, De correptione et gratiâ, XIII : « Le nombre des prédestinés est certain, car il ne peut être ni augmenté ni diminué."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod numerus praedestinatorum est certus. Sed quidam dixerunt eum esse certum formaliter, sed non materialiter, ut puta si diceremus certum esse quod centum vel mille salventur, non autem quod hi vel illi. Sed hoc tollit certitudinem praedestinationis, de qua iam diximus. Et ideo oportet dicere quod numerus praedestinatorum sit certus Deo non solum formaliter, sed etiam materialiter. Sed advertendum est quod numerus praedestinatorum certus Deo dicitur, non solum ratione cognitionis, quia scilicet scit quot sunt salvandi (sic enim Deo certus est etiam numerus guttarum pluviae, et arenae maris); sed ratione electionis et definitionis cuiusdam. Ad cuius evidentiam, est sciendum quod omne agens intendit facere aliquid finitum, ut ex supradictis de infinito apparet. Quicumque autem intendit aliquam determinatam mensuram in suo effectu, excogitat aliquem numerum in partibus essentialibus eius, quae per se requiruntur ad perfectionem totius. Non enim per se eligit aliquem numerum in his quae non principaliter requiruntur, sed solum propter aliud, sed in tanto numero accipit huiusmodi, inquantum sunt necessaria propter aliud. Sicut aedificator excogitat determinatam mensuram domus, et etiam determinatum numerum mansionum quas vult facere in domo, et determinatum numerum mensurarum parietis vel tecti, non autem eligit determinatum numerum lapidum, sed accipit tot, quot sufficiunt ad explendam tantam mensuram parietis. Sic igitur considerandum est in Deo, respectu totius universitatis quae est eius effectus. Praeordinavit enim in qua mensura deberet esse totum universum, et quis numerus esset conveniens essentialibus partibus universi, quae scilicet habent aliquo modo ordinem ad perpetuitatem; quot scilicet sphaerae, quot stellae, quot elementa, quot species rerum. Individua vero corruptibilia non ordinantur ad bonum universi quasi principaliter, sed quasi secundario, inquantum in eis salvatur bonum speciei. Unde, licet Deus sciat numerum omnium individuorum, non tamen numerus vel boum vel culicum, vel aliorum huiusmodi, est per se praeordinatus a Deo, sed tot ex huiusmodi divina providentia produxit, quot sufficiunt ad specierum conservationem. Inter omnes autem creaturas, principalius ordinantur ad bonum universi creaturae rationales, quae, inquantum huiusmodi, incorruptibiles sunt; et potissime illae quae beatitudinem consequuntur, quae immediatius attingunt ultimum finem. Unde certus est Deo numerus praedestinatorum, non solum per modum cognitionis, sed etiam per modum cuiusdam principalis praefinitionis. Non sic autem omnino est de numero reproborum; qui videntur esse praeordinati a Deo in bonum electorum, quibus omnia cooperantur in bonum. De numero autem omnium praedestinatorum hominum, quis sit, dicunt quidam quod tot ex hominibus salvabuntur, quot Angeli ceciderunt. Quidam vero, quod tot salvabuntur, quot Angeli remanserunt. Quidam vero, quod tot ex hominibus salvabuntur, quot Angeli ceciderunt, et insuper tot, quot fuerunt Angeli creati. Sed melius dicitur quod *soli Deo est cognitus numerus electorum in superna felicitate locandus*.",
+    "fr": "Il faut dire ceci : Le nombre des prédestinés est certain, mais de quelle manière? Quelques-uns prétendent que ce nombre est fixé dans la quantité, mais non pas dans l’objet; c’est-à-dire que Dieu a résolu qu’il y auroit cent ou mille élus, par exemple, mais qu’il n’a pas décrété que ces élus seroient tels ou tels, ceux-ci ou ceux-là. Ce système ne peut s’admettre : il attaque une vérité que nous avons établie dans notre dernier article, la certitude de la prédestination. Il faut donc enseigner que le nombre des prédestinés est certain non-seulement dans sa quantité, mais dans son objet : il est certain, d’abord parce que Dieu le connoît (comme le nombre des gouttes d’eau qui forment la mer); ensuite parce qu’il a déterminé, choisi, dans une élection spéciale, ceux qui doivent le composer.\n\nPour comprendre cette vérité, rappelons-nous ce que nous avons vu plus haut, que l’agent se propose toujours de faire une œuvre particulière, circonscrite, déterminée. Or celui qui veut borner son effet dans certaines limites, lui donner une certaine mesure, fixe le nombre des parties essentielles qui forment les éléments nécessaires du tout; mais il ne fixe pas le nombre des choses accessoires qui doivent effectuer ces parties, il en suppose autant qu’il lui en faudra pour tout conduire à bonne fin : ainsi l’architecte fixe l’étendue de l’édifice qu’il va construire, arrête le nombre des appartements, détermine les dimensions des murs et du toit; mais il ne suppute pas le nombre des pierres, il se propose d’en employer autant qu’il lui en faudra pour accomplir son projet. Voilà comment Dieu, l’artisan suprême, a construit le monde : il a fixé la mesure de l’univers, calculé les parties essentielles qui devoient renfermer son ouvrage, supputé les catégories d’êtres qui entroient dans son plan avec le caractère de la pérennité; il a déterminé combien il devoit créer de sphères, combien de globes, d’étoiles, de systèmes planétaires, d’espèces de choses : mais il n’a point fait entrer dans l’ordre universel les individus corruptibles comme un élément principal; il ne leur a donné qu’une mission secondaire, celle de perpétuer les espèces; et bien qu’il sache de science infaillible combien ils forment de millions, de centaines, d’unités, il n’a point préordonné le nombre des bœufs, des moucherons, des vermisseaux : sa providence en produit autant que la conservation des espèces en réclame. Or parmi les êtres qui forment pour ainsi dire la base fondamentale du plan divin, qui concourent directement à l’ordre universel, nous devons placer en première ligne les créatures raisonnables et partant incorruptibles, avant tout celles qui doivent obtenir le salut éternel et qui touchent plus immédiatement à leur fin dernière. Le nombre des prédestinés est donc certain pour le suprême Ordonnateur; il l’est non-seulement comme objet de sa science infinie, mais comme effet d’une disposition spéciale de sa providence. On ne doit pas dire tout à fait la même chose du nombre des réprouvés : ils semblent avoir reçu pour mission, sur cette terre, de procurer l’avantage des élus : car, Rom., VIII, 28, « tout coopère au bien pour ceux qui aiment Dieu. »\n\nMais le nombre des prédestinés, quel est-il? Différents théologiens donnent différentes réponses : les uns disent qu’il y aura autant d’hommes sauvés qu’il y a d’anges mauvais; d’autres autant qu’il y a de bons anges; d’autres encore, autant qu’il y a d’anges rebelles et d’anges fidèles, c’est-à-dire autant que Dieu en a créé. Il nous semble, à nous, plus sage de dire avec l’Église (Collecte pour les viv. et les morts), « que Dieu seul connoît le nombre des élus qui doivent obtenir la souveraine félicité. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod verbum illud Deuteronomii est intelligendum de illis qui sunt praenotati a Deo respectu praesentis iustitiae. Horum enim numerus et augetur et minuitur, et non numerus praedestinatorum.",
+     "fr": "Je réponds aux arguments : 1° Le Deutéronome parle, dans l’endroit cité, de ceux qui doivent pratiquer la justice sur la terre. En ce sens, le nombre des justes varie, va s’augmentant et diminuant, mais ce n’est pas là le nombre des prédestinés."
+    },
+    {
+     "la": "Ad secundum dicendum quod ratio quantitatis alicuius partis, accipienda est ex proportione illius partis ad totum. Sic enim est apud Deum ratio quare tot stellas fecerit, vel tot rerum species, et quare tot praedestinavit, ex proportione partium principalium ad bonum universi.",
+     "fr": "2° La quantité d’une partie doit être en rapport avec le tout : ainsi Dieu a trouvé, dans l’ordre universel, une raison qui lui commandoit de créer tant d’étoiles, d’établir tant d’espèces et de prédestiner tant d’élus."
+    },
+    {
+     "la": "Ad tertium dicendum quod bonum proportionatum communi statui naturae, accidit ut in pluribus; et defectus ab hoc bono, ut in paucioribus. Sed bonum quod excedit communem statum naturae, invenitur ut in paucioribus; et defectus ab hoc bono, ut in pluribus. Sicut patet quod plures homines sunt qui habent sufficientem scientiam ad regimen vitae suae, pauciores autem qui hac scientia carent, qui moriones vel stulti dicuntur, sed paucissimi sunt, respectu aliorum, qui attingunt ad habendam profundam scientiam intelligibilium rerum. Cum igitur beatitudo aeterna, in visione Dei consistens, excedat communem statum naturae, et praecipue secundum quod est gratia destituta per corruptionem originalis peccati, pauciores sunt qui salvantur. Et in hoc etiam maxime misericordia Dei apparet, quod aliquos in illam salutem erigit, a qua plurimi deficiunt secundum communem cursum et inclinationem naturae.",
+     "fr": "3° Le bien qui est en rapport avec l’état commun de la nature se trouve dans le plus grand nombre des choses; mais le bien qui dépasse cet état n’existe que dans le petit nombre : ainsi presque tous les hommes ont des connoissances suffisantes pour la conduite ordinaire de la vie; mais il en est peu qui aient une science profonde des choses intellectuelles. Or l’éternelle béatitude, consistant dans la vision de Dieu, dépasse l’état commun de la nature, surtout après la corruption primitive qui nous a ravi la grâce : c’est donc le petit nombre qui est sauvé. Mais plus la voie de la perdition est large, plus sont nombreux ceux qui la suivent, plus la miséricorde divine éclate dans les élus."
+    }
+   ],
+   "pages": {
+    "fr": [
+     489,
+     493
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 23 a. 8",
+   "titre": {
+    "la": "Utrum praedestinatio possit iuvari precibus sanctorum",
+    "fr": "Les prières des Saints peuvent-elles contribuer à l’effet de la prédestination?"
+   },
+   "objections": [
+    {
+     "la": "Ad octavum sic proceditur. Videtur quod praedestinatio non possit iuvari precibus sanctorum. Nullum enim aeternum praeceditur ab aliquo temporali, et per consequens non potest temporale iuvare ad hoc quod aliquod aeternum sit. Sed praedestinatio est aeterna. Cum igitur preces sanctorum sint temporales, non possunt iuvare ad hoc quod aliquis praedestinetur. Non ergo praedestinatio iuvatur precibus sanctorum.",
+     "fr": "Il paroît que les prières des Saints ne peuvent contribuer à l’effet de la prédestination. 1° Comme une chose temporelle ne peut empêcher une chose éternelle, de même elle ne peut y contribuer. Or la prédestination est éternelle, et les prières des Saints sont temporelles. Donc ces prières ne peuvent contribuer à l’effet de la prédestination."
+    },
+    {
+     "la": "Praeterea, sicut nihil indiget consilio nisi propter defectum cognitionis, ita nihil indiget auxilio nisi propter defectum virtutis. Sed neutrum horum competit Deo praedestinanti, unde dicitur Rom. XI, *quis adiuvit spiritum domini? Aut quis consiliarius eius fuit?* Ergo praedestinatio non iuvatur precibus sanctorum.",
+     "fr": "2° Le conseil suppose le défaut de connoissance, et l’aide le défaut de force. Or ces deux défauts ne sont pas dans l’auteur de la prédestination; d’où l’Apôtre dit, Rom., XI, 34 : « Qui a aidé l’Esprit du Seigneur, ou qui a été son conseiller? » Donc les prières des Saints ne peuvent aider, contribuer à la prédestination."
+    },
+    {
+     "la": "Praeterea, eiusdem est adiuvari et impediri. Sed praedestinatio non potest aliquo impediri. Ergo non potest aliquo iuvari.",
+     "fr": "3° Ce qui peut contribuer à une chose peut l’empêcher. Or rien ne peut empêcher l’effet de la prédestination; donc rien ne peut y contribuer non plus."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Genes. XXV, quod *Isaac rogavit Deum pro Rebecca uxore sua, et dedit conceptum Rebeccae*. Ex illo autem conceptu natus est Iacob, qui praedestinatus fuit. Non autem fuisset impleta praedestinatio, si natus non fuisset. Ergo praedestinatio iuvatur precibus sanctorum.",
+    "fr": "Mais la Genèse dit : XXV, 21 : « Isaac pria le Seigneur pour sa femme, parce qu’elle étoit stérile; et le Seigneur l’exauça, donnant à Rébecca la vertu de concevoir. » De là la naissance de Jacob, qui fut prédestiné. Or si Jacob n’étoit pas né, il n’auroit pas obtenu l’effet de la prédestination. Donc les prières des Saints peuvent contribuer à l’effet de la prédestination."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod circa hanc quaestionem diversi errores fuerunt. Quidam enim, attendentes certitudinem divinae praedestinationis, dixerunt superfluas esse orationes, vel quidquid aliud fiat ad salutem aeternam consequendam, quia his factis vel non factis, praedestinati consequuntur, reprobati non consequuntur. Sed contra hoc sunt omnes admonitiones sacrae Scripturae, exhortantes ad orationem, et ad alia bona opera. Alii vero dixerunt quod per orationes mutatur divina praedestinatio. Et haec dicitur fuisse opinio Aegyptiorum, qui ponebant ordinationem divinam, quam fatum appellabant, aliquibus sacrificiis et orationibus impediri posse. Sed contra hoc etiam est auctoritas sacrae Scripturae. Dicitur enim I Reg. XV, porro *triumphator in Israel non parcet, neque poenitudine flectetur*. Et Rom. XI dicitur quod *sine poenitentia sunt dona Dei et vocatio*. Et ideo aliter dicendum, quod in praedestinatione duo sunt consideranda, scilicet ipsa praeordinatio divina, et effectus eius. Quantum igitur ad primum, nullo modo praedestinatio iuvatur precibus sanctorum, non enim precibus sanctorum fit, quod aliquis praedestinetur a Deo. Quantum vero ad secundum, dicitur praedestinatio iuvari precibus sanctorum, et aliis bonis operibus, quia providentia, cuius praedestinatio est pars, non subtrahit causas secundas, sed sic providet effectus, ut etiam ordo causarum secundarum subiaceat providentiae. Sicut igitur sic providentur naturales effectus, ut etiam causae naturales ad illos naturales effectus ordinentur, sine quibus illi effectus non provenirent; ita praedestinatur a Deo salus alicuius, ut etiam sub ordine praedestinationis cadat quidquid hominem promovet in salutem, vel orationes propriae, vel aliorum, vel alia bona, vel quidquid huiusmodi, sine quibus aliquis salutem non consequitur. Unde praedestinatis conandum est ad bene operandum et orandum, quia per huiusmodi praedestinationis effectus certitudinaliter impletur. Propter quod dicitur II Petr. I, *satagite, ut per bona opera certam vestram vocationem et electionem faciatis*.",
+    "fr": "Il faut dire ceci : Deux erreurs principales ont été enseignées sur le point dont il s’agit. Quelques-uns, ne considérant que la certitude de la prédestination divine, ont dit que la prière, l’aumône, le jeûne, les mortifications sont inutiles, parce que les élus obtiendront le ciel et les réprouvés ne l’obtiendront pas, rien de plus, rien de moins, quoi qu’ils fassent les uns et les autres. Cette doctrine est réfutée d’un bout à l’autre de l’Ecriture sainte, dans une foule de passages qui nous recommandent d’implorer la miséricorde divine et de pratiquer les bonnes œuvres. D’autres ont dit que la prière a le pouvoir de changer les arrêts du ciel, les décrets de la prédestination; tout comme les Egyptiens disoient, au rapport de l’histoire, que les ordres du destin peuvent être détournés par certains sacrifices et par certaines paroles mystérieuses. L’Ecriture sainte oppose encore à cette doctrine le poids de son autorité : « Celui qui triomphe en Israël, dit-elle, I Rois, XV, 29, ne pardonnera point, et il demeurera inflexible sans se repentir de ce qu’il a fait. » Et dans l’Epître aux Romains, XI, 29 : « Les dons et la vocation de Dieu sont sans repentance. »\n\nVoici donc ce qu’il faut dire. Il y a deux choses à considérer dans la question qui nous occupe : l’acte même de la prédestination, puis les effets qu’elle produit. Quant à l’acte, les prières des Saints ne sont d’aucun secours, parce qu’elles ne peuvent changer les décrets suprêmes en mettant les réprouvés au nombre des élus. Quant à l’effet, les prières et les bonnes œuvres des Saints peuvent contribuer au salut du prédestiné, car elles entrent dans les desseins de Dieu. Comme la providence attache, dans l’ordre naturel, les effets aux causes : ainsi la prédestination subordonne, dans l’ordre surnaturel, le salut de l’homme à ses prières, à celles des autres, aux bonnes œuvres, à tout ce qui est nécessaire pour obtenir le bonheur éternel. Que les élus se livrent donc à la prière, à l’aumône, à la vertu; car le bien assure les effets de la prédestination. C’est ce qui fait dire à saint Pierre, II Epît. I, 10 : « Efforcez-vous de plus en plus, frères, de rendre certaine par vos bonnes œuvres votre vocation et votre élection. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ratio illa ostendit quod praedestinatio non iuvatur precibus sanctorum, quantum ad ipsam praeordinationem.",
+     "fr": "Je réponds aux arguments : 1° « Une chose temporelle ne peut contribuer à une chose éternelle, » cela est vrai; mais que s’ensuit-il? Que les prières ne peuvent contribuer à l’acte même de la prédestination, au décret suprême qui réserve la grâce et destine le ciel aux élus. Voilà tout."
+    },
+    {
+     "la": "Ad secundum dicendum quod aliquis dicitur adiuvari per alium, dupliciter. Uno modo, inquantum ab eo accipit virtutem, et sic adiuvari infirmi est, unde Deo non competit. Et sic intelligitur illud, *quis adiuvit spiritum domini?* Alio modo dicitur quis adiuvari per aliquem, per quem exequitur suam operationem, sicut dominus per ministrum. Et hoc modo Deus adiuvatur per nos, inquantum exequimur suam ordinationem, secundum illud I ad Cor. III, *Dei enim adiutores sumus*. Neque hoc est propter defectum divinae virtutis, sed quia utitur causis mediis, ut ordinis pulchritudo servetur in rebus, et ut etiam creaturis dignitatem causalitatis communicet.",
+     "fr": "2° Le secours, l’assistance, l’aide peut avoir deux choses pour but : d’abord de prêter de la force; alors il suppose la faiblesse dans celui qui le reçoit; d’où il est dit, Rom., XI, 34 : « Qui a aidé l’Esprit du Seigneur? » Ensuite l’aide peut avoir pour but d’accomplir l’ouvrage d’un autre, comme le serviteur le fait à l’égard de son maître; en ce sens nous aidons le Seigneur, selon cette parole de saint Paul, I Cor., III, 9 : « Nous sommes les coadjuteurs de Dieu. » Ce n’est pas, certes, que le Tout-Puissant manque de force pour accomplir ses ouvrages, mais il a voulu se servir des causes secondes pour maintenir la beauté de l’univers et pour donner aux créatures la causalité."
+    },
+    {
+     "la": "Ad tertium dicendum quod secundae causae non possunt egredi ordinem causae primae universalis, ut supra dictum est; sed ipsum exequuntur. Et ideo praedestinatio per creaturas potest adiuvari, sed non impediri.",
+     "fr": "3° Les causes secondes ne peuvent, comme nous l’avons vu, se soustraire à l’empire de la cause universelle, mais elles peuvent accomplir ses ordres : il n’est donc pas en leur pouvoir d’empêcher la prédestination, mais il leur est donné d’en seconder les effets."
+    }
+   ],
+   "pages": {
+    "fr": [
+     494,
+     500
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome premier (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique01thom",
+   "controle": "https://archive.org/details/sommetheologique0001thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   463,
+   500
+  ]
+ },
+ "revision": 2
+}

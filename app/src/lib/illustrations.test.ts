@@ -10,6 +10,7 @@ import { CLASSEMENTS, PLAN, TEXTES } from './programme/donnees-de-test.ts';
 import { HEURES_CANONIALES } from './programme/heures.ts';
 import {
 	choisir,
+	gravureDuJour,
 	illustrationDeLEcran,
 	illustrationDePage,
 	illustrationDuJour,
@@ -19,6 +20,7 @@ import {
 	oeuvreDeLHeure,
 	oeuvreDePriere,
 	oeuvresDuJour,
+	pourLeBreviaire,
 	selonDirection,
 	sujetsDeLaDevotion,
 	sujetsDeLaFete,
@@ -33,13 +35,18 @@ import {
 
 const racine = join(import.meta.dirname, '..', '..', '..');
 const lire = <T>(...c: string[]) => JSON.parse(readFileSync(join(racine, 'data', ...c), 'utf-8')) as T;
-const d = lire<DonneesIllustrations>('programme', 'illustrations.json');
-const toutes = [...d.oeuvres, ...d.grecques, ...d.francaises];
-const programme = lire<{ entrees: { id: string; titres?: { titre: string }[]; page?: { sous_titre?: { valeurs?: string[] } } }[] }>(
-	'programme',
-	'programme.json'
-);
+const livrees = lire<DonneesIllustrations>('programme', 'illustrations.json');
+const d = selonDirection(livrees, 'latine');
+const enCouleur = [...d.oeuvres, ...d.grecques, ...d.francaises];
+const toutes = [...enCouleur, ...d.gravures];
+const programme = lire<{
+	plan: Record<string, unknown>;
+	entrees: { id: string; titres?: { titre: string }[]; page?: { sous_titre?: { valeurs?: string[] } } }[];
+}>('programme', 'programme.json');
 const jours = readdirSync(join(racine, 'data', 'calendar')).flatMap((f) => lire<Jour[]>('calendar', f));
+const joursDeFrance = readdirSync(join(racine, 'data', 'calendar-france')).flatMap((f) =>
+	Object.entries(lire<{ jours: Record<string, Partial<Jour>> }>('calendar-france', f).jours).map(([date, j]) => ({ ...j, date }) as Jour)
+);
 const fichiers = join(racine, 'app', 'static', 'illustrations');
 const grands = join(racine, 'app', 'static', 'oeuvres');
 
@@ -49,7 +56,11 @@ describe('œuvres', () => {
 			expect(existsSync(join(fichiers, `${o.id}.webp`)), o.id).toBe(true);
 			expect(o.l * o.h, o.id).toBeGreaterThan(0);
 			for (const c of [o.titre, o.auteur, o.date, o.musee, o.inventaire, o.licence]) expect(c, o.id).toBeTruthy();
-			expect(o.page, o.id).toMatch(/^https:\/\/(clevelandart\.org|www\.artic\.edu|www\.nga\.gov|www\.getty\.edu|www\.metmuseum\.org)\//);
+			if (o.genre === 'gravure') expect(o.page, o.id).toBe('https://archive.org/details/bnf-bpt6k10443187');
+			else
+				expect(o.page, o.id).toMatch(
+					/^https:\/\/(clevelandart\.org|www\.artic\.edu|www\.nga\.gov|www\.getty\.edu|www\.metmuseum\.org|artgallery\.yale\.edu|art\.thewalters\.org|id\.rijksmuseum\.nl|www\.slam\.org|musees-reims\.fr|zbiory\.mnk\.pl|commons\.wikimedia\.org|www\.navigart\.fr|www\.petitpalais\.paris\.fr)\//
+				);
 		}
 		expect(new Set(toutes.map((o) => o.id)).size).toBe(toutes.length);
 		expect(readdirSync(fichiers).length).toBe(toutes.length);
@@ -78,11 +89,12 @@ describe('œuvres', () => {
 			if (o.l > o.h * 1.5) expect(o.niche, o.id).toBe(true);
 		}
 	});
-	it('que des œuvres en couleur : ni gravure, ni grisaille', () => {
-		for (const o of toutes) {
+	it('que des œuvres en couleur : ni gravure, ni grisaille, hors les cinq gravures de Doré', () => {
+		for (const o of enCouleur) {
 			expect(['tableau', 'enluminure', 'émail'], o.id).toContain(o.genre);
 			// mesurée sur le fichier livré par engine/illustrations/construire.py : 0 pour une gravure, 10 à 40 pour une peinture
-			expect(o.couleur, o.id).toBeGreaterThan(9);
+			// une peinture très sombre est dite telle dans les données, après l'avoir regardée
+			expect(o.couleur, o.id).toBeGreaterThan(o.sombre ? 5 : 9);
 		}
 	});
 	it('chaque sujet nommé par une règle a au moins une œuvre', () => {
@@ -101,9 +113,37 @@ describe('œuvres', () => {
 	});
 	it('les pages illustrées existent au programme, et les mystères du chapelet portent les sous-titres du programme', () => {
 		const ids = new Set(programme.entrees.map((e) => e.id));
-		for (const id of Object.keys(d.pages)) expect(ids.has(id), id).toBe(true);
+		for (const id of Object.keys(d.pages)) expect(id.startsWith('plan:') ? id.slice(5) in programme.plan : ids.has(id), id).toBe(true);
 		const st = programme.entrees.find((e) => e.id === 'prog:chapelet')?.page?.sous_titre?.valeurs ?? [];
 		expect(new Set(Object.keys(d.pages['prog:chapelet']))).toEqual(new Set(st));
+	});
+});
+
+describe('les saints en peinture réaliste seulement (2 janvier 2027)', () => {
+	it('latine et française : jamais une enluminure pour ces sujets ; grecque et bréviaires : rien ne change', () => {
+		for (const dir of ['latine', 'francaise'] as const) {
+			const v = selonDirection(livrees, dir);
+			for (const s of v.peints)
+				for (let n = 1; n <= 28; n++) {
+					const date = `2027-02-${String(n).padStart(2, '0')}`;
+					expect(choisir(v, [s], date)!.classique, `${dir} ${s}`).toBe(true);
+					expect(oeuvreDePriere(v, [s], `cle-${n}`, { date, office: 'Férie' })!.genre, `${dir} ${s}`).toBe('tableau');
+				}
+			expect(choisir(pourLeBreviaire(v), ['saint-marc'], '2027-02-01')!.genre).toBe('enluminure');
+		}
+		const grecque = selonDirection(livrees, 'grecque');
+		for (const s of livrees.peints) expect(choisir(grecque, [s], '2027-02-01')!.classique, s).toBeUndefined();
+		for (const s of ['saint-luc', 'saint-nicolas']) expect(choisir(grecque, [s], '2027-02-01')!.or, s).toBe(true);
+	});
+});
+
+describe('sainte Jeanne d’Arc', () => {
+	it('sa peinture le jour de son office, même remis, et dans ses prières', () => {
+		const siens = joursDeFrance.filter((j) => /^Ste Jeanne d’Arc/.test(j.office ?? ''));
+		expect(siens.length).toBeGreaterThan(0);
+		for (const j of siens) expect(illustrationDuSaint(d, j)?.id, j.date).toBe('jeanne-matejko');
+		for (const titre of ['Prière à sainte Jeanne d’Arc', "À sainte Jeanne d'Arc"])
+			expect(sujetsDeLaPriere(d, { id: 'x', titre }, []).sujets, titre).toEqual(['sainte-jeanne-d-arc']);
 	});
 });
 
@@ -120,7 +160,7 @@ describe('choix', () => {
 	it('chaque règle de fête sert au moins un jour', () => {
 		for (const r of d.fetes)
 			expect(
-				jours.some((j) => sujetsDeLaFete(d, j) === r.sujets),
+				[...jours, ...joursDeFrance].some((j) => sujetsDeLaFete(d, j) === r.sujets),
 				r.quand.office
 			).toBe(true);
 	});
@@ -141,7 +181,6 @@ describe('choix', () => {
 			'S. Antoine Marie Zaccaria, Confesseur',
 			'S. Eustache et ses compagnons, Martyrs',
 			'S. Vincent Ferrier, Confesseur',
-			'S. Vincent de Paul, Confesseur',
 			'S. Philippe Benizi, Confesseur',
 			'S. François de Borgia, Confesseur',
 			'S. Augustin de Cantorbéry, Évêque et Confesseur',
@@ -161,7 +200,7 @@ describe('choix', () => {
 			expect(office(o), o).toBeTruthy();
 			expect(illustrationDuSaint(d, office(o)), o).toBeNull();
 		}
-		expect(illustrationDuSaint(d, office('S. Thomas, Apôtre'))?.id).toBe('thomas-bedford');
+		expect(illustrationDuSaint(d, office('S. Thomas, Apôtre'))?.id).toBe('thomas-caravage');
 		expect(illustrationDuSaint(d, office('S. Thomas, Évêque et Martyr'))?.id).toBe('thomas-becket');
 		expect(illustrationDuSaint(d, office('S. Antoine de Padoue, Confesseur et Docteur de l’Église'))?.sujets).toEqual([
 			'saint-antoine-padoue'
@@ -189,6 +228,65 @@ describe('choix', () => {
 	});
 	it('chaque mois a son image', () => {
 		for (let m = 1; m <= 12; m++) expect(illustrationDuMois(d, 2027, m), String(m)).not.toBeNull();
+	});
+});
+
+/** Les jours d'une octave : peu de tableaux y alternent avec les autres œuvres. */
+const REVIENT = /octave|^(?:Lundi|Mardi|Mercredi|Jeudi|Vendredi|Samedi) (?:de|dans)/i;
+describe('le tableau d’abord (31 déc. 2026)', () => {
+	it('le jour d’une fête, Aujourd’hui montre un tableau dès qu’il en existe un', () => {
+		for (const j of jours) {
+			const s = sujetsDeLaFete(d, j);
+			if (!s || REVIENT.test(j.office ?? '')) continue;
+			const existe = d.oeuvres.some((o) => o.classique && o.sujets.some((x) => s.includes(x)));
+			expect(!!illustrationDuJour(d, j)!.classique, `${j.date} ${j.office}`).toBe(existe);
+		}
+	});
+	it('jamais plus de trois jours de suite la même œuvre', () => {
+		for (const f of readdirSync(join(racine, 'data', 'calendar'))) {
+			const an = lire<Jour[]>('calendar', f).map((j) => illustrationDuJour(d, j)!);
+			for (let i = 3; i < an.length; i++) expect(new Set(an.slice(i - 3, i + 1)).size, `${f} ${i}`).toBeGreaterThan(1);
+		}
+	});
+	it('dans les bréviaires, l’œuvre médiévale d’abord', () => {
+		for (const dir of ['latine', 'francaise', 'grecque'] as const) {
+			const dd = selonDirection(livrees, dir);
+			for (const j of jours.filter((_, i) => i % 9 === 0))
+				for (const h of HEURES_CANONIALES) {
+					const o = oeuvreDeLHeure(dd, 'parvum', h.cle, j)!;
+					expect(!!o.classique, `${dir} ${j.date} ${h.cle} ${o.id}`).toBe(false);
+				}
+		}
+	});
+	it('un tableau est un tableau ; aucun n’est un fond d’or', () => {
+		for (const o of toutes.filter((x) => x.classique)) {
+			expect(o.genre, o.id).toBe('tableau');
+			expect(o.or, o.id).toBeUndefined();
+		}
+	});
+});
+
+describe('saints entrés avec les tableaux', () => {
+	const office = (o: string) => illustrationDuSaint(d, { date: '2027-07-31', office: o })?.id;
+	it('leur jour, et aucun homonyme', () => {
+		for (const [o, id] of [
+			['S. Basile le Grand, Confesseur et Docteur de l’Église', 'basile-subleyras'],
+			['S. Ignace, Confesseur', 'ignace-rubens'],
+			['S. Louis, Roi et Confesseur', 'louis-signol'],
+			['S. Louis de Gonzague, Confesseur', 'louis-gonzague-guerchin'],
+			['2e dimanche après Pâques', 'bon-pasteur-murillo'],
+			['Lundi de Pâques', 'emmaus-velazquez'],
+			['Dimanche in Albis (Quasimodo)', 'thomas-caravage']
+		])
+			expect(office(o), o).toBe(id);
+		expect(office('S. Ignace d’Antioche, Évêque et Martyr')).toBeUndefined();
+	});
+	it('chacun a bien un jour dans l’année', () => {
+		for (const s of ['saint-basile', 'saint-ignace', 'saint-louis', 'bon-pasteur', 'carmel', 'emmaus'])
+			expect(
+				jours.some((j) => sujetsDeLaFete(d, j)?.includes(s)),
+				s
+			).toBe(true);
 	});
 });
 
@@ -222,7 +320,8 @@ describe('heures de l’office', () => {
 		for (const j of annee) {
 			const o = heures.map((h) => oeuvreDeLHeure(d, 'romain', h, j)?.id);
 			const duMois = d.oeuvres.filter((x) => d.mois[Number(j.date.slice(5, 7))].some((s) => x.sujets.includes(s)));
-			const duJour = [...oeuvresDuJour(d, j), ...duMois].map((x) => x.id);
+			// les bréviaires gardent aussi leurs enluminures
+			const duJour = [...oeuvresDuJour(d, j), ...oeuvresDuJour(pourLeBreviaire(d), j), ...duMois].map((x) => x.id);
 			expect(
 				o.filter((x, i) => !x || !duJour.includes(x) || x === duJour[0] || x === o[i - 1]),
 				j.date
@@ -240,6 +339,23 @@ describe('heures de l’office', () => {
 describe('lectures', () => {
 	const L = d.lectures;
 	const an = jours.filter((j) => j.date >= '2026-11-29' && j.date < '2027-11-28');
+	it('les gravures de Doré : cinq jours par an, une chacune, et jamais ailleurs que sur la page Lecture du jour', () => {
+		expect(an.flatMap((j) => gravureDuJour(d, j)?.id ?? []).sort()).toEqual(d.gravures.map((g) => g.id).sort());
+		expect(d.gravures).toHaveLength(5);
+		const le = (date: string) =>
+			gravureDuJour(
+				d,
+				jours.find((j) => j.date === date)!
+			)?.id;
+		expect(le('2027-03-25')).toBe('oliviers-dore');
+		expect(le('2027-03-26')).toBe('mort-dore');
+		expect(le('2027-03-28')).toBe('sepulcre-dore');
+		expect(le('2027-03-29')).toBe('emmaus-dore');
+		expect(le('2027-08-06')).toBe('transfiguration-dore');
+		// sans sujet et hors des œuvres en couleur, aucune règle ne peut les choisir
+		for (const g of d.gravures) expect([g.genre, g.sujets]).toEqual(['gravure', []]);
+		expect(enCouleur.some((o) => o.genre === 'gravure')).toBe(false);
+	});
 	const auHasard = an.filter((_, i) => i % 11 === 0);
 	const ordinaire = jours.find((j) => j.date === '2027-05-12')!;
 	const du = (ref: string, j = ordinaire) => oeuvreDeLecture(d, sujetsDuPassage(d, lireRef(ref)!), j);
@@ -269,6 +385,7 @@ describe('lectures', () => {
 			['Mt 2', 'mages'],
 			['Mt 2, 13-15', 'fuite'],
 			['Mt 5', 'saint-matthieu'],
+			['Mt 11, 28-30', 'venez-a-moi'],
 			['Mc 15', 'crucifixion'],
 			['Lc 1, 46-55', 'visitation'],
 			['Lc 2', 'nativite'],
@@ -304,9 +421,11 @@ describe('lectures', () => {
 		expect(mauvais).toEqual([]);
 	});
 	it('la Somme : saint Thomas, et Dieu dans les questions sur Dieu', () => {
-		expect(oeuvreDeLecture(d, sujetsDeLaSomme(d, 1), ordinaire)?.id).toBe('thomas-aquin-daddi-2');
+		expect(oeuvreDeLecture(d, sujetsDeLaSomme(d, 1), ordinaire)?.id).toBe('thomas-aquin-zurbaran');
 		expect(oeuvreDeLecture(d, sujetsDeLaSomme(d, 3), ordinaire, 'doctrine', 3)?.sujets).toContain('majeste');
-		expect(oeuvreDeLecture(d, sujetsDeLaSomme(d, 90), ordinaire)?.id).toBe('thomas-aquin-daddi-2');
+		expect(oeuvreDeLecture(d, sujetsDeLaSomme(d, 90), ordinaire)?.id).toBe('thomas-aquin-zurbaran');
+		// la q. 3 de la deuxième partie (la béatitude) ne prend pas le sujet de la q. 3 de la première
+		expect(sujetsDeLaSomme(d, 3, 'Ia-IIae')[0]).toEqual(d.lectures.somme.defaut);
 	});
 	it('une entrée de recueil montre sa fête, son temps ou son mystère', () => {
 		for (const [r, cle, sujet] of [
@@ -376,7 +495,7 @@ describe('prières', () => {
 	it('son œuvre est de son sujet, en hauteur, la même au même jour, jamais celle d’Aujourd’hui', () => {
 		const mauvaises: string[] = [];
 		for (const dir of ['latine', 'grecque', 'francaise'] as const) {
-			const dd = selonDirection(d, dir);
+			const dd = selonDirection(livrees, dir);
 			for (const j of an.filter((_, i) => i % 73 === 0)) {
 				const aujourdhui = illustrationDuJour(dd, j);
 				for (const p of prieres) {
@@ -417,7 +536,6 @@ describe('prières', () => {
 		for (const p of prieres.filter((x) => /^Prière de saint.* à la sainte Vierge$/.test(x.titre)))
 			expect(p.sujets, p.titre).toEqual(['vierge']);
 		for (const titre of [
-			'À saint Vincent de Paul',
 			'Neuvaine à saint Antoine Marie Claret',
 			'Litanies de saint François de Sales',
 			'Prière à saint Jean Bosco',
@@ -448,25 +566,24 @@ describe('prières', () => {
 });
 
 describe('direction grecque', () => {
-	const grec = selonDirection(d, 'grecque');
+	const grec = selonDirection(livrees, 'grecque');
 	const reservees = new Set(d.grecques.map((o) => o.id));
 	it('la direction latine ne voit aucun fond d’or réservé', () => {
-		expect(selonDirection(d, 'latine')).toBe(d);
+		expect(selonDirection(livrees, 'latine')).toBe(d);
 		for (const o of d.oeuvres) expect(reservees.has(o.id), o.id).toBe(false);
 	});
 	it('chaque fond d’or réservé a un sujet que l’app demande', () => {
 		const connus = new Set(d.oeuvres.flatMap((o) => o.sujets));
 		for (const o of d.grecques) for (const s of o.sujets) expect(connus.has(s), `${o.id} ${s}`).toBe(true);
 	});
-	it('un fond d’or chaque fois que le sujet du jour en a un, sinon l’œuvre commune', () => {
+	it('un fond d’or chaque fois que le sujet du jour en a un, sinon une autre œuvre du même sujet', () => {
 		for (const j of jours) {
 			const o = illustrationDuJour(grec, j)!;
 			const sujets = sujetsDuJour(grec, j);
 			const existe = grec.oeuvres.some((x) => x.or && x.sujets.some((s) => sujets.includes(s)));
 			expect(!!o.or, `${j.date} ${j.office}`).toBe(existe);
 			expect(o.sujets.some((s) => sujets.includes(s))).toBe(true);
-			expect(illustrationDuJour(selonDirection(d, 'grecque'), j)).toBe(o);
-			if (!existe) expect(o).toBe(illustrationDuJour(d, j));
+			expect(illustrationDuJour(selonDirection(livrees, 'grecque'), j)).toBe(o);
 		}
 	});
 	it('un fond d’or au moins neuf jours sur dix, 150 œuvres différentes par an, jamais plus de trois jours de suite la même', () => {
@@ -490,10 +607,10 @@ describe('direction grecque', () => {
 });
 
 describe('direction française', () => {
-	const fr = selonDirection(d, 'francaise');
+	const fr = selonDirection(livrees, 'francaise');
 	it('les œuvres réservées restent à elle, et chacune a un sujet que l’app demande', () => {
 		const connus = new Set(d.oeuvres.flatMap((o) => o.sujets));
-		for (const autre of [d, selonDirection(d, 'grecque')])
+		for (const autre of [d, selonDirection(livrees, 'grecque')])
 			for (const r of d.francaises)
 				expect(
 					autre.oeuvres.some((o) => o.id === r.id),
@@ -501,20 +618,21 @@ describe('direction française', () => {
 				).toBe(false);
 		for (const o of d.francaises) for (const s of o.sujets) expect(connus.has(s), `${o.id} ${s}`).toBe(true);
 	});
-	it('une œuvre faite en France chaque fois que le sujet du jour en a une, sinon l’œuvre commune', () => {
+	it('le jour d’une fête, le tableau d’abord, celui fait en France s’il existe ; sans tableau, l’œuvre faite en France', () => {
 		for (const j of jours) {
+			const s = sujetsDeLaFete(fr, j);
+			if (!s || REVIENT.test(j.office ?? '')) continue;
 			const o = illustrationDuJour(fr, j)!;
-			const sujets = sujetsDuJour(fr, j);
-			const existe = fr.oeuvres.some((x) => x.fr && x.sujets.some((s) => sujets.includes(s)));
-			expect(!!o.fr, `${j.date} ${j.office}`).toBe(existe);
-			expect(o.sujets.some((s) => sujets.includes(s))).toBe(true);
-			if (!existe) expect(o).toBe(illustrationDuJour(d, j));
+			const les = fr.oeuvres.filter((x) => x.sujets.some((y) => s.includes(y)));
+			const tableaux = les.filter((x) => x.classique);
+			const attendues = [tableaux.filter((x) => x.fr), tableaux, les.filter((x) => x.fr), les].find((x) => x.length)!;
+			expect(attendues.includes(o), `${j.date} ${j.office} ${o.id}`).toBe(true);
 		}
 	});
-	it('au moins trois jours sur quatre, cent œuvres différentes par an, jamais plus de trois jours de suite la même', () => {
+	it('deux jours sur cinq une œuvre faite en France, cent œuvres différentes par an, jamais plus de trois jours de suite la même', () => {
 		for (const f of readdirSync(join(racine, 'data', 'calendar'))) {
 			const an = lire<Jour[]>('calendar', f).map((j) => illustrationDuJour(fr, j)!);
-			expect(an.filter((o) => o.fr).length / an.length, f).toBeGreaterThan(0.75);
+			expect(an.filter((o) => o.fr).length / an.length, f).toBeGreaterThan(0.4);
 			expect(new Set(an).size, f).toBeGreaterThanOrEqual(100);
 			for (let i = 3; i < an.length; i++) expect(new Set(an.slice(i - 3, i + 1)).size, `${f} ${i}`).toBeGreaterThan(1);
 		}

@@ -3,7 +3,10 @@
 	import { page } from '$app/state';
 	import { dateDeLaPage } from '#lib/jour.svelte.ts';
 	import { db } from '#lib/db.ts';
-	import { jourDu, type Jour } from '#lib/calendrier.ts';
+	import { dansLAnnee, jourDu, RANG, type Jour, type JourDeLAnnee } from '#lib/calendrier.ts';
+	import { lendemainDe } from '#lib/oraison.ts';
+	import { manquesDuBreviaire, officeAVenir } from '#lib/propre-de-france.ts';
+	import { siegeVacant } from '#lib/siege-vacant.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
@@ -17,6 +20,7 @@
 	import { breviaireDuJour, chargerCommuns, horsDuBreviaire, prechargerSemaine, type JourBreviaire } from '#lib/office/breviaire.ts';
 	import { enluminuresDuJour } from '#lib/office/enluminures.ts';
 	import { chargerParvum, parvumDuJour, type DonneesParvum } from '#lib/office/parvum.ts';
+	import { avecLeFrancais } from '#lib/office/breviaire-france.ts';
 	import { chargerHeureFr, rendreEnFrancais, type HeureFr } from '#lib/office/hugueny-fr.ts';
 	import { chargerPsautierFr, type PsautierFr } from '#lib/office/psautier-fr.ts';
 	import { extraire } from '#lib/programme/texte.ts';
@@ -77,6 +81,7 @@
 		if (breviaire !== 'romain') return;
 		const d = date;
 		void essai;
+		void $siegeVacant;
 		romain = undefined;
 		breviaireDuJour(d).then(async (j) => {
 			const hors = !j && (await horsDuBreviaire(d));
@@ -114,8 +119,12 @@
 			/* stockage indisponible */
 		}
 	}
+	/** Ce que la France met dans ces heures : un office entier, des mémoires. */
+	const deFrance = $derived([romain?.officeDeFrance ?? [], romain?.deFrance ?? []].flat());
 	const enRegard = $derived(breviaire === 'romain' && francais && !!fillion && !!romain);
-	const renduRomain = $derived(enRegard ? (t: string, h: string) => rendreEnFrancais(t, fillion, hugueny[h]) : undefined);
+	const renduRomain = $derived(
+		enRegard ? (t: string, h: string) => rendreEnFrancais(t, fillion, avecLeFrancais(hugueny[h], deFrance, h)) : undefined
+	);
 	const renduDuTexte = $derived(texte && ((t: string) => avecSonBouton(rendrePriere(texte, t), texte.id)));
 	const jourParvum = $derived(parvum ? parvumDuJour(parvum, date) : undefined);
 	const heuresParvum = $derived(jourParvum ? heuresDe(jourParvum.corps) : []);
@@ -126,10 +135,20 @@
 	chargerIllustrations().then((d) => (illustrationsLivrees = d));
 	const illustrations = $derived(illustrationsLivrees && selonDirection(illustrationsLivrees, $direction));
 	let jour = $state<Jour | undefined>();
+	let demain = $state<JourDeLAnnee | undefined>();
 	$effect(() => {
 		const d = date;
 		jourDu(d).then((j) => d === date && (jour = j));
+		dansLAnnee(lendemainDe(d)).then((j) => d === date && (demain = j));
 	});
+	const manques = $derived(
+		manquesDuBreviaire(
+			jour,
+			demain,
+			(r) => RANG[r] ?? r,
+			deFrance.map((m) => m.nom)
+		)
+	);
 	const office = $derived(
 		breviaire === 'romain'
 			? { corps: romain?.corps, heures: heuresRomain }
@@ -187,6 +206,7 @@
 					<p class="petit"><em lang="la">{romain.office}</em> · latin{enRegard ? ' et français' : ''}</p>
 					<BoutonLangue nom="Français" ouvert={francais} basculer={basculerFrancais} />
 				</div>
+				{#each manques as m (m)}<p class="petit" data-test="manque-de-france">{m}</p>{/each}
 				<Office
 					corps={romain.corps}
 					heures={heuresRomain}
@@ -200,13 +220,27 @@
 					bind:heureVue
 				/>
 				<p class="source">
-					Texte de <a href={sourceRomain}>Divinum Officium</a>, rubriques de 1954 (<em>Divino afflatu</em>).{#if enRegard && fillion}
-						Français : P. Hugueny, O. P., et abbé Obert, <a href="https://archive.org/details/le-breviaire-romain-000001439"
-							><em>Le Bréviaire romain, textes latins et français</em></a
-						>, Paris, Labergerie, 1934. Psaumes et cantiques : L.-Cl. Fillion,
+					Texte de <a href={sourceRomain}>Divinum Officium</a>, rubriques de 1954 (<em>Divino afflatu</em>).{#if enRegard && fillion}&#32;
+						Français : P. Hugueny, O. P., et abbé Obert,
+						<a href="https://archive.org/details/le-breviaire-romain-000001439"><em>Le Bréviaire romain, textes latins et français</em></a>,
+						Paris, Labergerie, 1934. Psaumes et cantiques : L.-Cl. Fillion,
 						<a href={fillion.source.url}><em>Le nouveau psautier du Bréviaire romain</em></a>, 7<sup>e</sup> éd., Paris, Lecoffre-Gabalda,
-						1917 (<em>imprimatur</em> Paris, 1912).{/if} La traduction des leçons est sur
-					<a href="/saint{q}">la page du saint</a>.
+						1917 (<em>imprimatur</em> Paris, 1912).{/if}
+					{#each deFrance as m (m.fete)}
+						<span data-test="source-de-france"
+							>{m === romain.officeDeFrance ? 'Office propre à la France' : 'Mémoire de la France'} ({m.nom})&nbsp;:
+							<a href={m.source.url}><em>{m.source.ouvrage}</em></a>, {m.source.edition}, p. {m.source
+								.page}.{#if enRegard && m.francais}&#32; Français : <a href={m.francais.source.url}><em>{m.francais.source.ouvrage}</em></a
+								>, {m.francais.source.edition}, p. {m.francais.source.page}.{/if}</span
+						>
+					{/each}
+					{#if romain.officeDeFrance?.nom !== jour?.office}La traduction des leçons est sur
+						<a href="/saint{q}">la page du saint</a>.{/if}
+				</p>
+			{:else if romain === null && !horsCalcul && officeAVenir(jour)}
+				<p class="aide" data-test="office-a-venir">
+					En France, on fête ce jour : {jour?.office}. Son office n’est pas encore dans l’app. Pour prier celui du calendrier universel,
+					décochez «&nbsp;Fêtes propres à la France&nbsp;» dans <a href="/profil/application/calendrier">les réglages du calendrier</a>.
 				</p>
 			{:else if romain === null && !horsCalcul}
 				<PasEncoreLa quoi="Le Bréviaire romain de ce jour" reessayer={() => essai++} />

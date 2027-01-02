@@ -1,0 +1,156 @@
+{
+ "ref": "Iª q. 98",
+ "partie": "Ia",
+ "question": 98,
+ "titre": {
+  "la": "De pertinentibus ad conservationem speciei",
+  "fr": "De ce qui a rapport à la conservation de l’espèce."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de his quae pertinent ad conservationem speciei. Et primo, de ipsa generatione; secundo, de conditione prolis genitae. Circa primum quaeruntur duo. Primo, utrum in statu innocentiae fuisset generatio. Secundo, utrum fuisset generatio per coitum.",
+  "fr": "Nous avons à traiter maintenant de ce qui se rapporte à la conservation de l’espèce : et d’abord de la génération elle-même; puis de l’état des enfants.\n\nSur le premier point, deux questions à résoudre : 1° La génération auroit-elle eu lieu dans l’état d’innocence? 2° Se seroit-elle effectuée par l’union des sexes?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 98 a. 1",
+   "titre": {
+    "la": "Utrum in statu innocentiae fuisset generatio",
+    "fr": "La génération auroit-elle eu lieu dans l’état d’innocence?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod in statu innocentiae non fuisset generatio. Generationi enim corruptio est contraria, ut dicitur in V Physic. Contraria autem sunt circa idem. In statu autem innocentiae non fuisset corruptio. Ergo neque generatio.",
+     "fr": "Il paroît que, dans l’état d’innocence, il n’y auroit pas eu de génération. 1° « Le contraire de la génération, c’est la corruption, » comme le dit Aristote, Physic., V; et les contraires portent sur le même objet. Or, dans l’état d’innocence, il n’y a pas eu de corruption. Donc il n’y auroit pas eu de génération."
+    },
+    {
+     "la": "Praeterea, generatio ordinatur ad hoc quod conservetur in specie quod secundum individuum conservari non potest, unde et in illis individuis quae in perpetuum durant, generatio non invenitur. Sed in statu innocentiae homo in perpetuum absque morte vixisset. Ergo in statu innocentiae generatio, non fuisset.",
+     "fr": "2° La génération a pour but de conserver dans l’espèce ce qui ne peut être conservé dans l’individu; ce qui fait que la génération n’existe pas dans les êtres qui durent toujours. Or, dans l’état d’innocence, l’homme eût toujours été à l’abri de la mort. Donc la génération ne devoit pas avoir lieu dans cet état."
+    },
+    {
+     "la": "Praeterea, per generationem homines multiplicantur. Sed multiplicatis dominis, necesse est fieri possessionum divisionem, ad evitandam confusionem dominii. Ergo, cum homo sit institutus dominus animalium, facta multiplicatione humani generis per generationem, secuta fuisset divisio dominii. Quod videtur esse contrarium iuri naturali, secundum quod omnia sunt communia, ut Isidorus dicit. Non ergo fuisset generatio in statu innocentiae.",
+     "fr": "3° Les hommes se multiplient par la génération. Or, les maîtres se multipliant, il faut que les possessions soient divisées, pour qu’il n’y ait pas de confusion dans le domaine. L’homme étant donc établi le maître des animaux, s’il s’étoit multiplié par la génération, son domaine auroit dû par là même être divisé. Ce qui paroît contraire au droit naturel et primitif, selon lequel tout devoit être commun, ainsi que le dit saint Isidore. La génération n’auroit donc pas existé dans l’état d’innocence."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Gen. I, *crescite et multiplicamini, et replete terram*. Huiusmodi autem multiplicatio absque nova generatione fieri non potuisset, cum duo tantum fuerint primitus instituti. Ergo in primo statu generatio fuisset.",
+    "fr": "Mais le contraire se trouve exprimé dans ces paroles de la Genèse : « Croissez et vous multipliez, et remplissez la terre. » Une telle multiplication, en effet, ne pouvoit avoir lieu que par des générations nouvelles, puisqu’il n’avoit été d’abord créé que deux êtres humains. Donc la génération auroit existé dans l’état primitif."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod in statu innocentiae fuisset generatio ad multiplicationem humani generis, alioquin peccatum hominis fuisset valde necessarium, ex quo tantum bonum consecutum est. Est ergo considerandum quod homo, secundum suam naturam, est constitutus quasi medium quoddam inter creaturas corruptibiles et incorruptibiles, nam anima eius est naturaliter incorruptibilis, corpus vero naturaliter corruptibile. Est autem considerandum quod alio modo intentio naturae fertur ad corruptibiles, et incorruptibiles creaturas. Id enim per se videtur esse de intentione naturae, quod est semper et perpetuum. Quod autem est solum secundum aliquod tempus, non videtur esse principaliter de intentione naturae, sed quasi ad aliud ordinatum, alioquin, eo corrupto, naturae intentio cassaretur. Quia igitur in rebus corruptibilibus nihil est perpetuum et semper manens nisi species, bonum speciei est de principali intentione naturae, ad cuius conservationem naturalis generatio ordinatur. Substantiae vero incorruptibiles manent semper non solum secundum speciem, sed etiam secundum individua, et ideo etiam ipsa individua sunt de principali intentione naturae. Sic igitur homini ex parte corporis, quod corruptibile est secundum naturam suam, competit generatio. Ex parte vero animae, quae incorruptibilis est, competit ei quod multitudo individuorum sit per se intenta a natura, vel potius a naturae auctore, qui solus est humanarum animarum creator. Et ideo, ad multiplicationem humani generis, generationem in humano genere statuit, etiam in statu innocentiae.",
+    "fr": "Il faut admettre que la génération auroit existé dans l’état d’innocence, pour la multiplication du genre humain, ou bien il faudroit dire que le péché de l’homme étoit une absolue nécessité, si telle devoit en être la conséquence. Remarquons d’abord que l’homme, d’après les lois constitutives de sa nature, est une sorte de terme moyen entre les créatures corruptibles et les créatures incorruptibles; il tient naturellement à ces dernières par son ame, et aux premières par son corps. Or ce qui ne doit être que pour un temps, ne peut pas rentrer comme objet principal dans les tendances de la nature; ce ne peut être là qu’un objet secondaire et subordonné à un autre; sans cela, quand il vient à périr, il frustreroit la nature de son but. Et comme, dans les choses corruptibles, rien ne subsiste, rien ne se perpétue, si ce n’est l’espèce, le bien de l’espèce est l’objet principal de la nature, et c’est en vue de ce bien à conserver que la génération est établie. Les substances incorruptibles, au contraire, subsistent toujours, et quant à l’espèce, et quant aux individus; aussi les individus eux-mêmes sont-ils pour la nature un objet principal. Ce n’est donc que pour le corps, lequel est naturellement corruptible, que la génération a lieu dans l’espèce humaine; pour ce qui regarde l’ame, tous les individus doivent nécessairement et de soi être l’objet direct de la nature, ou plutôt de l’Auteur de la nature, le seul créateur, en effet, des ames humaines. C’est ainsi que pour la multiplication du genre humain, Dieu avoit établi la génération, même dans l’état d’innocence."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod corpus hominis in statu innocentiae, quantum erat de se, corruptibile erat, sed potuit praeservari a corruptione per animam. Et ideo non fuit homini subtrahenda generatio, quae debetur corruptibilibus rebus.",
+     "fr": "Je réponds aux arguments : 1° Le corps de l’homme, dans l’état d’innocence, étoit, comme corps, sujet à la corruption; il n’en étoit préservé que par l’ame. Il faut donc, même dans cet état, admettre une des conditions essentielles des choses corruptibles."
+    },
+    {
+     "la": "Ad secundum dicendum quod generatio in statu innocentiae, etsi non fuisset propter conservationem speciei, fuisset tamen propter multiplicationem individuorum.",
+     "fr": "2° Si la génération, dans l’état d’innocence, n’étoit pas nécessaire pour la conservation de l’espèce, elle l’étoit pour la multiplication des individus."
+    },
+    {
+     "la": "Ad tertium dicendum quod in statu isto, multiplicatis dominis, necesse est fieri divisionem possessionum, quia communitas possessionis est occasio discordiae, ut philosophus dicit in II Politic. Sed in statu innocentiae fuissent voluntates hominum sic ordinatae, quod absque omni periculo discordiae communiter usi fuissent, secundum quod unicuique eorum competeret, rebus quae eorum dominio subdebantur, cum hoc etiam modo apud multos bonos viros observetur.",
+     "fr": "3° Dans l’état présent, sans doute, les maîtres venant à se multiplier, il est nécessaire de diviser les possessions; car, comme dit le Philosophe, Politic., II, « la communauté des biens est une occasion de discorde. » Mais, dans l’état d’innocence, les volontés des hommes eussent été si bien réglées, qu’ils auroient pu, sans aucun danger de discorde, user en commun et pour le bien de chaque individu, des choses soumises à l’empire de tous, puisqu’il est encore des hommes assez vertueux pour en agir ainsi."
+    }
+   ],
+   "pages": {
+    "fr": [
+     555,
+     557
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 98 a. 2",
+   "titre": {
+    "la": "Utrum in statu innocentiae fuisset generatio per coitum",
+    "fr": "La génération dans l’état d’innocence auroit-elle eu lieu par l’union des sexes?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod in statu innocentiae non fuisset generatio per coitum. Quia, ut Damascenus dicit, primus homo erat in Paradiso terrestri sicut Angelus quidam. Sed in futuro resurrectionis statu, quando erunt homines Angelis similes, neque nubent neque nubentur, ut dicitur Matth. XXII. Ergo neque in Paradiso fuisset generatio per coitum.",
+     "fr": "Il paroît que, dans l’état d’innocence, la génération n’auroit pas eu lieu par l’union des sexes. 1° « Le premier homme, dit saint Jean Damascène, De fide orth., IV, étoit comme un ange dans le paradis terrestre. » Or, dans l’état futur, après la résurrection, alors que « les hommes seront semblables aux anges, ni les hommes n’auront de femmes, ni les femmes de maris; » Matth., XXII, 30. Donc la génération n’auroit pas eu lieu, dans le paradis, par l’union des sexes."
+    },
+    {
+     "la": "Praeterea, primi homines in perfecta aetate conditi fuerunt. Si igitur in eis ante peccatum generatio fuisset per coitum, fuissent etiam in Paradiso carnaliter coniuncti. Quod patet esse falsum, secundum Scripturam.",
+     "fr": "2° Le premier homme et la première femme furent créés dans toute leur perfection, Par conséquent, si l’ordre actuel avoit été établi avant le péché, ils auroient été unis d’une manière charnelle; ce qui est évidemment faux, d’après les Ecritures."
+    },
+    {
+     "la": "Praeterea, in coniunctione carnali maxime efficitur homo similis bestiis, propter vehementiam delectationis, unde etiam continentia laudatur, per quam homines ab huiusmodi delectationibus abstinent. Sed bestiis homo comparatur propter peccatum, secundum illud Psalmi XLVIII, *homo cum in honore esset, non intellexit, comparatus est iumentis insipientibus, et similis factus est illis*. Ergo ante peccatum non fuisset maris et feminae carnalis coniunctio.",
+     "fr": "3° C’est dans la génération que l’homme devient surtout semblable aux bêtes, par la satisfaction de ses appétits; et c’est ce qui fait le mérite de la continence dans ceux qui s’abstiennent de ces satisfactions. Or l’homme n’est devenu semblable aux bêtes que par son péché. Psalm. XLVIII : « L’homme ayant été placé dans un état d’honneur, ne sut pas le comprendre; il s’est rabaissé au rang des animaux privés de raison, il leur est devenu semblable. » Donc, avant le péché, l’union charnelle n’auroit pas existé."
+    },
+    {
+     "la": "Praeterea, in statu innocentiae nulla fuisset corruptio. Sed per coitum corrumpitur integritas virginalis. Ergo coitus in statu innocentiae non fuisset.",
+     "fr": "4° Dans l’état d’innocence, il n’y auroit pas eu de corruption. Or elle a lieu par la perte de la virginité. Donc la virginité n’eût pas été altérée.",
+     "notes_latin": [
+      {
+       "livre": "Donc la virginité n’eût pas été altérée",
+       "latin": "Ergo coitus in statu innocentiae non fuisset",
+       "sens": "donc l’union des sexes n’eût pas existé"
+      }
+     ]
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Deus ante peccatum masculum et feminam fecit, ut dicitur Gen. I et II. Nihil autem est frustra in operibus Dei. Ergo etiam si homo non peccasset, fuisset coitus, ad quem distinctio sexuum ordinatur.\n\nPraeterea, Gen. II, dicitur mulier esse facta in adiutorium viri. Sed non ad aliud nisi ad generationem quae fit per coitum, quia ad quodlibet aliud opus, convenientius adiuvari posset vir per virum quam per feminam. Ergo etiam in statu innocentiae fuisset generatio per coitum.",
+    "fr": "Mais c’est le contraire qu’il faut dire. Dieu, avant le péché, « les avoit fait des deux sexes. » Genèse, I et II. Or rien n’est fait en vain dans les œuvres de Dieu. Donc l’union des sexes auroit eu lieu, même avant le péché.\n\nIl est encore dit, Ibid. : « La femme fut faite pour être un secours à l’homme. » Mais un tel secours ne pouvoit avoir pour but que la génération, puisque, dans toute autre œuvre, l’homme eût été plus efficacement aidé par l’homme. Donc l’union des sexes devoit avoir lieu dans l’état d’innocence."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod quidam antiquorum doctorum, considerantes concupiscentiae foeditatem quae invenitur in coitu in isto statu, posuerunt quod in statu innocentiae non fuisset generatio per coitum. Unde Gregorius Nyssenus dicit in libro quem fecit de homine, quod in Paradiso aliter fuisset multiplicatum genus humanum, sicut multiplicati sunt Angeli, absque concubitu, per operationem divinae virtutis. Et dicit quod Deus ante peccatum fecit masculum et feminam, respiciens ad modum generationis qui futurus erat post peccatum, cuius Deus praescius erat. Sed hoc non dicitur rationabiliter. Ea enim quae sunt naturalia homini, neque subtrahuntur neque dantur homini per peccatum. Manifestum est autem quod homini, secundum animalem vitam, quam etiam ante peccatum habebat, ut supra dictum est, naturale est generare per coitum, sicut et ceteris animalibus perfectis. Et hoc declarant naturalia membra ad hunc usum deputata. Et ideo non est dicendum quod usus horum membrorum naturalium non fuisset ante peccatum, sicut et ceterorum membrorum. Sunt igitur in coitu duo consideranda, secundum praesentem statum. Unum quod naturae est, scilicet coniunctio maris et feminae ad generandum. In omni enim generatione requiritur virtus activa et passiva. Unde, cum in omnibus in quibus est distinctio sexuum, virtus activa sit in mare, virtus vero passiva in femina; naturae ordo exigit ut ad generandum conveniant per coitum mas et femina. Aliud autem quod considerari potest, est quaedam deformitas immoderatae concupiscentiae. Quae in statu innocentiae non fuisset quando inferiores vires omnino rationi subdebantur. Unde Augustinus dicit, in XIV de Civ. Dei, *absit ut suspicemur non potuisse prolem seri sine libidinis morbo. Sed eo voluntatis nutu moverentur illa membra quo cetera, et sine ardore et illecebroso stimulo, cum tranquillitate animi et corporis*.",
+    "fr": "Plusieurs des anciens docteurs, frappés de ce qu’il y a maintenant de honteux dans la concupiscence, n’ont pas cru pouvoir admettre dans l’état primitif le même mode de génération. Saint Grégoire de Nysse, dans l’ouvrage qu’il a fait sur l’homme, prétend que le genre humain, dans l’état d’innocence, se fût multiplié par l’action directe de la vertu divine, d’une manière analogue à celle dont les anges ont été créés. Il dit que, si Dieu a créé les deux sexes avant le péché, c’étoit en vue de ce qui devoit avoir lieu après la déchéance, qu’il prévoyoit devoir arriver. Mais un tel sentiment n’est pas conforme à la raison. Les choses, en effet, qui constituent la nature humaine, ne sont ni ravies ni données à l’homme par le péché. Or il étoit dans la nature de l’homme de posséder la vie animale, comme nous l’avons dit plus haut, et, selon cette vie, d’engendrer son semblable, comme tous les animaux parfaits. C’est ce qui résulte de l’organisation des êtres. Les conséquences de cette organisation auroient été sur un point ce qu’elles devoient être sur tous les autres. Dans la génération, telle qu’elle existe maintenant, il y a deux choses à considérer : d’abord la loi de la nature, qui demande le concours de la force active et de la force passive; et comme dans toutes les créatures où les sexes sont distincts, la première de ces forces réside dans l’un, et la seconde dans l’autre; la nature exige leur union. Puis il faut y voir le désordre de la concupiscence, désordre honteux qui n’eût pas existé dans l’état primitif, alors que les puissances inférieures étoient entièrement soumises à la raison. C’est ce qui fait dire à saint Augustin, De Civit. Dei, XIV, 16 : « Loin de nous la pensée que la génération n’eût pu avoir lieu sans l’ignominie de la concupiscence; le corps eût obéi, dans tous ses actes indistinctement, à l’impulsion de la volonté, sans passion, sans désordre honteux, avec un calme parfait de l’ame et des sens. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod homo in Paradiso fuisset sicut Angelus per spiritualem mentem, cum tamen haberet, vitam animalem quantum ad corpus. Sed post resurrectionem erit homo similis Angelo, spiritualis effectus et secundum animam et secundum corpus. Unde non est similis ratio.",
+     "fr": "Je réponds aux arguments : 1° L’homme, dans le paradis, auroit été semblable à l’ange, quant à sa vie spirituelle; mais il n’en auroit pas moins possédé la vie animale, quant au corps. Après la résurrection, l’homme sera semblable à l’ange, parce qu’il sera devenu spirituel, et quant à l’ame et quant au corps. Il n’y a donc pas de parité entre l’état primitif et l’état futur."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut Augustinus dicit IX super Gen. ad Litt., ideo primi parentes in Paradiso non coierunt, quia, formata muliere, post modicum propter peccatum de Paradiso eiecti sunt, vel quia expectabatur divina auctoritas ad determinatum tempus commixtionis, a qua acceperunt universale mandatum.",
+     "fr": "2° L’union charnelle n’eut pas lieu dans le paradis, comme le dit saint Augustin, parce que, bientôt après la formation de la femme, nos premiers parents en furent chassés, à cause de leur péché. On peut dire aussi qu’il falloit pour cela l’ordre de cette autorité suprême qui leur donna l’empire sur toutes choses.",
+     "notes_latin": [
+      {
+       "livre": "qui leur donna l’empire sur toutes choses",
+       "latin": "a qua acceperunt universale mandatum",
+       "sens": "de qui ils reçurent le commandement universel"
+      }
+     ]
+    },
+    {
+     "la": "Ad tertium dicendum quod bestiae carent ratione. Unde secundum hoc homo in coitu bestialis efficitur, quod delectationem coitus et fervorem concupiscentiae ratione moderari non potest. Sed in statu innocentiae nihil huiusmodi fuisset quod ratione non moderaretur, non quia esset minor delectatio secundum sensum, ut quidam dicunt (fuisset enim tanto maior delectatio sensibilis, quanto esset purior natura, et corpus magis sensibile); sed quia vis concupiscibilis non ita inordinate se effudisset super huiusmodi delectatione, regulata per rationem, ad quam non pertinet ut sit minor delectatio in sensu, sed ut vis concupiscibilis non immoderate delectationi inhaereat; et dico immoderate, praeter mensuram rationis. Sicut sobrius in cibo moderate assumpto non minorem habet delectationem quam gulosus; sed minus eius concupiscibilis super huiusmodi delectatione requiescit. Et hoc sonant verba Augustini, quae a statu innocentiae non excludunt magnitudinem delectationis, sed ardorem libidinis et inquietudinem animi. Et ideo continentia in statu innocentiae non fuisset laudabilis, quae in tempore isto laudatur non propter defectum fecunditatis, sed propter remotionem inordinatae libidinis. Tunc autem fuisset fecunditas absque libidine.",
+     "fr": "3° Les bêtes ne possèdent pas la raison; et c’est parce que l’homme perd la sienne dans l’aveugle fureur de ses passions, qu’il devient semblable aux bêtes. Mais rien de semblable n’auroit existé dans l’état d’innocence; la lumière de la raison auroit toujours dominé sur les phénomènes de la vie animale, sur les impressions des sens, sans en diminuer la puissance pure, sans en altérer l’ordre constitutif. C’est ce que la vertu produit encore jusqu’à un certain point, même dans notre état de déchéance. Ainsi, par exemple, l’homme sobre, en usant avec modération des aliments nécessaires à la conservation de la vie, n’y trouve pas une satisfaction moins réelle, quoique légitime, que l’homme sensuel qui place son bonheur dans cette action matérielle. Voilà comment il faut entendre les paroles de saint Augustin qui, tout en écartant de l’état d’innocence toute idée de corruption, de trouble et d’ignominie, se garde bien de porter atteinte à ce qui pouvoit contribuer au bonheur de l’homme. En partant de ce principe, on peut ajouter que la continence n’auroit eu dans cet état primitif aucune sorte de mérite ou d’honneur; s’il en est autrement aujourd’hui, c’est parce qu’elle est un préservatif contre les passions désordonnées, et non parce qu’elle est un obstacle à la propagation de l’espèce."
+    },
+    {
+     "la": "Ad quartum dicendum quod, sicut Augustinus dicit XIV de Civ. Dei, *in illo statu nulla corruptione integritatis infunderetur gremio maritus uxoris. Ita enim potuit utero coniugis, salva integritate feminei genitalis, virile semen immitti, sicut nunc potest, eadem integritate salva, ex utero virginis fluxus menstrui cruoris emitti. Ut enim ad pariendum non doloris gemitus, sed maturitatis impulsus feminea viscera relaxaret; sic ad concipiendum non libidinis appetitus, sed voluntarius usus naturam utramque coniungeret*.",
+     "fr": "4° Le même saint Augustin a répondu à cette dernière objection, De Civit. Dei, en disant que l’intégrité virginale n’auroit jamais été réellement et formellement altérée, pour ce qui tient à la dignité comme à la pureté de la nature humaine, si les hommes avoient persévéré dans leur première innocence. (Il suffit de donner ici la substance et le sens moral des raisons données par le saint docteur.)"
+    }
+   ],
+   "pages": {
+    "fr": [
+     557,
+     561
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome troisième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique03thom",
+   "controle": "https://archive.org/details/sommetheologique0003thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   554,
+   561
+  ]
+ },
+ "revision": 2
+}

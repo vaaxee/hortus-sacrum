@@ -1,0 +1,134 @@
+{
+ "ref": "Iª q. 35",
+ "partie": "Ia",
+ "question": 35,
+ "titre": {
+  "la": "De Imagine",
+  "fr": "Du nom image attribué au Fils."
+ },
+ "prooemium": {
+  "la": "Deinde quaeritur de imagine. Et circa hoc quaeruntur duo. Primo, utrum imago in divinis dicatur personaliter. Secundo, utrum sit proprium filii.",
+  "fr": "Nous allons parler maintenant du nom image.\n\nOn demande deux choses : 1° Le nom image se dit-il en Dieu de la personne? 2° Est-il un nom propre du Fils?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 35 a. 1",
+   "titre": {
+    "la": "Utrum Imago in divinis dicatur personaliter",
+    "fr": "Le nom image se dit-il en Dieu de la personne?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod imago non dicatur personaliter in divinis. Dicit enim Augustinus, in libro de fide ad Petrum, *una est sanctae Trinitatis divinitas et imago, ad quam factus est homo*. Igitur imago dicitur essentialiter, et non personaliter.",
+     "fr": "Il paroît que le nom d’image ne se dit pas en Dieu de la personne.\n\n1° Nous lisons dans saint Augustin, De Fide, ad Petrum, I : « La divinité est dans la Trinité l’image à laquelle l’homme a été fait. » Donc image se dit de l’essence, et non de la personne."
+    },
+    {
+     "la": "Praeterea, Hilarius dicit, in libro de Synod., quod *imago est eius rei ad quam imaginatur, species indifferens*. Sed species, sive forma, in divinis dicitur essentialiter. Ergo et imago.",
+     "fr": "2° Saint Hilaire dit, De Synodis : « L’image d’une chose est l’espèce ou la forme qui en présente la ressemblance. » Or l’espèce ou la forme se rapporte à l’essence : donc l’image aussi."
+    },
+    {
+     "la": "Praeterea, imago ab imitando dicitur, in quo importatur prius et posterius. Sed in divinis personis nihil est prius et posterius ergo imago non potest esse nomen personale in divinis.",
+     "fr": "3° Image vient d’imiter, mot qui implique priorité et postériorité. Or il n’y a ni priorité ni postériorité dans la nature divine : donc le mot image ne peut s’appliquer à Dieu ni comme nom personnel, ni d’aucune manière."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Augustinus, *quid est absurdius quam imaginem ad se dici?* Ergo imago in divinis relative dicitur. Et sic est nomen personale.",
+    "fr": "Mais saint Augustin dit, De Trin., VII, 1 : « Il seroit absurde de rapporter l’image à elle-même : » donc l’image de la nature divine se rapporte à la relation; donc le mot qui l’exprime forme un nom personnel."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod de ratione imaginis est similitudo. Non tamen quaecumque similitudo sufficit ad rationem imaginis; sed similitudo quae est in specie rei, vel saltem in aliquo signo speciei. Signum autem speciei in rebus corporeis maxime videtur esse figura, videmus enim quod diversorum animalium secundum speciem, sunt diversae figurae, non autem diversi colores. Unde, si depingatur color alicuius rei in pariete, non dicitur esse imago, nisi depingatur figura. Sed neque ipsa similitudo speciei sufficit vel figurae; sed requiritur ad rationem imaginis origo, quia, ut Augustinus dicit in libro octoginta trium quaest., unum ovum non est imago alterius, quia non est de illo expressum. Ad hoc ergo quod vere aliquid sit imago, requiritur quod ex alio procedat simile ei in specie, vel saltem in signo speciei. Ea vero quae processionem sive originem important in divinis, sunt personalia. Unde hoc nomen imago est nomen personale.",
+    "fr": "Il faut dire ceci : la nature de l’image est la ressemblance de l’objet : non pas la ressemblance dans un attributif quelconque, mais dans l’espèce ou du moins dans un signe de l’espèce. Ainsi, pour donner un exemple, le signe principal de l’espèce dans les choses corporelles, c’est la figure, car les animaux diffèrent d’espèces par la différence de leurs formes et non de leurs couleurs; si bien que si l’on jetoit les couleurs d’un cheval sur un mur sans en retracer les traits linéaires, personne ne donneroit à cela le nom d’image. Mais la ressemblance de l’espèce ou de la figure ne suffit pas; il faut encore une chose pour constituer l’image proprement dite, l’origine; il faut que l’objet représentant provienne de l’objet représenté : ainsi, comme le remarque saint Augustin, un œuf n’est pas l’image d’un autre œuf, parce qu’il n’en sort pas. D’après tout cela, que faut-il pour qu’une chose soit vraiment l’image d’une autre? Il faut qu’elle en sorte avec sa ressemblance dans l’espèce ou dans un signe de l’espèce. Or tout ce qui implique origine ou procession dans la nature divine, appartient aux personnes : donc le mot image forme un nom personnel en Dieu."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod imago proprie dicitur quod procedit ad similitudinem alterius. Illud autem ad cuius similitudinem aliquid procedit, proprie dicitur exemplar, improprie vero imago. Sic tamen Augustinus utitur nomine imaginis, cum dicit divinitatem sanctae Trinitatis esse imaginem ad quam factus est homo.",
+     "fr": "Je réponds aux arguments : 1° On appelle image l’être qui procède d’un autre avec sa ressemblance, et l’être dont il provient se désigne par le mot d’exemplaire. Cependant on peut lui donner improprement le nom d’image; et c’est ce que fait saint Augustin quand il dit : « La divinité est dans la Trinité l’image à laquelle l’homme a été fait. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod species, prout ponitur ab Hilario in definitione imaginis, importat formam deductam in aliquo ab alio. Hoc enim modo imago dicitur esse species alicuius, sicuti id quod assimilatur alicui, dicitur forma eius, inquantum habet formam illi similem.",
+     "fr": "2° Le mot espèce, tel que l’entend saint Hilaire dans les paroles citées, présente l’idée de forme imprimée d’une chose dans une autre. On dit dans ce sens que l’image d’un être est son espèce, comme on dit que sa ressemblance est sa forme."
+    },
+    {
+     "la": "Ad tertium dicendum quod imitatio in divinis personis non significat posterioritatem, sed solam assimilationem.",
+     "fr": "3° Les vocables imiter, imitation n’emportent point l’idée de postériorité dans les personnes divines, mais l’idée d’assimilation."
+    }
+   ],
+   "pages": {
+    "fr": [
+     151,
+     153
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 35 a. 2",
+   "titre": {
+    "la": "Utrum nomen Imaginis sit proprium Filii",
+    "fr": "Le mot image est-il un nom propre du Fils?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod nomen imaginis non sit proprium filio. Quia, ut dicit Damascenus, spiritus sanctus est imago filii. Non est ergo proprium filii.",
+     "fr": "Il paroît que le mot image n’est pas un nom propre du Fils. 1° Saint Jean Damascène dit, De Fide orth., I, 18 : « L’Esprit saint est l’image du Fils. » Donc le mot image n’est pas un nom propre à la deuxième personne divine."
+    },
+    {
+     "la": "Praeterea, de ratione imaginis est similitudo cum expressione, ut Augustinus dicit, in libro octoginta trium quaest. Sed hoc convenit spiritui sancto, procedit enim ab alio secundum modum similitudinis. Ergo spiritus sanctus est imago. Et ita non est proprium filii quod sit imago.",
+     "fr": "2° La nature de l’image consiste, ainsi que le dit saint Augustin, dans l’origine et la ressemblance. Or le Saint-Esprit nous offre ces deux choses, puisqu’il procède d’un autre avec la ressemblance de son principe. Donc il est image, donc le Fils ne l’est pas seul."
+    },
+    {
+     "la": "Praeterea, homo etiam dicitur imago Dei, secundum illud I ad Cor. XI, *vir non debet velare caput suum, quoniam imago et gloria Dei est*. Ergo non est proprium filio.",
+     "fr": "3° L’homme lui-même est l’image de Dieu; car saint Paul dit, I Cor., XI, 7 : « L’homme ne doit pas voiler sa tête, parce qu’il est l’image et la gloire de Dieu. » Donc le nom d’image n’est pas propre au Fils."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, VI de Trin., quod *solus filius est imago patris*.",
+    "fr": "Mais on lit dans saint Augustin, De Trin., VII, 2 : « Le Fils seul est l’image du Père. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod doctores Graecorum communiter dicunt spiritum sanctum esse imaginem patris et filii. Sed doctores Latini soli filio attribuunt nomen imaginis, non enim invenitur in canonica Scriptura nisi de filio. Dicitur enim Coloss. I, *qui est imago Dei invisibilis, primogenitus creaturae*; et ad Hebr. I, *qui cum sit splendor gloriae, et figura substantiae eius*. Huius autem rationem assignant quidam ex hoc, quod filius convenit cum patre non solum in natura, sed etiam in notione principii, spiritus autem sanctus non convenit cum filio nec cum patre in aliqua notione. Sed hoc non videtur sufficere. Quia sicut secundum relationes non attenditur in divinis neque aequalitas neque inaequalitas, ut Augustinus dicit; ita neque similitudo, quae requiritur ad rationem imaginis. Unde alii dicunt quod spiritus sanctus non potest dici imago filii, quia imaginis non est imago. Neque etiam imago patris, quia etiam imago refertur immediate ad id cuius est imago; spiritus sanctus autem refertur ad patrem per filium. Neque etiam est imago patris et filii, quia sic esset una imago duorum, quod videtur impossibile. Unde relinquitur quod spiritus sanctus nullo modo sit imago. Sed hoc nihil est. Quia pater et filius sunt unum principium spiritus sancti, ut infra dicetur, unde nihil prohibet sic patris et filii, inquantum sunt unum, esse unam imaginem; cum etiam homo totius Trinitatis sit una imago. Et ideo aliter dicendum est quod, sicut spiritus sanctus, quamvis sua processione accipiat naturam patris, sicut et filius, non tamen dicitur natus; ita, licet accipiat speciem similem patris, non dicitur imago. Quia filius procedit ut verbum, de cuius ratione est similitudo speciei ad id a quo procedit; non autem de ratione amoris; quamvis hoc conveniat amori qui est spiritus sanctus, inquantum est amor divinus.",
+    "fr": "Il faut dire ceci : les Grecs disent communément que le Saint-Esprit est l’image du Père et du Fils; mais les Latins n’appliquent ce nom qu’au Fils à l’égard du Père. L’Ecriture sainte nous donne elle-même cet exemple; saint Paul écrit aux Coloss., I, 15 : « Qui (le Fils de la dilection du Père) est l’image du Dieu invisible, premier-né de toute créature; » et aux Héb., I, 3 : « Qui (le Fils), étant le rayonnement de sa gloire et la figure de sa substance... »\n\nMais qu’est-ce qui fait donner au Fils et refuser au Saint-Esprit la dénomination d’image? Quelques auteurs en trouvent le motif en ce que le Père et le Fils ont une notion commune, celle de principe, tandis que le Saint-Esprit ne partage aucune notion avec le Père et le Fils. Cette raison n’est pas satisfaisante. En effet, l’égalité des personnes n’a pas son fondement, comme le dit saint Augustin, dans les propriétés notionelles ou dans les relations : on ne peut donc asseoir sur cette base leur ressemblance, qui est le trait caractéristique de l’image en Dieu.\n\nAussi d’autres donnent-ils une autre explication : L’Esprit saint ne peut être d’aucune manière, disent-ils, image dans la sainte Trinité : il ne peut être, ni l’image du Fils, parce que nous aurions alors la copie de la copie, la représentation de la représentation; ni l’image du Père, attendu que l’expression doit se rapporter immédiatement à l’exemplaire, et que la troisième personne se rapporte à la première par la deuxième; ni enfin l’image du Père et du Fils tout à la fois, vu qu’il n’y auroit qu’une empreinte pour deux prototypes. Ce raisonnement ne vaut pas mieux que le précédent. Le Père et le Fils sont, comme nous le verrons plus tard, le même principe de l’Esprit saint : pourquoi donc une seule image ne pourroit-elle les représenter dans cet attribut commun, sous l’aspect de ce caractère unique? Est-ce que l’homme ne représente pas à lui seul toute la Trinité?\n\nVoici donc ce qu’il faut dire. Comme le Saint-Esprit n’est pas dit né, engendré, bien qu’il reçoive dans sa procession la nature du Père : de même il ne porte pas le nom d’image, quoiqu’il ait la ressemblance du Père dans l’espèce. Tout le monde en voit la raison : le Fils procède comme Verbe, et l’Esprit saint comme amour; or le Verbe a par nature, en vertu de la génération, la ressemblance spécifique de son principe; mais l’amour, qui est le Saint-Esprit, n’a pas cette similitude de la même manière, par la procession, il l’a comme amour divin."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Damascenus et alii doctores Graecorum communiter utuntur nomine imaginis pro perfecta similitudine.",
+     "fr": "Je réponds aux arguments : 1° Saint Jean Damascène prend ordinairement, comme les autres Pères grecs, le mot image dans le sens de ressemblance parfaite. Voilà tout."
+    },
+    {
+     "la": "Ad secundum dicendum quod, licet spiritus sanctus sit similis patri et filio, non tamen sequitur quod sit imago, ratione iam dicta.",
+     "fr": "2° Sans doute le Saint-Esprit ressemble aux deux autres personnes de la Trinité, mais il ne s’ensuit pas qu’il soit leur image : nous en avons donné la raison dans ce qui précède."
+    },
+    {
+     "la": "Ad tertium dicendum quod imago alicuius dupliciter in aliquo invenitur. Uno modo, in re eiusdem naturae secundum speciem, ut imago regis invenitur in filio suo. Alio modo, in re alterius naturae, sicut imago regis invenitur in denario. Primo autem modo, filius est imago patris, secundo autem modo dicitur homo imago Dei. Et ideo ad designandam in homine imperfectionem imaginis, homo non solum dicitur imago, sed ad imaginem, per quod motus quidam tendentis in perfectionem designatur. Sed de filio Dei non potest dici quod sit ad imaginem, quia est perfecta patris imago.",
+     "fr": "3° Une chose peut être l’image d’une autre de deux manières : d’abord dans un objet qui a spécifiquement la même nature, comme le fils est l’image du roi; ensuite dans un objet qui n’a pas la même nature, comme l’effigie est aussi l’image du roi. Or le Fils éternel est de la première manière l’image du Père, et l’homme est de la seconde l’image de Dieu. Aussi l’Ecriture sainte, pour marquer la distance qui sépare la créature du Créateur, ne dit-elle pas que l’homme est l’image, mais à l’image de Dieu, mot qui implique un but à obtenir, un progrès à faire, un perfectionnement à poursuivre; mais le Fils n’est pas dit à l’image du Père, parce qu’il est son empreinte fidèle, sa copie vivante et parfaite."
+    }
+   ],
+   "pages": {
+    "fr": [
+     154,
+     159
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   151,
+   159
+  ]
+ },
+ "revision": 1
+}

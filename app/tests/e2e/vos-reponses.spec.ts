@@ -163,6 +163,7 @@ test('« Vos réponses » : non renseigné d’abord, un « non » retire la lig
 	const prieres = page.locator('#prieres');
 	await expect(prieres.locator('.niveaux small').first()).toBeVisible({ timeout: 60_000 });
 	await expect(prieres.getByRole('radio', { checked: true })).toHaveCount(0);
+	await prieres.getByText('En voir d’autres').first().click();
 	await expect(prieres.getByRole('checkbox', { name: /Petite couronne/ })).toBeChecked();
 	await prieres.getByRole('radio', { name: /^L’essentiel/ }).check();
 	await expect(prieres.getByRole('checkbox', { name: /Petite couronne/ })).not.toBeChecked();

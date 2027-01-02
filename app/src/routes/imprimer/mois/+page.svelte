@@ -1,18 +1,19 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { jourCourant } from '#lib/jour.svelte.ts';
-	import { MOIS_DEVOTION, moisDu, NOMS_MOIS, teinte, type Jour } from '#lib/calendrier.ts';
+	import { MOIS_DEVOTION, moisDu, NOMS_MOIS, teinte, type JourDeLAnnee } from '#lib/calendrier.ts';
 	import { db } from '#lib/db.ts';
 	import { lirePratiques } from '#lib/jardin.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { occurrences } from '#lib/pratiques.ts';
+	import { sansDoublon } from '#lib/propre-de-france.ts';
 	import type { FetePerso, Pratique } from '#lib/types.ts';
 
 	/** Calendrier d'un mois (A4 en largeur) : office, couleur, jeûne, fêtes personnelles et pratiques de chaque jour. */
 	const m = $derived(page.url.searchParams.get('m') ?? jourCourant.date.slice(0, 7));
 	const an = $derived(Number(m.slice(0, 4)));
 	const mois = $derived(Number(m.slice(5, 7)));
-	let jours = $state<Jour[]>([]);
+	let jours = $state<JourDeLAnnee[]>([]);
 	let fetes = $state<FetePerso[]>([]);
 	let pratiques = $state<Pratique[]>([]);
 	$effect(() => {
@@ -65,7 +66,7 @@
 					</p>
 					{#if jr}<p class="office">{jr.office}</p>{/if}
 					{#if jr?.jeune_abstinence}<p class="jeune">{jr.jeune_abstinence.libelle}</p>{/if}
-					{#each fetes.filter((f) => f.jour === n) as f, i (i)}<p class="perso">✦ {f.titre}</p>{/each}
+					{#each sansDoublon( fetes.filter((f) => f.jour === n), jr ) as f, i (i)}<p class="perso">✦ {f.titre}</p>{/each}
 					{#each pratiquesDu[cle(n)] ?? [] as p, i (i)}<p class="prat">{p}</p>{/each}
 				</div>
 			{/if}

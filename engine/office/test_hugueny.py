@@ -38,6 +38,10 @@ RUBRIQUE = re.compile(
 
 # Français court pour son latin, mais conforme au livre : chaque cas a été vu sur l'image (empreinte du latin : raison).
 COURTES = {
+    "bba95ba99945": "propre du temps VIII, p. 42 : entier, tour plus bref",
+    "55bf64991f5a": "propre du temps VIII, p. 43 : entier, tour plus bref",
+    "0e22d1bbacb0": "propre du temps VIII, p. 77 : entier, tour plus bref",
+    "99c253e85457": "propre du temps II, p. 192 : entier, tour plus bref (« On l'appela du nom de Jésus que lui avait donné l'Ange »)",
     "cadddca0a0e2": "« Deus, in adjutórium » : formule brève, entière",
     "295034b7f9bf": "« Deus, in adjutórium » : formule brève, entière",
     "4b5be98b1026": "« Pour nos frères absents. » : entier",
@@ -55,6 +59,32 @@ COURTES = {
     "ab463c3eba46": "Carême, p. 146 : entier, tour plus bref",
     "e1bedc6eac55": "Carême, p. 61 : entier, tour plus bref",
     "59b4d1b23581": "Carême, p. 89 : entier, tour plus bref",
+    "03b8b9872a7b": "Passion, p. 64 : entier, « appropinquavérunt et stetérunt » en un verbe",
+    "acb971f06ebe": "Passion, p. 75 : entier, tour plus bref",
+    "089ec6b88090": "Passion, p. 127 : « profíciunt et fáciunt fructum » non rendu par le livre (note)",
+    "b3b2ecaab39c": "Passion, p. 129 : entier, tour plus bref",
+    "1c285f504744": "Passion, p. 129 : « super me » non rendu par le livre",
+    "ee288167aee1": "Passion, p. 130 : entier, tour plus bref",
+    "c6ee3f30d5f4": "Ascension, p. 102 : entier, tour plus bref",
+    "920540e71605": "Ascension, p. 102 : entier, tour plus bref",
+    "177fb18fc91a": "Ascension, p. 102 : entier, tour plus bref",
+    "49a997af4062": "Saints, fascicule 3, p. 23 : entier, tour plus bref",
+    "1439ff19d5bc": "Saints, fascicule 3, p. 23 : entier, tour plus bref",
+    "b02978e57f0f": "Épiphanie, p. 52 : entier, tour plus bref",
+    "abfc70c74e79": "Épiphanie, p. 58 : entier, tour plus bref",
+    "7014c4f45960": "Triduum, p. 39 : entier, tour plus bref",
+    "86bdc5c18224": "Octave de Pâques, p. 160 : entier, l'énumération sans « et » répété",
+    "546748d7b8b9": "Octave de Pâques, p. 169 : entier, tour plus bref",
+    "5d8d08de6948": "propre du temps, p. 151 : entier, tour plus bref",
+    "e92a5aaaa80f": "propre du temps, p. 152 : entier, tour plus bref",
+    "cda02cb29671": "propre du temps, p. 160 : entier, tour plus bref",
+    "2dac95ee10f4": "propre du temps, p. 162 : entier, tour plus bref",
+    "f80a9132842c": "propre du temps, p. 164 : entier, tour plus bref",
+    "eb76be3bc757": "propre du temps, p. 174 : entier, tour plus bref",
+    "7d299b024dbf": "propre du temps, p. 176 : entier, tour plus bref",
+    "a34dada5f3b0": "propre du temps, p. 191 : entier, tour plus bref",
+    "b625148beaee": "propre du temps, p. 26 : entier, tour plus bref",
+    "3a5121524e77": "propre du temps, p. 27 : « qui creávit cælum et terram » non rendu par le livre",
 }
 
 # Doxologies propres : ce que dit le latin, et ce que le français de la même strophe doit donc dire.
@@ -69,6 +99,9 @@ DOXOLOGIES = {
 
 # Même français pour deux latins un peu différents : c'est bien ce que porte le livre (empreinte du latin : différence).
 MEMES = {
+    "0608d3e2005c": "« Homilía » et « De Homilía » : même titre d'homélie",
+    "dc7c4d165b45": "« Homilía » et « De Homilía » : même titre d'homélie",
+    "769c440877e3": "propre du temps II, p. 207 : deux « alléluia » imprimés, un seul en latin (note de lecture)",
     "7d3e712ff292": "p. 285, « exaltáre » ; p. 9, « exsúrge »",
     "93eadc94e55c": "p. 48, « autem » non rendu",
     "e61c140aa1b4": "p. 294, « tacúeris » ; p. 229, « táceas »",
@@ -80,6 +113,9 @@ MEMES = {
     "378a96466736": "p. [176], « deprecátus » et « deprecáta »",
     "1867ecfc0fd4": "p. [221], « María » en moins",
     "cd834809e8e9": "Carême, p. 42, mêmes mots dans un autre ordre",
+    "6d90e4566dec": "t7, p. 125, « ejúsdem » non rendu",
+    "80073eaa8a06": "« S. » et « sancti » : même titre d'homélie",
+    "313606ce4fb0": "« De Homilía » et « Homilía » : même titre",
 }
 
 
