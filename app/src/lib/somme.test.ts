@@ -76,7 +76,14 @@ describe('Somme : données', () => {
 				// Iª q. 74 a. 3 : ni la léonine ni Lachat n'ont de corps d'article, et la note le dit
 				const corps = !!(a.respondeo.la || a.respondeo.fr);
 				if (!corps) expect(a.notes?.join(' '), a.ref).toMatch(/n’a pas de corps/);
-				for (const p of [...a.objections, ...(a.sed_contra.la ? [a.sed_contra] : []), ...(corps ? [a.respondeo] : []), ...a.reponses]) {
+				// Iª q. 91 a. 4 : Lachat met une phrase là où la léonine passe tout de suite aux réponses
+				if (!a.respondeo.la && a.respondeo.fr) expect(a.notes?.join(' '), a.ref).toMatch(/léonine n’a pas de corps/);
+				for (const p of [
+					...a.objections,
+					...(a.sed_contra.la ? [a.sed_contra] : []),
+					...(a.respondeo.la ? [a.respondeo] : []),
+					...a.reponses
+				]) {
 					expect(p.la.trim(), a.ref).not.toBe('');
 					// Lachat omet parfois le « Sed contra » (Iª q. 1 a. 5) : le manque est dit dans les notes de l'article
 					if (p === a.sed_contra && !p.fr) expect(a.notes?.join(' '), a.ref).toMatch(/Sed contra/);
@@ -141,7 +148,7 @@ describe('Somme : données', () => {
 	});
 
 	it("fautes d'impression : chaque correction est faite une fois, à sa page, et la forme de 1880 n'est plus dans le texte", () => {
-		expect(coquilles).toHaveLength(310);
+		expect(coquilles).toHaveLength(313);
 		for (const c of coquilles) {
 			const q = questions[c.question - 1];
 			const ou = `t. ${c.tome}, p. ${c.page} : ${c.f1880}`;

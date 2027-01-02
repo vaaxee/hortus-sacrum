@@ -1,4 +1,4 @@
-# Somme, Iª q. 50 à 89 : le français relu face au latin (2 janvier 2027)
+# Somme, Iª q. 50 à 95 : le français relu face au latin (2 janvier 2027)
 
 Chaque paragraphe du français de Lachat a été relu face au latin léonin (un lecteur, puis un contrôleur).
 Chaque point signalé a ensuite été vu sur l'image des deux éditions, 1880 et 1855.
@@ -54,6 +54,20 @@ Les deux éditions les portent. Rien n'est corrigé : la décision revient à l'
 | q. 88 a. 1, rép. 2 | III, 421 | les ressemblances des choses, abstraction faite des images | les ressemblances tirées (abstraites) des images |
 | q. 89 a. 6, rép. 3 | III, 445 | non d'une manière juste, c'est-à-dire purement par plaisir | non justement, c'est-à-dire avec plaisir (ce qui manque, c'est le plaisir) |
 | q. 89 a. 8, obj. 1 | III, 448 | que Moïse avertisse mes cinq frères | pas de nom ; dans l'Evangile, c'est Lazare |
+| q. 90 a. 4, obj. 1 | III, 450 | le corps a pour fin l'ornement | le corps fut fait à la fin de l'œuvre d'ornement |
+| q. 90 a. 4, corps | III, 452 | l'ame, aussi bien que le corps, a été produite à part dans les œuvres | « à part » n'est pas dans le latin et va contre la suite |
+| q. 91 a. 2, rép. 2 | III, 459 | ne peuvent être engendrés par l'influence d'un corps céleste | par la seule vertu d'un corps céleste |
+| q. 91 a. 4, obj. 5 | III, 465 | l'ame, d'après saint Augustin, ne fut pas faite avant le corps | fut faite avant le corps |
+| q. 92 a. 3, rép. 1 | III, 475 | et s'il n'y a qu'un agrandissement dans les dimensions | sans addition, sinon en ce qu'elle reçoit de plus grandes dimensions |
+| q. 93 a. 6, rép. 4 | III, 496 | ni dans la vision corporelle ni dans la vision intellectuelle | ni dans la vision spirituelle (par images) |
+| q. 93 a. 7, obj. 1 | III, 496 | selon que nous dirigeons notre être et notre connoissance | selon que nous aimons notre être et notre connoissance |
+| q. 93 a. 7, rép. 3 | III, 499 | ne sont pas seulement trois puissances | ne sont pas trois puissances |
+| q. 93 a. 8, corps | III, 501 | n'est pas spécifiquement la même chose que l'amour | l'amour non plus n'est pas de même espèce |
+| q. 93 a. 8, rép. 3 | III, 503 | la mémoire, la connoissance et l'amour de Dieu n'existent en nous que par la grace | la connoissance et l'amour méritoires |
+| q. 94 a. 1, corps | III, 510 | les rayons de son incommunicable vérité | de sa vérité immuable |
+| q. 94 a. 4, corps | III, 519 | fuite naturelle du péché | fuite tranquille du péché |
+| q. 95 a. 3, sed contra | III, 527 | revêtu de charité | resplendissant de clarté |
+| q. 95 a. 3, corps | III, 528 | quoique le péché, la douleur et la misère répugnent | car le péché, la douleur et la misère répugnent |
 
 ## Autres fautes du livre, gardées
 
@@ -99,3 +113,12 @@ Sans faute, après examen : q. 54 a. 1 rép. 3, « il l'est seulement dans l'exp
 - **Mots** : q. 87 a. 1 corps « par lui-même » (pour « par elle-même ») ; q. 88 a. 1 corps (1°), « l'intellect » (latin : l'intellect possible), rép. 1 « le Philosophe même » (latin : les philosophes) ;
   (5°) guillemet placé au milieu de « en tête ».
 - **Réponses fondues** : q. 89 a. 1, les deux premières en un alinéa. Une note le dit sous l'article.
+
+### Questions 90 à 95
+
+- **Renvois** : q. 90 a. 3 obj. 3, Metaph. IV → Meteor. IV ; q. 91 a. 3 sed contra et q. 95 a. 1 corps, Eccli. VII → Eccle. VII ; q. 91 a. 4 rép. 3, IV Corinth. → I Cor. ;
+  q. 92 a. 2 corps, Genèse, II, 2 (le verset cité n'est pas le 2) ; q. 93 a. 4 obj. 1, II Cor. → I Cor. ; q. 93 a. 7 sed contra, De Trin. IX → XI ; q. 94 a. 4 rép. 1, Super Gen. ad lit. XXXV → XI.
+- **Mots** : q. 91 a. 3 rép. 1, la chaleur est grande « parce que » l'homme est droit (latin : pour qu'il le soit) ; q. 93 a. 2 corps « miroir » (latin : cuivre) ; q. 93 a. 3 obj. 2 « Questions quodlibétiques, LXXXIII »
+  (latin : le livre des quatre-vingt-trois questions) ; q. 93 a. 4 corps « réconciliation » (latin : recréation) ; q. 94 a. 3 corps « pierres précieuses » (latin : petites pierres).
+- **Ordre** : prologue de la q. 93, les questions 6°, 7° et 8° ne suivent pas l'ordre du latin.
+- **Parties** : q. 91 a. 4, le latin n'a pas de corps, Lachat met une phrase ; q. 94 a. 2, la réponse 1 est imprimée à la fin du corps. Une note le dit sous chaque article.

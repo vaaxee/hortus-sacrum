@@ -144,3 +144,9 @@ Traits d'union sans espaces : 449, 450, 451.
 Fautes corrigées dans l'app d'après 1855 : 408, 444. 451 « production de l'homme » sans point en 1880 (q. 90, prochain lot ; 1855 a le point).
 Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 87 à 89 ».
 Marques : « ¤ » 436 (Sed contra numéroté 3° et 4°).
+
+Iª q. 90-95, pages 451 à 542 du tome III (texte/t3/). Rien d'illisible. Lettres abîmées ou rognées en 1880, lues sur 1855 : 459, 461, 467, 469, 474, 498, 524 (bord gauche), 537, 538.
+501 « comme » : m usé dans les deux exemplaires (on croit voir « rn »), lu « comme ». 529 « opération » : accent très pâle.
+Blancs remis d'après 1855 : 479 « le sexe », 492 « C'est dans ». Fautes corrigées dans l'app d'après 1855 : 451, 530, 531.
+Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 90 à 95 ».
+Marques : « ¤ » 458, 481, 485, 497, 499, 523 (réponse sans numéro, ou qui suit une réponse imprimée dans le corps).

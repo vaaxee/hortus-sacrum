@@ -1,0 +1,224 @@
+{
+ "ref": "Iª q. 90",
+ "partie": "Ia",
+ "question": 90,
+ "titre": {
+  "la": "De prima hominis productione quantum ad animam",
+  "fr": "De la première production de l’homme sous le rapport de l’ame."
+ },
+ "prooemium": {
+  "la": "Post praemissa considerandum est de prima hominis productione. Et circa hoc consideranda sunt quatuor, primo considerandum est de productione ipsius hominis; secundo, de fine productionis; tertio, de statu et conditione hominis primo producti; quarto, de loco eius. Circa productionem autem consideranda sunt tria, primo, de productione hominis quantum ad animam; secundo, quantum ad corpus viri; tertio, quantum ad productionem mulieris. Circa primum quaeruntur quatuor. Primo, utrum anima humana sit aliquid factum, vel sit de substantia ipsius Dei. Secundo, supposito quod sit facta, utrum sit creata. Tertio, utrum sit facta mediantibus Angelis. Quarto, utrum sit facta ante corpus.",
+  "fr": "Nous avons à traiter maintenant de la première production de l’homme. Et ici nous avons quatre choses à considérer : 1° La production même de l’homme; 2° La fin de cette production; 3° L’état et la condition de l’homme aussitôt après la création; 4° Le lieu de son séjour.\n\nTouchant la production elle-même, il y a trois choses à considérer : 1° La production de l’homme quant à l’ame; 2° Quant au corps de l’homme; 3° La création de la femme.\n\nSur ce premier point encore, il y a quatre questions à se poser : 1° L’ame humaine est-elle quelque chose qui ait été fait, ou bien est-elle de la substance même de Dieu? 2° En supposant qu’elle ait été faite, a-t-elle été créée? 3° A-t-elle été faite par l’intermédiaire des anges? 4° A-t-elle été faite avant le corps?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 90 a. 1",
+   "titre": {
+    "la": "Utrum anima sit facta, vel sit de substantia Dei",
+    "fr": "L’ame a-t-elle été faite ou bien est-elle de la substance même de Dieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod anima non sit facta, sed sit de substantia Dei. Dicitur enim Gen. II, *formavit Deus hominem de limo terrae, et inspiravit in faciem eius spiraculum vitae, et factus est homo in animam viventem*. Sed ille qui spirat, aliquid a se emittit. Ergo anima qua homo vivit, est aliquid de substantia Dei.",
+     "fr": "Il paroît que l’ame n’a pas été faite et qu’elle est de la substance même de Dieu. 1° La Genèse dit : « Dieu forma l’homme du limon de la terre et lui souffla à la face un souffle de vie; et l’homme fut fait en une ame vivante. » Or celui qui souffle produit au-dehors quelque chose de lui-même. Donc l’ame par laquelle l’homme vit est quelque chose de la substance même de Dieu."
+    },
+    {
+     "la": "Praeterea, sicut supra habitum est, anima est forma simplex. Sed forma est actus. Ergo anima est actus purus, quod est solius Dei. Ergo anima est de substantia Dei.",
+     "fr": "2° Comme nous l’avons établi ailleurs, l’ame est une forme simple. Or une forme est un acte. Donc l’ame est un acte pur, ce qui n’appartient qu’à Dieu. Donc l’ame est de la substance même de Dieu."
+    },
+    {
+     "la": "Praeterea, quaecumque sunt, et nullo modo differunt, sunt idem. Sed Deus et mens sunt, et nullo modo differunt, quia oporteret quod aliquibus differentiis differrent, et sic essent composita. Ergo Deus et mens humana idem sunt.",
+     "fr": "3° Toutes les choses qui existent et qui ne diffèrent en aucune façon, sont une même chose. Or Dieu et l’ame existent et ne diffèrent en rien; car, pour différer, ils devroient renfermer en eux des choses différentes, et dès lors ils seroient composés. Donc Dieu et l’ame humaine sont une même chose."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus, in libro de origine animae, enumerat quaedam quae dicit esse multum aperteque perversa, et fidei Catholicae adversa; inter quae primum est, quod quidam dixerunt *Deum animam non de nihilo, sed de seipso fecisse*.",
+    "fr": "Mais c’est le contraire qu’il faut dire. Saint Augustin, De orig. animæ, III, 15, passe en revue certaines choses qu’il dit être « profondément et visiblement perverses; tout-à-fait opposées, par conséquent, à la foi catholique; » et la première de ces choses est l’erreur qui consiste à dire que « Dieu a fait l’ame non de rien, mais de lui-même. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod dicere animam esse de substantia Dei, manifestam improbabilitatem continet. Ut enim ex dictis patet, anima humana est quandoque intelligens in potentia, et scientiam quodammodo a rebus acquirit, et habet diversas potentias, quae omnia aliena sunt a Dei natura, qui est actus purus, et nihil ab alio accipiens, et nullam in se diversitatem habens, ut supra probatum est. Sed hic error principium habuisse videtur ex duabus positionibus antiquorum. Primi enim qui naturas rerum considerare incoeperunt, imaginationem transcendere non valentes, nihil praeter corpora esse posuerunt. Et ideo Deum dicebant esse quoddam corpus, quod aliorum corporum iudicabant esse principium. Et quia animam ponebant esse de natura illius corporis quod dicebant esse principium, ut dicitur in I de anima, per consequens sequebatur quod anima esset de natura Dei. Iuxta quam positionem etiam Manichaei, Deum esse quandam lucem corpoream existimantes, quandam partem illius lucis animam esse posuerunt corpori alligatam. Secundo vero processum fuit ad hoc, quod aliqui aliquid incorporeum esse apprehenderunt, non tamen a corpore separatum, sed corporis formam. Unde et Varro dixit quod *Deus est anima mundum motu et ratione gubernans*; ut Augustinus narrat, VII de Civ. Dei. Sic igitur illius totalis animae partem aliqui posuerunt animam hominis, sicut homo est pars totius mundi; non valentes intellectu pertingere ad distinguendos spiritualium substantiarum gradus, nisi secundum distinctiones corporum. Haec autem omnia sunt impossibilia, ut supra probatum est. Unde manifeste falsum est animam esse de substantia Dei.",
+    "fr": "Dire que l’ame est de la substance même de Dieu, c’est énoncer une impossibilité manifeste. Comme nous l’avons, en effet, plusieurs fois démontré, l’ame humaine est quelquefois intelligente en puissance, elle tire en quelque sorte la science des objets extérieurs, elle possède enfin des puissances diverses. Or tout cela est contraire à la nature de Dieu, puisque Dieu est un acte pur, ne pouvant rien recevoir d’un autre être et n’ayant en lui aucune diversité, ainsi que nous l’avons également démontré dans plusieurs circonstances. Cette erreur, du reste, nous semble avoir tiré son origine de deux hypothèses admises par les anciens. Les premiers, en effet, qui se mirent à considérer la nature des choses, ne sachant pas s’élever au-dessus de l’imagination, prétendirent que rien n’existoit que les corps. Aussi disoient-ils que Dieu lui-même est un corps d’une certaine espèce, et ce corps, ils le regardoient comme le principe de tous les autres corps; et comme ils croyoient que l’ame étoit de la nature de ce corps admis par eux comme principe de tous les autres, ainsi qu’Aristote le rapporte, De anima, I, il suivoit de là naturellement que l’ame étoit de la substance même de Dieu. C’est d’après cette hypothèse que les Manichéens, prenant Dieu pour une certaine lumière corporelle, prétendoient que l’ame étoit comme une parcelle de cette lumière attachée à notre corps. La seconde filiation de cette erreur peut être établie de la sorte : Il y eut des philosophes qui comprirent qu’il y avoit dans l’homme quelque chose d’immatériel; mais ils ne le séparoient pas du corps et le regardoient comme sa forme. Voilà pourquoi Varron prétendoit, au témoignage de saint Augustin, que « Dieu étoit l’ame du monde, le dirigeant par sa science, son impulsion et sa sagesse. » Quelques-uns ont voulu, par suite, que l’ame de l’homme fût une partie de cette ame totale, comme l’homme lui-même est une partie de l’univers. Ces hommes n’ont su distinguer les divers degrés des substances spirituelles qu’en les rapportant aux divisions des corps. Or toutes ces idées reposent sur l’impossible, ainsi que nous l’avons prouvé. Donc il est évidemment faux que l’ame soit de la substance de Dieu."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod inspirare non est accipiendum corporaliter, sed idem est Deum inspirare, quod spiritum facere. Quamvis et homo corporaliter spirans non emittat aliquid de sua substantia, sed de natura extranea.",
+     "fr": "Je réponds aux arguments : 1° Le mot inspirer ou souffler de la Genèse ne doit pas être entendu d’une manière matérielle; dire que Dieu a inspiré, c’est dire que Dieu a fait un esprit. On peut même ajouter que l’homme qui souffle ou respire n’envoie pas au-dehors quelque chose de sa substance, mais bien d’une nature étrangère."
+    },
+    {
+     "la": "Ad secundum dicendum quod anima, etsi sit forma simplex secundum suam essentiam, non tamen est suum esse, sed est ens per participationem; ut ex supra dictis patet. Et ideo non est actus purus, sicut Deus.",
+     "fr": "2° Quoique l’ame soit une forme simple quant à son essence, elle n’est pas cependant son propre être, elle est un être par participation, ainsi que nous l’avons expliqué ailleurs. Voilà pourquoi elle n’est pas comme Dieu un acte pur."
+    },
+    {
+     "la": "Ad tertium dicendum quod differens, proprie acceptum, aliquo differt, unde ibi quaeritur differentia, ubi est convenientia. Et propter hoc oportet differentia esse composita quodammodo, cum in aliquo differant, et in aliquo conveniant. Sed secundum hoc, licet omne differens sit diversum, non tamen omne diversum est differens; ut dicitur in X Metaphys. Nam simplicia diversa sunt seipsis, non autem differunt aliquibus differentiis, ex quibus componantur. Sicut homo et asinus differunt rationali et irrationali differentia, de quibus non est dicere quod ulterius aliis differentiis differant.",
+     "fr": "3° La différence proprement dite implique l’existence de deux êtres qui diffèrent. Aussi cherche-t-on la différence là où l’accord peut se trouver. Et voilà pourquoi la différence implique en quelque sorte la composition, puisque ces deux êtres diffèrent en une chose et se ressemblent en une autre. Mais d’après cela, quoique toute différence soit une diversité, il ne s’ensuit pas que toute diversité soit une différence, comme il est dit, Metaph., X. Les êtres simples sont divers entre eux, et cependant ils ne diffèrent pas par des différences qui accusent une composition. Ainsi l’homme et l’âne diffèrent en ce que l’un possède la raison et l’autre en est privé; mais il ne faut pas dire pour cela qu’on doive établir entr’eux d’autres différences."
+    }
+   ],
+   "pages": {
+    "fr": [
+     443,
+     445
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 90 a. 2",
+   "titre": {
+    "la": "Utrum anima sit producta in esse per creationem",
+    "fr": "L’ame est-elle amenée à l’être par voie de création?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod anima non sit producta in esse per creationem. Quod enim in se habet aliquid materiale, fit ex materia. Sed anima habet in se aliquid materiale, cum non sit actus purus. Ergo anima est facta ex materia. Non ergo est creata.",
+     "fr": "Il paroît que l’ame n’est pas amenée à l’être par voie de création. 1° Ce qui possède en soi quelque chose de matériel, provient d’une matière. Or l’ame a quelque chose de matériel en elle, puisqu’elle n’est pas un acte pur. Donc l’ame est faite d’une matière et n’est pas créée."
+    },
+    {
+     "la": "Praeterea, omnis actus materiae alicuius videtur educi de potentia materiae, cum enim materia sit in potentia ad actum, actus quilibet praeexistit in materia in potentia. Sed anima est actus materiae corporalis, ut ex eius definitione apparet. Ergo anima educitur de potentia materiae.",
+     "fr": "2° Tout acte d’une matière quelconque paroît devoir sortir de la puissance même de cette matière; car la matière étant en puissance par rapport à l’acte, un acte quelconque préexiste en puissance dans la matière. Or l’ame est l’acte de la matière corporelle, comme cela résulte de sa définition même. Donc l’ame est née de la puissance de la matière."
+    },
+    {
+     "la": "Praeterea, anima est forma quaedam. Si igitur anima fit per creationem, pari ratione omnes aliae formae. Et sic nulla forma exibit in esse per generationem. Quod est inconveniens.",
+     "fr": "3° L’ame est une certaine forme. Si donc l’ame est faite par création, toutes les autres formes devront par la même raison être faites de même. Il n’y aura plus dès lors aucune forme qui passe à l’existence par génération; ce qui est absurde."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Gen. I, *creavit Deus hominem ad imaginem suam*. Est autem homo ad imaginem Dei secundum animam. Ergo anima exivit in esse per creationem.",
+    "fr": "Mais le contraire résulte de ces mots de la Genèse : « Dieu créa l’homme à son image. » Or c’est par l’ame que l’homme est fait à l’image de Dieu. Donc l’ame de l’homme a été amenée à l’être par voie de création."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod anima rationalis non potest fieri nisi per creationem, quod non est verum de aliis formis. Cuius ratio est quia, cum fieri sit via ad esse, hoc modo alicui competit fieri, sicut ei competit esse. Illud autem proprie dicitur esse, quod ipsum habet esse, quasi in suo esse subsistens, unde solae substantiae proprie et vere dicuntur entia. Accidens vero non habet esse, sed eo aliquid est, et hac ratione ens dicitur; sicut albedo dicitur ens, quia ea aliquid est album. Et propter hoc dicitur in VII Metaphys., quod accidens dicitur magis entis quam ens. Et eadem ratio est de omnibus aliis formis non subsistentibus. Et ideo nulli formae non subsistenti proprie competit fieri, sed dicuntur fieri per hoc quod composita subsistentia fiunt. Anima autem rationalis est forma subsistens, ut supra habitum est. Unde sibi proprie competit esse et fieri. Et quia non potest fieri ex materia praeiacente, neque corporali, quia sic esset naturae corporeae; neque spirituali, quia sic substantiae spirituales in invicem transmutarentur, necesse est dicere quod non fiat nisi per creationem.",
+    "fr": "L’ame raisonnable ne peut être produite que par voie de création; ce qui ne sauroit convenir aux autres formes. Voici pourquoi : comme la production est en quelque sorte la voie pour arriver à l’être, une chose doit être produite d’une manière conforme à la nature de son être. Or on ne peut rigoureusement dire d’une chose qu’elle est, si elle ne possède pas l’être subsistant en elle-même. D’où il suit que les substances seules peuvent véritablement et proprement être appelées êtres; l’accident ne possède pas l’être en réalité, mais une autre chose est par lui, et c’est pour cette raison qu’on lui donne le nom d’être. Ainsi la blancheur est appelée un être, parce que par elle une chose est blanche. Voilà pourquoi le Philosophe dit, Metaph., VII, 2 : « L’accident est plutôt dit appartenir à l’être que former un être. » Et cela s’applique à toutes les autres formes non subsistantes. On ne sauroit donc rigoureusement dire d’une forme non subsistante qu’elle est faite ou produite; on ne peut le dire qu’en tant que l’être composé subsistant est produit. Mais l’ame humaine est un être subsistant, comme nous l’avons démontré dans la question soixante-quinzième. Il lui appartient donc d’être, et par conséquent d’être faite ou produite. Et comme elle ne sauroit être faite d’une matière préalable, ni corporelle, puisque l’ame seroit alors d’une nature corporelle, ni spirituelle, puisqu’il s’ensuivroit que les substances spirituelles se transformeroient l’une dans l’autre, il faut nécessairement dire que l’ame est produite par voie de création."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod in anima est sicut materiale ipsa simplex essentia, formale autem in ipsa est esse participatum, quod quidem ex necessitate simul est cum essentia animae, quia esse per se consequitur ad formam. Et eadem ratio esset, si poneretur composita ex quadam materia spirituali, ut quidam dicunt. Quia illa materia non est in potentia ad aliam formam, sicut nec materia caelestis corporis, alioquin anima esset corruptibilis. Unde nullo modo anima potest fieri ex materia praeiacente.",
+     "fr": "Je réponds aux arguments : 1° Dans l’ame, sa pure essence peut être considérée comme sa matière; et l’être reçu sera alors comme sa forme. Mais cet être est nécessairement inséparable de l’essence même de l’ame, puisque l’être est de soi inhérent à la forme. On peut faire le même raisonnement si l’on suppose avec quelques philosophes qu’il y a dans l’ame une sorte de matière spirituelle; car cette matière n’est en puissance par rapport à aucune autre forme, semblable en cela à la matière des corps célestes; s’il en étoit autrement, l’ame seroit corruptible. Donc l’ame ne peut en aucune façon être faite d’une matière préalable."
+    },
+    {
+     "la": "Ad secundum dicendum quod actum extrahi de potentia materiae, nihil aliud est quam aliquid fieri actu, quod prius erat in potentia. Sed quia anima rationalis non habet esse suum dependens a materia corporali, sed habet esse subsistens, et excedit capacitatem materiae corporalis, ut supra dictum est; propterea non educitur de potentia materiae.",
+     "fr": "2° Dire qu’un acte est tiré de la puissance d’une matière, c’est dire que ce qui étoit en puissance passe à l’état d’acte. Or, comme l’ame raisonnable n’a pas un être dépendant d’une matière corporelle, comme elle est un être subsistant, et dépasse la capacité de la matière corporelle, ainsi que nous l’avons dit ailleurs; elle n’est donc pas tirée de la puissance d’une matière."
+    },
+    {
+     "la": "Ad tertium dicendum quod non est simile de anima rationali, et de aliis formis, ut dictum est.",
+     "fr": "3° Il n’y a pas de parité, comme nous l’avons également dit, entre l’ame raisonnable et les autres formes."
+    }
+   ],
+   "pages": {
+    "fr": [
+     445,
+     447
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 90 a. 3",
+   "titre": {
+    "la": "Utrum anima rationalis sit producta a Deo immediate",
+    "fr": "L’ame raisonnable a-t-elle été produite immédiatement par Dieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod anima rationalis non sit producta a Deo immediate, sed mediantibus Angelis. Maior enim ordo est in spiritualibus quam in corporalibus. Sed corpora inferiora producuntur per corpora superiora, ut Dionysius dicit, IV cap. de Div. Nom. Ergo et inferiores spiritus, qui sunt animae rationales, producuntur per spiritus superiores, qui sunt Angeli.",
+     "fr": "Il paroît que l’ame raisonnable n’a pas été produite immédiatement par Dieu, et qu’elle l’a été par l’intermédiaire des anges. 1° Il y a dans les êtres spirituels un ordre encore plus parfait que dans les choses matérielles. Or, comme le dit saint Denis, De div. Nom., IV, « les corps inférieurs sont produits par les corps supérieurs. » Donc les esprits inférieurs, c’est-à-dire les ames raisonnables, sont produits par les esprits supérieurs, qui sont les anges."
+    },
+    {
+     "la": "Praeterea, finis rerum respondet principio, Deus enim est principium et finis rerum. Ergo et exitus rerum a principio respondet reductioni rerum in finem. Sed infima reducuntur per prima, ut Dionysius dicit. Ergo et infima procedunt in esse per prima, scilicet animae per Angelos.",
+     "fr": "2° La fin des choses répond à leur principe; car Dieu est le principe et la fin des choses. Donc la manière dont les choses sortent de leur principe répond à la manière dont elles sont ramenées à leur fin. Mais les choses inférieures sont ramenées à leur fin par les choses supérieures, suivant la pensée du même saint Denis, De eccl. Hier., V. Donc celles-là sont également amenées à l’être par celles-ci, les ames par les anges."
+    },
+    {
+     "la": "*Praeterea, perfectum est quod potest sibi simile facere*, ut dicitur in IV Meteor. Sed spirituales substantiae sunt multo magis perfectae quam corporales. Cum ergo corpora faciant sibi similia secundum speciem, multo magis Angeli poterunt facere aliquid infra se secundum speciem naturae, scilicet animam rationalem.",
+     "fr": "3° « Le parfait est ce qui peut produire son semblable, » Metaph., IV, 3, et De anima, II, 34. Or les substances spirituelles sont beaucoup plus parfaites que les substances corporelles. Les corps ayant donc le pouvoir de produire leurs semblables suivant leur espèce, les anges doivent à plus forte raison pouvoir produire des êtres inférieurs, mais de la même espèce, c’est-à-dire, des ames raisonnables."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Gen. II, quod *Deus ipse inspiravit in faciem hominis spiraculum vitae*.",
+    "fr": "Mais le contraire est renfermé dans ces mots de la Genèse : « Dieu souffla sur la face de l’homme un souffle de vie. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod quidam posuerunt quod Angeli, secundum quod operantur in virtute Dei, causant animas rationales. Sed hoc est omnino impossibile, et a fide alienum. Ostensum est enim quod anima rationalis non potest produci nisi per creationem. Solus autem Deus potest creare. Quia solius primi agentis est agere, nullo praesupposito, cum semper agens secundum praesupponat aliquid a primo agente, ut supra habitum est. Quod autem agit aliquid ex aliquo praesupposito, agit transmutando. Et ideo nullum aliud agens agit nisi transmutando; sed solus Deus agit creando. Et quia anima rationalis non potest produci per transmutationem alicuius materiae, ideo non potest produci nisi a Deo immediate.",
+    "fr": "Quelques-uns ont prétendu que les anges, agissant par la puissance de Dieu, produisent les ames raisonnables. Mais cela est impossible et contraire à la foi. Il a été déjà démontré que l’ame raisonnable ne pouvoit être produite que par voie de création. Or Dieu seul peut créer; car il n’appartient qu’au premier agent d’exercer son action sans matière préexistante, puisque tout agent second suppose toujours quelque chose provenant du premier agent, comme nous l’avons dit ailleurs. Mais ce qui agit sur une matière préexistante, agit par transformation. Donc tout autre agent que Dieu agit uniquement de cette manière, Dieu seul agit par création. Et comme l’ame humaine ne sauroit être produite par la transformation d’une matière quelconque, il faut qu’elle soit produite immédiatement par Dieu."
+   },
+   "reponses": [
+    {
+     "la": "Et per hoc patet solutio ad obiecta. Nam quod corpora causant vel sibi similia vel inferiora, et quod superiora reducunt inferiora, totum hoc provenit per quandam transmutationem.",
+     "fr": "De là résulte clairement la réponse aux objections. Lorsque des corps, en effet, produisent des corps semblables ou des corps inférieurs, ou bien lorsque ceux-ci se résolvent dans les corps supérieurs, rien de tout cela n’arrive que par une sorte de transformation."
+    }
+   ],
+   "pages": {
+    "fr": [
+     448,
+     449
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 90 a. 4",
+   "titre": {
+    "la": "Utrum anima humana fuerit producta ante corpus",
+    "fr": "L’ame humaine a-t-elle été produite avant le corps?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod anima humana fuerit producta ante corpus. Opus enim creationis praecessit opus distinctionis et ornatus, ut supra habitum est. Sed anima producta est in esse per creationem; corpus autem factum est in fine ornatus. Ergo anima hominis producta est ante corpus.",
+     "fr": "Il paroît que l’ame humaine a été produite avant le corps. 1° L’œuvre de création a précédé l’œuvre de distinction et celle d’ornement, comme il a été dit plus haut. Or l’ame a reçu l’être par création, comme nous l’avons également dit, tandis que le corps a pour fin l’ornement. Donc l’ame humaine a été faite avant le corps."
+    },
+    {
+     "la": "Praeterea, anima rationalis magis convenit cum Angelis quam cum animalibus brutis. Sed Angeli creati fuerunt ante corpora, vel statim a principio cum corporali materia; corpus autem hominis formatum est sexto die, quando et bruta animalia sunt producta. Ergo anima hominis fuit creata ante corpus.",
+     "fr": "2° L’ame raisonnable a plus de rapport avec les anges qu’avec les animaux privés de raison. Or les anges furent créés avant les corps, ou le furent du moins dès le principe, en même temps que la matière corporelle; tandis que le corps de l’homme ne fut formé que le sixième jour, où les animaux furent également produits. Donc l’ame humaine fut créée avant le corps."
+    },
+    {
+     "la": "Praeterea, finis proportionatur principio. Sed anima in fine remanet post corpus. Ergo et in principio fuit creata ante corpus.",
+     "fr": "3° La fin se rapporte au principe. Or l’ame doit à la fin subsister après le corps. Donc au principe elle a été créée avant le corps."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod actus proprius fit in potentia propria. Cum ergo anima sit proprius actus corporis, anima producta est in corpore.",
+    "fr": "Mais à tout cela s’oppose ce principe du Philosophe : « Tout acte propre est dans sa puissance propre. » Or, comme l’ame est l’acte propre du corps, il faut nécessairement que l’ame soit produite dans le corps."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod Origenes posuit non solum animam primi hominis, sed animas omnium hominum ante corpora simul cum Angelis creatas; propter hoc quod credidit omnes spirituales substantias, tam animas quam Angelos, aequales esse secundum suae naturae conditionem, sed solum merito distare; sic ut quaedam earum corporibus alligarentur, quae sunt animae hominum vel caelestium corporum; quaedam vero in sui puritate, secundum diversos ordines, remanerent. De qua opinione supra iam diximus, et ideo relinquatur ad praesens. Augustinus vero, in VII super Gen. ad Litt., dicit quod anima primi hominis ante corpus cum Angelis est creata, propter aliam rationem. Quia scilicet ponit quod corpus hominis in illis operibus sex dierum non fuit productum in actu, sed solum secundum causales rationes, quod non potest de anima dici; quia nec ex aliqua materia corporali aut spirituali praeexistente facta fuit, nec ex aliqua virtute creata produci potuit. Et ideo videtur quod ipsamet anima in operibus sex dierum, in quibus omnia facta fuerunt, simul cum Angelis fuerit creata; et quod postmodum propria voluntate inclinata fuit ad corpus administrandum. Sed hoc non dicit asserendo, ut eius verba demonstrant. Dicit enim, *credatur, si nulla Scripturarum auctoritas seu veritatis ratio contradicit, hominem ita factum sexto die, ut corporis quidem humani ratio causalis in elementis mundi, anima vero iam ipsa crearetur*. Posset autem hoc utique tolerari secundum eos qui ponunt quod anima habet per se speciem et naturam completam, et quod non unitur corpori ut forma, sed solum ad ipsum administrandum. Si autem anima unitur corpori ut forma, et est naturaliter pars humanae naturae, hoc omnino esse non potest. Manifestum est enim quod Deus primas res instituit in perfecto statu suae naturae, secundum quod uniuscuiusque rei species exigebat. Anima autem, cum sit pars humanae naturae, non habet naturalem perfectionem nisi secundum quod est corpori unita. Unde non fuisset conveniens animam sine corpore creari. Sustinendo ergo opinionem Augustini de operibus sex dierum, dici poterit quod anima humana praecessit in operibus sex dierum secundum quandam similitudinem generis, prout convenit cum Angelis in intellectuali natura; ipsa vero fuit creata simul cum corpore. Secundum alios vero sanctos, tam anima quam corpus primi hominis in operibus sex dierum sunt producta.",
+    "fr": "Selon la doctrine d’Origène, en même temps que l’ame du premier homme, les ames de tous les hommes ont été créées toutes à la fois avec les anges et avant les corps; c’est là une conséquence de son opinion sur les substances spirituelles, ames ou anges, qu’il regardoit toutes comme égales par la nature et seulement inégales par le mérite; d’où vient que les unes sont attachées à des corps, telles que les ames des hommes et celles des sphères célestes, tandis que les autres sont restées dans leur pureté première, suivant les rangs qui les distinguent. Nous avons déjà parlé de cette opinion dans la question quarante-septième; nous n’avons pas à nous en occuper en ce moment. Saint Augustin, de son côté, veut que l’ame du premier homme ait été faite avant le corps et en même temps que les anges, mais pour une autre raison : c’est que le corps de l’homme n’a pas été,selon lui, produit en acte parmi les œuvres des six jours, et qu’il ne l’a été que dans ses causes rationnelles. Or cela ne sauroit être dit de l’ame, puisqu’elle n’a été ni faite d’une matière préexistante, corporelle ou spirituelle, ni produite par aucune vertu créée. Il paroît donc, toujours selon ce même docteur, que l’ame a été créée avec les anges dans l’œuvre des six jours, et qu’elle a été ensuite, par l’impulsion de sa propre volonté, attachée à la direction d’un corps. Mais saint Augustin ne dit pas cela d’une manière affirmative, comme le montrent les expressions dont il se sert : « On peut croire, si l’autorité des Ecritures ou quelque raison fondée ne s’y oppose, que la cause rationnelle du corps humain étoit dans les éléments du monde, et que l’ame elle-même avoit été créée. » Cette hypothèse seroit admissible sans doute dans l’opinion de ceux qui veulent que l’ame forme un être spécial et une nature complète, qu’elle n’est pas unie au corps comme sa forme, mais uniquement pour le diriger. Mais si l’on reconnoît que l’ame est unie au corps comme sa forme et qu’elle est essentiellement une partie de la nature humaine, cette hypothèse ne peut en aucune façon être reçue. Il est évident, en effet, que Dieu a établi les choses premières dans un état parfait, selon leur nature et suivant que l’exigeoit l’espèce de chaque chose. Or l’ame étant une partie de la nature humaine, ne peut avoir sa perfection naturelle qu’autant qu’elle est unie au corps : d’où il suit que l’ame ne pouvoit pas être créée sans le corps. En suivant donc l’opinion de saint Augustin touchant l’œuvre des six jours, on pourra dire que l’ame humaine a été placée en tête de cette œuvre, comme rentrant dans le genre des êtres intellectuels et par sa ressemblance avec les anges; mais il faut ajouter que l’ame elle-même a été faite avec le corps. Dans le sentiment des autres saints, l’ame, aussi bien que le corps du premier homme, a été produite à part dans les œuvres des six jours."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, si natura animae haberet integram speciem, ita quod secundum se crearetur, ratio illa procederet, ut per se in principio crearetur. Sed quia naturaliter est forma corporis, non fuit seorsum creanda, sed debuit creari in corpore.",
+     "fr": "Je réponds aux arguments : 1° Si la nature de l’ame étoit telle qu’elle formât un être spécial et complet, de manière à pouvoir être créée pour elle-même, il s’ensuivroit réellement qu’elle eût dû l’être au principe; mais comme elle est, de sa nature, la forme du corps, elle n’a pu être créée à part, elle a dû l’être dans le corps."
+    },
+    {
+     "la": "Et similiter est dicendum ad secundum. Nam anima si per se speciem haberet, magis conveniret cum Angelis. Sed inquantum est forma corporis, pertinet ad genus animalium, ut formale principium.",
+     "fr": "2° La même chose peut être dite ici : si l’ame étoit un être spécial, elle rentreroit dans l’espèce des anges; mais comme étant la forme du corps, elle appartient au genre des animaux, puisqu’elle est le principe formel d’une espèce."
+    },
+    {
+     "la": "Ad tertium dicendum quod animam remanere post corpus, accidit per defectum corporis, qui est mors. Qui quidem defectus in principio creationis animae, esse non debuit.",
+     "fr": "3° Si l’ame demeure sans le corps, c’est parce que le corps lui fait défaut, accident que nous nommons la mort, et qui ne devoit pas exister dans les conditions où l’ame fut créée."
+    }
+   ],
+   "pages": {
+    "fr": [
+     449,
+     452
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome troisième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique03thom",
+   "controle": "https://archive.org/details/sommetheologique0003thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   442,
+   452
+  ]
+ },
+ "revision": 1
+}
