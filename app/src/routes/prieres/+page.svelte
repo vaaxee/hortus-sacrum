@@ -33,7 +33,7 @@
 	let vocabulaire = $state.raw<Vocabulaire | null>(null);
 	let classements = $state.raw<Record<string, ClassementTexte> | null>(null);
 	chargerVocabulaire().then((v) => (vocabulaire = v));
-	chargerClassements().then((c) => (classements = c));
+	chargerClassements().then((c) => (classements = c ?? {}));
 
 	let recherche = $state('');
 	let toutesOuvertes = $state(false);
