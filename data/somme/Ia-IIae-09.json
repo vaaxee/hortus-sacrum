@@ -197,7 +197,14 @@
     },
     {
      "la": "Ad tertium dicendum quod voluntas quantum ad aliquid sufficienter se movet, et in suo ordine, scilicet sicut agens proximum, sed non potest seipsam movere quantum ad omnia, ut ostensum est. Unde indiget moveri ab alio sicut a primo movente.",
-     "fr": "3° Dans certains actes, la volonté se meut suffisamment, et de la manière qui lui convient, à savoir, comme cause prochaine; mais elle ne se peut mouvoir elle-même dans tous ses actes, comme on vient de le montrer. C’est pourquoi il faut qu’elle soit mûe par un autre comme par un moteur prochain."
+     "fr": "3° Dans certains actes, la volonté se meut suffisamment, et de la manière qui lui convient, à savoir, comme cause prochaine; mais elle ne se peut mouvoir elle-même dans tous ses actes, comme on vient de le montrer. C’est pourquoi il faut qu’elle soit mûe par un autre comme par un moteur prochain.",
+     "notes_latin": [
+      {
+       "livre": "comme par un moteur prochain",
+       "latin": "sicut a primo movente",
+       "sens": "comme par un premier moteur"
+      }
+     ]
     }
    ],
    "pages": {
@@ -238,7 +245,14 @@
    "reponses": [
     {
      "la": "Ad primum ergo dicendum quod multiformes motus voluntatis humanae reducuntur in aliquam causam uniformem, quae tamen est intellectu et voluntate superior. Quod non potest dici de aliquo corpore, sed de aliqua superiori substantia immateriali. Unde non oportet quod motus voluntatis in motum caeli reducatur sicut in causam.",
-     "fr": "Je réponds aux arguments : 1° Les mouvements de la volonté humaine, qui admettent plusieurs formes, ont pour cause uniforme l’intelligence et la volonté d’une puissance supérieure. Or, cette puissance ne peut pas être un corps, mais quelque substance immatérielle. Donc il n’est pas nécessaire d’assigner pour cause au mouvement de la volonté le mouvement du ciel."
+     "fr": "Je réponds aux arguments : 1° Les mouvements de la volonté humaine, qui admettent plusieurs formes, ont pour cause uniforme l’intelligence et la volonté d’une puissance supérieure. Or, cette puissance ne peut pas être un corps, mais quelque substance immatérielle. Donc il n’est pas nécessaire d’assigner pour cause au mouvement de la volonté le mouvement du ciel.",
+     "notes_latin": [
+      {
+       "livre": "ont pour cause uniforme l’intelligence et la volonté d’une puissance supérieure",
+       "latin": "reducuntur in aliquam causam uniformem, quae tamen est intellectu et voluntate superior",
+       "sens": "se ramènent à une cause uniforme, qui est au-dessus de l’intelligence et de la volonté"
+      }
+     ]
     },
     {
      "la": "Ad secundum dicendum quod motus corporales humani reducuntur in motum caelestis corporis sicut in causam, inquantum ipsa dispositio organorum congrua ad motum, est aliqualiter ex impressione caelestium corporum; et inquantum etiam appetitus sensitivus commovetur ex impressione caelestium corporum; et ulterius inquantum corpora exteriora moventur secundum motum caelestium corporum, ex quorum occursu voluntas incipit aliquid velle vel non velle, sicut adveniente frigore incipit aliquis velle facere ignem. Sed ista motio voluntatis est ex parte obiecti exterius praesentati, non ex parte interioris instinctus.",

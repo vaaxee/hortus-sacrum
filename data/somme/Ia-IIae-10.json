@@ -46,7 +46,14 @@
     },
     {
      "la": "Ad secundum dicendum quod in rebus naturalibus id quod est naturale quasi consequens formam tantum, semper actu inest, sicut calidum igni. Quod autem est naturale sicut consequens materiam, non semper actu inest, sed quandoque secundum potentiam tantum. Nam forma est actus, materia vero potentia. Motus autem est actus existentis in potentia. Et ideo illa quae pertinent ad motum, vel quae consequuntur motum, in rebus naturalibus, non semper insunt, sicut ignis non semper movetur sursum, sed quando est extra locum suum. Et similiter non oportet quod voluntas, quae de potentia in actum reducitur dum aliquid vult, semper actu velit, sed solum quando est in aliqua dispositione determinata. Voluntas autem Dei, quae est actus purus, semper est in actu volendi.",
-     "fr": "2° Ce qui, dans les choses naturelles, leur est naturel comme résultant seulement de la forme de ces choses, est toujours en acte dans ces choses, comme la chaleur est toujours dans le feu. Mais ce qu’il y a de naturel résultant de la matière, n’est pas toujours en acte dans ces choses; cela ne s’y trouve quelquefois qu’en puissance : car la forme est l’acte, et la matière la puissance. Or, le mouvement est l’acte d’un être en puissance : ainsi, les choses qui appartiennent au mouvement, ou qui le suivent dans les choses naturelles, ne sont pas toujours en elles : par exemple, le feu ne s’élève pas toujours en l’air, il sort quelquefois de son lieu. Il ne faut pas, de même, que la volonté, qui, en voulant, passe de la puissance à l’acte, veuille toujours en acte; mais seulement lorsqu’elle se trouve dans une disposition déterminée. La volonté de Dieu, laquelle est un acte pur, est seule toujours en acte."
+     "fr": "2° Ce qui, dans les choses naturelles, leur est naturel comme résultant seulement de la forme de ces choses, est toujours en acte dans ces choses, comme la chaleur est toujours dans le feu. Mais ce qu’il y a de naturel résultant de la matière, n’est pas toujours en acte dans ces choses; cela ne s’y trouve quelquefois qu’en puissance : car la forme est l’acte, et la matière la puissance. Or, le mouvement est l’acte d’un être en puissance : ainsi, les choses qui appartiennent au mouvement, ou qui le suivent dans les choses naturelles, ne sont pas toujours en elles : par exemple, le feu ne s’élève pas toujours en l’air, il sort quelquefois de son lieu. Il ne faut pas, de même, que la volonté, qui, en voulant, passe de la puissance à l’acte, veuille toujours en acte; mais seulement lorsqu’elle se trouve dans une disposition déterminée. La volonté de Dieu, laquelle est un acte pur, est seule toujours en acte.",
+     "notes_latin": [
+      {
+       "livre": "le feu ne s’élève pas toujours en l’air, il sort quelquefois de son lieu",
+       "latin": "ignis non semper movetur sursum, sed quando est extra locum suum",
+       "sens": "le feu ne s’élève pas toujours, mais seulement quand il est hors de son lieu"
+      }
+     ]
     },
     {
      "la": "Ad tertium dicendum quod naturae semper respondet unum, proportionatum tamen naturae. Naturae enim in genere, respondet aliquid unum in genere; et naturae in specie acceptae, respondet unum in specie; naturae autem individuatae respondet aliquid unum individuale. Cum igitur voluntas sit quaedam vis immaterialis sicut et intellectus, respondet sibi naturaliter aliquod unum commune, scilicet bonum, sicut etiam intellectui aliquod unum commune, scilicet verum, vel ens, vel quod quid est. Sub bono autem communi multa particularia bona continentur, ad quorum nullum voluntas determinatur.",
@@ -95,7 +102,14 @@
     },
     {
      "la": "Ad secundum dicendum quod intellectus ex necessitate movetur a tali obiecto quod est semper et ex necessitate verum, non autem ab eo quod potest esse verum et falsum, scilicet a contingenti, sicut et de bono dictum est.",
-     "fr": "2° Un objet meut nécessairement la volonté quand il est toujours et nécessairement vrai; mais non un objet qui peut être vrai ou faux, par exemple, un objet contingent : il en est du vrai comme du bien."
+     "fr": "2° Un objet meut nécessairement la volonté quand il est toujours et nécessairement vrai; mais non un objet qui peut être vrai ou faux, par exemple, un objet contingent : il en est du vrai comme du bien.",
+     "notes_latin": [
+      {
+       "livre": "Un objet meut nécessairement la volonté quand il est",
+       "latin": "intellectus ex necessitate movetur a tali obiecto quod est",
+       "sens": "un tel objet meut nécessairement l’intelligence, et non la volonté"
+      }
+     ]
     },
     {
      "la": "Ad tertium dicendum quod finis ultimus ex necessitate movet voluntatem, quia est bonum perfectum. Et similiter illa quae ordinantur ad hunc finem, sine quibus finis haberi non potest, sicut esse et vivere et huiusmodi. Alia vero, sine quibus finis haberi potest, non ex necessitate vult qui vult finem, sicut conclusiones sine quibus principia possunt esse vera, non ex necessitate credit qui credit principia.",

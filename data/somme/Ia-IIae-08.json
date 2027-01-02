@@ -144,7 +144,14 @@
     },
     {
      "la": "Ad secundum dicendum quod quandocumque videtur color, eodem actu videtur lumen, potest tamen videri lumen sine hoc quod videatur color. Et similiter quandocumque quis vult ea quae sunt ad finem, vult eodem actu finem, non tamen e converso.",
-     "fr": "2° Quelquefois on voit, par le même acte, et la couleur et la lumière; mais on peut voir la lumière sans voir la couleur. De même, quelquefois on voit, par le même acte, la fin et ce qui mène à cette fin; le contraire cependant n’a pas lieu."
+     "fr": "2° Quelquefois on voit, par le même acte, et la couleur et la lumière; mais on peut voir la lumière sans voir la couleur. De même, quelquefois on voit, par le même acte, la fin et ce qui mène à cette fin; le contraire cependant n’a pas lieu.",
+     "notes_latin": [
+      {
+       "livre": "Quelquefois on voit, par le même acte, et la couleur et la lumière",
+       "latin": "quandocumque videtur color, eodem actu videtur lumen",
+       "sens": "toutes les fois qu’on voit la couleur, on voit par le même acte la lumière; de même, toutes les fois qu’on veut ce qui mène à la fin, on veut par le même acte la fin"
+      }
+     ]
     },
     {
      "la": "Ad tertium dicendum quod in executione operis, ea quae sunt ad finem se habent ut media, et finis ut terminus. Unde sicut motus naturalis interdum sistit in medio, et non pertingit ad terminum; ita quandoque operatur aliquis id quod est ad finem, et tamen non consequitur finem. Sed in volendo est e converso, nam voluntas per finem devenit ad volendum ea quae sunt ad finem; sicut et intellectus devenit in conclusiones per principia, quae media dicuntur. Unde intellectus aliquando intelligit medium, et ex eo non procedit ad conclusionem. Et similiter voluntas aliquando vult finem, et tamen non procedit ad volendum id quod est ad finem.",

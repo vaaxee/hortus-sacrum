@@ -324,7 +324,12 @@ describe('Somme : données', () => {
 			'Ia-IIae 2': '98c7d4857bbfaa41',
 			'Ia-IIae 3': '4de6b3dc046b0ae0',
 			'Ia-IIae 4': '160bed8c9b9c11d4',
-			'Ia-IIae 5': 'a9da48eda9afd30a'
+			'Ia-IIae 5': 'a9da48eda9afd30a',
+			'Ia-IIae 6': '4c4a0612e944f55d',
+			'Ia-IIae 7': '89d7ed03d3fed492',
+			'Ia-IIae 8': '10ac45b0300d4ae6',
+			'Ia-IIae 9': '1337484aa68c2a74',
+			'Ia-IIae 10': '2230d3052d7970dd'
 		};
 		for (const q of questions.filter((x) => parties(x).some((p) => p.notes_latin))) {
 			const t = parties(q)
