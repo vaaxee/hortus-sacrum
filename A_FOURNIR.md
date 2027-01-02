@@ -31,7 +31,9 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   L'heure de l'apparition (27 nov. 1830, cinq heures et demie du soir) a, elle, une source : Aladel, *La Médaille
   miraculeuse*, 1881, p. 74.
 - **Neuvaine du Rosaire et neuvaine de la Toussaint (25 déc.)** : aucun livre ancien dans l'app pour ces neuvaines ; dites
-  « programme de l’app ». Cherché le 2 janv. 2027 (recherche en plein texte d'archive.org), sans résultat.
+  « programme de l’app ». **Piste trouvée le 2 janv. 2027** pour la Toussaint : *L'Âme sainte embrasée d'un ardent amour pour
+  Jésus et Marie*, imprimatur d'Arras 1891 (archive.org `DevotionEnversLeursCoeursSacres`), « Fervente neuvaine en l'honneur de
+  tous les Saints », du 23 au 31 octobre : à lire sur l'image. Rosaire : recherche en plein texte, sans résultat.
 - **Promesses à récitation quotidienne (4 déc.)** — audit `docs/audits/PROMESSES_QUOTIDIENNES_2026-12-04.md`. À
   trouver dans une édition ancienne, mot pour mot, avant de compter la promesse ou d'étendre la pratique à chaque jour :
   les « sept grâces » promises à qui médite chaque jour les douleurs de Marie (notice de `jardin:les-sept-douleurs-de-marie`,
@@ -621,8 +623,11 @@ en latin.
 
 ## Chant grégorien : Introïts sans partition (1er janv. 2027)
 
-Cherché de nouveau le 2 janv. 2027 (recherche en plein texte d'archive.org, une partie des requêtes en erreur du serveur) :
-Marie Reine n'y paraît qu'en texte, dans des publications de 1956 et après ; aucune partition d'avant 1955.
+2 janv. 2027 : Marie Reine, la recherche en plein texte d'archive.org ne la donne qu'en texte, dans des publications de 1956
+et après. S. Pie X : **non cherché, serveur en erreur**. Vigile de la Pentecôte : le *Graduale* aux signes de Solesmes
+(Desclée, tirage de 1924, `gradualesacrosan0000vari`, p. 269, lu en OCR) ne donne pas d'Introït à la messe chantée, qui
+commence au Kyrie après les litanies ; il n'y a donc pas de partition à chercher pour ce texte, et l'app montre le
+« Dum sanctificátus » voisin avec l'écart dit.
 
 - **Livre de chant d'avant 1955 à trouver** : Marie Reine, « Gaudeámus… Regínæ » (fête de 1954) ; saint Pie X, « Éxtuli eléctum »
   (canonisé en 1954). Cherché : GregoBase, *Graduale* de 1908, *Liber usualis* vers 1949. Piste : feuillets Desclée de 1954-1955.
@@ -636,10 +641,6 @@ Marie Reine n'y paraît qu'en texte, dans des publications de 1956 et après ; a
 
 ## Chapelet de chaque jour : méditations manquantes (31 déc. 2026)
 
-Cherché de nouveau le 2 janv. 2027 (recherche en plein texte d'archive.org ; plusieurs requêtes en erreur du serveur), sans
-résultat à thème : *Les trois confréries dominicaines* (Ottawa, 1902, `cihm_78783`) médite les quinze mystères sans les unir
-aux âmes du purgatoire, à saint Joseph ni aux anges.
-
 Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1955) cherchés, non trouvés ; en attendant, ces jours-là prennent *La Rose mystique effeuillée*, 1862 (choix 2 B de l'utilisateur).
 
 - **Glorieux avec saint Joseph** (mercredi, mars) : rien sur l'Ascension, la Pentecôte et l'Assomption. Hamon n'a que la Résurrection et le Couronnement.
@@ -650,6 +651,11 @@ Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1
 - Tesnière et Monsabré sur le Rosaire : trouvés en anglais seulement ; l'original français est à fournir. Gallica n'a pas pu être consulté (accès refusé).
 - **Pistes du 1er janv. 2027** (`docs/audits/BIBLIOTHEQUE_CATHOLIQUE_2027-01-01.md`) : *Livre d'or des âmes du purgatoire*, 1925, p. 31-40 (joyeux « lundi et jeudi ») ; Gay, *Entretiens sur les mystères du
   Saint Rosaire*, 1887 (les quinze mystères). Rien pour saint Joseph ni pour les Anges.
+- **2 janv. 2027** : *Livre d'or* lu (archive.org `livre-d-or-des-ames-du-purgatoire-000001152`) : cinq courtes méditations
+  joyeuses « lundi et jeudi », p. 31-34 ; elles ne nomment pas les âmes, le livre est pour elles. Non ajoutées : droits de
+  l'auteur (J.-S. Benoit, prêtre) à décider. *Les trois confréries dominicaines* (Ottawa, 1902, `cihm_78783`) : quinze mystères
+  sans thème. Monsabré, original français : la recherche en plein texte répond (des revues et des catalogues en tête, non
+  dépouillés), Wikisource n'a rien. Tesnière, et les méditations avec les saints Anges : **non cherché, serveur en erreur**.
 
 ## Propre de France (1er janv. 2027)
 
@@ -659,7 +665,8 @@ Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1
   les propres de Lille 1950, Rouen 1951, Versailles 1945 et 1948, Paris 1953, Chartres et Strasbourg 1949 (archive.org). Le français
   d'un livre d'avant 1955 est à trouver. Rien n'est traduit par nous.
   Cherché de nouveau le 2 janv. 2027 (catalogue d'archive.org : propres et suppléments du Bréviaire de 1850 à 1955), aucun
-  propre français nouveau.
+  propre français nouveau ; paroissiens de 1920 à 1950 : aucun en français. Sainte Jeanne d'Arc et sainte Geneviève en plein
+  texte : **non cherché, serveur en erreur**.
 - **Office de Ste Thérèse de l'Enfant-Jésus en français** (3 octobre, propre à la France, 1944) : hymnes « Nomen decúsque cóncinant »,
   « Imménsa Christi cáritas », « Luce divína rutilántis », antiennes, capitules, répons, leçons I-III. Cherché sur archive.org (texte
   entier) et sur le web le 2 janv. 2027 : seulement le *Missel biblique* de 1957 (`misselbibleque0000tard`) et le propre de 1962
