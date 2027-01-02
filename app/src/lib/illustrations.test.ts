@@ -20,6 +20,7 @@ import {
 	oeuvreDeLHeure,
 	oeuvreDePriere,
 	oeuvresDuJour,
+	pourLeBreviaire,
 	selonDirection,
 	sujetsDeLaDevotion,
 	sujetsDeLaFete,
@@ -43,6 +44,7 @@ const programme = lire<{ entrees: { id: string; titres?: { titre: string }[]; pa
 	'programme.json'
 );
 const jours = readdirSync(join(racine, 'data', 'calendar')).flatMap((f) => lire<Jour[]>('calendar', f));
+const joursDeFrance = readdirSync(join(racine, 'data', 'calendar-france')).flatMap((f) => lire<Jour[]>('calendar-france', f));
 const fichiers = join(racine, 'app', 'static', 'illustrations');
 const grands = join(racine, 'app', 'static', 'oeuvres');
 
@@ -55,7 +57,7 @@ describe('œuvres', () => {
 			if (o.genre === 'gravure') expect(o.page, o.id).toBe('https://archive.org/details/bnf-bpt6k10443187');
 			else
 				expect(o.page, o.id).toMatch(
-					/^https:\/\/(clevelandart\.org|www\.artic\.edu|www\.nga\.gov|www\.getty\.edu|www\.metmuseum\.org|commons\.wikimedia\.org|www\.navigart\.fr|www\.petitpalais\.paris\.fr)\//
+					/^https:\/\/(clevelandart\.org|www\.artic\.edu|www\.nga\.gov|www\.getty\.edu|www\.metmuseum\.org|artgallery\.yale\.edu|art\.thewalters\.org|id\.rijksmuseum\.nl|www\.slam\.org|musees-reims\.fr|commons\.wikimedia\.org|www\.navigart\.fr|www\.petitpalais\.paris\.fr)\//
 				);
 		}
 		expect(new Set(toutes.map((o) => o.id)).size).toBe(toutes.length);
@@ -115,6 +117,24 @@ describe('œuvres', () => {
 	});
 });
 
+describe('les saints en peinture réaliste seulement (2 janvier 2027)', () => {
+	it('latine et française : jamais une enluminure pour ces sujets ; grecque et bréviaires : rien ne change', () => {
+		for (const dir of ['latine', 'francaise'] as const) {
+			const v = selonDirection(livrees, dir);
+			for (const s of v.peints)
+				for (let n = 1; n <= 28; n++) {
+					const date = `2027-02-${String(n).padStart(2, '0')}`;
+					expect(choisir(v, [s], date)!.classique, `${dir} ${s}`).toBe(true);
+					expect(oeuvreDePriere(v, [s], `cle-${n}`, { date, office: 'Férie' })!.genre, `${dir} ${s}`).toBe('tableau');
+				}
+			expect(choisir(pourLeBreviaire(v), ['saint-marc'], '2027-02-01')!.genre).toBe('enluminure');
+		}
+		const grecque = selonDirection(livrees, 'grecque');
+		for (const s of livrees.peints) expect(choisir(grecque, [s], '2027-02-01')!.classique, s).toBeUndefined();
+		for (const s of ['saint-luc', 'saint-nicolas']) expect(choisir(grecque, [s], '2027-02-01')!.or, s).toBe(true);
+	});
+});
+
 describe('choix', () => {
 	const du = (date: string) => jours.find((j) => j.date === date)!;
 	const office = (o: string) => jours.find((j) => j.office === o)!;
@@ -128,7 +148,7 @@ describe('choix', () => {
 	it('chaque règle de fête sert au moins un jour', () => {
 		for (const r of d.fetes)
 			expect(
-				jours.some((j) => sujetsDeLaFete(d, j) === r.sujets),
+				[...jours, ...joursDeFrance].some((j) => sujetsDeLaFete(d, j) === r.sujets),
 				r.quand.office
 			).toBe(true);
 	});
@@ -149,7 +169,6 @@ describe('choix', () => {
 			'S. Antoine Marie Zaccaria, Confesseur',
 			'S. Eustache et ses compagnons, Martyrs',
 			'S. Vincent Ferrier, Confesseur',
-			'S. Vincent de Paul, Confesseur',
 			'S. Philippe Benizi, Confesseur',
 			'S. François de Borgia, Confesseur',
 			'S. Augustin de Cantorbéry, Évêque et Confesseur',
@@ -289,7 +308,8 @@ describe('heures de l’office', () => {
 		for (const j of annee) {
 			const o = heures.map((h) => oeuvreDeLHeure(d, 'romain', h, j)?.id);
 			const duMois = d.oeuvres.filter((x) => d.mois[Number(j.date.slice(5, 7))].some((s) => x.sujets.includes(s)));
-			const duJour = [...oeuvresDuJour(d, j), ...duMois].map((x) => x.id);
+			// les bréviaires gardent aussi leurs enluminures
+			const duJour = [...oeuvresDuJour(d, j), ...oeuvresDuJour(pourLeBreviaire(d), j), ...duMois].map((x) => x.id);
 			expect(
 				o.filter((x, i) => !x || !duJour.includes(x) || x === duJour[0] || x === o[i - 1]),
 				j.date
@@ -502,7 +522,6 @@ describe('prières', () => {
 		for (const p of prieres.filter((x) => /^Prière de saint.* à la sainte Vierge$/.test(x.titre)))
 			expect(p.sujets, p.titre).toEqual(['vierge']);
 		for (const titre of [
-			'À saint Vincent de Paul',
 			'Neuvaine à saint Antoine Marie Claret',
 			'Litanies de saint François de Sales',
 			'Prière à saint Jean Bosco',

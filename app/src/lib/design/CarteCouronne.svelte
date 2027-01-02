@@ -63,7 +63,7 @@
 		</div>
 	{/if}
 	<div class="objet">
-		<Recompense {c} grande>
+		<Recompense {c} grande recue={annonce}>
 			{#if c.forme === 'enluminure'}
 				<span class="page">
 					<span class="titre-page" role="heading" aria-level="2">{c.titre}</span>
@@ -137,6 +137,10 @@
 		margin-top: -92px;
 		margin-bottom: var(--hs-e3);
 	}
+	/* les volets qui s'ouvrent ne sortent pas de la carte par les côtés */
+	.carte.retable {
+		overflow-x: clip;
+	}
 	.retable .objet {
 		max-width: 21rem;
 		margin-top: var(--hs-e4);
@@ -175,6 +179,9 @@
 	}
 	/* le dos de l'image : un carton clair, de jour comme de nuit */
 	.verso {
+		/* l'image reçue sort de derrière lui */
+		position: relative;
+		z-index: 1;
 		--hs-encre: #2a2620;
 		--hs-encre-douce: #5d5647;
 		--hs-or-texte: #8a6a1f;
