@@ -257,7 +257,7 @@ describe('coquilles du livre : cent soixante-huit endroits corrigés à l’écr
 		['toute vérité, alléluia,', 'toute vérité, alléluia.', 'IX, 133'],
 		['Par la se font', 'Par là se font', 'IX, 142'],
 		['nous obtiendront plus tard', 'nous obtiendrons plus tard', 'IX, 174'],
-		['mes bien aimés', 'mes bien-aimés', 'IX, 184'],
+		['Sauveur, mes bien aimés', 'Sauveur, mes bien-aimés', 'IX, 184'],
 		['cent-vingt personnes', 'cent vingt personnes', 'IX, 188'],
 		["quelqu'ami", 'quelque ami', 'X, 24'],
 		["jour où l'esprit Paraclet", "jour où l'Esprit Paraclet", 'X, 26'],
@@ -304,16 +304,19 @@ describe('coquilles du livre : cent soixante-huit endroits corrigés à l’écr
 	it('IV, 167, « véritable bonheur » pour *veri honóris* : laissé tel quel, peut être une traduction libre', () =>
 		expect(montre).toContain('véritable bonheur'));
 
-	it('douze endroits du latin suivent le bréviaire imprimé (engine/office/corrections_latin.json), et leur français est en regard', () => {
+	it('vingt-deux endroits du latin suivent le bréviaire imprimé (engine/office/corrections_latin.json), et leur français est en regard', () => {
 		const { corrections } = lire<{ corrections: { do: string; livre: string }[] }>('../../engine/office/corrections_latin.json');
-		const places = ['01-18', '01-24', '01-29', '01-31', '02-07', '04-14', '05-13', '05-14']
+		const places = ['01-18', '01-24', '01-29', '01-31', '02-07', '04-14', '05-13', '05-14', '05-23', '05-27', '05-29', '06-01', '06-02']
 			.flatMap((d) => couples(d, 'Matines'))
 			.concat(couples('05-19', 'Vêpres'));
 		const mots = corrections.filter((c) => !c.do.startsWith('S. '));
-		expect(mots).toHaveLength(12);
+		expect(mots).toHaveLength(22);
 		for (const c of mots) {
-			expect(places.filter(([la, fr]) => la.includes(c.livre) && fr)).toHaveLength(1);
-			expect(places.some(([la]) => la.includes(c.do))).toBe(false);
+			// une correction peut porter sur plusieurs lignes, rendues à part : seules comptent celles qui changent
+			const [avant, apres] = [c.do.split('\n'), c.livre.split('\n')];
+			for (const l of apres.filter((x) => !avant.includes(x)))
+				expect(places.filter(([la, fr]) => la.includes(l) && fr)).toHaveLength(1);
+			for (const l of avant.filter((x) => !apres.includes(x))) expect(places.some(([la]) => la.includes(l))).toBe(false);
 		}
 	});
 

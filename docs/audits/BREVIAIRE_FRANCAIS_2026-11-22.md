@@ -727,3 +727,36 @@ contre-lecture de toutes les pages : aucun écart.
 
 Douteux, **non proposés** : « et c'est témoignage de Jésus-Christ » (51 et 68), fautif, mais sans correction sûre ; « sans trève » (116) ; le répons IV de saint Michel (60)
 n'a pas d'*alléluia*, et le verset du VIe (62) en a un que le latin n'a pas.
+
+**Trinité et Fête-Dieu** (2 janvier 2027), `hugueny/trinite-temps.json`, 494 pièces (fascicule X du temps, pp. 60-216). Double lecture et contre-lecture de toutes les
+pages : @@CR@@.
+
+**Coquilles du fascicule X, pp. 60-216, et du Psautier, p. 74 : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+
+| n° | imprimé | proposé | page | raison |
+| --- | --- | --- | --- | --- |
+| 1 | éclaira le cœurs des disciples | les cœurs | 143-144 | latin *corda* |
+| 2 | Voila | Voilà | 170 | accent ; capitales après la lettrine |
+| 3 | Il nous ont amené | Ils nous ont amené | 176 | pluriel |
+| 4 | Aussi, mes bien aimés, veillons | mes bien-aimés | 155 | même forme que celle déjà accordée (IX, 184) |
+| 5 | Pénètre nos sentiments | sentiments. | Psautier, 74 | point final manquant |
+
+Douteux, **non proposés** : « que tu sais être homme » (157) pour *quo constas ut homo sis* ; « fiat, fiat » non traduit (66) ; « et exaltons-le » absent du répons bref (84).
+
+**Latin corrigé** : dix fautes de Divinum Officium, et non du livre, par `engine/office/corrections_latin.json`. Hugueny (fascicule X) et le *Breviarium Romanum*, Pars
+æstiva (Tournai, Desclée, 1942) s'accordent, vus tous deux sur l'image.
+
+| jour et leçon | Divinum Officium | les deux livres | Hugueny | Desclée |
+| --- | --- | --- | --- | --- |
+| Trinité, hymne de Matines | Exsúrgat et mens… repéndet | Exsúrgat ut mens… repéndat | 63 | 276 |
+| Trinité, leçon I | Dóminus exercítuum | Dóminus Deus exercítuum | 64 | 278 |
+| Fête-Dieu, leçon IX | ita dictus est | ita dictum est | 132 | 308 |
+| samedi, leçon I | Factus est ergo in quadam die | Factum est ergo in die quadam | 149 | 314 |
+| samedi, leçon I | nec póterant vidére | nec póterat vidére | 149 | 314 |
+| samedi, leçon I | et dixit: Non vocávi | et dixit: Ecce ego; vocásti enim me. Qui dixit: Non vocávi | 149 | 314 |
+| samedi, leçon VI | talíque cogitátio | talísque cogitátio | 155 | 316 |
+| mardi, leçon II | quæ exsolvétis | quæ exsolvístis | 187 | 331 |
+| mardi, leçon VI | sacerdótem posset rite | sacerdótem benedíctio circa Abraham posset rite | 192 | 333 |
+| mercredi, leçon V | Cælum non erat, terra non erat | Cælum non erat, mare non erat, terra non erat | 202 | 337 |
+
+La même phrase d'Isaïe sans *Deus* se lit aussi chez Divinum Officium le 4 décembre : laissée, faute d'avoir vu les livres à ce jour.
