@@ -103,4 +103,22 @@ describe('Guéranger : chaque jour a sa lecture', () => {
 			'La Fête de la Dédicace des églises'
 		]);
 	});
+	it('les coquilles imprimées corrigées (accord du 2 janvier 2027) ne reviennent pas', () => {
+		const liste = readFileSync(new URL('../engine/recueils/relecture/gueranger/coquilles_du_livre.tsv', DATA), 'utf-8')
+			.split('\n')
+			.filter((l) => l && !l.startsWith('#'))
+			.map((l) => l.split('\t'));
+		expect(liste).toHaveLength(14);
+		for (const [tome, cle, livre, app] of liste) {
+			const corps = tomes[Number(tome) - 1].filter((e) => e.cle === cle).map((e) => e.corps);
+			expect(
+				corps.filter((c) => c.includes(app)),
+				app
+			).toHaveLength(1);
+			expect(
+				corps.filter((c) => c.includes(livre)),
+				livre
+			).toHaveLength(0);
+		}
+	});
 });
