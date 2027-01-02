@@ -170,7 +170,7 @@ def heure(date: dt.date, cle_do: str) -> tuple[list[str], str]:
     # le nom de l'office, au-dessus de l'heure (couleur liturgique en attribut, absente pour le blanc)
     titre = re.search(r"<P ALIGN=CENTER><FONT[^>]*>(.*?)</FONT>", page, re.S)
     office = html.unescape(re.sub(r"<[^>]+>", " ", titre.group(1))).split("~")[0].strip() if titre else ""
-    office = corriger(re.sub(r"\s+", " ", office))
+    office = re.sub(r"\s+", " ", office)
     ps: list[str] = []
     for c in cellules(page):
         ps.extend(paragraphes(corriger(en_balisage(c))))

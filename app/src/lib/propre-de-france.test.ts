@@ -286,7 +286,7 @@ describe('saint Remi, 1er octobre 2027 : l’office entier (Lille 1950, p. 25-28
 		expect(jour[0].match(/^### Lectio/gm)).toHaveLength(9);
 		for (const h of [veille[6], jour[0]]) expect(h).toContain('Hac die lætus méruit suprémos\nLaudis honóres.'); // « m. t. v. »
 		const mem = (h: string) => [...h.matchAll(/^\[r\]Commemoratio (.*)\[\/r\]$/gm)].map((m) => m[1]);
-		expect(mem(veille[6])).toEqual(['S. Hieronymi Presbyteri Confessoris et Ecclesiæ Doctoris']);
+		expect(mem(veille[6])).toEqual(['S. Hieronymi Presbyteris Confessoris et Ecclesiæ Doctoris']);
 		expect(mem(jour[1])).toEqual([]);
 		expect(mem(jour[6])).toEqual(['S. Remigii Episcopi et Confessoris']);
 		expect(jour[6]).toMatch(/Amávit eum Dóminus, et ornávit eum: stolam[^]*Justum dedúxit[^]*beáti Remígii/);
