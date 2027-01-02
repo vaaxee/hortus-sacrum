@@ -5,6 +5,7 @@
  */
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { CHOIX } from '../choix.ts';
 import { enJours, type Indulgences } from '../indulgences.ts';
 import { fusionnerReponses, reponsesDu, type ProfilReponses } from '../reponses.ts';
 import { contenuDe, indulgencesDuJour } from './bilan.ts';
@@ -194,28 +195,43 @@ describe('fusion des réponses de deux appareils', () => {
 
 describe(`sans réponse, l’année est identique (${CALENDRIER.length} jours)`, () => {
 	it('le programme livré ne consulte que les réponses de ce lot', () => {
-		expect(clesDuProgramme()).toEqual([
+		// « choix:… » : les prières qu'on ajoute soi-même (choix.test.ts)
+		expect(clesDuProgramme().filter((c) => !c.startsWith('choix:'))).toEqual([
+			'apostolat-de-la-priere',
 			'chapelet-selon-le-temps',
 			CORDON,
+			'garde-d-honneur',
 			MEDAILLE,
 			NEUVAINE,
 			'recollection',
 			'recollection-exercice',
 			BRUN,
-			MICHEL
+			MICHEL,
+			'tiers-ordre-saint-francois'
 		]);
 	});
 	it('chaque jour est celui du programme privé de toute condition `reponses`', () => {
 		const nu = sansConditions(PROGRAMME);
+		const AJOUTEES = CHOIX.filter((c) => c.ajoutee && c.id !== 'chemin-de-croix').flatMap((c) => c.entrees);
 		expect(JSON.stringify(nu)).not.toContain('"reponses"');
 		// ce que le lot a ajouté s'en va tout entier ; rien d'autre
 		expect(PROGRAMME.entrees.map((e) => e.id).filter((id) => !nu.entrees.some((e) => e.id === id))).toEqual([
 			'prog:purete-saint-joseph',
+			'prog:chemin-de-croix',
+			'prog:douze-pater',
+			'prog:heure-de-garde',
 			'prog:recollection-veille',
 			'prog:recollection'
 		]);
 		// les invocations du lot 3 et le Flos Carmeli n'entrent que par une insertion conditionnée : sans elle, l'entrée n'apporte rien
-		for (const id of ['prog:reine-du-carmel', 'prog:flos-carmeli', 'prog:saint-michel-du-soir', 'prog:meditations-du-chapelet']) {
+		for (const id of [
+			'prog:reine-du-carmel',
+			'prog:flos-carmeli',
+			'prog:saint-michel-du-soir',
+			'prog:meditations-du-chapelet',
+			'prog:offrande-apostolat',
+			...AJOUTEES
+		]) {
 			expect(PROGRAMME.entrees.find((e) => e.id === id)!.quand, id).toBeUndefined();
 			expect(nu.entrees.find((e) => e.id === id)!.insertions, id).toEqual([]);
 		}

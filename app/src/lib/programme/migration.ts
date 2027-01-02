@@ -131,7 +131,11 @@ export function planifierMigration(liste: ElementListe[], programme: Programme, 
 		return r;
 	};
 	const entree = (id: string) => programme.entrees.find((e) => e.id === id);
-	const dansLeProgramme = textesDuProgramme(programme);
+	// une prière qui ne se dit que sur une réponse n'est dite chez personne d'emblée : elle ne remplace pas une ligne de l'utilisateur
+	const dansLeProgramme = textesDuProgramme({
+		...programme,
+		entrees: programme.entrees.filter((e) => !e.quand?.reponses && !(e.insertions?.length && e.insertions.every((i) => i.quand?.reponses)))
+	});
 	const actif = (e: ElementListe) => e.actif !== false && !e.supprimeLe;
 
 	/** Prières changées par l'utilisateur dans une ligne livrée : celles que le programme ne dit pas sont gardées. */

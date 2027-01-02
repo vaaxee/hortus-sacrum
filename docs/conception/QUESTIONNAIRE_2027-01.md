@@ -90,3 +90,36 @@ L'app était faite pour une personne ; ses goûts se cochaient chez tout le mond
 
 Contrôle : la journée de l'année 2026-2027, calculée avec seize jeux de réponses d'avant, est identique (lignes, lectures et textes) à celle de
 `main` (78d9d8a) ; `e2e/premiere-ouverture` (« appareil déjà réglé »), `choix.test.ts` et `choisir.test.ts` gardent cette règle.
+
+## 7. Pour tous : des prières et des appartenances en plus (2 janvier 2027)
+
+Accord de l'utilisateur du 1er janvier. **Rien n'est coché d'avance** ; rien ne change pour qui ne coche rien.
+
+**Mécanisme.** Une case `ajoutee` (`choix.ts`) n'appartient à aucun temps. Son entrée du programme ne vaut que sur la réponse « oui »
+(`quand.reponses`, `choix:<id>`). Changer de temps la garde ; décocher efface la réponse. Elle ne compte pas dans la croix de l'arche.
+
+| Case | Place | Règle |
+|---|---|---|
+| Communion spirituelle (saint Alphonse) | fin du matin | |
+| Souvenez-vous ; N.-D. de Lourdes ; pour les prêtres ; pour la France (et sainte Jeanne d'Arc) | fin du chapelet, avant les litanies | |
+| Prière d'une mère | fin du chapelet | le samedi |
+| Pour votre famille | fin du soir | se tait quand la prière à la Sainte Famille se dit (février, sa fête) |
+| Pour vos défunts (De profundis) | soir, après la prière pour les âmes du purgatoire | le lundi, il quitte la dévotion du jour : une seule fois |
+| Pour un malade ; sainte Thérèse de l'Enfant Jésus | fin du soir | |
+| Saint Antoine | fin du soir | le mardi ; se tait pendant les treize mardis |
+| Chemin de la Croix | sa ligne, 24 min | le vendredi ; ni temps pascal, ni Noël, ni grandes fêtes, ni récollection de la Passion |
+
+**« Faites-vous partie de l'une d'elles ? »** (`APPARTENANCES`, `parcours.ts`), quatrième et dernière question de « Me parler de vous »
+(il y en avait six avant le § 6) :
+
+- **Apostolat de la prière** : l'offrande du P. Ramière, au matin. Elle prend la place de l'acte d'abandon ou de la recommandation de la
+  journée ; l'acte pour gagner les indulgences reste. Le jeudi, en avril et dans l'octave de la Fête-Dieu, où l'on dit un acte de
+  communion et non une offrande, elle s'ajoute. Aucune intention du pape régnant.
+- **Confrérie du Rosaire, Rosaire vivant** : rien, le chapelet suffit.
+- **Tiers-ordre de saint François** : douze Pater, Ave et Gloria (Beringer, t. II, n° 372).
+- **Garde d'honneur** : l'offrande de l'Heure de garde.
+
+**Objets** : médaille de saint Benoît, autre scapulaire, médaille-scapulaire, cordon de saint François ou de saint Thomas. Ils ne changent
+rien à la journée, et la page le dit.
+
+Essais : `unicite.test.ts` (chaque case seule, puis toutes avec les confréries, toute l'année), `choix.test.ts` (« les prières qu'on ajoute soi-même »).
