@@ -9,6 +9,8 @@ export interface EntreeRecueil {
 	page: number;
 	sommaire?: string;
 	corps: string;
+	/** Ce qui vient d'une autre édition que celle du tome (page absente de la numérisation). */
+	complement?: string;
 	/** Pratique ou résolution, quand le recueil en donne une (recueils de l'utilisateur). */
 	pratique?: string;
 	/** Entrée corrigée par l'utilisateur (surcharge locale d'un recueil livré). */

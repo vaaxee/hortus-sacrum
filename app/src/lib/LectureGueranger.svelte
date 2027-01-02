@@ -23,6 +23,7 @@
 				<div class="lecture">{@html lecturePliee(e.corps, 'gueranger')}</div>
 				<p class="source">
 					{res.recueil.auteur}, <em>{res.recueil.titre}</em>, {res.recueil.editions[String(e.tome)]}. {res.recueil.provenance}.
+					{e.complement ?? ''}
 				</p>
 			</details>
 		{/each}

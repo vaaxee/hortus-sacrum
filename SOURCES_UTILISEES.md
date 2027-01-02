@@ -720,3 +720,10 @@ Choisis par l'utilisateur, lus sur l'image. Facultatifs : à trouver dans Prièr
 | Le chapelet sur les grandeurs de Notre-Seigneur Jésus-Christ (`olier1856:chapelet-grandeurs-de-notre-seigneur`), **nouvelle** | *Œuvres complètes de M. Olier*, *La Journée chrétienne*, 1re partie, Paris, Migne, 1856 ; approbation non vue dans le volume | col. 216-219 (vues 113-115) | bibliotheque-catholique.com, *Œuvres complètes de M. Olier* |
 | Adoration du Saint-Esprit, pour demander la Crainte de Dieu (`liguori1862:adoration-saint-esprit`), **nouvelle** ; citée par la carte de communion de la Pentecôte | Saint Alphonse, *Neuvaine du Saint-Esprit*, trad. L.-J. Dujardin, Paris, Lethielleux ; Tournai, Casterman, 1862 ; imprimatur, Tournai, 15 août 1860 | 43-44 (vues 48-49) | bibliotheque-catholique.com, *Neuvaine du Saint-Esprit* |
 | Quatre notes de bas de page de Hamon, illisibles sur les scans de l'app | *Méditations*, Paris, V. Lecoffre, 1883, 15e éd., t. I et II | t. I, p. 267 ; t. II, p. 46, 133 et 405 | bibliotheque-catholique.com, `00/Méditations` |
+
+## Guéranger : les trous des t. XI et XIV (2 janvier 2027)
+
+| Texte | Source | Pages | Accès |
+|---|---|---|---|
+| Fin du huitième dimanche après la Pentecôte (oraison, préface), absente de la numérisation de 1911 | Dom Guéranger, *L'Année liturgique*, Le temps après la Pentecôte, t. II, 6e éd., Paris, H. Oudin, 1890 | p. 210-211, lues sur l'image | archive.org `lanneliturgique00fromgoog` |
+| Trois mots de la p. 270 du t. XIV (« au », « de », « à »), Notre-Dame des Sept Douleurs | Transcription d'abbe-pivert.com (exception nommée) | — | https://abbe-pivert.com/dom-gueranger-annee-liturgique/15-septembre-les-sept-douleurs-de-la-bienheureuse-vierge-marie/ |
