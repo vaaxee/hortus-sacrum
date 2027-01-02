@@ -19,8 +19,9 @@ test('Somme théologique : article du jour, latin, marque-page', async ({ page }
 	// le lendemain, l'article suivant
 	await page.goto('/lecture/doctrine?date=2026-11-23');
 	await expect(page.locator('.date')).toContainText('Iª q. 1 a. 2');
-	// Lecture : la ligne de la Somme mène à la page
+	// Lecture : parmi les autres lectures du jour, la Somme mène à la page
 	await page.goto('/lecture?date=2026-11-23');
+	await page.getByText('Autres lectures du jour').click();
 	await expect(page.getByRole('link', { name: /Somme théologique/ })).toContainText('Iª q. 1 a. 2');
 	if (info.project.name === 'telephone') {
 		await page.goto('/lecture/doctrine?date=2026-11-23');

@@ -6,6 +6,9 @@
  * le texte d'un jour avec un titre de niveau 2 par heure, pour le composant Office (une heure à la fois).
  */
 
+import { dansLAnnee } from '../calendrier.ts';
+import { officeAVenir } from '../propre-de-france.ts';
+
 export interface CommunsBreviaire {
 	titre: string;
 	source: { depot: string; commit: string; version: string; langue: string; note: string };
@@ -99,9 +102,12 @@ export function chargerCommuns(annee: number, fetchFn: typeof fetch = fetch): Pr
 	return communs.get(annee)!;
 }
 
-/** L'office d'un jour (AAAA-MM-JJ), ou null hors des années calculées. */
+/** Les heures livrées suivent le calendrier universel : elles se taisent le jour où la France fait un autre office. */
+const enAttente = async (date: string, fetchFn: typeof fetch) => officeAVenir(await dansLAnnee(date, fetchFn));
+
+/** L'office d'un jour (AAAA-MM-JJ), ou null hors des années calculées et quand celui de la France manque encore. */
 export async function breviaireDuJour(date: string, fetchFn: typeof fetch = fetch): Promise<JourBreviaire | null> {
-	if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return null;
+	if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || (await enAttente(date, fetchFn))) return null;
 	for (const annee of ANNEES_CALCULEES) {
 		const c = await chargerCommuns(annee, fetchFn);
 		if (!c || date < c.jours.debut || date > c.jours.fin) continue;
@@ -126,7 +132,7 @@ export async function horsDuBreviaire(date: string, fetchFn: typeof fetch = fetc
 
 /** L'oraison du jour (AAAA-MM-JJ) prise à Laudes, ou null hors des années calculées. */
 export async function oraisonDuJour(date: string, fetchFn: typeof fetch = fetch): Promise<string | null> {
-	if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return null;
+	if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || (await enAttente(date, fetchFn))) return null;
 	for (const annee of ANNEES_CALCULEES) {
 		const c = await chargerCommuns(annee, fetchFn);
 		if (!c || date < c.jours.debut || date > c.jours.fin) continue;

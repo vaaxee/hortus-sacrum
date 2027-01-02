@@ -13,6 +13,7 @@
 	import { page } from '$app/state';
 	import { couleurDeLApp, initialiserApparence, direction } from '#lib/apparence.ts';
 	import { jourDu } from '#lib/calendrier.ts';
+	import { franceActive } from '#lib/propre-de-france.ts';
 	import { apercuDemande, chargerHabits, habit, habitDuJour, habitsActifs, initialiserHabits, parure } from '#lib/habits.ts';
 	import { deployer } from '#lib/deploiement.ts';
 	import BarreDuBas from '#lib/design/BarreDuBas.svelte';
@@ -49,7 +50,7 @@
 	/** La page demandée est à l'écran. */
 	const montree = $derived(pret && (suite === 'la' || sansLaSuite(page.url.pathname)));
 	// livret non reçu au lancement : tout est à reprendre du début
-	const reessayer = () => (erreur ? location.reload() : void demanderLaSuite());
+	const reessayer = $derived(erreur ? undefined : () => void demanderLaSuite());
 	let nouvelleVersion = $state(false);
 
 	const PLACE = 'place-page';
@@ -101,6 +102,7 @@
 		const demande = apercuDemande(page.url);
 		if (demande) return habit.set(demande === 'aucun' ? null : demande);
 		const actif = $habitsActifs;
+		void $franceActive;
 		const date = page.url.searchParams.get('date') ?? jourCourant.date;
 		let courant = true;
 		Promise.all([chargerHabits(), jourDu(date)]).then(([table, jour]) => {

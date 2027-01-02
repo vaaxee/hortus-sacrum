@@ -8,6 +8,7 @@ Demande de l'utilisateur : « ce serait bien d'avoir plus d'illustrations, sur l
   illustrations bichromiques, genre en noir et blanc ou en rouge et blanc, parce qu'on voit rien. Le but, c'est de mettre de la
   couleur ». Donc **des œuvres en couleur seulement**. Retirées : les 68 gravures, et 15 peintures ou enluminures presque sans couleur
   ou trop sombres en petit. Ajoutées : 182. Total : 231 (124 tableaux, 107 enluminures).
+  **Seule exception** (1er janvier 2027) : cinq gravures de Doré, cinq jours par an ; voir « Gustave Doré ».
 - **Où** : cartes de communion ; écran d'accueil et Aujourd'hui ; pages de prière et méditation ; saint, mois et calendrier.
 - **Discrétion** : une image par page, en tête, jamais au milieu du texte. **Deux exceptions : les pages d'Aujourd'hui qui réunissent
   plusieurs prières** (décision du 26 déc., voir « Pages aérées ») **et les trois bréviaires** (décision de
@@ -208,11 +209,31 @@ tableau fait en France passe avant les autres tableaux.
 **Un sujet qui revient** (octave, temps, dévotion de la semaine, prières) et qui a moins de trois tableaux les alterne, un jour sur
 deux, avec ses autres œuvres : sinon le même tableau resterait huit jours. Le jour même de la fête, c'est toujours le tableau.
 
+**L'Ascension de Gustave Doré** (1879, Petit Palais), ajoutée le même jour sur la réponse de l'utilisateur. Doré était catholique :
+« Je suis catholique, j'ai été baptisé dans l'église catholique », à son ami le chanoine Harford ; obsèques à Sainte-Clotilde,
+Paris, le 25 janvier 1883 (BnF, *Les Essentiels*, « Gustave Doré, peintre religieux » et chronologie). Dans ce même propos, il
+met sa « véritable religion » dans la charité de saint Paul (1 Co 13), et se dit peu attaché aux rites (Jerrold, *Life of
+Gustave Doré*, 1891, ch. XVI). Les marques de pinceau, en haut à gauche, sont sur la toile : rien n'est retouché.
+
+### Gustave Doré : trois autres peintures et cinq gravures (1er janvier 2027)
+
+Réponse de l'utilisateur, sur planche : « Peintures de Doré : ajouter les trois. Gravures de Doré : oui, cinq jours par an. »
+
+- **Peintures** : *Le Christ quittant le prétoire* (Jésus devant Pilate), *Le Christ condamné* (flagellation et couronnement
+  d'épines), *La Vallée de larmes* (« Venez à moi », S. Matthieu, 11, 25-30, et six prières de confiance ou de peine). Le prétoire
+  et la Vallée sont très larges : leurs côtés sont rognés pour tenir dans les pages de lecture, et le titre dit « détail ».
+- **Gravures** : la règle « en couleur seulement » reçoit cette seule exception. Cinq planches de *La Sainte Bible* de 1866 :
+  Transfiguration (6 août), Jeudi saint, Vendredi saint, Pâques, lundi de Pâques. **Sur la page Lecture du jour seulement**, à la
+  place de son image, jamais en plus ; l'accueil, Aujourd'hui et toutes les autres pages gardent leur tableau en couleur.
+- **Code** : liste à part `gravures` (`quand` : l'office du jour), lue par `gravureDuJour`. Ces œuvres n'ont pas de sujet : aucune
+  autre règle ne peut les choisir. Les planches viennent du PDF de la BnF, redressées et rognées à la main, sans retouche :
+  `construire.py` les garde telles quelles.
+
 Sujets nouveaux : `carmel`, `emmaus`, `apparitions`, `bon-pasteur`, `saint-basile`, `saint-ignace`, `saint-louis`.
 
 Provenance : Wikimedia Commons en plus des musées, domaine public seulement, jamais un fichier sous licence de photographe.
 Ce serveur refuse depuis le 1er janvier 2027 un robot qui ne donne pas d'adresse de contact : `construire.py` se nomme, ne demande
-qu'une vignette à la fois et s'arrête au refus ; les fichiers déjà livrés ne sont jamais redemandés. Vingt-huit tableaux
+qu'une vignette à la fois et s'arrête au refus ; les fichiers déjà livrés ne sont jamais redemandés. Vingt-neuf tableaux
 n'ont que 960 points de large, ce qui suffit au téléphone.
 
 **Poids** : téléchargement d'avance + 2,3 Mo (petites images, 31,6 → 33,8 Mo) ; grandes, prises une à une quand on les voit,

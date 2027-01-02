@@ -10,6 +10,7 @@ import { CLASSEMENTS, PLAN, TEXTES } from './programme/donnees-de-test.ts';
 import { HEURES_CANONIALES } from './programme/heures.ts';
 import {
 	choisir,
+	gravureDuJour,
 	illustrationDeLEcran,
 	illustrationDePage,
 	illustrationDuJour,
@@ -35,7 +36,8 @@ const racine = join(import.meta.dirname, '..', '..', '..');
 const lire = <T>(...c: string[]) => JSON.parse(readFileSync(join(racine, 'data', ...c), 'utf-8')) as T;
 const livrees = lire<DonneesIllustrations>('programme', 'illustrations.json');
 const d = selonDirection(livrees, 'latine');
-const toutes = [...d.oeuvres, ...d.grecques, ...d.francaises];
+const enCouleur = [...d.oeuvres, ...d.grecques, ...d.francaises];
+const toutes = [...enCouleur, ...d.gravures];
 const programme = lire<{ entrees: { id: string; titres?: { titre: string }[]; page?: { sous_titre?: { valeurs?: string[] } } }[] }>(
 	'programme',
 	'programme.json'
@@ -50,9 +52,11 @@ describe('œuvres', () => {
 			expect(existsSync(join(fichiers, `${o.id}.webp`)), o.id).toBe(true);
 			expect(o.l * o.h, o.id).toBeGreaterThan(0);
 			for (const c of [o.titre, o.auteur, o.date, o.musee, o.inventaire, o.licence]) expect(c, o.id).toBeTruthy();
-			expect(o.page, o.id).toMatch(
-				/^https:\/\/(clevelandart\.org|www\.artic\.edu|www\.nga\.gov|www\.getty\.edu|www\.metmuseum\.org|commons\.wikimedia\.org)\//
-			);
+			if (o.genre === 'gravure') expect(o.page, o.id).toBe('https://archive.org/details/bnf-bpt6k10443187');
+			else
+				expect(o.page, o.id).toMatch(
+					/^https:\/\/(clevelandart\.org|www\.artic\.edu|www\.nga\.gov|www\.getty\.edu|www\.metmuseum\.org|commons\.wikimedia\.org|www\.navigart\.fr|www\.petitpalais\.paris\.fr)\//
+				);
 		}
 		expect(new Set(toutes.map((o) => o.id)).size).toBe(toutes.length);
 		expect(readdirSync(fichiers).length).toBe(toutes.length);
@@ -81,8 +85,8 @@ describe('œuvres', () => {
 			if (o.l > o.h * 1.5) expect(o.niche, o.id).toBe(true);
 		}
 	});
-	it('que des œuvres en couleur : ni gravure, ni grisaille', () => {
-		for (const o of toutes) {
+	it('que des œuvres en couleur : ni gravure, ni grisaille, hors les cinq gravures de Doré', () => {
+		for (const o of enCouleur) {
 			expect(['tableau', 'enluminure', 'émail'], o.id).toContain(o.genre);
 			// mesurée sur le fichier livré par engine/illustrations/construire.py : 0 pour une gravure, 10 à 40 pour une peinture
 			// une peinture très sombre est dite telle dans les données, après l'avoir regardée
@@ -303,6 +307,23 @@ describe('heures de l’office', () => {
 describe('lectures', () => {
 	const L = d.lectures;
 	const an = jours.filter((j) => j.date >= '2026-11-29' && j.date < '2027-11-28');
+	it('les gravures de Doré : cinq jours par an, une chacune, et jamais ailleurs que sur la page Lecture du jour', () => {
+		expect(an.flatMap((j) => gravureDuJour(d, j)?.id ?? []).sort()).toEqual(d.gravures.map((g) => g.id).sort());
+		expect(d.gravures).toHaveLength(5);
+		const le = (date: string) =>
+			gravureDuJour(
+				d,
+				jours.find((j) => j.date === date)!
+			)?.id;
+		expect(le('2027-03-25')).toBe('oliviers-dore');
+		expect(le('2027-03-26')).toBe('mort-dore');
+		expect(le('2027-03-28')).toBe('sepulcre-dore');
+		expect(le('2027-03-29')).toBe('emmaus-dore');
+		expect(le('2027-08-06')).toBe('transfiguration-dore');
+		// sans sujet et hors des œuvres en couleur, aucune règle ne peut les choisir
+		for (const g of d.gravures) expect([g.genre, g.sujets]).toEqual(['gravure', []]);
+		expect(enCouleur.some((o) => o.genre === 'gravure')).toBe(false);
+	});
 	const auHasard = an.filter((_, i) => i % 11 === 0);
 	const ordinaire = jours.find((j) => j.date === '2027-05-12')!;
 	const du = (ref: string, j = ordinaire) => oeuvreDeLecture(d, sujetsDuPassage(d, lireRef(ref)!), j);
@@ -332,6 +353,7 @@ describe('lectures', () => {
 			['Mt 2', 'mages'],
 			['Mt 2, 13-15', 'fuite'],
 			['Mt 5', 'saint-matthieu'],
+			['Mt 11, 28-30', 'venez-a-moi'],
 			['Mc 15', 'crucifixion'],
 			['Lc 1, 46-55', 'visitation'],
 			['Lc 2', 'nativite'],
