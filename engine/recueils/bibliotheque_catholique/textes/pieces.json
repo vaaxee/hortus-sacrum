@@ -1,0 +1,573 @@
+[
+ {
+  "id": "vincent1808:neuvaine",
+  "titre": "Neuvaine en l’honneur de saint Vincent de Paul",
+  "partie": "Neuvaines",
+  "categorie": "",
+  "usage": "Les neuf jours avant la fête de saint Vincent de Paul, du 10 au 18 juillet : « pour se préparer à célébrer sa fête, et pour demander à Dieu, par son intercession, quelques grâces particulières ». Chaque jour, une vertu du saint en trois points, trois de ses maximes, des réflexions et des pratiques ; à la fin du neuvième jour, l’antienne et l’oraison.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Maximes spirituelles de saint Vincent de Paul (suivies d'une neuvaine et des litanies), ouvrage traduit de l'italien",
+   "edition": "Paris, veuve Nyon, 1808",
+   "page": "159-248 (PDF p. 166-255)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/docteurs-de-l-eglise/Saint%20Vincent%20de%20Paul%20-%20Maximes%20spirituelles.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "vincent-neuvaine.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture. Orthographe de 1808 gardée. Fautes de l’imprimeur gardées, à soumettre : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "vincent1808:litanies",
+  "titre": "Litanies de saint Vincent de Paul",
+  "partie": "Litanies",
+  "categorie": "",
+  "usage": "Litanies en latin, puis en français, à la suite de la neuvaine. L’oraison est celle du neuvième jour de la neuvaine.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Maximes spirituelles de saint Vincent de Paul (suivies d'une neuvaine et des litanies), ouvrage traduit de l'italien",
+   "edition": "Paris, veuve Nyon, 1808",
+   "page": "249-256 (PDF p. 256-263)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/docteurs-de-l-eglise/Saint%20Vincent%20de%20Paul%20-%20Maximes%20spirituelles.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "vincent-litanies.md"
+  ],
+  "note_interne": "Litanies propres au livre ; le livre renvoie aux p. 246 et 248 pour l’oraison. « Kirie », « evangelisandum » : du livre. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "vincent1808:humilite",
+  "titre": "Prière pour demander à Dieu l’humilité, par l’intercession de saint Vincent de Paul",
+  "partie": "Saints",
+  "categorie": "",
+  "usage": "Donnée à la fin du livre, après les litanies.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Maximes spirituelles de saint Vincent de Paul (suivies d'une neuvaine et des litanies), ouvrage traduit de l'italien",
+   "edition": "Paris, veuve Nyon, 1808",
+   "page": "256-257 (PDF p. 263-264)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/docteurs-de-l-eglise/Saint%20Vincent%20de%20Paul%20-%20Maximes%20spirituelles.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "vincent-priere.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "huguet1863:neuvaine-saint-joseph",
+  "titre": "Neuvaine solennelle à saint Joseph",
+  "partie": "Neuvaines",
+  "categorie": "",
+  "usage": "« Il est bon de faire cette neuvaine avant ses principales fêtes : le 23 janvier, Mariage de la très-sainte Vierge avec saint Joseph ; le 19 mars ; le troisième dimanche après Pâques, Patronage de saint Joseph. » Aussi avant une première communion, une profession religieuse ou une retraite. Chaque jour, en union avec un chœur des anges : méditation, exemple, pratique et oraison jaculatoire.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "R. P. Huguet, Neuvaine à saint Joseph pour se préparer à ses fêtes ou pour obtenir quelque grâce spéciale pendant la vie et à l'heure de la mort",
+   "edition": "Nouvelle édition, Paris, Victor Palmé, 1863",
+   "page": "5-8 et 13-70 (PDF p. 6-9 et 14-71)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/piete/saint-joseph/R%C3%A9v%C3%A9rend%20P%C3%A8re%20Jean-Joseph%20Huguet%20-%20Neuvaine%20%C3%A0%20Saint-Joseph%20pour%20se%20pr%C3%A9parer%20%C3%A0%20ses%20f%C3%AAtes%20ou%20pour%20obtenir%20quelques%20gr%C3%A2ces%20sp%C3%A9ciales%20pendant%20la%20vie%20et%20%C3%A0%20l'heure%20de%20la%20mort.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "huguet-neuvaine.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture. Exemples et promesses du livre : piété privée, à lire comme tels. Fautes gardées, à soumettre : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "huguet1863:prieres-de-chaque-jour",
+  "titre": "Prières de chaque jour de la neuvaine à saint Joseph : prière avant la méditation, litanies",
+  "partie": "Neuvaines",
+  "categorie": "",
+  "usage": "Chaque jour de la neuvaine : la première prière avant la méditation, les litanies après.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "R. P. Huguet, Neuvaine à saint Joseph pour se préparer à ses fêtes ou pour obtenir quelque grâce spéciale pendant la vie et à l'heure de la mort",
+   "edition": "Nouvelle édition, Paris, Victor Palmé, 1863",
+   "page": "9-12 (PDF p. 10-13)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/piete/saint-joseph/R%C3%A9v%C3%A9rend%20P%C3%A8re%20Jean-Joseph%20Huguet%20-%20Neuvaine%20%C3%A0%20Saint-Joseph%20pour%20se%20pr%C3%A9parer%20%C3%A0%20ses%20f%C3%AAtes%20ou%20pour%20obtenir%20quelques%20gr%C3%A2ces%20sp%C3%A9ciales%20pendant%20la%20vie%20et%20%C3%A0%20l'heure%20de%20la%20mort.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "huguet-priere-avant.md",
+   "huguet-litanies.md"
+  ],
+  "note_interne": "Litanies françaises propres au livre, non celles de 1909. Les deux indulgences imprimées après les invocations (300 et 100 jours) sont celles de 1863 : non comptées. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "huguet1863:salutation-saint-joseph",
+  "titre": "Salutation de saint Joseph",
+  "partie": "Saints",
+  "categorie": "",
+  "usage": "Après l’Angélus, le deuxième jour de la neuvaine (p. 24).",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "R. P. Huguet, Neuvaine à saint Joseph pour se préparer à ses fêtes ou pour obtenir quelque grâce spéciale pendant la vie et à l'heure de la mort",
+   "edition": "Nouvelle édition, Paris, Victor Palmé, 1863",
+   "page": "12 (PDF p. 13)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/piete/saint-joseph/R%C3%A9v%C3%A9rend%20P%C3%A8re%20Jean-Joseph%20Huguet%20-%20Neuvaine%20%C3%A0%20Saint-Joseph%20pour%20se%20pr%C3%A9parer%20%C3%A0%20ses%20f%C3%AAtes%20ou%20pour%20obtenir%20quelques%20gr%C3%A2ces%20sp%C3%A9ciales%20pendant%20la%20vie%20et%20%C3%A0%20l'heure%20de%20la%20mort.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "huguet-salutation.md"
+  ],
+  "note_interne": "« gratià plene » : accent du livre. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "weber1898:chemin-de-croix-repentir",
+  "titre": "Chemin de la croix : le repentir",
+  "partie": "Passion et réparation",
+  "categorie": "",
+  "usage": "Quelques lignes à chaque station, pour pleurer ses péchés.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Chanoine Alfred Weber, De Gethsemani au Golgotha, ou le Trésor du vrai disciple de Jésus crucifié",
+   "edition": "7e édition, Paris-Lille, J. Lefort (A. Taffin-Lefort, successeur), s. d. ; imprimatur de Verdun, 24 février 1898 ; lettre de l'évêque de Verdun, 26 octobre 1882",
+   "page": "331-335 (PDF p. 340-344)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/jesus-christ/Abbé%20Alfred%20Weber%20-%20De%20Gethsémani%20au%20Golgotha%20ou%20le%20Trésor%20du%20vrai%20disciple%20de%20Jésus%20crucifié.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "weber-repentir.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture."
+ },
+ {
+  "id": "weber1898:chemin-de-croix-penitence",
+  "titre": "Chemin de la croix de la pénitence",
+  "partie": "Passion et réparation",
+  "categorie": "",
+  "usage": "Une considération et une prière à chaque station.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Chanoine Alfred Weber, De Gethsemani au Golgotha, ou le Trésor du vrai disciple de Jésus crucifié",
+   "edition": "7e édition, Paris-Lille, J. Lefort (A. Taffin-Lefort, successeur), s. d. ; imprimatur de Verdun, 24 février 1898 ; lettre de l'évêque de Verdun, 26 octobre 1882",
+   "page": "336-349 (PDF p. 345-358)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/jesus-christ/Abbé%20Alfred%20Weber%20-%20De%20Gethsémani%20au%20Golgotha%20ou%20le%20Trésor%20du%20vrai%20disciple%20de%20Jésus%20crucifié.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "weber-penitence.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture. Références bibliques des notes de bas de page mises à l’appel."
+ },
+ {
+  "id": "weber1898:chemin-de-croix-reparation",
+  "titre": "Chemin de la croix de la réparation",
+  "partie": "Passion et réparation",
+  "categorie": "",
+  "usage": "Dialogue de l’âme réparatrice et de Notre-Seigneur, d’après ses paroles à sainte Marguerite-Marie et à la sœur Marie de Saint-Pierre.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Chanoine Alfred Weber, De Gethsemani au Golgotha, ou le Trésor du vrai disciple de Jésus crucifié",
+   "edition": "7e édition, Paris-Lille, J. Lefort (A. Taffin-Lefort, successeur), s. d. ; imprimatur de Verdun, 24 février 1898 ; lettre de l'évêque de Verdun, 26 octobre 1882",
+   "page": "350-371 (PDF p. 359-380)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/jesus-christ/Abbé%20Alfred%20Weber%20-%20De%20Gethsémani%20au%20Golgotha%20ou%20le%20Trésor%20du%20vrai%20disciple%20de%20Jésus%20crucifié.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "weber-reparation.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture. Révélations privées, références du livre mises à l’appel. Fautes du livre gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md."
+ },
+ {
+  "id": "segur1863:commencer",
+  "titre": "Pour commencer l’adoration du Saint Sacrement",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Conseils pour l’heure d’adoration, et cinq manières simples de la commencer.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "5-15 (PDF p. 8-18)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-commencer.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "segur1863:passion",
+  "titre": "La Passion de Notre-Seigneur, devant le Saint Sacrement",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Pendant l’adoration du Saint Sacrement : chaque exercice se prend seul, selon l’attrait.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "16-20 (PDF p. 19-23)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-passion.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "segur1863:les-sept-paroles",
+  "titre": "Les sept paroles, devant le Saint Sacrement",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Pendant l’adoration du Saint Sacrement : chaque exercice se prend seul, selon l’attrait.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "21-28 (PDF p. 24-31)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-les-sept-paroles.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "segur1863:le-pater-devant-le-saint-sacrement",
+  "titre": "Le Pater devant le saint Sacrement",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Pendant l’adoration du Saint Sacrement : chaque exercice se prend seul, selon l’attrait.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "28-37 (PDF p. 31-40)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-le-pater-devant-le-saint-sacrement.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "segur1863:le-veni-creator",
+  "titre": "Le Veni Creator, devant le Saint Sacrement",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Pendant l’adoration du Saint Sacrement : chaque exercice se prend seul, selon l’attrait.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "38-41 (PDF p. 41-44)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-le-veni-creator.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "segur1863:le-chapelet-medite",
+  "titre": "Le chapelet médité, devant le Saint Sacrement",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Pendant l’adoration du Saint Sacrement : chaque exercice se prend seul, selon l’attrait.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "42-43 (PDF p. 45-46)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-le-chapelet-medite.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "segur1863:ardor",
+  "titre": "Ardor, devant le Saint Sacrement",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Pendant l’adoration du Saint Sacrement : chaque exercice se prend seul, selon l’attrait.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "43-45 (PDF p. 46-48)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-ardor.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "segur1863:les-sept-dons-du-saint-esprit",
+  "titre": "Les sept dons du Saint-Esprit, devant le Saint Sacrement",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Pendant l’adoration du Saint Sacrement : chaque exercice se prend seul, selon l’attrait.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "45-48 (PDF p. 48-51)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-les-sept-dons-du-saint-esprit.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "segur1863:les-sept-sacrements",
+  "titre": "Les sept sacrements, devant le Saint Sacrement",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Pendant l’adoration du Saint Sacrement : chaque exercice se prend seul, selon l’attrait.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "49-55 (PDF p. 52-58)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-les-sept-sacrements.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "segur1863:les-huit-beatitudes",
+  "titre": "Les huit béatitudes, devant le Saint Sacrement",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Pendant l’adoration du Saint Sacrement : chaque exercice se prend seul, selon l’attrait.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "55-63 (PDF p. 58-66)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-les-huit-beatitudes.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "segur1863:prier-pour-l-eglise",
+  "titre": "Prier pour l’Église, devant le Saint Sacrement",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Pendant l’adoration du Saint Sacrement : chaque exercice se prend seul, selon l’attrait.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "63-65 (PDF p. 66-68)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-prier-pour-l-eglise.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "segur1863:les-sept-peches-capitaux",
+  "titre": "Les sept péchés capitaux, devant le Saint Sacrement",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Pendant l’adoration du Saint Sacrement : chaque exercice se prend seul, selon l’attrait.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "65-67 (PDF p. 68-70)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-les-sept-peches-capitaux.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "segur1863:reparations",
+  "titre": "Réparations, devant le Saint Sacrement",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Pendant l’adoration du Saint Sacrement : chaque exercice se prend seul, selon l’attrait.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "68-69 (PDF p. 71-72)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-reparations.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "segur1863:jesus-roi-de-l-eglise",
+  "titre": "Jésus, Roi de l’Église, devant le Saint Sacrement",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Pendant l’adoration du Saint Sacrement : chaque exercice se prend seul, selon l’attrait.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "70-71 (PDF p. 73-74)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-jesus-roi-de-l-eglise.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "segur1863:les-ames-du-purgatoire",
+  "titre": "Les âmes du purgatoire, devant le Saint Sacrement",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Pendant l’adoration du Saint Sacrement : chaque exercice se prend seul, selon l’attrait.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "71-72 (PDF p. 74-75)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-les-ames-du-purgatoire.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "segur1863:les-fins-dernieres",
+  "titre": "Les fins dernières, devant le Saint Sacrement",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Pendant l’adoration du Saint Sacrement : chaque exercice se prend seul, selon l’attrait.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "72-74 (PDF p. 75-77)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-les-fins-dernieres.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "segur1863:les-mysteres-du-rosaire",
+  "titre": "Les mystères du Rosaire, devant le Saint Sacrement",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Pendant l’adoration du Saint Sacrement : chaque exercice se prend seul, selon l’attrait.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "75-77 (PDF p. 78-80)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-les-mysteres-du-rosaire.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "segur1863:intentions-particulieres",
+  "titre": "Intentions particulières, devant le Saint Sacrement",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Pendant l’adoration du Saint Sacrement : chaque exercice se prend seul, selon l’attrait.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "77-78 (PDF p. 80-81)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-intentions-particulieres.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "segur1863:paroles-sur-l-eucharistie",
+  "titre": "Les paroles de Notre-Seigneur sur l’Eucharistie",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Pendant l’adoration du Saint Sacrement : chaque exercice se prend seul, selon l’attrait.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "79-94 (PDF p. 82-97)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-paroles-sur-l-eucharistie.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "segur1863:la-sainte-messe-et-la-communion",
+  "titre": "La sainte Messe et la Communion, devant le Saint Sacrement",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Pendant l’adoration du Saint Sacrement : chaque exercice se prend seul, selon l’attrait.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "95-99 (PDF p. 98-102)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-la-sainte-messe-et-la-communion.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "segur1863:apres",
+  "titre": "Après l’adoration du Saint Sacrement",
+  "partie": "Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)",
+  "categorie": "",
+  "usage": "Pour finir l’adoration, et la conclusion du livre.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr de Ségur, Prie-Dieu pour l'adoration du saint Sacrement",
+   "edition": "6e édition, Paris, Charles Douniol, 1863",
+   "page": "99-101 (PDF p. 102-104)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/oeuvres-completes/mgr-de-segur/1863%20-%20Mgr%20Louis-Marie%20Gaston%20de%20Ségur%20-%20Prie-Dieu%20pour%20l'adoration%20du%20Saint-Sacrement.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "segur-apres.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ }
+]

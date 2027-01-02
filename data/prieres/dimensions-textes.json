@@ -2427,6 +2427,53 @@
       "personne": ["soi-meme", "pecheurs"],
       "forme": ["oraison"],
       "releve": "2027-01-02"
+    },
+    "vincent1808:neuvaine": {
+      "fin": ["demande"],
+      "objet": ["saints"],
+      "grace": ["vertus", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "meditation", "oraison"],
+      "releve": "2027-01-02"
+    },
+    "vincent1808:litanies": {
+      "fin": ["demande"],
+      "objet": ["saints"],
+      "personne": ["soi-meme"],
+      "forme": ["litanie"],
+      "releve": "2027-01-02"
+    },
+    "vincent1808:humilite": {
+      "fin": ["demande"],
+      "objet": ["jesus-christ", "saints"],
+      "grace": ["vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-02"
+    },
+    "huguet1863:neuvaine-saint-joseph": {
+      "fin": ["demande", "louange"],
+      "objet": ["saint-joseph"],
+      "grace": ["perseverance-finale", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "meditation"],
+      "releve": "2027-01-02"
+    },
+    "huguet1863:prieres-de-chaque-jour": {
+      "fin": ["demande"],
+      "objet": ["saint-joseph"],
+      "grace": ["salut"],
+      "personne": ["soi-meme", "eglise-et-pretres"],
+      "forme": ["oraison", "litanie"],
+      "releve": "2027-01-02"
+    },
+    "huguet1863:salutation-saint-joseph": {
+      "fin": ["louange", "demande"],
+      "objet": ["saint-joseph"],
+      "grace": ["perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-02"
     }
   }
 }

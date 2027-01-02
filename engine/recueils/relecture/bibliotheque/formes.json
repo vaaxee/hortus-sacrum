@@ -1,5 +1,5 @@
 {
- "note": "Coquilles de la bibliothèque (demande du 29 déc. 2026). « impossibles » : formes qui ne sont d’aucune langue, retirées des prières, qui ne doivent pas revenir. « gardees » : graphies ou mots vus sur l’image et laissés tels quels, qu’une correction ne doit pas moderniser. « a_voir » : pièces où une forme impossible reste, faute d’avoir encore regardé la page ; la liste ne peut que raccourcir.",
+ "note": "Coquilles de la bibliothèque (demande du 29 déc. 2026). « impossibles » : formes qui ne sont d’aucune langue, retirées des prières, qui ne doivent pas revenir. « gardees » : graphies ou mots vus sur l’image et laissés tels quels, qu’une correction ne doit pas moderniser. « a_voir » : pièces où une forme impossible reste, faute d’avoir encore regardé la page ; la liste ne peut que raccourcir. « a_soumettre » : faute du livre vue sur l’image, gardée tant que l’utilisateur n’a pas décidé.",
  "impossibles": [
   "maitenant",
   "persecuté",
@@ -262,6 +262,11 @@
   "étre": [
    "bonaventure1846:psautier-dimanche-tierce-complies",
    "bonaventure1846:psautier-lundi"
+  ]
+ },
+ "a_soumettre": {
+  "honheur": [
+   "huguet1863:neuvaine-saint-joseph"
   ]
  }
 }

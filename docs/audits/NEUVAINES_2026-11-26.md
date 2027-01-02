@@ -439,6 +439,10 @@ Décisions de l'utilisateur : la neuvaine de la sainte Face reste du 20 au 28 ju
    - **Lot 1 (jours 1-10, p. 77-136) fait.** Dans la bibliothèque (Méditations › bibliothèque) ; l'alternance avec
      Berlioux sera branchée quand les trente jours seront transcrits.
 
+23. **Saint Vincent de Paul et saint Joseph en janvier** (2 janv. 2027, branche `claude/bibliotheque-catholique`) : neuvaine de saint
+   Vincent (Paris, 1808), du 10 au 18 juillet ; neuvaine à saint Joseph de Huguet (Paris, 1863), du 14 au 22 janvier, avant le
+   23 janvier que le livre nomme. Détail et fautes des livres : `BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md`.
+
 **Restent** (27 nov.) : S. Raphaël,
 âmes du purgatoire, Ange gardien : rien d'approuvé trouvé.
 
