@@ -1,0 +1,2334 @@
+{
+ "titre": "Bréviaire romain en français (Hugueny) : propre du temps, 11. Le Sacré-Cœur et son octave",
+ "source": {
+  "ouvrage": "Le Bréviaire romain, textes latins et français, par le P. Étienne Hugueny, O. P., avec la collaboration de l’abbé Obert",
+  "edition": "Paris, Labergerie, 1934 (nouvelle édition 1947) ; scan de la Bibliothèque Saint Libère sur archive.org",
+  "volumes": {
+   "t11": {
+    "titre": "Propre du temps, fascicule 11",
+    "url": "https://archive.org/details/le-breviaire-romain-propre-du-temps-fascicule-11-000001190"
+   }
+  }
+ },
+ "droits": "Hugueny mort en 1942 ; date de mort de l’abbé Obert non trouvée, droits non établis. L’utilisateur a décidé le 31 décembre 2026 de transcrire quand même.",
+ "methode": "Français lu sur l'image de chaque page, puis comparé mot à mot à deux lectures de machine (Tesseract sur la colonne française, et texte d'archive.org) ; écarts tranchés sur l'image. Lignes de vers rendues par un saut de ligne ; coupures de fin de ligne recollées ; espace avant ; : ? ! uniformisée ; numéros de verset, appels de note, notes et rubriques non repris.",
+ "abreges": "Antiennes abrégées de la récitation : premiers mots extraits de l'antienne entière, comme en latin (« note »). La réclame d'un répons, abrégée dans le livre, est rendue par la partie entière après l'étoile, comme en latin.",
+ "alignement": "« la » : ligne, ou suite de lignes, telle que la portent les paragraphes de data/office/breviaire/<année>/communs.json ; « la_sha1 » : 12 premiers caractères de son SHA-1. « heure » : heure où le livre donne ce français ; le même latin peut en avoir un autre à l’autre heure. « apres » : la pièce vaut seulement quand la ligne latine précédente est celle-là, et l’emporte alors sur la pièce sans « apres ». « page » : page imprimée du volume « corps », sauf « source ». « lecture » : point douteux ou coquille. « heure » nomme ici toutes les heures où le Bréviaire livré dit cette ligne. Quand un texte revient dans le livre avec un français un peu différent, le premier est donné, et l'autre noté.",
+ "pieces": [
+  {
+   "la_sha1": "0cfefdc60ebc",
+   "la": "[r]Ant.[/r] Suávi jugo tuo * domináre, Dómine, in médio inimicórum tuórum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Par votre aimable joug, Seigneur, dominez au milieu de vos ennemis.",
+   "page": "4",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "5c1cfe6e92cf",
+   "la": "[r]Ant.[/r] Suávi jugo tuo domináre, Dómine, in médio inimicórum tuórum.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Par votre aimable joug, Seigneur, dominez au milieu de vos ennemis.",
+   "page": "4",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "30a623b32dbe",
+   "la": "[r]Ant.[/r] Miséricors * et miserátor Dóminus: escam dedit timéntibus se.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur est miséricordieux et compatissant ; il a donné une nourriture à ceux qui le craignent.",
+   "page": "5",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "09432a377fd2",
+   "la": "[r]Ant.[/r] Miséricors et miserátor Dóminus: escam dedit timéntibus se.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur est miséricordieux et compatissant ; il a donné une nourriture à ceux qui le craignent.",
+   "page": "5",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "7e5b38898d5f",
+   "la": "[r]Ant.[/r] Exórtum est * in ténebris lumen rectis; miséricors et miserátor Dóminus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Dans les ténèbres une lumière s'est levée pour les hommes droits ; le Seigneur est miséricordieux et compatissant.",
+   "page": "6",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "f56e41375f08",
+   "la": "[r]Ant.[/r] Exórtum est in ténebris lumen rectis; miséricors et miserátor Dóminus.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Dans les ténèbres une lumière s'est levée pour les hommes droits ; le Seigneur est miséricordieux et compatissant.",
+   "page": "6",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "35d90862764e",
+   "la": "[r]Ant.[/r] Quid retríbuam * Dómino pro ómnibus quæ retríbuit mihi?",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Que rendrai-je au Seigneur, pour tous les biens qu'il m'a donnés ?",
+   "page": "8",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "e652f1cf2b60",
+   "la": "[r]Ant.[/r] Quid retríbuam Dómino pro ómnibus quæ retríbuit mihi?",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Que rendrai-je au Seigneur, pour tous les biens qu'il m'a donnés ?",
+   "page": "8",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "f00897e2ece6",
+   "la": "[r]Ant.[/r] Apud Dóminum * propitiátio est et copiósa apud eum redémptio.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Auprès du Seigneur est la miséricorde, et auprès de lui une rédemption abondante.",
+   "page": "9",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "4d66d73d34b2",
+   "la": "[r]Ant.[/r] Apud Dóminum propitiátio est et copiósa apud eum redémptio.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Auprès du Seigneur est la miséricorde, et auprès de lui une rédemption abondante.",
+   "page": "9",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "a240b385b02a",
+   "la": "Fratres: Mihi ómnium sanctórum mínimo data est grátia hæc, in géntibus evangelizáre investigábiles divítias Christi; et illumináre omnes, quæ sit dispensátio sacraménti abscónditi a sǽculis in Deo.",
+   "heure": "laudes, tierce, vêpres",
+   "fr": "Frères, à moi le plus petit de tous les saints, a été donnée cette grâce d'annoncer parmi les Gentils les incompréhensibles richesses du Christ, et d'éclairer tous les hommes, touchant la dispensation du mystère caché en Dieu depuis les siècles.",
+   "page": "10",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "4fcbcaef142b",
+   "la": "En, ut supérba críminum\nEt sæva nostrórum cohors\nCor sauciávit ínnocens\nMeréntis haud tale Dei!",
+   "heure": "vêpres",
+   "fr": "Voici comment la cohorte orgueilleuse et féroce de nos péchés blessa le cœur innocent de Dieu qui n'avait pas mérité cela !",
+   "page": "11",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "2b6f01c453e3",
+   "la": "Vibrántis hastam mílitis\nPeccáta nostra dírigunt,\nFerrúmque diræ cúspidis\nMortále crimen ácuit.",
+   "heure": "vêpres",
+   "fr": "La lance brandie par le soldat, nos péchés la dirigent ; et le fer de la pointe cruelle, la faute mortelle l'aiguise.",
+   "page": "11",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "80b6b73d1843",
+   "la": "Ex Corde scisso Ecclésia,\nChristo jugáta, náscitur:\nHoc óstium arcæ in látere est\nGenti ad salútem pósitum.",
+   "heure": "vêpres",
+   "fr": "Du cœur fendu naît l'Église, épouse du Christ : c'est la porte placée sur le côté de l'arche pour le salut du genre humain.",
+   "page": "11",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "99851c5203fd",
+   "la": "Ex hoc perénnis grátia,\nCeu septifórmis flúvius,\nStolas ut illic sórdidas\nLavémus Agni in sánguine.",
+   "heure": "vêpres",
+   "fr": "De ce cœur la grâce ne cesse de couler comme un fleuve aux sept canaux, pour que nous y lavions dans le sang de l'Agneau nos robes souillées.",
+   "page": "11",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "80a7242f4c92",
+   "la": "Turpe est redíre ad crímina,\nQuæ Cor beátum lácerent:\nSed æmulémur córdibus\nFlammas amóris índices.",
+   "heure": "vêpres",
+   "fr": "C'est une honte de revenir aux fautes qui déchireraient ce Cœur bienheureux ; mais excitons dans nos cœurs ces flammes qui révèlent l'amour.",
+   "page": "11",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "c999c2280453",
+   "la": "Jesu, tibi sit glória,\nQui Corde fundis grátiam,\nCum Patre, et almo Spíritu,\nIn sempitérna sǽcula.\nAmen.",
+   "heure": "matines, laudes, vêpres",
+   "fr": "Jésus, à vous soit la gloire, vous dont le Cœur est source de grâce, avec le Père et le Saint-Esprit, pour les siècles éternels.\nAmen.",
+   "page": "12",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "c34a5c1cf173",
+   "la": "℣. Tóllite jugum meum super vos et díscite a me.",
+   "heure": "matines, laudes, vêpres",
+   "fr": "℣. Prenez mon joug sur vous et soyez mes disciples.",
+   "page": "12",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "22389b78d5fd",
+   "la": "℟. Quia mitis sum et húmilis Corde.",
+   "heure": "matines, laudes, vêpres",
+   "fr": "℟. Car je suis doux et humble de cœur.",
+   "page": "12",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "d20a471036e1",
+   "la": "[r]Ant.[/r] Ignem * veni míttere in terram, et quid volo nisi ut accendátur?",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Je suis venu jeter le feu sur la terre, et que veux-je, sinon qu'il brûle ?",
+   "page": "12",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "0b2baa869dfe",
+   "la": "[r]Ant.[/r] Ignem veni míttere in terram, et quid volo nisi ut accendátur?",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Je suis venu jeter le feu sur la terre, et que veux-je, sinon qu'il brûle ?",
+   "page": "12",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "2675eeb61d9b",
+   "la": "Deus, qui nobis in Corde Fílii tui, nostris vulneráto peccátis, infinítos dilectiónis thesáuros misericórditer largíri dignáris; concéde, quǽsumus, ut illi devótum pietátis nostræ præstántes obséquium, dignæ quoque satisfactiónis exhibeámus offícium.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "O Dieu qui, dans le Cœur de votre Fils, blessé par nos péchés, avez daigné nous prodiguer avec miséricorde les trésors infinis de votre amour ; accordez-nous que, lui rendant le pieux hommage de notre dévotion, nous lui offrions aussi le service d'une digne satisfaction.",
+   "page": "12",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "4b0d1cc172b7",
+   "la": "Jesu, tibi sit glória,\nQui Corde fundis grátiam,\nCum Patre et almo Spíritu,\nIn sempitérna sǽcula.\nAmen.",
+   "heure": "laudes, prime, tierce, sexte, none, vêpres, complies",
+   "fr": "Jésus, à vous soit la gloire, vous dont le Cœur est source de grâce, avec le Père et le Saint-Esprit, pour les siècles éternels.\nAmen.",
+   "page": "12",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "950fafa298a5",
+   "la": "[r]Ant.[/r] Cor Jesu amóre nostri vulnerátum * Veníte, adorémus.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Le Cœur de Jésus blessé par amour pour nous, * Venez, adorons-le.",
+   "page": "13",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "ae20c804f377",
+   "la": "Auctor beáte sǽculi,\nChriste, Redémptor ómnium,\nLumen Patris de lúmine,\nDeúsque verus de Deo.",
+   "heure": "matines",
+   "fr": "Bienheureux auteur du monde, Christ, Rédemteur de tous, lumière de la lumière du Père, et vrai Dieu issu de Dieu !",
+   "page": "13",
+   "source": "t11",
+   "lecture": "« Rédemteur » : ainsi imprimé (coupé « Rédem-/teur »)"
+  },
+  {
+   "la_sha1": "07b43897ec75",
+   "la": "Amor coégit te tuus\nMortále corpus súmere,\nUt novus Adam rédderes,\nQuod vetus ille abstúlerat.",
+   "heure": "matines",
+   "fr": "Votre amour vous a contraint de prendre un corps mortel, afin, nouvel Adam, de rendre ce que l'ancien avait enlevé.",
+   "page": "13",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "e3894e3db4bc",
+   "la": "Ille amor, almus ártifex\nTerræ marísque, et síderum,\nErráta patrum míserans,\nEt nostra rumpens víncula.",
+   "heure": "matines",
+   "fr": "Cet amour, divin auteur de la terre, de la mer et des cieux, compatit aux égarements de nos pères et rompt nos propres liens.",
+   "page": "13",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "fbdfec95f1c1",
+   "la": "Non Corde discédat tuo\nVis illa amóris íncliti:\nHoc fonte gentes háuriant\nRemissiónis grátiam.",
+   "heure": "matines",
+   "fr": "Qu'elle ne quitte pas votre Cœur, cette force d'un amour inouï : qu'à cette source les peuples puisent la grâce du pardon.",
+   "page": "14",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "483bd18ad9fc",
+   "la": "Percússum ad hoc est láncea,\nPassúmque ad hoc est vúlnera:\nUt nos laváret sórdibus,\nUnda fluénte, et sánguine.",
+   "heure": "matines",
+   "fr": "C'est pour cela qu'il fut frappé par la lance, pour cela qu'il a subi les blessures, pour nous laver de nos souillures, par l'eau qui coula avec le sang.",
+   "page": "14",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "fe42a843869e",
+   "la": "[r]Ant.[/r] Cogitatiónes * Cordis ejus in generatióne et generatiónem.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Les pensées de son Cœur demeurent de génération en génération.",
+   "page": "14",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "e8048703a2c7",
+   "la": "[r]Ant.[/r] Cogitatiónes Cordis ejus in generatióne et generatiónem.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Les pensées de son Cœur demeurent de génération en génération.",
+   "page": "14",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "df30dc716f82",
+   "la": "[r]Ant.[/r] Apud te * est fons vitæ; torrénte voluptátis tuæ potábis nos, Dómine.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] En vous est la source de vie ; vous nous ferez boire, Seigneur, au torrent de vos délices.",
+   "page": "17",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "51b50fa7dacd",
+   "la": "[r]Ant.[/r] Apud te est fons vitæ; torrénte voluptátis tuæ potábis nos, Dómine.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] En vous est la source de vie ; vous nous ferez boire, Seigneur, au torrent de vos délices.",
+   "page": "17",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "c8a1cc380425",
+   "la": "[r]Ant.[/r] Homo * pacis meæ, qui edébat panes meos, magnificávit super me supplantatiónem.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] L'homme de mon intimité, qui mangeait mon pain, m'a fait grande trahison.",
+   "page": "18",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "ec852700ce81",
+   "la": "[r]Ant.[/r] Homo pacis meæ, qui edébat panes meos, magnificávit super me supplantatiónem.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] L'homme de mon intimité, qui mangeait mon pain, m'a fait grande trahison.",
+   "page": "18",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "5cde2ac74256",
+   "la": "Hæc dicit Dóminus, Deus Israël: Cognóscam transmigratiónem Juda, quam emísi de loco isto in terram Chaldæórum, in bonum.",
+   "heure": "matines",
+   "fr": "Voici ce que dit le Seigneur, le Dieu d'Israël : Je distinguerai, pour leur bien, les captifs de Juda que j'ai envoyés de ce lieu, dans le pays des Chaldéens.",
+   "page": "21",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "c972bd531f32",
+   "la": "Et ponam óculos meos super eos ad placándum, et redúcam eos in terram hanc; et ædificábo eos, et non déstruam; et plantábo eos et non evéllam.",
+   "heure": "matines",
+   "fr": "Je les regarderai d'un œil favorable, et je les ramènerai dans ce pays ; je les bâtirai et je ne les détruirai pas ; je les planterai et je ne les arracherai pas.",
+   "page": "21",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "cbc1fc4156df",
+   "la": "Et dabo eis cor ut sciant me, quia ego sum Dóminus; et erunt mihi in pópulum, et ego ero eis in Deum, quia reverténtur ad me in toto corde suo.",
+   "heure": "matines",
+   "fr": "Je leur donnerai un cœur pour qu'ils connaissent que je suis le Seigneur ; ils seront mon peuple et je serai leur Dieu, parce qu'ils reviendront à moi de tout leur cœur.",
+   "page": "21",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "1d64b9c7bb72",
+   "la": "℟. Fériam eis pactum sempitérnum et non désinam eis benefácere et timórem meum dabo in corde eórum",
+   "heure": "matines",
+   "fr": "℟. Je conclurai avec eux une alliance éternelle, et je ne cesserai pas de leur faire du bien, et je mettrai ma crainte dans leur cœur,",
+   "page": "21",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "2ade4ce530d7",
+   "la": "* Ut non recédant a me.",
+   "heure": "matines",
+   "fr": "* Afin qu'ils ne se retirent pas de moi.",
+   "page": "21",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "e54e1b50eada",
+   "la": "℣. Et lætábor super eis cum bene eis fécero in toto Corde meo.",
+   "heure": "matines",
+   "fr": "℣. Et je me réjouirai à leur sujet, lorsque je leur aurai fait du bien de tout mon cœur.",
+   "page": "21",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "5f5b3975aab6",
+   "la": "℟. Ut non recédant a me.",
+   "heure": "matines",
+   "fr": "℟. Afin qu'ils ne se retirent pas de moi.",
+   "page": "21",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "60f22182ee26",
+   "la": "Hæc dicit Dóminus: Ecce ego convértam conversiónem tabernaculórum Jacob, et tectis ejus miserébor, et ædificábitur cívitas in excélso suo, et templum juxta órdinem suum fundábitur,",
+   "heure": "matines",
+   "fr": "Ainsi parle le Seigneur : Voici, je vais rétablir les tentes de Jacob ;\nj'aurai compassion de ses chaumières.\nLa ville sera rebâtie sur sa colline,\net le temple sera rétabli tel qu'il était ;",
+   "page": "21",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "108e778aaea6",
+   "la": "Et egrediétur de eis laus, voxque ludéntium.",
+   "heure": "matines",
+   "fr": "du milieu d'eux sortiront les louanges\net la voix de gens qui jouent.",
+   "page": "22",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "fbb6f2fb41d9",
+   "la": "Et erit dux ejus ex eo, et princeps de médio ejus producétur; et, applicábo eum et accédet ad me. Quis enim iste est qui ápplicet cor suum ut appropínquet mihi? ait Dóminus.",
+   "heure": "matines",
+   "fr": "Son chef sera tiré de son sein\net un prince sortira du milieu de lui (du peuple de Jacob).\nJe l'attirerai et il s'approchera de moi.\nCar quel est celui qui oserait appliquer son cœur\nà s'approcher de moi, dit le Seigneur ?",
+   "page": "22",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "e65e4ec2e8eb",
+   "la": "Et éritis mihi in pópulum, et ego ero vobis in Deum.",
+   "heure": "matines",
+   "fr": "Vous serez mon peuple,\net je serai votre Dieu...",
+   "page": "22",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "87ab78a1ed06",
+   "la": "Ecce turbo Dómini, furor egrédiens, procélla ruens; in cápite impiórum conquiéscet.",
+   "heure": "matines",
+   "fr": "Voici le tourbillon du Seigneur,\nsa fureur est déchaînée, l'orage se précipite,\nil va fondre sur la tête des impies.",
+   "page": "22",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "76192ba8e82a",
+   "la": "Non avértet iram indignatiónis Dóminus, donec fáciat et cómpleat cogitatiónem Cordis sui: in novíssimo diérum intellegétis ea.",
+   "heure": "matines",
+   "fr": "Le Seigneur ne détournera pas sa colère et son indignation,\njusqu'à ce qu'il ait exécuté et accompli les pensées de son cœur ;\nau dernier des jours, vous les comprendrez.",
+   "page": "22",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "343c536f172c",
+   "la": "℟. Si inimícus meus maledixísset mihi, sustinuíssem útique",
+   "heure": "matines",
+   "fr": "℟. Si mon ennemi m'avait maudit, je l'aurais supporté :",
+   "page": "58",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "079792372216",
+   "la": "* Tu vero homo unánimis qui simul mecum dulces capiébas cibos.",
+   "heure": "matines",
+   "fr": "* Mais toi, qui ne faisais qu'un avec moi, et partageais les doux mets de ma table !",
+   "page": "23",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "4d8271d3432e",
+   "la": "℣. Et si is qui me óderat super me magna locútus fuísset, abscondíssem me fórsitan ab eo.",
+   "heure": "matines",
+   "fr": "℣. Et si celui qui me haïssait se fût glorifié contre moi, je m'en serais peut-être gardé.",
+   "page": "23",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "4c93dac8e151",
+   "la": "℟. Tu vero homo unánimis qui simul mecum dulces capiébas cibos.",
+   "heure": "matines",
+   "fr": "℟. Mais toi, qui ne faisais qu'un avec moi, et partageais les doux mets de ma table !",
+   "page": "23",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "05e5ac61a398",
+   "la": "In témpore illo, dicit Dóminus, ero Deus univérsis cognatiónibus Israël, et ipsi erunt mihi in pópulum.",
+   "heure": "matines",
+   "fr": "En ce temps-là, dit le Seigneur, je serai le Dieu de toutes les familles d'Israël,\net elles seront mon peuple.",
+   "page": "23",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "b24d28302550",
+   "la": "Hæc dicit Dóminus: Invénit grátiam in desérto pópulus qui remánserat a gládio; vadet ad réquiem suam Israël.",
+   "heure": "matines",
+   "fr": "Ainsi parle le Seigneur : Il a trouvé grâce dans le désert,\nle peuple qui avait échappé au glaive ;\nIsraël ira à son repos.",
+   "page": "23",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "caa388df96bc",
+   "la": "Longe Dóminus appáruit mihi. Et in caritáte perpétua diléxi te: ídeo attráxi te, míserans.",
+   "heure": "matines",
+   "fr": "De loin le Seigneur m'est apparu.\nJe t'ai aimé d'un amour éternel ;\nc'est pourquoi je t'ai attiré par compassion...",
+   "page": "23",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "bf975f9adc7d",
+   "la": "Ecce dies vénient, dicit Dóminus: et fériam dómui Israël et dómui Juda fœdus novum:",
+   "heure": "matines",
+   "fr": "Voici que des jours viendront, dit le Seigneur,\noù je ferai nouvelle alliance avec la maison d'Israël et la maison de Juda :",
+   "page": "23",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "6062850c2117",
+   "la": "Non secúndum pactum, quod pépigi cum pátribus eórum in die, qua apprehéndi manum eórum, ut edúcerem eos de Terra Ægýpti: pactum quod írritum fecérunt, et ego dominátus sum eórum, dicit Dóminus.",
+   "heure": "matines",
+   "fr": "non selon l'alliance que j'ai contractée avec leurs pères,\nle jour où je les pris par la main,\npour les faire sortir du pays d'Égypte,\nalliance qu'ils ont violée,\nalors que je suis leur Maître, dit le Seigneur.",
+   "page": "23",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "77a903fbb279",
+   "la": "Sed hoc erit pactum, quod fériam cum domo Israël: post dies illos dicit Dóminus: Dabo legem meam in viscéribus eórum, et in corde eórum scribam eam: et ero eis in Deum, et ipsi erunt mihi in pópulum.",
+   "heure": "matines",
+   "fr": "Mais voici l'alliance que je ferai avec la maison d'Israël :\nAprès ces jours-là, dit le Seigneur,\nje mettrai ma loi dans leurs entrailles,\net je l'écrirai dans leur cœur,\net je serai leur Dieu,\net ils seront mon peuple.",
+   "page": "23",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "0923be985abf",
+   "la": "℟. Cum essémus mórtui peccátis, convivificávit nos Deus in Christo",
+   "heure": "matines",
+   "fr": "℟. Alors que nous étions morts par nos péchés, Dieu nous a vivifiés dans le Christ",
+   "page": "24",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "b42d562776f5",
+   "la": "* Propter nímiam caritátem suam qua diléxit nos.",
+   "heure": "matines",
+   "fr": "* A cause de cette extrême charité dont il nous a aimés.",
+   "page": "24",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "bc9983a8b26e",
+   "la": "℣. Ut osténderet in sǽculis superveniéntibus abundántes divítias grátiæ suæ.",
+   "heure": "matines",
+   "fr": "℣. Pour montrer dans les siècles à venir les abondantes richesses de sa grâce.",
+   "page": "24",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "f97fc6c80f6a",
+   "la": "℟. Propter nímiam caritátem suam qua diléxit nos.",
+   "heure": "matines",
+   "fr": "℟. A cause de cette extrême charité dont il nous a aimés.",
+   "page": "24",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "abe2cbda7638",
+   "la": "[r]Ant.[/r] Rex omnis terræ * Deus; regnábit super gentes.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Dieu est le roi de toute la terre ; il régnera sur les nations.",
+   "page": "24",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "ce3cf4d37151",
+   "la": "[r]Ant.[/r] Rex omnis terræ Deus; regnábit super gentes.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Dieu est le roi de toute la terre ; il régnera sur les nations.",
+   "page": "24",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "e92df19e61e1",
+   "la": "[r]Ant.[/r] Dum anxiarétur * Cor meum, in petra exaltásti me.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Quand mon cœur était anxieux, tu m'as élevé sur la pierre.",
+   "page": "25",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "7b152b87d54c",
+   "la": "[r]Ant.[/r] Dum anxiarétur Cor meum, in petra exaltásti me.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Quand mon cœur était anxieux, tu m'as élevé sur la pierre.",
+   "page": "25",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "cd1d635af003",
+   "la": "[r]Ant.[/r] Secúndum multitúdinem * dolórum meórum in Corde meo, consolatiónes tuæ lætificavérunt ánimam meam.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] En proportion de la multitude des douleurs de mon cœur, tes consolations ont réjoui mon âme.",
+   "page": "27",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "08bcd0281a88",
+   "la": "[r]Ant.[/r] Secúndum multitúdinem dolórum meórum in Corde meo, consolatiónes tuæ lætificavérunt ánimam meam.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] En proportion de la multitude des douleurs de mon cœur, tes consolations ont réjoui mon âme.",
+   "page": "27",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "71314acc70bf",
+   "la": "℣. Ego dixi, Dómine, miserére mei.",
+   "heure": "matines, tierce",
+   "fr": "℣. J'ai dit : Seigneur, ayez pitié de moi.",
+   "page": "30",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "76e18b942399",
+   "la": "℟. Sana ánimam meam quia peccávi tibi.",
+   "heure": "matines, tierce",
+   "fr": "℟. Guérissez mon âme, parce que j'ai péché contre vous.",
+   "page": "30",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "70133a8012ad",
+   "la": "Inter mira sacræ doctrínæ pietatísque increménta, quibus divínæ Sapiéntiæ consília clárius in dies Ecclésiæ manifestántur, vix áliud magis conspícuum est quam triumphális progréssio cultus sacratíssimi Cordis Jesu. Sǽpius quidem, priórum decúrsu témporum, Patres, Doctóres, Sancti, Redemptóris nostri amórem celebrárunt: vulnus in látere Christi apértum ómnium gratiárum arcánum dixérunt fontem. At inde a médio ævo, cum tenerióre quadam erga sanctíssimam Salvatóris Humanitátem religióne fidéles áffici cœpti sunt, ánimæ contemplatívæ per plagam illam ad ipsum Cor, amóre hóminum vulnerátum, penetráre fere solébant. Atque ex eo témpore hæc contemplátio sanctíssimis quibúsque ita familiáris evásit, ut neque régio neque ordo religiósus sit, in quibus non insígnia, hac ætáte, ejus reperiántur testimónia. Próximis demum sǽculis, eóque potíssimum témpore quo hærétici, sub falsæ pietátis título, a sanctíssima Eucharístia Christiános detérrere conabántur, cultus sacratíssimo Cordi públice exhibéri cœptus est, ópera imprímis sancti Joánnis Eudes, qui auctor litúrgici cultus sacrórum Córdium Jesu et Maríæ haud immérito nuncupátur.",
+   "heure": "matines",
+   "fr": "Parmi les merveilleux développements de la piété et de la doctrine sacrée, par lesquels les desseins de la divine Sagesse se manifestent chaque jour plus clairement à l'Église, il n'en est guère de plus remarquable que la progression triomphale du culte du Sacré Cœur de Jésus. Très souvent, en effet, au cours des premiers temps, des Pères, des Docteurs, des Saints ont célébré l'amour de notre Rédempteur ; ils ont dit que la blessure ouverte au côté du Christ est la source mystérieuse de toutes les grâces. Mais, à partir du moyen âge, quand une religion plus tendre, en quelque sorte, envers la très sainte Humanité du Sauveur commença de toucher les fidèles, les âmes contemplatives se firent comme une habitude de pénétrer par cette plaie jusqu'au Cœur lui-même, blessé par amour pour les hommes. Et dès ce moment, cette contemplation devint chez quelques grands saints tellement familière qu'il n'est point de région ni d'Ordre religieux où l'on n'en trouve, à cette époque, des témoinages insignes. Enfin dans des temps plus rapprochés, et particulièrement en celui où des hérétiques, sous le prétexte d'une fausse piété, s'efforçaient de détourner les chrétiens de la très sainte Eucharistie, on commença de rendre publiquement un culte au Sacré Cœur, grâce surtout à saint Jean Eudes qui, avec raison, est appelé l'auteur du culte liturgique des sacrés Cœurs de Jésus et de Marie.",
+   "page": "30",
+   "source": "t11",
+   "lecture": "« témoinages » : ainsi imprimé (coupé « témoi-/nages »)"
+  },
+  {
+   "la_sha1": "3ef42f6c134e",
+   "la": "℟. Prope est Dóminus ómnibus invocántibus eum,",
+   "heure": "matines",
+   "fr": "℟. Le Seigneur est proche pour tous ceux qui l'invoquent,",
+   "page": "31",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "6ec3dea0691f",
+   "la": "* Omnibus invocántibus eum in veritáte.",
+   "heure": "matines",
+   "fr": "* Pour tous ceux qui l'invoquent en vérité.",
+   "page": "31",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "b1e2966f5e23",
+   "la": "℣. Miserátor et miséricors Dóminus, pátiens et multum miséricors.",
+   "heure": "matines",
+   "fr": "℣. Le Seigneur est compatissant et miséricordieux, patient et très miséricordieux.",
+   "page": "31",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "c3cef0d2b723",
+   "la": "℟. Omnibus invocántibus eum in veritáte.",
+   "heure": "matines",
+   "fr": "℟. Pour tous ceux qui l'invoquent en vérité.",
+   "page": "31",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "7f27be65f3f0",
+   "la": "Verum, ad cultum sacratíssimi Cordis Jesu plene perfectéque constituéndum, eundémque per totum orbem propagándum, Deus ipse sibi instruméntum elégit humíllimam ex órdine Visitatiónis vírginem, sanctam Margarítam Maríam Alacóque, cui, a prima quidem ætáte jam in Eucharístiæ Sacraméntum amóre flagránti, Christus Dóminus sæpenúmero appárens, divíni Cordis sui et divítias et optáta significáre dignátus est. Quarum apparitiónum celebérrima illa est, qua ei ante Eucharístiam oránti Jesus conspiciéndum se dedit, sacratíssimum Cor osténdit et conquéstus quod, pro imménsa sua caritáte, nihil nisi ingratórum hóminum contumélias recíperet, ipsi præcépit ut novum festum, féria sexta post Octávam Córporis Christi, instituéndum curáret, quo Cor suum honóre débito colerétur, atque injúriæ sibi in Sacraménto amóris a peccatóribus illátæ dignis expiaréntur obséquiis. Quot autem quantásque Dei fámula in Christi mandátis exsequéndis expérta sit difficultátes, nemo est qui ignóret; sed ab ipso Dómino confirmáta, atque a religiósis ánimæ suæ moderatóribus, qui incredíbili quodam ardóre ad hunc cultum promovéndum laborárunt, strénue adjúta, múnere sibi cǽlitus commísso fidéliter fungi ad mortem usque non déstitit.",
+   "heure": "matines",
+   "fr": "Mais, pour établir complètement et parfaitement le culte du sacré Cœur de Jésus et le propager dans le monde entier, Dieu lui-même se choisit pour instrument une très humble vierge de l'Ordre de la Visitation, sainte Marguerite-Marie Alacoque. A celle-ci, brûlant d'amour dès son enfance envers le sacrement de l'Eucharistie, le Christ Seigneur apparut souvent et daigna manifester les richesses et les désirs de son divin Cœur. La plus célèbre de ces apparitions est celle où Jésus se présenta à ses regards pendant qu'elle priait devant l'Eucharistie. Il lui montra son sacré Cœur et se plaignit de ce qu'en retour de son immense charité il ne recevait que les outrages des hommes ingrats. Il lui precrivit de travailler à l'institution d'une nouvelle fête, le vendredi après l'octave du Corps du Christ, en laquelle son Cœur serait honoré dignement, et où les injures que les pécheurs lui infligent dans son Sacrement d'amour seraient expiées par de dignes hommages. Personne n'ignore le nombre et la grandeur des difficultés que la servante de Dieu rencontra dans l'accomplissement du mandat du Christ. Cependant, encouragée par le Seigneur lui-même, et fortement aidée par les religieux, directeurs de son âme, qui, avec une ardeur incroyable, travaillèrent à promouvoir ce culte, elle ne cessa point de s'acquitter fidèlement jusqu'à sa mort de la céleste mission qui lui avait été confiée.",
+   "page": "31",
+   "source": "t11",
+   "lecture": "« precrivit » : ainsi imprimé, sans accent"
+  },
+  {
+   "la_sha1": "20eb53b20af7",
+   "la": "℟. Confíteor tibi, Pater, Dómine cæli et terræ, quia abscondísti hæc a sapiéntibus et prudéntibus",
+   "heure": "matines",
+   "fr": "℟. Je vous rends grâces, Père, Seigneur du ciel et de la terre, de ce que vous avez caché ces choses aux sages et aux prudents,",
+   "page": "33",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "d0486b3dcc2a",
+   "la": "* Et revelásti ea párvulis.",
+   "heure": "matines",
+   "fr": "* Et vous les avez révélées aux petits.",
+   "page": "33",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "92f51720edfa",
+   "la": "℣. Ita, Pater, quóniam sic fuit plácitum ante te.",
+   "heure": "matines",
+   "fr": "℣. Ainsi (je vous bénis), Père, de ce que tel a été votre bon plaisir.",
+   "page": "33",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "60dfec435f6d",
+   "la": "℟. Et revelásti ea párvulis.",
+   "heure": "matines",
+   "fr": "℟. Et vous les avez révélées aux petits.",
+   "page": "33",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "7a6959c598bf",
+   "la": "Anno tandem millésimo septingentésimo sexagésimo quinto, Clemens décimus tértius Póntifex Máximus offícium et missam in honórem sacratíssimi Cordis Jesu approbávit; Pius vero nonus festum ad univérsam Ecclésiam exténdit. Exínde, cultus sacratíssimi Cordis, quasi flumen exúndans, prolútis impediméntis ómnibus, per totum se orbem effúdit, et, novo illucescénte sǽculo, jubilǽo indícto, Leo décimus tértius humánum genus univérsum sacratíssimo Cordi devótum vóluit. Quæ consecrátio, in ómnibus quidem cathólici orbis ecclésiis, solémni ritu perácta, ingens áttulit devotiónis hujus increméntum, et ad eam non solum pópulos, verum étiam singuláres famílias addúxit, quæ Divíno Cordi innumerábiles se dévovent, regióque ejus império subíciunt. Dénique, Pius undécimus Póntifex Máximus, quo plénius festi solémnitas pópuli christiáni devotióni tam late paténti respondéret, sacratíssimi Cordis Jesu festum ad ritum dúplicem primæ classis cum octáva evéxit; ac prætérea, ut violáta jura Christi summi Regis ac Dómini amantíssimi resarciréntur, populorúmque peccáta defleréntur, eódem festo die piaculárem precatiónem in ómnibus christiáni orbis templis quotánnis recitándam mandávit.",
+   "heure": "matines",
+   "fr": "Enfin, en mil sept cent soixante-cinq, le Souverain Pontife Clément XIII approuva un office et une messe en l'honneur du Sacré Cœur de Jésus ; Pie IX étendit la fête à l'Église universelle. Dès lors le culte du sacré Cœur, comme un fleuve débordant, en dépit de toutes les difficultés, se répandit dans le monde entier. Au début du nouveau siècle, par l'annonce d'un Jubilé, Léon XIII voulut que le genre humain tout entier se vouât au sacré Cœur. Cette consécration, faite solennellement dans toutes les églises du monde catholique, apporta un grand développement à cette dévotion et non seulement dirigea vers elle les peuples, mais elle décida aussi un très grand nombre de familles à une consécration particulière, par laquelle elles se vouent au divin Cœur et se soumettent à sa domination royale. En dernier lieu, le Souverain Pontife Pie XI, afin que la solennité de la fête répondît plus pleinement à la dévotion si largement répandue dans le peuple chrétien, éleva cette fête au rang de double de première classe avec Octave. En outre, afin de rétablir les droits violés du Christ souverain Roi et Seigneur très aimant, et de déplorer les péchés des nations, il ordonna pour le jour de cette fête, de réciter chaque année une amende honorable dans tous les sanctuaires du monde chrétien.",
+   "page": "33",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "e646a2c996b0",
+   "la": "℟. Omnes gentes quascúmque fecísti, vénient",
+   "heure": "matines",
+   "fr": "℟. Toutes les nations que vous avez faites viendront",
+   "page": "34",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "ee576f91af51",
+   "la": "* Et adorábunt coram te, Dómine.",
+   "heure": "matines",
+   "fr": "* Et se prosterneront devant vous, Seigneur.",
+   "page": "75",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "594e3918544b",
+   "la": "℣. Et glorificábunt nomen tuum, quóniam magnus es tu, et fáciens mirabília.",
+   "heure": "matines",
+   "fr": "℣. Et elles glorifieront votre nom, parce que vous êtes grand et faisant des merveilles.",
+   "page": "34",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "3cd6aa03b569",
+   "la": "℟. Et adorábunt coram te, Dómine.",
+   "heure": "matines",
+   "fr": "℟. Et se prosterneront devant vous, Seigneur.",
+   "page": "75",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "3337c0eec8cc",
+   "la": "[r]Ant.[/r] Qui dilígitis Dóminum, * confitémini memóriæ sanctificatiónis ejus.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Vous qui aimez le Seigneur, chantez son souvenir sanctifiant.",
+   "page": "35",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "191d778ffab6",
+   "la": "[r]Ant.[/r] Qui dilígitis Dóminum, confitémini memóriæ sanctificatiónis ejus.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Vous qui aimez le Seigneur, chantez son souvenir sanctifiant.",
+   "page": "35",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "af35e84d8416",
+   "la": "[r]Ant.[/r] Vidérunt * omnes términi terræ salutáre Dei nostri.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Tous les confins de la terre ont vu le salut de notre Dieu.",
+   "page": "36",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "de36acc2f005",
+   "la": "[r]Ant.[/r] Vidérunt omnes términi terræ salutáre Dei nostri.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Tous les confins de la terre ont vu le salut de notre Dieu.",
+   "page": "36",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "e32b7fa679af",
+   "la": "[r]Ant.[/r] Psallam tibi * in natiónibus, quia magna est super cælos misericórdia tua.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Je vous chanterai parmi les nations, parce que plus grande que les cieux est votre miséricorde.",
+   "page": "39",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "bcbf15c13831",
+   "la": "[r]Ant.[/r] Psallam tibi in natiónibus, quia magna est super cælos misericórdia tua.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Je vous chanterai parmi les nations, parce que plus grande que les cieux est votre miséricorde.",
+   "page": "39",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "232e72b54cc3",
+   "la": "℣. Memóriam fecit mirabílium suórum miserátor Dóminus.",
+   "heure": "matines, sexte, vêpres",
+   "fr": "℣. Le Seigneur a institué un mémorial de ses merveilles.",
+   "page": "40",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "14a21f239448",
+   "la": "℟. Escam dedit timéntibus se.",
+   "heure": "matines, sexte, vêpres",
+   "fr": "℟. Il a donné une nourriture à ceux qui le craignent.",
+   "page": "40",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "64acac83817d",
+   "la": "In illo témpore: Judǽi, quóniam parascéve erat, ut non remanérent in cruce córpora sábbato (erat enim magnus dies ille sábbati) rogavérunt Pilátum, ut frangeréntur eórum crura et tolleréntur. Et réliqua.",
+   "heure": "matines",
+   "fr": "En ce temps-là, les Juifs, comme c'était la Parascève, pour que les corps ne restassent pas en croix durant le sabbat, car c'était le grand jour du sabbat, prièrent Pilate qu'on leur rompît les jambes et qu'on les enlevât. Et le reste.",
+   "page": "40",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "40658b705885",
+   "la": "Homilía sancti Bonaventúræ Epíscopi",
+   "heure": "matines",
+   "fr": "Homélie de saint Bonaventure Évêque",
+   "page": "40",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "c39edd466ab4",
+   "la": "Ut de látere Christi dormiéntis in cruce formarétur Ecclésia, et Scriptúra implerétur quæ dicit: Vidébunt in quem transfixérunt, divína est ordinatióne indúltum ut unus mílitum láncea latus illud sacrum aperiéndo perfóderet, quátenus sánguine cum aqua manánte, prétium effunderétur nostræ salútis quod a fonte scílicet Cordis arcáno profúsum, vim daret sacraméntis Ecclésiæ ad vitam grátiæ conferéndam, essétque jam in Christo vivéntibus póculum fontis vivi, saliéntis in vitam ætérnam. Surge ígitur, ánima amíca Christi, vigiláre non cesses, ibi os appóne, ut háurias aquas de fóntibus salvatóris.",
+   "heure": "matines",
+   "fr": "Afin que l'Église fût formée du côté du Christ mourant sur la croix et que s'accomplît cette parole de l'Écriture : Ils ont vu celui qu'ils ont transpercé, une divine ordonnance permit qu'un des soldats ouvrît ce côté sacré en le perçant de sa lance. C'est ainsi que, par l'effusion du sang et de l'eau, fut versé le prix de notre salut, qui, en s'écoulant de la source cachée de ce Cœur, devait donner aux sacrements de l'Église la vertu de conférer la vie de la grâce, et devenir dès lors, pour ceux qui vivent dans le Christ, le breuvage d'eau vive jaillissant pour la vie éternelle. Lève-toi donc, âme amie du Christ, ne cesse pas de veiller, et approche ici ta bouche, afin de puiser les eaux aux sources du Sauveur.",
+   "page": "40",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "86a9460f8688",
+   "la": "℟. Ego si exaltátus fúero a terra",
+   "heure": "matines",
+   "fr": "℟. Moi, quand j'aurai été élevé de terre,",
+   "page": "41",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "4014b01d3779",
+   "la": "* Omnia traham ad meípsum.",
+   "heure": "matines",
+   "fr": "* J'attirerai tout à moi.",
+   "page": "41",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "fdfe457b9e37",
+   "la": "℣. Hoc autem dicébat signíficans qua morte esset moritúrus.",
+   "heure": "matines",
+   "fr": "℣. Il disait cela, indiquant de quelle mort il devait mourir.",
+   "page": "41",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "c76b58cd8aaa",
+   "la": "℟. Omnia traham ad meípsum.",
+   "heure": "matines",
+   "fr": "℟. J'attirerai tout à moi.",
+   "page": "41",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "620e0a047a31",
+   "la": "Quia semel vénimus ad Cor Dómini Jesu dulcíssimi, et bonum est nos hic esse, non fácile evellámur ab eo. O quam bonum et jucúndum habitáre in Corde hoc. Bonus thesáurus, pretiósa margaríta Cor tuum, óptime Jesu, quam, fosso agro córporis tui, invenímus. Quis hanc margarítam abíciat? Quin pótius, dabo omnes margarítas, cogitatiónes et affectiónes meas commutábo et comparábo illam mihi, jactans omnem cogitátum meum in Cor boni Jesu, et sine fallácia illud me enútriet. Hoc ígitur tuo et meo Corde, dulcíssime Jesu, invénto, orábo te Deum meum: admítte in sacrárium exauditiónis preces meas: immo me totum trahe in Cor tuum.",
+   "heure": "matines",
+   "fr": "Puisque nous sommes venus une fois au Cœur du très doux Seigneur Jésus et qu'il nous est bon d'y demeurer, ne nous en séparons pas facilement. O qu'il est bon et joyeux d'habiter dans ce Cœur ! Riche trésor, précieuse perle est votre Cœur, très bon Jésus ; nous les trouvons dans le champ labouré de votre corps. Qui rejetterait cette perle ? Que ne donnerais-je plutôt toutes les perles, que n'échangerais-je toutes mes pensées et toutes mes affections pour acquérir celle-ci, en confiant toute ma sollicitude au Cœur du bon Jésus, et sans tromperie il me nourrira. Aussi, après avoir trouvé ce Cœur qui est vôtre et mien, très doux Jésus, je vous prierai comme mon Dieu. Recevez mes prières dans le sanctuaire où vous exaucez, que dis-je ? attirez-moi tout entier dans votre Cœur.",
+   "page": "41",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "182f38f9d247",
+   "la": "℟. Simus ergo imitatóres Dei",
+   "heure": "matines",
+   "fr": "℟. Soyons donc les imitateurs de Dieu",
+   "page": "42",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "108c2f1b8acb",
+   "la": "* Et ambulémus in dilectióne.",
+   "heure": "matines",
+   "fr": "* Et marchons dans son amour.",
+   "page": "42",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "8b7a567fd176",
+   "la": "℣. Sicut et Christus diléxit nos et trádidit semetípsum pro nobis.",
+   "heure": "matines",
+   "fr": "℣. Comme le Christ aussi nous a aimés et s'est livré pour nous.",
+   "page": "42",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "9a2ba2d09795",
+   "la": "℟. Et ambulémus in dilectióne.",
+   "heure": "matines",
+   "fr": "℟. Et marchons dans son amour.",
+   "page": "42",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "f70b87de9e69",
+   "la": "[r]Ant.[/r] Unus mílitum * láncea latus ejus apéruit et contínuo exívit sanguis et aqua.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Un des soldats lui ouvrit le côté d'un coup de lance, et aussitôt il en sortit du sang et de l'eau.",
+   "page": "43",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "3a18ba496bac",
+   "la": "[r]Ant.[/r] Unus mílitum láncea latus ejus apéruit et contínuo exívit sanguis et aqua.",
+   "heure": "laudes, prime, vêpres",
+   "fr": "[r]Ant.[/r] Un des soldats lui ouvrit le côté d'un coup de lance, et aussitôt il en sortit du sang et de l'eau.",
+   "page": "43",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "1ecd1e24836b",
+   "la": "[r]Ant.[/r] Stans Jesus * clamábat dicens: Si quis sitit, véniat ad me et bibat.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Jésus, debout, s'écriait : Si quelqu'un a soif, qu'il vienne à moi et qu'il boive.",
+   "page": "44",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "2872a15b76e0",
+   "la": "[r]Ant.[/r] Stans Jesus clamábat dicens: Si quis sitit, véniat ad me et bibat.",
+   "heure": "laudes, tierce, vêpres",
+   "fr": "[r]Ant.[/r] Jésus, debout, s'écriait : Si quelqu'un a soif, qu'il vienne à moi et qu'il boive.",
+   "page": "44",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "8206ffae84ab",
+   "la": "[r]Ant.[/r] In caritáte perpétua * diléxit nos Deus, ídeo, exaltátus a terra, attráxit nos ad Cor suum, míserans.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] D'un amour éternel, Dieu nous a aimés ; c'est pourquoi, élevé de terre, il nous a attirés vers son Cœur, nous prenant en pitié.",
+   "page": "44",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "9cc2dffae23c",
+   "la": "[r]Ant.[/r] In caritáte perpétua diléxit nos Deus, ídeo, exaltátus a terra, attráxit nos ad Cor suum, míserans.",
+   "heure": "laudes, sexte, vêpres",
+   "fr": "[r]Ant.[/r] D'un amour éternel, Dieu nous a aimés ; c'est pourquoi, élevé de terre, il nous a attirés vers son Cœur, nous prenant en pitié.",
+   "page": "44",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "0b49abdc2198",
+   "la": "[r]Ant.[/r] Veníte ad me * omnes qui laborátis et oneráti estis et ego refíciam vos.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Venez à moi, vous tous qui peinez et qui êtes chargés, et je vous soulagerai.",
+   "page": "44",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "eaa4584dc5ef",
+   "la": "[r]Ant.[/r] Veníte ad me omnes qui laborátis et oneráti estis et ego refíciam vos.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Venez à moi, vous tous qui peinez et qui êtes chargés, et je vous soulagerai.",
+   "page": "44",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "2d7f0bd8f1e4",
+   "la": "[r]Ant.[/r] Fili, * præbe mihi cor tuum, et óculi tui custódiant vias meas.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Mon fils, donne-moi ton cœur, et que tes yeux s'attachent à mes voies.",
+   "page": "44",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "130e0765edd0",
+   "la": "[r]Ant.[/r] Fili, præbe mihi cor tuum, et óculi tui custódiant vias meas.",
+   "heure": "laudes, none, vêpres",
+   "fr": "[r]Ant.[/r] Mon fils, donne-moi ton cœur, et que tes yeux s'attachent à mes voies.",
+   "page": "44",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "6f0f9a04e024",
+   "la": "Cor, arca legem cóntinens\nNon servitútis véteris,\nSed grátiæ, sed véniæ,\nSed et misericórdiæ.",
+   "heure": "laudes",
+   "fr": "O Cœur, arche contenant la loi, non celle de l'antique servitude, mais celle de la grâce, du pardon, mais celle de la miséricorde.",
+   "page": "44",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "368521dfe914",
+   "la": "Cor, sanctuárium novi\nIntemerátum fœ́deris,\nTemplum vetústo sánctius,\nVelúmque scisso utílius.",
+   "heure": "laudes",
+   "fr": "O Cœur, sanctuaire inviolé de la nouvelle alliance, temple plus saint que l'ancien, voile plus utile que celui qui fut déchiré.",
+   "page": "45",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "9809611bd021",
+   "la": "Te vulnerátum cáritas\nIctu paténti vóluit,\nAmóris invisíbilis\nUt venerémur vúlnera.",
+   "heure": "laudes",
+   "fr": "Votre charité a voulu que vous fussiez blessé par un coup visible, afin que nous puissions vénérer les blessures de l'amour invisible.",
+   "page": "45",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "2f870c725823",
+   "la": "Hoc sub amóris sýmbolo\nPassus cruénta et mýstica,\nUtrúmque sacrifícium\nChristus sacérdos óbtulit.",
+   "heure": "laudes",
+   "fr": "Sous ce symbole de l'amour, le Christ prêtre a offert le double sacrifice, celui de la passion sanglante et mystique.",
+   "page": "45",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "4008f2d5ae7c",
+   "la": "Quis non amántem rédamet?\nQuis non redémptus díligat,\nEt Corde in isto séligat\nÆtérna tabernácula?",
+   "heure": "laudes",
+   "fr": "Qui ne rendrait son amour à celui qui nous aime ? quel racheté ne le chérirait pas, et, dans ce Cœur, ne se choisirait une éternelle demeure ?",
+   "page": "45",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "4bc23e9a88b7",
+   "la": "℣. Hauriétis aquas in gáudio.",
+   "heure": "laudes, none, vêpres",
+   "fr": "℣. Vous puiserez de l'eau avec joie.",
+   "page": "12",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "25c9f43e1611",
+   "la": "℟. De fóntibus Salvatóris.",
+   "heure": "laudes, none, vêpres",
+   "fr": "℟. Aux sources du Sauveur.",
+   "page": "12",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "7ff382bd34f6",
+   "la": "[r]Ant.[/r] Facta sunt * enim hæc ut Scriptúra implerétur quæ dicit: Vidébunt in quem transfixérunt.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Cela est arrivé pour que s'accomplît cette parole de l'Écriture : Ils contempleront celui qu'ils auront transpercé.",
+   "page": "45",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "14748e3a8f12",
+   "la": "[r]Ant.[/r] Facta sunt enim hæc ut Scriptúra implerétur quæ dicit: Vidébunt in quem transfixérunt.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Cela est arrivé pour que s'accomplît cette parole de l'Écriture : Ils contempleront celui qu'ils auront transpercé.",
+   "page": "45",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "f8a868b0a327",
+   "la": "[r]Ant.[/r] Unus mílitum.",
+   "heure": "laudes, prime, vêpres",
+   "fr": "[r]Ant.[/r] Un des soldats.",
+   "page": "43",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "68118d6648f8",
+   "la": "℣. Qui corde fundis grátiam.",
+   "heure": "prime",
+   "fr": "℣. Qui, de votre Cœur, répandez la grâce.",
+   "page": "46",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "83df2d5aba0c",
+   "la": "In caritáte radicáti et fundáti, ut possítis comprehéndere cum ómnibus sanctis, quæ sit latitúdo et longitúdo, et sublímitas et profúndum; scire étiam supereminéntem sciéntiæ caritátem Christi, ut impleámini in omnem plenitúdinem Dei.",
+   "heure": "prime, none",
+   "fr": "Afin qu'étant enracinés et fondés dans la charité, vous puissiez comprendre, avec tous les saints, quelle est la largeur et la longueur, la hauteur et la profondeur ; et connaître aussi la charité du Christ, qui surpasse toute connaissance, afin que vous soyez remplis de toute la plénitude de Dieu.",
+   "page": "47",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "3999d271eae2",
+   "la": "[r]Ant.[/r] Stans Jesus.",
+   "heure": "laudes, tierce, vêpres",
+   "fr": "[r]Ant.[/r] Jésus, debout.",
+   "page": "44",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "66a6254dc9b4",
+   "la": "℟.br. Tóllite jugum meum super vos * Et díscite a me.",
+   "heure": "tierce",
+   "fr": "℟.br. Prenez mon joug sur vous * Et soyez mes disciples.",
+   "page": "46",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "3c2ac359b064",
+   "la": "℟. Tóllite jugum meum super vos * Et díscite a me.",
+   "heure": "tierce",
+   "fr": "℟. Prenez mon joug sur vous * Et soyez mes disciples.",
+   "page": "46",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "5997100ab310",
+   "la": "℣. Quia mitis sum et húmilis Corde.",
+   "heure": "tierce",
+   "fr": "℣. Car je suis doux et humble de cœur.",
+   "page": "46",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "7223afd4b328",
+   "la": "℟. Et díscite a me.",
+   "heure": "tierce",
+   "fr": "℟. Et soyez mes disciples.",
+   "page": "46",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "1667fa957192",
+   "la": "[r]Ant.[/r] In caritáte perpétua.",
+   "heure": "laudes, sexte, vêpres",
+   "fr": "[r]Ant.[/r] D'un amour éternel.",
+   "page": "44",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "29311daad0bf",
+   "la": "Hujus rei grátia flecto génua mea ad Patrem Dómini nostri Jesu Christi, ut det vobis secúndum divítias glóriæ suæ virtúte corroborári per Spíritum ejus in interiórem hóminem: Christum habitáre per fidem in córdibus vestris.",
+   "heure": "sexte",
+   "fr": "Pour ce motif, je fléchis mes genoux devant le Père de Notre Seigneur Jésus-Christ, afin qu'il vous accorde, selon les richesses de sa gloire, d'être fortifiés par son Esprit quant à l'homme intérieur ; que le Christ habite par la foi dans vos cœurs.",
+   "page": "46",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "5e8bc30788bf",
+   "la": "℟.br. Ego dixi: Dómine, * Miserére mei.",
+   "heure": "sexte",
+   "fr": "℟.br. J'ai dit : Seigneur, * Ayez pitié de moi.",
+   "page": "47",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "b62861ddb842",
+   "la": "℟. Ego dixi: Dómine, * Miserére mei.",
+   "heure": "sexte",
+   "fr": "℟. J'ai dit : Seigneur, * Ayez pitié de moi.",
+   "page": "47",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "933210664491",
+   "la": "℣. Sana ánimam meam quia peccávi tibi.",
+   "heure": "sexte",
+   "fr": "℣. Guérissez mon âme car j'ai péché contre vous.",
+   "page": "47",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "440198c2b1ef",
+   "la": "℟. Miserére mei.",
+   "heure": "sexte",
+   "fr": "℟. Ayez pitié de moi.",
+   "page": "47",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "07d9f058968d",
+   "la": "℟.br. Memóriam fecit mirabílium suórum * Miserátor Dóminus.",
+   "heure": "none",
+   "fr": "℟.br. Il a institué un mémorial de ses prodiges, * Le Seigneur compatissant.",
+   "page": "47",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "a05436e31ebe",
+   "la": "℟. Memóriam fecit mirabílium suórum * Miserátor Dóminus.",
+   "heure": "none",
+   "fr": "℟. Il a institué un mémorial de ses prodiges, * Le Seigneur compatissant.",
+   "page": "47",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "cd5a24406adc",
+   "la": "℣. Escam dedit timéntibus se.",
+   "heure": "none",
+   "fr": "℣. Il a donné une nourriture à ceux qui le craignent.",
+   "page": "47",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "a925dce7b5ce",
+   "la": "℟. Miserátor Dóminus.",
+   "heure": "none",
+   "fr": "℟. Le Seigneur compatissant.",
+   "page": "47",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "6ce1cc2eef23",
+   "la": "[r]Ant.[/r] Ad Jesum autem * cum veníssent, ut vidérunt eum jam mórtuum, non fregérunt ejus crura, sed unus mílitum láncea latus ejus apéruit et contínuo exívit sanguis et aqua.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Lorsqu'ils vinrent à Jésus, le voyant déjà mort, ils ne lui brisèrent pas les jambes ; mais un des soldats, d'un coup de lance, lui ouvrit le côté, et aussitôt il en sortit du sang et de l'eau.",
+   "page": "12",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "8d9172c54906",
+   "la": "[r]Ant.[/r] Ad Jesum autem cum veníssent, ut vidérunt eum jam mórtuum, non fregérunt ejus crura, sed unus mílitum láncea latus ejus apéruit et contínuo exívit sanguis et aqua.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Lorsqu'ils vinrent à Jésus, le voyant déjà mort, ils ne lui brisèrent pas les jambes ; mais un des soldats, d'un coup de lance, lui ouvrit le côté, et aussitôt il en sortit du sang et de l'eau.",
+   "page": "12",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "0da59892f3d6",
+   "la": "[r]Ant.[/r] Quæ múlier habens drachmas decem, et si perdíderit drachmam unam, nonne accéndit lucérnam et evérrit domum et quærit diligénter, donec invéniat?",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Quelle femme possédant dix drachmes, si elle en perd une, n'allume une lampe, ne balaie sa maison et ne cherche avec soin, jusqu'à ce qu'elle l'ait retrouvée ?",
+   "page": "84",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "43295de247b5",
+   "la": "Protéctor in te sperántium, Deus, sine quo nihil est válidum, nihil sanctum; multíplica super nos misericórdiam tuam; ut, te rectóre, te duce, sic transeámus per bona temporália, ut non amittámus ætérna.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "O Dieu, protecteur de ceux qui espèrent en vous, sans qui rien n'est ferme, rien n'est saint ; multipliez sur nous votre miséricorde : afin que, sous votre direction et votre conduite, nous traversions les biens temporels de façon à ne point perdre les éternels.",
+   "page": "67",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "ea49491325b3",
+   "la": "[r]Ant.[/r] Cogitatiónes.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Les pensées.",
+   "page": "14",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "6e09f91f79b7",
+   "la": "[r]Ant.[/r] Apud te.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] En vous.",
+   "page": "17",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "f785f894e75c",
+   "la": "Accéssit autem Saul ad Samuélem in médio portæ, et ait: Indica, oro, mihi, ubi est domus vidéntis.",
+   "heure": "matines",
+   "fr": "Saul s'approcha de Samuel au milieu de la porte et lui dit : « Je vous prie de m'indiquer où est la maison du Voyant. »",
+   "page": "68",
+   "source": "t11",
+   "lecture": "« Saul » : ainsi imprimé, sans tréma"
+  },
+  {
+   "la_sha1": "fa922a4ee8cb",
+   "la": "Et respóndit Sámuel Sauli, dicens: Ego sum videns: ascénde ante me in excélsum, ut comedátis mecum hódie, et dimíttam te mane: et ómnia quæ sunt in corde tuo indicábo tibi.",
+   "heure": "matines",
+   "fr": "Samuel répondit à Saül : « C'est moi qui suis le Voyant ; montez devant moi au haut lieu, pour manger aujourd'hui avec moi et demain matin je vous renverrai. Je vous dirai tout ce que vous avez au cœur ;",
+   "page": "68",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "88d803c769e1",
+   "la": "Et de ásinis quas nudiustértius perdidísti, ne sollícitus sis, quia invéntæ sunt. Et cujus erunt óptima quæque Israël? nonne tibi et omni dómui patris tui?",
+   "heure": "matines",
+   "fr": "quant aux ânesses que vous avez perdues il y a trois jours, n'en soyez point en peine, parce qu'elles sont retrouvées. Et à qui sera tout ce qu'il y a de meilleur dans Israël, sinon à vous et à toute la maison de votre père ? »",
+   "page": "68",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "f48de5ab90f0",
+   "la": "Respóndens autem Saul, ait: Numquid non fílius Jémini ego sum de mínima tribu Israël, et cognátio mea novíssima inter omnes famílias de tribu Bénjamin? quare ergo locútus es mihi sermónem istum?",
+   "heure": "matines",
+   "fr": "Saül lui répondit : « Ne suis-je pas le fils de Jémini, de la plus petite tribu d'Israël, et ma parenté n'est-elle pas la moindre de toutes les familles de la tribu de Benjamin ? Pourquoi donc me tenez-vous ce langage ? »",
+   "page": "68",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "f5eb9f3624cc",
+   "la": "Assúmens ítaque Sámuel Saulem et púerum ejus, introdúxit eos in triclínium, et dedit eis locum in cápite eórum qui fúerant invitáti: erant enim quasi trigínta viri.",
+   "heure": "matines",
+   "fr": "Samuel, ayant pris Saül et son serviteur, les mena dans la salle des hôtes, et les fit asseoir en tête des conviés qui étaient environ trente personnes.",
+   "page": "69",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "6fa02ae3e641",
+   "la": "Dixítque Sámuel coco: Da partem quam dedi tibi, et præcépi ut repóneres seórsum apud te.",
+   "heure": "matines",
+   "fr": "Puis Samuel dit au cuisinier : « Servez le morceau de viande que je vous ai donné et que je vous ai commandé de mettre à part. »",
+   "page": "69",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "aed81ced0c19",
+   "la": "Levávit autem cocus armum, et pósuit ante Saul. Dixítque Sámuel: Ecce quod remánsit: pone ante te, et cómede, quia de indústria servátum est tibi quando pópulum vocávi. Et comédit Saul cum Samuéle in die illa.",
+   "heure": "matines",
+   "fr": "Le cuisinier prit une épaule et la servit devant Saül. Et Samuel lui dit : « Voilà ce qui est demeuré ; mettez-le devant vous et mangez, parce que je l'ai fait garder exprès pour vous, lorsque j'ai invité le peuple. » Et Saül mangea ce jour-là avec Samuel.",
+   "page": "69",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "84390c91134c",
+   "la": "Et descendérunt de excélso in óppidum, et locútus est cum Saule in solário: stravítque Saul in solário, et dormívit.",
+   "heure": "matines",
+   "fr": "Ils descendirent ensuite du haut lieu dans la ville, et Samuel s'entretint avec Saül sur la terrasse de la maison, et il y fit préparer un lit où Saül dormit.",
+   "page": "70",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "43f4de44791b",
+   "la": "Cumque mane surrexíssent, et jam elucésceret, vocávit Sámuel Saulem in solário, dicens: Surge, et dimíttam te. Et surréxit Saul: egressíque sunt ambo, ipse vidélicet, et Sámuel.",
+   "heure": "matines",
+   "fr": "Après qu'ils se furent levés le matin, lorsqu'il faisait déjà jour, Samuel appela Saül qui était sur la terrasse et lui dit : « Levez-vous, et je vous donnerai congé. » Saül se leva, et ils sortirent tous deux, lui et Samuel.",
+   "page": "70",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "a2187aece778",
+   "la": "Cumque descénderent in extréma parte civitátis, Sámuel dixit ad Saul: Dic púero ut antecédat nos et tránseat: tu autem subsíste paulísper, ut índicem tibi verbum Dómini.",
+   "heure": "matines",
+   "fr": "Et quand en descendant ils furent à l'extrémité de la ville, Samuel dit à Saül : « Dites à votre serviteur de passer et d'aller devant nous. Pour vous, demeurez un peu afin que je vous fasse savoir ce que le Seigneur m'a dit. »",
+   "page": "70",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "9b5ae5a8716d",
+   "la": "Tulit autem Sámuel lentículam ólei, et effúdit super caput ejus: et deosculátus est eum, et ait: Ecce unxit te Dóminus super hereditátem suam in príncipem, et liberábis pópulum suum de mánibus inimicórum ejus qui in circúitu ejus sunt.",
+   "heure": "matines",
+   "fr": "Samuel prit alors une petite fiole d'huile qu'il répandit sur la tête de Saül, puis il l'embrassa et lui dit : « C'est le Seigneur qui, par cette onction, vous sacre pour prince sur son héritage, et vous délivrerez son peuple de la main de leurs ennemis qui les environnent. »",
+   "page": "70",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "28da07125f40",
+   "la": "[r]Ant.[/r] Rex omnis terræ.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Dieu est le roi de toute la terre.",
+   "page": "24",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "350b89c85917",
+   "la": "[r]Ant.[/r] Dum anxiarétur.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Quand mon cœur était anxieux.",
+   "page": "25",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "1e2c51efc131",
+   "la": "[r]Ant.[/r] Secúndum multitúdinem.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] En proportion de la multitude.",
+   "page": "27",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "17f57010fc39",
+   "la": "At certe inter cétera illa, quæ próprie ad sacratíssimi Cordis cultum pértinent, pia éminet ac memoránda est consecrátio, qua, nos nostráque ómnia ætérnæ Núminis caritáti accépta referéntes, divíno Jesu Cordi devovémus. Verum, áliud accédat opórtet, honéstæ satisfactiónis, ínquimus, seu reparatiónis, quam dicunt, offícium sacratíssimo Cordi Jesu præstándum. Nam, si illud est in consecratióne primum ac præcípuum ut amóri Creatóris creatúræ amor rependátur, álterum sponte hinc séquitur, ut eídem increáto Amóri, si quando aut oblivióne negléctus, aut offénsa violátus sit, illátæ quoquo modo injúriæ compensári débeant: quod quidem débitum reparatiónem vulgáto nómine vocámus.",
+   "heure": "matines",
+   "fr": "Or certainement, parmi les autres pratiques qui se rapportent spécialement au culte du sacré Cœur, une des principales à rappeler est la pieuse consécration par laquelle nous vouons au divin Cœur de Jésus nos personnes et tous nos biens, que nous reconnaissons avoir reçus de l'éternelle charité de Dieu. Mais il faut y ajouter cet autre devoir de digne satisfaction, disons-nous, ou, comme on dit, de réparation, qu'on doit rendre au sacré Cœur de Jésus. En effet, si dans la consécration la première et principale chose est qu'à l'amour du Créateur réponde l'amour de la créature, une autre s'ensuit d'elle-même : les injures, quelles qu'elles soient, faites à cet amour incréé, quand il est négligé par oubli ou blessé par une offense, doivent avoir une compensation ; c'est ce devoir que nous appelons vulgairement réparation.",
+   "page": "71",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "fb7f0ff40e20",
+   "la": "Quodsi ad utrámque rem iísdem prorsus ratiónibus impéllimur, reparándi tamen expiandíque offício ob validiórem quemdam justítiæ et amóris títulum tenémur: justítiæ quidem, ut irrogáta Deo nostris flagítiis expiétur offénsa et violátus ordo pœniténtia redintegrétur; amóris vero, ut Christo patiénti ac « saturáto oppróbriis » compatiámur eíque nonníhil solácii pro tenuitáte nostra afferámus. Peccatóres enim cum simus omnes, multísque oneráti culpis, non eo solo cultu Deus noster nobis est honorándus, quo vel ejus summam Majestátem débitis obséquiis adorémus, vel ejus suprémum domínium precándo agnoscámus, vel ejus infinítam largitátem gratiárum actiónibus laudémus; sed prætérea Deo justo víndici satisfaciámus opórtet « pro innumerabílibus peccátis et offensiónibus et negligéntiis » nostris. Consecratióni ígitur, qua Deo devovémur et sancti Deo vocámur, ea sanctitáte ac firmitáte quæ, ut docet Angélicus, consecratiónis est própria, addénda est expiátio, qua pénitus peccáta exstinguántur, ne forte indignitátem nostram impudéntem revérberet summæ justítiæ sánctitas, munúsque nostrum pótius árceat invísum quam gratum suscípiat.",
+   "heure": "matines",
+   "fr": "Et si les mêmes raisons nous pressent également de remplir ce double office, cependant nous sommes tenus au devoir de la réparation et de l'expiation au titre plus urgent de la justice et de l'amour : de la justice certes, afin que l'offense causée à Dieu par nos fautes soit expiée et que l'ordre violé soit rétabli par la pénitence ; de l'amour aussi, afin que nous compatissions au Christ souffrant et « saturé d'opprobres », et que nous lui apportions un peu de consolation en rapport avec notre petitesse. Puisque nous sommes tous pécheurs et chargés de nombreuses fautes, nous ne devons pas honorer notre Dieu par ce seul culte en vertu duquel, ou nous adorons sa Souveraine Majesté avec une juste déférence, ou nous reconnaissons son domaine supérieur par nos prières, ou nous louons son infinie largesse par nos actions de grâces. Il nous faut encore satisfaire à la justice d'un Dieu défenseur de la justice, « pour nos innombrables péchés, offenses et négligences. » C'est pourquoi, à la consécration par laquelle nous nous vouons à Dieu et sommes appelés consacrés à Dieu, avec cette sainteté et cette stabilité qui, selon le Docteur Angélique, sont le propre de la consécration, nous devons ajouter l'expiation pour détruire totalement nos péchés. Autrement nous pourrions craindre que la sainteté de la souveraine justice ne rejetât notre impudente indignité, et n'écartât notre offrande comme odieuse, plutôt que de la recevoir comme une chose agréable.",
+   "page": "72",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "31ed72f5be69",
+   "la": "Hoc autem expiatiónis offícium humáno géneri univérso incúmbit, quippe quod, ut christiána docémur fide, post Adæ miserándum casum, hereditária labe inféctum, concupiscéntiis obnóxium et misérrime depravátum, in perníciem detrudéndum fuísset sempitérnam. Id quidem supérbi hac nostra ætáte sapiéntes, véterem Pelágii errórem secúti, inficiántur, natívam quandam virtútem humánæ natúræ jactántes quæ suápte vi ad altióra usque progrediátur; sed falsa hæc humánæ supérbiæ comménta réjicit Apóstolus, illud nos ádmonens: « natúra erámus fílii iræ ». Et sane jam ab inítio commúnis illíus expiatiónis débitum quasi agnovére hómines et Deo sacrifíciis vel públicis placándo, naturáli quodam sensu ducti, óperam dare cœpérunt.",
+   "heure": "matines",
+   "fr": "Or ce devoir de l'expiation incombe au genre humain tout entier, puisque celui-ci, comme la foi chrétienne nous l'enseigne, après la misérable chute d'Adam, infecté d'une souillure héréditaire, est sujet aux concupiscences, misérablement dépravé et digne d'une éternelle perdition. Voilà ce que nient d'orgueilleux sages de notre temps qui, suivant l'erreur de Pélage, vantent la vertu native qu'aurait la nature humaine de s'élever, par ses propres forces, à un plan qui la dépasse. Mais ces fausses assertions de l'orgueil humain, l'Apôtre les rejette, en nous avertissant que nous étions par nature des fils de colère. Et en fait, dès l'origine du monde, les hommes ont paru reconnaître le devoir de cette commune expiation et, guidés par une sorte de sens naturel, ont commencé de chercher à apaiser Dieu par des sacrifices même publics.",
+   "page": "74",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "3420480d5831",
+   "la": "[r]Ant.[/r] Qui dilígitis Dóminum.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Vous qui aimez le Seigneur.",
+   "page": "35",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "97cc73d32206",
+   "la": "[r]Ant.[/r] Vidérunt.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Tous les confins de la terre ont vu.",
+   "page": "36",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "ebae189fea7a",
+   "la": "[r]Ant.[/r] Psallam tibi.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Je vous chanterai.",
+   "page": "39",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "e1c72f9819d5",
+   "la": "In illo témpore: Erant appropinquántes ad Jesum publicáni et peccatóres, ut audírent illum. Et réliqua.",
+   "heure": "matines",
+   "fr": "En ce temps-là, les publicains et les pécheurs s'approchaient de Jésus pour l'entendre. Et le reste.",
+   "page": "76",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "92c50b8f4ec1",
+   "la": "Audístis in lectióne evangélica, fratres mei, quia peccatóres et publicáni accessérunt ad Redemptórem nostrum; et non solum ad colloquéndum, sed étiam ad convescéndum recépti sunt. Quod vidéntes pharisǽi dedignáti sunt. Ex qua re collígite quia vera justítia compassiónem habet, falsa justítia dedignatiónem. Quamvis et justi sóleant recte peccatóribus dedignári: sed áliud est quod ágitur typho supérbiæ, áliud quod zelo disciplínæ.",
+   "heure": "matines",
+   "fr": "Vous avez entendu dans la lecture de l'Évangile, mes frères, que les pécheurs et les publicains s'approchèrent de notre Rédempteur et furent admis non seulement à converser, mais encore à manger avec lui. Et à cette vue les pharisiens conçurent du dédain. Déduisez de là que la vraie justice est compatissante, la fausse justice, dédaigneuse. D'ordinaire, cependant, et avec raison, les justes, eux aussi, s'indignent contre les pécheurs ; mais ce qu'inspire l'arrogance de l'orgueil est bien différent de ce qui procède du zèle de la discipline.",
+   "page": "76",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "99f553c6138f",
+   "la": "Dedignántur étenim, sed non dedignántes: despérant, sed non desperántes: persecutiónem cómmovent, sed amántes: quia etsi foris increpatiónes per disciplínam exággerant, intus tamen dulcédinem per caritátem servant. Præpónunt sibi in ánimo ipsos plerúmque quos córrigunt: melióres exístimant eos quoque quos júdicant. Quod vidélicet agéntes, et per disciplínam súbditos, et per humilitátem custódiunt semetípsos.",
+   "heure": "matines",
+   "fr": "Les justes en effet s'indignent, mais sans s'indigner ; ils désespèrent, mais sans désespérer (tout à fait) ; ils commencent de persécuter, mais tout en continuant d'aimer. Car, bien qu'au dehors, par discipline, ils haussent le ton des réprimandes, au dedans néanmoins ils gardent la douceur, par charité. Ils placent au-dessus d'eux dans leur pensée, la plupart du temps, ceux-là mêmes qu'ils réprimandent. Ils estiment meilleurs ceux-là mêmes qu'ils jugent. Et en agissant ainsi, ils contiennent leurs subordonnés par la discipline, et se gardent eux-mêmes par l'humilité.",
+   "page": "77",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "131dd237c14f",
+   "la": "At contra, hi qui de falsa justítia superbíre solent, céteros quosque despíciunt, nulla infirmántibus misericórdia condescéndunt, et quo se peccatóres esse non credunt, eo detérius peccatóres fiunt. De quorum profécto número pharisǽi exstíterant, qui diiudicántes Dóminum quod peccatóres suscíperet, arénti corde ipsum fontem misericórdiæ reprehendébant. Sed quia ægri erant, ita ut ægros se esse nescírent; quátenus quod erant agnóscerent, cæléstis eos médicus blandis foméntis curat, benígnum paradígma óbjicit, et in eórum corde vúlneris tumórem premit.",
+   "heure": "matines",
+   "fr": "Au contraire, ceux qui ont coutume de s'enorgueillir d'une fausse justice, méprisent tous les autres, n'ont aucune condescendance miséricordieuse pour ceux qui sont malades, et moins ils se croient pécheurs plus gravement ils le deviennent. De ce nombre étaient assurément les pharisiens qui, en blâmant le Seigneur de ce qu'il accueillait les pécheurs, accusaient, en leur cœur desséché, la source même de la miséricorde. Mais, parce qu'ils étaient malades au point d'ignorer qu'ils l'étaient, et pour qu'ils sachent combien ils l'étaient, le céleste médecin les traite par des remèdes agréables et leur propose une touchante parabole, qui rabaisse dans leur cœur l'orgueil dont ils sont blessés.",
+   "page": "78",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "124a5d84e73e",
+   "la": "[r]Ant.[/r] Veníte ad me.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Venez à moi.",
+   "page": "44",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "e5a2fd126c7c",
+   "la": "Caríssimi, humiliámini sub poténti manu Dei, ut vos exáltet in témpore visitatiónis; omnem sollicitúdinem vestram proiciéntes in eum, quóniam ipsi cura est de vobis.",
+   "heure": "laudes, tierce, vêpres",
+   "fr": "Mes bien-aimés, humiliez-vous sous la main puissante de Dieu, afin qu'il vous exalte au jour de sa visite ; dans toutes vos sollicitudes reposez-vous sur lui, parce qu'il a lui-même soin de vous.",
+   "page": "11",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "d5eca631980f",
+   "la": "[r]Ant.[/r] Quis ex vobis.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Quel est celui d'entre vous.",
+   "page": "80",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "934bba45479c",
+   "la": "[r]Ant.[/r] Quis ex vobis homo, qui habet centum oves et, si perdíderit unam ex illis, nonne dimíttit nonagínta novem in desérto et vadit ad illam quæ períerat, donec invéniat eam? Allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Quel est celui d'entre vous qui, ayant cent brebis, s'il en perd une, ne laisse les quatre-vingt-dix-neuf autres dans le désert, et ne cherche celle qui est perdue, jusqu'à ce qu'il l'ait retrouvée ? alléluia.",
+   "page": "80",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "1eff65705f00",
+   "la": "Sóbrii estóte, et vigiláte: quia adversárius vester diábolus tamquam leo rúgiens círcuit, quærens quem dévoret: cui resístite fortes in fide, sciéntes eámdem passiónem ei, quæ in mundo est, vestræ fraternitáti fíeri.",
+   "heure": "sexte",
+   "fr": "Soyez sobres et veillez, parce que votre adversaire, le diable, comme un lion rugissant, rôde autour de vous, cherchant qui dévorer. Résistez-lui, forts dans la foi, sachant que les mêmes souffrances éprouvent vos frères qui sont dans le monde.",
+   "page": "82",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "2f915058893d",
+   "la": "Deus autem omnis grátiæ, qui vocávit nos in ætérnam suam glóriam in Christo Jesu, módicum passos ipse perfíciet, confirmábit solidabítque. Ipsi glória et impérium in sǽcula sæculórum. Amen.",
+   "heure": "none",
+   "fr": "Mais le Dieu de toute grâce, qui nous a appelés à son éternelle gloire en Jésus-Christ, perfectionnera lui-même ceux qui auront un peu souffert, les affermira et les consolidera. A lui la gloire et l'empire dans les siècles des siècles. Amen.",
+   "page": "83",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "1bc720aa0eab",
+   "la": "[r]Ant.[/r] Quæ múlier.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Quelle femme.",
+   "page": "84",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "6d5413f0bb7d",
+   "la": "Et convocávit Sámuel pópulum ad Dóminum in Maspha:",
+   "heure": "matines",
+   "fr": "Après cela, Samuel fit assembler tout le peuple devant le Seigneur, à Maspha,",
+   "page": "85",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "f8f3f44517f3",
+   "la": "Et ait ad fílios Israël: Hæc dicit Dóminus Deus Israël: Ego edúxi Israël de Ægýpto, et érui vos de manu Ægyptiórum et de manu ómnium regum, qui affligébant vos.",
+   "heure": "matines",
+   "fr": "et il dit aux enfants d'Israël : « Voici ce que dit le Seigneur Dieu d'Israël : C'est moi qui ai tiré Israël de l'Égypte, et qui vous ai délivrés de la main des Égyptiens et de la main de tous les rois qui vous affligeaient.",
+   "page": "85",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "a17edc7ed5d9",
+   "la": "Vos autem hódie projecístis Deum vestrum, qui solus salvávit vos de univérsis malis et tribulatiónibus vestris, et dixístis: Nequáquam, sed regem constítue super nos. Nunc ergo state coram Dómino per tribus vestras et per famílias.",
+   "heure": "matines",
+   "fr": "Mais vous avez aujourd'hui rejeté votre Dieu, qui seul vous a sauvés de tous les maux et de toutes les misères qui vous accablaient. Nous ne vous écouterons point, m'avez-vous répondu ; mais établissez un roi sur nous. Maintenant donc présentez-vous devant le Seigneur par tribus et par familles.",
+   "page": "86",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "e7aee5c202d1",
+   "la": "Et applícuit Sámuel omnes tribus Israël, et cécidit sors tribus Bénjamin;",
+   "heure": "matines",
+   "fr": "Et Samuel ayant jeté le sort pour toutes les tribus d'Israël, le sort tomba sur la tribu de Benjamin.",
+   "page": "86",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "6095aaacecc7",
+   "la": "Et applícuit tribum Bénjamin et cognatiónes ejus, et cécidit cognátio Metri, et pervénit usque ad Saul fílium Cis. Quæsiérunt ergo eum, et non est invéntus.",
+   "heure": "matines",
+   "fr": "Il jeta ensuite le sort pour la tribu de Benjamin et ses familles, et il tomba sur la famille de Métri, et enfin sur la personne de Saül, fils de Cis. On le chercha donc, mais on ne le trouva pas.",
+   "page": "86",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "9f8e2e86c9bf",
+   "la": "Et consuluérunt post hæc Dóminum utrúmnam ventúrus esset illuc. Respondítque Dóminus: Ecce abscónditus est domi.",
+   "heure": "matines",
+   "fr": "Ils consultèrent ensuite le Seigneur, pour savoir s'il viendrait en ce lieu-là, et le Seigneur leur répondit : « Vous le trouverez caché dans sa maison. »",
+   "page": "86",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "d2c3e5d7619c",
+   "la": "Cucurrérunt ítaque et tulérunt eum inde; stetítque in médio pópuli, et áltior fuit univérso pópulo ab húmero et sursum.",
+   "heure": "matines",
+   "fr": "Ils y coururent donc, le prirent et l'amenèrent ; et lorsqu'il fut au milieu du peuple, il parut plus grand que tous les autres de toute la tête.",
+   "page": "87",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "af8514ae3f63",
+   "la": "Et ait Sámuel ad omnem pópulum: Certe vidétis quem elégit Dóminus, quóniam non sit símilis illi in omni pópulo. Et clamávit omnis pópulus et ait: Vivat rex.",
+   "heure": "matines",
+   "fr": "Et Samuel dit alors à tout le peuple : « Vous voyez qui est celui que le Seigneur a choisi, et qu'il n'y en a pas dans tout le peuple qui lui soit semblable. » Et tout le peuple s'écria : Vive le roi !",
+   "page": "87",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "53b9f4139f26",
+   "la": "Locútus est autem Sámuel ad pópulum legem regni, et scripsit in libro, et repósuit coram Dómino; et dimísit Sámuel omnem pópulum, síngulos in domum suam.",
+   "heure": "matines",
+   "fr": "Samuel prononça ensuite devant le peuple la loi du royaume, et il l'écrivit dans un livre qu'il mit en dépôt devant le Seigneur. Après cela, Samuel renvoya tout le peuple chacun chez soi.",
+   "page": "87",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "856d4747a9f4",
+   "la": "Sed et Saul ábiit in domum suam in Gábaa; et ábiit cum eo pars exércitus, quorum tetígerat Deus corda.",
+   "heure": "matines",
+   "fr": "Saül s'en retourna aussi chez lui à Gabaa, accompagné d'une partie de l'armée ; c'étaient ceux dont Dieu avait touché le cœur.",
+   "page": "87",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "ce15a2008d99",
+   "la": "Fílii vero Bélial dixérunt: Num salváre nos póterit iste? Et despexérunt eum, et non attulérunt ei múnera; ille vero dissimulábat se audíre.",
+   "heure": "matines",
+   "fr": "Mais les enfants de Bélial commencèrent à dire : « Comment celui-ci pourrait-il nous sauver ? » Et ils le méprisèrent et ne lui firent point de présents ; mais Saül faisait semblant de ne les pas entendre.",
+   "page": "87",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "cde6eab2fc2a",
+   "la": "At nulla creáta vis hóminum sceléribus expiándis erat satis, nisi humánam natúram Dei Fílius reparándam assumpsísset. Quod quidem ipse hóminum Salvátor sacri Psaltis ore nuntiávit: Hóstiam et oblatiónem noluísti, corpus autem aptásti mihi: holocautómata pro peccáto non tibi placuérunt: tunc dixi: Ecce vénio. Et reápse vere languóres nostros ipse tulit et dolóres nostros ipse portávit; vulnerátus est propter iniquitátes nostras et peccáta nostra ipse pértulit in córpore suo super lignum; delens quod advérsus nos erat chirógraphum decréti, quod erat contrárium nobis, et ipsum tulit de médio affígens illud cruci, ut peccátis mórtui justítiæ vivámus. Quamquam vero copiósa Christi redémptio abúnde nobis ómnia delícta donávit; ob miram tamen illam divínæ Sapiéntiæ dispensatiónem, qua in carne nostra adimplénda sunt quæ desunt passiónum Christi pro córpore ejus quod est Ecclésia, étiam láudibus et satisfactiónibus, quas Christus in nómine peccatórum Deo persólvit, nostras quoque laudes et satisfactiónes adjícere póssumus, immo étiam debémus.",
+   "heure": "matines",
+   "fr": "Mais aucune vertu créée n'eût suffi pour expier les crimes des hommes, si le Fils de Dieu n'avait revêtu la nature humaine pour la restaurer. C'est en effet ce que le Sauveur des hommes lui-même annonça par la bouche du chantre sacré : Tu n'as pas voulu d'hostie et d'oblation, alors tu m'as donné un corps ; les holocaustes pour le péché ne t'ont pas plu ; j'ai donc dit : Voici que je viens. Et vraiment il a pris nos langueurs et porté nos péchés ; il a été blessé pour nos iniquités et il a porté nos péchés, avec son corps, sur le bois, effaçant la cédule du décret qui était contre nous et nous condamnait ; il l'a enlevé et cloué sur la croix, afin que, mourant au péché, nous vivions dans la justice. Mais bien que la riche rédemption du Christ ait abondamment racheté toutes nos fautes, cependant, par une admirable économie, la divine Sagesse a voulu que nous ajoutions dans notre chair ce qui manque aux souffrances du Christ, pour son corps qui est l'Église. Aux louanges et aux satisfactions que le Christ rendit à Dieu au nom des pécheurs, nous pouvons donc ajouter aussi nos propres louanges et satisfactions, et même nous le devons.",
+   "page": "88",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "0da2401b5bcc",
+   "la": "At semper meminérimus opórtet, totam expiatiónis virtútem ab uno Christi cruénto sacrifício pendére, quod sine témporis intermissióne in nostris altáribus incruénto modo renovátur; síquidem una eadémque est Hóstia, idem nunc ófferens sacerdótum ministério, qui seípsum tunc in cruce óbtulit, sola offeréndi ratióne divérsa; quamóbrem cum hoc augustíssimo Eucharístico sacrifício et ministrórum et aliórum fidélium immolátio conjúngi debet, ut ipsi quoque hóstias vivéntes, sanctas, Deo placéntes sese exhibeant. Quin immo, sanctus Cypriánus affirmáre non dúbitat sacrifícium domínicum legítima sanctificatióne non celebrári, nisi oblátio et sacrifícium nostrum respónderit passióni. Quaprópter nos monet Apóstolus, ut mortificatiónem Jesu in córpore nostro circumferéntes, atque cum Christo consepúlti et complantáti similitúdini mortis ejus, non modo carnem nostram crucifigámus cum vítiis et concupiscéntiis, fugiéntes ejus quæ in mundo est concupiscéntiæ corruptiónem, sed et vita Jesu manifestétur in corpóribus nostris et, ætérni ejus sacerdótii partícipes effécti, offerámus dona et sacrifícia pro peccátis.",
+   "heure": "matines",
+   "fr": "Mais il faut toujours nous souvenir que l'entière vertu expiatrice dépend uniquement du sacrifice sanglant du Christ, lequel se renouvelle sans interruption sur nos autels, d'une manière non sanglante ; car il n'y a qu'une seule et même Hostie, et celui qui s'offre maintenant par le ministère des prêtres est celui-là même qui s'est alors offert sur la croix ; seul est divers le mode d'oblation. C'est pourquoi au très auguste sacrifice eucharistique doit se joindre l'immolation des ministres et des autres fidèles, de façon que ceux-ci eux-mêmes se présentent aussi comme des hosties vivantes, saintes, et agréables à Dieu. Bien plus, saint Cyprien ne craint pas d'affirmer que le sacrifice du Seigneur ne peut être célébré avec la sainteté convenable, si notre oblation et notre sacrifice ne répondent pas à la passion du Christ. En conséquence, l'Apôtre nous avertit de porter dans notre corps la mortification de Jésus, afin d'être ensevelis avec lui et greffés sur lui par la ressemblance de sa mort, non seulement en crucifiant notre chair, avec ses vices et ses désirs, en fuyant la corruption de la concupiscence qui est dans le monde, mais encore en manifestant dans nos corps la vie de Jésus, afin que, participant à son sacerdoce éternel, nous puissions offrir les oblations et les sacrifices pour le péché.",
+   "page": "90",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "b760a8f55483",
+   "la": "Neque enim arcáni hujus sacerdótii et satisfaciéndi sacrificandíque múneris participatióne ii soli fruúntur, quibus Póntifex noster Christus Jesus adminístris útitur ad oblatiónem mundam divíno Nómini ab ortu solis usque ad occásum omni loco offeréndam; sed étiam christianórum gens univérsa, ab Apostolórum Príncipe genus eléctum, regále sacerdótium jure appelláta, debet cum pro se, tum pro toto humáno génere offérre pro peccátis, haud áliter propémodum quam sacérdos omnis ac póntifex ex homínibus assúmptus, pro homínibus constitúitur in iis quæ sunt ad Deum.",
+   "heure": "matines",
+   "fr": "En effet, ils ne sont pas les seuls à participer à cette mystérieuse fonction sacerdotale de la satisfaction et du sacrifice, ceux dont notre Pontife, le Christ Jésus, se sert comme ministres pour offrir à la divine Majesté l'oblation pure, en tout lieu, du levant au couchant ; mais tout le peuple chrétien, qui est à bon droit appelé par le Prince des Apôtres race choisie, sacerdoce royal, doit aussi offrir, tant pour soi que pour le genre humain tout entier, le sacrifice pour la rémission des péchés presque comme tout prêtre ou pontife pris par les hommes et établi en faveur des hommes, pour les choses qui regardent le service de Dieu.",
+   "page": "92",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "73249854a6d7",
+   "la": "Homilía sancti Lauréntii Justiniáni Epíscopi",
+   "heure": "matines",
+   "fr": "Homélie de saint Laurent Justinien Évêque",
+   "page": "93",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "bf42bdbc11af",
+   "la": "Ad Jesum ígitur cum veníssent, illúmque jam mórtuum conspexíssent, ipsíus mínime crura fregérunt, verum astántium unus, vibráta láncea, latus ejus apéruit, et contínuo exívit sanguis et aqua. Grande prorsus et inaudítum prodígium, ut de exanimáto córpore sanguis exíret et aqua. Verúmtamen, máximum, in re hac gesta, nobis vóluit Dei sapiéntia commendáre sacraméntum, sui vidélicet, et Ecclésiæ unitátem. Hujus enim spirituális cópulæ figúra præcéssit, quando de látere Adæ dormiéntis una ex costis ipsíus subtrácta narrátur, atque de eádem Eva cunctórum parens formáta est, quæ typum gerébat Ecclésiæ. Significábat tunc Spíritus Sanctus, verum et spirituálem Adam esse futúrum, qui Paracléti virtúte plasmátus, dum dormíret in cruce, de ipsíus látere, profluéntibus aqua et sánguine, speciósa sponsa sine ruga et mácula, formarétur Ecclésia.",
+   "heure": "matines",
+   "fr": "Quand donc les soldats vinrent à Jésus, le voyant déjà mort, ils ne lui rompirent point les jambes, mais l'un des assistants, d'un coup de lance, lui ouvrit le côté, et aussitôt il en sortit du sang et de l'eau. C'est assurément un grand et inouï prodige, que d'un corps inanimé sorte du sang et de l'eau. Vraisemblablement, dans ce fait la sagesse de Dieu a voulu recommander à notre attention le mystère de son union avec son Église. Car la figure de cette union spirituelle nous a été donnée d'avance, quand, disent les Écritures, une côte fut enlevée au côté d'Adam pendant son sommeil, et que de celle-ci fut formée la mère de tous les hommes, Ève, qui apparaissait ainsi comme la figure de l'Église. L'Esprit-Saint nous signifiait par là qu'il y aurait un véritable Adam spirituel, pétri par la vertu du Paraclet, et que du côté de cet Adam, pendant son sommeil sur la croix, en un jaillissement de sang et d'eau, lui serait formée une épouse sans rides ni tache, l'Église.",
+   "page": "93",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "276713d86d21",
+   "la": "Hæc quippe sunt sacraménta ecclesiástica per quæ totum corpus Ecclésiæ ablúitur atque sanctificátur. In lavácro útique aquæ regeneratiónis, quod Christi morte sacrátur, ab origináli contagióne mundátur. In Redemptóris vero sánguine nedum ab omni culpa purgátur, verum étiam regni cæléstis illi aperítur intróitus. Ambo hæc in unum efféctum convéniunt nec unum sine áltero valet ad salútem prodésse: non enim absque baptísmi sacraménto et peccatórum remissióne, potest quis futúræ beatitúdinis hereditátem percípere. Hoc ubíque in orbe terrárum sancta mater confitétur Ecclésia, et multiplícibus Scripturárum divinárum testimóniis roborátur. Insuper et qui vidit de Christo aquam emanáre et sánguinem, testimónium perhíbuit, et verum est testimónium ejus. Nempe iste est Joánnes Apóstolus et Evangelísta, qui præcípuo amóre diléctus est a Dómino.",
+   "heure": "matines",
+   "fr": "Ces choses, à la vérité, représentent les sacrements de l'Église par lesquels son corps tout entier est purifié et sanctifié. En effet, dans ce bain de l'eau de régénération, que la mort du Christ a consacré, le corps de l'Église est purifié de la souillure contagieuse du péché originel. Bien plus, le sang du Rédempteur non seulement le purifie de toute faute, mais lui ouvre l'entrée du royaume céleste. Ces deux grâces concourent à un seul et même effet, et l'une ne pourrait pas sans l'autre nous valoir le salut ; car sans le sacrement de baptême et la rémission des péchés, qui peut recueillir l'héritage de la béatitude future ? Voilà ce que professe, par toute la terre, notre mère la sainte Église, et ce que confirment de multiples témoignages des divines Écritures. D'ailleurs, celui qui a vu couler l'eau et le sang du cœur du Christ en a rendu témoignage, et son témoignage est véritable. Ce témoin en effet est Jean, l'Apôtre et Évangéliste, qui a été aimé d'un amour de prédilection par le Seigneur.",
+   "page": "94",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "1d685022561d",
+   "la": "Profécto hæc facta sunt ut Scriptúra implerétur quæ ait: Os non comminuétis ex eo. A Dómino quippe Móysi fúerat imperátum ne in sacrifícii phase, in celebratióne immoláti agni, ullum comminuerétur os. In Dómino autem Jesu innocentíssimo agno, figúræ véritas est compléta. Nequáquam crura illíus sunt fracta, quemádmodum duórum nequam cum eo pendéntium; sed tantum illíus latus apértum, quátenus ália Scriptúra perficerétur quæ dicit: Vidébunt in quem transfixérunt. Porro vúlnerum cicatríces in suo vóluit Dóminus córpore retinére, ut, sicut eléctis incentívum devotiónis, ita et réprobis irrefragábile fíeret testimónium damnatiónis. Ita ómnia consummáta in Christo, longe ante Prophetárum oráculis promulgáta fuére, quátenus cathólica fides tam pro se quam advérsus hæreticórum munirétur erróres.",
+   "heure": "matines",
+   "fr": "Assurément, tout cela s'est fait pour que s'accomplisse l'Écriture qui dit : Vous ne broierez aucun de ses os. Car il a été ordonné par le Seigneur à Moïse qu'au cours du sacrifice, en la célébration de l'immolation de l'Agneau, aucun de ses os ne serait brisé. Et en l'Agneau très innocent, le Seigneur Jésus, la vérité de la figure s'est réalisée. Ses jambes ne furent pas brisées, comme celles des deux larrons crucifiés avec lui ; mais on lui ouvrit seulement le côté, pour que s'accomplît cette autre parole de l'Écriture : Ils contempleront celui qu'ils auront transpercé. Or le Seigneur a voulu conserver les cicatrices de ses blessures en son corps, comme un stimulant de dévotion pour les élus, et aussi comme un témoignage irréfragable de damnation pour les réprouvés. Ainsi, tout ce qui s'est réalisé dans le Christ avait été publié longtemps d'avance par les oracles des Prophètes, pour que la foi catholique fût protégée tout à la fois en elle-même et contre les erreurs des hérétiques.",
+   "page": "96",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "0b5235e009d9",
+   "la": "[r]Ant.[/r] Facta sunt.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Cela est arrivé.",
+   "page": "45",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "6779f0e7f6fc",
+   "la": "[r]Ant.[/r] Ad Jesum autem.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Lorsqu'ils vinrent à Jésus.",
+   "page": "12",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "3cd07d0cf5a3",
+   "la": "Dixit autem Sámuel ad univérsum Israël: Ecce audívi vocem vestram juxta ómnia quæ locúti estis ad me, et constítui super vos regem.",
+   "heure": "matines",
+   "fr": "Alors Samuel dit à tout Israël : « Vous voyez que je me suis rendu à tout ce que vous avez demandé, et que j'ai établi un roi sur vous.",
+   "page": "97",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "35b7d5d40bab",
+   "la": "Et nunc rex gráditur ante vos: ego autem sénui, et incánui: porro fílii mei vobíscum sunt: ítaque conversátus coram vobis ab adolescéntia mea usque ad hanc diem, ecce præsto sum.",
+   "heure": "matines",
+   "fr": "Votre roi maintenant marche devant vous. Pour moi, j'ai vieilli et blanchi, et mes enfants sont avec vous. Ayant donc vécu parmi vous depuis ma jeunesse jusqu'à ce jour, me voici prêt à répondre.",
+   "page": "97",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "fc80640397f2",
+   "la": "Loquímini de me coram Dómino, et coram christo ejus, utrum bovem cujúsquam túlerim, aut ásinum: si quémpiam calumniátus sum, si oppréssi áliquem, si de manu cujúsquam munus accépi: et contémnam illud hódie, restituámque vobis.",
+   "heure": "matines",
+   "fr": "Déclarez devant le Seigneur et devant son Oint, si j'ai pris le bœuf ou l'âne de personne ; si j'ai imputé à quelqu'un de faux crimes ; si j'ai opprimé par violence ; si j'ai reçu des présents de qui que ce soit ; et je ferai connaître le peu d'attache que j'y ai en le restituant aujourd'hui. »",
+   "page": "97",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "49361d3afe4a",
+   "la": "Et dixérunt: Non es calumniátus nos, neque oppressísti, neque tulísti de manu alicújus quíppiam.",
+   "heure": "matines",
+   "fr": "Ils lui répondirent : « Vous ne nous avez ni calomniés, ni opprimés, et vous n'avez rien pris à personne. »",
+   "page": "98",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "05af96928ece",
+   "la": "Dixítque ad eos: Testis est Dóminus advérsum vos, et testis Christus ejus in die hac, quia non invenéritis in manu mea quíppiam. Et dixérunt: Testis.",
+   "heure": "matines",
+   "fr": "Samuel ajouta : « Le Seigneur m'est aujourd'hui témoin contre vous, et son Oint aussi m'est témoin que vous n'avez rien trouvé dans mes mains qui vous appartînt. » Le peuple répondit : « Ils en sont témoins. »",
+   "page": "98",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "96f1c34571ab",
+   "la": "Et ait Sámuel ad pópulum: Dóminus, qui fecit Móysen et Aaron, et edúxit patres nostros de terra Ægýpti.",
+   "heure": "matines",
+   "fr": "Alors Samuel dit au peuple : « Le Seigneur qui a fait Moïse et Aaron et qui a tiré nos pères de la terre d'Égypte (m'est donc témoin).",
+   "page": "98",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "4e65ba87d28b",
+   "la": "Nunc ergo state, ut judício conténdam advérsum vos coram Dómino de ómnibus misericórdiis Dómini quas fecit vobíscum et cum pátribus vestris:",
+   "heure": "matines",
+   "fr": "Venez maintenant en sa présence, afin que je vous appelle en jugement devant lui, touchant toutes les miséricordes que le Seigneur a faites à vous et à vos pères.",
+   "page": "98",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "eef7d69e9dae",
+   "la": "Quómodo Jacob ingréssus est in Ægýptum, et clamavérunt patres vestri ad Dóminum: et misit Dóminus Móysen et Aaron, et edúxit patres vestros de Ægýpto, et collocávit eos in loco hoc.",
+   "heure": "matines",
+   "fr": "Vous savez de quelle manière Jacob entra en Égypte, que vos pères crièrent au Seigneur, que le Seigneur envoya Moïse et Aaron, qu'il tira vos pères de l'Égypte et qu'il les établit en ce pays-ci.",
+   "page": "98",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "0ec310d196eb",
+   "la": "Qui oblíti sunt Dómini Dei sui, et trádidit eos in manu Sísaræ magístri milítiæ Hasor, et in manu Philisthinórum, et in manu regis Moab: et pugnavérunt advérsum eos.",
+   "heure": "matines",
+   "fr": "Mais ils oublièrent le Seigneur leur Dieu, et il les livra entre les mains de Sisara, général de l'armée d'Hasor, entre les mains des Philistins, et entre les mains du roi de Moab, qui combattirent contre eux. »",
+   "page": "99",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "b644fde4f4ea",
+   "la": "Póstea autem clamavérunt ad Dóminum, et dixérunt: Peccávimus, quia derelíquimus Dóminum, et servívimus Báalim et Astaroth: nunc ergo érue nos de manu inimicórum nostrórum, et serviémus tibi.",
+   "heure": "matines",
+   "fr": "Ils crièrent ensuite au Seigneur, et ils lui dirent : Nous avons péché, parce que nous avons abandonné le Seigneur et servi les Baal et les Astaroth ; mais délivrez-nous maintenant de la main de nos ennemis, et nous vous servirons.",
+   "page": "99",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "bb903dfd7b63",
+   "la": "Et misit Dóminus Jeróbaal, et Badan, et Jephte, et Sámuel, et éruit vos de manu inimicórum vestrórum per circúitum, et habitástis confidénter.",
+   "heure": "matines",
+   "fr": "Le Seigneur envoya alors Jérobaal, Badan, Jephté et Samuel ; il vous délivra de la main des ennemis qui vous environnaient, et vous avez habité en une pleine assurance.",
+   "page": "99",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "425362aff765",
+   "la": "Vidéntes autem quod Naas rex filiórum Ammon venísset advérsum vos, dixístis mihi: Nequáquam, sed rex imperábit nobis: cum Dóminus Deus vester regnáret in vobis.",
+   "heure": "matines",
+   "fr": "Cependant, voyant que Naas, roi des enfants d'Ammon, marchait contre vous, vous êtes venus me dire : Non, nous ne ferons point ce que vous dites, mais nous aurons un roi pour nous commander, quoique alors le Seigneur votre Dieu fût votre roi.",
+   "page": "100",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "6be107c39a92",
+   "la": "Nunc ergo præsto est rex vester, quem elegístis et petístis: ecce dedit vobis Dóminus regem.",
+   "heure": "matines",
+   "fr": "Maintenant donc, vous avez votre roi que vous avez choisi et demandé ; vous voyez que le Seigneur vous a donné un roi.",
+   "page": "100",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "3a330115ec30",
+   "la": "Si timuéritis Dóminum, et serviéritis ei, et audiéritis vocem ejus, et non exasperavéritis os Dómini, éritis et vos, et rex qui ímperat vobis, sequéntes Dóminum Deum vestrum.",
+   "heure": "matines",
+   "fr": "Si vous craignez le Seigneur, si vous le servez, si vous écoutez sa voix, et que vous ne vous rendiez point rebelles à sa parole, vous serez, vous et le roi qui vous commande, suivant le Seigneur votre Dieu. »",
+   "page": "100",
+   "source": "t11",
+   "lecture": "guillemet fermé sans avoir été ouvert : ainsi imprimé"
+  },
+  {
+   "la_sha1": "0cf1d2e6c922",
+   "la": "Ex lítteris Encyclicis Pii Papæ undécimi",
+   "heure": "matines",
+   "fr": "De l'Encyclique du Pape Pie XI",
+   "page": "59",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "7281074a6f7c",
+   "la": "Quo autem perféctius oblátio nostra nostrúmque sacrifícium sacrifício domínico respónderit, idest amórem nostri cupiditatésque nostras immolavérimus et carnem crucifixérimus crucifixióne ea mýstica, de qua lóquitur Apóstolus, eo uberióres propitiatiónis atque expiatiónis pro nobis aliísque percipiémus fructus. Mirífica enim viget fidélium ómnium cum Christo necessitúdo, qualis inter caput et cétera córporis membra intercédit, itémque arcána illa, quam fide cathólica profitémur, Sanctórum communióne, cum sínguli hómines tum pópuli non modo conjungúntur inter se, sed étiam cum eódem qui est caput Christus, ex quo totum corpus compáctum et connéxum per omnem junctúram subministratiónis, secúndum operatiónem in mensúram uniuscujúsque membri augméntum córporis sui facit in ædificatiónem sui in caritáte. Quod quidem Mediátor ipse Dei et hóminum Christus Jesus, morti próximus, a Patre postulárat: Ego in eis et tu in me ut sint consummáti in unum.",
+   "heure": "matines",
+   "fr": "Plus notre offrande et notre sacrifice auront parfaitement répondu au sacrifice du Seigneur, c'est-à-dire plus nous aurons parfaitement immolé notre amour propre et nos désirs, et crucifié notre chair de cette crucifixion mystique dont parle l'Apôtre, plus abondants seront les fruits de propitiation et d'expiation que nous recueillerons pour nous et pour les autres. Car une mystérieuse dépendance règne entre tous les fidèles et le Christ, semblable à celle qui relie la tête aux autres membres du corps ; et, en vertu de cette mystérieuse communion des Saints que professe la foi catholique, tous les hommes et tous les peuples sont unis, non seulement entre eux, mais encore avec le même chef qu'est le Christ, en sorte que le corps entier uni et assemblé par le jeu de tout l'organisme, selon l'opération propre à chaque membre, grandit et s'édifie dans la charité. C'est, en effet, ce que le Christ Jésus lui-même, Médiateur entre Dieu et les hommes, tout proche de la mort, avait sollicité de son Père : Que je sois en eux et vous en moi, pour qu'ils soient parfaitement un.",
+   "page": "101",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "f5ae57927faa",
+   "la": "Quemádmodum ígitur uniónem cum Christo profitétur ac firmat consecrátio, ita expiátio eámdem uniónem, et culpas detergéndo ínchoat, et Christi passiónes participándo pérficit, et víctimas pro frátribus offeréndo consúmmat. Atque id sane miseréntis Jesu consílium fuit, cum Cor nobis suum, insígnia passiónis prǽferens ac flammas amóris osténtans, patére vóluit, scílicet ut hinc infinítam peccáti malítiam conjectántes, illinc Reparatóris caritátem infinítam admiráti, et peccátum veheméntius detestarémur et caritátis ardéntius vicem redderémus. Et vere expiatiónis potíssimum seu reparatiónis spíritus primas semper potiorésque partes hábuit in cultu Sacratíssimo Cordi Jesu exhibéndo, nihílque eo congruéntius orígini, índoli, virtúti, indústriis quæ huic religiónis formæ sunt própriæ, ut rerum memória et usus, sacra item litúrgia atque Summórum Pontíficum acta confírmant.",
+   "heure": "matines",
+   "fr": "Ainsi donc, de même que la consécration confesse et confirme notre union avec le Christ, ainsi l'expiation commence à réaliser cette même union en effaçant nos fautes, elle la perfectionne par notre participation aux souffrances du Christ et la consomme par l'offrande de victimes pour nos frères. Et tel fut assurément le miséricordieux dessein de Jésus, quand il voulut que son Cœur nous apparût, portant les emblèmes de la Passion et montrant les flammes de son amour. C'est pour que, mesurant la malice infinie du péché et admirant aussi l'infinie charité du Rédempteur, nous détestions plus profondément le péché et rendions avec plus de ferveur charité pour charité. Et vraiment l'esprit d'expiation surtout, ou de réparation, eut toujours la première place et la plus importante, dans le culte rendu au sacré Cœur de Jésus. Rien n'est plus conforme à l'origine, au caractère, à la vertu et aux pratiques qui sont propres à cette forme de dévotion, ainsi que le confirment son histoire, ses usages, et aussi la sainte liturgie et les actes des Souverains Pontifes.",
+   "page": "102",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "d58f77445510",
+   "la": "Síquidem cum se conspiciéndum Margarítæ Maríæ exhibéret Christus, caritátis suæ infinitátem prǽdicans, simul, mæréntis instar, tot tantásque sibi inústas ab ingrátis homínibus injúrias in hæc verba conquéstus est, quæ útinam in piórum ánimis insidérent nulláque unquam oblivióne deleréntur: « En Cor illud, inquit, quod tantópere hómines amávit beneficiísque ómnibus cumulávit, quodque amóri suo infiníto non tantum rédditam grátiam nullam invénit, at contra, obliviónem, negléctum, contumélias, eásque ab iis étiam illátas nonnúnquam, qui amóris peculiáris débito officióque teneréntur ».",
+   "heure": "matines",
+   "fr": "En effet, quand le Christ se présenta aux regards de Marguerite-Marie, proclamant son infinie charité, il se plaignit en même temps, comme un homme affligé, de tant et de si graves injures imméritées qu'il recevait de l'ingratitude des hommes. Ses paroles devraient être gravées dans les âmes pieuses et n'en jamais être effacées par l'oubli : « Voici ce Cœur, dit-il, qui a tant aimé les hommes et les a comblés de tous les bienfaits, et qui, en retour de son amour infini, non seulement ne reçoit aucune reconnaissance, mais au contraire ne rencontre qu'oubli, abandon, affronts infligés quelquefois par ceux-là mêmes qui auraient le devoir et la charge de l'aimer davantage. »",
+   "page": "104",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "c68b12f8e9b0",
+   "la": "Joánnes subdit: Unus mílitum láncea latus ejus apéruit et contínuo exívit sanguis et aqua. O amor qui ómnia liquas! quómodo pro redemptióne nostra reliquísti dilectórem nostrum? Nam, ut úndique inundáret amóris dilúvium, super nos ruptæ sunt abýssi magnæ; scílicet, penetrália Cordis Jesu, quibus, ad íntima progrédiens, dira láncea non pepércit. Sanguis exívit et aqua. Sanguis in redemptiónem, sed étiam in ablutiónem aqua deflúxit; unde formáta est Ecclésia ex látere Christi, ut ætérne únicam atque diléctam a Christo se discat, et ut recognóscat quam displícuit culpa pro qua sanguis divínus ex hómine Deo vivo et mórtuo ita deflúxit. Non enim parva quantitáte constámus, si pro nobis sanguis divínus effúnditur.",
+   "heure": "matines",
+   "fr": "Jean ajoute : Un des soldats lui ouvrit le côté d'un coup de lance et aussitôt il en sortit du sang et de l'eau. O amour qui met tout en fusion ! comment, pour notre rédemption, as-tu délaissé celui qui nous aime tant ? Car, pour que ce déluge d'amour inondât le monde entier, au-dessus de nous les grands abîmes ont été ouverts. Ces abîmes, ce sont les profondeurs du Cœur de Jésus, que la cruelle lance, en pénétrant au plus intime, n'a point épargnées. Il en sortit du sang et de l'eau. Le sang coula pour la rédemption, mais aussi l'eau pour la purification. Ainsi l'Église fut formée du côté du Christ, pour qu'elle se sût éternellement l'unique et la bien-aimée du Christ et qu'elle reconnût combien déplut la faute pour laquelle le sang divin a ainsi coulé du Cœur de l'Homme-Dieu vivant et mort. C'est qu'en effet nous ne comptons pas pour peu de chose que le sang divin ait coulé pour nous.",
+   "page": "105",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "f31a32490847",
+   "la": "Aqua ad lítteram non cum sánguine indistíncta deflúxit. Neque enim potuísset ab insipiéntibus comprehéndi, si mixta cum sánguine defluxísset. Et forte totus sanguis deflúxit ex illo divíno córpore in signum totíus amóris effúsi, post quem humor áqueus egréssus est. Quod quidem est alto mystério factum, ut prius egrederétur ex eódem córpore rédimens prétium, deínde aqua in qua multitúdo populórum redémpta significátur. Sunt enim aquæ multæ, pópuli multi; tamen qui ad christiánam fidem pértinent unus fidélis pópulus sunt, ut non sint aquæ, sed aqua quæ manávit ex látere Christi, sicut prima Corinthiórum cápite décimo Apóstolus ait: Unus panis, et unum corpus multi sumus omnes, qui de uno pane et de uno cálice participámus. Et íterum ad Ephésios, cápite quarto, inquit: Unus Deus, una fides, unum baptísma.",
+   "heure": "matines",
+   "fr": "D'après le texte, l'eau ne coula pas mélangée au sang ; les hommes de peu de sagesse n'auraient rien pu comprendre, si elle avait coulé ainsi mêlée au sang ; et peut-être tout le sang est-il sorti de ce divin corps, pour marquer la totalité de l'amour répandu (sur nous), après quoi parut l'humeur aqueuse. Ce fait renferme un profond mystère. C'est du même corps qu'en premier lieu sort le prix du rachat, et ensuite l'eau qui signifie les peuples rachetés, car des eaux nombreuses, ce sont des peuples nombreux ; mais comme ceux qui appartiennent à la foi chrétienne ne forment qu'un seul peuple fidèle, ce ne sont pas des eaux, mais c'est de l'eau qui a coulé du côté du Christ. C'est pourquoi l'Apôtre nous dit, dans la première épître aux Corinthiens, chapitre dixième : Tous, bien que nombreux, nous ne sommes qu'un seul pain et un seul corps, nous qui participons au même pain et au même calice. Et s'adressant aux Éphésiens, il écrit encore dans le chapitre quatrième : Il n'y a qu'un Dieu, une foi, un baptême.",
+   "page": "106",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "ac2123f980af",
+   "la": "Notánter tamen adverténdum est quod latus Christi apértum dícitur, non vulnerátum; quóniam próprie vulnus prætérquam in vivo córpore fíeri nequit. Ait enim Evangelísta Joánnes: Unus mílitum láncea latus ejus apéruit; ut, apérto látere, cognoscámus dilectiónem Cordis sui usque ad mortem, et ad illum ineffábilem amórem ejus ingrediámur quo ille ad nos procéssit. Accedámus ergo ad Cor ejus, Cor altum, Cor secrétum, Cor ómnia cógitans, Cor ómnia sciens, Cor díligens, immo amóre ardens; et apértam portam intelligámus saltem in amóris veheméntia; cordifórmes ingrediámur ad secrétum ab ætérno abscónditum, nunc vero in morte quasi apérto látere revelátum; quóniam apértio láteris ætérni templi apertiónem demónstrat, ubi ómnium exsisténtium consummáta est felícitas ætérna.",
+   "heure": "matines",
+   "fr": "Notez bien cependant que le côté du Christ est dit ouvert et non blessé, parce qu'une vraie blessure ne peut être faite qu'à un corps vivant. L'Évangéliste Jean dit en effet : Un des soldats lui ouvrit le côté d'un coup de lance. C'est pour que, par ce côté ouvert, nous connaissions la charité du Cœur du Christ, qui va jusqu'à la mort, et que nous pénétrions dans cet amour ineffable par lequel il est venu à nous. Approchons donc de ce Cœur, Cœur profond, Cœur secret, Cœur pensant à tout, Cœur connaissant tout, Cœur aimant, bien plus, brûlant d'amour ; et comprenons du moins que cette porte s'est ouverte sous la violence de l'amour. Façonnés sur ce Cœur, entrons dans le secret caché de toute éternité et maintenant comme révélé dans sa mort, par le côté ouvert. Car l'ouverture du côté nous manifeste l'ouverture du temple éternel, où se consomme la félicité éternelle de tous ceux qui l'habitent.",
+   "page": "108",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "7a11654cc821",
+   "la": "Fílius uníus anni erat Saul, cum regnáre cœpísset; duóbus autem annis regnávit super Israël.",
+   "heure": "matines",
+   "fr": "Saül était âgé de quarante ans, lorsqu'il commença de régner, et il régna quarante ans sur Israël.",
+   "page": "109",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "90c437f39ace",
+   "la": "Et elégit sibi Saul tria míllia de Israël. Et erant cum Saul duo míllia in Machmas et in monte Bethel, mille autem cum Jónatha in Gábaa Bénjamin. Porro céterum pópulum remísit unumquémque in tabernácula sua.",
+   "heure": "matines",
+   "fr": "Saül se choisit trois mille hommes du peuple d'Israël. Deux mille étaient avec Saül à Machmas et sur la montagne de Bethel, et mille avec Jonathas à Gabaa de Benjamin ; et il renvoya le reste du peuple chacun chez soi.",
+   "page": "109",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "465d50b4d252",
+   "la": "Et percússit Jónathas statiónem Philisthinórum, quæ erat in Gábaa. Quod cum audíssent Philísthiim Saul cécinit búccina in omni terra dicens: Audiant Hebrǽi.",
+   "heure": "matines",
+   "fr": "Or Jonathas battit la garnison des Philistins qui étaient à Gabaa. Les Philistins l'apprirent aussitôt, et Saül le fit publier à son de trompe dans tout le pays en disant : « Que les Hébreux entendent ! »",
+   "page": "109",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "99b4e5cf7caf",
+   "la": "Et univérsus Israël audívit hujuscémodi famam: Percússit Saul statiónem Philisthinórum, et eréxit se Israël advérsus Philísthiim; clamávit ergo pópulus post Saul in Gálgala.",
+   "heure": "matines",
+   "fr": "et tout Israël entendit la nouvelle suivante : Saül a battu la garnison des Philistins, et Israël s'est soulevé contre les Philistins. Et le peuple s'assembla avec de grands cris, auprès de Saül, à Galgala.",
+   "page": "109",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "c6a552173d6f",
+   "la": "Et Philísthiim congregáti sunt ad præliándum contra Israël, trigínta míllia cúrruum et sex míllia équitum et réliquum vulgus, sicut aréna, quæ est in líttore maris plúrima. Et ascendéntes castrametáti sunt in Machmas ad oriéntem Betháven.",
+   "heure": "matines",
+   "fr": "Les Philistins s'assemblèrent aussi pour combattre contre Israël. Ils avaient trente mille chars, six mille chevaux, et le reste, la troupe ordinaire, égalait en nombre le sable qui est sur le rivage de la mer. Et ils vinrent camper à Machmas, à l'orient de Bethaven.",
+   "page": "110",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "0b786cbd42c7",
+   "la": "Quod cum vidíssent viri Israël se in arcto pósitos, (afflíctus enim erat pópulus) abscondérunt se in spelúncis et in ábditis, in petris quoque et in antris et in cistérnis.",
+   "heure": "matines",
+   "fr": "Les Israélites se voyant en extrême péril, (car le peuple était tout abattu), allèrent se cacher dans les cavernes, dans les lieux les plus secrets, dans les rochers, dans les antres et dans les citernes.",
+   "page": "110",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "1adc64b5b73a",
+   "la": "Hebrǽi autem transiérunt Jordánem in terram Gad et Gálaad. Cumque adhuc esset Saul in Gálgala, univérsus pópulus pertérritus est, qui sequebátur eum.",
+   "heure": "matines",
+   "fr": "D'autres Hébreux passèrent le Jourdain et vinrent au pays de Gad et de Galaad. Saül était encore à Galgala ; mais tout le peuple qui le suivait était dans l'effroi.",
+   "page": "110",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "59f49494af4e",
+   "la": "Et exspectávit septem diébus juxta plácitum Samuélis; et non venit Sámuel in Gálgala, dilapsúsque est pópulus ab eo.",
+   "heure": "matines",
+   "fr": "Il attendit sept jours, comme Samuel le lui avait ordonné. Cependant Samuel ne venait point à Galgala, et peu à peu tout le peuple abandonna le roi.",
+   "page": "111",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "33e467491b9f",
+   "la": "Ait ergo Saul: Afférte mihi holocáustum et pacífica. Et óbtulit holocáustum.",
+   "heure": "matines",
+   "fr": "Saül dit donc : « Amenez-moi l'holocauste et les victimes pacifiques. » Et il offrit l'holocauste.",
+   "page": "111",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "64b2b9bd1ceb",
+   "la": "Cumque complésset ófferens holocáustum, ecce Samuel veniébat; et egréssus est Saul óbviam ei ut salutáret eum.",
+   "heure": "matines",
+   "fr": "Comme il achevait d'offrir l'holocauste, Samuel arriva. Et Saül alla au devant de lui pour le saluer.",
+   "page": "111",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "5b8e5b0fcdcb",
+   "la": "Locutúsque est ad eum Samuel: Quid fecísti? Respóndit Saul: Quia vidi quod pópulus dilaberétur a me, et tu non véneras juxta plácitos dies, porro Philísthiim congregáti fúerant in Machmas,",
+   "heure": "matines",
+   "fr": "Samuel lui dit : « Qu'avez-vous fait ? » Saül lui répondit : « Voyant que le peuple se dispersait loin de moi, que vous n'étiez point venu au jour que vous aviez dit, et que les Philistins s'étaient assemblés à Machmas,",
+   "page": "111",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "dc85c72f7ab9",
+   "la": "Dixi: Nunc descéndent Philísthiim ad me in Gálgala, et fáciem Dómini non placávi. Necessitáte compúlsus, óbtuli holocáustum.",
+   "heure": "matines",
+   "fr": "j'ai dit : Les Philistins vont descendre m'attaquer à Galgala, et je n'ai point encore apaisé le Seigneur. C'est contraint par la nécessité que j'ai offert l'holocauste. »",
+   "page": "111",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "d4c43119ec83",
+   "la": "Dixítque Sámuel ad Saul: Stulte egísti, nec custodísti mandáta Dómini Dei tui, quæ præcépit tibi. Quod si non fecísses, jam nunc præparásset Dóminus regnum tuum super Israël in sempitérnum;",
+   "heure": "matines",
+   "fr": "Samuel dit à Saül : « Vous avez agi follement et vous n'avez point observé les ordres que le Seigneur votre Dieu vous avait donnés. Si vous n'aviez pas fait cette faute, le Seigneur aurait maintenant affermi à jamais votre règne sur Israël ;",
+   "page": "112",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "5b7b8fac2cd9",
+   "la": "Sed nequáquam regnum tuum ultra consúrget. Quæsívit Dóminus sibi virum juxta cor suum et præcépit ei Dóminus ut esset dux super pópulum suum, eo quod non serváveris quæ præcépit Dóminus.",
+   "heure": "matines",
+   "fr": "mais votre règne ne subsistera pas à l'avenir. Le Seigneur s'est cherché un homme selon son cœur et il lui a commandé d'être chef de son peuple, parce que vous n'avez point observé ce qu'il vous a ordonné. »",
+   "page": "112",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "e706730340e1",
+   "la": "At enim beáte regnántem Christum in cælis qui piaculáres ritus consolári queant? Scílicet « da amántem et sentit quod dico » repónimus, Augustíni verbis usi, quæ in hunc locum aptíssime cadunt. Dei enim amantíssimus quisque, si prætériti témporis spátium respíciat, videt meditándo intuetúrque Christum pro hómine laborántem, doléntem, duríssima quæque perpetiéntem, « propter nos hómines et propter nostram salútem » tristítia, angóribus, oppróbriis pæne conféctum, immo « attrítum propter scélera nostra » ac suo nos livóre sanántem. Atque hæc ómnia eo vérius piórum meditántur ánimi, quod peccáta hóminum ac flagítia quovis témpore perpetráta in causa fuérunt cur Dei Fílius morti traderétur, eadémque nunc étiam mortem ipsam per se essent Christo illatúra, iísdem cum dolóribus mæroribúsque conjúnctam, quippe síngula passiónem Dómini, suo quodam modo renováre censeántur: « Rursus crucifigéntes sibimetípsis Fílium Dei et osténtui habéntes ».",
+   "heure": "matines",
+   "fr": "Au Christ heureusement régnant au ciel, quels actes expiatoires peuvent bien donner consolation ? Eh bien, « donnez-moi un cœur aimant et il comprendra ce que je dis ». Ce sont là des paroles de saint Augustin, que nous reprenons ici. Elles répondent parfaitement à la question. En effet quiconque aime vraiment Dieu et repasse en esprit le cours du temps passé revoit dans sa méditation et contemple le Christ peinant pour l'homme, souffrant, endurant les plus durs traitements, à cause de nous, hommes et pour notre salut, presque abattu par la tristesse, l'angoisse et les opprobres, bien plus, broyé à cause de nos crimes et nous guérissant par ses meurtrissures. Et les âmes pieuses méditent ces choses avec d'autant plus de raison que les péchés et les forfaits commis par les hommes, en quelque temps que ce soit, ont été la cause pour laquelle le Fils de Dieu a été livré à la mort, et qu'ils seraient encore maintenant capables par eux-mêmes de causer la mort du Christ, accompagnée des mêmes douleurs et des mêmes tristesses. Chacune de ces fautes, en effet, est estimée comme renouvelant, d'une certaine façon qui lui est propre, la passion du Seigneur, les pécheurs crucifiant de nouveau, en eux-mêmes, le Fils de Dieu et le déshonorant.",
+   "page": "112",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "24a3695506d8",
+   "la": "Quodsi propter peccáta quoque nostra, quæ futúra quidem erant at prævísa, ánima Christi tristis facta est usque ad mortem, haud dúbium quin solátii nonníhil jam tum céperit étiam e nostra item prævísa, reparatióne, cum « appáruit illi Angelus de cælo » ut Cor ejus tædio et angóribus oppréssum consolarétur. Atque ita Cor illud sacratíssimum, quod ingratórum hóminum peccátis continénter sauciátur, étiam nunc mira quidem sed vera ratióne solári póssumus ac debémus, quandóquidem, ut in sacra quoque liturgía légitur, ex ore Psaltis, Christus ipse se ab amícis suis derelíctum conquéritur: « Impropérium exspectávit Cor meum et misériam, et sustínui qui simul contristarétur et non fuit, et qui consolarétur et non invéni ».",
+   "heure": "matines",
+   "fr": "Si, à cause de nos péchés futurs et prévus, l'âme du Christ a été triste jusqu'à la mort, il n'est pas douteux que cette âme ait aussi reçu, à cet instant, quelque consolation de notre réparation également prévue, quand l'Ange du ciel lui apparut pour consoler son Cœur accablé de dégoût et d'angoisses. Ainsi donc ce Cœur très sacré, qui est continuellement blessé par les péchés des hommes ingrats, nous pouvons et nous devons, maintenant encore, le consoler de vraie et merveilleuse consolation, ainsi que nous le lisons dans la sainte liturgie où, par la bouche du Psalmiste, le Christ lui-même se plaint d'être délaissé par ses amis : Mon Cœur n'attend qu'opprobres et misère, et j'attendais quelqu'un qui compatît et il n'y a eu personne, et quelque consolateur et je n'en ai pas trouvé.",
+   "page": "114",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "f7ceeda5c3d3",
+   "la": "Accedit quod pássio Christi expiátrix renovátur et quodámmodo continuátur et adimplétur in córpore suo mystico, quod est Ecclésia. Etenim, ut rursus sancti Augustíni verbis utámur, « passus est Christus quidquid pati debúerat; jam de mensúra passiónum nihil deest. Ergo implétæ sunt passiónes, sed in cápite; restábant adhuc Christi passiónes in córpore ». Quod quidem Dóminus ipse Jesus declaráre dignátus est, cum ad Saulum « adhuc spirántem minárum et cædis in discípulos » loquens: « Ego sum, inquit, Jesus quem tu persequéris », haud obscúre signíficans, commótis in Ecclésiam insectatiónibus, ipsum divínum oppugnári ac vexári Ecclésiæ Caput. Jure ígitur meritóque Christus in córpore suo mystico adhuc pátiens, nos expiatiónis suæ sócios habére exóptat, idque étiam ipsa nostra cum eo necessitúdo póstulat; nam cum simus « corpus Christi et membra de membro », quidquid pátitur caput, ómnia cum eo membra patiántur opórtet.",
+   "heure": "matines",
+   "fr": "De plus, la passion expiatrice du Christ se renouvelle et, d'une certaine façon, se continue et s'achève dans son corps mystique, qui est l'Église. En effet, pour nous servir encore des paroles de saint Augustin, « le Christ a souffert tout ce qu'il devait souffrir et, désormais, il ne manque rien à la mesure de ses souffrances. Elles sont donc bien complètes ces souffrances, mais dans la tête ; restaient encore les souffrances du Christ dans son corps tout entier ». C'est en vérité ce que le Seigneur Jésus lui-même a voulu déclarer, quand, interpellant Saul respirant encore la menace et le meurtre contre ses disciples, il lui dit : « Je suis Jésus que tu persécutes », signifiant clairement qu'en déchaînant les persécutions contre l'Église, on s'en prenait et on s'attaquait à son divin Chef lui-même. C'est donc à bon droit et avec justice que le Christ souffrant encore dans son corps mystique désire nous avoir comme compagnons de son expiation ; et notre union elle-même avec lui le demande aussi. En effet, puisque nous sommes le corps du Christ et membres pour notre part, tout ce que souffre la tête, tous les membres doivent le souffrir avec elle.",
+   "page": "115",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "48c9a66d3436",
+   "la": "In illo témpore: Judæi, quóniam parascéve erat, ut non remanérent in cruce córpora sábbato (erat enim magnus dies ille sábbati) rogavérunt Pilátum, ut frangeréntur eórum crura et tolleréntur. Et réliqua.",
+   "heure": "matines",
+   "fr": "En ce temps-là, les Juifs, comme c'était la Parascève, pour que les corps ne restassent pas en croix durant le sabbat, car c'était le grand jour du sabbat, prièrent Pilate qu'on leur rompît les jambes et qu'on les enlevât. Et le reste.",
+   "page": "40",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "c075a0ce0b09",
+   "la": "Diligénter tecum ánimo versa, quam ineffábilis fúerit illa cáritas qua Deus summus, in máximis Cordis angústiis et totíus mundi oppróbriis, pro te vilíssimo vermículo illam crucis acerbíssimam mortem perpéssus fúerat. Advérte ut summam Christus Servátor suis liberalitátem ómnibus exhíbuit. Aliquándo enim in médio pópuli stans, ita clamábat: Si quis sitit véniat ad me et bibat: parátum se osténdens ómnibus ómnium necessitátibus subveníre. Consideráto ut liberalíssime tibi Cordis sui pretiósum sánguinem propinávit, quando, sacro látere apérto, quidquid réliquum erat in córpore sánguinis profúdit.",
+   "heure": "matines",
+   "fr": "Revois avec soin dans ton esprit combien ineffable fut cette charité par laquelle le Dieu très haut, au milieu des angoisses extrêmes de son Cœur et des outrages du monde entier, a souffert pour toi, misérable vermisseau, cette très cruelle mort de la croix. Remarque comme le Christ Sauveur s'est montré libéral pour tous les siens. Un jour, en effet, debout au milieu du peuple, il s'écriait : Si quelqu'un a soif, qu'il vienne à moi et boive, se montrant ainsi prêt à subvenir à tous les besoins de tous. Considère avec quelle générosité il t'a donné à boire le précieux sang de son Cœur, quand, de l'ouverture de son côté sacré, il a laissé couler tout ce qui restait de sang dans son corps.",
+   "page": "117",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "d6458c0c6e3f",
+   "la": "Quare, ne prorsus ingrátus sim, hos perénnes fontes donórum ac bonórum ómnium mihi ob óculos sæpe propónam, cum de illis dulcíssima exstet promíssio: Hauriétis aquas in gáudio de fóntibus Salvatóris et dicétis in die illa: Confitémini Dómino. Ad hæc ipsa ter beáta petræ non diruéndæ forámina confúgiam; in illis meum nidum firmíssimum ponam, nihil habens antíquius, prætérquam ut in meis angóribus atque perículis vúlnerum Dómini memorándo respírem.",
+   "heure": "matines",
+   "fr": "C'est pourquoi, pour ne pas être entièrement ingrat, je mettrai souvent sous mes yeux ces sources intarissables de tous les dons et de tous les biens dont nous avons la très douce promesse : Vous puiserez avec joie aux sources du Sauveur, et vous direz ce jour-là : Louez le Seigneur. Près de ces ouvertures elles-mêmes, trois fois bénies, de la pierre inébranlable, je me réfugierai ; en elles j'établirai mon nid très sûr, n'ayant rien de plus à cœur, dans mes angoisses et dans mes périls, que de m'appuyer sur le souvenir des blessures du Seigneur.",
+   "page": "118",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "2115241fec97",
+   "la": "Dixit autem Jónathas ad adolescéntem armígerum suum: Veni, transeámus ad statiónem incircumcisórum horum, si forte fáciat Dóminus pro nobis, quia non est Dómino diffícile salváre vel in multis vel in paucis.",
+   "heure": "matines",
+   "fr": "Jonathas dit donc au jeune homme, son écuyer : « Viens, passons jusqu'au poste de ces incirconcis ; peut-être que le Seigneur combattra pour nous ; car il ne lui est pas difficile de sauver, soit avec un grand nombre, soit avec un petit nombre. »",
+   "page": "120",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "135cc312bb28",
+   "la": "Dixítque ei ármiger suus: Fac ómnia, quæ placent ánimo tuo, perge quo cupis, et ero tecum ubicúmque volúeris.",
+   "heure": "matines",
+   "fr": "Son écuyer lui répondit : « Faites tout ce qui vous plaira ; allez où vous voudrez et je vous suivrai partout. »",
+   "page": "120",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "787897de585a",
+   "la": "Et ait Jónathas: Ecce nos transímus ad viros istos. Cumque apparuérimus eis,",
+   "heure": "matines",
+   "fr": "Jonathas lui dit : « Nous allons vers ces gens-là. Lors donc qu'ils nous auront aperçus,",
+   "page": "120",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "ac38a7dec196",
+   "la": "Si táliter locúti fúerint ad nos: Manéte donec veniámus ad vos; stemus in loco nostro nec ascendámus ad eos.",
+   "heure": "matines",
+   "fr": "s'ils nous tiennent ce langage : Demeurez là jusqu'à ce que nous allions à vous ; demeurons à notre place et n'allons point à eux.",
+   "page": "120",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "e4c0cd7a71eb",
+   "la": "Si autem díxerint: Ascéndite ad nos; ascendámus, quia trádidit eos Dóminus in mánibus nostris: hoc erit nobis signum.",
+   "heure": "matines",
+   "fr": "Mais s'ils nous disent : Montez vers nous ; montons-y, car ce sera le signe que le Seigneur les aura livrés entre nos mains. »",
+   "page": "121",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "d240a4a802d2",
+   "la": "Appáruit ígitur utérque statióni Philisthinórum. Dixerúntque Philísthiim: En Hebrǽi egrediúntur de cavérnis, in quibus abscónditi fúerant.",
+   "heure": "matines",
+   "fr": "Or, lorsque la garde des Philistins les eut aperçus tous deux, les Philistins dirent : « Voilà les Hébreux qui sortent des cavernes où ils étaient cachés. »",
+   "page": "121",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "657441e6184f",
+   "la": "Et locúti sunt viri de statióne ad Jónatham et ad armígerum ejus, dixerúntque: Ascéndite ad nos, et ostendémus vobis rem. Et ait Jónathas ad armígerum suum: Ascendámus, séquere me; trádidit enim Dóminus eos in manus Israël.",
+   "heure": "matines",
+   "fr": "Et les hommes du poste, s'adressant à Jonathas et à son écuyer, leur dirent : « Montez jusqu'ici et nous vous ferons voir quelque chose. » Jonathas dit alors à son écuyer : « Montons, suis-moi ; car le Seigneur les a livrés entre les mains d'Israël. »",
+   "page": "121",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "b78382de6eba",
+   "la": "Ascéndit autem Jónathas mánibus et pédibus reptans et ármiger ejus post eum. Itaque álii cadébant ante Jónatham, álios ármiger ejus interficiébat sequens eum.",
+   "heure": "matines",
+   "fr": "Jonathas monta donc, grimpant avec les mains et avec les pieds, et son écuyer derrière lui ; aussitôt on vit les uns tomber sous la main de Jonathas, et son écuyer qui le suivait tuait les autres.",
+   "page": "121",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "1a84d7c71a0d",
+   "la": "Et facta est plaga prima, qua percússit Jónathas et ármiger ejus, quasi vigínti virórum, in média parte júgeri, quam par boum in die aráre consuévit.",
+   "heure": "matines",
+   "fr": "Telle fut la première défaite des Philistins, où Jonathas et son écuyer tuèrent environ vingt hommes, dans la moitié d'autant de terre qu'une paire de bœufs en peut labourer en un jour.",
+   "page": "122",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "f360c6ada762",
+   "la": "Et factum est miráculum in castris per agros; sed et omnis pópulus statiónis eórum, qui íerant ad prædándum, obstúpuit, et conturbáta est terra, et áccidit quasi miráculum a Deo.",
+   "heure": "matines",
+   "fr": "Et la terreur se répandit au camp des Philistins à travers la campagne. Et tous ceux du poste, qui étaient sortis pour piller, furent frappés de stupeur, tout le pays fut en trouble et ce fut comme une terreur envoyée par Dieu.",
+   "page": "122",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "51b51d01b2bd",
+   "la": "Et respexérunt speculatóres Saul, qui erant in Gábaa Bénjamin, et ecce multitúdo prostráta et huc illúcque diffúgiens.",
+   "heure": "matines",
+   "fr": "Or les sentinelles de Saül, qui étaient à Gabaa de Benjamin, regardèrent de ce côté, et virent une multitude d'hommes tout à fait découragés, fuyant de tous côtés.",
+   "page": "122",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "2fa4bf4f8afb",
+   "la": "Et ait Saul pópulo, qui erat cum eo: Requírite et vidéte quis abíerit ex nobis. Cumque requisíssent, repértum est non adésse Jónatham et armígerum ejus.",
+   "heure": "matines",
+   "fr": "Saül dit à ceux qui étaient avec lui : « Cherchez et voyez qui est sorti de notre camp. » Et quand on eut fait cette recherche, on trouva que Jonathas et son écuyer étaient absents.",
+   "page": "123",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "14b0dd0d53ae",
+   "la": "Et ait Saul ad Achíam: Applica arcam Dei (erat enim ibi arca Dei in die illa cum fíliis Israël).",
+   "heure": "matines",
+   "fr": "Saül dit donc à Achias : « Consultez l'arche de Dieu. » Car l'arche de Dieu était ce jour-là avec les enfants d'Israël.",
+   "page": "123",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "7116fb3f9383",
+   "la": "Cumque loquerétur Saul ad sacerdótem, tumúltus magnus exórtus est in castris Philisthinórum, crescebátque paulátim et clárius resonábat. Et ait Saul ad sacerdótem: Cóntrahe manum tuam.",
+   "heure": "matines",
+   "fr": "Et pendant que Saül parlait au prêtre, on entendit un bruit tumultueux qui, venant du camp des Philistins, augmentait peu à peu, et qui retentissait de plus en plus. Saül dit donc au prêtre : « Ferme ta main. »",
+   "page": "123",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "f87005e3530c",
+   "la": "Conclamávit ergo Saul, et omnis pópulus, qui erat cum eo, et venérunt usque ad locum certáminis; et ecce versus fúerat gládius uniuscujúsque ad próximum suum, et cædes magna nimis.",
+   "heure": "matines",
+   "fr": "Alors Saül poussa un grand cri, répété par tout le peuple qui était avec lui ; et étant venus au lieu du combat, ils trouvèrent que les Philistins s'étaient percés l'un l'autre de leurs épées et qu'il s'en était fait un grand carnage.",
+   "page": "123",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "f4e29239f534",
+   "la": "Et dixit Samuel ad Saul: Me misit Dóminus, ut úngerem te in regem super pópulum ejus Israël; nunc ergo audi vocem Dómini.",
+   "heure": "matines",
+   "fr": "Et Samuel dit à Saül : « Le Seigneur m'a envoyé pour vous oindre roi sur son peuple d'Israël. Écoutez donc maintenant ce que dit le Seigneur :",
+   "page": "132",
+   "source": "t11",
+   "lecture": "deux guillemets ouverts, un seul fermé : ainsi imprimé"
+  },
+  {
+   "la_sha1": "8a271c07fdbe",
+   "la": "Hæc dicit Dóminus exercítuum: Recénsui quæcúmque fecit Amalec Israéli, quómodo réstitit ei in via, cum ascénderet de Ægýpto.",
+   "heure": "matines",
+   "fr": "« Voici ce que dit le Seigneur des armées : Je me suis souvenu de tout ce qu'Amalec a fait à Israël, et de la manière dont il s'opposa à lui dans son chemin, lorsqu'il sortait d'Égypte.",
+   "page": "132",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "c0a330423f9d",
+   "la": "Nunc ergo vade et pércute Amalec et demolíre univérsa ejus: non parcas ei et non concupíscas ex rebus ipsíus áliquid; sed intérfice a viro usque ad mulíerem et párvulum atque lacténtem, bovem et ovem, camélum et ásinum.",
+   "heure": "matines",
+   "fr": "C'est pourquoi allez, et frappez Amalac, et détruisez tout ce qui est à lui. Ne l'épargnez pas et ne désirez rien de ce qui lui appartient ; mais tuez tout, depuis l'homme jusqu'à la femme, jusqu'aux petits enfants, aux nourrissons, jusqu'aux bœufs, aux brebis, aux chameaux et aux ânes. »",
+   "page": "132",
+   "source": "t11",
+   "lecture": "« Amalac » : ainsi imprimé, pour Amalec"
+  },
+  {
+   "la_sha1": "6a3516c8a1a4",
+   "la": "Præcépit ítaque Saul pópulo, et recénsuit eos quasi agnos: ducénta míllia péditum et decem míllia virórum Juda.",
+   "heure": "matines",
+   "fr": "Saül convoqua donc le peuple, et il en fit la revue à Télaïm : il y avait deux cent mille hommes de pied, et dix mille hommes de Juda.",
+   "page": "133",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "5d6923a31e71",
+   "la": "Cumque venísset Saul usque ad civitátem Amalec, teténdit insídias in torrénte.",
+   "heure": "matines",
+   "fr": "Saül marcha ensuite jusqu'à la ville d'Amalec et dressa des embûches dans un ouadi.",
+   "page": "133",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "83d1310f25b3",
+   "la": "Dixítque Saul Cinǽo: Abíte, recédite atque descéndite ab Amalec, ne forte invólvam te cum eo; tu enim fecísti misericórdiam cum ómnibus fíliis Israël cum ascénderent de Ægýpto. Et recéssit Cinǽus de médio Amalec.",
+   "heure": "matines",
+   "fr": "Et Saül dit aux Cinéens : « Allez, retirez-vous, séparez-vous des Amalécites, de peur que je ne vous enveloppe avec eux ; car vous avez usé de miséricorde envers tous les enfants d'Israël, lorsqu'ils venaient d'Égypte. » Les Cinéens se retirèrent donc du milieu des Amalécites.",
+   "page": "133",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "0f2467aa7889",
+   "la": "Percussítque Saul Amalec ab Hévila donec vénias ad Sur, quæ est e regióne Ægýpti.",
+   "heure": "matines",
+   "fr": "Et Saül tailla en pièces les Amalécites, depuis Hévila jusqu'à Sur, qui est vis-à-vis de l'Égypte.",
+   "page": "133",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "c3c993a26676",
+   "la": "Et apprehéndit Agag regem Amalec vivum; omne autem vulgus interfécit in ore gládii.",
+   "heure": "matines",
+   "fr": "Et il prit vivant Agag, roi des Amalécites, et fit passer tout le peuple au fil de l'épée.",
+   "page": "133",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "557359e3e17e",
+   "la": "Et pepércit Saul et pópulus Agag et óptimis grégibus óvium et armentórum et véstibus et ariétibus et univérsis, quæ pulchra erant, nec voluérunt dispérdere ea; quidquid vero vile fuit et réprobum, hoc demolíti sunt.",
+   "heure": "matines",
+   "fr": "Mais Saül et le peuple épargnèrent Agag et ce qu'il y avait de meilleur dans les troupeaux de brebis et de bœufs, dans les béliers, dans les vêtements, et tout ce qui était beau, et ils ne voulurent point le perdre ; mais ils détruisirent tout ce qui se trouva de vil et de méprisable.",
+   "page": "134",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "e81e46fbaba6",
+   "la": "Factum est autem verbum Dómini ad Sámuel, dicens:",
+   "heure": "matines",
+   "fr": "Le Seigneur adressa alors la parole à Samuel, et lui dit :",
+   "page": "134",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "a024f41eb1e8",
+   "la": "Pœ́nitet me quod constitúerim Saul regem, quia derelíquit me et verba mea ópere non implévit. Contristatúsque est Sámuel et clamávit ad Dóminum tota nocte.",
+   "heure": "matines",
+   "fr": "« Je me repens d'avoir fait Saül roi, parce qu'il m'a abandonné et qu'il n'a point exécuté mes ordres. » Samuel en fut attristé, et il cria au Seigneur toute la nuit.",
+   "page": "134",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "6e5924e39910",
+   "la": "Revéra ubi tuta firmáque infírmis secúritas et réquies, nisi in vulnéribus Salvatóris? Tanto illic secúrior hábito, quanto ille poténtior est ad salvándum. Fremit mundus, premit corpus, diábolus insidiátur: non cado; fundátus enim sum supra firmam petram. Peccávi peccátum grande: turbábitur consciéntia, sed non perturbábitur, quóniam vúlnerum Dómini recordábor. Nempe vulnerátus est propter iniquitátes nostras. Quid tam ad mortem, quod non Christi morte solvátur? Si ergo in mentem vénerit tam potens tamque éfficax medicaméntum, nulla jam possum morbi malignitáte terréri.",
+   "heure": "matines",
+   "fr": "Vraiment, où se trouvent donc, pour les malades, ferme sécurité et sûr repos, sinon dans les plaies du Sauveur ? J'y habite d'autant plus en sûreté que mon Sauveur est plus puissant. Le monde frémit, le corps me presse, le diable tend des pièges, je ne tombe pas, établi que je suis sur la pierre ferme. Ai-je commis un grand péché ? ma conscience sera troublée, mais non désespérée, parce que je me souviens des plaies du Seigneur. Il a été, en effet, blessé à cause de mes iniquités. Qu'y a-t-il de si mortel, dont on ne soit libéré par la mort du Christ ? Si donc m'est venue à l'esprit la pensée d'un remède si puissant et si efficace, je ne puis plus être effrayé par la malice d'aucune maladie.",
+   "page": "135",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "16de39f4be95",
+   "la": "Ego vero fidénter quod ex me mihi deest, usúrpo mihi ex viscéribus Dómini, quóniam misericórdiæ áffluunt; nec desunt forámina, per quæ éffluant. Fodérunt manus ejus et pedes, latúsque láncea foravérunt; et per has rimas licet mihi súgere mel de petra, oleúmque de saxo duríssimo; id est gustáre et vidére quóniam suávis est Dóminus. Cogitábat cogitatiónes pacis, et ego nesciébam. Quis enim cognóvit sensum Dómini? aut quis consiliárius ejus fuit? At clavis réserans, clavus pénetrans factus est mihi ut vídeam voluntátem Dómini. Quidni vídeam per forámen? Clamat clavus, clamat vulnus, quod vere Deus sit in Christo mundum reconcílians sibi.",
+   "heure": "matines",
+   "fr": "Aussi, ce qui me manque de ma part, je le prends du Cœur du Seigneur, car les miséricordes y affluent ; et les canaux par lesquels elles s'écoulent ne font pas défaut. Ils ont percé ses mains et ses pieds, et ouvert son côté avec la lance ; et, par ces ouvertures, il m'est permis de sucer le miel, de la pierre et l'huile, du rocher le plus dur, c'est-à-dire de goûter et de voir combien le Seigneur est suave. Il entretenait des pensées de paix et je l'ignorais. Qui donc a jamais connu la pensée du Seigneur ? ou qui a été son conseiller ? Mais il a été la clef qui ouvre, le clou qui pénètre pour me faire voir la volonté du Seigneur. Et pourquoi ne verrais-je point par cette ouverture ? Le clou proclame, la blessure crie que vraiment Dieu est dans le Christ, se réconciliant le monde.",
+   "page": "136",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "357ab9066ef6",
+   "la": "Ferrum pertránsiit ánimam ejus, et appropinquávit Cor illíus, ut non jam non sciat cómpati infirmitátibus meis. Patet arcánum Cordis per forámina córporis: patet magnum illud pietátis sacraméntum, patent víscera misericórdiæ Dei nostri, in quibus visitávit nos Oriens ex alto. Quidni víscera per vúlnera páteant? In quo enim clárius quam in vulnéribus tuis eluxísset, quod tu, Dómine, suávis et mitis, et multæ misericórdiæ? Majórem enim miseratiónem nemo habet, quam ut ánimam suam ponat quis pro addíctis morti et damnátis. Meum proínde méritum, miserátio Dómini. Non plane sum mériti inops, quámdiu ille miseratiónum non fúerit. Et si misericórdiæ Dómini ab ætérno et usque in ætérnum, ego quoque misericórdias Dómini in ætérnum cantábo.",
+   "heure": "matines",
+   "fr": "Le fer a transpercé son âme et s'est approché de son Cœur, afin qu'il ne sache plus désormais ne point compatir à mes misères. Le secret du Cœur apparaît par les ouvertures du corps ; il est dévoilé, ce grand sacrement de la piété, elles sont ouvertes, les entrailles de la miséricorde de notre Dieu, par lesquelles la lumière d'en haut nous a visités. Pourquoi les entrailles ne paraîtraient-elles point par les blessures ? Où donc plus clairement que dans vos blessures serait-il évident que vous êtes Seigneur, doux et suave, et plein de miséricorde ? Personne, en effet, ne montre une miséricorde plus grande que celui qui donne sa vie pour des êtres voués à la mort et condamnés. Ainsi, mon mérite, c'est la miséricorde de Dieu. Je ne suis pas entièrement dénué de mérite, tant que Dieu ne l'est pas de miséricordes. Et si les miséricordes du Seigneur sont de toute éternité et pour toute l'éternité, moi aussi je chanterai les miséricordes du Seigneur, éternellement.",
+   "page": "137",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "853632b0bb48",
+   "la": "Ad Jesum autem cum veníssent, ut vidérunt eum jam mórtuum, non fregérunt ejus crura, sed unus mílitum láncea latus ejus apéruit, et contínuo exívit sanguis et aqua. Vigilánti verbo Evangelísta usus est, ut non díceret: latus ejus percússit, aut vulnerávit, aut quid áliud, sed apéruit, ut illic quodámmodo vitæ óstium panderétur, unde Sacraménta Ecclésiæ manavérunt, sine quibus ad vitam, quæ vera vita est, non intrátur. Ille sanguis in remissiónem fusus est peccatórum. Aqua illa salutáre témperat póculum, hæc et lavácrum præstat et potum. Hoc prænuntiábat quod Noë in látere arcæ óstium fácere jussus est, qua intrárent animália quæ non erant dilúvio peritúra, quibus præfigurabátur Ecclésia.",
+   "heure": "matines",
+   "fr": "Étant venus à Jésus, et le voyant déjà mort, ils ne lui brisèrent pas les jambes, mais un des soldats lui ouvrit le côté d'un coup de lance, et aussitôt il en sortit du sang et de l'eau. L'Évangéliste a veillé sur le terme qu'il employait, pour ne pas dire : il frappa son côté, ou il le blessa ou quelque chose d'autre, mais il l'ouvrit, pour que là s'ouvrît, en quelque sorte, la porte de la vie par où s'écoulèrent les Sacrements de l'Église, sans lesquels on n'entre pas dans la vie qui est la vraie vie. Ce sang a été répandu pour la rémission des péchés. Et cette eau tempère la coupe du salut, étant tout à la fois ablution et boisson. Cela était annoncé quand Noé reçut l'ordre d'ouvrir, sur le côté de l'arche, une porte par laquelle entreraient les animaux qui ne devaient point périr par le déluge, lesquels préfiguraient les membres de l'Église.",
+   "page": "139",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "1fc6cefd68e5",
+   "la": "Propter hoc prima múlier facta est de látere viri dormiéntis, et appelláta est vita matérque vivórum. Magnum quippe significávit bonum, ante magnum prævaricatiónis malum. Hic secúndus Adam, inclináto cápite, in cruce dormívit, ut inde formarétur ejus conjux, quæ de látere dormiéntis efflúxit. O mors unde mórtui revivíscunt! Quid isto sánguine múndius? Quid vúlnere isto salúbrius? Et qui vidit, inquit, testimónium perhíbuit, et verum est testimónium ejus; et ille scit quia vera dicit, ut et vos credátis. Non dixit: ut et vos sciátis, sed ut credátis. Scit enim qui vidit, cujus credat testimónio qui non vidit. Magis autem ad fidem pértinet crédere quam vidére.",
+   "heure": "matines",
+   "fr": "C'est pourquoi la première femme fut formée du côté de l'homme endormi, et appelée vie et mère des vivants. C'était le signe d'un grand bien, avant le grand mal de la prévarication. Notre second Adam, inclinant la tête, s'endormit sur la croix, afin que de là fût formée son épouse, qui sortit de son côté pendant son sommeil. O mort par quoi les morts revivent ! Quoi de plus pur que ce sang ? Quoi de plus salutaire que cette blessure ? Et celui qui a vu, dit-il, en a rendu témoignage, et son témoignage est vrai ; et celui-ci sait qu'il dit vrai, afin que vous aussi vous croyiez. Il n'a point dit : « Afin que vous aussi vous sachiez », mais « afin que vous croyiez. » Car il sait, celui qui a vu ; qu'il croie donc à son témoignage, celui qui n'a point vu. Mais il appartient à la foi de croire plutôt que de voir.",
+   "page": "140",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "7efd88ccec18",
+   "la": "Dixítque Dóminus ad Samuélem: Usquequo tu luges Saul, cum ego projécerim eum ne regnet super Israël? Imple cornu tuum óleo et veni, ut mittam te ad Isai Bethlehemítem; provídi enim in fíliis ejus mihi regem.",
+   "heure": "matines",
+   "fr": "Le Seigneur dit à Samuel : « Jusques à quand pleureras-tu Saül, alors que je l'ai rejeté et ne veux plus qu'il règne sur Israël ? Emplis ta corne d'huile et viens, que je t'envoie à Isaï le Bethléémite, car je me suis choisi un roi parmi ses fils. »",
+   "page": "142",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "f1b172ebd6d2",
+   "la": "Et ait Samuel: Quómodo vadam? áudiet enim Saul et interfíciet me. Et ait Dóminus: Vítulum de arménto tolles in manu tua et dices: Ad immolándum Dómino veni.",
+   "heure": "matines",
+   "fr": "Et Samuel dit : « Comment irai-je ? car Saül l'apprendra et il me tuera. » Et le Seigneur dit : « Tu prendras avec toi un veau du troupeau et tu diras : Je suis venu pour sacrifier au Seigneur. »",
+   "page": "143",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "d3433af9679f",
+   "la": "Et vocábis Isai ad víctimam, et ego osténdam tibi quid fácias, et unges quemcúmque monstrávero tibi.",
+   "heure": "matines",
+   "fr": "Et tu appelleras Isaï au sacrifice, et je te manifesterai ce que tu devras faire, et tu oindras celui que je t'aurai montré.",
+   "page": "143",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "beded3764817",
+   "la": "Fecit ergo Samuel sicut locútus est ei Dóminus, venítque in Béthlehem, et admiráti sunt senióres civitátis occurréntes ei dixerúntque: Pacificúsne est ingréssus tuus?",
+   "heure": "matines",
+   "fr": "Samuel fit donc ce que le Seigneur lui avait dit : il vint à Bethléem ; les anciens de la cité en furent tout surpris et, venant à sa rencontre, lui dirent : « Ta visite est-elle pacifique ?",
+   "page": "143",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "04f9d26b2254",
+   "la": "Et ait: Pacíficus: ad immolándum Dómino veni: sanctificámini, et veníte mecum ut ímmolem. Sanctificávit ergo Isai et fílios ejus et vocávit eos ad sacrifícium.",
+   "heure": "matines",
+   "fr": "Pacifique, répondit-il ; c'est pour sacrifier au Seigneur que je suis venu. Purifiez-vous et venez avec moi pour le sacrifice. » Il purifia donc Isaï et ses fils et les appela au sacrifice.",
+   "page": "144",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "6619bfda3b4a",
+   "la": "Cumque ingréssi essent, vidit Eliab et ait: Num coram Dómino est Christus ejus?",
+   "heure": "matines",
+   "fr": "Quand ils furent entrés, il vit Eliab et dit (intérieurement) : « Est-ce qu'il est l'Oint devant le Seigneur ? »",
+   "page": "144",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "b3f8e413d066",
+   "la": "Et dixit Dóminus ad Samuélem: Ne respícias vultum ejus neque altitúdinem statúræ ejus, quóniam abjéci eum, nec juxta intúitum hóminis ego júdico; homo enim videt ea quæ parent, Dóminus autem intuétur cor.",
+   "heure": "matines",
+   "fr": "Et le Seigneur dit à Samuel : « Ne regarde pas à son visage, ni à la hauteur de sa stature, car je l'ai rejeté, et ce n'est pas d'après le regard de l'homme que je juge ; car l'homme voit ce qui paraît, mais le Seigneur regarde le cœur.",
+   "page": "144",
+   "source": "t11",
+   "lecture": "guillemet jamais fermé : ainsi imprimé"
+  },
+  {
+   "la_sha1": "cdd3df50ad29",
+   "la": "Et vocávit Isai Abínadab et addúxit eum coram Samuéle. Qui dixit: Nec hunc elégit Dóminus.",
+   "heure": "matines",
+   "fr": "Et Isaï appela Abinadab et il l'amena devant Samuel qui dit : « Ce n'est pas non plus celui-là que le Seigneur a choisi. »",
+   "page": "144",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "2d00827550b1",
+   "la": "Addúxit ítaque Isai septem fílios suos coram Samuéle, et ait Sámuel ad Isai: Non elégit Dóminus ex istis.",
+   "heure": "matines",
+   "fr": "Isaï présenta donc ses sept fils à Samuel et Samuel dit à Isaï : « Le Seigneur n'en a choisi aucun de ceux-ci.",
+   "page": "145",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "4f10918b11e1",
+   "la": "Dixítque Samuel ad Isai: Numquid jam compléti sunt fílii? Qui respóndit: Adhuc réliquus est párvulus et pascit oves. Et ait Sámuel ad Isai: Mitte et adduc eum.",
+   "heure": "matines",
+   "fr": "Est-ce là tous tes fils ? » dit-il encore à Isaï, qui répondit : « Il en reste encore un tout petit qui garde les brebis. » Et Samuel dit à Isaï : « Envoie le chercher. »",
+   "page": "145",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "584572316106",
+   "la": "[r]Ant.[/r] Præváluit David.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] David l'a emporté.",
+   "page": "145",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "b4799ca92f5a",
+   "la": "[r]Ant.[/r] Præváluit David in Philisthǽum in funda et lápide in nómine Dómini.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] David l'a emporté sur le Philistin, avec une fronde et une pierre, au nom du Seigneur.",
+   "page": "145",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "8a06063a105f",
+   "la": "Da nobis, quǽsumus, Dómine: ut et mundi cursus pacífice nobis tuo órdine dirigátur; et Ecclésia tua tranquílla devotióne lætétur.",
+   "heure": "vêpres",
+   "fr": "Accordez-nous, Seigneur, s'il vous plaît, que le cours du monde, dirigé selon votre ordre, nous procure la paix, et que votre Église se réjouisse dans une tranquille dévotion.",
+   "page": "146",
+   "source": "t11"
+  },
+  {
+   "la_sha1": "b4ba6583e5bc",
+   "la": "[r]Ant.[/r] Homo.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] L'homme de mon intimité.",
+   "page": "18",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "d9e001c1c12f",
+   "la": "[r]Ant.[/r] Fili.",
+   "heure": "laudes, none, vêpres",
+   "fr": "[r]Ant.[/r] Mon fils.",
+   "page": "44",
+   "source": "t11",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  }
+ ]
+}

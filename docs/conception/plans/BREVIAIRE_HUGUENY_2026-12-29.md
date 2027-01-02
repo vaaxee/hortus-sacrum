@@ -374,3 +374,19 @@ Rien à changer dans l'application.
 - Dix fautes du latin de Divinum Officium corrigées par `engine/office/corrections_latin.json`, année régénérée : seuls les 23, 27 et 29 mai, 1er et 2 juin changent.
 - Restent en latin : les premières Vêpres du Sacré-Cœur (3 juin), les oraisons des saints des 25, 28 et 29 mai, 1er et 2 juin, le psaume 94.
 - Suite : le Sacré-Cœur (fascicule XI) et les saints de la fin de mai et de juin (Propre des saints, fascicule VI).
+
+## 29. Propre du temps : le Sacré-Cœur et son octave (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/sacre-coeur-temps.json`, 286 pièces (Propre du temps, fascicule XI, `t11`, pp. 4-146 : des premières Vêpres du Sacré-Cœur aux
+leçons du samedi qui suit l'octave). Rien à changer dans l'application.
+
+- Part des lignes du 3 au 12 juin qui ont leur français : Matines 94 % (67 avant), Laudes 97 % (70), Prime presque 100 % (94), Tierce, Sexte et None 96 % (78 à 79),
+  Vêpres 96 % (59), Complies 99 %.
+- Dix fautes du latin de Divinum Officium corrigées par `engine/office/corrections_latin.json`, année régénérée : seuls les 27, 28 et 30 mai, 3, 6, 8 et 10 juin changent.
+  Cinq sont du fascicule X : la comparaison au bréviaire de 1942 a été refaite sur tout le § 28 avec un outil plus fin, qui relève aussi les mots omis. Les pièces de
+  `trinite-temps.json` suivent le latin corrigé ; leur français n'a pas changé.
+- Une correction du latin se porte aussi dans l'office propre à la France, qui recopie la veille de ses fêtes (ici le 6 juin) : après `breviaire.py`, relancer
+  `python3 engine/office/breviaire_france.py 2026`. L'essai de `propre-de-france.test.ts` signale l'oubli.
+- Restent en latin : la fête de Marie Reine (5 juin), de 1954, absente d'Hugueny ; les saints (4, 6, 9 au 12 juin) ; une phrase de la leçon III du 12 juin
+  (*Addúxit autem Isai Samma…*), que le livre ne traduit pas ; le psaume 94.
+- Suite : les saints de la fin de mai et de juin (Propre des saints, fascicule VI), puis les semaines après la Pentecôte (fascicules XI et suivants).
