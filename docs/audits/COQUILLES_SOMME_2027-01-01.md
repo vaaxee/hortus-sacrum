@@ -469,6 +469,20 @@ Laissées, 1855 les porte aussi (page du scan) : 242 « en ce que il obéit » ;
 
 Aucun écart de mots entre 1880 et 1855 dans ces pages.
 
+## Questions 84 à 86
+
+Lues le 2 janvier 2027 (comment l'ame connoît les choses matérielles), avec la même règle.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 86 | III, 383 | elle n'est plus inaccessibie | elle n'est plus inaccessible |
+
+Laissées, 1855 les porte aussi (page du scan) : 322 « an-dessous » ; 337 « en ce que Avicenne » ; 345 « impresssion » ; 353 « De sumno » ; 357 « des êtres individuels, lesquelles » ;
+360 « les propriétés… être considérés » ; 364 « le chose connue » ; 370 « ont les premières » (pour sont) ; 372 « tous les homme père » ; 375 « à celle de effets » ;
+376 « comme un homme une maison » ; 386 « des for es » (formes, lettre tombée) ; 388 « sensés savoir » ; 389 « definit » ; 393 « materielles » ; 398 « Quand il s'agit, toutefois ».
+
+Écart de ponctuation, 1880 gardé : 360 « réellement abstraites, » (1855 : point-virgule). Aucun écart de mots entre 1880 et 1855 dans ces pages.
+
 ## Écarts de mots : 1880 gardé
 
 Déjà relevés pour les q. 14 à 43 dans `A_REPRENDRE.txt`. Vus en plus aux q. 1 à 11 (page du scan ; 1880 / 1855) : 48 « s'explique » / « s'exprime » ;

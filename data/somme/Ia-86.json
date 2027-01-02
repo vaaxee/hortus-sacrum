@@ -1,0 +1,236 @@
+{
+ "ref": "Iª q. 86",
+ "partie": "Ia",
+ "question": 86,
+ "titre": {
+  "la": "Quid intellectus noster in rebus materialibus cognoscat",
+  "fr": "De ce que notre intellect peut connoître dans les choses matérielles."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est quid intellectus noster in rebus materialibus cognoscat. Et circa hoc quaeruntur quatuor. Primo, utrum cognoscat singularia. Secundo, utrum cognoscat infinita. Tertio, utrum cognoscat contingentia. Quarto, utrum cognoscat futura.",
+  "fr": "Nous avons ensuite à considérer ce que notre intellect peut connoître dans les choses matérielles. Et sur cela quatre questions se présentent : 1° Notre intellect connoît-il les êtres particuliers? 2° Connoît-il l’infini? 3° Connoît-il les choses contingentes? 4° Connoît-il les choses futures?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 86 a. 1",
+   "titre": {
+    "la": "Utrum intellectus noster cognoscat singularia",
+    "fr": "Notre intellect connoît-il les êtres particuliers?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod intellectus noster cognoscat singularia. Quicumque enim cognoscit compositionem, cognoscit extrema compositionis. Sed intellectus noster cognoscit hanc compositionem. Socrates est homo, eius enim est propositionem formare. Ergo intellectus noster cognoscit hoc singulare quod est Socrates.",
+     "fr": "Il paroît que notre intellect connoît les êtres particuliers. 1° Celui qui connoît les choses composées en connoît aussi les éléments divers. Or notre intellect connoît cette expression composée : Socrate est homme; il lui appartient, en effet, de former cette proposition. Donc notre intellect connoît cet être particulier qui se nomme Socrate."
+    },
+    {
+     "la": "Praeterea, intellectus practicus dirigit ad agendum. Sed actus sunt circa singularia. Ergo cognoscit singularia.",
+     "fr": "2° L’intellect pratique nous dirige dans les actes. Or les actes s’appliquent à des choses particulières. Donc il est apte à les connoître."
+    },
+    {
+     "la": "Praeterea, intellectus noster intelligit seipsum. Ipse autem est quoddam singulare, alioquin non haberet aliquem actum; actus enim singularium sunt. Ergo intellectus noster cognoscit singulare.",
+     "fr": "3° Notre intellect se connoît lui-même. Or il est un être particulier, puisque sans cela il n’auroit point d’acte, l’acte n’appartenant qu’aux êtres particuliers. Donc notre intellect est apte à connoître ces sortes d’êtres."
+    },
+    {
+     "la": "Praeterea, quidquid potest virtus inferior, potest superior. Sed sensus cognoscit singulare. Ergo multo magis intellectus.",
+     "fr": "4° Tout ce que peut une vertu inférieure est sans doute au pouvoir d’une vertu supérieure. Or le sens connoît les êtres particuliers. Donc, à plus forte raison, l’intellect les connoît-il aussi."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit philosophus, in I Physic., quod *universale secundum rationem est notum, singulare autem secundum sensum*.",
+    "fr": "Mais le contraire est établi par le Philosophe, Physic., I, 49 : « L’universel nous est connu par la raison, et le singulier par le sens. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod singulare in rebus materialibus intellectus noster directe et primo cognoscere non potest. Cuius ratio est, quia principium singularitatis in rebus materialibus est materia individualis, intellectus autem noster, sicut supra dictum est, intelligit abstrahendo speciem intelligibilem ab huiusmodi materia. Quod autem a materia individuali abstrahitur, est universale. Unde intellectus noster directe non est cognoscitivus nisi universalium. Indirecte autem, et quasi per quandam reflexionem, potest cognoscere singulare, quia, sicut supra dictum est, etiam postquam species intelligibiles abstraxit, non potest secundum eas actu intelligere nisi convertendo se ad phantasmata, in quibus species intelligibiles intelligit, ut dicitur in III de anima. Sic igitur ipsum universale per speciem intelligibilem directe intelligit; indirecte autem singularia, quorum sunt phantasmata. Et hoc modo format hanc propositionem, Socrates est homo.",
+    "fr": "Le particulier dans les choses matérielles ne peut être saisi directement et immédiatement par notre intellect. Et la raison en est que le principe de l’individualité dans les choses matérielles est la matière individuelle elle-même; et notre intellect, comme nous l’avons dit plus haut, ne connoît cette matière qu’en tirant d’elle par abstraction l’espèce intelligible. Or ce qui s’abstrait de la matière individuelle est universel. Notre intellect, par conséquent, ne connoît directement que les choses universelles, et il ne connoît le particulier que d’une manière indirecte et par une sorte de réflexion. Nous avons dit, en effet, dans une question précédente, qu’après avoir même abstrait les espèces intelligibles, il ne peut pas avec cela connoître les choses en acte; il faut qu’il se retourne vers les images pour comprendre les espèces intelligibles, ainsi que l’explique Aristote, De anima. Ainsi donc notre intellect comprend l’universel d’une manière directe, au moyen de l’espèce intelligible, et les êtres particuliers, dont il perçoit les images, ne lui sont connus que d’une manière indirecte. C’est ainsi qu’il forme cette proposition : Socrate est homme."
+   },
+   "reponses": [
+    {
+     "la": "Unde patet solutio ad primum.",
+     "fr": "De là résulte clairement la réponse à la première objection."
+    },
+    {
+     "la": "Ad secundum dicendum quod electio particularis operabilis est quasi conclusio syllogismi intellectus practici, ut dicitur in VII Ethic. Ex universali autem propositione directe non potest concludi singularis, nisi mediante aliqua singulari propositione assumpta. Unde universalis ratio intellectus practici non movet nisi mediante particulari apprehensione sensitivae partis, ut dicitur in III de anima.",
+     "fr": "Je réponds aux autres arguments : 2° Le choix d’une action particulière à accomplir est comme la conclusion d’un syllogisme de la part de l’intellect pratique. Or, d’une proposition universelle ne peut pas être directement conclue une proposition particulière. Il faut prendre une autre proposition particulière qui serve de terme moyen. De même la raison universelle de l’intellect pratique ne pousse l’homme à agir que par une perception particulière de la puissance sensitive, comme l’explique le Philosophe, De anima, III."
+    },
+    {
+     "la": "Ad tertium dicendum quod singulare non repugnat intelligibilitati inquantum est singulare, sed inquantum est materiale, quia nihil intelligitur nisi immaterialiter. Et ideo si sit aliquod singulare immateriale, sicut est intellectus, hoc non repugnat intelligibilitati.",
+     "fr": "3° Si le particulier est inaccessible à l’acte direct de l’intelligence, ce n’est pas comme particulier, c’est comme matériel; car rien n’est connu que d’une manière immatérielle. Si donc une chose particulière est en même temps immatérielle, comme l’intellect, elle n’est plus inaccessible à l’acte intellectuel."
+    },
+    {
+     "la": "Ad quartum dicendum quod virtus superior potest illud quod potest virtus inferior, sed eminentiori modo. Unde id quod cognoscit sensus materialiter et concrete, quod est cognoscere singulare directe, hoc cognoscit intellectus immaterialiter et abstracte, quod est cognoscere universale.",
+     "fr": "4° Une vertu supérieure peut, en effet, ce que peut une vertu inférieure, mais d’une manière éminente. Ainsi ce que le sens connoît d’une manière matérielle et concrète, ce qui est connoître directement le particulier, l’intellect le connoît d’une manière immatérielle et abstraite, ce qui est connoître l’universel."
+    }
+   ],
+   "pages": {
+    "fr": [
+     381,
+     383
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 86 a. 2",
+   "titre": {
+    "la": "Utrum intellectus noster possit cognoscere infinita",
+    "fr": "Notre intellect peut-il connoître les choses infinies?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod intellectus noster possit cognoscere infinita. Deus enim excedit omnia infinita. Sed intellectus noster potest cognoscere Deum, ut supra dictum est. Ergo multo magis potest cognoscere omnia alia infinita.",
+     "fr": "Il paroît que notre intellect peut connoître les choses infinies. 1° Dieu surpasse toutes les choses infinies. Or notre intellect peut connoître Dieu, comme nous l’avons déjà démontré. Donc, à plus forte raison, peut-il connoître les autres choses infinies."
+    },
+    {
+     "la": "Praeterea, intellectus noster natus est cognoscere genera et species. Sed quorundam generum sunt infinitae species, sicut numeri, proportionis et figurae. Ergo intellectus noster potest cognoscere infinita.",
+     "fr": "2° Notre intellect est naturellement apte à connoître les genres et les espèces. Mais il est des genres dont les espèces sont infinies, comme les nombres, les proportions et les figures. Donc notre intellect peut connoître les choses infinies."
+    },
+    {
+     "la": "Praeterea, si unum corpus non impediret aliud ab existendo in uno et eodem loco, nihil prohiberet infinita corpora in uno loco esse. Sed una species intelligibilis non prohibet aliam ab existendo simul in eodem intellectu, contingit enim multa scire in habitu. Ergo nihil prohibet intellectum nostrum infinitorum scientiam habere in habitu.",
+     "fr": "3° Si un corps n’empêchoit pas un autre corps d’exister dans un seul et même lieu, rien n’empêcheroit qu’il y eût un nombre infini de corps dans un même lieu. Or une espèce intelligible n’en empêche pas une autre d’exister dans le même intellect, puisque nous pouvons connoître beaucoup de choses en habitude. Donc rien n’empêche notre intellect de posséder en habitude la science des choses infinies."
+    },
+    {
+     "la": "Praeterea, intellectus, cum non sit virtus materiae corporalis, ut supra dictum est, videtur esse potentia infinita. Sed virtus infinita potest super infinita. Ergo intellectus noster potest cognoscere infinita.",
+     "fr": "4° L’intellect n’étant pas une puissance de la matière corporelle, comme nous l’avons dit ailleurs, paroît être une puissance infinie. Or une puissance infinie peut s’exercer sur des choses infinies. Donc notre intellect est capable de connoître l’infini."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur in I Physic., quod *infinitum, inquantum est infinitum, est ignotum*.",
+    "fr": "Mais le contraire est dit par le Philosophe, Physic., I, 1 : « L’infini, en tant qu’infini, est inconnu. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, cum potentia proportionetur suo obiecto, oportet hoc modo se habere intellectum ad infinitum, sicut se habet eius obiectum, quod est quidditas rei materialis. In rebus autem materialibus non invenitur infinitum in actu, sed solum in potentia, secundum quod unum succedit alteri, ut dicitur in III Physic. Et ideo in intellectu nostro invenitur infinitum in potentia, in accipiendo scilicet unum post aliud, quia nunquam intellectus noster tot intelligit, quin possit plura intelligere. Actu autem vel habitu non potest cognoscere infinita intellectus noster. Actu quidem non, quia intellectus noster non potest simul actu cognoscere nisi quod per unam speciem cognoscit. Infinitum autem non habet unam speciem, alioquin haberet rationem totius et perfecti. Et ideo non potest intelligi nisi accipiendo partem post partem, ut ex eius definitione patet in III Physic., *est enim infinitum cuius quantitatem accipientibus semper est aliquid extra accipere*, et sic infinitum cognosci non posset actu, nisi omnes partes eius numerarentur, quod est impossibile. Et eadem ratione non possumus intelligere infinita in habitu. In nobis enim habitualis cognitio causatur ex actuali consideratione, intelligendo enim efficimur scientes, ut dicitur in II Ethic. Unde non possemus habere habitum infinitorum secundum distinctam cognitionem, nisi consideravissemus omnia infinita, numerando ea secundum cognitionis successionem, quod est impossibile. Et ita nec actu nec habitu intellectus noster potest cognoscere infinita, sed in potentia tantum, ut dictum est.",
+    "fr": "La puissance devant être proportionnée à son objet, il faut que l’intellect soit par rapport à l’infini comme son objet ordinaire, c’est-à-dire la nature des choses matérielles, est par rapport à ce même infini. Or dans les choses materielles, l’infini ne se trouve pas en acte, il s’y trouve seulement en puissance, en tant qu’une chose succède à une autre, suivant la pensée du Philosophe. De même dans notre intellect, l’infini se trouve seulement en puissance, dans ce sens que l’intellect reçoit une notion, puis une autre, puisqu’il ne connoît jamais tellement de choses qu’il ne puisse en connoître encore davantage. Mais en acte ou en habitude, notre intellect ne peut pas connoître l’infini. Il ne le peut pas d’abord en acte; car notre intellect ne peut connoître simultanément en acte que ce qu’il peut saisir par une espèce. Or l’infini n’a pas d’espèce, puisqu’il composeroit, s’il en avoit une, un tout parfait. Nous ne pouvons dès lors connoître l’infini qu’en le prenant partie par partie, suivant la définition qu’en donne Aristote; car l’infini est, selon lui, « ce dont on peut recevoir une quantité quelconque sans jamais épuiser celle qui reste à recevoir. » Et de la sorte l’infini ne pourroit être connu en acte que si l’on en énuméroit toutes les parties, ce qui est évidemment impossible. Pour la même raison nous ne pouvons pas le connoître en habitude. En effet, la connoissance habituelle est produite en nous par la considération actuelle de l’objet; c’est par l’exercice de notre intelligence que la science se forme en nous. Nous ne pourrions donc avoir la science habituelle des infinis qu’après en avoir eu une connoissance distincte, en avoir considéré tous les aspects, énuméré successivement toutes les parties, ce qui est encore une fois impossible. Ainsi notre intellect ne peut connoître l’infini ni en acte ni en habitude; il le connoît seulement en puissance, comme nous l’avons dit."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, sicut supra dictum est, Deus dicitur infinitus sicut forma quae non est terminata per aliquam materiam, in rebus autem materialibus aliquid dicitur infinitum per privationem formalis terminationis. Et quia forma secundum se nota est, materia autem sine forma ignota, inde est quod infinitum materiale est secundum se ignotum. Infinitum autem formale, quod est Deus, est secundum se notum, ignotum autem quoad nos, propter defectum intellectus nostri, qui secundum statum praesentis vitae habet naturalem aptitudinem ad materialia cognoscenda. Et ideo in praesenti Deum cognoscere non possumus nisi per materiales effectus. In futuro autem tolletur defectus intellectus nostri per gloriam, et tunc ipsum Deum in sua essentia videre poterimus, tamen absque comprehensione.",
+     "fr": "Je réponds aux arguments : 1° Dieu est appelé infini, ainsi que nous l’avons expliqué au commencement de la Somme, comme une forme qui n’est délimitée par aucune matière. Dans les choses matérielles, au contraire, il y a une autre sorte d’infini par l’absence d’une forme absolue qui détermine la matière. Or comme la forme est connue par elle-même, tandis que la matière demeure inconnue sans la forme, l’infini matériel est par lui-même inconnu, tandis que l’infini formel, qui est Dieu, est parfaitement connu de soi; il n’est inconnu que par rapport à nous, ce qui vient de la foiblesse de notre intelligence qui, dans les conditions de notre vie présente, a une aptitude naturelle à connoître les objets matériels. Et voilà pourquoi nous ne pouvons ici-bas connoître Dieu que par les effets extérieurs. Mais dans le monde à venir, la foiblesse de notre intelligence disparoîtra par la gloire, et alors nous pourrons voir Dieu même dans sa propre essence, sans pouvoir toutefois l’embrasser."
+    },
+    {
+     "la": "Ad secundum dicendum quod intellectus noster natus est cognoscere species per abstractionem a phantasmatibus. Et ideo illas species numerorum et figurarum quas quis non est imaginatus, non potest cognoscere nec actu nec habitu, nisi forte in genere et in principiis universalibus; quod est cognoscere in potentia et confuse.",
+     "fr": "2° Notre intellect est ainsi fait qu’il connoît les espèces en faisant abstraction des images. Et voilà pourquoi on ne peut connoître les espèces des nombres et des figures dont on n’a pas eu préalablement l’image; on ne peut les connoître ni en acte, ni en habitude, si ce n’est peut-être d’une manière générale et dans leurs principes universels, ce qui est connoître seulement en puissance et d’une manière confuse."
+    },
+    {
+     "la": "Ad tertium dicendum quod, si duo corpora essent in uno loco, vel plura, non oporteret quod successive subintrarent locum, ut sic per ipsam subintrationis successionem numerarentur locata. Sed species intelligibiles ingrediuntur intellectum nostrum successive, quia non multa simul actu intelliguntur. Et ideo oportet numeratas, et non infinitas species esse in intellectu nostro.",
+     "fr": "3° Si deux ou plusieurs corps se trouvoient dans un même lieu, il ne faudroit pas qu’ils vinssent successivement occuper ce lieu, et par là même fournir un facile moyen d’en déterminer le nombre. Or les espèces intelligibles entrent successivement dans notre intellect, puisque nous ne pouvons connoître en acte plusieurs choses à la fois. Cela prouve dès lors que le nombre des espèces intelligibles qui se trouvent dans notre intellect est déterminé et non infini."
+    },
+    {
+     "la": "Ad quartum dicendum quod sicut intellectus noster est infinitus virtute, ita infinitum cognoscit. Est enim virtus eius infinita, secundum quod non terminatur per materiam corporalem. Et est cognoscitivus universalis, quod est abstractum a materia individuali, et per consequens non finitur ad aliquod individuum, sed, quantum est de se, ad infinita individua se extendit.",
+     "fr": "4° Notre intellect est infini en puissance, et c’est de la même manière qu’il connoît l’infini. Sa puissance est infinie en ce qu’elle n’est pas délimitée par une matière corporelle; il est, de plus, capable de connoître l’universel, c’est-à-dire ce qui sort par abstraction de la matière individuelle; et par conséquent il ne se termine pas à un individu quelconque, et en tant qu’il est de soi il s’étend à un nombre infini d’individus."
+    }
+   ],
+   "pages": {
+    "fr": [
+     383,
+     386
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 86 a. 3",
+   "titre": {
+    "la": "Utrum intellectus sit cognoscitivus contingentium",
+    "fr": "Notre intellect peut-il connoître les êtres contingents?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod intellectus non sit cognoscitivus contingentium. Quia, ut dicitur in VI Ethic., intellectus et sapientia et scientia non sunt contingentium, sed necessariorum.",
+     "fr": "Il paroît que notre intellect ne peut pas connoître les êtres contingents. 1° Le Philosophe dit, Ethic., VI : « L’intellect, la sagesse et la science ne s’appliquent pas aux êtres contingents, mais bien aux êtres nécessaires. »"
+    },
+    {
+     "la": "Praeterea, sicut dicitur in IV Physic., *ea quae quandoque sunt et quandoque non sunt, tempore mensurantur*. Intellectus autem a tempore abstrahit, sicut et ab aliis conditionibus materiae. Cum igitur proprium contingentium sit quandoque esse et quandoque non esse, videtur quod contingentia non cognoscantur ab intellectu.",
+     "fr": "2° Le même dit encore, Physic., IV : « Les choses qui tantôt existent et tantôt n’existent pas, sont mesurées par le temps. » Or l’intellect fait abstraction du temps comme de toutes les autres conditions de la matière. Le propre des choses contingentes étant donc d’exister quelquefois et de ne plus exister ensuite, il semble qu’elles ne peuvent être connues par notre intellect."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, omnis scientia est in intellectu. Sed quaedam scientiae sunt de contingentibus; sicut scientiae morales, quae sunt de actibus humanis subiectis libero arbitrio; et etiam scientiae naturales, quantum ad partem quae tractat de generabilibus et corruptibilibus. Ergo intellectus est cognoscitivus contingentium.",
+    "fr": "Mais c’est le contraire qu’il faut dire. Toute science est dans l’intellect. Mais il est des sciences qui s’appliquent aux choses contingentes; ainsi les sciences morales qui regardent les actes humains soumis au libre arbitre, et encore les sciences naturelles, du moins quant à la partie qui regarde les choses soumises à la génération et à la corruption. Donc notre intellect est apte à connoître les êtres contingents."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod contingentia dupliciter possunt considerari. Uno modo, secundum quod contingentia sunt. Alio modo, secundum quod in eis aliquid necessitatis invenitur, nihil enim est adeo contingens, quin in se aliquid necessarium habeat. Sicut hoc ipsum quod est Socratem currere, in se quidem contingens est; sed habitudo cursus ad motum est necessaria, necessarium enim est Socratem moveri, si currit. Est autem unumquodque contingens ex parte materiae, quia contingens est quod potest esse et non esse; potentia autem pertinet ad materiam. Necessitas autem consequitur rationem formae, quia ea quae consequuntur ad formam, ex necessitate insunt. Materia autem est individuationis principium, ratio autem universalis accipitur secundum abstractionem formae a materia particulari. Dictum autem est supra quod per se et directe intellectus est universalium; sensus autem singularium, quorum etiam indirecte quodammodo est intellectus, ut supra dictum est. Sic igitur contingentia, prout sunt contingentia, cognoscuntur directe quidem sensu, indirecte autem ab intellectu, rationes autem universales et necessariae contingentium cognoscuntur per intellectum. Unde si attendantur rationes universales scibilium, omnes scientiae sunt de necessariis. Si autem attendantur ipsae res, sic quaedam scientia est de necessariis, quaedam vero de contingentibus.",
+    "fr": "Les choses contingentes peuvent être considérées sous un double rapport : comme choses contingentes d’abord; puis en tant qu’il se trouve en elles quelque chose qui tient à la nécessité. Il n’est rien, en effet, de tellement contingent qui ne renferme en soi quelque chose de nécessaire; ainsi quand nous disons : Socrate court, nous énonçons une chose contingente d’elle-même; mais le rapport de la course au mouvement est une chose nécessaire, puisqu’il est nécessaire que Socrate se meuve, du moment où il court. Toute chose est contingente sous le rapport de la matière; car le contingent est ce qui peut être ou n’être pas. Or la puissance appartient à la matière, tandis que la nécessité rentre dans la notion de la forme; car les conséquences qu’entraîne la présence de la forme, sont des conséquences nécessaires. La matière est en outre le principe de l’individualité, tandis que la notion de l’universel se produit quand on abstrait la forme de la matière particulière. Mais nous avons dit plus haut que l’intellect s’applique directement et de soi aux choses universelles, et le sens aux êtres particuliers; il est vrai toutefois que ceux-ci rentrent indirectement dans le domaine de l’intellect, comme nous venons de le dire. Ainsi donc les êtres contingents, en tant que contingents, sont perçus directement par le sens et indirectement par l’intellect; mais les raisons universelles et nécessaires des êtres contingents sont directement connues par l’intellect. Si l’on considère, par conséquent, les raisons universelles des choses sensibles, toutes les sciences rentrent dans l’ordre de nécessité. Si, au contraire, on ne fait attention qu’aux choses elles-mêmes, il est une science qui s’applique aux êtres nécessaires, il en est une autre qui embrasse les êtres contingents."
+   },
+   "reponses": [
+    {
+     "la": "Et per hoc patet solutio ad obiecta.",
+     "fr": "De là résulte clairement la réponse aux objections."
+    }
+   ],
+   "pages": {
+    "fr": [
+     386,
+     388
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 86 a. 4",
+   "titre": {
+    "la": "Utrum intellectus noster cognoscat futura",
+    "fr": "Notre intellect peut-il connoître les choses futures?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod intellectus noster cognoscat futura. Intellectus enim noster cognoscit per species intelligibiles, quae abstrahunt ab hic et nunc, et ita se habent indifferenter ad omne tempus. Sed potest cognoscere praesentia. Ergo potest cognoscere futura.",
+     "fr": "Il paroît que notre intellect peut connoître les choses futures. 1° Notre intellect connoît les choses par les espèces intelligibles qui font abstraction de temps et de lieu, et qui, par conséquent, s’appliquent indifféremment à tous les temps. Or notre intellect connoît le présent. Donc il peut connoître l’avenir."
+    },
+    {
+     "la": "Praeterea, homo quando alienatur a sensibus, aliqua futura cognoscere potest; ut patet in dormientibus et phreneticis. Sed quando alienatur a sensibus, magis viget intellectu. Ergo intellectus, quantum est de se, est cognoscitivus futurorum.",
+     "fr": "2° Quand l’homme se sépare des sens, il peut connoître certaines choses futures, comme cela se voit dans le sommeil et la frénésie. Mais quand l’homme s’éloigne des sens, son intellect acquiert plus de puissance. Donc l’intellect, en tant qu’il est de soi, est apte à connoître les choses futures."
+    },
+    {
+     "la": "Praeterea, cognitio intellectiva hominis efficacior est quam cognitio quaecumque brutorum animalium. Sed quaedam animalia sunt quae cognoscunt quaedam futura; sicut corniculae frequenter crocitantes significant pluviam mox futuram. Ergo multo magis intellectus humanus potest futura cognoscere.",
+     "fr": "3° La connoissance intellective qui appartient à l’homme est supérieure à la connoissance des animaux privés de raison. Mais il est des animaux qui connoissent certaines choses futures; ainsi les corneilles, par leurs cris redoublés, annoncent l’approche de la pluie. Donc, à beaucoup plus forte raison, l’intellect humain peut-il connoître les choses futures."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Eccle. VIII, *multa hominis afflictio, qui ignorat praeterita, et futura nullo potest scire nuntio*.",
+    "fr": "Mais le contraire résulte de ces mots de l’Ecriture, Eccli., VIII : « L’homme est plongé dans une grande affliction, il ignore les choses passées et n’a aucun moyen de connoître l’avenir. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod de cognitione futurorum eodem modo distinguendum est, sicut de cognitione contingentium. Nam ipsa futura ut sub tempore cadunt, sunt singularia, quae intellectus humanus non cognoscit nisi per reflexionem, ut supra dictum est. Rationes autem futurorum possunt esse universales, et intellectu perceptibiles, et de eis etiam possunt esse scientiae. Ut tamen communiter de cognitione futurorum loquamur, sciendum est quod futura dupliciter cognosci possunt, uno modo, in seipsis; alio modo, in suis causis. In seipsis quidem futura cognosci non possunt nisi a Deo; cui etiam sunt praesentia dum in cursu rerum sunt futura, inquantum eius aeternus intuitus simul fertur supra totum temporis cursum, ut supra dictum est cum de Dei scientia ageretur. Sed prout sunt in suis causis, cognosci possunt etiam a nobis. Et si quidem in suis causis sint ut ex quibus ex necessitate proveniant, cognoscuntur per certitudinem scientiae; sicut astrologus praecognoscit eclipsim futuram. Si autem sic sint in suis causis ut ab eis proveniant ut in pluribus, sic cognosci possunt per quandam coniecturam vel magis vel minus certam, secundum quod causae sunt vel magis vel minus inclinatae ad effectus.",
+    "fr": "Touchant la connoissance des choses futures, il faut poser la même distinction que nous avons établie touchant la connoissance des choses contingentes. Les choses futures, en effet, constituent des êtres particuliers en tant qu’elles sont soumises aux conditions du temps; et notre intellect ne connoît ce genre d’êtres que par réflexion, ainsi que nous l’avons dit plus haut. Mais les raisons des choses futures peuvent être universelles, et par là même accessibles à notre intellect; nous pouvons donc en avoir la connoissance. Quand il s’agit, toutefois en général, de la connoissance de l’avenir, il faut dire que les choses à venir peuvent être connues de deux manières : ou bien en elles-mêmes, ou bien dans leurs causes. En elles-mêmes, les choses futures ne peuvent être connues que de Dieu, à qui elles sont constamment présentes, quoiqu’elles soient futures par rapport au cours ordinaire des choses; car l’intuition éternelle de Dieu embrasse le temps dans son cours tout entier, comme nous l’avons dit en traitant de la science divine. Mais dans leurs causes, elles peuvent aussi être connues de nous. Et d’abord si elles ont des causes telles qu’elles en soient la conséquence nécessaire, nous les connoissons d’une certitude scientifique; comme l’astronome connoît d’avance l’éclipse qui doit arriver. Si leurs causes sont uniquement de nature à les produire le plus souvent, elles peuvent encore être connues sans doute, mais par une conjecture plus ou moins probable, suivant que les causes sont plus ou moins aptes à produire de tels effets."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ratio illa procedit de cognitione quae fit per rationes universales causarum, ex quibus futura cognosci possunt secundum modum ordinis effectus ad causam.",
+     "fr": "Je réponds aux arguments : 1° Il est question ici de la connoissance qui s’acquiert par les causes rationnelles des choses; et de la sorte les choses futures peuvent être connues par le rapport qui existe entre la cause et l’effet."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut Augustinus dicit XII Confess., anima habet quandam vim sortis, ut ex sui natura possit futura cognoscere, et ideo quando retrahitur a corporeis sensibus, et quodammodo revertitur ad seipsam, fit particeps notitiae futurorum. Et haec quidem opinio rationabilis esset, si poneremus quod anima acciperet cognitionem rerum secundum participationem idearum, sicut Platonici posuerunt, quia sic anima ex sui natura cognosceret universales causas omnium effectuum, sed impeditur per corpus; unde quando a corporis sensibus abstrahitur, futura cognoscit. Sed quia iste modus cognoscendi non est connaturalis intellectui nostro, sed magis ut cognitionem a sensibus accipiat; ideo non est secundum naturam animae quod futura cognoscat cum a sensibus alienatur; sed magis per impressionem aliquarum causarum superiorum spiritualium et corporalium. Spiritualium quidem, sicut cum virtute divina ministerio Angelorum intellectus humanus illuminatur, et phantasmata ordinantur ad futura aliqua cognoscenda; vel etiam cum per operationem Daemonum fit aliqua commotio in phantasia ad praesignandum aliqua futura quae Daemones cognoscunt, ut supra dictum est. Huiusmodi autem impressiones spiritualium causarum magis nata est anima humana suscipere cum a sensibus alienatur, quia per hoc propinquior fit substantiis spiritualibus, et magis libera ab exterioribus inquietudinibus. Contingit autem et hoc per impressionem superiorum causarum corporalium. Manifestum est enim quod corpora superiora imprimunt in corpora inferiora. Unde cum vires sensitivae sint actus corporalium organorum, consequens est quod ex impressione caelestium corporum immutetur quodammodo phantasia. Unde cum caelestia corpora sint causa multorum futurorum, fiunt in imaginatione aliqua signa quorundam futurorum. Haec autem signa magis percipiuntur in nocte et a dormientibus, quam de die et a vigilantibus, quia, ut dicitur in libro de Somn. et Vigil., *quae deferuntur de die, dissolvuntur magis; plus est enim sine turbatione aer noctis, eo quod silentiores sunt noctes. Et in corpore faciunt sensum propter somnum, quia parvi motus interiores magis sentiuntur a dormientibus quam a vigilantibus. Hi vero motus faciunt phantasmata, ex quibus praevidentur futura*.",
+     "fr": "2° Saint Augustin s’exprime ainsi, Confess., XII : « L’ame a une certaine force qui tient du destin, de telle sorte que par sa nature elle peut connoître les choses à venir. » Ce qui veut dire que lorsqu’elle se détache des sens corporels et qu’elle revient en quelque sorte à elle-même, elle participe à la connoissance de l’avenir. Cette opinion seroit raisonnable sans doute si l’on admettoit que l’ame reçoit la connoissance des choses par la communication des idées, suivant l’opinion des platoniciens; car l’ame connoîtroit ainsi par sa nature les causes universelles de tous les effets, le corps seul feroit obstacle à cette connoissance; d’où il suivroit logiquement que l’ame connoîtroit les choses futures en s’isolant des sens corporels. Mais comme cette manière de connoître n’est pas conforme à la nature de notre intellect, qui doit bien plutôt recevoir la connoissance par le moyen des sens, il n’est pas naturel à notre ame de connoître les choses futures en s’isolant des sens; elle ne peut les connoître que par l’impression de certaines causes supérieures, spirituelles ou corporelles. D’abord par l’impression des causes spirituelles, comme, par exemple, quand notre intellect est illuminé par la puissance divine et le ministère des anges, et que certaines images propres à lui faire connoître l’avenir sont ainsi produites en lui; ou bien encore quand, par l’opération des démons, notre imagination est ainsi affectée qu’elle nous donne comme un signe des choses futures que les démons peuvent connoître, comme nous l’avons expliqué plus haut dans la question soixante-quinzième. Or il est vrai que l’ame humaine est plus apte à recevoir ces sortes d’impressions des causes spirituelles quand elle s’isole des sens, puisque par là elle se rapproche des substances immatérielles et s’affranchit davantage des inquiétudes du dehors. Cela peut venir aussi d’une impression produite par des causes corporelles, mais supérieures. Il est évident, en effet, que les corps supérieurs exercent leur influence sur les corps inférieurs; d’où il suit que, les forces sensitives étant les actes des organes corporels, de l’impression produite par les corps célestes doit nécessairement résulter une modification dans nos sens. Et les corps célestes étant la cause de bien des choses futures, peuvent par là même produire dans notre imagination certains signes propres à nous faire entrevoir l’avenir. Or ces signes sont perçus pendant la nuit et dans le sommeil plus aisément que pendant le jour et quand on veille; car, comme il est dit, De somno et vigil., « les impressions qui nous viennent du jour se dissipent plus vite. L’air est moins agité pendant la nuit, par la raison que les nuits sont plus silencieuses; elles produisent donc une plus grande sensation dans notre corps pendant que nous sommes dans le sommeil, parce que les légers mouvements intérieurs sont mieux ressentis par un homme qui dort que par celui qui veille. Et c’est de ces mouvements que résultent les images à l’aide desquelles l’on peut entrevoir les choses futures. »"
+    },
+    {
+     "la": "Ad tertium dicendum quod animalia bruta non habent aliquid supra phantasiam quod ordinet phantasmata, sicut habent homines rationem; et ideo phantasia brutorum animalium totaliter sequitur impressionem caelestem. Et ideo ex motibus huiusmodi animalium magis possunt cognosci quaedam futura, ut pluvia et huiusmodi, quam ex motibus hominum, qui moventur per consilium rationis. Unde philosophus dicit, in libro de Somn. et Vigil., quod *quidam imprudentissimi sunt maxime praevidentes, nam intelligentia horum non est curis affecta, sed tanquam deserta et vacua ab omnibus, et mota secundum movens ducitur*.",
+     "fr": "3° Chez les animaux il n’y a rien de supérieur à la faculté de recevoir les images et qui soit propre à les coordonner, tandis que chez l’homme il y a la raison; aussi la fantaisie ou imagination des animaux est-elle entièrement soumise à l’impression des corps célestes. Et voilà pourquoi de tels mouvements chez les animaux privés de raison peuvent mieux faire connoître les choses futures, comme la pluie, le beau temps, etc., que ne le peuvent les mouvements de l’homme, puisqu’il obéit aux lumières de sa raison. C’est ce qui fait dire au Philosophe, De somno et vigil. : « Les hommes les plus dénués de prudence sont souvent les plus prévoyants de tous; car leur intelligence étant exempte de préoccupations, se trouvant en quelque sorte vide et libre de tout, est plus aisément mue par certaines impressions. »"
+    }
+   ],
+   "pages": {
+    "fr": [
+     388,
+     392
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome troisième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique03thom",
+   "controle": "https://archive.org/details/sommetheologique0003thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   380,
+   392
+  ]
+ },
+ "revision": 1
+}

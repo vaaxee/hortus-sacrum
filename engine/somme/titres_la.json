@@ -912,5 +912,43 @@
    "3": "Utrum liberum arbitrium sit potentia appetitiva",
    "4": "Utrum liberum arbitrium sit alia potentia a voluntate"
   }
+ },
+ "84": {
+  "titre": "Quomodo anima coniuncta intelligat corporalia, quae sunt infra ipsam",
+  "page_scan": 322,
+  "articles": {
+   "1": "Utrum anima cognoscat corpora per intellectum",
+   "2": "Utrum anima per essentiam suam corporalia intelligat",
+   "3": "Utrum anima intelligat omnia per species sibi naturaliter inditas",
+   "4": "Utrum species intelligibiles effluant in animam ab aliquibus formis separatis",
+   "5": "Utrum anima intellectiva cognoscat res materiales in rationibus aeternis",
+   "6": "Utrum intellectiva cognitio accipiatur a rebus sensibilibus",
+   "7": "Utrum intellectus possit actu intelligere per species intelligibiles quas penes se habet, non convertendo se ad phantasmata",
+   "8": "Utrum iudicium intellectus impediatur per ligamentum sensus"
+  }
+ },
+ "85": {
+  "titre": "De modo et ordine intelligendi",
+  "page_scan": 339,
+  "articles": {
+   "1": "Utrum intellectus noster intelligat res corporeas et materiales per abstractionem a phantasmatibus",
+   "2": "Utrum species intelligibiles a phantasmatibus abstractae, se habeant ad intellectum nostrum sicut id quod intelligitur",
+   "3": "Utrum magis universalia sint priora in nostra cognitione intellectuali",
+   "4": "Utrum possimus multa simul intelligere",
+   "5": "Utrum intellectus noster intelligat componendo et dividendo",
+   "6": "Utrum intellectus possit esse falsus",
+   "7": "Utrum unam et eandem rem unus alio melius intelligere possit",
+   "8": "Utrum intellectus per prius intelligat indivisibile quam divisibile"
+  }
+ },
+ "86": {
+  "titre": "Quid intellectus noster in rebus materialibus cognoscat",
+  "page_scan": 356,
+  "articles": {
+   "1": "Utrum intellectus noster cognoscat singularia",
+   "2": "Utrum intellectus noster possit cognoscere infinita",
+   "3": "Utrum intellectus sit cognoscitivus contingentium",
+   "4": "Utrum intellectus noster cognoscat futura"
+  }
  }
 }
