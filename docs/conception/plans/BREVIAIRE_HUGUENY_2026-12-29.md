@@ -245,3 +245,16 @@ Quinquagésime (fascicules IV, pp. 116-192, `t4`, et V, pp. 4-27, `t5`, du Propr
 - Restent en latin : psaume 94 ; conclusions abrégées par le livre ; *Misereátur nostri* ; les saints du 25 au 31 janvier (Propre des saints,
   fascicule II, déjà accessible).
 - Suite : le reste de l'année.
+
+## 19. Propres : saints du 14 au 31 janvier (1er janvier 2027)
+
+`data/office/breviaire-fr/hugueny/saints-janvier.json`, 235 pièces : de S. Hilaire à S. Jean Bosco (Propre des saints, fascicule II,
+pp. 4-82, `s2`). Le latin et le français y sont sur deux pages en regard. Rien à changer dans l'application. Mêmes règles qu'au § 14.
+
+- Part des lignes du 13 au 31 janvier qui ont leur français : Matines 90 % (85 avant), Laudes 97 % (93), Prime 99 % (99), petites heures
+  98 % (97), Vêpres 97 % (92), Complies 99 % (99).
+- Restent en latin : l'Écriture et les répons des semaines après l'Épiphanie, les IIe et IIIe dimanches, l'octave de l'Épiphanie (13 janvier) :
+  Propre du temps, fascicules III et IV ; psaume 94 ; conclusions abrégées par le livre.
+- Trois lignes des leçons de la semaine (1 Cor. 6 ; 2 Cor. 12), citées aussi par le fascicule II dans une homélie ou une antienne, sont
+  laissées au Propre du temps.
+- Suite : le temps après l'Épiphanie ou le temps pascal, selon l'accord.
