@@ -2,6 +2,7 @@
 # Chaque ligne vue sur l'image des deux. « $ » : fin d'alinéa ; « ^ » : début d'alinéa. Voir coquilles.py.
 # « lecture » en sixième colonne : 1880 imprime déjà la seconde forme ; la faute était dans notre transcription.
 # tome	page du scan de 1880	question	forme de 1880	forme de 1855
+1	4	1	III, 1-2, : «	III, 1-2 : «
 1	6	1	Ici se présente dix	Ici se présentent dix
 1	22	1	cette sience parle	cette science parle
 1	24	1	les signes est les chcses, les	les signes et les choses, les
@@ -327,3 +328,4 @@
 4	176	117	dans la realité	dans la réalité
 4	202	119	à l’é at passif	à l’état passif
 4	212	Ia-IIae 1	doué de cette faculté$	doué de cette faculté.$
+4	341	Ia-IIae 6	selon cette notion. ou	selon cette notion, ou

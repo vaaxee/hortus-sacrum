@@ -1,0 +1,420 @@
+{
+ "ref": "Iª-IIæ q. 6",
+ "partie": "Ia-IIae",
+ "question": 6,
+ "titre": {
+  "la": "De voluntario et involuntario",
+  "fr": "Du volontaire et de l’involontaire."
+ },
+ "prooemium": {
+  "la": "Quia igitur ad beatitudinem per actus aliquos necesse est pervenire, oportet consequenter de humanis actibus considerare, ut sciamus quibus actibus perveniatur ad beatitudinem, vel impediatur beatitudinis via. Sed quia operationes et actus circa singularia sunt, ideo omnis operativa scientia in particulari consideratione perficitur. Moralis igitur consideratio quia est humanorum actuum, primo quidem tradenda est in universali secundo vero, in particulari. Circa universalem autem considerationem humanorum actuum, primo quidem considerandum occurrit de ipsis actibus humanis; secundo, de principiis eorum. Humanorum autem actuum quidam sunt hominis proprii; quidam autem sunt homini et aliis animalibus communes. Et quia beatitudo est proprium hominis bonum, propinquius se habent ad beatitudinem actus qui sunt proprie humani, quam actus qui sunt homini aliisque animalibus communes. Primo ergo considerandum est de actibus qui sunt proprii hominis; secundo, de actibus qui sunt homini aliisque animalibus communes, qui dicuntur animae passiones. Circa primum duo consideranda occurrunt, primo, de conditione humanorum actuum; secundo, de distinctione eorum. Cum autem actus humani proprie dicantur qui sunt voluntarii, eo quod voluntas est rationalis appetitus, qui est proprius hominis; oportet considerare de actibus inquantum sunt voluntarii. Primo ergo considerandum est de voluntario et involuntario in communi; secundo, de actibus qui sunt voluntarii quasi ab ipsa voluntate eliciti, ut immediate ipsius voluntatis existentes; tertio, de actibus qui sunt voluntarii quasi a voluntate imperati, qui sunt ipsius voluntatis mediantibus aliis potentiis. Et quia actus voluntarii habent quasdam circumstantias, secundum quas diiudicantur, primo considerandum est de voluntario et involuntario; et consequenter de circumstantiis ipsorum actuum in quibus voluntarium et involuntarium invenitur. Circa primum quaeruntur octo. Primo, utrum in humanis actibus inveniatur voluntarium. Secundo, utrum inveniatur in animalibus brutis. Tertio, utrum voluntarium esse possit absque omni actu. Quarto, utrum violentia voluntati possit inferri. Quinto, utrum violentia causet involuntarium. Sexto, utrum metus causet involuntarium. Septimo, utrum concupiscentia involuntarium causet. Octavo, utrum ignorantia.",
+  "fr": "Puis donc qu’il est nécessaire d’accomplir certains actes pour parvenir à la béatitude, il faut porter notre attention sur les actes humains, afin que nous reconnoissions les actes qui mènent l’homme à la béatitude, et ceux qui l’empêchent d’y arriver. Mais de ce que les opérations et les actes s’appliquent à une chose en particulier, il suit que toute science pratique s’acquiert par des observations particulières. Donc la morale étant l’étude des actes humains, il la faut présenter d’abord en général, et puis en particulier.\n\nDans l’étude générale des actes humains, ce qui appelle d’abord notre attention, ce sont les actes humains eux-mêmes; ensuite les principes de ces actes. Parmi les actes humains, quelques-uns sont proprement de l’homme; d’autres sont communs à l’homme et aux autres animaux; et parce que la béatitude est un bien propre aux hommes, les actes qui sont proprement humains ont trait à la béatitude plus directement que les actes qui sont communs à l’homme et aux autres animaux. D’abord donc il faut porter notre attention sur les actes qui sont propres à l’homme; secondement sur les actes qui sont communs à l’homme et aux autres animaux, et qu’on appelle passions de l’ame.\n\nSur le premier objet, il faut étudier deux choses : premièrement les actes humains, secondement la distinction de ces actes. Or comme on appelle proprement actes humains ceux qui sont volontaires, parce que la volonté est l’appétit raisonnable, qui est propre à l’homme, il faut étudier les actes humains en tant qu’ils sont volontaires. Premièrement donc il faut étudier le volontaire et l’involontaire en général; secondement les actes volontaires qui sont produits par la volonté elle-même, c’est-à-dire qui procèdent immédiatement de la volonté elle-même; troisièmement les actes volontaires qui sont commandés par la volonté, qui viennent de la volonté, mais par le moyen des autres puissances. Et comme les actes volontaires présentent certaines circonstances d’après lesquelles on les juge, il faut d’abord étudier le volontaire et l’involontaire, et ensuite les circonstances de ces mêmes actes dans lesquels le volontaire ou l’involontaire se produit.\n\nSur le premier objet, huit questions à résoudre : 1° Dans les actes humains trouve-t-on le volontaire? 2° Le trouve-t-on dans les animaux privés de raison? 3° Le volontaire peut-il exister sans aucun acte? 4° La violence peut-elle atteindre la volonté? 5° La violence cause-t-elle l’involontaire? 6° La crainte cause-t-elle l’involontaire? 7° La concupiscence cause-t-elle l’involontaire? 8° Même question pour l’ignorance."
+ },
+ "articles": [
+  {
+   "ref": "Iª-IIæ q. 6 a. 1",
+   "titre": {
+    "la": "Utrum in humanis actibus inveniatur voluntarium",
+    "fr": "Le volontaire se trouve-t-il dans les actes humains?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod in humanis actibus non inveniatur voluntarium. Voluntarium enim est cuius principium est in ipso; ut patet per Gregorium Nyssenum, et Damascenum, et Aristotelem. Sed principium humanorum actuum non est in ipso homine, sed est extra, nam appetitus hominis movetur ad agendum ab appetibili quod est extra quod est sicut movens non motum, ut dicitur in III de anima. Ergo in humanis actibus non invenitur voluntarium.",
+     "fr": "Il paroît que le volontaire ne se trouve pas dans les actes humains. 1° Le volontaire est ce dont on a en soi-même le principe, comme le démontrent saint Grégoire de Nysse, saint Damascène et Aristote. Mais le principe des actes humains n’est pas dans l’homme, il est hors de lui, car l’appétit de l’homme est poussé à agir par l’appétible qui est au dehors, lequel est comme un moteur non mû. Donc dans les actes humains on ne trouve point le volontaire."
+    },
+    {
+     "la": "Praeterea, philosophus in VIII Physic. probat quod non invenitur in animalibus aliquis motus novus, qui non praeveniatur ab alio motu exteriori. Sed omnes actus hominis sunt novi, nullus enim actus hominis aeternus est. Ergo principium omnium humanorum actuum est ab extra. Non igitur in eis invenitur voluntarium.",
+     "fr": "2° Le Philosophe prouve, Phys., VIII, qu’on ne reconnoît dans les animaux aucun mouvement qui ne soit prévenu par quelque mouvement extérieur. Mais tous les actes de l’homme sont produits dans un moment donné; car aucun acte de l’homme n’est éternel. Donc le principe des actes humains est au dehors; ainsi on n’y trouve pas le volontaire."
+    },
+    {
+     "la": "Praeterea, qui voluntarie agit, per se agere potest. Sed hoc homini non convenit, dicitur enim Ioan. XV, *sine me nihil potestis facere*. Ergo voluntarium in humanis actibus non invenitur.",
+     "fr": "3° Celui qui agit volontairement peut agir par lui-même. Mais cela n’appartient pas à l’homme; car il est dit, Joan., XV, 5 : « Sans moi vous ne pouvez rien faire. » Donc le volontaire ne se trouve pas dans les actes humains."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Damascenus, in II libro, quod *voluntarium est actus qui est operatio rationalis*. Tales autem sunt actus humani. Ergo in actibus humanis invenitur voluntarium.",
+    "fr": "Mais c’est le contraire qu’il faut dire; car saint Damascène dit, De fid. orth., II, 24 : « Le volontaire est un acte que nous nommons opération rationnelle. » Or tels sont les actes humains. Donc les actes humains sont volontaires."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod oportet in actibus humanis voluntarium esse. Ad cuius evidentiam, considerandum est quod quorundam actuum seu motuum principium est in agente, seu in eo quod movetur; quorundam autem motuum vel actuum principium est extra. Cum enim lapis movetur sursum, principium huius motionis est extra lapidem, sed cum movetur deorsum, principium huius motionis est in ipso lapide. Eorum autem quae a principio intrinseco moventur, quaedam movent seipsa, quaedam autem non. Cum enim omne agens seu motum agat seu moveatur propter finem, ut supra habitum est; illa perfecte moventur a principio intrinseco, in quibus est aliquod intrinsecum principium non solum ut moveantur, sed ut moveantur in finem. Ad hoc autem quod fiat aliquid propter finem, requiritur cognitio finis aliqualis. Quodcumque igitur sic agit vel movetur a principio intrinseco, quod habet aliquam notitiam finis, habet in seipso principium sui actus non solum ut agat, sed etiam ut agat propter finem. Quod autem nullam notitiam finis habet, etsi in eo sit principium actionis vel motus; non tamen eius quod est agere vel moveri propter finem est principium in ipso, sed in alio, a quo ei imprimitur principium suae motionis in finem. Unde huiusmodi non dicuntur movere seipsa, sed ab aliis moveri. Quae vero habent notitiam finis dicuntur seipsa movere, quia in eis est principium non solum ut agant, sed etiam ut agant propter finem. Et ideo, cum utrumque sit ab intrinseco principio, scilicet quod agunt, et quod propter finem agunt, horum motus et actus dicuntur voluntarii, hoc enim importat nomen voluntarii, quod motus et actus sit a propria inclinatione. Et inde est quod voluntarium dicitur esse, secundum definitionem Aristotelis et Gregorii Nysseni et Damasceni, non solum cuius principium est intra, sed cum additione scientiae. Unde, cum homo maxime cognoscat finem sui operis et moveat seipsum, in eius actibus maxime voluntarium invenitur.",
+    "fr": "Il faut nécessairement que, dans les actes humains, se trouve le volontaire. Pour le prouver clairement, remarquons que le principe de certains actes ou mouvements est dans l’agent ou dans ce qui est mû, tandis que le principe de certains autres actes ou mouvements est au dehors. Voilà une pierre, par exemple, qui se meut de bas en haut : le principe de ce mouvement est en dehors de la pierre; mais lorsqu’elle se meut de haut en bas, le principe de ce mouvement est dans la pierre elle-même. Parmi les choses qui reçoivent leur mouvement d’un principe intrinsèque, quelques-unes se meuvent elles-mêmes, et d’autres non. Car, comme tout agent ou se meut lui-même, ou est mû en vue d’une fin, ceux-là ont la perfection du mouvement par le principe intrinsèque, en qui existe un principe intrinsèque tel, que non-seulement ils sont mûs par lui, mais encore mûs vers une fin. Or, pour qu’une chose se fasse en vue d’une fin, il faut une certaine connoissance de cette fin. Donc tout être qui agit ainsi, qui se meut en vertu d’un principe intrinsèque, et avec la connoissance d’une fin, porte en lui-même son principe d’action, non-seulement pour agir, mais encore pour agir en vue d’une fin. Au contraire, l’être qui n’a pas connoissance d’une fin, quoiqu’il ait en lui un principe d’action ou de mouvement, néanmoins, pour ce qui est d’agir ou de se mouvoir en vue d’une fin, le principe de son acte ne réside pas en lui, mais dans un autre, par lequel lui est communiqué le principe de son mouvement vers une fin. C’est pourquoi on ne dit pas de ces choses qu’elles se meuvent elles-mêmes; on dit qu’elles sont mûes par d’autres. Mais quant aux êtres qui ont la connoissance d’une fin, on dit qu’ils se meuvent eux-mêmes, parce qu’ils portent en eux un principe qui a la vertu, non-seulement de les faire agir, mais encore de les faire agir pour une fin. Et c’est précisément parce que l’un et l’autre proviennent d’un principe intrinsèque, à savoir qu’ils agissent, et qu’ils agissent pour une fin, que les actes et les mouvements de ces agents sont appelés volontaires. La qualification de volontaire exprime, en effet, que le mouvement et l’acte se font par une inclination propre. Voilà pourquoi on ne se borne pas à dire que le volontaire est ce dont le principe est au dedans du sujet; mais on ajoute l’idée de connoissance. Or l’homme éminemment connoît la fin de ses œuvres, et s’y porte lui-même. Donc dans ses actes se trouve éminemment le volontaire."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod non omne principium est principium primum. Licet ergo de ratione voluntarii sit quod principium eius sit intra, non tamen est contra rationem voluntarii quod principium intrinsecum causetur vel moveatur ab exteriori principio, quia non est de ratione voluntarii quod principium intrinsecum sit principium primum. Sed tamen sciendum quod contingit aliquod principium motus esse primum in genere, quod tamen non est primum simpliciter sicut in genere alterabilium primum alterans est corpus caeleste, quod tamen non est primum movens simpliciter, sed movetur motu locali a superiori movente. Sic igitur principium intrinsecum voluntarii actus, quod est vis cognoscitiva et appetitiva, est primum principium in genere appetitivi motus, quamvis moveatur ab aliquo exteriori secundum alias species motus.",
+     "fr": "Je réponds aux arguments : 1° Tout principe n’est pas premier principe. Donc, quoiqu’il soit de l’essence du volontaire d’avoir son principe au dedans, il n’est pas contraire à cela que le principe intrinsèque soit produit ou mû par un principe extérieur, parce qu’il n’est pas de l’essence du volontaire, que le principe intrinsèque soit premier principe. Remarquons cependant qu’il peut arriver qu’un principe de mouvement soit premier principe dans son genre, sans être premier principe dans le sens absolu. Par exemple, pour les choses corruptibles, le premier principe de changement est le corps céleste, qui cependant n’est pas premier moteur dans le sens absolu, puisqu’il est mû lui-même d’un mouvement local par un moteur supérieur. De même le principe intrinsèque de l’acte volontaire, à savoir la puissance intellective et la puissance appétitive, est bien premier principe dans le genre du mouvement appétitif, quoiqu’il soit mû par quelque chose d’extérieur, suivant les autres espèces de mouvement."
+    },
+    {
+     "la": "Ad secundum dicendum quod motus animalis novus praevenitur quidem ab aliquo exteriori motu quantum ad duo. Uno modo, inquantum per motum exteriorem praesentatur sensui animalis aliquod sensibile, quod apprehensum movet appetitum, sicut leo videns cervum per eius motum appropinquantem, incipit moveri ad ipsum. Alio modo, inquantum per exteriorem motum incipit aliqualiter immutari naturali immutatione corpus animalis, puta per frigus vel calorem; corpore autem immutato per motum exterioris corporis, immutatur etiam per accidens appetitus sensitivus, qui est virtus organi corporei; sicut cum ex aliqua alteratione corporis commovetur appetitus ad concupiscentiam alicuius rei. Sed hoc non est contra rationem voluntarii, ut dictum est huiusmodi enim motiones ab exteriori principio sunt alterius generis.",
+     "fr": "2° Le mouvement animal est quelquefois prévenu par un autre mouvement extérieur; cela est vrai en deux rencontres : d’abord en tant que, par un mouvement extérieur, se présente à quelque sens de l’animal un objet sensible qui étant perçu excite son appétit : ainsi, un lion voyant un cerf, impressionné par son approche, commence à se porter vers lui. Cela est encore vrai en tant que, par un mouvement extérieur, le corps de l’animal entre comme dans un état naturel nouveau; ainsi qu’il arrive par le froid ou par la chaleur. Alors la disposition du corps étant changée sous l’influence d’une cause extérieure, par accident se trouve changé en même temps l’appétit sensitif, qui est la force de l’organe corporel : ainsi qu’il arrive encore lorsque, à la suite d’une certaine altération dans le corps, l’appétit se porte à convoiter un objet. Mais cela n’est pas contre la notion du volontaire, comme nous l’avons dit; car de tels mouvements, qui sont produits par un principe extérieur, sont d’un genre différent."
+    },
+    {
+     "la": "Ad tertium dicendum quod Deus movet hominem ad agendum non solum sicut proponens sensui appetibile, vel sicut immutans corpus, sed etiam sicut movens ipsam voluntatem, quia omnis motus tam voluntatis quam naturae, ab eo procedit sicut a primo movente. Et sicut non est contra rationem naturae quod motus naturae sit a Deo sicut a primo movente, inquantum natura est quoddam instrumentum Dei moventis; ita non est contra rationem actus voluntarii quod sit a Deo, inquantum voluntas a Deo movetur. Est tamen communiter de ratione naturalis et voluntarii motus, quod sint a principio intrinseco.",
+     "fr": "3° Dieu pousse l’homme à agir non-seulement en proposant à ses sens l’appétible, ou en modifiant son corps, mais en mettant en quelque sorte en mouvement la volonté elle-même. Car tout mouvement, aussi bien de la volonté que de la nature, procède de lui comme premier moteur. Et comme il n’est pas contre la nature qu’elle soit mûe par Dieu, en tant que la nature est l’instrument de Dieu produisant le mouvement; de même il n’est pas contre la notion de l’acte volontaire d’avoir Dieu pour principe, en tant que Dieu donne le mouvement à la volonté. Et toutefois il est également de l’essence du mouvement naturel et du mouvement volontaire d’être produit par un principe intrinsèque."
+    }
+   ],
+   "pages": {
+    "fr": [
+     316,
+     319
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 6 a. 2",
+   "titre": {
+    "la": "Utrum voluntarium inveniatur in animalibus brutis",
+    "fr": "Le volontaire se trouve-t-il dans les animaux privés de raison?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod voluntarium non sit in brutis animalibus. Voluntarium enim a voluntate dicitur. Voluntas autem, cum sit in ratione, ut dicitur in III de anima, non potest esse in brutis animalibus. Ergo neque voluntarium in eis invenitur.",
+     "fr": "Il paroît que le volontaire n’est pas dans les animaux privés de raison. 1° Le volontaire tire son nom de la volonté. Or, puisque la volonté est dans la raison, comme il est dit, De anima, III, elle ne peut être dans les animaux privés de raison. Donc le volontaire ne se trouve pas non plus en eux."
+    },
+    {
+     "la": "Praeterea, secundum hoc quod actus humani sunt voluntarii, homo dicitur esse dominus suorum actuum. Sed bruta animalia non habent dominium sui actus, *non enim agunt, sed magis aguntur*, ut Damascenus dicit. Ergo in brutis animalibus non est voluntarium.",
+     "fr": "2° A cause que les actes humains sont volontaires, on dit que l’homme est maître de ses actes. Mais les animaux irraisonnables n’ont pas le domaine de leurs actes, car ils n’agissent pas, mais plutôt ils subissent une action, comme dit saint Damascène. Donc dans les animaux irraisonnables il n’y a pas de volontaire."
+    },
+    {
+     "la": "Praeterea, Damascenus dicit quod *actus voluntarios sequitur laus et vituperium*. Sed actibus brutorum animalium non debetur neque laus neque vituperium. Ergo in eis non est voluntarium.",
+     "fr": "3° Saint Damascène dit, que « l’acte volontaire est suivi de louange ou de blâme. » Mais les actes des animaux privés de raison ne méritent ni louange, ni blâme. Donc il n’y a point en eux de volontaire."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit philosophus, in III Ethic., quod *pueri et bruta animalia communicant voluntario*. Et idem dicunt Damascenus et Gregorius Nyssenus.",
+    "fr": "Mais c’est le contraire qu’il faut dire; car le Philosophe s’exprime ainsi, Ethic., III : « Les petits enfants et les animaux privés de raison entrent en participation du volontaire. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut dictum est, ad rationem voluntarii requiritur quod principium actus sit intra, cum aliqua cognitione finis. Est autem duplex cognitio finis, perfecta scilicet, et imperfecta. Perfecta quidem finis cognitio est quando non solum apprehenditur res quae est finis sed etiam cognoscitur ratio finis, et proportio eius quod ordinatur in finem ad ipsum. Et talis cognitio finis competit soli rationali naturae. Imperfecta autem cognitio finis est quae in sola finis apprehensione consistit, sine hoc quod cognoscatur ratio finis, et proportio actus ad finem. Et talis cognitio finis invenitur in brutis animalibus, per sensum et aestimationem naturalem. Perfectam igitur cognitionem finis sequitur voluntarium secundum rationem perfectam, prout scilicet, apprehenso fine, aliquis potest, deliberans de fine et de his quae sunt ad finem, moveri in finem vel non moveri. Imperfectam autem cognitionem finis sequitur voluntarium secundum rationem imperfectam, prout scilicet apprehendens finem non deliberat, sed subito movetur in ipsum. Unde soli rationali naturae competit voluntarium secundum rationem perfectam, sed secundum rationem imperfectam, competit etiam brutis animalibus.",
+    "fr": "Le volontaire dans son essence exige que le principe de l’acte soit dans le sujet en même temps qu’une certaine connoissance de la fin. La connoissance de la fin a deux degrés : elle est parfaite ou imparfaite. Il y a connoissance parfaite de la fin, lorsque non-seulement on connoît la chose qui est la fin, mais qu’on la connoît sous la notion de fin, et qu’on sait le rapport qui ordonne l’acte à la fin : cette manière de connoître une fin appartient exclusivement à la nature raisonnable. La connoissance imparfaite de la fin est celle qui consiste dans la seule appréhension de la fin, sans qu’il y ait la notion de fin, ni celle du rapport de l’acte à la fin : et cette connoissance de la fin se trouve dans les animaux irraisonnables, produite par le sens et ce que nous avons nommé l’appréciation naturelle. Nous disons donc que la connoissance parfaite de la fin engendre le volontaire selon sa notion parfaite, en ce sens que la fin étant saisie, une personne peut, balançant la fin et les moyens d’arriver à la fin, se mouvoir vers cette fin, ou ne pas se mouvoir. Tandis que la connoissance imparfaite est suivie du volontaire compris d’une manière imparfaite, en ce sens qu’un tel être, regardant une fin, ne délibère pas, mais instantanément se meut vers elle. Donc à la seule nature raisonnable appartient le volontaire selon la raison parfaite; mais selon la raison imparfaite, il appartient aussi aux animaux irraisonnables."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod voluntas nominat rationalem appetitum, et ideo non potest esse in his quae ratione carent. Voluntarium autem denominative dicitur a voluntate, et potest trahi ad ea in quibus est aliqua participatio voluntatis, secundum aliquam convenientiam ad voluntatem. Et hoc modo voluntarium attribuitur animalibus brutis, inquantum scilicet per cognitionem aliquam moventur in finem.",
+     "fr": "Je réponds aux arguments : 1° La volonté n’est autre chose que l’appétit raisonnable; aussi ne peut-elle pas se trouver dans des êtres irraisonnables. Mais le volontaire tire son nom de la volonté, par dérivation, et peut s’appliquer aux choses où se rencontre quelque participation de volonté, par un rapport quelconque avec la volonté : et, de cette façon, le volontaire est attribué aux animaux privés de raison, en tant qu’ils sont mûs vers une fin par une certaine connoissance."
+    },
+    {
+     "la": "Ad secundum dicendum quod ex hoc contingit quod homo est dominus sui actus, quod habet deliberationem de suis actibus, ex hoc enim quod ratio deliberans se habet ad opposita, voluntas in utrumque potest. Sed secundum hoc voluntarium non est in brutis animalibus, ut dictum est.",
+     "fr": "2° Ce qui fait que l’homme est maître de ses actes, c’est qu’il peut délibérer avant d’agir; car par cela seul que la raison dans ses délibérations atteint deux termes opposés, la volonté peut se déterminer pour l’un ou pour l’autre. En ce sens, le volontaire n’est point dans les bêtes, ainsi que nous l’avons dit."
+    },
+    {
+     "la": "Ad tertium dicendum quod laus et vituperium consequuntur actum voluntarium secundum perfectam voluntarii rationem; qualis non invenitur in brutis.",
+     "fr": "3° La louange et le blâme suivent l’acte volontaire, mais seulement celui qui a toutes les conditions du volontaire parfait, et tel qu’il ne se trouve pas dans les animaux privés de raison."
+    }
+   ],
+   "pages": {
+    "fr": [
+     320,
+     322
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 6 a. 3",
+   "titre": {
+    "la": "Utrum voluntarium possit esse absque omni actu",
+    "fr": "Le volontaire peut-il exister sans aucun acte?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod voluntarium non possit esse sine actu. Voluntarium enim dicitur quod est a voluntate. Sed nihil potest esse a voluntate nisi per aliquem actum, ad minus ipsius voluntatis. Ergo voluntarium non potest esse sine actu.",
+     "fr": "Il paroît que le volontaire ne peut exister sans acte. 1° On appelle volontaire ce qui procède de la volonté. Or rien ne peut procéder de la volonté, si ce n’est par un acte, au moins de la volonté elle-même. Donc le volontaire ne peut exister sans acte."
+    },
+    {
+     "la": "Praeterea, sicut per actum voluntatis dicitur aliquis velle, ita cessante actu voluntatis dicitur non velle. Sed non velle involuntarium causat, quod opponitur voluntario. Ergo voluntarium non potest esse, actu voluntatis cessante.",
+     "fr": "2° Comme on dit qu’une personne veut quand elle fait un acte de la volonté, de même quand l’acte de la volonté cesse, on dit qu’elle ne veut pas. Mais le fait de ne pas vouloir entraîne l’involontaire qui est opposé au volontaire. Donc le volontaire ne peut exister quand l’acte de la volonté cesse."
+    },
+    {
+     "la": "Praeterea, de ratione voluntarii est cognitio, ut dictum est. Sed cognitio est per aliquem actum. Ergo voluntarium non potest esse absque aliquo actu.",
+     "fr": "3° La connoissance est de l’essence du volontaire, comme nous l’avons dit. Or la connoissance résulte d’un acte. Donc le volontaire ne peut exister sans quelque acte."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, illud cuius domini sumus, dicitur esse voluntarium. Sed nos domini sumus eius quod est agere et non agere, velle et non velle. Ergo sicut agere et velle est voluntarium, ita et non agere et non velle.",
+    "fr": "Mais c’est le contraire qui est vrai; car on dit qu’une chose est volontaire quand elle est en notre pouvoir. Or il est en notre pouvoir d’agir ou de ne pas agir, de vouloir ou de ne pas vouloir. Donc, de même qu’agir ou vouloir est volontaire, de même ne point agir ou ne point vouloir."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod voluntarium dicitur quod est a voluntate. Ab aliquo autem dicitur esse aliquid dupliciter. Uno modo, directe, quod scilicet procedit ab aliquo inquantum est agens, sicut calefactio a calore. Alio modo, indirecte, ex hoc ipso quod non agit, sicut submersio navis dicitur esse a gubernatore, inquantum desistit a gubernando. Sed sciendum quod non semper id quod sequitur ad defectum actionis, reducitur sicut in causam in agens, ex eo quod non agit, sed solum tunc cum potest et debet agere. Si enim gubernator non posset navem dirigere, vel non esset ei commissa gubernatio navis, non imputaretur ei navis submersio, quae per absentiam gubernatoris contingeret. Quia igitur voluntas, volendo et agendo, potest impedire hoc quod est non velle et non agere, et aliquando debet; hoc quod est non velle et non agere, imputatur ei, quasi ab ipsa existens. Et sic voluntarium potest esse absque actu, quandoque quidem absque actu exteriori, cum actu interiori, sicut cum vult non agere; aliquando autem et absque actu interiori, sicut cum non vult.",
+    "fr": "On appelle volontaire ce qui procède de la volonté; mais une chose peut exister par une autre de deux manières : d’abord directement; alors l’une procède de l’autre, celle-ci étant par rapport à la première cause agissante : ainsi, la caléfaction procède de la chaleur. En second lieu, d’une manière indirecte; alors l’effet provient d’une cause qui elle-même n’agit pas : ainsi la perte du navire provient de celui qui est au gouvernail, en tant qu’il a cessé de le tenir.\n\nIl faut savoir néanmoins que le résultat n’est point toujours attribué au défaut d’action, comme à sa cause, c’est-à-dire à l’agent, parce qu’il n’agit pas; mais seulement alors qu’il peut et doit agir. Car si le pilote ne pouvoit pas diriger le vaisseau, ou si on ne lui en avoit point confié la conduite, on ne lui imputeroit pas la perte causée par l’absence du pilote. Puis donc que la volonté en voulant et agissant peut empêcher le non-vouloir et le non-agir, et que parfois elle le doit, le non-vouloir et le non-agir lui est imputé comme existant par elle; et ainsi le volontaire peut se concevoir sans acte : quelquefois sans aucun acte extérieur, mais avec un acte intérieur, comme lorsqu’on veut ne point agir; ou quelquefois même sans aucun acte intérieur, comme lorsqu’on ne veut pas agir."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod voluntarium dicitur non solum quod procedit a voluntate directe, sicut ab agente; sed etiam quod est ab ea indirecte, sicut a non agente.",
+     "fr": "Je réponds aux arguments : 1° On appelle volontaire, non-seulement ce qui procède directement de la volonté comme d’un agent, mais encore ce qui vient d’elle indirectement comme du non-agent."
+    },
+    {
+     "la": "Ad secundum dicendum quod non velle dicitur dupliciter. Uno modo, prout sumitur in vi unius dictionis, secundum quod est infinitivum huius verbi nolo. Unde sicut cum dico nolo legere, sensus est, volo non legere; ita hoc quod est non velle legere, significat velle non legere. Et sic non velle causat involuntarium. Alio modo sumitur in vi orationis. Et tunc non affirmatur actus voluntatis. Et huiusmodi non velle non causat involuntarium.",
+     "fr": "2° L’expression ne pas vouloir s’emploie en deux cas. En premier lieu, comme ne formant qu’un seul mot, exprimant le contraire de cet infinitif vouloir; ainsi lorsque je dis : « Je ne veux pas lire, » le sens est : « Je suis dans la volonté de ne point lire. » De même l’idée qui se formule ainsi : « Ne pas vouloir lire, » signifie « vouloir ne pas lire; » et ne pas vouloir ainsi cause l’involontaire. Dans le second cas, cette expression est employée comme une locution complexe et qui n’affirme aucun acte de la volonté; un tel non-vouloir ne cause pas l’involontaire."
+    },
+    {
+     "la": "Ad tertium dicendum quod eo modo requiritur ad voluntarium actus cognitionis, sicut et actus voluntatis; ut scilicet sit in potestate alicuius considerare et velle et agere. Et tunc sicut non velle et non agere, cum tempus fuerit, est voluntarium, ita etiam non considerare.",
+     "fr": "3° L’acte de l’entendement est requis pour le volontaire, comme est requis celui de la volonté, en ce sens qu’il est au pouvoir d’une personne de penser comme de vouloir et d’agir : et alors, de même que ne pas vouloir et ne pas agir quand le temps est venu, est volontaire, de même aussi ne pas penser."
+    }
+   ],
+   "pages": {
+    "fr": [
+     322,
+     324
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 6 a. 4",
+   "titre": {
+    "la": "Utrum violentia voluntati possit inferri",
+    "fr": "Peut-il être fait violence à la volonté?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod voluntati possit violentia inferri. Unumquodque enim potest cogi a potentiori. Sed aliquid est humana voluntate potentius, scilicet Deus. Ergo saltem ab eo cogi potest.",
+     "fr": "Il paroît qu’il peut être fait violence à la volonté. 1° Tout être peut subir violence de la part d’un plus fort. Mais il est un plus fort au-dessus de la volonté humaine, à savoir Dieu. Donc au moins par lui la volonté peut être forcée."
+    },
+    {
+     "la": "Praeterea, omne passivum cogitur a suo activo, quando immutatur ab eo. Sed voluntas est vis passiva, est enim movens motum, ut dicitur in III de anima. Cum ergo aliquando moveatur a suo activo, videtur quod aliquando cogatur.",
+     "fr": "2° Tout être passif est violenté par son actif, lorsqu’il est changé par lui. Or, la volonté est une force passive, puisqu’elle est un moteur mû. Donc, puisque parfois elle est mûe par son actif, il paroît que parfois elle est violentée."
+    },
+    {
+     "la": "Praeterea, motus violentus est qui est contra naturam. Sed motus voluntatis aliquando est contra naturam; ut patet de motu voluntatis ad peccandum, qui est contra naturam, ut Damascenus dicit. Ergo motus voluntatis potest esse coactus.",
+     "fr": "3° Le mouvement violent est celui qui se fait contre nature. Or le mouvement de la volonté est quelquefois contre nature, comme c’est évident dans le mouvement de la volonté vers le péché, qui est une chose contre nature, comme dit saint Damascène, De fide orth. IV, 21. Donc le mouvement de la volonté peut être forcé."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, in V de Civ. Dei, quod si aliquid fit voluntate, non fit ex necessitate. Omne autem coactum fit ex necessitate. Ergo quod fit ex voluntate, non potest esse coactum. Ergo voluntas non potest cogi ad agendum.",
+    "fr": "Mais c’est le contraire qui est vrai, car saint Augustin dit, De Civit. Dei, V : « Si une chose est faite volontairement, elle n’est point faite par nécessité. » Or tout ce qui est forcé se fait par nécessité. Donc ce qui se fait volontairement ne peut être forcé; et, par suite, la volonté ne peut être forcée à agir."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod duplex est actus voluntatis, unus quidem qui est eius immediate, velut ab ipsa elicitus, scilicet velle; alius autem est actus voluntatis a voluntate imperatus, et mediante alia potentia exercitus, ut ambulare et loqui, qui a voluntate imperantur mediante potentia motiva. Quantum igitur ad actus a voluntate imperatos, voluntas violentiam pati potest, inquantum per violentiam exteriora membra impediri possunt ne imperium voluntatis exequantur. Sed quantum ad ipsum proprium actum voluntatis, non potest ei violentia inferri. Et huius ratio est quia actus voluntatis nihil est aliud quam inclinatio quaedam procedens ab interiori principio cognoscente, sicut appetitus naturalis est quaedam inclinatio ab interiori principio et sine cognitione. Quod autem est coactum vel violentum, est ab exteriori principio. Unde contra rationem ipsius actus voluntatis est quod sit coactus vel violentus, sicut etiam est contra rationem naturalis inclinationis vel motus. Potest enim lapis per violentiam sursum ferri, sed quod iste motus violentus sit ex eius naturali inclinatione, esse non potest. Similiter etiam potest homo per violentiam trahi, sed quod hoc sit ex eius voluntate, repugnat rationi violentiae.",
+    "fr": "Il y a deux actes de la volonté : un d’abord, qui lui appartient immédiatement comme produit par elle, c’est-à-dire, vouloir; un autre est l’acte qui appartient à la volonté, comme commandé par elle, mais qui est exercé par l’intermédiaire d’une autre puissance : comme parler et marcher sont des actes commandés par la volonté, mais exercés par l’intermédiaire de la puissance motrice. Donc, quant aux actes qu’elle commande, la volonté peut souffrir violence; en ce sens que la violence peut mettre obstacle à l’accomplissement de son commandement par les membres extérieurs. Mais quant au propre acte de la volonté, la violence ne peut l’atteindre. Et en voici la raison : c’est que l’acte de la volonté n’est rien autre chose qu’une certaine inclination procédant d’un principe intérieur qui connoît, comme l’appétit naturel est une certaine inclination d’un principe intérieur sans connoissance. Or, ce qui subit force ou violence, la subit de la part d’un principe extérieur. Donc il est contraire à la notion même de l’acte de la volonté, d’être forcé ou violenté, comme il est contraire au mouvement de la pierre de se porter en haut; car une pierre peut par violence se mouvoir de bas en haut; mais que ce mouvement violent soit son inclination naturelle, c’est impossible. De même un homme peut bien être entraîné violemment; mais que cela se fasse par sa volonté, c’est ce qui répugne à la notion de violence."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Deus, qui est potentior quam voluntas humana, potest voluntatem humanam movere; secundum illud Prov. XXI, *cor regis in manu Dei est, et quocumque voluerit, vertet illud*. Sed si hoc esset per violentiam, iam non esset cum actu voluntatis nec ipsa voluntas moveretur, sed aliquid contra voluntatem.",
+     "fr": "Je réponds aux arguments : 1° Dieu, qui est plus puissant que la volonté humaine, peut la mouvoir selon cette parole de l’Ecriture, Prov., XXI : « Le cœur du roi est dans la main de Dieu, et il l’inclinera du côté qu’il voudra. » Mais si cela se faisoit par violence, dès lors ce ne seroit plus avec le concours de la volonté; ce ne seroit pas la volonté elle-même qui auroit le mouvement, ce seroit autre chose qui se mouvroit contre la volonté."
+    },
+    {
+     "la": "Ad secundum dicendum quod non semper est motus violentus, quando passivum immutatur a suo activo, sed quando hoc fit contra interiorem inclinationem passivi. Alioquin omnes alterationes et generationes simplicium corporum essent innaturales et violentae. Sunt autem naturales, propter naturalem aptitudinem interiorem materiae vel subiecti ad talem dispositionem. Et similiter quando voluntas movetur ab appetibili secundum propriam inclinationem, non est motus violentus, sed voluntarius.",
+     "fr": "2° Il n’y a pas toujours mouvement violent, quand l’être passif est changé par son actif; mais seulement quand cela arrive contre l’inclination intérieure de l’être passif. Autrement, toutes les générations et productions de corps simples seroient contre nature et violentes. Or, elles sont naturelles à cause de l’aptitude intérieure que la nature donne à la matière ou au sujet pour une telle modification : et de même, quand la volonté est mûe par l’appétible, selon l’inclination propre, ce n’est pas un mouvement violent, mais un mouvement volontaire."
+    },
+    {
+     "la": "Ad tertium dicendum quod id in quod voluntas tendit peccando, etsi sit malum et contra rationalem naturam secundum rei veritatem, apprehenditur tamen ut bonum et conveniens naturae, inquantum est conveniens homini secundum aliquam passionem sensus, vel secundum aliquem habitum corruptum.",
+     "fr": "3° Ce que recherche la volonté en péchant, est mauvais sans doute, à considérer les choses selon la vérité; mais cela même apparoît comme un bien et une satisfaction à l’homme qui le considère au point de vue de la délectation sensuelle, ou sous l’influence de quelque habitude dépravée."
+    }
+   ],
+   "pages": {
+    "fr": [
+     324,
+     326
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 6 a. 5",
+   "titre": {
+    "la": "Utrum violentia causet involuntarium",
+    "fr": "La violence cause-t-elle l’involontaire?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod violentia non causet involuntarium. Voluntarium enim et involuntarium secundum voluntatem dicuntur. Sed voluntati violentia inferri non potest, ut ostensum est. Ergo violentia involuntarium causare non potest.",
+     "fr": "Il paroît que la violence ne cause pas l’involontaire. 1° On dit qu’une chose est volontaire ou involontaire d’après l’état de la volonté. Or on ne peut faire violence à la volonté, comme nous l’avons prouvé. Donc la violence ne peut causer l’involontaire."
+    },
+    {
+     "la": "Praeterea, id quod est involuntarium, est cum tristitia, ut Damascenus et philosophus dicunt. Sed aliquando patitur aliquis violentiam, nec tamen inde tristatur. Ergo violentia non causat involuntarium.",
+     "fr": "2° Ce qui est involontaire est accompagné de tristesse, comme disent saint Damascène et le Philosophe. Mais quelquefois on souffre violence sans ressentir la tristesse. Donc la violence ne cause pas l’involontaire."
+    },
+    {
+     "la": "Praeterea, id quod est a voluntate, non potest esse involuntarium. Sed aliqua violenta sunt a voluntate, sicut cum aliquis cum corpore gravi sursum ascendit; et sicut cum aliquis inflectit membra contra naturalem eorum flexibilitatem. Ergo violentia non causat involuntarium.",
+     "fr": "3° Ce qui vient de la volonté ne peut être involontaire. Or certains actes qui supposent violence partent de la volonté, comme lorsqu’un homme monte malgré la pesanteur de son corps, ou qu’il plie ses membres en sens contraire à leur inflexion naturelle. Donc la violence ne cause pas l’involontaire."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus et Damascenus dicunt, quod *aliquid est involuntarium per violentiam*.",
+    "fr": "Mais le Philosophe et saint Damascène disent, au contraire, que « certains actes sont involontaires par suite de la violence. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod violentia directe opponitur voluntario, sicut etiam et naturali. Commune est enim voluntario et naturali quod utrumque sit a principio intrinseco, violentum autem est a principio extrinseco. Et propter hoc, sicut in rebus quae cognitione carent, violentia aliquid facit contra naturam; ita in rebus cognoscentibus facit aliquid esse contra voluntatem. Quod autem est contra naturam, dicitur esse innaturale, et similiter quod est contra voluntatem, dicitur esse involuntarium. Unde violentia involuntarium causat.",
+    "fr": "La violence est directement opposée au volontaire, comme elle est opposée au naturel; car le volontaire et le naturel ont cela de commun que l’un et l’autre procèdent d’un principe intrinsèque. Ce qui est violent, au contraire, vient d’un principe extrinsèque : d’où il arrive que, comme dans les êtres qui ne connoissent pas, la violence produit un résultat contre nature; de même dans les êtres qui connoissent, elle fait qu’un résultat existe contre la volonté. On dit de ce qui est contre nature, que ce n’est pas naturel; de même on dit de ce qui est contre la volonté, que ce n’est pas volontaire. Donc la violence cause ce qui n’est pas volontaire, c’est-à-dire l’involontaire."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod involuntarium voluntario opponitur. Dictum est autem supra quod voluntarium dicitur non solum actus qui est immediate ipsius voluntatis, sed etiam actus a voluntate imperatus. Quantum igitur ad actum qui est immediate ipsius voluntatis, ut supra dictum est, violentia voluntati inferri non potest, unde talem actum violentia involuntarium facere non potest. Sed quantum ad actum imperatum, voluntas potest pati violentiam. Et quantum ad hunc actum, violentia involuntarium facit.",
+     "fr": "Je réponds aux arguments : 1° L’involontaire est opposé au volontaire. Or il a été dit plus haut que l’on nomme volontaire non-seulement l’acte qui vient immédiatement de la volonté, mais même l’acte commandé par elle : c’est pourquoi, relativement à l’acte qu’elle produit elle-même immédiatement, la volonté ne peut subir violence, comme il a été dit plus haut; mais relativement à l’acte qu’elle commande, elle peut être violentée, et, en ce cas, la violence fait naître l’involontaire."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut naturale dicitur quod est secundum inclinationem naturae, ita voluntarium dicitur quod est secundum inclinationem voluntatis. Dicitur autem aliquid naturale dupliciter. Uno modo, quia est a natura sicut a principio activo, sicut calefacere est naturale igni. Alio modo, secundum principium passivum, quia scilicet est in natura inclinatio ad recipiendum actionem a principio extrinseco, sicut motus caeli dicitur esse naturalis, propter aptitudinem naturalem caelestis corporis ad talem motum, licet movens sit voluntarium. Et similiter voluntarium potest aliquid dici dupliciter, uno modo, secundum actionem, puta cum aliquis vult aliquid agere; alio modo, secundum passionem, scilicet cum aliquis vult pati ab alio. Unde cum actio infertur ab aliquo exteriori, manente in eo qui patitur voluntate patiendi, non est simpliciter violentum, quia licet ille qui patitur non conferat agendo, confert tamen volendo pati. Unde non potest dici involuntarium.",
+     "fr": "2° De même qu’on appelle naturel ce qui est selon l’inclination de la nature, de même on appelle volontaire ce qui est selon l’inclination de la volonté. On dit qu’une chose est naturelle en deux sens : le premier quand elle tient son être de la nature comme d’un principe actif; ainsi il est naturel au feu d’échauffer. L’autre sens se prend du côté du principe passif, à savoir, parce qu’il y a dans cet être inclination innée à recevoir l’action d’un principe extrinsèque; ainsi on dit que le mouvement du ciel est naturel à cause de l’aptitude naturelle du corps céleste à un tel mouvement, quoique le moteur soit libre. Et de même on peut dire d’une chose qu’elle est volontaire en deux sens : d’abord dans un sens actif, par exemple, lorsqu’une personne veut faire quelque chose; puis dans un sens passif, par exemple, lorsqu’une personne veut souffrir quelque chose d’une autre. Donc lorsque la violence est infligée par un agent extérieur, pourvu que celui qui souffre conserve la volonté de souffrir, il n’y a pas absolument violence. En effet, quoique celui qui souffre ne prenne point part à l’action elle-même, il y prend part en voulant la souffrir. On ne peut donc dire que c’est involontaire."
+    },
+    {
+     "la": "Ad tertium dicendum quod, sicut philosophus dicit in VIII Physic., motus animalis quo interdum movetur animal contra naturalem inclinationem corporis, etsi non sit naturalis corpori, est tamen quodammodo naturalis animali, cui naturale est quod secundum appetitum moveatur. Et ideo hoc non est violentum simpliciter, sed secundum quid. Et similiter est dicendum cum aliquis inflectit membra contra naturalem dispositionem. Hoc enim est violentum secundum quid, scilicet quantum ad membrum particulare non tamen simpliciter, quantum ad ipsum hominem.",
+     "fr": "3° Comme dit le Philosophe, Phys., VIII, le mouvement dont se meut parfois l’animal contre l’inclination naturelle du corps, est pourtant, en un sens, naturel à l’animal, auquel il est naturel de se mouvoir selon l’appétit : et c’est pourquoi cela n’est pas violent absolument, mais seulement à certains égards. Il faut dire la même chose quand on dispose les membres contrairement à leur inflexion naturelle; car cela est violent sous un aspect, à savoir quant à un membre particulier, mais non quant à l’homme lui-même."
+    }
+   ],
+   "pages": {
+    "fr": [
+     327,
+     329
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 6 a. 6",
+   "titre": {
+    "la": "Utrum metus causet involuntarium simpliciter",
+    "fr": "La crainte cause-t-elle l’involontaire proprement dit?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod metus causet involuntarium simpliciter. Sicut enim violentia est respectu eius quod contrariatur praesentialiter voluntati, ita metus est respectu mali futuri quod repugnat voluntati. Sed violentia causat involuntarium simpliciter. Ergo et metus involuntarium simpliciter causat.",
+     "fr": "Il paroît que la crainte cause absolument l’involontaire. 1° De même en effet que la violence a pour objet une chose qui contrarie actuellement la volonté, de même la crainte a trait à un mal futur qui répugne à la volonté. Mais la violence cause absolument l’involontaire. Donc la crainte aussi cause simplement l’involontaire."
+    },
+    {
+     "la": "Praeterea, quod est secundum se tale, quolibet addito remanet tale, sicut quod secundum se est calidum, cuicumque coniungatur, nihilominus est calidum, ipso manente. Sed illud quod per metum agitur, secundum se est involuntarium. Ergo etiam adveniente metu est involuntarium.",
+     "fr": "2° Ce qui est tel de soi, demeure tel, quoi qu’on y ajoute : ainsi ce qui est chaud de soi, quoi qu’on y joigne, est toujours chaud tant qu’il subsiste. Mais ce qui se fait par crainte est involontaire en soi. Donc la crainte produit l’involontaire."
+    },
+    {
+     "la": "Praeterea, quod sub conditione est tale, secundum quid est tale; quod autem absque conditione est tale, simpliciter est tale, sicut quod est necessarium ex conditione, est necessarium secundum quid; quod autem est necessarium absolute, est necessarium simpliciter. Sed id quod per metum agitur, est involuntarium absolute, non est autem voluntarium nisi sub conditione, scilicet ut vitetur malum quod timetur. Ergo id quod per metum agitur, est simpliciter involuntarium.",
+     "fr": "3° Ce qui est tel sous condition, est tel à certains égards; mais ce qui est tel sans condition, est tel absolument; comme ce qui est nécessaire sous condition n’est nécessaire que relativement, tandis que ce qui est toujours nécessaire, est nécessaire simplement. Or ce qu’on fait par crainte est absolument involontaire; car il n’y a qu’un volontaire sous condition, à savoir qu’on évitera le mal qu’on craint. Donc ce qui se fait par crainte est simplement involontaire."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Gregorius Nyssenus dicit, et etiam philosophus quod huiusmodi quae per metum aguntur, sunt magis voluntaria quam involuntaria.",
+    "fr": "Mais saint Grégoire de Nysse et même le Philosophe disent que « ces sortes d’actes qui se font par crainte, sont plus volontaires qu’involontaires. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut philosophus dicit in III Ethic., et idem dicit Gregorius Nyssenus in libro suo de homine, huiusmodi quae per metum aguntur, *mixta sunt ex voluntario et involuntario*. Id enim quod per metum agitur, in se consideratum, non est voluntarium, sed fit voluntarium in casu, scilicet ad vitandum malum quod timetur. Sed si quis recte consideret, magis sunt huiusmodi voluntaria quam involuntaria, sunt enim voluntaria simpliciter, involuntaria autem secundum quid. Unumquodque enim simpliciter esse dicitur secundum quod est in actu, secundum autem quod est in sola apprehensione, non est simpliciter, sed secundum quid. Hoc autem quod per metum agitur, secundum hoc est in actu, secundum quod fit, cum enim actus in singularibus sint, singulare autem, inquantum huiusmodi, est hic et nunc; secundum hoc id quod fit est in actu, secundum quod est hic et nunc et sub aliis conditionibus individualibus. Sic autem hoc quod fit per metum, est voluntarium, inquantum scilicet est hic et nunc, prout scilicet in hoc casu est impedimentum maioris mali quod timebatur, sicut proiectio mercium in mare fit voluntarium tempore tempestatis, propter timorem periculi. Unde manifestum est quod simpliciter voluntarium est. Unde et competit ei ratio voluntarii, quia principium eius est intra. Sed quod accipiatur id quod per metum fit, ut extra hunc casum existens, prout repugnat voluntati, hoc non est nisi secundum considerationem tantum. Et ideo est involuntarium secundum quid, idest prout consideratur extra hunc casum existens.",
+    "fr": "Comme disent le Philosophe, Ethic. III, et Grégoire de Nysse, De homine, « ces sortes d’actes qui se font par crainte, sont mêlés de volontaire et d’involontaire. » Car ce qui est fait par crainte, considéré en soi, n’est pas volontaire, mais devient volontaire sous un rapport, à savoir pour éviter le mal qu’on craint. A bien considérer les choses, de tels actes sont plus volontaires qu’involontaires, puisqu’ils sont volontaires simplement, et involontaires seulement d’une manière relative. Car on dit qu’une entité existe simplement, selon qu’elle est en acte. Au contraire, selon cette existence que lui fait l’appréhension, elle n’existe pas simplement, mais seulement à certains égards. Or, quand une chose est faite par crainte, elle n’est qu’autant qu’elle existe. En effet, les actes sont telle chose en particulier, ou telle individualité; et comme un être individuel en tant qu’individuel existe réellement et actuellement, une chose qui est faite en acte existe comme telle réellement et actuellement, et avec les autres conditions de l’individualité. Mais, à ce point de vue, l’acte qui se fait par crainte est volontaire, du moins en tant qu’il existe réellement et actuellement, puisqu’il est en ce cas un moyen d’éviter un mal plus grand qu’on craignoit : ainsi le fait de jeter les marchandises à la mer devient volontaire au moment de la tempête, à cause de la crainte du danger. Donc cet acte est simplement volontaire, et la notion de volontaire lui convient, parce que son principe est intrinsèque. Mais si l’on considère l’acte fait par crainte, en dehors de la réalité présente, et en tant qu’il répugne à la volonté, cela n’existe plus que par abstraction : et voilà pourquoi c’est involontaire sous un rapport, à savoir en tant qu’on le considère en dehors de la réalité présente."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ea quae aguntur per metum et per vim, non solum differunt secundum praesens et futurum, sed etiam secundum hoc, quod in eo quod agitur per vim, voluntas non consentit, sed omnino est contra motum voluntatis, sed id quod per metum agitur, fit voluntarium, ideo quia motus voluntatis fertur in id, licet non propter seipsum, sed propter aliud, scilicet ad repellendum malum quod timetur. Sufficit enim ad rationem voluntarii quod sit propter aliud voluntarium, voluntarium enim est non solum quod propter seipsum volumus ut finem, sed etiam quod propter aliud volumus ut propter finem. Patet ergo quod in eo quod per vim agitur, voluntas interior nihil agit, sed in eo quod per metum agitur, voluntas aliquid agit. Et ideo, ut Gregorius Nyssenus dicit, ad excludendum ea quae per metum aguntur, in definitione violenti non solum dicitur quod violentum est cuius principium est extra, sed additur, nihil conferente vim passo, quia ad id quod agitur per metum, voluntas timentis aliquid confert.",
+     "fr": "Je réponds aux arguments : 1° Les actes faits soit par crainte, soit par violence, ne diffèrent pas seulement en ce que le mal est présent dans l’un, et futur dans l’autre; ils diffèrent encore en ce que, dans l’acte violenté, il y a non-seulement défaut de consentement, mais même répugnance absolue de la volonté, au lieu que l’acte accompli par crainte devient volontaire au moment où la volonté se porte vers cet acte, non pas comme vers un but qu’elle recherche en lui-même, mais en vue d’un second, qui est d’éloigner un mal imminent. En effet, pour que l’essence du volontaire se trouve dans un acte, il suffit que cet acte soit volontaire relativement à un but ultérieur; car il faut regarder comme volontairement produit, non-seulement le résultat que nous voulons pour lui-même comme fin, mais encore celui que nous voulons en vue d’un autre, qui alors devient la fin. Il est donc évident que la volonté n’est pour rien dans l’acte accompli par violence. Aussi saint Grégoire de Nysse voulant exclure ce qui se fait par crainte, de la définition de l’acte violenté, ne dit pas seulement que « l’acte violenté est celui dont le principe est au-dehors, » mais il ajoute : « le patient ne donnant aucune espèce de concours; » parce que la volonté de celui qui craint participe en quelque chose à ce qui est fait par crainte."
+    },
+    {
+     "la": "Ad secundum dicendum quod ea quae absolute dicuntur, quolibet addito remanent talia, sicut calidum et album, sed ea quae relative dicuntur, variantur secundum comparationem ad diversa; quod enim est magnum comparatum huic, est parvum comparatum alteri. Voluntarium autem dicitur aliquid non solum propter seipsum, quasi absolute, sed etiam propter aliud, quasi relative. Et ideo nihil prohibet aliquid quod non esset voluntarium alteri comparatum fieri voluntarium per comparationem ad aliud.",
+     "fr": "2° Les entités absolues demeurent telles, quoi qu’on leur ajoute; ainsi le chaud et le blanc. Mais ce qui ne possède qu’un être relatif, varie selon le rapport avec d’autres objets; ainsi, ce qui est grand comparé à ceci, est petit comparé à cela. Or une chose est dite volontaire non-seument à cause de ce qu’elle est en elle-même et absolument, mais aussi à cause de ce qu’elle est au point de vue relatif. C’est pourquoi rien n’empêche qu’une chose qui en soi ne seroit pas volontaire, ne soit jugée telle par comparaison avec une autre chose."
+    },
+    {
+     "la": "Ad tertium dicendum quod illud quod per metum agitur, absque conditione est voluntarium, idest secundum quod actu agitur, sed involuntarium est sub conditione, idest si talis metus non immineret. Unde secundum illam rationem magis potest concludi oppositum.",
+     "fr": "3° L’acte produit par crainte est volontaire sans condition, du moins pour ce qui se fait actuellement. Mais l’involontaire de ce même acte est sous condition, à savoir, si telle crainte ne menaçoit pas. Donc, selon cette notion, ou peut plutôt conclure le contraire de ce qui est objecté."
+    }
+   ],
+   "pages": {
+    "fr": [
+     329,
+     332
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 6 a. 7",
+   "titre": {
+    "la": "Utrum concupiscentia causet involuntarium",
+    "fr": "La concupiscence cause-t-elle l’involontaire?"
+   },
+   "objections": [
+    {
+     "la": "Ad septimum sic proceditur. Videtur quod concupiscentia causet involuntarium. Sicut enim metus est quaedam passio, ita et concupiscentia. Sed metus causat quodammodo involuntarium. Ergo etiam concupiscentia.",
+     "fr": "Il paroît que la concupiscence cause l’involontaire. 1° De même que la crainte, la concupiscence est une passion. Or la crainte cause, à quelques égards, l’involontaire. Donc la concupiscence le cause aussi."
+    },
+    {
+     "la": "Praeterea, sicut per timorem timidus agit contra id quod proponebat, ita incontinens propter concupiscentiam. Sed timor aliquo modo causat involuntarium. Ergo et concupiscentia.",
+     "fr": "2° Sous l’influence de la crainte, l’homme timide agit contrairement à ce qu’il se proposoit; la même chose arrive à l’incontinent à cause de la concupiscence. Mais la crainte cause, à quelques égards, l’involontaire; donc la concupiscence le cause également."
+    },
+    {
+     "la": "Praeterea, ad voluntarium requiritur cognitio. Sed concupiscentia corrumpit cognitionem, dicit enim philosophus, in VI Ethic., quod delectatio, sive concupiscentia delectationis, corrumpit aestimationem prudentiae. Ergo concupiscentia causat involuntarium.",
+     "fr": "3° Pour le volontaire, la connoissance est requise. Or la concupiscence altère la connoissance; car le Philosophe dit, Ethic. VI : « la délectation, ou la concupiscence de la délectation, corrompt le jugement de la prudence. » Donc la concupiscence cause l’involontaire."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Damascenus dicit, *involuntarium est misericordia vel indulgentia dignum, et cum tristitia agitur*. Sed neutrum horum competit ei quod per concupiscentiam agitur. Ergo concupiscentia non causat involuntarium.",
+    "fr": "Mais saint Damascène dit : « L’acte involontaire mérite miséricorde et pardon, et est accompagné de tristesse. » Mais ni l’un ni l’autre ne convient à celui qui agit par concupiscence. Donc la concupiscence ne cause pas l’involontaire."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod concupiscentia non causat involuntarium, sed magis facit aliquid voluntarium. Dicitur enim aliquid voluntarium ex eo quod voluntas in id fertur. Per concupiscentiam autem voluntas inclinatur ad volendum id quod concupiscitur. Et ideo concupiscentia magis facit ad hoc quod aliquid sit voluntarium, quam quod sit involuntarium.",
+    "fr": "La concupiscence ne cause pas l’involontaire, mais plutôt rend un acte volontaire; car on dit qu’un acte est volontaire, parce que la volonté s’y porte. Or, par la concupiscence, la volonté est inclinée à vouloir ce qu’elle convoite. Donc la concupiscence a plus d’influence sur l’acte pour le rendre volontaire, que pour le rendre involontaire."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod timor est de malo, concupiscentia autem respicit bonum. Malum autem secundum se contrariatur voluntati, sed bonum est voluntati consonum. Unde magis se habet timor ad causandum involuntarium quam concupiscentia.",
+     "fr": "Je réponds aux arguments : 1° La crainte se produit à la vue d’un mal, tandis que la concupiscence considère un bien. Le mal étant ce qu’il est, trouve opposition dans la volonté; mais le bien rencontre en elle sympathie. Donc la crainte est plus de nature à causer l’involontaire, que la concupiscence."
+    },
+    {
+     "la": "Ad secundum dicendum quod in eo qui per metum aliquid agit, manet repugnantia voluntatis ad id quod agitur, secundum quod in se consideratur. Sed in eo qui agit aliquid per concupiscentiam, sicut est incontinens, non manet prior voluntas, qua repudiabat illud quod concupiscitur, sed mutatur ad volendum id quod prius repudiabat. Et ideo quod per metum agitur, quodammodo est involuntarium, sed quod per concupiscentiam agitur, nullo modo. Nam incontinens concupiscentiae agit contra id quod prius proponebat, non autem contra id quod nunc vult, sed timidus agit contra id quod etiam nunc secundum se vult.",
+     "fr": "2° Celui qui fait une action par crainte, conserve toujours, dans sa volonté, répugnance pour cette action, du moins s’il la considère en elle-même. Mais celui qui fait un acte par concupiscence, comme l’incontinent, n’a plus cette première volonté qui repoussoit l’objet de sa convoitise; cette volonté est changée jusqu’à vouloir maintenant ce que d’abord elle repoussoit. Voilà pourquoi ce que l’on fait par crainte est, à certains égards, involontaire, et nullement ce qui se fait par concupiscence. Car celui qui cède à la concupiscence agit contrairement à ce qu’il se proposoit d’abord, mais non pas contrairement à ce qu’il veut maintenant; tandis que l’homme influencé par la crainte, agit contrairement à ce qu’il voudroit même actuellement."
+    },
+    {
+     "la": "Ad tertium dicendum quod, si concupiscentia totaliter cognitionem auferret, sicut contingit in illis qui propter concupiscentiam fiunt amentes, sequeretur quod concupiscentia voluntarium tolleret. Nec tamen proprie esset ibi involuntarium, quia in his quae usum rationis non habent, neque voluntarium est neque involuntarium. Sed quandoque in his quae per concupiscentiam aguntur, non totaliter tollitur cognitio, quia non tollitur potestas cognoscendi; sed solum consideratio actualis in particulari agibili. Et tamen hoc ipsum est voluntarium, secundum quod voluntarium dicitur quod est in potestate voluntatis, ut non agere et non velle, similiter autem et non considerare, potest enim voluntas passioni resistere, ut infra dicetur.",
+     "fr": "3° Si la concupiscence enlevoit complètement la connoissance, comme il arrive à ceux que la passion fait tomber en démence, alors la concupiscence feroit perdre le volontaire : et pourtant les actes ne deviendroient pas proprement involontaires, parce que chez ceux qui n’ont pas l’usage de la raison, il n’y a ni volontaire ni involontaire. Parfois le discernement n’est pas totalement enlevé à ceux qu’entraîne la concupiscence, parce qu’ils ne perdent pas le pouvoir de connoître, mais seulement la vue réfléchie et actuelle de l’acte particulier qu’ils vont faire. Pourtant cela même est volontaire, en tant qu’on appelle volontaire ce qui est au pouvoir de la volonté : ainsi ne point agir et ne point vouloir; et, de même, ne point réfléchir, car la volonté peut résister à la passion, comme nous le dirons plus tard."
+    }
+   ],
+   "pages": {
+    "fr": [
+     332,
+     334
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 6 a. 8",
+   "titre": {
+    "la": "Utrum ignorantia causet involuntarium",
+    "fr": "L’ignorance cause-t-elle l’involontaire?"
+   },
+   "objections": [
+    {
+     "la": "Ad octavum sic proceditur. Videtur quod ignorantia non causet involuntarium. Involuntarium enim veniam meretur, ut Damascenus dicit. Sed interdum quod per ignorantiam agitur, veniam non meretur; secundum illud I ad Cor. XIV, *si quis ignorat, ignorabitur*. Ergo ignorantia non causat involuntarium.",
+     "fr": "Il paroît que l’ignorance ne cause pas l’involontaire. 1° L’involontaire mérite pardon, comme dit saint Damascène. Mais quelquefois l’acte commis par ignorance ne mérite point pardon, selon cette parole de l’Apôtre, I. Corinth., XIV : « Si quelqu’un ignore, il sera ignoré. » Donc l’ignorance ne cause pas l’involontaire."
+    },
+    {
+     "la": "Praeterea, omne peccatum est cum ignorantia; secundum illud Prov. XIV, *errant qui operantur malum*. Si igitur ignorantia involuntarium causet, sequeretur quod omne peccatum esset involuntarium. Quod est contra Augustinum dicentem quod omne peccatum est voluntarium.",
+     "fr": "2° Tout péché est accompagné d’ignorance, conformément à cette parole, Prov., XIV : « Ils sont dans l’ignorance ceux qui font le mal. » Si donc l’ignorance causoit l’involontaire, il suivroit que tout péché seroit involontaire : ce qui est contre la doctrine de saint Augustin, qui enseigne que « tout péché est volontaire. »"
+    },
+    {
+     "la": "Praeterea, involuntarium cum tristitia est, ut Damascenus dicit. Sed quaedam ignoranter aguntur, et sine tristitia, puta si aliquis occidit hostem quem quaerit occidere, putans occidere cervum. Ergo ignorantia non causat involuntarium.",
+     "fr": "3° L’involontaire est accompagné de tristesse, comme dit saint Damascène. Mais il est des choses qui se font par ignorance et sans tristesse, comme si un homme qui cherche à tuer son ennemi, le tuoit en croyant tuer un cerf. Donc l’ignorance ne cause pas l’involontaire."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Damascenus et philosophus dicunt, quod *involuntarium quoddam est per ignorantiam*.",
+    "fr": "Mais saint Damascène et le Philosophe disent, au contraire, que « l’ignorance produit une espèce d’involontaire. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod ignorantia habet causare involuntarium ea ratione qua privat cognitionem, quae praeexigitur ad voluntarium, ut supra dictum est. Non tamen quaelibet ignorantia huiusmodi cognitionem privat. Et ideo sciendum quod ignorantia tripliciter se habet ad actum voluntatis, uno modo, concomitanter; alio modo, consequenter; tertio modo, antecedenter. Concomitanter quidem, quando ignorantia est de eo quod agitur, tamen, etiam si sciretur, nihilominus ageretur. Tunc enim ignorantia non inducit ad volendum ut hoc fiat, sed accidit simul esse aliquid factum et ignoratum, sicut, in exemplo posito, cum aliquis vellet quidem occidere hostem, sed ignorans occidit eum, putans occidere cervum. Et talis ignorantia non facit involuntarium, ut philosophus dicit, quia non causat aliquid quod sit repugnans voluntati, sed facit non voluntarium, quia non potest esse actu volitum quod ignoratum est. Consequenter autem se habet ignorantia ad voluntatem, inquantum ipsa ignorantia est voluntaria. Et hoc contingit dupliciter, secundum duos modos voluntarii supra positos. Uno modo, quia actus voluntatis fertur in ignorantiam, sicut cum aliquis ignorare vult ut excusationem peccati habeat, vel ut non retrahatur a peccando, secundum illud Iob XXI, *scientiam viarum tuarum nolumus*. Et haec dicitur ignorantia affectata. Alio modo dicitur ignorantia voluntaria eius quod quis potest scire et debet, sic enim non agere et non velle voluntarium dicitur, ut supra dictum est. Hoc igitur modo dicitur ignorantia, sive cum aliquis actu non considerat quod considerare potest et debet, quae est ignorantia malae electionis, vel ex passione vel ex habitu proveniens, sive cum aliquis notitiam quam debet habere, non curat acquirere; et secundum hunc modum, ignorantia universalium iuris, quae quis scire tenetur, voluntaria dicitur, quasi per negligentiam proveniens. Cum autem ipsa ignorantia sit voluntaria aliquo istorum modorum, non potest causare simpliciter involuntarium. Causat tamen secundum quid involuntarium, inquantum praecedit motum voluntatis ad aliquid agendum, qui non esset scientia praesente. Antecedenter autem se habet ad voluntatem ignorantia, quando non est voluntaria, et tamen est causa volendi quod alias homo non vellet. Sicut cum homo ignorat aliquam circumstantiam actus quam non tenebatur scire, et ex hoc aliquid agit, quod non faceret si sciret, puta cum aliquis, diligentia adhibita, nesciens aliquem transire per viam, proiicit sagittam, qua interficit transeuntem. Et talis ignorantia causat involuntarium simpliciter.",
+    "fr": "L’ignorance peut causer l’involontaire dans la même mesure qu’elle prive de la connoissance qui est préalablement requise pour le volontaire, comme nous l’avons dit : mais toute espèce d’ignorance ne prive pas de cette connoissance. Pour le comprendre, il faut savoir que l’ignorance influe de trois manières sur l’acte de la volonté : en tant qu’elle accompagne, suit ou précède cet acte. L’ignorance accompagne, quand elle porte sur l’acte même que l’on fait, de telle sorte néanmoins qu’on le feroit également si l’on savoit. Alors l’ignorance ne porte pas à vouloir que telle chose se fasse; seulement il arrive qu’un résultat est tout à la fois produit et ignoré : ainsi dans l’exemple proposé, cet homme vouloit, il est vrai, tuer son ennemi; mais ignorant que c’est lui, il le tue croyant tuer un cerf. Une telle ignorance ne produit pas l’involontaire, parce qu’elle ne cause pas un résultat qui répugne à la volonté; elle produit seulement le non-volontaire, parce qu’on ne peut vouloir actuellement ce que l’on ignore. L’ignorance influe sur la volonté d’une manière conséquente, en tant que l’ignorance elle-même est volontaire. Et cela arrive de deux manières : selon les deux modes de volontaire exposés plus haut. La premiere manière a lieu quand l’homme va à l’ignorance par un acte de la volonté; par exemple, celui qui veut ignorer pour avoir une excuse à son péché, ou pour n’y point renoncer, selon cette parole de Job, XXI : « Nous ne voulons point la science de vos voies; » alors c’est l’ignorance affectée. La seconde manière d’ignorer volontairement a lieu quand une personne ignore ce qu’elle peut et doit savoir; et dans ce cas ne pas agir et ne pas vouloir est volontaire, comme nous l’avons expliqué plus haut. On dit alors qu’il y a ignorance, soit lorsqu’une personne ne considère pas ce qu’elle peut et doit considérer; et c’est l’ignorance de mauvaise élection qui provient de la passion ou de l’habitude; soit lorsqu’elle ne se met pas en peine d’acquérir une connoissance qu’elle doit avoir : dans ce sens, l’ignorance des règles générales du droit, quand on est tenu de les connoître, est appelée volontaire, comme provenant de la négligence. Or, quand l’ignorance est volontaire de l’une de ces manières, elle ne peut causer l’involontaire proprement dit; elle le cause seulement sous un rapport, puisqu’elle précède le mouvement de la volonté vers une chose, mouvement qui n’auroit pas lieu s’il y avoit science. L’ignorance a sur la volonté une influence antécédente lorsqu’elle n’est pas volontaire, et que cependant elle est cause que l’on veut ce qu’autrement on ne voudroit pas : ainsi quand un homme ignorant quelque circonstance de l’acte, circonstance qu’il n’étoit pas tenu de connoître, fait par suite une action qu’il ne feroit pas s’il savoit la vérité; par exemple, quand, après avoir pris les précautions convenables, ne sachant pas que quelqu’un passe par le chemin, il lance une flèche et le tue. Une telle ignorance cause l’involontaire proprement dit."
+   },
+   "reponses": [
+    {
+     "la": "Et per hoc patet responsio ad obiecta. Nam prima ratio procedebat de ignorantia eorum quae quis tenetur scire. Secunda autem, de ignorantia electionis, quae quodammodo est voluntaria, ut dictum est. Tertia vero, de ignorantia quae concomitanter se habet ad voluntatem.",
+     "fr": "De là résulte clairement la réponse aux objections; car la première porte sur l’ignorance des choses que l’on est tenu de savoir; dans la seconde il s’agit de l’ignorance d’élection, qui est à certains égards volontaire, comme nous l’avons dit; et dans la troisième il s’agit de l’ignorance qui accompagne l’acte de la volonté."
+    }
+   ],
+   "pages": {
+    "fr": [
+     334,
+     337
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. VI : Prima Secundae Summae theologiae a quaestione I ad quaestionem LXX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1891",
+   "url": "https://archive.org/details/operaomniaiussui06thom",
+   "transcription": "https://www.corpusthomisticum.org/sth2001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1891 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   314,
+   337
+  ]
+ },
+ "revision": 1
+}

@@ -42,6 +42,8 @@ def motif(forme):
 
 def porteurs(doc):
     """Tous les textes français d'une question."""
+    if 'prologue_partie' in doc:
+        yield doc['prologue_partie']['texte']
     yield doc['titre']
     yield doc['prooemium']
     for a in doc['articles']:

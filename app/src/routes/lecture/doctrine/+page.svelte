@@ -148,7 +148,7 @@
 						<p class="pc rub">{p.titre.fr}</p>
 						{#if latin}<p class="la" lang="la">{p.titre.la}</p>{/if}
 					</header>
-					<section class="bloc prologue" aria-label="Prologue de la partie">
+					<section class="bloc prologue" aria-label={entree.partie ? 'Prologue de la partie' : 'Prologue de la Somme'}>
 						<div class="fr">{@html rendre(p.texte.fr)}</div>
 						{#if latin}<div class="la" lang="la">{@html rendre(p.texte.la)}</div>{/if}
 					</section>
