@@ -624,10 +624,17 @@ Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1
 ## Propre de France (1er janv. 2027)
 
 - **Textes propres** de Ste Geneviève, Ste Jeanne d'Arc et Ste Clotilde (messe et office) : pas encore transcrits, sauf les mémoires de 2027
-  (Ste Geneviève, Ste Clotilde). Manque le français de la IXe leçon abrégée de Ste Geneviève : le livre de 1936 n'a que les trois leçons entières. Latin repéré dans
+  (Ste Geneviève, Ste Clotilde) et l'office de Ste Jeanne d'Arc en 2027, hors du temps pascal ; sa messe manque encore. Manque aussi le français
+  de la fin de sa VIe leçon (patronne secondaire) : le livre de 1936 ne l'a pas. Manque le français de la IXe leçon abrégée de Ste Geneviève : le livre de 1936 n'a que les trois leçons entières. Latin repéré dans
   les propres de Lille 1950, Rouen 1951, Versailles 1945 et 1948, Paris 1953, Chartres et Strasbourg 1949 (archive.org). Le français
   d'un livre d'avant 1955 est à trouver. Rien n'est traduit par nous.
 - **Ordo français de 1954 à 1959** : pour vérifier l'ordre entre Marie Reine et Ste Jeanne d'Arc quand les deux sont remises (2027).
 - **Parties de printemps et d'automne** des fascicules « Officia propria pro Gallia » (Mame, 1949) : absentes du volume d'Avignon.
 - **Pièce nationale d'avant 1955** donnant la liste entière : rescrit du 14 janvier 1914 et décret du 2 mai 1941, connus par
   *La Maison-Dieu* seulement.
+
+## Questionnaire pour tous : prières des époux et des parents (2 janv. 2027)
+
+- **Prière des époux** (Enchiridion de 1952, n° 769, p. 586-587) et **prière des parents pour leurs enfants** (n° 770-771, p. 588-589) :
+  latin seul. Il manque un français d'un livre d'avant 1955. Rien n'est traduit par nous ; aucune case ne les propose.
+- **Prière d'un père de famille** : rien trouvé dans les livres du projet. La prière d'une mère (Desgenettes, 1852) est proposée.

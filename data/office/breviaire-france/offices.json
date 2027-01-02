@@ -1,0 +1,225 @@
+{
+ "note": "Offices propres à la France, complets (docs/conception/PROPRE_DE_FRANCE.md). Le latin est dans engine/office/france/<fiche>.txt, d'après `source` ; engine/office/breviaire_france.py en fait les heures, dans <AAAA-AAAA>/<MM-JJ>.json. Ici : le livre, et le français d'un livre ancien en regard, mot pour mot (`heures` : ce que le livre dit autrement à cette heure).",
+ "offices": [
+  {
+   "fete": "France/05-30",
+   "nom": "Ste Jeanne d’Arc, Vierge",
+   "source": {
+    "ouvrage": "Officia propria ad usum archidiœcesis Rotomagensis, Pars æstiva",
+    "edition": "Tours, Mame, 1951",
+    "page": "28-39",
+    "url": "https://archive.org/details/propre-de-rouen-1951-breviaire"
+   },
+   "francais": {
+    "source": {
+     "ouvrage": "Sanctoral des diocèses de France, quelques offices propres",
+     "edition": "Desclée De Brouwer, imprimatur du 19 septembre 1936",
+     "page": "[1]-[9]",
+     "url": "https://archive.org/details/france-offices-fr-1936-2"
+    },
+    "lignes": {
+     "[r]Ant.[/r] Ecce Joánna, * virgo simplex et piíssima, quóniam timébat Dóminum valde, nec erat, qui loquerétur de illa verbum malum.": "[r]Ant.[/r] Voici Jeanne, vierge simple et très pieuse, révérant grandement le Seigneur, et dont personne ne disait de mal.",
+     "[r]Ant.[/r] Ecce Joánna, virgo simplex et piíssima, quóniam timébat Dóminum valde, nec erat, qui loquerétur de illa verbum malum.": "[r]Ant.[/r] Voici Jeanne, vierge simple et très pieuse, révérant grandement le Seigneur, et dont personne ne disait de mal.",
+     "[r]Ant.[/r] Ecce Joánna.": "[r]Ant.[/r] Voici Jeanne.",
+     "[r]Ant.[/r] Suscitávit * eam Dóminus, et ídeo puélla índuit armatúram Dei, ut posset stare advérsus insídias inimicórum.": "[r]Ant.[/r] Le Seigneur suscita cette jeune fille ; ainsi elle revêtit l'armure de Dieu, afin de pouvoir résister aux embûches des ennemis.",
+     "[r]Ant.[/r] Suscitávit eam Dóminus, et ídeo puélla índuit armatúram Dei, ut posset stare advérsus insídias inimicórum.": "[r]Ant.[/r] Le Seigneur suscita cette jeune fille ; ainsi elle revêtit l'armure de Dieu, afin de pouvoir résister aux embûches des ennemis.",
+     "[r]Ant.[/r] Suscitávit.": "[r]Ant.[/r] Le Seigneur suscita.",
+     "[r]Ant.[/r] Stetit * succíncta lumbos suos in veritáte, et indúta lorícam justítiæ, assúmpsit scutum et gáleam salútis.": "[r]Ant.[/r] Elle s'est dressée, les reins ceints, dans la vérité ; revêtue de la cuirasse de la justice, elle a pris le bouclier et le casque du salut.",
+     "[r]Ant.[/r] Stetit succíncta lumbos suos in veritáte, et indúta lorícam justítiæ, assúmpsit scutum et gáleam salútis.": "[r]Ant.[/r] Elle s'est dressée, les reins ceints, dans la vérité ; revêtue de la cuirasse de la justice, elle a pris le bouclier et le casque du salut.",
+     "[r]Ant.[/r] Stetit.": "[r]Ant.[/r] Elle s'est dressée.",
+     "[r]Ant.[/r] Ecce levávit * ad gentes manum suam, et ad pópulos exaltávit signum Dómini, ut fúgerent partes advérsæ.": "[r]Ant.[/r] Vers les nations elle a levé la main ; devant les peuples elle a déployé l'étendard du Seigneur, pour mettre en fuite les ennemis.",
+     "[r]Ant.[/r] Ecce levávit ad gentes manum suam, et ad pópulos exaltávit signum Dómini, ut fúgerent partes advérsæ.": "[r]Ant.[/r] Vers les nations elle a levé la main ; devant les peuples elle a déployé l'étendard du Seigneur, pour mettre en fuite les ennemis.",
+     "[r]Ant.[/r] Custodívit eam * Angelus ejus, et hinc eúntem, et ibi commorántem, et inde reverténtem, atque in médio ignis non derelíquit eam.": "[r]Ant.[/r] L'Ange l'a gardée en ses départs, en ses séjours, en ses retours ; au milieu des flammes, il ne l'a point abandonnée.",
+     "[r]Ant.[/r] Custodívit eam Angelus ejus, et hinc eúntem, et ibi commorántem, et inde reverténtem, atque in médio ignis non derelíquit eam.": "[r]Ant.[/r] L'Ange l'a gardée en ses départs, en ses séjours, en ses retours ; au milieu des flammes, il ne l'a point abandonnée.",
+     "[r]Ant.[/r] Custodívit eam.": "[r]Ant.[/r] L'Ange l'a gardée.",
+     "[r]Ant.[/r] Hæc est Joánna, * virgo Aurelianénsis: hæc est, quæ multum orat pro pópulo, et pro univérsa Gallórum gente.": "[r]Ant.[/r] Voici Jeanne, la vierge ou Pucelle d'Orléans ; c'est elle qui prie beaucoup pour son peuple, et pour toute la nation française.",
+     "[r]Ant.[/r] Hæc est Joánna, virgo Aurelianénsis: hæc est, quæ multum orat pro pópulo, et pro univérsa Gallórum gente.": "[r]Ant.[/r] Voici Jeanne, la vierge ou Pucelle d'Orléans ; c'est elle qui prie beaucoup pour son peuple, et pour toute la nation française.",
+     "[r]Ant.[/r] Stans beáta Joánna * in médio flammæ, óculis ad crucem convérsis, sic orábat, dicens: Dómine Jesu, áccipe spíritum meum: ne státuas illis hoc peccátum.": "[r]Ant.[/r] Debout au milieu des flammes, et les yeux tournés vers la croix, la bienheureuse Jeanne priait ainsi, disant : Seigneur Jésus, recevez mon esprit, et ne leur imputez pas ce péché.",
+     "[r]Ant.[/r] Stans beáta Joánna in médio flammæ, óculis ad crucem convérsis, sic orábat, dicens: Dómine Jesu, áccipe spíritum meum: ne státuas illis hoc peccátum.": "[r]Ant.[/r] Debout au milieu des flammes, et les yeux tournés vers la croix, la bienheureuse Jeanne priait ainsi, disant : Seigneur Jésus, recevez mon esprit, et ne leur imputez pas ce péché.",
+     "[r]Ant.[/r] Joánna, * sponsa Christi, tutrix et custos pátriæ, esto tuis fámulis murus inexpugnábilis assíduis suffrágiis.": "[r]Ant.[/r] Jeanne, épouse du Christ, protectrice et gardienne de la patrie, sois, par l'assiduité de ta prière, un rempart inexpugnable pour tes fidèles serviteurs.",
+     "[r]Ant.[/r] Joánna, sponsa Christi, tutrix et custos pátriæ, esto tuis fámulis murus inexpugnábilis assíduis suffrágiis.": "[r]Ant.[/r] Jeanne, épouse du Christ, protectrice et gardienne de la patrie, sois, par l'assiduité de ta prière, un rempart inexpugnable pour tes fidèles serviteurs.",
+     "[r]Ant.[/r] Eleváta est * magnificéntia Joánnæ super cælos.": "[r]Ant.[/r] La magnificence de Jeanne s'est élevée au-dessus des cieux.",
+     "[r]Ant.[/r] Eleváta est magnificéntia Joánnæ super cælos.": "[r]Ant.[/r] La magnificence de Jeanne s'est élevée au-dessus des cieux.",
+     "[r]Ant.[/r] Veni, elécta mea, * et ponam in te thronum meum, quia concupívit Rex spéciem tuam.": "[r]Ant.[/r] Venez, l'élue de mon cœur ; je placerai mon trône en vous, car le roi est épris de votre beauté.",
+     "[r]Ant.[/r] Veni, elécta mea, et ponam in te thronum meum, quia concupívit Rex spéciem tuam.": "[r]Ant.[/r] Venez, l'élue de mon cœur ; je placerai mon trône en vous, car le roi est épris de votre beauté.",
+     "[r]Ant.[/r] Accépit * benedictiónem a Dómino, et misericórdiam a Deo salutári suo.": "[r]Ant.[/r] Elle a reçu la bénédiction du Seigneur, et la miséricorde de Dieu, son Sauveur.",
+     "[r]Ant.[/r] Accépit benedictiónem a Dómino, et misericórdiam a Deo salutári suo.": "[r]Ant.[/r] Elle a reçu la bénédiction du Seigneur, et la miséricorde de Dieu, son Sauveur.",
+     "[r]Ant.[/r] Propter veritátem, * et mansuetúdinem, et justítiam, dedúcet te mirabíliter déxtera tua.": "[r]Ant.[/r] Pour la cause de la vérité, de la douceur et de la justice, votre main vous conduira merveilleusement.",
+     "[r]Ant.[/r] Propter veritátem, et mansuetúdinem, et justítiam, dedúcet te mirabíliter déxtera tua.": "[r]Ant.[/r] Pour la cause de la vérité, de la douceur et de la justice, votre main vous conduira merveilleusement.",
+     "[r]Ant.[/r] Arcum cónteret, * et confrínget arma, et scuta combúret igni.": "[r]Ant.[/r] Il broiera l'arc, brisera les armes, brûlera les boucliers.",
+     "[r]Ant.[/r] Arcum cónteret, et confrínget arma, et scuta combúret igni.": "[r]Ant.[/r] Il broiera l'arc, brisera les armes, brûlera les boucliers.",
+     "[r]Ant.[/r] Justítia * et misericórdia plena est déxtera tua.": "[r]Ant.[/r] Votre main est pleine de justice et de miséricorde.",
+     "[r]Ant.[/r] Justítia et misericórdia plena est déxtera tua.": "[r]Ant.[/r] Votre main est pleine de justice et de miséricorde.",
+     "[r]Ant.[/r] Conféssio * et pulchritúdo in conspéctu ejus, sánctitas et magnificéntia in sanctificatióne ejus.": "[r]Ant.[/r] La gloire et la beauté sont devant lui ; la sainteté et la magnificence éclatent dans son œuvre de sanctification.",
+     "[r]Ant.[/r] Conféssio et pulchritúdo in conspéctu ejus, sánctitas et magnificéntia in sanctificatióne ejus.": "[r]Ant.[/r] La gloire et la beauté sont devant lui ; la sainteté et la magnificence éclatent dans son œuvre de sanctification.",
+     "[r]Ant.[/r] Annuntiavérunt * cæli justítiam ejus, et vidérunt omnes pópuli glóriam ejus.": "[r]Ant.[/r] Les cieux ont annoncé sa justice, et tous les peuples ont vu sa gloire.",
+     "[r]Ant.[/r] Annuntiavérunt cæli justítiam ejus, et vidérunt omnes pópuli glóriam ejus.": "[r]Ant.[/r] Les cieux ont annoncé sa justice, et tous les peuples ont vu sa gloire.",
+     "[r]Ant.[/r] Judicávit * in justítia, et pópulos in æquitáte.": "[r]Ant.[/r] Il a jugé en justice, et les peuples dans la droiture.",
+     "[r]Ant.[/r] Judicávit in justítia, et pópulos in æquitáte.": "[r]Ant.[/r] Il a jugé en justice, et les peuples dans la droiture.",
+     "Propósui sapiéntiam addúcere mihi ad convivéndum: sciens quóniam mecum communicábit de bonis, et erit allocútio cogitatiónis et tǽdii mei. Habébo, propter hanc, claritátem ad turbas, et honórem apud senióres júvenis.": "J'ai résolu de prendre la Sagesse pour compagne de ma vie, sachant qu'elle me serait la conseillère de tout bien, la parole de consolation dans mes soucis et mes ennuis. A cause d'elle, je serai en gloire près des foules, et, quoique jeune, en honneur près des vieillards.",
+     "Tacéntem me sustinébunt, et loquéntem me respícient, et sermocinánte me plura, manus ori suo impónent.": "Si je me tais, ils attendront que je prenne la parole ; si je parle, ils tiendront les yeux fixés sur moi ; et si je prolonge mon discours, ils mettront la main sur leur bouche.",
+     "Habébo, per hanc, immortalitátem, et memóriam ætérnam his, qui post me futúri sunt, relínquam.": "Par cette Sagesse, j'obtiendrai l'immortalité, et je laisserai à la postérité un souvenir éternel.",
+     "℣. Méritis et précibus beátæ Joánnæ.": "℣. Par les mérites et les prières de la bienheureuse Jeanne.",
+     "℟. Propítius esto, Dómine, pópulo tuo.": "℟. Seigneur, soyez propice à votre peuple.",
+     "Deus, qui beátam Joánnam Vírginem ad fidem ac pátriam tuéndam mirabíliter suscitásti: da, quǽsumus, ejus intercessióne; ut Ecclésia tua, hóstium superátis insídiis, perpétua pace fruátur.": "O Dieu, qui avez suscité, d'une façon merveilleuse, la bienheureuse Jeanne, pour protéger la foi et la patrie, nous vous en prions, faites que, par son intercession, votre Église triomphe des embûches des ennemis, et jouisse d'une paix perpétuelle."
+    },
+    "strophes": [
+     [
+      "Stat cultrix vígilans páuperis hórtuli,\nAnnórum trédecim párvula, nil sciens,\nPrimas docta preces, præ sóciis pia,\nSimplex, mitis et ínnocens.",
+      "Elle est là, cette vierge, cultivant avec soin un pauvre jardinet ; c'est une fillette de treize ans, ne sachant rien, sinon les premières prières ; mais entre toutes ses compagnes, elle est pieuse, simple, douce, innocente et pure."
+     ],
+     [
+      "Orántem Míchaël Angelus édocet,\nQuam claræ párili lúmine vírgines,\nVirtútum méritis conspícuæ simul,\nCrebris allóquiis fovent.",
+      "Tandis qu'elle est en prière, l'Archange Michel l'instruit ; puis deux vierges, égales en splendeur comme en vertus, la favorisent de fréquents entretiens."
+     ],
+     [
+      "Dum voces súperas éxcipit, éxpavet;\nSed, fidens Dómino, fórtior in dies,\nParens impériis, pro pátria libens\nCastam se vovet hóstiam.",
+      "En entendant ces voix célestes, elle s'effraie ; mais, fortifiée de jour en jour par sa confiance au Seigneur, elle obéit aux ordres d'en Haut, et s'offre volontiers, pour sa patrie, en victime pure."
+     ],
+     [
+      "Mox dulces sócias et pátriam domum,\nEt cum matre patrem jussa relínquere,\nMiles facta Dei, quo vocat Angelus,\nFertur nil trépidans eques.",
+      "Elle quitte donc bientôt, par obéissance, ses chères compagnes, sa maison paternelle, son père et sa mère ; et, devenue le soldat de Dieu, elle s'en va, chevauchant sans reproche et sans peur, où l'Ange l'appelle."
+     ],
+     [
+      "Qui terras státuit, glória sit Patri:\nQui gentes rédimit, glória Fílio:\nSancto Spirítui glória, qui pias\nEt fortes ánimas facit.\nAmen.",
+      "Gloire au Père qui créa le monde ; gloire au Fils qui racheta les peuples ; gloire au Saint-Esprit qui fait les âmes pieuses et fortes. Ainsi soit-il."
+     ],
+     [
+      "Aureliáni túrribus\nFrustra premúntur hóstium:\nIntrat Joánna: mílites\nHymnos precésque cóncinunt.",
+      "Les Orléanais sont enserrés par les tours des ennemis ; mais c'est vainement, car voici Jeanne, qui entre dans la place ; et les soldats chantent des hymnes et des prières."
+     ],
+     [
+      "Quam vellet hosti párcere!\nHunc voce amíca prǽmonet,\nSponte ut recédens, líberum\nRegnum relínquat Gálliæ.",
+      "Comme elle voudrait épargner l'ennemi, d'une voix amie, elle l'avertit de s'en aller spontanément, et de laisser libre le royaume de France."
+     ],
+     [
+      "Negat, sed agmen Gállicum\nRuit: Joánna sánguinem\nProfúndit, icta vúlnere,\nDeúsque dat victóriam.",
+      "Mais il refuse ; alors la troupe française se précipite à l'assaut ; Jeanne répand son sang, sous le coup d'une blessure ; et Dieu donne la victoire."
+     ],
+     [
+      "Urbes et agros óccupat;\nRursus nitéscunt Lília;\nTurmæ fugántur hóstium;\nRhemos patéscit sémita.",
+      "Elle occupe alors les villes et les campagnes ; de nouveau les lys de la royauté brillent d'un vif éclat ; les bataillons ennemis s'enfuient devant la Pucelle, et la route vers Reims s'ouvre aux Français victorieux."
+     ],
+     [
+      "O sancta et una Trínitas,\nFirmans movénsque péctora,\nContra malum certántibus\nDona vigórem et prǽmium.\nAmen.",
+      "O Trinité, une et sainte, qui dirigez et affermissez les cœurs, donnez vigueur et récompense à celui qui combat contre le mal. Ainsi soit-il."
+     ],
+     [
+      "Hóstium victrix, properánte cursu,\nCárolum ad sanctam comitáris ædem,\nUt triumphántem sacra rite signet\nUnctio regem.",
+      "Victorieuse des ennemis, ô Jeanne, hâtant ta course, tu accompagnes le roi Charles jusqu'au saint temple, pour que triomphant, suivant les saints rites, il reçoive l'onction royale."
+     ],
+     [
+      "Gáudio fundens lácrimas, Joánna,\nPríncipi plaudis: Dómino repéndis\nDébitas grates, retinésque dextra\nNóbile signum.",
+      "En versant des pleurs de joie, ô Jeanne, tu applaudis aux succès du prince, et tu rends à Dieu de dignes actions de grâces, et tu tiens fièrement dans ta virginale main ton noble étendard."
+     ],
+     [
+      "Erigens longa pópulum ruína,\nMira fecísti, generósa virgo:\nJure te nostræ pátriæ paréntem\nSæcla vocábunt!",
+      "En relevant un peuple de sa longue ruine, tu as fait des merveilles, ô généreuse vierge ; les siècles justement t'appelleront mère de notre patrie."
+     ],
+     [
+      "Sed manet major meliórque merces:\nTe novus poscit labor et triúmphus:\nTe Deus mittens, dabit ipse vires,\nAtque corónam.",
+      "Mais il reste une récompense plus grande et meilleure : un nouveau labeur, un nouveau triomphe t'appelle ; Dieu lui-même qui t'envoie, te donnera des forces ; il te donnera aussi la couronne."
+     ],
+     [
+      "Qui dedit presso pópulo salútem,\nLaude ter sanctum Dóminum colámus,\nSemper ut tantæ méritis patrónæ\nGállia vivat.\nAmen.",
+      "A Celui qui sauva un peuple opprimé, au Dieu trois fois saint rendons nos hommages de louanges, pour que, soutenue par les mérites d'une si grande patronne, la France vive toujours. Ainsi soit-il."
+     ],
+     [
+      "Salve, virílis péctoris\nVirgo, Patróna Gálliæ!\nTorménta dira sústinens,\nChristi refers imáginem.",
+      "Salut, jeune femme au cœur viril, ô vierge, patronne de la France ! En supportant de cruels tourments, tu nous reproduis l'image du Christ."
+     ],
+     [
+      "Voces supérnas áudiens,\nJesu repléta lúmine,\nDum fata pandis pátriæ,\nSilent pavéntque júdices.",
+      "Tandis que remplie de la lumière de Jésus, et entendant les voix d'en Haut, tu dévoiles les destinées de ta patrie, les juges sont muets et tremblants."
+     ],
+     [
+      "Oppréssa flammis, clámitas\nJesum, crucémque fórtiter\nAmpléxa, ad Ipsum, símplicis\nInstar colúmbæ, pérvolas.",
+      "Étouffée dans les flammes, tu invoques Jésus ; et embrassant courageusement la croix, tu t'envoles vers Lui, comme une pure colombe."
+     ],
+     [
+      "Choris beátis Vírginum\nAdscrípta, cives ádjuva:\nTe deprecánte, síngulis\nDetur coróna glóriæ.",
+      "Maintenant inscrite parmi les chœurs bienheureux des Vierges, viens au secours de tes concitoyens ; qu'à chacun d'eux, par ta prière, soit donnée la couronne de gloire."
+     ],
+     [
+      "Sit laus Patri, sit Fílio:\nSancto decus Paráclito,\nQui corda amóre sáuciat,\nVires et auget lánguidis.\nAmen.",
+      "Louange au Père et au Fils ; honneur au Saint-Esprit, qui blesse les cœurs de son amour, et qui réconforte les âmes languissantes. Ainsi soit-il."
+     ]
+    ],
+    "heures": {
+     "matines": {
+      "℟. Deus ómnium exaudítor est: ipse misit Angelum suum, et tulit me de óvibus patris mei:": "℟. Dieu exauce tous ceux qui le prient ; c'est Lui qui m'a envoyé son Ange, et qui m'a prise aux brebis de mon père.",
+      "* Et unxit me unctióne misericórdiæ suæ.": "* Il m'a ointe de l'onction de sa miséricorde.",
+      "℣. Præparáte corda vestra Dómino, et servíte illi soli, quia misit me in adjutórium vobis.": "℣. Préparez vos cœurs au Seigneur ; servez-le, lui seul, car c'est lui qui m'a envoyée à votre secours.",
+      "℟. Et unxit me unctióne misericórdiæ suæ.": "℟. Il m'a ointe de l'onction de sa miséricorde.",
+      "℟. Ego tuli te de domo patris tui, et audíre feci tibi vocem meam:": "℟. Je vous ai prise à la maison de votre père, et je vous ai fait entendre ma voix.",
+      "* Fuíque tecum in ómnibus, ubicúmque ambulásti.": "* J'ai été avec vous, en tout, partout où vous êtes passée.",
+      "℣. Feci tibi nomen grande in univérso pópulo tuo, juxta nomen magnórum qui sunt in terra.": "℣. Je vous ai fait un grand nom dans tout le peuple, à côté du nom des grands de cette terre.",
+      "℟. Fuíque tecum in ómnibus, ubicúmque ambulásti.": "℟. J'ai été avec vous, en tout, partout où vous êtes passée.",
+      "℟. Adonái, Dómine, Deus magne et mirábilis, qui dedísti salútem in manu féminæ:": "℟. Adonaï, Seigneur, Dieu grand et admirable, vous nous avez donné le salut par la main d'une femme.",
+      "* Exáudi preces servórum tuórum.": "* Exaucez les prières de vos serviteurs.",
+      "℣. Benedíctus es, Dómine, qui non derelínquis præsuméntes de te, et de sua virtúte gloriántes humílias.": "℣. Vous êtes béni, Seigneur, vous qui n'abandonnez pas ceux qui comptent sur vous, et qui humiliez ceux qui se vantent de leur propre vertu.",
+      "℟. Exáudi preces servórum tuórum.": "℟. Exaucez les prières de vos serviteurs.",
+      "℟. Benedícat te Dóminus in virtúte sua, qui per te ad níhilum redégit inimícos nostros:": "℟. Que dans sa puissance le Seigneur vous bénisse, lui qui, par vous, a réduit à néant nos ennemis.",
+      "* Ut non defíciat laus tua de ore hóminum.": "* Si bien que ne cesse point la louange que vous donne la bouche des hommes.",
+      "℣. Tu lætítia, tu honorificéntia pópuli nostri, quia nomen tuum ita magnificávit Dóminus.": "℣. Vous êtes la joie et l'honneur de notre peuple.",
+      "℟. Ut non defíciat laus tua de ore hóminum.": "℟. Si bien que ne cesse point la louange que vous donne la bouche des hommes.",
+      "℟. Ornavérunt fáciem templi corónis áureis, unxérunt regem, et ascendéntes læti dixérunt: Vivat rex.": "℟. Ils ont orné la façade du temple de couronnes d'or ; ils ont oint le roi, et sont montés joyeusement sur les degrés, en disant : Vive le roi !",
+      "* Et facta est lætítia magna in pópulo.": "* Une grande joie a éclaté au milieu du peuple.",
+      "℣. In hymnis et confessiónibus benedicébant Dóminum, qui per manum féminæ fecit victóriam.": "℣. Par des hymnes et des louanges, tous bénissaient le Seigneur, qui, par la main d'une femme, les a rendus victorieux.",
+      "℟. Et facta est lætítia magna in pópulo.": "℟. Une grande joie a éclaté au milieu du peuple.",
+      "℟. Puélla mea, noli timére, quia ego tecum sum, dicit Dóminus:": "℟. Ma jeune enfant, ne craignez pas ; je suis avec vous, dit le Seigneur.",
+      "* Si transíeris per ignem, flamma non nocébit ánimæ tuæ, et ego glorificábo eam.": "* Si vous passez par le feu, la flamme ne nuira point à votre âme, et je la glorifierai.",
+      "℣. Mittam tibi Angelum meum, et in médio flammæ laudábis nomen meum.": "℣. Je vous enverrai mon Ange, et, au milieu de la flamme, vous louerez mon nom.",
+      "℟. Si transíeris per ignem, flamma non nocébit ánimæ tuæ, et ego glorificábo eam.": "℟. Si vous passez par le feu, la flamme ne nuira point à votre âme, et je la glorifierai.",
+      "℟. Exáudiat Dóminus oratiónem puéllæ suæ, qua orávit pro nobis, ut reconciliétur nobíscum Deus:": "℟. Que le Seigneur exauce la prière de sa jeune vierge, la prière où elle a demandé pour nous que Dieu se réconcilie avec nous.",
+      "* Fac, Dómine, ut máneat Nomen sanctum tuum in terra nostra.": "* Seigneur, faites que votre saint Nom demeure en notre pays.",
+      "℣. Réspice, Dómine, et vísita pópulum tuum, ne defíciat in eo Hóstia et Sacrifícium.": "℣. Seigneur, regardez et visitez votre peuple, de peur que chez lui ne manquent l'Hostie et le Sacrifice.",
+      "℟. Fac, Dómine, ut máneat Nomen sanctum tuum in terra nostra.": "℟. Seigneur, faites que votre saint Nom demeure en notre pays.",
+      "℟. Dómine, prævenísti eam in benedictiónibus dulcédinis:": "℟. Seigneur, vous l'avez prévenue de douces bénédictions.",
+      "* Posuísti in cápite ejus corónam de lápide pretióso.": "* Vous avez mis sur sa tête une couronne de pierres précieuses.",
+      "℣. Quia minas júdicum non tímuit, nec terrénæ dignitátis glóriam quæsívit, sed ad cæléstia regna pervénit.": "℣. Elle n'a pas craint les menaces des juges ; elle n'a point recherché la gloire d'une dignité terrestre, mais elle est parvenue au royaume céleste.",
+      "℟. Posuísti in cápite ejus corónam de lápide pretióso.": "℟. Vous avez mis sur sa tête une couronne de pierres précieuses.",
+      "℣. Factus est Dóminus suscéptor meus.": "℣. Le Seigneur s'est fait mon soutien.",
+      "℟. Et refúgium meum in die tribulatiónis.": "℟. Et mon refuge, au jour de la tribulation.",
+      "℣. Posuísti, Dómine, super caput ejus.": "℣. Seigneur, vous avez placé sur sa tête.",
+      "℟. Corónam de lápide pretióso.": "℟. Une couronne de pierres précieuses.",
+      "Joánna de Arc, in óppido Domreménsi, olim diœcésis Tullénsis, nunc Sancti Deódati, conspícuis fide et morum integritáte paréntibus, orta est anno Christi millésimo quadringentésimo duodécimo. Vix trédecim annos habébat, solúmmodo doméstica negótia, opus rústicum, et prima rerum divinárum eleménta edócta erat, cum se a Deo eléctam esse admónita est, ad Gálliam ab hóstibus liberándam, et ad prístinum regnum restituéndum. Postquam per quinque annos Míchaël Archángelus atque Catharína et Margaríta, vírgines sanctæ, quibus familiáriter utebátur, certiórem eam fecérunt quómodo rem jussam perágeret, Deo paréndum esse rata, a præfécto Vallis Colórum pétiit, et, post nonnúllas repúlsas, obtínuit, ut viros sibi daret, qui se ad Cárolum regem dúcerent.": "Jeanne d'Arc naquit à Domremy-la-Pucelle, jadis du diocèse de Toul, maintenant de Saint-Dié, de parents remarquables par leur foi et l'intégrité de leurs mœurs, en l'an de grâce 1412. Elle avait à peine treize ans, ne connaissait que les affaires domestiques, le travail des champs et les premiers éléments de la religion, lorsqu'elle fut avertie mystérieusement que Dieu la choisissait pour délivrer la France de ses ennemis, et pour rétablir l'ancien gouvernement royal. Après que, pendant cinq ans, l'Archange saint Michel, puis les saintes vierges Catherine et Marguerite, dont elle recevait fréquemment la visite, lui eurent appris comment elle accomplirait la mission qui lui était confiée, Jeanne reconnut qu'elle devait obéir à Dieu. Elle s'adressa alors au gouverneur de Vaucouleurs, et, après quelques refus sévères, elle en obtint des hommes qui devaient la conduire au roi Charles.",
+      "Supérnis mónitis obtémperans, superátis longi itíneris difficultátibus, ad Castrum Cainonénse in agro Turónico pervénit, et, Cárolo regi facta fide se a Deo missam esse, in urbem Auréliam profécta est. Paucis diébus, terríbili ímpetu, tríplicem cladem hóstibus inflíxit, castélla expugnávit, suúmque sústulit vexíllum. Inde, post ália béllica facta, in quibus mirum in modum appáruit auxílium Dei, Rhemos Cárolum duxit, ut régia consecratióne inungerétur. Nec quiescéndum esse cénsuit: sed cum a cæléstibus núntiis accepísset se, Deo permitténte, in hóstium potestátem esse ventúram, libénti ánimo, quæ fíeri necésse esset, suscépit.": "Jeanne obéit donc aux voix célestes ; après avoir surmonté les difficultés d'une longue route, elle parvint à Château-Chinon ; là, elle rencontra le roi Charles, qu'elle convainquit merveilleusement de sa mission divine, et se dirigea sur Orléans. En peu de jours, par des attaques d'un élan terrible, elle infligea trois défaites aux ennemis, leur enleva leurs forts, et fit triompher son étendard. De là, après quelques exploits guerriers, où se manifesta merveilleusement l'appui divin, elle conduisit Charles jusqu'à Reims, pour y recevoir l'onction du sacre royal. Néanmoins, elle ne pensa point qu'elle devait se reposer ; au contraire, ayant reçu du ciel l'annonce, que par la permission de Dieu, elle tomberait au pouvoir des ennemis, elle accepta de grand cœur cette inéluctable nécessité.",
+      "Capta Joánna in civitáte Compéndio, et hóstibus prétio trádita, Rotómagum mox ducta, cum ibi in jus rapta esset, quamplúrimis criminatiónibus, excépta morum castitáte, fuit obnóxia; sed ómnia pro Jesu patiénter tolerávit. Acta per corruptíssimos júdices causa, ínnocens et mitis virgo damnáta est pœna combustiónis. Igitur sacra Eucharístia, quam támdiu desideráverat, refécta, óculis ad crucem convérsis, nomen Jesu sæpíssime ingéminans, ad cælum evolávit die trigésima Maji, nondum expléto ætátis suæ anno vigésimo. Romána Ecclésia, quam semper diléxerat, et ad quam sǽpius provocáverat, eam ab omni crímine vindicándam, Callísto tértio summo Pontífice, curávit. Vergénte in finem sǽculo undevigésimo, Leo décimus tértius Aurelianénsis puéllæ causam introdúci permísit. Postrémo Joánnam de Arc summus Póntifex Pius décimus in beatárum, Benedíctus vero décimus quintus in sanctárum Vírginum númerum rétulit.": "Jeanne fut, par surprise, faite prisonnière à Compiègne, vendue aux Anglais, ses ennemis, puis conduite à Rouen, traduite en jugement et accusée de toutes sortes de crimes, sauf de faute contre la chasteté. Mais, par amour pour Jésus, elle supporta toutes ces avanies avec une admirable patience. La cause fut traitée par des juges très corrompus, et Jeanne, la vierge innocente et douce, fut condamnée à être brûlée vive. Après avoir enfin reçu le réconfort de la sainte Eucharistie, que depuis si longtemps elle désirait, les yeux tournés vers la Croix, et répétant très souvent le nom de Jésus, elle s'envola vers le ciel, le 30 mai, n'ayant pas encore accompli sa vingtième année. L'Église Romaine, qu'elle avait toujours aimée, et au jugement de laquelle elle en avait souvent appelé, prit soin de la justifier de tout crime, sous le pape Calixte III. Vers la fin du XIXe siècle, le pape Léon XIII permit d'introduire la cause de la Pucelle d'Orléans ; enfin le pape Pie X la mit au rang des Bienheureuses, et Benoît XV au nombre des saintes Vierges.",
+      "O beátum damnum et jactúra felix! ditéscere nos Dóminus detriménto ánimæ et córporis vóluit, et esse sui símiles hortátur: quia ipse in figúra Dei constitútus, usque ad mortem húmilis et obédiens factus, principátum potestátis totíus, quæ in Deo est, accépit. Sequéndus ígitur est cruce assúmpta, et passiónis suæ si non sorte, áttamen voluntáte comitándus est. Quid enim prodest occupásse mundum, et toto terrénæ potestátis dominátu ópibus sǽculi incubáre, si perdénda ánima et suscipiéndum vitæ detriméntum est?": "O dommage bienheureux, et heureuse ruine ! Le Seigneur ayant voulu nous enrichir au détriment de sa vie et de son corps, nous exhorte à l'imiter ; étant lui-même établi dans la nature de Dieu, c'est par l'humilité et l'obéissance jusqu'à la mort qu'il a reçu la suprématie toute-puissante qui est en Dieu. Nous devons ainsi le suivre, après avoir pris sa croix, et l'accompagner dans sa passion, sinon par l'effet, du moins par notre volonté. Que sert d'avoir possédé le monde, et de nous épuiser à poursuivre, par les richesses du siècle, la complète domination de la puissance terrestre, si c'est pour la perte de notre âme, et au détriment de notre vie ?",
+      "Quæ autem commutátio pro ánima, cum fúerit amíssa, quærétur? Cum Angelis enim Christus áderit, reddens síngulis ut merebúntur. Quid afferémus ad vitam? Præparátos credo terrenárum opum futúris commérciis thesáuros, ambitiósos dignitátum famǽque títulos, aut véteres delegátæ nobilitátis imágines? Negánda sunt hæc ómnia, ut melióribus abundémus: et contémptu universórum Christus sequéndus est, et ætérnitas spirituálium, terrenórum est damno comparánda.": "Quel rachat pourra-t-on chercher pour l'âme, une fois qu'elle aura été perdue ? Quand le Christ, en compagnie de ses Anges, rendra à chacun selon ses mérites, qu'offrirons-nous, pour avoir la vie ? Puis-je vraiment croire que la monnaie préparée pour ces futurs échanges, sera faite des trésors de richesses terrestres, des titres ambitieux de dignités humaines ou de la renommée, ou d'images vieillies d'une noblesse empruntée ou déléguée ? Il faut renier toutes ces vanités, pour abonder en biens meilleurs ; il faut suivre le Christ, en méprisant tout cela, et mettre l'éternité des biens spirituels en comparaison avec la perte des biens temporels.",
+      "Grave onus infirmitáti humánæ imposúerat, ut cum sensum vitæ hómines ex vivéndi afféctu habére cœpíssent, fructum ejus, qui præsens corpóribus blandiebátur, amítterent; negaréntque se sibi, id est, quod esse cœpíssent, esse se nollent: cum sensus hujus exórdium ex afféctu voluntátis habuíssent. Opus ergo erat veri ac manifésti exémpli auctoritáte, ut contra vim sensúmque judícii, optábile fíeret præséntium damnum, lucro deínceps non ambíguo futurórum. Igitur postquam et tolléndam crucem, et perdéndam ánimam, et damno mundi commutándam vitæ æternitátem monúerat, convérsus ad discípulos, ait: Quosdam ex his futúros, qui gustatúri mortem non essent, donec Fílium hóminis in regni sui glória contueréntur.": "C'est sans doute une lourde charge imposée à la faiblesse humaine : quand les hommes commencent à percevoir leur amour même de la vie et son vrai sentiment, il leur faut perdre le fruit de ce bien, dont la présence flattait leurs corps. Ils doivent ainsi se refuser à eux-mêmes, c'est-à-dire ne plus vouloir être ce qu'ils ont commencé d'être, car en effet cette conscience naturelle de la vie provient d'une affection de la volonté. Il nous fallait donc l'autorité d'un exemple vraiment irrécusable, pour que, contrariant la force vivement sentie d'un pareil jugement instinctif, la perte des biens présents devînt désirable en vue d'un gain futur certain. Voilà pourquoi, après avoir averti ses disciples qu'ils devaient porter leur croix, perdre leur vie et payer, de la perte de ce monde, l'éternité de leur vie future, Jésus se tourna vers eux et leur dit : Quelques-uns de ceux qui sont ici ne goûteront pas la mort, avant d'avoir vu le Fils de l'homme dans la gloire de son règne."
+     },
+     "laudes": {
+      "℣. Magna est glória ejus in salutári tuo.": "℣. Grande est sa gloire en votre salut.",
+      "℟. Glóriam et magnum decórem impónes super eam.": "℟. Vous répandrez sur elle gloire et honneur."
+     },
+     "tierce": {
+      "℟.br. Méritis et précibus * Beátæ Joánnæ.": "℟.br. Par les mérites et les prières * de la bienheureuse Jeanne.",
+      "℟. Méritis et précibus * Beátæ Joánnæ.": "℟. Par les mérites et les prières * de la bienheureuse Jeanne.",
+      "℣. Propítius esto, Dómine, pópulo tuo.": "℣. Seigneur, soyez propice à votre peuple.",
+      "℟. Beátæ Joánnæ.": "℟. De la bienheureuse Jeanne.",
+      "℣. Factus est Dóminus suscéptor meus.": "℣. Seigneur, vous vous êtes fait mon soutien.",
+      "℟. Et refúgium meum in die tribulatiónis.": "℟. Et mon refuge au jour de la tribulation."
+     },
+     "sexte": {
+      "℟.br. Factus est Dóminus * Suscéptor meus.": "℟.br. Le Seigneur s'est fait * mon soutien.",
+      "℟. Factus est Dóminus * Suscéptor meus.": "℟. Le Seigneur s'est fait * mon soutien.",
+      "℣. Et refúgium meum in die tribulatiónis.": "℣. Et mon refuge, au jour de la tribulation.",
+      "℟. Suscéptor meus.": "℟. Mon soutien.",
+      "℣. Posuísti, Dómine, super caput ejus.": "℣. Seigneur, vous avez mis sur sa tête.",
+      "℟. Corónam de lápide pretióso.": "℟. Une couronne de pierres précieuses."
+     },
+     "none": {
+      "℟.br. Posuísti, Dómine, * Super caput ejus.": "℟.br. Seigneur, vous avez mis * sur sa tête.",
+      "℟. Posuísti, Dómine, * Super caput ejus.": "℟. Seigneur, vous avez mis * sur sa tête.",
+      "℣. Corónam de lápide pretióso.": "℣. Une couronne de pierres précieuses.",
+      "℟. Super caput ejus.": "℟. Sur sa tête.",
+      "℣. Magna est glória ejus in salutári tuo.": "℣. Sa gloire est grande en votre salut.",
+      "℟. Glóriam et magnum decórem impónes super eam.": "℟. Vous répandrez sur elle gloire et honneur."
+     }
+    }
+   }
+  }
+ ]
+}

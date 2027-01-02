@@ -14,6 +14,10 @@
 | Propre de France : mémoire de sainte Geneviève quand le Saint Nom de Jésus tombe le 3 janvier, latin | *Officia propria ad usum archidiœcesis Rotomagensis*, Pars hiemalis, Tours, Mame, 1951, p. 28-30, lu sur l’image ; oraison et antiennes comparées au fascicule « pro Gallia », Mame, 1949, p. 3 | `data/office/breviaire-france/memoires.json` | archive.org `propre-de-rouen-1951-breviaire`, `propre-d-avignon-1948-breviaire` |
 | Propre de France : mémoire de sainte Clotilde au jour octave du Saint-Sacrement, latin | *Officia propria ad usum archidiœcesis Rotomagensis*, Pars æstiva, Tours, Mame, 1951, p. 39-42, lu sur l’image | `data/office/breviaire-france/memoires.json` | archive.org `propre-de-rouen-1951-breviaire` |
 | Propre de France : français des mémoires de sainte Geneviève (oraison) et de sainte Clotilde | *Sanctoral des diocèses de France, quelques offices propres*, Desclée De Brouwer, 1936 : 1er livret, imprimatur du 23 mai, p. [1] ; 2e livret, imprimatur du 19 septembre, p. [10]-[12] ; lu sur l’image ; traducteur non nommé, droits non établis | `data/office/breviaire-france/memoires.json` | archive.org `france-offices-fr-1936-2` |
+| Règle de la IXe leçon : aucune pour un jour dans l’octave dont on fait mémoire | *Breviarium Romanum*, New York, Benziger, 1906, t. I, p. lx, Rubriques générales, tit. IX, n. 10, vu sur l’image ; même règle dans le *Breviario Romano* de Dom Gubianas, Barcelone, 1936, t. I, p. LXVIII, vu sur l’image | `engine/office/breviaire.py` (`moteur_corrige`) | archive.org `breviariumromanu01cath_0` (feuille 70) ; unavocesevilla.com |
+| IXe leçon de saint Boniface le 5 juin 2027 (« Pro hoc Festo simplificato »), contrôle du texte de Divinum Officium | *Breviarium Romanum*, Pars æstiva, Rome-Tournai-Paris, Desclée, 1942, p. 598-599, vu sur l’image | `data/office/breviaire/2026-2027/06-05.json` | librinostri.catholica.cz, `BrevRom1942Aest` |
+| Propre de France : office entier de sainte Jeanne d’Arc, hors du temps pascal, latin | *Officia propria ad usum archidiœcesis Rotomagensis*, Pars æstiva, Tours, Mame, 1951, p. 28-39, lu sur l’image | `engine/office/france/05-30.txt`, `data/office/breviaire-france/2026-2027/` | archive.org `propre-de-rouen-1951-breviaire` |
+| Propre de France : office de sainte Jeanne d’Arc en français (leçons I-III : Hugueny, Commun des Vierges) | *Sanctoral des diocèses de France, quelques offices propres*, 2e livret, Desclée De Brouwer, imprimatur du 19 septembre 1936, p. [1]-[9], lu sur l’image ; mot pour mot, même « Château-Chinon » pour Chinon (Ve leçon) ; traducteur non nommé, droits non établis | `data/office/breviaire-france/offices.json`, `data/office/breviaire-fr/oraisons-hugueny.json` (oraison) | archive.org `france-offices-fr-1936-2` |
 | Translation de Ste Jeanne d’Arc, Pâques le 28 mars : contrôle | *Le Foyer paroissial*, Saint-Pierre (Saint-Pierre-et-Miquelon), n° 161, 15 mai 1937, p. 92, vu sur l’image | `engine/tests/test_propre_france.py` | https://cdn.arche-musee-et-archives.net/presse/Le%20Foyer%20Paroissial/1937/1937-05-15.pdf |
 | Indult du cardinal Caprara, 9 avril 1802 : fêtes de précepte en France | *Moniteur universel*, n° 318, 6 août 1802, p. 1301-1302, vu sur l’image | `engine/hebdo/fasting.py` | archive.org `gazettenationale1802panc` |
 | ***Missale Romanum*** | édition typique, 1920 | stations romaines (relevé repris de `moteur/stations.py`) ; communion des Jeudi et Vendredi saints, p. 206 et 228 (vu sur l'image) | archive.org `000missaleromanum-1920` (recomposition moderne du texte de l'édition, non un scan du livre) |
@@ -649,3 +653,23 @@ Recopiés sur les images, puis relus page par page ; passages abîmés et coquil
 | Fondement, premier et deuxième exercices, deux étendards, trois classes, contemplation pour obtenir l'amour divin (`ignace1913:*`, 6 pièces), **nouvelles** | Exercices spirituels de saint Ignace de Loyola, annotés par le P. Roothaan, traduits sur le texte espagnol par le P. Pierre Jennesseaux, S. J., 17e éd., Paris, J. de Gigord, 1913 ; texte du saint seul, sans les notes | 22-25, 60-71, 182-197, 244-255 | https://archive.org/details/exercicesspirit00igna |
 | Vie d'adoration, consécration et amende honorable au Sacré Cœur (`gautrelet1855:*`, 3 pièces), **nouvelles** | P. Gautrelet, S. J., Le premier vendredi de chaque mois, Lyon et Paris, Périsse frères, 1855 | 29-41 | https://pdfs.bibliotheque-catholique.com/pdfs/piete/sacre-coeur/R%C3%A9v%C3%A9rend%20P%C3%A8re%20Fran%C3%A7ois-Xavier%20Gautrelet%20-%20Le%20premier%20vendredi%20de%20chaque%20mois%20sanctifi%C3%A9%20par%20la%20d%C3%A9votion%20au%20Sacr%C3%A9%20Coeur%20de%20J%C3%A9sus%20et%20la%20pratique%20de%20la%20retraite%20du%20mois.pdf |
 | Retraite du mois (`chaignon:retraite-du-mois`), copie de `L:140` du recueil | P. Chaignon, S. J., La méditation, 1872, t. I | 463-480 | `data/recueils/chaignon.json` |
+
+## Questionnaire pour tous (2 janvier 2027)
+
+Nouveaux textes, recopiés et relus sur l'image de la page. Beringer : *Les Indulgences*, trad. Mazoyer, 4e éd. fr., Paris, Lethielleux, 1925
+(archive.org `lesindulgences0001beri`, `lesindulgences0002beri`). Enchiridion : Typis Polyglottis Vaticanis, 1952 (archive.org
+`enchiridion_indulgentiarum_1952`), textes donnés en français par l'ouvrage.
+
+| Texte | Source | Pages |
+|---|---|---|
+| Communion spirituelle de saint Alphonse (`beringer:communion-spirituelle-saint-alphonse`) | Beringer, t. I, n° 314 ; indulgence : Enchiridion, n° 164 | 159-160 ; 89-90 |
+| Prière de la famille chrétienne (`beringer:priere-de-la-famille-chretienne`) | Beringer, t. I, n° 536 ; absente de l'Enchiridion, aucune indulgence comptée | 283-284 |
+| À saint Antoine, pour une grâce (`beringer:saint-antoine-grace-determinee`) | Beringer, t. I, n° 503, et n° 783 pour le mardi ; aucune indulgence comptée | 267 ; 399 |
+| Oraison de sainte Thérèse de l'Enfant Jésus (`ench1952:sainte-therese-de-l-enfant-jesus`) | Enchiridion, n° 577 | 446 |
+| Invocation à sainte Jeanne d'Arc (`ench1952:sainte-jeanne-d-arc`) | Enchiridion, n° 573 | 443 |
+| O Marie, Reine du clergé (`ench1952:marie-reine-du-clerge`) | Enchiridion, n° 604 | 467 |
+| Douze Pater du tiers-ordre (`beringer:douze-pater-tiers-ordre`) | Beringer, t. II, n° 372, § 7 | 363 |
+
+Explications des objets et des confréries (Beringer, relus sur l'image) : t. I, n° 915-918, 937-938, 941, 945-948 ; t. II, n° 200, 227, 231,
+236, 240, 247, 271, 272, 365-372. Textes déjà livrés, désormais proposés : Souvenez-vous, De profundis, Notre-Dame de Lourdes, pour
+un malade, prière d'une mère, pour le salut de la France, chemin de la Croix, offrandes du P. Ramière et de la Garde d'honneur.

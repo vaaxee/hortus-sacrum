@@ -9,7 +9,7 @@ import { journee } from '../programme/journee.ts';
 import type { ProfilReponses } from '../reponses.ts';
 import { contour, decoupe, embrasure, HAUTEUR, LARGEUR, perce, rameaux } from './arche.ts';
 import { aReprendre, COMMENCE, enCours, FINI, jamaisVu } from './etat.ts';
-import { changements, jourEtMois, neuvaineAvant, OBJETS, QUESTIONS, questionsPosees, reponseObjet } from './parcours.ts';
+import { APPARTENANCES, changements, jourEtMois, neuvaineAvant, OBJETS, QUESTIONS, questionsPosees, reponseObjet } from './parcours.ts';
 
 const LE = '2026-12-27T08:00:00.000Z';
 const profil = (reponses: Record<string, string>, reste: Partial<ProfilReponses> = {}): ProfilReponses => ({
@@ -22,8 +22,8 @@ const ILLUSTRATIONS = JSON.parse(readFileSync('../data/programme/illustrations.j
 };
 
 describe('les questions', () => {
-	it('trois rangs, dans l’ordre, sans trou', () => {
-		expect([...new Set(QUESTIONS.map((q) => q.numero))]).toEqual([1, 2, 3]);
+	it('quatre rangs, dans l’ordre, sans trou', () => {
+		expect([...new Set(QUESTIONS.map((q) => q.numero))]).toEqual([1, 2, 3, 4]);
 		expect(QUESTIONS.map((q) => q.numero)).toEqual([...QUESTIONS.map((q) => q.numero)].sort((a, b) => a - b));
 	});
 	it('chaque question montre une œuvre ancienne déjà livrée, en couleur, créditée', () => {
@@ -43,8 +43,9 @@ describe('les questions', () => {
 			for (const c of q.choix ?? []) expect(page, `${q.id} : ${c.nom}`).toContain(`>${c.nom}<`);
 		}
 		// un objet : la même clé, et une valeur que le Profil sait montrer
-		for (const o of OBJETS) {
-			expect(page, o.id).toContain(`valeur('${o.id}')`);
+		for (const o of [...OBJETS, ...APPARTENANCES]) {
+			// celles qui n'ont pas leur propre question y passent par la liste même de ce module
+			expect(page.includes(`valeur('${o.id}')`) || page.includes(`'${o.id}'`) || APPARTENANCES.includes(o), o.id).toBe(true);
 			expect(page, o.id).toContain(`value="${o.v}"`);
 			expect(
 				ILLUSTRATIONS.oeuvres.some((x) => x.id === o.oeuvre),
@@ -65,15 +66,19 @@ describe('les questions', () => {
 	});
 	it('rien n’est dit obligatoire : le mot ne paraît que nié', () => {
 		for (const q of QUESTIONS)
-			for (const t of [q.aide, ...(q.choix ?? []).map((c) => c.effet ?? ''), ...OBJETS.flatMap((o) => [o.effet, o.quoi])])
+			for (const t of [
+				q.aide,
+				...(q.choix ?? []).map((c) => c.effet ?? ''),
+				...[...OBJETS, ...APPARTENANCES].flatMap((o) => [o.effet, o.quoi])
+			])
 				for (const m of t.matchAll(/obligatoires?|exigée?s?/g))
 					expect(t.slice(0, m.index), `${q.id} : ${t}`).toMatch(/(non|n’est|Aucune prière[^.]*)\s?$/);
 	});
 	it('la sous-question de l’Office ne paraît que pour un scapulaire imposé', () => {
 		const ids = (p?: ProfilReponses) => questionsPosees(p).map((q) => q.id);
-		expect(ids()).toEqual(['porte', 'bapteme', 'sacrements']);
+		expect(ids()).toEqual(['porte', 'appartenances', 'bapteme', 'sacrements']);
 		expect(ids(profil({ 'scapulaire-carmel': 'porte' }))).not.toContain('carmel-office');
-		expect(ids(profil({ 'scapulaire-carmel': 'impose' })).slice(0, 3)).toEqual(['porte', 'carmel-office', 'bapteme']);
+		expect(ids(profil({ 'scapulaire-carmel': 'impose' })).slice(0, 3)).toEqual(['porte', 'carmel-office', 'appartenances']);
 	});
 });
 

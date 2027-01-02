@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { iso } from '#lib/calendrier.ts';
-	import { appliquerChoix } from '#lib/choix.ts';
+	import { appliquerChoix, nonDemandee } from '#lib/choix.ts';
 	import { db, nouvelId } from '#lib/db.ts';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import { chargerProgramme } from '#lib/programme/charger.ts';
@@ -34,7 +34,9 @@
 	/** Les pratiques réglables : pages et petites pratiques insérées, puis les ajouts personnels. */
 	const entrees = $derived.by(() => {
 		if (!programme) return [];
-		const livrees = programme.entrees.filter((e) => e.page || e.insertions).map((e) => parId.get(e.id)?.entree ?? e);
+		const livrees = programme.entrees
+			.filter((e) => (e.page || e.insertions) && !nonDemandee(e.id, reponses))
+			.map((e) => parId.get(e.id)?.entree ?? e);
 		const perso = reglages.v.filter((r) => r.entree && !programme!.entrees.some((e) => e.id === r.id)).map((r) => r.entree!);
 		return [...livrees, ...perso];
 	});
@@ -155,7 +157,9 @@
 								</p>
 							{/if}
 							{#if selonReponses(e) && e.page?.propose_dans !== AUJOURDHUI}<p class="aide">
-									Selon <a href="/profil/moi/reponses">vos réponses</a>
+									{#if JSON.stringify([e.quand, e.insertions]).includes('"choix:')}Ajoutée dans <a href="/profil/prieres/choisir"
+											>Choisir mes prières</a
+										>{:else}Selon <a href="/profil/moi/reponses">vos réponses</a>{/if}
 								</p>{/if}
 							{#if actif(e)}
 								{@const dit = e.page && !e.page.propose_dans ? `Régler · ${simple(rangDe(e)).toLowerCase()}` : 'Régler'}
