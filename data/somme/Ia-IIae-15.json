@@ -1,0 +1,232 @@
+{
+ "ref": "Iª-IIæ q. 15",
+ "partie": "Ia-IIae",
+ "question": 15,
+ "titre": {
+  "la": "De consensu, qui est actus voluntatis in comparatione ad ea quae sunt ad finem",
+  "fr": "De l’acte de la volonté nommé consentement."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de consensu. Et circa hoc quaeruntur quatuor. Primo, utrum consensus sit actus appetitivae, vel apprehensivae virtutis. Secundo, utrum conveniat brutis animalibus. Tertio, utrum sit de fine, vel de his quae sunt ad finem. Quarto, utrum consensus in actum pertineat solum ad superiorem animae partem.",
+  "fr": "Il faut ensuite examiner le consentement.\n\nQuatre questions se présentent. 1° Le consentement apppartient-il à la puissance appétitive ou à l’appréhensive? 2° Convient-il aux animaux? 3° A-t-il pour objet la fin, ou les choses qui mènent à la fin? 4° Le consentement à unacte appartient-il seulement à la partie supérieure de l’ame?"
+ },
+ "articles": [
+  {
+   "ref": "Iª-IIæ q. 15 a. 1",
+   "titre": {
+    "la": "Utrum consensus sit actus appetitivae, vel apprehensivae virtutis",
+    "fr": "Le consentement est-il un acte de la puissance appétitive ou de l’appréhensive?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod consentire pertineat solum ad partem animae apprehensivam. Augustinus enim, XII de Trin., consensum attribuit superiori rationi. Sed ratio nominat apprehensivam virtutem. Ergo consentire pertinet ad apprehensivam virtutem.",
+     "fr": "Il paroît que le consentement n’appartient qu’à la puissance appréhensive. 1° Saint Augustin, De Trinit., XII, 12, attribue le consentement à la raison supérieure. Or, la raison désigne la puissance appréhensive. Donc le consentement appartient à cette puissance."
+    },
+    {
+     "la": "Praeterea, consentire est simul sentire. Sed sentire est apprehensivae potentiae. Ergo et consentire.",
+     "fr": "2° Le mot consentir signifie sentir avec. Or, l’action de sentir appartient à la puissance appréhensive. Donc celle de consentir aussi."
+    },
+    {
+     "la": "Praeterea, sicut assentire dicit applicationem intellectus ad aliquid, ita et consentire. Sed assentire pertinet ad intellectum, qui est vis apprehensiva. Ergo et consentire ad vim apprehensivam pertinet.",
+     "fr": "3° Le consentement, comme l’assentiment, indique l’application de l’intelligence à un objet. Or, l’assentiment appartient à l’intelligence, qui est une puissance appréhensive. Donc le consentement aussi."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Damascenus dicit, in II libro, quod *si aliquis iudicet, et non diligat, non est sententia*, idest consensus. Sed diligere ad appetitivam virtutem pertinet. Ergo et consensus.",
+    "fr": "Mais saint Damascène dit, au contraire : « Si quelqu’un juge et n’aime pas, on ne peut pas dire qu’il sent ou consent. » Or, aimer est un acte de la puissance appétitive. Donc le consentement aussi."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod consentire importat applicationem sensus ad aliquid. Est autem proprium sensus quod cognoscitivus est rerum praesentium, vis enim imaginativa est apprehensiva similitudinum corporalium, etiam rebus absentibus quarum sunt similitudines; intellectus autem apprehensivus est universalium rationum, quas potest apprehendere indifferenter et praesentibus et absentibus singularibus. Et quia actus appetitivae virtutis est quaedam inclinatio ad rem ipsam, secundum quandam similitudinem ipsa applicatio appetitivae virtutis ad rem, secundum quod ei inhaeret, accipit nomen sensus, quasi experientiam quandam sumens de re cui inhaeret, inquantum complacet sibi in ea. Unde et Sap. I, dicitur, *sentite de domino in bonitate*. Et secundum hoc, consentire est actus appetitivae virtutis.",
+    "fr": "Le consentement désigne l’application du sens à un objet. Or, le propre du sens, c’est de connoître les objets présents; l’imagination saisit les images corporelles, même en l’absence des corps qu’elles représentent; et l’intelligence saisit les idées universelles, que les êtres particuliers lui soient présents ou non. L’acte de la puissance appétitive consistant dans une inclination vers une chose en vertu d’une certaine ressemblance, l’application de cette puissance à une chose reçoit le nom de sentiment, en tant qu’elle adhère à cette chose et qu’elle l’expérimente, en quelque sorte, par la complaisance qu’elle y prend. De là cette parole du Sage, Sap., I, 1 : « Ayez du Seigneur des sentiments dignes de sa bonté. » On voit donc par là que le consentement est un acte de la puissance appétitive."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, sicut dicitur in III de anima, voluntas in ratione est. Unde cum Augustinus attribuit consensum rationi, accipit rationem secundum quod in ea includitur voluntas.",
+     "fr": "Je réponds aux arguments : 1° La volonté, comme nous l’avons dit souvent, réside dans la raison. Saint Augustin, attribuant donc le consenment à la raison, considère celle-ci comme renfermant la volonté."
+    },
+    {
+     "la": "Ad secundum dicendum, quod sentire proprie dictum ad apprehensivam potentiam pertinet, sed secundum similitudinem cuiusdam experientiae, pertinet ad appetitivam, ut dictum est.",
+     "fr": "2° Sentir, dans son sens propre, est un acte de la puissance appréhensive; mais l’expérience qui l’accompagne, le soumet, ainsi qu’on l’a dit, à la puissance appétitive."
+    },
+    {
+     "la": "Ad tertium dicendum quod assentire est quasi ad aliud sentire, et sic importat quandam distantiam ad id cui assentitur. Sed consentire est simul sentire, et sic importat quandam coniunctionem ad id cui consentitur. Et ideo voluntas, cuius est tendere ad ipsam rem, magis proprie dicitur consentire, intellectus autem, cuius operatio non est secundum motum ad rem, sed potius e converso, ut in primo dictum est, magis proprie dicitur assentire, quamvis unum pro alio poni soleat. Potest etiam dici quod intellectus assentit, inquantum a voluntate movetur.",
+     "fr": "3° L’assentiment, désignant un acte par lequel le sentiment se porte vers un objet, implique une certaine distance qui le sépare de cet objet. Mais le consentement, par la force même de l’expression, implique une certaine union avec son objet. C’est pourquoi le consentement appartient plus proprement à la volonté, qui a pour acte propre de tendre vers un objet. Mais l’assentiment est plus proprement un acte de l’intelligence, qui, au lieu de se porter vers les objets, subit plutôt leur action, comme on l’a dit dans la première partie. Quelquefois, cependant, le consentement et l’assentiment se prennent l’un pour l’autre. On peut encore dire que l’intelligence donne l’assentiment, en tant qu’elle est mûe par la volonté."
+    }
+   ],
+   "pages": {
+    "fr": [
+     430,
+     432
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 15 a. 2",
+   "titre": {
+    "la": "Utrum consensus conveniat brutis animalibus",
+    "fr": "Le consentement convient-il aux animaux?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod consensus conveniat brutis animalibus. Consensus enim importat determinationem appetitus ad unum. Sed appetitus brutorum animalium sunt determinati ad unum. Ergo consensus in brutis animalibus invenitur.",
+     "fr": "Il paroît que le consentement convient aux animaux. 1° Le consentement emporte l’idée d’une détermination de l’appétit à un objet. Or, les appétits des animaux sont déterminés à un objet. Donc ils sont capables de consentir."
+    },
+    {
+     "la": "Praeterea, remoto priori, removetur posterius. Sed consensus praecedit operis executionem. Si ergo in brutis non esset consensus, non esset in eis operis executio. Quod patet esse falsum.",
+     "fr": "2° En écartant une chose qui a la priorité sur d’autres, on écarte celles-ci. Or, le consentement précède l’exécution de l’acte. Donc, si le consentement ne convenoit pas aux animaux, ils n’exécuteroient aucun acte; ce qui est évidemment faux."
+    },
+    {
+     "la": "Praeterea, homines interdum consentire dicuntur in aliquid agendum ex aliqua passione, puta concupiscentia vel ira. Sed bruta animalia ex passione agunt. Ergo in eis est consensus.",
+     "fr": "3° Les hommes consentent quelquefois à une action, parce que la passion les pousse; par exemple, la concupiscence, ou la colère. Or, les animaux agissent aussi par passion. Donc ils sont capables de consentement."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Damascenus dicit quod *post iudicium, homo disponit et amat quod ex consilio iudicatum est, quod vocatur sententia*, idest consensus. Sed consilium non est in brutis animalibus. Ergo nec consensus.",
+    "fr": "Mais, au contraire, saint Damascène dit : « Après avoir jugé, l’homme dispose et aime ce dont il a jugé par le conseil; et cela s’appelle sentiment ou consentement. » Or, le conseil ne convient pas aux animaux. Donc le consentement ne leur convient pas non plus."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod consensus, proprie loquendo, non est in brutis animalibus. Cuius ratio est quia consensus importat applicationem appetitivi motus ad aliquid agendum. Eius autem est applicare appetitivum motum ad aliquid agendum, in cuius potestate est appetitivus motus, sicut tangere lapidem convenit quidem baculo, sed applicare baculum ad tactum lapidis, est eius qui habet in potestate movere baculum. Bruta autem animalia non habent in sui potestate appetitivum motum, sed talis motus in eis est ex instinctu naturae. Unde brutum animal appetit quidem, sed non applicat appetitivum motum ad aliquid. Et propter hoc non proprie dicitur consentire, sed solum rationalis natura, quae habet in potestate sua appetitivum motum, et potest ipsum applicare vel non applicare ad hoc vel ad illud.",
+    "fr": "Le consentement, à proprement parler, n’est pas dans les animaux. La raison en est qu’il emporte avec lui une application active du mouvement appétitif à une action à faire. Or, à celui-là seul, il appartient d’appliquer le mouvement appétitif à une action, à qui ce mouvement est soumis : ainsi, un bâton peut bien toucher une pierre; mais celui-là seul peut mettre le bâton en contact avec la pierre, qui a le pouvoir de mettre le bâton en mouvement. Or, les animaux n’ont pas en leur pouvoir le mouvement appétitif, qui, en eux, dépend d’un instinct naturel. Par suite, on trouve bien l’appétit dans l’animal; mais on ne voit pas qu’il l’applique de lui-même à un objet. C’est pourquoi on ne lui attribue pas le consentement, et l’on ne peut l’attribuer qu’à un être raisonnable, lequel a en son pouvoir le mouvement appétitif, et peut l’appliquer, ou non, à tel ou tel objet."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod in brutis animalibus invenitur determinatio appetitus ad aliquid passive tantum. Consensus vero importat determinationem appetitus non solum passivam, sed magis activam.",
+     "fr": "Je réponds aux arguments : 1° On trouve dans les animaux l’appétit déterminé à un objet, mais seulement d’une manière passive. Or, le consentement implique une détermination non-seulement passive, mais encore et surtout active."
+    },
+    {
+     "la": "Ad secundum dicendum quod, remoto priori, removetur posterius quod proprie ex eo tantum sequitur. Si autem aliquid ex pluribus sequi possit, non propter hoc posterius removetur, uno priorum remoto, sicut si induratio possit fieri et a calido et frigido (nam lateres indurantur ab igne, et aqua congelata induratur ex frigore), non oportet quod, remoto calore, removeatur induratio. Executio autem operis non solum sequitur ex consensu, sed etiam ex impetuoso appetitu, qualis est in brutis animalibus.",
+     "fr": "2° En éloignant une chose qui a la priorité sur d’autres, on éloigne celles-ci, sans doute, quand elles dépendent uniquement de la première. Mais si plusieurs causes peuvent séparément entraîner une même chose, en éloignant une de celles-là on n’éloignera pas celle-ci : si, par exemple, le chaud et le froid peuvent durcir un objet (les briques durcissent au feu, le froid durcit l’eau et la congèle); l’absence du feu ne pourra faire que tel objet ne durcisse. Or, l’exécution de l’acte peut découler, non-seulement du consentement, mais encore de l’impétuosité de l’appétit, tel qu’il est chez les animaux."
+    },
+    {
+     "la": "Ad tertium dicendum quod homines qui ex passione agunt, possunt passionem non sequi. Non autem bruta animalia. Unde non est similis ratio.",
+     "fr": "3° Les hommes qui sont poussés par la passion peuvent ne pas suivre le mouvement qu’elle leur imprime, ce que ne peuvent faire les animaux : par suite il n’y a pas parité."
+    }
+   ],
+   "pages": {
+    "fr": [
+     432,
+     434
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 15 a. 3",
+   "titre": {
+    "la": "Utrum consensus sit de fine, vel de his quae sunt ad finem",
+    "fr": "Le consentement porte-t-il sur la fin ou sur les choses qui mènent à la fin?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod consensus sit de fine. Quia propter quod unumquodque, illud magis. Sed his quae sunt ad finem consentimus propter finem. Ergo fini consentimus magis.",
+     "fr": "Il paroît que le consentement porte sur la fin. 1° Un acte a pour objet une chose à laquelle d’autres sont subordonnées, plutôt que ces dernières. Or, nous consentons aux choses qui mènent à la fin en vue de la fin elle-même. Donc le consentement porte plutôt sur la fin."
+    },
+    {
+     "la": "Praeterea, actio intemperati est finis eius, sicut et actio virtuosi est finis eius. Sed intemperatus consentit in proprium actum. Ergo consensus potest esse de fine.",
+     "fr": "2° L’action de l’homme vertueux, comme l’action de l’homme vicieux, est sa fin. Or le vicieux consent à l’acte qui lui est propre. Donc le consentement peut porter sur la fin."
+    },
+    {
+     "la": "Praeterea, appetitus eorum quae sunt ad finem, est electio, ut supra dictum est. Si igitur consensus esset solum de his quae sunt ad finem, in nullo ab electione differre videretur. Quod patet esse falsum per Damascenum, qui dicit quod post dispositionem, quam vocaverat sententiam, fit electio. Non ergo consensus est solum de his quae sunt ad finem.",
+     "fr": "3° Le désir des choses qui mènent à la fin constitue l’élection, comme on l’a vu plus haut. Donc, si le consentement n’avoit pour objet que les choses qui mènent à la fin, il se confondroit avec l’élection, ce qui est faux, puisque saint Damascène dit que l’affection par lui nommée sentence, est suivie de l’élection. Donc le consentement ne porte pas seulement sur les choses qui mènent à la fin."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Damascenus ibidem dicit, quod *sententia, sive consensus, est quando homo disponit et amat quod ex consilio iudicatum est*. Sed consilium non est nisi de his quae sunt ad finem. Ergo nec consensus.",
+    "fr": "Mais saint Damascène lui-même dit, au contraire, comme nous l’avons vu, qu’il y a « sentiment ou sentence, lorsque l’homme dispose et aime ce que le conseil a décidé. » Or, le conseil ne porte que sur les choses qui mènent à la fin. Donc le consentement aussi."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod consensus nominat applicationem appetitivi motus ad aliquid praeexistens in potestate applicantis in ordine autem agibilium, primo quidem oportet sumere apprehensionem finis; deinde appetitum finis; deinde consilium de his quae sunt ad finem; deinde appetitum eorum quae sunt ad finem. Appetitus autem in ultimum finem tendit naturaliter, unde et applicatio motus appetitivi in finem apprehensum, non habet rationem consensus, sed simplicis voluntatis. De his autem quae sunt post ultimum finem, inquantum sunt ad finem, sub consilio cadunt, et sic potest esse de eis consensus, inquantum motus appetitivus applicatur ad id quod ex consilio iudicatum est. Motus vero appetitivus in finem, non applicatur consilio, sed magis consilium ipsi, quia consilium praesupponit appetitum finis. Sed appetitus eorum quae sunt ad finem, praesupponit determinationem consilii. Et ideo applicatio appetitivi motus ad determinationem consilii, proprie est consensus. Unde, cum consilium non sit nisi de his quae sunt ad finem, consensus, proprie loquendo, non est nisi de his quae sunt ad finem.",
+    "fr": "Le consentement désigne l’application du mouvement appétitif à un objet qui, par avance, est au pouvoir du sujet. Mais dans l’ordre des choses pratiques, il faut d’abord avoir égard à l’appréhension de la fin, puis à l’appétit des choses qui mènent à la fin. Or, l’appétit tend naturellement vers la dernière fin : par suite, l’application du mouvement appétitif à la fin est moins un consentement, qu’une simple volonté. Les choses subordonnées à la dernière fin, par cela qu’elles se rapportent à cette fin, sont l’objet du conseil, et le consentement peut porter sur elles, en tant qu’on applique le mouvement appétitif à ce que le conseil a décidé. Le mouvement appétitif vers la fin ne s’applique pas au conseil, c’est celui-ci qui s’applique au mouvement; car le conseil présuppose l’appétit de la fin, tandis que l’appétit des choses qui mènent à la fin présuppose la décision du conseil. C’est pourquoi l’application du mouvement appétitif à la décision du conseil forme proprement le consentement. Et comme le conseil ne porte que sur les choses qui mènent à la fin, sur ces choses seules doit également porter le consentement."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, sicut conclusiones scimus per principia, horum tamen non est scientia, sed quod maius est, scilicet intellectus; ita consentimus his quae sunt ad finem propter finem, cuius tamen non est consensus, sed quod maius est, scilicet voluntas.",
+     "fr": "Je réponds aux arguments : 1° De même que les conclusions nous sont connues à l’aide des principes dont nous avons, non pas la science, mais l’intelligence, ce qui est bien supérieur; de même nous consentons aux choses qui mènent à la fin, à cause de la fin qui est l’objet, non du consentement, mais d’un acte bien supérieur, à savoir, la volonté même."
+    },
+    {
+     "la": "Ad secundum dicendum quod intemperatus habet pro fine delectationem operis, propter quam consentit in opus, magis quam ipsam operationem.",
+     "fr": "2° Le vicieux se propose pour fin de son acte la délectation qu’il y éprouvera; et c’est ce qu’il se propose, plutôt que l’acte auquel il consent."
+    },
+    {
+     "la": "Ad tertium dicendum quod electio addit supra consensum quandam relationem respectu eius cui aliquid praeeligitur, et ideo post consensum, adhuc remanet electio. Potest enim contingere quod per consilium inveniantur plura ducentia ad finem, quorum dum quodlibet placet, in quodlibet eorum consentitur, sed ex multis quae placent, praeaccipimus unum eligendo. Sed si inveniatur unum solum quod placeat, non differunt re consensus et electio, sed ratione tantum, ut consensus dicatur secundum quod placet ad agendum; electio autem, secundum quod praefertur his quae non placent.",
+     "fr": "3° L’élection ajoute au consentement une relation vis-à-vis de l’objet auquel on en préfère un autre. C’est pourquoi, l’élection a encore lieu après le consentement; car, il peut arriver qu’on trouve, dans le conseil, plusieurs choses qui mènent également à une fin, et qui plaisant chacune à l’intelligence, sont chacune l’objet du consentement; mais parmi ces choses nous en prenons une au moyen de l’élection. S’il arrive qu’on ne trouve qu’une seule chose pour atteindre la fin, le consentement et l’élection ne diffèrent entre eux que d’une distinction de raison : le consentement considérant l’acte en tant qu’il convient à l’intelligence; l’élection le considérant en tant qu’il est préféré à d’autres qui ne conviennent pas."
+    }
+   ],
+   "pages": {
+    "fr": [
+     434,
+     436
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 15 a. 4",
+   "titre": {
+    "la": "Utrum consensus in actum pertineat solum ad superiorem animae partem",
+    "fr": "Le consentement donné à un acte appartient-il seulement à la partie supérieure de l’ame?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod consensus ad agendum non semper pertineat ad superiorem rationem. *Delectatio enim consequitur operationem, et perficit eam, sicut decor iuventutem*, sicut dicitur in X Ethic. Sed consensus in delectationem pertinet ad inferiorem rationem, ut dicit Augustinus in XII de Trin. Ergo consensus in actum non pertinet ad solam superiorem rationem.",
+     "fr": "Il paroît que le consentement donné à l’acte n’appartient pas toujours à la raison supérieure. 1° La délectation suit et complète l’opération, « comme la beauté le fait à l’égard de la jeunesse, » Ethic., X; or, d’après saint Augustin, De Trinit., XII, le consentement que l’on donne à la délectation appartient à la raison inférieure. Donc le consentement à l’acte n’appartient pas seulement à la raison supérieure."
+    },
+    {
+     "la": "Praeterea, actio in quam consentimus, dicitur esse voluntaria. Sed multarum potentiarum est producere actiones voluntarias. Ergo non sola superior ratio consentit in actum.",
+     "fr": "2° L’action à laquelle nous consentons est dite volontaire. Or, plusieurs puissances peuvent produire des actions volontaires. Donc le consentement à un acte n’appartient pas seulement à la raison supérieure."
+    },
+    {
+     "la": "Praeterea, superior ratio intendit aeternis inspiciendis ac consulendis, ut Augustinus dicit in XII de Trin. Sed multoties homo consentit in actum non propter rationes aeternas, sed propter aliquas rationes temporales, vel etiam propter aliquas animae passiones. Non ergo consentire in actum pertinet ad solam superiorem rationem.",
+     "fr": "3° La raison supérieure dirige ses vues et ses soins vers les choses éternelles, comme dit saint Augustin, De Trinit., XII. Or, souvent l’homme donne le consentement à un acte pour des raisons temporelles, quelquefois même poussé par quelque passion de l’âme. Donc le consentement donné à l’acte n’appartient pas seulement à la raison supérieure."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, XII de Trin., *non potest peccatum efficaciter perpetrandum mente decerni, nisi illa mentis intentio penes quam summa potestas est membra in opus movendi vel ab opere cohibendi, malae actioni cedat et serviat*.",
+    "fr": "Mais le même saint Augustin dit au contraire, De Trinit., XII : « L’âme ne peut décréter efficacement l’accomplissement d’un péché, si l’intention au pouvoir de laquelle il est de mouvoir à son gré les membres, ou d’empêcher leur action, ne cède et ne consent à la mauvaise action. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod finalis sententia semper pertinet ad eum qui superior est, ad quem pertinet de aliis iudicare, quandiu enim iudicandum restat quod proponitur, nondum datur finalis sententia. Manifestum est autem quod superior ratio est quae habet de omnibus iudicare, quia de sensibilibus per rationem iudicamus; de his vero quae ad rationes humanas pertinent, iudicamus secundum rationes divinas, quae pertinent ad rationem superiorem. Et ideo quandiu incertum est an secundum rationes divinas resistatur vel non, nullum iudicium rationis habet rationem finalis sententiae. Finalis autem sententia de agendis est consensus in actum. Et ideo consensus in actum pertinet ad rationem superiorem, secundum tamen quod in ratione voluntas includitur, sicut supra dictum est.",
+    "fr": "La sentence définitive doit toujours être portée par l’être supérieur qui a le pouvoir de juger les autres; et tant que la question proposée n’est pas encore jugée, la sentence définitive n’est pas portée. Or, il est évident que la raison est la puissance supérieure à laquelle il appartient de juger toutes les autres; car c’est la raison qui juge même des choses sensibles. Pour les choses qui regardent les raisons humaines, nous les jugeons à l’aide des raisons divines qui sont du ressort de la raison supérieure. C’est pourquoi tant qu’on ignore si l’on résiste ou non, d’après les raisons divines, aucun jugement de la raison ne peut être considéré comme une sentence définitive. Or, la sentence définitive portée sur les choses qu’il faut faire, n’est autre que le consentement à un acte. Par suite, le consentement appartient à la raison supérieure considérée comme renfermant la volonté, ainsi que nous l’avons déjà dit."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod consensus in delectationem operis pertinet ad superiorem rationem, sicut et consensus in opus, sed consensus in delectationem cogitationis, pertinet ad rationem inferiorem, sicut ad ipsam pertinet cogitare. Et tamen de hoc ipso quod est cogitare vel non cogitare, inquantum consideratur ut actio quaedam, habet iudicium superior ratio, et similiter de delectatione consequente. Sed inquantum accipitur ut ad actionem aliam ordinatum, sic pertinet ad inferiorem rationem. Quod enim ad aliud ordinatur, ad inferiorem artem vel potentiam pertinet quam finis ad quem ordinatur, unde ars quae est de fine, architectonica, seu principalis, vocatur.",
+     "fr": "Je réponds aux arguments : 1° Le consentement donné à la délectation que procure une action, appartient à la raison supérieure, aussi bien que le consentement donné à cette action elle-même. Mais le consentement donné à la délectation que procure une pensée appartient à la raison inférieure, à laquelle il appartient aussi de penser. Cependant l’action de penser ou de ne pas penser, considérée comme action, est jugée par la raison supérieure. Il en est de même de la délectation qui la suit. Mais considérée comme action se rapportant à une autre, elle appartient à la raison inférieure; car, une chose qui est rapportée à une autre appartient à un art ou à une puissance inférieure, puissance de laquelle dépend aussi la fin. C’est pourquoi l’art, qui a pour objet la fin, est dit architectonique ou principal."
+    },
+    {
+     "la": "Ad secundum dicendum quod, quia actiones dicuntur voluntariae ex hoc quod eis consentimus, non oportet quod consensus sit cuiuslibet potentiae, sed voluntatis, a qua dicitur voluntarium; quae est in ratione, sicut dictum est.",
+     "fr": "2° De ce que les actions sont appelées volontaires à cause du consentement que nous leur donnons, il ne s’ensuit pas que ce consentement puisse être donné par chaque puissance; il est donné par la volonté seule, d’où elles prennent le nom de volontaires, et cette volonté est renfermée dans la raison, comme nous l’avons dit souvent d’après le Philosophe."
+    },
+    {
+     "la": "Ad tertium dicendum quod ratio superior dicitur consentire, non solum quia secundum rationes aeternas semper moveat ad agendum; sed etiam quia secundum rationes aeternas non dissentit.",
+     "fr": "3° Le consentement est attribué à la raison supérieure, non-seulement parce que c’est d’après les raisons éternelles qu’elle se porte à agir, mais aussi parce que ses actions sont conformes à ces raisons."
+    }
+   ],
+   "pages": {
+    "fr": [
+     436,
+     439
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. VI : Prima Secundae Summae theologiae a quaestione I ad quaestionem LXX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1891",
+   "url": "https://archive.org/details/operaomniaiussui06thom",
+   "transcription": "https://www.corpusthomisticum.org/sth2001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1891 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   430,
+   439
+  ]
+ },
+ "revision": 1
+}

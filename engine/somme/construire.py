@@ -34,7 +34,7 @@ GARDE_TRAIT = {'elle', 'elles', 'il', 'ils', 'on', 'même', 'mêmes', 'dessus', 
                'Christ', 'Esprit', 'Saint', 'dire'}
 
 # mots composés coupés à leur trait d'union : « non-/seulement », « tout-/puissant »
-COMPOSES = {('au', 'dehors'), ('aveugle', 'né'), ('en', 'haut'), ('ici', 'bas'), ('non', 'être'), ('non', 'êtres'), ('non', 'engendr'), ('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'imparfa'), ('très', 'simple'), ('soixante', 'quinziè')}
+COMPOSES = {('au', 'dehors'), ('aveugle', 'né'), ('dès', 'lors'), ('en', 'haut'), ('ici', 'bas'), ('non', 'être'), ('non', 'êtres'), ('non', 'engendr'), ('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'imparfa'), ('très', 'simple'), ('soixante', 'quinziè')}
 
 # plusieurs réponses du latin que Lachat fond en un seul alinéa, numéros compris : (première, dernière)
 REUNIES = {'Iª q. 85 a. 6': (1, 3), 'Iª q. 85 a. 7': (1, 2), 'Iª q. 89 a. 1': (1, 2)}

@@ -1,0 +1,224 @@
+{
+ "ref": "Iª-IIæ q. 16",
+ "partie": "Ia-IIae",
+ "question": 16,
+ "titre": {
+  "la": "De usu, qui est actus voluntatis in comparatione ad ea quae sunt ad finem",
+  "fr": "De l’acte de la volonté nommé usage, par rapport aux choses qui mènent à la fin."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de usu. Et circa hoc quaeruntur quatuor. Primo, utrum uti sit actus voluntatis. Secundo, utrum conveniat brutis animalibus. Tertio, utrum sit tantum eorum quae sunt ad finem, vel etiam finis. Quarto, de ordine usus ad electionem.",
+  "fr": "Il faut ensuite examiner l’usage.\n\nQuatre questions se présentent : 1° L’usage est-il un acte de la volonté? 2° Convient-il aux animaux? 3° A-il pour objet la fin ou seulement les choses qui mènent à la fin? 4° Qu’est l’usage par rapport à l’élection."
+ },
+ "articles": [
+  {
+   "ref": "Iª-IIæ q. 16 a. 1",
+   "titre": {
+    "la": "Utrum uti sit actus voluntatis",
+    "fr": "L’usage est-il un acte de la volonté?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod uti non sit actus voluntatis. Dicit enim Augustinus, in I de Doctr. Christ., quod *uti est id quod in usum venerit, ad aliud obtinendum referre*. Sed referre aliquid ad aliud est rationis, cuius est conferre et ordinare. Ergo uti est actus rationis. Non ergo voluntatis.",
+     "fr": "Il paroît que l’usage n’est pas un acte de la volonté. 1° Saint Augustin dit, I. De doctr. christian., IV, « l’usage consiste à employer une chose qui se présente pour en obtenir une autre. » Mais rapporter une chose à une autre appartient à la raison, qui seule compare et coordonne. Donc l’usage est un acte de la raison et non de la volonté."
+    },
+    {
+     "la": "Praeterea, Damascenus dicit quod *homo impetum facit ad operationem, et dicitur impetus, deinde utitur, et dicitur usus*. Sed operatio pertinet ad potentiam executivam. Actus autem voluntatis non sequitur actum executivae potentiae, sed executio est ultimum. Ergo usus non est actus voluntatis.",
+     "fr": "2° Saint Damascène dit : « d’abord l’homme se précipite vers l’opération, et de là l’impétuosité; puis il use, et de là l’usage. » Or l’opération appartient à la puissance qui exécute; et l’acte de la volonté ne suit pas l’acte de cette puissance, puisque l’exécution ne vient qu’en dernier lieu. Donc l’usage n’est pas un acte de la volonté."
+    },
+    {
+     "la": "Praeterea, Augustinus dicit, in libro octoginta trium quaest., *omnia quae facta sunt, in usum hominis facta sunt, quia omnibus utitur iudicando ratio quae hominibus data est*. Sed iudicare de rebus a Deo creatis pertinet ad rationem speculativam; quae omnino separata videtur a voluntate, quae est principium humanorum actuum. Ergo uti non est actus voluntatis.",
+     "fr": "3° Saint Augustin dit, Quœst., LXXXIII : « Tout ce qui a été fait, à été fait pour l’usage de l’homme, parce que la raison se sert de tout cela en jugeant des choses qui ont été données à l’homme. » Or, juger des choses que Dieu a créées appartient à la raison spéculative, qui semble tout-à-fait distincte de la volonté, laquelle est le principe des actes humains. Donc l’usage n’est pas un acte de la volonté."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, in X de Trin., *uti est assumere aliquid in facultatem voluntatis*.",
+    "fr": "Mais saint Augustin dit, au contraire, De Trinit., X : « L’usage consiste à mettre quelque chose au service de la volonté. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod usus rei alicuius importat applicationem rei illius ad aliquam operationem, unde et operatio ad quam applicamus rem aliquam, dicitur usus eius; sicut equitare est usus equi, et percutere est usus baculi. Ad operationem autem applicamus et principia interiora agendi, scilicet ipsas potentias animae vel membra corporis, ut intellectum ad intelligendum, et oculum ad videndum; et etiam res exteriores, sicut baculum ad percutiendum. Sed manifestum est quod res exteriores non applicamus ad aliquam operationem nisi per principia intrinseca, quae sunt potentiae animae, aut habitus potentiarum, aut organa, quae sunt corporis membra. Ostensum est autem supra quod voluntas est quae movet potentias animae ad suos actus; et hoc est applicare eas ad operationem. Unde manifestum est quod uti primo et principaliter est voluntatis, tanquam primi moventis; rationis autem tanquam dirigentis; sed aliarum potentiarum tanquam exequentium, quae comparantur ad voluntatem, a qua applicantur ad agendum, sicut instrumenta ad principale agens. Actio autem proprie non attribuitur instrumento, sed principali agenti, sicut aedificatio aedificatori, non autem instrumentis. Unde manifestum est quod uti proprie est actus voluntatis.",
+    "fr": "L’usage d’une chose emporte l’application de cette chose à une opération. De là, nous appelons usage d’une chose, l’opération à laquelle nous appliquons cette chose : ainsi faire usage du cheval désigne l’action de monter à cheval, et faire usage du bâton désigne l’action de frapper. Or nous appliquons à une opération, et les principes intérieurs, à savoir les puissances de l’âme, et les membres du corps; par exemple nous appliquons l’intelligence à comprendre, l’œil à voir : puis les choses extérieures; ainsi nous employons le bâton pour frapper. Mais il est évident que nous n’appliquons les choses extérieures à une opération qu’à l’aide des principes intérieurs qui sont ou les puissances de l’âme, ou les habitudes de ces puissances, ou les organes, c’est-à-dire les membres du corps. Or, on a montré précédemment que la volonté meut toutes les puissances de l’âme vers leurs actes, ce qui est les appliquer à une opération. D’où il suit évidemment que l’usage appartient d’abord et principalement à la volonté, en tant que premier moteur, puis à la raison, en tant que directrice de la volonté; puis aux autres puissances, en tant qu’elles exécutent les ordres de l’agent principal, à savoir de la volonté, qui les applique à l’action comme de simples instruments, et à laquelle, par suite, on attribue l’action, comme on attribue la construction d’une maison à l’ouvrier qui l’a élevée, et non aux instruments dont il s’est servi. Donc l’usage est évidemment un acte de la volonté."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ratio quidem in aliud refert, sed voluntas tendit in id quod est in aliud relatum per rationem. Et secundum hoc dicitur quod uti est referre aliquid in alterum.",
+     "fr": "Je réponds aux arguments : 1° La raison rapporte, à la vérité, une chose à une autre; mais la volonté tend vers ce que la raison a ainsi coordonné : et en ce sens on dit que l’usage consiste à rapporter une chose à une autre."
+    },
+    {
+     "la": "Ad secundum dicendum quod Damascenus loquitur de usu, secundum quod pertinet ad executivas potentias.",
+     "fr": "2° Saint Damascène parle ici de l’usage en tant qu’il est attribué aux puissances exécutives."
+    },
+    {
+     "la": "Ad tertium dicendum quod etiam ipsa ratio speculativa applicatur ad opus intelligendi vel iudicandi, a voluntate. Et ideo intellectus speculativus uti dicitur tanquam a voluntate motus, sicut aliae executivae potentiae.",
+     "fr": "3° La raison spéculative est elle-même appliquée par la volonté à l’action de comprendre ou de juger : c’est pourquoi on attribue l’usage à l’intelligence mûe par la volonté, comme on attribue, sous d’autres rapports, aux autres puissances exécutives."
+    }
+   ],
+   "pages": {
+    "fr": [
+     439,
+     441
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 16 a. 2",
+   "titre": {
+    "la": "Utrum uti conveniat brutis animalibus",
+    "fr": "L’usage convient-il aux animaux?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod uti conveniat brutis animalibus. Frui enim est nobilius quam uti, quia, ut Augustinus dicit in X de Trin., *utimur eis quae ad aliud referimus, quo fruendum est*. Sed frui convenit brutis animalibus, ut supra dictum est. Ergo multo magis convenit eis uti.",
+     "fr": "Il paroît que l’usage convient aux animaux. 1° La jouissance est plus noble que l’usage, selon cette parole de saint Augustin, De Trinit., X : « Nous usons des choses rapportées à une autre dont nous voulons jouir. » Or, on a dit plus haut que la jouissance convenoit aux animaux. Donc l’usage leur convient, à plus forte raison."
+    },
+    {
+     "la": "Praeterea, applicare membra ad agendum est uti membris. Sed bruta animalia applicant membra ad aliquid agendum; sicut pedes ad ambulandum, cornua ad percutiendum. Ergo brutis animalibus convenit uti.",
+     "fr": "2° User des membres, c’est les appliquer à l’action. Or, les animaux appliquent leurs membres à certaines actions, car ils se servent des pieds pour marcher, des cornes pour frapper. Donc l’usage convient aux animaux."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, in libro octoginta trium quaest., *uti aliqua re non potest nisi animal quod rationis est particeps*.",
+    "fr": "Mais saint Augustin dit au contraire, « l’animal qui participe à la raison peut seul user d’une chose. » Quœst., LXXXIII."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut dictum est, uti est applicare aliquod principium actionis ad actionem, sicut consentire est applicare motum appetitivum ad aliquid appetendum, ut dictum est. Applicare autem aliquid ad alterum non est nisi eius quod habet arbitrium super illud, quod non est nisi eius qui scit referre aliquid in alterum, quod ad rationem pertinet. Et ideo solum animal rationale et consentit, et utitur.",
+    "fr": "Comme on vient de le dire, l’usage consiste dans l’application d’un principe actif à l’action, comme le consentement consiste dans l’application du mouvement appétitif au désir d’un objet. Mais appliquer une chose à une autre n’appartient qu’à celui qui a pouvoir sur cette chose; et, par suite, n’appartient qu’à celui qui sait rapporter une chose à une autre, c’est-à-dire, à celui qui est doué de raison. C’est pourquoi le consentement et l’usage sont propres aux animaux raisonnables."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod frui importat absolutum motum appetitus in appetibile, sed uti importat motum appetitus ad aliquid in ordine ad alterum. Si ergo comparentur uti et frui quantum ad obiecta, sic frui est nobilius quam uti, quia id quod est absolute appetibile, est melius quam id quod est appetibile solum in ordine ad aliud. Sed si comparentur quantum ad vim apprehensivam praecedentem, maior nobilitas requiritur ex parte usus, quia ordinare aliquid in alterum est rationis; absolute autem aliquid apprehendere potest etiam sensus.",
+     "fr": "Je réponds aux arguments : 1° La jouissance emporte un mouvement absolu de l’appétit vers son objet; tandis que l’usage emporte le mouvement de l’appétit vers un objet qui est rapporté à un autre. Si donc on compare la jouissance et l’usage dans leurs objets, celle-là sera plus noble que celui-ci; parce que ce qui est désirable en soi est meilleur que ce qui n’est désirable que par rapport à une autre chose. Mais si on les compare dans la force appréhensive qu’ils exigent antécédemment, l’usage est plus noble, parce que la raison seule peut rapporter une chose à une autre, tandis que les sens même peuvent saisir un objet considéré absolument."
+    },
+    {
+     "la": "Ad secundum dicendum quod animalia per sua membra aliquid agunt instinctu naturae, non per hoc quod cognoscant ordinem membrorum ad illas operationes. Unde non dicuntur proprie applicare membra ad agendum, nec uti membris.",
+     "fr": "2° Les actions qu’exécutent les animaux à l’aide de leurs membres, il les font en vertu d’un instinct naturel, et non avec la connoissance du rapport que ces membres ont avec ces opérations. C’est pourquoi on ne peut pas dire qu’ils appliquent leurs membres à l’action, ni qu’ils usent de ces mêmes membres."
+    }
+   ],
+   "pages": {
+    "fr": [
+     441,
+     443
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 16 a. 3",
+   "titre": {
+    "la": "Utrum usus possit esse etiam ultimi finis",
+    "fr": "L’usage peut-il avoir pour objet la dernière fin?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod usus possit esse etiam ultimi finis. Dicit enim Augustinus, in X de Trin., *omnis qui fruitur, utitur*. Sed ultimo fine fruitur aliquis. Ergo ultimo fine aliquis utitur.",
+     "fr": "Il paroît que l’usage peut avoir pour objet la dernière fin. 1° Saint Augustin dit, De Trin., XI : « Celui qui jouit, use. » Or, on jouit de la dernière fin. Donc on en use aussi."
+    },
+    {
+     "la": "*Praeterea, uti est assumere aliquid in facultatem voluntatis*, ut ibidem dicitur. Sed nihil magis assumitur a voluntate quam ultimus finis. Ergo usus potest esse ultimi finis.",
+     "fr": "2° Le même Père dit encore : « User est mettre quelque chose au service de la volonté. » Or, la volonté ne se porte vers aucun objet avec autant de force que vers la dernière fin. Donc l’usage peut avoir pour objet la dernière fin."
+    },
+    {
+     "la": "Praeterea, Hilarius dicit, in II de Trin., quod aeternitas est in patre, species in imagine, idest in filio, usus in munere, idest in spiritu sancto. Sed spiritus sanctus, cum sit Deus, est ultimus finis. Ergo ultimo fine contingit uti.",
+     "fr": "3° Saint Hilaire dit, De Trin., II : « L’éternité est dans le Père, l’espèce dans l’image, » c’est-à-dire le Fils, « l’usage dans le don, » c’est-à-dire le Saint-Esprit. Or le Saint-Esprit, en tant que Dieu, est la dernière fin. Donc la dernière fin peut être l’objet de l’usage."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Augustinus, in libro octoginta trium quaest., *Deo nullus recte utitur, sed fruitur*. Sed solus Deus est ultimus finis. Ergo ultimo fine non est utendum.",
+    "fr": "Mais le contraire est établi par cette parole de saint Augustin, Quœst., LXXXIII : « Personne n’use bien de Dieu, mais on jouit de lui. » Or, Dieu seul est la dernière fin. Donc la dernière fin n’est pas l’objet de l’usage."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod uti, sicut dictum est, importat applicationem alicuius ad aliquid. Quod autem applicatur ad aliud, se habet in ratione eius quod est ad finem. Et ideo uti semper est eius quod est ad finem. Propter quod et ea quae sunt ad finem accommoda, utilia dicuntur; et ipsa utilitas interdum usus nominatur. Sed considerandum est quod ultimus finis dicitur dupliciter, uno modo, simpliciter; et alio modo, quoad aliquem. Cum enim finis, ut supra dictum est, dicatur quandoque quidem res, quandoque autem adeptio rei vel possessio eius, sicut avaro finis est vel pecunia vel possessio pecuniae; manifestum est quod, simpliciter loquendo, ultimus finis est ipsa res, non enim possessio pecuniae est bona, nisi propter bonum pecuniae. Sed quoad hunc, adeptio pecuniae est finis ultimus, non enim quaereret pecuniam avarus, nisi ut haberet eam. Ergo, simpliciter loquendo et proprie, pecunia homo aliquis fruitur, quia in ea ultimum finem constituit, sed inquantum refert eam ad possessionem, dicitur uti ea.",
+    "fr": "L’usage, comme on l’a dit, emporte l’application d’un objet à un autre. Mais un objet qui est appliqué à un autre n’a que la qualité d’une chose qui mène à la fin. On n’use donc que des choses qui mènent à la fin. C’est pourquoi les choses propres à obtenir la fin sont appelées utiles, et l’utilité elle-même reçoit quelquefois le nom d’usage. Mais il faut considérer que la dernière fin peut s’entendre en deux sens, en un sens relatif et en un sens absolu. La fin désigne, comme nous l’avons dit plus haut, tantôt la chose elle-même, tantôt la possession de cette chose; ainsi la fin de l’avare est, ou l’argent lui-même, ou la possession de cet argent. Il est évident, qu’absolument parlant, la dernière fin est la chose elle-même; car la possession de l’argent n’est bonne que parce que l’argent est un bien. Mais par rapport à l’avare, la dernière fin est la possession de l’argent, car il ne le recherche que pour le posséder. Donc, à proprement et absolument parler, l’homme jouit de l’argent en tant qu’il met en lui sa dernière fin, et il en use en tant qu’il n’a égard qu’à l’utilité de cette possession."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Augustinus loquitur de usu communiter, secundum quod importat ordinem finis ad ipsam finis fruitionem, quam aliquis quaerit de fine.",
+     "fr": "Je réponds aux arguments : 1° Saint Augustin prend l’usage dans un sens général, en tant qu’il emporte un rapport de la fin avec la jouissance que l’on attend toujours de la fin acquise."
+    },
+    {
+     "la": "Ad secundum dicendum quod finis assumitur in facultatem voluntatis, ut voluntas in illo quiescat. Unde ipsa requies in fine, quae fruitio est, dicitur hoc modo usus finis. Sed id quod est ad finem, assumitur in facultatem voluntatis non solum in ordine ad usum eius quod est ad finem, sed in ordine ad aliam rem, in qua voluntas quiescit.",
+     "fr": "2° L’on met une chose au service de la volonté, afin que la volonté se repose en elle : en ce sens, le repos que l’on prend dans la fin et qui constitue la jouissance, peut être regardé comme l’usage de la fin. Ce qui est rapporté à la fin n’est pas seulement mis au service de la volonté à cause du rapport de cet objet avec l’usage que la volonté en peut faire, mais à cause de son rapport avec un autre objet dans lequel la volonté se repose."
+    },
+    {
+     "la": "Ad tertium dicendum quod usus accipitur in verbis Hilarii pro quiete in ultimo fine, eo modo quo aliquis, communiter loquendo, dicitur uti fine ad obtinendum ipsum, sicut dictum est. Unde Augustinus, in VI de Trin., dicit quod *illa dilectio, delectatio, felicitas vel beatitudo usus ab eo appellatur*.",
+     "fr": "3° L’usage, dans les paroles de saint Hilaire, signifie le repos que l’on prend dans la dernière fin, de la même manière que, dans le langage ordinaire, on dit user de la fin pour obtenir cette même fin, ainsi qu’on l’a déjà dit. De là saint Augustin, De Trin., VI, dit que « ce Père appelle usage, cette délectation, félicité ou béatitude qui se trouve dans la dernière fin. »"
+    }
+   ],
+   "pages": {
+    "fr": [
+     443,
+     445
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 16 a. 4",
+   "titre": {
+    "la": "Utrum usus praecedat electionem",
+    "fr": "L’usage précède-t-il l’élection?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod usus praecedat electionem. Post electionem enim nihil sequitur nisi executio. Sed usus, cum pertineat ad voluntatem, praecedit executionem. Ergo praecedit etiam electionem.",
+     "fr": "Il paroît que l’usage précède l’élection. 1° L’élection n’est suivie d’aucun autre acte que de l’exécution. Or, l’usage appartenant à la volonté même, précède l’exécution. Donc il précède l’élection."
+    },
+    {
+     "la": "Praeterea, absolutum est ante relatum. Ergo minus relatum est ante magis relatum. Sed electio importat duas relationes, unam eius quod eligitur ad finem, aliam vero ad id cui praeeligitur, usus autem importat solam relationem ad finem. Ergo usus est prior electione.",
+     "fr": "2° L’absolu précède le relatif : d’où ce qui est moins relatif précède ce qui l’est davantage. Or l’élection emporte deux relations : l’une, de l’objet choisi avec la fin; l’autre, de cet objet avec celui auquel on l’a préféré; et l’usage n’emporte qu’une seule relation, avec la fin. Donc il précède l’élection."
+    },
+    {
+     "la": "Praeterea, voluntas utitur aliis potentiis inquantum movet eas. Sed voluntas movet etiam seipsam ut dictum est. Ergo etiam utitur seipsa, applicando se ad agendum. Sed hoc facit cum consentit. Ergo in ipso consensu est usus. Sed consensus praecedit electionem ut dictum est. Ergo et usus.",
+     "fr": "3° La volonté use des autres puissances en tant qu’elle les meut. Or, la volonté se meut elle-même, comme on l’a dit. Donc elle use d’elle-même en s’appliquant à l’action. Mais elle fait cela par le consentement. Donc le consentement renferme l’usage. De plus, le consentement, comme on l’a également vu, précède l’élection. Donc l’usage aussi."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Damascenus dicit, quod *voluntas post electionem impetum facit ad operationem, et postea utitur*. Ergo usus sequitur electionem.",
+    "fr": "Mais saint Damascène dit, au contraire, De orth. fid., II, 22 : « La volonté, après l’élection, se précipite vers l’opération, et l’usage vient ensuite. » Donc il suit l’élection."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod voluntas duplicem habitudinem habet ad volitum. Unam quidem, secundum quod volitum est quodammodo in volente, per quandam proportionem vel ordinem ad volitum. Unde et res quae naturaliter sunt proportionatae ad aliquem finem, dicuntur appetere illum naturaliter. Sed sic habere finem, est imperfecte habere ipsum. Omne autem imperfectum tendit in perfectionem. Et ideo tam appetitus naturalis, quam voluntarius, tendit ut habeat ipsum finem realiter, quod est perfecte habere ipsum. Et haec est secunda habitudo voluntatis ad volitum. Volitum autem non solum est finis, sed id quod est ad finem. Ultimum autem quod pertinet ad primam habitudinem voluntatis, respectu eius quod est ad finem, est electio, ibi enim completur proportio voluntatis, ut complete velit id quod est ad finem. Sed usus iam pertinet ad secundam habitudinem voluntatis, qua tendit ad consequendum rem volitam. Unde manifestum est quod usus sequitur electionem, si tamen accipiatur usus, secundum quod voluntas utitur executiva potentia movendo ipsam. Sed quia voluntas etiam quodammodo rationem movet, et utitur ea, potest intelligi usus eius quod est ad finem, secundum quod est in consideratione rationis referentis ipsum in finem. Et hoc modo usus praecedit electionem.",
+    "fr": "La volonté a un double rapport avec l’objet qu’elle veut. Le premier consiste en ce que cet objet est d’une certaine manière dans le sujet voulant, par la proportion ou l’ordre qui les unit l’un à l’autre. De là vient que les choses qui ont une proportion naturelle avec une fin, sont dites la désirer naturellement. Mais cette possession de la fin est imparfaite. Tout être imparfait tendant à sa perfection, l’appétit naturel, comme le volontaire, tend à posséder cette fin réellement, ce qui constitue la possession parfaite : et en cela consiste le second rapport de la volonté avec l’objet voulu, lequel est non-seulement la fin, mais encore ce qui mène à la fin. Or, la dernière chose qui appartienne au premier rapport que la volonté a avec les objets qui mènent à la fin, est l’élection; car la proportion de la volonté se complète par cela qu’elle veut complètement ce qui mène à la fin. L’usage, au contraire, appartient au deuxième rapport de la volonté, par lequel elle tend à se mettre en possession de l’objet voulu. D’où l’usage suit évidemment l’élection, si l’on entend par usage l’acte par lequel la volonté se sert des puissances exécutives en leur imprimant le mouvement. Mais la volonté, mouvant d’une certaine façon la raison elle-même et se servant d’elle, l’usage appliqué aux choses qui mènent à la fin, peut être entendu en tant que ces choses dépandent de la raison qui les rapporte à la fin; et, dans ce sens, l’usage précède l’élection."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ipsam executionem operis praecedit motio qua voluntas movet ad exequendum, sequitur autem electionem. Et sic, cum usus pertineat ad praedictam motionem voluntatis, medium est inter electionem et executionem.",
+     "fr": "Je réponds aux arguments : 1° L’exécution d’un acte est précédée de l’impulsion par laquelle la volonté fait exécuter cet acte. Or cette impulsion suit l’élection. Par suite, l’usage appartenant à cette impulsion, il est intermédiaire entre l’élection et l’exécution."
+    },
+    {
+     "la": "Ad secundum dicendum quod id quod est per essentiam suam relatum, posterius est absoluto, sed id cui attribuuntur relationes, non oportet quod sit posterius. Immo quanto causa est prior, tanto habet relationem ad plures effectus.",
+     "fr": "2° Ce qui est essentiellement relatif est postérieur à l’absolu; mais ce à quoi on attribue plusieurs relations ne doit pas pour cela être postérieur à l’absolu. Au contraire, plus est grande la priorité d’une cause, plus nombreuses sont les relations qui résultent de ses effets."
+    },
+    {
+     "la": "Ad tertium dicendum quod electio praecedit usum, si referantur ad idem. Nihil autem prohibet quod usus unius praecedat electionem alterius. Et quia actus voluntatis reflectuntur supra seipsos, in quolibet actu voluntatis potest accipi et consensus, et electio, et usus, ut si dicatur quod voluntas consentit se eligere, et consentit se consentire, et utitur se ad consentiendum et eligendum. Et semper isti actus ordinati ad id quod est prius, sunt priores.",
+     "fr": "3° L’élection précède l’usage si on les rapporte au même objet; mais rien n’empêche que l’usage d’un objet ne précède l’élection d’un autre. Et comme les actes de la volonté se replient sur eux-mêmes, on peut trouver dans chaque acte volontaire le consentement, l’élection et l’usage. Comme si l’on disoit que la volonté consent à choisir et à consentir; qu’elle se sert d’elle-même pour cette élection et ce consentement. Toujours ces actes ont la priorité, en tant qu’ils portent sur un objet antérieur lui-même."
+    }
+   ],
+   "pages": {
+    "fr": [
+     445,
+     447
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. VI : Prima Secundae Summae theologiae a quaestione I ad quaestionem LXX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1891",
+   "url": "https://archive.org/details/operaomniaiussui06thom",
+   "transcription": "https://www.corpusthomisticum.org/sth2001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1891 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   439,
+   448
+  ]
+ },
+ "revision": 1
+}

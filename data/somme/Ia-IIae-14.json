@@ -1,0 +1,330 @@
+{
+ "ref": "Iª-IIæ q. 14",
+ "partie": "Ia-IIae",
+ "question": 14,
+ "titre": {
+  "la": "De consilio, quod electionem praecedit",
+  "fr": "Du conseil qui précède l’élection."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de consilio. Et circa hoc quaeruntur sex. Primo, utrum consilium sit inquisitio. Secundo, utrum consilium sit de fine, vel solum de his quae sunt ad finem. Tertio, utrum consilium sit solum de his quae a nobis aguntur. Quarto, utrum consilium sit de omnibus quae a nobis aguntur. Quinto, utrum consilium procedat ordine resolutorio. Sexto, utrum consilium procedat in infinitum.",
+  "fr": "Après avoir étudié l’élection, il faut remonter à l’étude du conseil.\n\nSix questions se présentent : 1° Le conseil est-il une recherche? 2° A-t-il pour objet la fin, ou seulement les choses qui mènent à la fin? 3° A-t-il seulement pour objet les choses que nous faisons nous-mêmes? 4° A-t-il pour objet toutes les choses que nous faisons? 5° Procède-t-il suivant un ordre analytique? 6° Procède-t-il indéfiniment?"
+ },
+ "articles": [
+  {
+   "ref": "Iª-IIæ q. 14 a. 1",
+   "titre": {
+    "la": "Utrum consilium sit inquisitio",
+    "fr": "Le conseil est-il une recherche?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod consilium non sit inquisitio. Dicit enim Damascenus quod *consilium est appetitus*. Sed ad appetitum non pertinet inquirere. Ergo consilium non est inquisitio.",
+     "fr": "Il paroît que le conseil n’est pas une recherche. 1° Saint Damascène dit que le conseil est un appétit. Or, ce n’est pas l’appétit qui recherche. Donc le conseil n’est pas une recherche."
+    },
+    {
+     "la": "Praeterea, inquirere intellectus discurrentis est; et sic Deo non convenit, cuius cognitio non est discursiva, ut in primo habitum est. Sed consilium Deo attribuitur, dicitur enim ad Ephes. I, quod *operatur omnia secundum consilium voluntatis suae*. Ergo consilium non est inquisitio.",
+     "fr": "2° Rechercher est un acte de l’intellect discursif, et ne convient pas conséquemment à Dieu, dont la connoissance n’est pas discursive, comme il a été dit dans la première partie. Or, le conseil est attribué à Dieu, puisque, selon l’Apôtre, Ephes., I, 11, « il opère toutes choses suivant le conseil de sa volonté. » Donc le conseil n’est pas une recherche."
+    },
+    {
+     "la": "Praeterea, inquisitio est de rebus dubiis. Sed consilium datur de his quae sunt certa bona; secundum illud apostoli, I ad Cor. VII, *de virginibus autem praeceptum domini non habeo, consilium autem do*. Ergo consilium non est inquisitio.",
+     "fr": "3° La recherche n’a lieu que dans les choses douteuses. Or, on conseille aussi les choses qui sont certainement bonnes, puisque l’Apôtre dit, I Cor., VII, 25 : « Touchant la virginité, je n’ai pas de précepte à vous signifier de la part du Seigneur; je vous la conseille seulement. » Donc le conseil n’est pas une recherche."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Gregorius Nyssenus dicit, *omne quidem consilium quaestio est; non autem omnis quaestio consilium*.",
+    "fr": "Mais le contraire résulte de ces paroles de saint Grégoire de Nysse : « Tout conseil est une question; mais toute question n’est pas un conseil. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod electio, sicut dictum est, consequitur iudicium rationis de rebus agendis. In rebus autem agendis multa incertitudo invenitur, quia actiones sunt circa singularia contingentia, quae propter sui variabilitatem incerta sunt. In rebus autem dubiis et incertis ratio non profert iudicium absque inquisitione praecedente. Et ideo necessaria est inquisitio rationis ante iudicium de eligendis, et haec inquisitio consilium vocatur. Propter quod philosophus dicit, in III Ethic., quod *electio est appetitus praeconsiliati*.",
+    "fr": "Comme nous l’avons dit, l’élection suit le jugement que la raison porte sur les actions à faire. Or il y a, relativement à ces actions, une grande incertitude; parce qu’elles portent sur des objets particuliers et contingents qui, par cela même, sont très-incertains. Mais, dans les choses douteuses et incertaines, la raison ne porte pas de jugement sans une recherche préalable. C’est pourquoi une recherche doit nécessairement précéder le jugement que la raison porte touchant les choses qu’il faut choisir; et cette recherche prend le nom de conseil. De là vient que le Philosophe, Ethic., III, appelle l’élection « l’appétit d’une chose qui a préalablement été l’objet du conseil. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, quando actus duarum potentiarum ad invicem ordinantur, in utroque est aliquid quod est alterius potentiae, et ideo uterque actus ab utraque potentia denominari potest. Manifestum est autem quod actus rationis dirigentis in his quae sunt ad finem, et actus voluntatis secundum regimen rationis in ea tendentis, ad se invicem ordinantur. Unde et in actu voluntatis, quae est electio, apparet aliquid rationis, scilicet ordo, et in consilio, quod est actus rationis, apparet aliquid voluntatis sicut materia, quia consilium est de his quae homo vult facere; et etiam sicut motivum, quia ex hoc quod homo vult finem, movetur ad consiliandum de his quae sunt ad finem. Et ideo sicut philosophus dicit, in VI Ethic., quod electio est intellectus appetitivus, ut ad electionem utrumque concurrere ostendat; ita Damascenus dicit quod consilium est appetitus inquisitivus, ut consilium aliquo modo pertinere ostendat et ad voluntatem, circa quam et ex qua fit inquisitio, et ad rationem inquirentem.",
+     "fr": "Je réponds aux arguments : 1° Lorsque les actes de deux puissances sont coordonnés entre eux, chacun de ces actes renferme un élément qui appartient à l’autre puissance, et peut, de cette façon, prendre le nom de l’une ou de l’autre. Or, il est évident que les actes par lesquels la raison indique l’ordre à suivre dans les choses qui mènent à la fin, et les actes de la volonté qui tend vers la fin, en suivant cet ordre, sont coordonnés entre eux. Par suite, dans l’acte de la volonté nommé élection, apparoît un élément de la raison, l’ordre; et dans le conseil, qui est un acte de la raison, on voit un élément de la volonté jouer le rôle de matière, parce que le conseil a pour objet les choses que l’homme veut faire, ou même de motif, parce que, en voulant la fin, l’homme est porté à rechercher les choses qui le mèneront à cette fin. C’est pour cela que le Philosophe, Ethic., VI, appelle l’élection « un intellect appétitif, » montrant ainsi les divers éléments dont elle se compose. Saint Damascène dit dans le même sens, que le conseil est « un appétit inquisitif, » afin de montrer qu’il appartient, de quelque manière, et à la volonté, qui fournit la matière et le motif du conseil, et à la raison, qui recherche."
+    },
+    {
+     "la": "Ad secundum dicendum quod ea quae dicuntur de Deo, accipienda sunt absque omni defectu qui invenitur in nobis, sicut in nobis scientia est conclusionum per discursum a causis in effectus; sed scientia dicta de Deo, significat certitudinem de omnibus effectibus in prima causa, absque omni discursu. Et similiter consilium attribuitur Deo quantum ad certitudinem sententiae vel iudicii, quae in nobis provenit ex inquisitione consilii. Sed huiusmodi inquisitio in Deo locum non habet, et ideo consilium secundum hoc Deo non attribuitur. Et secundum hoc Damascenus dicit quod *Deus non consiliatur, ignorantis enim est consiliari*.",
+     "fr": "2° Tout ce que l’on dit de Dieu doit être entendu en un sens qui exclue les défauts qu’on remarque dans l’homme. Ainsi la science humaine ne connoît les conclusions qu’en descendant des causes à leurs effets; mais la science divine a la certitude de tous les effets possibles dans la connoissance de la cause première, et sans aucun besoin de discourir. Pareillement, le conseil n’est attribué à Dieu que pour désigner une connoissance infaillible, ou un jugement certain, jugement qui, en nous, résulte de la recherche impliquée dans le conseil. Cette recherche ne pouvant pas être en Dieu, le conseil ne lui est pas attribué sous ce rapport; et, dans ce sens, saint Damascène dit : « Dieu ne prend pas de conseil; car prendre conseil est toujours un signe d’ignorance. »"
+    },
+    {
+     "la": "Ad tertium dicendum quod nihil prohibet aliqua esse certissima bona secundum sententiam sapientum et spiritualium virorum, quae tamen non sunt certa bona secundum sententiam plurium, vel carnalium hominum. Et ideo de talibus consilia dantur.",
+     "fr": "3° Rien n’empêche qu’au jugement des sages et des spirituels, certains biens ne soient indubitables, qui ne le sont pas au jugement des hommes charnels, c’est-à-dire du plus grand nombre : c’est à ces sortes de biens que s’applique le conseil."
+    }
+   ],
+   "pages": {
+    "fr": [
+     418,
+     420
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 14 a. 2",
+   "titre": {
+    "la": "Utrum consilium sit de fine, vel solum de his quae sunt ad finem",
+    "fr": "Le conseil a-t-il pour objet la fin ou seulement les choses qui mènent à la fin?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod consilium non solum sit de his quae sunt ad finem, sed etiam de fine. Quaecumque enim dubitationem habent, de his potest inquiri. Sed circa operabilia humana contingit esse dubitationem de fine, et non solum de his quae sunt ad finem. Cum igitur inquisitio circa operabilia sit consilium, videtur quod consilium possit esse de fine.",
+     "fr": "Il paroît que le conseil n’a pas seulement pour objet les choses qui mènent à la fin, et qu’il peut encore avoir la fin pour objet. 1° Tout ce qui est douteux peut être l’objet d’une recherche. Or, il arrive souvent, dans les actions humaines, que l’on doute de la fin, comme des choses qui mènent à la fin. Donc le conseil, consistant à rechercher ce qu’il faut faire, peut avoir la fin pour objet."
+    },
+    {
+     "la": "Praeterea, materia consilii sunt operationes humanae. Sed quaedam operationes humanae sunt fines, ut dicitur in I Ethic. ergo consilium potest esse de fine.",
+     "fr": "2° Les opérations humaines sont la matière du conseil. Or, certaines de ces opérations sont des fins véritables, selon la pensée du Philosophe, Ethic., I, 1. Donc le conseil peut avoir la fin pour objet."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Gregorius Nyssenus dicit, quod *non de fine, sed de his quae sunt ad finem, est consilium*.",
+    "fr": "Mais saint Grégoire de Nysse dit, au contraire : « le conseil n’a pas pour objet la fin, mais les choses qui mènent à la fin. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod finis in operabilibus habet rationem principii, eo quod rationes eorum quae sunt ad finem, ex fine sumuntur. Principium autem non cadit sub quaestione, sed principia oportet supponere in omni inquisitione. Unde cum consilium sit quaestio, de fine non est consilium, sed solum de his quae sunt ad finem. Tamen contingit id quod est finis respectu quorundam, ordinari ad alium finem, sicut etiam id quod est principium unius demonstrationis, est conclusio alterius. Et ideo id quod accipitur ut finis in una inquisitione, potest accipi ut ad finem in alia inquisitione. Et sic de eo erit consilium.",
+    "fr": "La fin joue, dans les actions, le rôle de principe, parce qu’elle fournit la raison qui fait choisir les choses qui mènent à cette fin. Or le principe n’est pas l’objet d’une question; dans toute recherche, au contraire, il doit être présupposé. Le conseil étant une question, il n’a pas, par suite, la fin pour objet, mais seulement les choses qui mènent à la fin. Il peut arriver cependant que ce qui est la fin de certaines choses soit rapporté à une fin ultérieure, comme ce qui est le principe d’une démonstration est parfois la conclusion d’une autre. Alors ce qui, dans une recherche, est considéré comme fin, peut, dans une autre, être considéré comme se rapportant à la fin, et devenir ainsi l’objet du conseil."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod id quod accipitur ut finis, est iam determinatum. Unde quandiu habetur ut dubium, non habetur ut finis. Et ideo si de eo consilium habetur, non erit consilium de fine, sed de eo quod est ad finem.",
+     "fr": "Je réponds aux arguments : 1° Ce que l’on considère comme fin, est déjà déterminé, et n’a pas la qualité de fin tant qu’il reste quelque doute : c’est pourquoi, s’il est l’objet du conseil, il sera considéré comme se rapportant à la fin."
+    },
+    {
+     "la": "Ad secundum dicendum quod de operationibus est consilium, inquantum ordinantur ad aliquem finem. Unde si aliqua operatio humana sit finis, de ea, inquantum huiusmodi, non est consilium.",
+     "fr": "2° Le conseil a pour objet les opérations, en tant qu’elles se rapportent à une fin. Par suite, si quelque opération humaine est prise pour fin, comme telle, elle n’est pas l’objet du conseil."
+    }
+   ],
+   "pages": {
+    "fr": [
+     420,
+     421
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 14 a. 3",
+   "titre": {
+    "la": "Utrum consilium sit solum de his quae a nobis aguntur",
+    "fr": "Le conseil a-t-il seulement pour objet les choses que nous faisons nous-mêmes?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod consilium non sit solum de his quae aguntur a nobis. Consilium enim collationem quandam importat. Sed collatio inter multos potest fieri etiam de rebus immobilibus, quae non fiunt a nobis, puta de naturis rerum. Ergo consilium non solum est de his quae aguntur a nobis.",
+     "fr": "Il paroît que le conseil n’a pas seulement pour objet les choses que nous faisons nous-mêmes. 1° Le conseil emporte avec lui une comparaison. Or, la comparaison peut avoir pour objet des choses immuables, et que nous ne faisons pas, par exemple, les natures des choses. Donc le conseil n’a pas seulement pour objet les choses que nous faisons nous-mêmes."
+    },
+    {
+     "la": "Praeterea, homines interdum consilium quaerunt de his quae sunt lege statuta, unde et iurisconsulti dicuntur. Et tamen eorum qui quaerunt huiusmodi consilium, non est leges facere. Ergo consilium non solum est de his quae a nobis aguntur.",
+     "fr": "2° Les conseils des hommes ont parfois pour objet les choses qui sont réglées par la loi, et ces hommes prennent de là le nom de jurisconsultes. Cependant ce n’est pas eux qui font les lois. Donc le conseil n’a pas seulement pour objet les choses que nous faisons nous-mêmes."
+    },
+    {
+     "la": "Praeterea, dicuntur etiam quidam consultationes facere de futuris eventibus; qui tamen non sunt in potestate nostra. Ergo consilium non solum est de his quae a nobis fiunt.",
+     "fr": "3° Certains conseils ont aussi pour objet les événements futurs qui ne sont pas en notre puissance. Donc le conseil n’a pas seulement pour objet les choses que nous faisons nous-mêmes."
+    },
+    {
+     "la": "Praeterea, si consilium esset solum de his quae a nobis fiunt, nullus consiliaretur de his quae sunt per alium agenda. Sed hoc patet esse falsum. Ergo consilium non solum est de his quae a nobis fiunt.",
+     "fr": "4° Si le conseil n’avoit pour objet que les choses que nous faisons nous-mêmes, personne ne prendroit conseil au sujet des choses que d’autres devroient faire. Or, cela est faux. Donc le conseil n’a pas seulement pour objet les choses que nous faisons nous-mêmes."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Gregorius Nyssenus dicit, *consiliamur de his quae sunt in nobis, et per nos fieri possunt*.",
+    "fr": "Mais, au contraire, saint Grégoire de Nysse dit : « Le conseil tombe sur les choses qui sont en nous et que nous pouvons exécuter. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod consilium proprie importat collationem inter plures habitam. Quod et ipsum nomen designat, dicitur enim consilium quasi Considium, eo quod multi consident ad simul conferendum. Est autem considerandum quod in particularibus contingentibus, ad hoc quod aliquid certum cognoscatur, plures conditiones seu circumstantias considerare oportet, quas ab uno non facile est considerari, sed a pluribus certius percipiuntur, dum quod unus considerat, alii non occurrit, in necessariis autem et universalibus est absolutior et simplicior consideratio, ita quod magis ad huiusmodi considerationem unus per se sufficere potest. Et ideo inquisitio consilii proprie pertinet ad contingentia singularia. Cognitio autem veritatis in talibus non habet aliquid magnum, ut per se sit appetibilis, sicut cognitio universalium et necessariorum, sed appetitur secundum quod est utilis ad operationem, quia actiones sunt circa contingentia singularia. Et ideo dicendum est quod proprie consilium est circa ea quae aguntur a nobis.",
+    "fr": "Le conseil implique une délibération collective; son nom seul le désigne; car le mot conseil donne à entendre la réunion de plusieurs individus pour conférer ensemble. Or, il faut considérer que dans les contingents particuliers, on ne peut connoître rien de certain sans examiner plusieurs circonstances ou conditions, lesquelles ne peuvent être aisément examinées par un seul, mais s’offrent avec certitude à plusieurs, dont chacun examine ce dont les autres ne s’occupent pas. Dans les choses nécessaires et universelles, l’examen est plus absolu et plus aisé, en sorte qu’un seul peut souvent y suffire. C’est pourquoi la recherche, qui constitue le conseil, tombe sur les contingents particuliers. Mais la connoissance de ces sortes de vérités n’a, par elle-même, rien de grand qui la rende attrayante, comme la connoissance de l’universel et du nécessaire. Elle n’offre de l’attrait que parce qu’elle est utile à l’opération, les actions ayant pour objet les contingents particuliers : conséquemment, il faut dire que le conseil a proprement pour objet les choses que nous faisons nous-mêmes."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod consilium importat collationem non quamcumque, sed collationem de rebus agendis, ratione iam dicta.",
+     "fr": "Je réponds aux arguments : 1° Le conseil implique, non toute espèce de comparaison, mais, comme on l’a vu, celle qui a pour objet les choses à faire."
+    },
+    {
+     "la": "Ad secundum dicendum quod id quod est lege positum, quamvis non sit ex operatione quaerentis consilium, tamen est directivum eius ad operandum, quia ista est una ratio aliquid operandi, mandatum legis.",
+     "fr": "2° Quoique ce qui est établi dans la loi ne soit pas l’œuvre du jurisconsulte, cela le dirige dans ses actions, parce que le commandement de la loi est la seule raison pour laquelle on doive agir."
+    },
+    {
+     "la": "Ad tertium dicendum quod consilium non solum est de his quae aguntur, sed de his quae ordinantur ad operationes. Et propter hoc consultatio dicitur fieri de futuris eventibus, inquantum homo per futuros eventus cognitos dirigitur ad aliquid faciendum vel vitandum.",
+     "fr": "3° Le conseil n’a pas seulement pour objet les actions en elles-mêmes, mais encore les choses qui s’y rapportent : et si l’on consulte au sujet des événements futurs, c’est parce que leur connoissance fait exécuter ou éviter à l’homme certaines actions."
+    },
+    {
+     "la": "Ad quartum dicendum quod de aliorum factis consilium quaerimus, inquantum sunt quodammodo unum nobiscum, vel per unionem affectus, sicut amicus sollicitus est de his quae ad amicum spectant, sicut de suis; vel per modum instrumenti, nam agens principale et instrumentale sunt quasi una causa, cum unum agat per alterum; et sic dominus consiliatur de his quae sunt agenda per servum.",
+     "fr": "4° Nous prenons conseil au sujet des choses que les autres doivent faire, en tant qu’ils sont un avec nous; soit que l’affection les unisse à nous : ainsi, un ami a autant de sollicitude pour ce qui intéresse son ami que pour ce qui l’intéresse lui-même; soit qu’ils soient nos instruments; car l’agent principal est un avec l’instrument, en tant qu’il agit par son moyen : ainsi, le maître s’enquiert de ce que doit faire son serviteur."
+    }
+   ],
+   "pages": {
+    "fr": [
+     422,
+     424
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 14 a. 4",
+   "titre": {
+    "la": "Utrum consilium sit de omnibus quae a nobis aguntur",
+    "fr": "Le conseil a-t-il pour objet toutes les choses que nous faisons?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod consilium sit de omnibus quae sunt per nos agenda. Electio enim est appetitus praeconsiliati, ut dictum est. Sed electio est de omnibus quae per nos aguntur. Ergo et consilium.",
+     "fr": "Il paroît que le conseil a pour objet toutes les choses que nous pouvons faire. 1° On a vu que l’élection étoit le désir d’un objet sur lequel un conseil avoit préalablement porté. Or, l’élection a pour objet toutes les choses que nous faisons. Donc le conseil aussi."
+    },
+    {
+     "la": "Praeterea, consilium importat inquisitionem rationis. Sed in omnibus quae non per impetum passionis agimus, procedimus ex inquisitione rationis. Ergo de omnibus quae aguntur a nobis, est consilium.",
+     "fr": "2° Le conseil implique une recherche faite par la raison. Or, dans toutes les choses où la passion ne nous entraîne pas, nous procédons par une recherche de notre raison. Donc le conseil a pour objet toutes les choses que nous faisons."
+    },
+    {
+     "la": "Praeterea, philosophus dicit, in III Ethic., quod *si per plura aliquid fieri potest, consilio inquiritur per quod facillime et optime fiat; si autem per unum, qualiter per illud fiat*. Sed omne quod fit, fit per unum vel per multa. Ergo de omnibus quae fiunt a nobis, est consilium.",
+     "fr": "3° Le Philosophe dit, Ethic., III : « Lorsqu’une chose peut s’exécuter de plusieurs manières, on recherche, à l’aide du conseil, quelle est la manière la plus facile et la meilleure; si elle ne peut s’exécuter que d’une manière, on cherche comment on procédera. » Or, rien de ce qui se fait ne peut se faire que d’une ou de plusieurs manières. Donc le conseil a pour objet toutes les choses que nous faisons."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Gregorius Nyssenus dicit, quod *de his quae secundum disciplinam vel artem sunt operibus, non est consilium*.",
+    "fr": "Mais, au contraire, saint Grégoire de Nysse dit : « Le conseil n’a pas pour objet les œuvres qui dépendent de l’éducation ou de l’art. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod consilium est inquisitio quaedam, ut dictum est. De illis autem inquirere solemus, quae in dubium veniunt, unde et ratio inquisitiva, quae dicitur argumentum, est rei dubiae faciens fidem. Quod autem aliquid in operabilibus humanis non sit dubitabile, ex duobus contingit. Uno modo, quia per determinatas vias proceditur ad determinatos fines, sicut contingit in artibus quae habent certas vias operandi; sicut scriptor non consiliatur quomodo debeat trahere litteras, hoc enim determinatum est per artem. Alio modo, quia non multum refert utrum sic vel sic fiat, et ista sunt minima, quae parum adiuvant vel impediunt respectu finis consequendi; quod autem parum est, quasi nihil accipit ratio. Et ideo de duobus non consiliamur, quamvis ordinentur ad finem, ut philosophus dicit, scilicet de rebus parvis; et de his quae sunt determinata qualiter fieri debent, sicut est in operibus artium, praeter quasdam coniecturales, ut Gregorius Nyssenus dicit, ut puta medicinalis, negotiativa, et huiusmodi.",
+    "fr": "Comme on l’a dit, le conseil est une recherche. Or, la recherche a pour objet les choses sur lesquelles nous avons des doutes. C’est pourquoi la raison inquisitive ou l’argument a pour objet de rendre certaine une chose douteuse. Ce qu’il y a de certain dans les objets embrassés par l’action de l’homme, provient de deux sources : d’abord, lorsque par des procédés déterminés on arrive à des fins déterminées, par exemple, dans les arts dont les procédés sont fixés : ainsi, l’écrivain ne cherche pas comment il doit former les lettres; son art le lui indique. En second lieu, lorsqu’il importe peu que la chose se fasse d’une manière ou d’une autre : ce qui s’applique aux choses qui servent peu, soit à atteindre, soit à ne pas atteindre la fin; car, ces choses-là, la raison les compte presque pour rien. Ainsi il y a deux sortes de choses qui, quoique se rapportant à la fin, ne sont pas l’objet du conseil, comme le dit le Philosophe; à savoir, les choses de peu d’importance et celles dont l’exécution est déterminée, c’est-à-dire celles qui sont l’objet des arts; exceptons-en toutefois certains arts qui procèdent par conjecture, comme la médecine, le négoce et autres semblables, ainsi que le dit saint Grégoire de Nysse."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod electio praesupponit consilium ratione iudicii vel sententiae. Unde quando iudicium vel sententia manifesta est absque inquisitione, non requiritur consilii inquisitio.",
+     "fr": "Je réponds aux arguments : 1° L’élection présuppose le conseil à cause du jugement ou de la sentence d’où naît l’élection. De là vient que lorsque la sentence est évidente sans le secours d’aucune recherche, le conseil devient inutile."
+    },
+    {
+     "la": "Ad secundum dicendum quod ratio in rebus manifestis non inquirit, sed statim iudicat. Et ideo non oportet in omnibus quae ratione aguntur, esse inquisitionem consilii.",
+     "fr": "2° La raison, dans les choses évidentes, ne cherche pas, mais juge aussitôt : c’est pourquoi le conseil n’est pas nécessaire dans toutes les actions dépendant de la raison."
+    },
+    {
+     "la": "Ad tertium dicendum quod quando aliquid per unum potest fieri, sed diversis modis, potest dubitationem habere, sicut et quando fit per plura, et ideo opus est consilio. Sed quando determinatur non solum res, sed modus, tunc non est opus consilio.",
+     "fr": "3° Quand une seule chose peut servir à en exécuter une autre, mais de diverses manières, il peut s’élever des doutes, comme lorsque plusieurs choses peuvent servir à l’exécuter; et alors, il est besoin de conseil. Mais quand la manière aussi bien que la chose sont déterminées, le conseil est superflu."
+    }
+   ],
+   "pages": {
+    "fr": [
+     424,
+     426
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 14 a. 5",
+   "titre": {
+    "la": "Utrum consilium procedat ordine resolutorio",
+    "fr": "Le conseil procède-t-il suivant un ordre analytique?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod consilium non procedat modo resolutorio. Consilium enim est de his quae a nobis aguntur. Sed operationes nostrae non procedunt modo resolutorio, sed magis modo compositivo, scilicet de simplicibus ad composita. Ergo consilium non semper procedit modo resolutorio.",
+     "fr": "Il paroît que le conseil ne procède pas d’une façon analytique. 1° Le conseil a pour objet nos propres opérations. Or, nos opérations ne procèdent pas d’une façon analytique, mais plutôt synthétique, c’est-à-dire en allant du simple au composé. Donc le conseil ne procède pas toujours d’une façon analytique."
+    },
+    {
+     "la": "Praeterea, consilium est inquisitio rationis. Sed ratio a prioribus incipit, et ad posteriora devenit, secundum convenientiorem ordinem cum igitur praeterita sint priora praesentibus, et praesentia priora futuris, in consiliando videtur esse procedendum a praesentibus et praeteritis in futura. Quod non pertinet ad ordinem resolutorium. Ergo in consiliis non servatur ordo resolutorius.",
+     "fr": "2° Le conseil est une recherche de la raison. Or, la raison commence par les premières vérités pour arriver aux dernières, selon l’ordre le plus convenable. Les choses passées ayant la priorité sur les présentes, et celles-ci sur les futures, on devra donc, dans le conseil, aller des choses passées et présentes aux choses futures, ce qui n’est pas selon l’ordre analytique. Donc l’ordre analytique ne s’observe pas dans le conseil."
+    },
+    {
+     "la": "Praeterea, consilium non est nisi de his quae sunt nobis possibilia, ut dicitur in III Ethic. Sed an sit nobis aliquid possibile, perpenditur ex eo quod possumus facere, vel non possumus facere, ut perveniamus in illud. Ergo in inquisitione consilii a praesentibus incipere oportet.",
+     "fr": "3° Le conseil n’a pour objet, selon le Philosophe, que les choses qui sont possibles par rapport à nous. Mais nous arrivons à savoir si une chose est ou n’est pas possible pour nous, en examinant ce que nous pouvons ou ne pouvons pas faire. Donc il faut, dans le conseil, commencer par examiner les choses présentes."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, in III Ethic., quod *ille qui consiliatur, videtur quaerere et resolvere*.",
+    "fr": "Mais le contraire est exprimé dans cette parole du Philosophe, Ethicor., lib. III : « Celui qui prend conseil cherche et résout. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod in omni inquisitione oportet incipere ab aliquo principio. Quod quidem si, sicut est prius in cognitione, ita etiam sit prius in esse, non est processus resolutorius, sed magis compositivus, procedere enim a causis in effectus, est processus compositivus, nam causae sunt simpliciores effectibus. Si autem id quod est prius in cognitione, sit posterius in esse, est processus resolutorius, utpote cum de effectibus manifestis iudicamus, resolvendo in causas simplices. Principium autem in inquisitione consilii est finis, qui quidem est prior in intentione, posterior tamen in esse. Et secundum hoc, oportet quod inquisitio consilii sit resolutiva, incipiendo scilicet ab eo quod in futuro intenditur, quousque perveniatur ad id quod statim agendum est.",
+    "fr": "Dans toute recherche il faut partir d’un principe : si ce principe a la priorité dans l’ordre des réalités, comme dans celui de la conoissance, la marche est plutôt synthétique qu’analytique, car, descendre des causes aux effets, c’est suivre un ordre synthétique, les causes étant plus simples que leurs effets. Mais si un principe n’a pas la priorité dans la réalité, quoiqu’il l’ait dans la connoissance, la marche devient analytique; car alors, nous ramenons des effets évidents à leurs causes véritables. Or, le principe dans le conseil, c’est la fin qui, étant la première dans l’intention, est cependant la dernière dans la réalité. Voilà pourquoi la recherche du conseil doit être analytique, et commencer par la chose à venir, objet de l’intention, afin d’arriver à ce que l’on doit faire présentement."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod consilium est quidem de operationibus. Sed ratio operationum accipitur ex fine, et ideo ordo ratiocinandi de operationibus, est contrarius ordini operandi.",
+     "fr": "Je réponds aux arguments : 1° Le conseil a pour objet les opérations; mais la raison des opérations se prend dans la fin : c’est pourquoi l’ordre que suit le raisonnement qui a pour objet les opérations, est l’inverse de celui qui est suivi dans leur exécution."
+    },
+    {
+     "la": "Ad secundum dicendum quod ratio incipit ab eo quod est prius secundum rationem, non autem semper ab eo quod est prius tempore.",
+     "fr": "2° La raison commence par ce qui a la priorité dans l’ordre de la connoissance, mais non pas toujours par ce qui a la priorité dans l’ordre du temps."
+    },
+    {
+     "la": "Ad tertium dicendum quod de eo quod est agendum propter finem, non quaereremus scire an sit possibile, si non esset congruum fini. Et ideo prius oportet inquirere an conveniat ad ducendum in finem, quam consideretur an sit possibile.",
+     "fr": "3° Nous ne considérerions pas si ce qu’il faut faire pour atteindre la fin est possible, s’il n’étoit apte à nous faire atteindre la fin. C’est pourquoi, avant que d’examiner s’il est possible, il faut examiner s’il est apte à faire atteindre la fin."
+    }
+   ],
+   "pages": {
+    "fr": [
+     426,
+     427
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 14 a. 6",
+   "titre": {
+    "la": "Utrum consilium procedat in infinitum",
+    "fr": "Le conseil procède-t-il indéfiniment?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod inquisitio consilii procedat in infinitum. Consilium enim est inquisitio de particularibus, in quibus est operatio. Sed singularia sunt infinita. Ergo inquisitio consilii est infinita.",
+     "fr": "Il paroît que la recherche, dans le conseil, procède indéfiniment. 1° Le conseil est une recherche qui a pour objet les choses particulières sur lesquelles s’exerce l’opération. Or, les choses particulières sont en nombre infini. Donc cette recherche sera aussi infinie."
+    },
+    {
+     "la": "Praeterea, sub inquisitione consilii cadit considerare non solum quid agendum sit, sed etiam quomodo impedimenta tollantur. Sed quaelibet humana actio potest impediri, et impedimentum tolli potest per aliquam rationem humanam. Ergo in infinitum remanet quaerere de impedimentis tollendis.",
+     "fr": "2° La recherche du conseil doit considérer non-seulement ce qu’il faut faire, mais aussi la manière de faire disparoître les obstacles. Or, chaque action humaine est soumise à une infinité d’obstacles, dont chacun peut être levé par la raison. Donc il faudra indéfiniment chercher quels sont les obstacles à enlever."
+    },
+    {
+     "la": "Praeterea, inquisitio scientiae demonstrativae non procedit in infinitum, quia est devenire in aliqua principia per se nota, quae omnimodam certitudinem habent. Sed talis certitudo non potest inveniri in singularibus contingentibus, quae sunt variabilia et incerta. Ergo inquisitio consilii procedit in infinitum.",
+     "fr": "3° Les recherches de la science démonstrative ne sont pas indéfinies, parce qu’on arrive à des principes évidents par eux-mêmes, et qui produisent une certitude absolue. Or, cette certitude ne peut être fournie par les contingents particuliers qui sont variables et incertains. Donc la recherche, dans le conseil, est indéfinie."
+    }
+   ],
+   "sed_contra": {
+    "la": "*Sed contra, nullus movetur ad id ad quod impossibile est quod perveniat*, ut dicitur in I de caelo. Sed infinitum impossibile est transire. Si igitur inquisitio consilii sit infinita, nullus consiliari inciperet. Quod patet esse falsum.",
+    "fr": "Mais, au contraire, nul être ne se meut vers un terme qu’il lui est impossible d’atteindre, De cœlo, I. Or, il est impossible d’épuiser l’infini. Donc, si la recherche, dans le conseil, étoit infinie, personne ne commenceroit à prendre conseil, ce qui est évidemment faux."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod inquisitio consilii est finita in actu ex duplici parte, scilicet ex parte principii, et ex parte termini. Accipitur enim in inquisitione consilii duplex principium. Unum proprium, ex ipso genere operabilium, et hoc est finis, de quo non est consilium, sed supponitur in consilio ut principium, ut dictum est. Aliud quasi ex alio genere assumptum sicut et in scientiis demonstrativis una scientia supponit aliqua ab alia, de quibus non inquirit. Huiusmodi autem principia quae in inquisitione consilii supponuntur, sunt quaecumque sunt per sensum accepta, utpote quod hoc sit panis vel ferrum; et quaecumque sunt per aliquam scientiam speculativam vel practicam in universali cognita, sicut quod moechari est a Deo prohibitum, et quod homo non potest vivere nisi nutriatur nutrimento convenienti. Et de istis non inquirit consiliator. Terminus autem inquisitionis est id quod statim est in potestate nostra ut faciamus. Sicut enim finis habet rationem principii, ita id quod agitur propter finem, habet rationem conclusionis. Unde id quod primo agendum occurrit, habet rationem ultimae conclusionis, ad quam inquisitio terminatur. Nihil autem prohibet consilium potentia infinitum esse, secundum quod in infinitum possunt aliqua occurrere consilio inquirenda.",
+    "fr": "La recherche, dans le conseil, aboutit à un double terme, lequel vient et du côte de son principe, et du côté de son objet. Dans le conseil, on remarque deux sortes de principes : l’un, propre aux choses qui peuvent être l’objet de l’opération; ce principe est la fin, qui n’est pas l’objet du conseil, c’est un principe que le conseil présuppose. L’autre principe est pris dans un autre genre : ainsi, dans les sciences démonstratives, l’une suppose certaines vérités dont elle ne traite pas, et qui sont établies dans un eautre. Ces principes, que la recherche du conseil suppose, consistent dans les vérités que nous transmettent les sens, telle que, par exemple, la réalité de ce pain ou de ce fer; et toutes les vérités universelles que renferment les sciences, soit spéculatives, soit pratiques; par exemple, la défense que Dieu fait de se livrer à l’impureté, ou bien l’impossibilité dans laquelle est l’homme de vivre, s’il ne prend une nourriture convenable. Le conseil ne s’occupe pas de ces choses. Le terme de la recherche consiste dans ce que nous avons le pouvoir de faire immédiatement. Or, de même que la fin joue le rôle de principe, ce qui est fait en vue de la fin joue le rôle de conclusion. Par suite, la chose qui se présente actuellement à faire, joue le rôle de la conclusion dernière à laquelle la recherche vient à aboutir. Du reste, rien n’empêche que le conseil ne soit infini en puissance, en tant qu’il peut faire porter ses recherches sur une infinité d’objets."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod singularia non sunt infinita actu, sed in potentia tantum.",
+     "fr": "Je réponds aux arguments : 1° Les objets particuliers sont infinis en puissance, et non pas en acte."
+    },
+    {
+     "la": "Ad secundum dicendum quod, licet humana actio possit impediri, non tamen semper habet impedimentum paratum. Et ideo non semper oportet consiliari de impedimento tollendo.",
+     "fr": "2° Quoique l’action de l’homme puisse toujours rencontrer des obstacles, elle n’en rencontre pas toujours : par suite, il n’est pas nécessaire de chercher toujours à les faire disparoître."
+    },
+    {
+     "la": "Ad tertium dicendum quod in singularibus contingentibus potest aliquid accipi certum, etsi non simpliciter, tamen ut nunc, prout assumitur in operatione. Socratem enim sedere non est necessarium, sed eum sedere, dum sedet, est necessarium. Et hoc per certitudinem accipi potest.",
+     "fr": "3° Les contingents particuliers peuvent fournir une certitude, sinon absolue, au moins momentanée, en tant qu’ils sont l’objet de l’opération. Ainsi, il n’est pas nécessaire que Socrate soit assis, mais cela posé, il est nécessaire qu’il le soit; et cela peut être connu d’une manière certaine."
+    }
+   ],
+   "pages": {
+    "fr": [
+     428,
+     430
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. VI : Prima Secundae Summae theologiae a quaestione I ad quaestionem LXX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1891",
+   "url": "https://archive.org/details/operaomniaiussui06thom",
+   "transcription": "https://www.corpusthomisticum.org/sth2001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1891 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   417,
+   430
+  ]
+ },
+ "revision": 1
+}

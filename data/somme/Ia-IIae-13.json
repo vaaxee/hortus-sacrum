@@ -1,0 +1,322 @@
+{
+ "ref": "Iª-IIæ q. 13",
+ "partie": "Ia-IIae",
+ "question": 13,
+ "titre": {
+  "la": "De electione, quae est actus voluntatis respectu eorum quae sunt ad finem",
+  "fr": "De l’élection des choses qui mènent à la fin."
+ },
+ "prooemium": {
+  "la": "Consequenter considerandum est de actibus voluntatis qui sunt in comparatione ad ea quae sunt ad finem. Et sunt tres, eligere, consentire, et uti. Electionem autem praecedit consilium. Primo ergo considerandum est de electione; secundo, de consilio; tertio, de consensu; quarto, de usu. Circa electionem quaeruntur sex. Primo, cuius potentiae sit actus, utrum voluntatis vel rationis. Secundo, utrum electio conveniat brutis animalibus. Tertio, utrum electio sit solum eorum quae sunt ad finem, vel etiam quandoque finis. Quarto, utrum electio sit tantum eorum quae per nos aguntur. Quinto, utrum electio sit solum possibilium. Sexto, utrum homo ex necessitate eligat, vel libere.",
+  "fr": "Il faut ensuite considérer les actes de la volonté qui sont en rapport avec les choses qui mènent à la fin. Ils sont au nombre de trois, et consistent à choisir, à consentir et à user. Le conseil précédant l’élection, nous examinerons sucessivement l’élection, le conseil, le consentement, l’usage.\n\nRelativement à l’élection, six questions se présentent. 1° Est-elle un acte de la volonté ou de la raison? 2° Convient-elle aussi aux animaux? 3° A-t-elle pour objet les choses qui mènent à la fin, ou bien encore la fin elle-même? 4° A-t-elle seulement pour objet ce que nous exécutons nous-mêmes? 5° A-t-elle seulement pour objet les choses possibles? 6° Est-elle nécessitée ou libre?"
+ },
+ "articles": [
+  {
+   "ref": "Iª-IIæ q. 13 a. 1",
+   "titre": {
+    "la": "Utrum electio sit actus voluntatis, vel rationis",
+    "fr": "L’élection est-elle un acte de la volonté ou de la raison?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod electio non sit actus voluntatis, sed rationis. Electio enim collationem quandam importat, qua unum alteri praefertur. Sed conferre est rationis. Ergo electio est rationis.",
+     "fr": "Il paroît que l’élection n’est pas un acte de la volonté, mais de la raison. 1° L’élection emporte avec elle une comparaison, en vertu de laquelle on préfère une chose à une autre. Or, comparer est un acte de la raison. Donc l’élection aussi."
+    },
+    {
+     "la": "Praeterea, eiusdem est syllogizare et concludere. Sed syllogizare in operabilibus est rationis. Cum igitur electio sit quasi conclusio in operabilibus, ut dicitur in VII Ethic., videtur quod sit actus rationis.",
+     "fr": "2° C’est la même puissance qui raisonne et qui conclut. Or, le raisonnement qui a pour objet ce qu’il faut faire, est du ressort de la raison. Donc l’élection étant parmi les choses qui regardent l’action comme une conclusion véritable, est un acte de la raison."
+    },
+    {
+     "la": "Praeterea, ignorantia non pertinet ad voluntatem, sed ad vim cognitivam. Est autem quaedam ignorantia electionis, ut dicitur in III Ethic. Ergo videtur quod electio non pertineat ad voluntatem, sed ad rationem.",
+     "fr": "3° L’ignorance n’est pas attribuée à la volonté, mais à la puissance qui connoît. Or, il y a une ignorance, d’après ce qui est dit, Ethic., III, qui tombe sur l’élection. Donc l’élection n’appartient pas à la volonté, mais à la raison."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, in III Ethic., quod *electio est desiderium eorum quae sunt in nobis*. Desiderium autem est actus voluntatis. Ergo et electio.",
+    "fr": "Mais le contraire suit de ce que dit le Philosophe, Ethic., III : « L’élection n’est que le désir des choses qui sont en nous. » Or, le désir est un acte de la volonté. Donc l’élection aussi."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod in nomine electionis importatur aliquid pertinens ad rationem sive intellectum, et aliquid pertinens ad voluntatem, dicit enim philosophus, in VI Ethic., quod *electio est appetitivus intellectus, vel appetitus intellectivus*. Quandocumque autem duo concurrunt ad aliquid unum constituendum, unum eorum est ut formale respectu alterius. Unde Gregorius Nyssenus dicit quod *electio neque est appetitus secundum seipsam, neque consilium solum, sed ex his aliquid compositum. Sicut enim dicimus animal ex anima et corpore compositum esse, neque vero corpus esse secundum seipsum, neque animam solam, sed utrumque; ita et electionem*. Est autem considerandum in actibus animae, quod actus qui est essentialiter unius potentiae vel habitus, recipit formam et speciem a superiori potentia vel habitu, secundum quod ordinatur inferius a superiori, si enim aliquis actum fortitudinis exerceat propter Dei amorem, actus quidem ille materialiter est fortitudinis, formaliter vero caritatis. Manifestum est autem quod ratio quodammodo voluntatem praecedit, et ordinat actum eius, inquantum scilicet voluntas in suum obiectum tendit secundum ordinem rationis, eo quod vis apprehensiva appetitivae suum obiectum repraesentat. Sic igitur ille actus quo voluntas tendit in aliquid quod proponitur ut bonum, ex eo quod per rationem est ordinatum ad finem, materialiter quidem est voluntatis, formaliter autem rationis. In huiusmodi autem substantia actus materialiter se habet ad ordinem qui imponitur a superiori potentia. Et ideo electio substantialiter non est actus rationis, sed voluntatis, perficitur enim electio in motu quodam animae ad bonum quod eligitur. Unde manifeste actus est appetitivae potentiae.",
+    "fr": "L’idée d’élection renferme deux éléments dont l’un appartient à la raison ou intelligence, et l’autre à la volonté. En effet, le Philosophe, Ethic., VI, dit : « L’élection est un appétit intellectif, ou une intelligence appétitive. » Or, lorsque deux choses concourent à en constituer une autre, l’une de ces deux choses est, pour ainsi dire, la forme par rapport à l’autre. C’est pourquoi saint Grégoire de Nysse dit : « L’élection ne consiste ni dans l’appétit, ni dans le conseil isolé, mais elle se compose de tous les deux. » Ainsi, nous disons de l’animal qu’il est composé d’une ame et d’un corps, et qu’il n’est ni le corps seul, ni l’ame seule, mais l’un et l’autre réunis : et cela peut s’appliquer, en un certain sens, à l’élection. Mais il faut considérer que dans les actes de l’ame, l’acte qui appartient essentiellement à une puissance ou à une habitude déterminée, reçoit sa forme et son espèce de la puissance ou de l’habitude supérieure, en tant que l’inférieur reçoit sa disposition du supérieur : car si quelqu’un fait un acte de courage pour l’amour de Dieu, cet acte appartiendra, matériellement, au courage, et, formellement, à l’amour divin. Or, il est évident que la raison précède en quelque façon la volonté et dispose son acte, en tant que la volonté, en se portant vers son objet, suit l’ordre tracé par la raison, parce que la force appréhensive présente à la force appétitive son objet. De cette manière, l’acte par lequel la volonté tend vers un objet qui lui est proposé comme bon, par cela que la raison le rapporte à une fin, appartient matériellement à la volonté, et formellement à la raison : considéré dans sa substance, l’acte se conforme matériellement à l’ordre que lui impose une puissance supérieure. C’est pourquoi l’élection n’est pas substantiellement un acte de la raison, mais de la volonté, puisqu’elle se complète, par un mouvement de l’ame, vers le bien qui est choisi. Par suite, elle est évidemment un acte de la puissance appétitive."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod electio importat collationem quandam praecedentem, non quod essentialiter sit ipsa collatio.",
+     "fr": "Je réponds aux arguments : 1° L’élection emporte une comparaison préalable, mais elle n’est pas essentiellement cette comparaison."
+    },
+    {
+     "la": "Ad secundum dicendum quod conclusio etiam syllogismi qui fit in operabilibus, ad rationem pertinet; et dicitur sententia vel iudicium, quam sequitur electio. Et ob hoc ipsa conclusio pertinere videtur ad electionem, tanquam ad consequens.",
+     "fr": "2° La conclusion d’un syllogisme qui a pour objet les choses à faire, appartient à la raison et est appelé sentence ou jugement. Mais, l’élection venant après, la conclusion paroît appartenir à l’élection comme à une chose qui en résulte."
+    },
+    {
+     "la": "Ad tertium dicendum quod ignorantia dicitur esse electionis, non quod ipsa electio sit scientia, sed quia ignoratur quid sit eligendum.",
+     "fr": "3° Il y a une ignorance de l’élection, non que l’élection constitue la science, mais parce qu’on ignore ce qu’il faut choisir."
+    }
+   ],
+   "pages": {
+    "fr": [
+     404,
+     406
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 13 a. 2",
+   "titre": {
+    "la": "Utrum electio conveniat brutis animalibus",
+    "fr": "L’élection convient-elle aux animaux?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod electio brutis animalibus conveniat. Electio enim est appetitus aliquorum propter finem, ut dicitur in III Ethic. Sed bruta animalia appetunt aliquid propter finem, agunt enim propter finem, et ex appetitu. Ergo in brutis animalibus est electio.",
+     "fr": "Il paroît que l’élection convient aux animaux. 1° L’élection, Ethic., III, « est le désir de certaines choses en vue d’une fin. » Or, les animaux désirent certaines choses en vue d’une fin; car leurs actions ont une fin comme elles ont un principe, qui est le désir. Donc l’élection se trouve dans les animaux."
+    },
+    {
+     "la": "Praeterea, ipsum nomen electionis significare videtur quod aliquid prae aliis accipiatur. Sed bruta animalia accipiunt aliquid prae aliis, sicut manifeste apparet quod ovis unam herbam comedit, et aliam refutat. Ergo in brutis animalibus est electio.",
+     "fr": "2° Le nom même de l’élection indique une chose que l’on prend de préférence à une autre. Or, les animaux prennent certaines choses de préférence à d’autres; ainsi l’on voit les brebis manger d’une herbe et en refuser une autre. Donc l’élection se trouve dans les animaux."
+    },
+    {
+     "la": "Praeterea, ut dicitur in VI Ethic., *ad prudentiam pertinet quod aliquis bene eligat ea quae sunt ad finem*. Sed prudentia convenit brutis animalibus, unde dicitur in principio Metaphys., quod *prudentia sunt sine disciplina quaecumque sonos audire non potentia sunt, ut apes*. Et hoc etiam sensui manifestum videtur, apparent enim mirabiles sagacitates in operibus animalium, ut apum et aranearum et canum. Canis enim insequens cervum, si ad trivium venerit, odoratu quidem explorat an cervus per primam vel secundam viam transiverit, quod si invenerit non transisse, iam securus per tertiam viam incedit non explorando, quasi utens syllogismo divisivo, quo concludi posset cervum per illam viam incedere, ex quo non incedit per alias duas, cum non sint plures. Ergo videtur quod electio brutis animalibus conveniat.",
+     "fr": "3° Il est de la prudence de bien choisir les choses qui mènent à la fin. Mais la prudence convient aux animaux; d’où il est dit, in princip. Metaph. : « Certains animaux possèdent la prudence sans instruction, sans être même en état d’entendre, comme les abeilles. » L’évidence de cette vérité est en quelque sorte sensible. On remarque, en effet, dans les actes des animaux, tels que les abeilles, les araignées, les chiens, une admirable sagacité. Ainsi, lorsqu’un chien, à la poursuite d’un cerf, rencontre une triple voie, il flaire les divers chemins afin de découvrir celui dans lequel le cerf s’est engagé. S’il trouve qu’il n’a suivi ni le premier ni le second, il s’engage en toute sûreté dans le troisième et va à la découverte, faisant, pour ainsi dire, un syllogisme divisé, par lequel il conclut que le cerf a dû suivre ce chemin-ci, de ce qu’il n’a pas suivi les deux autres, et de ce qu’il n’y a que ces trois chemins. Donc l’élection convient aux animaux."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Gregorius Nyssenus dicit, quod *pueri et irrationalia voluntarie quidem faciunt, non tamen eligentia*. Ergo in brutis animalibus non est electio.",
+    "fr": "Mais saint Grégoire de Nysse dit le contraire : « Les enfants et les animaux dépouvus de raison agissent volontairement, mais ne choisissent pas. » Donc l’élection ne se trouve pas dans les animaux."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, cum electio sit praeacceptio unius respectu alterius, necesse est quod electio sit respectu plurium quae eligi possunt. Et ideo in his quae sunt penitus determinata ad unum, electio locum non habet. Est autem differentia inter appetitum sensitivum et voluntatem, quia, ut ex praedictis patet, appetitus sensitivus est determinatus ad unum aliquid particulare secundum ordinem naturae; voluntas autem est quidem, secundum naturae ordinem, determinata ad unum commune, quod est bonum, sed indeterminate se habet respectu particularium bonorum. Et ideo proprie voluntatis est eligere, non autem appetitus sensitivi, qui solus est in brutis animalibus. Et propter hoc brutis animalibus electio non convenit.",
+    "fr": "L’élection consistant à prendre une chose de préférence à une autre, il est nécessaire qu’elle tombe sur plusieurs objets qui peuvent être choisis. C’est pourquoi on ne trouve pas l’élection dans les êtres qui ont leur objet déterminé complètement. Or, l’appétit sensitif diffère de la volonté, en ce que la nature donne pour objet à l’appétit sensitif un objet particulier déterminé, tandis que, par sa nature, la volonté a pour objet un objet général, à savoir le bien, et est indéterminée par rapport aux biens particuliers. Ainsi il appartient à la volonté de choisir, et non à l’appétit sentitif, qui seul appartient aux animaux. C’est pour cela que l’élection ne convient pas à ces derniers."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod non omnis appetitus alicuius propter finem, vocatur electio, sed cum quadam discretione unius ab altero. Quae locum habere non potest, nisi ubi appetitus potest ferri ad plura.",
+     "fr": "Je réponds aux arguments : 1° Le désir d’un objet en vue d’une fin ne s’appelle pas toujours élection. Il faut, de plus, qu’on discerne une chose d’une autre; ce qui ne peut avoir lieu sans que l’appétit se porte vers plusieurs objets."
+    },
+    {
+     "la": "Ad secundum dicendum quod brutum animal accipit unum prae alio, quia appetitus eius est naturaliter determinatus ad ipsum. Unde statim quando per sensum vel per imaginationem repraesentatur sibi aliquid ad quod naturaliter inclinatur eius appetitus, absque electione in illud solum movetur. Sicut etiam absque electione ignis movetur sursum, et non deorsum.",
+     "fr": "2° Un animal prend une chose de préférence à une autre, parce que son appétit est naturellement déterminé à cette chose. Aussi, dès que ses sens ou son imagination lui représentent un objet vers lequel son appétit le porte naturellement, il se porte vers cet objet sans élection, comme le feu qui, sans élection, se meut de bas en haut et non de haut en bas."
+    },
+    {
+     "la": "Ad tertium dicendum quod, sicut dicitur in III Physic., *motus est actus mobilis a movente*. Et ideo virtus moventis apparet in motu mobilis. Et propter hoc in omnibus quae moventur a ratione, apparet ordo rationis moventis, licet ipsa rationem non habeant, sic enim sagitta directe tendit ad signum ex motione sagittantis, ac si ipsa rationem haberet dirigentem. Et idem apparet in motibus horologiorum, et omnium ingeniorum humanorum, quae arte fiunt. Sicut autem comparantur artificialia ad artem humanam, ita comparantur omnia naturalia ad artem divinam. Et ideo ordo apparet in his quae moventur secundum naturam, sicut et in his quae moventur per rationem, ut dicitur in II Physic. Et ex hoc contingit quod in operibus brutorum animalium apparent quaedam sagacitates, inquantum habent inclinationem naturalem ad quosdam ordinatissimos processus, utpote a summa arte ordinatos. Et propter hoc etiam quaedam animalia dicuntur prudentia vel sagacia, non quod in eis sit aliqua ratio vel electio. Quod ex hoc apparet, quod omnia quae sunt unius naturae, similiter operantur.",
+     "fr": "3° Comme il est dit, Physic., III : « le mouvement n’est que le mobile mis en acte par le moteur. » Par suite, la puissance du moteur se manifeste dans le mouvement du mobile; et dans tous les mouvements dépendant de la raison se montre l’ordre qui les dirige, quoique les objets qu’elle meut soient dépourvus de raison : ainsi la flèche va droit au but vers lequel la pousse l’action de l’archer, comme si elle possédoit une raison directrice; le même phénomène se montre dans les mouvements des horloges et dans toutes les machines que l’art de l’homme exécute. Or, ce que sont les œuvres artificielles par rapport à l’art de l’homme, les choses naturelles le sont par rapport à l’art divin. C’est pourquoi l’ordre se montre dans les mouvements qui ne dépendent que de la nature, comme dans ceux qui dépendent de l’art, Physic., II. De là vient la sagacité qu’on remarque dans les actions des animaux, sagacité qui résulte d’une inclination naturelle qui les porte vers des effets conformes à l’ordre le plus admirable, parce qu’ils sont disposés avec l’art le plus parfait. C’est aussi pour cela qu’on attribue la sagacité ou la prudence à certains animaux, et non parce qu’ils sont capables de raison et d’élection, ce qui suit de ce que tous ceux qui appartiennent à une même espèce opèrent toujours de la même manière."
+    }
+   ],
+   "pages": {
+    "fr": [
+     406,
+     409
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 13 a. 3",
+   "titre": {
+    "la": "Utrum electio sit solum eorum quae sunt ad finem, vel etiam quandoque ipsius finis",
+    "fr": "L’élection a-t-elle pour objet les choses qui mènent à la fin, ou bien encore la fin elle-même?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod electio non sit tantum eorum quae sunt ad finem. Dicit enim philosophus, in VI Ethic., quod *electionem rectam facit virtus, quaecumque autem illius gratia nata sunt fieri, non sunt virtutis, sed alterius potentiae*. Illud autem cuius gratia fit aliquid, est finis. Ergo electio est finis.",
+     "fr": "Il paroît que l’élection n’a pas seulement pour objet les choses qui mènent à la fin. 1° Le Philosophe dit, Ethic., VI : « La vertu rend l’élection droite. » Mais tout ce qui se fait en vue de l’élection ne provient pas de la vertu; cela peut provenir d’une autre puissance. Or, ce en vue de quoi une chose est faite, est la fin elle-même. Donc la fin est l’objet de l’élection."
+    },
+    {
+     "la": "Praeterea, electio importat praeacceptionem unius respectu alterius. Sed sicut eorum quae sunt ad finem unum potest praeaccipi alteri, ita etiam et diversorum finium. Ergo electio potest esse finis, sicut et eorum quae sunt ad finem.",
+     "fr": "2° L’élection implique l’acceptation d’une chose par préférence à une autre. Or, de même qu’on peut choisir parmi les diverses choses qui mènent à une fin, on le peut également parmi des fins différentes. Donc l’élection peut avoir la fin pour objet, aussi bien que les choses qui mènent à la fin."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, in III Ethic., quod *voluntas est finis, electio autem eorum quae sunt ad finem*.",
+    "fr": "Mais le contraire résulte de ce que dit le Philosophe, Ethic., III : « La volonté a pour objet la fin; et l’élection, les choses qui mènent à la fin. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut iam dictum est, electio consequitur sententiam vel iudicium, quod est sicut conclusio syllogismi operativi. Unde illud cadit sub electione, quod se habet ut conclusio in syllogismo operabilium. Finis autem in operabilibus se habet ut principium, et non ut conclusio, ut philosophus dicit in II Physic. Unde finis, inquantum est huiusmodi, non cadit sub electione. Sed sicut in speculativis nihil prohibet id quod est unius demonstrationis vel scientiae principium, esse conclusionem alterius demonstrationis vel scientiae; primum tamen principium indemonstrabile non potest esse conclusio alicuius demonstrationis vel scientiae; ita etiam contingit id quod est in una operatione ut finis, ordinari ad aliquid ut ad finem. Et hoc modo sub electione cadit. Sicut in operatione medici, sanitas se habet ut finis, unde hoc non cadit sub electione medici, sed hoc supponit tanquam principium. Sed sanitas corporis ordinatur ad bonum animae, unde apud eum qui habet curam de animae salute, potest sub electione cadere esse sanum vel esse infirmum; nam apostolus dicit, II ad Cor. XII, *cum enim infirmor, tunc potens sum*. Sed ultimus finis nullo modo sub electione cadit.",
+    "fr": "Comme on l’a déjà dit, l’élection suit la sentence ou le jugement; elle est comme la conclusion d’un syllogisme pratique. Par suite, une chose tombe sous l’élection quand elle joue, dans cette espèce de syllogisme, le rôle de conclusion. Or, la fin, dans les choses pratiques, joue le rôle de principe, et non de conclusion, Physic., II. C’est pourquoi la fin, comme telle, n’est pas l’objet de l’élection. Mais, de même que dans les choses de spéculation, rien n’empêche que le principe d’une démonstration ou d’une science particulière ne soit la conclusion d’une autre demonstration ou d’une autre science, bien que le premier principe, n’étant pas susceptible de démonstration, ne puisse être la conclusion d’une autre démonstration ou d’une autre science : de même, il arrive que ce qui joue le rôle de fin dans une action, soit coordonné à une autre fin; et, de cette manière, la fin est l’objet de l’élection. Dans l’action du médecin, par exemple, la santé est la fin qu’il se propose. C’est pourquoi elle n’est pas l’objet de son choix; elle est présupposée comme un principe. Mais la santé du corps étant coordonnée au bien de l’ame, celui qui a le soin du salut de l’ame peut prendre pour objet de son choix, la santé ou l’infirmité; car l’Apôtre dit, II. ad Cor., XII, 10 : « Quand je suis infirme, alors je suis puissant. » Quant à la fin dernière, elle ne peut d’aucune manière être l’objet de l’élection."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod fines proprii virtutum ordinantur ad beatitudinem sicut ad ultimum finem. Et hoc modo potest esse eorum electio.",
+     "fr": "Je réponds aux arguments : 1° Les fins particulières des vertus sont rapportées à la béatitude comme à leur dernière fin; et, dans ce sens, elles peuvent être l’objet de l’élection."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut supra habitum est, ultimus finis est unus tantum. Unde ubicumque occurrunt plures fines, inter eos potest esse electio, secundum quod ordinantur ad ulteriorem finem.",
+     "fr": "2° Comme on l’a vu plus haut, la fin dernière est une. Par conséquent, dès qu’il y a plusieurs fins, on peut choisir parmi elles, vu qu’elles se rapportent à la fin dernière."
+    }
+   ],
+   "pages": {
+    "fr": [
+     409,
+     410
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 13 a. 4",
+   "titre": {
+    "la": "Utrum electio sit tantum eorum quae per nos aguntur",
+    "fr": "L’élection a-t-elle seulement pour objet les actes que nous faisons nous-mêmes?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod electio non sit solum respectu humanorum actuum. Electio enim est eorum quae sunt ad finem. Sed ea quae sunt ad finem non solum sunt actus, sed etiam organa, ut dicitur in II Physic. Ergo electiones non sunt tantum humanorum actuum.",
+     "fr": "Il paroît que l’élection n’a pas seulement pour objet les actes humains. 1° L’élection a pour objet les choses qui mènent à la fin. Or, ces choses « consistent non-seulement dans les actes, mais encore dans les organes, » Physic., II, 89. Donc les actes humains ne sont pas le seul objet de l’élection."
+    },
+    {
+     "la": "Praeterea, actio a contemplatione distinguitur. Sed electio etiam in contemplatione locum habet; prout scilicet una opinio alteri praeeligitur. Ergo electio non est solum humanorum actuum.",
+     "fr": "2° L’action est distincte de la contemplation. Or, l’élection a lieu aussi dans la contemplation, en tant qu’on préfère une opinion à une autre. Donc l’élection n’a pas seulement pour objet les actes humains."
+    },
+    {
+     "la": "Praeterea, eliguntur homines ad aliqua officia, vel saecularia vel ecclesiastica, ab his qui nihil erga eos agunt. Ergo electio non solum est humanorum actuum.",
+     "fr": "3° Certains hommes sont choisis pour remplir quelque dignité séculière ou ecclésiastique, par d’autres hommes qui n’exercent aucune action sur eux. Donc l’élection n’a pas seulement pour objet les actes humains."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, in III Ethic., quod *nullus eligit nisi ea quae existimat fieri per ipsum*.",
+    "fr": "Mais, au contraire, le Philosophe dit, Ethic., III : « Personne ne choisit des choses différentes de celles qu’il pense pouvoir exécuter lui-même. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut intentio est finis, ita electio est eorum quae sunt ad finem. Finis autem vel est actio, vel res aliqua. Et cum res aliqua fuerit finis, necesse est quod aliqua humana actio interveniat, vel inquantum homo facit rem illam quae est finis, sicut medicus facit sanitatem, quae est finis eius (unde et facere sanitatem dicitur finis medici); vel inquantum homo aliquo modo utitur vel fruitur re quae est finis, sicut avaro est finis pecunia, vel possessio pecuniae. Et eodem modo dicendum est de eo quod est ad finem. Quia necesse est ut id quod est ad finem, vel sit actio; vel res aliqua, interveniente aliqua actione, per quam facit id quod est ad finem, vel utitur eo. Et per hunc modum electio semper est humanorum actuum.",
+    "fr": "De même que l’intention a la fin pour objet, l’élection a pour objet les choses qui mènent à la fin. La fin peut être ou une action ou une chose. Dans ce dernier cas, il est nécessaire que quelque acte humain intervienne, soit que l’homme exécute lui-même la chose qui constitue la fin, comme le médecin qui opère une guérison, laquelle, pour cela, est dite la fin qu’il s’est proposée; soit que l’homme se serve ou jouisse de cette chose en quelque manière, comme l’avare, qui se propose pour fin l’argent ou la possession de l’argent. Il en est de même de ce qui mène à la fin; c’est-à-dire qu’il est nécessaire que ce qui mène à la fin soit ou une action, ou une chose, laquelle, en vertu d’un acte qui intervient est, ou bien exécutée par nous-même, ou bien mise en notre possession. De cette façon, l’élection a toujours pour objet les actes humains."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod organa ordinantur ad finem, inquantum homo utitur eis propter finem.",
+     "fr": "Je réponds aux arguments : 1° Les organes sont rapportés à la fin en ce que l’homme s’en sert pour atteindre la fin."
+    },
+    {
+     "la": "Ad secundum dicendum quod in ipsa contemplatione est aliquis actus intellectus assentientis huic opinioni vel illi. Actio vero exterior est quae contra contemplationem dividitur.",
+     "fr": "2° La contemplation renferme un acte de l’intelligence, qui embrasse telle ou telle opinion; l’action extérieure est le contraire de cet acte intellectuel : ce sont là les deux termes opposés d’une division."
+    },
+    {
+     "la": "Ad tertium dicendum quod homo qui eligit episcopum vel principem civitatis, eligit nominare ipsum in talem dignitatem. Alioquin, si nulla esset eius actio ad constitutionem episcopi vel principis, non competeret ei electio. Et similiter dicendum est quod quandocumque dicitur aliqua res praeeligi alteri, adiungitur ibi aliqua operatio eligentis.",
+     "fr": "3° Celui qui choisit un évêque, ou le chef d’une cité, a, pour objet de son choix, l’élévation de tel individu à cette dignité; car si son action n’avoit aucune part à la création de cet évêque ou de ce chef, l’élection ne lui pourroit être attribuée. De même, lorsque l’on dit qu’on préfère une chose à une autre, il y a toujours une opération de la part de celui qui choisit."
+    }
+   ],
+   "pages": {
+    "fr": [
+     411,
+     412
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 13 a. 5",
+   "titre": {
+    "la": "Utrum electio sit solum possibilium",
+    "fr": "L’élection n’a-t-elle pour objet que les choses possibles?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod electio non sit solum possibilium. Electio enim est actus voluntatis, ut dictum est. Sed voluntas est impossibilium, ut dicitur in III Ethic. Ergo et electio.",
+     "fr": "Il paroît que l’élection n’a pas seulement pour objet les choses possibles. 1° On a dit que l’élection étoit un acte de la volonté. Or, la volonté a pour objet les choses possibles et les choses impossibles, Ethic., III. Donc l’élection aussi."
+    },
+    {
+     "la": "Praeterea, electio est eorum quae per nos aguntur, sicut dictum est. Nihil ergo refert, quantum ad electionem, utrum eligatur id quod est impossibile simpliciter, vel id quod est impossibile eligenti. Sed frequenter ea quae eligimus, perficere non possumus, et sic sunt impossibilia nobis. Ergo electio est impossibilium.",
+     "fr": "2° On vient de dire que les choses que nous exécutons nous-même sont l’objet de l’élection. Donc il importe peu à l’élection que l’on choisisse ce qui est impossible en soi, ou ce qui est impossible à celui qui choisit. Or, souvent nous ne pouvons accomplir ce que nous nous sommes proposé, et cela nous devient ainsi impossible. Donc l’élection a pour objet les choses impossibles."
+    },
+    {
+     "la": "Praeterea, nihil homo tentat agere nisi eligendo. Sed beatus Benedictus dicit quod, si praelatus aliquid impossibile praeceperit, tentandum est. Ergo electio potest esse impossibilium.",
+     "fr": "3° L’homme n’essaie de faire une chose que par élection. Or, saint Benoît dit, que si un prélat ordonne l’impossible, il faut néanmoins essayer. Donc l’élection peut avoir pour objet des choses impossibles."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, in III Ethic., quod *electio non est impossibilium*.",
+    "fr": "Mais ces paroles du Philosophe : « L’élection n’a pas pour objet les choses impossibles, » indiquent assez le contraire."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut dictum est, electiones nostrae referuntur semper ad nostras actiones. Ea autem quae per nos aguntur, sunt nobis possibilia. Unde necesse est dicere quod electio non sit nisi possibilium. Similiter etiam ratio eligendi aliquid est ex hoc quod ducit ad finem. Per id autem quod est impossibile, non potest aliquis consequi finem. Cuius signum est quia, cum in consiliando perveniunt homines ad id quod est eis impossibile, discedunt, quasi non valentes ulterius procedere. Apparet etiam hoc manifeste ex processu rationis praecedente. Sic enim se habet id quod est ad finem, de quo electio est, ad finem, sicut conclusio ad principium. Manifestum est autem quod conclusio impossibilis non sequitur ex principio possibili. Unde non potest esse quod finis sit possibilis, nisi id quod est ad finem fuerit possibile. Ad id autem quod est impossibile, nullus movetur. Unde nullus tenderet in finem, nisi per hoc quod apparet id quod est ad finem esse possibile. Unde id quod est impossibile sub electione non cadit.",
+    "fr": "Comme on vient de le dire, nos élections se rapportent toujours à nos propres actions. Or, ce que nous faisons nous-mêmes est possible pour nous. Donc il est nécessaire de dire que l’élection ne porte que sur les choses possibles. Pareillement, la raison qui nous fait choisir une chose, c’est de pouvoir, à l’aide de cette chose, atteindre une fin, ou ce qui mène à cette fin. Mais ce qui est impossible ne peut faire atteindre une fin : la preuve en est, que lorsque les hommes, dans leurs délibérations, arrivent à des choses qui leur sont impossibles, ils retournent en arrière comme dans l’impuissance d’aller plus avant. Cela résulte évidemment de la marche même de la raison. En effet, ce qui mène à la fin, et qui fait l’objet de l’élection, est à la fin comme la conclusion est au principe. Or, il est évident qu’une conclusion impossible ne découle pas d’un principe possible. Par conséquent, la fin ne peut être possible sans que ce qui mène à cette fin ne le soit également. Or, personne ne se porte vers l’impossible. Donc personne ne tend vers une fin qu’autant que ce qui mène à cette fin lui apparoît comme possible. Par suite, ce qui est impossible n’est pas l’objet de l’élection."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod voluntas media est inter intellectum et exteriorem operationem, nam intellectus proponit voluntati suum obiectum, et ipsa voluntas causat exteriorem actionem. Sic igitur principium motus voluntatis consideratur ex parte intellectus, qui apprehendit aliquid ut bonum in universali, sed terminatio, seu perfectio actus voluntatis attenditur secundum ordinem ad operationem, per quam aliquis tendit ad consecutionem rei; nam motus voluntatis est ab anima ad rem. Et ideo perfectio actus voluntatis attenditur secundum hoc quod est aliquid bonum alicui ad agendum. Hoc autem est possibile. Et ideo voluntas completa non est nisi de possibili, quod est bonum volenti. Sed voluntas incompleta est de impossibili, quae secundum quosdam velleitas dicitur, quia scilicet aliquis vellet illud, si esset possibile. Electio autem nominat actum voluntatis iam determinatum ad id quod est huic agendum. Et ideo nullo modo est nisi possibilium.",
+     "fr": "Je réponds aux arguments : 1° La volonté est un intermédiaire entre l’intelligence et l’opération extérieure. L’intelligence propose à la volonté son objet, et la volonté produit l’opération extérieure. Ainsi le principe du mouvement de la volonté se doit prendre du côté de l’intelligence qui saisit une chose comme bonne en général. Mais la terminaison, pour ainsi parler, et la perfection de l’acte de la volonté, résulte de la disposition à l’action par laquelle on cherche à se mettre en possession de la chose; car le mouvement de la volonté va de l’ame à l’objet extérieur; c’est pourquoi la perfection de cet acte résulte de la capacité qu’une chose a de faire agir quelqu’un. Or, une telle chose doit être possible. C’est pourquoi la volonté parfaite n’a pour objet que le possible, qui est un bien pour le sujet voulant. La volonté incomplète a pour objet l’impossible, et quelques-uns la nomment velléité; parce qu’elle consiste en ce que l’on voudroit une chose si elle étoit possible. Mais l’élection désigne un acte de la volonté qui a déjà déterminé ce qu’elle doit faire : aussi n’a-t-elle pour objet que les choses possibles."
+    },
+    {
+     "la": "Ad secundum dicendum quod, cum obiectum voluntatis sit bonum apprehensum, hoc modo iudicandum est de obiecto voluntatis, secundum quod cadit sub apprehensione. Et ideo sicut quandoque voluntas est alicuius quod apprehenditur ut bonum, et tamen non est vere bonum; ita quandoque est electio eius quod apprehenditur ut possibile eligenti, quod tamen non est ei possibile.",
+     "fr": "2° L’objet de la volonté étant le bien perçu, il faut juger de cet objet suivant la manière dont il tombe sous l’appréhension. Par conséquent, de même que la volonté a souvent pour objet une chose qu’elle croit bonne, quoiqu’elle ne le soit pas en réalité; de même l’élection porte quelquefois sur un objet que l’on saisit comme possible, quoiqu’il ne le soit pas."
+    },
+    {
+     "la": "Ad tertium dicendum quod hoc ideo dicitur, quia an aliquid sit possibile, subditus non debet suo iudicio definire; sed in unoquoque, iudicio superioris stare.",
+     "fr": "3° Saint Benoît donne ce précepte, parce qu’il n’appartient pas au sujet de déterminer la possibilité d’une chose : il doit en tout se soumettre au jugement de son supérieur."
+    }
+   ],
+   "pages": {
+    "fr": [
+     412,
+     414
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 13 a. 6",
+   "titre": {
+    "la": "Utrum homo ex necessitate eligat, vel libere",
+    "fr": "L’élection est-elle nécessitée ou libre?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod homo ex necessitate eligat. Sic enim se habet finis ad eligibilia, ut principia ad ea quae ex principiis consequuntur, ut patet in VII Ethic. Sed ex principiis ex necessitate deducuntur conclusiones. Ergo ex fine de necessitate movetur aliquis ad eligendum.",
+     "fr": "Il paroît que l’homme est nécessité dans son choix. 1° La fin est aux choses qu’il faut choisir comme les principes sont à leurs conséquences, Ethic., I. Or, les conclusions se déduisent nécessairement des principes. Donc la fin détermine nécessairement ce que l’on doit choisir."
+    },
+    {
+     "la": "Praeterea, sicut dictum est, electio consequitur iudicium rationis de agendis. Sed ratio ex necessitate iudicat de aliquibus, propter necessitatem praemissarum. Ergo videtur quod etiam electio ex necessitate sequatur.",
+     "fr": "2° Comme on l’a dit, l’élection suit le jugement que la raison porte touchant ce qu’il faut faire. Or, dans certaines circonstances, le jugement de la raison est nécessaire, à cause de la nécessité des prémices. Donc l’élection doit aussi suivre nécessairement."
+    },
+    {
+     "la": "Praeterea, si aliqua duo sunt penitus aequalia, non magis movetur homo ad unum quam ad aliud, sicut famelicus, si habet cibum aequaliter appetibilem in diversis partibus, et secundum aequalem distantiam, non magis movetur ad unum quam ad alterum, ut Plato dixit, assignans rationem quietis terrae in medio, sicut dicitur in II de caelo. Sed multo minus potest eligi quod accipitur ut minus, quam quod accipitur ut aequale. Ergo si proponantur duo vel plura, inter quae unum maius appareat, impossibile est aliquod aliorum eligere. Ergo ex necessitate eligitur illud quod eminentius apparet. Sed omnis electio est de omni eo quod videtur aliquo modo melius. Ergo omnis electio est ex necessitate.",
+     "fr": "3° Si deux objets sont parfaitement égaux, l’homme n’est pas plus porté vers l’un que vers l’autre. Ainsi un famélique, à qui on offre, en divers endroits, et à une égale distance, une quantité de nourriture égale sous tous les rapports, n’est pas plus porté vers un côté que vers l’autre : c’est ce que dit Platon en assignant la raison du repos de la terre au centre du monde, comme le rapporte Aristote, De cœl., II. Mais encore moins peut-on choisir un objet de moindre valeur qu’un objet de valeur égale. Donc si l’on présente deux, trois, ou plusieurs objets parmi lesquels l’un paroît supérieur aux autres, on ne pourra choisir aucun de ceux-ci. Par suite, on choisira nécessairement celui qui l’emporte sur les autres. Or, l’élection a pour objet ce qui est meilleur d’un certain côté. Donc toute élection est nécessaire."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod electio est actus potentiae rationalis; quae se habet ad opposita, secundum philosophum.",
+    "fr": "Mais, au contraire, l’élection est, d’après le Philosophe, un acte de la puissance rationnelle, qui se peut porter vers des objets opposés."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod homo non ex necessitate eligit. Et hoc ideo, quia quod possibile est non esse, non necesse est esse. Quod autem possibile sit non eligere vel eligere, huius ratio ex duplici hominis potestate accipi potest. Potest enim homo velle et non velle, agere et non agere, potest etiam velle hoc aut illud, et agere hoc aut illud. Cuius ratio ex ipsa virtute rationis accipitur. Quidquid enim ratio potest apprehendere ut bonum, in hoc voluntas tendere potest. Potest autem ratio apprehendere ut bonum non solum hoc quod est velle aut agere; sed hoc etiam quod est non velle et non agere. Et rursum in omnibus particularibus bonis potest considerare rationem boni alicuius, et defectum alicuius boni, quod habet rationem mali, et secundum hoc, potest unumquodque huiusmodi bonorum apprehendere ut eligibile, vel fugibile. Solum autem perfectum bonum, quod est beatitudo, non potest ratio apprehendere sub ratione mali, aut alicuius defectus. Et ideo ex necessitate beatitudinem homo vult, nec potest velle non esse beatus, aut miser. Electio autem, cum non sit de fine, sed de his quae sunt ad finem, ut iam dictum est; non est perfecti boni, quod est beatitudo, sed aliorum particularium bonorum. Et ideo homo non ex necessitate, sed libere eligit.",
+    "fr": "L’homme ne choisit pas nécessairement, parce que ce qui peut ne pas être n’est pas nécessairement. Que l’homme puisse choisir ou ne pas choisir, cela résulte de la double puissance qu’il possède. Il peut, en effet, vouloir et ne pas vouloir, agir et ne pas agir, vouloir ceci ou cela. La nature de la raison explique cette puissance. En effet, la volonté peut tendre vers tout ce que la raison saisit comme bien. Or, la raison peut saisir comme bien, non-seulement la volonté et l’action, mais encore l’absence de volonté et d’action; elle peut de même considérer, dans les biens particuliers, le bien qui est dans un objet, et celui dont il manque, et par où il devient mauvais : de cette façon, elle peut considérer chaque bien comme devant être choisi ou rejeté. Le bien parfait seul ne peut être saisi par la raison comme mauvais et défectueux sous un rapport quelconque. C’est pourquoi l’homme veut nécessairement la béatitude, et ne peut s’empêcher de vouloir être heureux et n’être pas misérable. Mais l’élection n’ayant pas pour objet la fin, mais, comme on l’a vu, les choses qui mènent à la fin, n’a pas pour objet le bien parfait ou la béatitude; elle se propose uniquement des biens particuliers. Aussi l’homme choisit-il librement et non pas nécessairement."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod non semper ex principiis ex necessitate procedit conclusio, sed tunc solum quando principia non possunt esse vera si conclusio non sit vera. Et similiter non oportet quod semper ex fine insit homini necessitas ad eligendum ea quae sunt ad finem, quia non omne quod est ad finem, tale est ut sine eo finis haberi non possit; aut, si tale sit, non semper sub tali ratione consideratur.",
+     "fr": "Je réponds aux arguments : 1° La conclusion ne découle pas toujours nécessairement des principes, mais seulement lorsque les principes ne peuvent être vrais, si la conclusion ne l’est pas. De même, la fin ne pousse pas toujours nécessairement à choisir les choses qui mènent à cette fin, parce que ces choses-là ne sont pas toujours d’une nature telle que sans elles la fin ne puisse être obtenue; ou, si elles sont telles, on ne les considère pas toujours sous ce rapport."
+    },
+    {
+     "la": "Ad secundum dicendum quod sententia sive iudicium rationis de rebus agendis est circa contingentia, quae a nobis fieri possunt, in quibus conclusiones non ex necessitate sequuntur ex principiis necessariis absoluta necessitate, sed necessariis solum ex conditione, ut, si currit, movetur.",
+     "fr": "2° La sentence ou le jugement de la raison, touchant les choses à faire, a pour objet des actions contingentes que nous pouvons nous-mêmes exécuter, et dans lesquelles les conclusions ne découlent pas de principes nécessaires d’une nécessité absolue, mais d’une nécessité conditionnelle; ainsi, « il y a le mouvement, si vous supposez que l’on court. »"
+    },
+    {
+     "la": "Ad tertium dicendum quod nihil prohibet, si aliqua duo aequalia proponantur secundum unam considerationem, quin circa alterum consideretur aliqua conditio per quam emineat, et magis flectatur voluntas in ipsum quam in aliud.",
+     "fr": "3° Si l’on propose deux objets égaux sous un même rapport, rien n’empêche qu’on ne considère dans l’un une condition qui le rend supérieur à l’autre, et que la volonté ne se porte davantage vers celui-là que vers celui-ci."
+    }
+   ],
+   "pages": {
+    "fr": [
+     415,
+     417
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. VI : Prima Secundae Summae theologiae a quaestione I ad quaestionem LXX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1891",
+   "url": "https://archive.org/details/operaomniaiussui06thom",
+   "transcription": "https://www.corpusthomisticum.org/sth2001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1891 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   403,
+   417
+  ]
+ },
+ "revision": 1
+}

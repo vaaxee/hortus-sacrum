@@ -1,0 +1,289 @@
+{
+ "ref": "Iª-IIæ q. 12",
+ "partie": "Ia-IIae",
+ "question": 12,
+ "titre": {
+  "la": "De intentione",
+  "fr": "De l’intention."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de intentione. Et circa hoc quaeruntur quinque. Primo, utrum intentio sit actus intellectus, vel voluntatis secundo, utrum sit tantum finis ultimi. Tertio, utrum aliquis possit simul duo intendere. Quarto, utrum intentio finis sit idem actus cum voluntate eius quod est ad finem. Quinto, utrum intentio conveniat brutis animalibus.",
+  "fr": "Il faut ensuite examiner l’intention.\n\nA ce sujet, cinq questions se présentent. 1° L’intention est-elle un acte de l’intelligence ou de la volonté? 2° A-t-elle seulement la fin dernière pour objet? 3° Peut-on avoir deux intentions en même temps? 4° L’intention de la fin est-elle un même acte que celui par lequel on veut ce qui mène à la fin. 5° L’intention convient-elle aux animaux?"
+ },
+ "articles": [
+  {
+   "ref": "Iª-IIæ q. 12 a. 1",
+   "titre": {
+    "la": "Utrum intentio sit actus intellectus, vel voluntatis",
+    "fr": "L’intention est-elle un acte de l’intelligence ou de la volonté?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod intentio sit actus intellectus, et non voluntatis. Dicitur enim Matth. VI, *si oculus tuus fuerit simplex, totum corpus tuum lucidum erit*, ubi per oculum significatur intentio, ut dicit Augustinus in libro de Serm. Dom. in Mont. Sed oculus, cum sit instrumentum visus, significat apprehensivam potentiam. Ergo intentio non est actus appetitivae potentiae, sed apprehensivae.",
+     "fr": "Il paroît que l’intention est un acte de l’intelligence, et non de la volonté. 1° Il est dit, Matth., VI, 22 : « Si votre œil est simple, tout votre corps sera éclairé. » L’œil, ici, signifie l’intention d’après saint Augustin, De Serm. Dom. in monte. Or l’œil, étant l’instrument de la vue, représente la puissance appréhensive. Donc l’intention est un acte de cette puissance, et non de la puissance appétitive."
+    },
+    {
+     "la": "Praeterea, ibidem Augustinus dicit quod intentio lumen vocatur a domino, ubi dicit, si lumen quod in te est, tenebrae sunt, et cetera. Sed lumen ad cognitionem pertinet. Ergo et intentio.",
+     "fr": "2° Dans le même endroit, saint Augustin dit que l’intention est appelée lumière par le Seigneur, lorsqu’il dit : « Si la lumière qui est en vous, n’est que ténèbres, etc. » Or, la lumière regarde la connoissance. Donc l’intention aussi."
+    },
+    {
+     "la": "Praeterea, intentio designat ordinationem quandam in finem. Sed ordinare est rationis. Ergo intentio non pertinet ad voluntatem, sed ad rationem.",
+     "fr": "3° L’intention désigne un rapport avec une fin. Or, c’est à la raison à établir ce rapport. Donc l’intention appartient à la raison, et non à la volonté."
+    },
+    {
+     "la": "Praeterea, actus voluntatis non est nisi vel finis, vel eorum quae sunt ad finem. Sed actus voluntatis respectu finis, vocatur voluntas seu fruitio, respectu autem eorum quae sunt ad finem, est electio, a quibus differt intentio. Ergo intentio non est actus voluntatis.",
+     "fr": "4° L’acte de la volonté n’a pour objet que la fin ou les choses qui s’y rapportent. Or cet acte, par rapport à la fin, prend le nom de volonté ou jouissance; par rapport aux choses qui mènent à cette fin, il s’appelle élection. Mais l’intention est différente de ces deux choses. Donc elle n’est pas un acte de la volonté."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, in XI de Trin., quod *voluntatis intentio copulat corpus visum visui, et similiter speciem in memoria existentem ad aciem animi interius cogitantis*. Est igitur intentio actus voluntatis.",
+    "fr": "Mais le contraire résulte de ces paroles de saint Augustin, De Trinit., X : « L’intention de la volonté forme le lien qui unit le corps aperçu à l’organe qui l’aperçoit, l’espèce existant dans la mémoire, à la pensée qui la saisit. » Donc l’intention est un acte de la volonté."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod intentio, sicut ipsum nomen sonat, significat in aliquid tendere. In aliquid autem tendit et actio moventis, et motus mobilis. Sed hoc quod motus mobilis in aliquid tendit, ab actione moventis procedit. Unde intentio primo et principaliter pertinet ad id quod movet ad finem, unde dicimus architectorem, et omnem praecipientem, movere suo imperio alios ad id quod ipse intendit. Voluntas autem movet omnes alias vires animae ad finem, ut supra habitum est. Unde manifestum est quod intentio proprie est actus voluntatis.",
+    "fr": "Le mot intention, comme il est aisé de le voir, signifie, tendre vers une chose. Or, c’est l’action du moteur et le mouvement du mobile qui tendent ainsi vers une chose, avec cette différence que le mouvement par lequel le mobile tend vers cette chose, provient de l’action du moteur. D’où il suit que l’intention appartient principalement à celui qui meut vers la fin : de là, nous disons que l’architecte et tout individu qui commande, portent, par leur commandement, les autres à exécuter ce vers quoi ils tendent eux-mêmes. Mais on a vu plus haut que la volonté meut toutes les autres forces de l’ame vers leur fin. Il est donc évident que l’intention est proprement un acte de la volonté."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod intentio nominatur oculus metaphorice, non quia ad cognitionem pertineat; sed quia cognitionem praesupponit, per quam proponitur voluntati finis ad quem movet; sicut oculo praevidemus quo tendere corporaliter debeamus.",
+     "fr": "Je réponds aux arguments : 1° Dans ce texte, l’intention n’est désignée par le mot œil, que métaphoriquement; non qu’elle se rattache à la connoissance, mais parce qu’elle suppose un acte de l’intellect, lequel propose à la volonté la fin vers laquelle elle se porte; de même que notre œil voit d’avance l’endroit où notre corps se doit transporter."
+    },
+    {
+     "la": "Ad secundum dicendum quod intentio dicitur lumen, quia manifesta est intendenti. Unde et opera dicuntur tenebrae, quia homo scit quid intendit, sed nescit quid ex opere sequatur, sicut Augustinus ibidem exponit.",
+     "fr": "2° L’intention est appelée lumière, parce qu’elle est vue clairement par celui qui l’a formée; et les œuvres sont appelées ténèbres, parce que l’homme, quoiqu’il sache ce qu’il s’est proposé, ignore ce qui résultera de son œuvre : ainsi l’expose saint Augustin dans le même passage."
+    },
+    {
+     "la": "Ad tertium dicendum quod voluntas quidem non ordinat, sed tamen in aliquid tendit secundum ordinem rationis. Unde hoc nomen intentio nominat actum voluntatis, praesupposita ordinatione rationis ordinantis aliquid in finem.",
+     "fr": "3° La volonté ne coordonne pas, mais tend vers une chose en suivant l’ordre que lui indique la raison. C’est pourquoi le mot, intention, désigne un acte de la volonté, en présupposant, toutefois, l’ordre suivant lequel la raison rapporte certaines choses à une fin."
+    },
+    {
+     "la": "Ad quartum dicendum quod intentio est actus voluntatis respectu finis. Sed voluntas respicit finem tripliciter. Uno modo, absolute, et sic dicitur voluntas, prout absolute volumus vel sanitatem, vel si quid aliud est huiusmodi. Alio modo consideratur finis secundum quod in eo quiescitur, et hoc modo fruitio respicit finem. Tertio modo consideratur finis secundum quod est terminus alicuius quod in ipsum ordinatur, et sic intentio respicit finem. Non enim solum ex hoc intendere dicimur sanitatem, quia volumus eam, sed quia volumus ad eam per aliquid aliud pervenire.",
+     "fr": "4° L’intention est un acte de la volonté qui regarde la fin. Or, la volonté considère la fin de trois manières : d’abord, absolument; et dans ce sens, la volonté signifie que nous voulons une chose absolument; par exemple, la santé, ou toute autre chose semblable. En second lieu, elle considère la fin comme le terme où elle doit se reposer; et sous ce rapport, elle prend le nom de jouissance. En troisième lieu, elle considère la fin en tant qu’elle est le terme d’une chose qui est mise en rapport avec elle; et c’est l’intention qui considère ainsi la fin : car on ne dit pas que nous voulons la santé, seulement parce que nous la voulons, mais parce que nous voulons l’obtenir par certains moyens déterminés."
+    }
+   ],
+   "pages": {
+    "fr": [
+     393,
+     395
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 12 a. 2",
+   "titre": {
+    "la": "Utrum intentio sit tantum ultimi finis",
+    "fr": "L’intention n’a-t-elle que la fin dernière pour objet?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod intentio sit tantum ultimi finis. Dicitur enim in libro sententiarum prosperi, *clamor ad Deum est intentio cordis*. Sed Deus est ultimus finis humani cordis. Ergo intentio semper respicit ultimum finem.",
+     "fr": "Il paroît que l’intention n’a que la fin dernière pour objet. 1° Il est dit au livre des Sentences de saint Prosper : « Le cri vers Dieu, voilà l’intention du cœur. » Or, Dieu est la fin dernière du cœur de l’homme. Donc l’intention regarde toujours la fin dernière."
+    },
+    {
+     "la": "Praeterea, intentio respicit finem secundum quod est terminus, ut dictum est. Sed terminus habet rationem ultimi. Ergo intentio semper respicit ultimum finem.",
+     "fr": "2° L’intention regarde la fin considérée comme terme, ainsi qu’on l’a dit. Or la qualité de terme emporte celle de fin dernière. Donc l’intention regarde la fin dernière."
+    },
+    {
+     "la": "Praeterea, sicut intentio respicit finem, ita et fruitio. Sed fruitio semper est ultimi finis. Ergo et intentio.",
+     "fr": "3° La jouissance, comme l’intention, regarde la fin. Or, la jouissance a toujours pour objet la fin dernière. Donc l’intention aussi."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, ultimus finis humanarum voluntatum est unus, scilicet beatitudo, ut supra dictum est. Si igitur intentio esset tantum ultimi finis, non essent diversae hominum intentiones. Quod patet esse falsum.",
+    "fr": "Mais, au contraire, il n’y a qu’une seule fin des volontés humaines, à savoir, la béatitude, comme nous l’avons souvent rappelé. Donc, si l’intention avoit seulement la fin dernière pour objet, il n’y auroit pas dans l’homme diverses intentions, ce qui est faux."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut dictum est, intentio respicit finem secundum quod est terminus motus voluntatis. In motu autem potest accipi terminus dupliciter, uno modo, ipse terminus ultimus, in quo quiescitur, qui est terminus totius motus; alio modo, aliquod medium, quod est principium unius partis motus, et finis vel terminus alterius. Sicut in motu quo itur de a in c per b, c est terminus ultimus, b autem est terminus, sed non ultimus. Et utriusque potest esse intentio. Unde etsi semper sit finis, non tamen oportet quod semper sit ultimi finis.",
+    "fr": "Comme on vient de le dire, l’intention considère la fin comme terme du mouvement de la volonté. Or, il y a deux sortes de termes dans le mouvement : il y a d’abord le terme extrême dans lequel on se repose et auquel aboutit tout le mouvement; on entend ensuite par terme, un point intermédiaire, lequel est principe d’une partie du mouvement, et fin ou terme de l’autre. Ainsi, dans le mouvement par lequel on va de A en C, en passant par B, C est le terme extrême, et B est le terme intermédiaire; et l’intention peut s’appliquer à l’un et à l’autre. Voilà pourquoi, quoiqu’elle ait toujours la fin pour objet, cette fin n’est pas toujours la fin dernière."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod intentio cordis dicitur clamor ad Deum, non quod Deus sit obiectum intentionis semper, sed quia est intentionis cognitor. Vel quia, cum oramus, intentionem nostram ad Deum dirigimus, quae quidem intentio vim clamoris habet.",
+     "fr": "Je réponds aux arguments : 1° L’intention du cœur est nommée, un cri vers Dieu, non parce que Dieu est toujours l’objet de l’intention, mais parce qu’elle lui est connue; ou bien parce que, en priant, nous dirigeons vers lui notre intention, dont la puissance est représentée par ce cri de l’ame."
+    },
+    {
+     "la": "Ad secundum dicendum quod terminus habet rationem ultimi; sed non semper ultimi respectu totius, sed quandoque respectu alicuius partis.",
+     "fr": "2° La qualité de terme emporte celle de fin dernière; mais non par rapport à un tout; ce n’est souvent que par rapport à une partie."
+    },
+    {
+     "la": "Ad tertium dicendum quod fruitio importat quietem in fine, quod pertinet solum ad ultimum finem. Sed intentio importat motum in finem, non autem quietem. Unde non est similis ratio.",
+     "fr": "3° La jouissance implique l’idée du repos que l’on prend dans la fin, et cela n’appartient qu’à la fin dernière. Mais l’intention emporte un mouvement vers la fin et non vers le repos; par suite, il n’y a pas parité."
+    }
+   ],
+   "pages": {
+    "fr": [
+     395,
+     397
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 12 a. 3",
+   "titre": {
+    "la": "Utrum aliquis possit simul duo intendere",
+    "fr": "L’intention peut-elle embrasser deux objets en même temps?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod non possit aliquis simul plura intendere. Dicit enim Augustinus, in libro de Serm. Dom. in monte, quod non potest homo simul intendere Deum et commodum corporale. Ergo pari ratione, neque aliqua alia duo.",
+     "fr": "Il paroît qu’on ne peut pas avoir plusieurs intentions en même temps. 1° Saint Augustin dit, Serm. Dom. in mont. : « L’homme ne peut pas se proposer comme objet de son intention, Dieu et son avantage corporel en même temps. » Donc il ne peut également se proposer deux autres fins."
+    },
+    {
+     "la": "Praeterea, intentio nominat motum voluntatis ad terminum. Sed unius motus non possunt esse plures termini ex una parte. Ergo voluntas non potest simul multa intendere.",
+     "fr": "2° L’intention désigne le mouvement de la volonté vers un terme. Or, un seul mouvement ne peut pas avoir plusieurs termes d’un seul et même côté. Donc la volonté ne peut avoir en même temps plusieurs intentions."
+    },
+    {
+     "la": "Praeterea, intentio praesupponit actum rationis sive intellectus. Sed non contingit simul plura intelligere, secundum philosophum. Ergo etiam neque contingit simul plura intendere.",
+     "fr": "3° L’intention présuppose un acte de la raison ou de l’intelligence. Or, d’après le Philosophe, on ne comprend pas plusieurs choses à la fois. Donc on ne peut aussi avoir plusieurs intentions à la fois."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, ars imitatur naturam. Sed natura ex uno instrumento intendit duas utilitates, *sicut lingua ordinatur et ad gustum et ad locutionem*, ut dicitur in II de anima. Ergo, pari ratione ars vel ratio potest simul aliquid unum ad duos fines ordinare. Et ita potest aliquis simul plura intendere.",
+    "fr": "Mais, au contraire, l’art imite la nature. Or, la nature tire deux utilités d’un seul instrument : ainsi la fin de la langue est aussi bien de goûter les choses que de parler, De anima, III. Donc, pour la même raison, l’art ou la raison peut rapporter une même chose à deux fins différentes. Donc l’on peut avoir plusieurs intentions en même temps."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod aliqua duo possunt accipi dupliciter, vel ordinata ad invicem, vel ad invicem non ordinata. Et si quidem ad invicem fuerint ordinata, manifestum est ex praemissis quod homo potest simul multa intendere. Est enim intentio non solum finis ultimi, ut dictum est, sed etiam finis medii. Simul autem intendit aliquis et finem proximum, et ultimum; sicut confectionem medicinae, et sanitatem. Si autem accipiantur duo ad invicem non ordinata, sic etiam simul homo potest plura intendere. Quod patet ex hoc, quod homo unum alteri praeeligit, quia melius est altero, inter alias autem conditiones quibus aliquid est melius altero, una est quod ad plura valet, unde potest aliquid praeeligi alteri, ex hoc quod ad plura valet. Et sic manifeste homo simul plura intendit.",
+    "fr": "On peut considérer deux objets de deux manières : ou ils sont coordonnés entre eux, ou ils ne le sont pas. S’ils le sont, il résulte évidemment de ce qui a été dit, que l’homme peut donner en même temps plusieurs objets à son intention; car, non-seulement la fin dernière est l’objet de l’intention, mais encore la fin intermédiaire. Or, on se propose souvent comme objet de son intention, une fin dernière, et une fin prochaine; par exemple, la préparation d’un remède, et la santé. Si l’on prend deux objets qui ne soient pas coordonnés entre eux, on pourra encore donner plusieurs objets à son intention. Cela résulte de ce qu’on choisit une chose de préférence à une autre, parce qu’elle est meilleure que celle-ci. Or, une des conditions qui rendent une chose meilleure qu’une autre, provient de ce qu’elle peut servir à un plus grand nombre d’usages. Par suite, une chose peut être choisie de préférence à une autre, parce qu’elle peut servir à un plus grand nombre d’usages; et ainsi l’intention a évidemment plusieurs objets à la fois."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Augustinus intelligit hominem non posse simul Deum et commodum temporale intendere, sicut ultimos fines, quia, ut supra ostensum est, non possunt esse plures fines ultimi unius hominis.",
+     "fr": "Je réponds aux arguments : 1° Saint Augustin veut dire ici que l’on ne peut pas à la fois se proposer Dieu et son avantage corporel, comme fin dernière; parce que, ainsi qu’on l’a montré, il ne peut y avoir pour l’homme plusieurs fins dernières."
+    },
+    {
+     "la": "Ad secundum dicendum quod unius motus possunt ex una parte esse plures termini, si unus ad alium ordinetur, sed duo termini ad invicem non ordinati, ex una parte, unius motus esse non possunt. Sed tamen considerandum est quod id quod non est unum secundum rem, potest accipi ut unum secundum rationem. Intentio autem est motus voluntatis in aliquid praeordinatum in ratione, sicut dictum est. Et ideo ea quae sunt plura secundum rem, possunt accipi ut unus terminus intentionis, prout sunt unum secundum rationem, vel quia aliqua duo concurrunt ad integrandum aliquid unum, sicut ad sanitatem concurrunt calor et frigus commensurata; vel quia aliqua duo sub uno communi continentur, quod potest esse intentum. Puta acquisitio vini et vestis continetur sub lucro, sicut sub quodam communi, unde nihil prohibet quin ille qui intendit lucrum, simul haec duo intendat.",
+     "fr": "2° Un mouvement peut avoir d’un même côté plusieurs termes, si ces termes sont coordonnés entre eux; mais cela ne peut se faire s’ils ne sont pas coordonnés entre eux. Il faut cependant considérer que ce qui n’est pas un en réalité, peut l’être aux yeux de la raison. Or, l’intention est un mouvement par lequel la volonté se porte vers un objet que la raison, comme on l’a dit, a coordonné d’avance avec un autre. C’est pourquoi, plusieurs objets réels peuvent être considérés par la raison, comme un seul terme vers lequel se porte l’intention; soit parce qu’ils concourent à former un seul et même objet; dans ce sens, la chaleur et le froid tempérés à un certain degré, concourent à donner la santé; soit parce qu’ils sont renfermés dans un autre plus général, que l’intention peut se proposer; ainsi, l’acquisition d’une quantité de vin et de certains vêtements est renfermée dans l’idée de gain, comme dans une idée générale; et rien n’empêche qu’en se proposant un gain, on ne se propose l’acquisition de ces deux objets."
+    },
+    {
+     "la": "Ad tertium dicendum quod, sicut in primo dictum est, contingit simul plura intelligere, inquantum sunt aliquo modo unum.",
+     "fr": "3° Comme on l’a dit dans la première partie, quest. 85, art. 4, on peut en même temps comprendre plusieurs choses, en tant qu’elles sont ramenées à une certaine unité."
+    }
+   ],
+   "pages": {
+    "fr": [
+     397,
+     399
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 12 a. 4",
+   "titre": {
+    "la": "Utrum intentio finis sit idem actus cum voluntate eius quod est ad finem",
+    "fr": "L’intention embrasse-t-elle dans un même acte la fin et ce qui mène à la fin?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod non sit unus et idem motus intentio finis, et voluntas eius quod est ad finem. Dicit enim Augustinus, in XI de Trin., quod *voluntas videndi fenestram, finem habet fenestrae visionem; et altera est voluntas per fenestram videndi transeuntes*. Sed hoc pertinet ad intentionem, quod velim videre transeuntes per fenestram, hoc autem ad voluntatem eius quod est ad finem, quod velim videre fenestram. Ergo alius est motus voluntatis intentio finis, et alius voluntas eius quod est ad finem.",
+     "fr": "Il paroît que l’intention n’embrasse pas dans un même acte la fin et ce qui mène à la fin. 1° Saint Augustin, De Trin., X, 2, dit : « la volonté de voir une fenêtre a pour fin la vue de cette fenêtre; et la volonté de voir les passants, de cette fenêtre, est un acte différent. » Or, l’objet de l’intention, dans ce cas-ci, est de voir, de la fenêtre, les passants; et l’objet de l’acte par lequel on veut ce qui mène à la fin, est de voir la fenêtre elle-même. Donc l’intention de la fin est un acte différent de celui par lequel on veut ce qui mène à la fin."
+    },
+    {
+     "la": "Praeterea, actus distinguuntur secundum obiecta. Sed finis, et id quod est ad finem, sunt diversa obiecta. Ergo alius motus voluntatis est intentio finis, et voluntas eius quod est ad finem.",
+     "fr": "2° Les actes se distinguent par leurs objets. Or, la fin et ce qui mène à la fin, sont deux objets différents. Donc l’intention de la fin est un acte différent de celui par lequel on veut ce qui mène à la fin."
+    },
+    {
+     "la": "Praeterea, voluntas eius quod est ad finem, dicitur electio. Sed non est idem electio et intentio. Ergo non est idem motus intentio finis, cum voluntate eius quod est ad finem.",
+     "fr": "3° L’acte par lequel on veut ce qui mène à la fin, s’appelle élection. Or, l’élection et l’intention ne sont pas une même chose. Donc l’intention de la fin n’est pas le même acte que celui par lequel on veut ce qui mène à la fin."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, id quod est ad finem, se habet ad finem ut medium ad terminum. Sed idem motus est qui per medium transit ad terminum, in rebus naturalibus. Ergo et in rebus voluntariis idem motus est intentio finis, et voluntas eius quod est ad finem.",
+    "fr": "Mais, au contraire, ce qui mène à la fin, est à la fin ce que l’espace intermédiaire est au terme. Or, dans les choses naturelles, c’est le même mouvement qui franchit l’espace intermédiaire et arrive au terme. Donc l’intention de la fin est, dans les êtres doués de volonté, un même acte avec celui par lequel on veut ce qui mène à la fin."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod motus voluntatis in finem et in id quod est ad finem, potest considerari dupliciter. Uno modo, secundum quod voluntas in utrumque fertur absolute et secundum se. Et sic sunt simpliciter duo motus voluntatis in utrumque. Alio modo potest considerari secundum quod voluntas fertur in id quod est ad finem, propter finem. Et sic unus et idem subiecto motus voluntatis est tendens ad finem, et in id quod est ad finem. Cum enim dico, volo medicinam propter sanitatem, non designo nisi unum motum voluntatis. Cuius ratio est quia finis ratio est volendi ea quae sunt ad finem. Idem autem actus cadit super obiectum, et super rationem obiecti, sicut eadem visio est coloris et luminis, ut supra dictum est. Et est simile de intellectu, quia si absolute principium et conclusionem consideret, diversa est consideratio utriusque; in hoc autem quod conclusioni propter principia assentit, est unus actus intellectus tantum.",
+    "fr": "Le mouvement par lequel la volonté se porte vers la fin et vers ce qui mène à la fin, peut être considéré de deux manières : d’abord, selon que la volonté se porte vers ces deux objets pris absolument en eux-mêmes; dans ce cas, il y a deux actes de la volonté. On peut, en second lieu, considérer ce mouvement, en tant que la volonté se porte vers ce qui mène à la fin, en vue de la fin elle-même; alors, la volonté tend, par un seul et même mouvement subjectif, vers la fin et vers ce qui mène à la fin. Ainsi, lorsque je dis : « Je veux prendre ce remède pour recouvrer la santé, » je n’indique qu’un seul acte de la volonté. La raison en est que la fin est le motif pour lequel nous voulons ce qui mène à la fin. Or, le même acte tombe sur l’objet et sur la raison de cet objet; de même que, par un seul acte, on voit la couleur et la lumière. Il en est de l’intelligence comme de la volonté; si l’intelligence considère le principe et la conclusion en eux-mêmes, il y aura deux actes distincts. Mais si elle accepte la conclusion à cause du principe, il n’y aura qu’un seul acte."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Augustinus loquitur de visione fenestrae, et visione transeuntium per fenestram, secundum quod voluntas in utrumque absolute fertur.",
+     "fr": "Je réponds aux arguments : 1° Saint Augustin considère la vue de la fenêtre et la vue des passants comme deux objets que la volonté se propose absolument, sans les rapporter l’un à l’autre."
+    },
+    {
+     "la": "Ad secundum dicendum quod finis, inquantum est res quaedam, est aliud voluntatis obiectum quam id quod est ad finem. Sed inquantum est ratio volendi id quod est ad finem, est unum et idem obiectum.",
+     "fr": "2° La fin considérée comme une chose déterminée, est un objet de la volonté différent de ce qui mène à la fin. Considérée comme raison de vouloir ce qui mène à la fin, elle ne s’en distingue pas, elle est un seul et même objet."
+    },
+    {
+     "la": "Ad tertium dicendum quod motus qui est unus subiecto, potest ratione differre secundum principium et finem, ut ascensio et descensio, sicut dicitur in III Physic. Sic igitur inquantum motus voluntatis fertur in id quod est ad finem, prout ordinatur ad finem, est electio. Motus autem voluntatis qui fertur in finem, secundum quod acquiritur per ea quae sunt ad finem, vocatur intentio. Cuius signum est quod intentio finis esse potest, etiam nondum determinatis his quae sunt ad finem, quorum est electio.",
+     "fr": "3° Tel mouvement qui est un subjectivement, peut rationnellement se présenter sous des aspects différents; ainsi quand on le considère dans son principe et dans sa fin, par exemple le mouvement de monter et de descendre, Physic., III. Ainsi donc, en tant que le mouvement de la volonté se porte vers ce qui mène à la fin, en vue de la fin, il prend le nom d’élection; en tant qu’il se porte vers la fin considérée comme effet de ce qui mène à la fin, il prend le nom d’intention. Une des raisons de cette distinction se tire de ce que l’intention de la fin peut exister avant qu’existe la détermination ou l’élection de ce qui mènera à cette fin."
+    }
+   ],
+   "pages": {
+    "fr": [
+     399,
+     401
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 12 a. 5",
+   "titre": {
+    "la": "Utrum intentio conveniat brutis animalibus",
+    "fr": "L’intention convient-elle aux animaux?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod bruta animalia intendant finem. Natura enim in his quae cognitione carent, magis distat a rationali natura, quam natura sensitiva, quae est in animalibus brutis. Sed natura intendit finem etiam in his quae cognitione carent, ut probatur in II Physic. Ergo multo magis bruta animalia intendunt finem.",
+     "fr": "Il paroît que l’intention de la fin convient aux animaux. 1° La nature des êtres insensibles diffère davantage de la nature des êtres raisonnables, que la nature sensitive, ou celle des animaux. Or, la nature tend vers une fin, même dans les êtres insensibles, suivant le Philosophe, Physic., IV; à plus forte raison les animaux tendent-ils vers une fin."
+    },
+    {
+     "la": "Praeterea, sicut intentio est finis, ita et fruitio. Sed fruitio convenit brutis animalibus, ut dictum est. Ergo et intentio.",
+     "fr": "2° La jouissance comme l’intention a pour objet la fin. Or, on a vu que la jouissance convenoit aux animaux. Donc l’intention aussi."
+    },
+    {
+     "la": "Praeterea, eius est intendere finem, cuius est agere propter finem, cum intendere nihil sit nisi in aliud tendere. Sed bruta animalia agunt propter finem, movetur enim animal vel ad cibum quaerendum, vel ad aliquid huiusmodi. Ergo bruta animalia intendunt finem.",
+     "fr": "3° L’intention convient à un être qui agit en vue de la fin, puisque l’intention n’est que l’acte par lequel on tend vers un objet. Or, les animaux agissent en vue d’une fin, qui est la nourriture, ou autre chose semblable. Donc ils ont l’intention de la fin."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, intentio finis importat ordinationem alicuius in finem quod est rationis. Cum igitur bruta animalia non habeant rationem, videtur quod non intendant finem.",
+    "fr": "Mais, au contraire, l’intention de la fin emporte avec elle une certaine disposition dont la raison seule est capable. Donc l’intention de la fin ne peut convenir aux animaux qui sont dépourvus de raison."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra dictum est, intendere est in aliud tendere; quod quidem est et moventis, et moti. Secundum quidem igitur quod dicitur intendere finem id quod movetur ad finem ab alio, sic natura dicitur intendere finem, quasi mota ad suum finem a Deo, sicut sagitta a sagittante. Et hoc modo etiam bruta animalia intendunt finem, inquantum moventur instinctu naturali ad aliquid. Alio modo intendere finem est moventis, prout scilicet ordinat motum alicuius, vel sui vel alterius, in finem. Quod est rationis tantum. Unde per hunc modum bruta non intendunt finem, quod est proprie et principaliter intendere, ut dictum est.",
+    "fr": "Comme on l’a dit plus haut, l’intention n’est que l’acte par lequel on tend vers un objet. Or, cet acte peut appartenir à celui qui meut et à celui qui est mû. Si l’on attribue l’intention de la fin à un être qui est mû par un autre vers une fin, on pourra l’appliquer à la nature, que Dieu meut vers sa fin, comme l’archer meut la flèche; et, dans ce sens, les animaux ont l’intention de la fin, en tant qu’un instinct naturel les porte vers quelque chose. L’intention de la fin s’applique en un autre sens au moteur; à savoir, en tant qu’il dirige un mouvement, soit le sien propre, soit celui d’un autre être, vers une fin; et cela n’appartient qu’à la raison. Dans ce sens, qui est le propre et le principal, l’intention de la fin ne peut convenir aux animaux."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ratio illa procedit secundum quod intendere est eius quod movetur ad finem.",
+     "fr": "Je réponds aux arguments : 1° Cette première objection considère l’intention dans le sens suivant lequel on l’applique aux êtres qui sont mûs vers une fin."
+    },
+    {
+     "la": "Ad secundum dicendum quod fruitio non importat ordinationem alicuius in aliquid, sicut intentio; sed absolutam quietem in fine.",
+     "fr": "2° La jouissance n’emporte pas avec elle une certaine coordination, comme le fait l’intention; elle marque seulement un repos absolu dans la fin."
+    },
+    {
+     "la": "Ad tertium dicendum quod bruta animalia moventur ad finem, non quasi considerantia quod per motum suum possunt consequi finem, quod est proprie intendentis, sed concupiscentia finem naturali instinctu, moventur ad finem quasi ab alio mota, sicut et cetera quae moventur naturaliter.",
+     "fr": "3° Les animaux se portent vers la fin, non en considérant que par cette action ils atteindront cette fin, ce qui fait proprement l’intention; mais, désirant cette fin en vertu d’un instinct naturel, ils se portent vers elle sous l’impulsion d’une volonté supérieure, comme les autres êtres dont le mouvement a pour principe la nature."
+    }
+   ],
+   "pages": {
+    "fr": [
+     401,
+     403
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. VI : Prima Secundae Summae theologiae a quaestione I ad quaestionem LXX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1891",
+   "url": "https://archive.org/details/operaomniaiussui06thom",
+   "transcription": "https://www.corpusthomisticum.org/sth2001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1891 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   393,
+   403
+  ]
+ },
+ "revision": 1
+}
