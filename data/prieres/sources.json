@@ -19671,6 +19671,23 @@
     "url": "https://archive.org/details/lesindulgences0002beri"
    },
    "revision": 1
+  },
+  {
+   "id": "missel1939:collecte-pour-l-election-d-un-pape",
+   "titre": "Collecte de la messe pour l’élection d’un pape",
+   "partie": "Église",
+   "categorie": "",
+   "usage": "Collecte de la messe votive « Pro eligendo Summo Pontifice », quand le Siège apostolique est vacant.",
+   "indulgence": "",
+   "latin": "",
+   "corps": "Súpplici, Dómine, humilitáte depóscimus: ut sacrosánctæ Románæ Ecclésiæ concédat Pontíficem illum tua imménsa píetas; qui et pio in nos stúdio semper tibi plácitus, et tuo pópulo pro salúbri regímine sit assídue ad glóriam tui nóminis reveréndus. Per Dóminum.",
+   "source": {
+    "ouvrage": "Missale Romanum, Missæ votivæ ad diversa",
+    "edition": "Ratisbonne, Pustet, 22e éd. (approuvée le 6 janv. 1939)",
+    "page": "[74]",
+    "url": "https://archive.org/details/bc.radom.pl.Missale_romanum_skaryszew"
+   },
+   "revision": 1
   }
  ]
 }

@@ -12,6 +12,7 @@ import {
 	motifsDuJour,
 	passageDuMotif,
 	plenieresDuJour,
+	pourLeSiege,
 	prieresDuJour,
 	type DonneesCommunion,
 	type GenreDeCarte,
@@ -26,7 +27,9 @@ import { vaut } from './programme/quand.ts';
 import { normaliser } from './programme/texte.ts';
 
 const lire = (c: string) => readFileSync(new URL(`../../../${c}`, import.meta.url), 'utf-8');
-const D = JSON.parse(lire('data/programme/communion.json')) as DonneesCommunion;
+const BRUT = JSON.parse(lire('data/programme/communion.json')) as DonneesCommunion;
+/** Comme d'office : le Siège apostolique est vacant. */
+const D = pourLeSiege(BRUT, true);
 const recueils = new Map<string, Recueil>();
 function hote(p: PriereDeCarte): string | undefined {
 	if (p.texte) return corps(p.texte);
@@ -149,6 +152,22 @@ describe('fins du jour', () => {
 		for (const j of CALENDRIER)
 			for (const { motif: m } of finsDuJour(D, FINS, j))
 				if (m.quand && !m.roulement) expect(vaut(m.quand, j), `${j.date} ${m.id}`).toBe(true);
+	});
+	it('siège vacant : la collecte pour l’élection d’un pape prend la place du Pape, et rien d’autre ne bouge', () => {
+		const occupe = pourLeSiege(BRUT, false);
+		let nombre = 0;
+		for (const j of CALENDRIER) {
+			const [v, o] = [finsDuJour(D, FINS, j), finsDuJour(occupe, FINS, j)];
+			v.forEach((f, i) => {
+				if (f.motif.id === o[i].motif.id) return;
+				nombre++;
+				expect([f.motif.id, o[i].motif.id], j.date).toEqual(['l-election-d-un-pape', 'le-pape']);
+			});
+		}
+		expect(nombre).toBeGreaterThan(2);
+		expect(libelles('2027-06-29').intercession).toBe('pour l’élection d’un pape');
+		const m = occupe.motifs.intercession.find((x) => x.id === 'le-pape')!;
+		expect(passageDuMotif(m, corps(m.texte))).toContain(m.phrase);
 	});
 	it('la fête, puis le temps, puis le jour de la semaine', () => {
 		expect(libelles('2026-12-25')).toMatchObject({

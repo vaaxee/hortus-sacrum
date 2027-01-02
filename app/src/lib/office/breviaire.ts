@@ -10,7 +10,7 @@ import { get } from 'svelte/store';
 import { dansLAnnee, type Jour } from '../calendrier.ts';
 import { memoiresDeFrance, officeAVenir } from '../propre-de-france.ts';
 import { chargerMemoires, officeDeFrance, poserMemoires, type MemoireDeFrance, type OfficeDeFrance } from './breviaire-france.ts';
-import { sansVersetDuPape, siegeVacant } from '../siege-vacant.ts';
+import { officeDuSiegeVacant, siegeVacant } from '../siege-vacant.ts';
 
 export interface CommunsBreviaire {
 	titre: string;
@@ -58,7 +58,7 @@ export function jourDuBreviaire(
 	heures = heuresDuJour(c, j)
 ): JourBreviaire {
 	const corps = c.heures.map((h, i) => `## ${h.nom} · ${h.latin}\n\n${heures[i].join('\n\n')}`).join('\n\n');
-	return { date: j.date, office: j.office, corps: vacant ? sansVersetDuPape(corps) : corps };
+	return { date: j.date, office: j.office, corps: vacant ? officeDuSiegeVacant(corps) : corps };
 }
 
 export interface LeconsDeMatines {

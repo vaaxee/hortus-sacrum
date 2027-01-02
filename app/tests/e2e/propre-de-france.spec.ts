@@ -44,6 +44,7 @@ test('les solennités remises au dimanche : une ligne, et l’office du dimanche
 	const erreurs = ecouter(page);
 	for (const [date, office, ligne] of [
 		['2027-01-10', 'Sainte Famille', 'En France, solennité de l’Épiphanie, remise à ce dimanche.'],
+		['2027-05-09', 'Dimanche dans l’octave de l’Ascension', 'En France, solennité de sainte Jeanne d’Arc, célébrée ce dimanche.'],
 		['2027-05-30', '2e dimanche après la Pentecôte', 'En France, solennité de la Fête-Dieu, remise à ce dimanche.'],
 		['2027-07-04', '7e dimanche après la Pentecôte', 'En France, solennité des saints Pierre et Paul, remise à ce dimanche.']
 	]) {

@@ -286,7 +286,7 @@ describe('saint Remi, 1er octobre 2027 : l’office entier (Lille 1950, p. 25-28
 		expect(jour[0].match(/^### Lectio/gm)).toHaveLength(9);
 		for (const h of [veille[6], jour[0]]) expect(h).toContain('Hac die lætus méruit suprémos\nLaudis honóres.'); // « m. t. v. »
 		const mem = (h: string) => [...h.matchAll(/^\[r\]Commemoratio (.*)\[\/r\]$/gm)].map((m) => m[1]);
-		expect(mem(veille[6])).toEqual(['S. Hieronymi Presbyteris Confessoris et Ecclesiæ Doctoris']);
+		expect(mem(veille[6])).toEqual(['S. Hieronymi Presbyteri Confessoris et Ecclesiæ Doctoris']);
 		expect(mem(jour[1])).toEqual([]);
 		expect(mem(jour[6])).toEqual(['S. Remigii Episcopi et Confessoris']);
 		expect(jour[6]).toMatch(/Amávit eum Dóminus, et ornávit eum: stolam[^]*Justum dedúxit[^]*beáti Remígii/);
@@ -302,6 +302,10 @@ describe('saint Remi, 1er octobre 2027 : l’office entier (Lille 1950, p. 25-28
 			expect(manquesDuBreviaire(FRANCE.get(d), FRANCE.get(lendemain(d)), clair, [o.nom])).toEqual([]);
 		}
 		expect(await oraisonDuJour('2027-10-01', servir)).toMatch(/^Da, quǽsumus, omnípotens Deus: ut beáti Remígii/);
+	});
+	it('« arienne » pour la faute du livre « aérienne » (accord du 2 janvier 2027), comme le latin', () => {
+		const [la, fr] = Object.entries(remi.francais!.lignes).find(([l]) => l.includes('ab ariána hǽresi'))!;
+		expect(la && fr).toContain("arrachée à l'hérésie arienne, rebaptisée");
 	});
 	it('aux vêpres et à Matines, tout ce qui change avec la fête a son français', async () => {
 		for (const [d, i, heure] of [

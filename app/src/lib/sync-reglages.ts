@@ -68,7 +68,7 @@ export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 	'hs-habits': 'oui',
 	/** Fêtes propres à la France par-dessus le calendrier universel (propre-de-france.ts) : allumées d'office. */
 	'calendrier-france': 'oui',
-	/** Siège apostolique tenu pour vacant : le Bréviaire omet le verset pour le pape (siege-vacant.ts) ; allumé d'office. */
+	/** Siège apostolique tenu pour vacant : versets, litanies et communion s’y règlent (siege-vacant.ts) ; allumé d'office. */
 	'siege-vacant': 'oui',
 	/** Le samedi, une ligne d'Aujourd'hui vers la messe du lendemain (messe.ts) : éteinte d'office. */
 	'messe-samedi': 'non',
