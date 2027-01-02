@@ -789,6 +789,7 @@
     "prog:neuvaine-sainte-face": ["face"],
     "prog:neuvaine-saint-joseph-montreal": ["joseph"],
     "prog:triduums-saint-joseph": ["joseph"],
+    "prog:octave-patronage-saint-joseph": ["joseph"],
     "prog:mois-saint-joseph": ["joseph"],
     "prog:supplique-medaille-miraculeuse": ["immaculee"],
     "prog:octave-immaculee-conception": ["immaculee"],

@@ -1084,6 +1084,26 @@ describe('neuvaine au Très Saint Sacrement (Montréal), les neuf jours qui fini
 	});
 });
 
+describe('octave du Patronage de saint Joseph (Huguet, 1859)', () => {
+	const ID = 'prog:octave-patronage-saint-joseph';
+	it('de la fête au mercredi suivant : un passage différent chaque jour, puis la même prière', () => {
+		const jours = CALENDRIER.filter((j) => ligne(calculer(j.date), ID)).map((j) => j.date);
+		expect(jours).toEqual(joursAvant('2027-04-22', 8));
+		expect(jourDe('2027-04-14').office).toMatch(/^Patronage de S\. Joseph/);
+		expect(jourDe('2027-04-21').office).toMatch(/^Octave de S\. Joseph/);
+		const passages = jours.map((date) => {
+			const s = ligne(calculer(date), ID)!.sections.filter((x) => x.genre === 'texte');
+			expect(
+				s.map((x) => x.texte),
+				date
+			).toEqual(['huguet1859:octave-patronage', 'huguet1859:visite-saint-joseph']);
+			expect(extraire(corps(s[0].texte!)!, s[0].extrait), date).toMatch(/\*Pratique\.\*/);
+			return s[0].extrait!.section;
+		});
+		expect(passages).toEqual(corps('huguet1859:octave-patronage')!.match(/^## .+$/gm));
+	});
+});
+
 describe('triduums des trois fêtes de saint Joseph (Confrérie de Montréal)', () => {
 	const ID = 'prog:triduums-saint-joseph';
 	const parties = (date: string) =>

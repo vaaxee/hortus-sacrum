@@ -2475,6 +2475,22 @@
       "forme": ["oraison", "litanie"],
       "releve": "2027-01-02"
     },
+    "huguet1859:octave-patronage": {
+      "fin": ["louange", "demande"],
+      "objet": ["saint-joseph"],
+      "grace": ["vertus", "salut"],
+      "personne": ["soi-meme", "eglise-et-pretres"],
+      "forme": ["meditation"],
+      "releve": "2027-01-02"
+    },
+    "huguet1859:visite-saint-joseph": {
+      "fin": ["louange", "demande"],
+      "objet": ["saint-joseph"],
+      "grace": ["perseverance-finale"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-02"
+    },
     "huguet1863:salutation-saint-joseph": {
       "fin": ["louange", "demande"],
       "objet": ["saint-joseph"],

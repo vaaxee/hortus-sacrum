@@ -83,3 +83,21 @@ Un passage court pour chacun des quinze mystères, choisi dans les *Entretiens* 
 `pieces.json`. Seule coupure dans une phrase : l'Agonie, t. I, p. 375, signe « […] ». Titres des mystères : de l'app. Appels de notes non repris.
 Aucune faute évidente dans ces passages. Les joyeux servent les lundis de l'Avent, si « Méditer selon le temps et le jour » est allumé :
 `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`.
+
+## Octave du Patronage de saint Joseph (2 janvier 2027)
+
+P. Huguet, *Pouvoir de saint Joseph*, 6e éd., Lyon et Paris, Périsse, 1859, approuvé par le cardinal de Bonald (page de titre). Le livre donne une
+méditation la veille, une pour la fête et une par jour de l'octave (p. 226-313), environ dix pages chacune : considérations, « Exemple »,
+« Pratique ». L'app en prend un passage court et la pratique (`huguet1859:octave-patronage`, coupes « […] »), puis chaque jour la première
+« visite », p. 382-383 (`huguet1859:visite-saint-joseph`).
+
+- **Dates** : `prog:octave-patronage-saint-joseph`, de la fête (mercredi, `Pasc2-3`) au mercredi suivant ; du 14 au 21 avril 2027. Le livre met la
+  fête au 3e dimanche après Pâques et nomme les jours « du lundi » à « du samedi » : l'ordre est gardé, pas ces noms. « Pourquoi
+  aujourd'hui ? » le dit : choix de l'app.
+- **Vendredi du livre remplacé** : il traite de la bonne mort (p. 287-295), que l'app ne met pas au temps pascal. Le sixième jour prend la
+  méditation de la veille (p. 226-227, 235).
+- **Déjà dans l'app, non doublé** : triduum et prière de la fête (Confrérie de Montréal), dite aussi le 14 avril ; neuvaine du 14 au 22 janvier ; mois de mars.
+- **Fautes évidentes corrigées** : 243 « virent le premiers » (les) ; 382 « de grâces et des priviléges » (des). Dans `coquilles.tsv`.
+- **Douteux, laissés** : 243 « fatiguants » ; 273 « au plus haut degré que toutes les autres » ; 301 « contre ces ennemis » (ses ?).
+- **Pour plus tard** : les méditations entières et leurs exemples ; l'acte de consécration « pour la clôture du mois de mars » (p. 314) ; les autres visites
+  (p. 383 et suiv.) ; le Rosaire en l'honneur de saint Joseph (p. 362-380).

@@ -464,8 +464,8 @@ Décisions de l'utilisateur : la neuvaine de la sainte Face reste du 20 au 28 ju
      (19-25) ; sainte Thérèse avec saint Denis (6-8 oct., courte) ; purgatoire avec la neuvaine du premier vendredi (2-4 nov.) ; sainte
      Philomène avec la réparation au Sacré-Cœur (1er-9 août) et l'Assomption (6-9 août) ; saints Anges avec saint
      François d'Assise (25 sept.-1er oct.), toutes courtes.
-   - **À faire ensuite** : octave de la Solennité de saint Joseph (Huguet, *Pouvoir de saint Joseph*, 6e éd., 1859, approuvé par le cardinal de
-     Bonald ; huit méditations, environ 80 pages à recopier).
+   - **Fait ensuite** : octave du Patronage de saint Joseph (Huguet, *Pouvoir de saint Joseph*, 6e éd., 1859, approuvé par le cardinal de
+     Bonald), par extraits, `prog:octave-patronage-saint-joseph` : `BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md`.
    - **Écarté** : petite neuvaine à Notre-Dame du Sacré-Cœur (Weber, *Notre Mère*, p. 421-434 : pas de date dans le livre) ; *Mater admirabilis*
      (Monnin : neuf longs récits, mêmes jours que sainte Thérèse) ; neuvaines au Sacré-Cœur (Borgo, Bonnardel, Gautrelet) et au Saint-Esprit (Maréchaux), à saint Joseph (Weber, *Notre Bon Père*) :
      l'app en a déjà une à ces dates. *Triduum d'adoration* (Monteuuis) : pas de date propre.

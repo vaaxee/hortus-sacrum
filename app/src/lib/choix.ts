@@ -236,6 +236,7 @@ export const CHOIX: Choix[] = [
 			'neuvaine-saint-joseph-janvier',
 			'neuvaine-saint-joseph-montreal',
 			'triduums-saint-joseph',
+			'octave-patronage-saint-joseph',
 			'supplique-medaille-miraculeuse',
 			'neuvaine-saint-francois-xavier',
 			'neuvaine-notre-dame-bon-conseil',
