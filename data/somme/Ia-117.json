@@ -1,0 +1,253 @@
+{
+ "ref": "Iª q. 117",
+ "partie": "Ia",
+ "question": 117,
+ "titre": {
+  "la": "De his quae pertinent ad actionem hominis",
+  "fr": "De ce qui concerne l’action de l’homme."
+ },
+ "prooemium": {
+  "la": "Postea considerandum est de his quae pertinent ad actionem hominis, qui est compositus ex spirituali et corporali creatura. Et primo considerandum est de actione hominis; secundo, de propagatione hominis ex homine. Circa primum quaeruntur quatuor. Primo, utrum unus homo possit docere alium, causando in ipso scientiam. Secundo, utrum homo possit docere Angelum. Tertio, utrum homo per virtutem suae animae possit immutare materiam corporalem. Quarto, utrum anima hominis separata possit movere corpora motu locali.",
+  "fr": "Nous avons à étudier ce qui concerne l’action de l’homme, en tant qu’il est composé d’une créature spirituelle et d’une créature corporelle. Il faut considérer d’abord l’action de l’homme proprement dite; puis la propagation de l’homme par l’homme.\n\nSur le premier point quatre questions se présentent : 1° Un homme peut-il en instruire un autre et produire en lui la science? 2° Un homme peut-il instruire un ange? 3° Un homme, par la puissance de son ame, peut-il changer la matière corporelle? 4° Une ame séparée peut-elle imprimer aux corps un mouvement local?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 117 a. 1",
+   "titre": {
+    "la": "Utrum unus homo possit alium docere",
+    "fr": "Un homme peut-il en enseigner un autre?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod homo non possit alium docere. Dicit enim dominus, Matth. XXIII, *nolite vocari Rabbi*; ubi dicit Glossa Hieronymi, *ne divinum honorem hominibus tribuatis*. Esse ergo magistrum pertinet proprie ad divinum honorem. Sed docere est proprium magistri. Homo ergo non potest docere, sed hoc est proprium Dei.",
+     "fr": "Il paroît qu’un homme ne peut pas en enseigner un autre. 1° Le Seigneur dit, en effet, Matth., XXIII, 8 : « Ne vous laissez pas appeler maître. » Ou bien, comme dit la Glose interlinéaire : « Ne transportez pas à un homme un honneur divin. » Il appartient donc uniquement à Dieu d’être maître. Or le propre du maître, c’est d’enseigner. Donc l’homme ne peut pas enseigner, cela n’appartient qu’à Dieu."
+    },
+    {
+     "la": "Praeterea, si homo alium docet, hoc non est nisi inquantum agit per scientiam suam ad causandum scientiam in alio. Sed qualitas per quam aliquis agit ad faciendum sibi simile, est qualitas activa. Ergo sequitur quod scientia sit qualitas activa, sicut et calor.",
+     "fr": "2° Si un homme en enseigne un autre, cela ne peut être qu’en tant que, par sa propre science, il produit la science dans un autre. Or, la qualité en vertu de laquelle un être agit pour former son semblable, doit être une qualité active. Donc il suit de là que la science est une qualité active, comme par exemple la chaleur."
+    },
+    {
+     "la": "Praeterea, ad scientiam requiritur lumen intelligibile, et species rei intellectae. Sed neutrum istorum potest causare unus homo in alio. Ergo unus homo non potest docendo causare scientiam in alio.",
+     "fr": "3° Pour la science il faut la lumière intelligible et l’espèce de la chose connue. Or un homme ne peut produire ni l’une ni l’autre dans un autre homme. Donc il ne peut pas l’enseigner en lui donnant la science."
+    },
+    {
+     "la": "Praeterea, doctor nihil agit ad discipulum nisi quod proponit ei quaedam signa, vel vocibus aliquid significando, vel nutibus. Sed proponendo signa non potest aliquis alium docere, causando in eo scientiam. Quia aut proponit signa rerum notarum; aut rerum ignotarum. Si rerum notarum, ille ergo cui signa proponuntur, iam habet scientiam, et eam non acquirit a magistro. Si autem rerum ignotarum, per huiusmodi signa nihil addiscit, sicut si aliquis proponeret alicui Latino verba Graeca, quorum significationem ignoraret, per hoc eum docere non posset. Nullo ergo modo unus homo potest, alium docendo, scientiam in eo causare.",
+     "fr": "4° Le maître ne fait rien à l’égard de son disciple que lui présenter certains signes, c’est-à-dire, lui représenter certaines choses ou par la parole ou par le geste. Or un homme ne sauroit, par des signes, en enseigner un autre de façon à produire en lui la science. Ce qu’il présente, en effet, à son disciple, est le signe ou bien d’une chose connue, ou bien d’une chose inconnue. Si c’est d’une chose connue, celui à qui un tel signe est proposé possède donc déjà la science, et ne l’acquiert pas de son maître. Si c’est le signe d’une chose inconnue, il ne peut y rien connoître ni rien apprendre par ce moyen. C’est comme si l’on parloit grec à un homme qui ne connoît que le latin; il ne pourroit rien apprendre par le moyen d’une langue inconnue. Ainsi un homme qui en instruit un autre ne peut, en aucune façon, produire en lui la science."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod apostolus dicit, I ad Tim. II, *in quo positus sum ego praedicator et apostolus, doctor gentium in fide et veritate*.",
+    "fr": "Mais le contraire est clairement exprimé par l’Apôtre, quand il dit, I. Tim., II, 7 : « C’est pour cela que j’ai été établi prédicateur et apôtre, docteur des nations dans la foi et la vérité. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod circa hoc diversae fuerunt opiniones. Averroes enim, in Comment. III de anima, posuit unum intellectum possibilem esse omnium hominum, ut supra dictum est. Et ex hoc sequebatur quod eaedem species intelligibiles sint omnium hominum. Et secundum hoc, ponit quod unus homo per doctrinam non causat aliam scientiam in altero ab ea quam ipse habet; sed communicat ei eandem scientiam quam ipse habet, per hoc quod movet eum ad ordinandum phantasmata in anima sua, ad hoc quod sint disposita convenienter ad intelligibilem apprehensionem. Quae quidem opinio quantum ad hoc vera est, quod est eadem scientia in discipulo et magistro, si consideretur identitas secundum unitatem rei scitae, eadem enim rei veritas est quam cognoscit et discipulus et magister. Sed quantum ad hoc quod ponit esse unum intellectum possibilem omnium hominum, et easdem species intelligibiles, differentes solum secundum diversa phantasmata; falsa est eius opinio, ut supra habitum est. Alia est opinio Platonicorum, qui posuerunt quod scientia inest a principio animabus nostris per participationem formarum separatarum, sicut supra habitum est; sed anima ex unione corporis impeditur ne possit considerare libere ea quorum scientiam habet. Et secundum hoc, discipulus a magistro non acquirit scientiam de novo, sed ab eo excitatur ad considerandum ea quorum scientiam habet; ut sic addiscere nihil aliud sit quam reminisci. Sicut etiam ponebant quod agentia naturalia solummodo disponunt ad susceptionem formarum, quas acquirit materia corporalis per participationem specierum separatarum. Sed contra hoc supra ostensum est quod intellectus possibilis animae humanae est in potentia pura ad intelligibilia, secundum quod Aristoteles dicit in III de anima. Et ideo aliter dicendum est, quod docens causat scientiam in addiscente, reducendo ipsum de potentia in actum, sicut dicitur in VIII Physic. Ad cuius evidentiam, considerandum est quod effectuum qui sunt ab exteriori principio, aliquis est ab exteriori principio tantum; sicut forma domus causatur in materia solum ab arte. Aliquis autem effectus est quandoque quidem ab exteriori principio, quandoque autem ab interiori; sicut sanitas causatur in infirmo quandoque ab exteriori principio, scilicet ab arte medicinae; quandoque autem ab interiori principio ut cum aliquis sanatur per virtutem naturae. Et in talibus effectibus sunt duo attendenda. Primo quidem, quod ars imitatur naturam in sua operatione, sicut enim natura sanat infirmum alterando, digerendo, et expellendo materiam quae causat morbum, ita et ars. Secundo attendendum est, quod principium exterius, scilicet ars, non operatur sicut principale agens, sed sicut coadiuvans agens principale, quod est principium interius, confortando ipsum, et ministrando ei instrumenta et auxilia, quibus utatur ad effectum producendum, sicut medicus confortat naturam, et adhibet ei cibos et medicinas, quibus natura utatur ad finem intentum. Scientia autem acquiritur in homine et ab interiori principio, ut patet in eo qui per inventionem propriam scientiam acquirit; et a principio exteriori, ut patet in eo qui addiscit. Inest enim unicuique homini quoddam principium scientiae, scilicet lumen intellectus agentis, per quod cognoscuntur statim a principio naturaliter quaedam universalia principia omnium scientiarum. Cum autem aliquis huiusmodi universalia principia applicat ad aliqua particularia, quorum memoriam et experimentum per sensum accipit; per inventionem propriam acquirit scientiam eorum quae nesciebat, ex notis ad ignota procedens. Unde et quilibet docens, ex his quae discipulus novit, ducit eum in cognitionem eorum quae ignorabat; secundum quod dicitur in I Poster., quod *omnis doctrina et omnis disciplina ex praeexistenti fit cognitione*. Ducit autem magister discipulum ex praecognitis in cognitionem ignotorum, dupliciter. Primo quidem, proponendo ei aliqua auxilia vel instrumenta, quibus intellectus eius utatur ad scientiam acquirendam, puta cum proponit ei aliquas propositiones minus universales, quas tamen ex praecognitis discipulus diiudicare potest; vel cum proponit ei aliqua sensibilia exempla, vel similia, vel opposita, vel aliqua huiusmodi ex quibus intellectus addiscentis manuducitur in cognitionem veritatis ignotae. Alio modo, cum confortat intellectum addiscentis; non quidem aliqua virtute activa quasi superioris naturae, sicut supra dictum est de Angelis illuminantibus, quia omnes humani intellectus sunt unius gradus in ordine naturae; sed inquantum proponit discipulo ordinem principiorum ad conclusiones, qui forte per seipsum non haberet tantam virtutem collativam, ut ex principiis posset conclusiones deducere. Et ideo dicitur in I Poster., quod demonstratio est syllogismus faciens scire. Et per hunc modum ille qui demonstrat, auditorem scientem facit.",
+    "fr": "Les opinions ont varié sur ce point. Averrhoës, d’une part, a prétendu, comme nous l’avons déjà dit, qu’il n’y avoit qu’un seul intellect possible ou passif pour tous les hommes. Il suivoit de là naturellement que tous les hommes doivent avoir les mêmes espèces intelligibles. Partant de ce principe, ce philosophe ne veut pas qu’un homme, par son enseignement, produise dans un autre homme une science différente de celle qu’il a lui-même; selon lui, celui qui enseigne ne fait que communiquer identiquement sa propre science, dans ce sens qu’il excite son disciple à disposer convenablement dans son ame les images ou fantômes, afin que la perception intelligible se produise en lui. Il y a dans cette opinion quelque chose de vrai, c’est que la science du disciple et celle du maître sont réellement la même science, si l’on considère la vérité identique de la chose sue; car c’est la même vérité qui est connue par le disciple et par le maître. Mais en tant que cette opinion suppose qu’il n’y a qu’un intellect possible et les mêmes espèces intelligibles pour tous les hommes, que ces espèces ne diffèrent que par la différence des images, elle est fausse, comme nous l’avons démontré ailleurs. L’autre opinion est celle des platoniciens, qui prétendent que la science est primitivement gravée dans nos ames par une participation des formes séparées, ainsi que nous l’avons également exposé plus haut. Seulement l’ame, par son union avec le corps, est empêchée de voir clairement les choses dont elle possède la science. D’après cela le disciple n’acquiert pas de son maître une science nouvelle, il en reçoit seulement une impulsion qui le porte à considérer les choses qu’il savoit déjà, de telle sorte qu’apprendre n’est pas autre chose que se souvenir. C’est dans le même sens que les agents naturels, suivant ces mêmes philosophes, disposent la matière à recevoir les formes qu’elle acquiert, mais qui lui sont imprimées par une sorte de participation des formes séparées. Mais à cela nous disons que l’intellect possible de l’ame humaine, comme nous l’avons démontré ailleurs, est purement en puissance par rapport aux choses intelligibles; ce qu’Aristote dit également, De anima, III, 34. D’après cela, le maître produit la science dans l’esprit du disciple en le faisant passer de la puissance à l’acte, ainsi que l’explique le même Aristote.\n\nPour mettre cette proposition dans tout son jour, il faut remarquer d’abord que parmi les effets provenant d’un principe extérieur, il en est qui proviennent uniquement de ce principe extérieur, comme par exemple la forme d’un édifice, forme que l’art seul imprime à la matière. Il est aussi des effets qui tantôt proviennent d’un principe extérieur, et tantôt d’un principe intérieur; ainsi la santé est quelquefois rendue au malade par un principe extérieur, à savoir par l’art du médecin, et quelquefois par un principe intérieur, quand le malade est guéri par les forces de la nature. Or dans ces derniers effets il y a deux choses à remarquer : d’abord c’est que l’art imite la nature dans ses procédés : la nature, en effet, guérit le malade en altérant, maîtrisant et chassant la matière qui causoit la maladie; l’art fait de même. La seconde chose à observer, c’est que le principe extérieur, c’est-à-dire l’art, n’intervient pas comme agent principal, mais bien comme un auxiliaire de l’agent principal, à savoir du principe intérieur; il le fortifie, il lui fournit des instruments et des secours à l’aide desquels la nature puisse produire l’effet voulu. Ainsi donc le médecin vient en aide à la nature, il lui fournit les aliments et les remèdes les plus appropriés à la fin que la nature se propose. La science est également acquise par l’homme, soit au moyen du principe intérieur, comme cela arrive chez celui qui découvre certaines parties de la science, soit à l’aide du principe extérieur, comme cela a lieu dans celui qu’on instruit. Il y a dans tout homme, plus ou moins, le principe de la science; c’est la lumière de l’intellect-agent, lumière par laquelle on connoît naturellement et de prime-abord certains principes universels de toutes les sciences. Or, quand un homme applique ces principes universels à certaines choses particulières dont le sens lui fournit ou la mémoire ou l’impression, c’est par lui-même alors qu’il acquiert la science des choses qu’il ignoroit, en allant du connu à l’inconnu. Aussi tout maître s’appuie-t-il sur ce que son disciple connoît déjà pour le conduire à la science de ce qu’il ignore, suivant cette parole du Philosophe : « Toute science et toute discipline viennent d’une notion préexistante. » Or le maître conduit l’esprit de son disciple des choses qu’il connoît déjà à celles qu’il ignore, par un double moyen. D’abord il lui fournit certains secours ou instruments dont l’intellect puisse se servir pour acquérir la science; ainsi en lui présentant certaines propositions moins universelles, telles néanmoins que le disciple peut les comprendre d’après celles qu’il connoît déjà; ou bien en lui proposant quelques exemples sensibles, soit par similitude, soit par opposition, et autres semblables, à l’aide desquels l’intellect est comme amené à la connoissance de la chose ignorée. En second lieu, le maître fortifie l’intelligence du disciple, non, certes, par l’influence active d’une sorte de nature supérieure, dans le sens de ce que nous avons dit ailleurs touchant les illuminations qui nous viennent par les anges; car tous les intellects humains appartiennent au même ordre et sont soumis aux mêmes lois naturelles; mais bien en tant qu’il coordonne, en faveur de son disciple, les principes qui conduisent aux conclusions; car peut-être l’esprit du disciple n’auroit-il pas une force synthétique suffisante pour saisir ainsi le rapport des conséquences aux principes. Voilà pourquoi le Philosophe appelle la démonstration « un syllogisme qui fait savoir. » C’est ainsi que celui qui enseigne fait parvenir son auditeur à la science."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, sicut iam dictum est, homo docens solummodo exterius ministerium adhibet, sicut medicus sanans, sed sicut natura interior est principalis causa sanationis, ita et interius lumen intellectus est principalis causa scientiae. Utrumque autem horum est a Deo. Et ideo sicut de Deo dicitur, qui sanat omnes infirmitates tuas; ita de eo dicitur, qui docet hominem scientiam, inquantum lumen vultus eius super nos signatur, per quod nobis omnia ostenduntur.",
+     "fr": "Je réponds aux arguments : 1° Ainsi que nous l’avons dejà dit, l’homme qui enseigne ne donne qu’un secours extérieur, comme le médecin qui guérit. Et comme la nature intérieure est la cause principale de la guérison, de même la lumière intérieure de l’intellect est la principale cause de la science. Et l’une et l’autre de ces deux forces viennent de Dieu. Voilà pourquoi le Livre qui a dit : « C’est Lui qui guérit toutes tes infirmités; » dit également : « C’est lui qui enseigne à l’homme la science. » Et cela parce que « sa lumière est imprimée sur notre front » et que cette lumière doit nous révéler toutes choses."
+    },
+    {
+     "la": "Ad secundum dicendum quod doctor non causat scientiam in discipulo per modum agentis naturalis, ut Averroes obiicit. Unde non oportet quod scientia sit qualitas activa, sed est principium quo aliquis dirigitur in docendo, sicut ars est principium quo aliquis dirigitur in operando.",
+     "fr": "2° L’homme qui enseigne ne produit pas la science dans l’esprit du disciple à la manière d’un agent naturel, comme le prétend Averrhoës. Il n’est donc pas nécessaire que la science soit une qualité active; elle est un principe par lequel l’homme est dirigé dans ses opérations.",
+     "notes_latin": [
+      {
+       "livre": "elle est un principe par lequel l’homme est dirigé dans ses opérations",
+       "latin": "est principium quo aliquis dirigitur in docendo",
+       "sens": "elle est un principe qui dirige l’homme quand il enseigne"
+      }
+     ]
+    },
+    {
+     "la": "Ad tertium dicendum quod magister non causat lumen intelligibile in discipulo, nec directe species intelligibiles, sed movet discipulum per suam doctrinam ad hoc, quod ipse per virtutem sui intellectus formet intelligibiles conceptiones, quarum signa sibi proponit exterius.",
+     "fr": "3° Le maître ne produit pas assurément la lumière intelligible dans son disciple, ni même d’une manière directe les espèces intelligibles; mais, par son enseignement, il excite le disciple à former en lui-même des conceptions intelligibles par la force de son propre intellect et avec le secours des signes qui lui sont extérieurement présentés."
+    },
+    {
+     "la": "Ad quartum dicendum quod signa quae magister discipulo proponit, sunt rerum notarum in universali, et sub quadam confusione; sed ignotarum in particulari, et sub quadam distinctione. Et ideo cum quisque per seipsum scientiam acquirit, non potest dici docere seipsum, vel esse sui ipsius magister, quia non praeexistit in eo scientia completa, qualis requiritur in magistro.",
+     "fr": "4° Le maître ne propose à son disciple que des signes représentant certaines choses connues en général et d’une manière plus ou moins confuse; ces choses ne sont pas connues en particulier et d’une manière distincte. Aussi quand un homme acquiert une science par lui-même, on ne peut pas dire qu’il s’instruit lui-même ou qu’il est son propre maître; car il ne possède pas préalablement une science complète, telle qu’elle est requise dans un maître."
+    }
+   ],
+   "pages": {
+    "fr": [
+     159,
+     164
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 117 a. 2",
+   "titre": {
+    "la": "Utrum homines possint docere angelos",
+    "fr": "Les hommes peuvent-ils enseigner les anges?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod homines possint docere Angelos. Dicit enim apostolus, ad Ephes. III, *ut innotescat principibus et potestatibus in caelestibus per Ecclesiam multiformis sapientia Dei*. Sed Ecclesia est congregatio hominum fidelium. Ergo Angelis per homines aliqua innotescunt.",
+     "fr": "Il paroît que les hommes peuvent enseigner les anges. 1° L’Apôtre dit, Ephes., III, 10 : « Il faut que les Principautés et les Puissances, qui sont dans les cieux, connoissent par l’Eglise la sagesse multiforme de Dieu. » Donc les anges apprennent quelque chose par les hommes."
+    },
+    {
+     "la": "Praeterea, Angeli superiores, qui immediate de divinis a Deo illuminantur, inferiores Angelos instruere possunt, ut supra dictum est. Sed aliqui homines immediate de divinis per Dei verbum sunt instructi; sicut maxime patet de apostolis, secundum illud ad Heb. I, *novissime, diebus istis, locutus est nobis in filio*. Ergo aliqui homines aliquos Angelos docere potuerunt.",
+     "fr": "2° Les anges supérieurs, qui sont immédiatement illuminés par Dieu touchant les choses divines, peuvent instruire les anges inférieurs, ainsi que nous l’avons dit plus haut. Or il est des hommes qui sont immédiatement illuminés par la parole de Dieu touchant les choses divines, comme cela se voit surtout dans les apôtres, d’après ces paroles de saint Paul, Hebr., I, 2 : « Dans ces derniers temps, il nous a parlé par son Fils. » Donc il est des hommes qui ont pu enseigner les anges."
+    },
+    {
+     "la": "Praeterea, inferiores Angeli a superioribus instruuntur. Sed quidam homines superiores sunt aliquibus Angelis, cum ad supremos ordines Angelorum aliqui homines assumantur, ut Gregorius dicit in quadam homilia. Ergo aliqui inferiores Angeli per aliquos homines de divinis instrui possunt.",
+     "fr": "3° Les anges inférieurs sont réellement éclairés par les anges supérieurs. Or il est des hommes supérieurs à certains anges, puisqu’ils sont élevés aux rangs les plus sublimes de ces esprits purs, comme le dit saint Grégoire dans une de ses Homélies. Donc certains anges inférieurs peuvent être instruits par quelques hommes, touchant les choses divines."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Dionysius dicit, IV cap. de Div. Nom., quod omnes divinae illuminationes perferuntur ad homines mediantibus Angelis. Non ergo Angeli instruuntur per homines de divinis.",
+    "fr": "Mais le contraire est ainsi exprimé par saint Denis, De div. Nom., IV : « Toutes les illuminations divines sont transmises aux hommes par le ministère des anges. » Donc les anges ne sont pas instruits des choses divines par les hommes."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra habitum est, inferiores Angeli loqui quidem possunt superioribus Angelis, manifestando eis suas cogitationes; sed de rebus divinis superiores ab inferioribus nunquam illuminantur. Manifestum est autem quod eo modo quo inferiores Angeli superioribus subduntur, supremi homines subduntur etiam infimis Angelorum. Quod patet per id quod dominus dicit, Matth. XI, *inter natos mulierum non surrexit maior Ioanne Baptista; sed qui minor est in regno caelorum, maior est illo*. Sic igitur de rebus divinis ab hominibus Angeli nunquam illuminantur. Cogitationes tamen suorum cordium homines Angelis per modum locutionis manifestare possunt, quia secreta cordium scire solius Dei est.",
+    "fr": "Il est vrai, comme nous l’avons exposé plus haut, que les anges inférieurs peuvent parler aux anges supérieurs en leur manifestant leurs pensées; mais, touchant les choses divines, jamais les esprits supérieurs ne sont illuminés par les inférieurs. Or il est évident que les premiers entre les hommes sont subordonnés aux derniers des anges, de la même manière que ceux-ci sont subordonnés aux anges supérieurs. Cela résulte clairement de cette parole du Sauveur, Matth., XI, 11 : « Parmi les enfants des hommes, il n’en a pas paru de plus grand que Jean-Baptiste; mais celui qui est le plus petit au royaume des cieux est plus grand que lui. » Ainsi donc, les anges ne sont jamais illuminés par les hommes, touchant les choses divines. Les hommes, toutefois, peuvent manifester aux anges, par une sorte d’entretien, les pensées de leur cœur, puisqu’il n’appartient qu’à Dieu de sonder les secrets des cœurs."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Augustinus, V super Gen. ad Litt., sic exponit illam apostoli auctoritatem. Praemiserat enim apostolus, *mihi, omnium sanctorum minimo, data est gratia haec, illuminare omnes quae sit dispensatio sacramenti absconditi a saeculis in Deo. Ita dico absconditi, ut tamen innotesceret principibus et potestatibus in caelestibus, per Ecclesiam scilicet, multiformis sapientia Dei*. Quasi dicat, ita hoc sacramentum erat absconditum hominibus, ut tamen Ecclesiae caelesti, quae continetur in principibus et potestatibus, hoc sacramentum notum esset *a saeculis, non ante saecula, quia ibi primitus Ecclesia fuit, quo post resurrectionem et ista Ecclesia hominum congreganda est*. Potest tamen et aliter dici, quod *illud quod absconditum est, non tantum in Deo innotescit Angelis, verum etiam hic eis apparet, cum efficitur atque propalatur*, ut Augustinus ibidem subdit. Et sic dum per apostolos impleta sunt Christi et Ecclesiae mysteria, Angelis aliqua apparuerunt de huiusmodi mysteriis, quae ante erant eis occulta. Et per hunc modum potest intelligi quod Hieronymus dicit, quod, apostolis praedicantibus, Angeli aliqua mysteria cognoverunt, quia scilicet per praedicationem apostolorum huiusmodi mysteria explebantur in rebus ipsis, sicut praedicante Paulo convertebantur gentes; de quo apostolus ibi loquitur.",
+     "fr": "Je réponds aux arguments : 1° Voici comment saint Augustin explique le passage cité de l’Apôtre, Super Gen. ad lit., V, 19 : « L’Apôtre venoit de dire : Dieu m’a confié, à moi le dernier des saints, la mission de révéler à tous quelle est l’économie du sacrement caché en Dieu depuis l’origine des siècles. Mais ce sacrement n’étoit pas tellement caché que les Principautés et les Puissances, d’après l’ordre de cette Eglise qui réside dans les cieux, ne connussent déjà ce mystère, c’est-à-dire la sagesse multiforme de Dieu. » C’est comme si l’Apôtre disoit : « Ce sacrement étoit sans doute caché aux hommes; mais il ne l’étoit pas à cette Eglise céleste, dont les Principautés et les Puissances font partie; ce sacrement lui étoit connu depuis l’origine des siècles et non auparavant; car l’Eglise a d’abord existé là où, après la résurrection, doit être recueillie l’Eglise formée par les hommes. » On pourroit dire encore que « ce qui est caché, non-seulement les anges peuvent le voir en Dieu, mais qu’ils le découvrent encore quand la pensée de Dieu se réalise et se manifeste au dehors. » C’est ce que saint Augustin ajoute dans le même endroit. Ainsi donc, pendant que les mystères du Christ et de l’Eglise étoient accomplis par le ministère des apôtres, les anges ont connu, touchant ces mystères, certaines choses qui leur étoient restées cachées. Et, de cette manière, on peut comprendre cette parole de saint Jérôme : « Par la prédication des apôtres, les anges ont appris certains mystères. » C’est par la raison que ces mystères recevoient leur accomplissement dans la réalité des choses par la prédication des apôtres : ainsi, par la prédication de saint Paul, s’opéroit cette conversion des gentils, dont l’Apôtre parle dans le texte cité."
+    },
+    {
+     "la": "Ad secundum dicendum quod apostoli instruebantur immediate a verbo Dei, non secundum eius divinitatem, sed inquantum eius humanitas loquebatur. Unde ratio non sequitur.",
+     "fr": "2° Les apôtres étoient instruits immédiatement, il est vrai, par la parole de Dieu, mais ils ne l’étoient pas précisément par la divinité elle-même; elle ne se manifestoit à eux que par son humanité. Donc l’argument donné est ici sans application."
+    },
+    {
+     "la": "Ad tertium dicendum quod aliqui homines, etiam in statu viae, sunt maiores aliquibus Angelis, non quidem actu, sed virtute; inquantum scilicet habent caritatem tantae virtutis, ut possint mereri maiorem beatitudinis gradum quam quidam Angeli habeant. Sicut si dicamus semen alicuius magnae arboris esse maius virtute quam aliquam parvam arborem, cum tamen multo minus sit in actu.",
+     "fr": "3° Certains hommes, dès la vie présente même, sont, à la vérité, supérieurs à certains anges, non en acte, mais en vertu, dans ce sens qu’ils possèdent une charité si grande, qu’ils peuvent acquérir un degré de béatitude supérieur à celui que possèdent certains anges. C’est comme si nous disions que la semence d’un grand arbre est virtuellement plus grande qu’un petit arbre, quoiqu’elle soit actuellement bien plus petite."
+    }
+   ],
+   "pages": {
+    "fr": [
+     164,
+     167
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 117 a. 3",
+   "titre": {
+    "la": "Utrum homo per virtutem animae possit corporalem materiam immutare",
+    "fr": "L’homme peut-il, par la puissance de son ame, transformer la matière corporelle?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod homo per virtutem animae possit corporalem materiam immutare. Dicit enim Gregorius, II Dialog., quod *sancti miracula aliquando ex prece faciunt, aliquando ex potestate, sicut Petrus, qui Tabitham mortuam orando suscitavit, Ananiam et Saphiram mentientes morti increpando tradidit*. Sed in operatione miraculorum fit aliqua immutatio materiae corporalis. Ergo homines virtute suae animae possunt materiam corporalem immutare.",
+     "fr": "Il paroît que l’homme peut, par la puissance de son ame, transformer la matière corporelle. 1° Saint Grégoire dit, Dial., II, cap. 30 : « Les saints opèrent des miracles tantôt par leur prière, tantôt par leur puissance; ainsi Pierre rappelle Tabithe à la vie en priant pour elle, et ses reproches punissent de mort le mensonge d’Ananie et de Saphire. » Or, quand un miracle s’opère, il se produit une transformation dans la matière corporelle. Donc les hommes, par la puissance de leur ame, peuvent changer ou transformer la matière corporelle."
+    },
+    {
+     "la": "Praeterea, super illud ad Gal. III, *quis vos fascinavit veritati non obedire?* Dicit Glossa quod *quidam habent* oculos urentes, qui solo aspectu inficiunt alios, et maxime pueros. Sed hoc non esset, nisi virtus animae posset materiam corporalem immutare. Ergo homo per virtutem suae animae potest materiam corporalem immutare.",
+     "fr": "2° Sur ces mots de l’Epître aux Galates, « Qui vous a fascinés au point de ne plus obéir à la vérité, » la Glose dit : « Certains hommes ont des yeux qui brûlent et dont le regard seul nuit à la santé des autres, et surtout à celle des enfants. » Or cela n’auroit pas lieu si la matière corporelle ne pouvoit être transformée par la puissance de l’ame. Donc l’homme, par la puissance de son ame, peut transformer la matière corporelle."
+    },
+    {
+     "la": "Praeterea, corpus humanum est nobilius quam alia inferiora corpora. Sed per apprehensionem animae humanae immutatur corpus humanum ad calorem et frigus, ut patet in irascentibus et timentibus; et quandoque etiam haec immutatio pervenit usque ad aegritudinem et mortem. Ergo multo magis anima hominis potest sua virtute materiam corporalem immutare.",
+     "fr": "3° Le corps humain est plus noble que tous les corps du monde inférieur. Or, sous l’impression de l’ame humaine, le corps humain passe du froid au chaud et réciproquement, comme cela se voit dans les accès de la colère ou de la peur; quelquefois même ces changements vont jusqu’à la maladie et à la mort. Donc, à plus forte raison, l’ame humaine peut-elle, par sa puissance, transformer la matière corporelle."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Augustinus, in III de Trin., quod *materia corporalis soli Deo obedit ad nutum*.",
+    "fr": "Mais le contraire est ainsi formulé par saint Augustin, De Trin., III, 8 : « La matière corporelle obéit à la volonté de Dieu seul. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra dictum est materia corporalis non immutatur ad formam, nisi vel ab agente aliquo composito ex materia et forma; vel ab ipso Deo, in quo virtualiter et materia et forma praeexistit, sicut in primordiali causa utriusque. Unde et de Angelis supra dictum est quod materiam corporalem immutare non possunt naturali virtute, nisi applicando corporalia agentia ad effectus aliquos producendos. Multo igitur minus anima sua virtute naturali potest immutare materiam corporalem, nisi mediantibus aliquibus corporibus.",
+    "fr": "Nous avons déjà dit plus haut que la matière corporelle ne peut être changée quant à sa forme, que par un agent lui-même composé de matière et de forme, ou bien par Dieu même, en qui la matière et la forme se trouvent virtuellement d’une manière éminente, comme dans leur cause primordiale. Voilà pourquoi nous avons encore dit que les anges ne sauroient, par leur puissance naturelle, transformer la matière des corps, et qu’ils ne le peuvent qu’en appliquant des agents corporels aux effets qu’ils veulent produire. Bien moins encore, par conséquent, l’ame humaine peut-elle, par sa puissance naturelle et sans l’intermédiaire de certains corps, transformer la matière corporelle."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod sancti dicuntur miracula facere ex potestate gratiae, non naturae. Quod patet per illud quod Gregorius ibidem dicit, *qui filii Dei ex potestate sunt, ut dicit Ioannes, quid mirum si signa facere ex potestate valeant?*",
+     "fr": "Je réponds aux arguments : 1° Les miracles opérés par les saints doivent être attribués à la grace et non à la nature, comme le dit clairement saint Grégoire, à la suite du passage cité : « Ceux qui procèdent de la puissance du Fils de Dieu, selon la parole de saint Jean, n’ont aucune peine à faire des prodiges au moyen de cette puissance. »",
+     "notes_latin": [
+      {
+       "livre": "Ceux qui procèdent de la puissance du Fils de Dieu",
+       "latin": "qui filii Dei ex potestate sunt",
+       "sens": "ceux qui ont le pouvoir d’être fils de Dieu"
+      }
+     ]
+    },
+    {
+     "la": "Ad secundum dicendum quod fascinationis causam assignavit Avicenna ex hoc, quod materia corporalis nata est obedire spirituali substantiae magis quam contrariis agentibus in natura. Et ideo quando anima fuerit fortis in sua imaginatione, corporalis materia immutatur secundum eam. Et hanc dicit esse causam oculi fascinantis. Sed supra ostensum est quod materia corporalis non obedit substantiae spirituali ad nutum, nisi soli creatori. Et ideo melius dicendum est, quod ex forti imaginatione animae immutantur spiritus corporis coniuncti. Quae quidem immutatio spirituum maxime fit in oculis, ad quos subtiliores spiritus perveniunt. Oculi autem inficiunt aerem continuum usque ad determinatum spatium, per quem modum specula, si fuerint nova et pura, contrahunt quandam impuritatem ex aspectu mulieris menstruatae, ut Aristoteles dicit in libro de Somn. et Vig. Sic igitur cum aliqua anima fuerit vehementer commota ad malitiam, sicut maxime in vetulabus contingit, efficitur secundum modum praedictum aspectus eius venenosus et noxius, et maxime pueris, qui habent corpus tenerum, et de facili receptivum impressionis. Possibile est etiam quod ex Dei permissione, vel etiam ex aliquo facto occulto, cooperetur ad hoc malignitas Daemonum, cum quibus vetulae sortilegae aliquod foedus habent.",
+     "fr": "2° Avicenne trouve la cause de la fascination en ce que la matière corporelle doit obéir par sa nature à la substance spirituelle, plutôt qu’aux agents contraires qui se rencontrent dans la nature. Aussi, quand une ame est douée d’une imagination puissante, la matière corporelle est-elle plus aisément modifiée par elle. Telle est la cause qu’il donne de l’œil fascinateur. Mais, comme nous l’avons montré plus haut, la matière corporelle n’obéit pas à la substance spirituelle d’une manière absolue, elle n’obéit ainsi qu’au Créateur. Il est donc plus juste de dire que l’action d’une imagination puissante a pour effet de modifier les esprits vitaux qui circulent dans le corps humain; et que cette modification se produit surtout dans les yeux, où se portent les esprits les plus subtils. Or les yeux imprègnent l’air sur lequel ils agissent, jusqu’à une distance déterminée; ce qui fait qu’un miroir pur et nouvellement poli se ternit un peu sous le regard d’une femme dans son flux mensuel, ainsi que le dit Aristote, De somn. et vigil. C’est pour cela qu’une ame fortement inclinée au mal, comme il arrive plus spécialement aux vieilles femmes, communique au regard une influence maligne et nuisible, qui agit surtout sur les petits enfants, dont le corps tendre et délicat reçoit plus aisément toutes les impressions. Il peut arriver aussi que par une permission de Dieu, et par suite d’un pacte secret, la malignité des démons, secondant de funestes sortiléges, coopère à de tels effets."
+    },
+    {
+     "la": "Ad tertium dicendum quod anima corpori humano unitur ut forma, et appetitus sensitivus, qui obedit aliqualiter rationi, ut supra dictum est, est actus alicuius organi corporalis. Et ideo oportet quod ad apprehensionem animae humanae, commoveatur appetitus sensitivus cum aliqua operatione corporali. Ad exteriora vero corpora immutanda apprehensio animae humanae non sufficit, nisi mediante immutatione proprii corporis, ut dictum est.",
+     "fr": "3° L’ame est unie au corps humain comme sa forme; et l’appétit sensitif, qui sous certains rapports est soumis à la raison, comme nous l’avons expliqué ailleurs, est l’acte d’un organe corporel. Voilà pourquoi il faut, pour que l’ame puisse percevoir certains objets, que l’appétit sensitif soit excité et qu’il y ait même un concours de la part du corps. Mais nous avons déjà dit que, pour modifier les corps étrangers, il ne suffisoit pas de l’appréhension ou perception de l’ame humaine, à moins que cet acte ne fût accompagné d’une modification produite sur son propre corps.",
+     "notes_latin": [
+      {
+       "livre": "pour que l’ame puisse percevoir certains objets, que l’appétit sensitif soit excité",
+       "latin": "ad apprehensionem animae humanae, commoveatur appetitus sensitivus",
+       "sens": "qu’à la suite de ce que l’ame perçoit, l’appétit sensitif soit excité"
+      }
+     ]
+    }
+   ],
+   "pages": {
+    "fr": [
+     167,
+     170
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 117 a. 4",
+   "titre": {
+    "la": "Utrum anima hominis separata possit corpora saltem localiter movere",
+    "fr": "L’ame humaine, après qu’elle a été séparée du corps, peut-elle du moins imprimer aux substances corporelles un mouvement local?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod anima hominis separata possit corpora saltem localiter movere. Substantiae enim spirituali naturaliter obedit corpus ad motum localem, ut supra dictum est. Sed anima separata est substantia spiritualis. Ergo suo imperio potest exteriora corpora movere.",
+     "fr": "Il paroît que l’ame séparée peut du moins imprimer aux corps un mouvement local. 1° Le corps obéit naturellement à la substance spirituelle, quant au mouvement local. Mais l’ame séparée est une substance spirituelle. Donc elle peut, par sa volonté, mouvoir les corps extérieurs."
+    },
+    {
+     "la": "Praeterea, in itinerario Clementis dicitur, narrante Niceta ad Petrum, quod Simon magus per magicas artes pueri a se interfecti animam retinebat, per quam magicas operationes efficiebat. Sed hoc esse non potuisset sine aliqua corporum transmutatione, ad minus locali. Ergo anima separata habet virtutem localiter movendi corpora.",
+     "fr": "2° Dans l’Itinéraire de saint Clément, il est dit, d’après la narration faite par Nicétas à Pierre, que Simon le Magicien avoit le pouvoir de retenir l’ame d’un enfant qu’il avoit lui-même tué, et de faire servir cette ame à ses opérations magiques. Or, cela n’auroit pu se faire sans une modification, au moins locale, produite dans les corps. Donc l’ame séparée peut imprimer aux corps un mouvement local."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, in libro de anima quod anima non potest movere quodcumque corpus, sed solummodo proprium.",
+    "fr": "Mais le contraire se trouve ainsi formulé dans le Philosophe, De anima, II : « L’ame ne peut mouvoir un corps quelconque, si ce n’est le sien. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod anima separata sua naturali virtute non potest movere aliquod corpus. Manifestum est enim quod, cum anima est corpori unita, non movet corpus nisi vivificatum, unde si aliquod membrum corporis mortificetur, non obedit animae ad motum localem. Manifestum est autem quod ab anima separata nullum corpus vivificatur. Unde nullum corpus obedit ei ad motum localem, quantum est ex virtute suae naturae, supra quam potest aliquid ei conferri virtute divina.",
+    "fr": "L’ame séparée ne peut pas mouvoir un corps par sa vertu naturelle. Il est manifeste que lorsque l’ame est unie au corps, elle ne meut que le corps dont elle est la vie; aussi, quand un membre est frappé de mort, il n’obéit plus à l’ame quant au mouvement local. Il est également manifeste que l’ame séparée ne vivifie plus aucun corps, et que, par conséquent, aucun corps ne doit obéir à l’ame, quant au mouvement local, par la vertu de la nature même de l’ame; mais Dieu peut lui accorder un pouvoir qui dépasse cette vertu."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod substantiae quaedam spirituales sunt, quarum virtutes non determinantur ad aliqua corpora, sicut sunt Angeli, qui sunt naturaliter a corporibus absoluti, et ideo diversa corpora eis possunt obedire ad motum. Si tamen alicuius substantiae separatae virtus motiva determinetur naturaliter ad movendum aliquod corpus, non poterit illa substantia movere aliquod corpus maius, sed minus, sicut, secundum philosophos, motor inferioris caeli non posset movere caelum superius. Unde cum anima secundum suam naturam determinetur ad movendum corpus cuius est forma, nullum aliud corpus sua naturali virtute movere potest.",
+     "fr": "Je réponds aux arguments : 1° Il est des substances spirituelles dont la puissance et l’action ne sont déterminées par rapport à aucun corps en particulier; tels sont les anges, substances naturellement exemptes de matière, et à qui, par là même, les divers corps peuvent également obéir, quant au mouvement. S’il est une substance séparée dont la puissance motrice se trouve naturellement déterminée par rapport à un corps en particulier, cette substance pourra bien mouvoir un corps moindre, mais non un corps plus grand; ainsi, d’après les philosophes, le moteur du ciel inférieur ne pourroit pas mouvoir le ciel supérieur. L’ame étant donc, par sa nature, destinée à mouvoir le corps dont elle est la forme, ne peut, par sa vertu naturelle, en mouvoir aucun autre."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut dicit Augustinus X de Civ. Dei, et Chrysostomus super Matth., frequenter Daemones simulant se esse animas mortuorum, ad confirmandum gentilium errorem, qui hoc credebant. Et ideo credibile est quod Simon magus illudebatur ab aliquo Daemone, qui simulabat se esse animam pueri quem ipse occiderat.",
+     "fr": "2° D’après saint Augustin, De Civit. Dei, X, 11, et saint Jean Chrysostôme, sup. Matth., Homil. XXIX, les démons se donnent parfois pour les ames des morts, afin de confirmer les païens dans leurs anciennes erreurs. Il est donc probable que Simon le Magicien étoit le jouet de quelque démon, qui se donnoit pour l’ame de cet enfant immolé par l’apostat."
+    }
+   ],
+   "pages": {
+    "fr": [
+     170,
+     172
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   158,
+   172
+  ]
+ },
+ "revision": 1
+}

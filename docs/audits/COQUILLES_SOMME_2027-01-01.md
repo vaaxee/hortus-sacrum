@@ -553,6 +553,26 @@ Gardé comme en 1880 : t. IV, 21 « également, » (1855 : « ; »).
 
 Aucun écart de mots entre 1880 et 1855 dans ces pages.
 
+## Questions 111 à 119
+
+Lues le 2 janvier 2027 (l'action des anges et des démons sur les hommes, les anges gardiens, les corps célestes, le destin, l'homme), tome IV, avec la même règle.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 112 | IV, 93 | L'occupation extérieure empèche | L'occupation extérieure empêche |
+| 113 | IV, 107 | préposé a sa garde | préposé à sa garde |
+| 113 | IV, 110 | préposés a la garde | préposés à la garde |
+| 117 | IV, 176 | dans la realité | dans la réalité |
+| 119 | IV, 202 | à l'é at passif | à l'état passif |
+
+Le point manque en 1880 après « QUESTION CXIII » (104) ; l'intitulé n'est pas repris dans l'app.
+
+Laissées, 1855 les porte aussi (page du scan) : 87 « « 1° L'imagination », guillemet avant le numéro ; 90 « ἀορασια » sans accent ; 96 « envové » ; 98 « elle consistent » ; 116 « reçevoit » ; 120 « ne sont causés » ;
+122 « il n'y pas de lutte » ; 135 « Quæst. LXXXIII. « Quand », guillemet jamais fermé ; 138 « la contraire » ; 140 « le nature » ; 152 « Or l'agent, est » ; 172 « dejà » ; 194 « ne fut compris » ;
+200 « n'ajouteroit rien à ces corps, seroit » ; 202 « sensé ».
+
+Aucun écart de mots entre 1880 et 1855 dans ces pages.
+
 ## Écarts de mots : 1880 gardé
 
 Déjà relevés pour les q. 14 à 43 dans `A_REPRENDRE.txt`. Vus en plus aux q. 1 à 11 (page du scan ; 1880 / 1855) : 48 « s'explique » / « s'exprime » ;

@@ -1,0 +1,395 @@
+{
+ "ref": "Iª q. 115",
+ "partie": "Ia",
+ "question": 115,
+ "titre": {
+  "la": "De actione corporalis creaturae",
+  "fr": "De l’action de la créature corporelle."
+ },
+ "prooemium": {
+  "la": "Consequenter considerandum est de actione corporalis creaturae; et fato, quod aliquibus corporibus attribuitur. Circa actiones corporales quaeruntur sex. Primo, utrum aliquod corpus sit activum. Secundo, utrum in corporibus sint aliquae seminales rationes. Tertio, utrum corpora caelestia sint causa eorum quae hic per inferiora corpora fiunt. Quarto, utrum sint causa humanorum actuum. Quinto, utrum eorum actionibus Daemones subdantur. Sexto, utrum caelestia corpora imponant necessitatem his quae eorum actionibus subduntur.",
+  "fr": "Après cela, nous avons à traiter de l’action de la créature corporelle, puis du destin, qu’on attribue à certains corps.\n\nSur le premier objet, six questions se présentent : 1° Y a-t-il des corps actifs? 2° Y a-t-il, dans les corps, des causes séminales? 3° Les corps célestes sont-ils la cause de ce que produisent ici-bas les corps inférieurs? 4° Sont-ils la cause des actes humains? 5° Les démons sont-ils soumis à leur action? 6° Les corps célestes agissent-ils par nécessité sur les choses soumises à leur action?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 115 a. 1",
+   "titre": {
+    "la": "Utrum aliquod corpus sit activum",
+    "fr": "Y a-t-il des corps actifs?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod nullum corpus sit activum. Dicit enim Augustinus quod *in rebus invenitur aliquid actum et non agens, sicut sunt corpora; aliquid agens et non actum, sicut Deus; aliquid agens et actum, sicut substantiae spirituales*.",
+     "fr": "Il paroît qu’aucun corps n’est actif. 1° Saint Augustin dit : « Dans les choses corporelles on trouve une action, mais non un agent; en Dieu, nous voyons l’agent, et non l’action subie; l’agent et l’action se rencontrent dans les substances spirituelles. »"
+    },
+    {
+     "la": "Praeterea, omne agens, excepto primo agente, in suo opere indiget subiecto quod sit susceptibile suae actionis. Sed infra substantiam corporalem non est substantia quae sit susceptibilis suae actionis, quia haec substantia tenet infimum gradum in entibus. Ergo substantia corporalis non est activa.",
+     "fr": "2° Tout agent, moins le premier, a besoin, dans son action, d’un sujet qui soit susceptible de la recevoir. Mais au-dessous de la substance corporelle ne se trouve pas une autre substance qui puisse recevoir son action; car cette substance occupe le dernier rang dans les êtres. Donc la substance corporelle n’est pas active."
+    },
+    {
+     "la": "Praeterea, omnis substantia corporalis concluditur quantitate. Sed quantitas impedit substantiam a motu et actione, quia comprehendit eam, et mergitur in ea, sicut impeditur aer nubilosus a perceptione luminis. Et huius signum est, quod quanto magis accreverit quantitas corporis, tanto est ponderosius et gravius ad hoc quod moveatur. Ergo nulla substantia corporalis est activa.",
+     "fr": "3° Toute substance corporelle est délimitée par une certaine quantité. Or, la quantité éloigne de la substance le mouvement et l’action, par la raison qu’elle la détermine et la pénètre : c’est ainsi que l’air nébuleux est hors d’état de percevoir la lumière. Et la preuve en est, que plus la quantité d’un corps augmente, plus ce corps devient pesant et difficile à mouvoir. Donc aucune substance corporelle n’est active."
+    },
+    {
+     "la": "Praeterea, omne agens habet virtutem agendi ex propinquitate ad primum activum. Sed a primo activo, quod est simplicissimum, remotissima sunt corpora, quae sunt maxime composita. Ergo nullum corpus est agens.",
+     "fr": "4° Tout agent tire sa puissance d’action de son union avec le premier agent. Mais rien n’est plus éloigné de ce premier agent, qui est un être parfaitement simple, que les substances corporelles, qui sont extrêmement composées. Donc aucun corps n’est actif."
+    },
+    {
+     "la": "Praeterea, si aliquod corpus est agens, aut agit ad formam substantialem; aut ad formam accidentalem. Sed non ad formam substantialem, quia non invenitur in corporibus principium actionis nisi aliqua qualitas activa, quae est accidens; accidens autem non potest esse causa formae substantialis, cum causa sit potior quam effectus. Similiter etiam neque ad formam accidentalem, *quia accidens non se extendit ultra suum subiectum*, ut Augustinus dicit IX de Trin. Ergo nullum corpus est activum.",
+     "fr": "5° S’il y avoit un principe d’action dans un corps, cette action auroit pour objet ou la forme substantielle ou la forme accidentelle. Mais ce ne peut être d’abord la forme substantielle; car s’il existe dans les corps un principe d’action, ce ne peut être qu’une qualité active, et par là même un accident; et l’accident ne peut pas être la cause d’une forme substantielle, puisque la cause est toujours supérieure à l’effet. Une telle action ne pourroit pas non plus avoir pour objet la forme accidentelle; « car l’accident ne s’étend pas au-delà de son sujet, » comme le dit saint Augustin, De Trin., IX, 4. Donc il n’y a pas de corps actif."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Dionysius, XV cap. Cael. Hier., inter ceteras proprietates corporei ignis, dicit quod *ad susceptas materias manifestat sui ipsius magnitudinem activus et potens*.",
+    "fr": "Mais c’est la contraire qu’il faut dire, d’après ce que dit saint Denis en parlant des propriétés du feu corporel, De cœl. Hier., XV : « Il manifeste sa supériorité par l’action et la puissance qu’il déploie sur les matières qu’on lui présente. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod sensibiliter apparet aliqua corpora esse activa. Sed circa corporum actiones tripliciter aliqui erraverunt. Fuerunt enim aliqui qui totaliter corporibus actiones subtraxerunt. Et haec est opinio Avicebron in libro fontis vitae, ubi per rationes quae tactae sunt, probare nititur quod nullum corpus agit, sed omnes actiones quae videntur esse corporum, sunt actiones cuiusdam virtutis spiritualis quae penetrat per omnia corpora; ita quod ignis, secundum eum, non calefacit, sed virtus spiritualis penetrans per ipsum. Et videtur haec opinio derivata esse ab opinione Platonis. Nam Plato posuit omnes formas quae sunt in materia corporali, esse participatas et determinatas et contractas ad hanc materiam; formas vero separatas esse absolutas et quasi universales; et ideo illas formas separatas dicebat esse causas formarum quae sunt in materia. Secundum hoc ergo quod forma quae est in materia corporali, determinata est ad hanc materiam individuatam per quantitatem, ponebat Avicebron quod a quantitate, prout est individuationis principium, retinetur et arcetur forma corporalis, ne possit se extendere per actionem in aliam materiam; sed solum forma spiritualis et immaterialis, quae non est coarctata per quantitatem, potest effluere per actionem in aliud. Sed ista ratio non concludit quod forma corporalis non sit agens, sed quod non sit agens universale. Secundum enim quod participatur aliquid, secundum hoc est necessarium quod participetur id quod est proprium ei, sicut quantum participatur de lumine, tantum participatur de ratione visibilis. Agere autem, quod nihil est aliud quam facere aliquid actu, est per se proprium actus, inquantum est actus, unde et omne agens agit sibi simile. Sic ergo ex hoc quod aliquid est forma non determinata per materiam quantitati subiectam, habet quod sit agens indeterminatum et universale, ex hoc vero quod est determinata ad hanc materiam, habet quod sit agens contractum et particulare. Unde si esset forma ignis separata, ut Platonici posuerunt, esset aliquo modo causa omnis ignitionis. Sed haec forma ignis quae est in hac materia corporali, est causa huius ignitionis quae est ab hoc corpore in hoc corpus. Unde et fit talis actio per contactum duorum corporum. Sed tamen haec opinio Avicebron superexcedit opinionem Platonis. Nam Plato ponebat solum formas substantiales separatas; accidentia vero reducebat ad principia materialia quae sunt magnum et parvum, quae ponebat esse prima contraria, sicut et alii rarum et densum. Et ideo tam Plato quam Avicenna, in aliquo ipsum sequens, ponebant quod agentia corporalia agunt secundum formas accidentales, disponendo materiam ad formam substantialem; sed ultima perfectio, quae est per introductionem formae substantialis est a principio immateriali. Et haec est secunda opinio de actione corporum, de qua supra dictum est, cum de creatione ageretur. Tertia vero opinio fuit Democriti, qui ponebat actionem esse per effluxionem atomorum a corpore agente, et passionem esse per receptionem eorundem in poris corporis patientis. Quam opinionem improbat Aristoteles in I de Generat. Sequeretur enim quod corpus non pateretur per totum, et quod quantitas corporis agentis diminueretur ex hoc quod agit, quae sunt manifeste falsa. Dicendum est ergo quod corpus agit secundum quod est actu, in aliud corpus secundum quod est in potentia.",
+    "fr": "Nos sens nous disent eux-mêmes qu’il y a des corps actifs. Or, touchant l’activité des corps, il y a eu trois sortes d’erreurs. Quelques-uns ont entièrement refusé l’action aux corps; et telle est l’opinion d’Avicébron, dans son livre Fontis vitæ, où, par les raisons que nous venons d’indiquer, il s’efforce de prouver qu’aucun corps n’est actif, et que toutes les actions, exercées en apparence par les corps, appartiennent à une certaine vertu spirituelle, dont tous les corps sont comme imprégnés; ainsi, dans sa manière de voir, ce n’est pas le feu qui échauffe, c’est la vertu spirituelle dont le feu est pénétré. Cette opinion semble dériver de celle de Platon; car, d’après Platon, toutes les formes qui sont dans la matière corporelle ne sont que des formes participées, déterminées et restreintes à cette matière, tandis que les formes séparées sont les causes absolues de celles qui existent dans la matière. Or, de ce que la forme existant dans la matière corporelle se trouve déterminée à telle matière individualisée par la quantité, Avicébron prétendoit que la forme corporelle étoit comme renfermée et circonscrite par la quantité, principe d’individualisation, de manière à ne pouvoir étendre son action sur une autre matière; la forme spirituelle et immatérielle pouvant seules, d’après lui, communiquer son action, parce qu’elle n’est pas limitée par la quantité. Mais cette raison ne prouve pas que la forme corporelle ne soit pas un agent; il suit de là seulement qu’elle n’est pas un agent universel. Quand une chose, en effet, est participée, il faut par là même que ses propriétés le soient aussi. Ainsi dans la proportion où une chose participe à la lumière, elle participe à la nature d’être visible. Mais agir, c’est-à-dire faire quelque chose en acte, est éminemment une propriété, de l’acte considéré en lui-même; et de là vient que « tout agent produit son semblable. » Par conséquent, de ce que une forme n’est pas déterminée par une matière soumise à la quantité, elle a, par là même, la propriété d’agent indéterminé et universel; et de ce que une forme est déterminée à telle matière, elle a la propriété d’agent restreint et particulier. Ainsi, en admettant avec les platoniciens la forme du feu, comme forme substantielle et séparée, ce seroit là, en quelque sorte, la cause de toute ignition; mais telle forme de feu, qui se trouve dans telle matière corporelle, est la cause de l’ignition qui passe de tel corps à tel autre. Ce qui fait que cette action a lieu par le contact de deux corps. L’opinion d’Avicébron va cependant au-delà de celle de Platon. Platon, en effet, n’admettoit que des substances séparées; quant aux accidents, il les ramenoit aux principes matériels, c’est-à-dire, à la grandeur et à la petitesse, que ce philosophe regardoit comme les premiers contraires, comme d’autres voient ces premiers contraires dans la raréfaction et la densité. Voilà pourquoi Platon et même Avicenne, parfois d’accord avec lui, admettoient que les agents corporels agissent selon les formes accidentelles, et disposent la matière à la forme substantielle; mais en maintenant toutefois que le dernier perfectionnement de la matière, lequel n’a lieu que par la forme substantielle, provient d’un principe immatériel. Telle est la seconde opinion touchant l’action des corps; nous en avons parlé plus haut en traitant de la création. La troisième opinion est de Démocrite : ce philosophe prétendoit que l’action des corps avoit lieu par l’émanation des atômes, qui passoient du corps agent dans les pores du corps passif. Aristote repousse cette opinion; et cela, parce qu’il en résulteroit que le corps passif ne seroit pas modifié dans son entier, et que la quantité du corps agent diminueroit, par suite même de son action : deux choses qui sont évidemment fausses. Il faut dire, par conséquent, qu’un corps agit en tant qu’il est en acte, et qu’un autre souffre ou reçoit cette action en tant qu’il est en puissance."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod dictum Augustini est intelligendum de tota natura corporali simul accepta, quae non habet aliquam inferiorem naturam infra se, in quam agat, sicut natura spiritualis in corporalem, et natura increata in creatam. Sed tamen unum corpus est infra alterum, inquantum est in potentia ad id quod habet aliud in actu.",
+     "fr": "Je réponds aux arguments : 1° La parole de saint Augustin doit être entendue de toute la nature corporelle, considérée dans son ensemble; car, au-dessous de cette nature, il ne s’en trouve pas, en effet, une autre sur laquelle elle puisse agir, comme le nature spirituelle agit sur les corps, et la nature incréée sur les créatures. Mais un corps se trouve placé au-dessous d’un autre en tant qu’il est en puissance par rapport à ce que l’autre possède en acte."
+    },
+    {
+     "la": "Et per hoc patet solutio ad secundum. Sciendum est tamen quod, cum Avicebron sic argumentatur, est aliquid quod est movens non motum, scilicet primus factor rerum, ergo, ex opposito, est aliquid quod est motum et patiens tantum, quod concedendum est. Sed hoc est materia prima, quae est potentia pura, sicut Deus est actus purus. Corpus autem componitur ex potentia et actu, et ideo est agens et patiens.",
+     "fr": "2° La solution est évidente, d’après ce que nous venons de dire. Il faut néanmoins remarquer que lorsqu’Avicébron fait ce raisonnement : « Il existe un être qui est un moteur non mû, à savoir le premier auteur des choses : il existe donc, par la raison des contraires, quelque chose de simplement mû et passif; » on peut lui accorder cela, s’il entend parler ici de la matière première, laquelle est une pure puissance, comme Dieu est un acte pur. Mais le corps se compose de puissance et d’acte; aussi est-il en même temps actif et passif."
+    },
+    {
+     "la": "Ad tertium dicendum quod quantitas non impedit formam corporalem omnino ab actione, sicut dictum est, sed impedit eam ne sit agens universale, inquantum forma individuatur prout est in materia quantitati subiecta. Signum tamen quod inducitur de ponderositate corporum, non est ad propositum. Primo quidem, quia additio quantitatis non est causa gravitatis; ut probatur in IV de caelo et mundo. Secundo, quia falsum est quod ponderositas facit tardiorem motum, immo quanto aliquid est gravius, tanto magis movetur motu proprio. Tertio, quia actio non fit per motum localem, ut Democritus posuit; sed per hoc quod aliquid reducitur de potentia in actum.",
+     "fr": "3° La quantité ne prive pas la forme corporelle de toute action, comme on l’a dit; elle empêche seulement que ce ne soit là un agent universel, puisque cette forme est individualisée en revêtant une matière soumise à la quantité. La preuve que l’on prétend tirer du poids des corps ne sauroit avoir aucune valeur : d’abord, parce que la quantité ajoutée n’est pas toujours une cause de pesanteur, comme le Philosophe le prouve; en second lieu, parce qu’il est faux que l’augmentation de poids rende le mouvement plus lent, et qu’il faut même dire que plus une chose est pesante, plus elle se meut d’un mouvement propre; enfin, parce que l’action dont il s’agit ne se produit pas par un mouvement local, comme le suppose Démocrite, mais bien parce qu’une chose passe de la puissance à l’acte.",
+     "notes_latin": [
+      {
+       "livre": "la quantité ajoutée n’est pas toujours une cause de pesanteur",
+       "latin": "additio quantitatis non est causa gravitatis",
+       "sens": "la quantité ajoutée n’est pas une cause de pesanteur"
+      }
+     ]
+    },
+    {
+     "la": "Ad quartum dicendum quod corpus non est id quod maxime distat a Deo, participat enim aliquid de similitudine divini esse, secundum formam quam habet. Sed id quod maxime distat a Deo, est materia prima; quae nullo modo est agens, cum sit in potentia tantum.",
+     "fr": "4° Le corps n’est pas ce qui s’éloigne le plus de Dieu; car il participe même, en quelque manière, quant à sa forme, à la ressemblance de l’être divin. Ce qui s’éloigne le plus de Dieu, c’est la matière première, puisqu’elle n’a d’action d’aucune sorte, et qu’elle est uniquement en puissance."
+    },
+    {
+     "la": "Ad quintum dicendum quod corpus agit et ad formam accidentalem, et ad formam substantialem. Qualitas enim activa, ut calor, etsi sit accidens, agit tamen in virtute formae substantialis, sicut eius instrumentum; et ideo potest agere ad formam substantialem; sicut et calor naturalis, inquantum est instrumentum animae, agit ad generationem carnis. Ad accidens vero agit propria virtute. Nec est contra rationem accidentis, quod excedat suum subiectum in agendo, sed quod excedat in essendo, nisi forsan quis imaginetur idem accidens numero defluere ab agente in patiens, sicut Democritus ponebat fieri actionem per defluxum atomorum.",
+     "fr": "5° Le corps a une action, et sur la forme accidentelle, et sur la forme substantielle. En effet, une qualité active, comme la chaleur, par exemple, bien qu’étant un accident, agit néanmoins en vertu de la forme substantielle, et comme son instrument. Voilà pourquoi elle peut même agir sur la forme substantielle; comme la chaleur naturelle devient l’instrument de l’ame dans les phénomènes de la vie. Un accident peut même agir par sa propre vertu; car il n’est pas contre la nature de l’accident qu’il dépasse son sujet dans l’action; seulement il ne peut pas le dépasser dans le mode d’être, à moins que l’on imagine par hasard, que le même accident, absolument le même, passe du corps agent au corps passif, à peu près comme Démocrite entendoit l’action du corps par l’émanation des atômes.",
+     "notes_latin": [
+      {
+       "livre": "Un accident peut même agir par sa propre vertu",
+       "latin": "Ad accidens vero agit propria virtute",
+       "sens": "sur un accident, elle agit par sa propre vertu"
+      }
+     ]
+    }
+   ],
+   "pages": {
+    "fr": [
+     128,
+     133
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 115 a. 2",
+   "titre": {
+    "la": "Utrum in materia corporali sint aliquae rationes seminales",
+    "fr": "La matière corporelle renferme-t-elle des raisons séminales?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod in materia corporali non sint aliquae rationes seminales. Ratio enim importat aliquid secundum esse spirituale. Sed in materia corporali non est aliquid spiritualiter, sed materialiter tantum, secundum scilicet modum eius in quo est. Ergo in materia corporali non sunt seminales rationes.",
+     "fr": "Il paroît que dans la matière corporelle il n’existe pas de raisons séminales. 1° Le mot raison indique quelque chose qui tient de l’être spirituel. Or, dans la matière corporelle il n’y a rien de spirituel, tout est matériel, conformément au mode d’être du sujet. Donc la matière corporelle n’a pas de raisons séminales."
+    },
+    {
+     "la": "Praeterea, Augustinus dicit, III de Trin., quod Daemones quaedam opera faciunt adhibendo occultis motibus quaedam semina, quae in elementis cognoscunt. Sed ea quae per motum localem adhibentur, sunt corpora, non rationes. Ergo inconvenienter dicitur quod sunt in corporali materia seminales rationes.",
+     "fr": "2° Saint Augustin dit, De Trin., III, 8 : « Les démons accomplissent certaines œuvres en mettant secrètement en mouvement certains germes qu’ils découvrent dans la nature. » Mais les choses susceptibles d’un mouvement local sont des corps, et non des raisons. Donc il répugne de dire que dans la matière corporelle se trouvent des raisons séminales."
+    },
+    {
+     "la": "Praeterea, semen est principium activum. Sed in materia corporali non est aliquod principium activum, cum materiae non competat agere, ut dictum est. Ergo in materia corporali non sunt seminales rationes.",
+     "fr": "3° Une semence est un principe actif. Or, dans la matière corporelle n’existe aucun principe actif, puisque l’action n’appartient nullement à la matière, d’après ce que nous avons dit. Donc il n’existe pas de raisons séminales dans la matière corporelle."
+    },
+    {
+     "la": "Praeterea, in materia corporali dicuntur esse quaedam causales rationes, quae videntur sufficere ad rerum productionem. Sed seminales rationes sunt aliae a causalibus, quia praeter seminales rationes fiunt miracula, non autem praeter causales. Ergo inconvenienter dicitur quod seminales rationes sunt in materia corporali.",
+     "fr": "4° On admet dans la matière corporelle certaines causes rationnelles, lesquelles semblent suffire pour la propagation des êtres. Or, les raisons séminales sont autre chose que ces causes rationnelles; car les miracles se produisent en dehors des premières, jamais en dehors des dernières. Donc on ne doit pas admettre des raisons séminales dans la matière corporelle."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, III de Trin., *omnium rerum quae corporaliter visibiliterque nascuntur, occulta quaedam semina in istis corporeis mundi huius elementis latent*.",
+    "fr": "Mais le contraire est ainsi formulé par saint Augustin, De Trin., III, 8 : « Toutes les choses corporelles qui naissent et se produisent à nos yeux ont leurs germes cachés dans les éléments matériels de ce monde. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod denominationes consueverunt fieri a perfectiori, ut dicitur in II de anima. In tota autem natura corporea perfectiora sunt corpora viva, unde et ipsum nomen naturae translatum est a rebus viventibus ad omnes res naturales. Nam ipsum nomen naturae, ut philosophus dicit in V Metaphys., primo impositum fuit ad significandum generationem viventium, quae nativitas dicitur, et quia viventia generantur ex principio coniuncto, sicut fructus ex arbore, et foetus ex matre, cui colligatur, consequenter tractum est nomen naturae ad omne principium motus quod est in eo quod movetur. Manifestum est autem quod principium activum et passivum generationis rerum viventium sunt semina ex quibus viventia generantur. Et ideo convenienter Augustinus omnes virtutes activas et passivas quae sunt principia generationum et motuum naturalium, seminales rationes vocat. Huiusmodi autem virtutes activae et passivae in multiplici ordine considerari possunt. Nam primo quidem, ut Augustinus dicit VI super Gen. ad Litt., sunt principaliter et originaliter in ipso verbo Dei, secundum rationes ideales. Secundo vero, sunt in elementis mundi, ubi simul a principio productae sunt, sicut in universalibus causis. Tertio vero modo, sunt in iis quae ex universalibus causis secundum successiones temporum producuntur, sicut in hac planta et in hoc animali, tanquam in particularibus causis. Quarto modo, sunt in seminibus quae ex animalibus et plantis producuntur. Quae iterum comparantur ad alios effectus particulares, sicut primordiales causae universales ad primos effectus productos.",
+    "fr": "Les dénominations des choses sont ordinairement empruntées à ce qu’il y a de plus parfait, comme le dit le Philosophe, De anim., II. Or, dans toute la nature corporelle, ce qu’il y a de plus parfait ce sont les corps vivants. Voilà pourquoi ce nom de nature est passé des choses vivantes à l’ensemble des êtres matériels; car ce mot nature désigne en premier lieu, suivant la remarque d’Aristote, Metaph., V, 5, la génération des êtres vivants qui se nomme naissance (nativitas). Et comme les êtres vivants proviennent d’un principe auquel ils sont unis, comme le fruit l’est à l’arbre, le fœtus à la mère, le nom de nature est conséquemment passé à l’ensemble des principes qui constituent le mouvement de cet univers. Or, il est manifeste que le principe actif et passif de la propagation des êtres vivants sont comme les semences d’où ils proviennent. C’est donc avec raison que saint Augustin désigne toutes les puissances actives et passives, qui sont les principes divers des générations et des transformations naturelles, sous le nom de raisons séminales. Mais ces puissances actives et passives peuvent être considérées à différents degrés. D’abord et avant tout, comme le dit le même saint Augustin, Super Genes. ad Lit., VI, 10, 18, elles sont dans le Verbe de Dieu comme dans leur principe et leur source, c’est-à-dire, dans leurs types primordiaux. Puis elles se trouvent dans les éléments de ce monde, où elles furent primitivement créées comme dans leurs causes universelles. Elles existent d’une autre manière dans les êtres qui sont successivement produits par les causes universelles, ainsi dans telle plante, dans tel animal; elles sont là comme dans leurs causes particulières. Elles sont, enfin, dans les semences elles-mêmes qui proviennent des animaux et des plantes. Ajoutons que ces vertus sont, par rapport aux effets particuliers, ce que les causes universelles et primordiales sont par rapport aux premiers effets produits."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod huiusmodi virtutes activae et passivae rerum naturalium, etsi non possint dici rationes secundum quod sunt in materia corporali; possunt tamen dici rationes per comparationem ad suam originem, secundum quod deducuntur a rationibus idealibus.",
+     "fr": "Je réponds aux arguments : 1° S’il est vrai que ces vertus actives et passives, répandues dans la nature, ne peuvent pas être appelées raisons en tant qu’elles se trouvent dans la matière corporelle, elles le peuvent bien certainement par rapport à leur origine, puisqu’elles émanent des raisons typiques renfermées dans la pensée de Dieu."
+    },
+    {
+     "la": "Ad secundum dicendum quod huiusmodi virtutes activae vel passivae sunt in aliquibus partibus corporalibus; quae dum adhibentur per motum localem ad aliquos effectus complendos, dicuntur semina adhiberi per Daemones.",
+     "fr": "2° Ces vertus actives et passives étant localisées dans la nature peuvent servir quelquefois aux démons pour produire certains effets extraordinaires; et c’est ce que nous avons admis plus haut."
+    },
+    {
+     "la": "Ad tertium dicendum quod semen maris est principium activum in generatione animalis. Sed potest etiam dici semen id quod est ex parte feminae, quod est principium passivum. Et sic sub semine comprehendi possunt vires activae et passivae.",
+     "fr": "3° Il faut distinguer dans les animaux, comme dans l’ensemble des choses, le principe actif et le principe passif, concourant l’un et l’autre à la propagation de l’espèce."
+    },
+    {
+     "la": "Ad quartum dicendum quod ex verbis Augustini de huiusmodi rationibus seminalibus loquentis, satis accipi potest quod ipsae rationes seminales sunt etiam rationes causales, sicut et semen est quaedam causa, dicit enim in III de Trin., quod *sicut matres gravidae sunt foetibus, sic ipse mundus est gravidus causis nascentium*. Sed tamen rationes ideales possunt dici causales, non autem proprie loquendo seminales, quia semen non est principium separatum, et praeter huiusmodi rationes non fiunt miracula. Similiter etiam neque praeter virtutes passivas creaturae inditas, ut ex ea fieri possit quidquid Deus mandaverit. Sed praeter virtutes activas naturales, et potentias passivas quae ordinantur ad huiusmodi virtutes activas, dicuntur fieri miracula, dum dicitur quod fiunt praeter rationes seminales.",
+     "fr": "4° Ce que saint Augustin dit des causes séminales peut être entendu des causes rationnelles, puisque toute semence est une cause. Selon la pensée de ce Père, « le monde porte en lui les germes de tous les êtres, comme les mères portent celui de leur fruit. » Mais les raisons idéales des choses peuvent être regardées comme des causes, et non comme des semences, puisque celles-ci n’existent que dans les corps. Or le miracle ne peut aller contre ces raisons idéales, ni même contre les vertus passives des créatures; le miracle peut uniquement se produire en dehors des vertus actives naturelles et des puissances passives correspondantes : c’est ce qu’on entend quand on dit que les miracles ont lieu en dehors des raisons séminales."
+    }
+   ],
+   "pages": {
+    "fr": [
+     133,
+     136
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 115 a. 3",
+   "titre": {
+    "la": "Utrum corpora caelestia sint causa eorum quae hic in inferioribus corporibus fiunt",
+    "fr": "Les corps célestes sont-ils la cause de ce qui se passe ici-bas dans les corps inférieurs?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod corpora caelestia non sint causa eorum quae hic in inferioribus corporibus fiunt. Dicit enim Damascenus, nos autem dicimus quoniam ipsa, scilicet corpora caelestia, *non sunt causa alicuius eorum quae fiunt, neque corruptionis eorum quae corrumpuntur, signa autem sunt magis imbrium et aeris transmutationis*.",
+     "fr": "Il paroît que les corps célestes ne sont pas la cause de ce qui se passe ici-bas dans les corps inférieurs. 1° Saint Jean Damascène dit : « Selon nous, les corps célestes ne sont la cause de rien de ce qui se fait, ni de la corruption de ce qui périt; ils sont uniquement les signes des pluies et des autres changements de l’air. »"
+    },
+    {
+     "la": "Praeterea, ad faciendum aliquid, sufficit agens et materia. Sed in istis inferioribus invenitur materia patiens, inveniuntur etiam contraria agentia, scilicet calidum et frigidum et huiusmodi. Ergo non est necessarium, ad causandum ea quae hic inferius fiunt, causalitatem caelestibus corporibus attribuere.",
+     "fr": "2° Pour produire quelque chose il suffit d’un agent et d’une matière. Or, dans les corps inférieurs se trouvent également et la matière et les divers agents, comme le chaud, le froid et les autres de même nature. Donc il n’est pas nécessaire, pour expliquer les effets qui se produisent ici-bas, d’avoir recours à l’influence des corps célestes."
+    },
+    {
+     "la": "Praeterea, agens agit sibi simile. Sed videmus quod omnia quae fiunt hic inferius, fiunt per hoc quod calefiunt et frigidantur, et humectantur et desiccantur, et aliis huiusmodi qualitatibus alterantur, quae non inveniuntur in corporibus caelestibus. Ergo corpora caelestia non sunt causa eorum quae hic fiunt.",
+     "fr": "3° Un agent produit son semblable. Mais nous voyons que tout ce qui se produit ici-bas vient de ce que les corps sont chauffés ou refroidis, humectés ou desséchés, de ce qu’ils subissent enfin ces sortes de transformations auxquelles les corps célestes ne sont pas sujets. Donc les corps célestes ne sont pas la cause de ce qui se passe ici-bas."
+    },
+    {
+     "la": "Praeterea, sicut Augustinus dicit V de Civ. Dei, *nihil est magis corporeum quam corporis sexus*. Sed corporis sexus non causatur ex corporibus caelestibus, cuius signum esse videtur, quod duorum geminorum sub una constellatione natorum, unus est masculus et alter est femina. Ergo corpora caelestia non sunt causa rerum corporalium quae hic fiunt.",
+     "fr": "4° Saint Augustin dit, De Civit. Dei, V, 6 : « Il n’y a rien de plus corporel que la distinction des sexes. » Or, cette distinction ne provient pas des corps célestes; et ce qui le prouve, c’est que deux jumeaux nés sous la même constellation appartiennent souvent à des sexes différents. Donc les corps célestes ne sont pas la cause de ce qui arrive dans les corps inférieurs."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, III de Trin., quod *corpora crassiora et inferiora per subtiliora et potentiora quodam ordine reguntur*. Et Dionysius dicit, IV cap. de Div. Nom., quod *lumen solis ad generationem sensibilium corporum confert, et ad vitam ipsa movet, et nutrit et auget et perficit*.",
+    "fr": "Mais le contraire est ainsi énoncé par saint Augustin lui-même, De Trin., III, 4 : « Les corps inférieurs et grossiers sont régis dans un certain ordre par ceux qui sont plus puissants et plus subtils. » L’Aréopagite dit aussi, De div. Nom., IV : « La lumière du soleil concourt à la génération des choses sensibles, contribue à faire naître, à nourrir, développer et perfectionner en elles la vie. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, cum omnis multitudo ab unitate procedat; quod autem immobile est, uno modo se habet, quod vero movetur, multiformiter, considerandum est, in tota natura, quod omnis motus ab immobili procedit. Et ideo quanto aliqua sunt immobiliora, tanto sunt magis causa eorum quae sunt magis mobilia. Corpora autem caelestia sunt inter alia corpora magis immobilia, non enim moventur nisi motu locali. Et ideo motus horum inferiorum corporum qui sunt varii et multiformes, reducuntur in motum corporis caelestis, sicut in causam.",
+    "fr": "Toute multiplicité procède de l’unité. Ce qui est immobile n’a qu’un mode d’être; et ce qui se meut, au contraire, en a plusieurs. Or, dans la nature, tout mouvement procède de l’immobilité. Par conséquent, plus une chose est immobile, plus elle a d’action sur les choses mobiles. Mais les corps célestes sont de tous les corps les plus immobiles, puisqu’ils ne sont mûs que d’un mouvement local. Et voilà pourquoi les mouvements des corps inférieurs, mouvements variés et multiformes, dépendent du mouvement des corps célestes comme de leur véritable cause."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod dictum Damasceni intelligendum est, quod corpora caelestia non sunt prima causa generationis et corruptionis eorum quae hic fiunt; sicut dicebant illi qui ponebant corpora caelestia esse deos.",
+     "fr": "Je réponds aux arguments : 1° Par la parole citée de saint Damascène, il faut entendre que les corps célestes ne sont pas la cause première de la génération et de la corruption des corps inférieurs, contrairement à l’opinion de ceux qui regardoient les corps célestes comme des dieux."
+    },
+    {
+     "la": "Ad secundum dicendum quod principia activa in istis inferioribus corporibus non inveniuntur nisi qualitates activae elementorum, quae sunt calidum et frigidum et huiusmodi. Et si sic esset quod formae substantiales inferiorum corporum non diversificarentur nisi secundum huiusmodi accidentia, quorum principia rarum et densum antiqui naturales posuerunt; non oporteret super haec inferiora corpora aliquod principium activum ponere, sed ipsa sufficerent ad agendum. Sed recte considerantibus apparet quod huiusmodi accidentia se habent sicut materiales dispositiones ad formas substantiales naturalium corporum. Materia autem non sufficit ad agendum. Et ideo oportet super has materiales dispositiones ponere aliquod principium activum. Unde Platonici posuerunt species separatas, secundum quarum participationem inferiora corpora substantiales formas consequuntur. Sed hoc non videtur sufficere. Quia species separatae semper eodem modo se haberent, cum ponantur immobiles, et sic sequeretur quod non esset aliqua variatio circa generationem et corruptionem inferiorum corporum; quod patet esse falsum. Unde secundum philosophum, in II de Gen., necesse est ponere aliquod principium activum mobile, quod per sui praesentiam et absentiam causet varietatem circa generationem et corruptionem inferiorum corporum. Et huiusmodi sunt corpora caelestia. Et ideo quidquid in istis inferioribus generat, movet ad speciem sicut instrumentum caelestis corporis; secundum quod dicitur in II Physic., quod *homo generat hominem, et sol*.",
+     "fr": "2° Les principes actifs, qui se rencontrent dans les corps inférieurs, ne sont autre chose que les qualités actives des éléments; comme sont, par exemple, le chaud, le froid et autres qualités du même genre. Et s’il étoit vrai que les formes substantielles des corps inférieurs ne sont diversifiées que par les accidents dont les anciens naturalistes voyoient la source dans la raréfaction et la densité, il ne faudroit pas alors admettre dans les corps inférieurs un autre principe actif; ceux-là suffiroient pour expliquer leur action. Mais, quand on examine les choses avec attention, on voit que ces sortes d’accidents sont comme des dispositions matérielles, qui conduisent aux formes substantielles des corps inférieurs. Or, la matière ne suffit pas pour agir. Il faut donc, outre ces dispositions matérielles, admettre un certain principe actif. C’est pour cela que les platoniciens ont admis les espèces séparées, qui communiquent aux corps inférieurs leurs formes substantielles. Mais cela ne paroît nullement suffisant; car les espèces séparées agiroient toujours de la même manière, puisqu’on les suppose immobiles : d’où il suivroit qu’il n’y auroit aucune variété dans la génération et la corruption des corps inférieurs; ce qui est évidemment faux. Voilà pourquoi il faut, d’après le Philosophe, admettre un certain principe actif et mobile qui, par sa présence ou son absence, produise la variété que montrent les corps inférieurs dans la génération et la corruption. Et tels sont les corps célestes. Donc tout ce qui, dans ce monde inférieur, engendre et transmet l’espèce, est en quelque sorte l’instrument du corps céleste; ce qui fait dire au même auteur que l’homme engendre l’homme par le concours du soleil."
+    },
+    {
+     "la": "Ad tertium dicendum quod corpora caelestia inferioribus corporibus non sunt similia similitudine speciei; sed inquantum sua universali virtute continent in se quidquid in inferioribus corporibus generatur; secundum quem modum dicimus etiam omnia esse Deo similia.",
+     "fr": "3° Les corps célestes n’ont pas, avec les corps inférieurs, une ressemblance d’espèce; ils leur ressemblent uniquement en ce que, par leur vertu générale, ils renferment en eux tout ce qui se produit dans les corps inférieurs. C’est dans ce sens que tous les êtres, comme nous l’avons dit, ont une ressemblance avec Dieu."
+    },
+    {
+     "la": "Ad quartum dicendum quod actiones corporum caelestium diversimode recipiuntur in inferioribus corporibus secundum diversam materiae dispositionem. Contingit autem quandoque quod materia conceptus humani non est disposita totaliter ad masculinum sexum; unde partim formatur in masculum, partim in feminam. Unde ad hoc introducitur ab Augustino, ad repellendum scilicet divinationem quae fit per astra, quia effectus astrorum variantur etiam in rebus corporeis, secundum diversam materiae dispositionem.",
+     "fr": "4° Les influences des corps célestes sont diversement reçues dans les corps inférieurs, selon les diverses dispositions de la matière. Or, il arrive que les dispositions matérielles sont telles, que les générations humaines sont à peu près partagées entre les deux sexes. Cette explication est donnée par saint Augustin; il veut ainsi repousser la divination qui se fait par les astres; ce qu’il fait en montrant que les influences des astres se modifient dans les choses corporelles, selon les diverses dispositions qu’elles y rencontrent.",
+     "notes_latin": [
+      {
+       "livre": "que les générations humaines sont à peu près partagées entre les deux sexes",
+       "latin": "quod materia conceptus humani non est disposita totaliter ad masculinum sexum",
+       "sens": "que la matière d’une conception n’est pas toute disposée au sexe masculin"
+      }
+     ]
+    }
+   ],
+   "pages": {
+    "fr": [
+     136,
+     139
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 115 a. 4",
+   "titre": {
+    "la": "Utrum corpora caelestia sint causa humanorum actuum",
+    "fr": "Les corps célestes sont-ils la cause des actes humains?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod corpora caelestia sint causa humanorum actuum. Corpora enim caelestia, cum moveantur a spiritualibus substantiis, sicut supra dictum est, agunt in virtute earum quasi instrumenta. Sed illae substantiae spirituales sunt superiores animabus nostris. Ergo videtur quod possint imprimere in animas nostras, et sic causare actus humanos.",
+     "fr": "Il paroît que les corps célestes sont la cause des actes humains. 1° Puisque les corps célestes sont mûs par les substances spirituelles, ainsi que nous l’avons dit plus haut, ils agissent par la vertu et comme instruments de ces mêmes substances. Or, celles-ci sont supérieures à nos ames. Donc les corps célestes peuvent produire une impression sur nos ames, et causer par là même les actes humains."
+    },
+    {
+     "la": "Praeterea, omne multiforme reducitur in aliquod uniforme principium. Sed actus humani sunt varii et multiformes. Ergo videtur quod reducantur in uniformes motus caelestium corporum, sicut in sua principia.",
+     "fr": "2° Tout ce qui est multiforme et varié peut être ramené à un principe unique. Or, les actes humains sont variés et multiformes. Donc il semble que l’on puisse les ramener aux mouvements uniformes des corps célestes, comme à leurs véritables causes."
+    },
+    {
+     "la": "Praeterea, astrologi frequenter vera annuntiant de eventibus bellorum, et aliis humanis actibus, quorum principia sunt intellectus et voluntas. Quod facere non possent secundum caelestia corpora, nisi essent humanorum actuum causa. Sunt ergo corpora caelestia humanorum actuum causa.",
+     "fr": "3° Les astrologues prédisent souvent la vérité touchant l’issue des guerres et autres événements du même genre dont l’intelligence et la volonté sont les agents. Or, ils ne le pourroient pas si les corps célestes n’étoient la cause des actes humains. Donc, ils en sont réellement la cause."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Damascenus dicit, quod *corpora caelestia humanorum actuum nequaquam sunt causa*.",
+    "fr": "Mais saint Damascène dit formellement le contraire : « Les corps célestes ne sont en aucune façon la cause des actes humains. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod corpora caelestia in corpora quidem imprimunt directe et per se, sicut iam dictum est. In vires autem animae quae sunt actus organorum corporeorum, directe quidem, sed per accidens, quia necesse est huiusmodi actus harum potentiarum impediri secundum impedimenta organorum, sicut oculus turbatus non bene videt. Unde si intellectus et voluntas essent vires corporeis organis alligatae, sicut posuerunt aliqui, dicentes quod intellectus non differt a sensu; ex necessitate sequeretur quod corpora caelestia essent causa electionum et actuum humanorum. Et ex hoc sequeretur quod homo naturali instinctu ageretur ad suas actiones, sicut cetera animalia, in quibus non sunt nisi vires animae corporeis organis alligatae, nam illud quod fit in istis inferioribus ex impressione corporum caelestium, naturaliter agitur. Et ita sequeretur quod homo non esset liberi arbitrii, sed haberet actiones determinatas, sicut et ceterae res naturales. Quae manifeste sunt falsa, et conversationi humanae contraria. Sciendum est tamen quod indirecte et per accidens impressiones corporum caelestium ad intellectum et voluntatem pertingere possunt; inquantum scilicet tam intellectus quam voluntas aliquo modo ab inferioribus viribus accipiunt, quae organis corporeis alligantur. Sed circa hoc diversimode se habent intellectus et voluntas. Nam intellectus ex necessitate accipit ab inferioribus viribus apprehensivis, unde turbata vi imaginativa vel cogitativa vel memorativa, ex necessitate turbatur actio intellectus. Sed voluntas non ex necessitate sequitur inclinationem appetitus inferioris, licet enim passiones quae sunt in irascibili et concupiscibili, habeant quandam vim ad inclinandam voluntatem; tamen in potestate voluntatis remanet sequi passiones, vel eas refutare. Et ideo impressio caelestium corporum, secundum quam immutari possunt inferiores vires, minus pertingit ad voluntatem, quae est proxima causa humanorum actuum, quam ad intellectum. Ponere igitur caelestia corpora esse causam humanorum actuum, est proprium illorum qui dicunt intellectum non differre a sensu. Unde quidam eorum dicebant quod *talis est voluntas in hominibus, qualem in diem inducit pater virorum deorumque*. Quia ergo constat intellectum et voluntatem non esse actus organorum corporeorum, impossibile est quod corpora caelestia sint causa humanorum actuum.",
+    "fr": "Les corps célestes exercent par eux-mêmes une influence directe sur les corps inférieurs, comme nous venons de le dire; mais ils n’exercent qu’une influence indirecte et accidentelle sur les puissances de l’ame, qui sont les actes des organes corporels, puisqu’il arrive nécessairement que les actes de ces puissances sont empêchés par les entraves qui pèsent sur les organes eux-mêmes : ainsi, l’œil étant obscurci, nous ne voyons plus distinctement. Par conséquent, si l’intellect et la volonté étoient des puissances attachées aux organes corporels, comme l’ont prétendu certains philosophes, qui ne distinguoient pas l’intellect et le sens, il faudroit rigoureusement en conclure que les corps célestes sont la cause des actes humains et de toutes nos volitions. Il suivroit encore de là que l’homme seroit conduit dans toutes ses actions par l’instinct naturel, semblable aux autres animaux, chez lesquels toutes les forces de l’ame sont attachées aux organes corporels. Ce qui se passe, en effet, dans les corps inférieurs provient naturellement de l’impression des corps célestes. Une dernière conséquence de cela seroit que l’homme ne posséderoit pas le libre arbitre, et qu’il auroit des actions déterminées, comme toutes les choses naturelles. Or, tout cela est évidemment faux et contraire même à la conservation de l’espèce humaine. Il faut néanmoins reconnoître que, d’une manière indirecte et accidentelle, les impressions des corps célestes peuvent avoir quelque action sur notre intellect et notre volonté, dans ce sens que l’intellect et la volonté subissent quelque influence de la part des forces inférieures, c’est-à-dire, des forces attachées aux organes corporels. Mais à cet égard l’intellect et la volonté n’agissent pas de la même manière : l’intellect a une relation nécessaire avec les puissances de perception qui lui sont inférieures, et qui lui fournissent, en quelque sorte, ses éléments; ainsi quand la puissance imaginative, quand celle de la mémoire ou celle de la réflexion viennent à être entravées, l’action de l’intellect se trouve par là même nécessairement suspendue; tandis que la volonté ne subit pas la même nécessité par rapport à l’impulsion de l’appétit inférieur. En effet, bien que les passions qui se trouvent dans l’irascible et le concupiscible, aient une certaine influence sur les inclinations de la volonté, il est toujours au pouvoir de celle-ci de suivre les passions ou de les réprimer. Ainsi donc l’impression par laquelle les corps célestes peuvent modifier nos forces inférieures atteint moins la volonté que l’intellect; et cependant la volonté est la cause prochaine des actes humains. Prétendre donc que les corps célestes sont la cause des actes humains, c’est le propre de ceux qui ne mettent aucune différence entre l’intellect et le sens. C’est ce qui fait dire à l’un d’eux : « La volonté des hommes est telle que la fait chaque jour le père des hommes et des dieux. » Donc, comme il est certain que l’intellect et la volonté ne sont pas les actes des organes corporels, il est impossible que les corps célestes soient la cause des actes humains.",
+    "notes_latin": [
+     {
+      "livre": "ils n’exercent qu’une influence indirecte et accidentelle sur les puissances de l’ame",
+      "latin": "In vires autem animae quae sunt actus organorum corporeorum, directe quidem, sed per accidens",
+      "sens": "sur ces puissances de l’ame, l’influence est directe, mais accidentelle"
+     },
+     {
+      "livre": "contraire même à la conservation de l’espèce humaine",
+      "latin": "conversationi humanae contraria",
+      "sens": "contraire à la vie des hommes entre eux"
+     }
+    ]
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod spirituales substantiae quae caelestia corpora movent, in corporalia quidem agunt mediantibus caelestibus corporibus, sed in intellectum humanum agunt immediate illuminando. Voluntatem autem immutare non possunt, ut supra habitum est.",
+     "fr": "Je réponds aux arguments : 1° Les substances spirituelles qui président aux mouvements des corps célestes agissent, sans doute, par l’intermédiaire de ces mêmes corps sur les corps inférieurs; mais elles agissent immédiatement sur l’intellect humain par leurs illuminations. Quant à la volonté, elles ne peuvent pas la modifier, ainsi que nous l’avons dit plus haut."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut multiformitas corporalium motuum reducitur sicut in causam in uniformitatem motuum caelestium; ita multiformitas actuum qui sunt ab intellectu et voluntate, reducitur in principium uniforme quod est intellectus et voluntas divina.",
+     "fr": "2° De même que la diversité des mouvements corporels est ramenée à l’uniformité des mouvements célestes, comme à sa cause; de même la diversité des actes qui proviennent de l’intelligence et de la volonté remonte à un principe unique, c’est-à-dire, à l’intelligence et à la volonté de Dieu."
+    },
+    {
+     "la": "Ad tertium dicendum quod plures hominum sequuntur passiones, quae sunt motus sensitivi appetitus, ad quas cooperari possunt corpora caelestia, pauci autem sunt sapientes, qui huiusmodi passionibus resistant. Et ideo astrologi ut in pluribus vera possunt praedicere, et maxime in communi. Non autem in speciali, quia nihil prohibet aliquem hominem per liberum arbitrium passionibus resistere. Unde et ipsi astrologi dicunt quod sapiens homo dominatur astris, inquantum scilicet dominatur suis passionibus.",
+     "fr": "3° La plupart des hommes se laissent entraîner par leurs passions, qui naissent de l’impulsion de l’appétit sensitif, et sur lesquelles peuvent influer, par conséquent, les corps célestes; il est peu de sages qui se montrent capables de résister à ces passions. C’est pour cela que les astrologues peuvent souvent rencontrer juste dans leurs prédictions, surtout quand ils parlent en général; car l’erreur est bien plus à craindre quand ils veulent particulariser, puisque rien n’empêche qu’un homme ne résiste à ses passions par le moyen de son libre arbitre. Et de là vient cette parole des astrologues eux-mêmes : « Le sage règne sur les astres, » ce qui veut dire que le sage règne sur ses propres passions."
+    }
+   ],
+   "pages": {
+    "fr": [
+     139,
+     142
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 115 a. 5",
+   "titre": {
+    "la": "Utrum corpora caelestia possint imprimere in ipsos daemones",
+    "fr": "Les corps célestes ont-ils une influence sur les démons eux-mêmes?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod corpora caelestia possint imprimere in ipsos Daemones. Daemones enim secundum certa augmenta lunae aliquos homines vexant, qui et propter hoc lunatici dicuntur; ut patet Matth. IV et XVII. Sed hoc non esset, nisi corporibus caelestibus subiacerent. Ergo Daemones subiacent actionibus caelestium corporum.",
+     "fr": "Il paroît que les corps célestes exercent une influence sur les démons eux-mêmes. 1° Les démons tourmentent certains hommes selon les diverses phases de la lune; ce qui fait que ces hommes sont appelés lunatiques, comme on le voit dans l’Evangile, Matth., IV et XVII. Or, cela n’auroit pas lieu si les démons ne subissoient pas l’influence des corps célestes. Donc ils subissent cette influence."
+    },
+    {
+     "la": "Praeterea, necromantici observant certas constellationes ad invocandos Daemones. Non autem per corpora caelestia invocarentur, si non eis subiacerent. Ergo Daemones subiacent actionibus caelestium corporum.",
+     "fr": "2° Les nécromanciens observent certaines constellations pour invoquer les démons. Or, ils ne les invoqueroient pas au moyen des corps célestes, si les démons n’en subissoient pas l’influence. Donc les corps célestes agissent sur les démons."
+    },
+    {
+     "la": "Praeterea, corpora caelestia virtuosiora sunt quam corpora inferiora. Sed quibusdam inferioribus corporibus Daemones arcentur, scilicet herbis et lapidibus et animantibus, et quibusdam *sonis certis ac vocibus, et figurationibus atque figmentis*, ut a Porphyrio dictum Augustinus introducit in X de Civ. Dei. Ergo multo magis Daemones subduntur actioni caelestium corporum.",
+     "fr": "3° Les corps célestes ont plus de puissance que les corps inférieurs. Mais les démons sont chassés au moyen de certains corps inférieurs, de certaines plantes, par exemple, de certaines pierres, de certains animaux; on les chasse encore par des sons, des voix, des figures et des simulacres déterminés, ainsi que le dit Porphyre, cité par saint Augustin, De Civit. Dei, X, 11. Donc, à plus forte raison, les démons sont-ils soumis à l’action des corps célestes."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Daemones sunt superiores ordine naturae quam corpora caelestia. Agens autem est superius patiente, ut Augustinus dicit XII super Gen. ad Litt. Ergo Daemones non subiiciuntur actioni corporum caelestium.",
+    "fr": "Mais ce qui prouve le contraire, c’est que les démons sont, par leur nature, supérieurs aux corps célestes. Or l’agent, est supérieur à l’être sur lequel s’exerce son action, comme le dit saint Augustin, Super Gen. ad lit., XII. Donc les démons ne sont pas soumis à l’action des corps célestes."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod circa Daemones fuit triplex opinio. Prima Peripateticorum, qui posuerunt Daemones non esse; sed ea quae attribuuntur Daemonibus, secundum artem necromanticam, fiunt virtute caelestium corporum. Et hoc est quod Augustinus, X de Civ. Dei, introducit dictum a Porphyrio, quod *fabricantur in terra ab hominibus potestates idoneae siderum variis effectibus exequendis*. Sed haec positio est manifeste falsa. Experimento enim scitur multa per Daemones fieri, ad quae nullo modo virtus caelestium corporum sufficeret; puta quod arreptitii loquuntur lingua ignota, quod recitant versus et auctoritates quas nunquam sciverunt, quod necromantici faciunt statuas loqui et moveri, et similia. Ex quibus Platonici moti fuerunt ut ponerent Daemones esse animalia corpore aerea, animo passiva; ut ab Apuleio dictum Augustinus introducit VIII de Civ. Dei. Et haec est secunda opinio, secundum quam dici posset quod Daemones hoc modo subduntur corporibus caelestibus, sicut et de hominibus dictum est. Sed haec opinio ex superioribus patet esse falsa, dicimus enim Daemones esse substantias intellectuales corporibus non unitas. Unde patet quod non subduntur actioni caelestium corporum, nec per se nec per accidens, nec directe nec indirecte.",
+    "fr": "Il y a eu trois opinions concernant les démons. La première est celle des péripatéticiens, qui prétendoient que les démons n’existoient pas, et que tout ce qui leur est attribué étoit produit par l’art des nécromanciens et la vertu des corps célestes. C’est le sentiment de Porphyre, tel que le rappelle saint Augustin : « Les hommes façonnent, sur la terre, des instruments capables de réaliser les divers effets des astres. » Mais cette hypothèse est évidemment fausse. L’expérience nous apprend que les démons produisent beaucoup d’effets bien supérieurs à ceux des corps célestes : ainsi les possédés parlent une langue qui leur est inconnue, récitent des vers ou d’autres passages qu’ils n’ont jamais appris; ainsi les nécromanciens font parler ou mouvoir les statues, et autres choses de ce genre. C’est ce qui détermina les platoniciens à dire que les démons sont des « êtres animés, possédant un corps aérien et un esprit seulement passif, » ainsi que le dit Apulée, encore cité par saint Augustin, De Civit. Dei, VIII, 16. C’est la seconde opinion; et, d’après cette opinion, on pourroit dire des démons ce qui a été dit des hommes par rapport à l’influence exercée sur eux par les corps célestes. Mais, de ce que nous avons dit plus haut, il résulte que cette opinion est fausse, puisque les démons sont des substances intellectuelles entièrement exemptes de matière. D’où il résulte clairement que les démons ne sont soumis à l’action des corps célestes, ni de soi, ni par accident, ni d’une manière directe, ni d’une manière indirecte."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod hoc quod Daemones secundum certa augmenta lunae homines vexant, contingit propter duo. Primo quidem, ad hoc quod infament creaturam Dei, scilicet lunam, ut Hieronymus et Chrysostomus dicunt. Secundo quia, cum non possint operari nisi mediantibus naturalibus virtutibus, ut supra dictum est; in suis operibus considerant corporum aptitudines ad effectus intentos. Manifestum est autem quod *cerebrum humidissimum est omnium partium corporis*, ut Aristoteles dicit, et ideo maxime subiicitur operationi lunae, quae ex sua proprietate habet movere humorem. In cerebro autem perficiuntur vires animales, et ideo Daemones secundum certa augmenta lunae perturbant hominis phantasiam, quando considerant cerebrum ad hoc esse dispositum.",
+     "fr": "Je réponds aux arguments : 1° Si les démons tourmentent certains hommes, selon les phases de la lune, cela a lieu pour deux raisons : d’abord, parce qu’ils veulent outrager ou vicier dans la lune une créature de Dieu; c’est la raison qu’en donnent saint Jérôme et saint Chrysostôme. En second lieu, comme les démons ne peuvent agir sur les corps qu’au moyen de certaines vertus naturelles, comme nous l’avons dit plus haut, ils observent, dans leurs œuvres, les diverses aptitudes des corps pour les effets qu’ils se proposent. Or, il est manifeste que le cerveau est la partie la plus humide du corps humain, selon la remarque d’Aristote. Voilà pourquoi le cerveau est plus spécialement soumis à l’action de la lune, dont la propriété est d’agir sur les éléments humides. Or, c’est dans le cerveau que résident principalement les forces animales; et c’est ainsi que les démons jettent la perturbation dans l’imagination de l’homme, suivant les phases de la lune, quand ils remarquent dans le cerveau une disposition favorable à leurs funestes influences."
+    },
+    {
+     "la": "Ad secundum dicendum quod Daemones advocati in certis constellationibus, propter duo veniunt. Primo quidem, ut homines in hunc errorem inducant, quod credant aliquod numen esse in stellis. Secundo, quia considerant secundum aliquas certas constellationes materiam corporalem magis esse dispositam ad effectus pro quibus advocantur.",
+     "fr": "2° Les démons, invoqués sous certaines constellations, obéissent à cet appel pour deux motifs : d’abord, pour induire les hommes à penser qu’il existe une divinité dans les étoiles; ensuite, parce qu’ils voient que, sous l’influence de ces constellations, la matière corporelle se prête mieux aux effets pour lesquels ils sont invoqués."
+    },
+    {
+     "la": "Ad tertium dicendum quod, sicut Augustinus dicit XXI de Civ. Dei, *Daemones alliciuntur per varia genera lapidum, herbarum, lignorum, animalium, carminum, rituum, non ut animalia cibis, sed ut spiritus signis*; inquantum scilicet haec eis exhibentur in signum divini honoris, cuius ipsi sunt cupidi.",
+     "fr": "3° Saint Augustin, De Civit. Dei, XXI, 6, s’exprime ainsi : « Les démons sont attirés par certains genres de pierres, de plantes, de bois, d’animaux, de chants et de rites, non certes comme des animaux sont attirés par l’appât, mais comme des esprits peuvent l’être par des signes. » Par de tels signes, en effet, l’homme entend leur rendre les honneurs divins, dont les démons sont très-jaloux."
+    }
+   ],
+   "pages": {
+    "fr": [
+     143,
+     145
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 115 a. 6",
+   "titre": {
+    "la": "Utrum corpora caelestia imponant necessitatem his quae eorum actioni subduntur",
+    "fr": "Les corps célestes agissent-ils par nécessité sur les choses soumises à leur influence?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod corpora caelestia imponant necessitatem iis quae eorum actioni subduntur. Causa enim sufficienti posita, necesse est effectum poni. Sed corpora caelestia sunt sufficiens causa suorum effectuum. Cum igitur corpora caelestia, cum suis motibus et dispositionibus, ponantur sicut ex necessitate entia; videtur quod effectus eorum ex necessitate consequantur.",
+     "fr": "Il paroît que les corps célestes agissent par nécessité sur les choses soumises à leur influence. 1° Une cause suffisante étant posée, il faut nécessairement que l’effet soit produit. Or, les corps célestes sont, par rapport à leurs effets, une cause suffisante. Puis donc que les corps célestes possèdent nécessairement, dans leur être, les mouvements et les autres dispositions dont ils sont doués, il faut qu’ils produisent aussi nécessairement leurs effets."
+    },
+    {
+     "la": "Praeterea, effectus agentis ex necessitate sequitur in materia, quando virtus agentis tanta fuerit quod possit sibi subiicere totaliter materiam. Sed tota materia inferiorum corporum subiicitur virtuti caelestium corporum, tanquam excellentiori. Ergo ex necessitate effectus caelestium corporum recipitur in materia corporali.",
+     "fr": "2° L’effet que l’agent produit dans la matière, est un effet nécessaire, quand la vertu de l’agent est assez grande pour soumettre la matière entièrement. Or, la matière des corps inférieurs est soumise entièrement, et d’une manière éminente, à la vertu des corps célestes. Donc les effets produits par ceux-ci sont nécessairement subis par la matière corporelle."
+    },
+    {
+     "la": "Praeterea, si effectus caelestis corporis non ex necessitate proveniat, hoc est propter aliquam causam impedientem. Sed quamlibet causam corpoream quae impedire posset effectum caelestis corporis, necesse est reduci in aliquod caeleste principium, cum caelestia corpora sint causa omnium quae hic fiunt. Ergo, cum et illud caeleste principium sit necessarium, sequitur quod necesse sit impediri effectum alterius corporis caelestis. Et sic omnia quae hic contingunt, ex necessitate eveniunt.",
+     "fr": "3° Si l’action du corps céleste n’obtenoit pas nécessairement son effet, cela viendroit d’une cause opposée. Or, toute cause corporelle, que l’on concevroit comme pouvant empêcher l’effet du corps céleste, se réduit, de toute nécessité, dans un principe céleste, puisque les corps célestes sont la cause de tout ce qui se passe dans ce monde matériel. Donc ce principe céleste étant lui-même nécessaire, c’est encore par nécessité que cet effet est empêché. Donc, encore une fois, tout ce qui arrive ici-bas doit être considéré comme un effet nécessaire."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, in libro de Somn. et Vigil., *quod neque eorum quae in corporibus sunt signorum caelestium, velut aquarum et ventorum, inconveniens est multa non evenire*. Sic ergo non omnes effectus caelestium corporum ex necessitate eveniunt.",
+    "fr": "Mais le Philosophe, De somno et vigilia, dit au contraire : « Il ne répugne pas d’admettre que certains effets, tels que les vents et les pluies, produits dans le monde inférieur par l’influence des corps célestes, peuvent souvent ne pas se réaliser. » Donc tous les effets des corps célestes ne sont pas produits par nécessité."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod ista quaestio partim quidem absoluta est, secundum praemissa; partim autem difficultatem habet. Ostensum enim est quod, quamvis ex impressione corporum caelestium fiant aliquae inclinationes in natura corporali, voluntas tamen non ex necessitate sequitur has inclinationes. Et ideo nihil prohibet per voluntariam actionem impediri effectum caelestium corporum, non solum in ipso homine, sed etiam in aliis rebus ad quas hominum operatio se extendit. Sed nullum tale principium invenitur in rebus naturalibus, quod habeat libertatem sequendi vel non sequendi impressiones caelestes. Unde videtur quod in talibus, ad minus, omnia ex necessitate proveniant, secundum antiquam quorundam rationem, qui, supponentes omne quod est causam habere, et quod, posita causa, ex necessitate ponitur effectus, concludebant, quod omnia ex necessitate contingant. Quam quidem opinionem repellit Aristoteles in VI Metaphys., secundum duo quae ipsi supponunt. Primo enim, non est verum quod, posita quacumque causa, necesse sit effectum poni. Sunt enim quaedam causae quae ordinantur ad suos effectus non ex necessitate, sed ut in pluribus, quae quandoque deficiunt in minori parte. Sed quia huiusmodi causae non deficiunt in minori parte, nisi propter aliquam causam impedientem, videtur adhuc praedictum inconveniens non vitari, quia et ipsum impedimentum talis causae ex necessitate contingit. Et ideo, secundo, oportet dicere quod omne quod est per se, habet causam, quod autem est per accidens, non habet causam, quia non est vere ens, cum non sit vere unum. Album enim causam habet, similiter et musicum; sed album musicum non habet causam, quia non est vere ens, neque vere unum. Manifestum est autem quod causa impediens actionem alicuius causae ordinatae ad suum effectum ut in pluribus, concurrit ei interdum per accidens, unde talis concursus non habet causam, inquantum est per accidens. Et propter hoc, id quod ex tali concursu sequitur, non reducitur in aliquam causam praeexistentem, ex qua ex necessitate sequatur. Sicut quod aliquod corpus terrestre ignitum in superiori parte aeris generetur et deorsum cadat, habet causam aliquam virtutem caelestem, et similiter etiam quod in superficie terrae sit aliqua materia combustibilis, potest reduci in aliquod caeleste principium. Sed quod ignis cadens huic materiae occurrat et comburat eam, non habet causam aliquod caeleste corpus, sed est per accidens. Et sic patet quod non omnes effectus caelestium corporum sunt ex necessitate.",
+    "fr": "Cette question est en partie résolue par ce que nous avons déjà dit, et présente en partie quelque difficulté. Quoique l’influence des corps célestes produise, en effet, certaines inclinations dans la matière corporelle, la volonté n’est cependant pas nécessairement entraînée, avons-nous dit, par de semblables inclinations; rien n’empêche, par conséquent, que l’action de la volonté n’arrête l’effet des corps célestes, non-seulement dans l’homme même, mais encore dans les choses étrangères auxquelles l’action de l’homme peut s’étendre. Mais, dans les choses naturelles, il n’existe aucun principe de ce genre, ayant la liberté de suivre ou de ne pas suivre l’impulsion donnée par les corps célestes; il semble donc que, dans ces choses au moins, tout arrive par nécessité, si nous raisonnons dans l’hypothèse de quelques anciens, qui, supposant que tout a une cause, et que la cause étant posée, l’effet doit nécessairement être produit, en concluoient que tout arrive par nécessité. Cette opinion, toutefois, est repoussée par Aristote, Metaph., VI; et cela dans les deux principes sur lesquels elle s’appuie. Il n’est pas vrai d’abord qu’une cause quelconque étant posée, l’effet suive nécessairement; car il est des causes ainsi ordonnées par rapport à leurs effets, qu’elles les produisent le plus souvent, mais non toujours ni d’une manière nécessaire. Mais, comme ces causes ne manquent parfois leurs effets que par un obstacle qui provient d’une cause différente, la même difficulté semble reparoître, puisque l’empêchement provenant de cette autre cause est produit par nécessité. Il faut dire alors que tout ce qui est par soi a une cause, et que ce qui est par accident n’a pas de cause; car ce n’est pas là un être véritable, parce qu’il n’est pas véritablement un. Le blanc, par exemple, a une cause, le musical en a également une; mais le blanc musical n’a pas de cause, parce que ce n’est là ni un être véritable, ni une chose véritablement une. Or, il est manifeste que la cause qui empêche l’action d’une autre cause ordonnée pour produire ordinairement son effet, ne s’oppose à celle-ci que par accident. Aussi un tel obstacle n’a-t-il pas de cause en tant qu’il est accidentel. Et voilà pourquoi ce qui résulte du choc de deux causes opposées, ne peut être ramené à une cause préexistante, dont il soit la conséquence nécessaire. Ainsi, quand un corps terrestre enflammé est engendré dans la partie supérieure de l’air et tombe sur la terre, il faut y voir l’action d’une vertu céleste : de même, quand une matière combustible prend feu à la surface de la terre, on peut y voir également l’action d’un principe céleste. Mais que le feu, en tombant, rencontre cette matière et l’enflamme, ce n’est plus là une action produite par le corps céleste, c’est un fait purement accidentel. D’où il résulte clairement que tous les effets des corps célestes n’arrivent pas par nécessité."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod corpora caelestia sunt causa inferiorum effectuum mediantibus causis particularibus inferioribus, quae deficere possunt in minori parte.",
+     "fr": "Je réponds aux arguments : 1° Les corps célestes agissent sur les corps inférieurs, par le moyen des causes particulières et appartenant à ce monde inférieur, causes qui peuvent être en défaut, non le plus souvent, mais dans un certain nombre de cas."
+    },
+    {
+     "la": "Ad secundum dicendum quod virtus corporis caelestis non est infinita. Unde requirit determinatam dispositionem in materia ad inducendum suum effectum, et quantum ad distantiam loci, et quantum ad alias conditiones. Et ideo sicut distantia loci impedit effectum caelestis corporis (non enim sol eundem caloris effectum habet in Dacia, quem habet in Aethiopia); ita et grossities materiae, vel frigiditas aut caliditas, aut alia huiusmodi dispositio, impedire potest effectum corporis caelestis.",
+     "fr": "2° La vertu du corps céleste n’est pas infinie; aussi demande-t-elle certaines dispositions dans la matière, soit par rapport à la distance, soit par rapport à d’autres conditions, pour pouvoir y produire son effet. De même donc que la distance est un obstacle à l’action du corps céleste, puisque le soleil n’échauffe pas au même degré la Dacie, par exemple, que l’Ethiopie; de même la grossièreté de la matière, sa froideur ou sa chaleur, et d’autres dispositions du même genre, peuvent faire obstacle à l’action du corps céleste."
+    },
+    {
+     "la": "Ad tertium dicendum quod licet causa impediens effectum alterius causae, reducatur in aliquod caeleste corpus sicut in causam; tamen concursus duarum causarum, cum sit per accidens, non reducitur in causam caelestem, ut dictum est.",
+     "fr": "3° Bien que la cause qui empêche l’effet produit par une autre puisse être ramenée à un corps céleste comme à son principe, on ne sauroit dire que le concours ou le choc de ces deux causes puisse être ramené à un principe céleste, puisqu’il est fortuit, dans le sens que nous venons de dire."
+    }
+   ],
+   "pages": {
+    "fr": [
+     146,
+     149
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   127,
+   149
+  ]
+ },
+ "revision": 1
+}
