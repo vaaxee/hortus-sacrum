@@ -10,7 +10,10 @@
 	import Recompense from './Recompense.svelte';
 
 	/** La carte d'une couronne : l'objet dans sa forme, le titre d'honneur, la quête accomplie, un verset, la promesse. */
-	let { c, fermer, annonce = false }: { c: Couronne; fermer: () => void; annonce?: boolean } = $props();
+	let { c, fermer, annonce = false }: { c: Couronne & { avant?: Couronne[] }; fermer: () => void; annonce?: boolean } = $props();
+	/** Les paliers d'avant, ou les autres fois, du plus ancien au plus récent. */
+	const avant = $derived([...(c.avant ?? [])].reverse());
+	const marche = (a: Couronne) => (a.palier ? `${a.palier}, ${dateFr(a.date)}` : dateFr(a.date));
 
 	let verset = $state<{ la: string; fr: string; ref: string } | null>(null);
 	$effect(() => {
@@ -80,6 +83,14 @@
 		{@render exergue()}
 	{/if}
 
+	{#if avant.length}
+		<div class="avant">
+			<p class="pc rub">{c.niveau ? 'Les étapes' : 'Les autres fois'}</p>
+			<ul>
+				{#each avant as a (a.id)}<li>{marche(a)}</li>{/each}
+			</ul>
+		</div>
+	{/if}
 	{#if c.promesse}
 		<div class="promesse">
 			<p class="pc rub">Promesse et grâce</p>
@@ -169,6 +180,8 @@
 		--hs-or-texte: #8a6a1f;
 		--hs-or: #c9a55a;
 		--grec-titre: #2a2620;
+		--hs-lapis: #7d1626;
+		--hs-fond: #fbf6ee;
 		background: #fbf6ee;
 		color: #2a2620;
 		padding: var(--hs-e5) var(--hs-e5);
@@ -237,6 +250,20 @@
 		text-align: center;
 		margin: 0 0 6px;
 		font-size: 0.8rem;
+	}
+	.avant {
+		margin-top: var(--hs-e4);
+		padding-top: var(--hs-e3);
+		border-top: var(--hs-cheveu) solid var(--hs-or-trait);
+	}
+	.avant .pc {
+		margin: 0 0 6px;
+		font-size: 0.8rem;
+	}
+	.avant ul {
+		list-style: none;
+		margin: 0;
+		padding: 0;
 	}
 	.promesse p:last-child {
 		margin: 0;

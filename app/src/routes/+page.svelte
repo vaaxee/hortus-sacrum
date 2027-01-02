@@ -54,9 +54,10 @@
 	import { actionsDeGraces, memoireDuDefunt, nomDuDefunt, prieresPour } from '#lib/anniversaires.ts';
 	import Accueil from '#lib/design/Accueil.svelte';
 	import CarteCouronne from '#lib/design/CarteCouronne.svelte';
+	import CarteResume from '#lib/design/CarteResume.svelte';
 	import CarteCommunion from '#lib/design/CarteCommunion.svelte';
 	import { cartesDuJour, type GenreDeCarte } from '#lib/communion.ts';
-	import { couronnesDeLaBase, marquerVue, vues, type Couronne } from '#lib/couronnes.ts';
+	import { annonceDuJour, recevoir, type Annonce } from '#lib/couronnes.ts';
 	import { estSamedi, rappelDuSamedi } from '#lib/messe.ts';
 	import { enMinutes } from '#lib/durees.ts';
 	import { chargerIndulgences, enClair, enJours, type Indulgences } from '#lib/indulgences.ts';
@@ -434,14 +435,14 @@
 	function ouvrirCarte(g: GenreDeCarte) {
 		pushState('', { carte: g });
 	}
-	// couronnes : une quête achevée s'annonce une fois, par une carte (recalculée quand on coche)
-	let nouvelle = $state<Couronne | null>(null);
+	// couronnes : une quête achevée s'annonce une fois, par une carte, une au plus par jour (recalculée quand on coche)
+	let nouvelle = $state<Annonce | null>(null);
 	let tour = 0;
 	async function annoncer() {
 		const moi = ++tour;
-		const [cs, v] = await Promise.all([couronnesDeLaBase(date), vues()]);
+		const a = await annonceDuJour(date);
 		// une demande plus récente est partie : elle seule répond, une carte déjà reçue ne revient pas
-		if (moi === tour) nouvelle = [...cs].reverse().find((c) => !v.has(c.id)) ?? null;
+		if (moi === tour) nouvelle = a;
 	}
 	const listeAffichee = $derived(!!jr);
 	$effect(() => {
@@ -460,7 +461,7 @@
 		return () => document.documentElement.classList.remove('accueil-ouvert');
 	});
 	async function rendreGrace() {
-		if (nouvelle) await marquerVue(nouvelle.id);
+		if (nouvelle) await recevoir(nouvelle, date);
 		await annoncer();
 	}
 </script>
@@ -494,8 +495,14 @@
 		{invite}
 	/>
 {:else if nouvelle && estAujourdhui}
-	<div class="voile-couronne" role="dialog" aria-modal="true" aria-label="Couronne achevée : {nouvelle.titre}">
-		{#key nouvelle.id}<CarteCouronne c={nouvelle} fermer={rendreGrace} annonce />{/key}
+	<div
+		class="voile-couronne"
+		role="dialog"
+		aria-modal="true"
+		aria-label={'une' in nouvelle ? `Couronne achevée : ${nouvelle.une.titre}` : 'Ce que vous avez reçu'}
+	>
+		{#if 'une' in nouvelle}{#key nouvelle.une.id}<CarteCouronne c={nouvelle.une} fermer={rendreGrace} annonce />{/key}
+		{:else}<CarteResume recues={nouvelle.resume} fermer={rendreGrace} />{/if}
 	</div>
 {/if}
 {#if jour && carte && offertes?.cartes.includes(carte)}

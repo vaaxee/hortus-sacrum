@@ -315,3 +315,25 @@ suffit à trancher, sans rien stocker. Les autres (Enfant, Esclave, Disciple, Ro
 - **Séries** : dix jours au plus, d'un jour à l'autre, font une image ; les samedis, les dimanches et les longues préparations, un retable.
 - **Médailles** : la page écrit la prière et ses jours sous le titre, car plusieurs médailles portent le même.
 - **Pas encore faits** : volets et sceau du retable, marge qui se remplit, rayons et pierres, années au dos de l'image.
+
+## 9. Ce que l'étape 2 a changé
+
+Le catalogue est dans `app/src/lib/medailles.ts` : chaque médaille y dit ce qu'elle compte, ses paliers, son verset et son tableau.
+Il remplace la liste du § 6 là où les deux diffèrent.
+
+- **Compter** : les longues durées se comptent au total ; un jour sans prière n'enlève rien. Une neuvaine, un mois, le Carême se mènent
+  entiers, et se reprennent l'année d'après. Les jours à tenir viennent du calendrier et des règles du programme (`reperesDe`).
+- **Couronnes de 40 et 365 jours « de suite »** : elles valent jusqu'au 10 janvier 2027 et restent gagnées. Ensuite ces paliers se
+  comptent au total, et seulement pour une prière qui n'a pas sa médaille.
+- **Un objet par dévotion** : il s'enrichit de palier en palier (perles, laurier, rayons, pierres ; marge qui se remplit). La carte
+  garde la date de chaque étape.
+- **Cachées** : rien ne les annonce, ni nombre, ni place vide, ni « En chemin ». Une fois reçues, leur dentelle est dorée.
+- **Annonce** : ce que l'historique donnait déjà tient en une seule carte ; ensuite, une carte par jour au plus. Un réglage de « Comment
+  on les reçoit » les éteint ; les couronnes restent dans la page.
+- **Rien** pour la messe, la communion ni la confession. Sainte Brigitte : ni promesse, ni palier d'un an.
+- **Une seule promesse** nouvelle : celle des 5 466 saluts, mot pour mot du texte `gertrude:salut-plaies` déjà dans l'app.
+- **Tableaux** : des peintures modelées déjà dans l'app. L'image de saint François-Xavier est *L'Ascension* de Doré, car son tableau n'est
+  pas dans la liste approuvée ; celle de sainte Jeanne d'Arc attend le choix de l'utilisateur, et sa médaille avec elle.
+- **Titres** : des mots de mise en page, à relire par l'utilisateur.
+- **Limite** : « Heureuse la nation » ne compte que les fêtes de France que le réglage « Fêtes propres à la France » affiche.
+- **Reste à l'étape 3** : réceptions animées, avec la version sans mouvement ; volets et sceau du retable.
