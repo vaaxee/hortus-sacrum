@@ -653,3 +653,23 @@ Recopiés sur les images, puis relus page par page ; passages abîmés et coquil
 | Fondement, premier et deuxième exercices, deux étendards, trois classes, contemplation pour obtenir l'amour divin (`ignace1913:*`, 6 pièces), **nouvelles** | Exercices spirituels de saint Ignace de Loyola, annotés par le P. Roothaan, traduits sur le texte espagnol par le P. Pierre Jennesseaux, S. J., 17e éd., Paris, J. de Gigord, 1913 ; texte du saint seul, sans les notes | 22-25, 60-71, 182-197, 244-255 | https://archive.org/details/exercicesspirit00igna |
 | Vie d'adoration, consécration et amende honorable au Sacré Cœur (`gautrelet1855:*`, 3 pièces), **nouvelles** | P. Gautrelet, S. J., Le premier vendredi de chaque mois, Lyon et Paris, Périsse frères, 1855 | 29-41 | https://pdfs.bibliotheque-catholique.com/pdfs/piete/sacre-coeur/R%C3%A9v%C3%A9rend%20P%C3%A8re%20Fran%C3%A7ois-Xavier%20Gautrelet%20-%20Le%20premier%20vendredi%20de%20chaque%20mois%20sanctifi%C3%A9%20par%20la%20d%C3%A9votion%20au%20Sacr%C3%A9%20Coeur%20de%20J%C3%A9sus%20et%20la%20pratique%20de%20la%20retraite%20du%20mois.pdf |
 | Retraite du mois (`chaignon:retraite-du-mois`), copie de `L:140` du recueil | P. Chaignon, S. J., La méditation, 1872, t. I | 463-480 | `data/recueils/chaignon.json` |
+
+## Questionnaire pour tous (2 janvier 2027)
+
+Nouveaux textes, recopiés et relus sur l'image de la page. Beringer : *Les Indulgences*, trad. Mazoyer, 4e éd. fr., Paris, Lethielleux, 1925
+(archive.org `lesindulgences0001beri`, `lesindulgences0002beri`). Enchiridion : Typis Polyglottis Vaticanis, 1952 (archive.org
+`enchiridion_indulgentiarum_1952`), textes donnés en français par l'ouvrage.
+
+| Texte | Source | Pages |
+|---|---|---|
+| Communion spirituelle de saint Alphonse (`beringer:communion-spirituelle-saint-alphonse`) | Beringer, t. I, n° 314 ; indulgence : Enchiridion, n° 164 | 159-160 ; 89-90 |
+| Prière de la famille chrétienne (`beringer:priere-de-la-famille-chretienne`) | Beringer, t. I, n° 536 ; absente de l'Enchiridion, aucune indulgence comptée | 283-284 |
+| À saint Antoine, pour une grâce (`beringer:saint-antoine-grace-determinee`) | Beringer, t. I, n° 503, et n° 783 pour le mardi ; aucune indulgence comptée | 267 ; 399 |
+| Oraison de sainte Thérèse de l'Enfant Jésus (`ench1952:sainte-therese-de-l-enfant-jesus`) | Enchiridion, n° 577 | 446 |
+| Invocation à sainte Jeanne d'Arc (`ench1952:sainte-jeanne-d-arc`) | Enchiridion, n° 573 | 443 |
+| O Marie, Reine du clergé (`ench1952:marie-reine-du-clerge`) | Enchiridion, n° 604 | 467 |
+| Douze Pater du tiers-ordre (`beringer:douze-pater-tiers-ordre`) | Beringer, t. II, n° 372, § 7 | 363 |
+
+Explications des objets et des confréries (Beringer, relus sur l'image) : t. I, n° 915-918, 937-938, 941, 945-948 ; t. II, n° 200, 227, 231,
+236, 240, 247, 271, 272, 365-372. Textes déjà livrés, désormais proposés : Souvenez-vous, De profundis, Notre-Dame de Lourdes, pour
+un malade, prière d'une mère, pour le salut de la France, chemin de la Croix, offrandes du P. Ramière et de la Garde d'honneur.

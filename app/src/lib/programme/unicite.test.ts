@@ -4,6 +4,7 @@
  * son texte.
  */
 import { describe, expect, it } from 'vitest';
+import { CHOIX, cleDuChoix } from '../choix.ts';
 import { texteDeLaJournee } from './bilan.ts';
 import { journee, repetee } from './journee.ts';
 import { couper, extraire, fragments, normaliser, partIncluse } from './texte.ts';
@@ -107,7 +108,8 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 		expect(doubles).toEqual([]);
 	});
 
-	const inclusions = (jours: Journee[]) => {
+	/** `avec` : seulement les couples où paraît l'une de ces entrées. */
+	const inclusions = (jours: Journee[], avec?: Set<string>) => {
 		const inclus = new Set<string>();
 		// Fragments mis en cache : le calcul est quadratique et passait la limite de 5 s quand la suite tourne en parallèle.
 		const cache = new Map<string, ReturnType<typeof fragmentsDe>>();
@@ -122,6 +124,7 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 			for (const a of sections)
 				for (const b of sections) {
 					if (a === b || a.origine === b.origine) continue;
+					if (avec && !avec.has(a.origine) && !avec.has(b.origine)) continue;
 					// répétition déclarée : le même texte, ou une invocation que l'autre entrée porte dans une plus longue prière
 					if (repetee(PROGRAMME, a.texte!, a.origine, b.origine)) continue;
 					const fa = frag(a);
@@ -135,6 +138,26 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 	it('aucun texte du jour n’est contenu dans un autre texte du même jour', () => {
 		expect(inclusions(JOURS)).toEqual([]);
 	}, 30_000);
+
+	// questionnaire pour tous (janvier 2027) : chaque prière qu'on ajoute soi-même, seule puis avec toutes les autres et les confréries
+	const ajoutees = CHOIX.filter((c) => c.ajoutee).map((c) => cleDuChoix(c.id));
+	const NOUVELLES = new Set([
+		...CHOIX.filter((c) => c.ajoutee).flatMap((c) => c.entrees),
+		'prog:offrande-apostolat',
+		'prog:douze-pater',
+		'prog:heure-de-garde'
+	]);
+	const CONFRERIES = ['apostolat-de-la-priere', 'confrerie-du-rosaire', 'tiers-ordre-saint-francois', 'garde-d-honneur'];
+	it.each([...[...ajoutees, ...CONFRERIES].map((k) => [k, [k]] as const), ['toutes ensemble', [...ajoutees, ...CONFRERIES]] as const])(
+		'%s : ni doublon, ni texte contenu dans un autre',
+		(_nom, cles) => {
+			const reponses = Object.fromEntries(cles.map((k) => [k, 'oui']));
+			const jours = CALENDRIER.map((jour) => journee(PROGRAMME, { jour, pratiques: PLAN, corps, profil: PROFIL, reponses }));
+			expect(jours.flatMap((j) => j.conflits.map((c) => `${j.date} ${c.texte} : ${c.garde} et ${c.retire}`))).toEqual([]);
+			expect(inclusions(jours, NOUVELLES)).toEqual([]);
+		},
+		60_000
+	);
 
 	it('l’heure sainte, chaque jeudi : aucun de ses textes n’est déjà dans la journée, ni contenu dans un autre', () => {
 		const avecElle = JOURS.map((j) => ({ ...j, lignes: [...j.lignes, ...j.proposees] }));
@@ -294,7 +317,11 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 	});
 
 	it('répétitions déclarées, justifiées : trois Ave de saint Alphonse (2 déc.), l’invocation du soir le jeudi (31 déc.)', () => {
-		expect(PROGRAMME.repetitions?.map((r) => r.texte)).toEqual(['beringer:trois-ave-immaculee-conception', 'thesaurisons:jac-85']);
+		expect(PROGRAMME.repetitions?.map((r) => r.texte)).toEqual([
+			'beringer:trois-ave-immaculee-conception',
+			'thesaurisons:jac-85',
+			'beringer:douze-pater-tiers-ordre' // seulement les noms des trois prières
+		]);
 		for (const r of PROGRAMME.repetitions ?? []) {
 			expect(TEXTES.has(r.texte), r.texte).toBe(true);
 			expect(r.entrees.length).toBeGreaterThan(1);

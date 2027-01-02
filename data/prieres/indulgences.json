@@ -1547,6 +1547,51 @@
    "langue": "latin",
    "formule_originale": true,
    "note_interne": "Ench. 1952, n° 405 (Regina decor Carmeli, ora pro nobis), vu sur l'image (p. 289, scan n306)"
+  },
+  "beringer:communion-spirituelle-saint-alphonse": {
+   "ref": "Ench. 1952, n° 164",
+   "frequence": "chaque fois",
+   "partielles": [
+    {
+     "ans": 3,
+     "texte": "3 ans"
+    }
+   ],
+   "note": "Acte de communion spirituelle, quelle qu’en soit la formule.",
+   "langue": "français"
+  },
+  "ench1952:sainte-therese-de-l-enfant-jesus": {
+   "ref": "Ench. 1952, n° 577",
+   "frequence": "une fois par jour",
+   "partielles": [
+    {
+     "jours": 300,
+     "texte": "300 jours"
+    }
+   ],
+   "langue": "français"
+  },
+  "ench1952:sainte-jeanne-d-arc": {
+   "ref": "Ench. 1952, n° 573",
+   "frequence": "chaque fois",
+   "partielles": [
+    {
+     "jours": 300,
+     "texte": "300 jours"
+    }
+   ],
+   "langue": "français"
+  },
+  "ench1952:marie-reine-du-clerge": {
+   "ref": "Ench. 1952, n° 604",
+   "frequence": "chaque fois",
+   "partielles": [
+    {
+     "jours": 300,
+     "texte": "300 jours"
+    }
+   ],
+   "langue": "français"
   }
  },
  "sans_compte": {
