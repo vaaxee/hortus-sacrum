@@ -88,7 +88,7 @@ describe('Hugueny, mot pour mot', () => {
 	});
 });
 
-describe('coquilles du livre : cent onze corrigées à l’écran (accords des 1er et 2 janvier 2027), gardées dans la donnée', () => {
+describe('coquilles du livre : cent cinquante-six endroits corrigés à l’écran (accords des 1er et 2 janvier 2027), gardées dans la donnée', () => {
 	/** [imprimé, montré, pages] ; liste et raisons : docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md. */
 	const COQUILLES: [string, string, string][] = [
 		['notre puissance', 'votre puissance', '245'],
@@ -206,7 +206,54 @@ describe('coquilles du livre : cent onze corrigées à l’écran (accords des 1
 		["dit-il d'être", "dit-il, d'être", 'III, 132'],
 		['femme paienne', 'femme païenne', 'III, 154'],
 		['mari paien', 'mari païen', 'III, 154'],
-		["l'avait intitué", "l'avait institué", 'III, 170']
+		["l'avait intitué", "l'avait institué", 'III, 170'],
+		// Du 1er au 5 janvier, temps pascal et saints d'avril (accord du 2 janvier) : fascicule, page
+		['baignez-vous de votre lumière', 'baignez-nous de votre lumière', 'II, 206'],
+		['Celui-ci. est Jean', 'Celui-ci est Jean', 'II, 213'],
+		['Dieu le Pére', 'Dieu le Père', 'II, 207'],
+		['En ce temps là', 'En ce temps-là', 'II, 233'],
+		['Celui-la seul', 'Celui-là seul', 'II, 169'],
+		['et que, nos yeux illuminés par la foi, rejettent', 'et que nos yeux, illuminés par la foi, rejettent', 'II, 169'],
+		["plus que les fils de l'homme", "plus que les fils de l'homme.", 'II, 169'],
+		['la courroie de sa chaussure,', 'la courroie de sa chaussure.', 'II, 161'],
+		['avant même la conception.', 'avant même la conception ?', 'II, 202'],
+		["plus clair dans l'Évangile,", "plus clair dans l'Évangile.", 'II, 203'],
+		['Jacob ; La Vierge', 'Jacob ; la Vierge', 'II, 181'],
+		['gloire et honneur, alléluia, alléluia.', 'gloire et honneur, alléluia.', 'II, 207'],
+		['à jamais alléluia', 'à jamais, alléluia', 'II, 189'],
+		['avec moi alléluia', 'avec moi, alléluia', 'II, 207'],
+		['nous devions être sauvés.', 'nous devions être sauvés. »', 'II, 195'],
+		['prégrinons', 'pérégrinons', 'VIII, 13'],
+		['Apôtres Mais', 'Apôtres. Mais', 'VIII, 35'],
+		["qu'il déposa aux pieds des Apôtres", "qu'il déposa aux pieds des Apôtres.", 'VIII, 35'],
+		['le Saint Esprit se répand', 'le Saint-Esprit se répand', 'VIII, 51'],
+		['une fois chancelante', 'une foi chancelante', 'VIII, 54'],
+		['morts au péché ; nous vivions', 'morts au péché, nous vivions', 'VIII, 59'],
+		['je fait paître', 'je fais paître', 'VIII, 60'],
+		['à tout égards', 'à tous égards', 'VIII, 64'],
+		['règnera', 'régnera', 'VIII, 89 ; saints IV, 27, 33 et 35'],
+		['tu es calomniée', 'tu es calomnié', 'VIII, 102'],
+		['Dieu tout puissant ; justes', 'Dieu tout-puissant ; justes', 'VIII, 113'],
+		['cheveaux', 'chevaux', 'VIII, 119'],
+		['le dernier. le commencement et la fin,', 'le dernier, le commencement et la fin.', 'VIII, 122'],
+		['condition élevé,', 'condition élevée,', 'VIII, 133'],
+		['Trés-Haute', 'Très-Haute', 'VIII, 142'],
+		['ayant la connaissance du mystère', 'avant la connaissance du mystère', 'VIII, 158'],
+		['Joseph, fils de Nathan', 'Joseph, fils de Mathat', 'VIII, 178'],
+		['la renvoyer, Pierre fut', 'la renvoyer. Pierre fut', 'VIII, 181'],
+		['Voila donc', 'Voilà donc', 'VIII, 182'],
+		['Isaie', 'Isaïe', 'saints IV, 27'],
+		['il possèdera', 'il possédera', 'saints IV, 29'],
+		['quatre-vingt dix-sept', 'quatre-vingt-dix-sept', 'saints IV, 98'],
+		['soixante dix-septième', 'soixante-dix-septième', 'saints IV, 98'],
+		['la joie en Notre-Seigneur', 'la foi en Notre-Seigneur', 'saints IV, 101'],
+		['la Passion de son fils', 'la Passion de son Fils', 'saints IV, 104'],
+		['insupportable. » et, poussé', 'insupportable », et, poussé', 'saints IV, 106'],
+		["On l'a vu quelques fois", "On l'a vue quelquefois", 'saints IV, 110'],
+		["D'ou viennent", "D'où viennent", 'IX, 29'],
+		['Chirst', 'Christ', 'IX, 38'],
+		["Jusqu'a présent", "Jusqu'à présent", 'IX, 47'],
+		['glorifie Dieu en ce monde', 'glorifie Dieu en ce nom', 'IX, 59']
 	];
 	/** Le français seul : les clés sont le latin (« Cain », « Heber », « non despérent »). */
 	const montre = Object.values(heures)
@@ -227,7 +274,7 @@ describe('coquilles du livre : cent onze corrigées à l’écran (accords des 1
 		const changees = pieces.filter((p) =>
 			p.a_l_ecran?.some(([a]) => COQUILLES.some(([c]) => a.includes(c.replace(/.*(?=votre Martyre)/, ''))))
 		);
-		expect(changees).toHaveLength(130);
+		expect(changees).toHaveLength(179);
 		const sansAlleluia = (p: (typeof pieces)[number]) =>
 			!/allel/i.test(p.la) && p.a_l_ecran!.every(([a, b]) => a.replace(', alléluia', '') === b && a !== b);
 		const reste = pieces.filter((x) => !changees.includes(x) && x.a_l_ecran);

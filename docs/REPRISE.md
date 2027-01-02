@@ -274,11 +274,11 @@ janvier** (même jour, branche `claude/hugueny-saints-janvier`) : `hugueny/saint
 **Épiphanie et temps après l'Épiphanie** (2 janvier, branche `claude/hugueny-epiphanie`) : `hugueny/epiphanie-temps.json`, 637 pièces, du 5 janvier au soir au
 samedi avant la Septuagésime (fasc. III et IV du temps ; plan, § 20).
 **1er-5 janvier** (2 janvier, branche `claude/hugueny-circoncision`) : `hugueny/circoncision-temps.json`, 344 pièces, Circoncision, Saint Nom de Jésus,
-octaves, vigile de l'Épiphanie (fasc. II du temps ; plan, § 21). Ses 13 coquilles sont soumises, non corrigées : audit. Janvier à l'octave de Pâques est fini.
+octaves, vigile de l'Épiphanie (fasc. II du temps ; plan, § 21). Ses 13 coquilles sont corrigées à l'écran (accord du 2 janvier 2027). Janvier à l'octave de Pâques est fini.
 **Temps pascal, 1** (2 janvier, branche `claude/hugueny-temps-pascal-1`) : `hugueny/quasimodo-temps.json`, 565 pièces, de Quasimodo au samedi de la IIIe
-semaine après Pâques, saint Joseph et son octave compris (fasc. VIII du temps ; plan, § 22). Ses coquilles (18, et une déjà accordée ailleurs) sont à soumettre, et un endroit du latin du
+semaine après Pâques, saint Joseph et son octave compris (fasc. VIII du temps ; plan, § 22). Ses 19 coquilles sont corrigées à l'écran (même accord), et un endroit du latin du
 14 avril à vérifier : audit. **Saints d'avril** (2 janvier, branche
-`claude/hugueny-saints-avril`) : `hugueny/saints-avril.json`, 149 pièces, Annonciation comprise (fasc. IV des saints ; plan, § 23). Huit coquilles à soumettre (une neuvième déjà accordée ailleurs).
+`claude/hugueny-saints-avril`) : `hugueny/saints-avril.json`, 149 pièces, Annonciation comprise (fasc. IV des saints ; plan, § 23). Ses neuf coquilles sont corrigées à l'écran (même accord).
 **IVe dimanche après
 Pâques à la veille de l'Ascension** (2 janvier, branche `claude/hugueny-rogations`) : `hugueny/rogations-temps.json`, 203 pièces (fasc. IX, pp. 4-66 ; plan, § 24) ;
 quatre coquilles à soumettre ; latin du 14 avril corrigé. **Suite** : Ascension à la vigile de la Pentecôte, saints de mai, puis le reste de l'année.
