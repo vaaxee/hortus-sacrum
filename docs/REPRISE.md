@@ -1116,3 +1116,7 @@ entrée n'existe ni dans la journée ni dans « Régler le programme ».
 ## Guéranger : Noël, Pâques, la Fête-Dieu, le Sacré-Cœur (2 janv. 2027, branche `claude/gueranger-textes-absents`)
 22 lectures absentes ajoutées en fin de tome, comparées mot à mot au livre (74 corrections vues sur l'image) ; messe et vêpres du Sacré-Cœur recopiées
 des images. Dédicace des églises : sa lecture, au 9 novembre. Détail : `docs/audits/GUERANGER_ABSENTS_2027-01-02.md`.
+
+## Fêtes reportées : leur lecture les suit (2 janv. 2027, branche `claude/fetes-transferees`)
+Le 5 avril 2027, l'office est de l'Annonciation, mais Guéranger, Hamon et Chaignon ouvraient saint Vincent Ferrier. `clesDuJour` (`meditations.ts`) met
+la date propre de la fête reportée devant celle du jour, d'après `fichier_divinum_officium`. Exception : la Vierge Reine (31 mai), absente des livres.

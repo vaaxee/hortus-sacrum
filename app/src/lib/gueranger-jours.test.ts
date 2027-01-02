@@ -67,6 +67,8 @@ describe('Guéranger : chaque jour a sa lecture', () => {
 			['2027-03-29', 'Le Lundi de Pâques'],
 			['2027-04-03', 'Le Samedi de Pâques'],
 			['2027-04-04', 'Le Dimanche de Quasimodo'],
+			// fêtes reportées : l'Annonciation (Semaine sainte), saint Matthias (bissextile)
+			['2027-04-05', 'L’Annonciation'],
 			['2027-04-06', 'Le Mardi de la deuxième semaine après Pâques'],
 			['2027-04-14', 'Le Troisième Dimanche après Pâques. Le Patronage de saint Joseph'],
 			['2027-04-25', 'Saint Marc'],
