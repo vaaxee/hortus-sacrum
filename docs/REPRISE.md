@@ -827,6 +827,12 @@ Deuxième livre (branche `claude/introduction-vie-devote`) : l'Introduction à l
 1909). « Un passage par jour » y donne le chapitre entier. Doutes et fautes gardées :
 `docs/audits/INTRODUCTION_VIE_DEVOTE_2027-01-01.md`.
 
+## Dévotions en galerie (1er janv. 2027, branche `claude/lecture-devotions`)
+
+Même direction : les trois dévotions les plus proches en grandes arches, un rayon par mois sur trois mois, et toutes les autres, avec
+leur règle et une recherche, derrière une ligne. Une série interrompue y est « à recommencer si vous voulez », sans reproche.
+Détail et raisons : `docs/conception/LECTURE_ET_DEVOTIONS_2027-01-01.md` ; code : `lib/galerie-devotions.ts`.
+
 ## Lecture en galerie (1er janv. 2027, branche `claude/lecture-devotions`)
 
 Direction choisie par l'utilisateur sur captures : l'Évangile seul dans une grande arche, les autres lectures du jour derrière une
