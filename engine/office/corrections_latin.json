@@ -21,6 +21,55 @@
    "livre": "de córporis nostri quadam commoratióne égredi",
    "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule V, p. 10",
    "accord": "2027-01-01"
+  },
+  {
+   "jour": "18 janvier, Chaire de S. Pierre à Rome, Matines, leçon V (S. Léon, sermon 1)",
+   "do": "et turbullentíssimæ profunditátis",
+   "livre": "et turbulentíssimæ profunditátis",
+   "source": "Breviarium Romanum, éd. juxta typicam, Pars hiemalis, Rome-Tournai-Paris, Desclée, 1942, p. 768 ; Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre des saints, fascicule II, p. 22",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "18 janvier, Matines, leçon VII (S. Hilaire, sur S. Matthieu, can. 16)",
+   "do": "esse dícerent; ut adjécit, hóminis fílium",
+   "livre": "esse dícerent; et adjécit, hóminis fílium",
+   "source": "Breviarium Romanum, éd. juxta typicam, Pars hiemalis, Rome-Tournai-Paris, Desclée, 1942, p. 769 ; Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre des saints, fascicule II, p. 24",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "18 janvier, Matines, leçon VII (S. Hilaire, sur S. Matthieu, can. 16)",
+   "do": "quid de se ipse séntiant quærit",
+   "livre": "quid de se ipsi séntiant quærit",
+   "source": "Breviarium Romanum, éd. juxta typicam, Pars hiemalis, Rome-Tournai-Paris, Desclée, 1942, p. 769 ; Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre des saints, fascicule II, p. 24",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "18 janvier, Matines, leçon VIII (S. Hilaire, sur S. Matthieu, can. 16) : fin de la phrase, absente de Divinum Officium",
+   "do": "præjudicáta auctóritas sit in cælo!",
+   "livre": "præjudicáta auctóritas sit in cælo; ut quæ in terris aut ligáta sint aut solúta, statúti ejúsdem conditiónem obtíneant et in cælo.",
+   "source": "Breviarium Romanum, éd. juxta typicam, Pars hiemalis, Rome-Tournai-Paris, Desclée, 1942, p. 769-770 ; Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre des saints, fascicule II, p. 25",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "29 janvier, S. François de Sales, Matines, leçon VI",
+   "do": "cœpitque statis miraculis claréscere",
+   "livre": "cœpitque statim miraculis claréscere",
+   "source": "Breviarium Romanum, éd. juxta typicam, Pars hiemalis, Rome-Tournai-Paris, Desclée, 1942, p. 824 ; Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre des saints, fascicule II, p. 75",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "14 avril 2027, solennité de S. Joseph, Matines, leçon IV (S. Bernardin de Sienne, sermon 1 sur S. Joseph) : mots sautés",
+   "do": "éligit áliquem ad áliquam grátiam sublímem statum",
+   "livre": "éligit áliquem ad áliquam grátiam singulárem, seu ad áliquem sublímem statum",
+   "source": "Hugueny, Le Bréviaire romain latin-français, Paris, Labergerie, Propre du temps, fascicule VIII, p. 133 ; Breviarium Romanum, Pars verna, Ratisbonne, Pustet, 1927, p. 835",
+   "accord": "2027-01-02"
+  },
+  {
+   "jour": "S. Jérôme, 30 septembre, titre de l'office et de sa mémoire aux vêpres du 29",
+   "do": "S. Hieronymi Presbyteris Confessoris",
+   "livre": "S. Hieronymi Presbyteri Confessoris",
+   "source": "Breviarium Romanum, Pars autumnalis, Tournai, Desclée, 1942, Index festorum, p. [289] ; Hugueny, Propre des saints, fascicule 11, p. 71",
+   "accord": "2027-01-02"
   }
  ]
 }

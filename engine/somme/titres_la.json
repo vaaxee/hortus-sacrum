@@ -983,5 +983,319 @@
    "7": "Utrum distantia localis impediat cognitionem animae separatae",
    "8": "Utrum animae separatae cognoscant ea quae hic aguntur"
   }
+ },
+ "90": {
+  "titre": "De prima hominis productione quantum ad animam",
+  "page_scan": 394,
+  "articles": {
+   "1": "Utrum anima sit facta, vel sit de substantia Dei",
+   "2": "Utrum anima sit producta in esse per creationem",
+   "3": "Utrum anima rationalis sit producta a Deo immediate",
+   "4": "Utrum anima humana fuerit producta ante corpus"
+  }
+ },
+ "91": {
+  "titre": "De productione corporis primi hominis",
+  "page_scan": 399,
+  "articles": {
+   "1": "Utrum corpus primi hominis sit factum de limo terrae",
+   "2": "Utrum corpus humanum sit immediate a Deo productum",
+   "3": "Utrum corpus hominis habuerit convenientem dispositionem",
+   "4": "Utrum convenienter corporis humani productio in Scriptura describatur"
+  }
+ },
+ "92": {
+  "titre": "De productione mulieris",
+  "page_scan": 405,
+  "articles": {
+   "1": "Utrum mulier debuerit produci in prima rerum productione",
+   "2": "Utrum mulier debuerit fieri ex viro",
+   "3": "Utrum mulier debuerit formari de costa viri",
+   "4": "Utrum mulier fuerit immediate formata a Deo"
+  }
+ },
+ "93": {
+  "titre": "De fine sive termino productionis hominis",
+  "page_scan": 410,
+  "articles": {
+   "1": "Utrum imago Dei sit in homine",
+   "2": "Utrum imago Dei inveniatur in irrationalibus creaturis",
+   "3": "Utrum angelus sit magis ad imaginem Dei quam homo",
+   "4": "Utrum imago Dei inveniatur in quolibet homine",
+   "5": "Utrum in homine sit imago Dei quantum ad Trinitatem Personarum",
+   "6": "Utrum imago Dei sit in homine solum secundum mentem",
+   "7": "Utrum imago Dei inveniatur in anima secundum actus",
+   "8": "Utrum imago divinae Trinitatis sit in anima solum per comparationem ad obiectum quod est Deus",
+   "9": "Utrum similitudo ab imagine convenienter distinguatur"
+  }
+ },
+ "94": {
+  "titre": "De statu et conditione primi hominis quantum ad intellectum",
+  "page_scan": 422,
+  "articles": {
+   "1": "Utrum primus homo per essentiam Deum viderit",
+   "2": "Utrum Adam in statu innocentiae angelos per essentiam viderit",
+   "3": "Utrum primus homo habuerit scientiam omnium",
+   "4": "Utrum homo in primo statu decipi potuisset"
+  }
+ },
+ "95": {
+  "titre": "De his quae attinent ad voluntatem primi hominis, gratia scilicet et iustitia",
+  "page_scan": 429,
+  "articles": {
+   "1": "Utrum primus homo fuerit creatus in gratia",
+   "2": "Utrum in primo homine fuerint animae passiones",
+   "3": "Utrum Adam habuerit omnes virtutes",
+   "4": "Utrum opera primi hominis fuerint minus efficacia ad merendum quam opera nostra"
+  }
+ },
+ "96": {
+  "titre": "De dominio quod homini in statu innocentiae competebat",
+  "page_scan": 435,
+  "articles": {
+   "1": "Utrum Adam in statu innocentiae animalibus dominaretur",
+   "2": "Utrum homo habuisset dominium super omnes alias creaturas",
+   "3": "Utrum homines in statu innocentiae fuissent aequales",
+   "4": "Utrum homo in statu innocentiae homini dominabatur"
+  }
+ },
+ "97": {
+  "titre": "De his quae pertinent ad statum primi hominis quantum ad individui conservationem",
+  "page_scan": 440,
+  "articles": {
+   "1": "Utrum homo in statu innocentiae esset immortalis",
+   "2": "Utrum homo in statu innocentiae fuisset passibilis",
+   "3": "Utrum homo in statu innocentiae indigebat cibis",
+   "4": "Utrum homo in statu innocentiae per lignum vitae immortalitatem consecutus fuisset"
+  }
+ },
+ "98": {
+  "titre": "De pertinentibus ad conservationem speciei",
+  "page_scan": 445,
+  "articles": {
+   "1": "Utrum in statu innocentiae fuisset generatio",
+   "2": "Utrum in statu innocentiae fuisset generatio per coitum"
+  }
+ },
+ "99": {
+  "titre": "De conditione prolis generandae quantum ad corpus",
+  "page_scan": 449,
+  "articles": {
+   "1": "Utrum pueri in statu innocentiae, mox nati, virtutem perfectam habuissent ad motum membrorum",
+   "2": "Utrum in primo statu feminae natae fuissent"
+  }
+ },
+ "100": {
+  "titre": "De conditione prolis generandae quantum ad iustitiam",
+  "page_scan": 452,
+  "articles": {
+   "1": "Utrum homines fuissent nati cum iustitia",
+   "2": "Utrum pueri in statu innocentiae nati fuissent in iustitia confirmati"
+  }
+ },
+ "101": {
+  "titre": "De conditione prolis generandae quantum ad scientiam",
+  "page_scan": 455,
+  "articles": {
+   "1": "Utrum in statu innocentiae pueri nati fuissent in scientia perfecti",
+   "2": "Utrum pueri mox nati habuissent perfectum usum rationis"
+  }
+ },
+ "102": {
+  "titre": "De loco hominis, qui est Paradisus",
+  "page_scan": 457,
+  "articles": {
+   "1": "Utrum Paradisus sit locus corporeus",
+   "2": "Utrum Paradisus fuerit locus conveniens habitationi humanae",
+   "3": "Utrum homo sit positus in Paradiso ut operaretur et custodiret illum",
+   "4": "Utrum homo factus fuerit in Paradiso"
+  }
+ },
+ "103": {
+  "titre": "De gubernatione rerum in communi",
+  "page_scan": 462,
+  "articles": {
+   "1": "Utrum mundus gubernetur ab aliquo",
+   "2": "Utrum finis gubernationis mundi sit aliquid extra mundum",
+   "3": "Utrum mundus gubernetur ab uno",
+   "4": "Utrum effectus gubernationis sit unus tantum, et non plures",
+   "5": "Utrum omnia divinae gubernationi subdantur",
+   "6": "Utrum omnia immediate gubernentur a Deo",
+   "7": "Utrum aliquid praeter ordinem divinae gubernationis contingere possit",
+   "8": "Utrum aliquid possit reniti contra ordinem gubernationis divinae"
+  }
+ },
+ "104": {
+  "titre": "De effectibus divinae gubernationis in speciali",
+  "page_scan": 472,
+  "articles": {
+   "1": "Utrum creaturae indigeant ut a Deo conserventur",
+   "2": "Utrum Deus immediate omnem creaturam conservet",
+   "3": "Utrum Deus possit aliquid in nihilum redigere",
+   "4": "Utrum aliquid in nihilum redigatur"
+  }
+ },
+ "105": {
+  "titre": "De mutatione creaturarum a Deo",
+  "page_scan": 480,
+  "articles": {
+   "1": "Utrum Deus possit immediate movere materiam ad formam",
+   "2": "Utrum Deus possit immediate movere aliquod corpus",
+   "3": "Utrum Deus moveat immediate intellectum creatum",
+   "4": "Utrum Deus possit movere voluntatem creatam",
+   "5": "Utrum Deus operetur in omni operante",
+   "6": "Utrum Deus possit facere aliquid praeter ordinem rebus inditum",
+   "7": "Utrum omnia quae Deus facit praeter ordinem naturalem rerum, sint miracula",
+   "8": "Utrum unum miraculum sit maius alio"
+  }
+ },
+ "106": {
+  "titre": "Quomodo una creatura moveat aliam",
+  "page_scan": 490,
+  "articles": {
+   "1": "Utrum unus angelus illuminet alium",
+   "2": "Utrum unus angelus possit movere voluntatem alterius",
+   "3": "Utrum angelus inferior superiorem illuminare possit",
+   "4": "Utrum angelus superior illuminet inferiorem de omnibus sibi notis"
+  }
+ },
+ "107": {
+  "titre": "De locutionibus angelorum",
+  "page_scan": 497,
+  "articles": {
+   "1": "Utrum unus angelus alteri loquatur",
+   "2": "Utrum inferior angelus superiori loquatur",
+   "3": "Utrum angelus Deo loquatur",
+   "4": "Utrum localis distantia operetur aliquid in locutione angelica",
+   "5": "Utrum locutionem unius angeli ad alterum omnes cognoscant"
+  }
+ },
+ "108": {
+  "titre": "De ordinatione angelorum secundum hierarchias et ordines",
+  "page_scan": 503,
+  "articles": {
+   "1": "Utrum omnes angeli sint unius hierarchiae",
+   "2": "Utrum in una hierarchia sint plures ordines",
+   "3": "Utrum in uno ordine sint plures angeli",
+   "4": "Utrum distinctio hierarchiarum et ordinum sit a natura in angelis",
+   "5": "Utrum ordines angelorum convenienter nominentur",
+   "6": "Utrum convenienter gradus ordinum assignentur",
+   "7": "Utrum ordines remanebunt post diem iudicii",
+   "8": "Utrum homines assumantur ad ordines angelorum"
+  }
+ },
+ "109": {
+  "titre": "De ordinatione malorum angelorum",
+  "page_scan": 515,
+  "articles": {
+   "1": "Utrum ordines sint in daemonibus",
+   "2": "Utrum in daemonibus sit praelatio",
+   "3": "Utrum in daemonibus sit illuminatio",
+   "4": "Utrum boni angeli habeant praelationem super malos"
+  }
+ },
+ "110": {
+  "titre": "De praesidentia angelorum super creaturam corporalem",
+  "page_scan": 519,
+  "articles": {
+   "1": "Utrum creatura corporalis administretur per angelos",
+   "2": "Utrum materia corporalis obediat angelis ad nutum",
+   "3": "Utrum corpora obediant angelis ad motum localem",
+   "4": "Utrum angeli possint facere miracula"
+  }
+ },
+ "111": {
+  "titre": "De actione angelorum in homines",
+  "page_scan": 524,
+  "articles": {
+   "1": "Utrum angelus possit illuminare hominem",
+   "2": "Utrum angeli possint immutare voluntatem hominis",
+   "3": "Utrum angelus possit immutare imaginationem hominis",
+   "4": "Utrum angelus possit immutare sensum humanum"
+  }
+ },
+ "112": {
+  "titre": "De missione angelorum",
+  "page_scan": 529,
+  "articles": {
+   "1": "Utrum angeli in ministerium mittantur",
+   "2": "Utrum omnes angeli in ministerium mittantur",
+   "3": "Utrum angeli qui mittuntur, assistant",
+   "4": "Utrum angeli secundae hierarchiae omnes mittantur"
+  }
+ },
+ "113": {
+  "titre": "De custodia bonorum angelorum",
+  "page_scan": 534,
+  "articles": {
+   "1": "Utrum homines custodiantur ab angelis",
+   "2": "Utrum singuli homines a singulis angelis custodiantur",
+   "3": "Utrum custodire homines pertineat solum ad infimum ordinem angelorum",
+   "4": "Utrum omnibus hominibus angeli ad custodiam deputentur",
+   "5": "Utrum angelus deputetur homini ad custodiam a sua nativitate",
+   "6": "Utrum angelus custos quandoque deserat hominem",
+   "7": "Utrum angeli doleant de malis eorum quos custodiunt",
+   "8": "Utrum inter angelos possit esse pugna seu discordia"
+  }
+ },
+ "114": {
+  "titre": "De daemonum impugnatione",
+  "page_scan": 542,
+  "articles": {
+   "1": "Utrum homines impugnentur a daemonibus",
+   "2": "Utrum tentare sit proprium diaboli",
+   "3": "Utrum omnia peccata procedant ex tentatione diaboli",
+   "4": "Utrum daemones possint homines seducere per aliqua miracula vera",
+   "5": "Utrum daemon qui superatur ab aliquo, propter hoc ab impugnatione arceatur"
+  }
+ },
+ "115": {
+  "titre": "De actione corporalis creaturae",
+  "page_scan": 547,
+  "articles": {
+   "1": "Utrum aliquod corpus sit activum",
+   "2": "Utrum in materia corporali sint aliquae rationes seminales",
+   "3": "Utrum corpora caelestia sint causa eorum quae hic in inferioribus corporibus fiunt",
+   "4": "Utrum corpora caelestia sint causa humanorum actuum",
+   "5": "Utrum corpora caelestia possint imprimere in ipsos daemones",
+   "6": "Utrum corpora caelestia imponant necessitatem his quae eorum actioni subduntur"
+  }
+ },
+ "116": {
+  "titre": "De fato",
+  "page_scan": 561,
+  "articles": {
+   "1": "Utrum fatum sit aliquid",
+   "2": "Utrum fatum sit in rebus creatis",
+   "3": "Utrum fatum sit immobile",
+   "4": "Utrum omnia fato subdantur"
+  }
+ },
+ "117": {
+  "titre": "De his quae pertinent ad actionem hominis",
+  "page_scan": 566,
+  "articles": {
+   "1": "Utrum unus homo possit alium docere",
+   "2": "Utrum homines possint docere angelos",
+   "3": "Utrum homo per virtutem animae possit corporalem materiam immutare",
+   "4": "Utrum anima hominis separata possit corpora saltem localiter movere"
+  }
+ },
+ "118": {
+  "titre": "De traductione hominis ex homine quantum ad animam",
+  "page_scan": 572,
+  "articles": {
+   "1": "Utrum anima sensitiva traducatur cum semine",
+   "2": "Utrum anima intellectiva causetur ex semine",
+   "3": "Utrum animae humanae fuerint creatae simul a principio mundi"
+  }
+ },
+ "119": {
+  "titre": "De propagatione hominis quantum ad corpus",
+  "page_scan": 580,
+  "articles": {
+   "1": "Utrum aliquid de alimento convertatur in veritatem humanae naturae",
+   "2": "Utrum semen sit de superfluo alimento"
+  }
  }
 }

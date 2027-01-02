@@ -1,0 +1,444 @@
+{
+ "ref": "Iª q. 105",
+ "partie": "Ia",
+ "question": 105,
+ "titre": {
+  "la": "De mutatione creaturarum a Deo",
+  "fr": "Du changement que Dieu fait subir aux créatures."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de secundo effectu gubernationis divinae qui est mutatio creaturarum. Et primo, de mutatione creaturarum a Deo; secundo, de mutatione unius creaturae ab alia. Circa primum quaeruntur octo. Primo, utrum Deus immediate possit movere materiam ad formam. Secundo, utrum immediate possit movere aliquod corpus. Tertio, utrum possit movere intellectum. Quarto, utrum possit movere voluntatem. Quinto, utrum Deus operetur in omni operante. Sexto, utrum possit aliquid facere praeter ordinem rebus inditum. Septimo, utrum omnia quae sic Deus facit, sint miracula. Octavo, de diversitate miraculorum.",
+  "fr": "Nous avons à considérer le second effet du gouvernement divin, qui est le changement des créatures : et d’abord le changement opéré dans les créatures par Dieu; puis le changement opéré par les créatures les unes à l’égard des autres.\n\nSur le premier point huit questions se présentent : 1° Dieu peut-il imprimer immédiatement la forme à la matière? 2° Peut-il mouvoir immédiatement les corps? 3° Peut-il mouvoir l’intellect? 4° La volonté? 5° Dieu opère-t-il dans tout être qui opère? 6° Peut-il faire quelque chose en dehors de l’ordre inhérent aux êtres? 7° Tout ce que Dieu fait de la sorte est-ce un miracle? 8° Quelles sont les diverses sortes de miracles?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 105 a. 1",
+   "titre": {
+    "la": "Utrum Deus possit immediate movere materiam ad formam",
+    "fr": "Dieu peut-il imprimer immédiatement la forme à la matière?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod Deus non possit immediate movere materiam ad formam. Sicut enim probat philosophus in VII Metaphys., formam in hac materia nihil facere potest nisi forma quae est in materia, quia simile facit sibi simile. Sed Deus non est forma in materia. Ergo non potest causare formam in materia.",
+     "fr": "Il paroît que Dieu ne peut pas imprimer immédiatement la forme à la matière. 1° Voici comment Aristote le prouve, Metaph., VIII, 28 : « Rien ne peut donner la forme à telle matière, si ce n’est une forme existant déjà dans la matière; » et la raison, c’est que « le semblable produit son semblable dans la matière. » Or, Dieu n’est pas une forme unie à la matière. Donc il ne peut pas produire une telle forme."
+    },
+    {
+     "la": "Praeterea, si aliquod agens se habeat ad multa, nullum eorum producet, nisi determinetur ad ipsum per aliquid aliud, ut enim in III de anima dicitur, universalis opinio non movet nisi mediante aliqua particulari apprehensione. Sed virtus divina est universalis causa omnium. Ergo non potest producere aliquam particularem formam, nisi mediante aliquo particulari agente.",
+     "fr": "2° Si un agent est apte à produire plusieurs effets, il n’en produira aucun, à moins qu’il ne soit déterminé pour l’un de ces effets en particulier : c’est dans le même sens que le Philosophe dit, De anima, III : « Une opinion universelle ne peut imprimer un mouvement qu’au moyen d’une perception particulière. » Mais la puissance divine est la cause universelle de tous les êtres. Donc elle ne peut produire une forme particulière que par l’intermédiaire d’un agent particulier."
+    },
+    {
+     "la": "Praeterea, sicut esse commune dependet a prima causa universali, ita esse determinatum dependet a determinatis causis particularibus, ut supra habitum est. Sed determinatum esse alicuius rei est per propriam eius formam. Ergo propriae rerum formae non producuntur a Deo, nisi mediantibus causis particularibus.",
+     "fr": "3° De même que l’être commun dépend de la cause première et universelle; de même l’être pris dans un sens déterminé dépend de certaines causes particulières, ainsi qu’il a été démontré plus haut. Mais l’être déterminé d’une chose n’existe que par sa propre forme. Donc les formes propres des choses ne sont produites par Dieu qu’au moyen des causes particulières."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Gen. II, *formavit Deus hominem de limo terrae*.",
+    "fr": "Mais le contraire est renfermé dans ces mots de la Genèse : « Dieu forma l’homme du limon de la terre. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod Deus immediate potest movere materiam ad formam. Quia ens in potentia passiva reduci potest in actum, a potentia activa quae eam sub sua potestate continet. Cum igitur materia contineatur sub potestate divina, utpote a Deo producta, potest reduci in actum per divinam potentiam. Et hoc est moveri materiam ad formam, quia forma nihil aliud est quam actus materiae.",
+    "fr": "Dieu peut imprimer immédiatement la forme à la matière, ou bien amener la matière à la forme; car un être en puissance passive peut être réduit en acte par une puissance active qui le tient en son pouvoir. Or, comme la puissance divine tient en son pouvoir la matière qu’elle a produite, elle peut elle-même la réduire en acte. Et c’est là amener la matière à la forme, car la forme n’est autre chose que l’acte de la matière."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod effectus aliquis invenitur assimilari causae agenti dupliciter. Uno modo, secundum eandem speciem; ut homo generatur ab homine, et ignis ab igne. Alio modo, secundum virtualem continentiam, prout scilicet forma effectus virtualiter continetur in causa, et sic animalia ex putrefactione generata, et plantae et corpora mineralia assimilantur soli et stellis, quorum virtute generantur. Sic igitur effectus causae agenti similatur secundum totum illud ad quod se extendit virtus agentis. Virtus autem Dei se extendit ad formam et materiam, ut supra habitum est. Unde compositum quod generatur, similatur Deo secundum virtualem continentiam, sicut similatur composito generanti per similitudinem speciei. Unde sicut compositum generans potest movere materiam ad formam generando compositum sibi simile, ita et Deus. Non autem aliqua alia forma non in materia existens, quia materia non continetur in virtute alterius substantiae separatae. Et ideo Daemones et Angeli operantur circa haec visibilia, non quidem imprimendo formas, sed adhibendo corporalia semina.",
+     "fr": "Je réponds aux arguments : 1° Un effet peut ressembler à la cause qui le produit, de deux manières : ou bien par l’identité d’espèce, comme l’homme est engendré par l’homme, et le feu produit par le feu; ou bien par une sorte de possession virtuelle, en tant que l’effet est virtuellement contenu dans la cause; et c’est ainsi que les animaux qui naissent de la putréfaction, les plantes et les minéraux ressemblent au soleil et aux astres par la vertu desquels ils sont engendrés. Ainsi donc l’effet ressemble à la cause qui le produit, en tout ce qu’embrasse la vertu de cette même cause. Or la vertu de Dieu embrasse la forme et la matière, comme nous l’avons établi dans la question XLIV. Il suit de là que l’être composé qui est engendré ressemble à Dieu en tant que Dieu possède tout virtuellement; et il ressemble à l’être composé dont il vient, par l’identité d’espèce. Ainsi donc, comme l’être composé qui en engendre un autre semblable à lui, produit la réunion de la matière et de la forme, Dieu le peut d’une manière éminente. Mais ce pouvoir n’appartient à aucune autre forme indépendante de la matière, puisque la matière n’est virtuellement comprise par aucune autre substance séparée. Voilà pourquoi les anges et les démons peuvent bien agir sur les choses visibles, mais en employant les germes physiques et non en imprimant la forme."
+    },
+    {
+     "la": "Ad secundum dicendum quod ratio illa procederet, si Deus ageret, ex necessitate naturae. Sed quia agit per voluntatem et intellectum, qui cognoscit rationes proprias omnium formarum, et non solum universales; inde est quod potest determinate hanc vel illam formam materiae imprimere.",
+     "fr": "2° Cette raison seroit bonne si Dieu agissoit par nécessité de nature. Mais comme Dieu agit par sa volonté et son intellect, lequel possède non-seulement la connoissance universelle, mais encore la raison propre de toutes les formes, il peut, d’une manière directe et déterminée, imprimer telle ou telle forme à la matière."
+    },
+    {
+     "la": "Ad tertium dicendum quod hoc ipsum quod causae secundae ordinantur ad determinatos effectus est illis a Deo. Unde Deus, quia alias causas ordinat ad determinatos effectus, potest etiam determinatos effectus producere per seipsum.",
+     "fr": "3° Si les causes secondes sont ordonnées par rapport à certains effets particuliers, cela leur vient de Dieu; et si Dieu peut ordonner d’autres causes par rapport à certains effets, il peut sans doute produire ces mêmes effets par lui-même et sans le secours d’aucun autre agent."
+    }
+   ],
+   "pages": {
+    "fr": [
+     621,
+     623
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 105 a. 2",
+   "titre": {
+    "la": "Utrum Deus possit immediate movere aliquod corpus",
+    "fr": "Dieu peut-il mouvoir immédiatement un corps?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod Deus non possit immediate movere aliquod corpus. Cum enim movens et motum oporteat esse simul, ut probatur in VII Physic., oportet esse contactum quendam moventis et moti. Sed non potest esse contactus Dei, et corporis alicuius, dicit enim Dionysius, in I cap. de Div. Nom., quod *Dei non est aliquis tactus*. Ergo Deus non potest immediate movere aliquod corpus.",
+     "fr": "Il paroît que Dieu ne peut pas mouvoir immédiatement un corps. 1° Comme le moteur et l’objet mû doivent être réunis, ainsi que le prouve le Philosophe, Physic., VII, il faut un certain contact entre le moteur et le mobile. Or, il ne sauroit y avoir de contact entre Dieu et un corps, selon cette parole de saint Denis, De div. nom., I : « Dieu ne se laisse pas toucher. » Donc Dieu ne peut pas mouvoir immédiatement un corps."
+    },
+    {
+     "la": "Praeterea, Deus est movens non motum. Tale autem est appetibile apprehensum. Movet igitur Deus sicut desideratum et apprehensum. Sed non apprehenditur nisi ab intellectu, qui non est corpus, nec virtus corporis. Ergo Deus non potest movere aliquod corpus immediate.",
+     "fr": "2° Dieu est un moteur non mû : tel est, par exemple, l’objet appétible et perçu. Dieu doit par conséquent mouvoir de la même manière que l’objet de l’appétit et celui de la perception. Or Dieu n’est perçu que par l’intellect qui n’est ni un corps ni une vertu corporelle. Donc Dieu ne peut pas mouvoir immédiatement un corps."
+    },
+    {
+     "la": "Praeterea, philosophus probat in VIII Physic., quod potentia infinita movet in instanti. Sed impossibile est aliquod corpus in instanti moveri, quia, cum omnis motus sit inter opposita, sequeretur quod duo opposita simul inessent eidem; quod est impossibile. Ergo corpus non potest immediate moveri a potentia infinita. Potentia autem Dei est infinita, ut supra habitum est. Ergo Deus non potest immediate movere aliquod corpus.",
+     "fr": "3° « Une puissance infinie meut instantanément, » comme Aristote le prouve, Physic., VIII. Or, il est impossible qu’un corps soit instantanément mû; car tout mouvement ayant lieu entre des points opposés, il s’ensuivroit que deux opposés peuvent se trouver à la fois dans un même sujet, ce qui est impossible. Donc un corps ne peut pas être immédiatement mû par une puissance infinie. Or, la puissance de Dieu est infinie, comme nous l’avons démontré ailleurs. Donc Dieu ne peut pas mouvoir immédiatement un corps."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, opera sex dierum Deus fecit immediate; in quibus continetur motus corporum, ut patet per hoc quod dicitur Gen. I, *congregentur aquae in locum unum*. Ergo Deus immediate potest movere corpus.",
+    "fr": "Mais c’est le contraire qu’il faut dire. Dieu a fait immédiatement par lui-même les œuvres des six jours, dans lesquelles se trouve le mouvement des corps, comme cela se voit, par exemple, dans cette parole de la Genèse : « Que les eaux se rassemblent en un seul lieu. » Donc Dieu peut mouvoir immédiatement un corps."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod erroneum est dicere Deum non posse facere per seipsum omnes determinatos effectus qui fiunt per quamcumque causam creatam. Unde cum corpora moveantur immediate a causis creatis, nulli debet venire in dubium quin Deus possit movere immediate quodcumque corpus. Et hoc quidem consequens est ad ea quae supra dicta sunt. Nam omnis motus corporis cuiuscumque vel consequitur ad aliquam formam, sicut motus localis gravium et levium consequitur formam quae datur a generante, ratione cuius generans dicitur movens, vel est via ad formam aliquam, sicut calefactio est via ad formam ignis. Eiusdem autem est imprimere formam, et disponere ad formam, et dare motum consequentem formam, ignis enim non solum generat alium ignem, sed etiam calefacit, et sursum movet. Cum igitur Deus possit immediate formam materiae imprimere, consequens est ut possit, secundum quemcumque motum, corpus quodcumque movere.",
+    "fr": "C’est une erreur de dire que Dieu ne peut pas produire par lui-même tous les effets particuliers qui sont attachés à des causes créées. Et, comme les corps sont immédiatement mûs par des causes créées, nul ne peut révoquer en doute que Dieu ne puisse mouvoir immédiatement un corps quelconque. Ceci est une conséquence de ce qui a été dit dans l’article précédent. Car tout mouvement corporel est, ou bien l’effet d’une forme existante, comme le mouvement local des corps graves et des corps légers est l’effet de la forme qui le produit et qui porte par là le nom de moteur; ou bien la voie pour arriver à une forme, comme la caléfaction est la voie pour arriver à la forme du feu. Or, il appartient à celui qui imprime la forme, de conduire un corps vers sa forme, et de produire le mouvement qui suit une forme déjà existante : ainsi, par exemple, le feu, qui produit le feu, a, de plus, la propriété d’échauffer, et celle de mouvoir de bas en haut. Donc, puisque Dieu peut imprimer immédiatement la forme à la matière, il peut, par là même, imprimer toutes sortes de mouvements à un corps quelconque.",
+    "notes_latin": [
+     {
+      "livre": "de la forme qui le produit et qui porte par là le nom de moteur",
+      "latin": "formam quae datur a generante, ratione cuius generans dicitur movens",
+      "sens": "de la forme donnée par celui qui engendre, et qui reçoit de là le nom de moteur"
+     }
+    ]
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod duplex est tactus, scilicet corporalis, sicut duo corpora se tangunt; et virtualis, sicut dicitur quod contristans tangit contristatum. Secundum igitur primum contactum, Deus, cum sit incorporeus, nec tangit nec tangitur. Secundum autem virtualem contactum, tangit quidem movendo creaturas, sed non tangitur, quia nullius creaturae virtus naturalis potest ad ipsum pertingere. Et sic intellexit Dionysius quod non est tactus Dei, ut scilicet tangatur.",
+     "fr": "Je réponds aux arguments : 1° Il faut distinguer deux sortes de tact : le tact corporel, qui a lieu quand deux corps se touchent; et le tact virtuel, d’après lequel on dit, par exemple, qu’une chose nous touche, pour dire qu’elle nous afflige ou nous attendrit. La première sorte de tact ne convient pas à Dieu, puisqu’il est incorporel; il ne touche ni n’est touché; mais, dans le sens du tact virtuel, il touche les créatures, en les mouvant, sans que les créatures puissent le toucher, parce que la virtualité naturelle d’une créature ne peut atteindre jusqu’à lui. C’est ce qu’entend l’Aréopagite, quand il dit : « Il n’y a pas de tact par rapport à Dieu; » c’est comme s’il disoit, on ne touche pas Dieu."
+    },
+    {
+     "la": "Ad secundum dicendum quod movet Deus sicut desideratum et intellectum. Sed non oportet quod semper moveat sicut desideratum et intellectum ab eo quod movetur; sed sicut desideratum et notum a seipso; quia omnia operatur propter suam bonitatem.",
+     "fr": "2° Dieu, sans doute, peut mouvoir comme meuvent l’objet de l’appétit et celui de l’intellect; mais il n’est pas toujours, sous ce rapport, comme l’appétible ou l’intelligible à l’égard de celui qu’ils meuvent; il est comme l’appétible et l’intelligible en eux-mêmes, puisque la raison finale de toutes ses œuvres est sa propre bonté."
+    },
+    {
+     "la": "Ad tertium dicendum quod philosophus in VIII Physic. intendit probare quod virtus primi motoris non sit virtus in magnitudine, tali ratione, virtus primi motoris est infinita (quod probat per hoc quod potest movere tempore infinito); virtus autem infinita, si esset in aliqua magnitudine, moveret in non tempore, quod est impossibile; ergo oportet quod infinita virtus primi motoris sit non in magnitudine. Ex quo patet quod corpus moveri in non tempore, non consequitur nisi virtutem infinitam in magnitudine. Cuius ratio est, quia omnis virtus quae est in magnitudine, movet secundum se totam, cum moveat per necessitatem naturae. Potentia autem infinita improportionabiliter excedit quamlibet potentiam finitam. Quanto autem maior est potentia moventis, tanto est maior velocitas motus. Cum igitur potentia finita moveat tempore determinato, sequitur quod potentia infinita non moveat in aliquo tempore, quia cuiuscumque temporis ad aliud tempus est aliqua proportio. Sed virtus quae non est in magnitudine, est virtus alicuius intelligentis, qui operatur in effectibus secundum quod eis convenit. Et ideo, cum corpori non possit esse conveniens moveri in non tempore, non sequitur quod moveat in non tempore.",
+     "fr": "3° Le but du Philosophe est de démontrer que la vertu du premier moteur ne consiste pas dans une grandeur quelconque; et voici pour quelle raison : la vertu du premier moteur est une vertu infinie; ce qu’il prouve en disant qu’elle peut mouvoir pendant un temps infini. Or, si l’on suppose qu’une vertu infinie consiste dans une grandeur quelconque, il s’ensuivroit qu’une telle vertu mouvroit en dehors du temps, ce qui est impossible. Donc il faut que la vertu infinie du premier moteur ne consiste pas dans une grandeur quelconque. Il résulte de là que le mouvement du corps, en dehors du temps, ne peut être que la conséquence d’une vertu infinie en grandeur. Et la raison de cela est que toute vertu consistant dans une grandeur quelconque, meut selon toute son entité, puisqu’elle meut par nécessité de nature; tandis qu’une puissance infinie dépasse incomparablement toute puissance finie. Mais plus la puissance du moteur est grande, plus est grande aussi la rapidité du mouvement. Une puissance finie, mouvant dès-lors dans un temps déterminé, il faut qu’une puissance infinie ne meuve pas dans le temps; car un temps quelconque a toujours un rapport avec un autre temps. Mais une vertu qui ne consiste pas en une grandeur, est la vertu d’un être intelligent, laquelle n’opère, dans ses effets, que d’une manière conforme à ces effets mêmes; et comme il n’appartient pas à un corps d’être mû en dehors du temps, il ne suit pas de là qu’une telle vertu ne puisse pas mouvoir dans le temps.",
+     "notes_latin": [
+      {
+       "livre": "qu’une telle vertu ne puisse pas mouvoir dans le temps",
+       "latin": "quod moveat in non tempore",
+       "sens": "qu’elle meuve en dehors du temps"
+      }
+     ]
+    }
+   ],
+   "pages": {
+    "fr": [
+     623,
+     626
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 105 a. 3",
+   "titre": {
+    "la": "Utrum Deus moveat immediate intellectum creatum",
+    "fr": "Dieu peut-il mouvoir l’intellect créé?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod Deus non moveat immediate intellectum creatum. Actio enim intellectus est ab eo in quo est, non enim transit in exteriorem materiam, ut dicitur in IX Metaphys. Actio autem eius quod movetur ab alio, non est ab eo in quo est, sed a movente. Non ergo intellectus movetur ab alio. Et ita videtur quod Deus non possit movere intellectum.",
+     "fr": "Il paroît que Dieu ne peut pas mouvoir l’intellect créé. 1° Une action intellectuelle vient de celui en qui elle est; elle ne passe pas à une matière extérieure, comme il est dit, Metaph., IX, 16. Or, l’action de celui qui est mû par un autre, n’appartient pas au sujet qui la reçoit, elle est l’action du moteur. Donc l’intellect n’est pas mû par un autre; et, par là même, Dieu ne sauroit mouvoir l’intellect."
+    },
+    {
+     "la": "Praeterea, id quod habet in se principium sufficiens sui motus, non movetur ab alio. Sed motus intellectus est ipsum intelligere eius, sicut dicitur quod intelligere vel sentire est motus quidam, secundum philosophum, in III de anima. Sufficiens autem principium intelligendi est lumen intelligibile inditum intellectui. Ergo non movetur ab alio.",
+     "fr": "2° Ce qui possède en soi un principe suffisant de mouvement, n’est pas mû par un autre. Or le mouvement de l’intellect n’est pas autre chose que son exercice même ou son action, d’après cette parole du Philosophe, De anima, III, 28 : « Penser et sentir sont deux sortes de mouvements. » Or, la lumière intelligible, naturelle à notre intellect, nous explique assez un tel mouvement. Donc l’intellect n’est pas mû par un autre."
+    },
+    {
+     "la": "Praeterea, sicut sensus movetur a sensibili, ita intellectus ab intelligibili. Sed Deus non est intelligibilis nobis, sed nostrum intellectum excedit. Ergo Deus non potest movere nostrum intellectum.",
+     "fr": "3° Comme le sens est mû par l’objet sensible, de même l’intellect l’est-il par l’objet intelligible. Or, Dieu n’est pas intelligible par rapport à nous, puisqu’il dépasse notre intellect. Donc Dieu ne peut pas mouvoir cet intellect."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, docens movet intellectum addiscentis. Sed Deus docet hominem scientiam, sicut dicitur in Psalmo. Ergo Deus movet intellectum hominis.",
+    "fr": "Mais c’est le contraire qu’il faut dire; car celui qui enseigne meut l’intellect de celui qui apprend. Or, Dieu « apprend à l’homme la science, » Psalm., XCIII, 10. Donc Dieu peut mouvoir l’intellect humain."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut in motibus corporalibus movens dicitur quod dat formam quae est principium motus; ita dicitur movere intellectum, quod causat formam quae est principium intellectualis operationis, quae dicitur motus intellectus. Operationis autem intellectus est duplex principium in intelligente, unum scilicet quod est ipsa virtus intellectualis, quod quidem principium est etiam in intelligente in potentia; aliud autem est principium intelligendi in actu, scilicet similitudo rei intellectae in intelligente. Dicitur ergo aliquid movere intellectum, sive det intelligenti virtutem ad intelligendum, sive imprimat ei similitudinem rei intellectae. Utroque autem modo Deus movet intellectum creatum. Ipse enim est primum ens immateriale. Et quia intellectualitas consequitur immaterialitatem, sequitur quod ipse sit primum intelligens. Unde cum primum in quolibet ordine sit causa eorum quae consequuntur, sequitur quod ab ipso sit omnis virtus intelligendi. Similiter cum ipse sit primum ens, et omnia entia praeexistant in ipso sicut in prima causa, oportet quod sint in eo intelligibiliter secundum modum eius. Sicut enim omnes rationes rerum intelligibiles primo existunt in Deo, et ab derivantur in alios intellectus, ut actu intelligant; sic etiam derivantur in creaturas ut subsistant. Sic igitur Deus movet intellectum creatum, inquantum dat ei virtutem ad intelligendum, vel naturalem vel superadditam; et inquantum imprimit ei species intelligibiles; et utrumque tenet et conservat in esse.",
+    "fr": "De même que, dans les mouvements corporels, on appelle moteur l’être qui donne la forme, principe du mouvement; de même on regarde, comme mouvant l’intellect, l’être qui produit la forme, principe de l’opération intellectuelle, laquelle est appelée mouvement de l’intellect. Or, il y a dans l’être intelligent deux principes de son opération intellectuelle : d’abord, la vertu intellective elle-même, et ce principe peut se trouver dans l’intellect en puissance; puis l’image ou espèce de la chose comprise, telle qu’elle se trouve dans l’intellect, second principe qui le fait être en acte. Donc on peut dire qu’un être meut notre intellect, soit en lui donnant la vertu intellective elle-même, soit en lui imprimant la ressemblance de l’objet intelligible. Or, Dieu meut l’intellect créé, de l’une et de l’autre manière. Dieu est en effet le premier être immatériel; et, comme la puissance intellective est une conséquence de l’immatérialité, il s’ensuit qu’il est le premier être intelligent. Mais comme le premier, en tout ordre d’êtres, est la cause de ceux qui suivent, il faut nécessairement que toute vertu intellective vienne de lui. Comme il est également le premier être, et que tous les êtres préexistent en lui comme dans leur première cause, il faut qu’ils soient en lui d’une manière intelligible, selon le mode même de son être. Et, comme tous les types intelligibles des choses existent d’abord en Dieu, et sont communiqués par lui à d’autres intellects pour qu’ils entrent en exercice; de même il les communique aux créatures pour qu’elles subsistent réellement. Ainsi donc, Dieu meut l’intellect créé, soit en lui donnant la vertu intellective, naturelle ou surajoutée, soit en lui imprimant les espèces intelligibles; et c’est encore lui qui, sous ce double rapport, le conserve dans l’être."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod operatio intellectualis est quidem ab intellectu in quo est, sicut a causa secunda, sed a Deo sicut a causa prima. Ab ipso enim datur intelligenti quod intelligere possit.",
+     "fr": "Je réponds aux arguments : 1° L’opération intellectuelle provient sans doute de l’intellect en qui elle réside, comme d’une cause seconde; mais elle vient de Dieu, comme de la cause première; car c’est lui qui donne à l’être intelligent son intelligence même."
+    },
+    {
+     "la": "Ad secundum dicendum quod lumen intellectuale, simul cum similitudine rei intellectae, est sufficiens principium intelligendi; secundarium tamen, et a primo principio dependens.",
+     "fr": "2° La lumière intellectuelle, avec la ressemblance de l’objet intelligible, est sans doute un principe suffisant d’exercice pour notre intellect; principe secondaire, toutefois, et dépendant du premier principe."
+    },
+    {
+     "la": "Ad tertium dicendum quod intelligibile movet intellectum nostrum, inquantum quodammodo imprimit ei suam similitudinem, per quam intelligi potest. Sed similitudines quas Deus imprimit intellectui creato, non sufficiunt ad ipsum Deum intelligendum per essentiam, ut supra habitum est. Unde movet intellectum creatum, cum tamen non sit ei intelligibilis, ut dictum est.",
+     "fr": "3° L’objet intelligible meut notre intellect, en tant qu’il lui imprime en quelque sorte son image, et que, par suite, l’intellect entre en exercice. Mais les images que Dieu imprime à un intellect créé ne suffisent pas pour lui faire connoître Dieu par son essence, ainsi que nous l’avons dit ailleurs. Dieu peut donc mouvoir l’intellect créé, sans être entièrement intelligible pour lui, ainsi que nous l’avons également expliqué dans la question douzième."
+    }
+   ],
+   "pages": {
+    "fr": [
+     626,
+     628
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 105 a. 4",
+   "titre": {
+    "la": "Utrum Deus possit movere voluntatem creatam",
+    "fr": "Dieu peut-il mouvoir la volonté créée?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod Deus non possit movere voluntatem creatam. Omne enim quod movetur ab extrinseco, cogitur. Sed voluntas non potest cogi. Ergo non movetur ab aliquo extrinseco. Et ita non potest moveri a Deo.",
+     "fr": "Il paroît que Dieu ne peut pas mouvoir la volonté créée. 1° Tout ce qui est mû par un agent extrinsèque subit une coaction. Or, la coaction ne peut pas avoir lieu sur la volonté. Donc celle-ci n’est pas mûe par un agent extrinsèque, ni dès-lors par Dieu."
+    },
+    {
+     "la": "Praeterea, Deus non potest facere quod contradictoria sint simul vera. Hoc autem sequeretur, si voluntatem moveret, nam voluntarie moveri est ex se moveri, et non ab alio. Ergo Deus non potest voluntatem movere.",
+     "fr": "2° Dieu ne peut pas faire que les contradictoires soient en même temps vraies. Or, cela auroit lieu s’il mouvoit la volonté; car être mû volontairement, c’est être mû de soi, et non par un autre. Donc Dieu ne peut pas mouvoir la volonté."
+    },
+    {
+     "la": "Praeterea, motus magis attribuitur moventi quam mobili, unde homicidium non attribuitur lapidi, sed proiicienti. Si igitur Deus moveat voluntatem, sequitur quod opera voluntaria non imputentur homini ad meritum vel demeritum. Hoc autem est falsum. Non igitur Deus movet voluntatem.",
+     "fr": "3° Le mouvement est attribué au moteur plutôt qu’au mobile : on n’attribue pas un homicide à la pierre, mais bien à celui qui l’a lancée. Si donc Dieu mouvoit la volonté, il s’ensuivroit que les œuvres volontaires ne pourroient être attribuées à l’homme, ni à mérite ni à démérite. Or, cela est faux. Donc Dieu ne meut pas la volonté."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur ad Philipp. II, *Deus est qui operatur in nobis velle et perficere*.",
+    "fr": "Mais le contraire est dit par saint Paul, Philip., II, 13 : « C’est Dieu qui opère en nous et le vouloir et l’action. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut intellectus, ut dictum est, movetur ab obiecto, et ab eo qui dedit virtutem intelligendi; ita voluntas movetur ab obiecto, quod est bonum, et ab eo qui creat virtutem volendi. Potest autem voluntas moveri sicut ab obiecto, a quocumque bono; non tamen sufficienter et efficaciter nisi a Deo. Non enim sufficienter aliquid potest movere aliquod mobile, nisi virtus activa moventis excedat, vel saltem adaequet virtutem passivam mobilis. Virtus autem passiva voluntatis se extendit ad bonum in universali, est enim eius obiectum bonum universale, sicut et intellectus obiectum est ens universale. Quodlibet autem bonum creatum est quoddam particulare bonum, solus autem Deus est bonum universale. Unde ipse solus implet voluntatem, et sufficienter eam movet ut obiectum. Similiter autem et virtus volendi a solo Deo causatur. Velle enim nihil aliud est quam inclinatio quaedam in obiectum voluntatis, quod est bonum universale. Inclinare autem in bonum universale est primi moventis cui proportionatur ultimus finis, sicut in rebus humanis dirigere ad bonum commune est eius qui praeest multitudini. Unde utroque modo proprium est Dei movere voluntatem, sed maxime secundo modo, interius eam inclinando.",
+    "fr": "De même que l’intellect est mû par son objet et par celui de qui vient la vertu intellective, ainsi que nous l’avons dit; de même la volonté est mûe par son objet, qui est le bien, et par celui de qui vient la puissance de vouloir. La volonté peut, il est vrai, être mûe par un bien quelconque comme par son objet, mais non d’une manière suffisante et efficace, si ce n’est par Dieu. Une chose, en effet, n’a pas suffisamment le pouvoir d’en mouvoir une autre, si la vertu active du moteur n’excède pas, ou du moins n’égale pas la vertu passive du mobile. Or, la vertu passive de la volonté s’étend au bien considéré d’une manière universelle; car le bien universel est son objet, comme l’être universel est l’objet de l’intelligence. Mais chaque bien créé n’est qu’un bien particulier; Dieu seul est le bien universel; lui seul, par conséquent, peut remplir notre volonté et la mouvoir efficacement comme son objet. La vertu ou puissance de vouloir est également produite par Dieu seul. Vouloir, en effet, c’est une inclination donnée à la volonté vers son objet, qui est le bien universel. Or, cette inclination vers le bien universel ne peut venir que du premier moteur, le seul qui soit en rapport avec la fin dernière : c’est ainsi que, dans les choses humaines, il appartient à celui qui commande à la multitude de tout diriger vers le bien commun. Ainsi, de l’une et de l’autre manière, Dieu peut mouvoir notre volonté; mais il le fait surtout de la seconde manière, c’est-à-dire en l’inclinant intérieurement vers son objet."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod illud quod movetur ab altero dicitur cogi, si moveatur contra inclinationem propriam, sed si moveatur ab alio quod sibi dat propriam inclinationem, non dicitur cogi; sicut grave, cum movetur deorsum a generante, non cogitur. Sic igitur Deus, movendo voluntatem, non cogit ipsam, quia dat ei eius propriam inclinationem.",
+     "fr": "Je réponds aux arguments : 1° Ce qui est mû par un agent extérieur, est regardé sans doute comme subissant une coaction, s’il est mû contre son inclination propre; mais si l’être qui le meut lui donne cette même inclination, on ne sauroit y voir de coaction subie : ainsi, quand un corps grave se meut de haut en bas, il n’y a pas de violence dans ce mouvement. En mouvant notre volonté, Dieu ne la force pas; c’est de lui, au contraire, que lui vient son inclination naturelle."
+    },
+    {
+     "la": "Ad secundum dicendum quod moveri voluntarie est moveri ex se, idest a principio intrinseco, sed illud principium intrinsecum potest esse ab alio principio extrinseco. Et sic moveri ex se non repugnat ei quod movetur ab alio.",
+     "fr": "2° Se mouvoir volontairement, c’est être mû de soi, c’est-à-dire par un principe intrinsèque. Mais ce principe intrinsèque peut venir lui-même d’un principe extrinsèque. Ainsi donc, être mû de soi et être mû par un autre, ne sont nullement incompatibles."
+    },
+    {
+     "la": "Ad tertium dicendum quod, si voluntas ita moveretur ab alio quod ex se nullatenus moveretur, opera voluntatis non imputarentur ad meritum vel demeritum. Sed quia per hoc quod movetur ab alio, non excluditur quin moveatur ex se, ut dictum est; ideo per consequens non tollitur ratio meriti vel demeriti.",
+     "fr": "3° Si la volonté étoit mûe par un autre, de telle sorte qu’elle ne le fût nullement par elle-même, les œuvres de la volonté ne lui seroient imputées ni à mérite ni à démérite. Mais comme de ce qu’elle est mûe par un autre, il ne s’ensuit pas qu’elle ne le soit aussi par elle-même, on ne sauroit lui refuser le pouvoir de mériter ou de démériter."
+    }
+   ],
+   "pages": {
+    "fr": [
+     628,
+     630
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 105 a. 5",
+   "titre": {
+    "la": "Utrum Deus operetur in omni operante",
+    "fr": "Dieu opère-t-il dans tout être qui opère?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod Deus non operetur in omni operante. Nulla enim insufficientia est Deo attribuenda. Si igitur Deus operatur in omni operante, sufficienter in quolibet operatur. Superfluum igitur esset quod agens creatum aliquid operaretur.",
+     "fr": "Il paroît que Dieu n’opère pas dans tout être qui opère. 1° Rien d’insuffisant ne sauroit être attribué à Dieu. Par conséquent si Dieu opère dans toutes les opérations des êtres, il doit opérer d’une manière suffisante. Il est donc superflu que l’agent créé opère quelque chose."
+    },
+    {
+     "la": "Praeterea, una operatio non est simul a duobus operantibus, sicut nec unus numero motus potest esse duorum mobilium. Si igitur operatio creaturae est a Deo in creatura operante, non potest esse simul a creatura. Et ita nulla creatura aliquid operatur.",
+     "fr": "2° Une même opération ne sauroit être à la fois celle de deux agents, pas plus qu’un mouvement, identiquement le même, ne peut être celui de deux mobiles. Si donc l’opération de la créature est l’opération de Dieu agissant en elle, cette opération ne peut pas être en même temps celle de la créature; et, dès-lors, aucune créature ne peut rien opérer."
+    },
+    {
+     "la": "Praeterea, faciens dicitur esse causa operationis facti, inquantum dat ei formam qua operatur. Si igitur Deus est causa operationis rerum factarum ab ipso, hoc erit inquantum dat eis virtutem operandi. Sed hoc est a principio, quando rem facit. Ergo videtur quod ulterius non operetur in creatura operante.",
+     "fr": "3° Celui qui fait une chose, est regardé comme la cause de l’opération de la chose faite, dans ce sens qu’il lui imprime la forme, en vertu de laquelle cette chose opère. Par conséquent, si Dieu est la cause de l’opération des choses faites par lui, c’est uniquement parce qu’il leur donne la puissance d’opérer. Mais cela, il l’a fait dès le commencement, c’est une conséquence de la création même. Ainsi, il ne semble pas qu’il opère ultérieurement dans les opérations de toute créature."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Isaiae XXVI, *omnia opera nostra operatus es in nobis, domine*.",
+    "fr": "Mais le contraire est ainsi exprimé par le prophète Isaïe, XXVI, 12 : « Vous avez opéré en nous toutes nos œuvres, Seigneur. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod Deum operari in quolibet operante aliqui sic intellexerunt, quod nulla virtus creata aliquid operaretur in rebus, sed solus Deus immediate omnia operaretur; puta quod ignis non calefaceret, sed Deus in igne, et similiter de omnibus aliis. Hoc autem est impossibile. Primo quidem, quia sic subtraheretur ordo causae et causati a rebus creatis. Quod pertinet ad impotentiam creantis, ex virtute enim agentis est, quod suo effectui det virtutem agendi. Secundo, quia virtutes operativae quae in rebus inveniuntur, frustra essent rebus attributae, si per eas nihil operarentur. Quinimmo omnes res creatae viderentur quodammodo esse frustra, si propria operatione destituerentur, cum omnis res sit propter suam operationem. Semper enim imperfectum est propter perfectius, sicut igitur materia est propter formam, ita forma, quae est actus primus, est propter suam operationem, quae est actus secundus; et sic operatio est finis rei creatae. Sic igitur intelligendum est Deum operari in rebus, quod tamen ipsae res propriam habeant operationem. Ad cuius evidentiam, considerandum est quod, cum sint causarum quatuor genera, materia quidem non est principium actionis, sed se habet ut subiectum recipiens actionis effectum. Finis vero et agens et forma se habent ut actionis principium, sed ordine quodam. Nam primo quidem, principium actionis est finis, qui movet agentem; secundo vero, agens; tertio autem, forma eius quod ab agente applicatur ad agendum (quamvis et ipsum agens per formam suam agat); ut patet in artificialibus. Artifex enim movetur ad agendum a fine, qui est ipsum operatum, puta arca vel lectus; et applicat ad actionem securim quae incidit per suum acumen. Sic igitur secundum haec tria Deus in quolibet operante operatur. Primo quidem, secundum rationem finis. Cum enim omnis operatio sit propter aliquod bonum verum vel apparens; nihil autem est vel apparet bonum, nisi secundum quod participat aliquam similitudinem summi boni, quod est Deus; sequitur quod ipse Deus sit cuiuslibet operationis causa ut finis. Similiter etiam considerandum est quod, si sint multa agentia ordinata, semper secundum agens agit in virtute primi, nam primum agens movet secundum ad agendum. Et secundum hoc, omnia agunt in virtute ipsius Dei; et ita ipse est causa actionum omnium agentium. Tertio, considerandum est quod Deus movet non solum res ad operandum, quasi applicando formas et virtutes rerum ad operationem, sicut etiam artifex applicat securim ad scindendum, qui tamen interdum formam securi non tribuit; sed etiam dat formam creaturis agentibus, et eas tenet in esse. Unde non solum est causa actionum inquantum dat formam quae est principium actionis, sicut generans dicitur esse causa motus gravium et levium; sed etiam sicut conservans formas et virtutes rerum; prout sol dicitur esse causa manifestationis colorum, inquantum dat et conservat lumen, quo manifestantur colores. Et quia forma rei est intra rem, et tanto magis quanto consideratur ut prior et universalior; et ipse Deus est proprie causa ipsius esse universalis in rebus omnibus, quod inter omnia est magis intimum rebus; sequitur quod Deus in omnibus intime operetur. Et propter hoc in sacra Scriptura operationes naturae Deo attribuuntur quasi operanti in natura; secundum illud Iob X, *pelle et carnibus vestisti me, ossibus et nervis compegisti me*.",
+    "fr": "En disant que Dieu opère dans tout agent, quelques-uns ont voulu faire entendre qu’aucune vertu créée n’agissoit dans les choses, et que Dieu opéroit en tout d’une manière immédiate : ainsi, dans cette opinion, ce n’est pas le feu qui échauffe, c’est Dieu dans le feu; et ainsi de toutes les autres choses. Mais cela est impossible : d’abord, parce que ce seroit là retrancher des choses créées les rapports de causes et d’effets, ce qui sembleroit accuser le Créateur d’impuissance; car ce qui fait ressortir la vertu d’un agent, c’est de communiquer à son effet la vertu d’agir à son tour. Puis, toutes les vertus agissantes qui se manifestent dans les créatures, leur seroient faussement attribuées, puisqu’elles n’opéreroient rien. Bien plus, les créatures elles-mêmes seroient, en quelque sorte, inutiles, si elles étoient dépouillées de leurs propres opérations; car les choses n’existent que pour agir selon leur nature, et toujours le moins parfait est ordonné par rapport au plus parfait. De même donc que la matière est pour la forme; de même la forme, qui est l’acte premier, est pour l’opération, qui est l’acte second : et, de la sorte, l’opération est la fin de la créature. Ainsi donc, quand on dit que Dieu opère dans les choses, il ne faut pas entendre que les choses soient dépouillées de leurs opérations propres.\n\nPour mettre cette proposition dans tout son jour, remarquons qu’il y a quatre sortes de causes : la matière n’est pas le principe de l’action, elle n’en est que le sujet considéré par rapport à l’effet de cette action; mais la fin, l’agent et la forme, constituent le principe même de l’action dans un ordre déterminé; car, le premier principe de l’action, c’est la fin qui meut l’agent; le second, c’est l’agent lui-même; et le troisième, c’est la forme en vertu de laquelle l’agent produit son action (quoique l’agent agisse déjà par sa propre forme), comme on le voit dans les travaux d’art. L’artisan, en effet, est mû, dans son travail, par la fin ou l’objet même de ce travail, comme seroient, par exemple, une armoire, un lit; puis il applique à ce travail un instrument quelconque, la hache, par exemple, laquelle façonne le bois par son tranchant. Et, sous ce triple rapport, Dieu opère dans une œuvre quelconque. D’abord sous le rapport de la fin; car, comme toute œuvre a pour but un bien, réel ou apparent, et comme rien n’est ou ne paroît bien qu’en participant à quelques degrés ou selon quelque ressemblance au souverain bien, qui est Dieu même, il s’ensuit que Dieu est, comme fin, la cause d’une opération quelconque. En second lieu, il en est la cause comme agent; car, quoiqu’il y ait plusieurs agents ordonnés entre eux, le second agit toujours par la vertu du premier, puisque celui-là est toujours, dans son action, mû par l’autre. Et, d’après cela, tous agissent par la vertu de Dieu même, qui est ainsi la cause de toutes leurs actions. Enfin, Dieu ne meut pas seulement les choses dans leurs opérations, en tant qu’il applique la forme et la vertu des agents à ces opérations, comme, par exemple, l’ouvrier applique la hache à façonner le bois, sans même avoir toujours donné à la hache sa forme propre; mais il les meut encore en donnant leur forme aux agents, et en les maintenant dans l’être. D’où il résulte qu’il est la cause des actions, soit en leur communiquant leur forme, qui est le principe même de ces actions, de la même manière que la cause des corps graves et des corps légers leur donne le mouvement qui leur est propre, soit en conservant les formes et les vertus des agents créés; comme le soleil, par exemple, est la cause de la manifestation des couleurs, en tant qu’il donne et conserve la lumière nécessaire à cette manifestation. Et comme la forme est intrinsèque à la chose, d’une manière d’autant plus intime que cette forme est plus élevée et plus universelle, Dieu est d’autant plus la cause intime de l’être universel dans les créatures, qu’il est ce qu’il y a de plus profond dans les choses; il s’ensuit que Dieu est l’agent le plus intime de toutes les opérations possibles. Voilà pourquoi, dans les Livres saints, toutes les opérations de la nature sont attribuées à Dieu; Dieu nous est présenté comme agissant dans la nature, selon cette expression, Job, X, 11 : « Vous m’avez revêtu de ma peau et de mes chairs, vous m’avez façonné d’os et de nerfs. »",
+    "notes_latin": [
+     {
+      "livre": "puisque celui-là est toujours, dans son action, mû par l’autre",
+      "latin": "nam primum agens movet secundum ad agendum",
+      "sens": "car le premier agent meut le second"
+     }
+    ]
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Deus sufficienter operatur in rebus ad modum primi agentis, nec propter hoc superfluit operatio secundorum agentium.",
+     "fr": "Je réponds aux arguments : 1° Dieu agit en nous d’une manière suffisante, comme premier agent; mais son action ne rend pas superflue celle des agents secondaires."
+    },
+    {
+     "la": "Ad secundum dicendum quod una actio non procedit a duobus agentibus unius ordinis, sed nihil prohibet quin una et eadem actio procedat a primo et secundo agente.",
+     "fr": "2° Une action ne procède pas de deux agents du même ordre; mais rien n’empêche qu’une seule et même action ne procède d’un premier et d’un second agent."
+    },
+    {
+     "la": "Ad tertium dicendum quod Deus non solum dat formas rebus, sed etiam conservat eas in esse, et applicat eas ad agendum, et est finis omnium actionum, ut dictum est.",
+     "fr": "3° Non-seulement Dieu donne la forme aux choses, mais il les conserve encore dans leur être, et les applique, en outre, à leurs actions; de plus, il est la fin de toutes les actions, comme nous venons de l’expliquer."
+    }
+   ],
+   "pages": {
+    "fr": [
+     631,
+     634
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 105 a. 6",
+   "titre": {
+    "la": "Utrum Deus possit facere aliquid praeter ordinem rebus inditum",
+    "fr": "Dieu peut-il faire quelque chose en dehors de l’ordre naturel des créatures?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod Deus non possit facere aliquid praeter ordinem rebus inditum. Dicit enim Augustinus, XXVI contra Faustum, *Deus, conditor et creator omnium naturarum, nihil contra naturam facit*. Sed hoc videtur esse contra naturam, quod est praeter ordinem naturaliter rebus inditum. Ergo Deus non potest facere aliquid praeter ordinem rebus inditum.",
+     "fr": "Il paroît que Dieu ne peut rien faire en dehors de l’ordre naturel des créatures. 1° Saint Augustin dit, Contra Faust., XXVI, 3 : « Dieu, étant l’auteur et la source première de toutes les natures, ne fait rien contrairement à la nature. » Mais une chose est contraire à la nature, quand elle est en dehors de l’ordre naturel où les êtres sont établis. Donc Dieu ne peut rien faire en dehors de cet ordre."
+    },
+    {
+     "la": "Praeterea, sicut ordo iustitiae est a Deo, ita et ordo naturae. Sed Deus non potest facere aliquid praeter ordinem iustitiae, faceret enim tunc aliquid iniustum. Ergo non potest facere aliquid praeter ordinem naturae.",
+     "fr": "2° Comme l’ordre de la justice, ainsi l’ordre de la nature vient de Dieu. Or, Dieu ne peut rien faire en dehors de l’ordre de la justice; car il feroit alors quelque chose d’injuste. Donc il ne peut également rien faire en dehors de l’ordre de la nature."
+    },
+    {
+     "la": "Praeterea, ordinem naturae Deus instituit. Si igitur praeter ordinem naturae Deus aliquid faciat, videtur quod ipse sit mutabilis. Quod est inconveniens.",
+     "fr": "3° Dieu a établi l’ordre de la nature. Si donc il faisoit quelque chose en dehors de cet ordre, il seroit lui-même soumis au changement; ce qui répugne."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, XXVI contra Faustum, quod *Deus aliquando aliquid facit contra solitum cursum naturae*.",
+    "fr": "Mais saint Augustin lui-même dit, au contraire, dans l’ouvrage cité : « Dieu fait parfois des choses en dehors du cours ordinaire de la nature. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod a qualibet causa derivatur aliquis ordo in suos effectus, cum quaelibet causa habeat rationem principii. Et ideo secundum multiplicationem causarum, multiplicantur et ordines, quorum unus continetur sub altero, sicut et causa continetur sub causa. Unde causa superior non continetur sub ordine causae inferioris, sed e converso. Cuius exemplum apparet in rebus humanis, nam ex patrefamilias dependet ordo domus, qui continetur sub ordine civitatis, qui procedit a civitatis rectore, cum et hic contineatur sub ordine regis, a quo totum regnum ordinatur. Si ergo ordo rerum consideretur prout dependet a prima causa, sic contra rerum ordinem Deus facere non potest, sic enim si faceret, faceret contra suam praescientiam aut voluntatem aut bonitatem. Si vero consideretur rerum ordo prout dependet a qualibet secundarum causarum, sic Deus potest facere praeter ordinem rerum. Quia ordini secundarum causarum ipse non est subiectus, sed talis ordo ei subiicitur, quasi ab eo procedens non per necessitatem naturae, sed per arbitrium voluntatis, potuisset enim et alium ordinem rerum instituere. Unde et potest praeter hunc ordinem institutum agere, cum voluerit; puta agendo effectus secundarum causarum sine ipsis, vel producendo aliquos effectus ad quos causae secundae non se extendunt. Unde et Augustinus dicit, XXVI contra Faustum, quod *Deus contra solitum cursum naturae facit; sed contra summam legem tam nullo modo facit, quam contra seipsum non facit*.",
+    "fr": "Une cause produit toujours l’ordre qui se manifeste dans ses effets, puisqu’une cause est toujours un principe. Aussi, de la multiplication des causes, doit nécessairement résulter la multiplication des ordres établis, ordres dont l’un rentre dans l’autre, comme une cause est renfermée dans une autre cause. Mais ce n’est pas la cause supérieure qui rentre dans l’ordre de la cause inférieure; c’est le contraire qui a lieu. On voit un exemple de cela dans les choses humaines : l’ordre d’une maison dépend du père de famille, et cet ordre rentre dans celui de la cité, lequel dépend du gouverneur; l’ordre de la cité rentre à son tour dans celui qui dépend du roi, auquel il appartient d’établir l’ordre dans tout le royaume. Si l’on considère donc l’ordre des êtres comme dépendant de la cause première, Dieu ne pourra pas ainsi faire quelque chose contre cet ordre; car, s’il le faisoit, il agiroit contre sa prescience, sa volonté, ou sa bonté. Mais si l’on considère l’ordre des êtres comme dépendant de chaque cause seconde, Dieu peut agir en dehors de cet ordre : ce n’est pas lui qui est soumis à l’ordre des causes secondes, c’est cet ordre, au contraire, qui dépend de lui, parce qu’il en procède, non par nécessité de nature, comme nous l’avons dit, mais par un acte libre de sa volonté; Dieu auroit pu établir un autre ordre de choses. Il peut donc agir, quand il le veut, en dehors de cet ordre qu’il a librement établi, soit en produisant les effets des causes secondes sans le secours de ces mêmes causes, soit en produisant certains effets, auxquels les causes secondes ne s’étendent pas. C’est ce qui fait dire à saint Augustin, dans le livre cité plus haut : « Dieu peut agir contre l’ordre accoutumé de la nature, mais nullement contre la loi suprême et absolue, par la raison qu’il n’agit pas contre lui-même. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, cum aliquid contingit in rebus naturalibus praeter naturam inditam, hoc potest dupliciter contingere. Uno modo, per actionem agentis qui inclinationem naturalem non dedit, sicut cum homo movet corpus grave sursum, quod non habet ab eo ut moveatur deorsum, et hoc est contra naturam. Alio modo, per actionem illius agentis a quo dependet actio naturalis. Et hoc non est contra naturam, ut patet in fluxu et refluxu maris, qui non est contra naturam, quamvis sit praeter motum naturalem aquae, quae movetur deorsum; est enim ex impressione caelestis corporis, a quo dependet naturalis inclinatio inferiorum corporum. Cum igitur naturae ordo sit a Deo rebus inditus, si quid praeter hunc ordinem faciat, non est contra naturam. Unde Augustinus dicit, XXVI contra Faustum, quod *id est cuique rei naturale, quod ille fecerit a quo est omnis modus, numerus et ordo naturae*.",
+     "fr": "Je réponds aux arguments : 1° Quand, dans les choses naturelles, il se produit un effet en dehors des lois de la nature, cela peut avoir lieu de deux manières : d’abord par l’action d’un agent qui ne produit pas la tendance naturelle d’un être; comme si un homme, par exemple, faisoit mouvoir de bas en haut un corps grave, lequel ne tient pas de lui la propriété de se mouvoir en sens opposé : voilà qui est contraire à la nature. En second lieu, par l’action d’un agent de qui dépend la tendance naturelle : et cette action n’est pas contraire à la nature; comme on le voit, par exemple, dans le flux et le reflux de la mer, mouvement qui n’est pas contraire à la nature, mais qui existe seulement en dehors de l’ordre naturel, d’après lequel l’eau se meut de haut en bas; car ce mouvement provient de l’impression d’un corps céleste, duquel dépend la tendance naturelle des corps inférieurs. Ainsi donc, comme Dieu a donné aux créatures leur ordre naturel, quand il fait quelque chose en dehors de cet ordre, il n’agit pas contre la nature. Voilà pourquoi saint Augustin dit encore, dans le livre déjà cité : « Ce qui est naturel à chaque chose, c’est ce qui est établi par Dieu, de qui viennent la beauté, l’harmonie et l’ordre de la nature. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod ordo iustitiae est secundum relationem ad causam primam, quae est regula omnis iustitiae. Et ideo praeter hunc ordinem, Deus nihil facere potest.",
+     "fr": "2° L’ordre de la justice implique un rapport essentiel avec la cause première, qui est la règle de toute justice; et c’est pour cela que Dieu ne peut rien faire en dehors de cet ordre."
+    },
+    {
+     "la": "Ad tertium dicendum quod Deus sic rebus certum ordinem indidit, ut tamen sibi reservaret quid ipse aliquando aliter ex causa esset facturus. Unde cum praeter hunc ordinem agit, non mutatur.",
+     "fr": "3° En imprimant aux créatures un ordre déterminé, Dieu s’est réservé le droit d’agir parfois autrement, quand il le jugeroit convenable. Il ne change donc pas quand il use de ce droit."
+    }
+   ],
+   "pages": {
+    "fr": [
+     634,
+     637
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 105 a. 7",
+   "titre": {
+    "la": "Utrum omnia quae Deus facit praeter ordinem naturalem rerum, sint miracula",
+    "fr": "Doit-on regarder comme des miracles tout ce que Dieu fait en dehors de l’ordre naturel?"
+   },
+   "objections": [
+    {
+     "la": "Ad septimum sic proceditur. Videtur quod non omnia quae Deus facit praeter ordinem naturalem rerum, sint miracula. Creatio enim mundi, et etiam animarum, et iustificatio impii fiunt a Deo praeter ordinem naturalem, non enim fiunt per actionem alicuius causae naturalis. Et tamen haec miracula non dicuntur. Ergo non omnia quae facit Deus praeter ordinem naturalem rerum, sunt miracula.",
+     "fr": "Il paroît qu’il ne faut pas regarder comme des miracles tout ce que Dieu fait en dehors de l’ordre naturel. 1° La création du monde, celle des ames et la justification du pécheur se font par Dieu en dehors de l’ordre naturel; car ces choses ne dépendent pas de l’action d’une cause naturelle. Or elles ne sont pas regardées comme des miracles. Donc on ne doit pas regarder comme des miracles tout ce que Dieu fait en dehors de l’ordre naturel."
+    },
+    {
+     "la": "Praeterea, miraculum dicitur aliquid arduum et insolitum supra facultatem naturae et spem admirantis proveniens. Sed quaedam fiunt praeter naturae ordinem, quae tamen non sunt ardua, sunt enim in minimis rebus, sicut in restauratione gemmarum, vel sanatione aegrorum. Nec etiam sunt insolita, cum frequenter eveniant, sicut cum infirmi in plateis ponebantur ut ad umbram Petri sanarentur. Nec etiam sunt supra facultatem naturae, ut cum aliqui sanantur a febribus. Nec etiam supra spem, sicut resurrectionem mortuorum omnes speramus, quae tamen fiet praeter ordinem naturae. Ergo non omnia quae fiunt praeter naturae ordinem, sunt miracula.",
+     "fr": "2° On définit le miracle : une chose extraordinaire et difficile, dépassant les forces de la nature et l’attente du spectateur. Or il se produit des choses en dehors de l’ordre de la nature qui n’offrent pas une grande difficulté, parce qu’elles sont d’une minime importance; ainsi, par exemple, le rétablissement ou la guérison d’un malade. Elles ne sont pas non plus extraordinaires, puisqu’on les a vues souvent s’accomplir; ainsi quand on plaçoit les malades dans les endroits où Pierre devoit passer pour qu’ils fussent guéris par son ombre. Elles ne sont pas même au-dessus des forces de la nature, puisqu’on guérit les fièvres par des moyens naturels. Enfin elles n’arrivent pas toujours contre notre attente, puisque nous attendons tous la résurrection des morts, quoique cette résurrection soit en dehors de l’ordre de la nature. Donc tout ce qui arrive en dehors de cet ordre ne doit pas être regardé comme un miracle."
+    },
+    {
+     "la": "Praeterea, miraculi nomen ab admiratione sumitur. Sed admiratio est de rebus sensui manifestis. Sed quandoque aliqua accidunt praeter ordinem naturalem in rebus sensui non manifestis, sicut cum apostoli facti sunt scientes, neque invenientes neque discentes. Ergo non omnia quae fiunt praeter ordinem naturae, sunt miracula.",
+     "fr": "3° Le nom même de miracle vient de l’admiration qu’il excite. Mais l’admiration n’est excitée que par les choses qui frappent les sens. Quelquefois néanmoins il arrive, en dehors de l’ordre naturel, des choses qui ne frappent pas les sens; ainsi, par exemple, quand les apôtres devinrent savants sans avoir rien appris ni rien découvert. Donc tout ce qui arrive en dehors de l’ordre naturel ne doit pas être regardé comme un miracle."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, XXVI contra Faustum, quod *cum Deus aliquid facit contra cognitum nobis cursum solitumque naturae, magnalia, vel mirabilia nominantur*.",
+    "fr": "Mais c’est le contraire qu’il faut dire, d’après ces paroles de saint Augustin, loc. cit. : « Quand Dieu fait quelque chose contre le cours ordinaire et connu de la nature, nous appelons cela merveille ou miracle. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod nomen miraculi ab admiratione sumitur. Admiratio autem consurgit, cum effectus sunt manifesti et causa occulta; sicut aliquis admiratur cum videt eclipsim solis et ignorat causam, ut dicitur in principio Metaphys. Potest autem causa effectus alicuius apparentis alicui esse nota, quae tamen est aliis incognita. Unde aliquid est mirum uni, quod non est mirum aliis; sicut eclipsim solis miratur rusticus, non autem astrologus. Miraculum autem dicitur quasi admiratione plenum, quod scilicet habet causam simpliciter et omnibus occultam. Haec autem est Deus. Unde illa quae a Deo fiunt praeter causas nobis notas, miracula dicuntur.",
+    "fr": "Le mot miracle vient du mot admiration. Or l’admiration est excitée lorsqu’un effet se manifeste et que la cause reste cachée; ainsi un homme est frappé d’admiration quand il voit une éclipse de soleil, tandis qu’il en ignore la cause, ainsi que le dit Aristote au commencement de sa Métaphysique. Mais la cause d’un phénomène peut être inconnue pour les uns, tandis que d’autres la connoissent; les uns admirent une chose qui n’a rien d’étonnant pour les autres; ainsi une éclipse de soleil est un sujet d’étonnement pour le paysan, et ne l’est nullement pour l’astrologue. On appelle donc miracle ce qui est un sujet si absolu d’admiration que la cause en est purement et simplement inconnue, c’est-à-dire inconnue pour tous. Or une telle cause c’est Dieu. D’où il suit qu’il faut appeler miracles les choses que Dieu fait en dehors des causes qui nous sont connues."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod creatio, et iustificatio impii, etsi a solo Deo fiant, non tamen, proprie loquendo, miracula dicuntur. Quia non sunt nata fieri per alias causas, et ita non contingunt praeter ordinem naturae, cum haec ad ordinem naturae non pertineant.",
+     "fr": "Je réponds aux arguments : 1° La création des êtres et la justification du pécheur, quoique ne pouvant être accomplies que par Dieu, ne peuvent pas cependant, à proprement parler, être appelées miracles; car il n’y a pas d’autres causes capables de produire de tels effets; ces effets ne se produisent donc pas en dehors de l’ordre naturel, dans lequel ils ne rentrent pas."
+    },
+    {
+     "la": "Ad secundum dicendum quod arduum dicitur miraculum, non propter dignitatem rei in qua fit; sed quia excedit facultatem naturae. Similiter etiam insolitum dicitur, non quia frequenter non eveniat sed quia est praeter naturalem consuetudinem. Supra facultatem autem naturae dicitur aliquid, non solum propter substantiam facti sed etiam propter modum et ordinem faciendi. Supra spem etiam naturae miraculum esse dicitur; non supra spem gratiae, quae est ex fide, per quam credimus resurrectionem futuram.",
+     "fr": "2° Le miracle est appelé une chose difficile ou ardue, non à cause de la grandeur même de son objet, mais parce qu’il dépasse les forces de la nature. Il est également appelé une chose extraordinaire, non à cause de sa rareté, mais parce qu’il arrive contre le cours ordinaire des choses. De plus, une chose dépasse les forces de la nature, soit par la substance même du fait, soit par l’ordre et la manière dont le fait s’accomplit. Un miracle enfin est contre l’ordre de la nature, mais non contre celui de la grace, c’est-à-dire de la foi, par laquelle nous croyons à la résurrection future.",
+     "notes_latin": [
+      {
+       "livre": "contre l’ordre de la nature, mais non contre celui de la grace",
+       "latin": "Supra spem etiam naturae miraculum esse dicitur; non supra spem gratiae",
+       "sens": "au-dessus de l’espérance de la nature, non de celle de la grace"
+      }
+     ]
+    },
+    {
+     "la": "Ad tertium dicendum quod scientia apostolorum, quamvis secundum se non fuerit manifesta, manifestabatur tamen in effectibus, ex quibus mirabilis apparebat.",
+     "fr": "3° Le fait de la science des apôtres ne se manifesta pas sans doute par lui-même; mais il se manifestoit par ses effets : c’est en cela que cette science se montroit évidemment miraculeuse."
+    }
+   ],
+   "pages": {
+    "fr": [
+     637,
+     639
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 105 a. 8",
+   "titre": {
+    "la": "Utrum unum miraculum sit maius alio",
+    "fr": "Un miracle est-il plus grand que l’autre?"
+   },
+   "objections": [
+    {
+     "la": "Ad octavum sic proceditur. Videtur quod unum miraculum non sit maius alio. Dicit enim Augustinus, in epistola ad Volusianum, *in rebus mirabiliter factis tota ratio facti est potentia facientis*. Sed eadem potentia, scilicet Dei, fiunt omnia miracula. Ergo unum non est maius alio.",
+     "fr": "Il paroît qu’un miracle n’est pas plus grand qu’un autre. 1° Saint Augustin s’exprime ainsi dans son épître à Volusien : « Dans les choses miraculeuses, toute la raison du fait est dans la puissance de celui qui l’accomplit. » Or c’est par la même puissance, à savoir celle de Dieu, que tous les miracles se produisent. Donc un miracle n’est pas plus grand que l’autre."
+    },
+    {
+     "la": "Praeterea, potentia Dei est infinita. Sed infinitum improportionabiliter excedit omne finitum. Ergo non magis est mirandum quod faciat hunc effectum, quam illum. Ergo unum miraculum non est maius altero.",
+     "fr": "2° La puissance de Dieu est infinie. Or, une chose infinie dépasse incomparablement toute chose finie. Donc cette puissance n’est pas plus admirable dans un effet que dans un autre. Donc un miracle n’est pas plus grand que l’autre."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dominus dicit, Ioan. XIV, de operibus miraculosis loquens, *opera quae ego facio, et ipse faciet, et maiora horum faciet*.",
+    "fr": "Mais le Sauveur dit formellement le contraire en parlant des œuvres miraculeuses, Joan., XIV, 12 : « Les œuvres que je fais, mon fidèle disciple les fera aussi; il en fera même de plus grandes. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod nihil potest dici miraculum ex comparatione potentiae divinae, quia quodcumque factum, divinae potentiae comparatum, est minimum; secundum illud Isaiae XL, *ecce gentes quasi stilla situlae, et quasi momentum staterae reputatae sunt*. Sed dicitur aliquid miraculum per comparationem ad facultatem naturae, quam excedit. Et ideo secundum quod magis excedit facultatem naturae, secundum hoc maius miraculum dicitur. Excedit autem aliquid facultatem naturae tripliciter. Uno modo, quantum ad substantiam facti, sicut quod duo corpora sint simul, vel quod sol retrocedat, aut quod corpus humanum glorificetur; quod nullo modo natura facere potest. Et ista tenent summum gradum in miraculis. Secundo aliquid excedit facultatem naturae, non quantum ad id quod fit, sed quantum ad id in quo fit, sicut resuscitatio mortuorum, et illuminatio caecorum, et similia. Potest enim natura causare vitam, sed non in mortuo, et potest praestare visum, sed non caeco. Et haec tenent secundum locum in miraculis. Tertio modo excedit aliquid facultatem naturae, quantum ad modum et ordinem faciendi, sicut cum aliquis subito per virtutem divinam a febre curatur absque curatione et consueto processu naturae in talibus, et cum statim aer divina virtute in pluvias densatur absque naturalibus causis, sicut factum est ad preces Samuelis et Eliae. Et huiusmodi tenent infimum locum in miraculis. Quaelibet tamen horum habent diversos gradus, secundum quod diversimode excedunt facultatem naturae.",
+    "fr": "Rien ne peut être appelé miracle relativement à la puissance divine; car tout fait est minime si on le compare à la grandeur de cette puissance, selon cette parole d’Isaïe, XL, 15 : « Toutes les nations ne sont, par rapport à Lui, qu’une goutte d’eau s’échappant de la source, ou un grain de sable dans la balance. » Un miracle n’est tel que par rapport aux forces de la nature qu’il dépasse. Et voilà pourquoi plus il est au-dessus de ces forces, plus le miracle est grand. Or une chose peut dépasser de trois manières les forces de la nature. D’abord par la substance même du fait; ainsi quand deux corps occupent le même lieu, quand le soleil rétrograde, quand le corps humain est glorifié; car la nature ne peut, en aucune façon, produire de tels effets; et ce sont là des miracles du premier ordre. Une chose peut, en second lieu, dépasser les forces de la nature, non quant au fait même, mais quant au sujet en qui il s’accomplit; ainsi quand la vie est rendue aux morts, la vue aux aveugles, et autres faits du même genre; car la nature peut produire la vie et la vue, mais non chez un mort, chez un aveugle; ces miracles occupent le second rang. Une chose enfin peut dépasser les forces de la nature dans l’ordre et la manière dont elle se produit; ainsi quand un homme est tout-à-coup et surnaturellement guéri de la fièvre, sans le secours des remèdes, en dehors de la marche accoutumée que la nature suit en pareil cas; quand par un pouvoir divin l’air se condense en pluie, sans le concours des phénomènes ordinaires, comme cela eut lieu à la prière de Samuel et d’Elie; et ce sont là les miracles du dernier ordre. Les miracles même de chaque ordre peuvent être plus ou moins grands, suivant qu’ils dépassent plus ou moins les forces de la nature."
+   },
+   "reponses": [
+    {
+     "la": "Et per hoc patet solutio ad obiecta, quae procedunt ex parte divinae potentiae.",
+     "fr": "De là résulte clairement la réponse aux objections, qui portent toutes sur la puissance de Dieu."
+    }
+   ],
+   "pages": {
+    "fr": [
+     639,
+     641
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome troisième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique03thom",
+   "controle": "https://archive.org/details/sommetheologique0003thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   620,
+   641
+  ]
+ },
+ "revision": 1
+}

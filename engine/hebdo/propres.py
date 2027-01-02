@@ -84,7 +84,7 @@ MENTIONS = {
 
 
 def solennites(annee: int) -> dict[str, dict]:
-    """Solennités que l'indult du 9 avril 1802 remet au dimanche ; année civile, date → mention. L'office du dimanche demeure.
+    """Solennités que l'indult du 9 avril 1802 remet au dimanche, et celle de Ste Jeanne d'Arc ; année civile, date → mention. L'office du dimanche demeure.
     Le dimanche est celui qui suit la fête (calendrier imprimé de 1936 : 12 janvier, 14 juin, 5 juillet). Rien quand la fête
     tombe un dimanche, ni quand ce dimanche est de 1re classe (Missel, Additiones, tit. IV, n. 3 : Précieux Sang, 2029)."""
     fetes_ = {"epiphanie": (dt.date(annee, 1, 6), "l’Épiphanie"),
@@ -97,6 +97,12 @@ def solennites(annee: int) -> dict[str, dict]:
             continue
         de = "des" if nom.startswith("saints") else "de"
         out[dimanche.isoformat()] = {"fete": f"France/solennite-{cle}", "texte": f"En France, solennité {de} {nom}, remise à ce dimanche"}
+    # Ste Jeanne d'Arc : le 2e dimanche de mai (choix de l'utilisateur, 2 janvier 2027 ; Rouen 1951, p. 6), sauf à la Pentecôte
+    mai = dt.date(annee, 5, 8)
+    dimanche = mai + dt.timedelta(6 - mai.weekday())
+    if dimanche != liturgy.easter(annee) + dt.timedelta(49):
+        out[dimanche.isoformat()] = {"fete": "France/solennite-jeanne-d-arc",
+                                     "texte": "En France, solennité de sainte Jeanne d’Arc, célébrée ce dimanche"}
     return out
 
 

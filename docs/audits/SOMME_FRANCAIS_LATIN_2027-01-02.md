@@ -1,4 +1,4 @@
-# Somme, Iª q. 50 à 89 : le français relu face au latin (2 janvier 2027)
+# Somme, Iª q. 50 à 119 : le français relu face au latin (2 janvier 2027)
 
 Chaque paragraphe du français de Lachat a été relu face au latin léonin (un lecteur, puis un contrôleur).
 Chaque point signalé a ensuite été vu sur l'image des deux éditions, 1880 et 1855.
@@ -16,7 +16,10 @@ Aucun texte décalé, aucune erreur de mot dans la recopie.
 
 ## Fautes du livre qui renversent ou changent le sens
 
-Les deux éditions les portent. Rien n'est corrigé : la décision revient à l'utilisateur.
+Les deux éditions les portent. Décision de l'utilisateur, 2 janvier 2027 : « Fautes de la Somme : garder, avec une note. »
+Le mot du livre reste ; sous le passage, une note encadrée donne les mots du livre, ceux du latin et le sens de la dernière colonne.
+Les notes sont dans `engine/somme/notes_latin.tsv` (une par ligne du tableau ; deux pour q. 84 a. 5, au titre et à l'objection 1).
+Une nouvelle ligne du tableau demande sa note : l'essai `somme.test.ts` le vérifie.
 
 | Article | Page du scan | Ce que porte le livre | Ce que dit le latin |
 | --- | --- | --- | --- |
@@ -54,6 +57,55 @@ Les deux éditions les portent. Rien n'est corrigé : la décision revient à l'
 | q. 88 a. 1, rép. 2 | III, 421 | les ressemblances des choses, abstraction faite des images | les ressemblances tirées (abstraites) des images |
 | q. 89 a. 6, rép. 3 | III, 445 | non d'une manière juste, c'est-à-dire purement par plaisir | non justement, c'est-à-dire avec plaisir (ce qui manque, c'est le plaisir) |
 | q. 89 a. 8, obj. 1 | III, 448 | que Moïse avertisse mes cinq frères | pas de nom ; dans l'Evangile, c'est Lazare |
+| q. 90 a. 4, obj. 1 | III, 459 | le corps a pour fin l'ornement | le corps fut fait à la fin de l'œuvre d'ornement |
+| q. 90 a. 4, corps | III, 461 | l'ame, aussi bien que le corps, a été produite à part dans les œuvres | « à part » n'est pas dans le latin et va contre la suite |
+| q. 91 a. 2, rép. 2 | III, 468 | ne peuvent être engendrés par l'influence d'un corps céleste | par la seule vertu d'un corps céleste |
+| q. 91 a. 4, obj. 5 | III, 474 | l'ame, d'après saint Augustin, ne fut pas faite avant le corps | fut faite avant le corps |
+| q. 92 a. 3, rép. 1 | III, 484 | et s'il n'y a qu'un agrandissement dans les dimensions | sans addition, sinon en ce qu'elle reçoit de plus grandes dimensions |
+| q. 93 a. 6, rép. 4 | III, 505 | ni dans la vision corporelle ni dans la vision intellectuelle | ni dans la vision spirituelle (par images) |
+| q. 93 a. 7, obj. 1 | III, 505 | selon que nous dirigeons notre être et notre connoissance | selon que nous aimons notre être et notre connoissance |
+| q. 93 a. 7, rép. 3 | III, 508 | ne sont pas seulement trois puissances | ne sont pas trois puissances |
+| q. 93 a. 8, corps | III, 510 | n'est pas spécifiquement la même chose que l'amour | l'amour non plus n'est pas de même espèce |
+| q. 93 a. 8, rép. 3 | III, 512 | la mémoire, la connoissance et l'amour de Dieu n'existent en nous que par la grace | la connoissance et l'amour méritoires |
+| q. 94 a. 1, corps | III, 519 | les rayons de son incommunicable vérité | de sa vérité immuable |
+| q. 94 a. 4, corps | III, 528 | fuite naturelle du péché | fuite tranquille du péché |
+| q. 95 a. 3, sed contra | III, 536 | revêtu de charité | resplendissant de clarté |
+| q. 95 a. 3, corps | III, 537 | quoique le péché, la douleur et la misère répugnent | car le péché, la douleur et la misère répugnent |
+| q. 96 a. 3, rép. 3 | III, 549 | et sans autre défaut dans la nature elle-même | sans aucun défaut de la nature |
+| q. 96 a. 4, corps | III, 551 | qui a la charge de gouverner et de diriger des enfants | des hommes libres |
+| q. 97 a. 2, rép. 4 | III, 557 | par les conditions mêmes de son existence, laquelle repoussoit tout objet nuisible | par sa propre raison, qui pouvoit éviter ce qui nuit |
+| q. 98 a. 2, obj. 4 | III, 567 | Donc la virginité n'eût pas été altérée | donc l'union des sexes n'eût pas existé |
+| q. 98 a. 2, rép. 2 | III, 569 | de cette autorité suprême qui leur donna l'empire sur toutes choses | de qui ils reçurent le commandement universel |
+| q. 101 a. 2, corps | III, 585 | les puissances inférieures entravées | les puissances sensitives intérieures |
+| q. 103 a. 5, corps | III, 607 | la cause non immédiate de chaque chose en particulier | la cause, non d'un seul genre de choses en particulier |
+| q. 104 a. 2, corps | III, 624 | le mouvement divin | le mouvement diurne |
+| q. 104 a. 4, obj. 2 | III, 627 | ne peut pas se mouvoir pendant un temps infini | ne peut pas mouvoir pendant un temps infini |
+| q. 104 a. 4, rép. 2 | III, 629 | qui vient de celui à qui une puissance finie ne peut résister | c'est à l'agent contraire que la puissance finie ne peut résister |
+| q. 105 a. 2, corps | III, 633 | de la forme qui le produit et qui porte par là le nom de moteur | de la forme donnée par celui qui engendre, et qui reçoit de là le nom de moteur |
+| q. 105 a. 2, rép. 3 | III, 635 | qu'une telle vertu ne puisse pas mouvoir dans le temps | qu'elle meuve en dehors du temps |
+| q. 105 a. 5, corps | III, 642 | puisque celui-là est toujours, dans son action, mû par l'autre | car le premier agent meut le second |
+| q. 105 a. 7, rép. 2 | III, 648 | contre l'ordre de la nature, mais non contre celui de la grace | au-dessus de l'espérance de la nature, non de celle de la grace |
+| q. 107 a. 3, corps | IV, 30 | quand de la considération de ce qu'ils ont en eux-mêmes ils s'élèvent | quand ils regardent au-dessus d'eux-mêmes |
+| q. 108 a. 6, corps | IV, 52 | au-dessous des Puissances et au-dessus des Anges | au-dessous des Puissances et au-dessus des Archanges |
+| q. 109 a. 1, obj. 3 | IV, 63 | ils ne sont pas non plus dans les autres ordres | ils ne sont dans aucun ordre |
+| q. 110 a. 2, obj. 3 | IV, 75 | qu'il prenne la forme du bois coupé | qu'il prenne la forme d'un lit |
+| q. 111 a. 1, rép. 3 | IV, 84 | quiconque comprend une vérité ne connoît pas l'intelligence | qui comprend une vérité ne connoît pas toujours ce qu'est l'intelligence |
+| q. 112 a. 2, corps | IV, 97 | l'ordre angélique ne doit pas être considéré selon les dons gratuits | l'ordre des anges se considère selon les dons de la grace |
+| q. 113 a. 3, rép. 1 | IV, 112 | des anges qui sont les premiers dans leur ordre | des premiers dans le dernier ordre des anges |
+| q. 113 a. 7, rép. 3 | IV, 121 | Dans le châtiment infligé aux hommes | dans la pénitence des hommes |
+| q. 114 a. 3, corps | IV, 129 | l'homme qui coupe du bois | celui qui sèche du bois |
+| q. 115 a. 1, rép. 3 | IV, 141 | la quantité ajoutée n'est pas toujours une cause de pesanteur | la quantité ajoutée n'est pas une cause de pesanteur |
+| q. 115 a. 1, rép. 5 | IV, 142 | Un accident peut même agir par sa propre vertu | sur un accident, elle agit par sa propre vertu |
+| q. 115 a. 3, rép. 4 | IV, 148 | que les générations humaines sont à peu près partagées entre les deux sexes | que la matière d'une conception n'est pas toute disposée au sexe masculin |
+| q. 115 a. 4, corps | IV, 149 | ils n'exercent qu'une influence indirecte et accidentelle sur les puissances de l'ame | sur ces puissances de l'ame, l'influence est directe, mais accidentelle |
+| q. 115 a. 4, corps | IV, 150 | contraire même à la conservation de l'espèce humaine | contraire à la vie des hommes entre eux |
+| q. 116 a. 3, corps | IV, 165 | que la condition à laquelle il est soumis est vraie ou nécessaire | que cette proposition conditionnelle est vraie ou nécessaire |
+| q. 116 a. 4, obj. 1 | IV, 166 | les actes et les idées des hommes | les actes et les fortunes des hommes |
+| q. 117 a. 1, rép. 2 | IV, 173 | elle est un principe par lequel l'homme est dirigé dans ses opérations | elle est un principe qui dirige l'homme quand il enseigne |
+| q. 117 a. 3, rép. 1 | IV, 178 | Ceux qui procèdent de la puissance du Fils de Dieu | ceux qui ont le pouvoir d'être fils de Dieu |
+| q. 117 a. 3, rép. 3 | IV, 179 | pour que l'ame puisse percevoir certains objets, que l'appétit sensitif soit excité | qu'à la suite de ce que l'ame perçoit, l'appétit sensitif soit excité |
+| q. 118 a. 1, rép. 4 | IV, 185 | L'ame végétative et l'ame sensitive ne se trouvent d'abord dans l'animal qu'en puissance | l'ame végétative est là dès le commencement, en acte premier |
+| q. 118 a. 2, rép. 5 | IV, 191 | le désordre de la volonté | le désordre de la volupté |
 
 ## Autres fautes du livre, gardées
 
@@ -99,3 +151,57 @@ Sans faute, après examen : q. 54 a. 1 rép. 3, « il l'est seulement dans l'exp
 - **Mots** : q. 87 a. 1 corps « par lui-même » (pour « par elle-même ») ; q. 88 a. 1 corps (1°), « l'intellect » (latin : l'intellect possible), rép. 1 « le Philosophe même » (latin : les philosophes) ;
   (5°) guillemet placé au milieu de « en tête ».
 - **Réponses fondues** : q. 89 a. 1, les deux premières en un alinéa. Une note le dit sous l'article.
+
+### Questions 90 à 95
+
+- **Renvois** : q. 90 a. 3 obj. 3, Metaph. IV → Meteor. IV ; q. 91 a. 3 sed contra et q. 95 a. 1 corps, Eccli. VII → Eccle. VII ; q. 91 a. 4 rép. 3, IV Corinth. → I Cor. ;
+  q. 92 a. 2 corps, Genèse, II, 2 (le verset cité n'est pas le 2) ; q. 93 a. 4 obj. 1, II Cor. → I Cor. ; q. 93 a. 7 sed contra, De Trin. IX → XI ; q. 94 a. 4 rép. 1, Super Gen. ad lit. XXXV → XI.
+- **Mots** : q. 91 a. 3 rép. 1, la chaleur est grande « parce que » l'homme est droit (latin : pour qu'il le soit) ; q. 93 a. 2 corps « miroir » (latin : cuivre) ; q. 93 a. 3 obj. 2 « Questions quodlibétiques, LXXXIII »
+  (latin : le livre des quatre-vingt-trois questions) ; q. 93 a. 4 corps « réconciliation » (latin : recréation) ; q. 94 a. 3 corps « pierres précieuses » (latin : petites pierres).
+- **Ordre** : prologue de la q. 93, les questions 6°, 7° et 8° ne suivent pas l'ordre du latin.
+- **Parties** : q. 91 a. 4, le latin n'a pas de corps, Lachat met une phrase ; q. 94 a. 2, la réponse 1 est imprimée à la fin du corps. Une note le dit sous chaque article.
+
+### Questions 96 à 102
+
+- **Renvois** : q. 97 a. 1 sed contra, Rom. VII → V ; q. 99 a. 1 corps, Eccli. VII (le verset est de l'Ecclésiaste ; le latin dit « l'Ecriture »).
+  Livre ou renvoi du latin omis : q. 96 a. 2 obj. 1, De Trin. III ; q. 98 a. 2 rép. 2, Super Gen. ad litt. IX ; rép. 4, De Civ. Dei XIV.
+  Numéros ajoutés par Lachat, non vérifiés : q. 98 a. 2 corps, De Civit. Dei XIV, 16 ; q. 102 a. 1 corps, Etymol. XIV, 30.
+- **Mots** : q. 96 a. 1 rép. 4 « les cigognes » (latin : les grues) ; q. 100 a. 1 corps « malgré cela » (latin : en cela) ; q. 101 a. 1 corps « les concours » (pour « le concours »),
+  rép. 2 « une simple privation de science » (latin : nescience) ; a. 2 corps « forces sensitives ou puissances inférieures » (le latin n'a que les premières) ;
+  q. 102 a. 2 rép. 4 « soit parce que », seul (latin : et parce que).
+- **Phrases du latin que Lachat n'a pas traduites** : q. 96 a. 3 sed contra, « Ordo autem maxime videtur in disparitate consistere » ; q. 98 a. 1 corps, « Est autem considerandum… quod est semper et perpetuum » ;
+  q. 98 a. 2 rép. 3, « fuisset enim tanto maior delectatio sensibilis… » et « Tunc autem fuisset fecunditas absque libidine » ; rép. 4, la citation de saint Augustin, résumée : Lachat le dit lui-même entre parenthèses.
+- **Réponse sans numéro** : q. 96 a. 2 et a. 4, q. 97 a. 4, q. 100 a. 1, q. 102 a. 3, rendue comme dans le livre. q. 102 a. 1, l'objection 2 n'a pas de numéro : une note le dit sous l'article.
+
+### Questions 103 à 110
+
+- **Renvois** : q. 104 a. 4 sed contra, Eccli. III → Eccle. III ; corps, I Cor. XII, 17 (le verset cité est le 7 ; le latin ne donne pas de verset) ; q. 105 a. 1 obj. 1, Metaph. VIII → VII ;
+  q. 108 a. 1 corps, De Civit. Dei I → XII ; a. 4 sed contra, Sent. IX, 2 → livre II, dist. 9 ; a. 5 rép. 3, De cœl. Hier. V → IX ; a. 6 corps, Metaph. 52 → XII ;
+  q. 110 a. 4 sed contra, Ps. XXXV (sans doute CXXXV ; le latin ne donne pas de numéro). q. 109 a. 1 obj. 1, « De Nat. bon. et mal. » (latin : De natura boni).
+- **Mots** : q. 103 a. 6 rép. 1, « en trois » omis ; a. 8 corps « la divine sagesse » (latin : providence) ; q. 104 a. 1 obj. 3 « appelle » (latin : appetit) ;
+  q. 105 a. 7 obj. 2, « des pierres précieuses » omis ; a. 8 corps « de la source » (latin : du seau) ; q. 106 a. 2 corps, « suffisamment » omis (la suite, « il l'incline seulement », garde le sens) ;
+  a. 4 rép. 3 « laquelle » ; q. 107 a. 1 corps « perçu ou reçu » (latin : considéré ou conçu) ; a. 2 sed contra, phrase commencée par « Puisque » et jamais finie ;
+  a. 3 sed contra « L'ange répondit à Dieu » (latin : l'ange du Seigneur répondit) ; q. 108 a. 3 obj. 2 « d'une manière » (latin : par un seul) ; a. 5 rép. 4, « et » déplacé ;
+  rép. 5 « activité pénétrante » (latin : acuité) ; a. 6 corps « distinction » (latin : définition) ; q. 110 a. 4 obj. 2, guillemet fermé trop loin.
+- **Phrase du latin que Lachat n'a pas traduite** : q. 110 a. 4 obj. 3, l'exemple « puta cum aliquis sanatur a febre, non per operationem naturae ».
+- **Réponse sans numéro**, ou qui en réunit plusieurs : q. 103 a. 4, q. 105 a. 8, q. 107 a. 2 et a. 5, q. 108 a. 4, rendue comme dans le livre.
+
+### Questions 111 à 119
+
+- **Article laissé en latin** : q. 119 a. 2. Lachat dit pourquoi dans une parenthèse, reproduite en note avant le texte. Rien n'est traduit à sa place (`A_FOURNIR.md`).
+- **Renvois** : q. 111 a. 3 obj. 1, De anim. II (le latin ne donne pas de livre) ; q. 112 a. 1 obj. 4, Luc XII → XXII ; a. 2 corps, Homil. XLIV (l'a. 3 cite la XXXIV) ;
+  a. 3 sed contra, Job V (latin sans chapitre ; sans doute XXV) ; q. 113 a. 4 rép. 2, « question 85, article 4 » (le latin dit seulement : plus haut ; sans doute 95) ;
+  q. 114 a. 1 rép. 2, IV Reg. VII, 15 (sans doute VI, 16) ; a. 4 obj. 2, De Civ. Dei XVIII, 8 (la rép. 2 cite XVIII, 18) ; q. 116 a. 1 corps, De Civit. Dei VI → V ;
+  a. 3 corps, « question onzième, art. 5 et 6 » (le latin dit seulement : plus haut) ; q. 117 a. 1 obj. 1, « Glose interlinéaire » (latin : Glose de saint Jérôme) ;
+  q. 118 a. 2 sed contra, saint Augustin nommé (le latin cite seulement le livre).
+- **Mots** : q. 111 a. 2 obj. 2 « avec plus de vérité » (latin : de plus) ; a. 3 corps « souvent » (latin : parfois) ; q. 112 a. 1 corps « il retourne à Dieu » (latin : l'action) ;
+  a. 2 corps « un des plus grands » (latin : le plus grand) ; a. 3 corps « les premières hiérarchies » (latin : la première) ; a. 4 rép. 2 « milles » ; q. 113 a. 2 rép. 2 « qu'il transmet » (latin : qu'ils) ;
+  a. 3 corps « ou bien aux Dominations » (absent du latin) ; a. 5 rép. 1 « ultérieure » (latin : dernière) ; q. 114 a. 1 corps « bonheur » (latin : progrès) ;
+  q. 115 a. 1 obj. 1 « une action » (latin : une chose mue) ; corps « substances séparées » (latin : formes substantielles séparées) ; a. 5 corps, « et » ajouté entre les nécromanciens et les corps célestes ;
+  q. 116 a. 1 obj. 1 « réunion » (latin : cœurs) ; corps « n'est pas à proprement parler » (latin : n'est pas proprement un être) ; q. 117 a. 2 corps « enfants des hommes » (latin : des femmes) ;
+  q. 118 a. 1 corps, fin, « ne doivent pas non plus être séparées » (latin : il est indifférent de dire) ; a. 2 rép. 2 « altération » (latin : corruption) ; a. 3 corps « en agissant sur les impressions des sens » (latin : en recevant des sens) ;
+  q. 119 a. 1 corps « quelque chose » (latin : quelque chose d'autre) ; rép. 3 « sensé » (pour « censé »).
+- **Ponctuation** : q. 112 a. 2 obj. 2 et 3, point d'interrogation sur une conclusion.
+- **Phrases du latin que Lachat n'a pas traduites** : q. 115 a. 2 rép. 3, la fin ; q. 118 a. 1 rép. 3, depuis « Et ideo non oportet quod ista vis activa » ; rép. 4, abrégée en grande partie.
+  À l'inverse, q. 119 a. 1 sed contra, il ajoute une citation des Confessions.
+- **Réponse sans numéro**, ou qui en réunit plusieurs : q. 112 a. 3, q. 113 a. 6 et a. 8, q. 114 a. 2, a. 3 et a. 5, q. 116 a. 1 et a. 3, rendue comme dans le livre ; q. 114 a. 2, réponse 2, une note le dit.

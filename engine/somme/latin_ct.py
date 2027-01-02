@@ -16,7 +16,7 @@ import sys
 
 def lire(dossier):
     paras = {}
-    for f in sorted(glob.glob(f'{dossier}/sth10*.html')):
+    for f in sorted(glob.glob(f'{dossier}/sth1*.html')):
         s = open(f, encoding='utf-8', errors='replace').read()
         for title, body in re.findall(r'<P TITLE="([^"]+)">(.*?)</P>', s, re.S):
             body = re.sub(r'<A NAME="\d+"><SPAN CLASS="ref">.*?</SPAN></A>', '', body, flags=re.S)

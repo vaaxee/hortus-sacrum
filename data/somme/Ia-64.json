@@ -180,7 +180,14 @@
     },
     {
      "la": "Ad tertium dicendum quod dolere de malo culpae propter se attestatur voluntatis bonitati, cui malum culpae opponitur. Dolere autem de malo poenae, vel de malo culpae propter poenam, attestatur bonitati naturae, cui malum poenae opponitur. Unde Augustinus dicit, XIX de Civ. Dei, quod *dolor amissi boni in supplicio, testis est naturae bonae*. Daemon ergo, cum perversae sit voluntatis et obstinatae, de malo culpae non dolet.",
-     "fr": "3° La douleur du péché pour lui-même atteste la bonté de la volonté, à laquelle le mal moral est opposé; mais la douleur du péché pour le châtiment témoigne de la bonté de la nature, à laquelle la peine est contraire. C’est ce qui fait dire à saint Augustin, De Civit. Dei, XIX, 13 : « La douleur du bien perdu révèle dans le supplice la bonne volonté. » Or le démon a la volonté pervertie et fixée dans le mal; il n’épouve donc pas la douleur du péché pour le péché."
+     "fr": "3° La douleur du péché pour lui-même atteste la bonté de la volonté, à laquelle le mal moral est opposé; mais la douleur du péché pour le châtiment témoigne de la bonté de la nature, à laquelle la peine est contraire. C’est ce qui fait dire à saint Augustin, De Civit. Dei, XIX, 13 : « La douleur du bien perdu révèle dans le supplice la bonne volonté. » Or le démon a la volonté pervertie et fixée dans le mal; il n’épouve donc pas la douleur du péché pour le péché.",
+     "notes_latin": [
+      {
+       "livre": "révèle dans le supplice la bonne volonté",
+       "latin": "attestatur bonitati naturae",
+       "sens": "révèle la bonne nature"
+      }
+     ]
     }
    ],
    "pages": {
@@ -260,5 +267,5 @@
    682
   ]
  },
- "revision": 1
+ "revision": 2
 }

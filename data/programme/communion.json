@@ -305,13 +305,13 @@
 				"phrase": "Gloire à vous, Seigneur Jésus, montant au ciel, le Visage tourné vers les rivages de la patrie bienheureuse."
 			},
 			{
-				"id": "tres-sainte-trinite-le-saint-esprit-avec-le-pere-et-le-fils",
-				"libelle": "la très sainte Trinité, le Saint-Esprit avec le Père et le Fils",
+				"id": "saint-esprit-vrai-dieu-avec-le-pere-et-le-fils",
+				"libelle": "le Saint-Esprit, vrai Dieu avec le Père et le Fils",
 				"quand": {
 					"office": "^(Dimanche|Vigile) de la Pentecôte|de Pentecôte"
 				},
-				"texte": "gertrude:messe-kyrie",
-				"phrase": "Je vous adore, ô glorieuse, ô rayonnante de gloire et toujours immuable Trinité, Père, Fils et Esprit-Saint"
+				"texte": "liguori1862:adoration-saint-esprit",
+				"phrase": "Esprit-Saint, divin Consolateur ! je vous adore comme mon vrai Dieu, ainsi que Dieu le Père et Dieu le Fils."
 			},
 			{
 				"id": "jesus-ressuscite",
@@ -1125,8 +1125,20 @@
 				"roulement": true
 			},
 			{
+				"id": "l-election-d-un-pape",
+				"libelle": "pour l’élection d’un pape",
+				"siege": "vacant",
+				"quand": {
+					"office": "Chaire de S|Ss\\. Apôtres Pierre et Paul"
+				},
+				"texte": "missel1939:collecte-pour-l-election-d-un-pape",
+				"phrase": "ut sacrosánctæ Románæ Ecclésiæ concédat Pontíficem illum tua imménsa píetas",
+				"roulement": true
+			},
+			{
 				"id": "le-pape",
 				"libelle": "pour le Pape",
+				"siege": "occupe",
 				"quand": {
 					"office": "Chaire de S|Ss\\. Apôtres Pierre et Paul"
 				},

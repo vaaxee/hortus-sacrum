@@ -27,18 +27,22 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import coquilles  # noqa: E402
+import notes_latin  # noqa: E402
 
 GARDE_TRAIT = {'elle', 'elles', 'il', 'ils', 'on', 'même', 'mêmes', 'dessus', 'dessous', 'ci', 'là', 'unes', 'uns',
                'Christ', 'Esprit', 'Saint', 'dire'}
 
 # mots composés coupés à leur trait d'union : « non-/seulement », « tout-/puissant »
-COMPOSES = {('non', 'être'), ('non', 'êtres'), ('non', 'engendr'), ('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'simple'), ('soixante', 'quinziè')}
+COMPOSES = {('aveugle', 'né'), ('en', 'haut'), ('non', 'être'), ('non', 'êtres'), ('non', 'engendr'), ('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'imparfa'), ('très', 'simple'), ('soixante', 'quinziè')}
 
 # plusieurs réponses du latin que Lachat fond en un seul alinéa, numéros compris : (première, dernière)
 REUNIES = {'Iª q. 85 a. 6': (1, 3), 'Iª q. 85 a. 7': (1, 2), 'Iª q. 89 a. 1': (1, 2)}
 
-# page imprimée = page du scan de 1880 moins le décalage ; tome II depuis la q. 27, tome III depuis la q. 65
-DECALAGE = {1: 3, 2: 9, 3: 9}
+# première réponse que Lachat imprime dans le dernier alinéa du corps de l'article : ses premiers mots
+REPONSE_DANS_LE_CORPS = {'Iª q. 94 a. 2': 'De là résulte clairement la réponse à la première objection.'}
+
+# page imprimée = page du scan de 1880 moins le décalage ; tome II depuis la q. 27, tome III depuis la q. 65, tome IV depuis la q. 106
+DECALAGE = {1: 3, 2: 9, 3: 9, 4: 9}
 
 
 def charger_corrections(path):
@@ -52,7 +56,7 @@ def charger_corrections(path):
 
 
 def page_entiere(n, tome=1):
-    """texte/NNN.txt (tomes II et III : texte/t2/NNN.txt, texte/t3/NNN.txt) : la page transcrite sur l'image, une ligne par ligne imprimée."""
+    """texte/NNN.txt (tomes II à IV : texte/t2/NNN.txt, texte/t3/NNN.txt, texte/t4/NNN.txt) : la page transcrite sur l'image, une ligne par ligne imprimée."""
     chemin = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'texte', *([f't{tome}'] if tome > 1 else []), f'{n}.txt')
     return [dict(t=t.strip(), page=n) for t in open(chemin, encoding='utf-8') if t.strip()]
 
@@ -149,6 +153,9 @@ def paragraphes(lignes, marques=False):
 
 
 NUM = re.compile(r'^\d+(°|\. | (?=[A-ZÀ-Ý]))')  # « 2. » (q. 3 a. 4), « 3 » sans « ° » (q. 20 a. 2) : fautes d'impression
+
+
+NON_TRADUIT = 'Lachat n’a pas traduit cet article : le latin est donné seul.'
 
 
 def decouper_article(ps, ref, sans_numero=None):
@@ -286,9 +293,13 @@ def main():
         SOURCE_1855, edition=SOURCE_1855['edition'].replace('premier', 'troisième'),
         url='https://archive.org/details/sommetheologique03thom',
         controle='https://archive.org/details/sommetheologique0003thom')
+    SOURCES_1855[4] = dict(
+        SOURCE_1855, edition=SOURCE_1855['edition'].replace('premier', 'quatrième'),
+        url='https://archive.org/details/sommetheologique04thom',
+        controle='https://archive.org/details/sommetheologique0004thom')
     for q in sorted(PAGES, key=int):
         p0, p1 = PAGES[q]
-        tome = 3 if int(q) >= 65 else 2 if int(q) >= 27 else 1
+        tome = 4 if int(q) >= 106 else 3 if int(q) >= 65 else 2 if int(q) >= 27 else 1
         decalage = DECALAGE[tome]
         lignes = []
         for n in range(p0, p1 + 1):
@@ -342,12 +353,31 @@ def main():
             ref = f'Iª q. {q} a. {k}'
             la = Q['articles'][str(k)]
             titre = bloc[0]
+            if len(bloc) == 2 and bloc[1].startswith('(Nous n’avons jugé'):  # q. 119 a. 2 : laissé en latin, Lachat dit pourquoi
+                articles.append({
+                    'ref': ref,
+                    'titre': {'la': tq['articles'][str(k)], 'fr': titre},
+                    'objections': [{'la': a, 'fr': ''} for a in la['arg']],
+                    'sed_contra': {'la': la['sc'], 'fr': ''},
+                    'respondeo': {'la': la['co'], 'fr': ''},
+                    'reponses': [{'la': a, 'fr': ''} for a in la['ad']],
+                    'pages': {'fr': pages_art[k]},
+                    'notes': [f'{NON_TRADUIT} Il écrit : « {bloc[1]} »'],
+                })
+                index.append({'ref': ref, 'fichier': f'Ia-{int(q):02d}.json', 'question': int(q), 'article': k})
+                continue
             sans_numero = []
             obj, sc, co, rep = decouper_article(bloc[1:], ref, sans_numero)
             if not co and la['co']:
                 raise SystemExit(f'{ref} : pas de corps de l’article')
             if len(obj) != len(la['arg']):
                 raise SystemExit(f'{ref} : {len(obj)} objections en français, {len(la["arg"])} en latin')
+            dans_le_corps = REPONSE_DANS_LE_CORPS.get(ref)
+            if dans_le_corps:
+                if not co.endswith(' ' + dans_le_corps):
+                    raise SystemExit(f'{ref} : « {dans_le_corps} » ne finit pas le corps de l’article')
+                co = co[: -len(dans_le_corps) - 1]
+                rep.insert(0, dans_le_corps)
             joint = len(la['ad']) == len(rep) + 1 and la['ad'][-1].startswith('Ea vero quae sunt in contrarium')
             if joint:  # q. 13 a. 5
                 la['ad'][-2:] = ['\n\n'.join(la['ad'][-2:])]
@@ -365,6 +395,8 @@ def main():
                 notes.append('Cette question n’a qu’un article, sans intitulé propre : le titre est celui de la question.')
             if not co and not la['co']:
                 notes.append('Cet article n’a pas de corps, ni dans l’édition léonine ni chez Lachat : les réponses suivent les objections.')
+            elif not la['co']:
+                notes.append('L’édition léonine n’a pas de corps dans cet article ; Lachat annonce en une phrase la démonstration, donnée dans les réponses : le français est donné seul.')
             if not sc and not la['sc']:
                 notes.append('Cet article n’a pas de « Sed contra », ni dans l’édition léonine ni chez Lachat.')
             elif not sc:
@@ -377,6 +409,8 @@ def main():
                 notes.append(f'Lachat rend en une seule réponse, la {len(rep)}e, la dernière réponse du latin et la remarque qui la suit.')
             if reunies:
                 notes.append(f'Lachat rend en un seul alinéa les réponses {reunies[0]} {"et" if reunies[1] - reunies[0] == 1 else "à"} {reunies[1]} du latin.')
+            if dans_le_corps:
+                notes.append('Lachat imprime la réponse 1 à la suite du corps de l’article, sans alinéa.')
             for j in non_traduites:
                 notes.append(f'La réponse {j} n’est pas traduite dans l’édition de Lachat : le latin est donné seul.')
             for s_ in sans_numero:
@@ -409,6 +443,7 @@ def main():
             'revision': 1,
         }
         coquilles.corriger(doc, coquilles.table().get(int(q), []))
+        notes_latin.annoter(doc, notes_latin.table().get(int(q), []))
         sortie = f'{dest}/Ia-{int(q):02d}.json'
         if os.path.exists(sortie):  # la révision ne recule jamais ; elle avance si le contenu change
             ancien = json.load(open(sortie, encoding='utf-8'))

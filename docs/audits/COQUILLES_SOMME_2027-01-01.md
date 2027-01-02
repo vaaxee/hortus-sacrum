@@ -497,6 +497,82 @@ Laissées, 1855 les porte aussi (page du scan) : 405 « Un chose » ; 407, 414 �
 
 Aucun écart de mots entre 1880 et 1855 dans ces pages.
 
+## Questions 90 à 95
+
+Lues le 2 janvier 2027 (la création de l'homme et de la femme, l'image de Dieu, l'état du premier homme), avec la même règle.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 90 | III, 442 | de la première production de l'homme Et ici | de la première production de l'homme. Et ici |
+| 95 | III, 521 | a le Saint Esprit. | a le Saint-Esprit. |
+| 95 | III, 522 | Donc l'homme, lui aussi. fut créé | Donc l'homme, lui aussi, fut créé |
+
+Blancs tombés en 1880, remis d'après 1855 : scan 479 « lesexe », 492 « C'estdans ».
+
+Laissées, 1855 les porte aussi (page du scan) : 460 « été,selon » ; 473 « n'étant pas pas affaissé » ; 475 « saint Angustin » ; 476 « IV Corinth. », « il souffia », « ce souffie divin » ;
+496 « le troisième » (pour « la ») ; 526 « developpée » ; 528 « dicernement ». Guillemets jamais fermés : 498, 508, 526, 527, 528.
+
+Gardé comme en 1880 : 528 « l'amour de sa propre excellence et une pensée d'orgueil » (1855 : « excellence, »).
+
+Aucun écart de mots entre 1880 et 1855 dans ces pages.
+
+## Questions 96 à 102
+
+Lues le 2 janvier 2027 (l'état d'innocence, les enfants dans cet état, le paradis), avec la même règle.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 98 | III, 564 | de la génération, c est la corruption | de la génération, c'est la corruption |
+
+Blanc mal placé en 1880, remis d'après 1855 : scan 573 « en revenirà dire ».
+
+Laissées, 1855 les porte aussi (page du scan) : 550 « pas empire » ; 558 « possèdera » ; 567 « leur perfection, Par conséquent » et « les avoit fait » ; 578 « a été créé consiste », sans virgule ;
+583 « les concours » ; 589 « quelqnes obstacles » ; 592 « cemme un séjour ».
+
+Aucun écart de mots entre 1880 et 1855 dans ces pages.
+
+## Questions 103 à 110
+
+Lues le 2 janvier 2027 (le gouvernement du monde, la parole, les hiérarchies et l'action des anges), avec la même règle. Les q. 106 et suivantes sont au tome IV
+(`sommetheologique04thom`, 1880 ; `sommetheologique0004thom`, 1855).
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 105 | III, 634 | toute son entité puisqu'elle | toute son entité, puisqu'elle |
+| 108 | IV, 45 | des ordres spéciaux | des ordres spéciaux. |
+| 108 | IV, 55 | le bien d'un individu De là | le bien d'un individu. De là |
+| 108 | IV, 57 | après le jour du jugement | après le jour du jugement? |
+| 108 | IV, 60 | au contraire, des saints « Ils | au contraire, des saints : « Ils |
+
+Blanc mal placé en 1880, remis d'après 1855 : t. IV, scan 22 « ang eàun ».
+
+Laissées, 1855 les porte aussi (page du scan). Tome III : 602 « l'uuivers » ; 609 « sagesse du Dieu ». Tome IV : 16 « nepeut » ; 17 « réprésente » ; 48 « autres;» » ;
+53 « Metaph., 52 » ; 54 « recoit » ; 56 « etcelle-ci », « est plus excellent que leur connoissance » ; 69 « I. Cor. » ; 71 « dit in IV Dialog. » ; 73 « Lorsque l'ânesse eût vu » ; 77 « Nom.,VII ».
+
+Gardé comme en 1880 : t. IV, 21 « également, » (1855 : « ; »).
+
+Aucun écart de mots entre 1880 et 1855 dans ces pages.
+
+## Questions 111 à 119
+
+Lues le 2 janvier 2027 (l'action des anges et des démons sur les hommes, les anges gardiens, les corps célestes, le destin, l'homme), tome IV, avec la même règle.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 112 | IV, 93 | L'occupation extérieure empèche | L'occupation extérieure empêche |
+| 113 | IV, 107 | préposé a sa garde | préposé à sa garde |
+| 113 | IV, 110 | préposés a la garde | préposés à la garde |
+| 117 | IV, 176 | dans la realité | dans la réalité |
+| 119 | IV, 202 | à l'é at passif | à l'état passif |
+
+Le point manque en 1880 après « QUESTION CXIII » (104) ; l'intitulé n'est pas repris dans l'app.
+
+Laissées, 1855 les porte aussi (page du scan) : 87 « « 1° L'imagination », guillemet avant le numéro ; 90 « ἀορασια » sans accent ; 96 « envové » ; 98 « elle consistent » ; 116 « reçevoit » ; 120 « ne sont causés » ;
+122 « il n'y pas de lutte » ; 135 « Quæst. LXXXIII. « Quand », guillemet jamais fermé ; 138 « la contraire » ; 140 « le nature » ; 152 « Or l'agent, est » ; 172 « dejà » ; 194 « ne fut compris » ;
+200 « n'ajouteroit rien à ces corps, seroit » ; 202 « sensé ».
+
+Aucun écart de mots entre 1880 et 1855 dans ces pages.
+
 ## Écarts de mots : 1880 gardé
 
 Déjà relevés pour les q. 14 à 43 dans `A_REPRENDRE.txt`. Vus en plus aux q. 1 à 11 (page du scan ; 1880 / 1855) : 48 « s'explique » / « s'exprime » ;

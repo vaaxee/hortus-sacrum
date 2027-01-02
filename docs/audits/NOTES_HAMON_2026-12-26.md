@@ -56,6 +56,18 @@ Marqués « … » dans l'app, et portés dans `A_FOURNIR.md` (tome, page de l'i
   p. 398, n. 2 : « (Matth., XXIV, 4….) » ;
 - t. 3, p. 35, n. 2 : « (Psal. ….) » ; p. 436, n. 3 : « Apoc., IV, …. ».
 
+**Quatre lues le 2 janvier 2027**, sur l'image d'une autre édition (Paris, V. Lecoffre, 1883, 15e éd., bibliotheque-catholique.com), et mises dans l'app
+avec l'accord de l'utilisateur ; la ponctuation de l'édition livrée est gardée (`engine/recueils/relecture/hamon/notes_2janv_1883.txt`) :
+
+| Note | Lu en 1883 | Page de 1883 |
+|---|---|---|
+| t. 1, p. 197, n. 2 | « (Joan., I, 33.) » | t. I, p. 267 (PDF p. 341) |
+| t. 1, p. 377, n. 2 | « (III Imit. I, 1.) » | t. II, p. 46 (PDF p. 118) |
+| t. 2, p. 28, n. 1 | « Nihilum rebelle in Deum armatum. » | t. II, p. 133 (PDF p. 205) |
+| t. 2, p. 215, n. 3 | « (Ps. CXVIII, 85.) » | t. II, p. 405 (PDF p. 477) |
+
+Restent « … » : t. 2, p. 350 et 398 ; t. 3, p. 35 et 436.
+
 Lus, mais peu nets : t. 1, p. 112, n. 3 « (Tit., IV, 4.) » ; t. 2, p. 401, n. 7 « dijudicar nonemus » ; t. 3, p. 193, n. 2 « 39 » ;
 p. 229, n. 1 « 69 » ; p. 319, n. 2 « (II Cor. ».
 

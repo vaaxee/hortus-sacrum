@@ -1,0 +1,238 @@
+{
+ "ref": "Iª q. 96",
+ "partie": "Ia",
+ "question": 96,
+ "titre": {
+  "la": "De dominio quod homini in statu innocentiae competebat",
+  "fr": "Du domaine qui appartenoit à l’homme dans l’état d’innocence."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de dominio quod competebat homini in statu innocentiae. Et circa hoc quaeruntur quatuor. Primo, utrum homo in statu innocentiae animalibus dominaretur. Secundo, utrum dominaretur omni creaturae. Tertio, utrum in statu innocentiae omnes homines fuissent aequales. Quarto, utrum in illo statu homo hominibus dominaretur.",
+  "fr": "Il faut maintenant considérer le domaine que l’homme devoit exercer dans l’état d’innocence. Sur ce sujet, quatre questions se présentent : 1° L’homme, dans l’état d’innocence, devoit-il régner sur les animaux? 2° Devoit-il régner sur toute créature? 3° Dans l’état d’innocence, tous les hommes eussent-ils été égaux? 4° Les hommes, dans cet état, auroient-ils eu autorité les uns sur les autres?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 96 a. 1",
+   "titre": {
+    "la": "Utrum Adam in statu innocentiae animalibus dominaretur",
+    "fr": "L’homme dans l’état d’innocence devoit-il régner sur les animaux?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod Adam in statu innocentiae animalibus non dominabatur. Dicit enim Augustinus, IX super Gen. ad Litt., quod ministerio Angelorum animalia sunt adducta ad Adam, ut eis nomina imponeret. Non autem fuisset ibi necessarium Angelorum ministerium, si homo per seipsum animalibus dominabatur. Non ergo in statu innocentiae habuit dominium homo super alia animalia.",
+     "fr": "Il paroît qu’Adam, dans l’état d’innocence, ne régnoit pas sur les animaux : 1° Saint Augustin dit, Super Gen. ad lit., IX : « C’est par le ministère des anges que les animaux furent amenés à Adam, afin qu’il leur donnât un nom. » Or ce ministère n’eût pas été nécessaire si l’homme avoit régné sur les animaux. L’homme n’avoit donc pas, dans l’état d’innocence, l’empire sur les animaux."
+    },
+    {
+     "la": "Praeterea, ea quae ad invicem discordant, non recte sub uno dominio congregantur. Sed multa animalia naturaliter ad invicem discordant, sicut ovis et lupus. Ergo omnia animalia sub hominis dominio non continebantur.",
+     "fr": "2° Les êtres qui ont une aversion réciproque ne peuvent convenablement être réunis sous une même puissance. Or beaucoup d’animaux sont naturellement opposés entre eux, comme la brebis et le loup. Donc ils n’étoient pas tous réunis sous l’empire de l’homme."
+    },
+    {
+     "la": "Praeterea, Hieronymus dicit quod *homini ante peccatum non indigenti, Deus animalium dominationem dedit, praesciebat enim hominem adminiculo animalium adiuvandum fore post lapsum*. Ergo ad minus usus dominii super animalia non competebat homini ante peccatum.",
+     "fr": "3° Saint Jérôme dit : « Avant le péché, Dieu donna à l’homme, qui n’en avoit alors aucun besoin, la domination sur les animaux; car il prévoyoit que l’homme, après sa chute, trouveroit un secours et comme un avertissement dans les animaux. » Donc l’usage au moins de ce pouvoir n’appartenoit pas à l’homme avant son péché."
+    },
+    {
+     "la": "Praeterea, proprium domini esse videtur praecipere. Sed praeceptum non recte fertur nisi ad habentem rationem. Ergo homo non habebat dominium super animalia irrationalia.",
+     "fr": "4° Le propre du maître, c’est de commander. Or on ne commande qu’à un être doué de raison. Donc l’homme ne commandoit pas aux animaux privés de raison."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Gen. I, de homine, *praesit piscibus maris, et volatilibus caeli, et bestiis terrae*.",
+    "fr": "Mais la Genèse dit, au contraire, en parlant du premier homme : « Qu’il commande aux poissons de la mer, aux volatiles du ciel et aux bêtes de la terre. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra dictum est, inobedientia ad hominem eorum quae ei debent esse subiecta, subsecuta est in poenam eius, eo quod ipse fuit inobediens Deo. Et ideo in statu innocentiae, ante inobedientiam praedictam, nihil ei repugnabat quod naturaliter deberet ei esse subiectum. Omnia autem animalia sunt homini naturaliter subiecta. Quod apparet ex tribus. Primo quidem, ex ipso naturae processu. Sicut enim in generatione rerum intelligitur quidam ordo quo proceditur de imperfecto ad perfectum (nam materia est propter formam, et forma imperfectior propter perfectiorem), ita etiam est in usu rerum naturalium, nam imperfectiora cedunt in usum perfectorum; plantae enim utuntur terra ad sui nutrimentum, animalia vero plantis, et homines plantis et animalibus. Unde naturaliter homo dominatur animalibus. Et propter hoc philosophus dicit, in I Politic., quod venatio sylvestrium animalium est iusta et naturalis, quia per eam homo vindicat sibi quod est naturaliter suum. Secundo apparet hoc ex ordine divinae providentiae, quae semper inferiora per superiora gubernat. Unde, cum homo sit supra cetera animalia, utpote ad imaginem Dei factus, convenienter eius gubernationi alia animalia subduntur. Tertio apparet idem ex proprietate hominis, et aliorum animalium. In aliis enim animalibus invenitur, secundum aestimationem naturalem, quaedam participatio prudentiae ad aliquos particulares actus, in homine autem invenitur universalis prudentia, quae est ratio omnium agibilium. Omne autem quod est per participationem, subditur ei quod est per essentiam et universaliter. Unde patet quod naturalis est subiectio aliorum animalium ad hominem.",
+    "fr": "Si l’homme a vu se révolter contre lui les êtres qui devoient lui obéir, c’est un châtiment et une conséquence de sa propre révolte envers Dieu. Aussi, dans l’état d’innocence, avant ce premier acte de rébellion, il ne rencontroit aucune résistance parmi les êtres, qui lui étoient naturellement subordonnés. Or tous les animaux sont naturellement subordonnés à l’homme; et cela se prouve par trois raisons. D’abord, par l’ordre même établi dans la nature. De même, en effet, que, dans la génération des choses, on voit régner un ordre qui va de l’imparfait au parfait; ainsi la matière est ordonnée par rapport à la forme, et une forme moins parfaite par rapport à une forme plus parfaite; de même en est-il de l’usage des choses naturelles : les moins parfaites doivent servir à l’usage de celles qui sont plus parfaites. Les plantes se servent de la terre pour s’alimenter; les animaux se servent des plantes, et les hommes se servent des plantes et des animaux. Naturellement donc l’homme a l’empire sur les animaux. C’est pour cela que le Philosophe dit, Politic., I, 5 : « La chasse des animaux sauvages est légitime et naturelle; car, par elle, l’homme s’efforce de reprendre ce qui lui appartient naturellement. » La seconde raison ressort de l’ordre de la divine providence, laquelle gouverne toujours les choses inférieures par les choses supérieures. Or l’homme étant supérieur aux autres animaux, par la raison qu’il est fait à l’image de Dieu, il étoit naturel que tous les autres animaux fussent soumis à son empire. La même vérité résulte des propriétés distinctives de l’homme et des autres animaux. Ces derniers, en effet, présentent, dans ce que nous avons nommé leur appréciation naturelle, comme un reflet de la prudence appliquée à certains actes particuliers; mais dans l’homme brille la prudence elle-même dans sa notion générale et dans son application à tous les actes possibles. Or ce qui n’est qu’un reflet ou une participation, dépend de ce qui est par essence et d’une manière générale. Il est donc évident que les autres animaux sont naturellement soumis à l’homme."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod in subiectos multa potest facere superior potestas, quae non potest facere inferior. Angelus autem est naturaliter superior homine. Unde aliquis effectus poterat fieri circa animalia virtute angelica, qui non poterat fieri potestate humana; scilicet quod statim omnia animalia congregarentur.",
+     "fr": "Je réponds aux arguments : 1° Une puissance supérieure peut faire, à l’égard des êtres subordonnés, beaucoup de choses que ne peut pas une puissance inférieure. Il est par conséquent tel effet qui peut être produit chez les animaux par la puissance de l’ange, et qui dépasse la puissance de l’homme; ainsi, rassembler tous les animaux en un instant."
+    },
+    {
+     "la": "Ad secundum dicendum quod quidam dicunt quod animalia quae nunc sunt ferocia et occidunt alia animalia, in statu illo fuissent mansueta non solum circa hominem, sed etiam circa alia animalia. Sed hoc est omnino irrationabile. Non enim per peccatum hominis natura animalium est mutata, ut quibus nunc naturale est comedere aliorum animalium carnes, tunc vixissent de herbis, sicut leones et falcones. Nec Glossa Bedae dicit, Gen. I, quod ligna et herbae datae sunt omnibus animalibus et avibus in cibum, sed quibusdam. Fuisset ergo naturalis discordia inter quaedam animalia. Nec tamen propter hoc subtraherentur dominio hominis; sicut nec nunc propter hoc subtrahuntur dominio Dei, cuius providentia hoc totum dispensatur. Et huius providentiae homo executor fuisset, ut etiam nunc apparet in animalibus domesticis, ministrantur enim falconibus domesticis per homines gallinae in cibum.",
+     "fr": "2° Quelques-uns supposent que les animaux maintenant féroces, et qui font la guerre aux autres, eussent été, dans l’état primitif, non-seulement doux envers l’homme, mais encore inoffensifs pour les autres animaux. Mais cela n’est nullement raisonnable. La nature des animaux n’a pu être changée par le péché de l’homme, en sorte que ceux auxquels il est aujourd’hui naturel de dévorer les autres, eussent alors vécu en broutant l’herbe; ainsi, par exemple, les lions et les oiseaux de proie. Aussi la Glose, sur le chapitre premier de la Genèse, dans un passage attribué à Bède, ne dit-elle pas : « Les arbres et les plantes ont été donnés à tous les animaux et à tous les oiseaux pour nourriture. » Elle dit seulement : « à certaines espèces. » Il y auroit donc eu guerre naturellement entre différentes espèces d’animaux. Mais elles n’auroient pas été soustraites pour cela au domaine de l’homme, pas plus qu’elles ne le sont maintenant au domaine de Dieu, dont la providence règle toutes ces choses. Et l’homme eût été le ministre de cette providence, comme il l’est encore par rapport aux animaux domestiques; car on voit les hommes donner à leurs faucons des poules à manger."
+    },
+    {
+     "la": "Ad tertium dicendum quod homines in statu innocentiae non indigebant animalibus ad necessitatem corporalem, neque ad tegumentum, quia nudi erant, et non erubescebant, nullo instante inordinatae concupiscentiae motu; neque ad cibum, quia lignis Paradisi vescebantur; neque ad vehiculum, propter corporis robur. Indigebant tamen eis ad experimentalem cognitionem sumendam de naturis eorum. Quod significatum est per hoc, quod Deus ad eum animalia adduxit, ut eis nomina imponeret, quae eorum naturas designant.",
+     "fr": "3° Les hommes, dans l’état d’innocence, n’avoient pas besoin des animaux pour une nécessité corporelle : ils n’en avoient pas besoin pour se vêtir, puisqu’ils étoient nus, chose dont ils ne rougissoient pas, n’étant pas exposés aux funestes impressions de la concupiscence; ni pour se nourrir, puisqu’ils mangeoient des fruits des arbres du paradis; ni pour se transporter d’un lieu à l’autre, leur force naturelle étant plus que suffisante pour cela. Ils en avoient uniquement besoin pour acquérir une connoissance expérimentale de la nature de ces divers animaux. C’est ce qui nous est marqué quand Dieu conduit tous les animaux à l’homme, afin qu’il leur donnât leurs noms, lesquels devoient désigner leurs différentes natures."
+    },
+    {
+     "la": "Ad quartum dicendum quod alia animalia habent quandam participationem prudentiae et rationis secundum aestimationem naturalem; ex qua contingit quod grues sequuntur ducem, et apes obediunt regi. Et sic tunc omnia animalia per seipsa homini obedivissent, sicut nunc quaedam domestica ei obediunt.",
+     "fr": "4° Tous les animaux possèdent, dans leur appréciation naturelle, comme un rayon de la prudence et de la raison; c’est ce qui fait que les cigognes suivent leur chef, et que les abeilles obéissent à leur roi. C’est ainsi que tous les animaux eussent été d’eux-mêmes soumis à l’homme, comme le sont maintenant les animaux domestiques."
+    }
+   ],
+   "pages": {
+    "fr": [
+     533,
+     536
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 96 a. 2",
+   "titre": {
+    "la": "Utrum homo habuisset dominium super omnes alias creaturas",
+    "fr": "L’homme auroit-il régné sur toutes les autres créatures?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod homo non habuisset dominium super omnes alias creaturas. Angelus enim naturaliter est maioris potestatis quam homo. Sed, sicut dicit Augustinus III de Trin., *materia corporalis non obedivisset ad nutum etiam sanctis Angelis*. Ergo multo minus homini in statu innocentiae.",
+     "fr": "Il paroît que l’homme n’auroit pas régné sur toutes les autres créatures. 1° L’ange tient de la nature une puissance supérieure à celle de l’homme. Or, comme le dit saint Augustin, et comme nous aurons à le remarquer plus tard, la matière n’eût pas même obéi à la volonté des saints anges. Encore moins eût-elle donc obéi à l’homme dans l’état d’innocence."
+    },
+    {
+     "la": "Praeterea, in plantis non sunt de viribus animae nisi nutritiva et augmentativa et generativa. Hae autem non sunt natae obedire rationi; ut in uno et eodem homine apparet. Ergo, cum dominium competat homini secundum rationem, videtur quod plantis homo in statu innocentiae non dominaretur.",
+     "fr": "2° Dans les plantes, il n’y a des forces de l’ame que la nutritive, l’augmentative et la générative. Or ces trois forces ne doivent pas, par leur nature, obéir à la raison, comme cela se voit dans un homme, et par rapport à lui-même. Comme l’empire n’appartient à l’homme qu’à cause de la raison, l’homme, dans l’état d’innocence, n’auroit donc pas eu l’empire sur les plantes."
+    },
+    {
+     "la": "Praeterea, quicumque dominatur alicui rei, potest illam rem mutare. Sed homo non potuisset mutare cursum caelestium corporum, hoc enim solius Dei est, ut Dionysius dicit in epistola ad Polycarpum. Ergo non dominabatur eis.",
+     "fr": "3° Celui qui a l’empire sur une chose, peut la changer. Or l’homme n’eût pu changer le cours des sphères célestes; car cela n’appartient qu’à Dieu, suivant la parole de saint Denis. Donc l’homme n’eût pas eu l’empire sur ces corps."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Gen. I, de homine, *praesit universae creaturae*.",
+    "fr": "Mais le contraire est exprimé dans la Genèse, quand elle dit de l’homme : « qu’il règne sur toute créature. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod in homine quodammodo sunt omnia, et ideo secundum modum quo dominatur his quae in seipso sunt, secundum hunc modum competit ei dominari aliis. Est autem in homine quatuor considerare, scilicet rationem, secundum quam convenit cum Angelis; vires sensitivas, secundum quas convenit cum animalibus; vires naturales, secundum quas convenit cum plantis; et ipsum corpus, secundum quod convenit cum rebus inanimatis. Ratio autem in homine habet locum dominantis, et non subiecti dominio. Unde homo Angelis non dominabatur in primo statu, et quod dicitur omni creaturae, intelligitur quae non est ad imaginem Dei. Viribus autem sensitivis, sicut irascibili et concupiscibili, quae aliqualiter obediunt rationi, dominatur anima imperando. Unde et in statu innocentiae animalibus aliis per imperium dominabatur. Viribus autem naturalibus, et ipsi corpori, homo dominatur non quidem imperando, sed utendo. Et sic etiam homo in statu innocentiae dominabatur plantis et rebus inanimatis, non per imperium vel immutationem, sed absque impedimento utendo eorum auxilio.",
+    "fr": "Dans l’homme se trouvent, en quelque façon, tous les êtres. De la même manière donc qu’il règne sur les choses qui sont en lui, il devoit aussi régner sur les choses qui sont en dehors de lui. Or il y a quatre choses à considérer dans l’homme : la raison, par laquelle il ressemble aux anges; les forces sensitives, qui lui sont communes avec les animaux; les forces naturelles, que les plantes possèdent comme lui; le corps même enfin, qui le met en rapport avec les êtres inanimés. La raison est en lui le principe de la domination et de l’empire, bien loin d’être un principe de sujétion; et c’est pour cela que l’homme, dans l’état primitif, ne régnoit pas sur les anges; et, quand il est dit : « qu’il règne sur toute créature, » il faut entendre, sur toute créature qui n’est pas faite à l’image de Dieu. Pour les forces sensitives, telles que l’irascible et la concupiscible, qui sont, à certains égards, soumises à la raison, l’ame humaine a le pouvoir de leur commander; et c’est ainsi que, dans l’état d’innocence, l’homme devoit commander aux autres animaux. Il régnoit également sur les forces naturelles et sur son corps, non en leur imposant sa volonté, mais en les faisant servir à son usage. De même donc, dans l’état d’innocence, l’homme régnoit sur les plantes et les êtres inanimés, non en leur commandant, sans doute, ou en les transformant, mais par un libre et complet usage."
+   },
+   "reponses": [
+    {
+     "la": "Et per hoc patet responsio ad obiecta.",
+     "fr": "De là résulte clairement la réponse aux objections."
+    }
+   ],
+   "pages": {
+    "fr": [
+     537,
+     538
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 96 a. 3",
+   "titre": {
+    "la": "Utrum homines in statu innocentiae fuissent aequales",
+    "fr": "Les hommes dans l’état d’innocence auroient-ils été égaux?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod homines in statu innocentiae omnes fuissent aequales. Dicit enim Gregorius quod, *ubi non delinquimus, omnes pares sumus*. Sed in statu innocentiae non erat delictum. Ergo omnes erant pares.",
+     "fr": "Il paroît que les hommes, dans l’état d’innocence, auroient été tous égaux. 1° Saint Grégoire dit en effet : « Là où il n’y a pas de péché, nous sommes tous égaux. » Or il n’y avoit pas de péché dans l’état primitif. Donc les hommes eussent été égaux."
+    },
+    {
+     "la": "Praeterea, similitudo et aequalitas est ratio mutuae dilectionis; secundum illud Eccli. XIII, *omne animal diligit sibi simile, sic et omnis homo proximum sibi*. In illo autem statu inter homines abundabat dilectio, quae est vinculum pacis. Ergo omnes fuissent pares in statu innocentiae.",
+     "fr": "2° La ressemblance et l’égalité sont le fondement de l’amour réciproque, suivant cette parole des Livres saints, Eccli., XIII, 19 : « Tout animal aime son semblable, et tout homme aime aussi son prochain. » Or, dans l’état primitif, les hommes auroient été unis par un grand amour réciproque, qui est le lien de la paix. Donc ils eussent été égaux."
+    },
+    {
+     "la": "Praeterea, cessante causa, cessat effectus. Sed causa inaequalitatis inter homines videtur nunc esse, ex parte quidem Dei, quod quosdam pro meritis praemiat, quosdam vero punit, ex parte vero naturae, quia propter naturae defectum quidam nascuntur debiles et orbati, quidam autem fortes et perfecti. Quae in primo statu non fuissent.",
+     "fr": "3° Otez la cause, vous ôtez aussi l’effet. Mais la cause de l’inégalité des hommes paroît être maintenant, de la part de Dieu, dans les récompenses ou les châtiments qu’il distribue aux hommes, suivant leurs mérites; et de la part de la nature, dans les défauts qu’on y trouve, puisque les uns naissent foibles ou estropiés, et les autres, avec un corps plein de force et bien constitué; ce qui n’auroit pas eu lieu dans l’état primitif. Donc tous les hommes auroient été égaux."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Rom. XIII, *quae a Deo sunt, ordinata sunt*. Ordo autem maxime videtur in disparitate consistere, dicit enim Augustinus, XIX de Civ. Dei, *ordo est parium dispariumque rerum sua cuique loca tribuens dispositio*. Ergo in primo statu, qui decentissimus fuisset, disparitas inveniretur.",
+    "fr": "Mais le contraire résulte de ces paroles de saint Paul, Rom., XIII, 1 : « Les choses qui viennent de Dieu sont bien ordonnées. » Or, selon la définition de saint Augustin, De Civit. Dei, XIX, 13, « l’ordre est une disposition qui assigne aux choses égales et inégales la place qui revient à chacune d’elles. » Donc il y auroit eu inégalité dans l’état primitif, qui devoit être éminemment ordonné."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est dicere aliquam disparitatem in primo statu fuisse, ad minus quantum ad sexum, quia sine diversitate sexus, generatio non fuisset. Similiter etiam quantum ad aetatem, sic enim quidam ex aliis nascebantur; nec illi qui miscebantur, steriles erant. Sed et secundum animam diversitas fuisset, et quantum ad iustitiam et quantum ad scientiam. Non enim ex necessitate homo operabatur, sed per liberum arbitrium; ex quo homo habet quod possit magis et minus animum applicare ad aliquid faciendum vel volendum vel cognoscendum. Unde quidam magis profecissent in iustitia et scientia quam alii. Ex parte etiam corporis, poterat esse disparitas. Non enim erat exemptum corpus humanum totaliter a legibus naturae, quin ex exterioribus agentibus aliquod commodum aut auxilium reciperet magis et minus, cum etiam et cibis eorum vita sustentaretur. Et sic nihil prohibet dicere quin secundum diversam dispositionem aeris et diversum situm stellarum, aliqui robustiores corpore generarentur quam alii, et maiores et pulchriores et melius complexionati. Ita tamen quod in illis qui excederentur, nullus esset defectus sive peccatum, sive circa animam sive circa corpus.",
+    "fr": "Il faut nécessairement admettre une sorte d’inégalité dans l’état primitif, quant au sexe d’abord, puisque, sans cela, il n’y auroit pas eu de génération; puis aussi quant à l’âge, puisque les uns auroient dû naître des autres, et que les unions eussent été exemptes de stérilité. Il faut même admettre une inégalité dans les ames, sous le double rapport de la justice et de la science. L’homme, en effet, n’eût pas agi par nécessité, mais bien en vertu du libre arbitre; et, par le libre arbitre, l’homme peut appliquer plus ou moins son esprit à ses actions, à ses volontés, à ses connoissances. D’où il suit que les uns auroient été plus loin que les autres dans les voies de la justice ou dans celles de la science. Il pouvoit enfin y avoir inégalité dans les corps. Car le corps humain n’étoit pas entièrement affranchi des lois de la nature, au point que les agents extérieurs ne pussent lui donner un certain concours ou lui communiquer, à différents degrés, certains avantages, puisque la vie elle-même devoit être entretenue par des aliments. Il est donc permis de penser que, suivant les diverses influences de l’air ou celles des astres, il y auroit eu des hommes plus robustes, plus grands, plus beaux, mieux constitués que les autres; de telle sorte, néanmoins, qu’il n’y eût eu, dans ces derniers, aucune défectuosité, aucune faute, ni par rapport à l’ame ni par rapport au corps."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Gregorius per verba illa intendit excludere disparitatem quae est secundum differentiam iustitiae et peccati; ex qua contingit quod aliqui poenaliter sunt sub aliis coercendi.",
+     "fr": "Je réponds aux arguments : 1° Saint Grégoire, dans le texte cité, n’entend écarter que l’inégalité qui résulte des deux états contraires, de justice et de péché; certains hommes sont en effet quelquefois, en punition de leurs fautes, placés sous la dépendance des autres."
+    },
+    {
+     "la": "Ad secundum dicendum quod aequalitas est causa quod dilectio mutua sit aequalis. Sed tamen inter inaequales potest esse maior dilectio quam inter aequales, licet non aequaliter utrinque respondeat. Pater enim plus diligit filium naturaliter, quam frater fratrem; licet filius non tantundem diligat patrem, sicut ab eo diligitur.",
+     "fr": "2° L’égalité fait que l’amour réciproque est égal, cela est vrai; mais on conçoit, entre des hommes inégaux, un amour encore plus grand que celui qui règne entre des égaux; seulement il ne sera pas égal de part et d’autre. Un père, en effet, aime plus son enfant qu’un frère n’aime un frère, bien qu’un enfant n’ait pas pour son père un amour égal à celui dont il est l’objet."
+    },
+    {
+     "la": "Ad tertium dicendum quod causa disparitatis poterat esse et ex parte Dei, non quidem ut puniret quosdam et quosdam praemiaret; sed ut quosdam plus, quosdam minus sublimaret, ut pulchritudo ordinis magis in hominibus reluceret. Et etiam ex parte naturae poterat disparitas causari secundum praedictum modum, absque aliquo defectu naturae.",
+     "fr": "3° Il pouvoit y avoir une cause d’inégalité venant de Dieu, non dans le but de punir les uns et de récompenser les autres, mais bien pour mieux faire ressortir, dans l’ensemble, la beauté de l’ordre, par les divers degrés d’élévation où les hommes seroient placés. L’inégalité pouvoit également provenir de la part de la nature, pour les raisons que nous avons indiquées, et sans autre défaut dans la nature elle-même.",
+     "notes_latin": [
+      {
+       "livre": "et sans autre défaut dans la nature elle-même",
+       "latin": "absque aliquo defectu naturae",
+       "sens": "sans aucun défaut de la nature"
+      }
+     ]
+    }
+   ],
+   "pages": {
+    "fr": [
+     538,
+     540
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 96 a. 4",
+   "titre": {
+    "la": "Utrum homo in statu innocentiae homini dominabatur",
+    "fr": "L’homme dans l’état d’innocence auroit-il eu l’empire sur l’homme?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod homo in statu innocentiae homini non dominabatur. Dicit enim Augustinus, XIX de Civ. Dei, *hominem rationalem, ad imaginem suam factum, non voluit Deus nisi irrationabilibus dominari; non hominem homini, sed hominem pecori*.",
+     "fr": "Il paroît que, dans l’état d’innocence, l’homme n’auroit pas eu l’empire sur l’homme. 1° Saint Augustin dit, De Civit. Dei, XIX, 15 : « L’homme étant doué de raison, et fait à l’image de Dieu, n’auroit dû régner, selon la volonté divine, que sur les êtres privés de raison; Dieu n’a pas voulu l’empire de l’homme sur l’homme, mais celui de l’homme sur les animaux. »"
+    },
+    {
+     "la": "Praeterea, illud quod est introductum in poenam peccati, non fuisset in statu innocentiae. Sed hominem subesse homini, introductum est in poenam peccati, dictum est enim mulieri post peccatum, sub potestate viri eris, ut dicitur Gen. III. Ergo in statu innocentiae non erat homo homini subiectus.",
+     "fr": "2° Ce qui a été établi en punition du péché, ne devoit pas avoir lieu dans l’état d’innocence. Mais l’empire de l’homme sur l’homme a été établi en punition du péché; car c’est après le péché qu’il a été dit à la femme, Genèse, III, 16 : « Tu seras sous le pouvoir de l’homme. » Donc, dans l’état d’innocence, l’homme n’étoit pas soumis à l’homme."
+    },
+    {
+     "la": "Praeterea, subiectio libertati opponitur. Sed libertas est unum de praecipuis bonis, quod in statu innocentiae non defuisset, quando nihil aberat quod bona voluntas cupere posset, ut Augustinus dicit XIV de Civ. Dei. Ergo homo homini in statu innocentiae non dominabatur.",
+     "fr": "3° La sujétion est l’opposé de la liberté. Or la liberté est un des principaux biens de l’homme, un bien qui ne lui eût pas manqué dans l’état d’innocence, puisque, selon la parole déjà citée de saint Augustin, « l’homme possédoit alors tout ce qu’une volonté droite peut désirer. » Donc l’homme, dans l’état d’innocence, n’avoit pas empire sur l’homme."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, conditio hominum in statu innocentiae non erat dignior quam conditio Angelorum. Sed inter Angelos quidam aliis dominantur, unde et unus ordo dominationum vocatur. Ergo non est contra dignitatem status innocentiae, quod homo homini dominaretur.",
+    "fr": "Mais c’est le contraire qu’il faut dire. L’homme en effet, dans l’état d’innocence, n’étoit pas placé dans une condition plus élevée que les anges. Or, parmi les anges, les uns exercent une certaine domination sur les autres, puisqu’il existe tout un ordre angélique qui se compose d’esprits appelés dominations. Donc il n’est pas contre la dignité de l’état d’innocence que l’homme eût dominé sur l’homme."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod dominium accipitur dupliciter. Uno modo, secundum quod opponitur servituti, et sic dominus dicitur cui aliquis subditur ut servus. Alio modo accipitur dominium, secundum quod communiter refertur ad subiectum qualitercumque, et sic etiam ille qui habet officium gubernandi et dirigendi liberos, dominus dici potest. Primo ergo modo accepto dominio, in statu innocentiae homo homini non dominaretur, sed secundo modo accepto dominio, in statu innocentiae homo homini dominari potuisset. Cuius ratio est, quia servus in hoc differt a libero, quod liber est causa sui, ut dicitur in principio Metaphys.; servus autem ordinatur ad alium. Tunc ergo aliquis dominatur alicui ut servo, quando eum cui dominatur ad propriam utilitatem sui, scilicet dominantis, refert. Et quia unicuique est appetibile proprium bonum, et per consequens contristabile est unicuique quod illud bonum quod deberet esse suum, cedat alteri tantum; ideo tale dominium non potest esse sine poena subiectorum. Propter quod, in statu innocentiae non fuisset tale dominium hominis ad hominem. Tunc vero dominatur aliquis alteri ut libero, quando dirigit ipsum ad proprium bonum eius qui dirigitur, vel ad bonum commune. Et tale dominium hominis, ad hominem in statu innocentiae fuisset, propter duo. Primo quidem, quia homo naturaliter est animal sociale, unde homines in statu innocentiae socialiter vixissent. Socialis autem vita multorum esse non posset, nisi aliquis praesideret, qui ad bonum commune intenderet, multi enim per se intendunt ad multa, unus vero ad unum. Et ideo philosophus dicit, in principio Politic., quod quandocumque multa ordinantur ad unum, semper invenitur unum ut principale et dirigens. Secundo quia, si unus homo habuisset super alium supereminentiam scientiae et iustitiae, inconveniens fuisset nisi hoc exequeretur in utilitatem aliorum; secundum quod dicitur I Petr. IV, *unusquisque gratiam quam accepit, in alterutrum illam administrantes*. Unde Augustinus dicit, XIX de Civ. Dei, quod *iusti non dominandi cupiditate imperant, sed officio consulendi, hoc naturalis ordo praescribit, ita Deus hominem condidit*.",
+    "fr": "La domination peut être entendue de deux manières : d’abord en tant qu’elle est l’opposé de la servitude; et dans ce sens, on appelle maître celui à qui un autre homme est soumis comme esclave. Puis on entend par domination, ce qui implique une sujétion quelconque; et dans ce sens, on appelle maître celui-là même qui a la charge de gouverner et de diriger des enfants. La domination, entendue de la première manière, n’eût pas existé dans l’état d’innocence; mais l’homme l’eût exercée sur l’homme, dans la seconde signification. Et la raison de cela est que l’esclave diffère de l’homme libre, en ce que « celui-ci existe pour lui-même, » suivant l’expression d’Aristote, et que l’esclave existe pour autrui. Ainsi un homme exerce sur un autre la domination qui implique la servitude, quand il fait servir à son utilité propre l’être qui lui est soumis. Or, comme chacun désire naturellement son bien, comme on ne peut voir, par conséquent, sans tristesse passer entièrement à un autre le bien auquel on a droit, une telle domination ne sauroit avoir lieu sans qu’il y ait peine ou malheur pour le sujet; et voilà pourquoi, dans l’état d’innocence, l’homme ne l’eût pas exercée sur l’homme. L’autorité s’accorde au contraire avec la liberté, quand celui qui obéit n’est dirigé que pour son propre bien ou pour le bien commun. Or une telle autorité eût été exercée par l’homme sur l’homme, dans l’état d’innocence; et cela pour deux raisons : d’abord parce que l’homme est un être destiné par la nature à vivre en société : ce qui fait que les hommes, même dans l’état d’innocence, eussent formé un corps social. Mais la vie sociale ne sauroit exister pour un grand nombre d’individus, s’il n’en est un qui ait la préséance et qui soit chargé de pourvoir au bien commun. Plus les hommes sont nombreux et plus ils se proposent d’objets divers; un seul n’a qu’un objet. Aussi, toutes les fois que plusieurs choses sont ordonnées par rapport à un but unique, selon la pensée du Philosophe, il se trouve toujours qu’une seule volonté préside et dirige. La seconde raison est que, du moment où l’on admet qu’un homme auroit eu sur les autres une supériorité de science et de justice, il faut admettre, comme une conséquence rigoureuse, qu’il en auroit usé pour le bien de tous, conformément à cette parole, I Petr., IV, 10 : « Que chacun répande sur les autres la grace qu’il a reçue. » Ce qui fait dire à saint Augustin, De Civit. Dei, XIX, 14 : « Les justes commandent non par l’amour du pouvoir, mais par le désir d’être utiles; » et plus loin, 15 : « Voilà ce que l’ordre naturel prescrit; c’est ainsi que Dieu a organisé l’homme. »",
+    "notes_latin": [
+     {
+      "livre": "de gouverner et de diriger des enfants",
+      "latin": "officium gubernandi et dirigendi liberos",
+      "sens": "des hommes libres"
+     }
+    ]
+   },
+   "reponses": [
+    {
+     "la": "Et per hoc patet responsio ad omnia obiecta, quae procedunt de primo modo dominii.",
+     "fr": "De là résulte clairement la réponse aux objections, qui se fondent toutes sur la première manière d’interpréter la domination."
+    }
+   ],
+   "pages": {
+    "fr": [
+     541,
+     543
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome troisième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique03thom",
+   "controle": "https://archive.org/details/sommetheologique0003thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   533,
+   543
+  ]
+ },
+ "revision": 2
+}

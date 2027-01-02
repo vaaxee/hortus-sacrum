@@ -1,0 +1,286 @@
+{
+ "ref": "Iª q. 95",
+ "partie": "Ia",
+ "question": 95,
+ "titre": {
+  "la": "De his quae attinent ad voluntatem primi hominis, gratia scilicet et iustitia",
+  "fr": "De ce qui a rapport à la volonté du premier homme, à savoir la grace et la justice."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de his quae pertinent ad voluntatem primi hominis. Et circa hoc consideranda sunt duo, primo quidem, de gratia et iustitia primi hominis; secundo, de usu iustitiae quantum ad dominium super alia. Circa primum quaeruntur quatuor. Primo, utrum primus homo creatus fuerit in gratia. Secundo, utrum in statu innocentiae habuerit animae passiones. Tertio, utrum habuit virtutes omnes. Quarto, utrum opera eius fuissent aeque efficacia ad merendum, sicut modo sunt.",
+  "fr": "Il faut maintenant porter notre attention sur ce qui regarde la volonté du premier homme.\n\nCette étude a un double objet : 1° La grace et la justice dans le premier homme; 2° L’exercice de la justice dans son domaine extérieur.\n\nSur le premier objet, quatre questions à résoudre : 1° Le premier homme a-t-il été créé dans l’état de grace? 2° Dans l’état d’innocence a-t-il eu les passions de l’ame? 3° A-t-il eu toutes les vertus? 4° Ses œuvres auroient-elles eu pour le mérite le même degré d’efficacité qu’elles ont maintenant?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 95 a. 1",
+   "titre": {
+    "la": "Utrum primus homo fuerit creatus in gratia",
+    "fr": "Le premier homme a-t-il été créé dans l’état de grace?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod primus homo non fuerit creatus in gratia. Apostolus enim, I Cor. XV, distinguens Adam a Christo, dicit, *factus est primus Adam in animam viventem; novissimus autem in spiritum vivificantem*. Sed vivificatio spiritus est per gratiam. Ergo hoc est proprium Christi, quod fuerit factus in gratia.",
+     "fr": "Il paroît que le premier homme n’a pas été créé dans l’état de grace. 1° L’Apôtre, I Cor., XV, 45, distinguant Adam du Christ, dit : « Le premier Adam fut fait ame vivante, le second, esprit vivifiant. » Mais la vivification de l’esprit est l’effet de la grace. Donc c’est le caractère propre du Christ d’avoir eu la grace dès sa formation."
+    },
+    {
+     "la": "Praeterea, Augustinus dicit, in libro de quaestionibus veteris et novi testamenti, quod *Adam non habuit spiritum sanctum*. Sed quicumque habet gratiam, habet spiritum sanctum. Ergo Adam non fuit creatus in gratia.",
+     "fr": "2° Saint Augustin dit, Quæst. vet. et nov. Test., CXXIII : « Adam n’eut pas l’Esprit saint. » Mais quiconque a la grace, a le Saint-Esprit. Donc l’homme n’eut pas la grace dès sa création."
+    },
+    {
+     "la": "Praeterea, Augustinus dicit, in libro de correptione et gratia, quod *Deus sic ordinavit Angelorum et hominum vitam, ut prius in eis ostenderet quid posset eorum liberum arbitrium, deinde quid posset suae gratiae beneficium, iustitiaeque iudicium*. Primo ergo condidit hominem et Angelum in sola naturali arbitrii libertate, et postmodum eis gratiam contulit.",
+     "fr": "3° Saint Augustin dit, De correct. et grat., X : « Dieu mit cette progression dans la vie des anges et des hommes, que d’abord il montra en eux ce que pouvoit leur libre arbitre, ensuite ce que pouvoit le bienfait de sa grace, et le jugement de la justice. » D’abord donc il créa l’homme et l’ange avec le libre arbitre seulement, et ce ne fut qu’ensuite qu’il y ajouta la grace."
+    },
+    {
+     "la": "Praeterea, Magister dicit, in XXIV distinctione libri II Sent., quod *homini in creatione datum est auxilium per quod stare poterat, sed non poterat proficere*. Quicumque autem habet gratiam, potest proficere per meritum. Ergo primus homo non fuit creatus in gratia.",
+     "fr": "4° Le Maître enseigne, De Sent., II, 24, que « l’homme, en sa création, reçut un secours à l’aide duquel il pouvoit se maintenir, mais non pas progresser. » Or quiconque a la grace, peut croître par le mérite. Donc le premier homme ne fut pas créé dans l’état de grace."
+    },
+    {
+     "la": "Praeterea, ad hoc quod aliquis accipiat gratiam, requiritur consensus ex parte recipientis, cum per hoc perficiatur matrimonium quoddam spirituale inter Deum et animam. Sed consensus in gratiam esse non potest nisi prius existentis. Ergo homo non accepit gratiam in primo instanti suae creationis.",
+     "fr": "5° Pour qu’un sujet reçoive la grace, il faut le consentement de ce sujet, puisque par là s’opère comme un mariage spirituel entre Dieu et l’ame. Mais le consentement à la grace suppose la préexistence de celui qui consent. Donc l’homme ne reçut point la grace au premier instant de sa création."
+    },
+    {
+     "la": "Praeterea, natura plus distat a gratia quam gratia a gloria, quae nihil est aliud quam gratia consummata. Sed in homine gratia praecessit gloriam. Ergo multo magis natura praecessit gratiam.",
+     "fr": "6° Il y a plus loin de la nature à la grace que de la grace à la gloire, qui elle-même n’est que la grace consommée. Mais pour l’homme, la grace précéda la gloire. Donc, à plus forte raison, la nature a dû précéder la grace."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, homo et Angelus aequaliter ordinantur ad gratiam. Sed Angelus est creatus in gratia, dicit enim Augustinus, XII de Civ. Dei, quod *Deus simul erat in eis condens naturam et largiens gratiam*. Ergo et homo creatus fuit in gratia.",
+    "fr": "Mais c’est le contraire qu’il faut dire; l’homme et l’ange sont également ordonnés en vue de la grace. Or l’ange a été créé dans l’état de grace, puisque saint Augustin dit, De Civit. Dei, XII : « Dieu étoit en eux, en même temps créant la nature et répandant la grace. » Donc l’homme, lui aussi, fut créé dans l’état de grace."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod quidam dicunt quod primus homo non fuit quidem creatus in gratia, sed tamen postmodum gratia fuit sibi collata antequam peccasset, plurimae enim sanctorum auctoritates attestantur hominem in statu innocentiae gratiam habuisse. Sed quod etiam fuerit conditus in gratia, ut alii dicunt, videtur requirere ipsa rectitudo primi status, in qua Deus hominem fecit, secundum illud Eccle. VII, *Deus fecit hominem rectum*. Erat enim haec rectitudo secundum hoc, quod ratio subdebatur Deo, rationi vero inferiores vires, et animae corpus. Prima autem subiectio erat causa et secundae et tertiae, quandiu enim ratio manebat Deo subiecta, inferiora ei subdebantur, ut Augustinus dicit. Manifestum est autem quod illa subiectio corporis ad animam, et inferiorum virium ad rationem, non erat naturalis, alioquin post peccatum mansisset, cum etiam in Daemonibus data naturalia post peccatum permanserint, ut Dionysius dicit cap. IV de Div. Nom. Unde manifestum est quod et illa prima subiectio, qua ratio Deo subdebatur, non erat solum secundum naturam, sed secundum supernaturale donum gratiae, non enim potest esse quod effectus sit potior quam causa. Unde Augustinus dicit, XIII de Civ. Dei, quod *posteaquam praecepti facta transgressio est, confestim, gratia deserente divina, de corporum suorum nuditate confusi sunt, senserunt enim motum inobedientis carnis suae, tanquam reciprocam poenam inobedientiae suae*. Ex quo datur intelligi, si deserente gratia soluta est obedientia carnis ad animam, quod per gratiam in anima existentem inferiora ei subdebantur.",
+    "fr": "Quelques-uns disent que le premier homme ne fut point créé dans l’état de grace, mais que, cependant, peu après la grace lui fut donnée avant qu’il eût péché. La plupart des saints enseignent que l’homme, dans l’état d’innocence, a eu la grace. Mais qu’il ait été créé dans l’état de grace, comme d’autres disent, cela paroît plus en harmonie avec la rectitude elle-même du premier état dans lequel Dieu fit l’homme, selon cette parole, Eccli., VII, 30 : « Dieu fit l’homme droit. » Cette rectitude consistoit en ce que la raison étoit soumise à Dieu; à la raison étoient soumises les puissances inférieures, et à l’ame le corps. Et la première soumission étoit la cause de la seconde et de la troisième; car tant que la raison resta soumise à Dieu, la partie inférieure fut obéissante à la raison. Or il est évident que cet ordre de dépendance du corps par rapport à l’ame, des puissances inférieures envers la raison, avoit un autre principe que la nature; s’il n’en étoit ainsi, cet ordre auroit subsisté encore après le péché, puisque même dans les démons, les dons naturels survécurent après le péché commis, comme saint Denis le dit, De div. Nom., IV. D’où il résulte que cette première soumission de la raison à Dieu n’avoit pas pour principe la nature toute seule, mais le don surnaturel de la grace, puisque l’effet ne peut être plus relevé que la cause : ce qui fait dire à saint Augustin, De Civit. Dei, XIII, 13 : « La violation du précepte étant consommée, aussitôt la grace divine se retira, et la nudité de leur corps les fit rougir; ils sentirent que leur chair devenue désobéissante se révoltoit à son tour pour les punir de leur propre désobéissance. » Ce qui nous fait comprendre que la chair se dégagea de l’obéissance envers l’ame quand la grace se retira, parce que c’étoit la grace vivant dans l’ame, qui lui soumettoit la partie inférieure."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod apostolus illa verba inducit ad ostendendum esse corpus spirituale, si est corpus animale, quia vita spiritualis corporis incoepit in Christo, qui est primogenitus ex mortuis, sicut vita corporis animalis incoepit in Adam. Non ergo ex verbis apostoli habetur quod Adam non fuit spiritualis secundum animam; sed quod non fuit spiritualis secundum corpus.",
+     "fr": "Je réponds aux arguments : 1° L’Apôtre a employé ces expressions pour montrer qu’il y a un corps spirituel comme il y a un corps animal; comme la vie du corps spirituel a commencé en Jésus-Christ qui est le premier né d’entre les morts, de même la vie du corps animal commença en Adam. Donc, de ces paroles de l’Apôtre il ne résulte pas qu’Adam ne fut point spirituel quant à l’ame, mais il résulte qu’il ne fut point spirituel quant au corps."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut Augustinus dicit in eodem loco, non negatur quin aliquo modo fuerit in Adam spiritus sanctus, sicut et in aliis iustis, sed quod non sic fuerit in eo, sicut nunc est in fidelibus, qui admittuntur ad perceptionem haereditatis aeternae statim post mortem.",
+     "fr": "2° Comme saint Augustin le dit au même endroit, on ne nie pas qu’Adam ait reçu certaines communications du Saint-Esprit comme les autres justes, mais que l’Esprit saint n’aura pas été en lui comme il est maintenant dans les fidèles, qui sont admis à la participation de l’héritage éternel, aussitôt après la mort."
+    },
+    {
+     "la": "Ad tertium dicendum quod ex illa auctoritate Augustini non habetur quod Angelus vel homo prius fuerit creatus in naturali libertate arbitrii, quam habuisset gratiam, sed quod prius ostendit quid in eis posset liberum arbitrium ante confirmationem, et quid postmodum consecuti sunt per auxilium gratiae confirmantis.",
+     "fr": "3° Du texte allégué de saint Augustin, on ne peut conclure que l’ange et l’homme aient été créés avec le libre arbitre naturel avant que d’avoir la grace; ce texte montre ce qu’auroit pu le libre arbitre en eux avant la confirmation en grace, et ce qu’ils auroient réalisé ensuite avec le secours de la grace confirmante."
+    },
+    {
+     "la": "Ad quartum dicendum quod Magister loquitur secundum opinionem illorum qui posuerunt hominem non esse creatum in gratia, sed in naturalibus tantum. Vel potest dici quod, etsi homo fuerit creatus in gratia, non tamen habuit ex creatione naturae quod posset proficere per meritum, sed ex superadditione gratiae.",
+     "fr": "4° Le Maître parle dans le sens de ceux qui prétendent que l’homme n’a pas été créé dans l’état de grace, mais seulement avec des facultés naturelles. On peut donner aussi cette autre réponse : Bien que l’homme ait été créé dans l’état de la grace, il n’a pourtant pas, en vertu de ce qu’il tient de la création de sa nature, la possibilité d’acquérir des mérites, mais seulement en vertu d’une grace surajoutée."
+    },
+    {
+     "la": "Ad quintum dicendum quod, cum motus voluntatis non sit continuus, nihil prohibet etiam in primo instanti suae creationis primum hominem gratiae consensisse.",
+     "fr": "5° L’acte de la volonté n’ayant pas besoin de succession de temps, rien n’empêche qu’au premier instant de sa création le premier homme n’ait consenti à la grace."
+    },
+    {
+     "la": "Ad sextum dicendum quod gloriam meremur per actum gratiae, non autem gratiam per actum naturae. Unde non est similis ratio.",
+     "fr": "6° Comme nous pouvons mériter la gloire par l’acte de la grace, tandis que nous ne pouvons pas mériter la grace par l’acte de la nature, il n’y a pas de parité."
+    }
+   ],
+   "pages": {
+    "fr": [
+     521,
+     524
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 95 a. 2",
+   "titre": {
+    "la": "Utrum in primo homine fuerint animae passiones",
+    "fr": "Le premier homme a-t-il eu les passions de l’ame?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod in primo homine non fuerint animae passiones. Secundum enim passiones animae contingit quod caro concupiscit adversus spiritum. Sed hoc non erat in statu innocentiae. Ergo in statu innocentiae non erant animae passiones.",
+     "fr": "Il paroît que dans le premier état il n’y a point eu les passions de l’ame. 1° Il est selon les passions de l’ame, que « la chair ait des désirs contraires à ceux de l’esprit. » Mais il n’en étoit pas ainsi dans l’état d’innocence. Donc, dans l’état d’innocence, les passions n’existoient pas."
+    },
+    {
+     "la": "Praeterea, anima Adae erat nobilior quam corpus. Sed corpus Adae fuit impassibile. Ergo nec in anima eius fuerunt passiones.",
+     "fr": "2° L’ame d’Adam étoit plus noble que son corps. Mais le corps d’Adam fut impassible. Donc son ame aussi fut exempte de passions."
+    },
+    {
+     "la": "Praeterea, per virtutem moralem comprimuntur animae passiones. Sed in Adam fuit virtus moralis perfecta. Ergo totaliter passiones excludebantur ab eo.",
+     "fr": "3° C’est par la vertu morale que les passions de l’ame sont réprimées. Or en Adam la vertu morale fut dans sa perfection. Donc il étoit absolument exempt de passions."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Augustinus, XIV de Civ. Dei, quod erat in eis amor imperturbatus in Deum, et quaedam aliae animae passiones.",
+    "fr": "Mais c’est le contraire qu’il faut dire avec saint Augustin qui enseigne, De Civit. Dei, XIV, qu’il y avoit en eux (dans nos premiers parents) un amour calme pour Dieu, et quelques autres passions de l’ame."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod passiones animae sunt in appetitu sensuali, cuius obiectum est bonum et malum. Unde omnium passionum animae quaedam ordinantur ad bonum, ut amor et gaudium; quaedam ad malum, ut timor et dolor. Et quia in primo statu nullum malum aderat nec imminebat; nec aliquod bonum aberat, quod cuperet bona voluntas pro tempore illo habendum, ut patet per Augustinum XIV de Civ. Dei, omnes illae passiones quae respiciunt malum, in Adam non erant ut timor et dolor et huiusmodi; similiter nec illae passiones quae respiciunt bonum non habitum et nunc habendum, ut cupiditas aestuans. Illae vero passiones quae possunt esse boni praesentis, ut gaudium et amor; vel quae sunt futuri boni ut suo tempore habendi, ut desiderium et spes non affligens; fuerunt in statu innocentiae. Aliter tamen quam in nobis. Nam in nobis appetitus sensualis, in quo sunt passiones, non totaliter subest rationi, unde passiones quandoque sunt in nobis praevenientes iudicium rationis, et impedientes; quandoque vero ex iudicio rationis consequentes, prout sensualis appetitus aliqualiter rationi obedit. In statu vero innocentiae inferior appetitus erat rationi totaliter subiectus, unde non erant in eo passiones animae, nisi ex rationis iudicio consequentes.",
+    "fr": "Les passions de l’ame sont dans l’appétit sensitif, dont l’objet est le bien et le mal; aussi parmi les passions de l’ame, les unes se rapportent à un bien, comme l’amour et la joie, les autres à un mal, comme la crainte et la douleur. Dans l’état primitif, l’homme n’étoit ni atteint ni menacé par le mal; aucun bien ne manquoit dont une sage volonté pouvoit désirer l’actuelle possession, comme l’enseigne saint Augustin; aussi les passions qui envisagent un mal, comme la crainte, la douleur et autres semblables, n’étoient point en Adam; ni ces passions qui se préoccupent d’un bien qu’on n’a pas, et qu’on voudroit actuellement avoir, comme fait l’ardente cupidité. Quant à ces passions qui peuvent se rapporter à un bien présent, comme la joie et l’amour, ou à un bien à venir qui sera possédé en son temps, comme le désir, l’espérance exempte de peine, elles se trouvèrent dans l’état d’innocence, autrement cependant qu’en nous : car en nous, l’appétit sensitif (où résident les passions) n’est pas entièrement soumis à la raison; ce qui fait que tantôt les passions préviennent en nous le jugement de la raison et l’empêchent, tantôt, au contraire, se rangent à son jugement, selon le degré de soumission de l’appétit sensitif à la raison. Dans l’état d’innocence, au contraire, l’appétit inférieur obéissoit absolument à la raison, de telle sorte que les passions de l’ame n’existoient alors qu’à la suite d’un jugement de la raison."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod caro concupiscit adversus spiritum, per hoc quod passiones rationi repugnant, quod in statu innocentiae non erat.",
+     "fr": "Je réponds aux arguments : 1° La chair convoite contre l’esprit, en ce sens que les passions sont en opposition avec la raison; ce qui n’existoit pas dans l’état d’innocence."
+    },
+    {
+     "la": "Ad secundum dicendum quod corpus humanum in statu innocentiae erat impassibile quantum ad passiones quae removent dispositionem naturalem, ut infra dicetur. Et similiter anima fuit impassibilis quantum ad passiones quae impediunt rationem.",
+     "fr": "2° Dans l’état d’innocence, le corps de l’homme étoit inaccessible aux passions qui troublent l’ordre naturel; et de même son ame fut sans rien ressentir de la part des passions qui entravent la raison."
+    },
+    {
+     "la": "Ad tertium dicendum quod perfecta virtus moralis non totaliter tollit passiones, sed ordinat eas, *temperati enim est concupiscere sicut oportet, et quae oportet*, ut dicitur in III Ethic.",
+     "fr": "3° La vertu morale parfaite ne détruit pas totalement les passions, mais elle les règle; car l’homme tempérant est celui qui désire comme il faut, et ce qu’il faut, suivant la parole du Philosophe, Ethic., III."
+    }
+   ],
+   "pages": {
+    "fr": [
+     525,
+     526
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 95 a. 3",
+   "titre": {
+    "la": "Utrum Adam habuerit omnes virtutes",
+    "fr": "Adam a-t-il eu toutes les vertus?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod Adam non habuerit omnes virtutes. Quaedam enim virtutes ordinantur ad refraenandam immoderantiam passionum; sicut per temperantiam refraenatur immoderata concupiscentia, et per fortitudinem immoderatus timor. Sed immoderantia passionum non erat in statu innocentiae. Ergo nec dictae virtutes.",
+     "fr": "Il paroît qu’Adam n’a point eu toutes les vertus. 1° Certaines vertus ont pour but de modérer la trop grande énergie des passions. Ainsi la tempérance réprime ce qu’il y a d’excessif dans la concupiscence, la force, ce qu’il y a d’exagéré dans la crainte. Mais dans l’état d’innocence, il n’y avoit point de passions immodérées; par suite, point de vertus de ce genre."
+    },
+    {
+     "la": "Praeterea, quaedam virtutes sunt circa passiones respicientes malum; ut mansuetudo circa iras, et fortitudo circa timores. Sed tales passiones non erant in statu innocentiae, ut dictum est. Ergo nec huiusmodi virtutes.",
+     "fr": "2° Certaines vertus ont action sur des passions qui tendent au mal, comme la douceur sur la colère, et la force sur la crainte. Mais de telles passions n’étoient point dans l’état d’innocence, ni par suite de telles vertus."
+    },
+    {
+     "la": "Praeterea, poenitentia est quaedam virtus respiciens peccatum prius commissum. Misericordia etiam est quaedam virtus respiciens miseriam. Sed in statu innocentiae non erat peccatum nec miseria. Ergo neque huiusmodi virtutes.",
+     "fr": "3° La pénitence est une vertu particulière qui se rapporte à un péché commis; la miséricorde est une vertu spéciale qui suppose une misère. Mais dans l’état d’innocence, il n’y avoit ni péché ni misère; donc point de vertus de ce genre."
+    },
+    {
+     "la": "Praeterea, perseverantia est quaedam virtus. Sed hanc Adam non habuit; ut sequens peccatum ostendit. Ergo non habuit omnes virtutes.",
+     "fr": "4° La persévérance est une vertu. Adam ne l’eut pas : son péché le prouve. Donc il n’eut pas toutes les vertus."
+    },
+    {
+     "la": "Praeterea, fides quaedam virtus est. Sed haec in statu innocentiae non fuit, importat enim aenigmaticam cognitionem, quae perfectioni primi status repugnare videtur.",
+     "fr": "5° La foi est une vertu : elle n’exista pas dans l’état d’innocence; car elle suppose obscurité dans les connoissances, ce qui semble répugner à la perfection du premier état."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, in quadam homilia, *princeps vitiorum devicit Adam de limo terrae ad imaginem Dei factum, pudicitia armatum, temperantia compositum, claritate splendidum*.",
+    "fr": "Mais c’est le contraire qu’il faut dire avec saint Augustin, qui dit dans une de ses Homélies : « Le prince du mal surmonta Adam fait du limon de la terre à l’image de Dieu, paré de pudeur, beau de tempérance, revêtu de charité. »",
+    "notes_latin": [
+     {
+      "livre": "revêtu de charité",
+      "latin": "claritate splendidum",
+      "sens": "resplendissant de clarté"
+     }
+    ]
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod homo in statu innocentiae aliqualiter habuit omnes virtutes. Et hoc ex dictis potest esse manifestum. Dictum est enim supra quod talis erat rectitudo primi status, quod ratio erat Deo subiecta, inferiores autem vires rationi. Virtutes autem nihil aliud sunt quam perfectiones quaedam, quibus ratio ordinatur in Deum, et inferiores vires disponuntur secundum regulam rationis; ut magis patebit cum de virtutibus agetur. Unde rectitudo primi status exigebat ut homo aliqualiter omnes virtutes haberet. Sed considerandum est quod virtutum quaedam sunt, quae de sui ratione nullam imperfectionem important, ut caritas et iustitia. Et huiusmodi virtutes fuerunt in statu innocentiae simpliciter, et quantum ad habitum et quantum ad actum. Quaedam vero sunt, quae de sui ratione imperfectionem important, vel ex parte actus vel ex parte materiae. Et si huiusmodi imperfectio non repugnat perfectioni primi status, nihilominus huiusmodi virtutes poterant esse in primo statu; sicut fides, quae est eorum quae non videntur, et spes, quae est eorum quae non habentur. Perfectio enim primi status non se extendebat ad hoc, ut videret Deum per essentiam, et ut haberet eum cum fruitione finalis beatitudinis, unde fides et spes esse poterant in primo statu, et quantum ad habitum et quantum ad actum. Si vero imperfectio quae est de ratione virtutis alicuius, repugnat perfectioni primi status, poterat huiusmodi virtus ibi esse secundum habitum, sed non secundum actum, ut patet de poenitentia, quae est dolor de peccato commisso, et de misericordia, quae est dolor de miseria aliena; perfectioni enim primi status repugnat tam dolor, quam culpa et miseria. Unde huiusmodi virtutes erant in primo homine secundum habitum, sed non secundum actum, erat enim primus homo sic dispositus, ut si peccatum praecessisset, doleret; et similiter si miseriam in alio videret, eam pro posse repelleret. Sicut philosophus dicit, in IV Ethic., quod verecundia, quae est de turpi facto, *contingit studioso solum sub conditione, est enim sic dispositus, quod verecundaretur si turpe aliquid committeret*.",
+    "fr": "L’homme, dans l’état d’innocence, eut en quelque manière toutes les vertus. Cela résulte clairement de ce qui a été dit. Car, d’après ce qui a été dit plus haut, telle étoit la rectitude du premier état, que la raison étoit soumise à Dieu, et les puissances inférieures à la raison. Or les vertus ne sont rien autre chose que des perfections qui établissent la relation de l’ordre entre l’ame et Dieu, entre les puissances inférieures et les lois de la raison, comme on le montrera plus clairement en traitant des vertus. La rectitude du premier état exigeoit donc que l’homme eût, au moins en quelque manière, toutes les vertus. Mais il faut remarquer que parmi les vertus, il y en a qui sont telles en leur essence qu’elles n’admettent aucune imperfection, comme la charité et la justice; ces vertus existèrent absolument dans l’état d’innocence, et quant à l’habitude et quant à l’acte. D’autres sont telles que leur idée première entraîne l’idée d’imperfection, soit dans l’acte, soit dans la matière, si cette imperfection ne répugne pas à la perfection; ainsi des vertus comme la foi qui a pour objet ce qu’on ne voit pas, et l’espérance qui se rapporte à ce qu’on n’a pas, pouvoient se trouver dans l’état primitif dont la perfection n’alloit pas jusque-là, que l’homme pût voir Dieu dans son essence, et l’atteindre dans la jouissance de la béatitude finale. Donc la foi et l’espérance pouvoient être dans le premier état, et quant à l’habitude, et quant à l’acte. Si l’imperfection qui entre dans la notion d’une vertu répugne à la perfection du premier état, nous dirons que cette vertu pouvoit y être néanmoins, mais seulement en habitude et non en acte. Par exemple, la pénitence, qui est une douleur du péché commis, la miséricorde, qui est la douleur au sujet de la misère d’autrui, quoique le péché, la douleur et la misère répugnent également à l’excellence du premier état. Donc les vertus de ce genre étoient dans le premier homme, en habitude et non en acte. Car le premier homme étoit ainsi disposé que, le péché survenant, il devoit sentir la douleur; comme aussi la misère apparoissant dans un autre, il devoit la repousser de toutes ses forces. En ce sens, le Philosophe dit, Ethic., IV, que « la honte qui suit une mauvaise action affecte le sage seulement sous condition. » En effet, il est ainsi disposé qu’il rougiroit s’il avoit fait le mal.",
+    "notes_latin": [
+     {
+      "livre": "quoique le péché, la douleur et la misère répugnent également",
+      "latin": "perfectioni enim primi status repugnat tam dolor, quam culpa et miseria",
+      "sens": "car le péché, la douleur et la misère répugnent"
+     }
+    ]
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod accidit temperantiae et fortitudini quod superabundantiam passionum repellat, inquantum invenit passiones superabundantes in subiecto. Sed per se convenit huiusmodi virtutibus passiones moderari.",
+     "fr": "Je réponds aux arguments : 1° La tempérance et la force éloignent, il est vrai, l’excès des passions, quand elles trouvent dans un sujet des passions exagérées; mais il est de l’essence de ces vertus de tenir les passions dans la modération."
+    },
+    {
+     "la": "Ad secundum dicendum quod illae passiones ad malum ordinatae, repugnant perfectioni primi status, quae habent respectum ad malum in ipso qui afficitur passione, ut timor et dolor. Sed passiones quae respiciunt malum in altero, non repugnant perfectioni primi status, poterat enim homo in primo statu habere odio malitiam Daemonum, sicut et diligere bonitatem Dei. Unde et virtutes quae circa tales passiones essent, possent esse in primo statu, et quantum ad habitum et quantum ad actum. Quae vero sunt circa passiones respicientes malum in eodem subiecto, si circa huiusmodi solas passiones sunt, non poterant esse in primo statu secundum actum, sed solum secundum habitum; sicut de poenitentia et misericordia dictum est. Sed sunt quaedam virtutes quae non sunt circa has passiones solum, sed etiam circa alias; sicut temperantia, quae non solum est circa tristitias, sed etiam circa delectationes; et fortitudo, quae non solum est circa timores, sed etiam circa audaciam et spem. Unde poterat esse in primo statu actus temperantiae, secundum quod est moderativa delectationum; et similiter fortitudo, secundum quod est moderativa audaciae sive spei; non autem secundum quod moderantur tristitiam et timorem.",
+     "fr": "2° Les passions qui ont pour objet un mal, répugnent à la perfection du premier état, si ce mal est personnel au sujet qu’affecte la passion, comme la douleur et la crainte. Mais les passions qui regardent le mal dans un autre, ne répugnent pas à la perfection du premier état; en effet, l’homme pouvoit, dans le premier état, haïr la malice des démons, et aimer la bonté de Dieu. Donc les vertus modératrices de ces passions pouvoient exister dans l’état primitif, en habitude et même en acte.\n\nCertaines vertus s’exercent sur des passions relatives à un mal qui est dans le sujet lui-même. Si elles n’ont en vue que ces seules passions, ces vertus ne peuvent avoir été en acte dans l’état primitif, mais seulement en habitude, comme il a été dit de la pénitence et de la miséricorde. Mais il y a des vertus qui ont pour terme d’activité ces mêmes passions et d’autres encore; comme la tempérance qui s’exerce, non-seulement sur les tristesses, mais encore sur les délectations, et la force qui agit, non-seulement sur la crainte, mais encore sur le courage et l’espérance. Donc, dans l’état primitif, il pouvoit y avoir la tempérance en acte, en tant qu’elle modère les délectations; la force en acte, en tant qu’elle règle le courage et l’espérance, mais non pas en tant que ces vertus modèrent la tristesse ou la crainte."
+    },
+    {
+     "la": "Ad tertium patet solutio ex his quae dicta sunt.",
+     "fr": "3° La réponse est clairement dans ce que nous avons dit."
+    },
+    {
+     "la": "Ad quartum dicendum quod perseverantia dupliciter sumitur. Uno modo, prout est quaedam virtus, et sic significat quendam habitum, quo quis eligit perseverare in bono. Et sic Adam perseverantiam habuit. Alio modo, prout est circumstantia virtutis, et sic significat continuationem quandam virtutis absque interruptione. Et hoc modo Adam perseverantiam non habuit.",
+     "fr": "4° La persévérance peut être envisagée sous un double aspect : ou comme vertu, et alors elle est une habitude qui fait choisir de persévérer dans le bien, et, en ce sens, Adam eut la persévérance; ou bien comme une circonstance de la vertu, et alors elle est la continuation non interrompue de la vertu; en ce sens, Adam n’eut pas la persévérance."
+    },
+    {
+     "la": "Ad quintum patet responsio per ea quae dicta sunt.",
+     "fr": "5° La réponse est évidente après ce que nous avons dit."
+    }
+   ],
+   "pages": {
+    "fr": [
+     526,
+     530
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 95 a. 4",
+   "titre": {
+    "la": "Utrum opera primi hominis fuerint minus efficacia ad merendum quam opera nostra",
+    "fr": "Les œuvres du premier homme eurent-elles moins d’efficacité pour le mérite que les nôtres?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod opera primi hominis fuerint minus efficacia ad merendum quam opera nostra. Gratia enim ex Dei misericordia datur, quae magis indigentibus subvenit magis. Sed nos indigemus magis gratia quam primus homo in statu innocentiae. Ergo copiosius infunditur nobis gratia. Quae cum sit radix meriti, opera nostra efficaciora ad merendum redduntur.",
+     "fr": "Il semble que les œuvres du premier homme aient eu moins d’efficacité pour le mérite que les nôtres. 1° La grace est un don de la miséricorde de Dieu, qui accorde plus de secours à ceux qui ont plus de besoins. Or nous avons besoin de la grace plus que le premier homme dans l’état d’innocence. Donc la grace nous est donnée plus abondamment. Et comme la grace est le principe du mérite, nos œuvres deviennent par là plus fécondes en mérite."
+    },
+    {
+     "la": "Praeterea, ad meritum requiritur pugna quaedam et difficultas. Dicitur enim II ad Tim. II, *non coronabitur nisi qui legitime certaverit*. Et philosophus dicit, in II Ethic., quod *virtus est circa difficile et bonum*. Sed nunc est maior pugna et difficultas. Ergo et maior efficacia ad merendum.",
+     "fr": "2° Le mérite suppose lutte et difficulté; car il est dit, II Tim., II, 5 : « Aucun ne sera couronné, que celui qui aura bien combattu. » Le Philosophe dit, Ethic., II : « La vertu a pour objet le bon et le difficile. » Mais aujourd’hui il y a plus de luttes et de difficultés; donc aussi plus de mérite dans les œuvres."
+    },
+    {
+     "la": "Praeterea, Magister dicit, XXIV distinctione II libri Sent., quod *homo non meruisset, tentationi resistendo; nunc autem meretur qui tentationi resistit*. Ergo efficaciora sunt opera nostra ad merendum quam in primo statu.",
+     "fr": "3° Le Maître dit, Sent., II, 24 : « L’homme n’eût point mérité, en résistant à la tentation. » Mais aujourd’hui, la résistance à la tentation est méritoire. Donc nos œuvres sont plus efficaces pour le mérite que celles de l’état primitif."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quia secundum hoc, homo esset melioris conditionis post peccatum.",
+    "fr": "Mais c’est le contraire qu’il faut dire; car autrement la condition de l’homme seroit devenue meilleure après le péché."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod quantitas meriti ex duobus potest pensari. Uno modo, ex radice caritatis et gratiae. Et talis quantitas meriti respondet praemio essentiali, quod consistit in Dei fruitione, qui enim ex maiori caritate aliquid facit, perfectius Deo fruetur. Alio modo pensari potest quantitas meriti ex quantitate operis. Quae quidem est duplex, scilicet absoluta, et proportionalis. Vidua enim quae misit duo aera minuta in gazophylacium; minus opus fecit quantitate absoluta, quam illi qui magna munera posuerunt, sed quantitate proportionali vidua plus fecit, secundum sententiam domini, quia magis eius facultatem superabat. Utraque tamen quantitas meriti respondet praemio accidentali; quod est gaudium de bono creato. Sic igitur dicendum quod efficaciora fuissent hominis opera ad merendum in statu innocentiae quam post peccatum, si attendatur quantitas meriti ex parte gratiae; quae tunc copiosior fuisset, nullo obstaculo in natura humana invento. Similiter etiam, si consideretur absoluta quantitas operis, quia, cum homo esset maioris virtutis, maiora opera fecisset. Sed si consideretur quantitas proportionalis, maior invenitur ratio meriti post peccatum, propter hominis imbecillitatem, magis enim excedit parvum opus potestatem eius qui cum difficultate operatur illud, quam opus magnum potestatem eius qui sine difficultate operatur.",
+    "fr": "Pour apprécier la grandeur du mérite, il y a deux choses à mesurer : d’abord la charité et la grace qui en sont la source : à telle quantité de mérite correspond telle récompense essentielle, qui consiste dans la jouissance de Dieu; car qui a plus de charité en agissant, jouira de Dieu plus parfaitement. On peut encore mesurer la grandeur du mérite par la grandeur de l’œuvre; et celle-ci est de deux sortes : absolue et relative; car la veuve qui déposa deux petites pièces de cuivre dans le trésor, fit une œuvre moindre en quantité absolue que ceux qui déposèrent de riches offrandes; mais en quantité relative, la veuve fit plus qu’eux, au jugement du Seigneur, parce que l’œuvre dépassait davantage son pouvoir. Au reste, l’une et l’autre grandeur de mérite correspond à une récompense accidentelle, qui est la jouissance qu’on trouve dans un bien créé. Il faut donc dire que les œuvres de l’homme eussent été plus efficaces pour le mérite, dans l’état d’innocence qu’après le péché, si nous apprécions la grandeur du mérite par la mesure de grace, qui alors eût été, en effet, plus abondante, la nature humaine ne lui opposant aucun obstacle. La solution sera la même, si on considère la grandeur absolue de l’œuvre; car l’homme ayant alors plus de puissance pour le bien, auroit fait de plus grandes œuvres. Mais si on considère la quantité relative, il y a après le péché une plus grande cause de mérites, par suite de l’infirmité de l’homme; car une œuvre petite demande plus d’efforts à celui qui ne la fait qu’avec difficulté, qu’une œuvre grande à celui qui l’accomplit sans peine."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod homo post peccatum ad plura indiget gratia quam ante peccatum, sed non magis. Quia homo, etiam ante peccatum, indigebat gratia ad vitam aeternam consequendam, quae est principalis necessitas gratiae. Sed homo post peccatum, super hoc, indiget gratia etiam ad peccati remissionem, et infirmitatis sustentationem.",
+     "fr": "Je réponds aux arguments : 1° Après le péché, la grace est nécessaire à l’homme pour plus de choses qu’avant le péché, mais non pas davantage; car l’homme, même avant qu’il eût péché, avoit besoin de la grace pour gagner la vie éternelle. Or c’est pour cela principalement que la grace est nécessaire. Mais après le péché, l’homme a en outre besoin de la grace pour être purifié de ses péchés, et soutenu dans sa foiblesse."
+    },
+    {
+     "la": "Ad secundum dicendum quod difficultas et pugna pertinent ad quantitatem meriti, secundum quantitatem operis proportionalem, ut dictum est. Et est signum promptitudinis voluntatis, quae conatur ad id quod est sibi difficile, promptitudo autem voluntatis causatur ex magnitudine caritatis. Et tamen potest contingere quod aliquis ita prompta voluntate faciat opus aliquod facile, sicut alius difficile, quia paratus esset facere etiam quod sibi esset difficile. Difficultas tamen actualis, inquantum est poenalis, habet etiam quod sit satisfactoria pro peccato.",
+     "fr": "2° La difficulté et la lutte comptent dans la grandeur du mérite, selon la grandeur relative de l’œuvre, comme il a été dit. La volonté montre sa bonne disposition quand elle fait effort contre ce qui lui oppose difficulté; mais la parfaite disposition de la volonté a pour principe une grande charité. Or il peut arriver qu’un homme, accomplissant une œuvre facile, ait une volonté aussi parfaite qu’un autre qui fait une œuvre difficile, parce qu’il seroit prêt à faire même ce qui lui présenteroit de la difficulté. Cependant la difficulté actuelle étant une peine, est aussi, dans sa même mesure, une satisfaction pour le péché."
+    },
+    {
+     "la": "Ad tertium dicendum quod resistere tentationi primo homini non fuisset meritorium, secundum opinionem ponentium quod gratiam non haberet; sicut nec modo est meritorium non habenti gratiam. Sed in hoc est differentia, quia in primo statu nihil erat interius impellens ad malum, sicut modo est, unde magis tunc poterat homo resistere tentationi sine gratia, quam modo.",
+     "fr": "3° Que l’homme n’eût point acquis de mérite en résistant à la tentation, cela est vrai, dans l’opinion de ceux qui prétendent qu’il n’avoit pas la grace, comme cela est vrai, encore aujourd’hui, de ceux qui ne l’ont pas. Il y a cependant une différence : dans le premier état, rien ne poussoit intérieurement au mal, comme il arrive aujourd’hui; ce qui fait que l’homme pouvoit alors, plus facilement qu’aujourd’hui, résister à la tentation sans le secours de la grace."
+    }
+   ],
+   "pages": {
+    "fr": [
+     530,
+     532
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome troisième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique03thom",
+   "controle": "https://archive.org/details/sommetheologique0003thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   521,
+   533
+  ]
+ },
+ "revision": 2
+}

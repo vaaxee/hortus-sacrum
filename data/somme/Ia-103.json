@@ -1,0 +1,431 @@
+{
+ "ref": "Iª q. 103",
+ "partie": "Ia",
+ "question": 103,
+ "titre": {
+  "la": "De gubernatione rerum in communi",
+  "fr": "Du gouvernement des choses en général."
+ },
+ "prooemium": {
+  "la": "Postquam praemissum est de creatione rerum et distinctione earum, restat nunc tertio considerandum de rerum gubernatione. Et primo, in communi; secundo, in speciali de effectibus gubernationis. Circa primum quaeruntur octo. Primo, utrum mundus ab aliquo gubernetur. Secundo, quis sit finis gubernationis ipsius. Tertio, utrum gubernetur ab uno. Quarto, de effectibus gubernationis. Quinto, utrum omnia divinae gubernationi subsint. Sexto, utrum omnia immediate gubernentur a Deo. Septimo, utrum divina gubernatio cassetur in aliquo. Octavo, utrum aliquid divinae providentiae contranitatur.",
+  "fr": "Après avoir traité de la création des choses et de leur distinction, il convient que nous traitions, à la suite, du gouvernement des créatures. Nous considérerons d’abord ce gouvernement en général; puis nous en examinerons les effets en particulier.\n\nSur le premier point, huit questions à résoudre : 1° Le monde est-il gouverné par quelqu’un? 2° Quelle est la fin du gouvernement du monde? 3° Est-il gouverné par un seul? 4° Quels sont les effets de ce gouvernement? 5° Toutes choses sont-elles soumises au gouvernement divin? 6° Toutes choses sont-elles immédiatement gouvernées par Dieu? 7° Le gouvernement divin est-il empêché sur quelque point? 8° Est-il quelque chose qui résiste à la divine providence?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 103 a. 1",
+   "titre": {
+    "la": "Utrum mundus gubernetur ab aliquo",
+    "fr": "Le monde est-il gouverné par quelqu’un?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod mundus non gubernetur ab aliquo. Illorum enim est gubernari, quae moventur vel operantur propter finem. Sed res naturales, quae sunt magna pars mundi, non moventur aut operantur propter finem, quia non cognoscunt finem. Ergo mundus non gubernatur.",
+     "fr": "Il paroît que le monde n’est pas gouverné par quelqu’un. 1° Il n’appartient d’être gouverné qu’aux êtres qui se meuvent ou qui agissent par rapport à une fin. Mais les choses naturelles, qui forment la majeure partie du monde, ne se meuvent ni n’agissent pour une fin, puisqu’elles ne peuvent pas même en avoir la connoissance. Donc le monde n’est pas gouverné."
+    },
+    {
+     "la": "Praeterea, eorum est proprie gubernari, quae ad aliquid moventur. Sed mundus non videtur ad aliquid moveri, sed in se stabilitatem habet. Ergo non gubernatur.",
+     "fr": "2° On ne gouverne, à proprement parler, qu’une chose qui se meut vers une autre. Mais le monde ne se meut pas vers un autre objet, il est stable en lui-même. Donc il n’est pas gouverné."
+    },
+    {
+     "la": "Praeterea, id quod in se habet necessitatem qua determinatur ad unum, non indiget exteriori gubernante. Sed principaliores mundi partes quadam necessitate determinantur ad unum in suis actibus et motibus. Ergo mundus gubernatione non indiget.",
+     "fr": "3° Ce qui porte en soi la nécessité par laquelle il est déterminé dans son être, n’a pas besoin d’un gouvernement extérieur. Mais les principales parties du monde sont déterminées par une sorte de nécessité intrinsèque dans leurs actes et leurs mouvements. Donc le monde n’a pas besoin d’être gouverné."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Sap. XIV, *tu autem, pater, gubernas omnia providentia*. Et Boetius dicit, in libro de Consol., *o qui perpetua mundum ratione gubernas*.",
+    "fr": "Mais le contraire est ainsi formulé dans l’Ecriture, Sapient., XIV, 3 : « Mais vous, ô Père, vous gouvernez toutes choses par votre providence. » Boëce dit également, De consol. lib. III, metr. 9 : « O vous qui gouvernez le monde par votre éternelle sagesse. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod quidam antiqui philosophi gubernationem mundo subtraxerunt, dicentes omnia fortuito agi. Sed haec positio ostenditur esse impossibilis ex duobus. Primo quidem, ex eo quod apparet in ipsis rebus. Videmus enim in rebus naturalibus provenire quod melius est, aut semper aut in pluribus, quod non contingeret, nisi per aliquam providentiam res naturales dirigerentur ad finem boni, quod est gubernare. Unde ipse ordo certus rerum manifeste demonstrat gubernationem mundi, sicut si quis intraret domum bene ordinatam, ex ipsa domus ordinatione ordinatoris rationem perpenderet; ut, ab Aristotele dictum, Tullius introducit in libro de natura deorum. Secundo autem apparet idem ex consideratione divinae bonitatis, per quam res in esse productae sunt, ut ex supra dictis patet. Cum enim optimi sit optima producere, non convenit summae Dei bonitati quod res productas ad perfectum non perducat. Ultima autem perfectio uniuscuiusque est in consecutione finis. Unde ad divinam bonitatem pertinet ut, sicut produxit res in esse, ita etiam eas ad finem perducat. Quod est gubernare.",
+    "fr": "Plusieurs anciens philosophes refusoient au monde un gouvernement et prétendoient que tout étoit conduit par le hasard. Mais cette hypothèse est inadmissible pour deux principales raisons : la première nous frappe dans les créatures; car nous y voyons se produire toujours ou presque toujours ce que notre esprit conçoit de meilleur. Or, cela n’arriveroit pas si les choses naturelles n’étoient dirigées vers le bien par une sagesse supérieure, c’est-à-dire si elles n’étoient pas gouvernées. Donc l’ordre que nous voyons si manifestement régner dans l’univers, en montre à nos yeux le gouvernement. Ainsi, quand un homme entre dans une maison bien ordonnée, il voit, d’après cet ordre même, la sagesse et l’esprit de celui qui l’a établi; c’est la comparaison faite par Aristote et renouvelée par Cicéron dans son traité De la nature des Dieux. La seconde raison ressort de la bonté divine par laquelle les êtres sont produits, comme nous l’avons déjà plusieurs fois démontré. Comme une cause parfaite doit produire des effets excellents, il ne convenoit pas à la suprême bonté de Dieu de ne pas conduire à leur perfection les choses créées par elle. Or, la dernière perfection de chaque chose consiste dans la réalisation de sa fin. Il appartient donc à la bonté divine, non-seulement de produire les êtres, mais encore de les conduire à leur fin, ce qui n’est autre chose que les gouverner."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod aliquid movetur vel operatur propter finem dupliciter. Uno modo, sicut agens seipsum in finem, ut homo et aliae creaturae rationales, et talium est cognoscere rationem finis, et eorum quae sunt ad finem. Aliquid autem dicitur moveri vel operari propter finem, quasi ab alio actum vel directum in finem, sicut sagitta movetur ad signum directa a sagittante, qui cognoscit finem, non autem sagitta. Unde sicut motus sagittae ad determinatum finem demonstrat aperte quod sagitta dirigitur ab aliquo cognoscente; ita certus cursus naturalium rerum cognitione carentium, manifeste declarat mundum ratione aliqua gubernari.",
+     "fr": "Je réponds aux arguments : 1° Un être peut se mouvoir ou agir pour sa fin de deux manières : d’abord comme tendant de lui-même vers cette fin, ce qui a lieu dans l’homme et les autres créatures raisonnables; et de tels êtres ont la connoissance de leur fin et des moyens propres à les y conduire. En second lieu une chose est dite agir ou se mouvoir vers sa fin en tant qu’elle est mûe ou poussée par un agent extérieur; ainsi la flèche que le sagittaire dirige vers son but et qui n’est qu’un simple instrument entre ses mains. De même donc que le mouvement de la flèche vers un but déterminé fait clairement voir que cette flèche est dirigée par un être intelligent, de même le cours régulier des choses naturelles et matérielles manifeste d’une manière éclatante que le monde est gouverné par une raison supérieure."
+    },
+    {
+     "la": "Ad secundum dicendum quod in omnibus rebus creatis est aliquid stabile, ad minus prima materia; et aliquid ad motum pertinens, ut sub motu etiam operationem comprehendamus. Et quantum ad utrumque, res indiget gubernatione, quia hoc ipsum quod in rebus est stabile, in nihilum decideret (quia ex nihilo est), nisi manu gubernatoris servaretur, ut infra patebit.",
+     "fr": "2° Dans tous les êtres créés il y a quelque chose de stable, ne seroit-ce que la matière première, et quelque chose de mobile, en sorte que sous le mouvement nous puissions saisir l’opération. Eh bien, sous l’un et l’autre rapport, une chose a besoin d’être gouvernée; car ce qu’il y a même de stable en elle retomberoit dans le néant d’où il est sorti, s’il n’étoit maintenu dans l’existence par l’action d’un tel gouvernement, ainsi que nous aurons à le démontrer plus tard."
+    },
+    {
+     "la": "Ad tertium dicendum quod necessitas naturalis inhaerens rebus quae determinantur ad unum, est impressio quaedam Dei dirigentis ad finem, sicut necessitas qua sagitta agitur ut ad certum signum tendat, est impressio sagittantis, et non sagittae. Sed in hoc differt, quia id quod creaturae a Deo recipiunt, est earum natura; quod autem ab homine rebus naturalibus imprimitur praeter earum naturam, ad violentiam pertinet. Unde sicut necessitas violentiae in motu sagittae demonstrat sagittantis directionem; ita necessitas naturalis creaturarum demonstrat divinae providentiae gubernationem.",
+     "fr": "3° La nécessité naturelle à laquelle obéissent les choses déterminées pour un objet, n’est que l’impulsion de Dieu les dirigeant vers leur fin; ainsi la nécessité qui pousse la flèche et la dirige vers son but, c’est l’impulsion du sagittaire, et non la tendance de la flèche elle-même. Il y a néanmoins une différence à remarquer : ce que les créatures reçoivent de Dieu est leur nature même; au lieu que l’impulsion donnée par l’homme aux choses naturelles, mais en dehors de leur nature, appartient à la nécessité de coaction. De même donc que cette dernière nécessité manifeste dans le mouvement de la flèche l’impulsion donnée par le sagittaire, de même la nécessité naturelle qui pousse les créatures, démontre le gouvernement de la divine providence."
+    }
+   ],
+   "pages": {
+    "fr": [
+     588,
+     591
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 103 a. 2",
+   "titre": {
+    "la": "Utrum finis gubernationis mundi sit aliquid extra mundum",
+    "fr": "La fin du gouvernement du monde est-elle extérieure au monde?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod finis gubernationis mundi non sit aliquid extra mundum existens. Illud enim est finis gubernationis rei, ad quod res gubernata perducitur. Sed illud ad quod res aliqua perducitur, est aliquod bonum in ipsa re, sicut infirmus perducitur ad sanitatem, quae est aliquod bonum in ipso. Ergo finis gubernationis rerum non est aliquod bonum extrinsecum, sed aliquod bonum in ipsis rebus existens.",
+     "fr": "Il paroît que la fin du gouvernement du monde n’est pas quelque chose d’existant en dehors du monde. 1° La fin du gouvernement d’une chose, c’est ce à quoi la chose gouvernée est conduite. Mais ce à quoi une chose est conduite, est un bien qui se trouve dans la chose même; comme le malade, par exemple, est conduit à la santé, laquelle est un bien qui se trouve en lui. Donc la fin du gouvernement des choses n’est pas un bien extrinsèque, c’est un bien existant dans les choses mêmes."
+    },
+    {
+     "la": "Praeterea, philosophus dicit, I Ethic., quod *finium quidam sunt operationes, quidam opera*, idest operata. Sed nihil extrinsecum a toto universo potest esse operatum, operatio autem est in ipsis operantibus. Ergo nihil extrinsecum potest esse finis gubernationis rerum.",
+     "fr": "2° Le Philosophe dit, Ethic., I, 1 : « Parmi les fins, les unes sont les opérations et les autres les œuvres mêmes. » Or, rien d’extrinsèque ne sauroit être l’œuvre de tout l’univers; l’opération réside dans ceux qui l’accomplissent. Donc rien d’extrinsèque ne sauroit être la fin du gouvernement des choses."
+    },
+    {
+     "la": "Praeterea, bonum multitudinis videtur esse ordo et pax, quae est tranquillitas ordinis. Ut Augustinus dicit XIX de Civ. Dei. Sed mundus in quadam rerum multitudine consistit. Ergo finis gubernationis mundi est pacificus ordo, qui est in ipsis rebus. Non ergo finis gubernationis rerum est quoddam bonum extrinsecum.",
+     "fr": "3° Le bien de la multitude est sans doute l’ordre et la paix, laquelle est la tranquillité de l’ordre, comme le dit saint Augustin, De Civitate Dei, XIX, 13. Or le monde n’est qu’une vaste multitude. Donc la fin de son gouvernement c’est l’ordre qui produit la paix, ordre qui réside dans les choses mêmes. Donc aussi la fin du gouvernement des choses n’est pas un bien qui leur soit extrinsèque."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Prov. XVI, *universa propter se operatus est dominus*. Ipse autem est extra totum ordinem universi. Ergo finis rerum est quoddam bonum extrinsecum.",
+    "fr": "Mais le contraire est exprimé dans l’Ecriture, Prov., XVI, 4 : « Le Seigneur a tout fait pour lui-même. » Or, lui-même est placé en dehors de la série des êtres qui composent l’univers. Donc la fin de ces êtres est un bien qui leur est extrinsèque."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, cum finis respondeat principio, non potest fieri ut, principio cognito, quid sit rerum finis ignoretur. Cum igitur principium rerum sit aliquid extrinsecum a toto universo, scilicet Deus, ut ex supra dictis patet; necesse est quod etiam finis rerum sit quoddam bonum extrinsecum. Et hoc ratione apparet. Manifestum est enim quod bonum habet rationem finis. Unde finis particularis alicuius rei est quoddam bonum particulare, finis autem universalis rerum omnium est quoddam bonum universale. Bonum autem universale est quod est per se et per suam essentiam bonum, quod est ipsa essentia bonitatis, bonum autem particulare est quod est participative bonum. Manifestum est autem quod in tota universitate creaturarum nullum est bonum quod non sit participative bonum. Unde illud bonum quod est finis totius universi, oportet quod sit extrinsecum a toto universo.",
+    "fr": "Comme la fin répond au principe, il ne peut se faire que le principe étant connu, nous ignorions la fin des choses. Mais comme c’est un être extrinsèque à l’univers, c’est-à-dire Dieu, qui est le principe de toute chose, ainsi que nous l’avons démontré, il faut nécessairement que la fin des choses soit aussi un bien extrinsèque à l’univers; et cela se démontre par la raison. Il est évident, en effet, que le bien peut seul de sa nature être considéré comme une fin; d’où il suit que la fin particulière d’une chose doit être un bien particulier, et que la fin universelle de toutes les choses doit être un bien universel. Or le bien universel est celui qui est bien de soi et par sa propre essence, et qui est par conséquent l’essence même de la bonté, tandis que le bien particulier n’est qu’une participation au bien. Mais dans la totalité des créatures, il n’est évidemment aucun bien qui ne soit une simple participation. Donc le bien qui est la fin de toutes les créatures doit nécessairement être en dehors de l’univers."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod bonum aliquod consequimur multipliciter, uno modo, sicut formam in nobis existentem, ut sanitatem aut scientiam; alio modo, ut aliquid per nos operatum, sicut aedificator consequitur finem faciendo domum; alio modo, sicut aliquod bonum habitum vel possessum, ut ille qui emit, consequitur finem possidendo agrum. Unde nihil prohibet illud ad quod perducitur universum, esse quoddam bonum extrinsecum.",
+     "fr": "Je réponds aux arguments : 1° Nous pouvons obtenir un bien de plusieurs manières : d’abord comme une forme qui réside en nous, telle que la santé ou la science; ou bien comme une chose opérée par nous, comme la maison que l’ouvrier bâtit est le bien qu’il s’est proposé; ou bien encore comme un bien acquis ou possédé, ainsi le champ est la fin de celui qui l’achète. Rien n’empêche donc que la fin à laquelle tendent toutes les créatures, ne soit un bien placé en dehors de l’univers."
+    },
+    {
+     "la": "Ad secundum dicendum quod philosophus loquitur de finibus artium, quarum quaedam habent pro finibus operationes ipsas, sicut citharistae finis est citharizare; quaedam vero habent pro fine quoddam operatum, sicut aedificatoris finis non est aedificare, sed domus. Contingit autem aliquid extrinsecum esse finem non solum sicut operatum, sed etiam sicut possessum seu habitum, vel etiam sicut repraesentatum, sicut si dicamus quod Hercules est finis imaginis, quae fit ad eum repraesentandum. Sic igitur potest dici quod bonum extrinsecum a toto universo est finis gubernationis rerum sicut habitum et repraesentatum, quia ad hoc unaquaeque res tendit, ut participet ipsum, et assimiletur ei, quantum potest.",
+     "fr": "2° Le Philosophe parle ici des fins diverses des arts. Parmi les arts, les uns ont pour fin leur opération même. Ainsi jouer du luth est la fin même de l’artiste; d’autres ont pour fin l’objet de leur opération, c’est la maison et non l’action de bâtir qui est la fin de l’ouvrier. Mais il peut arriver aussi que la fin soit quelque chose d’extrinsèque, non-seulement comme l’objet de l’opération, mais encore comme l’objet acquis, possédé ou même simplement représenté : ainsi nous disons qu’Hercule est la fin de l’image qui le représente. C’est ainsi que la fin du gouvernement des choses est un bien placé en dehors de l’univers, comme objet de possession ou même d’imitation; car chaque chose tend à le posséder ou à lui être assimilé autant qu’il est possible à sa nature."
+    },
+    {
+     "la": "Ad tertium dicendum quod finis quidem universi est aliquod bonum in ipso existens, scilicet ordo ipsius universi, hoc autem bonum non est ultimus finis, sed ordinatur ad bonum extrinsecum ut ad ultimum finem; sicut etiam ordo exercitus ordinatur ad ducem, ut dicitur in XII Metaphys.",
+     "fr": "3° Il est une fin sans doute à laquelle tend l’uuivers et qui est un bien résidant en lui, c’est l’ordre même qui règne dans l’univers; mais ce bien n’est pas la fin dernière, il est ordonné par rapport au bien extrinsèque comme par rapport à sa fin dernière, ou bien encore comme l’ordre qui règne dans l’armée se rapporte au chef, ainsi que le dit le Philosophe, Metaph. XII, 52."
+    }
+   ],
+   "pages": {
+    "fr": [
+     591,
+     593
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 103 a. 3",
+   "titre": {
+    "la": "Utrum mundus gubernetur ab uno",
+    "fr": "Le monde est-il gouverné par un seul être?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod mundus non gubernetur ab uno. De causa enim per effectus iudicamus. Sed in gubernatione rerum apparet quod res non uniformiter moventur et operantur, quaedam enim contingenter, quaedam vero ex necessitate, et secundum alias diversitates. Ergo mundus non gubernatur ab uno.",
+     "fr": "Il paroît que le monde n’est pas gouverné par un seul être. 1° Nous jugeons d’une cause par ses effets. Or, dans le gouvernement des choses, on voit clairement qu’elles n’opèrent ni ne sont dirigées d’une manière uniforme; car les unes sont contingentes, les autres nécessaires, et ainsi de suite. Donc le monde n’est pas gouverné par un seul être."
+    },
+    {
+     "la": "Praeterea, ea quae gubernantur ab uno, a se invicem non dissentiunt nisi propter imperitiam aut impotentiam gubernantis, quae a Deo sunt procul. Sed res creatae a se invicem dissentiunt, et contra se invicem pugnant; ut in contrariis apparet. Non ergo mundus gubernatur ab uno.",
+     "fr": "2° Les choses gouvernées par un seul être ne peuvent être divisées ou opposées entre elles que par l’inhabileté, l’impéritie ou l’impuissance de celui qui les gouverne; ce qu’on ne sauroit attribuer à Dieu. Or, les choses créées sont divisées entre elles, les unes combattent contre les autres, comme on le voit dans les contraires. Donc le monde n’est pas gouverné par une volonté seule."
+    },
+    {
+     "la": "Praeterea, in natura semper invenitur quod melius est. Sed melius est simul esse duos quam unum, ut dicitur Eccle. IV. Ergo mundus non gubernatur ab uno, sed a pluribus.",
+     "fr": "3° Dans la nature on trouve toujours ce qu’il y a de meilleur. Or, « ce qu’il y a de meilleur, c’est qu’il y ait deux êtres, et non un seul, » Eccles., IV, 9. Donc le monde n’est pas gouverné par un seul, mais bien par plusieurs."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod unum Deum et unum dominum confitemur; secundum illud apostoli I ad Cor. VIII, *nobis est unus Deus, pater, et dominus unus*. Quorum utrumque ad gubernationem pertinet, nam ad dominum pertinet gubernatio subditorum; et Dei nomen ex providentia sumitur, ut supra dictum est. Ergo mundus gubernatur ab uno.",
+    "fr": "Mais c’est le contraire qu’il faut dire; car nous confessons un seul Dieu et un seul Seigneur, d’après cette parole de l’Apôtre, I Corinth., VIII, 6 : « Pour nous il n’est qu’un Dieu Père, et un seul Seigneur. » Or, le gouvernement des êtres est impliqué dans l’un et l’autre de ces deux noms; au seigneur appartient de gouverner ses sujets, et le nom même de Dieu se tire de sa providence, ainsi que nous l’avons expliqué dans le traité de Dieu. Donc le monde est gouverné par un seul être."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod necesse est dicere quod mundus ab uno gubernetur. Cum enim finis gubernationis mundi sit quod est essentialiter bonum, quod est optimum, necesse est quod mundi gubernatio sit optima. Optima autem gubernatio est quae fit per unum. Cuius ratio est, quia gubernatio nihil aliud est quam directio gubernatorum ad finem, qui est aliquod bonum. Unitas autem pertinet ad rationem bonitatis; ut Boetius probat, in III de Consol., per hoc quod. Sicut omnia desiderant bonum, ita desiderant unitatem, sine qua esse non possunt. Nam unumquodque intantum est, inquantum unum est, unde videmus quod res repugnant suae divisioni quantum possunt, et quod dissolutio uniuscuiusque rei provenit ex defectu illius rei. Et ideo id ad quod tendit intentio multitudinem gubernantis, est unitas sive pax. Unitatis autem causa per se est unum. Manifestum est enim quod plures multa unire et concordare non possunt, nisi ipsi aliquo modo uniantur. Illud autem quod est per se unum, potest convenientius et melius esse causa unitatis, quam multi uniti. Unde multitudo melius gubernatur per unum quam per plures. Relinquitur ergo quod gubernatio mundi, quae est optima, sit ab uno gubernante. Et hoc est quod philosophus dicit in XII Metaphys., *entia nolunt disponi male, nec bonum pluralitas principatuum, unus ergo princeps*.",
+    "fr": "Nous disons que le monde est de toute nécessité gouverné par un seul être. Comme la fin du gouvernement du monde est le bien essentiel, c’est-à-dire le bien suprême, il faut nécessairement que le gouvernement du monde soit le plus parfait. Or, le gouvernement le plus parfait est le gouvernement d’un seul. En voici la raison : le gouvernement n’est autre chose que la direction imprimée aux êtres gouvernés vers leur fin, laquelle doit toujours être un bien. Or, l’unité rentre dans la nature même du bien, comme Boëce le prouve dans son traité De la consolation; et cela parce que, comme toutes choses désirent le bien, de même elles désirent l’unité, sans laquelle il leur est impossible d’être; car « une chose n’existe qu’en tant qu’elle est une. » Aussi voyons-nous que les choses répugnent à leur division autant qu’il leur est possible; et la dissolution d’une chose quelconque provient toujours d’un défaut inhérent à cette chose. Voilà pourquoi le but poursuivi par l’intention de celui qui gouverne la multitude, n’est autre que l’unité, c’est-à-dire la paix. Mais le principe de l’unité doit éminemment être un. Il est évident, en effet, que plusieurs individus ne peuvent faire régner l’union et la concorde, quand il s’agit surtout d’un grand nombre d’intérêts, à moins qu’ils ne soient eux-mêmes unis d’une certaine manière. Mais ce qui est un de soi peut devenir un principe d’unité beaucoup plus efficacement que plusieurs individus réunis. D’où il suit que la multitude est mieux gouvernée par un seul que par plusieurs. Donc le gouvernement du monde, étant le plus parfait, ne doit appartenir qu’à un seul. C’est ce qui a fait dire au Philosophe, Metaph. XII : « Les êtres répugnent à un gouvernement mauvais, et la division du pouvoir ne sauroit être un bien; qu’il n’y ait donc qu’un chef. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod motus est actus mobilis a movente. Difformitas ergo motuum est ex diversitate mobilium, quam requirit perfectio universi, ut supra dictum est; non ex diversitate gubernantium.",
+     "fr": "Je réponds aux arguments : 1° Le mouvement est l’acte du mobile sous l’action du moteur. Par conséquent la diversité des mouvements provient de la diversité des mobiles, diversité nécessaire à la perfection de l’univers, comme nous l’avons dit plus haut; elle ne prouve nullement qu’il y ait plusieurs êtres qui gouvernent."
+    },
+    {
+     "la": "Ad secundum dicendum quod contraria, etsi dissentiant quantum ad fines proximos, conveniunt tamen quantum ad finem ultimum, prout concluduntur sub uno ordine universi.",
+     "fr": "2° Si les contraires sont opposés entre eux quant à leur fin prochaine, ils se trouvent ensuite réunis quant à leur fin ultérieure, et rentrent sous une même classification dans l’ordre général de l’univers."
+    },
+    {
+     "la": "Ad tertium dicendum quod in particularibus bonis duo sunt meliora quam unum, sed ei quod est essentialiter bonum, non potest fieri aliqua additio bonitatis.",
+     "fr": "3° Quand il s’agit des biens particuliers, deux valent sans doute plus qu’un; mais l’être qui est bon par essence ne sauroit recevoir aucun accroissement de bonté."
+    }
+   ],
+   "pages": {
+    "fr": [
+     593,
+     596
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 103 a. 4",
+   "titre": {
+    "la": "Utrum effectus gubernationis sit unus tantum, et non plures",
+    "fr": "L’effet du gouvernement du monde est-il un ou multiple?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod effectus gubernationis mundi sit unus tantum, et non plures. Effectus enim gubernationis esse videtur id quod per gubernationem in rebus gubernatis causatur. Hoc autem est unum, scilicet bonum ordinis; ut in exercitu patet. Ergo gubernationis mundi est unus effectus.",
+     "fr": "Il paroît que l’effet du gouvernement du monde est un et non multiple. 1° L’effet d’un gouvernement doit être sans doute ce que ce gouvernement produit dans les êtres gouvernés. Or ce n’est là qu’une seule chose, l’ordre, comme on le voit dans une armée. Donc l’effet du gouvernement du monde est un."
+    },
+    {
+     "la": "Praeterea, ab uno natum est unum tantum procedere. Sed mundus gubernatur ab uno, ut ostensum est. Ergo et gubernationis effectus est unus tantum.",
+     "fr": "2° Il est naturel que l’unité produise seulement l’unité. Or la volonté qui gouverne le monde est une, comme il vient d’être dit. Donc il faut que l’effet du gouvernement du monde soit un."
+    },
+    {
+     "la": "Praeterea, si effectus gubernationis non est unus tantum propter unitatem gubernantis, oportet quod multiplicetur secundum multitudinem gubernatorum. Haec autem sunt nobis innumerabilia. Ergo gubernationis effectus non possunt comprehendi sub aliquo certo numero.",
+     "fr": "3° Si l’effet du gouvernement du monde n’est pas un à raison de l’unique volonté qui gouverne, cet effet devra nécessairement se multiplier selon le nombre des êtres gouvernés. Il s’ensuivra que les effets du gouvernement du monde ne pourront être compris sous un nombre certain."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Dionysius dicit, quod *deitas providentia et bonitate perfecta omnia continet, et seipsa implet*. Gubernatio autem ad providentiam pertinet. Ergo gubernationis divinae sunt aliqui determinati effectus.",
+    "fr": "Mais c’est le contraire qu’il faut dire, d’après cette parole de saint Denis : « La divinité, par sa providence et sa bonté parfaite, contient et remplit en même temps tous les êtres. » Or, le gouvernement du monde appartient à la providence divine. Donc les effets de ce gouvernement sont certains et déterminés."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod effectus cuiuslibet actionis ex fine eius pensari potest, nam per operationem efficitur ut pertingatur ad finem. Finis autem gubernationis mundi est bonum essentiale, ad cuius participationem et assimilationem omnia tendunt. Effectus igitur gubernationis potest accipi tripliciter. Uno modo, ex parte ipsius finis, et sic est unus effectus gubernationis, scilicet assimilari summo bono. Alio modo potest considerari effectus gubernationis secundum ea quibus ad Dei assimilationem creatura perducitur. Et sic in generali sunt duo effectus gubernationis. Creatura enim assimilatur Deo quantum ad duo, scilicet quantum ad id quod Deus bonus est, inquantum creatura est bona; et quantum ad hoc quod Deus est aliis causa bonitatis, inquantum una creatura movet aliam ad bonitatem. Unde duo sunt effectus gubernationis, scilicet conservatio rerum in bono, et motio earum ad bonum. Tertio modo potest considerari effectus gubernationis in particulari, et sic sunt nobis innumerabiles.",
+    "fr": "C’est d’après la fin d’une action qu’on peut en apprécier l’effet; car l’action ou opération n’a lieu que pour arriver à la fin. Or la fin du gouvernement du monde est le bien par essence, puisque tous les êtres tendent à le posséder ou à lui ressembler. L’effet du gouvernement du monde peut donc être entendu de trois manières : d’abord quant à la fin; et sous ce rapport l’effet de ce gouvernement est un, l’assimilation au souverain bien. En second lieu, l’effet du gouvernement du monde peut être considéré quant aux moyens par lesquels la créature parvient à cette assimilation possible avec Dieu; et sous ce rapport on distingue deux effets généraux de ce gouvernement, car une créature peut ressembler à Dieu de deux manières, ou bien parce que Dieu est bon, et que cette créature même est bonne, ou bien parce que Dieu est une source de bonté, et que cette créature peut aussi en mouvoir une autre vers le bien. Il résulte donc deux effets généraux de ce gouvernement, la conservation des choses dans le bien, et l’impulsion des choses vers le bien. On peut enfin considérer les effets du gouvernement du monde dans chaque être en particulier; et sous ce rapport ils sont innombrables pour nous."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ordo universi includit in se et conservationem rerum diversarum a Deo institutarum, et motionem earum, quia secundum haec duo invenitur ordo in rebus, secundum scilicet quod una est melior alia, et secundum quod una ab alia movetur.",
+     "fr": "Je réponds aux arguments : 1° L’ordre de l’univers comprend deux choses, la conservation des divers êtres institués par Dieu, et le mouvement de ces mêmes êtres; car l’ordre consiste dans ces deux sortes de rapports entre les choses, la différence de bonté qui existe entre elles, et l’impulsion que l’une reçoit de l’autre."
+    },
+    {
+     "la": "Ad alia duo patet responsio per ea quae dicta sunt.",
+     "fr": "De ce que nous avons dit résulte clairement la réponse aux deux autres objections."
+    }
+   ],
+   "pages": {
+    "fr": [
+     596,
+     597
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 103 a. 5",
+   "titre": {
+    "la": "Utrum omnia divinae gubernationi subdantur",
+    "fr": "Toutes choses sont-elles soumises au gouvernement divin?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod non omnia divinae gubernationi subdantur. Dicitur enim Eccle. IX, *vidi sub sole nec velocium esse cursum, nec fortium bellum, nec sapientium panem, nec doctorum divitias, nec artificum gratiam, sed tempus casumque in omnibus*. Quae autem gubernationi alicuius subsunt, non sunt casualia. Ergo ea quae sunt sub sole, non subduntur divinae gubernationi.",
+     "fr": "Il paroît que toutes choses ne sont pas soumises au gouvernement divin. 1° Il est écrit, Eccl., IX, 11 : « J’ai vu sous le soleil que le prix n’est pas pour les plus légers à la course, ni la guerre pour les plus vaillants, ni le pain pour les sages, ni les richesses pour les habiles, ni la faveur pour les meilleurs ouvriers, mais que l’occasion et le hasard dominent en toutes choses. » Mais ce qui est placé sous l’action d’un gouvernement n’est pas soumis au hasard. Donc les choses qui se passent sous le soleil ne sont pas dirigées par le gouvernement divin."
+    },
+    {
+     "la": "Praeterea, apostolus, I ad Cor. IX, dicit quod *non est Deo cura de bobus*. Sed unicuique est cura eorum quae gubernantur ab ipso. Non ergo omnia subduntur divinae gubernationi.",
+     "fr": "2° L’Apôtre dit, I Corinth., IX, 9 : « Dieu ne prend pas soin des bœufs. » Or l’être qui gouverne doit nécessairement prendre soin des choses placées sous son gouvernement. Donc toutes choses ne sont pas soumises au gouvernement divin."
+    },
+    {
+     "la": "Praeterea, illud quod seipsum gubernare potest, non videtur alterius gubernatione indigere. Sed creatura rationalis seipsam gubernare potest, cum habeat dominium sui actus, et per se agat; et non solum agatur ab alio, quod videtur esse eorum quae gubernantur. Ergo non omnia subsunt divinae gubernationi.",
+     "fr": "3° Une chose qui peut se gouverner elle-même, n’a pas besoin d’une autre qui la gouverne. Or, la créature raisonnable peut se gouverner elle-même, puisqu’elle a le domaine de ses actions, qu’elle agit de son propre mouvement et non pas seulement par le mouvement d’une autre, ce qui paroît être le propre des choses gouvernées. Donc toutes choses ne sont pas soumises au gouvernement divin."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, V de Civ. Dei, quod *Deus non solum caelum et terram, nec solum hominem et Angelum, sed nec exigui et contemptibilis animantis viscera, nec avis pennulam, nec herbae flosculum, nec arboris folium, sine suarum partium convenientia dereliquit*. Omnia ergo eius gubernationi subduntur.",
+    "fr": "Mais saint Augustin dit formellement le contraire, De Civ. Dei, V, 11 : « Dieu ne dirige pas seulement le ciel et la terre, l’homme et l’ange; mais il ne laisse pas même la structure intérieure du plus petit, du plus vil insecte, la plus petite plume d’un oiseau, la plus humble des fleurs, une feuille d’arbre sans y faire régner l’ordre et l’harmonie convenables. » Donc tout est soumis au gouvernement divin."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod secundum eandem rationem competit Deo esse gubernatorem rerum, et causam earum, quia eiusdem est rem producere, et ei perfectionem dare, quod ad gubernantem pertinet. Deus autem est causa non quidem particularis unius generis rerum, sed universalis totius entis, ut supra ostensum est. Unde sicut nihil potest esse quod non sit a Deo creatum, ita nihil potest esse quod eius gubernationi non subdatur. Patet etiam hoc idem ex ratione finis. Intantum enim alicuius gubernatio se extendit, inquantum se extendere potest finis gubernationis. Finis autem divinae gubernationis est ipsa sua bonitas, ut supra ostensum est. Unde cum nihil esse possit quod non ordinetur in divinam bonitatem sicut in finem, ut ex supra dictis patet; impossibile est quod aliquod entium subtrahatur gubernationi divinae. Stulta igitur fuit opinio dicentium quod haec inferiora corruptibilia, vel etiam singularia, aut etiam res humanae non gubernantur a Deo. Ex quorum persona dicitur Ezech. IX, *dereliquit dominus terram*.",
+    "fr": "Il appartient à Dieu de gouverner tous les êtres, par la raison même qu’il en est la cause première; car c’est à celui qui produit une chose de conduire cette chose à sa perfection, et c’est là l’objet du gouvernement. Or Dieu est la cause non immédiate de chaque chose en particulier, mais universelle de tout être en général, comme nous l’avons démontré ailleurs. Comme il ne peut donc rien exister qui ne soit créé par Dieu, il ne peut rien y avoir qui ne soit soumis à son gouvernement. C’est ce qui résulte encore de la fin même des êtres : le gouvernement d’un être s’étend en effet jusqu’où peut s’étendre la fin de ce gouvernement. Mais la fin du gouvernement divin c’est la bonté même de Dieu, ainsi que nous l’avons dit plus haut. Par conséquent, comme il ne peut rien y avoir qui ne soit ordonné par rapport à la divine bonté comme par rapport à sa fin, ainsi que nous l’avons également dit, il est impossible qu’un être quelconque échappe au gouvernement de Dieu. C’est donc une opinion insensée que celle des hommes qui prétendent que les choses inférieures et corruptibles, chaque être individuel, les choses humaines elles-mêmes ne sont pas gouvernées par Dieu. C’est à ces hommes que le Prophète fait dire, Ezech., IX, 9 : « Le Seigneur a abandonné la terre. »",
+    "notes_latin": [
+     {
+      "livre": "la cause non immédiate de chaque chose en particulier",
+      "latin": "causa non quidem particularis unius generis rerum",
+      "sens": "la cause, non d’un seul genre de choses en particulier"
+     }
+    ]
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod sub sole dicuntur esse ea quae secundum motum solis generantur et corrumpuntur. In quibus omnibus casus invenitur; non ita quod omnia quae in eis fiunt, sint casualia; sed quia in quolibet eorum aliquid casuale inveniri potest. Et hoc ipsum quod aliquid casuale invenitur in huiusmodi rebus, demonstrat ea alicuius gubernationi esse subiecta. Nisi enim huiusmodi corruptibilia ab aliquo superiori gubernarentur, nihil intenderent, maxime quae non cognoscunt, et sic non eveniret in eis aliquid praeter intentionem, quod facit rationem casus. Unde ad ostendendum quod casualia secundum ordinem alicuius superioris causae proveniunt, non dicit simpliciter quod vidit casum esse in omnibus, sed dicit tempus et casum; quia scilicet secundum aliquem ordinem temporis, casuales defectus inveniuntur in his rebus.",
+     "fr": "Je réponds aux arguments : 1° Les choses qu’on dit exister sous le soleil sont celles dont la génération et la corruption se produisent sous l’influence de cet astre. Là se rencontre ce que nous nommons le hasard, non que tout y soit fortuit, mais parce qu’il peut y avoir quelque chose de fortuit dans chacune d’elles; et ce qui s’y trouve même de fortuit démontre qu’elles sont toutes soumises à un gouvernement. En effet, si ces choses corruptibles n’étoient pas soumises à un gouvernement supérieur, elles n’auroient aucun but, celles-là surtout qui sont privées d’intelligence; il ne pourroit dès-lors rien arriver en elles en dehors du but, c’est-à-dire rien de casuel et de fortuit. Aussi, pour montrer que les choses fortuites elles-mêmes rentrent dans l’ordre d’une cause supérieure, l’auteur sacré ne dit pas simplement qu’il a vu le hasard, mais bien le temps et le hasard régner en toutes choses; car c’est toujours selon un certain ordre prescrit à la marche du temps que de tels défauts accidentels se produisent dans des êtres de cette nature."
+    },
+    {
+     "la": "Ad secundum dicendum quod gubernatio est quaedam mutatio gubernatorum a gubernante. Omnis autem motus est actus mobilis a movente, ut dicitur in III Physic. Omnis autem actus proportionatur ei cuius est actus. Et sic oportet quod diversa mobilia diversimode moveantur, etiam secundum motionem unius motoris. Sic igitur secundum unam artem Dei gubernantis, res diversimode gubernantur, secundum earum diversitatem. Quaedam enim secundum suam naturam sunt per se agentia, tanquam habentia dominium sui actus, et ista gubernantur a Deo non solum per hoc quod moventur ab ipso Deo in eis interius operante, sed etiam per hoc quod ab eo inducuntur ad bonum et retrahuntur a malo per praecepta et prohibitiones, praemia et poenas. Hoc autem modo non gubernantur a Deo creaturae irrationales, quae tantum aguntur, et non agunt. Cum ergo apostolus dicit quod Deo non est cura de bobus, non totaliter subtrahit boves a cura gubernationis divinae; sed solum quantum ad modum qui proprie competit rationali creaturae.",
+     "fr": "2° Le gouvernement consiste dans une certaine modification opérée par celui qui gouverne dans les êtres gouvernés. Or toute modification ou bien tout mouvement est « l’acte du mobile sous l’influence du moteur, » suivant l’expression du Philosophe. Tout acte est en outre proportionné à son sujet. Il faut donc que les divers mobiles soient diversement mûs, alors même qu’ils sont placés sous l’influence d’un seul moteur. Ainsi donc c’est par la même sagesse du Dieu qui les gouverne, que les choses sont diversement gouvernées selon la diversité de leur nature. Les unes en effet sont naturellement et de soi des agents, comme possédant le domaine de leurs propres actes; et celles-là sont gouvernées par Dieu, non-seulement parce qu’elles sont mûes par son opération intérieure, mais encore parce qu’elles sont poussées vers le bien et détournées du mal par des préceptes et des défenses, par des récompenses et des châtiments. Mais ce n’est pas de cette manière que les créatures privées de raison sont gouvernées par Dieu : celles-là subissent l’action, elles n’agissent pas. Lors donc que l’Apôtre dit que Dieu ne prend pas soin des bœufs, il n’entend pas soustraire entièrement ces animaux au gouvernement divin, il veut dire seulement qu’ils ne sont pas soumis à ce genre de gouvernement qui ne convient qu’aux créatures raisonnables. Cela résulte également du contexte."
+    },
+    {
+     "la": "Ad tertium dicendum quod creatura rationalis gubernat seipsam per intellectum et voluntatem, quorum utrumque indiget regi et perfici ab intellectu et voluntate Dei. Et ideo supra gubernationem qua creatura rationalis gubernat seipsam tanquam domina sui actus, indiget gubernari a Deo.",
+     "fr": "3° La créature raisonnable se gouverne elle-même par son intelligence et sa volonté; mais chacune de ces deux facultés a besoin d’être conduite et perfectionnée par l’intelligence et la volonté de Dieu. Au-dessus du gouvernement que la créature raisonnable exerce sur elle-même, comme maîtresse de ses propres actions, elle a donc besoin du gouvernement divin."
+    }
+   ],
+   "pages": {
+    "fr": [
+     597,
+     601
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 103 a. 6",
+   "titre": {
+    "la": "Utrum omnia immediate gubernentur a Deo",
+    "fr": "Tous les êtres sont-ils immédiatement gouvernés par Dieu?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod omnia immediate gubernentur a Deo. Gregorius enim Nyssenus reprehendit opinionem Platonis, qui divisit providentiam in tria, primam quidem primi Dei, qui providet rebus caelestibus, et universalibus omnibus; secundam vero providentiam esse dixit secundorum deorum, qui caelum circumeunt, scilicet respectu eorum quae sunt in generatione et corruptione; tertiam vero providentiam dixit quorundam Daemonum, qui sunt custodes circa terram humanarum actionum. Ergo videtur quod omnia immediate a Deo gubernentur.",
+     "fr": "Il paroît que tous les êtres sont immédiatement gouvernés par Dieu. 1° Saint Grégoire de Nice repousse l’opinion de Platon qui divise en trois parties le gouvernement de la providence : la première appartenant au Dieu supérieur, lequel ne s’occupe que des êtres célestes et de tous les êtres universels; la seconde appartenant aux dieux du second ordre et s’appliquant aux choses placées autour du ciel, c’est-à-dire aux choses soumises à la génération et à la corruption; la troisième enfin dévolue à quelques génies préposés à la garde du séjour où s’accomplit la destinée humaine. Donc il semble que tous les êtres soient immédiatement gouvernés par Dieu."
+    },
+    {
+     "la": "Praeterea, melius est aliquid fieri per unum quam per multa, si sit possibile, ut dicitur in VIII Physic. Sed Deus potest per seipsum absque mediis causis omnia gubernare. Ergo videtur quod omnia immediate gubernet.",
+     "fr": "2° Il vaut mieux qu’une chose soit faite par un seul que de l’être par plusieurs, quand cela est possible, ainsi que le dit le Philosophe, Physic., VIII, 48. Mais Dieu peut par lui-même et sans le secours des causes secondes gouverner tous les êtres. Donc tous les êtres sont immédiatement gouvernés par Dieu."
+    },
+    {
+     "la": "Praeterea, nihil in Deo est deficiens et imperfectum. Sed ad defectum gubernatoris pertinere videtur quod mediantibus aliquibus gubernet, sicut rex terrenus, quia non sufficit ad omnia agenda, nec ubique est praesens in suo regno, propter hoc oportet quod habeat suae gubernationis ministros. Ergo Deus immediate omnia gubernat.",
+     "fr": "3° En Dieu il n’y a rien de défectueux et d’imparfait. Or il semble que ce soit une imperfection chez celui qui gouverne, de gouverner par le moyen d’autres êtres; comme par exemple, un roi terrestre qui, ne pouvant suffire à tout ni être présent partout dans son royaume, a besoin de ministres pour l’aider dans son gouvernement. Donc toutes choses sont immédiatement gouvernées par Dieu."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, in III de Trin., *quemadmodum corpora crassiora et inferiora per subtiliora et potentiora quodam ordine reguntur; ita omnia corpora per spiritum vitae rationalem, et spiritus vitae rationalis desertor atque peccator per spiritum vitae rationalem pium et iustum, et ille per ipsum Deum*.",
+    "fr": "Mais le contraire est ainsi formulé par saint Augustin, De Trin., III, 3 : « De même que les corps inférieurs et grossiers reçoivent l’impulsion de ceux qui sont plus subtils et plus élevés; de même tous les corps sont conduits par un esprit raisonnable et vivant; l’esprit raisonnable, prévaricateur et révolté, est soumis à l’esprit raisonnable, fidèle et pieux; et celui-ci, à son tour, obéit à Dieu. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod in gubernatione duo sunt consideranda, scilicet ratio gubernationis, quae est ipsa providentia; et executio. Quantum igitur ad rationem gubernationis pertinet, Deus immediate omnia gubernat, quantum autem pertinet ad executionem gubernationis, Deus gubernat quaedam mediantibus aliis. Cuius ratio est quia, cum Deus sit ipsa essentia bonitatis, unumquodque attribuendum est Deo secundum sui optimum. Optimum autem in omni genere vel ratione vel cognitione practica, qualis est ratio gubernationis, in hoc consistit, quod particularia cognoscantur, in quibus est actus, sicut optimus medicus est, non qui considerat sola universalia, sed qui potest etiam considerare minima particularium; et idem patet in ceteris. Unde oportet dicere quod Deus omnium etiam minimorum particularium rationem gubernationis habeat. Sed cum per gubernationem res quae gubernantur sint ad perfectionem perducendae; tanto erit melior gubernatio, quanto maior perfectio a gubernante rebus gubernatis communicatur. Maior autem perfectio est quod aliquid in se sit bonum, et etiam sit aliis causa bonitatis, quam si esset solummodo in se bonum. Et ideo sic Deus gubernat res, ut quasdam aliarum in gubernando causas instituat, sicut si aliquis magister discipulos suos non solum scientes faceret, sed etiam aliorum doctores.",
+    "fr": "Dans un gouvernement il faut distinguer deux choses, à savoir la source ou l’essence même de ce gouvernement et l’exécution de ses ordres. Si l’on considère l’essence même du gouvernement, il faut dire que Dieu gouverne immédiatement tous les êtres. Mais si l’on considère l’exécution ou réalisation de ce gouvernement, on voit que Dieu gouverne les choses les unes par les autres. Et la raison en est que Dieu étant l’essence même de la bonté, toute chose doit lui être rapportée dans ce qu’elle a de meilleur. Or rien de mieux, quand il s’agit d’une science pratique considérée dans son essence même, et telle est la science du gouvernement, que de connoître chaque être en particulier, puisque c’est là que l’acte se produit. Ainsi le meilleur médecin est celui qui non content de posséder les principes universels, connoît chaque chose en particulier dans le plus grand détail. Et l’on peut dire la même chose de toute autre science. Il faut donc conclure de là que Dieu gouverne essentiellement chaque être en particulier, même les plus petits et les plus infimes. Mais comme la fin du gouvernement est de conduire à leur perfection les choses gouvernées, le gouvernement sera d’autant plus parfait qu’il communiquera aux êtres gouvernés une perfection plus grande. Or il y a plus de perfection pour une chose à être non-seulement bonne en soi, mais encore une source de bonté pour les autres, que d’être uniquement bonne en soi. Voilà pourquoi Dieu gouverne les choses de telle sorte que les unes soient la cause des autres. C’est comme si un maître rendoit ses disciples non-seulement instruits, mais encore capables d’enseigner."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod opinio Platonis reprehenditur, quia etiam quantum ad rationem gubernationis, posuit Deum non immediate omnia gubernare. Quod patet per hoc, quod divisit in tria providentiam, quae est ratio gubernationis.",
+     "fr": "Je réponds aux arguments : 1° L’opinion de Platon est repoussée par la raison qu’il refuse à Dieu le gouvernement immédiat des êtres quant à l’essence même du gouvernement. Cela est évident, puisqu’il divise la providence qui est l’essence du gouvernement divin."
+    },
+    {
+     "la": "Ad secundum dicendum quod, si solus Deus gubernaret, subtraheretur perfectio causalis a rebus. Unde non totum fieret per unum, quod fit per multa.",
+     "fr": "2° Si Dieu gouvernoit seul les êtres, ceux-ci ne pourroient posséder la perfection à l’état de cause. Il suit de là que ce qui est fait de mieux par plusieurs ne sauroit toujours l’être par un seul."
+    },
+    {
+     "la": "Ad tertium dicendum quod non solum pertinet ad imperfectionem regis terreni quod executores habeat suae gubernationis, sed etiam ad regis dignitatem, quia ex ordine ministrorum potestas regia praeclarior redditur.",
+     "fr": "3° Les rois de la terre doivent avoir des ministres pour exécuter leurs ordres, non-seulement pour la perfection de leur gouvernement, mais encore pour l’éclat de leur majesté; car la puissance royale est rendue plus éclatante par le nombre et la hiérarchie de ses ministres."
+    }
+   ],
+   "pages": {
+    "fr": [
+     601,
+     603
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 103 a. 7",
+   "titre": {
+    "la": "Utrum aliquid praeter ordinem divinae gubernationis contingere possit",
+    "fr": "Peut-il rien arriver en dehors de l’ordre du gouvernement divin?"
+   },
+   "objections": [
+    {
+     "la": "Ad septimum sic proceditur. Videtur quod aliquid praeter ordinem divinae gubernationis contingere possit. Dicit enim Boetius, in III de Consol., quod *Deus per bonum cuncta disponit*. Si ergo nihil in rebus contingit praeter ordinem divinae gubernationis, sequeretur quod nihil esset malum in rebus.",
+     "fr": "Il paroît qu’il peut arriver quelque chose en dehors de l’ordre du gouvernement divin. 1° Boëce, De consol., III, pros. 12 : « Dieu dispose tout pour le bien. » Si donc rien n’arrivoit en dehors de l’ordre du gouvernement divin, il s’ensuivroit qu’il n’y a rien de mal dans les choses."
+    },
+    {
+     "la": "Praeterea, nihil est casuale quod evenit secundum praeordinationem alicuius gubernantis. Si igitur nihil accidit in rebus praeter ordinem gubernationis divinae, sequitur quod nihil in rebus sit fortuitum et casuale.",
+     "fr": "2° On ne peut appeler fortuit ce qui arrive selon l’ordre préalable de l’être qui gouverne. Si donc rien n’arrive dans les choses en dehors de l’ordre du gouvernement divin, il s’ensuit qu’on ne peut rien admettre de fortuit ou de casuel."
+    },
+    {
+     "la": "Praeterea, ordo divinae gubernationis est certus et immutabilis, quia est secundum rationem aeternam. Si igitur nihil possit contingere in rebus praeter ordinem divinae gubernationis, sequitur quod omnia ex necessitate eveniant, et nihil sit in rebus contingens, quod est inconveniens. Potest igitur in rebus aliquid contingere praeter ordinem gubernationis divinae.",
+     "fr": "3° L’ordre du gouvernement divin est certain et immuable, parce qu’il est conforme à la raison éternelle. Par conséquent, s’il ne peut rien arriver dans les choses en dehors de ce gouvernement, il faut dire que tout arrive par nécessité, qu’il n’y a rien de contingent, ce qui est absurde. Donc il peut arriver quelque chose en dehors de l’ordre du gouvernement divin."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Esther XIII, *domine Deus, rex omnipotens, in ditione tua cuncta sunt posita, et non est qui possit resistere tuae voluntati*.",
+    "fr": "Mais le contraire est exprimé dans l’Ecriture, Esther, XIII : « Mon Seigneur et mon Dieu, roi tout-puissant, tout est placé sous votre domaine, et il n’est aucun être qui puisse résister à votre volonté. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod praeter ordinem alicuius particularis causae, aliquis effectus evenire potest; non autem praeter ordinem causae universalis. Cuius ratio est, quia praeter ordinem particularis causae nihil provenit nisi ex aliqua alia causa impediente, quam quidem causam necesse est reducere in primam causam universalem, sicut indigestio contingit praeter ordinem virtutis nutritivae, ex aliquo impedimento, puta ex grossitie cibi, quam necesse est reducere in aliquam aliam causam, et sic usque ad causam primam universalem. Cum igitur Deus sit prima causa universalis non unius generis tantum, sed universaliter totius entis; impossibile est quod aliquid contingat praeter ordinem divinae gubernationis, sed ex hoc ipso quod aliquid ex una parte videtur exire ab ordine divinae providentiae qui consideratur secundum aliquam particularem causam, necesse est quod in eundem ordinem relabatur secundum aliam causam.",
+    "fr": "Quand il s’agit d’une cause particulière, il peut sans doute se produire certains effets en dehors de son ordre; mais cela ne peut avoir lieu quand il s’agit d’une cause universelle. En voici la raison : s’il arrive quelque chose en dehors de l’ordre d’une cause particulière, c’est uniquement par l’effet d’une cause contraire. Mais toute cause doit nécessairement être ramenée à la cause universelle. L’indigestion arrive, par exemple, en dehors de l’ordre de la puissance nutritive, par suite de quelque obstacle, tel que la grossièreté de la nourriture; mais cette cause s’explique par une autre, et ainsi de suite jusqu’à la cause première universelle. Or comme Dieu est la cause première universelle, non d’un seul genre d’êtres, mais de tout être sans exception, il est impossible qu’une chose arrive en dehors de l’ordre de son gouvernement. Dès qu’une chose paroît sortir de l’ordre de la divine providence considérée sous un seul aspect et par rapport à une cause particulière, il faut que cette chose rentre d’autre part et retombe dans l’ordre divin par l’action d’une autre cause."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod nihil invenitur in mundo quod sit totaliter malum, quia malum semper fundatur in bono, ut supra ostensum est. Et ideo res aliqua dicitur mala, per hoc quod exit ab ordine alicuius particularis boni. Si autem totaliter exiret ab ordine gubernationis divinae, totaliter nihil esset.",
+     "fr": "Je réponds aux arguments : 1° Il n’y a dans le monde rien d’absolument mauvais; car le mal repose toujours sur quelque bien, ainsi que nous l’avons plusieurs fois démontré. Une chose n’est appelée mauvaise que parce qu’elle sort de l’ordre d’un bien particulier. Et si une chose sortoit entièrement de l’ordre du gouvernement divin, elle seroit par là même un néant absolu."
+    },
+    {
+     "la": "Ad secundum dicendum quod aliqua dicuntur esse casualia in rebus, per ordinem ad causas particulares, extra quarum ordinem fiunt. Sed quantum ad divinam providentiam pertinet, nihil fit casu in mundo, ut Augustinus dicit in libro octoginta trium quaest.",
+     "fr": "2° Une chose ne peut être regardée comme fortuite que par rapport aux causes particulières, et parce qu’elle n’est pas dans l’ordre de ces causes. Mais par rapport à l’ordre général de la divine providence, il n’y a rien de fortuit dans le monde, comme saint Augustin l’a dit avant nous."
+    },
+    {
+     "la": "Ad tertium dicendum quod dicuntur aliqui effectus contingentes, per comparationem ad proximas causas, quae in suis effectibus deficere possunt, non propter hoc quod aliquid fieri possit extra totum ordinem gubernationis divinae. Quia hoc ipsum quod aliquid contingit praeter ordinem causae proximae, est ex aliqua causa subiecta gubernationi divinae.",
+     "fr": "3° Les effets contingents n’existent que par rapport aux causes prochaines, qui peuvent être frustrées de leur effet; rien de tel ne peut arriver par rapport à l’ordre total du gouvernement divin; car une chose qui se produit en dehors de l’ordre de la cause prochaine, retombe par une autre cause sous l’action de ce gouvernement."
+    }
+   ],
+   "pages": {
+    "fr": [
+     603,
+     605
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 103 a. 8",
+   "titre": {
+    "la": "Utrum aliquid possit reniti contra ordinem gubernationis divinae",
+    "fr": "Une chose peut-elle résister à l’ordre du gouvernement divin?"
+   },
+   "objections": [
+    {
+     "la": "Ad octavum sic proceditur. Videtur quod aliquid possit reniti contra ordinem gubernationis divinae. Dicitur enim Isaiae III, *lingua eorum et adinventiones eorum contra dominum*.",
+     "fr": "Il paroît qu’une chose peut résister à l’ordre du gouvernement divin. 1° Il est dit, Is., III, 8 : « Leur langue et leurs inventions s’élèvent contre le Seigneur. »"
+    },
+    {
+     "la": "Praeterea, nullus rex iuste punit eos qui eius ordinationi non repugnant. Si igitur nihil contraniteretur divinae ordinationi, nullus iuste puniretur a Deo.",
+     "fr": "2° Aucun roi ne sauroit punir avec justice ceux qui ne résistent pas à ses ordres. Si rien donc ne résistoit à l’ordre divin, aucun être ne seroit justement puni par Dieu."
+    },
+    {
+     "la": "Praeterea, quaelibet res est subiecta ordini divinae gubernationis. Sed una res ab alia impugnatur. Ergo aliqua sunt quae contranituntur divinae gubernationi.",
+     "fr": "3° Toutes les choses sont soumises à l’ordre du gouvernement divin. Mais une chose est combattue par une autre. Donc il est des choses qui résistent au gouvernement divin."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicit Boetius, in III de Consol., *non est aliquid quod summo huic bono vel velit vel possit obsistere. Est igitur summum bonum quod regit cuncta fortiter, suaviterque disponit*; ut dicitur Sap. VIII, de divina sapientia.",
+    "fr": "Mais le contraire est ainsi formulé par Boëce, De consol. : « Il n’y a rien qui veuille ou puisse s’opposer à ce bien suprême. C’est donc ce bien suprême qui dirige tout avec force, et dispose tout avec suavité, » suivant la parole même de l’Esprit saint, Sap., VIII."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod ordo divinae providentiae dupliciter potest considerari, uno modo in generali, secundum scilicet quod progreditur a causa gubernativa totius; alio modo in speciali, secundum scilicet quod progreditur ex aliqua causa particulari, quae est executiva divinae gubernationis. Primo igitur modo, nihil contranititur ordini divinae gubernationis. Quod ex duobus patet. Primo quidem, ex hoc quod ordo divinae gubernationis totaliter in bonum tendit, et unaquaeque res in sua operatione et conatu non tendit nisi ad bonum, nullus enim respiciens ad malum operatur, ut Dionysius dicit. Alio modo apparet idem ex hoc quod, sicut supra dictum est, omnis inclinatio alicuius rei vel naturalis vel voluntaria, nihil est aliud quam quaedam impressio a primo movente, sicut inclinatio sagittae ad signum determinatum, nihil aliud est quam quaedam impressio a sagittante. Unde omnia quae agunt vel naturaliter vel voluntarie, quasi propria sponte perveniunt in id ad quod divinitus ordinantur. Et ideo dicitur Deus omnia disponere suaviter.",
+    "fr": "L’ordre de la divine sagesse peut être considéré sous un double aspect : d’abord en général, c’est-à-dire en tant qu’il procède de la cause qui gouverne tout l’univers; puis en particulier, c’est-à-dire, en tant qu’il procède d’une cause particulière exécutant elle-même le gouvernement divin. Dans le premier sens, rien ne résiste à l’ordre de ce gouvernement. Et cela se prouve de deux manières : en premier lieu, parce que cet ordre tend uniquement au bien, et que toute chose, dans son opération et ses tendances, a cette même fin; car « aucun être n’agit en vue du mal, » comme le dit saint Denis, De div. Nom., IV. Cela résulte, en second lieu, de ce que toute inclination, soit naturelle, soit volontaire, dans un être quelconque, n’est autre chose qu’une certaine impression qui lui vient du premier moteur; comme la direction de la flèche vers le but déterminé n’est autre chose que l’impression même reçue de la main qui l’a lancée. Par conséquent, tout ce qui agit, ou naturellement, ou volontairement, parvient en définitive, comme de son mouvement propre, au but qui lui a été marqué par Dieu. Et voilà pourquoi il est dit que « Dieu dispose toutes choses avec suavité. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod dicuntur aliqui vel cogitare vel loqui vel agere contra Deum, non quia totaliter renitantur ordini divinae gubernationis, quia etiam peccantes intendunt aliquod bonum, sed quia contranituntur cuidam determinato bono, quod est eis conveniens secundum suam naturam aut statum. Et ideo puniuntur iuste a Deo.",
+     "fr": "Je réponds aux arguments : 1° Quand on dit que certains êtres pensent, parlent ou agissent contre Dieu, on n’entend pas qu’ils résistent totalement à l’ordre du gouvernement divin, puisque celui-là même qui pèche, se propose toujours un certain bien; on veut dire seulement qu’ils résistent à un bien déterminé, au bien qui leur convient d’après leur nature et leur état. Et c’est pour cela qu’ils sont justement punis par Dieu."
+    },
+    {
+     "la": "Et per hoc patet solutio ad secundum.",
+     "fr": "2° De là suit clairement la réponse à la seconde objection."
+    },
+    {
+     "la": "Ad tertium dicendum quod ex hoc quod una res alteri contrapugnat, ostenditur quod aliquid reniti potest ordini qui est ex aliqua causa particulari, non autem ordini qui dependet a causa universali totius.",
+     "fr": "3° De ce qu’une chose est en guerre avec une autre, on doit en conclure, sans doute, qu’il en est une en opposition avec l’ordre d’une cause particulière; mais on ne sauroit en conclure une opposition absolue à l’ordre de la cause universelle qui gouverne l’ensemble des êtres."
+    }
+   ],
+   "pages": {
+    "fr": [
+     605,
+     607
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome troisième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique03thom",
+   "controle": "https://archive.org/details/sommetheologique0003thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   588,
+   607
+  ]
+ },
+ "revision": 1
+}

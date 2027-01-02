@@ -1,0 +1,247 @@
+{
+ "ref": "Iª q. 111",
+ "partie": "Ia",
+ "question": 111,
+ "titre": {
+  "la": "De actione angelorum in homines",
+  "fr": "De l’action des anges sur les hommes."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de actione Angelorum in homines. Et primo, quantum possint eos immutare sua virtute naturali; secundo, quomodo mittantur a Deo ad ministerium hominum; tertio, quomodo custodiant homines. Circa primum quaeruntur quatuor. Primo, utrum Angelus possit illuminare intellectum hominis. Secundo, utrum possit immutare affectum eius. Tertio, utrum possit immutare imaginationem eius. Quarto, utrum possit immutare sensum eius.",
+  "fr": "Il faut ensuite examiner l’action des anges sur les hommes. On demande : premièrement, s’ils peuvent les modifier par leur puissance naturelle; secondement, comment Dieu les envoie pour servir les hommes; troisièmement, comment ils les gardent.\n\nSur la première de ces choses, quatre questions se présentent : 1° Un ange peut-il illuminer l’intelligence de l’homme? 2° Peut-il changer ses affections? 3° Peut-il modifier son imagination? 4° Peut-il modifier ses sens?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 111 a. 1",
+   "titre": {
+    "la": "Utrum angelus possit illuminare hominem",
+    "fr": "L’ange peut-il illuminer l’homme?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod Angelus non possit illuminare hominem. Homo enim illuminatur per fidem, unde Dionysius, in Eccles. Hier., illuminationem attribuit Baptismo, qui est fidei sacramentum. Sed fides immediate est a Deo; secundum illud ad Ephes. II, *gratia estis salvati per fidem, et non ex vobis; Dei enim donum est*. Ergo homo non illuminatur ab Angelo, sed immediate a Deo.",
+     "fr": "Il paroît que l’ange ne peut pas illuminer l’homme. 1° L’homme est illuminé par la foi. Saint Denis attribue, De eccl. Hier., l’illumination au baptême, qui est « le sacrement de la foi. » Or la foi vient immédiatement de Dieu, selon cette parole de l’Apôtre, Ephes., II, 8 : « La grace vous a sauvés par la foi, laquelle ne vient pas de vous, mais est un don de Dieu. » Donc l’homme n’est pas illuminé par l’ange, il l’est immédiatement par Dieu."
+    },
+    {
+     "la": "Praeterea, super illud Rom. I, *Deus illis manifestavit*, dicit Glossa quod *non solum ratio naturalis ad hoc profuit ut divina hominibus manifestarentur, sed etiam Deus illis revelavit per opus suum*, scilicet per creaturam. Sed utrumque est a Deo immediate, scilicet ratio naturalis, et creatura. Ergo Deus immediate illuminat hominem.",
+     "fr": "2° Sur ces mots de l’Apôtre, Rom., I : « Dieu le leur a manifesté, » la Glose dit que « non-seulement la raison naturelle a servi aux hommes pour voir les choses de Dieu, mais que Dieu les leur a révélées par ses œuvres, à savoir les créatures. » Mais l’une et l’autre, c’est-à-dire la raison naturelle et la créature, sont immédiatement de Dieu. Donc Dieu illumine immédiatement l’homme."
+    },
+    {
+     "la": "Praeterea, quicumque illuminatur, cognoscit suam illuminationem. Sed homines non percipiunt se ab Angelis illuminari. Ergo non illuminantur ab eis.",
+     "fr": "3° Celui qui est illuminé connoît son illumination. Or les hommes ne s’aperçoivent pas que les anges les illuminent. Donc ils ne sont pas illuminés par eux."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Dionysius probat, in IV cap. Cael. Hier., quod revelationes divinorum perveniunt ad homines mediantibus Angelis. Huiusmodi autem revelationes sunt illuminationes, ut supra dictum est. Ergo homines illuminantur per Angelos.",
+    "fr": "Mais, au contraire, saint Denis prouve, De cœl. Hier., IV, que « les choses divines sont révélées aux hommes par l’intermédiaire des anges, » comme nous l’avons déjà dit. Or, ces révélations sont des illuminations, comme nous l’avons également vu. Donc les hommes sont illuminés par les anges."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, cum divinae providentiae ordo habeat ut actionibus superiorum inferiora subdantur, ut supra dictum est; sicut inferiores Angeli illuminantur per superiores, ita homines qui sunt Angelis inferiores, per eos illuminantur. Sed modus utriusque illuminationis quodammodo est similis, et quodammodo diversus. Dictum est enim supra quod illuminatio, quae est manifestatio divinae veritatis, secundum duo attenditur, scilicet secundum quod intellectus inferior confortatur per actionem intellectus superioris; et secundum quod proponuntur intellectui inferiori species intelligibiles quae sunt in superiori, ut capi possint ab inferiori. Et hoc quidem in Angelis fit, secundum quod superior Angelus veritatem universalem conceptam dividit secundum capacitatem inferioris Angeli, ut supra dictum est. Sed intellectus humanus non potest ipsam intelligibilem veritatem nudam capere, quia connaturale est ei ut intelligat per conversionem ad phantasmata, ut supra dictum est. Et ideo intelligibilem veritatem proponunt Angeli hominibus sub similitudinibus sensibilium; secundum illud quod dicit Dionysius, I cap. Cael. Hier., quod *impossibile est aliter nobis lucere divinum radium, nisi varietate sacrorum velaminum circumvelatum*. Ex alia vero parte, intellectus humanus, tanquam inferior, fortificatur per actionem intellectus angelici. Et secundum haec duo attenditur illuminatio qua homo illuminatur ab Angelo.",
+    "fr": "Comme, d’après l’ordre réglé par la divine Providence, les actions des inférieurs sont soumises à celles des supérieurs, ainsi qu’il a été dit; de même que les anges inférieurs sont illuminés par les supérieurs, les hommes étant inférieurs aux anges, sont illuminés par eux. Mais ces deux illuminations, quant au mode, se ressemblent en quelques points et diffèrent en quelques autres. Il a été dit plus haut que l’illumination, qui est une manifestation de la vérité divine, consiste en deux choses : en ce que l’intelligence inférieure est fortifiée par l’action de l’intelligence supérieure, et en ce que à l’intelligence inférieure sont proposées les espèces intelligibles qui sont dans l’intelligence supérieure, afin que celle-là les puisse saisir. Et cela, dans les anges, consiste en ce que l’ange supérieur concevant la vérité d’une manière universelle, la divise de façon à l’accommoder à la capacité de l’ange inférieur, comme il a été dit. Mais l’intelligence humaine ne peut saisir la vérité nue, parce qu’il est de sa nature de comprendre à l’aide d’images, comme on a dit plus haut : c’est pourquoi les anges proposent la vérité intelligible aux hommes, sous des images sensibles, selon cette parole de saint Denis, De cœl. Hier., I : « Les rayons divins ne peuvent briller autrement pour nous, qu’à travers une multitude de voiles sacrés. » D’un autre côté, l’intelligence humaine, comme étant inférieure, est fortifiée par l’action de l’intelligence angélique; et en ces deux choses consiste l’illumination de l’homme par l’ange."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ad fidem duo concurrunt. Primo quidem habitus intellectus, quo disponitur ad obediendum voluntati tendenti in divinam veritatem, intellectus enim assentit veritati fidei, non quasi convictus ratione, sed quasi imperatus a voluntate; nullus enim credit nisi volens, ut Augustinus dicit. Et quantum ad hoc, fides est a solo Deo. Secundo requiritur ad fidem, quod credibilia proponantur credenti. Et hoc quidem fit per hominem, secundum quod fides est ex auditu, ut dicitur Rom. X; sed per Angelos principaliter, per quos hominibus revelantur divina. Unde Angeli operantur aliquid ad illuminationem fidei. Et tamen homines illuminantur ab Angelis non solum de credendis, sed etiam de agendis.",
+     "fr": "Je réponds aux arguments : 1° Deux choses concourent à former la foi. D’abord l’habitude, qui dispose l’intelligence à suivre la volonté, laquelle tend à la vérité divine. Car l’intelligence adhère à une vérité de foi, non comme convaincue par la raison, mais comme obéissant à la volonté : « Personne ne croit, qu’il ne veuille, » dit saint Augustin; et, sous ce rapport, la foi vient de Dieu seul. Il faut de plus, pour la foi, que les objets de la foi soient proposés à celui qui croit; et cela se fait par le moyen de l’homme, selon cette parole de saint Paul, Rom., X, 17 : « La foi vient par l’ouïe, » mais surtout par le moyen des anges, qui révèlent aux hommes les choses divines. Ainsi, les anges font quelque chose dans l’illumination de la foi. Et cependant ils illuminent les hommes, non-seulement touchant les choses à croire, mais encore touchant les choses à faire."
+    },
+    {
+     "la": "Ad secundum dicendum quod ratio naturalis, quae est immediate a Deo, potest per Angelum confortari, ut dictum est. Et similiter ex speciebus a creaturis acceptis, tanto altior elicitur intelligibilis veritas, quanto intellectus humanus fuerit fortior. Et sic per Angelum adiuvatur homo, ut ex creaturis perfectius in divinam cognitionem deveniat.",
+     "fr": "2° La raison naturelle, qui vient immédiatement de Dieu, peut être fortifiée par l’ange, comme il a été dit : par suite, les images fournies par les créatures donnent une vérité intelligible d’autant plus élevée que l’intelligence humaine qui les reçoit est elle-même plus forte. Ainsi, l’ange aide l’homme à avoir de Dieu une connoissance plus parfaite, au moyen des créatures."
+    },
+    {
+     "la": "Ad tertium dicendum quod operatio intellectualis, et illuminatio, dupliciter possunt considerari. Uno modo, ex parte rei intellectae, et sic quicumque intelligit vel illuminatur, cognoscit se intelligere vel illuminari; quia cognoscit rem sibi esse manifestam. Alio modo, ex parte principii, et sic non quicumque intelligit aliquam veritatem, cognoscit quid sit intellectus, qui est principium intellectualis operationis. Et similiter non quicumque illuminatur ab Angelo, cognoscit se ab Angelo illuminari.",
+     "fr": "3° L’opération intellectuelle et l’illumination peuvent être considérées de deux manières : d’abord du côté de la chose comprise; et, dans ce cas, quiconque est illuminé ou comprend, connoît qu’il est illuminé ou qu’il comprend; par là même qu’il sait qu’une chose lui a été manifestée. En second lieu, du côté du principe; et alors quiconque comprend une vérité ne connoît pas l’intelligence, principe de l’opération intellectuelle. Pareillement, quiconque est illuminé par un ange, ne sait pas qu’un ange l’illumine.",
+     "notes_latin": [
+      {
+       "livre": "quiconque comprend une vérité ne connoît pas l’intelligence",
+       "latin": "non quicumque intelligit aliquam veritatem, cognoscit quid sit intellectus",
+       "sens": "qui comprend une vérité ne connoît pas toujours ce qu’est l’intelligence"
+      }
+     ]
+    }
+   ],
+   "pages": {
+    "fr": [
+     73,
+     75
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 111 a. 2",
+   "titre": {
+    "la": "Utrum angeli possint immutare voluntatem hominis",
+    "fr": "Les anges peuvent-ils changer la volonté de l’homme?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod Angeli possint immutare voluntatem hominis. Quia super illud Heb. I, *qui facit Angelos suos spiritus, et ministros suos flammam ignis*, dicit Glossa quod *ignis sunt, dum spiritu fervent, et vitia nostra urunt*. Sed hoc non esset, nisi voluntatem immutarent. Ergo Angeli possunt immutare voluntatem.",
+     "fr": "Il paroît que les anges peuvent changer la volonté de l’homme. 1° Sur ce passage de l’Apôtre, Hebr., I : « Qui fait des esprits ses envoyés et du feu son ministre; » la Glose dit que « les anges sont de feu, en tant que l’Esprit saint les enflamme et qu’ils brûlent nos vices. » Or cela ne peut être sans qu’ils changent notre volonté. Donc les anges peuvent changer la volonté."
+    },
+    {
+     "la": "Praeterea, Beda dicit quod *Diabolus non est immissor malarum cogitationum, sed incensor*. Damascenus autem ulterius dicit quod etiam est immissor, dicit enim in II libro, quod *omnis malitia et immundae passiones ex Daemonibus excogitatae sunt, et immittere homini sunt concessi*. Et pari ratione, Angeli boni immittunt et incendunt bonas cogitationes. Sed hoc non possent facere, nisi immutarent voluntatem. Ergo immutant voluntatem.",
+     "fr": "2° Bède dit que le diable n’envoie pas, mais allume les mauvaises pensées : saint Damascène dit, avec plus de vérité, qu’il les envoie aussi; car il ajoute : « Toute malice et les passions impures sont l’œuvre des démons, qui ont le pouvoir de les envoyer aux hommes. » Pour la même raison, les bons anges envoient et allument les bonnes pensées. Mais ils ne le peuvent faire sans changer la volonté. Donc ils changent la volonté."
+    },
+    {
+     "la": "Praeterea, Angelus, sicut est dictum, illuminat intellectum hominis mediantibus phantasmatibus. Sed sicut phantasia, quae deservit intellectui, potest immutari ab Angelo; ita et appetitus sensitivus qui deservit voluntati, quia et ipse etiam est vis utens organo corporali. Ergo sicut illuminat intellectum, ita potest immutare voluntatem.",
+     "fr": "3° L’ange, comme on vient de le dire, illumine l’intelligence de l’homme au moyen des images. Mais de même que l’image, qui sert à l’intelligence, peut être changée par l’ange, de même l’appétit sensitif, qui sert à la volonté, le peut aussi, puisqu’il est également une force se servant d’un organe corporel. Donc s’il illumine l’intelligence, l’ange peut changer la volonté."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod immutare voluntatem est proprium Dei; secundum illud Prov. XXI, *cor regis in manu domini; quocumque voluerit, vertet illud*.",
+    "fr": "Mais, au contraire, changer la volonté est le propre de Dieu, selon ce passage, Prov., XXI, 1 : « Le cœur du roi est dans la main du Seigneur; il le tourne comme il veut. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod voluntas potest immutari dupliciter. Uno modo, ab interiori. Et sic cum motus voluntatis non sit aliud quam inclinatio voluntatis in rem volitam, solius Dei est sic immutare voluntatem, qui dat naturae intellectuali virtutem talis inclinationis. Sicut enim inclinatio naturalis non est nisi a Deo qui dat naturam; ita inclinatio voluntaria non est nisi a Deo, qui causat voluntatem. Alio modo movetur voluntas ab exteriori. Et hoc in Angelo est quidem uno modo tantum, scilicet a bono apprehenso per intellectum. Unde secundum quod aliquis est causa quod aliquid apprehendatur ut bonum ad appetendum, secundum hoc movet voluntatem. Et sic etiam solus Deus efficaciter potest movere voluntatem; Angelus autem et homo per modum suadentis, ut supra dictum est. Sed praeter hunc modum, etiam aliter movetur in hominibus voluntas ab exteriori, scilicet ex passione existente circa appetitum sensitivum; sicut ex concupiscentia vel ira inclinatur voluntas ad aliquid volendum. Et sic etiam Angeli, inquantum possunt concitare huiusmodi passiones, possunt voluntatem movere. Non tamen ex necessitate, quia voluntas semper remanet libera ad consentiendum vel resistendum passioni.",
+    "fr": "La volonté peut être changée de deux façons : d’abord par un principe intérieur; et comme le mouvement de la volonté n’est que l’inclination qu’elle a vers la chose voulue, à Dieu seul il appartient de changer ainsi la volonté, lui qui donne à la nature intelligente la puissance d’une telle inclination. Car, de même que l’inclination naturelle ne peut provenir que de celui qui donne la nature, l’inclination volontaire ne provient que de Dieu, cause de la volonté. La volonté peut aussi être mûe par un principe extérieur. Dans l’ange, elle ne l’est ainsi que d’une manière, à savoir, par le bien que saisit l’intelligence. Par conséquent, celui qui fait qu’une chose soit saisie comme un bien, pousse par là même la volonté à la désirer. Et Dieu seul encore peut ainsi mouvoir efficacement la volonté; l’ange et l’homme ne le peuvent que par voie de conseil, comme on l’a dit plus haut. Mais outre cette manière, les hommes peuvent encore être mûs extérieurement d’une façon différente, à savoir, par les passions de l’appétit sensitif; par exemple, la concupiscence et la colère inclinent la volonté vers un objet : et ainsi les anges, en tant que pouvant exciter ces passions, peuvent mouvoir la volonté; mais non pas nécessairement, parce que la volonté demeure toujours libre de consentir ou de résister à la passion."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ministri Dei, vel homines vel Angeli, dicuntur urere vitia, et inflammare ad virtutes, per modum persuasionis.",
+     "fr": "Je réponds aux arguments : 1° On dit que les ministres de Dieu, soit les anges, soit les hommes, brûlent les vices ou allument la vertu, par le moyen de la persuasion."
+    },
+    {
+     "la": "Ad secundum dicendum quod Daemones non possunt immittere cogitationes, interius eas causando, cum usus cogitativae virtutis subiaceat voluntati. Dicitur tamen Diabolus incensor cogitationum, inquantum incitat ad cogitandum, vel ad appetendum cogitata, per modum persuadentis, vel passionem concitantis. Et hoc ipsum incendere Damascenus vocat immittere, quia talis operatio interius fit. Sed bonae cogitationes attribuuntur altiori principio, scilicet Deo; licet Angelorum ministerio procurentur.",
+     "fr": "2° Les démons ne peuvent envoyer des pensées en les causant intérieurement, puisque l’usage de la faculté de penser dépend de la volonté. On dit cependant que le diable allume les pensées, parce qu’il excite à penser ou à désirer certaines choses, en usant de persuasion, ou en excitant les passions. Et cette action d’allumer, saint Damascène l’appelle envoyer, parce que cette opération se passe intérieurement. Mais les bonnes pensées sont attribuées à un autre principe, à Dieu, quoiqu’il les procure par le ministère des anges."
+    },
+    {
+     "la": "Ad tertium dicendum quod intellectus humanus, secundum praesentem statum, non potest intelligere nisi convertendo se ad phantasmata; sed voluntas humana potest aliquid velle ex iudicio rationis, non sequendo passionem appetitus sensitivi. Unde non est simile.",
+     "fr": "3° L’intelligence humaine, dans son état présent, ne peut comprendre qu’en se tournant vers les images; mais la volonté humaine peut vouloir quelque chose en suivant le seul jugement de la raison, et sans obéir à la passion de l’appétit sensitif. Il n’y a donc pas de parité."
+    }
+   ],
+   "pages": {
+    "fr": [
+     76,
+     78
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 111 a. 3",
+   "titre": {
+    "la": "Utrum angelus possit immutare imaginationem hominis",
+    "fr": "L’ange peut-il modifier l’imagination de l’homme?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod Angelus non possit immutare imaginationem hominis. Phantasia enim, ut dicitur in libro de anima, est motus factus a sensu secundum actum. Sed si fieret per immutationem Angeli, non fieret a sensu secundum actum. Ergo est contra rationem phantasiae, quae est actus imaginativae virtutis, ut sit per immutationem Angeli.",
+     "fr": "Il paroît que l’ange ne peut pas modifier l’imagination de l’homme. « 1° L’imagination, comme il est dit, De anim., II, est un mouvement produit par les sens en acte. » Mais si les anges le causoient, il n’auroit pas lieu par le moyen des sens en acte. Donc il répugne à la nature de l’imagination, laquelle est l’acte de la vertu imaginative, d’être modifiée par l’ange."
+    },
+    {
+     "la": "Praeterea, formae quae sunt in imaginatione, cum sint spirituales, sunt nobiliores formis quae sunt in materia sensibili. Sed Angelus non potest imprimere formas in materia sensibili, ut dictum est. Ergo non potest imprimere formas in imaginatione. Et ita non potest eam immutare.",
+     "fr": "2° Les formes qui sont dans l’imagination étant spirituelles, sont plus nobles que les formes qui sont dans la matière sensible. Mais l’ange ne peut pas imprimer les formes à la matière sensible, comme nous l’avons vu. Donc il ne peut pas imprimer des formes dans l’imagination et ainsi changer son état."
+    },
+    {
+     "la": "Praeterea, secundum Augustinum, XII super Gen. ad Litt., *commixtione alterius spiritus fieri potest ut ea quae ipse scit, per huiusmodi imagines ei cui miscetur ostendat, sive intelligenti, sive ut ab alio intellecta pandantur*. Sed non videtur quod Angelus possit misceri imaginationi humanae; neque quod imaginatio possit capere intelligibilia, quae Angelus cognoscit. Ergo videtur quod Angelus non possit mutare imaginationem.",
+     "fr": "3° « Il peut arriver, dit saint Augustin, sup. Gen. ad litt., XII, 13, par l’union de deux esprits, que l’un découvre à l’autre, au moyen de ces images, les choses qu’il sait lui-même, soit afin de les communiquer, soit afin d’apprendre lui-même ce que l’autre connoît. » Mais il ne paroît pas que l’ange puisse être uni à l’imagination de l’homme, ni que celle-ci puisse saisir les intelligibles que connoît l’ange. Donc il paroît que l’ange ne peut pas modifier l’imagination."
+    },
+    {
+     "la": "Praeterea, in visione imaginaria homo adhaeret similitudinibus rerum quasi ipsis rebus. Sed in hoc est quaedam deceptio. Cum ergo Angelus bonus non possit esse causa deceptionis, videtur quod non possit causare imaginariam visionem, imaginationem immutando.",
+     "fr": "4° Dans une vision imaginaire, l’homme adhère aux apparences des choses comme aux choses elles-mêmes. Mais en cela il y a erreur. Donc, comme l’ange ne peut être une cause d’erreur, il semble qu’il ne peut causer une vision imaginaire en modifiant l’imagination."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod ea quae apparent in somnis, videntur imaginaria visione. Sed Angeli revelant aliqua in somnis; ut patet Matth. I et II, de Angelo qui Ioseph in somnis apparuit. Ergo Angelus potest imaginationem movere.",
+    "fr": "Mais, au contraire, les choses qui apparoissent pendant le sommeil sont les résultats d’une vision imaginaire. Or les anges révèlent certaines choses pendant le sommeil, comme on le voit par l’ange qui apparut à Joseph pendant qu’il dormoit. Donc l’ange peut modifier l’imagination."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod Angelus, tam bonus quam malus, virtute naturae suae potest movere imaginationem hominis. Quod quidem sic considerari potest. Dictum est enim supra quod natura corporalis obedit Angelo ad motum localem. Illa ergo quae ex motu locali aliquorum corporum possunt causari, subsunt virtuti naturali Angelorum. Manifestum est autem quod apparitiones imaginariae causantur interdum in nobis ex locali mutatione corporalium spirituum et humorum. Unde Aristoteles, in Lib. de Somn. et Vig., assignans causam apparitionis somniorum, dicit quod, cum animal dormit, descendente plurimo sanguine ad principium sensitivum, simul descendunt motus, idest impressiones relictae ex sensibilium motionibus, quae in spiritibus sensualibus conservantur, et movent principium sensitivum, ita quod fit quaedam apparitio, ac si tunc principium sensitivum a rebus ipsis exterioribus mutaretur. Et tanta potest esse commotio spirituum et humorum, quod huiusmodi apparitiones etiam vigilantibus fiant; sicut patet in phreneticis, et in aliis huiusmodi. Sicut igitur hoc fit per naturalem commotionem humorum; et quandoque etiam per voluntatem hominis, qui voluntarie imaginatur quod prius senserat, ita etiam hoc potest fieri virtute Angeli boni vel mali, quandoque quidem cum alienatione a corporeis sensibus, quandoque autem absque tali alienatione.",
+    "fr": "L’ange, tant bon que mauvais, peut, par sa puissance naturelle, mouvoir l’imagination de l’homme. On peut ainsi considérer la chose : nous avons dit précédemment que la nature corporelle est soumise à l’ange pour le mouvement local. Par suite les choses qui peuvent être causées par le mouvement local de certains corps sont soumises à la vertu naturelle des anges. Or il est manifeste que les apparitions imaginaires sont souvent causées en nous par le changement local des esprits et des humeurs. De là Aristote, De somn. et vigil., assignant les causes des visions que nous avons dans les songes, s’exprime ainsi : « Pendant le sommeil de l’animal, une certaine quantité de sang descendant vers le principe sensitif, en même temps descendent les mouvements, » c’est-à-dire, les impressions laissées par les objets sensibles et conservées dans les esprits sensuels, lesquels mouvements se communiquent au principe sensitif : et alors se fait une apparition semblable à celle qui auroit lieu si le principe sensitif étoit impressionné par les choses extérieures elles-mêmes. Et l’ébranlement des esprits et des humeurs peut être si fort, que ces apparitions aient lieu même pendant que l’on veille, ainsi que cela se voit dans les frénétiques et autres. Comme cela se fait par l’ébranlement naturel des humeurs, et quelquefois aussi par la volonté de l’homme, qui imagine volontairement ce qu’il avoit auparavant senti; cela peut aussi avoir lieu par la puissance de l’ange bon ou mauvais, soit avec la privation de l’usage des sens corporels, soit sans cette privation."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod primum principium phantasiae est a sensu secundum actum, non enim possumus imaginari quae nullo modo sensimus, vel secundum totum vel secundum partem; sicut caecus natus non potest imaginari colorem. Sed aliquando imaginatio informatur, ut actus phantastici motus consurgat, ab impressionibus interius conservatis, ut dictum est.",
+     "fr": "Je réponds aux arguments : 1° Le principe de l’imagination est le sens en acte. Car nous ne pouvons imaginer ce que nous ne sentons en aucune façon, ou en tout ou en partie : ainsi, un aveugle-né ne peut imaginer la couleur. Mais quelquefois l’imagination prend une forme telle qu’un mouvement fantastique et cependant réel résulte des impressions conservées dans l’ame, comme nous venons de le dire."
+    },
+    {
+     "la": "Ad secundum dicendum quod Angelus transmutat imaginationem, non quidem imprimendo aliquam formam imaginariam nullo modo per sensum prius acceptam (non enim posset facere quod caecus imaginaretur colores), sed hoc facit per motum localem spirituum et humorum, ut dictum est.",
+     "fr": "2° L’ange change l’état de l’imagination, non en lui imprimant une forme imaginaire que les sens ne lui ont fourni d’aucune manière; car il ne peut faire que l’aveugle-né imagine les couleurs : mais il le fait par le mouvement local des esprits et des humeurs, comme on l’a vu."
+    },
+    {
+     "la": "Ad tertium dicendum quod commixtio illa spiritus angelici ad imaginationem humanam, non est per essentiam, sed per effectum quem praedicto modo in imaginatione facit; cui demonstrat quae ipse novit, non tamen eo modo quo ipse novit.",
+     "fr": "3° Cette union de l’esprit angélique et de l’imagination humaine n’a point lieu par l’essence, mais par l’effet que l’ange produit, de la manière que nous avons indiquée, sur l’imagination à laquelle il montre ce qu’il sait lui-même, quoique d’une manière différente de celle dont il le connaît."
+    },
+    {
+     "la": "Ad quartum dicendum quod Angelus causans aliquam imaginariam visionem, quandoque quidem simul intellectum illuminat, ut cognoscat quid per huiusmodi similitudines significetur, et tunc nulla est deceptio. Quandoque vero per operationem Angeli solummodo similitudines rerum apparent in imaginatione, nec tamen tunc causatur deceptio ab Angelo, sed ex defectu intellectus eius cui talia apparent. Sicut nec Christus fuit causa deceptionis in hoc quod multa turbis in parabolis proposuit, quae non exposuit eis.",
+     "fr": "4° L’ange, en causant une vision imaginaire, illumine parfois en même temps l’intelligence, afin qu’elle connoisse ce que signifient ces apparences; et alors il n’y a point d’erreur. Quelquefois l’action de l’ange ne fait apparoître à l’imagination que les images des choses : et dans ce cas l’erreur vient non de l’ange, mais de la faiblesse de l’intelligence à laquelle ces choses apparoissent; comme Jésus-Christ n’étoit pas la cause de l’erreur des masses auxquelles il n’expliquoit pas les paraboles qu’il leur proposoit."
+    }
+   ],
+   "pages": {
+    "fr": [
+     78,
+     81
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 111 a. 4",
+   "titre": {
+    "la": "Utrum angelus possit immutare sensum humanum",
+    "fr": "L’ange peut-il changer l’état des sens de l’homme?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod Angelus non possit immutare sensum humanum. Operatio enim sensitiva est operatio vitae. Huiusmodi autem operatio non est a principio extrinseco. Non ergo operatio sensitiva potest causari ab Angelo.",
+     "fr": "Il paroît que l’ange ne peut pas changer l’état des sens de l’homme. 1° L’opération sensitive est une opération vitale. Or une telle opération n’a point un principe extrinsèque. Donc l’opération sensitive ne peut être causée par l’ange."
+    },
+    {
+     "la": "Praeterea, virtus sensitiva est nobilior quam nutritiva. Sed Angelus, ut videtur, non potest mutare virtutem nutritivam; sicut nec alias formas naturales. Ergo neque virtutem sensitivam immutare potest.",
+     "fr": "2° La vertu sensitive est plus noble que la vertu nutritive. Or l’ange ne peut, ce semble, changer la vertu nutritive, ni changer les autres formes naturelles. Donc il ne peut pas changer la vertu sensitive."
+    },
+    {
+     "la": "Praeterea, sensus naturaliter movetur a sensibili. Sed Angelus non potest immutare naturae ordinem, ut supra dictum est. Ergo Angelus non potest immutare sensum, sed semper sensus a sensibili immutatur.",
+     "fr": "3° Le sens est naturellement mû par le sensible. Or l’ange ne peut changer l’ordre naturel, comme on l’a dit plus haut. Donc l’ange ne peut changer l’état des sens; ils sont toujours mûs par les sensibles."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Angeli qui subverterunt Sodomam, *percusserunt Sodomitas caecitate (vel aorasia), ut ostium domus invenire non possent*, ut dicitur Gen. XIX. Et simile legitur IV Reg. VI, de Syris quos Elisaeus duxit in Samariam.",
+    "fr": "Mais c’est le contraire qu’il faut dire. Les anges qui ont renversé Sodome « frappèrent les Sodomites d’aveuglement ou ἀορασια, de telle sorte qu’ils ne pouvoient trouver la porte de la maison, » comme il est dit dans la Genèse, XIX, 11. Il en est dit de même, IV. Reg., VI, des Syriens qu’Elisée mena à Samarie."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod sensus immutatur dupliciter. Uno modo, ab exteriori; sicut cum mutatur a sensibili. Alio modo, ab interiori, videmus enim quod, perturbatis spiritibus et humoribus immutatur sensus; lingua enim infirmi, quia plena est cholerico humore, omnia sentit ut amara; et simile contingit in aliis sensibus. Utroque autem modo Angelus potest immutare sensum hominis sua naturali virtute. Potest enim Angelus opponere exterius sensui sensibile aliquod, vel a natura formatum, vel aliquod de novo formando; sicut facit dum corpus assumit, ut supra dictum est. Similiter etiam potest interius commovere spiritus et humores, ut supra dictum est, ex quibus sensus diversimode immutentur.",
+    "fr": "Les sens peuvent être modifiés de deux manières : d’abord extérieurement, par exemple, par un objet sensible. Puis intérieurement : nous voyons, en effet, que lorsque les esprits et les humeurs sont troublés, les sens sont modifiés. Ainsi la langue du malade, pleine d’une humeur cholérique, trouve toutes les choses amères; de même pour les autres sens. L’ange peut, par sa vertu naturelle, modifier les sens de ces deux manières. Il peut frapper les sens par un objet extérieur sensible, déjà formé ou qu’il formera lui-même; ce qu’il fait en prenant un corps, ainsi qu’on l’a dit plus haut. Il peut aussi mouvoir intérieurement les humeurs et les esprits, comme il a été dit, de façon à modifier diversement les sens."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod principium sensitivae operationis non potest esse absque principio interiori, quod est potentia sensitiva, sed illud interius principium potest multipliciter ab exteriori principio commoveri, ut dictum est.",
+     "fr": "Je réponds aux arguments : 1° Le principe de l’opération sensitive ne peut être séparé du principe intérieur, qui est la puissance sensitive. Mais ce principe intérieur peut être ébranlé de plusieurs manières par un principe extérieur, comme nous venons de le dire."
+    },
+    {
+     "la": "Ad secundum dicendum quod etiam per commotionem interiorem spirituum et humorum, potest Angelus aliquid operari ad immutandum actum potentiae nutritivae. Et similiter potentiae appetitivae, et sensitivae, et cuiuscumque potentiae corporali organo utentis.",
+     "fr": "2° En ébranlant les esprits et les humeurs intérieures, l’ange peut changer, jusqu’à un certain point, l’acte de la puissance nutritive, ainsi que de la puissance appétitive et sensitive, et de toute puissance qui emploie des organes corporels."
+    },
+    {
+     "la": "Ad tertium dicendum quod praeter ordinem totius creaturae Angelus facere non potest, sed praeter ordinem alicuius particularis naturae facere potest, cum tali ordini non subdatur. Et sic quodam singulari modo potest sensum immutare, praeter modum communem.",
+     "fr": "3° L’ange ne peut agir en dehors de l’ordre entier de la création, mais il peut agir en dehors de l’ordre d’une nature particulière, n’étant pas soumis à cet ordre. C’est ainsi qu’il peut modifier les sens d’une manière particulière en dehors de la manière ordinaire."
+    }
+   ],
+   "pages": {
+    "fr": [
+     81,
+     83
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   72,
+   83
+  ]
+ },
+ "revision": 1
+}
