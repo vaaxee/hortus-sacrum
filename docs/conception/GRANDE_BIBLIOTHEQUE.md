@@ -63,4 +63,5 @@ Deux lectures automatiques du scan (celle d'archive.org, puis Tesseract), compar
 contrôle mot à mot de cette copie contre ces lectures et, s'il existe, celle d'un second exemplaire (`engine/livres/controler.py`),
 chaque écart tranché sur l'image (`decisions.txt`). Les fautes de l'imprimé sont gardées et listées dans l'audit du livre
 (`docs/audits/IMITATION_2027-01-01.md`, `INTRODUCTION_VIE_DEVOTE_2027-01-01.md`,
-`COMBAT_SPIRITUEL_2027-01-02.md`) ; un caractère effacé sur un exemplaire et net sur l'autre est rétabli.
+`COMBAT_SPIRITUEL_2027-01-02.md`) ; celles du Combat spirituel sont corrigées, à
+la demande de l'utilisateur ; un caractère effacé sur un exemplaire et net sur l'autre est rétabli.
