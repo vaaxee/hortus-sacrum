@@ -21,8 +21,8 @@ celle du 12 novembre 2026 (« pas de propre de France, calendrier romain univers
   mémoires du calendrier universel.
 - **Réglage** : Profil › L'application › Calendrier, « Fêtes propres à la France » (`calendrier-france`, allumé d'office, gardé dans le
   compte). Éteint, chaque jour est celui de `data/calendar`. Rien d'autre ne change, et les rappels sont refaits.
-- **Bréviaire romain** : ses heures livrées suivent encore l'universel. Quand la France fait un autre office, ou élève un simple
-  (S. Remi), `breviaireDuJour` et `oraisonDuJour` ne rendent rien et la page le dit. Quand seuls le rang ou une mémoire changent, les
+- **Bréviaire romain** : ses heures livrées suivent encore l'universel. Quand la France fait un autre office, ou élève un simple,
+  et que cet office n'est pas transcrit, `breviaireDuJour` et `oraisonDuJour` ne rendent rien et la page le dit. Quand seuls le rang ou une mémoire changent, les
   heures restent, avec une ligne. La veille d'une fête changée, une ligne avertit que les vêpres suivent encore l'universel.
 - **Mémoires posées** (`breviaire-france.ts`, `data/office/breviaire-france/memoires.json`) : seulement quand un propre imprimé règle ce
   cas précis, ou que le moteur de Divinum Officium montre la place d'un autre double le même jour. Ste Geneviève au Saint Nom de Jésus (2027) : Rouen 1951, p. 28-30 ; vêpres du 2 janvier, IXe leçon, Laudes, vêpres du 3.
@@ -36,6 +36,16 @@ celle du 12 novembre 2026 (« pas de propre de France, calendrier romain univers
     tit. IX, n. 10) ; le moteur l'oubliait, `breviaire.py` le corrige pour tous les jours (REPRISE, « IXe leçon »).
   - Le livret de 1936 n'a pas la dernière phrase de la VIe leçon (patronne secondaire, 1922) : elle reste en latin.
   - Le 7 juin (après Marie Reine) reste une interprétation : voir plus bas. Si la date change, relancer le script suffit.
+- **Office entier de S. Remi** (1er octobre 2027, double majeur) : fiche `engine/office/france/10-01.txt`, d'après le propre de Lille (1950,
+  automne, p. 25-28) ; le reste est du Commun d'un Confesseur Pontife. Vêpres du 30 septembre (mémoire de S. Jérôme), heures du
+  1er ; le soir, vêpres des saints Anges gardiens avec mémoire de S. Remi, comme le dit le livre.
+  - Rouen (1951, au 5 octobre) a les mêmes leçons, à deux graphies près (« Alemános », « Tarvánæ ») ; on suit Lille (« Alemánnos »,
+    « Teruánæ »). Paris et Versailles ont une autre oraison (« Deus, qui per beáti Remígii Pontíficis documénta ») et des leçons
+    plus courtes : non suivis.
+  - Français des leçons : livret de 1936. Il s'écarte du latin par endroits (dates, Tournai, Vermand, la légende, la
+    translation de 1049) : gardé tel quel. « l'hérésie aérienne » (Ve leçon) est une faute du livre pour « arienne » : à soumettre
+    avant de corriger. L'oraison de S. Jérôme, que le livret renvoie « au Bréviaire », est celle d'Hugueny.
+  - La page du saint mène à Matines pour les leçons d'une fête de France transcrite, et le dit.
 - **Messe et office absents** (Ste Geneviève, Ste Clotilde ; pour Ste Jeanne d'Arc, la messe seulement en 2027) : la page du jour et celle du saint le disent.
 - **Fêtes personnelles** : celle qui porte le nom du saint de France fêté ce jour ne fait pas une seconde ligne (`sansDoublon`) ; elle
   n'est jamais effacée, et les dates du profil restent.

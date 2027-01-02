@@ -24,7 +24,11 @@ import breviaire as b
 
 FICHES = Path(__file__).parent / "france"
 # fiche (date propre de la fête) → rang de DO dans son calendrier ; le livre est cité dans data/office/breviaire-france/offices.json
-RANGS = {"05-30": "5"}
+RANGS = {"05-30": "5", "10-01": "4"}
+# jours où DO fête déjà ce saint, à un rang plus bas : la ligne de la France la remplace sans rien perdre
+RELEVES = {"10-01"}
+# les calendriers dont celui de 1954 hérite
+HERITAGE = ("1939", "1906", "1888", "1570")
 
 
 def titre(fiche: str) -> str:
@@ -49,10 +53,12 @@ def moteur_avec(dossier: Path, posees: dict[str, str]) -> None:
     www = dossier / "web" / "www"
     kal = www / "Tabulae" / "Kalendaria" / "1954.txt"
     texte = kal.read_text(encoding="utf-8")
+    # 1954 ne note que ses différences : un saint de ce jour peut venir des calendriers dont il hérite (DO, Tabulae/data.txt)
+    herites = "\n".join((kal.parent / f"{v}.txt").read_text(encoding="utf-8") for v in HERITAGE)
     kal.unlink()
     for date, fiche in posees.items():
         mmjj = date[5:]
-        if any(l.startswith(mmjj + "=") for l in texte.split("\n")):
+        if mmjj not in RELEVES and any(l.startswith(mmjj + "=") for l in (texte + "\n" + herites).split("\n")):
             raise SystemExit(f"{date} : ce jour a déjà une ligne au calendrier de 1954, à traiter à la main")
         texte += f"\n{mmjj}={fiche}France={titre(fiche)}={RANGS[fiche]}="
         shutil.copy(FICHES / f"{fiche}.txt", www / "horas" / "Latin" / "Sancti" / f"{fiche}France.txt")
