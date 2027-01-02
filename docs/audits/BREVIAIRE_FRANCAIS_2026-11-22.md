@@ -601,7 +601,7 @@ toutes les pages, sans écart de texte ; doutes tranchés sur l'image.
 **Temps pascal, 1. De Quasimodo au samedi de la IIIe semaine après Pâques** (2 janvier 2027), `hugueny/quasimodo-temps.json`, 565 pièces (fascicule VIII du
 temps, pp. 5-193). Double lecture et contre-lecture de toutes les pages, sans écart de texte ; doutes tranchés sur l'image.
 
-**Coquilles du fascicule VIII : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+**Coquilles du fascicule VIII : à soumettre, rien de corrigé, sauf le n° 14.** `fr` garde la forme imprimée.
 
 | n° | imprimé | proposé | page | raison |
 | --- | --- | --- | --- | --- |
@@ -618,7 +618,7 @@ temps, pp. 5-193). Double lecture et contre-lecture de toutes les pages, sans é
 | 11 | des cheveaux blancs | chevaux | 119 | lettre |
 | 12 | le premier et le dernier. le commencement et la fin, Heureux | le dernier, le commencement et la fin. Heureux | 122 | point et virgule intervertis |
 | 13 | quelque condition élevé | élevée | 133 | accord |
-| 14 | la sainte Église toute entière | tout entière | 134 | accord |
+| 14 | la sainte Église toute entière | tout entière | 134 | **déjà corrigé à l'écran** : même coquille qu'aux n° 13 des vingt-deux et n° 1 de la Passion, accord du 1er janvier |
 | 15 | Trés-Haute | Très-Haute | 142 | accent |
 | 16 | ayant la connaissance du mystère | avant | 158 | latin *ante notítiam* |
 | 17 | Jacob (…), fils de Nathan | Mathat | 178 | latin *fílium Mathat*, au livre aussi |
