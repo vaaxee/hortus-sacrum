@@ -1,70 +1,131 @@
 <script lang="ts">
+	import { pushState } from '$app/navigation';
+	import { page } from '$app/state';
 	import { couronnesDeLaBase, dateFr, enCoursDeLaBase, type Couronne, type EnCours } from '#lib/couronnes.ts';
 	import CarteCouronne from '#lib/design/CarteCouronne.svelte';
 	import Embleme from '#lib/design/Couronne.svelte';
+	import Recompense from '#lib/design/Recompense.svelte';
 	import { jourCourant } from '#lib/jour.svelte.ts';
 	import PageProfil from '#lib/profil/PageProfil.svelte';
+	import { FORMES } from '#lib/recompenses.ts';
 
-	/** Les couronnes reçues seules se montrent ; ce qui est en chemin, et la règle, s'ouvrent d'un toucher. */
+	/**
+	 * Jusqu'à cinq couronnes, une seule suite ; au-delà, une rangée par forme, les trois dernières reçues, et le nombre pour
+	 * ouvrir les autres (?forme=…). Une forme encore vide ne se montre pas. Ce qui est en chemin s'ouvre d'un toucher.
+	 */
+	const ENSEMBLE = 5;
+	const PAR_RANG = 3;
 	let tresor = $state<Couronne[] | null>(null);
 	let enCours = $state<EnCours[]>([]);
 	$effect(() => {
 		couronnesDeLaBase(jourCourant.date).then((c) => (tresor = c));
 		enCoursDeLaBase(jourCourant.date).then((q) => (enCours = q));
 	});
-	let ouverte = $state('');
+	const rangs = $derived(
+		FORMES.map(([forme, nom]) => ({ forme, nom, recues: (tresor ?? []).filter((c) => c.forme === forme) })).filter((r) => r.recues.length)
+	);
+	const choisi = $derived(rangs.find((r) => r.forme === page.url.searchParams.get('forme')));
+
+	// la carte ouverte est une entrée de l'historique : le bouton retour du téléphone la referme
+	const ouverte = $derived(tresor?.find((c) => c.id === page.state.couronne));
+	const ouvrir = (id: string) => pushState('', { ...page.state, couronne: id });
+	function montrer(el: HTMLDialogElement) {
+		const avant = document.activeElement as HTMLElement | null;
+		el.showModal();
+		return () => {
+			el.close();
+			// la carte a déjà quitté la page : le navigateur ne rend pas de lui-même le foyer à la couronne touchée
+			avant?.focus({ preventScroll: true });
+		};
+	}
+	/** Sous une médaille, la prière et ses jours : plusieurs portent le même titre. Sous les autres, le jour où on l'a reçue. */
+	const dessous = (c: Couronne) =>
+		(c.forme === 'medaille' ? c.quete.replace(/ \([^)]*\)/, '').replace(' de suite', '') : dateFr(c.date)) +
+		(c.fois > 1 ? `, ${c.fois}e fois` : '');
 </script>
 
-<PageProfil titre="Mes couronnes" retour={['/profil/prieres', 'Mes prières']}>
+{#snippet objets(liste: Couronne[])}
+	<ul class="objets">
+		{#each liste as c (c.id)}
+			<li>
+				<button class="brut" onclick={() => ouvrir(c.id)} aria-haspopup="dialog">
+					<span class="objet {c.forme}"><Recompense {c} /></span>
+					<span class="nom">{c.titre}</span>
+					<span class="quand">{dessous(c)}</span>
+				</button>
+			</li>
+		{/each}
+	</ul>
+{/snippet}
+
+<PageProfil
+	titre={choisi?.nom ?? 'Mes couronnes'}
+	retour={choisi ? ['/profil/prieres/couronnes', 'Mes couronnes'] : ['/profil/prieres', 'Mes prières']}
+>
 	<section id="couronnes">
-		{#if tresor?.length}
-			<ul>
-				{#each tresor as c (c.id)}
-					<li>
-						<button class="brut ligne" onclick={() => (ouverte = ouverte === c.id ? '' : c.id)} aria-expanded={ouverte === c.id}>
-							<Embleme {c} />
-							<span class="mots">
-								<span class="nom"
-									>{c.titre}{#if c.fois > 1}&nbsp;<span class="fois">({c.fois}e fois)</span>{/if}</span
-								>
-								<span class="quand">{c.quete}</span>
-								<span class="quand date">{dateFr(c.date)}</span>
-							</span>
-						</button>
-						{#if ouverte === c.id}<CarteCouronne {c} />{/if}
-					</li>
+		{#if choisi}
+			{@render objets(choisi.recues)}
+		{:else}
+			{#if tresor && tresor.length > ENSEMBLE}
+				{#each rangs as r (r.forme)}
+					<section class="rang" aria-labelledby="rang-{r.forme}">
+						<div class="tete">
+							<h2 id="rang-{r.forme}">{r.nom}</h2>
+							{#if r.recues.length > PAR_RANG}<a href="?forme={r.forme}" aria-label="{r.nom} : voir les {r.recues.length}"
+									>{r.recues.length}<i aria-hidden="true"></i></a
+								>{/if}
+						</div>
+						{@render objets(r.recues.slice(0, PAR_RANG))}
+					</section>
 				{/each}
-			</ul>
-		{:else if tresor}
-			<p class="vide">La première viendra avec la première série menée jusqu’au bout : une neuvaine, un mois, un Évangile.</p>
+			{:else if tresor?.length}
+				{@render objets(tresor)}
+			{:else if tresor}
+				<p class="vide">La première viendra avec la première série menée jusqu’au bout : une neuvaine, un mois, un Évangile.</p>
+			{/if}
+			<div class="suite">
+				{#if enCours.length}
+					<details>
+						<summary><b>En chemin</b><i aria-hidden="true"></i></summary>
+						<ul>
+							{#each enCours as q (q.id)}
+								<li class="ligne">
+									<Embleme c={q} />
+									<span class="mots">
+										<span class="quete">{q.quete}</span>
+										<span class="quand">{q.fait} sur {q.total}</span>
+									</span>
+								</li>
+							{/each}
+						</ul>
+					</details>
+				{/if}
+				<details>
+					<summary><b>Comment on les reçoit</b><i aria-hidden="true"></i></summary>
+					<p>
+						Une prière de chaque jour donne une médaille ; un long effort mené au bout, un retable ; une neuvaine, une image ; une lecture,
+						une enluminure ; un mois, une couronne.
+					</p>
+					<p>La série se mène sans manquer de jour : sinon, elle recommence.</p>
+				</details>
+			</div>
 		{/if}
-		{#if enCours.length}
-			<details>
-				<summary><b>En chemin</b><i aria-hidden="true"></i></summary>
-				<ul>
-					{#each enCours as q (q.id)}
-						<li>
-							<div class="ligne">
-								<Embleme c={q} esquisse />
-								<span class="mots">
-									<span class="nom">{q.quete}</span>
-									<span class="quand">{q.fait} sur {q.total}</span>
-								</span>
-							</div>
-						</li>
-					{/each}
-				</ul>
-			</details>
-		{/if}
-		<details>
-			<summary><b>Comment on les reçoit</b><i aria-hidden="true"></i></summary>
-			<p>
-				Une couronne vient d’une série menée jusqu’au bout sans manquer de jour : séries à jours comptés, mois entiers, constance, lectures.
-				Un jour manqué fait recommencer la série.
-			</p>
-		</details>
 	</section>
 </PageProfil>
+
+{#if ouverte}
+	<dialog
+		class="carte-ouverte"
+		aria-label={ouverte.titre}
+		{@attach montrer}
+		oncancel={(ev) => {
+			ev.preventDefault();
+			history.back();
+		}}
+	>
+		<CarteCouronne c={ouverte} fermer={() => history.back()} />
+	</dialog>
+{/if}
 
 <style>
 	ul {
@@ -72,45 +133,109 @@
 		padding: 0;
 		margin: 0;
 	}
-	li {
-		padding: 8px 0;
+	.objets {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: var(--hs-e5) var(--hs-e2);
+	}
+	/* trois de front au téléphone, moins si les lettres sont agrandies */
+	.objets li {
+		flex: 0 1 calc((100% - 2 * var(--hs-e2)) / 3);
+		min-width: min(6.25rem, 100%);
+		max-width: 9rem;
+	}
+	.objets button {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		width: 100%;
+		padding: 4px 0;
+		text-align: center;
+		cursor: pointer;
+	}
+	/* toutes les formes dans une case de même hauteur */
+	.objet {
+		display: grid;
+		place-items: center;
+		width: 100%;
+		max-width: 112px;
+		height: 132px;
+		margin-bottom: var(--hs-e2);
+	}
+	.objet.retable {
+		max-width: 86px;
+	}
+	.objet.image,
+	.objet.enluminure {
+		max-width: 89px;
+	}
+	.nom {
+		font-size: 1.0625rem;
+		font-weight: 500;
+		line-height: 1.2;
+		text-wrap: balance;
+		overflow-wrap: anywhere;
+		max-width: 100%;
+	}
+	.quand {
+		margin-top: 2px;
+		color: var(--hs-encre-douce);
+		font-size: 0.9375rem;
+		line-height: 1.3;
+	}
+	.rang {
+		padding-bottom: var(--hs-e4);
 		border-bottom: var(--hs-cheveu) solid var(--hs-filet);
 	}
+	.tete {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		min-height: 48px;
+		margin: var(--hs-e2) 0;
+	}
+	.tete h2,
+	summary b {
+		font: italic 500 1.375rem/1.25 var(--hs-titre);
+		margin: 0;
+	}
+	.tete a {
+		display: inline-flex;
+		align-items: center;
+		justify-content: flex-end;
+		gap: 8px;
+		min-width: 48px;
+		min-height: 48px;
+		color: var(--hs-or-texte);
+		text-decoration: none;
+	}
+	.tete a i,
+	summary i {
+		width: 8px;
+		height: 8px;
+		border: solid var(--hs-or-texte);
+		border-width: 0 1px 1px 0;
+		transform: rotate(-45deg);
+	}
+	.suite {
+		margin-top: var(--hs-e5);
+	}
 	.ligne {
-		background: none;
-		border: 0;
-		color: inherit;
-		font: inherit;
 		display: flex;
 		gap: var(--hs-e4);
 		align-items: center;
-		width: 100%;
-		text-align: left;
-		padding: 4px 0;
+		padding: 12px 0;
+		border-bottom: var(--hs-cheveu) solid var(--hs-filet);
 	}
-	button.ligne {
-		cursor: pointer;
+	.ligne:last-child {
+		border-bottom: 0;
 	}
 	.mots {
 		display: grid;
 		flex: 1;
 		min-width: 0;
 		line-height: 1.35;
-	}
-	.nom {
-		font-size: 1.1875rem;
-	}
-	.quand {
-		color: var(--hs-encre-douce);
-		font-style: italic;
-		font-size: 1rem;
-	}
-	.date {
-		font-style: normal;
-	}
-	.fois {
-		color: var(--hs-encre-douce);
-		font-size: 0.9em;
 	}
 	.vide {
 		font-style: italic;
@@ -121,9 +246,6 @@
 	}
 	details {
 		border-bottom: var(--hs-cheveu) solid var(--hs-filet);
-	}
-	details li:last-child {
-		border-bottom: 0;
 	}
 	summary {
 		list-style: none;
@@ -137,19 +259,7 @@
 	summary::-webkit-details-marker {
 		display: none;
 	}
-	summary:focus-visible,
-	.ligne:focus-visible {
-		outline: 2px solid var(--hs-or-texte);
-		outline-offset: 3px;
-	}
-	summary b {
-		font: italic 500 1.375rem/1.25 var(--hs-titre);
-	}
 	summary i {
-		width: 8px;
-		height: 8px;
-		border: solid var(--hs-or-texte);
-		border-width: 0 1px 1px 0;
 		transform: rotate(45deg) translate(-2px, -2px);
 	}
 	details[open] summary i {
@@ -157,5 +267,18 @@
 	}
 	details p {
 		margin: 0 0 var(--hs-e4);
+	}
+	.carte-ouverte {
+		width: 100%;
+		max-width: none;
+		height: 100dvh;
+		max-height: none;
+		margin: 0;
+		border: 0;
+		padding: calc(16px + env(safe-area-inset-top)) var(--hs-e3) calc(16px + env(safe-area-inset-bottom));
+		background: color-mix(in srgb, var(--hs-fond) 94%, transparent);
+		color: inherit;
+		overflow-y: auto;
+		overscroll-behavior: contain;
 	}
 </style>

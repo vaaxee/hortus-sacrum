@@ -495,7 +495,7 @@
 	/>
 {:else if nouvelle && estAujourdhui}
 	<div class="voile-couronne" role="dialog" aria-modal="true" aria-label="Couronne achevée : {nouvelle.titre}">
-		{#key nouvelle.id}<CarteCouronne c={nouvelle} fermer={rendreGrace} />{/key}
+		{#key nouvelle.id}<CarteCouronne c={nouvelle} fermer={rendreGrace} annonce />{/key}
 	</div>
 {/if}
 {#if jour && carte && offertes?.cartes.includes(carte)}
