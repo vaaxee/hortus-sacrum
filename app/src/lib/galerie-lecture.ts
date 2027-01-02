@@ -28,12 +28,16 @@ export interface SujetsDeLecture {
 
 /**
  * Ce que chaque livre montre, sans jamais faire passer un saint pour l'auteur : l'Imitation, Notre-Seigneur portant sa croix ;
- * l'Introduction à la vie dévote, la Visitation, dont saint François de Sales fonda l'ordre (en attendant son portrait).
+ * l'Introduction à la vie dévote, la Visitation, dont saint François de Sales fonda l'ordre (en attendant son portrait) ;
+ * le Combat spirituel, saint Michel terrassant le démon, sinon Notre-Seigneur au jardin des Oliviers.
  */
 const SUJETS_DES_LIVRES: Record<string, string[]> = {
 	imitation: ['portement'],
-	'introduction-vie-devote': ['saint-francois-de-sales', 'visitation']
+	'introduction-vie-devote': ['saint-francois-de-sales', 'visitation'],
+	'combat-spirituel': ['saint-michel']
 };
+/** Consigne du 2 janv. 2027 : pour ce livre, une peinture modelée dans toutes les directions, jamais une image plate. */
+const PEINTURE_SEULE = new Set(['combat-spirituel']);
 
 export function galerieDeLecture(d: DonneesIllustrations, j: JourIllustre, s: SujetsDeLecture): Record<string, Oeuvre | null> {
 	const duJour = illustrationDuJour(d, j);
@@ -59,7 +63,11 @@ export function galerieDeLecture(d: DonneesIllustrations, j: JourIllustre, s: Su
 	poser('parvum', (r) => oeuvreDeLHeure(r, 'parvum', 'matines', j));
 	lecture('romain', [['david-penitent', 'david']]);
 	lecture('messe', [['saint-gregoire', 'eucharistie']]);
-	for (const id of s.livres) lecture(id, [SUJETS_DES_LIVRES[id] ?? d.lectures.pages.recueils, d.lectures.pages.recueils]);
+	for (const id of s.livres) {
+		const sujets = [SUJETS_DES_LIVRES[id] ?? d.lectures.pages.recueils, d.lectures.pages.recueils];
+		if (!PEINTURE_SEULE.has(id)) lecture(id, sujets);
+		else poser(id, (r) => oeuvreDeLecture({ ...r, oeuvres: r.oeuvres.filter((o) => o.classique) }, [sujets[0], ['agonie'], sujets[1]], j));
+	}
 	lecture('recueils', [d.lectures.pages.recueils, ['majeste']]);
 	lecture('visites', [['eucharistie']]);
 	lecture('spirituel', []);
