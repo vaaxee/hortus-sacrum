@@ -228,5 +228,5 @@ Sans faute, après examen : q. 54 a. 1 rép. 3, « il l'est seulement dans l'exp
   q. 4 a. 7 rép. 3 « est désigné la hauteur ».
 - **Ponctuation** : q. 5 a. 7 corps, la citation d'Aristote se ferme une phrase trop loin.
 - **Réponses réunies** : q. 1 a. 8 (une seule dans le latin aussi) ; q. 3 a. 2, la cinquième et la sixième ensemble, comme dans le latin ; q. 5 a. 8, réponse 1 sans numéro.
-- **q. 3 a. 8, corps** : le latin que Lachat imprime au bas de la même page porte « per quam possit cognosci », sans « non » : le contresens du français vient de là. Le texte de l'app suit la léonine, « per quam non possit ».
+- **q. 3 a. 8, corps** : le latin que Lachat imprime au bas de la même page porte « per quam possit cognosci », sans « non » : le contresens du français vient sans doute de là. Le texte de l'app suit la léonine, « per quam non possit ».
 - Aucune phrase du latin laissée sans français.
