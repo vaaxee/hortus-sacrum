@@ -670,7 +670,7 @@ première place.
 **De l'Ascension à la vigile de la Pentecôte** (2 janvier 2027), `hugueny/ascension-temps.json`, 311 pièces (fascicule IX du temps, pp. 64-203). Double lecture et
 contre-lecture de toutes les pages : aucun écart de mot. Un répons pris p. 107 avec deux *alléluia* a été remplacé par celui de la p. 85, qui en a trois comme le latin.
 
-**Coquilles du fascicule IX, pp. 64-203 : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+**Coquilles du fascicule IX, pp. 64-203 : corrigées à l'écran** (accord de l'utilisateur du 2 janvier 2027 : « Treize coquilles du bréviaire : tout corriger. »). `fr` garde la forme imprimée.
 
 | n° | imprimé | proposé | page | raison |
 | --- | --- | --- | --- | --- |
@@ -681,8 +681,9 @@ contre-lecture de toutes les pages : aucun écart de mot. Un répons pris p. 107
 | 5 | mes bien aimés | bien-aimés | 184 | trait d'union, comme ailleurs |
 | 6 | cent-vingt personnes | cent vingt | 188 | trait d'union |
 
-**Mêmes formes que celles déjà accordées, à d'autres endroits : à soumettre, rien de corrigé** : « par le Saint Esprit envoyé du Ciel » (IX, 38) ;
+**Mêmes formes que celles déjà accordées, à d'autres endroits : corrigées à l'écran** (même accord) : « par le Saint Esprit envoyé du Ciel » (IX, 38) ;
 « le Père et le Saint Esprit » (III, 5) ; « Dieu tout puissant » (Carême, 116). « Saint Esprit » dans les hymnes en vers (XIV et 3) n'est pas proposé.
+Trouvée depuis, **à soumettre** : « ses ordres par le Saint Esprit, aux Apôtres » (IX, 73).
 
 Douteux, **non proposés** : « il vous enverra » (84) pour *dabit* ; « du Père » (122), que le latin n'a pas à cet endroit. P. 97, « ℟. Vous qui montez » est un
 verset : le signe suit le latin.
@@ -694,7 +695,7 @@ pour *inferúntur* (Hugueny, p. 175 ; Pustet, 1927, p. 602). Le lendemain, leço
 **Pentecôte et son octave** (2 janvier 2027), `hugueny/pentecote-temps.json`, 190 pièces (fascicule X du temps, pp. 4-62). Double lecture et contre-lecture de toutes
 les pages : aucun écart.
 
-**Coquilles du fascicule X, pp. 4-62 : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+**Coquilles du fascicule X, pp. 4-62 : corrigées à l'écran** (même accord). `fr` garde la forme imprimée.
 
 | n° | imprimé | proposé | page | raison |
 | --- | --- | --- | --- | --- |
