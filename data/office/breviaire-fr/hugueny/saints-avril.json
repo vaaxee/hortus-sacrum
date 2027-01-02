@@ -1,0 +1,1263 @@
+{
+ "titre": "Bréviaire romain en français (Hugueny) : propre des saints, avril, de l'Annonciation (5 avril en 2027) à sainte Catherine de Sienne",
+ "source": {
+  "ouvrage": "Le Bréviaire romain, textes latins et français, par le P. Étienne Hugueny, O. P., avec la collaboration de l’abbé Obert",
+  "edition": "Paris, Labergerie, 1934 (nouvelle édition 1947) ; scan de la Bibliothèque Saint Libère sur archive.org",
+  "volumes": {
+   "s4": {
+    "titre": "Propre des saints, fascicule 4",
+    "url": "https://archive.org/details/le-breviaire-romain-propre-des-saints-fascicule-4-000001197"
+   },
+   "corps": {
+    "titre": "Ordinaire, Psautier, Commun des saints",
+    "url": "https://archive.org/details/le-breviaire-romain-000001439"
+   }
+  }
+ },
+ "droits": "Hugueny mort en 1942 ; date de mort de l’abbé Obert non trouvée, droits non établis. L’utilisateur a décidé le 31 décembre 2026 de transcrire quand même.",
+ "methode": "Français lu sur l'image de chaque page, puis comparé mot à mot à deux lectures de machine (Tesseract sur la page française, et texte d'archive.org) ; écarts tranchés sur l'image. Lignes de vers rendues par un saut de ligne ; coupures de fin de ligne recollées ; espace avant ; : ? ! uniformisée ; numéros de verset, appels de note, notes et rubriques non repris.",
+ "abreges": "Antiennes abrégées de la récitation : premiers mots extraits de l'antienne entière, comme en latin (« note »). La réclame d'un répons, abrégée dans le livre, est rendue par la partie entière après l'étoile, comme en latin.",
+ "alignement": "« la » : ligne, ou suite de lignes, telle que la portent les paragraphes de data/office/breviaire/<année>/communs.json ; « la_sha1 » : 12 premiers caractères de son SHA-1. « heure » : heure où le livre donne ce français ; le même latin peut en avoir un autre à l’autre heure. « apres » : la pièce vaut seulement quand la ligne latine précédente est celle-là, et l’emporte alors sur la pièce sans « apres ». « page » : page imprimée du volume « corps », sauf « source ». « lecture » : point douteux ou coquille. « heure » nomme ici toutes les heures où le Bréviaire livré dit cette ligne. Quand un texte revient dans le livre avec un français un peu différent, le premier est donné, et l'autre noté.",
+ "pieces": [
+  {
+   "la_sha1": "57d854dd6558",
+   "la": "[r]Ant.[/r] Missus est * Gábriel Angelus ad Maríam Vírginem desponsátam Joseph. Allelúja.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] L'Ange Gabriel fut envoyé à la Vierge Marie fiancée de Joseph. Alléluia.",
+   "page": "32",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "40aeeacbe360",
+   "la": "[r]Ant.[/r] Missus est Gábriel Angelus ad Maríam Vírginem desponsátam Joseph. Allelúja.",
+   "heure": "laudes, prime, vêpres",
+   "fr": "[r]Ant.[/r] L'Ange Gabriel fut envoyé à la Vierge Marie fiancée de Joseph. Alléluia.",
+   "page": "32",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "0438f40d0b20",
+   "la": "[r]Ant.[/r] Ave, María, * grátia plena; Dóminus tecum: benedícta tu in muliéribus. Allelúja.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Je vous salue, Marie, pleine de grâce ; le Seigneur est avec vous : vous êtes bénie entre les femmes. Alléluia.",
+   "page": "32",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "98e76a0d5060",
+   "la": "[r]Ant.[/r] Ave, María, grátia plena; Dóminus tecum: benedícta tu in muliéribus. Allelúja.",
+   "heure": "laudes, tierce, vêpres",
+   "fr": "[r]Ant.[/r] Je vous salue, Marie, pleine de grâce ; le Seigneur est avec vous : vous êtes bénie entre les femmes. Alléluia.",
+   "page": "32",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "b2b31db21a7e",
+   "la": "[r]Ant.[/r] Ne tímeas, María, * invenísti grátiam apud Dóminum: ecce concípies et páries fílium. Allelúja.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Ne craignez pas, ô Marie, vous avez trouvé grâce auprès du Seigneur : voici que vous concevrez et enfanterez un fils. Alléluia.",
+   "page": "32",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "fed6bb880ccd",
+   "la": "[r]Ant.[/r] Ne tímeas, María, invenísti grátiam apud Dóminum: ecce concípies et páries fílium. Allelúja.",
+   "heure": "laudes, sexte, vêpres",
+   "fr": "[r]Ant.[/r] Ne craignez pas, ô Marie, vous avez trouvé grâce auprès du Seigneur : voici que vous concevrez et enfanterez un fils. Alléluia.",
+   "page": "32",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "d1bb17ec12ad",
+   "la": "[r]Ant.[/r] Dabit ei Dóminus * sedem David, patris ejus, et regnábit in ætérnum. Allelúja.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur lui donnera le trône de David, son père, et il règnera éternellement. Alléluia.",
+   "page": "33",
+   "source": "s4",
+   "lecture": "« règnera » : ainsi imprimé"
+  },
+  {
+   "la_sha1": "48b0b0ae79b6",
+   "la": "[r]Ant.[/r] Dabit ei Dóminus sedem David, patris ejus, et regnábit in ætérnum. Allelúja.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Le Seigneur lui donnera le trône de David, son père, et il règnera éternellement. Alléluia.",
+   "page": "33",
+   "source": "s4",
+   "lecture": "« règnera » : ainsi imprimé"
+  },
+  {
+   "la_sha1": "88f20ec566e8",
+   "la": "[r]Ant.[/r] Ecce ancílla Dómini: * fiat mihi secúndum verbum tuum. Allelúja.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Voici la servante du Seigneur : qu'il me soit fait selon votre parole. Alléluia.",
+   "page": "33",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "8e62e1f1deba",
+   "la": "[r]Ant.[/r] Ecce ancílla Dómini: fiat mihi secúndum verbum tuum. Allelúja.",
+   "heure": "laudes, none, vêpres",
+   "fr": "[r]Ant.[/r] Voici la servante du Seigneur : qu'il me soit fait selon votre parole. Alléluia.",
+   "page": "33",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "7e83f2fbf136",
+   "la": "Ecce virgo concípiet, et páriet fílium, et vocábitur nomen ejus Emmánuel. Butýrum et mel cómedet, ut sciat reprobáre malum, et elígere bonum.",
+   "heure": "laudes, tierce, vêpres",
+   "fr": "Une vierge concevra, et elle enfantera un fils auquel on donnera le nom d'Emmanuel. Il mangera du beurre et du miel, jusqu'à ce qu'il sache rejeter le mal et choisir le bien.",
+   "page": "26",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "b062b3a85f86",
+   "la": "℣. Ave, María, grátia plena. Allelúja.",
+   "heure": "laudes, vêpres",
+   "fr": "℣. Je vous salue, Marie, pleine de grâces. Alléluia.",
+   "page": "26",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "163b4bde3da0",
+   "la": "℟. Dóminus tecum. Allelúja.",
+   "heure": "laudes, vêpres",
+   "fr": "℟. Le Seigneur est avec vous. Alléluia.",
+   "page": "26",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "52cc975fbccd",
+   "la": "[r]Ant.[/r] Spíritus Sanctus * in te descéndet, María, et virtus Altíssimi obumbrábit tibi. Allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] L'Esprit-Saint descendra en vous, ô Marie, et la puissance du Très-Haut vous couvrira de son ombre. Alléluia.",
+   "page": "26",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "c9c295d93570",
+   "la": "[r]Ant.[/r] Spíritus Sanctus in te descéndet, María, et virtus Altíssimi obumbrábit tibi. Allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] L'Esprit-Saint descendra en vous, ô Marie, et la puissance du Très-Haut vous couvrira de son ombre. Alléluia.",
+   "page": "26",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "7e929db4511b",
+   "la": "Deus, qui de beátæ Maríæ Vírginis útero Verbum tuum, Angelo nuntiánte, carnem suscípere voluísti: præsta supplícibus tuis; ut, qui vere eam Genitrícem Dei crédimus, ejus apud te intercessiónibus adjuvémur.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "O Dieu, qui avez voulu qu'après le message de l'Ange, votre Verbe prît chair du sein de la bienheureuse Vierge Marie, accordez à nos humbles prières, que, croyant Marie vraiment Mère de Dieu, nous soyons aidés près de vous, par son intercession.",
+   "page": "26",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "a7f20e9a9b6e",
+   "la": "[r]Ant.[/r] Dóminus tecum. Allelúja.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Le Seigneur est avec vous. Alléluia.",
+   "page": "26",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "2f089d11004b",
+   "la": "Et adjécit Dóminus loqui ad Achaz, dicens:",
+   "heure": "matines",
+   "fr": "Et Isaie parla encore à Achaz et dit :",
+   "page": "27",
+   "source": "s4",
+   "lecture": "« Isaie » : ainsi imprimé, sans tréma"
+  },
+  {
+   "la_sha1": "28f790de7c43",
+   "la": "Pete tibi signum a Dómino Deo tuo in profúndum inférni, sive in excélsum supra.",
+   "heure": "matines",
+   "fr": "« Demande un signe au Seigneur ton Dieu, dans les profondeurs de l'enfer ou dans les sommets, là-haut! »",
+   "page": "27",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "83c0168af212",
+   "la": "Et dixit Achaz: Non petam, et non tentábo Dóminum.",
+   "heure": "matines",
+   "fr": "Et Achaz dit : « Je ne le demanderai pas, et ne tenterai pas le Seigneur. »",
+   "page": "27",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "dcb1e2c67c88",
+   "la": "Et dixit: Audíte ergo, domus David: Numquid parum vobis est, moléstos esse homínibus, quia molésti estis et Deo meo?",
+   "heure": "matines",
+   "fr": "Alors Isaie dit : « Écoutez donc, Maison de David, c'est peu pour vous de fatiguer les hommes, vous fatiguez encore mon Dieu!",
+   "page": "27",
+   "source": "s4",
+   "lecture": "« Isaie » : ainsi imprimé, sans tréma"
+  },
+  {
+   "la_sha1": "ffff323bf24e",
+   "la": "Propter hoc dabit Dóminus ipse vobis signum. Ecce virgo concípiet, et páriet fílium, et vocábitur nomen ejus Emmánuel.",
+   "heure": "matines",
+   "fr": "C'est pourquoi le Seigneur lui-même vous donnera un signe : Voici qu'une Vierge concevra et enfantera un fils ; elle l'appellera Emmanuel ;",
+   "page": "27",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "8ecac3e23f73",
+   "la": "Butýrum et mel cómedet, ut sciat reprobáre malum, et elígere bonum.",
+   "heure": "matines",
+   "fr": "il se nourrira de lait et de miel jusqu'à ce qu'il sache rejeter le mal et choisir le bien. »",
+   "page": "27",
+   "source": "s4",
+   "lecture": "capitule, p. 26 : « Il mangera du beurre et du miel »"
+  },
+  {
+   "la_sha1": "abf696cd2834",
+   "la": "℟. Missus est Gábriel Angelus ad Maríam Vírginem desponsátam Joseph, núntians ei verbum; et expavéscit Virgo de lúmine: ne tímeas, María, invenísti grátiam apud Dóminum:",
+   "heure": "matines",
+   "fr": "℟. L'Ange Gabriel fut envoyé à la Vierge Marie, fiancée de Joseph, pour lui annoncer le message de Dieu ; et la Vierge fut effrayée de la lumière : Ne craignez point, Marie, vous avez trouvé grâce devant le Seigneur ;",
+   "page": "27",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "d958aedf2a54",
+   "la": "* Ecce concípies et páries, et vocábitur Altíssimi Fílius. Allelúja.",
+   "heure": "matines",
+   "fr": "* Voici que vous concevrez et que vous enfanterez, et cet enfant sera appelé Fils du Très-Haut. Alléluia.",
+   "page": "27",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "cf4daed09105",
+   "la": "℣. Dabit ei Dóminus Deus sedem David, patris ejus, et regnábit in domo Jacob in ætérnum.",
+   "heure": "matines",
+   "fr": "℣. Le Seigneur Dieu lui donnera le trône de David son père et il règnera éternellement sur la maison de Jacob.",
+   "page": "27",
+   "source": "s4",
+   "lecture": "« règnera » : ainsi imprimé"
+  },
+  {
+   "la_sha1": "9142ab443ddf",
+   "la": "℟. Ecce concípies et páries, et vocábitur Altíssimi Fílius. Allelúja.",
+   "heure": "matines",
+   "fr": "℟. Voici que vous concevrez et que vous enfanterez, et cet enfant sera appelé Fils du Très-Haut. Alléluia.",
+   "page": "27",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "a011ea343ea7",
+   "la": "Et egrediétur virga de radíce Jesse, et flos de radíce ejus ascéndet.",
+   "heure": "matines",
+   "fr": "Une tige sortira de la souche de Jessé,\nune fleur s'élèvera de sa racine.",
+   "page": "27",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "5670739f7347",
+   "la": "Et requiéscet super eum Spíritus Dómini: spíritus sapiéntiæ et intelléctus, spíritus consílii et fortitúdinis, spíritus sciéntiæ et pietátis;",
+   "heure": "matines",
+   "fr": "Sur lui reposera l'esprit du Seigneur,\nesprit de sagesse et d'intelligence,\nesprit de conseil et de force,\nesprit de science et de piété.",
+   "page": "27",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "f34845949ac3",
+   "la": "Et replébit eum spíritus timóris Dómini: non secúndum visiónem oculórum judicábit, neque secúndum audítum áurium árguet:",
+   "heure": "matines",
+   "fr": "Il sera rempli de l'esprit de crainte du Seigneur.\nIl ne jugera pas d'après l'extérieur,\nni ne prononcera sur un simple ouï-dire.",
+   "page": "27",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "a0e93764c771",
+   "la": "Et erit justítia cíngulum lumbórum ejus: et fides cinctórium renum ejus.",
+   "heure": "matines",
+   "fr": "La justice sera comme une ceinture sur ses reins,\net la fidélité comme le baudrier sur ses flancs.",
+   "page": "28",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "3ea0809542e2",
+   "la": "℟. Ave, María, grátia plena; Dóminus tecum:",
+   "heure": "matines",
+   "fr": "℟. Je vous salue, Marie, pleine de grâce ; le Seigneur est avec vous :",
+   "page": "28",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "081306813c6d",
+   "la": "* Spíritus Sanctus supervéniet in te, et virtus Altíssimi obumbrábit tibi: quod enim ex te nascétur Sanctum, vocábitur Fílius Dei. Allelúja.",
+   "heure": "matines",
+   "fr": "* L'Esprit-Saint descendra en vous, et la vertu du Très-Haut vous couvrira de son ombre : car le fruit saint qui naîtra de vous sera appelé le Fils de Dieu. Alléluia.",
+   "page": "28",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "39450db67b7b",
+   "la": "℣. Quómodo fiet istud, quóniam virum non cognósco? Et respóndens Angelus, dixit ei.",
+   "heure": "matines",
+   "fr": "℣. Comment cela se fera-t-il, car je ne connais point d'homme ? Et l'Ange lui répondit.",
+   "page": "28",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "56eeeb4490e7",
+   "la": "℟. Spíritus Sanctus supervéniet in te, et virtus Altíssimi obumbrábit tibi: quod enim ex te nascétur Sanctum, vocábitur Fílius Dei. Allelúja.",
+   "heure": "matines",
+   "fr": "℟. L'Esprit-Saint descendra en vous, et la vertu du Très-Haut vous couvrira de son ombre : car le fruit saint qui naîtra de vous sera appelé le Fils de Dieu. Alléluia.",
+   "page": "28",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "bb03e5632905",
+   "la": "Lætábitur desérta et ínvia, et exsultábit solitúdo, et florébit quasi lílium.",
+   "heure": "matines",
+   "fr": "Elle se réjouira, la terre déserte et sans chemin\net la solitude exultera et fleurira comme le lys.",
+   "page": "28",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "4a67bc1c3bd5",
+   "la": "Gérminans germinábit, et exsultábit lætabúnda et laudans: glória Líbani data est ei: decor Carméli et Saron, ipsi vidébunt glóriam Dómini, et decórem Dei nostri.",
+   "heure": "matines",
+   "fr": "Elle sera féconde, féconde\net elle exultera en joyeuses louanges.\nLa gloire du Liban lui sera donnée,\nla magnificence du Carmel et de Saron.\nOn verra la gloire du Seigneur,\nla magnificence de notre Dieu.",
+   "page": "28",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "7a72561628eb",
+   "la": "Confortáte manus dissolútas, et génua debília roboráte.",
+   "heure": "matines",
+   "fr": "Fortifiez les mains languissantes,\naffermissez les genoux chancelants.",
+   "page": "28",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "2a5ac1432c37",
+   "la": "Dícite pusillánimis: Confortámini, et nolíte timére: ecce Deus vester ultiónem addúcet retributiónis: Deus ipse véniet, et salvábit vos.",
+   "heure": "matines",
+   "fr": "Dites aux pusillanimes :\nCourage, point de peur, voici votre Dieu\nqui apporte la vengeance de la rétribution.\nDieu vient lui-même et vous sauvera.",
+   "page": "28",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "61859c42f0ab",
+   "la": "Tunc aperiéntur óculi cæcórum, et aures surdórum patébunt.",
+   "heure": "matines",
+   "fr": "Alors s'éclaireront les yeux des aveugles\net les oreilles des sourds s'ouvriront ;",
+   "page": "28",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "c15296b6ad93",
+   "la": "Tunc sáliet sicut cervus claudus, et apérta erit lingua mutórum: quia scissæ sunt in desérto aquæ, et torréntes in solitúdine.",
+   "heure": "matines",
+   "fr": "alors le boiteux bondira comme le cerf\net se déliera la langue des muets.\nCar des sources d'eau jailliront au désert,\net des ruisseaux dans la solitude.",
+   "page": "28",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "7056a40a3d98",
+   "la": "Et quæ erat árida, erit in stagnum, et sítiens in fontes aquárum.",
+   "heure": "matines",
+   "fr": "La terre desséchée se changera en étang,\net le sol aride en fontaines.",
+   "page": "28",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "f79517dab424",
+   "la": "℟. Súscipe verbum, Virgo María, quod tibi a Dómino per Angelum transmíssum est: concípies et páries Deum páriter et hóminem,",
+   "heure": "matines",
+   "fr": "℟. Recevez, Vierge Marie, le message que le Seigneur vous a fait transmettre par l'Ange : vous concevrez et enfanterez un fils qui sera Dieu et homme en même temps,",
+   "page": "28",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "f5f03edc3d30",
+   "la": "* Ut benedícta dicáris inter omnes mulíeres. Allelúja.",
+   "heure": "matines",
+   "fr": "* Pour qu'on vous dise bénie entre toutes les femmes. Alléluia.",
+   "page": "28",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "63c145843314",
+   "la": "℣. Páries quidem fílium, et virginitátis non patiéris detriméntum: efficiéris grávida, et eris mater semper intácta.",
+   "heure": "matines",
+   "fr": "℣. A la vérité, vous enfanterez un fils, et vous ne souffrirez point de dommage dans votre virginité ; vous deviendrez féconde, et vous serez mère toujours intacte.",
+   "page": "28",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "a67832ff0259",
+   "la": "℟. Ut benedícta dicáris inter omnes mulíeres. Allelúja.",
+   "heure": "matines",
+   "fr": "℟. Pour qu'on vous dise bénie entre toutes les femmes. Alléluia.",
+   "page": "28",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "78272b30d587",
+   "la": "Deus omnípotens et clemens, cujus natúra bónitas, cujus volúntas poténtia, cujus opus misericórdia est, statim ut nos diabólica malígnitas venéno suæ mortificávit invídiæ, prædestináta renovándis mortálibus suæ pietátis remédia, inter ipsa mundi primórdia præsignávit; denúntians serpénti futúrum semen mulíeris, quod nóxii cápitis elatiónem sua virtúte contéreret, Christum scílicet in carne ventúrum; Deum hominémque signans, qui natus ex Vírgine, violatórem humánæ propáginis incorrúpta nativitáte damnáret.",
+   "heure": "matines",
+   "fr": "Le Dieu tout-puissant et clément, dont la nature est bonté, dont la volonté est puissance, dont l'action est miséricorde, aussitôt que la malice du démon nous eût donné la mort par le venin de son envie, indiqua, dès le début même du monde, le remède que sa pitié destinait au rachat des mortels. Il déclara au serpent qu'il y aurait un enfant de la femme, qui briserait par sa puissance, l'orgueil de sa tête malfaisante, c'était le Christ qui devait s'incarner. Ainsi était désigné le Dieu homme qui, né de la Vierge, condamnerait le corrupteur de la race humaine par sa naissance immaculée.",
+   "page": "29",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "a04a0156b5fa",
+   "la": "℟. Ecce virgo concípiet, et páriet fílium, dicit Dóminus:",
+   "heure": "matines",
+   "fr": "℟. Voici, dit le Seigneur, qu'une vierge concevra et enfantera un fils :",
+   "page": "29",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "4371e3e1f3af",
+   "la": "* Et vocábitur nomen ejus Admirábilis, Deus, Fortis. Allelúja.",
+   "heure": "matines",
+   "fr": "* Et il sera appelé du nom d'Admirable, Dieu, Fort. Alléluia.",
+   "page": "29",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "aa2829da9514",
+   "la": "℣. Super sólium David, et super regnum ejus sedébit in ætérnum.",
+   "heure": "matines",
+   "fr": "℣. Il s'assiéra sur le trône de David, et il possèdera son royaume éternellement.",
+   "page": "29",
+   "source": "s4",
+   "lecture": "« possèdera » : ainsi imprimé"
+  },
+  {
+   "la_sha1": "5a5a90f0bfc1",
+   "la": "℟. Et vocábitur nomen ejus Admirábilis, Deus, Fortis. Allelúja.",
+   "heure": "matines",
+   "fr": "℟. Et il sera appelé du nom d'Admirable, Dieu, Fort. Alléluia.",
+   "page": "29",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "96ad4272b65f",
+   "la": "Nam quia gloriabátur diábolus hóminem sua fraude decéptum divínis caruísse munéribus, et immortalitátis dote nudátum, duram mortis subísse senténtiam, seque in malis suis quoddam de prævaricatóris consórtio invenísse solátium; Deum quoque, justæ severitátis exigénte ratióne, erga hóminem, quem in tanto honóre condíderat, antíquam mutásse senténtiam: opus fuit, dilectíssimi, secréti dispensatióne consílii ut incommutábilis Deus, cujus volúntas non potest sua benignitáte privári, primam pietátis suæ dispositiónem sacraménto occultióre compléret; et homo diabólicæ iniquitátis versútia actus in culpam, contra Dei propósitum non períret.",
+   "heure": "matines",
+   "fr": "En effet, le démon se réjouissait parce que l'homme, trompé par sa ruse, avait perdu les dons célestes, et, dépouillé du privilège de l'immortalité, était soumis à une dure sentence de mort ; ainsi, dans ses maux, avait-il trouvé quelque consolation en s'associant un prévaricateur. Il se réjouissait encore, parce que Dieu, devant les exigences d'une juste sévérité, avait changé ses premières dispositions à l'égard de l'homme qu'il avait établi en si grand honneur. Il a donc fallu, très chers frères, que, par la dispensation d'un secret dessein, Dieu immuable, dont la volonté ne peut cesser d'être bonne, complétât la première disposition de son amour, par un mystère plus caché. De cette façon, l'homme poussé au péché par l'astuce de l'iniquité diabolique ne périrait point, contrairement au plan de Dieu.",
+   "page": "29",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "1d2314606e15",
+   "la": "℟. Egrediétur virga de radíce Jesse, et flos de radíce ejus ascéndet:",
+   "heure": "matines",
+   "fr": "℟. Il sortira un rejeton de la tige de Jessé, et une fleur naîtra de sa racine :",
+   "page": "30",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "a2c43f0abc73",
+   "la": "* Et erit justítia cíngulum lumbórum ejus, et fides cinctórium renum ejus. Allelúja.",
+   "heure": "matines",
+   "fr": "* La justice sera la ceinture de ses reins, et la fidélité le baudrier sur ses flancs. Alléluia.",
+   "page": "30",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "03e2a2897d92",
+   "la": "℣. Et requiéscet super eum Spíritus Dómini: spíritus sapiéntiæ et intelléctus, spíritus consílii et fortitúdinis.",
+   "heure": "matines",
+   "fr": "℣. Et l'esprit du Seigneur se reposera sur lui : l'esprit de sagesse et d'intelligence, l'esprit de conseil et de force.",
+   "page": "30",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "8b2d4a38092d",
+   "la": "℟. Et erit justítia cíngulum lumbórum ejus, et fides cinctórium renum ejus. Allelúja.",
+   "heure": "matines",
+   "fr": "℟. La justice sera la ceinture de ses reins, et la fidélité le baudrier sur ses flancs. Alléluia.",
+   "page": "30",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "b0e54d34772e",
+   "la": "Adveniéntibus ergo tempóribus, dilectíssimi, quæ redemptióni hóminum fúerant præstitúta, ingréditur hæc ínfima Jesus Christus, Dóminus noster, de cælésti sede descéndens, et a patérna glória non recédens, novo órdine, nova nativitáte generátus: novo órdine, quia, invisíbilis in suis, visíbilis factus est in nostris; incomprehensíbilis, vóluit comprehéndi; ante témpora manens, esse cœpit ex témpore; universitátis Dóminus servílem formam, obumbráta majestátis suæ dignitáte, suscépit; impassíbilis Deus, non dedignátus est homo esse passíbilis; et immortális, mortis légibus subjacére.",
+   "heure": "matines",
+   "fr": "Lors donc, très chers frères, que sont arrivés les temps marqués pour la rédemption des hommes, Jésus-Christ, Notre-Seigneur entre dans cette infime condition, descendant du séjour céleste sans s'éloigner de la gloire paternelle, enfanté par une nouvelle disposition, par une nouvelle naissance. C'est une nouvelle disposition, puisqu'invisible au milieu des siens, il est devenu visible parmi nous ; infini, il a voulu être limité ; subsistant avant le temps, il a commencé dans le temps ; Maître de l'univers, il a revêtu la forme d'un esclave, en voilant l'éclat de sa majesté ; Dieu impassible, il n'a pas dédaigné de devenir homme passible, et immortel, de se soumettre aux lois de la mort.",
+   "page": "30",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "70e503d9f5db",
+   "la": "[r]Ant.[/r] Angelus Dómini * nuntiávit Maríæ, et concépit de Spíritu Sancto. Allelúja.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] L'Ange du Seigneur a porté son message à Marie, et elle a conçu de l'Esprit-Saint. Alléluia.",
+   "page": "30",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "b214a05d67a8",
+   "la": "[r]Ant.[/r] Angelus Dómini nuntiávit Maríæ, et concépit de Spíritu Sancto. Allelúja.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] L'Ange du Seigneur a porté son message à Marie, et elle a conçu de l'Esprit-Saint. Alléluia.",
+   "page": "30",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "3296680a4ec3",
+   "la": "In illo témpore: Missus est Angelus Gábriel a Deo in civitátem Galilǽæ, cui nomen Názareth, ad Vírginem desponsátam viro, cui nomen erat Joseph, de domo David, et nomen Vírginis María. Et réliqua.",
+   "heure": "matines",
+   "fr": "En ce temps-là, l'Ange Gabriel fut envoyé de Dieu, dans une ville de Galilée appelée Nazareth, à une Vierge, fiancée d'un homme nommé Joseph, de la maison de David. Et le nom de la Vierge était Marie. Et le reste.",
+   "page": "31",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "13efc1fe4fe0",
+   "la": "Latent quidem divína mystéria, nec fácile, juxta prophéticum dictum, quisquam hóminum potest scire consílium Dei. Sed tamen ex céteris factis, atque præcéptis Dómini Salvatóris póssumus intellégere, et hoc propensióris fuísse consílii, quod ea potíssimum elécta est, ut Dóminum páreret, quæ erat desponsáta viro. Cur autem non ántequam desponsarétur, impléta est? Fortásse ne dicerétur quod concéperat ex adultério.",
+   "heure": "matines",
+   "fr": "A la vérité, les divins mystères sont cachés ; et il n'est pas facile à un homme, selon la parole des prophètes, de pouvoir pénétrer les desseins de Dieu. Mais cependant, d'après tous les autres actes et préceptes du Seigneur Sauveur, nous pouvons saisir la raison plus spéciale pour laquelle fut tout particulièrement choisie, pour enfanter le Seigneur, celle qui était fiancée à un homme. Pourquoi, en effet, ne fut-elle pas enceinte avant d'avoir été fiancée? Sans doute, afin qu'on ne dît pas qu'elle avait conçu par suite d'adultère.",
+   "page": "31",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "a6d49f0f0a80",
+   "la": "Et ingréssus ad eam Angelus. Disce vírginem móribus, disce vírginem verecúndia, disce oráculo, disce mystério. Trepidáre vírginum est, et ad omnes viri ingréssus pavére, omnes viri affátus veréri. Discant mulíeres propósitum pudóris imitári. Sola in penetrálibus, quam nemo virórum víderit, solus Angelus repérerit: sola sine cómite, sola sine teste, ne quo degénere depravarétur affátu, ab Angelo salutátur.",
+   "heure": "matines",
+   "fr": "Et l'Ange vint à elle. Apprenez à connaître la vierge par ses actes, apprenez à connaître la vierge par sa modestie, apprenez-le par l'oracle de l'ange, apprenez-le par ce mystère. C'est le propre des vierges de trembler, de s'effrayer devant toutes les démarches d'un homme et de craindre tous les entretiens d'un homme. Que les femmes apprennent à imiter cet exemple de modestie. Elle est seule dans l'intérieur de sa demeure, aucun homme ne l'aura vue, seul l'ange l'aura découverte seule sans suite, seule sans témoin ; pour qu'elle ne soit pas rabaissée par un entretien vulgaire, c'est par un Ange qu'elle est saluée.",
+   "page": "31",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "30419de723a6",
+   "la": "℟. Gaude, María Virgo, cunctas hǽreses sola interemísti, quæ Gabriélis Archángeli dictis credidísti:",
+   "heure": "matines",
+   "fr": "℟. Réjouissez-vous, Vierge Marie, à vous seule vous avez détruit toutes les hérésies, vous qui avez cru aux paroles de l'Archange Gabriel.",
+   "page": "32",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "c87c12323481",
+   "la": "* Dum Virgo Deum et hóminem genuísti, et post partum, Virgo, invioláta permansísti. Allelúja.",
+   "heure": "matines",
+   "fr": "* Étant Vierge vous avez conçu un Dieu-homme, et, après l'enfantement, vous êtes demeurée vierge sans tache. Alléluia.",
+   "page": "32",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "b23c546cf3dd",
+   "la": "℣. Beáta es quæ credidísti: quia perfécta sunt ea, quæ dicta sunt tibi a Dómino.",
+   "heure": "matines",
+   "fr": "℣. Vous êtes bienheureuse, vous qui avez cru, parce qu'elles se sont accomplies, les choses qui vous ont été dites de la part du Seigneur.",
+   "page": "32",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "c8011cf7737c",
+   "la": "℟. Dum Virgo Deum et hóminem genuísti, et post partum, Virgo, invioláta permansísti. Allelúja.",
+   "heure": "matines",
+   "fr": "℟. Étant Vierge vous avez conçu un Dieu-homme, et, après l'enfantement, vous êtes demeurée vierge sans tache. Alléluia.",
+   "page": "32",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "eca0b6f7a75c",
+   "la": "Vincéntius, honésta stirpe Valéntiæ in Hispánia natus, décimo octávo ætátis anno religiónis hábitum in órdine Prædicatórum índuit; in quo, sacris lítteris sédulo incúmbens, theologíæ láuream summa cum laude obtínuit. Mox verbum Dei tanta virtúte et efficácia prædicáre cœpit, ut ingéntem infidélium multitúdinem ad Christi fidem perdúxerit, et multa Christianórum míllia a peccátis ad pœniténtiam revocáverit. Quotídie Missam cum cantu celebrávit, quotídie ad pópulum conciónem hábuit, carnes numquam comédit, populórum júrgia sedávit; et, cum vestis inconsútilis Ecclésiæ diro schísmate discinderétur, ut unirétur et uníta servarétur, plúrimum laborávit. Sénio tandem et morbo conféctus, ac miráculis appríme clarus, Venétiæ in Británnia minóri sanctíssime óbiit. Quem Callístus Papa tértius inter Sanctos rétulit.",
+   "heure": "matines",
+   "fr": "Vincent, né de famille bourgeoise, à Valence en Espagne, revêtit, à dix-huit ans, l'habit religieux, dans l'Ordre des Prêcheurs, où s'étant appliqué avec zèle à l'étude de la théologie, il conquit avec les meilleures notes le doctorat en théologie. Il commença bientôt d'annoncer la parole de Dieu, avec tant de force et de succès, qu'il conduisit à la foi du Christ une grande foule d'infidèles et ramena beaucoup de milliers de chrétiens de la vie de péché à la pénitence. Chaque jour il chantait la messe, chaque jour il donnait un sermon au peuple ; il ne mangeait jamais de viande. Il apaisa les querelles des peuples, et comme la tunique sans couture de l'Église était alors déchirée par un schisme cruel, il travailla beaucoup à ramener et à conserver l'unité. Enfin brisé par la vieillesse et la maladie et particulièrement célèbre par ses miracles, il mourut très saintement à Vannes, en Bretagne. Le Pape Callixte III l'inscrivit au nombre des Saints.",
+   "page": "56",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "5b7b52e12adc",
+   "la": "[r]Ant.[/r] Quómodo fiet istud, * Angele Dei, quóniam virum non cognósco? Audi, María Virgo: Spíritus Sanctus supervéniet in te, et virtus Altíssimi obumbrábit tibi. Allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Comment cela se fera-t-il, Ange de Dieu, car je ne connais point d'homme? Écoutez, Vierge Marie : L'Esprit-Saint surviendra en vous, et la vertu du Très-Haut vous couvrira de son ombre. Alléluia.",
+   "page": "33",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "b7de8248788b",
+   "la": "[r]Ant.[/r] Quómodo fiet istud, Angele Dei, quóniam virum non cognósco? Audi, María Virgo: Spíritus Sanctus supervéniet in te, et virtus Altíssimi obumbrábit tibi. Allelúja.",
+   "heure": "laudes",
+   "fr": "[r]Ant.[/r] Comment cela se fera-t-il, Ange de Dieu, car je ne connais point d'homme? Écoutez, Vierge Marie : L'Esprit-Saint surviendra en vous, et la vertu du Très-Haut vous couvrira de son ombre. Alléluia.",
+   "page": "33",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "4e2ec3972928",
+   "la": "Deus, qui Ecclésiam tuam beáti Vincéntii Confessóris tui méritis et prædicatióne illustráre dignátus es: concéde nobis fámulis tuis; ut et ipsíus instruámur exémplis et ab ómnibus ejus patrocínio liberémur advérsis.",
+   "heure": "laudes",
+   "fr": "O Dieu, qui avez daigné illustrer votre Église par les mérites et la prédication du bienheureux Vincent, votre Confesseur, accordez à vos serviteurs, d'être instruits par ses exemples et délivrés par son patronage de nos adversités.",
+   "page": "54",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "eea5e12f25f8",
+   "la": "Egrediétur virga de radíce Jesse, et flos de radíce ejus ascéndet. Et requiéscet super eum Spíritus Dómini.",
+   "heure": "prime, none",
+   "fr": "Une tige sortira de la souche de Jessé, une fleur s'élèvera de sa racine. Et l'esprit du Seigneur se reposera sur lui.",
+   "page": "35",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "8832bf798a4a",
+   "la": "[r]Ant.[/r] Ave, María.",
+   "heure": "tierce",
+   "fr": "[r]Ant.[/r] Je vous salue, Marie.",
+   "page": "32",
+   "source": "s4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "64a2afd3cdc4",
+   "la": "[r]Ant.[/r] Ne tímeas, María.",
+   "heure": "sexte",
+   "fr": "[r]Ant.[/r] Ne craignez pas, ô Marie.",
+   "page": "32",
+   "source": "s4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "9ad096455218",
+   "la": "Dabit illi Dóminus Deus sedem David, patris ejus, et regnábit in domo Jacob in ætérnum, et regni ejus non erit finis.",
+   "heure": "sexte",
+   "fr": "Le Seigneur Dieu lui donnera le trône de David, son père, et il règnera éternellement sur la maison de Jacob, et son règne n'aura point de fin.",
+   "page": "35",
+   "source": "s4",
+   "lecture": "« règnera » : ainsi imprimé"
+  },
+  {
+   "la_sha1": "5c2d863efc24",
+   "la": "[r]Ant.[/r] Ecce ancílla Dómini:",
+   "heure": "none",
+   "fr": "[r]Ant.[/r] Voici la servante du Seigneur :",
+   "page": "33",
+   "source": "s4",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "ccf76d9015ca",
+   "la": "[r]Ant.[/r] Gábriel Angelus * locútus est Maríæ dicens: Ave, grátia plena; Dóminus tecum: benedícta tu in muliéribus. Allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] L'Ange Gabriel parla à Marie, en disant : Je vous salue pleine de grâce, le Seigneur est avec vous, vous êtes bénie entre les femmes. Alléluia.",
+   "page": "35",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "1f3cf60b12ab",
+   "la": "[r]Ant.[/r] Gábriel Angelus locútus est Maríæ dicens: Ave, grátia plena; Dóminus tecum: benedícta tu in muliéribus. Allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] L'Ange Gabriel parla à Marie, en disant : Je vous salue pleine de grâce, le Seigneur est avec vous, vous êtes bénie entre les femmes. Alléluia.",
+   "page": "35",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "5a84df9dad83",
+   "la": "Regáli sólio fortis Ibériæ,\nHermenegílde, jubar, glória Mártyrum,\nChristi quos amor almis\nCæli cœ́tibus ínserit.",
+   "heure": "matines, vêpres",
+   "fr": "Sur le trône royal de la vaillante Ibérie,\nO Herménégilde, étoile et gloire des Martyrs,\nQue l'amour du Christ introduit\nAux saintes assemblées du ciel,",
+   "page": "65",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "934ff08a7d40",
+   "la": "Ut perstas pátiens, pollícitum Deo\nServans obséquium! quo pótius tibi\nNil propónis, et arces\nCautus nóxia, quæ placent.",
+   "heure": "matines, vêpres",
+   "fr": "Comme ta patience est ferme, pour garder à Dieu\nLe service promis! Un bien meilleur, pour toi,\nTu n'en connais pas, et tu repousses,\nPrudent, ce qui nuit en charmant.",
+   "page": "65",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "ebdd301b214f",
+   "la": "Ut motus cóhibes, pábula qui parant\nSurgéntis vítii, non dúbios agens\nPer vestígia gressus,\nQuo veri via dírigit!",
+   "heure": "matines, vêpres",
+   "fr": "Comme tu contiens les passions préparant la pâture\nAu vice qui s'éveille ! Et quelle sûreté de pas,\nDans ta marche aux sentiers,\nOù nous conduit la voie du vrai!",
+   "page": "65",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "e15c7c2175c4",
+   "la": "Sit rerum Dómino jugis honor Patri,\nEt natum célebrent ora precántium,\nDivinúmque suprémis\nFlamen láudibus éfferant.\nAmen.",
+   "heure": "matines, vêpres",
+   "fr": "Au Seigneur de toutes choses, au Père, gloire éternelle!\nQue les lèvres des priants célèbrent le Fils\nEt donnent au divin Flamine\nL'hommage des suprêmes louanges.\nAinsi soit-il.",
+   "page": "65",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "ecc7ab320ffb",
+   "la": "Deus, qui beátum Hermenegíldum Mártyrem tuum cælésti regno terrénum postpónere docuísti: da quǽsumus nobis; ejus exémplo cadúca despícere, atque ætérna sectári.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "O Dieu, qui avez appris au Bienheureux Herménégilde à faire passer le royaume de ce monde après celui du Ciel, accordez-nous, nous vous le demandons, de mépriser, à son exemple, les biens qui passent et de poursuivre les éternels.",
+   "page": "66",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "cf648ba56af0",
+   "la": "Ex libro Dialogorum sancti Gregorii Papæ",
+   "heure": "matines",
+   "fr": "Du Livre des Dialogues de saint Grégoire, Pape.",
+   "page": "66",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "f1c979dee8cd",
+   "la": "Hermenegildus rex, Leovigildi regis Visigothorum filius, ab Ariana hæresi ad fidem catholicam viro reverendissimo Leandro Hispalensi episcopo, dudum mihi in amicitiis familiariter juncto, prædicante, conversus est. Quem pater Arianus, ut ad eamdem hæresim rediret, et præmiis suadere, et minis terrere conatus est. Cumque ille constantissime responderet, numquam se veram fidem posse relinquere, quam semel agnovisset: iratus pater eum privavit regno, rebusque exspoliavit omnibus. Cumque nec sic virtutem mentis illius emollire valuisset, in arcta illum custodia concludens, collum manusque illius ferro ligavit. Cœpit ítaque Hermenegildus rex juvenis terrenum regnum despicere, et forti desiderio cæleste quærens, in ciliciis vinculatus jacens, omnipotenti Deo ad confortandum se, preces effundere; tantoque sublimius gloriam transeuntis mundi despicere, quanto et religatus agnoverat nihil fuísse, quod potuerit auferri.",
+   "heure": "matines",
+   "fr": "Le roi Herménégilde, fils du roi des Wisigoths Léovigilde, fut converti de l'hérésie arienne à la foi catholique, par Léandre, le très vénérable évêque de Séville qu'une intime amitié unit longtemps à moi. Pour le ramener à l'hérésie, son père, qui était arien, entreprit de le persuader par des faveurs et de l'effrayer par des menaces. Comme Herménégilde répondait opiniâtrément qu'il ne pourrait jamais abandonner la vraie foi, maintenant qu'il l'avait connue, son père irrité, le priva de ses droits au trône et le dépouilla de tous ses biens. Ne parvenant pas encore à fléchir ainsi son courage, il l'enferma dans une étroite prison et chargea de fers son cou et ses mains. Le jeune roi Herménégilde se mit alors à mépriser le royaume de la terre ; et recherchant d'un violent désir celui du Ciel, revêtu du cilice, gisant à terre enchaîné, il fit monter ses prières vers le Dieu tout-puissant, lui demandant de le fortifier. Et il méprisa d'autant plus la gloire de ce monde qui passe, qu'il sentait davantage, dans sa captivité, le néant de ce qu'on avait pu lui ravir.",
+   "page": "66",
+   "source": "s4",
+   "lecture": "leçon IV, pp. 66-67 ; la leçon IX (p. 69) en reprend le début, ponctué autrement"
+  },
+  {
+   "la_sha1": "9af6198def40",
+   "la": "Superveniente autem Paschalis festivitatis die, intempestæ noctis silentio, ad eum perfidus pater Arianum episcopum misit, ut ex ejus manu sacrilegæ consecrationis communionem perciperet, atque per hoc ad patris gratiam redire mereretur. Sed vir Deo deditus, Ariano episcopo venienti exprobravit, ut debuit, ejusque a se perfidiam dignis increpationibus repulit: quia etsi exterius jacebat ligatus, apud se tamen in magno mentis culmine stabat securus. Ad se ítaque reverso episcopo, Arianus pater infremuit, statimque suos apparitores misit, qui constantissimum Confessorem Dei illic ubi jacebat, occiderent; quod et factum est. Nam mox ut ingressi sunt, securim cerebro ejus infigentes, vitam corporis abstulerunt: hocque in eo valuerunt perimere, quod ipsum quoque, qui peremptus est, in se constiterat despexisse. Sed pro ostendenda vera ejus gloria, superna quoque non defuere miracula. Nam cœpit in nocturno silentio psalmodiæ cantus ad corpus ejusdem Regis et Martyris audiri: atque ideo veraciter Regis, quia et Martyris.",
+   "heure": "matines",
+   "fr": "La fête de Pâques venue, dans le silence d'une nuit profonde, son perfide père lui envoya un évêque arien, pour que, communiant de cette main sacrilège, il méritât de recouvrer la grâce paternelle. Mais l'homme de Dieu reçut par des reproches l'évêque arien et repoussa cette perfidie, par de justes blâmes. Car si extérieurement il était couché sous les fers, il restait droit et ferme dans les hauteurs de son âme. L'évêque revenu, le père, frémissant de colère, envoya aussitôt ses gens mettre à mort l'inflexible confesseur de Dieu, là même où il était ; ce qui fut fait. Sitôt entrés, lui fendant la tête, ils lui ôtèrent la vie du corps, et purent ainsi lui ravir ce que la victime elle-même avait toujours méprisé en sa propre personne. Mais pour manifester sa véritable gloire, les miracles ne manquèrent pas. Car voici que, dans le silence de la nuit, le chant de la psalmodie se fit entendre auprès du corps du Roi martyr, d'autant plus vraiment Roi, qu'il était Martyr.",
+   "page": "67",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "266112cd6877",
+   "la": "Quidam étiam ferunt, quod illic nocturno tempore accensæ lampades apparebant; unde et factum est, quatenus corpus illius, ut videlicet Martyris, jure a cunctis fidelibus venerari debuisset. Pater vero perfidus et parricida, commotus pœnitentia, hoc fecisse se doluit, nec tamen usque ad obtinendam salutem pœnituit. Nam quia vera esset catholica fides agnovit, sed gentis suæ timore perterritus, ad hanc pervenire non meruit. Qui, oborta ægritudine, ad extrema perductus est, et Leandro episcopo, quem prius vehementer afflixerat, Reccaredum regem filium suum, quem in sua hæresi relinquebat, commendare curavit, ut in ipso quoque talia faceret, qualia et in fratre suis exhortationibus fecisset. Qua commendatione expleta, defunctus est. Post cujus mortem Reccaredus rex non patrem perfidum, sed fratrem Martyrem sequens, ab Arianæ hæreseos pravitate conversus est, totamque Visigothorum gentem ita ad veram perduxit fidem, ut nullum in suo regno militare permitteret, qui regni Dei hostis exsistere per hæreticam pravitatem non timeret Nec mirum quod veræ fidei prædicator factus est, qui frater est Martyris: cujus hunc quoque merita adjuvant, ut ad omnipotentis Dei gremium tam multos reducat.",
+   "heure": "matines",
+   "fr": "Certains rapportent aussi que des flambeaux ardents y apparaissaient durant la nuit. Aussi son corps fut-il vénéré des fidèles, comme celui d'un Martyr, ainsi qu'il était juste. Son père perfide et assassin de son fils, touché de remords, se repentit de son acte, mais pas cependant jusqu'à obtenir son salut ; car, s'il reconnut la vérité de la religion catholique, il fut retenu par la peur que lui inspirait son peuple et ne mérita pas d'arriver à la foi. Frappé à mort par la maladie, il recommanda lui-même le roi Reccarède son fils, qu'il laissait plongé dans l'hérésie, à l'évêque Léandre qu'il avait autrefois violemment persécuté, afin que celui-ci, par ses exhortations, opérât dans l'âme du jeune roi ce qu'il avait fait autrefois en celle de son frère. Cette recommandation faite, il expira. Après cette mort, le roi Reccarède, suivant non pas son coupable père, mais son frère le Martyr, se convertit de l'hérésie arienne et amena à la vraie foi tout le peuple des Wisigoths. Il refusa de recevoir dans son armée ceux qui ne craindraient pas de rester ennemis de Dieu, par la perversité de l'hérésie. Ne nous étonnons pas de voir prédicateur de la vraie foi le frère d'un Martyr ; les mérites de celui-ci aident celui-là, à ramener tant d'âmes dans le sein du Dieu tout-puissant.",
+   "page": "68",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "b98ee5c53936",
+   "la": "Nullis te génitor blandítiis trahit,\nNon vitæ cáperis dívitis ótio,\nGemmarúmve nitóre,\nRegnandíve cupídine.",
+   "heure": "laudes",
+   "fr": "Par aucune flatterie, ton père ne t'entraîne ;\nTu n'es pris, ni par le repos d'une vie opulente,\nNi par l'éclat des diamants,\nNi par l'ambition de régner.",
+   "page": "70",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "66a59e75ccc5",
+   "la": "Diris non ácies te gládii minis,\nNec terret périmens carníficis furor:\nNam mansúra cadúcis\nPræfers gáudia cǽlitum.",
+   "heure": "laudes",
+   "fr": "De ses cruelles menaces, le tranchant du glaive,\nNe t'effraie pas plus que l'homicide fureur du bourreau ;\nCar comparant le durable au périssable,\nTu préfères les joies du ciel.",
+   "page": "70",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "6e6a346aba58",
+   "la": "Nunc nos e Súperum prótege sédibus\nClemens, atque preces, dum cánimus tua\nQuæsítam nece palmam,\nPronis áuribus éxcipe.",
+   "heure": "laudes",
+   "fr": "Et maintenant, protège-nous du haut du ciel,\nDans ta clémence, et tandis que nous chantons\nLa palme que ta mort a conquise,\nD'une oreille favorable reçois nos prières.",
+   "page": "70",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "ed6bf7fa3ba0",
+   "la": "Sit rerum Dómino jugis honor Patri,\nEt Natum célebrent ora precántium,\nDivinúmque suprémis\nFlamen láudibus éfferant.\nAmen.",
+   "heure": "laudes",
+   "fr": "Au Seigneur de toutes choses, au Père, gloire éternelle!\nQue les lèvres des priants célèbrent le Fils,\nEt donnent au divin Flamine,\nL'hommage des suprêmes louanges!\nAinsi soit-il.",
+   "page": "70",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "b0049f625223",
+   "la": "Justínus, Prisci fílius, ex Græco génere Fláviæ Neápolis in Syria Palæstína natus, ádeo philosophíæ amóre corréptus est, ut ad veritátem assequéndam, quotquot áderant, philosophórum sectis nomen déderit. In quibus tamen cum fallácem tantum sapiéntiam reperísset, supérna illustratióne edóctus, christiánæ fídei philosophíam ampléxus est. Hinc sacræ Scriptúræ libros diu noctúque versans ibíque eminéntem Jesu Christi sciéntiam adéptus, plura conscrípsit ad christiánam fidem exponéndam magísque propagándam; quæ inter binæ præstant pro fide christiána apologíæ. Quas cum imperatóribus Antoníno Pio ejúsque fíliis porrexísset, et fidem disputándo strénue propugnásset, obtínuit, ut a Christianórum cæde público príncipem edícto temperarétur. Ipse tamen Crescéntis Cýnici, cujus et ímpios mores redargúerat, insídiis accusátus, a satellítibus captus est; et ad Rústicum præféctum addúctus, cum in confessióne fídei strénue permanéret, cápitis damnátus, glorióso martýrio coronátus occúbuit.",
+   "heure": "matines",
+   "fr": "Justin, fils de Priscus, né d'une famille grecque, à Naplouse dans la Syrie Palestine, fut pris d'un tel amour de la philosophie que, pour arriver à la vérité, il s'inscrivit comme disciple à toutes les écoles philosophiques existantes. N'y ayant pourtant trouvé qu'une sagesse trompeuse, instruit par une lumière d'en-haut, il embrassa la philosophie de la foi chrétienne. Dès lors, méditant jour et nuit les Livres Saints et y trouvant la science supérieure de Jésus-Christ, il composa plusieurs écrits pour exposer et propager la foi chrétienne. Les plus remarquables en sont deux apologies de la foi chrétienne. Les ayant présentées aux empereurs Antonin le Pieux et ses fils, et ayant vigoureusement défendu la foi dans une discussion, il obtint qu'un édit public des princes tempérât la persécution meurtrière des chrétiens. Lui-même cependant, perfidement accusé par Crescent le Cynique dont il avait blâmé les mœurs, fut arrêté par les soldats et amené au préfet Rustique. Comme il continuait courageusement à confesser la foi, il mourut couronné par un glorieux martyre.",
+   "page": "75",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "1928730bdc7b",
+   "la": "Deus, qui per stultítiam crucis eminéntem Jesu Christi sciéntiam beátum Justínum Mártyrem mirabíliter docuísti: ejus nobis intercessióne concéde; ut, errórum circumventióne depúlsa, fídei firmitátem consequámur.",
+   "heure": "laudes",
+   "fr": "O Dieu qui, par la folie de la Croix, avez merveilleusement enseigné au bienheureux Martyr Justin la suprême science de Jésus-Christ, accordez-nous par son intercession que, repoussant tout piège d'erreur, nous parvenions à la fermeté de notre foi.",
+   "page": "72",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "3047e5b29352",
+   "la": "Præsta, quǽsumus, omnípotens Deus: ut, qui sanctórum Mártyrum tuórum Tibúrtii, Valeriáni et Máximi sollémnia cólimus; eórum étiam virtútes imitémur.",
+   "heure": "laudes",
+   "fr": "Faites, nous vous en supplions, Seigneur, que nous, qui célébrons la fête de vos saints Martyrs Tiburce, Valérien et Maxime, nous imitions aussi leurs vertus.",
+   "page": "72",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "d67e5afd73c2",
+   "la": "Anicétus Syrus, imperatóre Marco Aurélio Antoníno, præfuit Ecclésiæ. Decrévit ne clérici comam nutrírent. Quínquies mense Decémbri ordinávit presbyteros decem et septem, diáconos quátuor, epíscopos per divérsa loca novem. Vixit in pontificátu annos octo, menses octo, dies vigínti quátuor. Propter Christi fidem martyrio coronátus, sepúltus est via Appia in cœmetério, quod póstea Callísti appellátum est, décimo quinto Kaléndas Majas.",
+   "heure": "matines",
+   "fr": "Anicet, Syrien, gouverna l'Église sous le règne de l'empereur Marc-Aurèle Antonin. Il décréta que les clercs ne laisseraient pas croître leur chevelure. En cinq ordinations faites au mois de décembre, il ordonna dix-sept prêtres, quatre diacres, et neuf évêques pour divers lieux. Son pontificat dura huit ans, huit mois et vingt-quatre jours. Couronné du martyre pour la foi du Christ, il fut enseveli dans le cimetière appelé plus tard du nom de Calixte, le quinze des Calendes de Mai.",
+   "page": "79",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "576d5ed305c2",
+   "la": "Ansélmus, Augústæ Prætóriæ in fínibus Itáliæ, nobílibus et cathólicis paréntibus natus, adoléscens, pátria et bonis ómnibus derelíctis, in monastério Beccénsi órdinis sancti Benedícti emíssa regulári professióne, in lítteris et virtútibus assequéndis mirum in modum profécit. Régibus, epíscopis veneratióni fuit, et sancto Gregório séptimo étiam accéptus, qui tunc, persecutiónibus agitátus, lítteras amóris plenas ad eum dedit, se et Ecclésiam ejus oratiónibus comméndans. Defúncto Lanfránco archiepíscopo Cantuariénsi, ejus olim præceptóre, ad ejúsdem ecclésiæ régimen vocátus, verbo et exémplo, scriptis et concíliis celebrátis, prístinam pietátem et ecclesiásticam disciplínam redúxit. Sed cum mox Willélmus rex vi et minis jura Ecclésiæ usurpáre tentásset, ípseque invícte restitísset, bonórum direptiónem et exsílium passus, Romam ad Urbánum secúndum se cóntulit. A quo honorífice excéptus et summis láudibus ornátus, in Barénsi concílio Spíritum Sanctum étiam a Fílio procedéntem, contra Græcórum errórem, innúmeris Scripturárum et sanctórum Patrum testimóniis propugnávit. Post mortem Willélmi, ab Henríco rege ejus fratre in Angliam revocátus obdormívit in Dómino.",
+   "heure": "matines",
+   "fr": "Anselme naquit à Aoste, aux confins de l'Italie, de parents nobles et catholiques. Encore jeune, abandonnant sa patrie et tous ses biens, il fit profession religieuse au monastère du Bec, de l'Ordre de saint Benoît. Il fit des progrès remarquables dans l'acquisition de la science et des vertus. Il s'attira la vénération des évêques et des rois, et la faveur de Grégoire VII qui, en butte aux persécutions, lui envoya des lettres pleines d'affection, où il recommandait sa personne et l'Église aux prières d'Anselme. A la mort de l'archevêque de Cantorbéry, Lanfranc, son ancien maître, il fut appelé au gouvernement de cette Église, et y ramena la piété primitive, et la discipline ecclésiastique, par sa parole, son exemple, ses écrits et les conciles qu'il réunit. Mais comme le roi Guillaume, par violence et menaces, tentait d'usurper les droits de l'Église, Anselme s'y opposa invinciblement, souffrit pour cela la confiscation de ses biens et l'exil, et se réfugia à Rome, près d'Urbain II. Reçu par lui avec honneur et comblé de louanges, il défendit, au concile de Bari, contre l'erreur des Grecs, par d'innombrables témoignages des Écritures et des Pères, cette vérité que le Saint-Esprit procède aussi du Fils. Après la mort de Guillaume, rappelé par son frère Henri en Angleterre, il s'y endormit dans le Seigneur.",
+   "page": "82",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "857574b865f5",
+   "la": "Soter, Fundis in Campánia natus, sancívit ne sacræ vírgines vasa sacra et pallas attingerent, neve thuris ministerio in ecclésia uteréntur. Idem státuit ut Christi corpus in Cœna Dómini sumerétur ab ómnibus, iis exceptis, qui propter grave peccátum id fácere prohiberéntur. Sedit in pontificatu annos tres, menses undecim, dies decem et octo. Martyrio coronátur sub Marco Aurelio imperatóre, et in cœmeterio, quod póstea Callísti dictum est, sepelitur; more majórum mense Decembri creátis presbyteris decem et octo, diáconis novem, epíscopis per diversa loca undecim.",
+   "heure": "matines",
+   "fr": "Soter, né à Fondi en Campanie, défendit aux vierges consacrées, de toucher aux vases sacrés et aux palles, et de faire dans l'église le service de l'encensoir. C'est lui aussi qui ordonna que tous recevraient le Corps du Christ, le Jeudi Saint, excepté ceux qui en seraient empêchés par un péché grave. Il occupa le siège pontifical, trois ans onze mois et dix-huit jours. Il reçut la couronne du martyre, sous l'empereur Marc Aurèle, et fut enseveli dans le cimetière appelé ensuite cimetière de Callixte. Il avait ordonné, au mois de décembre, selon la coutume de ses prédécesseurs, dix-huit prêtres, neuf diacres, et onze évêques pour divers lieux.",
+   "page": "83",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "8cbe4e3797bf",
+   "la": "Cajus Dálmata ex genere Diocletiáni imperatóris, constítuit ut his ordinum et honórum gradibus in Ecclésia ad episcopátum ascenderétur: Ostiarii, Lectóris, Exorcistæ, Acólythi, Subdiáconi, Diáconi, Presbýteri. Hic Diocletiáni crudelitátem in Christiános fúgiens, aliquámdiu in spelúnca delituit; verum octo post annis una cum Gabino fratre martyrii corónam consecutus est, cum sedísset annos duodecim, menses quatuor, dies quinque; creátis mense Decembri presbyteris vigintiquinque, diáconis octo, epíscopis quinque. Sepultus est in cœmeterio Callísti, décimo Kalendas Maji. Ejus memóriam Urbanus octavus in Urbe renovávit, dírutam ecclésiam restituit; titulo, statióne et ipsíus relíquiis decorávit.",
+   "heure": "matines",
+   "fr": "Caius était Dalmate et de la famille de Dioclétien. Il décréta que, dans l'Église, avant d'être élevé à l'épiscopat, on devait passer par les degrés suivants d'ordre et d'honneurs : Portier, Lecteur, Exorciste, Acolyte, Sous-Diacre, Diacre et Prêtre. Fuyant la cruauté de Dioclétien à l'égard des chrétiens, il se cacha quelque temps dans une grotte ; mais huit ans après, il obtint la couronne du martyre, avec son frère Gabinus, après avoir siégé douze ans, quatre mois et cinq jours et avoir ordonné, au mois de décembre, vingt-cinq prêtres, huit diacres et cinq évêques. Il fut enseveli dans le cimetière de Calixte, le dix des Calendes de Mai. Urbain VIII fit revivre sa mémoire dans Rome, en restaurant son église ruinée, en y déposant ses reliques et en l'honorant d'un titre et d'une station.",
+   "page": "84",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "9dbbcf3e8eec",
+   "la": "Deus, qui nos beáti Geórgii Mártyris tui méritis et intercessióne lætíficas: concéde propítius; ut, qui tua per eum benefícia póscimus, dono tuæ grátiæ consequámur.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "O Dieu, qui nous réjouissez par les mérites et l'intercession du bienheureux Georges, votre Martyr, accordez-nous, dans votre bonté, que vous demandant par lui vos bienfaits, nous les obtenions par le don de votre grâce.",
+   "page": "86",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "ee62f98f4a53",
+   "la": "Deus, qui beátum Fidélem, seráphico spíritus ardóre succénsum, in veræ fídei propagatióne martýrii palma et gloriósis miráculis decoráre dignátus es: ejus, quǽsumus, méritis et intercessióne, ita nos per grátiam tuam in fide et caritáte confírma; ut in servítio tuo fidéles usque ad mortem inveníri mereámur.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "O Dieu qui, après avoir embrasé le bienheureux Fidèle, de l'ardeur de l'esprit séraphique, avez daigné l'illustrer par la palme du martyre et de glorieux miracles, nous vous demandons, par ses mérites et son intercession, de si bien nous confirmer, par votre grâce, dans la foi et la charité, que nous méritions d'être trouvés fidèles dans votre service, jusqu'à la mort.",
+   "page": "86",
+   "source": "s4",
+   "lecture": "pp. 90-91 : sans la virgule après « confirmer »"
+  },
+  {
+   "la_sha1": "d2803b9dac26",
+   "la": "Fidélis, in oppido Sueviæ Sigmaringa ex honesta Reyórum família natus, ab ineunte ætate singularibus natúræ et gratiæ donis ornatus præfulsit. Egregiam quippe sortitus índolem, morúmque optima imbutus disciplína, dum Friburgi philosophíæ et juris utriusque lauream emeruit, in schola étiam Christi ad perfectiónis ápicem sedulo virtútum exercítio conténdere cœpit. Nobílium exínde virórum varias Europæ provincias lustrántium comes ascitus, eos ad christianam pietátem sectandam, tam verbis quam opéribus, excitare non déstitit. Quinimmo in eodem itinere crebris austeritátibus desidéria carnis mortificare, ac ita seípsum regere studuit, ut in tanta rerum vicissitúdine nullo umquam visus fúerit iræ motu perturbari. Juris præterea et justítiæ strenuus propugnator, post réditum in Germaniam celebre sibi nomen acquisívit in advocáti munere; in quo tamen cum fori pericula esset expertus, tutiórem ætérnæ salútis viam íngredi deliberávit, et superna vocatióne illustratus, paulo post ordini Seraphico inter fratres Minores Capuccinos adscribi pétiit.",
+   "heure": "matines",
+   "fr": "Fidèle, né à Sigmaringen, ville de Souabe, de la famille bourgeoise des Rey, se distingua, dès son premier âge, par les dons singuliers de nature et de grâce dont il était orné. Doué d'un excellent naturel, formé à une excellente discipline morale, il conquit, à Fribourg, le doctorat en philosophie et en l'un et l'autre droit (civil et ecclésiastique) ; mais, en même temps il commença de tendre au sommet de la perfection, en s'appliquant soigneusement à l'exercice des vertus. Appelé ensuite à accompagner des gentilshommes qui visitaient différentes contrées de l'Europe, il les excita sans relâche, tant par ses paroles que par ses exemples, à la pratique de la piété chrétienne. Bien plus, au cours même de ces voyages, il s'appliqua à mortifier les désirs de la chair, par de fréquentes austérités et à si bien se gouverner lui-même, qu'au milieu d'une telle succession d'imprévus, on ne le vit jamais en colère. Ardent défenseur du droit et de la justice, il se fit une grande renommée d'avocat, à sa rentrée en Allemagne. Mais après expérience de tous les périls du barreau, il résolut de prendre un chemin plus sûr pour la vie éternelle et, éclairé d'une vocation d'en haut, il demanda, peu après, son admission dans l'Ordre Séraphique, chez les Frères Mineurs Capucins.",
+   "page": "87",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "fe5fbea559a9",
+   "la": "Piæ petitiónes compos redditus, mundi suique contemptor insígnis, in ipso statim tirocinio, magisque cum solemnis professióne vota in gáudio spíritus Dómino nuncupasset, in regulari observántia ómnibus admiratióni fuit et exemplo. Oratióni maxime et sacris litteris vacans, in verbi quoque ministerio singulari grátia excellens, nedum Catholicos ad meliórem frugem, verum étiam heterodoxos ad veritátis cognitiónem attraxit. Plúribus in locis cœnobii præfectus constitútus, prudéntia, justítia, mansuetúdine, discretióne et humilitátis laude, munus sibi demandátum exercuit. Arctíssimæ paupertátis zelator egregius, quidquid vel minus necessárium viderétur, e cœnobio pénitus eliminávit. Inter austera jejunia, vigílias et flagélla salutári seípsum prósequens ódio, in alios amórem, quasi mater in fílios, osténdit. Cum pestífera febris Austríacas militares copias dire affligeret, ipse in extremis infirmórum indigentiis ad assidua caritátis offícia toto spíritu incúbuit. In componéndis étiam animórum dissidiis, aliisque próximi necessitátibus sublevandis consílio et opere adeo præcláre se gessit, ut pater pátriæ merúerit appellari.",
+   "heure": "matines",
+   "fr": "Sa pieuse demande ayant été agréée, il se signala par son mépris du monde et de soi-même. Dès le noviciat même et plus encore quand il eut fait au Seigneur, dans la joie de l'esprit, les vœux de la profession solennelle, il fut pour tous un admirable exemple d'observance régulière. S'appliquant surtout à l'oraison et à l'étude des saintes lettres, favorisé de grâces éminentes pour le ministère de la parole, il attira non seulement les catholiques à une vie plus fructueuse, mais aussi les hérétiques à la connaissance de la vérité. Préposé en plusieurs lieux au gouvernement des couvents, il exerça le mandat qui lui était confié, avec une prudence, une justice, une douceur et une discrétion qui forcèrent la louange. D'un zèle ardent pour la plus stricte pauvreté, il retranchait absolument, de chaque couvent, tout ce qui lui paraissait moins nécessaire. Se poursuivant lui-même d'une haine salutaire, dans la pratique de jeûnes austères, des veilles et de la discipline, il manifestait envers les autres l'amour d'une mère pour ses enfants. Une fièvre pestilentielle décimant cruellement les troupes autrichiennes, il s'appliqua de tout son cœur à subvenir aux extrêmes besoins des malades et à tous les services de la charité. Il réussit si bien, par ses conseils et ses démarches, à apaiser les discordes des esprits et à soulager les autres nécessités du prochain, qu'il mérita d'être appelé le père de la patrie.",
+   "page": "88",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "824f866f6448",
+   "la": "Deíparæ Vírginis et rosarii cultor exímius, illíus præcipue aliorúmque Sanctórum patrocinio a Deo postulávit, ut in catholicæ fidei obsequium vitam sibi et sánguinem fúndere licéret. Cumque ardens hoc desidérium in quotidiana Sacri devota celebratióne magis accenderétur, mira Dei providéntia factum est, ut fortis Christi athleta præses eligerétur illárum missiónum, quas Congregátio de Propaganda Fide pro Rhætia tunc témporis institúerat. Quod arduum munus prompto hilaríque animo suscípiens, tanto fervore exsecutus est, ut, plúribus hæreticis ad orthodoxam fidem conversis, spes non modica effulserit totius illíus gentis Ecclésiæ et Christo reconciliandæ. Prophetíæ dono præditus, futuras Rhætiæ calamitátes, suique necem ab hæreticis inferéndam sæpius prædixit. Postquam vero insidiárum probe cónscius impendénti agoni se præparasset, die vigesima quarta Aprilis anno millesimo sexcentésimo vigesimo secundo, ad ecclésiam loci, Sevisium nuncupati, se cóntulit; ubi ab hæreticis, qui pridie conversiónem simulántes, eum dolóse ad prædicándum invitáverant, concióne tumultuárie interrupta, per verbera ac vulnera eídem crudeliter inflicta gloriósam mortem magno et álacri corde perpéssus, primítias Mártyrum memorátæ Congregatiónis proprio sánguine consecrávit; plúribus signis et miraculis exínde clarus, præsertim Curiæ et Feldkírchii, ubi summa pópuli veneratióne illíus relíquiæ asservántur.",
+   "heure": "matines",
+   "fr": "Particulièrement dévot à la Vierge et à son Rosaire, c'est principalement sous son patronage et celui des autres Saints, qu'il demandait à Dieu, qu'il lui fût accordé de répandre son sang au service de la foi catholique. Comme cet ardent désir devenait chaque jour plus ardent, dans la pieuse célébration du saint Sacrifice, il arriva par la providence de Dieu, que le courageux athlète du Christ fut choisi comme directeur des missions qu'en ce temps-là la Congrégation pour la propagation de la foi avait organisées chez les Grisons. Cette charge ardue, il la reçut d'un cœur empressé et joyeux, et la remplit avec tant de ferveur, qu'ayant ramené à la foi orthodoxe un grand nombre d'hérétiques, il fit naître un sérieux espoir de réconcilier toute cette nation avec l'Église et le Christ. Doué du don de prophétie, il annonça souvent les futures calamités du pays des Grisons, et son assassinat par les hérétiques. Après que, conscient de leurs embûches, il se fut préparé au combat imminent, il se rendit, le vingt-quatre avril mil six cent vingt-deux, à l'église d'un village nommé Sévis où des hérétiques qui, la veille, feignaient de vouloir se convertir, l'avaient insidieusement invité à prêcher. Interrompant tumultueusement le sermon, ils le frappèrent et lui infligèrent, avec de cruelles blessures, une mort glorieuse qu'il souffrit d'un cœur magnanime et joyeux. C'est ainsi qu'il consacra dans son propre sang les prémisses des Martyrs de la Congrégation précitée. De nombreux prodiges et miracles l'ont rendu célèbre, surtout à Coire et à Feldkirsch, où le peuple entoure d'une très grande vénération ses reliques qui y sont conservées.",
+   "page": "88",
+   "source": "s4",
+   "lecture": "« les prémisses des Martyrs » : ainsi imprimé"
+  },
+  {
+   "la_sha1": "5cb70c0fc017",
+   "la": "Deus, qui beátum Marcum Evangelístam tuum evangélicæ prædicatiónis grátia sublimásti: tríbue, quǽsumus; ejus nos semper et eruditióne profícere et oratióne deféndi.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "O Dieu, qui avez élevé si haut le bienheureux Marc, votre Évangéliste par la grâce de la prédication évangélique, accordez-nous, nous vous le demandons, de profiter toujours de sa doctrine et d'être toujours défendus par sa prière.",
+   "page": "90",
+   "source": "s4",
+   "lecture": "p. 92 : virgule après « Évangéliste »"
+  },
+  {
+   "la_sha1": "50a3ebb06853",
+   "la": "Marcus, discípulus et intérpres Petri, juxta quod Petrum referéntem audíerat, rogátus Romæ a frátribus, breve scripsit Evangélium. Quod cum Petrus audísset, et probávit, et Ecclésiæ legéndum sua auctoritáte dedit. Assúmpto ítaque Evangélio quod ipse confécerat, perréxit in Ægýptum, et primus Alexandríæ Christum annúntians, constítuit ecclésiam tanta doctrína et vitæ continéntia, ut omnes sectatóres Christi ad exémplum sui cógeret.",
+   "heure": "matines",
+   "fr": "Marc, disciple et interprète de Pierre, écrivit à Rome, à la prière des frères, un bref évangile, d'après les récits qu'il avait recueillis de Pierre. Après l'avoir entendu lire, Pierre l'approuva, et le donna pour être lu dans l'Église, sous le couvert de sa propre autorité. Ayant donc pris avec lui l'évangile qu'il avait lui-même composé, Marc partit pour l'Égypte où, annonçant le premier le Christ à Alexandrie, il y établit une Église, avec tant de doctrine et une telle continence de vie, qu'il entraîna tous les chrétiens à suivre son exemple.",
+   "page": "91",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "3e2d79b8c8a8",
+   "la": "Dénique Philo, disertíssimus Judæórum, videns Alexandríæ primam ecclésiam adhuc judaizántem, quasi in laudem gentis suæ, librum super eórum conversatióne scripsit. Et quómodo Lucas narrat Jerosólymæ credéntes ómnia habuísse commúnia: sic et ille, quod Alexandríæ sub Marco fíeri doctóre cernébat, memóriæ trádidit. Mórtuus est autem octávo Nerónis anno, et sepúltus Alexandríæ, succedénte sibi Aniáno.",
+   "heure": "matines",
+   "fr": "C'est ainsi que Philon, le plus disert des Juifs, voyant à Alexandrie les fidèles de la première Église encore judaïsante, écrivit, comme à la louange de sa nation, un livre sur leur manière de vivre. Et de même que Luc raconte qu'à Jérusalem, les croyants avaient tout en commun, ainsi Philon consigna le souvenir de ce qu'il avait vu pratiquer à Alexandrie, sous l'enseignement de Marc qui mourut, la huitième année de Néron, fut enseveli à Alexandrie et eut pour successeur Anianus.",
+   "page": "91",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "52fbd6168c2e",
+   "la": "Sancta quátuor animália, quæ prophetíæ spíritu futúra prævidéntur, subtíli narratióne describúntur, cum dícitur: Quátuor fácies uni, et quátuor pennæ uni. Quid per fáciem, nisi notítia; et quid per pennas, nisi volátus exprímitur? Per fáciem quippe unusquísque cognóscitur: per pennas vero in altum ávium córpora sublevántur. Fácies ítaque ad fidem pértinet, penna ad contemplatiónem. Per fidem namque ab omnipoténti Deo cognóscimur, sicut ipse de suis óvibus dicit: Ego sum pastor bonus, et cognósco oves meas, et cognóscunt me meæ. Qui rursus ait: Ego scio quos elégerim. Per contemplatiónem vero, qua super nosmetípsos tóllimur, quasi in áëra levámur.",
+   "heure": "matines",
+   "fr": "Les quatre animaux sacrés que l'esprit prophétique prévoit pour l'avenir, sont décrits dans un récit ingénieux, quand il est dit : Quatre faces pour un, et quatre ailes pour un. Que représente-t-on par la face, sinon la connaissance ; et par les ailes, sinon le vol ? Par la face, en effet, chacun de nous se reconnaît ; mais par les ailes, les corps d'oiseaux s'élèvent dans les airs. C'est pourquoi la face se rapporte à la foi et les ailes à la contemplation. Car par la foi nous sommes connus du Dieu tout-puissant, ainsi que lui-même dit de ses brebis : Je suis le bon Pasteur, et je connais mes brebis, et mes brebis me connaissent. Mais par la contemplation, qui nous élève au-dessus de nous-mêmes, nous sommes comme emportés dans les airs.",
+   "page": "92",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "1ede37f0d056",
+   "la": "Cletus Romanus, patre Æmiliano, de regione quinta, e vico Patricio, imperatoribus Vespasiano et Tito, Ecclesiam gubernavit. Is ex præcepto Principis Apostolorum in Urbe viginti quinque presbyteros ordinavit. Primus in litteris verbis illis usus est: Salutem et apostolicam benedictionem. Qui Ecclesia optime constituta, cum ei præfuísset annos duodecim, menses septem, dies duos, Domitiano imperatore, secunda post Neronem persecutione, martyrio coronatus est, et in Vaticano juxta corpus beati Petri sepultus.",
+   "heure": "matines",
+   "fr": "Clet était Romain. Son père s'appelait Émilien. Il était originaire de la cinquième circonscription et du quartier Patricius. Il gouverna l'Église sous les empereurs Vespasien et Titus. Conformément au précepte du Prince des Apôtres, il ordonna à Rome vingt-cinq prêtres. Le premier, il se servit, dans ses lettres, de ces mots : Salut et bénédiction apostolique. Après avoir bien organisé l'Église et l'avoir gouvernée pendant douze ans, sept mois et deux jours, il reçut la couronne du martyre, sous l'empereur Domitien, dans la deuxième persécution qui suivit celle de Néron, et fut enseveli au Vatican, auprès du corps de saint Pierre.",
+   "page": "93",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "bc9bb7efc563",
+   "la": "Marcellinus Romanus, ab anno ducentesimo nonagesimo sexto ad annum trecentesimum quartum in immani imperatoris Diocletiani persecutione Ecclesiæ præfuit. Multas pertulit angustias ob improbam eorum severitatem, qui eum redarguebant de nimia indulgentia erga lapsos in idololatriam, quæque causa fuit, ut per calumniam infamatus fuerit, quasi thus idolis adhibuisset. Verum hic beatus Pontifex in confessione fidei, una cum tribus aliis Christianis, Claudio, Cyrino et Antonino, capite plexus est. Quorum projecta corpora, cum triginta sex dies jussu imperatoris sepultura caruissent, beatus Marcellus a sancto Petro in somnis admonitus, cum presbyteris et diaconis, hymnis et luminibus adhibitis, honorifice sepelienda curavit in cœmeterio Priscillæ via Salaria. Rexit Ecclesiam annos septem, menses undecim, dies viginti tres: quo tempore fecit ordinationes duas mense Decembri, quibus creavit presbyteros quatuor, episcopos per diversa loca quinque.",
+   "heure": "matines",
+   "fr": "Marcellin était Romain. Il fut à la tête de l'Église, de l'an deux cent quatre-vingt-seize à l'an trois cent quatre, pendant la cruelle persécution de l'empereur Dioclétien. Il eut à supporter de nombreuses vexations, en raison de l'injuste sévérité de ceux qui lui reprochaient de faire preuve d'une trop grande indulgence envers les fidèles tombés dans l'idolâtrie. Ce fut la cause des calomnies diffamatoires dont il fut l'objet et au dire desquelles il aurait offert de l'encens aux idoles. C'est le même bienheureux Pontife qui, pour avoir confessé la foi, eut la tête tranchée en même temps que trois autres chrétiens du nom de Claudius, Cyrinus et Antoninus. Comme leurs corps, qu'on avait jetés, étaient restés, sur l'ordre de l'empereur, trente-six jours sans sépulture, le bienheureux Marcel, averti en songe par saint Pierre, accompagné de prêtres et de diacres, au chant des hymnes et à la lumière des flambeaux, prit soin de les ensevelir avec honneur, dans le cimetière de Priscille, sur la voie Salaria. Il avait gouverné l'Église sept ans, onze mois et vingt-trois jours. Durant ce temps, il fit, au mois de décembre, deux ordinations de quatre prêtres, et il sacra cinq évêques pour divers lieux.",
+   "page": "94",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "daf6b2b256c8",
+   "la": "Deus, qui ad tuéndam cathólicam fidem beátum Petrum Confessórem tuum virtúte et doctrína roborásti: concéde propítius; ut ejus exémplis et mónitis errántes ad salútem resipíscant, et fidéles in veritátis confessióne persevérent.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "O Dieu, qui, pour la protection de la foi catholique, avez affermi dans la vertu et la doctrine le bienheureux Pierre, votre Confesseur, accordez dans votre clémence, qu'instruits par ses exemples et ses enseignements, les égarés reviennent à la voie du salut et que les fidèles persévèrent dans la confession de la vérité.",
+   "page": "96",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "d805ceb07797",
+   "la": "Petrus Canisius, Noviomagi in Gelria eo ipso anno natus est, quo Lutherus in Germania aperta rebellione ab Ecclesia descivit, et Ignatius de Loyola, in Hispania, terrestri militia abdicata, ad prælianda prælia Domini se convertit; Deo nimirum portendente, quos ille posthac adversarios, quem sacræ militiæ ducem esset habiturus. Coloniæ Agrippinæ, quo studiorum causa concesserat, perpetuo castitatis voto se Deo obstrinxit, et paulo post Societati Jesu nomen dedit. Sacerdotio auctus, catholicam fidem contra novatorum insidias legationibus, sermonibus, scriptis libris statim defendendam suscepit. Ob præclaram sapientiam et exploratum rerum usum a Cardinali Augustano et a pontificiis Legatis magnopere expetitus, semel atque iterum concilio Tridentino interfuit; cujus étiam decreta ex auctoritate Pii quarti Pontificis maximi rite per Germaniam promulganda et in morem inducenda curavit. A Paulo quarto ad conventum Petricoviensem ire jussus, aliisque a Gregorio decimo tertio legationibus obeundis adhibitus, alacri semper et numquam fracto difficultatibus animo, gravissima, religionis negotia tractávit, ac vel inter præsentia vitæ discrimina ad felicem exitum perduxit.",
+   "heure": "matines",
+   "fr": "Pierre Canisius naquit à Nimègue en Gueldre, l'année même où Luther, en Allemagne, se séparait de l'Église, par rébellion ouverte, et qu'Ignace de Loyola, en Espagne, ayant renoncé à la milice terrestre, s'offrait comme combattant pour les combats du Seigneur ; Dieu donnait ainsi un sûr présage des adversaires que Pierre devait avoir dans la suite et du chef qui le guiderait dans la sainte milice. A Cologne, où il était allé faire ses études, il s'engagea devant Dieu par le vœu perpétuel de chasteté, et peu après se fit admettre dans la Compagnie de Jésus. Une fois revêtu du sacerdoce, il prit aussitôt dans ses légations, dans ses sermons et dans les livres qu'il écrivit, la défense de la foi catholique, contre les perfides attaques des novateurs. A deux reprises, sa sagesse remarquable et son expérience firent demander avec instance, par le Cardinal d'Augsbourg et les Légats Pontificaux, son assistance au Concile de Trente. Lui-même, sur l'ordre du Souverain Pontife Pie IV, s'acquitta avec conscience du soin de promulguer les décrets du Concile en Allemagne et de les mettre en vigueur. Ayant reçu de Paul IV l'ordre de se rendre à la diète de Presbourg, et chargé par Grégoire XIII d'autres légations, il traita les plus graves problèmes religieux, avec un esprit toujours pénétrant et jamais abattu par les difficultés, et les conduisit à une heureuse issue, en dépit des périls que la vie lui opposait.",
+   "page": "96",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "cf47785eecb9",
+   "la": "Superno caritátis igne, quem in Basilica Vaticana e penetralibus Cordis Jesu olim copiose hauserat, inflammatus. et divinæ gloriæ amplificandæ unice intentus, dici vix potest, quot per annos amplius quadraginta labores susceperit. ærumnasque pertulerit, ut complures Germaniæ civitates ac provincias vel ab hæreseos contagione defenderet, vel hæresi infectas catholicæ fidei restitueret. In Ratisbonensi et Augustano conventu imperii proceres ad jura Ecclesiæ tuenda et mores populorum emendandos excitavit: in Vormatiensi insolescentes impietatis magistros ad silentium adegit. A sancto Ignatio Germaniæ superioris provinciæ præfectus, domos et collegia multis locis condidit. Collegium Germanicum, Romæ constitutum omni ope provehere atque amplificare studuit; in academiis sacrarum humanarumque disciplinarum studia, miserandum in modum collapsa instauravit; contra Centuriatores Magdeburgenses duo volumina egregie conscripsit: et summam doctrinæ christianæ theologorum judicio et publico trium sæculorum usu ubique probatissimam, alíaque complura ad populorum institutionem valde accommodata in vulgus edidit. Quam ob rem hæreticorum malleus et alter Germaniæ apostolus appellatus, plane dignus habitus est, qui ad tutandam in Germania religionem divinitus electus putaretur",
+   "heure": "matines",
+   "fr": "Enflammé du feu céleste de la charité, qu'il avait autrefois, dans la Basilique Vaticane, puisé abondamment au plus intime du Cœur de Jésus, et uniquement soucieux d'accroître la gloire de Dieu, c'est à peine si l'on peut dire combien de travaux il prit sur lui d'accomplir et combien d'épreuves il supporta, plus de quarante années durant, soit pour défendre un grand nombre de villes et de provinces allemandes contre la contagion de l'hérésie, soit pour rendre à la foi catholique celles qui en avaient été infectées. Aux assemblées de Ratisbonne et d'Augsbourg, il incita les grands à protéger les droits de l'Église et à réprimer la conduite de leurs sujets. A l'assemblée de Worms, il réduisit au silence les maîtres arrogants de l'impiété. Placé par saint Ignace à la tête de la province de la Germanie supérieure, il fonda en beaucoup d'endroits des maisons et des collèges. Il s'efforça de promouvoir et d'accroître, par tous les moyens, le Collège Germanique établi à Rome ; il restaura l'étude des sciences humaines et des sciences sacrées qui étaient toutes tombées dans un état lamentable ; il écrivit deux volumes remarquables contre les Centuriateurs de Magdebourg. Il publia un sommaire de doctrine chrétienne, approuvé partout, tant par le jugement des théologiens que par l'usage très répandu que l'on en fit pendant trois siècles, ainsi que plusieurs autres ouvrages très adaptés à l'instruction des masses. C'est pourquoi, appelé le marteau des hérétiques et le second apôtre de l'Allemagne, il fut jugé très digne d'être considéré comme divinement choisi pour le salut de la religion en Allemagne.",
+   "page": "97",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "a01a7cee24c8",
+   "la": "Inter hæc, precatione crebra et assidua rerum supernarum commentatione, lacrimis sæpe perfusus et ánimo interdum a sensibus abducto. Deo se conjungere solitus erat. A viris principibus vel sanctitate clarissimis et a quatuor summis Pontificibus magno in honore habitus, adeo de se demisse sentiebat ut se omnium minimum et diceret et haberet. Vindobonensem episcopatum semel iterum ac tertio recusavit. Moderatoribus suis obsequentissimus paratus erat ad ipsorum nutum omnia relinquere aut aggredi étiam cum valetudinis et vitæ periculo. Voluntaria sui ipsius coërcitione castitatem perpetuo sepsit. Demum Friburgi Helvetiorum, ubi plurimum pro Dei gloria et salute animarum ultimis vitæ suæ annis desudaverat, migravit ad Deum die vigesima prima Decembris anno millesimo quingentesimo nonagesimo septimo, ætatis suæ septimo supra septuagesimum. Hunc vero strenuum catholicæ veritatis propugnatorem Pius Papa nonus cælitum Beatorum honoribus adauxit; novis autem fulgentem signis Pius undecimus Pontifex maximus, anno jubilæi Sanctorum numero accensuit, simulque Doctorem universalis Ecclesiæ declaravit.",
+   "heure": "matines",
+   "fr": "En toute cette activité, il avait coutume de s'unir à Dieu, dans une prière fréquente et dans une méditation assidue des choses célestes, répandant souvent des larmes et, l'esprit parfois ravi hors des sens. Tenu en grande estime par les princes ou par les hommes les plus remarqués pour leur sainteté, et par quatre Souverains Pontifes, il se jugeait avec une telle humilité, qu'il se disait et se regardait comme inférieur à tous. Il refusa jusqu'à trois fois l'évêché de Vienne. Très obéissant envers ses supérieurs, il était prêt, sur leur ordre, à tout quitter ou à tout entreprendre, sa santé et sa vie dussent-elles y être mises en danger. Par sa mortification volontaire, il sauvegarda toujours sa chasteté. Enfin, à Fribourg, en Suisse, où il se dépensa sans compter pour la gloire de Dieu et le salut des âmes, durant les dernières années de sa vie, il s'en alla vers Dieu, le vingt et un décembre quinze cent quatre-vingt dix-sept, en sa soixante dix-septième année. Le Pape Pie IX éleva ce vaillant défenseur de la vérité catholique aux honneurs des célestes Bienheureux ; et le Souverain Pontife Pie XI, après l'éclat de nouveaux miracles, l'adjoignit, l'année du jubilé, au nombre des Saints, en même temps qu'il lui décernait le titre de Docteur de l'Église universelle.",
+   "page": "98",
+   "source": "s4",
+   "lecture": "« quatre-vingt dix-sept », « soixante dix-septième » : ainsi imprimé"
+  },
+  {
+   "la_sha1": "65244e8c6a36",
+   "la": "Homilia sancti Petri Canisii Presbýteri",
+   "heure": "matines",
+   "fr": "Homélie de saint Pierre Canisius, Prêtre.",
+   "page": "100",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "5cab0e03d640",
+   "la": "Amabo et colam missos a Christo Apostolos horumque successores in Evangelii semine spargendo sedulos et indefessos propagandi verbi cooperatores, qui jure testari possunt: Sic nos existimet homo ut ministros Christi et dispensatores mysteriorum Dei. Voluit enim Christus ut vigilantissimus ac fidelissimus paterfamilias per tales ministros ac legatos lucernam evangelicam igne cælitus demisso accendi et accensam non modio supponi, sed super candelabrum constitui, quæ suum splendorem longe lateque diffunderet omnesque tum Judæorum tum gentium vigentes tenebras et errores profligaret.",
+   "heure": "matines",
+   "fr": "Je veux aimer et honorer les Apôtres envoyés par le Christ, et leurs successeurs assidus à répandre la semence de l'Évangile et infatigables collaborateurs dans la propagation de la parole, qui peuvent à juste titre se rendre ce témoignage : Que l'on nous regarde comme des ministres du Christ et des dispensateurs des mystères de Dieu. Car le Christ, en père de famille très vigilant et très fidèle, a voulu que ce soit par de tels ministres et légats, que la lumière évangélique fût allumée d'un feu envoyé du ciel, et qu'une fois allumée elle ne restât pas sous le boisseau, mais qu'elle fût placée sur un chandelier qui répandrait son éclat loin autour d'elle et anéantirait toutes les ténèbres et les erreurs régnant tant chez les Juifs que chez les Gentils.",
+   "page": "100",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "40a27940ce55",
+   "la": "Etenim evangelico Doctori sat non est, verbo lucere populo, et vocem in deserto clamantem præstare multisque in pietate juvandis lingua operam dare, ne alioquin, si verbi ministerium prætermittat, canis mutus non valens latrare a propheta dicatur. Sed et ardere illum oportet, ut opere atque caritate instructus, munus suum ornet evangelicum. Paulumque ducem sequatur. Is quippe non contentus Ephesiorum episcopo demandare: Præcipe hoc et doce: labora sicut bonus miles Christi Jesu: constanter étiam apud amicos et inimicos evangelizávit, ac episcopis apud Ephesum collectis bona dixit conscientia: Vos scitis, quomodo nihil subtraxerim utilium, quominus annuntiarem vobis, et docerem vos publice et per domos, testificans Judæis atque Gentilibus in Deum pœnitentiam et fidem in Dominum nostrum Jesum Christum.",
+   "heure": "matines",
+   "fr": "Et en effet, il ne suffit pas au Docteur évangélique d'être une lumière pour le peuple, par la parole, d'apporter une voix criant dans un désert, et, par la langue, de venir en aide à la piété d'un grand nombre, afin de ne pas mériter par la négligence du ministère de la parole, d'être appelé par le prophète, chien muet, incapable d'aboyer. Mais il faut aussi qu'il soit flamme et qu'armé de bonnes œuvres et de charité, il honore sa charge évangélique et suive l'exemple de Paul. Celui-ci, en effet, non content de dire à l'évêque d'Éphèse : Voilà ce qu'il faut commander et enseigner, travaille comme un bon soldat du Christ Jésus, présenta constamment l'évangile aux amis comme aux ennemis, de telle façon qu'il dit en toute bonne conscience, aux évêques rassemblés à Éphèse : Vous savez comment je n'ai rien caché de ce qui vous était utile pour vous prêcher et vous enseigner, tant en public que dans l'intimité, annonçant aux Juifs et aux Gentils, le repentir envers Dieu, et la joie en Notre-Seigneur Jésus-Christ.",
+   "page": "100",
+   "source": "s4",
+   "lecture": "« la joie » pour *fidem* : ainsi imprimé"
+  },
+  {
+   "la_sha1": "16c90d43fb7b",
+   "la": "Talem enim pastorem decet esse in Ecclesia, qui more Pauli, omnibus omnia fiat, ut in illo reperiat æger curationem, mæstus lætitiam, desperans fiduciam, imperitus doctrinam, dubius consilium, pœnitens veniam atque solatium, et quidquid tandem ad salutem est cuique necessarium. Quocirca pulchre Christus, cum primarios mundi Ecclesiæque, doctores constituere vellet, non sat habuit discipulis dicere: Vos estis lux mundi: sed étiam illud subjecit: Non potest civitas abscondi supra montem posita, neque accendunt lucernam et ponunt eam sub modio, sed super candelabrum, ut luceat omnibus qui in domo sunt. Errant enim opinantes ecclesiastæ, quod muneri suo doctrinæ splendore magis quam vitæ integritate et caritatis ardore possint satisfacere.",
+   "heure": "matines",
+   "fr": "Il faut qu'il y ait dans l'Église un tel pasteur qui, suivant l'exemple de saint Paul, se fasse tout à tous, pour qu'auprès de lui le malade puisse trouver la guérison, celui qui est désolé la joie, le désespéré la confiance, pour que celui qui manque d'expérience y trouve l'enseignement, celui qui doute le conseil, le pénitent le pardon et le réconfort, en un mot tout ce dont chacun peut avoir besoin pour son salut. C'est à ce propos que le Christ, alors qu'il voulait former les premiers docteurs du monde et de l'Église, ne trouvait pas suffisant de dire à ses disciples : Vous êtes la lumière du monde, mais ajoutait : On ne peut cacher la ville située sur une montagne, et on ne met pas le flambeau sous le boisseau, après l'avoir allumé. Ces ecclésiastiques se trompent, qui pensent satisfaire à leur charge par la splendeur de la doctrine, plus que par l'intégrité de leur vie et l'ardeur de leur charité.",
+   "page": "101",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "86045e7e42f2",
+   "la": "Dómine Jesu Christe, qui, ad mystérium crucis prædicándum, sanctum Paulum singulári caritáte donásti, et per eum novam in Ecclésia famíliam floréscere voluísti: ipsíus nobis intercessióne concéde; ut, passiónem tuam júgiter recoléntes in terris, ejúsdem fructum cónsequi mereámur in cælis:",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "Seigneur Jésus-Christ, qui, pour la prédication du mystère de la Croix, avez gratifié saint Paul d'une charité singulière, et qui avez voulu par lui, faire fleurir une nouvelle famille dans l'Église, accordez-nous par son intercession, qu'en nous remémorant votre passion continuellement sur terre, nous méritions d'en recueillir les fruits au ciel :",
+   "page": "102",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "8a5d66b43e6d",
+   "la": "Paulus a Cruce, Uvádæ in Liguria natus, sed a Castellátio prope Alexandríam Statiellórum nobili genere oriundus, qua futurus esset sanctitáte clarus, innotuit miro splendore, qui noctu implévit pariéntis matris cubiculum, et insígni augustæ cæli Reginæ beneficio, quæ púerum in flumen delapsum a certo naufragio illæsum erípuit. A primo ratiónis usu Jesu Christi crucifixi amóre flagrans, ejus contemplatióni prolixius vacare cœpit, et carnem innocentíssimam vigiliis, flagellis, jejuniis, potu in sexta feria ex acéto cum felle mixto, ac dura quavis castigatióne contérere. Martyrii desidério incénsus, exercitui se adjunxit, qui Venetiis, ad bellum Turcis inferéndum, comparabátur; cógnita vero inter orándum Dei voluntáte, arma ultro réddidit, præstantiori milítiæ operam datúrus, quæ Ecclésiæ præsidio esse æternámque hóminum salútem procurare totis viribus niterétur. Reversus in pátriam, honestíssimis nuptiis sibique deláta patrui hereditáte recusatis, arctiórem inire crucis sémitam ac rudi túnica a suo episcopo indui vóluit. Tum ejus jussu, ob eminentem vitæ sanctimóniam et rerum divinárum sciéntiam, nondum clericus, Dominicum agrum, máximo cum animárum fructu, divini verbi prædicatióne excoluit.",
+   "heure": "matines",
+   "fr": "Paul de la Croix né à Uvada en Ligurie, mais descendant d'une noble famille de Castelazzo, près d'Alexandrie, manifesta dès sa naissance ce que devait être sa sainteté future. Une clarté merveilleuse emplit la chambre de sa mère, la nuit de sa naissance, et par un insigne bienfait, l'auguste Reine du ciel, le tira sain et sauf d'une noyade inévitable dans un fleuve où il était tombé, encore enfant. Dès le premier usage de sa raison, brûlant d'amour pour Jésus crucifié, il commença de le contempler plus longuement et de soumettre sa chair innocente, par les veilles, les disciplines, les jeûnes, et toutes sortes de dures pénitences. Sa boisson, le vendredi, était un mélange de fiel et de vinaigre. Enflammé du désir du martyre, il se joignit à l'armée qu'on assemblait à Venise, en vue de porter la guerre chez les Turcs ; mais ayant connu la volonté de Dieu dans l'oraison, il rendit aussitôt les armes, pour se dépenser dans une milice supérieure où il s'efforcerait d'employer toutes ses forces à défendre l'Église et à procurer le salut éternel des hommes. Revenu dans sa patrie, il renonça à un honnête mariage et à l'héritage paternel, puis il voulut entrer dans la voie étroite de la Croix et être vêtu par son évêque d'une tunique d'étoffe rude. Alors, sur l'ordre de celui-ci, en considération de l'éminente sainteté de sa vie et de sa science des choses de Dieu, n'étant pas encore clerc, il commença de cultiver le champ du Seigneur, par la prédication de la parole divine, pour le plus grand bien des âmes.",
+   "page": "103",
+   "source": "s4",
+   "lecture": "« l'héritage paternel » pour *pátrui* (l'oncle) : ainsi imprimé"
+  },
+  {
+   "la_sha1": "f085f01cbccf",
+   "la": "Romam profectus, theologicis disciplinis rite imbutus, a summo Pontifice Benedicto décimo tertio ex obediéntia sacerdotio auctus est. Facta sibi ab eodem potestate aggregándi socios, in solitúdinem recéssit Argentarii montis, quo eum beáta Virgo jamprídem invitaverat, veste illi simul ostensa atri coloris, passiónis Fílii sui insígnibus, decorata, ibique fundaménta jecit novæ congregatiónis. Quæ brevi, plurimis ab eo tolerátis labóribus, præcláris aucta viris, cum Dei benedictióne valde succrevit; a Sede apostolica non semel confirmáta, una cum regulis, quas orando ipse a Deo acceperat, et quarto addito voto, pergratam Dominicæ passiónis memóriam promovendi. Sacras vírgines quoque instituit, quæ excéssum caritátis divini Sponsi sedulo meditaréntur. Hæc inter, animárum inexhausta aviditate ab Evangélii prædicatióne numquam deficiens, hómines pene innumeros, étiam perditíssimos aut in hæresim lapsos, in salútis trámitem adduxit. Præsertim Christi enárranda passióne, mirífica ejus oratiónis vis erat, qua una cum astántibus in fletum effúsus, quælibet obduráta corda ad pœniténtiam scindebat.",
+   "heure": "matines",
+   "fr": "S'étant rendu à Rome et y ayant fait des études théologiques régulières, il fut élevé au sacerdoce, au nom de l'obéissance, par le Souverain Pontife, Benoît XIII. Puis, ayant reçu du même Pontife le pouvoir de s'adjoindre des compagnons, il se retira dans la solitude du mont Argentaro, où la Bienheureuse Vierge l'avait appelé depuis déjà longtemps, lui montrant en même temps un habit de couleur noire orné des insignes de la Passion de son fils, c'est là qu'il jeta les fondements d'une nouvelle Congrégation. Celle-ci, après qu'il eut supporté beaucoup de peines, ayant reçu des hommes de notoriété, s'accrut en peu de temps de façon considérable, avec la bénédiction de Dieu. Le Saint-Siège la confirma plus d'une fois, ainsi que les règles que Paul avait obtenues de Dieu par la prière, en y ajoutant le quatrième vœu de promouvoir le souvenir béni de la Passion du Seigneur. Il institua aussi une Congrégation de Religieuses qui s'appliqueraient à la méditation des excès de charité de leur divin époux. Au milieu de tout cela, il ne cessait jamais de prêcher l'Évangile, sa faim des âmes n'étant jamais rassasiée ; il ramena dans la voie du salut un nombre d'hommes presque incalculable, même perdus de mœurs ou hérétiques. C'était surtout dans le récit de la passion du Christ, que sa parole était d'une puissance merveilleuse, au point que fondant en larmes avec ses auditeurs, il brisait tous les cœurs endurcis et les amenait à la pénitence.",
+   "page": "104",
+   "source": "s4",
+   "lecture": "« la Passion de son fils » : ainsi imprimé, sans majuscule"
+  },
+  {
+   "la_sha1": "f4802ef86b5f",
+   "la": "Tanta in ejus péctore alebátur divinæ caritátis flamma, ut indusium quod erat cordi propius, sæpe véluti igne adustum, et binæ cóstulæ elátæ apparúerint. Sacrum præsertim fáciens non poterat a lácrimis temperare: frequénti quoque éxtasi cum mira intérdum corporis elevatióne frui, vultúque superna luce radiante conspiciebátur. Quandoque, dum concionarétur, cæléstis vox verba ei suggerentis audíta fuit, aut sermo ejus ad plura míllia passuum intónuit. Prophetíæ et linguárum dono, cordium scrutatióne, potestate in dæmones, in morbos, in eleménta enituit. Cumque ipsis summis Pontificibus carus ac venerandus esset, servum inutilem, peccatórem nequíssimum, a dæmóniis quoque conculcándum se judicábat. Tandem, asperrimi vitæ generis ad longam usque senectútem tenacíssimus, anno millesimo septingentésimo septuagesimo quinto, cum præclára mónita, véluti sui spíritus transmissa hereditáte, alumnis tradidísset, Ecclésiæ sacramentis ac cælésti visióne recreatus, Romæ, qua prædixerat die, migrávit in cælum. Eum Pius nonus Pontifex maximus in Beatórum, novisque deínde fulgentem signis, in Sanctórum númerum retulit.",
+   "heure": "matines",
+   "fr": "La flamme de l'amour divin brûlait dans sa poitrine avec une telle ardeur, qu'on vit souvent la partie de son vêtement la plus proche du cœur, comme brûlée par le feu et deux côtes soulevées. Lorsqu'il célébrait le Saint Sacrifice, il était incapable de modérer ses larmes ; il jouit souvent de l'extase accompagnée d'une élévation du corps étonnante. Il apparaissait alors le visage rayonnant d'une lumière surnaturelle. Quelquefois, pendant ses sermons, on entendit une voix céleste qui lui soufflait les mots, ou bien son sermon se faisait entendre à plus de mille pas. Il brilla par les dons de prophétie, de langues, de discernement des esprits et par son pouvoir sur les démons, les maladies et les éléments. Et alors que les Souverains Pontifes l'avaient en affection et en vénération, lui s'estimait comme un serviteur inutile, un pécheur méprisable, digne d'être foulé aux pieds par les démons. Enfin, ayant observé avec ténacité un genre de vie très dur, jusqu'à une vieillesse avancée, en l'an mil sept cent soixante-quinze, il transmit à ses disciples, avec d'admirables avis, l'héritage de son esprit ; puis, réconforté par les sacrements de l'Église, il s'en alla au ciel, à Rome, le jour qu'il avait prédit. Le Souverain Pontife Pie IX l'a mis au nombre des bienheureux, puis au nombre des Saints, après de nouveaux miracles.",
+   "page": "104",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "6e960507f044",
+   "la": "Vitalis miles, sanctorum Gervasii et Protasii pater, una cum Paulino judice Ravennam ingressus, cum vidisset Ursicinum medicum ob christianæ fidei confessionem ductum ad supplicium, paululum in tormentis titubare, exclamavit: Ursicine medice, qui alios curare solitus es, cave ne te mortis æternæ jaculo conficias. Qua voce confirmatus Ursicinus, martyrium fortiter subivit. Quare Paulinus incensus Vitalem comprehendi jubet, et equuleo tortum, atque in profundam foveam demersum, lapidibus obrui. Quo facto quidam Apollinis sacerdos, qui Paulinum in Vitalem incitarat, oppressus a dæmone, clamare cœpit: Tu me nimium Vitalis Christi Martyr incendis: et illo æstu jactatus, se præcipitavit in flumen.",
+   "heure": "matines",
+   "fr": "Vital, soldat, père des saints Gervais et Protais, arrivé à Ravenne en même temps que le juge Paulin, ayant vu le médecin Ursicin conduit au supplice, à cause de sa confession de la foi chrétienne, hésiter un peu sous la torture, lui cria : « Médecin Ursicin, toi qui as l'habitude de guérir les autres, prends garde de te laisser percer du trait de la mort éternelle. » Raffermi par ces paroles, Ursicin subit courageusement le martyre. C'est pourquoi Paulin irrité ordonna de saisir Vital, de le torturer au chevalet, de le jeter ensuite dans une fosse profonde et de l'y écraser de pierres. Cela fait, un certain prêtre d'Apollon qui avait excité Paulin contre Vital, tourmenté par le démon, se mit à crier : « Vital, martyr du Christ, tu me brûles d'un feu insupportable. » et, poussé par l'ardeur de ce feu, il se jeta dans le fleuve.",
+   "page": "106",
+   "source": "s4",
+   "lecture": "« insupportable. » et, poussé » : ainsi imprimé"
+  },
+  {
+   "la_sha1": "19e6c5afcd0e",
+   "la": "Præsta, quǽsumus, omnípotens Deus: ut beáti Petri Mártyris tui fidem cóngrua devotióne sectémur; qui, pro ejúsdem fídei dilatatióne, martýrii palmam méruit obtinére.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "Faites, nous vous le demandons, ô Dieu tout-puissant, que nous cultivions, avec la dévotion qui convient, la foi du bienheureux Pierre, votre Martyr, qui, pour l'expansion de cette même foi, a mérité d'obtenir la palme du martyre.",
+   "page": "107",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "a1e83c181a56",
+   "la": "Petrus, Veronæ paréntibus Manichæórum hæresi infectis natus, ab ipsa pæne infántia contra hæreses pugnávit. Puer annórum septem, cum scholas frequentaret, aliquándo a patruo hæretico interrogátus quid tandem in iis didicísset, christianæ fidei symbolum se didicisse respóndit; neque ullis umquam patris patruíve blanditiis aut minis a fidei constanti dimoveri pótuit. Adoléscens Bonóniam studiórum causa venit; ubi, a Spíritu Sancto ad sublimioris vitæ formam vocatus, ordinis Prædicatórum institutum suscépit.",
+   "heure": "matines",
+   "fr": "Pierre, né à Vérone, de parents infectés de l'hérésie Manichéenne, lutta presque dès son enfance contre les hérésies. Enfant de sept ans, fréquentant les écoles et interrogé un jour par son père sur ce qu'il avait appris, il répondit qu'il y avait appris le symbole de la foi chrétienne. Jamais les flatteries ou les menaces de son père ou de son oncle ne purent ébranler sa constance dans la foi. Adolescent, il vint étudier à Bologne. C'est là qu'appelé par le Saint-Esprit à une forme de vie plus sublime, il entra dans l'Ordre des Prêcheurs.",
+   "page": "107",
+   "source": "s4",
+   "lecture": "« par son père » pour *a pátruo* (l'oncle) : ainsi imprimé"
+  },
+  {
+   "la_sha1": "815b70909fbf",
+   "la": "Magno virtútum splendore in religióne eluxit: corpus et ánimum ab omni impuritate ita custodívit, ut nullius mortíferi peccáti labe se inquinátum umquam sénserit. Carnem jejuniis et vigiliis macerábat; mentem divinis contemplatiónibus exercebat. In salúte animárum procuranda assidue versabátur; peculiáris gratiæ dono hæreticos ácriter confutábat. Tantam in concionando vim hábuit, ut innumerábilis hóminum multitúdo ad eum audiéndum conflúeret, multique ad pœniténtiam converteréntur.",
+   "heure": "matines",
+   "fr": "C'est avec grand éclat que ses vertus brillèrent en religion. Il garda si bien son corps et son esprit de toute impureté, qu'il ne sentit jamais la souillure d'aucun péché mortel. Il macérait sa chair par les jeûnes et les veilles, exerçait son esprit aux divines contemplations. Il s'occupait assidûment de pourvoir au salut des âmes et avait le don d'une grâce particulière, pour réfuter vigoureusement les hérétiques. Il prêchait avec une telle puissance, qu'une foule innombrable affluait pour l'entendre et que beaucoup revenaient à la pénitence.",
+   "page": "108",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "5821c23ff1db",
+   "la": "Tanto fidei ardore incénsus erat, ut pro ea mortem subire optaret, eamque a Deo grátiam enixe precarétur. Itaque hæretici necem, quam is paulo ante concionando prædixerat, illi intulérunt. Nam cum sanctæ Inquisitiónis munus géreret, illum Como Mediolanum redeuntem ímpius sicarius semel atque íterum in cápite gládio vulnerávit; jamque pene mórtuus, symbolórum fidei, quam infans virili fortitúdine conféssus fuerat, in ipso supremo spíritu pronuntiávit; iterúmque látera mucrone transverberatus, ad martyrii palmam migrávit in cælum, anno salútis millesimo ducentésimo quinquagesimo secundo. Quem multis, illustrem miraculis Innocentius quartus anno sequénti sanctórum Mártyrum número adscripsit.",
+   "heure": "matines",
+   "fr": "Il était enflammé d'une telle ardeur pour la foi, qu'il souhaitait souffrir la mort pour elle et en demandait la grâce à Dieu, dans d'ardentes prières. De là vient que les hérétiques lui infligèrent cette mort qu'il avait prédite peu avant, dans un sermon. En effet, tandis que gérant la charge de la sainte Inquisition, il revenait de Côme à Milan, un hérétique le blessa à la tête de deux coups d'épée. Déjà presque mort, il se servit de son dernier souffle, pour redire le symbole de foi qu'enfant il avait confessé, avec le courage d'un homme ; puis de nouveau percé au côté, d'un coup d'épée, il s'en alla cueillir au ciel la palme du martyre, en l'an du salut, douze cent cinquante-deux. De nombreux miracles vinrent le glorifier, et Innocent IV, l'année suivante, l'inscrivit au nombre des saints Martyrs.",
+   "page": "108",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "f80c63a2c222",
+   "la": "Da, quǽsumus, omnípotens Deus: ut, qui beátæ Catharínæ Vírginis tuæ natalícia cólimus; et ánnua solemnitáte lætémur, et tantæ virtútis proficiámus exémplo.",
+   "heure": "matines, laudes, tierce, sexte, none, vêpres",
+   "fr": "Accordez à notre demande, Dieu tout-puissant, qu'honorant la naissance au ciel de la bienheureuse Catherine, votre Vierge, nous nous réjouissions de cette solennité annuelle, et progressions par l'exemple d'une si grande vertu.",
+   "page": "110",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "8873d977300a",
+   "la": "Catharina, virgo Senensis piis orta parentibus, beati Dominici habitum, quem sorores de Pœnitentia gestant, impetravit. Summa ejus fuit abstinentia, et admirabilis vitæ austeritas. Inventa est aliquando a die Cinerum usque ad Ascensionem Domini jejunium perduxisse, sola Eucharistiæ communione contenta. Luctabatur quam frequentissime cum dæmonibus, multisque illorum molestiis vexabatur, æstuabat febribus, nec aliorum morborum cruciatu carebat. Magnum et sanctum erat Catharinæ nomen, et undique ad eam ægroti et malignis vexati spiritibus deducebantur. Languoribus et febribus in Christi nomine imperabat, et dæmones cogebat ab obsessis abire corporibus.",
+   "heure": "matines",
+   "fr": "Catherine, vierge de Sienne, née de parents pieux, demanda l'habit de saint Dominique, que portent les Sœurs de la Pénitence. Incomparable fut son abstinence et admirable l'austérité de sa vie. On l'a vu quelques fois jeûner depuis le jour des Cendres jusqu'à l'Ascension, sans autre nourriture que celle de la communion eucharistique. Elle luttait très fréquemment avec les démons, qui l'accablaient souvent de mauvais traitements. Elle souffrait des ardeurs de la fièvre, et le tourment d'autres maladies ne lui fut pas épargné. En grande réputation de sainteté était le nom de Catherine, et de toute part les malades ou ceux que tourmentaient les esprits malins lui étaient amenés. Aux maladies et aux fièvres, elle commandait au nom du Christ et obligeait les démons à quitter les corps des possédés.",
+   "page": "110",
+   "source": "s4",
+   "lecture": "« On l'a vu quelques fois » : ainsi imprimé"
+  },
+  {
+   "la_sha1": "8a8660999e64",
+   "la": "Cum Pisis immoraretur die Dominico, refecta cibo cælesti, et in extasim rapta, vidit Dominum crucifixum magno cum lumine advenientem, et ex ejus vulnerum cicatricibus quinque radios ad quinque loca sui corporis descendentes; ideoque mysterium advertens, Dominum precata, ne cicatrices apparerent; continuo radii colorem sanguineum mutaverunt in splendidum, et in formam puræ lucis pervenerunt ad manus, pedes, et cor ejus: ac tantus erat dolor, quem sensibiliter patiebatur, ut nisi Deus minuisset, brevi se crederet morituram. Hanc ítaque gratiam amantissimus Dominus nova gratia cumulavit, ut sentiret dolorem illapsa vi vulnerum et cruenta signa non apparerent. Quod ita contigisse cum Dei famula confessario suo Raymundo retulisset, ut oculis étiam repræsentaretur, radios in imaginibus beatæ Catharinæ ad dicta quinque loca pertingentes, pia fidelium cura pictis coloribus expressit.",
+   "heure": "matines",
+   "fr": "Au temps de son séjour à Pise, un Dimanche, nourrie du pain du ciel (de la communion) et ravie en extase, elle vit le Seigneur crucifié venant dans une grande lumière et, des cicatrices de ses cinq plaies, cinq rayons descendre aux cinq places correspondantes de son corps à elle. Se rendant compte du mystère, elle demanda au Seigneur, que les cicatrices ne fussent pas visibles, et aussitôt les rayons changèrent leur couleur de sang en éclat lumineux, et c'est sous forme de pure lumière, qu'ils arrivèrent à ses mains, à ses pieds et à son cœur. Si grande fut la douleur qu'elle souffrit alors en sa sensibilité, que si Dieu ne l'eût adoucie, elle pensait bientôt en mourir. A la grâce des stigmates, le Seigneur très aimant mit le comble, par cette nouvelle faveur qui permettait à Catherine de sentir la douleur des blessures, sans l'apparence d'aucun signe sanglant. Ce fait ayant été rapporté par la servante de Dieu, à son confesseur le bienheureux Raymond, les fidèles, pour en garder une représentation visuelle, eurent le pieux souci de peindre en traits colorés, sur les images de la bienheureuse Catherine, les rayons arrivant aux cinq places de son corps.",
+   "page": "111",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "db85967f8976",
+   "la": "Doctrina ejus infusa, non acquisita fuit; sacrarum litterarum professoribus difficillimas de divinitate quæstiones proponentibus respondit Nemo ad eam accessit, qui non melior abierit: multa exstinxit odia, et mortales sedavit inimicitias. Pro pace Florentinorum, qui cum Ecclesia dissidebant, et interdicto ecclesiastico suppositi erant, Avenionem ad Gregorium undecimum Pontificem maximum profecta est. Cui étiam votum ejus de petenda Urbe soli Deo notum, sese divinitus cognovisse monstravit: deliberavitque Pontifex, ea étiam suadente, ad sedem suam Romanam personaliter accedere: quod et fecit. Eidem Gregorio et Urbano sexto ejus successori acceptissima fuit, adeo ut legationibus eorum fungeretur. Denique post innumera virtutum insignia, dono prophetiæ, et pluribus clara miraculis, anno ætatis suæ tertio circiter et trigesimo, migravit ad Sponsum. Quam Pius secundus Pontifex maximus sanctarum Virginum numero adscripsit.",
+   "heure": "matines",
+   "fr": "Sa doctrine ne fut pas acquise (par l'étude), mais lui fut infusée d'en haut. Elle répondait aux professeurs de théologie, sur les plus difficiles questions qu'ils lui posaient au sujet de Dieu. Personne ne l'abordait sans s'en retourner meilleur. Elle éteignit beaucoup de haines et apaisa de mortelles inimitiés. Pour obtenir la paix aux Florentins qui, en désaccord avec l'Église, avaient été frappés d'un interdit ecclésiastique, elle vint à Avignon, trouver le Souverain Pontife Grégoire XI. Elle lui montra qu'elle connaissait par révélation, le vœu qu'il avait fait de regagner Rome et qui n'était connu que de Dieu. Le Pontife résolut alors d'aller occuper personnellement son Siège Romain, et réalisa son dessein. Catherine fut en très grande faveur auprès de Grégoire et d'Urbain VI, son successeur, au point qu'elle fut chargée par eux de plusieurs missions. Enfin, après d'innombrables témoignages éclatants de vertu, célèbre par son don de prophétie et de nombreux miracles, elle s'en alla à son Époux, à l'âge d'environ trente-trois ans. Le Souverain Pontife Pie II l'inscrivit au nombre des saintes Vierges.",
+   "page": "111",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "ad9ebc7084ff",
+   "la": "[r]Ant.[/r] Dómine, * osténde nobis Patrem, et súfficit nobis, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Seigneur, montrez-nous le Père, et cela nous suffit, alléluia.",
+   "page": "113",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "02aad9fc60dd",
+   "la": "[r]Ant.[/r] Dómine, osténde nobis Patrem, et súfficit nobis, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Seigneur, montrez-nous le Père, et cela nous suffit, alléluia.",
+   "page": "113",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "a7dac527c86b",
+   "la": "[r]Ant.[/r] Philíppe, * qui videt me, videt et Patrem meum, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Philippe, celui qui me voit, voit aussi mon Père, alléluia.",
+   "page": "113",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "9bf475c22f57",
+   "la": "[r]Ant.[/r] Philíppe, qui videt me, videt et Patrem meum, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Philippe, celui qui me voit, voit aussi mon Père, alléluia.",
+   "page": "113",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "d900ebc2e59d",
+   "la": "[r]Ant.[/r] Tanto témpore * vobíscum sum, et non cognovístis me? Philíppe, qui videt me, videt et Patrem meum, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Depuis si longtemps je suis avec vous, et vous ne m'avez pas connu ? Celui qui me voit, voit aussi mon Père, alléluia.",
+   "page": "113",
+   "source": "s4",
+   "lecture": "« Philíppe » n'est pas répété"
+  },
+  {
+   "la_sha1": "7f180ef0437d",
+   "la": "[r]Ant.[/r] Tanto témpore vobíscum sum, et non cognovístis me? Philíppe, qui videt me, videt et Patrem meum, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Depuis si longtemps je suis avec vous, et vous ne m'avez pas connu ? Celui qui me voit, voit aussi mon Père, alléluia.",
+   "page": "113",
+   "source": "s4",
+   "lecture": "« Philíppe » n'est pas répété"
+  },
+  {
+   "la_sha1": "748102a8d238",
+   "la": "[r]Ant.[/r] Si cognovissétis me, * et Patrem meum útique cognovissétis, et ámodo cognoscétis eum, et vidístis eum, allelúja, allelúja, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Si vous m'aviez connu, vous auriez aussi connu mon Père. Et maintenant, vous le connaîtrez et vous l'avez vu, alléluia, alléluia, alléluia.",
+   "page": "113",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "76ccf4e12fa0",
+   "la": "[r]Ant.[/r] Si cognovissétis me, et Patrem meum útique cognovissétis, et ámodo cognoscétis eum, et vidístis eum, allelúja, allelúja, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Si vous m'aviez connu, vous auriez aussi connu mon Père. Et maintenant, vous le connaîtrez et vous l'avez vu, alléluia, alléluia, alléluia.",
+   "page": "113",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "8cb2198f89dc",
+   "la": "[r]Ant.[/r] Si dilígitis me, * mandáta mea serváte, allelúja, allelúja, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Si vous m'aimez, vous garderez mes commandements, alléluia, alléluia, alléluia.",
+   "page": "113",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "709448cbd2c7",
+   "la": "[r]Ant.[/r] Si dilígitis me, mandáta mea serváte, allelúja, allelúja, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Si vous m'aimez, vous garderez mes commandements, alléluia, alléluia, alléluia.",
+   "page": "113",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "b8e217a89295",
+   "la": "[r]Ant.[/r] Non turbétur * cor vestrum, neque formídet: créditis in Deum, et in me crédite: in domo Patris mei mansiónes multæ sunt, allelúja, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Que votre cœur ne se trouble point, et qu'il ne craigne pas ; vous croyez en Dieu, croyez aussi en moi ; il y a beaucoup de demeures dans la maison de mon Père, alléluia, alléluia.",
+   "page": "114",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "21e0769b62ae",
+   "la": "[r]Ant.[/r] Non turbétur cor vestrum, neque formídet: créditis in Deum, et in me crédite: in domo Patris mei mansiónes multæ sunt, allelúja, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] Que votre cœur ne se trouble point, et qu'il ne craigne pas ; vous croyez en Dieu, croyez aussi en moi ; il y a beaucoup de demeures dans la maison de mon Père, alléluia, alléluia.",
+   "page": "114",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "fba1c18b88ed",
+   "la": "Deus, qui nos ánnua Apostolórum tuórum Philíppi et Jacóbi solemnitáte lætíficas: præsta, quǽsumus; ut, quorum gaudémus méritis, instruámur exémplis.",
+   "heure": "vêpres",
+   "fr": "O Dieu, qui nous donnez chaque année la joie de fêter vos Apôtres Philippe et Jacques, faites, nous vous le demandons, que, nous réjouissant de leurs mérites, nous soyons instruits par leurs exemples.",
+   "page": "114",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "a15f71539003",
+   "la": "Sed judicábit in justítia páuperes, et árguet in æquitáte pro mansuétis terræ: et percútiet terram virga oris sui, et spíritu labiórum suórum interfíciet ímpium.",
+   "heure": "matines",
+   "fr": "Mais il jugera les faibles avec justice,\net prononcera selon le droit, pour les humbles de la terre.\nDe la verge de sa bouche il frappera la terre,\ndu souffle de ses lèvres il tuera le méchant.",
+   "page": "27",
+   "source": "s4"
+  },
+  {
+   "la_sha1": "9becd166fb7b",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Isidóre, divínæ legis amátor, deprecáre pro nobis Fílium Dei, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu, alléluia.",
+   "page": "[132]",
+   "source": "corps",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. » ; alléluia ajouté d'après la p. [3] du Commun",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Isidore"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "bd0b32770441",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Leo, divínæ legis amátor, deprecáre pro nobis Fílium Dei, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu, alléluia.",
+   "page": "[132]",
+   "source": "corps",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. » ; alléluia ajouté d'après la p. [3] du Commun",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Léon"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "9378063e2dfb",
+   "la": "[r]Ant.[/r] O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Ansélme, divínæ legis amátor, deprecáre pro nobis Fílium Dei, allelúja.",
+   "heure": "vêpres",
+   "fr": "[r]Ant.[/r] O Docteur des plus sages, lumière de la Sainte Église, bienheureux N..., amoureux de la loi divine, priez pour nous le Fils de Dieu, alléluia.",
+   "page": "[132]",
+   "source": "corps",
+   "note": "le livre met « N… » à la place du nom ; au Commun d'un Pontife (p. [108]) : « O Docteur excellent, lumière de la sainte Église, bienheureux N..., amoureux de la loi divine, implorez pour nous le Fils de Dieu. » ; alléluia ajouté d'après la p. [3] du Commun",
+   "a_l_ecran": [
+    [
+     "N...",
+     "Anselme"
+    ]
+   ]
+  },
+  {
+   "la_sha1": "1f94473dea2e",
+   "la": "[r]Ant.[/r] Dóminus tecum, allelúja.",
+   "heure": "matines",
+   "fr": "[r]Ant.[/r] Le Seigneur est avec vous, alléluia.",
+   "page": "[223]",
+   "source": "corps",
+   "note": "seconde moitié de l'invitatoire ; alléluia ajouté d'après la p. [3] du Commun"
+  },
+  {
+   "la_sha1": "08fe8fbcc8e7",
+   "la": "[r]Ant.[/r] Regína cæli.",
+   "heure": "laudes, vêpres",
+   "fr": "[r]Ant.[/r] Reine du ciel.",
+   "page": "[222]",
+   "source": "corps",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  },
+  {
+   "la_sha1": "b5dc0e1c3b4f",
+   "la": "[r]Ant.[/r] Sancti tui.",
+   "heure": "prime",
+   "fr": "[r]Ant.[/r] Vos Saints.",
+   "page": "[44]",
+   "source": "corps",
+   "note": "extrait : premiers mots de l'antienne, comme en latin"
+  }
+ ]
+}

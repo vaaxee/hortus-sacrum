@@ -631,3 +631,24 @@ de *hic* et *illic*.
 
 **Latin à vérifier** (rien de changé) : 14 avril, leçon IV, saint Bernardin. Le livre a *ad áliquam grátiam **singulárem, seu ad áliquem** sublímem statum* (p. 133) ;
 le latin livré n'a pas les mots en gras, et la phrase ne tient pas sans eux.
+Seconde attestation : *Breviarium Romanum*, Pars verna, Ratisbonne, Pustet, approbation de janvier 1927, p. 835, mêmes mots qu'au livre, vus sur l'image
+(archive.org, `breviarium_romanum_pars_verna_1927`, vue n444). La correction attend l'accord de l'utilisateur.
+
+**Saints d'avril** (2 janvier 2027), `hugueny/saints-avril.json`, 149 pièces (fascicule IV des saints, pp. 26-114). Double lecture et contre-lecture de toutes les pages ; la
+contre-lecture a retrouvé un verset sauté (Isaïe, XI, 3-4, à cheval sur les pp. 27-28) et un guillemet fermant, ajoutés d'après l'image.
+
+**Coquilles des saints d'avril : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+
+| n° | imprimé | proposé | page | raison |
+| --- | --- | --- | --- | --- |
+| 1 | Isaie | Isaïe | 27 | tréma, présent dans le titre |
+| 2 | il règnera éternellement | régnera | 27, 33, 35 | accent ; même cas que VIII, 89 |
+| 3 | il possèdera son royaume | possédera | 29 | accent |
+| 4 | les prémisses des Martyrs | prémices | 88 | lettre |
+| 5 | quatre-vingt dix-sept ; soixante dix-septième | quatre-vingt-dix-sept ; soixante-dix-septième | 98 | traits d'union |
+| 6 | la joie en Notre-Seigneur | la foi | 100-101 | latin *fidem* |
+| 7 | la Passion de son fils | Fils | 104 | majuscule, comme ailleurs |
+| 8 | d'un feu insupportable. » et, poussé | insupportable », et, poussé | 106 | la phrase continue |
+| 9 | On l'a vu quelques fois jeûner | On l'a vue quelquefois | 110 | accord et orthographe |
+
+Douteux, **non proposés** : « l'héritage paternel » (103) et « par son père » (107), où le latin dit *pátrui*, *a pátruo* (l'oncle) : traduction, non coquille.
