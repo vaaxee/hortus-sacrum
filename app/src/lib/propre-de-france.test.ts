@@ -7,6 +7,8 @@ import { describe, expect, it } from 'vitest';
 import { anneeLiturgique, dansLAnnee, RANG, type Jour } from './calendrier.ts';
 import { breviaireDuJour, horsDuBreviaire, oraisonDuJour } from './office/breviaire.ts';
 import { journee } from './programme/journee.ts';
+import { avecLeFrancais, type MemoireDeFrance } from './office/breviaire-france.ts';
+import { traduits, type HeureFr } from './office/hugueny-fr.ts';
 import { calendrierDe, calendrierDeFrance, corps, planDe, PROGRAMME } from './programme/donnees-de-test.ts';
 import {
 	avecFrance,
@@ -146,6 +148,38 @@ describe('sainte Geneviève, 3 janvier 2027 : mémoire au Saint Nom de Jésus (R
 		franceActive.set(false);
 		for (const d of ['2027-01-02', '2027-01-03']) expect((await breviaireDuJour(d, servir))!.corps).not.toContain('S. Genovefæ Virginis');
 		franceActive.set(true);
+	});
+	it('sainte Clotilde, 3 juin 2027 : vêpres de la veille et Laudes ; ni IXe leçon, ni vêpres (celles du Sacré-Cœur)', async () => {
+		const [veille, jour] = [await heures('2027-06-02'), await heures('2027-06-03')];
+		expect(veille.map((h) => h.includes('S. Clotildis'))).toEqual([false, false, false, false, false, false, true, false]);
+		expect(jour.map((h) => h.includes('S. Clotildis'))).toEqual([false, true, false, false, false, false, false, false]);
+		expect(veille[6]).toMatch(
+			/Deus, qui nobis sub Sacraménto[\s\S]*Tu honorificéntia pópuli nostri[\s\S]*Réspice, quǽsumus[\s\S]*### Conclusio/
+		);
+		expect(jour[1]).toMatch(/Cum invocásset Clotíldis[\s\S]*Tu es Deus, qui facis mirabília\.[\s\S]*Réspice, quǽsumus/);
+	});
+	it('le français : chaque ligne traduite est bien une ligne latine posée, et toute la mémoire se lit en français', async () => {
+		const { memoires } = JSON.parse(readFileSync('../data/office/breviaire-france/memoires.json', 'utf-8')) as {
+			memoires: MemoireDeFrance[];
+		};
+		const hugueny = (h: string) => JSON.parse(readFileSync(`static/data/office/breviaire-fr/hugueny/${h}.json`, 'utf-8')) as HeureFr;
+		for (const m of memoires) {
+			const latin = [m.veille, m.laudes, m.vepres].join('\n').split('\n');
+			for (const l of Object.keys(m.francais?.lignes ?? {})) expect(latin, m.nom).toContain(l);
+			for (const [texte, heure] of [
+				[m.veille, 'vepres'],
+				[m.laudes, 'laudes'],
+				[m.vepres, 'vepres']
+			] as const) {
+				if (!texte) continue;
+				const lignes = texte.split('\n');
+				const t = traduits(lignes, avecLeFrancais(hugueny(heure), [m])!);
+				expect(
+					lignes.filter((l, i) => l && !l.startsWith('[r]Commem') && !t.has(i)),
+					`${m.nom}, ${heure}`
+				).toEqual([]);
+			}
+		}
 	});
 	it('chaque mémoire livrée porte son livre, et sert à un jour du calendrier', () => {
 		const { memoires } = JSON.parse(readFileSync('../data/office/breviaire-france/memoires.json', 'utf-8')) as {
