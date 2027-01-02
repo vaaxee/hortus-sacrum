@@ -67,6 +67,26 @@ test('saint Remi : ses vêpres le 30 septembre, ses leçons le 1er, en latin et 
 	expect(erreurs).toEqual([]);
 });
 
+test('sainte Thérèse : vêpres le 2 octobre, l’office le 3, les leçons et l’oraison en français', async ({ page }) => {
+	const erreurs = ecouter(page);
+	const livre = page.locator('[data-test="source-de-france"]');
+	await page.goto('/lecture/office?date=2027-10-02&breviaire=romain&heure=vepres');
+	await expect(page.getByText('Nomen decúsque cóncinant').first()).toBeVisible({ timeout: 45_000 });
+	await expect(page.getByText('Sancti Angeli, custódes nostri').first()).toBeVisible();
+	await expect(livre).toContainText('p. 28-40');
+	await page.goto('/lecture/office?date=2027-10-03&breviaire=romain&heure=matines');
+	await expect(page.getByText('Ego flos campi').first()).toBeVisible({ timeout: 45_000 });
+	await page.getByRole('button', { name: 'Français' }).click();
+	await expect(page.getByText('de répandre sur la terre une pluie continuelle de roses')).toBeVisible();
+	await expect(livre).toContainText(/Français : .*Hugueny.*1934, p\. 76 et 86-92/);
+	await expect(page.locator('[data-test="manque-de-france"], [data-test="office-a-venir"]')).toHaveCount(0);
+	expect(await tient(page)).toBe(true);
+	await page.goto('/saint?date=2027-10-03');
+	await expect(titre(page)).toContainText('Thérèse', { timeout: 45_000 });
+	expect(await tient(page)).toBe(true);
+	expect(erreurs).toEqual([]);
+});
+
 test('une fête dont l’office manque : rien ce jour-là, un mot la veille, les heures les autres jours', async ({ page }) => {
 	const erreurs = ecouter(page);
 	const denis = 'Ss. Denis, Évêque, Rustique';

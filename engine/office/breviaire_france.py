@@ -24,9 +24,9 @@ import breviaire as b
 
 FICHES = Path(__file__).parent / "france"
 # fiche (date propre de la fête) → rang de DO dans son calendrier ; le livre est cité dans data/office/breviaire-france/offices.json
-RANGS = {"05-30": "5", "10-01": "4"}
+RANGS = {"05-30": "5", "10-01": "4", "10-03": "5"}
 # jours où DO fête déjà ce saint, à un rang plus bas : la ligne de la France la remplace sans rien perdre
-RELEVES = {"10-01"}
+RELEVES = {"10-01", "10-03"}
 # les calendriers dont celui de 1954 hérite
 HERITAGE = ("1939", "1906", "1888", "1570")
 

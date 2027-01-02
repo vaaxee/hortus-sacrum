@@ -46,6 +46,14 @@ celle du 12 novembre 2026 (« pas de propre de France, calendrier romain univers
     translation de 1049) : gardé tel quel. « l'hérésie aérienne » (Ve leçon) est une faute du livre pour « arienne » : à soumettre
     avant de corriger. L'oraison de S. Jérôme, que le livret renvoie « au Bréviaire », est celle d'Hugueny.
   - La page du saint mène à Matines pour les leçons d'une fête de France transcrite, et le dit.
+- **Office entier de Ste Thérèse** (dimanche 3 octobre 2027, 2e classe) : fiche `engine/office/france/10-03.txt`, d'après le propre de Lille
+  (1950, automne, p. 28-40), tout entier propre, psaumes du Commun. Vêpres du 2 (mémoires des saints Anges et du dimanche), complies du dimanche le 2 (« Complet. de Dom. »),
+  heures du 3 (mémoire du dimanche), vêpres du 3 (S. François, dimanche). Mots comparés au propre de Rouen de 1951 : au 1er répons, Lille imprime « quamta »,
+  Rouen « quanta », gardé.
+  - IXe leçon : en 2027, l'évangile du dimanche dont on fait mémoire, comme le moteur le fait le 25 juillet. Celle du livre reste dans la fiche
+    pour les autres années.
+  - Français : Hugueny (1934) pour l'oraison et les leçons IV-IX. Hymnes, antiennes, capitules, répons et leçons I-III, propres à la
+    France, restent en latin : aucun livre d'avant 1955 trouvé en français (`A_FOURNIR.md`).
 - **Messe et office absents** (Ste Geneviève, Ste Clotilde ; pour Ste Jeanne d'Arc, la messe seulement en 2027) : la page du jour et celle du saint le disent.
 - **Fêtes personnelles** : celle qui porte le nom du saint de France fêté ce jour ne fait pas une seconde ligne (`sansDoublon`) ; elle
   n'est jamais effacée, et les dates du profil restent.

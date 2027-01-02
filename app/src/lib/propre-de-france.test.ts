@@ -91,7 +91,7 @@ describe('le Bréviaire ne contredit jamais la date', () => {
 		const retenus: string[] = [];
 		for (const j of annee) {
 			const office = await breviaireDuJour(j.date, servir);
-			expect(!office, j.date).toBe(officeAVenir(j) && !['2027-06-07', '2027-10-01'].includes(j.date));
+			expect(!office, j.date).toBe(officeAVenir(j) && !['2027-06-07', '2027-10-01', '2027-10-03'].includes(j.date));
 			if (office?.officeDeFrance) continue;
 			if (office) expect(manques(j.date), j.date).not.toEqual([]);
 			else {
@@ -100,7 +100,7 @@ describe('le Bréviaire ne contredit jamais la date', () => {
 				expect(await horsDuBreviaire(j.date, servir), j.date).toBe(false);
 			}
 		}
-		expect(retenus).toEqual(['2027-10-03', '2027-10-09']);
+		expect(retenus).toEqual(['2027-10-09']);
 	});
 	it('réglage éteint, les heures de l’universel reviennent', async () => {
 		franceActive.set(false);
@@ -280,7 +280,8 @@ describe('saint Remi, 1er octobre 2027 : l’office entier (Lille 1950, p. 25-28
 		const [jerome, simple, anges] = [await heures('2027-09-30'), await heures('2027-10-01'), await heures('2027-10-02')];
 		franceActive.set(true);
 		expect(veille.map((h, i) => h === jerome[i])).toEqual([true, true, true, true, true, true, false, true]);
-		expect(apres).toEqual(anges);
+		// le 2, les vêpres et les complies sont déjà de sainte Thérèse
+		expect(apres.slice(0, 6)).toEqual(anges.slice(0, 6));
 		expect(simple[0].match(/^### Lectio/gm)).toHaveLength(3);
 		expect(jour[0].match(/^### Lectio/gm)).toHaveLength(9);
 		for (const h of [veille[6], jour[0]]) expect(h).toContain('Hac die lætus méruit suprémos\nLaudis honóres.'); // « m. t. v. »
@@ -333,6 +334,67 @@ describe('saint Remi, 1er octobre 2027 : l’office entier (Lille 1950, p. 25-28
 		const jerome = Object.keys(fr).find((l) => l.startsWith('Deus, qui Ecclésiæ tuæ in exponéndis'))!;
 		expect(oraisonEnFrancais(hugueny, jerome)!.corps.startsWith(fr[jerome] + ' Par Notre-Seigneur')).toBe(true);
 		for (const n of [4, 5, 6]) expect(fr[fiche.split(`[Lectio${n}]\n`)[1].split('\n')[0]], `leçon ${n}`).toMatch(/Remi/);
+	});
+});
+
+describe('sainte Thérèse, 3 octobre 2027 : l’office entier (Lille 1950, p. 28-40)', () => {
+	const heures = async (d: string) => (await breviaireDuJour(d, servir))!.corps.split(/^## /m).slice(1);
+	const fiche = readFileSync('../engine/office/france/10-03.txt', 'utf-8');
+	const therese = (
+		JSON.parse(readFileSync('../data/office/breviaire-france/offices.json', 'utf-8')) as { offices: OfficeDeFrance[] }
+	).offices.find((o) => o.fete === 'France/10-03')!;
+	const lecon = (n: number) => fiche.split(`[Lectio${n}]\n`)[1].split('\n\n')[0].split('\n');
+	it('vêpres de la veille et heures du jour, avec les mémoires ; le reste est celui de l’universel', async () => {
+		const [veille, jour, apres] = [await heures('2027-10-02'), await heures('2027-10-03'), await heures('2027-10-04')];
+		franceActive.set(false);
+		const [anges, dimanche, francois] = [await heures('2027-10-02'), await heures('2027-10-03'), await heures('2027-10-04')];
+		franceActive.set(true);
+		expect(veille.map((h, i) => h === anges[i])).toEqual([true, true, true, true, true, true, false, false]);
+		// « Complet. de Dom. » (p. 30) : psaumes 4, 90 et 133, non ceux du samedi
+		expect([...veille[7].matchAll(/Psalmus (\d+)/g)].map((m) => m[1])).toEqual(['4', '90', '133']);
+		expect(jour[7]).toBe(dimanche[7]);
+		expect(apres).toEqual(francois);
+		const mem = (h: string) => [...h.matchAll(/^\[r\]Commemoratio (.*)\[\/r\]$/gm)].map((m) => m[1]);
+		const XX = 'Dominica XX Post Pentecosten I. Octobris';
+		expect(mem(veille[6])).toEqual(['Ss. Angelorum Custodum', XX]);
+		expect(mem(jour[1])).toEqual([XX]);
+		expect(mem(jour[6])).toEqual(['S. Francisci Confessoris', XX]);
+		// le dimanche dont on fait mémoire donne la IXe leçon, comme à la Saint-Jacques (25 juillet)
+		expect(jour[0].match(/^### Lectio/gm)).toHaveLength(9);
+		expect(jour[0]).toMatch(/### Lectio 9\n\n\[r\]Commemoratio Dominica\[\/r\]/);
+		expect((await heures('2027-07-25'))[0]).toMatch(/### Lectio 9\n\n\[r\]Commemoratio Dominica\[\/r\]/);
+	});
+	it('chaque texte propre du livre est dans les heures, sauf la IXe leçon ; rien n’est dit manquant', async () => {
+		const livrees = [...(await heures('2027-10-02')), ...(await heures('2027-10-03'))].join('\n');
+		const propres = fiche
+			.replace(/\[Lectio9\][^]*?\n\n/, '')
+			.split(/^\[.*\]$/m)
+			.slice(5)
+			.join('\n')
+			.split('\n')
+			.map((l) => l.replace(/;;\d+$/, '').replace(/^(v|V|R|R\.br)\. /, ''))
+			.filter((l) => l && !/^[!@$&_]/.test(l));
+		expect(propres.length).toBeGreaterThan(150);
+		for (const l of propres) expect(livrees, l).toContain(l);
+		for (const d of ['2027-10-02', '2027-10-03']) {
+			const o = (await breviaireDuJour(d, servir))!.officeDeFrance!;
+			expect(o).toEqual(therese);
+			expect(manquesDuBreviaire(FRANCE.get(d), FRANCE.get(lendemain(d)), clair, [o.nom])).toEqual([]);
+		}
+		expect(await oraisonDuJour('2027-10-03', servir)).toMatch(/^Dómine, qui dixísti: Nisi efficiámini/);
+	});
+	it('le français de 1934 : leçons IV-IX et oraisons, mot pour mot ; chaque clé est une ligne latine', async () => {
+		const lignes = [(await heures('2027-10-02'))[6], ...(await heures('2027-10-03'))].join('\n').split('\n');
+		const fr = therese.francais!.lignes;
+		const neuvieme = lecon(9)[0];
+		for (const l of Object.keys(fr)) if (l !== neuvieme) expect(lignes, l).toContain(l);
+		for (const n of [4, 5, 6, 8, 9]) expect(fr[lecon(n)[0]], `leçon ${n}`).toBeTruthy();
+		expect(lecon(7).filter((l) => fr[l])).toHaveLength(4);
+		const hugueny = JSON.parse(readFileSync('../data/office/breviaire-fr/oraisons-hugueny.json', 'utf-8')) as OraisonsFr;
+		for (const debut of ['Deus, qui ineffábili', 'Deus, qui Ecclésiam tuam beáti Francísci']) {
+			const la = Object.keys(fr).find((l) => l.startsWith(debut))!;
+			expect(oraisonEnFrancais(hugueny, la)!.corps.startsWith(fr[la] + ' Par Notre-Seigneur')).toBe(true);
+		}
 	});
 });
 
