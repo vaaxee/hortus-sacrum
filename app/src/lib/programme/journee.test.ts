@@ -1411,10 +1411,27 @@ describe('cérémonies du baptême suppléées (profil, décision du 26 déc.)',
 		expect(page('2026-12-14').match(/Voici la croix/gi)).toHaveLength(1);
 		expect(page('2026-12-14')).toContain("Je renonce à toi, Satan : et j'adhère à vous");
 	});
-	it('neuvaine de la Toussaint : les litanies des saints restent à la neuvaine, le soir', () => {
+	it('pendant la neuvaine de la Toussaint, les litanies des saints se disent à l’anniversaire comme un autre jour', () => {
 		const jr = calculer('2027-10-25', PROGRAMME, { profil: { 'ceremonies-bapteme': '10-25' } });
-		expect(textesDe(jr, AN)).not.toContain('paroissien:litanies-des-saints');
-		expect(jr.textes.get('paroissien:litanies-des-saints')).toHaveLength(1);
+		expect(textesDe(jr, AN)).toContain('paroissien:litanies-des-saints');
+	});
+});
+
+describe('neuvaine de la Toussaint (Fulconis, 1891)', () => {
+	const ID = 'fulconis1891:neuvaine-toussaint';
+	it('du 23 au 31 octobre : la page du jour, puis les prières de chaque jour', () => {
+		for (const [date, titre] of [
+			['2027-10-23', 'Vingt-troisième jour'],
+			['2027-10-24', 'Vingt-quatrième jour'],
+			['2027-10-31', 'Trente et unième jour']
+		]) {
+			const jr = calculer(date);
+			expect(textesDe(jr, 'plan:neuvaine-de-la-toussaint'), date).toEqual([ID, `${ID}-prieres`]);
+			const sec = ligne(jr, 'plan:neuvaine-de-la-toussaint')!.sections[0];
+			const page = extraire(corps(ID)!, sec.extrait, sec.rang)!;
+			expect(page, date).toContain(titre);
+			expect(page.match(/^## /gm), date).toHaveLength(1);
+		}
 	});
 });
 

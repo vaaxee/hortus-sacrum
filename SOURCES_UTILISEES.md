@@ -748,3 +748,9 @@ Choisis par l'utilisateur, lus sur l'image. Facultatifs : à trouver dans Prièr
 | Texte | Source | Pages | Accès |
 |---|---|---|---|
 | Français du *Benedictus* dans l'Itinéraire | *Petit office de la Sainte Vierge et des morts…*, Montréal, 1905 (déjà dans l'app) | p. 126-130 | archive.org `cihm_98272` |
+
+## Neuvaine de la Toussaint (2 janvier 2027)
+
+| Texte | Source | Pages | Accès |
+|---|---|---|---|
+| « Fervente neuvaine en l'honneur de tous les Saints » : la lecture de chaque jour, du 23 au 31 octobre (`fulconis1891:neuvaine-toussaint`), et les douze demandes de chaque jour (`fulconis1891:neuvaine-toussaint-prieres`) | D. Gabriel-Marie Fulconis, chartreux, *L'Âme sainte embrasée d'un ardent amour pour Jésus et Marie*, trad. abbé A. Fourot, 3e éd., Montreuil-sur-Mer, Imprimerie Notre-Dame des Prés, 1891 ; Imprimatur d'Arras, C. Leleux, vic. gén., 25 nov. 1891 | p. 535-546 | archive.org `DevotionEnversLeursCoeursSacres` |

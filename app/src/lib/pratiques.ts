@@ -12,11 +12,11 @@ export interface Occurrence {
 	total: number;
 }
 
-const J = 86400000;
 const versDate = (s: string) => new Date(s + 'T12:00:00');
 export const versIso = (d: Date) =>
 	`${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-const plus = (d: Date, n: number) => new Date(d.getTime() + n * J);
+/** n jours plus loin, à midi : en jours du calendrier, pour que le changement d’heure ne décale rien. */
+const plus = (d: Date, n: number) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n, 12);
 
 /** L'année civile est-elle de celles-là ? (sans précision : toutes) */
 export const anneeConvient = (an: number, annees?: Annees) => !annees || (an % 2 === 0) === (annees === 'paires');
