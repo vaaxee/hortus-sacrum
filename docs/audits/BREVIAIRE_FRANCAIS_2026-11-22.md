@@ -681,9 +681,8 @@ contre-lecture de toutes les pages : aucun écart de mot. Un répons pris p. 107
 | 5 | mes bien aimés | bien-aimés | 184 | trait d'union, comme ailleurs |
 | 6 | cent-vingt personnes | cent vingt | 188 | trait d'union |
 
-**Mêmes formes que celles déjà accordées, à d'autres endroits : corrigées à l'écran** (2 janvier 2027, sans nouvelle demande, sur l'avis de la session principale) :
-« par le Saint Esprit envoyé du Ciel » (IX, 38) et « le Père et le Saint Esprit » (III, 5) → « Saint-Esprit » ; « Dieu tout puissant » (Carême, 116) → « tout-puissant ».
-« Saint Esprit » aux hymnes en vers des pp. XIV et 3 reste tel quel.
+**Mêmes formes que celles déjà accordées, à d'autres endroits : à soumettre, rien de corrigé** : « par le Saint Esprit envoyé du Ciel » (IX, 38) ;
+« le Père et le Saint Esprit » (III, 5) ; « Dieu tout puissant » (Carême, 116). « Saint Esprit » dans les hymnes en vers (XIV et 3) n'est pas proposé.
 
 Douteux, **non proposés** : « il vous enverra » (84) pour *dabit* ; « du Père » (122), que le latin n'a pas à cet endroit. P. 97, « ℟. Vous qui montez » est un
 verset : le signe suit le latin.

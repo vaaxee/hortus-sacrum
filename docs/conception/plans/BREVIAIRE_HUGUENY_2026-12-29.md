@@ -348,5 +348,5 @@ Vêpres de la Trinité comprises. Rien à changer dans l'application.
   Complies 99 % (94).
 - Restent en latin : les oraisons des saints de mai, celle du Ier dimanche après la Pentecôte en mémoire, le psaume 94.
 - Latin : une faute de Divinum Officium corrigée (19 mai, antienne du *Magnificat*).
-- Trois coquilles de forme déjà accordée corrigées à l'écran (audit).
+- À soumettre : quatre coquilles du fascicule X, et trois formes déjà accordées ailleurs (audit).
 - Suite : les saints de mai (Propre des saints, fascicule V) ; puis la Trinité et la Fête-Dieu (même fascicule X, pp. 60-217).

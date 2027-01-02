@@ -88,7 +88,7 @@ describe('Hugueny, mot pour mot', () => {
 	});
 });
 
-describe('coquilles du livre : cent cinquante-huit endroits corrigés à l’écran (accords des 1er et 2 janvier 2027), gardées dans la donnée', () => {
+describe('coquilles du livre : cent cinquante-cinq endroits corrigés à l’écran (accords des 1er et 2 janvier 2027), gardées dans la donnée', () => {
 	/** [imprimé, montré, pages] ; liste et raisons : docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md. */
 	const COQUILLES: [string, string, string][] = [
 		['notre puissance', 'votre puissance', '245'],
@@ -252,10 +252,7 @@ describe('coquilles du livre : cent cinquante-huit endroits corrigés à l’éc
 		["D'ou viennent", "D'où viennent", 'IX, 29'],
 		['Chirst', 'Christ', 'IX, 38'],
 		["Jusqu'a présent", "Jusqu'à présent", 'IX, 47'],
-		['glorifie Dieu en ce monde', 'glorifie Dieu en ce nom', 'IX, 59'],
-		['par le Saint Esprit envoyé', 'par le Saint-Esprit envoyé', 'IX, 38'],
-		['avec le Père et le Saint Esprit', 'avec le Père et le Saint-Esprit', 'III, 5'],
-		['Accordez-nous, Dieu tout puissant', 'Accordez-nous, Dieu tout-puissant', 'V, 116']
+		['glorifie Dieu en ce monde', 'glorifie Dieu en ce nom', 'IX, 59']
 	];
 	/** Le français seul : les clés sont le latin (« Cain », « Heber », « non despérent »). */
 	const montre = Object.values(heures)
@@ -276,7 +273,7 @@ describe('coquilles du livre : cent cinquante-huit endroits corrigés à l’éc
 		const changees = pieces.filter((p) =>
 			p.a_l_ecran?.some(([a]) => COQUILLES.some(([c]) => a.includes(c.replace(/.*(?=votre Martyre)/, ''))))
 		);
-		expect(changees).toHaveLength(182);
+		expect(changees).toHaveLength(179);
 		const sansAlleluia = (p: (typeof pieces)[number]) =>
 			!/allel/i.test(p.la) && p.a_l_ecran!.every(([a, b]) => a.replace(', alléluia', '') === b && a !== b);
 		const reste = pieces.filter((x) => !changees.includes(x) && x.a_l_ecran);
