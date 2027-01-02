@@ -85,6 +85,7 @@ COURTES = {
     "a34dada5f3b0": "propre du temps, p. 191 : entier, tour plus bref",
     "b625148beaee": "propre du temps, p. 26 : entier, tour plus bref",
     "3a5121524e77": "propre du temps, p. 27 : « qui creávit cælum et terram » non rendu par le livre",
+    "0cf1d2e6c922": "propre du temps XI, p. 59 : titre entier, « De l'Encyclique du Pape Pie XI »",
 }
 
 # Doxologies propres : ce que dit le latin, et ce que le français de la même strophe doit donc dire.

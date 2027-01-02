@@ -763,3 +763,38 @@ Douteux, **non proposés** : « que tu sais être homme » (157) pour *quo const
 | mercredi, leçon V | Cælum non erat, terra non erat | Cælum non erat, mare non erat, terra non erat | 202 | 337 |
 
 La même phrase d'Isaïe sans *Deus* se lit aussi chez Divinum Officium le 4 décembre : laissée, faute d'avoir vu les livres à ce jour.
+
+**Sacré-Cœur et son octave** (2 janvier 2027), `hugueny/sacre-coeur-temps.json`, 286 pièces (fascicule XI du temps, pp. 4-146). Double lecture et contre-lecture de
+toutes les pages : aucun écart.
+
+**Coquilles du fascicule XI, pp. 4-146 : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+
+| n° | imprimé | proposé | page | raison |
+| --- | --- | --- | --- | --- |
+| 1 | Christ, Rédemteur de tous | Rédempteur | 13 | lettre tombée à la coupure « Rédem-/teur » |
+| 2 | des témoinages insignes | témoignages | 31 | lettre tombée à la coupure « témoi-/nages » |
+| 3 | Il lui precrivit | prescrivit | 32 | lettre manquante ; latin *præcépit* |
+| 4 | frappez Amalac | Amalec | 132 | « Amalec » quatre lignes plus haut |
+| 5 | le Seigneur regarde le cœur. | le cœur. » | 144 | guillemet non fermé |
+
+Douteux, **non proposés** : guillemet fermé sans avoir été ouvert (« suivant le Seigneur votre Dieu. », 100) ; deux guillemets ouverts, un seul fermé (132) ; « Saul » sans
+tréma dans les capitales après la lettrine (68) ; « prètre » (123), accent mal venu à l'impression, lu « prêtre » comme cinq lignes plus haut.
+
+Non traduit par le livre : *Addúxit autem Isai Samma, de quo ait: Etiam hunc non elégit Dóminus* (145).
+
+**Latin corrigé** : dix fautes de Divinum Officium, même table, mêmes deux livres, vus tous deux sur l'image. Les cinq premières complètent le lot de la Trinité.
+
+| jour et leçon | Divinum Officium | les deux livres | Hugueny | Desclée |
+| --- | --- | --- | --- | --- |
+| Fête-Dieu, leçon IV | reconcilatióne | reconciliatióne | X, 120 | 303 |
+| vendredi, leçon IV | institútum solémnia | institútum, inter Missárum solémnia | X, 142 | 311 |
+| dimanche, leçon VII | in istis appetítus saturitátem | in istis appetítus vilis est, et experiéntia magis placet. In illis appetítus saturitátem | X, 169 | 323 |
+| octave, leçon IV | in nocta | in nocte | X, 210 | 340 |
+| octave, leçon VIII | Sicut enim si quis | Sícuti enim si quis | X, 214 | 342 |
+| dimanche dans l'octave du Sacré-Cœur, leçon I | locútus est mihi | locútus es mihi | XI, 69 | 369 |
+| même jour, leçon VIII | condescéndunt: quo | condescéndunt, et quo | XI, 78 | 372 |
+| mardi, leçon V | Reparatiónis caritátem | Reparatóris caritátem | XI, 103 | 382 |
+| jeudi, leçon II | statióni Philísthiim | statióni Philisthinórum | XI, 121 | 389 |
+| jeudi, leçon II | ostendámus vobis | ostendémus vobis | XI, 121 | 389 |
+
+Laissé : *typho supérbiæ* (6 juin, leçon VII), *typo* dans les deux livres : simple graphie.

@@ -304,13 +304,33 @@ describe('coquilles du livre : cent soixante-huit endroits corrigés à l’écr
 	it('IV, 167, « véritable bonheur » pour *veri honóris* : laissé tel quel, peut être une traduction libre', () =>
 		expect(montre).toContain('véritable bonheur'));
 
-	it('vingt-deux endroits du latin suivent le bréviaire imprimé (engine/office/corrections_latin.json), et leur français est en regard', () => {
+	it('trente-deux endroits du latin suivent le bréviaire imprimé (engine/office/corrections_latin.json), et leur français est en regard', () => {
 		const { corrections } = lire<{ corrections: { do: string; livre: string }[] }>('../../engine/office/corrections_latin.json');
-		const places = ['01-18', '01-24', '01-29', '01-31', '02-07', '04-14', '05-13', '05-14', '05-23', '05-27', '05-29', '06-01', '06-02']
+		const places = [
+			'01-18',
+			'01-24',
+			'01-29',
+			'01-31',
+			'02-07',
+			'04-14',
+			'05-13',
+			'05-14',
+			'05-23',
+			'05-27',
+			'05-28',
+			'05-29',
+			'05-30',
+			'06-01',
+			'06-02',
+			'06-03',
+			'06-06',
+			'06-08',
+			'06-10'
+		]
 			.flatMap((d) => couples(d, 'Matines'))
 			.concat(couples('05-19', 'Vêpres'));
 		const mots = corrections.filter((c) => !c.do.startsWith('S. '));
-		expect(mots).toHaveLength(22);
+		expect(mots).toHaveLength(32);
 		for (const c of mots) {
 			// une correction peut porter sur plusieurs lignes, rendues à part : seules comptent celles qui changent
 			const [avant, apres] = [c.do.split('\n'), c.livre.split('\n')];
