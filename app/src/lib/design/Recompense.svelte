@@ -3,7 +3,7 @@
 	import { NOMS_MOIS } from '#lib/calendrier.ts';
 	import type { Couronne } from '#lib/couronnes.ts';
 	import { cadrage, chargerIllustrations, fichier, srcset, type Oeuvre } from '#lib/illustrations.ts';
-	import { email, moisDe, monture, rond } from '#lib/recompenses.ts';
+	import { dentelle, email, fleurs, marge, moisDe, monture, rond } from '#lib/recompenses.ts';
 
 	/**
 	 * Une couronne reçue, dans sa forme : médaille, retable, image de dentelle, page enluminée ou couronne de fleurs.
@@ -57,13 +57,13 @@
 		<img class="cadre" src={grande ? '/recompenses/retable-grand.webp' : '/recompenses/retable-petit-s.webp'} alt="" />
 		<span class="predelle">{grande ? c.titre : '✠'}</span>
 	{:else if c.forme === 'image'}
-		<img class="cadre" src={cadre('dentelle')} alt="" />
+		<img class="cadre" src={cadre(dentelle(c))} alt="" />
 		<span class="interieur"
 			>{#if oeuvre}{@render tableau(oeuvre)}{/if}</span
 		>
 	{:else if c.forme === 'enluminure'}
-		{#if !grande}<img class="cadre" src={cadre('marge')} alt="" />{/if}
-		<span class="bloc">
+		{#if !grande}<img class="cadre" src={cadre(marge(c))} alt="" />{/if}
+		<span class="bloc" style:--marge={grande ? `url('/recompenses/${marge(c)}.webp')` : undefined}>
 			<span class="peinture"
 				>{#if oeuvre}{@render tableau(oeuvre)}{/if}</span
 			>
@@ -72,10 +72,12 @@
 	{:else}
 		<span class="rond fleuri">
 			{#if !grande}
-				<span class="mois">{NOMS_MOIS[moisDe(c)].toLowerCase()}<small>{c.date.slice(0, 4)}</small></span>
+				<span class="mois"
+					>{c.objet === 'medaille:annee' ? 'l’année' : NOMS_MOIS[moisDe(c)].toLowerCase()}<small>{c.date.slice(0, 4)}</small></span
+				>
 			{:else if oeuvre}{@render medaillon(oeuvre, 'couronne')}{/if}
 		</span>
-		<img class="cadre" src={cadre(`couronne-${moisDe(c)}`)} alt="" />
+		<img class="cadre" src={cadre(fleurs(c))} alt="" />
 	{/if}
 </span>
 
@@ -116,6 +118,13 @@
 	.email.laurier {
 		inset: 10%;
 	}
+	.email.rayons,
+	.email.gemmes {
+		inset: 14%;
+	}
+	.email.ame {
+		--email: #705096, #463264 62%, #2b1c42;
+	}
 	.email.lapis {
 		--email: #3a57a8, #22367a 62%, #142150;
 	}
@@ -132,6 +141,10 @@
 	}
 	.rond.laurier {
 		inset: 19.8%;
+	}
+	.rond.rayons,
+	.rond.gemmes {
+		inset: 22.9%;
 	}
 	.rond.fleuri {
 		inset: 17%;
@@ -222,7 +235,7 @@
 		border-style: solid;
 		border-color: transparent;
 		border-width: 14.1cqi 18.6cqi 24.1cqi 14.6cqi;
-		border-image: url('/recompenses/marge.webp') 96 126 164 99 fill / 14.1cqi 18.6cqi 24.1cqi 14.6cqi stretch;
+		border-image: var(--marge) 96 126 164 99 fill / 14.1cqi 18.6cqi 24.1cqi 14.6cqi stretch;
 	}
 	.peinture {
 		display: block;

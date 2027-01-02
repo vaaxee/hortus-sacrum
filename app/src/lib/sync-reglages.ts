@@ -74,6 +74,8 @@ export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 	'messe-samedi': 'non',
 	/** Sommaire de Hamon la veille au soir, bouquet spirituel à l'Angélus (oraison.ts) : éteints d'office. */
 	'oraison-preparee': 'non',
+	/** Une carte le jour où une couronne est reçue (couronnes.ts) : allumée d'office. */
+	'couronnes-cartes': 'oui',
 	'accueil-image': 'jour',
 	'somme-latin': '0',
 	'breviaire-francais': '1',
@@ -93,6 +95,8 @@ export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 export const LOCAL_APPAREIL = [
 	'jour-leve',
 	'jaculatoire-derniere',
+	/** Jour de la dernière carte de couronne : une au plus par jour. */
+	'couronne-carte',
 	'invite-reponses',
 	'hs-grandes-images',
 	'langues-depliees',

@@ -6,10 +6,11 @@
  */
 import { Dexie, RangeSet, type IntervalTree, type Table } from 'dexie';
 
-/** Jours distincts d'une ligne ou d'une pratique : un `Set` de dates, ou les clés d'une `Map`. */
+/** Jours distincts d'une ligne ou d'une pratique, avec le nombre de lignes de chaque jour. */
 export interface Jours {
 	readonly size: number;
 	has(date: string): boolean;
+	get(date: string): { n: number } | undefined;
 	keys(): Iterable<string>;
 }
 export type JoursParCle = ReadonlyMap<string, Jours>;
@@ -25,13 +26,16 @@ const LOT = 1000;
 /** Au-delà, tout relire coûte moins que relire ligne à ligne. */
 const MAX_TOUCHEES = 1000;
 
-/** Rend la lecture, toujours à jour, des jours de `table` rangés par `cleDe`. Rien n'est lu avant le premier appel. */
+/**
+ * Rend la lecture, toujours à jour, des jours de `table` rangés par `clesDe` (une ligne peut se ranger sous deux clés).
+ * Rien n'est lu avant le premier appel.
+ */
 export function memoireDesJours<T extends { date: string }>(
 	table: Table<T, number>,
-	cleDe: (ligne: T) => string
+	clesDe: (ligne: T) => string | string[]
 ): () => Promise<JoursParCle> {
 	let jours = new Map<string, Map<string, Jour>>();
-	let parId = new Map<number, Jour>();
+	let parId = new Map<number, Jour | Jour[]>();
 	let toutRelire = true;
 	const touchees = new Set<number>();
 
@@ -46,19 +50,19 @@ export function memoireDesJours<T extends { date: string }>(
 	});
 
 	function poser(id: number, ligne: T | undefined) {
-		const avant = parId.get(id);
-		if (avant) {
-			parId.delete(id);
-			if (!--avant.n) jours.get(avant.cle)!.delete(avant.date);
-		}
+		for (const avant of [parId.get(id) ?? []].flat()) if (!--avant.n) jours.get(avant.cle)!.delete(avant.date);
+		parId.delete(id);
 		if (!ligne) return;
-		const cle = cleDe(ligne);
+		const cles = clesDe(ligne);
+		parId.set(id, typeof cles === 'string' ? ranger(cles, ligne.date) : cles.map((c) => ranger(c, ligne.date)));
+	}
+	function ranger(cle: string, date: string): Jour {
 		let dates = jours.get(cle);
 		if (!dates) jours.set(cle, (dates = new Map()));
-		let jour = dates.get(ligne.date);
-		if (!jour) dates.set(ligne.date, (jour = { cle, date: ligne.date, n: 0 }));
+		let jour = dates.get(date);
+		if (!jour) dates.set(date, (jour = { cle, date, n: 0 }));
 		jour.n++;
-		parId.set(id, jour);
+		return jour;
 	}
 
 	async function toutLire() {
