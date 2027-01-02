@@ -128,8 +128,8 @@ Une nouvelle ligne du tableau demande sa note : l'essai `somme.test.ts` le véri
 | Iª-IIæ q. 15 a. 4, corps | IV, 446 | la raison est la puissance supérieure à laquelle il appartient de juger toutes les autres | c'est la raison supérieure qui a le pouvoir de juger de tout |
 | Iª-IIæ q. 15 a. 4, rép. 1 | IV, 447 | à une puissance inférieure, puissance de laquelle dépend aussi la fin | à une puissance inférieure à celle dont dépend la fin |
 | Iª-IIæ q. 15 a. 4, rép. 3 | IV, 448 | parce que ses actions sont conformes à ces raisons | parce que, d'après ces raisons, elle ne s'y oppose pas |
-| Iª-IIæ q. 16 a. 1, obj. 3 | IV, 449 | en jugeant des choses qui ont été données à l'homme | c'est la raison qui a été donnée à l'homme (le latin imprimé par Lachat porte « ea quæ hominibus data sunt ») |
-| Iª-IIæ q. 17 a. 6, corps | IV, 469 | ils sont soumis au commandement de la nature | ils ne sont pas soumis au commandement (le latin imprimé par Lachat porte « naturæ imperio subjacet ») |
+| Iª-IIæ q. 16 a. 1, obj. 3 | IV, 449 | en jugeant des choses qui ont été données à l'homme | c'est la raison qui a été donnée à l'homme (le latin imprimé par Lachat porte « ea quæ hominibus data sunt ») |
+| Iª-IIæ q. 17 a. 6, corps | IV, 469 | ils sont soumis au commandement de la nature | ils ne sont pas soumis au commandement (le latin imprimé par Lachat porte « naturæ imperio subjacet ») |
 | Iª-IIæ q. 17 a. 7, corps | IV, 471 | est subitement dirigé vers l'appréhension de l'imagination ou des sens | est excité soudain par l'appréhension de l'imagination ou des sens |
 
 ## Autres fautes du livre, gardées
