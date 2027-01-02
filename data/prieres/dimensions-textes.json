@@ -2405,18 +2405,18 @@
       "forme": ["oraison"],
       "releve": "2027-01-02"
     },
-<<<<<<< HEAD
     "liguori1862:adoration-saint-esprit": {
       "fin": ["adoration", "louange", "action-de-graces", "demande"],
       "objet": ["saint-esprit"],
       "grace": ["preservation-du-peche"],
       "personne": ["soi-meme"],
-=======
+      "forme": ["oraison"],
+      "releve": "2027-01-02"
+    },
     "missel1939:collecte-pour-l-election-d-un-pape": {
       "fin": ["intercession"],
       "objet": ["trinite"],
       "personne": ["eglise-et-pretres"],
->>>>>>> origin/main
       "forme": ["oraison"],
       "releve": "2027-01-02"
     }
