@@ -18,10 +18,11 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
 | 7 | Propre de France | **Oui, sans diocèse particulier** (décision du 1er janvier 2027, qui remplace l'abandon du 12 novembre). `docs/conception/PROPRE_DE_FRANCE.md`. | Montré dans l'app. Textes manquants : voir « Propre de France », plus bas. |
 
 ## Restent ouverts
-- **Hamon, quatre notes de bas de page abîmées (26 déc. ; il y en avait huit)** : le scan de Google Livres y est illisible ; l'app met « … ». À fournir : une
-  autre copie ou une photo de ces pages (numéro de l'image dans le PDF) : t. 2, p. 350 et 398 ; t. 3, p. 35 et 436. Les quatre
-  autres (t. 1, p. 197 et 377 ; t. 2, p. 28 et 215) ont été lues le 2 janv. 2027 dans l'édition Lecoffre de 1883, t. I et II ; il faudrait ses
-  tomes III et IV, absents de bibliotheque-catholique.com. Détail : `docs/audits/NOTES_HAMON_2026-12-26.md`.
+- **Hamon, quatre notes de bas de page abîmées** : t. 2, p. 350 et 398 ; t. 3, p. 35 et 436 ; l'app met « … ». **Cherché le
+  2 janv. 2027, sans résultat** : les t. 2 et 3 de bibliotheque-catholique.com (rubrique catéchisme) portent les mêmes
+  images que les scans de l'app ; son édition de 1883 n'a que les t. I et II (quatre autres notes y ont été lues) ;
+  archive.org n'a pas d'autre édition française ; Google Livres (d'autres tirages, 1875-1883) refuse l'accès automatique.
+  À réessayer plus tard. Détail : `docs/audits/NOTES_HAMON_2026-12-26.md`.
 - **Supplique de la Médaille miraculeuse (25 déc.)** : aucune édition d'avant 1955 trouvée pour
   `utilisateur:supplique-medaille-miraculeuse`, ni pour l'usage du 27 de chaque mois. Cherché : plein texte d'archive.org en
   français, italien, espagnol et anglais ; pages modernes (le texte y circule en italien, sans source ni date). **Non
@@ -141,7 +142,12 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   [vers 1900], **imprimatur de Paul [Bruchési], archevêque de Montréal**, p. 16 ; neuf jours de prières, sans date fixe :
   à placer avant la Fête-Dieu sur décision) ; Ange gardien, `cihm_34852` (*Dévotion aux Saints-Anges gardiens*,
   Montréal, Fabre, 1832) : **aucune approbation** vue (titre, avis, ch. I) et **pas de neuvaine** (association pour la
-  bonne mort) : écarté. Restent introuvables : S. Raphaël, les âmes du purgatoire.
+  bonne mort) : écarté. Reste introuvable : S. Raphaël. **Âmes du purgatoire : trouvée** (2 janv. 2027), neuvaine de saint Alphonse déjà
+  dans l'app (`liguori1841:neuvaine-ames-du-purgatoire`), au calendrier du 2 au 10 novembre.
+- ~~**Neuvaine à l'Ange gardien**~~ : **faite** le 2 janv. 2027 (*Nouveau mois de saint Michel*, 1893, approuvé, `cihm_52301`). *Dévotion aux
+  saints anges gardiens* (1832, `dvotionauxsaints00unse`) : ouverte, pas de neuvaine. **Saint Raphaël** : rien (archive.org, 2 janv.).
+- **Sainte Philomène, prière de chaque jour de la neuvaine** (Darche, p. 254-255) : le bord gauche de la p. 255 manque sur le seul scan trouvé
+  (archive.org `vietrescomplet00darc`, le même que bibliotheque-catholique.com). Il faut un autre exemplaire ; la neuvaine est livrée sans elle.
 - **Neuvaines et dévotions à jours comptés (26 nov.)** — inventaire complet : `docs/audits/NEUVAINES_2026-11-26.md`.
   **À transcrire sur l'image** (scans repérés) : neuvaines de S. François d'Assise et de sainte Élisabeth (*Notice sur
   le Tiers-Ordre…*, Québec, 1867, p. 37-60, archive.org `cihm_29653`, PDF p. 43-71 ; OCR médiocre) ; neuvaines, mois
@@ -149,7 +155,7 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   p. 37-117). **Introuvables au corpus** (Beringer ne donne que la concession, prières au choix) :
   neuvaine « de la grâce » de S. François Xavier (4-12 mars), neuf mardis et neuvaine à sainte Anne, neuvaines à
   S. Raphaël et à l'Ange gardien, neuvaine avant la Fête-Dieu, neuvaine pour les âmes du purgatoire (chercher le
-  *Livre d'or des âmes du purgatoire*). Le *Livre d'or*, vu le 1er janv. 2027, n'a pas de neuvaine. Cherché : Beringer 1925, t. I (n° 639-786, texte d'archive.org), corpus
+  *Livre d'or des âmes du purgatoire*). Le *Livre d'or*, vu le 1er janv. 2027, n'a pas de neuvaine ; **faite** le 2 janv. 2027 avec saint Alphonse (Gaume, 1841). Cherché : Beringer 1925, t. I (n° 639-786, texte d'archive.org), corpus
   `sources.json`, `jardin.json`, recueils, audits des archiconfréries. **À trancher** : indulgence n° 250 de la neuvaine
   du premier vendredi (double compte avec S. Alphonse du 26 mai au 3 juin 2027) ; date de la neuvaine de la sainte
   Face ; date des Sept dimanches de S. Camille.
@@ -224,7 +230,7 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   et « Qui tecum vivit » en entier (le livre les abrège toujours). **Psautier des heures du jour transcrit**
   (`hugueny/psautier-jour.json`). **Matines de l'Ordinaire et du Psautier transcrites** (`hugueny/matines.json`), sauf le
   psaume 94 de l'invitatoire (celui d'Hugueny suit l'hébreu). **Commun des saints commencé** (`hugueny/commun-apotres.json` : Apôtres,
-  Évangélistes, Temps pascal ; `commun-martyrs.json` : un et plusieurs martyrs ; `commun-confesseurs.json` : confesseurs, docteurs, abbés ; `commun-vierges.json` : vierges, saintes femmes, octave de la Dédicace, Sainte Vierge, samedi, souverains pontifes). Le Commun est fini. **Propres** : Carême du temps transcrit (`careme-temps.json`, des Cendres au samedi avant la Passion), temps de la Passion aussi, jusqu'au mercredi saint (`passion-temps.json`), saints du 1er février au 24 mars (`saints-fevrier-mars.json`), Triduum et octave de Pâques (`paques-temps.json`), Septuagésime (`septuagesime-temps.json`, du samedi qui la précède au mardi de la Quinquagésime), saints du 14 au 31 janvier (`saints-janvier.json`), Épiphanie et temps qui la suit (`epiphanie-temps.json`, du 5 janvier au soir au samedi avant la Septuagésime), 1er-5 janvier (`circoncision-temps.json`), temps pascal de Quasimodo au samedi de la IIIe semaine après Pâques (`quasimodo-temps.json`), saints d'avril (`saints-avril.json` ; l'oraison *Gregem tuum* pour deux papes ensemble, 22 et 26 avril, n'a pas de français au livre), du IVe dimanche après Pâques à la veille de l'Ascension (`rogations-temps.json`), de l'Ascension à la vigile de la Pentecôte (`ascension-temps.json`), Pentecôte et son octave (`pentecote-temps.json`), saints de mai (`saints-mai.json`), Trinité et Fête-Dieu (`trinite-temps.json`) ; manquent les semaines III à VI après l'Épiphanie (fascicule IV, inutiles en 2027) et le reste de l'année. **Omission du livre même** : « Dixit ergo Móyses : Vadam, et vidébo… » (IVe dimanche de Carême, fasc. VI, p. 6) n'est pas traduit. Tout ce qui est transcrit est affiché depuis le 1er janvier 2027 ; ce qui manque reste en latin seul. **Oraison incomplète dans le livre même** : mémoire d'un second souverain pontife, « O Dieu qui avez fondé votre Église… » (p. [289]), coupée après « Souverain Pontife, » ; une autre édition la donnerait ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du
+  Évangélistes, Temps pascal ; `commun-martyrs.json` : un et plusieurs martyrs ; `commun-confesseurs.json` : confesseurs, docteurs, abbés ; `commun-vierges.json` : vierges, saintes femmes, octave de la Dédicace, Sainte Vierge, samedi, souverains pontifes). Le Commun est fini. **Propres** : Carême du temps transcrit (`careme-temps.json`, des Cendres au samedi avant la Passion), temps de la Passion aussi, jusqu'au mercredi saint (`passion-temps.json`), saints du 1er février au 24 mars (`saints-fevrier-mars.json`), Triduum et octave de Pâques (`paques-temps.json`), Septuagésime (`septuagesime-temps.json`, du samedi qui la précède au mardi de la Quinquagésime), saints du 14 au 31 janvier (`saints-janvier.json`), Épiphanie et temps qui la suit (`epiphanie-temps.json`, du 5 janvier au soir au samedi avant la Septuagésime), 1er-5 janvier (`circoncision-temps.json`), temps pascal de Quasimodo au samedi de la IIIe semaine après Pâques (`quasimodo-temps.json`), saints d'avril (`saints-avril.json` ; l'oraison *Gregem tuum* pour deux papes ensemble, 22 et 26 avril, n'a pas de français au livre), du IVe dimanche après Pâques à la veille de l'Ascension (`rogations-temps.json`), de l'Ascension à la vigile de la Pentecôte (`ascension-temps.json`), Pentecôte et son octave (`pentecote-temps.json`), saints de mai (`saints-mai.json`), Trinité et Fête-Dieu (`trinite-temps.json`), Sacré-Cœur et son octave (`sacre-coeur-temps.json` ; une phrase de la leçon III du samedi suivant n'est pas traduite au livre, p. 145), saints du 28 mai au 26 juin (`saints-juin.json`) ; manquent les semaines III à VI après l'Épiphanie (fascicule IV, inutiles en 2027) et le reste de l'année. **Omission du livre même** : « Dixit ergo Móyses : Vadam, et vidébo… » (IVe dimanche de Carême, fasc. VI, p. 6) n'est pas traduit. Tout ce qui est transcrit est affiché depuis le 1er janvier 2027 ; ce qui manque reste en latin seul. **Oraison incomplète dans le livre même** : mémoire d'un second souverain pontife, « O Dieu qui avez fondé votre Église… » (p. [289]), coupée après « Souverain Pontife, » ; une autre édition la donnerait ; table des fascicules dans l'audit ; **le fascicule 8 du Propre du temps (du
   dimanche in albis au
   samedi avant le IVe dimanche après Pâques) manque sur archive.org**, mais il est sur canadienfrancais.org (trouvé le 29 déc.). Crampon 1923 écarté pour le psautier liturgique (hébreu, numérotation décalée).
 - **Oraisons du saint encore en latin** (recherche du 26 déc. : deux trouvées, deux manquantes) :
@@ -498,14 +504,15 @@ En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux
 - **Saints encore montrés par une image plate**, faute de peinture réaliste libre : Antoine abbé, Catherine de Sienne, Côme et
   Damien, Simon et Jude, Jacques le Mineur, Matthias, Barnabé, Blaise, Clément, Vincent, Bernardin, Thomas Becket, la Toussaint.
 
-### Guéranger, t. XIV, p. 270 : trois mots perdus (26 décembre 2026)
-Notre-Dame des Sept Douleurs (D:09-15), commentaire : une bande de la page manque au scan, et l'autre exemplaire consulté
-n'a pas permis de les lire. Marqués « […] » dans l'app : « union sublime […] Père », « même Fils […] sa virginité », « bien
-aussi […] Marie ». À fournir : une photo de la page 270 du t. XIV (Paris et Poitiers, H. Oudin), ou une autre numérisation.
+### ~~Guéranger, t. XIV, p. 270 : trois mots perdus~~ — fait (2 janv. 2027)
+Notre-Dame des Sept Douleurs : « union sublime **au** Père », « même Fils **de** sa virginité », « bien aussi **à** Marie »,
+lus dans la transcription d'abbe-pivert.com (le bord droit manque à la seule numérisation ; canadienfrancais.org en est
+tiré). Script : `engine/recueils/relecture/gueranger/trous/t14_p270.py`.
 
-### Guéranger, t. XI, p. 232-233 : deux pages absentes du scan (30 décembre 2026)
-Les deux pages manquent à la numérisation suivie : une oraison s'y arrête au milieu d'un mot (« … ubertatis suæ fruc- », « qu'elle ait »).
-Laissé tel quel. À fournir : une photo de ces deux pages, ou une autre numérisation du t. XI.
+### ~~Guéranger, t. XI, p. 232-233 : deux pages absentes du scan~~ — fait (2 janv. 2027)
+Reprises de la 6e édition (Paris, H. Oudin, 1890, archive.org `lanneliturgique00fromgoog`, p. 210-211) ; le neuvième
+dimanche, collé à la suite du huitième, en est ôté (il a sa propre lecture). Le livre coupe la préface latine sur
+« supernis civitatibus meream » : gardé. Script : `engine/recueils/relecture/gueranger/trous/t11_p232.py`.
 
 ### Prière à saint Michel de l'Enchiridion, n° 446 (26 décembre 2026)
 Concédée en italien (« O principe gloriosissimo delle milizie celesti », 500 jours). À trouver : une **traduction française
@@ -575,17 +582,20 @@ Dans ce même n° 477, l'édition imprime « ô puissances ennemies », sans ver
 Office du vendredi, hymne (`breviaire-sc:office-vendredi`) : « Je vous salue, Cour de Jésus, soulagement des affligés » est sans doute une
 faute de lecture pour « Cœur ». Le PDF (13e éd., Nancy, Librairie Notre-Dame, imprimatur 1883) n'est pas sur le serveur de travail, et
 aucune copie n'a été trouvée (archive.org, bibliotheque-catholique.com, recherche web ; Gallica et Google Livres refusent l'accès
-automatique). Le texte n'est pas touché. À fournir : une photo de cette page (PDF, p. 101-114).
+automatique). Le texte n'est pas touché. **Cherché de nouveau le 2 janv. 2027, sans résultat** : un exemplaire est numérisé à la
+Bibliothèque d'État de Bavière (notice de la Deutsche Digitale Bibliothek), mais son site refuse la lecture automatique ; celui de
+Lyon passe par Google Livres (captcha) ; Numelyo est hors ligne jusqu'en 2027.
 
 Autres fautes de lecture probables des sept offices et des prières du même livre, à voir sur le PDF entier (« magrâce », « leurfaire »,
-« HMNNE », « êtrepetit », « aimepeutil », « iljouit »…) : liste dans `docs/audits/COQUILLES_BIBLIOTHEQUE_2026-12-29.md`. À fournir : le PDF.
+« HMNNE », « êtrepetit », « aimepeutil », « iljouit »…) : liste dans `docs/audits/COQUILLES_BIBLIOTHEQUE_2026-12-29.md`.
 
 ## Mois de saint Joseph : un mot effacé (30 déc. 2026)
 
 Lefebvre, *Mois de saint Joseph*, Paris, 1890, p. 137, onzième jour : « … les conditions des divines promesses ; […] d'autre part, elle bannit les
 craintes ». Un mot très court est effacé en fin de ligne sur le scan d'archive.org (`moisdesaintjosep00lefe`). Aucun autre exemplaire
-numérisé trouvé (archive.org, recherche web ; HathiTrust refuse l'accès automatique, Google Livres à réessayer). À fournir : une photo de cette page ;
-la p. 148, dont la marge droite est coupée, servirait aussi de contrôle.
+numérisé trouvé (archive.org, recherche web ; HathiTrust refuse l'accès automatique). **Cherché de nouveau le 2 janv. 2027, sans
+résultat** : l'édition de 1869 (Paris, Putois-Cretté) n'est que sur Google Livres, qui refuse (captcha). La p. 148, dont la marge
+droite est coupée, reste aussi à contrôler.
 
 ## Martyrologe romain : éloges sans français ou sans texte (29 déc. 2026)
 

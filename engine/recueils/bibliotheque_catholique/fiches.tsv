@@ -10,16 +10,16 @@ gay-rosaire-t2|Paris, H. Oudin, 1887, t. II||non|1|Suite : Couronnement d'épine
 hugon-rosaire|Paris, Lethielleux ; Éditions du Lévrier, 1948|Approbation, Poitiers, 19 juillet 1900 ; imprimatur, Paris, 9 août 1900|non|2|Doctrine du Rosaire, mystère par mystère. Réimpression de 1948, numérisée par la Bibliothèque Saint-Libère
 mezard-moelle-t1|Paris, Lethielleux, 1930, t. I|Imprimatur, Paris, 27 octobre 1906 ; de la traduction, Paris, 17 janvier 1930|non|2|Une méditation tirée de saint Thomas pour chaque jour de l'année liturgique. Traduction de 1930, sans nom : droits à vérifier
 mezard-moelle-t2|Paris, Lethielleux, 1930, t. II||non|2|Suite du précédent
-vincent-maximes|Paris, veuve Nyon, 1808||non|2|Neuvaine de saint Vincent de Paul (19 juillet), jour par jour (PDF p. 166 et suivantes), ses litanies (p. 259), et une maxime pour chaque jour de l'année
-huguet-neuvaine-joseph|Paris, V. Palmé, 1863, nouvelle éd.||non|2|Neuvaine à saint Joseph, neuf jours, chacun uni à un chœur des anges
+vincent-maximes|Paris, veuve Nyon, 1808||oui (neuvaine, litanies)|2|Neuvaine de saint Vincent de Paul (19 juillet), jour par jour (PDF p. 166 et suivantes), ses litanies (p. 259), et une maxime pour chaque jour de l'année
+huguet-neuvaine-joseph|Paris, V. Palmé, 1863, nouvelle éd.||oui|2|Neuvaine à saint Joseph, neuf jours, chacun uni à un chœur des anges
 weber-joseph|Paris-Lille, J. Lefort, A. Taffin-Lefort, 9e éd., s. d.||non (*Notre Mère*, du même auteur, y est)|2|Manuel de saint Joseph : sept dimanches, neuvaine, litanies, méditations
-weber-gethsemani|Paris-Lille, J. Lefort, A. Taffin-Lefort, 7e éd. ; imprimé en 1898||non|2|Passion : 24 méditations, messe méditée, trois chemins de croix, litanies de la Passion et du Précieux Sang
+weber-gethsemani|Paris-Lille, J. Lefort, A. Taffin-Lefort, 7e éd. ; imprimé en 1898||oui (chemins de croix)|2|Passion : 24 méditations, messe méditée, trois chemins de croix, litanies de la Passion et du Précieux Sang
 liguori-oraison-retraite|Trad. Dujardin ; Paris, Lethielleux ; Tournai, Casterman, 1859||non|2|Retraite de huit jours, méthode d'oraison, actes de chaque jour, protestation pour la bonne mort
 piete-liguori-preparation-a-la-mort|Trad. Salet ; Lyon-Paris, Rusand, 1823||non|2|Considérations sur les fins dernières ; utile au jour de récollection
 huguet-sacre-coeur|Paris-Lyon, Périsse frères, 1862, 3e éd.||non|2|Mois du Sacré-Cœur, avec une méditation pour chaque premier vendredi du mois
 souvenir-sept-dons|Tours, Mame ; Paris, Poussielgue, 1873|Approbation de l'archevêque de Tours, 7 décembre 1868|non|2|Trente lectures sur les sept dons ; neuvaine préparatoire à la Pentecôte
 marechaux-neuvaine-saint-esprit|Paris, Gaume, X. Rondelet, 1898||non|2|Neuvaine au Saint-Esprit, neuf jours, d'après l'encyclique *Divinum illud munus*
-segur-prie-dieu|Paris, Douniol, 1863, 6e éd.||non|2|Adoration du Saint Sacrement : litanies, sept paroles, Pater, chapelet médités, réparations
+segur-prie-dieu|Paris, Douniol, 1863, 6e éd.||oui|2|Adoration du Saint Sacrement : litanies, sept paroles, Pater, chapelet médités, réparations
 piete-gaume-bethleem-ou-l-ecole-de-l-enfant-jesus|Paris, Gaume frères et J. Duprey, 1860||non|2|Visites à la crèche pour le temps de Noël, d'après saint Alphonse
 gautrelet-sainte-enfance|Nancy, Société nancéienne de propagande, 1882||non|2|Mois de la Sainte Enfance (attente de la Nativité, puis Noël)
 piete-avrillo-conduite-pour-passer-saintement-le-careme|Paris, Méquignon junior, 1828||non|2|Pratique, méditation et sentiments pour chaque jour du Carême
@@ -134,3 +134,61 @@ piete-caperan-la-question-du-surnaturel|Paris-Tournai, Casterman|Imprimatur, Tou
 piete-touzard-comment-utiliser-l-argument-prophetique|Paris, Bloud et Cie, 1911||non|4|Étude, sans rapport avec la prière
 piete-bertrin-ce-que-repondent-les-adversaires-de-lourdes-replique|Metz-Paris, 1911, nouvelle éd.||non|4|Controverse
 piete-bertrin-histoire-critique-des-evenements-de-lourdes-appariti|Lourdes, Imprimerie de la Grotte, 1905||non|4|Histoire
+p2-1869-mgr-louis-marie-gaston-de-segur-les-saints-mysteres|Paris, Tolra et Haton, 1869||non|3|Explication simple de la messe ; l’app a déjà des explications plus complètes
+p2-1871-mgr-louis-marie-gaston-de-segur-a-ceux-qui-souffrent|Paris, Haton, 1872||non|3|Consolations pour les malades ; lecture, sans prière propre
+p2-860-mgr-louis-marie-gaston-de-segur-la-tres-sainte-communion|Paris, Tolra, 115e éd., 1883||non|3|Courte lecture sur la communion fréquente
+p2-anoine-maxime-caron-jesus-dans-la-devotion-a-son-coeur-sacre|1916 (notice de la bibliothèque de Lyon)||non|3|Numérisation sans texte : à lire en entier sur l’image
+p2-de-segur-aux-infirmes-et-aux-affliges-exemples-et-causeries|Paris, Tolra, 1895||non|4|Exemples et causeries, recueil posthume
+p2-e-vierge-lectures-pieuses-pour-les-reunions-du-mois-de-marie|Paris, Tolra et Haton, 3e éd., 1868||non|3|Mois de Marie en 31 lectures (figures de l’Ancien Testament) ; l’app a déjà des mois de Marie
+p2-edouard-peyron-mois-de-marie-historique-de-notre-dame-du-puy|Le Puy, Boitaud, 1884||non|4|Histoire du sanctuaire ; une prière à Jésus et à Marie
+p2-explication-des-prieres-et-des-ceremonies-du-saint-sacrifice|Le Courtier, Manuel de la messe, Paris, A. Le Clere, 3e éd., 1854|Approbation de Mgr de Quélen, archevêque de Paris (PDF p. 10)|non|2|Explication suivie de toutes les prières de la messe, approuvée : utile pour commenter le Missel
+p2-gaston-de-segur-aux-enfants-conseils-pratiques-sur-la-piete|Paris, Tolra et Haton, 2e éd., 1865||non|3|Conseils aux enfants ; lecture
+p2-gaston-de-segur-aux-enfants-conseils-pratiques-sur-la-priere|Paris, Tolra, 14e éd., 1876||non|3|Conseils aux enfants ; lecture
+p2-gaston-de-segur-mois-du-sacre-coeur-le-sacre-coeur-de-jesus|Paris, Haton, 1872||litanies déjà dans l’app ; le reste, non|2|Mois du Sacré-Cœur en lectures ; amende honorable et consécration (p. 210-212)
+p2-le-nouveau-testament-lectures-pieuses-pour-le-mois-de-marie|Paris, Tolra, 1876||non|3|Second mois de Marie, d’après l’Évangile
+p2-louis-marie-gaston-de-segur-le-tiers-ordre-de-saint-francois|Paris, Tolra, 29e éd., 1887|Ministre provincial des Franciscains de l’Observance (PDF p. 5-6)|autres livres du Tiers-Ordre|4|Notice sur le Tiers-Ordre après la règle de Léon XIII
+p2-mes-du-purgatoire-ses-stigmates-et-ses-propheties-1800-1850|Paris, V. Palmé, 1872||non|4|Révélations privées et prophéties : à ne pas recopier
+p2-mgr-jean-joseph-gaume-l-angelus-au-xixe-siecle|Paris, Gaume, 2e éd., 1885||l’Angélus y est|3|Lettres sur l’histoire et le sens de l’Angélus ; pour une courte explication
+p2-on-de-segur-aux-enfants-conseils-pratiques-sur-la-confession|Paris, Tolra et Haton, 13e éd., 1865||non|2|Examen de conscience pour enfants (PDF p. 30-36)
+p2-oyen-de-la-priere-pour-obtenir-le-salut-et-toutes-les-graces|Dujardin ; Paris, Lethielleux, et Tournai, Casterman, 1858|Approbation de la Congrégation (PDF p. 15)|non|2|Livre entier de saint Alphonse, et quatre prières : persévérance, prière à Jésus-Christ, grâce de toujours prier, prière de chaque jour (PDF p. 408-420)
+p2-pelerinages-de-notre-dame-en-france-mois-de-marie-legendaire|Limoges, Barbou, s. d.|Collection approuvée par l’évêque de Limoges (PDF p. 6)|non|4|Mois de Marie de 31 sanctuaires de France ; légendes
+p2-pere-denys-mezard-o-p-etude-sur-les-origines-du-rosaire|1912 (notice de la bibliothèque de Lyon)||non|4|Étude d’histoire ; numérisation sans texte
+p2-pere-monsabre-o-p-sainte-monique-et-les-femmes-chretiennes|Panégyrique ; lettre de Paris du 6 décembre 1869||non|4|Un sermon
+p2-prieres-et-des-pratiques-en-l-honneur-de-ce-saint-patriarche|Huguet, Paris, V. Sarlit, 1860||non|4|166 exemples et récits de grâces ; un triduum raconté (p. 250), sans texte
+p2-reverend-pere-exupere-de-prats-de-mollo-melanges-ascetiques|Tournai, H. et L. Casterman, s. d.|Ministre provincial des Capucins (PDF p. 10)|non|4|Panégyriques et conférences
+p2-s-de-l-archiconfrerie-de-n-d-de-la-treille-patronne-de-lille|Delassus, Lille, Desclée, De Brouwer, 1891|Permis d’imprimer, Destombes, vic. gén., Cambrai, 11 septembre (PDF p. 5)|non|2|Petit office latin et français ; prières des époux, des familles, des mères et des enfants (PDF p. 226-237)
+p2-s-marie-gaston-de-segur-la-france-au-pied-du-saint-sacrement|Paris, Tolra, 14e éd., 1886||non|2|Amende honorable pour la France au Sacré-Cœur dans le Saint-Sacrement (PDF p. 141-142) ; deux cantiques
+p2-saint-alphonse-de-liguori-l-arme-du-chretien-ou-la-priere|Dujardin, 8e éd., Paris et Tournai, Casterman, 1875|Imprimatur de Tournai, 15 mai 1857 (PDF p. 5)|non|2|Trois des mêmes prières de saint Alphonse, avec approbation (PDF p. 43-55)
+p2-t-en-grande-partie-de-l-histoire-de-la-madone-de-bon-conseil|Liège, H. Dessain, s. d.|Imprimatur de Liège, M. Rutten, vic. gén., 6 avril 1887 (PDF p. 19)|oui depuis le 2 janv. 2027 (`bonconseil1887:*`)|1|Neuvaine, petite couronne et litanie de Notre-Dame de Bon Conseil (PDF p. 273-300) ; mois de Marie
+p2-ton-de-segur-aux-enfants-conseils-pratiques-sur-la-communion|Paris, Tolra et Haton, 7e éd., 1865||non|3|Conseils aux enfants ; lecture
+p3-avrillon-avent|Lyon et Paris, Perisse, 1830||non|2|Une pratique, une méditation et des sentiments pour chaque jour de l’Avent ; litanies de l’Enfant Jésus (PDF p. 313)
+p3-binet-joseph|Jennesseaux, Amiens, Lambert-Caron, 2e éd., 1866|Évêque d’Amiens, 14 décembre 1865 (PDF p. 9)|en partie (prières courantes)|2|Prières à saint Joseph et à sainte Anne, avec litanies de sainte Anne (PDF p. 284-308), approuvées
+p3-chevalier-ecole-sc|Paris et Lyon, Delhomme et Briguet, 2e éd., 1892|Imprimatur de Bourges, 1891 (PDF p. 9)|en partie|2|Leçons de perfection ; actes avant et après la communion, amende honorable (PDF p. 458-504)
+p3-convert-retraite|Lyon et Paris, E. Vitte, 1932|Évêque de Belley, 1932 (PDF p. 7)|non|4|Livre de 1932 : droits à vérifier, ne pas copier
+p3-etoile-mer|Paris, Gaume et Duprey, 2e éd., 1873||non|4|Récit de conversion
+p3-exupere-antoine|Bayonne, L. Lasserre, 1894||litanies déjà dans l’app|3|Sermon ; répons Si quæris et litanies de saint Antoine (PDF p. 25-26), sans texte pour chaque jour
+p3-gaume-judith|Paris, Gaume et Duprey, 1870||non|4|Mois de Marie tourné vers les événements de 1870
+p3-gibergues-ferveur|Paris, J. de Gigord, 1920|Imprimatur de Paris, 21 janvier 1909 (PDF p. 8)|non|4|Instructions pour dames
+p3-hugon-mere-de-grace|1904 (année de l’imprimatur)|Permis d’imprimer, Paris, 25 janvier 1904, P. Pagès, vic. gén. (PDF p. 6)|non|4|Théologie mariale ; sans prière
+p3-huguet-grandeurs-joseph|Clermont-Ferrand, Bellet, 5e éd., 1864||litanies usuelles seulement|2|Nouveau mois de mars ; litanies de saint Joseph pour chaque jour de la semaine (PDF p. 402-428), pour la prière privée
+p3-huguet-interieur-joseph|Paris, V. Sarlit, 1859||non|3|Une lecture pour chaque mercredi de l’année
+p3-huguet-pouvoir-joseph|Lyon et Paris, Perisse, 6e éd., 1859|Approuvé par le cardinal de Bonald, archevêque de Lyon (page de titre)|non|1|Huit méditations pour l’octave du Patronage de saint Joseph (PDF p. 249-336) ; neuvaine ; visites pour chaque jour du mois
+p3-laus|Pron, Gap, Richaud, 3e éd., s. d.|Publié par ordre de l’évêque de Gap (page de titre)|non|4|Histoire du sanctuaire
+p3-lemius-scapulaire|Montréal, Beauchemin, 1901|Imprimatur de Montréal, 1901 (page de titre)|non|4|Notice sur le scapulaire du Sacré-Cœur
+p3-liesse|Duployé, s. d. (page de titre non vue)||non|4|Histoire du pèlerinage ; une prière
+p3-liguori-calamites|Lyon et Paris, Perisse, 1846||non|3|Neuf discours en temps de calamité, chacun avec un acte de douleur
+p3-liguori-converser|Dujardin, 10e éd., Tournai, Casterman, 1887|Imprimatur de Tournai, 15 mai 1857 (PDF p. 5)|non|3|Petit traité ; cantiques
+p3-liguori-nom-de-marie|Dujardin, 2e éd., Tournai, Casterman, 1869|Rme P. Mauron, supérieur général (PDF p. 64)|non|2|Instruction et cinq psaumes du nom de Marie
+p3-liguori-salve|Dole, Joly, et Lyon, Perisse, 3e éd., 1830||non|3|Les Gloires de Marie, partie sur le Salve Regina ; prières à la fin de chaque chapitre
+p3-liguori-vertus-marie|Paris, Gauthier, 1833||non|3|Mois de Marie ; neuvaine de méditations (PDF p. 211-240)
+p3-liguori-voie-du-salut|Pladys, Montauban, Prunet, 1896|J. Gavillet, supérieur provincial, 2 février 1893 (PDF p. 7)|neuvaine de Noël : autre traduction dans l’app|2|Méditations en tout temps, pour l’Avent, Noël et le Carême ; prières pour chaque jour de la semaine (PDF p. 394)
+p3-marechaux-sainte-vierge|1909 (notice de la bibliothèque de Lyon)||non|3|Numérisation sans texte : à lire en entier sur l’image
+p3-mater-admirabilis|Monnin, Paris, C. Douniol, 3e éd., 1865|Mgr de Langalerie, évêque de Belley (PDF p. 15)|non|3|Neuf jours de récits et méditations sur l’enfance de Marie : trop long pour une neuvaine du calendrier
+p3-montfort-rosaire|Saint-Laurent-sur-Sèvre, L.-J. Biton, 1886 (dépôt légal)||non|4|Courte notice ; méthode du Rosaire
+p3-nd-sacre-coeur|Issoudun, Gasnault, nouvelle éd., 1879|Approuvé par l’archevêque de Bourges (page de titre)|Souvenez-vous à vérifier|3|Histoire de l’association ; Souvenez-vous à Notre-Dame du Sacré-Cœur
+p3-ozanam-malades|Paris, J. Lecoffre, 1858||non|3|Lectures de l’Écriture pour les malades
+p3-philomene|Darche, Paris, Perisse, 5e éd., s. d. (vers 1880)||oui depuis le 2 janv. 2027 (`philomene1880:neuvaine`)|1|Neuvaine (PDF p. 263 et 266-271) ; autre scan du même livre : archive.org
+p3-sambucy|Paris, Gaume, 1837||non|3|Histoire et pratique du Rosaire ; offrande pour les agonisants (PDF p. 336)
+p3-segur-cordon|Paris, Haton, 1874|Provinciaux des Capucins et de l’Observance (PDF p. 27)|autre édition déjà consultée|4|Notice sur le cordon de saint François
+p3-segur-enfants-mois-marie|Paris, Haton, 4e éd., 1872||non|3|Mois de Marie pour enfants
+p3-weber-notre-mere|Lille, Taffin-Lefort, 3e éd., s. d. (1899)||en partie (`weber:*`)|2|Petite neuvaine à Notre-Dame du Sacré-Cœur (PDF p. 424) ; litanies pour la prière privée ; quinze samedis

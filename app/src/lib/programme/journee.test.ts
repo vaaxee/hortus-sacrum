@@ -962,6 +962,101 @@ describe('neuvaine à sainte Anne (Montréal 1878), du 17 au 25 juillet', () => 
 	});
 });
 
+describe('neuvaines recopiées des livres de la Bibliothèque catholique (2 janv. 2027)', () => {
+	const textes = (date: string, id: string) =>
+		ligne(calculer(date), id)!
+			.sections.filter((x) => x.genre === 'texte')
+			.map((x) => [x.texte, x.extrait?.section?.split('.')[0]]);
+	const jours = (id: string) => CALENDRIER.filter((j) => ligne(calculer(j.date), id)).map((j) => j.date);
+
+	it('saint Vincent de Paul (Paris, 1808), du 10 au 18 juillet : le jour, puis la prière pour l’humilité ; pas de seconde litanie', () => {
+		const ID = 'prog:neuvaine-saint-vincent-de-paul';
+		const ORD = ['Premier', 'Second', 'Troisième', 'Quatrième', 'Cinquième', 'Sixième', 'Septième', 'Huitième', 'Neuvième'];
+		expect(jours(ID)).toEqual(joursAvant('2027-07-19', 9));
+		jours(ID).forEach((date, k) =>
+			expect(textes(date, ID), date).toEqual([
+				['vincent1808:neuvaine', `## ${ORD[k]} jour`],
+				['vincent1808:humilite', undefined]
+			])
+		);
+	});
+	it('saint Joseph (Huguet, 1863), avant le 23 janvier : prière, méditation du jour, litanies ; consécration le dernier jour', () => {
+		const ID = 'prog:neuvaine-saint-joseph-janvier';
+		expect(jours(ID)).toEqual(joursAvant('2027-01-23', 9));
+		jours(ID).forEach((date, k) => {
+			const t = textes(date, ID);
+			expect(t[0], date).toEqual([
+				'huguet1863:prieres-de-chaque-jour',
+				'## Prière pour tous les jours de la Neuvaine, avant la méditation'
+			]);
+			expect(t[1][0], date).toBe('huguet1863:neuvaine-saint-joseph');
+			expect(
+				t.some(([x]) => x === 'huguet1863:salutation-saint-joseph'),
+				date
+			).toBe(k === 1);
+			expect(
+				t.some(([, s]) => s === '## Acte de consécration à saint Joseph'),
+				date
+			).toBe(k === 8);
+		});
+	});
+	it('aucune autre neuvaine à saint Joseph les mêmes jours', () => {
+		for (const date of jours('prog:neuvaine-saint-joseph-janvier'))
+			expect(
+				calculer(date)
+					.lignes.filter((l) => /joseph/.test(l.id))
+					.map((l) => l.id),
+				date
+			).toEqual(['prog:neuvaine-saint-joseph-janvier']);
+	});
+});
+
+describe('neuvaines qui manquaient au calendrier (2 janv. 2027)', () => {
+	const textes = (date: string, id: string) =>
+		ligne(calculer(date), id)!
+			.sections.filter((x) => x.genre === 'texte')
+			.map((x) => x.texte);
+	const jours = (id: string) => CALENDRIER.filter((j) => ligne(calculer(j.date), id)).map((j) => j.date);
+
+	it('Notre-Dame de Bon Conseil (Liège, 1887), du 17 au 25 avril : le jour, puis la petite couronne repliée', () => {
+		const ID = 'prog:neuvaine-notre-dame-bon-conseil';
+		expect(jours(ID)).toEqual(joursAvant('2027-04-26', 9));
+		for (const date of jours(ID)) expect(textes(date, ID), date).toEqual(['bonconseil1887:neuvaine', 'bonconseil1887:petite-couronne']);
+	});
+	it('les âmes du purgatoire (saint Alphonse), du 2 au 10 novembre : prière, peine du jour, prières après', () => {
+		const ID = 'prog:neuvaine-ames-du-purgatoire';
+		const ORD = ['Premier', 'Deuxième', 'Troisième', 'Quatrième', 'Cinquième', 'Sixième', 'Septième', 'Huitième', 'Neuvième'];
+		expect(jours(ID)).toEqual(joursAvant('2027-11-11', 9));
+		jours(ID).forEach((date, k) =>
+			expect(
+				ligne(calculer(date), ID)!.sections.map((x) => x.extrait?.section),
+				date
+			).toEqual(['## Prière', `## ${ORD[k]} jour.`, '## Prière à Jésus-Christ,', '## Prions.'])
+		);
+	});
+	it('sainte Philomène, du 1er au 9 août : la considération du jour et l’oraison', () => {
+		const ID = 'prog:neuvaine-sainte-philomene';
+		expect(jours(ID)).toEqual(joursAvant('2027-08-10', 9));
+		for (const date of jours(ID)) expect(textes(date, ID), date).toEqual(['philomene1880:neuvaine', 'philomene1880:neuvaine']);
+	});
+	it('saints Anges, du 23 septembre au 1er octobre : la communion conseillée le cinquième jour', () => {
+		const ID = 'prog:neuvaine-saints-anges';
+		expect(jours(ID)).toEqual(joursAvant('2027-10-02', 9));
+		for (const date of jours(ID)) expect(textes(date, ID).length, date).toBe(date === '2027-09-27' ? 3 : 2);
+	});
+	it('sainte Thérèse d’Avila (saint Alphonse), du 6 au 14 octobre : fruit et prière, considération et couronne repliées', () => {
+		const ID = 'prog:neuvaine-sainte-therese';
+		expect(jours(ID)).toEqual(joursAvant('2027-10-15', 9));
+		jours(ID).forEach((date, k) => {
+			const t = `liguori1841:therese-${k + 1}`;
+			expect(textes(date, ID), date).toEqual([t, t, 'liguori1841:therese-petite-couronne']);
+			// les deux morceaux rendent la considération entière
+			const [fin, debut] = ligne(calculer(date), ID)!.sections.filter((x) => x.texte === t);
+			expect(`${extraire(corps(t)!, debut.extrait)}\n\n${extraire(corps(t)!, fin.extrait)}`, date).toBe(corps(t)!.trim());
+		});
+	});
+});
+
 describe('neuvaine au Très Saint Sacrement (Montréal), les neuf jours qui finissent la veille de la Fête-Dieu', () => {
 	it('18-26 mai 2027 ; le 1er jour en entier, ensuite le début et la fin du 1er jour autour de la prière du jour', () => {
 		const ID = 'prog:neuvaine-fete-dieu';

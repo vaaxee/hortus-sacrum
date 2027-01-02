@@ -3049,6 +3049,206 @@
       }
     },
     {
+      "id": "prog:neuvaine-saint-vincent-de-paul",
+      "titre": "Neuvaine à saint Vincent de Paul",
+      "motif": {"fins": ["demande"], "objets": ["saints"], "note": "les neuf jours avant la fête de saint Vincent de Paul (19 juillet), du 10 au 18 : une vertu du saint par jour, puis la prière pour demander l'humilité, repliée (Paris, 1808) ; ses litanies restent dans Prières (une seule litanie par jour)",
+        "pourquoi": [
+          {"texte": "{rang} jour de la neuvaine à saint Vincent de Paul, avant sa fête du 19 juillet.", "source": "Livre ancien : Maximes spirituelles de saint Vincent de Paul, Paris, 1808, p. 159-257"}
+        ]},
+      "revision": 1,
+      "quand": {"autour": {"ancre": "07-19", "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 2 janv. 2027 : Maximes spirituelles de saint Vincent de Paul, Paris, veuve Nyon, 1808, p. 159-257, relu sur l'image ; le livre la donne « pour se préparer à célébrer sa Fête », les litanies et la prière pour l'humilité la suivent sans jour fixé (prière repliée, litanies dans Prières : choix de l'app)",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "vincent1808:neuvaine", "extrait": {"section": "## Premier jour. La foi de saint Vincent de Paul"}, "quand": {"autour": {"ancre": "07-19", "de": -9, "a": -9}}},
+          {"texte": "vincent1808:neuvaine", "extrait": {"section": "## Second jour. Quel fut le maître qui instruisit saint Vincent de Paul"}, "quand": {"autour": {"ancre": "07-19", "de": -8, "a": -8}}},
+          {"texte": "vincent1808:neuvaine", "extrait": {"section": "## Troisième jour. Douceur de S. Vincent de Paul"}, "quand": {"autour": {"ancre": "07-19", "de": -7, "a": -7}}},
+          {"texte": "vincent1808:neuvaine", "extrait": {"section": "## Quatrième jour. Humilité de saint Vincent"}, "quand": {"autour": {"ancre": "07-19", "de": -6, "a": -6}}},
+          {"texte": "vincent1808:neuvaine", "extrait": {"section": "## Cinquième jour. Amour de saint Vincent pour la pauvreté"}, "quand": {"autour": {"ancre": "07-19", "de": -5, "a": -5}}},
+          {"texte": "vincent1808:neuvaine", "extrait": {"section": "## Sixième jour. Charité de saint Vincent de Paul"}, "quand": {"autour": {"ancre": "07-19", "de": -4, "a": -4}}},
+          {"texte": "vincent1808:neuvaine", "extrait": {"section": "## Septième jour. Zèle de saint Vincent pour la réformation du Clergé"}, "quand": {"autour": {"ancre": "07-19", "de": -3, "a": -3}}},
+          {"texte": "vincent1808:neuvaine", "extrait": {"section": "## Huitième jour. Prudence et Simplicité de saint Vincent de Paul"}, "quand": {"autour": {"ancre": "07-19", "de": -2, "a": -2}}},
+          {"texte": "vincent1808:neuvaine", "extrait": {"section": "## Neuvième jour. Perfection de saint Vincent"}, "quand": {"autour": {"ancre": "07-19", "de": -1, "a": -1}}},
+          {"partie": "Prière pour demander l’humilité", "replie": true},
+          {"texte": "vincent1808:humilite"}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-saint-joseph-janvier",
+      "titre": "Neuvaine à saint Joseph, avant le 23 janvier",
+      "motif": {"fins": ["demande"], "objets": ["saint-joseph"], "note": "les neuf jours avant le 23 janvier, Mariage de la sainte Vierge avec saint Joseph, première des trois fêtes que le livre nomme (Huguet, 1863) ; mars et le Patronage ont déjà leur neuvaine et leur triduum",
+        "pourquoi": [
+          {"texte": "{rang} jour de la neuvaine à saint Joseph, avant le 23 janvier, jour de son mariage avec la sainte Vierge selon le livre.", "source": "Livre ancien : Huguet, Neuvaine à saint Joseph, Paris, 1863, p. 7"}
+        ]},
+      "revision": 1,
+      "quand": {"autour": {"ancre": "01-23", "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 2 janv. 2027 : R. P. Huguet, Neuvaine à saint Joseph, Paris, Victor Palmé, 1863, p. 9-69, relu sur l'image ; le livre l'indique avant le 23 janvier, le 19 mars et le Patronage ; janvier choisi parce que les deux autres fêtes ont déjà la leur",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "huguet1863:prieres-de-chaque-jour", "extrait": {"section": "## Prière pour tous les jours de la Neuvaine, avant la méditation"}},
+          {"texte": "huguet1863:neuvaine-saint-joseph", "extrait": {"section": "## Premier jour. Combien Jésus désire que nous honorions saint Joseph"}, "quand": {"autour": {"ancre": "01-23", "de": -9, "a": -9}}},
+          {"texte": "huguet1863:neuvaine-saint-joseph", "extrait": {"section": "## Deuxième jour. Combien la dévotion à saint Joseph est agréable à Marie"}, "quand": {"autour": {"ancre": "01-23", "de": -8, "a": -8}}},
+          {"texte": "huguet1863:neuvaine-saint-joseph", "extrait": {"section": "## Troisième jour. Sublimes prérogatives de Joseph exaltées par les saints docteurs de l'Église"}, "quand": {"autour": {"ancre": "01-23", "de": -7, "a": -7}}},
+          {"texte": "huguet1863:neuvaine-saint-joseph", "extrait": {"section": "## Quatrième jour. Pouvoir de saint Joseph dans le Ciel"}, "quand": {"autour": {"ancre": "01-23", "de": -6, "a": -6}}},
+          {"texte": "huguet1863:neuvaine-saint-joseph", "extrait": {"section": "## Cinquième jour. Saint Joseph est le plus puissant de tous les Bienheureux"}, "quand": {"autour": {"ancre": "01-23", "de": -5, "a": -5}}},
+          {"texte": "huguet1863:neuvaine-saint-joseph", "extrait": {"section": "## Sixième jour. Sentiments des plus grands Saints sur le pouvoir de saint Joseph"}, "quand": {"autour": {"ancre": "01-23", "de": -4, "a": -4}}},
+          {"texte": "huguet1863:neuvaine-saint-joseph", "extrait": {"section": "## Septième jour. Sainte Thérèse modèle de confiance en saint Joseph"}, "quand": {"autour": {"ancre": "01-23", "de": -3, "a": -3}}},
+          {"texte": "huguet1863:neuvaine-saint-joseph", "extrait": {"section": "## Huitième jour. Amour de saint Joseph pour nous"}, "quand": {"autour": {"ancre": "01-23", "de": -2, "a": -2}}},
+          {"texte": "huguet1863:neuvaine-saint-joseph", "extrait": {"section": "## Neuvième jour. Pratiques des Saints en l'honneur de saint Joseph"}, "quand": {"autour": {"ancre": "01-23", "de": -1, "a": -1}}},
+          {"texte": "huguet1863:salutation-saint-joseph", "quand": {"autour": {"ancre": "01-23", "de": -8, "a": -8}}},
+          {"texte": "huguet1863:prieres-de-chaque-jour", "extrait": {"section": "## Prière après la méditation. Litanies de saint Joseph"}},
+          {"texte": "huguet1863:neuvaine-saint-joseph", "extrait": {"section": "## Acte de consécration à saint Joseph"}, "quand": {"autour": {"ancre": "01-23", "de": -1, "a": -1}}}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-notre-dame-bon-conseil",
+      "titre": "Neuvaine à Notre-Dame du Bon Conseil",
+      "motif": {"fins": ["demande"], "objets": ["sainte-vierge"], "note": "du 17 au 25 avril, avant le 26 avril que le livre donne pour la fête ; une considération et une prière par jour, la petite couronne repliée, la litanie dans Prières",
+        "pourquoi": [
+          {"texte": "{rang} jour de la neuvaine à Notre-Dame de Bon Conseil, avant sa fête du 26 avril.", "source": "Livre ancien : La Vierge Mère de Bon Conseil, Liège, 1887, p. 245-269"}
+        ]},
+      "revision": 1,
+      "quand": {"autour": {"ancre": "04-26", "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 2 janv. 2027 (neuvaines manquantes) : La Vierge Mère de Bon Conseil, Liège, H. Dessain, imprimatur du 6 avril 1887, p. 245-269 ; fête du 26 avril, p. 325",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "bonconseil1887:neuvaine", "extrait": {"section": "## Premier jour. 1re considération"}, "quand": {"autour": {"ancre": "04-26", "de": -9, "a": -9}}},
+          {"texte": "bonconseil1887:neuvaine", "extrait": {"section": "## Deuxième jour. 2e considération"}, "quand": {"autour": {"ancre": "04-26", "de": -8, "a": -8}}},
+          {"texte": "bonconseil1887:neuvaine", "extrait": {"section": "## Troisième jour. 3e considération"}, "quand": {"autour": {"ancre": "04-26", "de": -7, "a": -7}}},
+          {"texte": "bonconseil1887:neuvaine", "extrait": {"section": "## Quatrième jour. 4e considération"}, "quand": {"autour": {"ancre": "04-26", "de": -6, "a": -6}}},
+          {"texte": "bonconseil1887:neuvaine", "extrait": {"section": "## Cinquième jour. 5e considération"}, "quand": {"autour": {"ancre": "04-26", "de": -5, "a": -5}}},
+          {"texte": "bonconseil1887:neuvaine", "extrait": {"section": "## Sixième jour. 6e considération"}, "quand": {"autour": {"ancre": "04-26", "de": -4, "a": -4}}},
+          {"texte": "bonconseil1887:neuvaine", "extrait": {"section": "## Septième jour. 7e considération"}, "quand": {"autour": {"ancre": "04-26", "de": -3, "a": -3}}},
+          {"texte": "bonconseil1887:neuvaine", "extrait": {"section": "## Huitième jour. 8e considération"}, "quand": {"autour": {"ancre": "04-26", "de": -2, "a": -2}}},
+          {"texte": "bonconseil1887:neuvaine", "extrait": {"section": "## Neuvième jour. 9e considération"}, "quand": {"autour": {"ancre": "04-26", "de": -1, "a": -1}}},
+          {"partie": "Petite couronne de Notre-Dame de Bon Conseil", "replie": true},
+          {"texte": "bonconseil1887:petite-couronne"}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-ames-du-purgatoire",
+      "titre": "Neuvaine pour les âmes du purgatoire",
+      "motif": {"fins": ["intercession"], "objets": ["ames-du-purgatoire"], "note": "du 2 au 10 novembre, à partir du jour des Morts (choix de l'app : le livre dit la semaine qui précède, ou toute autre ; celle qui précède a déjà la neuvaine de la Toussaint)",
+        "pourquoi": [
+          {"texte": "{rang} jour de la neuvaine pour les âmes du purgatoire, à partir du jour des Morts.", "source": "Saint Alphonse de Liguori, Livre de prières et de méditations, Paris, Gaume, 1841, p. 661-674 ; dates : choix de l’app"}
+        ]},
+      "revision": 1,
+      "quand": {"autour": {"ancre": "11-02", "de": 0, "a": 8}},
+      "source": "Demande de l'utilisateur du 2 janv. 2027 (neuvaines manquantes) : saint Alphonse, Livre de prières et de méditations, 2e éd., Paris, Gaume, 1841, p. 661-674 ; prière avant et prières après chaque méditation, comme le marque le livre",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "liguori1841:neuvaine-ames-du-purgatoire", "extrait": {"section": "## Prière"}},
+          {"texte": "liguori1841:neuvaine-ames-du-purgatoire", "extrait": {"section": "## Premier jour."}, "quand": {"autour": {"ancre": "11-02", "de": 0, "a": 0}}},
+          {"texte": "liguori1841:neuvaine-ames-du-purgatoire", "extrait": {"section": "## Deuxième jour."}, "quand": {"autour": {"ancre": "11-02", "de": 1, "a": 1}}},
+          {"texte": "liguori1841:neuvaine-ames-du-purgatoire", "extrait": {"section": "## Troisième jour."}, "quand": {"autour": {"ancre": "11-02", "de": 2, "a": 2}}},
+          {"texte": "liguori1841:neuvaine-ames-du-purgatoire", "extrait": {"section": "## Quatrième jour."}, "quand": {"autour": {"ancre": "11-02", "de": 3, "a": 3}}},
+          {"texte": "liguori1841:neuvaine-ames-du-purgatoire", "extrait": {"section": "## Cinquième jour."}, "quand": {"autour": {"ancre": "11-02", "de": 4, "a": 4}}},
+          {"texte": "liguori1841:neuvaine-ames-du-purgatoire", "extrait": {"section": "## Sixième jour."}, "quand": {"autour": {"ancre": "11-02", "de": 5, "a": 5}}},
+          {"texte": "liguori1841:neuvaine-ames-du-purgatoire", "extrait": {"section": "## Septième jour."}, "quand": {"autour": {"ancre": "11-02", "de": 6, "a": 6}}},
+          {"texte": "liguori1841:neuvaine-ames-du-purgatoire", "extrait": {"section": "## Huitième jour."}, "quand": {"autour": {"ancre": "11-02", "de": 7, "a": 7}}},
+          {"texte": "liguori1841:neuvaine-ames-du-purgatoire", "extrait": {"section": "## Neuvième jour."}, "quand": {"autour": {"ancre": "11-02", "de": 8, "a": 8}}},
+          {"texte": "liguori1841:neuvaine-ames-du-purgatoire", "extrait": {"section": "## Prière à Jésus-Christ,"}},
+          {"texte": "liguori1841:neuvaine-ames-du-purgatoire", "extrait": {"section": "## Prions."}}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-sainte-therese",
+      "titre": "Neuvaine à sainte Thérèse d’Avila",
+      "motif": {"fins": ["demande"], "objets": ["saints"], "note": "du 6 au 14 octobre, avant la fête du 15 ; le fruit et la prière du jour ouverts, la considération et la petite couronne repliées (longueur)",
+        "pourquoi": [
+          {"texte": "{rang} jour de la neuvaine à sainte Thérèse d’Avila, avant sa fête du 15 octobre.", "source": "Saint Alphonse de Liguori, Livre de prières et de méditations, Paris, Gaume, 1841, p. 561-637"}
+        ]},
+      "revision": 1,
+      "quand": {"autour": {"ancre": "10-15", "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 2 janv. 2027 (neuvaines manquantes) : saint Alphonse, « Neuvaine pour se préparer à la fête de sainte Thérèse », Livre de prières et de méditations, 2e éd., Paris, Gaume, 1841, p. 561-637 ; considération et petite couronne repliées : choix de l'app",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "liguori1841:therese-1", "extrait": {"de": "## Fruit."}, "quand": {"autour": {"ancre": "10-15", "de": -9, "a": -9}}},
+          {"texte": "liguori1841:therese-2", "extrait": {"de": "## Fruit."}, "quand": {"autour": {"ancre": "10-15", "de": -8, "a": -8}}},
+          {"texte": "liguori1841:therese-3", "extrait": {"de": "## Fruit."}, "quand": {"autour": {"ancre": "10-15", "de": -7, "a": -7}}},
+          {"texte": "liguori1841:therese-4", "extrait": {"de": "## Fruit."}, "quand": {"autour": {"ancre": "10-15", "de": -6, "a": -6}}},
+          {"texte": "liguori1841:therese-5", "extrait": {"de": "## Fruit."}, "quand": {"autour": {"ancre": "10-15", "de": -5, "a": -5}}},
+          {"texte": "liguori1841:therese-6", "extrait": {"de": "## Fruit."}, "quand": {"autour": {"ancre": "10-15", "de": -4, "a": -4}}},
+          {"texte": "liguori1841:therese-7", "extrait": {"de": "## Fruit."}, "quand": {"autour": {"ancre": "10-15", "de": -3, "a": -3}}},
+          {"texte": "liguori1841:therese-8", "extrait": {"de": "## Fruit."}, "quand": {"autour": {"ancre": "10-15", "de": -2, "a": -2}}},
+          {"texte": "liguori1841:therese-9", "extrait": {"de": "## Fruit."}, "quand": {"autour": {"ancre": "10-15", "de": -1, "a": -1}}},
+          {"partie": "La considération du jour", "replie": true},
+          {"texte": "liguori1841:therese-1", "extrait": {"a": "## Fruit."}, "quand": {"autour": {"ancre": "10-15", "de": -9, "a": -9}}},
+          {"texte": "liguori1841:therese-2", "extrait": {"a": "## Fruit."}, "quand": {"autour": {"ancre": "10-15", "de": -8, "a": -8}}},
+          {"texte": "liguori1841:therese-3", "extrait": {"a": "## Fruit."}, "quand": {"autour": {"ancre": "10-15", "de": -7, "a": -7}}},
+          {"texte": "liguori1841:therese-4", "extrait": {"a": "## Fruit."}, "quand": {"autour": {"ancre": "10-15", "de": -6, "a": -6}}},
+          {"texte": "liguori1841:therese-5", "extrait": {"a": "## Fruit."}, "quand": {"autour": {"ancre": "10-15", "de": -5, "a": -5}}},
+          {"texte": "liguori1841:therese-6", "extrait": {"a": "## Fruit."}, "quand": {"autour": {"ancre": "10-15", "de": -4, "a": -4}}},
+          {"texte": "liguori1841:therese-7", "extrait": {"a": "## Fruit."}, "quand": {"autour": {"ancre": "10-15", "de": -3, "a": -3}}},
+          {"texte": "liguori1841:therese-8", "extrait": {"a": "## Fruit."}, "quand": {"autour": {"ancre": "10-15", "de": -2, "a": -2}}},
+          {"texte": "liguori1841:therese-9", "extrait": {"a": "## Fruit."}, "quand": {"autour": {"ancre": "10-15", "de": -1, "a": -1}}},
+          {"partie": "Petite couronne de sainte Thérèse", "replie": true},
+          {"texte": "liguori1841:therese-petite-couronne"}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-sainte-philomene",
+      "titre": "Neuvaine à sainte Philomène",
+      "motif": {"fins": ["demande"], "objets": ["saints"], "note": "du 1er au 9 août, avant le 10 août, jour que le livre donne pour son martyre ; courte ; sa fête n'est pas au calendrier romain général",
+        "pourquoi": [
+          {"texte": "{rang} jour de la neuvaine à sainte Philomène, avant le 10 août.", "source": "Jean Darche, Vie très-complète de sainte Philomène, Paris, Perisse, p. 245-253"}
+        ]},
+      "revision": 1,
+      "quand": {"autour": {"ancre": "08-10", "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 2 janv. 2027 (neuvaines manquantes) : Jean Darche, Vie très-complète de sainte Philomène, 5e éd., Paris, Perisse, p. 245 et 248-253 ; « ordinairement du 1er au 10 août » (p. 248)",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "philomene1880:neuvaine", "extrait": {"section": "## Premier jour."}, "quand": {"autour": {"ancre": "08-10", "de": -9, "a": -9}}},
+          {"texte": "philomene1880:neuvaine", "extrait": {"section": "## Second jour."}, "quand": {"autour": {"ancre": "08-10", "de": -8, "a": -8}}},
+          {"texte": "philomene1880:neuvaine", "extrait": {"section": "## Troisième jour."}, "quand": {"autour": {"ancre": "08-10", "de": -7, "a": -7}}},
+          {"texte": "philomene1880:neuvaine", "extrait": {"section": "## Quatrième jour."}, "quand": {"autour": {"ancre": "08-10", "de": -6, "a": -6}}},
+          {"texte": "philomene1880:neuvaine", "extrait": {"section": "## Cinquième jour"}, "quand": {"autour": {"ancre": "08-10", "de": -5, "a": -5}}},
+          {"texte": "philomene1880:neuvaine", "extrait": {"section": "## Sixième jour."}, "quand": {"autour": {"ancre": "08-10", "de": -4, "a": -4}}},
+          {"texte": "philomene1880:neuvaine", "extrait": {"section": "## Septième jour."}, "quand": {"autour": {"ancre": "08-10", "de": -3, "a": -3}}},
+          {"texte": "philomene1880:neuvaine", "extrait": {"section": "## Huitième jour."}, "quand": {"autour": {"ancre": "08-10", "de": -2, "a": -2}}},
+          {"texte": "philomene1880:neuvaine", "extrait": {"section": "## Neuvième jour."}, "quand": {"autour": {"ancre": "08-10", "de": -1, "a": -1}}},
+          {"texte": "philomene1880:neuvaine", "extrait": {"section": "## Oraison."}}
+        ]
+      }
+    },
+    {
+      "id": "prog:neuvaine-saints-anges",
+      "titre": "Neuvaine aux saints Anges",
+      "motif": {"fins": ["demande"], "objets": ["anges"], "note": "du 23 septembre au 1er octobre, jour de départ donné par le livre pour la fête de l'Ange gardien ; très courte",
+        "pourquoi": [
+          {"texte": "{rang} jour de la neuvaine aux saints Anges, avant la fête des saints Anges gardiens, le 2 octobre.", "source": "Nouveau mois de saint Michel archange et des saints Anges, Saint-Hyacinthe, 1893, p. 95-97"}
+        ]},
+      "revision": 1,
+      "quand": {"autour": {"ancre": "10-02", "de": -9, "a": -1}},
+      "source": "Demande de l'utilisateur du 2 janv. 2027 (neuvaines manquantes) : Nouveau mois de saint Michel archange et des saints Anges, Saint-Hyacinthe, 1893, p. 95-97 ; « elle devra commencer le 23 septembre » (p. 95)",
+      "page": {
+        "moment": "journee",
+        "ordre": 76,
+        "sections": [
+          {"texte": "moissaintmichel1893:neuvaine-saints-anges", "extrait": {"section": "## Intentions générales de la neuvaine"}},
+          {"texte": "moissaintmichel1893:neuvaine-saints-anges", "extrait": {"section": "## Prière de la neuvaine"}},
+          {"texte": "moissaintmichel1893:neuvaine-saints-anges", "extrait": {"section": "## Le cinquième jour de la neuvaine"}, "quand": {"autour": {"ancre": "10-02", "de": -5, "a": -5}}}
+        ]
+      }
+    },
+    {
       "id": "prog:neuvaine-fete-dieu",
       "titre": "Neuvaine au Très Saint Sacrement avant la Fête-Dieu",
       "motif": {"fins": ["adoration", "demande"], "objets": ["eucharistie"], "note": "les neuf jours qui finissent la veille de la Fête-Dieu (du mardi de la Pentecôte au mercredi après la Trinité) : la prière spéciale du jour, encadrée des prières du premier jour (Neuvaine au Très Saint Sacrement, Montréal, vers 1900)",
