@@ -79,6 +79,8 @@ it('le choix se garde prière par prière', () => {
 /** Du latin que l'app ne met pas en regard d'un français : un mot cité, un éditeur, l'incipit de l'Introït, l'oraison sans traduction. */
 const SANS_BOUTON = [
 	'src/lib/Editeur.svelte : latin sans bouton',
+	// une citation, dans une note de l'app, sans français à plier
+	'src/lib/NoteDesIntentions.svelte : latin sans bouton',
 	'src/lib/SaintDuJour.svelte : lecture non pliée',
 	'src/lib/VosReponses.svelte : latin sans bouton',
 	'src/routes/imprimer/jour/+page.svelte : latin sans bouton',
