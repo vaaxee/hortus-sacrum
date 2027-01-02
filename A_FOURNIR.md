@@ -490,8 +490,11 @@ En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux
 - **Cœur immaculé de Marie** : même manque ; une Vierge à l'Enfant. **Anges gardiens** : trouvé (Murillo, cathédrale de Séville).
 - **Ascension** : trouvé (Gustave Doré, 1879, Petit Palais, accepté par l'utilisateur le 1er janvier 2027).
 - **S. Eustache** : sa gravure est retirée, pas de peinture en couleur trouvée.
-- **Saints sans image** (leur page n'en montre pas) : entre autres S. François de Sales, Ste Thérèse, S. Bruno,
-  Ste Marguerite-Marie. À chercher dans d'autres musées à images libres.
+- **Saints sans image** (leur page n'en montre pas) : entre autres Ste Geneviève, S. Denis, S. Irénée, S. François de Sales,
+  Ste Jeanne de Chantal, Ste Marguerite-Marie, S. Jean-Baptiste de La Salle, le curé d'Ars, Ste Bernadette, Ste Thérèse.
+  Il faut une peinture réaliste libre de droits ; trouvés le 2 janvier 2027 : Bruno, Vincent de Paul, Hilaire, Remi.
+- **Saints encore montrés par une image plate**, faute de peinture réaliste libre : Antoine abbé, Catherine de Sienne, Côme et
+  Damien, Simon et Jude, Jacques le Mineur, Matthias, Barnabé, Blaise, Clément, Vincent, Bernardin, Thomas Becket, la Toussaint.
 
 ### Guéranger, t. XIV, p. 270 : trois mots perdus (26 décembre 2026)
 Notre-Dame des Sept Douleurs (D:09-15), commentaire : une bande de la page manque au scan, et l'autre exemplaire consulté
