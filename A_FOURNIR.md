@@ -621,6 +621,9 @@ en latin.
 
 ## Chant grégorien : Introïts sans partition (1er janv. 2027)
 
+Cherché de nouveau le 2 janv. 2027 (recherche en plein texte d'archive.org, une partie des requêtes en erreur du serveur) :
+Marie Reine n'y paraît qu'en texte, dans des publications de 1956 et après ; aucune partition d'avant 1955.
+
 - **Livre de chant d'avant 1955 à trouver** : Marie Reine, « Gaudeámus… Regínæ » (fête de 1954) ; saint Pie X, « Éxtuli eléctum »
   (canonisé en 1954). Cherché : GregoBase, *Graduale* de 1908, *Liber usualis* vers 1949. Piste : feuillets Desclée de 1954-1955.
 - **Vigile de la Pentecôte**, « Cum sanctificátus fúero » : la messe de la vigile n'a pas de partition au *Graduale* de 1908 avec ce
@@ -632,6 +635,10 @@ en latin.
 - Les jours sans partition (Marie Reine, S. Pie X, vigile de la Pentecôte, Cœur Immaculé : 23 sur 2 179 de 2025 à 2031), l'app ne montre pas le bouton « Partition ».
 
 ## Chapelet de chaque jour : méditations manquantes (31 déc. 2026)
+
+Cherché de nouveau le 2 janv. 2027 (recherche en plein texte d'archive.org ; plusieurs requêtes en erreur du serveur), sans
+résultat à thème : *Les trois confréries dominicaines* (Ottawa, 1902, `cihm_78783`) médite les quinze mystères sans les unir
+aux âmes du purgatoire, à saint Joseph ni aux anges.
 
 Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1955) cherchés, non trouvés ; en attendant, ces jours-là prennent *La Rose mystique effeuillée*, 1862 (choix 2 B de l'utilisateur).
 
@@ -651,10 +658,13 @@ Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1
   de la fin de sa VIe leçon (patronne secondaire) : le livre de 1936 ne l'a pas. Manque le français de la IXe leçon abrégée de Ste Geneviève : le livre de 1936 n'a que les trois leçons entières. Latin repéré dans
   les propres de Lille 1950, Rouen 1951, Versailles 1945 et 1948, Paris 1953, Chartres et Strasbourg 1949 (archive.org). Le français
   d'un livre d'avant 1955 est à trouver. Rien n'est traduit par nous.
+  Cherché de nouveau le 2 janv. 2027 (catalogue d'archive.org : propres et suppléments du Bréviaire de 1850 à 1955), aucun
+  propre français nouveau.
 - **Office de Ste Thérèse de l'Enfant-Jésus en français** (3 octobre, propre à la France, 1944) : hymnes « Nomen decúsque cóncinant »,
   « Imménsa Christi cáritas », « Luce divína rutilántis », antiennes, capitules, répons, leçons I-III. Cherché sur archive.org (texte
   entier) et sur le web le 2 janv. 2027 : seulement le *Missel biblique* de 1957 (`misselbibleque0000tard`) et le propre de 1962
   (`propre-de-belgique-de-suisse-de-france-et-du-canada-1962-breviaire`), trop récents. Piste : livrets du Carmel de Lisieux, 1925-1950.
+  Cherché de nouveau le 2 janv. 2027 par les trois incipits : seulement le propre de 1962 en français.
 - **Ordo français de 1954 à 1959** : pour vérifier l'ordre entre Marie Reine et Ste Jeanne d'Arc quand les deux sont remises (2027).
 - **Parties de printemps et d'automne** des fascicules « Officia propria pro Gallia » (Mame, 1949) : absentes du volume d'Avignon.
 - **Pièce nationale d'avant 1955** donnant la liste entière : rescrit du 14 janvier 1914 et décret du 2 mai 1941, connus par
