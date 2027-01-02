@@ -46,7 +46,7 @@ def build_year(y: int, region: str = "france") -> list[dict]:
             **{k: loc[v] for k, v in (("fete_propre", "cle"), ("titre_propre", "titre")) if v in loc},
             "fichier_divinum_officium": o.path or None,
             "introit_incipit": loc.get("introit_incipit") or enrich.office_incipit(o.office, o.path, d),
-            "introit": enrich.office_introit(o.office, o.path, d, liturgy.temporal_key(d)),
+            "introit": loc.get("introit") or enrich.office_introit(o.office, o.path, d, liturgy.temporal_key(d)),
             "station": st.get(d),
             "notice_martyrologe": enrich.notice_for(md, o.office, o.rank, o.isfeast),
             "jeune_abstinence": {"code": f[0], "libelle": f[1]} if f else None,
