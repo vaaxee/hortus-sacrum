@@ -312,4 +312,17 @@ L'alléluia du Temps pascal, entre parenthèses au livre (« T. P. »), est donn
   Vêpres 99 % (95), Complies 99 % (99).
 - Restent en latin : l'Écriture et les répons du 25 au 30 avril (fascicule IX du temps) ; les litanies du 25 ; *Gregem tuum* pour deux papes ensemble (22 et
   26 avril), le livre ne donnant que le singulier (p. [289]) ; le psaume 94, les conclusions abrégées, *Misereátur*.
-- Suite : fascicule IX du temps (du IVe dimanche après Pâques à la vigile de la Pentecôte).
+- Suite : § 24.
+
+## 24. Propre du temps : du IVe dimanche après Pâques à la veille de l'Ascension (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/rogations-temps.json`, 203 pièces : épîtres de saint Jacques et de saint Pierre, IVe et Ve dimanches, Rogations, premières Vêpres
+de l'Ascension (Propre du temps, fascicule IX, pp. 4-66, `t9`) ; du 25 avril au 5 mai 2027. Deux pièces viennent du Commun (`corps`). Rien à changer dans
+l'application.
+
+- Part des lignes de ces onze jours qui ont leur français : Matines 93 % (83 avant), Vêpres 94 % (89), petites heures 97 % (96), Prime et Complies 99 % ; Laudes 60 % (59) à cause des
+  litanies. Le texte du temps est complet.
+- Restent en latin : les litanies du 25 avril ; les saints des 1er au 5 mai (Propre des saints, fascicule V) ; *Gregem tuum* pour deux papes ; le psaume 94, les
+  conclusions abrégées.
+- Latin : les mots sautés par Divinum Officium le 14 avril (leçon IV) sont rétablis, par `engine/office/corrections_latin.json`.
+- Suite : de l'Ascension à la vigile de la Pentecôte (même fascicule, pp. 67-203), puis les saints de mai.

@@ -629,10 +629,10 @@ Douteux, **non proposés** : « nous serions bien aise » (81) ; « contre le Te
 rendus ; « sans l'ouvrir, du sein de la Vierge. » (14), point pour un « ? » latin ; « là le Dieu de majesté (…) tandis qu'ici c'est Joseph » (193), à l'inverse
 de *hic* et *illic*.
 
-**Latin à vérifier** (rien de changé) : 14 avril, leçon IV, saint Bernardin. Le livre a *ad áliquam grátiam **singulárem, seu ad áliquem** sublímem statum* (p. 133) ;
-le latin livré n'a pas les mots en gras, et la phrase ne tient pas sans eux.
+**Latin vérifié** : 14 avril, leçon IV, saint Bernardin. Le livre a *ad áliquam grátiam **singulárem, seu ad áliquem** sublímem statum* (p. 133) ;
+Divinum Officium n'a pas les mots en gras, et la phrase ne tient pas sans eux.
 Seconde attestation : *Breviarium Romanum*, Pars verna, Ratisbonne, Pustet, approbation de janvier 1927, p. 835, mêmes mots qu'au livre, vus sur l'image
-(archive.org, `breviarium_romanum_pars_verna_1927`, vue n444). La correction attend l'accord de l'utilisateur.
+(archive.org, `breviarium_romanum_pars_verna_1927`, vue n444). Corrigé le 2 janvier 2027 par `engine/office/corrections_latin.json` : faute de la transcription, non du livre.
 
 **Saints d'avril** (2 janvier 2027), `hugueny/saints-avril.json`, 149 pièces (fascicule IV des saints, pp. 26-114). Double lecture et contre-lecture de toutes les pages ; la
 contre-lecture a retrouvé un verset sauté (Isaïe, XI, 3-4, à cheval sur les pp. 27-28) et un guillemet fermant, ajoutés d'après l'image.
@@ -652,3 +652,16 @@ contre-lecture a retrouvé un verset sauté (Isaïe, XI, 3-4, à cheval sur les 
 | 9 | On l'a vu quelques fois jeûner | On l'a vue quelquefois | 110 | accord et orthographe |
 
 Douteux, **non proposés** : « l'héritage paternel » (103) et « par son père » (107), où le latin dit *pátrui*, *a pátruo* (l'oncle) : traduction, non coquille.
+
+**Du IVe dimanche après Pâques à la veille de l'Ascension** (2 janvier 2027), `hugueny/rogations-temps.json`, 203 pièces (fascicule IX du temps, pp. 4-66). Double
+lecture et contre-lecture de toutes les pages : aucun écart. Les versets de saint Pierre et de saint Jacques déjà transcrits ailleurs gardent le français de leur
+première place.
+
+**Coquilles du fascicule IX, pp. 4-66 : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+
+| n° | imprimé | proposé | page | raison |
+| --- | --- | --- | --- | --- |
+| 1 | D'ou viennent les guerres | D'où | 29 | accent, sur des petites capitales |
+| 2 | les gloires postérieures du Chirst | Christ | 38 | lettres |
+| 3 | Jusqu'a présent | Jusqu'à | 47 | accent, sur des petites capitales |
+| 4 | qu'il glorifie Dieu en ce monde | en ce nom | 59 | latin *in isto nómine* |
