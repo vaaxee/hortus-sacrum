@@ -658,6 +658,9 @@ Douteux, **non proposés** : « l'héritage paternel » (103) et « par son pèr
 lecture et contre-lecture de toutes les pages : aucun écart. Les versets de saint Pierre et de saint Jacques déjà transcrits ailleurs gardent le français de leur
 première place.
 
+**Mêmes formes à d'autres endroits, hors de la liste accordée** (trouvées en corrigeant, **à soumettre, rien de corrigé**) : « par le Saint Esprit envoyé du Ciel » (IX, 38) ;
+« le Père et le Saint Esprit » (III, 5) ; « Dieu tout puissant » (Carême, 116). « Saint Esprit » dans les hymnes en vers (XIV et 3) n'est pas proposé.
+
 **Coquilles du fascicule IX, pp. 4-66 : n° 1 à 4 corrigées à l'écran** (même accord du 2 janvier 2027).
 
 | n° | imprimé | proposé | page | raison |
@@ -666,6 +669,3 @@ première place.
 | 2 | les gloires postérieures du Chirst | Christ | 38 | lettres |
 | 3 | Jusqu'a présent | Jusqu'à | 47 | accent, sur des petites capitales |
 | 4 | qu'il glorifie Dieu en ce monde | en ce nom | 59 | latin *in isto nómine* |
-
-**Mêmes formes à d'autres endroits, hors de la liste accordée** (trouvées en corrigeant, **à soumettre, rien de corrigé**) : « par le Saint Esprit envoyé du Ciel » (IX, 38) ;
-« le Père et le Saint Esprit » (III, 5) ; « Dieu tout puissant » (Carême, 116). « Saint Esprit » dans les hymnes en vers (XIV et 3) n'est pas proposé.

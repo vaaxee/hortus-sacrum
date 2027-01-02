@@ -88,7 +88,7 @@ describe('Hugueny, mot pour mot', () => {
 	});
 });
 
-describe('coquilles du livre : cent cinquante-six endroits corrigés à l’écran (accords des 1er et 2 janvier 2027), gardées dans la donnée', () => {
+describe('coquilles du livre : cent cinquante-cinq endroits corrigés à l’écran (accords des 1er et 2 janvier 2027), gardées dans la donnée', () => {
 	/** [imprimé, montré, pages] ; liste et raisons : docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md. */
 	const COQUILLES: [string, string, string][] = [
 		['notre puissance', 'votre puissance', '245'],
@@ -224,7 +224,6 @@ describe('coquilles du livre : cent cinquante-six endroits corrigés à l’écr
 		['avec moi alléluia', 'avec moi, alléluia', 'II, 207'],
 		['nous devions être sauvés.', 'nous devions être sauvés. »', 'II, 195'],
 		['prégrinons', 'pérégrinons', 'VIII, 13'],
-		['Apôtres Mais', 'Apôtres. Mais', 'VIII, 35'],
 		["qu'il déposa aux pieds des Apôtres", "qu'il déposa aux pieds des Apôtres.", 'VIII, 35'],
 		['le Saint Esprit se répand', 'le Saint-Esprit se répand', 'VIII, 51'],
 		['une fois chancelante', 'une foi chancelante', 'VIII, 54'],
