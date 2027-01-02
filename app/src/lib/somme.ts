@@ -41,7 +41,7 @@ export interface Question {
 	ref: string;
 	partie: string;
 	question: number;
-	/** Prologue de saint Thomas en tête d'une partie (Iª-IIæ), sur sa première question. */
+	/** Prologue de saint Thomas en tête de la Somme (Iª q. 1) ou d'une partie (Iª-IIæ q. 1), sur sa première question. */
 	prologue_partie?: { titre: Bilingue; texte: Bilingue; page_fr: number };
 	titre: Bilingue;
 	prooemium: Bilingue;

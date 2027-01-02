@@ -1,0 +1,344 @@
+{
+ "ref": "Iª-IIæ q. 9",
+ "partie": "Ia-IIae",
+ "question": 9,
+ "titre": {
+  "la": "De motivo voluntatis",
+  "fr": "Du motif de la volonté."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de motivo voluntatis. Et circa hoc quaeruntur sex. Primo, utrum voluntas moveatur ab intellectu. Secundo, utrum moveatur ab appetitu sensitivo. Tertio, utrum voluntas moveat seipsam. Quarto, utrum moveatur ab aliquo exteriori principio. Quinto, utrum moveatur a corpore caelesti. Sexto, utrum voluntas moveatur a solo Deo, sicut ab exteriori principio.",
+  "fr": "Il faut ensuite examiner le motif de la volonté.\n\nSix questions se présentent. 1° La volonté est-elle mûe par l’intelligence? 2° Est-elle mûe par l’appétit sensitif? 3° Se meut-elle elle-même? 4° Est-elle mûe par quelque principe extérieur? 5° Est-elle mûe par un corps céleste? 6° Dieu est-il le seul principe extérieur qui la meuve?"
+ },
+ "articles": [
+  {
+   "ref": "Iª-IIæ q. 9 a. 1",
+   "titre": {
+    "la": "Utrum voluntas moveatur ab intellectu",
+    "fr": "La volonté est-elle mûe par l’intelligence?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod voluntas non moveatur ab intellectu. Dicit enim Augustinus, super illud Psalmi, *concupivit anima mea desiderare iustificationes tuas, praevolat intellectus, sequitur tardus aut nullus affectus, scimus bonum, nec delectat agere*. Hoc autem non esset, si voluntas ab intellectu moveretur, quia motus mobilis sequitur motionem moventis. Ergo intellectus non movet voluntatem.",
+     "fr": "Il paroît que la volonté n’est pas mûe par l’intelligence. 1° Saint Augustin sur ces paroles, Psal. CXVIII : « Mon ame a désiré d’un ardent désir vos justifications, » dit ceci : « L’intelligence vole au devant; la volonté n’arrive que tard, ou elle n’arrive pas du tout. Nous connoissons le bien, et il ne nous convient pas de le faire. » Or, cela ne seroit pas si la volonté étoit mûe par l’intelligence; parce que le mouvement de l’objet mobile suit l’impulsion du moteur. Donc l’intelligence ne meut pas la volonté."
+    },
+    {
+     "la": "Praeterea, intellectus se habet ad voluntatem ut demonstrans appetibile, sicut imaginatio demonstrat appetibile appetitui sensitivo. Sed imaginatio demonstrans appetibile non movet appetitum sensitivum, immo quandoque ita nos habemus ad ea quae imaginamur, sicut ad ea quae in pictura nobis ostenduntur, ex quibus non movemur, ut dicitur in libro de anima. Ergo neque etiam intellectus movet voluntatem.",
+     "fr": "2° L’intelligence montre à la volonté l’objet vers lequel elle doit se porter, comme l’imagination montre son objet à l’appétit sensitif. Mais l’imagination, en montrant cet objet, ne meut pas l’appétit sensitif; il arrive même que les choses que nous imaginons ne font pas plus d’impression sur nous que les choses que l’on nous montre en peinture, lesquelles ne nous meuvent pas, selon la remarque du Philosophe. Donc l’intelligence ne meut pas la volonté."
+    },
+    {
+     "la": "Praeterea, idem respectu eiusdem non est movens et motum. Sed voluntas movet intellectum, intelligimus enim quando volumus. Ergo intellectus non movet voluntatem.",
+     "fr": "3° Une même chose ne peut pas être, par rapport à une autre, et mûe, et motrice. Or, la volonté meut l’intelligence, car nous comprenons quand nous voulons. Donc, l’intelligence ne meut pas la volonté."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, in III de anima, quod *appetibile intellectum est movens non motum, voluntas autem est movens motum*.",
+    "fr": "Mais le contraire résulte de ces paroles du Philosophe, lib. III, De anima : « L’objet intelligible de l’appétit est un moteur non mû, tandis que la volonté est un moteur mû. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod intantum aliquid indiget moveri ab aliquo, inquantum est in potentia ad plura, oportet enim ut id quod est in potentia, reducatur in actum per aliquid quod est actu; et hoc est movere. Dupliciter autem aliqua vis animae invenitur esse in potentia ad diversa, uno modo, quantum ad agere et non agere; alio modo, quantum ad agere hoc vel illud. Sicut visus quandoque videt actu, et quandoque non videt; et quandoque videt album, et quandoque videt nigrum. Indiget igitur movente quantum ad duo, scilicet quantum ad exercitium vel usum actus; et quantum ad determinationem actus. Quorum primum est ex parte subiecti, quod quandoque invenitur agens, quandoque non agens, aliud autem est ex parte obiecti, secundum quod specificatur actus. Motio autem ipsius subiecti est ex agente aliquo. Et cum omne agens agat propter finem, ut supra ostensum est, principium huius motionis est ex fine. Et inde est quod ars ad quam pertinet finis, movet suo imperio artem ad quam pertinet id quod est ad finem, sicut gubernatoria ars imperat navifactivae, ut in II Physic. dicitur. Bonum autem in communi, quod habet rationem finis, est obiectum voluntatis. Et ideo ex hac parte voluntas movet alias potentias animae ad suos actus, utimur enim aliis potentiis cum volumus. Nam fines et perfectiones omnium aliarum potentiarum comprehenduntur sub obiecto voluntatis, sicut quaedam particularia bona, semper autem ars vel potentia ad quam pertinet finis universalis, movet ad agendum artem vel potentiam ad quam pertinet finis particularis sub illo universali comprehensus; sicut dux exercitus, qui intendit bonum commune, scilicet ordinem totius exercitus, movet suo imperio aliquem ex tribunis, qui intendit ordinem unius aciei. Sed obiectum movet, determinando actum, ad modum principii formalis, a quo in rebus naturalibus actio specificatur, sicut calefactio a calore. Primum autem principium formale est ens et verum universale, quod est obiectum intellectus. Et ideo isto modo motionis intellectus movet voluntatem, sicut praesentans ei obiectum suum.",
+    "fr": "Une chose a d’autant plus besoin d’être mûe par une autre, que les objets vers lesquels elle peut se porter sont en plus grand nombre; car, il faut que ce qui est en puissance soit réduit en acte par une chose qui est elle-même en acte, et cela s’appelle mouvoir. Or, une force de l’ame peut être de deux manières en puissance par rapport à plusieurs objets : d’abord, pour l’action ou l’absence d’action; en second lieu, pour des actions diverses : ainsi, la vue voit quelquefois, et quelquefois elle ne voit pas; tantôt elle voit le blanc et tantôt elle voit le noir. Il faut, par conséquent, un moteur pour deux choses, pour faire que l’acte s’exerce, et pour déterminer cet acte. La première de ces choses regarde le sujet qui tantôt agit, tantôt n’agit pas. La seconde regarde l’objet qui spécifie l’acte; et l’impulsion est donnée au sujet par un agent déterminé. Tout agent agissant pour une fin, comme on l’a montré plus haut, le principe de cette impulsion vient de la fin. De là vient que l’art, qui a pour objet la fin, commande et imprime le mouvement à l’art dont l’objet est ce qui mène à cette fin : ainsi l’art de gouverner un vaisseau commande à l’art de le construire, lib. II, Physic. Or le bien en général, considéré comme fin, est l’objet de la volonté : et sous ce rapport, la volonté meut les autres puissances de l’âme, et les réduit en acte, puisque nous nous servons de nos puissances quand nous voulons. Car la fin et la perfection de toutes les autres puissances sont renfermées dans l’objet de la volonté, en tant qu’elles sont des biens particuliers. Or toujours l’art ou la puissance à laquelle appartient la fin universelle, pousse à agir l’art ou la puissance à laquelle appartient la fin particulière comprise sous cette fin universelle : ainsi le général d’une armée, qui est chargé du bien commun, je veux dire de l’ordre de toute l’armée, commande au tribun qui est chargé de l’ordre d’un seul bataillon. Mais l’objet meut en déterminant l’acte, comme étant le principe formel, qui, dans les choses naturelles, spécifie l’action; la chaleur, par exemple, spécifie la caléfaction. Par conséquent, le premier principe formel étant l’être et le vrai universel, qui est l’objet de l’intelligence, l’intelligence meut la volonté de cette manière, à savoir, en lui présentant son objet."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ex illa auctoritate non habetur quod intellectus non moveat, sed quod non moveat ex necessitate.",
+     "fr": "Je réponds aux arguments : 1° L’autorité de saint Augustin prouve, non que l’intelligence ne meut pas, mais qu’elle ne meut pas nécessairement."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut imaginatio formae sine aestimatione convenientis vel nocivi, non movet appetitum sensitivum; ita nec apprehensio veri sine ratione boni et appetibilis. Unde intellectus speculativus non movet, sed intellectus practicus, ut dicitur in III de anima.",
+     "fr": "2° De même que l’imagination d’une forme qui ne se présente pas comme convenable ou nuisible, ne meut pas l’appétit sensitif; de même l’appréhension du vrai ne meut pas la volonté, s’il ne se présente comme bon et désirable : c’est pourquoi l’intellect pratique seul meut la volonté, comme le dit le Philosophe, De anima, III, et non pas l’intellect spéculatif."
+    },
+    {
+     "la": "Ad tertium dicendum quod voluntas movet intellectum quantum ad exercitium actus, quia et ipsum verum, quod est perfectio intellectus, continetur sub universali bono ut quoddam bonum particulare. Sed quantum ad determinationem actus, quae est ex parte obiecti, intellectus movet voluntatem, quia et ipsum bonum apprehenditur secundum quandam specialem rationem comprehensam sub universali ratione veri. Et sic patet quod non est idem movens et motum secundum idem.",
+     "fr": "3° La volonté meut l’intelligence quant à l’exercice de l’acte, parce que le vrai qui est la perfection de l’intelligence, est renfermé dans le bien universel comme bien particulier. Mais quant à la détermination de l’acte, laquelle vient de l’objet, c’est l’intelligence qui meut la volonté; parce que le bien est saisi sous un rapport particulier qui le range dans le vrai universel. D’où il résulte que la même chose n’est pas, et mûe et motrice, sous le même rapport."
+    }
+   ],
+   "pages": {
+    "fr": [
+     357,
+     359
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 9 a. 2",
+   "titre": {
+    "la": "Utrum voluntas moveatur ab appetitu sensitivo",
+    "fr": "La volonté est-elle mûe par l’appétit sensitif?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod voluntas ab appetitu sensitivo moveri non possit. *Movens enim et agens est praestantius patiente*, ut Augustinus dicit, XII super Gen. ad Litt. Sed appetitus sensitivus est inferior voluntate, quae est appetitus intellectivus; sicut sensus est inferior intellectu. Ergo appetitus sensitivus non movet voluntatem.",
+     "fr": "Il paroît que la volonté ne peut pas être mûe par l’appétit sensitif. 1° Mouvoir et agir est plus noble que souffrir ou être passif, comme dit saint Augustin, Sup. Genes. ad litt. Or l’appétit sensitif est inférieur à la volonté qui est l’appétit intellectif, comme les sens sont inférieurs à l’intelligence. Donc l’appétit sensitif ne meut pas la volonté."
+    },
+    {
+     "la": "Praeterea, nulla virtus particularis potest facere effectum universalem. Sed appetitus sensitivus est virtus particularis, consequitur enim particularem sensus apprehensionem. Ergo non potest causare motum voluntatis, qui est universalis, velut consequens apprehensionem universalem intellectus.",
+     "fr": "2° Aucune vertu particulière ne peut produire un effet universel. Or, l’appétit sensitif est une vertu particulière, car il suit l’appréhension particulière des sens. Donc, il ne peut produire le mouvement de la volonté, lequel est universel, comme suivant l’appréhension universelle de l’intellect."
+    },
+    {
+     "la": "Praeterea, ut probatur in VIII Physic., movens non movetur ab eo quod movet, ut sit motio reciproca. Sed voluntas movet appetitum sensitivum, inquantum appetitus sensitivus obedit rationi. Ergo appetitus sensitivus non movet voluntatem.",
+     "fr": "3° Comme Aristote le montre, Physic., VIII, « le moteur ne reçoit pas le mouvement de l’objet qu’il meut, en sorte que l’impulsion soit réciproque. » Or la volonté meut l’appétit sensitif en tant qu’il obéit à la raison. Donc l’appétit sensitif ne meut pas la volonté."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Iac. I, *unusquisque tentatur a concupiscentia sua abstractus et illectus*. Non autem abstraheretur quis a concupiscentia, nisi voluntas eius moveretur ab appetitu sensitivo, in quo est concupiscentia. Ergo appetitus sensitivus movet voluntatem.",
+    "fr": "Mais le contraire résulte de ces paroles de S. Jacques, I, 14 : « Chacun est tenté par sa concupiscence qui le séduit et l’entraîne. » Or personne ne seroit attiré par la concupiscence, si la volonté n’étoit mûe par l’appétit sensitif dans lequel réside la concupiscence. Donc l’appétit sensitif meut la volonté."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra dictum est, id quod apprehenditur sub ratione boni et convenientis, movet voluntatem per modum obiecti. Quod autem aliquid videatur bonum et conveniens, ex duobus contingit, scilicet ex conditione eius quod proponitur, et eius cui proponitur. Conveniens enim secundum relationem dicitur, unde ex utroque extremorum dependet. Et inde est quod gustus diversimode dispositus, non eodem modo accipit aliquid ut conveniens et ut non conveniens. Unde, ut philosophus dicit in III Ethic., *qualis unusquisque est, talis finis videtur ei*. Manifestum est autem quod secundum passionem appetitus sensitivi, immutatur homo ad aliquam dispositionem. Unde secundum quod homo est in passione aliqua, videtur sibi aliquid conveniens, quod non videtur extra passionem existenti, sicut irato videtur bonum, quod non videtur quieto. Et per hunc modum, ex parte obiecti, appetitus sensitivus movet voluntatem.",
+    "fr": "Comme nous l’avons déjà dit, ce qui est saisi comme bon et convenable meut la volonté par manière d’objet. Or, qu’une chose paroisse bonne et convenable, cela résulte de deux autres choses : de la condition de l’objet qui est proposé, et de la condition de celui à qui il est proposé; car la convenance désigne un rapport, et dépend par suite des deux extrêmes de ce rapport. De là vient que le goût, dans des dispositions différentes, ne reçoit pas une chose de la même manière; tantôt elle lui convient, et tantôt elle ne lui convient pas. C’est pourquoi le Philosophe dit, Ethic., III : « Une fin est vue par quelqu’un d’une manière en rapport avec sa disposition présente. » Or il est évident que la passion de l’appétit sensitif fait varier les dispositions de l’homme. C’est pourquoi un homme possédé par une passion voit comme convenables des choses qui ne lui paroissent pas telles hors de cet état; ainsi une chose paroît bonne à celui qui est en colère, qui ne lui paroît pas telle lorsqu’il est apaisé : et de cette manière, l’appétit sensitif meut objectivement la volonté."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod nihil prohibet id quod est simpliciter et secundum se praestantius, quoad aliquid esse debilius. Voluntas igitur simpliciter praestantior est quam appetitus sensitivus, sed quoad istum in quo passio dominatur, inquantum subiacet passioni, praeeminet appetitus sensitivus.",
+     "fr": "Je réponds aux arguments : 1° Rien n’empêche qu’une chose, simplement et en soi plus noble qu’une autre, lui soit inférieure sous quelque rapport. D’où il suit que la volonté considérée simplement, plus noble que l’appétit sensitif, lui peut être inférieure en tant qu’elle est soumise à la passion dans celui en qui la passion domine."
+    },
+    {
+     "la": "Ad secundum dicendum quod actus et electiones hominum sunt circa singularia. Unde ex hoc ipso quod appetitus sensitivus est virtus particularis, habet magnam virtutem ad hoc quod per ipsum sic disponatur homo, ut ei aliquid videatur sic vel aliter, circa singularia.",
+     "fr": "2° Les actes et les élections des hommes se portent vers des objets particuliers : d’où, par cela que l’appétit sensitif est une vertu particulière, il a une grande vertu pour disposer l’homme à voir les objets particuliers de telle ou telle façon."
+    },
+    {
+     "la": "Ad tertium dicendum quod, sicut philosophus dicit in I Polit., ratio, in qua est voluntas, movet suo imperio irascibilem et concupiscibilem, non quidem despotico principatu, sicut movetur servus a domino; sed principatu regali seu politico, sicut liberi homines reguntur a gubernante, qui tamen possunt contra movere. Unde et irascibilis et concupiscibilis possunt in contrarium movere ad voluntatem. Et sic nihil prohibet voluntatem aliquando ab eis moveri.",
+     "fr": "3° Comme le dit le Philosophe, Politic., I, la raison meut par son commandement l’appétit irascible et l’appétit concupiscible, non despotiquement, comme le maître commande à son esclave, mais d’une manière royale et politique, comme le chef d’un état gouverne des hommes libres, qui lui peuvent cependant résister. C’est ainsi que les appétits irascible et concupiscible peuvent mouvoir la volonté; et de la sorte rien n’empêche que la volonté ne soit quelquefois mûe par eux."
+    }
+   ],
+   "pages": {
+    "fr": [
+     360,
+     362
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 9 a. 3",
+   "titre": {
+    "la": "Utrum voluntas moveat seipsam",
+    "fr": "La volonté se meut-elle elle-même?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod voluntas non moveat seipsam. Omne enim movens, inquantum huiusmodi, est in actu, quod autem movetur, est in potentia, nam motus est actus existentis in potentia, inquantum huiusmodi. Sed non est idem in potentia et in actu respectu eiusdem. Ergo nihil movet seipsum. Neque ergo voluntas seipsam movere potest.",
+     "fr": "Il paroît que la volonté ne se meut pas elle-même. 1° Tout moteur considéré comme tel, est en acte. Or, ce qui est mû est en puissance; car le mouvement est l’acte donné à un être existant en puissance et considéré comme tel. Mais une chose n’est point en acte et en puissance sous le même rapport. Donc, rien ne se meut soi-même. Donc, la volonté ne se peut mouvoir elle-même."
+    },
+    {
+     "la": "Praeterea, mobile movetur ad praesentiam moventis. Sed voluntas semper sibi est praesens. Si ergo ipsa seipsam moveret, semper moveretur. Quod patet esse falsum.",
+     "fr": "2° La présence du moteur détermine le mouvement du mobile. Or, la volonté est toujours présente à elle-même. Donc, si elle se mouvoit elle-même, elle seroit toujours en mouvement, ce qui est contraire àla vérité."
+    },
+    {
+     "la": "Praeterea, voluntas movetur ab intellectu, ut dictum est. Si igitur voluntas movet seipsam, sequitur quod idem simul moveatur a duobus motoribus immediate, quod videtur inconveniens. Non ergo voluntas movet seipsam.",
+     "fr": "3° La volonté est mûe par l’intelligence, comme on l’a dit. Donc, si la volonté se meut elle-même, une même chose sera mûe immédiatement par deux moteurs, ce qui répugne. Donc, la volonté ne se meut pas elle-même."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quia voluntas domina est sui actus, et in ipsa est velle et non velle. Quod non esset, si non haberet in potestate movere seipsam ad volendum. Ergo ipsa movet seipsam.",
+    "fr": "Mais, au contraire, la volonté est maîtresse de son acte, et il est en son pouvoir de vouloir et de ne pas vouloir; ce qui ne seroit pas, si elle n’avoit la puissance de se mouvoir elle-même. Donc, elle se meut elle-même."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra dictum est, ad voluntatem pertinet movere alias potentias ex ratione finis, qui est voluntatis obiectum. Sed sicut dictum est, hoc modo se habet finis in appetibilibus, sicut principium in intelligibilibus. Manifestum est autem quod intellectus per hoc quod cognoscit principium, reducit seipsum de potentia in actum, quantum ad cognitionem conclusionum, et hoc modo movet seipsum. Et similiter voluntas per hoc quod vult finem, movet seipsam ad volendum ea quae sunt ad finem.",
+    "fr": "Comme on l’a dit plus haut, il appartient à la volonté de mouvoir les autres puissances en vue de la fin, qui est l’objet de la volonté. Mais, comme on l’a dit également, la fin joue parmi les objets des appétits le rôle que joue le principe parmi les objets de l’intelligence. Or il est évident que l’intelligence, en connoissant un principe, passe par elle-même de la puissance à l’acte quant à la connoissance des conclusions, et ainsi, elle se meut elle-même : de même la volonté, en voulant la fin, se porte elle-même à vouloir les choses qui mènent à cette fin."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod voluntas non secundum idem movet et movetur. Unde nec secundum idem est in actu et in potentia. Sed inquantum actu vult finem, reducit se de potentia in actum respectu eorum quae sunt ad finem, ut scilicet actu ea velit.",
+     "fr": "Je réponds aux arguments : 1° La volonté ne meut pas et n’est pas mûe sous le même rapport. Par suite, elle n’est pas, sous le même rapport, en acte et en puissance; mais, en voulant en acte une fin, elle passe par elle-même de la puissance à l’acte relativement aux choses qui mènent à cette fin : je veux dire, qu’elle se porte à les vouloir en acte."
+    },
+    {
+     "la": "Ad secundum dicendum quod potentia voluntatis semper actu est sibi praesens, sed actus voluntatis, quo vult finem aliquem, non semper est in ipsa voluntate. Per hunc autem movet seipsam. Unde non sequitur quod semper seipsam moveat.",
+     "fr": "2° La puissance de la volonté est toujours présente en acte à elle-même : mais l’acte par lequel elle veut une certaine fin, n’est pas toujours dans la volonté; c’est de cette manière cependant qu’elle se meut elle-même. Il ne suit donc pas delà qu’elle se meuve toujours."
+    },
+    {
+     "la": "Ad tertium dicendum quod non eodem modo voluntas movetur ab intellectu, et a seipsa. Sed ab intellectu quidem movetur secundum rationem obiecti, a seipsa vero, quantum ad exercitium actus, secundum rationem finis.",
+     "fr": "3° La volonté n’est pas mûe de la même manière par l’intelligence et par elle-même : l’intelligence la meut en lui proposant simplement son objet; elle se meut elle-même dans l’exercice de l’acte, en se portant vers la fin."
+    }
+   ],
+   "pages": {
+    "fr": [
+     362,
+     364
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 9 a. 4",
+   "titre": {
+    "la": "Utrum voluntas moveatur ab aliquo exteriori principio",
+    "fr": "La volonté est-elle mûe par quelque principe extérieur?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod voluntas non moveatur ab aliquo exteriori. Motus enim voluntatis est voluntarius. Sed de ratione voluntarii est quod sit a principio intrinseco, sicut et de ratione naturalis. Non ergo motus voluntatis est ab aliquo extrinseco.",
+     "fr": "Il paroît que la volonté n’est mûe par aucun principe extérieur. 1° Le mouvement de la volonté est volontaire. Or, il est de la nature du volontaire, comme de celle du naturel, de procéder d’un principe intrinsèque. Donc le mouvement de la volonté ne procède pas d’un principe extérieur."
+    },
+    {
+     "la": "Praeterea, voluntas violentiam pati non potest, ut supra ostensum est. Sed violentum est cuius principium est extra. Ergo voluntas non potest ab aliquo exteriori moveri.",
+     "fr": "2° La volonté ne peut souffrir violence, comme on l’a montré plus haut. Or, la violence est une chose dont le principe est extérieur. Donc la volonté ne peut être mûe par un tel principe."
+    },
+    {
+     "la": "Praeterea, quod sufficienter movetur ab uno motore, non indiget moveri ab alio. Sed voluntas sufficienter movet seipsam. Non ergo movetur ab aliquo exteriori.",
+     "fr": "3° Ce qui reçoit d’un moteur un mouvement suffisant, n’a pas besoin d’être mû par un autre. Or, la volonté se meut suffisamment elle-même. Donc elle n’est pas mûe par un principe extérieur."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, voluntas movetur ab obiecto, ut dictum est. Sed obiectum voluntatis potest esse aliqua exterior res sensui proposita. Ergo voluntas potest ab aliquo exteriori moveri.",
+    "fr": "Mais, au contraire, on a dit que la volonté est mûe par son objet. Or, l’objet de la volonté peut être une chose extérieure saisie par les sens. Donc la volonté peut être mûe par un principe extérieur."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, secundum quod voluntas movetur ab obiecto, manifestum est quod moveri potest ab aliquo exteriori. Sed eo modo quo movetur quantum ad exercitium actus, adhuc necesse est ponere voluntatem ab aliquo principio exteriori moveri. Omne enim quod quandoque est agens in actu et quandoque in potentia, indiget moveri ab aliquo movente. Manifestum est autem quod voluntas incipit velle aliquid, cum hoc prius non vellet. Necesse est ergo quod ab aliquo moveatur ad volendum. Et quidem, sicut dictum est, ipsa movet seipsam, inquantum per hoc quod vult finem, reducit seipsam ad volendum ea quae sunt ad finem. Hoc autem non potest facere nisi consilio mediante, cum enim aliquis vult sanari, incipit cogitare quomodo hoc consequi possit, et per talem cogitationem pervenit ad hoc quod potest sanari per medicum, et hoc vult. Sed quia non semper sanitatem actu voluit, necesse est quod inciperet velle sanari, aliquo movente. Et si quidem ipsa moveret seipsam ad volendum, oportuisset quod mediante consilio hoc ageret, ex aliqua voluntate praesupposita. Hoc autem non est procedere in infinitum. Unde necesse est ponere quod in primum motum voluntatis voluntas prodeat ex instinctu alicuius exterioris moventis, ut Aristoteles concludit in quodam capitulo Ethicae Eudemicae.",
+    "fr": "En tant que la volonté est mûe par son objet, elle peut évidemment être mûe par un principe extérieur; mais, en ce qui regarde même l’exercice de l’acte, il est nécessaire de dire qu’elle reçoit le mouvement d’un principe extérieur. En effet, tout être qui est agent tantôt en acte, et tantôt en puissance, doit recevoir son mouvement d’un moteur. Or, il est évident que la volonté commence à vouloir une chose, qu’auparavant elle ne vouloit pas. Donc, il faut qu’elle soit poussée par quelque principe à vouloir. A la vérité, elle se meut elle-même, comme on a dit précédemment, en tant que, par cela qu’elle veut la fin, elle se porte à vouloir ce qui mène à cette fin. Mais cela ne peut se faire sans une résolution ou délibération intermédiaire. Lorsque, en effet, quelqu’un veut guérir d’une maladie, il cherche d’abord comment il pourra y parvenir, il trouve, en réfléchissant ainsi, qu’il le pourra en recourant à un médecin, et il le veut. Mais, parce qu’il n’a pas voulu toujours en acte sa guérison, il a dû être poussé par quelque moteur à vouloir cette guérison. Et si la volonté se portoit elle-même à le vouloir, il auroit fallu qu’elle fît cela par l’intermédiaire d’une résolution découlant d’une volonté antécédente. Or, on ne peut raisonner ainsi à l’infini. Donc, il faut admettre que, dans son premier mouvement, la volonté dépend d’un principe extérieur qui la meut, comme le conclut Aristote dans un chapitre de son Ethique à Eudemius."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod de ratione voluntarii est quod principium eius sit intra, sed non oportet quod hoc principium intrinsecum sit primum principium non motum ab alio. Unde motus voluntarius etsi habeat principium proximum intrinsecum, tamen principium primum est ab extra. Sicut et primum principium motus naturalis est ab extra, quod scilicet movet naturam.",
+     "fr": "Je réponds aux arguments : 1° Il est de la nature du volontaire que son principe soit intérieur; mais il ne faut pas que ce principe intérieur soit un premier principe qui ne reçoit pas le mouvement d’un autre. C’est pourquoi, quoique le principe prochain du mouvement volontaire soit intérieur, son premier principe est extérieur comme l’est le premier principe naturel, c’est-à-dire, celui qui donne le mouvement à la nature."
+    },
+    {
+     "la": "Ad secundum dicendum quod hoc non sufficit ad rationem violenti, quod principium sit extra, sed oportet addere quod nil conferat vim patiens. Quod non contingit, dum voluntas ab exteriori movetur, nam ipsa est quae vult, ab alio tamen mota. Esset autem motus iste violentus, si esset contrarius motui voluntatis. Quod in proposito esse non potest, quia sic idem vellet et non vellet.",
+     "fr": "2° Il ne suffit pas pour la violence que son principe soit extérieur; mais il faut, de plus, que le patient ne soit pour rien dans la production de l’acte qui l’accompagne : ce qui n’a pas lieu, lorsque la volonté est mûe par un principe extérieur; car c’est elle qui veut, quoique mûe par un autre. Ce mouvement seroit violent s’il étoit contraire au mouvement de la volonté; ce qui ne peut se présenter ici, car on voudroit à la fois, et on ne voudroit pas."
+    },
+    {
+     "la": "Ad tertium dicendum quod voluntas quantum ad aliquid sufficienter se movet, et in suo ordine, scilicet sicut agens proximum, sed non potest seipsam movere quantum ad omnia, ut ostensum est. Unde indiget moveri ab alio sicut a primo movente.",
+     "fr": "3° Dans certains actes, la volonté se meut suffisamment, et de la manière qui lui convient, à savoir, comme cause prochaine; mais elle ne se peut mouvoir elle-même dans tous ses actes, comme on vient de le montrer. C’est pourquoi il faut qu’elle soit mûe par un autre comme par un moteur prochain.",
+     "notes_latin": [
+      {
+       "livre": "comme par un moteur prochain",
+       "latin": "sicut a primo movente",
+       "sens": "comme par un premier moteur"
+      }
+     ]
+    }
+   ],
+   "pages": {
+    "fr": [
+     364,
+     366
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 9 a. 5",
+   "titre": {
+    "la": "Utrum voluntas moveatur a corpore caelesti",
+    "fr": "La volonté est-elle mûe par les corps célestes?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod voluntas humana a corpore caelesti moveatur. Omnes enim motus varii et multiformes reducuntur, sicut in causam, in motum uniformem, qui est motus caeli ut probatur VIII Physic. Sed motus humani sunt varii et multiformes, incipientes postquam prius non fuerant. Ergo reducuntur in motum caeli sicut in causam, qui est uniformis secundum naturam.",
+     "fr": "Il paroît que la volonté humaine est mûe par les corps célestes. 1° Tous les mouvements divers et multiformes sont rapportés, comme à leur cause, au mouvement uniforme, c’est-à-dire au mouvement du ciel, comme le montre Aristote, Physic., VIII. Or, les mouvements humains sont divers et multiformes, passant de la non-existence à l’existence. Donc, ils ont pour cause le mouvement du ciel, lequel est uniforme de sa nature."
+    },
+    {
+     "la": "Praeterea, secundum Augustinum, in III de Trin., *corpora inferiora moventur per corpora superiora*. Sed motus humani corporis, qui causantur a voluntate, non possent reduci in motum caeli sicut in causam, nisi etiam voluntas a caelo moveretur. Ergo caelum movet voluntatem humanam.",
+     "fr": "2° D’après saint Augustin, De Trin., III : « les corps inférieurs reçoivent leurs mouvements des corps supérieurs. » Or, le mouvement du corps humain, qui est produit par la volonté, ne sauroit avoir pour cause le mouvement du ciel, si ce mouvement ne se communiquoit à la volonté elle-même. Donc les corps célestes meuvent la volonté humaine."
+    },
+    {
+     "la": "Praeterea, per observationem caelestium corporum astrologi quaedam vera praenuntiant de humanis actibus futuris, qui sunt a voluntate. Quod non esset, si corpora caelestia voluntatem hominis movere non possent. Movetur ergo voluntas humana a caelesti corpore.",
+     "fr": "3° Au moyen de l’observation des corps célestes, les astrologues prédisent certains actes dépendant de la volonté de l’homme : ce qui ne seroit pas, si les corps célestes n’avoient pas la puissance de mouvoir la volonté. Donc les corps célestes meuvent la volonté humaine."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Damascenus dicit, in II libro, quod *corpora caelestia non sunt causae nostrorum actuum*. Essent autem, si voluntas, quae est humanorum actuum principium, a corporibus caelestibus moveretur. Non ergo movetur voluntas a corporibus caelestibus.",
+    "fr": "Mais, au contraire, saint Damascène dit : « Les corps célestes ne sont pas les causes de nos actes. » Or, ils le seroient si la volonté, qui est le principe de nos actes, recevoit d’eux le mouvement. Donc les corps célestes ne meuvent pas la volonté."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod eo modo quo voluntas movetur ab exteriori obiecto, manifestum est quod voluntas potest moveri a corporibus caelestibus, inquantum scilicet corpora exteriora, quae sensui proposita movent voluntatem, et etiam ipsa organa potentiarum sensitivarum, subiacent motibus caelestium corporum. Sed eo modo quo voluntas movetur, quantum ad exercitium actus, ab aliquo exteriori agente, adhuc quidam posuerunt corpora caelestia directe imprimere in voluntatem humanam. Sed hoc est impossibile. Voluntas enim, ut dicitur in III de anima, est in ratione. Ratio autem est potentia animae non alligata organo corporali. Unde relinquitur quod voluntas sit potentia omnino immaterialis et incorporea. Manifestum est autem quod nullum corpus agere potest in rem incorpoream, sed potius e converso, eo quod res incorporeae et immateriales sunt formalioris et universalioris virtutis quam quaecumque res corporales. Unde impossibile est quod corpus caeleste imprimat directe in intellectum aut voluntatem. Et propter hoc Aristoteles, in libro de anima, opinionem dicentium quod talis est voluntas in hominibus, *qualem in diem ducit pater deorum virorumque* (scilicet Iupiter, per quem totum caelum intelligunt), attribuit eis qui ponebant intellectum non differre a sensu. Omnes enim vires sensitivae, cum sint actus organorum corporalium, per accidens moveri possunt a caelestibus corporibus, motis scilicet corporibus quorum sunt actus. Sed quia dictum est quod appetitus intellectivus quodammodo movetur ab appetitu sensitivo, indirecte redundat motus caelestium corporum in voluntatem, inquantum scilicet per passiones appetitus sensitivi voluntatem moveri contingit.",
+    "fr": "Sans doute, de même que la volonté peut être mûe par un objet extérieur, elle peut, de la même façon, être mûe par les corps célestes : à savoir, en tant que les objets extérieurs qui, saisis par les sens, meuvent la volonté, et les organes des puissances sensitives eux-mêmes, dépendent du mouvement des corps célestes. Mais certains ont avancé que les corps célestes peuvent agir immédiatement sur la volonté humaine, de la manière dont un agent extérieur peut agir sur elle, quant à l’exercice de ses actes. Or cela est impossible. En effet, la volonté réside dans la raison; et la raison est une puissance indépendante des organes corporels. Par conséquent, la volonté est une puissance immatérielle et incorporelle. Or, il est évident que nul corps ne peut agir sur une chose incorporelle, mais bien plutôt qu’une chose incorporelle et immatérielle peut agir sur lui, à cause de sa vertu, qui est plus universelle et plus formelle que la vertu d’un corps quelconque. Donc il est impossible que les corps célestes agissent directement sur l’intelligence et la volonté. C’est pourquoi, rapportant le sentiment de quelques philosophes, qui prétendoient que la volonté des hommes est telle que la fait chaque jour le père des hommes et des dieux, c’est-à-dire, Jupiter, qui représente le ciel entier, Aristote attribue cette opinion à ceux qui faisoient une seule chose de l’intelligence et des sens. Toutes les forces sensitives n’étant que les actes des organes corporels, peuvent, en effet, recevoir, par accident, leur mouvement des corps célestes, à cause du mouvement imprimé par ceux-ci aux corps dont ces forces sont les actes. Mais l’appétit intellectif étant mû, jusqu’à un certain point, par l’appétit sensitif, comme on l’a dit plus haut, les mouvements des corps célestes se font indirectement sentir à la volonté, en tant qu’elle est mûe par les passions de l’appétit sensitif lui-même."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod multiformes motus voluntatis humanae reducuntur in aliquam causam uniformem, quae tamen est intellectu et voluntate superior. Quod non potest dici de aliquo corpore, sed de aliqua superiori substantia immateriali. Unde non oportet quod motus voluntatis in motum caeli reducatur sicut in causam.",
+     "fr": "Je réponds aux arguments : 1° Les mouvements de la volonté humaine, qui admettent plusieurs formes, ont pour cause uniforme l’intelligence et la volonté d’une puissance supérieure. Or, cette puissance ne peut pas être un corps, mais quelque substance immatérielle. Donc il n’est pas nécessaire d’assigner pour cause au mouvement de la volonté le mouvement du ciel.",
+     "notes_latin": [
+      {
+       "livre": "ont pour cause uniforme l’intelligence et la volonté d’une puissance supérieure",
+       "latin": "reducuntur in aliquam causam uniformem, quae tamen est intellectu et voluntate superior",
+       "sens": "se ramènent à une cause uniforme, qui est au-dessus de l’intelligence et de la volonté"
+      }
+     ]
+    },
+    {
+     "la": "Ad secundum dicendum quod motus corporales humani reducuntur in motum caelestis corporis sicut in causam, inquantum ipsa dispositio organorum congrua ad motum, est aliqualiter ex impressione caelestium corporum; et inquantum etiam appetitus sensitivus commovetur ex impressione caelestium corporum; et ulterius inquantum corpora exteriora moventur secundum motum caelestium corporum, ex quorum occursu voluntas incipit aliquid velle vel non velle, sicut adveniente frigore incipit aliquis velle facere ignem. Sed ista motio voluntatis est ex parte obiecti exterius praesentati, non ex parte interioris instinctus.",
+     "fr": "2° On assigne, pour cause, au mouvement du corps humain, le mouvement des corps célestes, en tant que la disposition des organes les rend susceptibles de recevoir un mouvement quelconque par l’action de ces corps, et en tant que l’appétit sensitif subit, en réalité, leur influence : et aussi, en tant que les corps extérieurs reçoivent leur mouvement des corps célestes, dont le concours fait que la volonté est portée à vouloir ou à ne pas vouloir une chose; par exemple, le froid survenant porte un individu à vouloir allumer du feu; et ce mouvement de la volonté provient de l’objet qui lui est présenté extérieurement, et non de l’instinct qui agit au-dedans."
+    },
+    {
+     "la": "Ad tertium dicendum quod, sicut dictum est, appetitus sensitivus est actus organi corporalis. Unde nihil prohibet ex impressione corporum caelestium aliquos esse habiles ad irascendum vel concupiscendum, vel aliquam huiusmodi passionem, sicut et ex complexione naturali. Plures autem hominum sequuntur passiones, quibus soli sapientes resistunt. Et ideo ut in pluribus verificantur ea quae praenuntiantur de actibus hominum secundum considerationem caelestium corporum. Sed tamen, ut Ptolomaeus dicit in Centiloquio, *sapiens dominatur astris*, scilicet quia, resistens passionibus, impedit per voluntatem liberam, et nequaquam motui caelesti subiectam, huiusmodi corporum caelestium effectus. Vel, ut Augustinus dicit II super Gen. ad Litt., *fatendum est, quando ab astrologis vera dicuntur, instinctu quodam occultissimo dici, quem nescientes humanae mentes patiuntur. Quod cum ad decipiendum homines fit, spirituum seductorum operatio est*.",
+     "fr": "3° Comme on vient de le dire, l’appétit sensitif est l’acte d’un organe du corps. C’est pourquoi rien ne s’oppose à ce que l’action des corps célestes dispose certains hommes à la colère, à la concupiscence ou à toute autre passion; de même que le tempérament fait que la plupart des hommes s’abandonnent à des passions auxquelles les sages seuls résistent. Aussi, voit-on se vérifier, dans la plupart, les prédictions que suggère, relativement aux actes humains, la considération des corps célestes. Toutefois, comme dit Ptolémée, in Centiloquio : « Le Sage est au-dessus des astres; » c’est-à-dire qu’en résistant aux passions, sa volonté, libre et indépendante du mouvement du ciel, annulle les effets que produisent ordinairement les corps célestes. On peut dire aussi, avec saint Augustin, Super Gen. ad lit., II : « Lorsque les astrologues prédisent la vérité, ils sont soumis à une puissance secrète qui gouverne, à son insu, l’esprit humain; puissance qui n’est autre que l’esprit du mensonge, lorsqu’on fait cela dans le but de tromper les hommes. »"
+    }
+   ],
+   "pages": {
+    "fr": [
+     366,
+     369
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 9 a. 6",
+   "titre": {
+    "la": "Utrum voluntas moveatur a Deo solo sicut ab exteriori principio",
+    "fr": "Dieu est-il le seul principe extérieur qui meuve la volonté?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod voluntas non a solo Deo moveatur sicut ab exteriori principio. Inferius enim natum est moveri a suo superiori, sicut corpora inferiora a corporibus caelestibus. Sed voluntas hominis habet aliquid superius post Deum; scilicet Angelum. Ergo voluntas hominis potest moveri, sicut ab exteriori principio, etiam ab Angelo.",
+     "fr": "Il paroît que Dieu n’est pas le seul principe extérieur qui meuve la volonté. 1° Il est de la nature de l’inférieur d’être mû par un être immédiatement supérieur, comme il est de la nature des corps inférieurs d’être mûs par les corps célestes. Or, il y a, après Dieu, un être supérieur à l’homme, à savoir, l’ange. Donc, les anges peuvent aussi, comme principes extérieurs, mouvoir la volonté de l’homme."
+    },
+    {
+     "la": "Praeterea, actus voluntatis sequitur actum intellectus. Sed intellectus hominis reducitur in suum actum non solum a Deo, sed etiam ab Angelo per illuminationes, ut Dionysius dicit. Ergo eadem ratione et voluntas.",
+     "fr": "2° L’acte de la volonté suit l’acte de l’intelligence. Or, l’intellect de l’homme passe à l’acte, non-seulement par l’action de Dieu, mais aussi par les illuminations qu’il reçoit des anges, comme le dit saint Denis. Donc, il en est de même de la volonté."
+    },
+    {
+     "la": "Praeterea, Deus non est causa nisi bonorum; secundum illud Gen. I, *vidit Deus cuncta quae fecerat, et erant valde bona*. Si ergo a solo Deo voluntas hominis moveretur, nunquam moveretur ad malum, cum tamen voluntas sit qua peccatur et recte vivitur, ut Augustinus dicit.",
+     "fr": "3° Dieu ne fait que ce qui est bien, d’après cette parole, Genèse, I : « Dieu vit toutes les choses qu’il avoit faites, et elles étoient parfaitement bonnes. » Donc si Dieu seul mouvoit la volonté de l’homme, jamais elle ne seroit portée au mal; et cependant, c’est par la volonté que l’on pèche, comme c’est par elle qu’on fait le bien."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod apostolus dicit, ad Philipp. II, *Deus est qui operatur in nobis velle et perficere*.",
+    "fr": "Mais le contraire résulte de ces paroles de l’Apôtre, Philipp., II, 13 : « C’est Dieu qui nous fait vouloir et accomplir. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod motus voluntatis est ab intrinseco, sicut et motus naturalis. Quamvis autem rem naturalem possit aliquid movere quod non est causa naturae rei motae, tamen motum naturalem causare non potest nisi quod est aliqualiter causa naturae. Movetur enim lapis sursum ab homine, qui naturam lapidis non causat, sed hic motus non est lapidi naturalis, naturalis autem motus eius non causatur nisi ab eo quod causat naturam. Unde dicitur in VIII Physic. quod generans movet secundum locum gravia et levia. Sic ergo hominem, voluntatem habentem, contingit moveri ab aliquo qui non est causa eius, sed quod motus voluntarius eius sit ab aliquo principio extrinseco quod non est causa voluntatis, est impossibile. Voluntatis autem causa nihil aliud esse potest quam Deus. Et hoc patet dupliciter. Primo quidem, ex hoc quod voluntas est potentia animae rationalis, quae a solo Deo causatur per creationem, ut in primo dictum est. Secundo vero ex hoc patet, quod voluntas habet ordinem ad universale bonum. Unde nihil aliud potest esse voluntatis causa, nisi ipse Deus, qui est universale bonum. Omne autem aliud bonum per participationem dicitur, et est quoddam particulare bonum, particularis autem causa non dat inclinationem universalem. Unde nec materia prima, quae est in potentia ad omnes formas, potest causari ab aliquo particulari agente.",
+    "fr": "Le mouvement de la volonté vient d’un principe intérieur, comme le mouvement naturel. Or, quoiqu’une chose puisse être mûe par un être qui n’est pas l’auteur de la nature de cette chose; cependant celui-là seul peut causer en elle le mouvement naturel, qui est, d’une certaine façon, la cause de sa nature. Ainsi, une pierre peut être jetée en l’air par l’homme, qui n’est point l’auteur de la nature de ce corps; aussi ce mouvement ne lui est-il pas naturel. Celui qui lui est naturel ne provient que de l’auteur de sa nature : voilà pourquoi le Philosophe dit, Physic., VIII : « Celui qui engendre, meut localement les corps pesants et légers. » Il arrive, de même, à la volonté de l’homme, d’être mûe par un être qui n’est pas sa cause; mais que le mouvement volontaire provienne d’un principe extérieur autre que la cause de la volonté, c’est une chose impossible. Or, la cause de la volonté ne peut être que Dieu, et cela pour deux raisons : Premièrement, parce que la volonté est une puissance appartenant à l’ame raisonnable, que Dieu seul produit par voie de création, comme il a été dit dans la première partie, quest. 90, art. 2 et 4; secondement, parce que la volonté se rapporte au bien universel : d’où il ne peut y avoir d’autre cause de la volonté que Dieu, qui est lui-même le bien universel. Tout autre bien n’est tel que par participation, et est un bien particulier; mais une cause particulière ne peut donner une inclination universelle. Aussi, nul agent particulier ne peut être la cause de la matière première, qui est susceptible de recevoir toutes les formes."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Angelus non sic est supra hominem, quod sit causa voluntatis eius; sicut corpora caelestia sunt causa formarum naturalium, ad quas consequuntur naturales motus corporum naturalium.",
+     "fr": "Je réponds aux arguments : 1° L’ange n’est pas tellement au-dessus de l’homme qu’il soit la cause de sa volonté, de la manière dont les corps célestes sont la cause des formes naturelles, dont les mouvements naturels des corps sont une conséquence."
+    },
+    {
+     "la": "Ad secundum dicendum quod intellectus hominis movetur ab Angelo ex parte obiecti, quod sibi proponitur virtute angelici luminis ad cognoscendum. Et sic etiam voluntas ab exteriori creatura potest moveri, ut dictum est.",
+     "fr": "2° L’intelligence de l’homme est mûe par l’ange, quant à l’objet seulement, objet que l’ange, par la vertu de sa lumière, offre à la connoissance de l’homme. La volonté peut aussi être mûe de cette façon, par une créature extérieure, comme on l’a vu plus haut."
+    },
+    {
+     "la": "Ad tertium dicendum quod Deus movet voluntatem hominis, sicut universalis motor, ad universale obiectum voluntatis, quod est bonum. Et sine hac universali motione homo non potest aliquid velle. Sed homo per rationem determinat se ad volendum hoc vel illud, quod est vere bonum vel apparens bonum. Sed tamen interdum specialiter Deus movet aliquos ad aliquid determinate volendum, quod est bonum, sicut in his quos movet per gratiam, ut infra dicetur.",
+     "fr": "3° Dieu, comme moteur universel, meut la volonté de l’homme vers le bien, qui est l’objet universel de la volonté; et, sans cette impulsion universelle, l’homme ne peut rien vouloir. Mais, à l’aide de sa raison, l’homme se détermine à vouloir telle ou telle chose, laquelle est bonne en réalité, ou seulement en apparence. Quelquefois, cependant, Dieu aussi porte l’homme à vouloir tel bien déterminé, comme il le fait dans ceux qu’il meut par sa grace, ainsi qu’on le dira plus bas, quest. 109 et 112."
+    }
+   ],
+   "pages": {
+    "fr": [
+     369,
+     372
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. VI : Prima Secundae Summae theologiae a quaestione I ad quaestionem LXX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1891",
+   "url": "https://archive.org/details/operaomniaiussui06thom",
+   "transcription": "https://www.corpusthomisticum.org/sth2001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1891 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   356,
+   372
+  ]
+ },
+ "revision": 1
+}

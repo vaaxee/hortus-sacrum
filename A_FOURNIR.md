@@ -149,7 +149,7 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   p. 37-117). **Introuvables au corpus** (Beringer ne donne que la concession, prières au choix) :
   neuvaine « de la grâce » de S. François Xavier (4-12 mars), neuf mardis et neuvaine à sainte Anne, neuvaines à
   S. Raphaël et à l'Ange gardien, neuvaine avant la Fête-Dieu, neuvaine pour les âmes du purgatoire (chercher le
-  *Livre d'or des âmes du purgatoire*). Cherché : Beringer 1925, t. I (n° 639-786, texte d'archive.org), corpus
+  *Livre d'or des âmes du purgatoire*). Le *Livre d'or*, vu le 1er janv. 2027, n'a pas de neuvaine. Cherché : Beringer 1925, t. I (n° 639-786, texte d'archive.org), corpus
   `sources.json`, `jardin.json`, recueils, audits des archiconfréries. **À trancher** : indulgence n° 250 de la neuvaine
   du premier vendredi (double compte avec S. Alphonse du 26 mai au 3 juin 2027) ; date de la neuvaine de la sainte
   Face ; date des Sept dimanches de S. Camille.
@@ -194,8 +194,8 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   1er janv. ; tome I complet ; q. 27-64, tome II, complet ; q. 65-105, tome III, complet ; q. 106-119, tome IV). Endroits effacés en 1880 et 1874 : **tous lus** le 1er janv. sur un troisième exemplaire, celui de 1855
   (archive.org `sommetheologique0001thom`, même composition) : p. 241 « à l'égard des êtres inférieurs », p. 244
   « dépendance » ; q. 10 « seulement », « toujours », « si l'on », q. 11 « par son » confirmés. **Manque** : q. 119 a. 2,
-  que Lachat laisse en latin, à dessein ; il faudrait une autre traduction ancienne. **Iª-IIæ** : q. 1-5 livrées le
-  2 janv. 2027 (t. IV). **Suite** : q. 6 et suivantes, t. IV, scan n323 (`sommetheologique04thom`, 1880 ; `sommetheologique0004thom`, 1855), sur ordre seulement. Latin : relecture intégrale sur l'image de l'édition léonine non faite (seulement les écarts
+  que Lachat laisse en latin, à dessein ; il faudrait une autre traduction ancienne. **Iª-IIæ** : q. 1-10 livrées le
+  2 janv. 2027 (t. IV). **Suite** : q. 11 et suivantes, t. IV, scan n392 (`sommetheologique04thom`, 1880 ; `sommetheologique0004thom`, 1855), sur ordre seulement. Latin : relecture intégrale sur l'image de l'édition léonine non faite (seulement les écarts
   isolés de l'alignement et les intitulés). Fautes d'impression que l'exemplaire de 1855 porte aussi (surtout t. II, q. 31 à 43) : laissées, liste dans
   `docs/audits/COQUILLES_SOMME_2027-01-01.md` ; une troisième édition de Lachat, d'une autre composition, les trancherait.
 - **Bréviaire romain et Officium parvum en français (édition bilingue ancienne)** : recherche du 22 nov.,
@@ -625,6 +625,8 @@ Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1
 - **Douloureux avec les saints Anges** (mardi) : rien sur la Flagellation et le Portement de croix ; la Sainte Face est proposée le mardi.
 - **Août** (Cœur immaculé) et **septembre** (Sept Douleurs) : aucun livre du Rosaire propre.
 - Tesnière et Monsabré sur le Rosaire : trouvés en anglais seulement ; l'original français est à fournir. Gallica n'a pas pu être consulté (accès refusé).
+- **Pistes du 1er janv. 2027** (`docs/audits/BIBLIOTHEQUE_CATHOLIQUE_2027-01-01.md`) : *Livre d'or des âmes du purgatoire*, 1925, p. 31-40 (joyeux « lundi et jeudi ») ; Gay, *Entretiens sur les mystères du
+  Saint Rosaire*, 1887 (les quinze mystères). Rien pour saint Joseph ni pour les Anges.
 
 ## Propre de France (1er janv. 2027)
 

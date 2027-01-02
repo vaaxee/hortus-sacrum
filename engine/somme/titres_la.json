@@ -1367,5 +1367,60 @@
    "7": "Utrum requirantur aliqua opera bona ad hoc quod homo beatitudinem consequatur a Deo",
    "8": "Utrum omnis homo appetat beatitudinem"
   }
+ },
+ "Ia-IIae 6": {
+  "titre": "De voluntario et involuntario",
+  "page_scan": 66,
+  "articles": {
+   "1": "Utrum in humanis actibus inveniatur voluntarium",
+   "2": "Utrum voluntarium inveniatur in animalibus brutis",
+   "3": "Utrum voluntarium possit esse absque omni actu",
+   "4": "Utrum violentia voluntati possit inferri",
+   "5": "Utrum violentia causet involuntarium",
+   "6": "Utrum metus causet involuntarium simpliciter",
+   "7": "Utrum concupiscentia causet involuntarium",
+   "8": "Utrum ignorantia causet involuntarium"
+  }
+ },
+ "Ia-IIae 7": {
+  "titre": "De circumstantiis humanorum actuum",
+  "page_scan": 75,
+  "articles": {
+   "1": "Utrum circumstantia sit accidens actus humani",
+   "2": "Utrum circumstantiae humanorum actuum sint considerandae a theologo",
+   "3": "Utrum convenienter enumerentur circumstantiae in tertio Ethicorum",
+   "4": "Utrum sint principales circumstantiae propter quid, et ea in quibus est operatio"
+  }
+ },
+ "Ia-IIae 8": {
+  "titre": "De voluntate, quorum sit ut volitorum",
+  "page_scan": 79,
+  "articles": {
+   "1": "Utrum voluntas sit tantum boni",
+   "2": "Utrum voluntas sit tantum finis, an etiam eorum quae sunt ad finem",
+   "3": "Utrum voluntas eodem actu moveatur in finem, et in id quod est ad finem"
+  }
+ },
+ "Ia-IIae 9": {
+  "titre": "De motivo voluntatis",
+  "page_scan": 85,
+  "articles": {
+   "1": "Utrum voluntas moveatur ab intellectu",
+   "2": "Utrum voluntas moveatur ab appetitu sensitivo",
+   "3": "Utrum voluntas moveat seipsam",
+   "4": "Utrum voluntas moveatur ab aliquo exteriori principio",
+   "5": "Utrum voluntas moveatur a corpore caelesti",
+   "6": "Utrum voluntas moveatur a Deo solo sicut ab exteriori principio"
+  }
+ },
+ "Ia-IIae 10": {
+  "titre": "De modo quo voluntas movetur",
+  "page_scan": 94,
+  "articles": {
+   "1": "Utrum voluntas ad aliquid naturaliter moveatur",
+   "2": "Utrum voluntas moveatur de necessitate a suo obiecto",
+   "3": "Utrum voluntas moveatur de necessitate ab inferiori appetitu",
+   "4": "Utrum voluntas moveatur de necessitate ab exteriori motivo quod est Deus"
+  }
  }
 }

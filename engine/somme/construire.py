@@ -34,7 +34,7 @@ GARDE_TRAIT = {'elle', 'elles', 'il', 'ils', 'on', 'même', 'mêmes', 'dessus', 
                'Christ', 'Esprit', 'Saint', 'dire'}
 
 # mots composés coupés à leur trait d'union : « non-/seulement », « tout-/puissant »
-COMPOSES = {('aveugle', 'né'), ('en', 'haut'), ('ici', 'bas'), ('non', 'être'), ('non', 'êtres'), ('non', 'engendr'), ('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'imparfa'), ('très', 'simple'), ('soixante', 'quinziè')}
+COMPOSES = {('au', 'dehors'), ('aveugle', 'né'), ('en', 'haut'), ('ici', 'bas'), ('non', 'être'), ('non', 'êtres'), ('non', 'engendr'), ('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'imparfa'), ('très', 'simple'), ('soixante', 'quinziè')}
 
 # plusieurs réponses du latin que Lachat fond en un seul alinéa, numéros compris : (première, dernière)
 REUNIES = {'Iª q. 85 a. 6': (1, 3), 'Iª q. 85 a. 7': (1, 2), 'Iª q. 89 a. 1': (1, 2)}
@@ -46,9 +46,11 @@ REPONSE_DANS_LE_CORPS = {'Iª q. 94 a. 2': 'De là résulte clairement la répon
 DECALAGE = {1: 3, 2: 9, 3: 9, 4: 9}
 
 
-# prologue d'une partie : question qui l'ouvre → (page du scan, intitulé latin)
-TITRES_PARTIES = {'Ia-IIae': 'Première partie de la Seconde'}
-PROLOGUES = {'Ia-IIae 1': (206, 'Prima Secundae Summae theologiae')}
+# prologue de la Somme (q. 1 de la première partie) ou d'une partie : question qui l'ouvre → (pages du scan, lignes
+# imprimées au-dessus de l'alinéa, intitulé français, intitulé latin de l'édition léonine)
+PROLOGUES = {'1': ((4, 5), ['SOMME THÉOLOGIQUE', "DE S. THOMAS D'AQUIN.", 'PROLOGUE.'], 'Prologue', 'Prologus'),
+             'Ia-IIae 1': ((206, 206), ['PREMIÈRE PARTIE DE LA SECONDE.', 'PROLOGUE.'], 'Première partie de la Seconde',
+                           'Prima Secundae Summae theologiae')}
 
 
 def charger_corrections(path):
@@ -257,17 +259,17 @@ def cle_entree(e):
 
 
 def prologue_partie(q, tome, LA):
-    """Prologue de la partie, avant sa première question : page du scan, intitulé latin (édition léonine)."""
+    """Prologue de la Somme ou de la partie, avant sa première question."""
     if q not in PROLOGUES:
         return {}
-    partie, _ = parties.lire(q)
-    page, titre_la = PROLOGUES[q]
-    titre, intitule, *lignes = page_entiere(page, tome)
-    if titre['t'] != TITRES_PARTIES[partie].upper() + '.' or intitule['t'] != 'PROLOGUE.':
-        raise SystemExit(f'page {page} : titre de la partie et « PROLOGUE. » attendus, « {titre["t"]} {intitule["t"]} » lu')
-    return {'prologue_partie': {'titre': {'la': titre_la, 'fr': TITRES_PARTIES[partie]},
+    (p0, p1), tete, titre_fr, titre_la = PROLOGUES[q]
+    lignes = [l for n in range(p0, p1 + 1) for l in page_entiere(n, tome)]
+    lues, lignes = [l['t'] for l in lignes[:len(tete)]], lignes[len(tete):]
+    if lues != tete:
+        raise SystemExit(f'page {p0} : {tete} attendu, {lues} lu')
+    return {'prologue_partie': {'titre': {'la': titre_la, 'fr': titre_fr},
                                 'texte': {'la': LA[q]['pr_partie'], 'fr': '\n\n'.join(paragraphes(lignes, marques=True))},
-                                'page_fr': page - DECALAGE[tome]}}
+                                'page_fr': p0 - DECALAGE[tome]}}
 
 
 def main():
