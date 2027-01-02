@@ -98,7 +98,9 @@ def adresse_grande(o: dict) -> str:
     if "artic.edu" in u:  # au-delà de 1200, ce serveur renvoie 843
         info = json.loads(telecharger(u.split("/full/")[0] + "/info.json"))
         return u.replace("/843,/", "/1200,/") if info["width"] >= 1200 else u
-    base, region = re.match(r"(https://[^/]+/iiif(?:/image)?/[0-9a-f-]+)/([^/]+)/", u).groups()
+    if re.search("thewalters|cloudfront|musees-reims", u):  # une seule taille
+        return u
+    base, region = re.match(r"(https://(?:[^/]+/iiif(?:/image|/2)?/(?:yuag:)?[0-9a-f-]+|iiif\.micr\.io/\w+))/([^/]+)/", u).groups()
     info = json.loads(telecharger(base + "/info.json"))
     pl, ph = map(float, region[4:].split(",")[2:]) if region.startswith("pct:") else (100, 100)
     l, h = info["width"] * pl / 100, info["height"] * ph / 100
