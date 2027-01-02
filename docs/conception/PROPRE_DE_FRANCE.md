@@ -57,7 +57,7 @@ celle du 12 novembre 2026 (« pas de propre de France, calendrier romain univers
 - **Messes** : l'app montre l'Introït, et le dimanche les deux lectures. DO a la messe de toutes les fêtes de France sauf trois ; leur Introït
   est dans `engine/messe/france.json`, et `propres.py` le pose dans `data/calendar-france` avec la ligne de source à afficher.
   - Latin : missel propre de Chartres (Mame, imprimatur du 11 avril 1921), p. 10 (Ste Geneviève), 31 (Ste Jeanne d'Arc), 34 (Ste Clotilde).
-    Français et second témoin du latin : propre de Strasbourg (Le Roux, sans date ; 1949 selon archive.org), p. 19, 50 et 56-57. Lus sur l'image.
+    Français et second témoin du latin : propre de Strasbourg (Le Roux, 1949, date de la page de titre), p. 19, 50 et 56-57. Lus sur l'image.
   - Ste Clotilde : deux usages. « Vivit Dóminus » à Chartres, à Strasbourg et à Paris ; « Cognóvi », du Commun, à Nîmes (1937) et à Versailles (1948).
     Avignon (1949) renvoie au propre de France, donc à une messe propre. « Vivit Dóminus » est retenu.
   - Ste Geneviève : Versailles imprime « commemoratióne » là où Chartres et Strasbourg ont « solemnitáte ».

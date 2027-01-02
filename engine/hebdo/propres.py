@@ -48,7 +48,7 @@ def _introit(cle: str) -> dict:
         return {}
     s = MESSES["sources"]
     source = (f"{s['la']['ouvrage']}, 1921, p. {i['page_la']} ; français : {s['fr']['ouvrage']}, "
-              f"sans date, p. {i['page_fr']}.")
+              f"1949, p. {i['page_fr']}.")
     return {"introit": {"la": i["la"], "fr": i["fr"], "source": source}, "introit_incipit": enrich.debut_antienne(i["la"])}
 
 

@@ -34,7 +34,7 @@ for (const theme of ['jour', 'nuit'])
 		await expect(introit).toContainText('glorióse enim magnificátus est');
 		await introit.getByRole('button', { name: 'Français' }).click();
 		await expect(introit.getByText('Le Seigneur est ma force et ma louange').first()).toBeVisible();
-		await expect(introit).toContainText('Ecclesiæ Carnutensis, 1921, p. 31 ; français : Propre du diocèse de Strasbourg');
+		await expect(introit).toContainText('Ecclesiæ Carnutensis, 1921, p. 31 ; français : Propre du diocèse de Strasbourg, 1949, p. 50');
 		await expect(introit).not.toContainText('Divinum Officium');
 		expect(await tient(page)).toBe(true);
 		expect(erreurs).toEqual([]);
