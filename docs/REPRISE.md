@@ -1109,6 +1109,13 @@ sous le Chapelet. Elle a maintenant sa ligne, comme le premier vendredi (`progra
 avec `jardin:premiers-samedis-du-mois` : la demande de Notre-Dame à Pontevedra, les quatre exercices, la promesse. Le texte
 et le compte de la série ne changent pas ; la ligne se coche à part du Chapelet.
 
+**Ses prières** (2 janv., branche `claude/premiers-samedis-prieres`). Remarque de l'utilisateur : la page expliquait la dévotion sans rien
+donner à prier. Suivent maintenant, sous la demande de Notre-Dame : la prière en réparation des injures contre la sainte Vierge
+(`thesaurisons:reparation-injures-sainte-vierge`, *Thésaurisons* n° 281 ; Ench. 1952, n° 329, 500 jours), la consécration au Cœur de Marie
+(Desgenettes, 1852), et, repliée, l'explication des quinze mystères de saint Alphonse (1841) pour le quart d'heure de méditation. Confession,
+communion et chapelet gardent leurs propres lignes. L'explication de saint Alphonse ne sert au Chapelet que le vendredi : rien n'est dit deux fois.
+L'autre acte de réparation (Ench. 1952, n° 328) n'a pas de français ancien trouvé : `A_FOURNIR.md`.
+
 ## Siège apostolique vacant (2 janv. 2027, branche `claude/siege-vacant`)
 
 Décision de l'utilisateur, le 1er janvier 2027 : « considère le siège vacant oui ». Le Bréviaire romain omet donc d'office, aux prières

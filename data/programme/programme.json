@@ -4192,7 +4192,13 @@
       "sections": [
         {
           "texte": "jardin:premiers-samedis-du-mois"
-        }
+        },
+        {"partie": "Prière de réparation à la sainte Vierge"},
+        {"texte": "thesaurisons:reparation-injures-sainte-vierge"},
+        {"partie": "Consécration au Cœur de Marie"},
+        {"texte": "desgenettes:oraison-consecration-coeur-de-marie"},
+        {"partie": "Le quart d’heure : les quinze mystères du Rosaire", "replie": true},
+        {"texte": "liguori1841:quinze-mysteres-rosaire"}
       ]
     },
     "douze-samedis-avant-l-immaculee-conception": {
