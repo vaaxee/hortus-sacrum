@@ -733,3 +733,9 @@ Choisis par l'utilisateur, lus sur l'image. Facultatifs : à trouver dans Prièr
 | Texte | Source | Pages | Accès |
 |---|---|---|---|
 | Éloges français du 6 juillet (octave des saints Pierre et Paul) et du 29 juillet (S. Félix II) | *Martyrologe romain*, d'après l'édition de Rome de 1873, Paris, Poussielgue frères ; imprimatur de l'archevêque de Tours, 1878 | p. 205 et 233-234, lues sur l'image | archive.org `martyrologeromai00cath` |
+
+## Itinéraire : le Cantique de Zacharie en français (2 janvier 2027)
+
+| Texte | Source | Pages | Accès |
+|---|---|---|---|
+| Français du *Benedictus* dans l'Itinéraire | *Petit office de la Sainte Vierge et des morts…*, Montréal, 1905 (déjà dans l'app) | p. 126-130 | archive.org `cihm_98272` |

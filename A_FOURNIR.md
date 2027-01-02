@@ -602,13 +602,13 @@ droite est coupée, reste aussi à contrôler.
   `bwb_C0-CEZ-272`) : ces saints n'y sont pas lus à ces dates. L'app n'a rien à montrer. Reste à voir : une édition de 1930 à 1954
   (aucune lisible trouvée).
 
-## Itinéraire (prière du départ en voyage) : livré, un passage sans français
+## Itinéraire (prière du départ en voyage) : livré
 
-Livré en latin (Bréviaire romain, 1888) et en français (Heures du cardinal de Noailles, 1762), choix de l'utilisateur. Le livre de 1762
-renvoie, pour le **Cantique de Zacharie**, à l'Office de la Vierge, que le volume numérisé n'a pas : ce français de 1762 manque (le latin est
-entier). Il ne donne pas non plus le *Kyrie*, *Dominus vobiscum* ni *Procedamus in pace*. Cherché le 2 janv. 2027 : l'édition de 1716 des mêmes Heures
-(archive.org `bub_gb_4nR7wBIAq30C`) renvoie aussi à l'Office de la Vierge sans imprimer ce cantique ; pas d'édition avec cet
-office trouvée.
+Latin (Bréviaire romain, 1888) et français (Heures du cardinal de Noailles, 1762), choix de l'utilisateur. Le livre de 1762
+renvoie pour le **Cantique de Zacharie** à l'Office de la Vierge sans l'imprimer (l'édition de 1716, archive.org
+`bub_gb_4nR7wBIAq30C`, de même) : **fait le 2 janvier 2027** avec le français du *Petit office* de Montréal, 1905, dit sous le
+cantique. Le livre de 1762 ne donne pas non plus le *Kyrie*, *Dominus vobiscum* ni *Procedamus in pace* : ces trois-là restent
+en latin.
 
 ## Chant grégorien : Introïts sans partition (1er janv. 2027)
 
