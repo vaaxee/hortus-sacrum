@@ -41,9 +41,6 @@ function bascules(alinea: string): number {
 	return max;
 }
 
-/** tomes relus sur l'image du livre ; les tomes XII à XIV suivent (docs/audits/GUERANGER_COLONNES_2026-12-30.md) */
-const RELUS = new Set(['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '15']);
-
 describe('L’Année liturgique : latin et français ne sont plus mêlés ligne à ligne', () => {
 	it('le repérage voit l’ancien défaut (saint Alban, t. XII, p. 641)', () => {
 		expect(
@@ -51,9 +48,9 @@ describe('L’Année liturgique : latin et français ne sont plus mêlés ligne 
 		).toBeGreaterThanOrEqual(3);
 		expect(bascules('ALBANUS, cum imperatorum Diocletiani et Maximiani mandata adversus Christianos sævirent')).toBe(0);
 	});
-	it('dans les tomes relus, seuls restent les alinéas français qui citent du latin', () => {
+	it('seuls restent les alinéas français qui citent du latin', () => {
 		const restes = lectures
-			.filter((e) => RELUS.has(e.tome) && !e.source) // les transcriptions propres ne viennent pas de la lecture par colonnes
+			.filter((e) => !e.source) // les transcriptions propres ne viennent pas de la lecture par colonnes
 			.flatMap((e) => e.corps.split('\n\n').map((p) => ({ e, p, n: bascules(p) })))
 			.filter(({ n }) => n >= 4)
 			.map(({ e, p }) => `${e.tome} ${p.slice(0, 40)}`);
@@ -66,6 +63,7 @@ describe('L’Année liturgique : latin et français ne sont plus mêlés ligne 
 			// alinéas français qui citent du latin, comme dans le livre
 			"11 Faisons suivre de deux Oraisons de l'Egl",
 			'11 POUR comprendre la série des formules qu',
+			'14 Tu vaincras par ce signe. Les siècles où',
 			"15 Longtemps l'Eglise mère fut presque seul",
 			'15 Au moyen âge, pendant le trajet vers la ',
 			"15 « On parle beaucoup aujourd'hui de raiso"
@@ -78,6 +76,9 @@ describe('L’Année liturgique : latin et français ne sont plus mêlés ligne 
 		);
 		// t. XII, p. 641-643
 		expect(corps('12', 'D:06-22')).toContain('CUM igitur ad verticem vicini montis Albanus pervenisset, carnifex');
+		// t. XIII, p. 480 ; t. XIV, p. 149 : deux oraisons aux colonnes mêlées
+		expect(corps('13', 'D:08-13')).toContain('DA, quæsumus omnipotens Deus : ut beatorum Martyrum tuorum Hippolyti et Cassiani veneranda solemnitas');
+		expect(corps('14', 'D:08-30')).toContain('MAJESTATEM tuam, Domine, supplices exoramus : ut, sicut nos jugiter Sanctorum tuorum commemoratione');
 		// t. VIII, p. 490-491
 		expect(corps('08', 'D:05-02')).toContain("Il fut fait diacre par l'évêque de cette ville, nommé Alexandre, auquel il devait succéder.");
 	});
