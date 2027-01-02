@@ -98,11 +98,14 @@ Test : `app/tests/e2e/mise-a-jour.spec.ts` (deux versions, installation coupée,
   (`text-align: var(--hs-appui)`, jamais `justify` dans une page) ; un texte de recueil se rend par `rendreLecture()`, qui
   marque ses paragraphes latins. Mesures : `docs/audits/LECTURE_TELEPHONE_2026-12-25.md`.
 - **Couronnes des quêtes** (25 déc., branche `claude/couronnes-quetes`) : couronne de feuillage choisie par l'utilisateur, avec
-  l'emblème de la dévotion (`lib/design/Couronne.svelte`, `couronnes-dessin.ts`, `couronnes.css`). Profil › Couronnes montre aussi
+  l'emblème de la dévotion (`lib/design/Couronne.svelte`, `couronnes-dessin.ts`, qui ne servent plus qu'à « En chemin »). Profil › Couronnes montre aussi
   les quêtes « En cours » au trait (`quetesEnCours`, tout est déduit des coches : séries sans jour manqué, mois, Évangiles). La
   constance n'y paraît pas. L'or en surface n'est admis que là (DESIGN.md).
   Depuis le 1er janvier 2027, l'historique n'est plus relu à chaque coche : lu une fois après l'affichage de la liste, puis tenu à
   jour en mémoire ligne à ligne (`couronnes-memoire.ts`). Mesures : `docs/conception/COURONNES_2027-01.md`, § 2.
+  Depuis le 2 janvier 2027, chaque couronne a l'une de cinq formes, avec un tableau (`Recompense.svelte`, `recompenses.ts`) ; la page est
+  refaite, une carte s'ouvre et se ferme par le retour du téléphone. Les titres conviennent à tous ; une couronne achevée avant
+  le 4 janvier garde le sien. Restent à venir : les médailles nouvelles et cachées, puis les réceptions animées.
 - **Introït absent** (24 déc., branche `claude/introit-semaine-sainte`) : le Vendredi et le Samedi saints n'ont pas
   d'Introït (`introit` et `introit_incipit` à `null` dans `data/calendar`) ; l'app montre la station seule. Détail :
   `docs/cahier/DECISIONS_ET_LIMITES.md`, « Introït du jour ».
@@ -290,7 +293,7 @@ déplacés, aucun mot changé. Ne pas corriger ces champs à la main : relancer 
 
 ## Impression : les encres du jour, le nom à l'aise sous l'arc (29 déc., branche `claude/impression-grandes-fetes`)
 
-Les jetons de nuit (`tokens.css`, `habits.css`, `couronnes.css`, `grecque.css`) ne valent plus que pour l'écran (`@media screen`), comme
+Les jetons de nuit (`tokens.css`, `habits.css`, `grecque.css`) ne valent plus que pour l'écran (`@media screen`), comme
 la direction française l'écrivait déjà : **le papier prend toujours le jour**, dans les trois directions. Toute nouvelle règle de nuit
 s'écrit de même. Sur papier, pas de transition (l'encre de nuit y paraissait encore), et le nom de la fête se mesure à la largeur de
 l'arche (`Arche.svelte`), avec ou sans habit. Essai : `tests/e2e/impression-fetes.spec.ts`.
@@ -307,8 +310,14 @@ le test compare l'ordre et le latin à Prime du Bréviaire livré.
 Première tranche, tomes I à XI et XV (68 lectures, dont saint Alban au t. XII) : les colonnes mêlées par la lecture automatique sont relues sur
 l'image. Relues trois fois de plus le 1er janvier 2027 (2 311 corrections), puis les 1 030 dernières pages, en entier (branche
 `claude/gueranger-pages-restantes`, 275 mots et 30 suites d'alinéas). Tomes XII à XIV et fin du t. XV : faits le 2 janvier 2027
-(branche `claude/gueranger-tomes-12-14`, 49 lectures, 810 pages). `app/src/lib/gueranger-colonnes.test.ts` garde les quinze tomes. **Suite** : séparer
-les jours collés à la veille (saint Laurent, saint Louis, saint Martin…), dans tous les tomes. Liste, coquilles gardées, pages non relues : `docs/audits/GUERANGER_COLONNES_2026-12-30.md`.
+(branche `claude/gueranger-tomes-12-14`, 49 lectures, 810 pages). `app/src/lib/gueranger-colonnes.test.ts` garde les quinze tomes. Liste, coquilles gardées, pages non relues : `docs/audits/GUERANGER_COLONNES_2026-12-30.md`.
+
+## Guéranger : chaque jour sa lecture (2 janv. 2027, branche `claude/gueranger-jours-propres`)
+
+Le découpage d'origine avait laissé 113 jours à la suite d'un autre : la Chandeleur sous saint Pierre Nolasque, saint Martin sous le 9 novembre,
+presque tout le temps pascal sous le 2e dimanche après Pâques. Chaque jour a maintenant sa lecture (`jours_separes.tsv`), **ajoutée en fin de
+tome** : aucun rang ne change, les corrections de l'utilisateur restent à leur place. Fêtes de dimanche mises à leur date de 1954. Essai :
+`app/src/lib/gueranger-jours.test.ts`. Détail et textes encore absents : `docs/audits/GUERANGER_JOURS_2027-01-02.md`.
 
 ## Oraison à saint Gabriel (29 déc., branche `claude/oraison-saint-gabriel`)
 
@@ -912,7 +921,7 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
     data/somme`. Les fichiers intermédiaires (R.json, V.json, LA.json, TL.json, Dsel.json, scans) sont hors dépôt : à
     régénérer avec les scripts s'ils sont perdus. App : `app/src/lib/somme.ts` (article du jour d'après le marque-page
     de l'appareil, meta `marque-somme`), `/lecture/doctrine` (latin en regard comme l'Évangile), `lec:doctrine` comptée
-    dans « Lectures du jour » (programme, révision 2). **Suite** : q. 6-11 faites (25 nov., branche `claude/somme-suite`, « § » en tête d'une ligne corrigée = numéro qu'omet Lachat) ; q. 12-13 faites (29 déc., branche `claude/somme-q12-13` : pages entières dans `engine/somme/texte/`, portées dans `corrections_fr.txt` ; `R.json` n'est plus nécessaire pour elles ; « ¤ » en tête d'une ligne = raison du *Sed contra* que Lachat numérote avec les objections) ; q. 14-26 faites, tome I complet (1er janv. 2027, branches `claude/somme-q14`, `claude/somme-q19` ; q. 27-43, tome II, pages dans `texte/t2/`, branches `claude/somme-q39`, `claude/somme-q33`, `claude/somme-q27` : pages entières prises directement par `construire.py`, exemplaire de 1855 en contrôle, outils `comparer.py` et `bandes.py`, audit `docs/audits/RELECTURE_SOMME_2027-01-01.md`) ; fautes d'impression de 1880 corrigées d'après 1855, q. 1-43 (1er janv., branche `claude/somme-coquilles` : `engine/somme/coquilles_1855.tsv`, `coquilles.py`, audit `docs/audits/COQUILLES_SOMME_2027-01-01.md` ; les écarts de mots entre les deux tirages restent ceux de 1880) ; q. 44-49 faites (1er janv., branche `claude/somme-q44`, même règle dès le départ ; fin du t. IV de la léonine : depuis la q. 50, latin au t. V) ; suite : q. 50 et suivantes (les anges). Points douteux : `SOURCES_UTILISEES.md` (Somme).
+    dans « Lectures du jour » (programme, révision 2). **Suite** : q. 6-11 faites (25 nov., branche `claude/somme-suite`, « § » en tête d'une ligne corrigée = numéro qu'omet Lachat) ; q. 12-13 faites (29 déc., branche `claude/somme-q12-13` : pages entières dans `engine/somme/texte/`, portées dans `corrections_fr.txt` ; `R.json` n'est plus nécessaire pour elles ; « ¤ » en tête d'une ligne = raison du *Sed contra* que Lachat numérote avec les objections) ; q. 14-26 faites, tome I complet (1er janv. 2027, branches `claude/somme-q14`, `claude/somme-q19` ; q. 27-43, tome II, pages dans `texte/t2/`, branches `claude/somme-q39`, `claude/somme-q33`, `claude/somme-q27` : pages entières prises directement par `construire.py`, exemplaire de 1855 en contrôle, outils `comparer.py` et `bandes.py`, audit `docs/audits/RELECTURE_SOMME_2027-01-01.md`) ; fautes d'impression de 1880 corrigées d'après 1855, q. 1-43 (1er janv., branche `claude/somme-coquilles` : `engine/somme/coquilles_1855.tsv`, `coquilles.py`, audit `docs/audits/COQUILLES_SOMME_2027-01-01.md` ; les écarts de mots entre les deux tirages restent ceux de 1880) ; q. 44-49 faites (1er janv., branche `claude/somme-q44`, même règle dès le départ ; fin du t. IV de la léonine : depuis la q. 50, latin au t. V) ; q. 50-64 faites (1er janv., branche `claude/somme-q50` : le traité des anges, fin du tome II) ; q. 65-74 faites (2 janv., branche `claude/somme-q65` : l'œuvre des six jours ; tome III, pages dans `texte/t3/`, page imprimée = scan moins 9 ; exemplaire de 1855 : scan moins 2) ; q. 75-78 faites (2 janv., branche `claude/somme-q75` : l'ame, son union au corps, ses puissances ; q. 50-78 relues face au latin, `docs/audits/SOMME_FRANCAIS_LATIN_2027-01-02.md`, à refaire à chaque lot) ; q. 79-83 faites (2 janv., branche `claude/somme-q79` : l'intelligence, la volonté, le libre arbitre) ; q. 84-86 faites (branche `claude/somme-q84` : comment l'ame connoît les choses matérielles) ; suite : q. 87 et suivantes (scan n401), même tome ; latin : t. V de la léonine jusqu'à la q. 119. Points douteux : `SOURCES_UTILISEES.md` (Somme).
 14. **Cartes de communion et de communion spirituelle : faites (24 déc., branche `claude/carte-communion`).** Deux boutons sur
     Aujourd'hui ; conception et décisions dans `docs/conception/CARTE_COMMUNION_2026-12-24.md`.
     **Motif du jour pour chaque fin : fait (24 déc., branche `claude/carte-communion-motifs`)** : tableau approuvé dans

@@ -7,6 +7,8 @@ declare global {
 			carte?: 'communion' | 'spirituelle';
 			/** Illustration ouverte en plein écran (Illustration.svelte). */
 			contempler?: string;
+			/** Couronne ouverte sur la page « Mes couronnes ». */
+			couronne?: string;
 			/** Chapelet dit grain à grain (ChapeletGrains.svelte). */
 			grains?: true;
 			/** Écran du parcours de première ouverture (Ouverture.svelte), et combien d'écrans sont empilés derrière lui. */

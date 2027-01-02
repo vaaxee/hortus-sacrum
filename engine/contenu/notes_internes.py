@@ -23,7 +23,7 @@ RECUEILS = RACINE / 'data/recueils'
 OCR = 'texte lu à la machine sur les images du livre : des fautes de lecture sont possibles'
 # provenance d'un recueil : la même chose, sans nos outils ; l'ancienne passe dans `provenance_interne`
 PROVENANCES = {
-    'gueranger/index.json': '202 lectures sur 423 suivent les transcriptions de domgueranger.net (Avent → temps pascal) et '
+    'gueranger/index.json': '251 lectures sur 528 suivent les transcriptions de domgueranger.net (Avent → temps pascal) et '
                             'd’abbe-pivert.com, qui omettent les pièces latines ; les autres sont lues à la machine sur les images '
                             'du livre (archive.org, lanneliturgiqu01gu … lanneliturgiqu15gu) : des fautes de lecture sont possibles',
     'hamon.json': 'Google Livres ; texte comparé aux images du livre ; « … » à la place de ce qui y est illisible',

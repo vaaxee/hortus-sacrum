@@ -71,14 +71,18 @@ describe('L’Année liturgique : latin et français ne sont plus mêlés ligne 
 	});
 	it('passages rétablis d’après l’image', () => {
 		// t. XI, p. 618-619 : la Préface du dernier dimanche, latin puis français
-		expect(corps('11', 'T:Pent23-0')).toContain(
+		expect(corps('11', 'T:Pent24-0')).toContain(
 			"C'EST une chose vraiment digne et juste, Dieu tout-puissant, de vous glorifier, de chanter vos louanges"
 		);
 		// t. XII, p. 641-643
 		expect(corps('12', 'D:06-22')).toContain('CUM igitur ad verticem vicini montis Albanus pervenisset, carnifex');
 		// t. XIII, p. 480 ; t. XIV, p. 149 : deux oraisons aux colonnes mêlées
-		expect(corps('13', 'D:08-13')).toContain('DA, quæsumus omnipotens Deus : ut beatorum Martyrum tuorum Hippolyti et Cassiani veneranda solemnitas');
-		expect(corps('14', 'D:08-30')).toContain('MAJESTATEM tuam, Domine, supplices exoramus : ut, sicut nos jugiter Sanctorum tuorum commemoratione');
+		expect(corps('13', 'D:08-13')).toContain(
+			'DA, quæsumus omnipotens Deus : ut beatorum Martyrum tuorum Hippolyti et Cassiani veneranda solemnitas'
+		);
+		expect(corps('14', 'D:08-30')).toContain(
+			'MAJESTATEM tuam, Domine, supplices exoramus : ut, sicut nos jugiter Sanctorum tuorum commemoratione'
+		);
 		// t. VIII, p. 490-491
 		expect(corps('08', 'D:05-02')).toContain("Il fut fait diacre par l'évêque de cette ville, nommé Alexandre, auquel il devait succéder.");
 	});

@@ -20,6 +20,7 @@
 	import { breviaireDuJour, chargerCommuns, horsDuBreviaire, prechargerSemaine, type JourBreviaire } from '#lib/office/breviaire.ts';
 	import { enluminuresDuJour } from '#lib/office/enluminures.ts';
 	import { chargerParvum, parvumDuJour, type DonneesParvum } from '#lib/office/parvum.ts';
+	import { avecLeFrancais } from '#lib/office/breviaire-france.ts';
 	import { chargerHeureFr, rendreEnFrancais, type HeureFr } from '#lib/office/hugueny-fr.ts';
 	import { chargerPsautierFr, type PsautierFr } from '#lib/office/psautier-fr.ts';
 	import { extraire } from '#lib/programme/texte.ts';
@@ -119,7 +120,9 @@
 		}
 	}
 	const enRegard = $derived(breviaire === 'romain' && francais && !!fillion && !!romain);
-	const renduRomain = $derived(enRegard ? (t: string, h: string) => rendreEnFrancais(t, fillion, hugueny[h]) : undefined);
+	const renduRomain = $derived(
+		enRegard ? (t: string, h: string) => rendreEnFrancais(t, fillion, avecLeFrancais(hugueny[h], romain?.deFrance)) : undefined
+	);
 	const renduDuTexte = $derived(texte && ((t: string) => avecSonBouton(rendrePriere(texte, t), texte.id)));
 	const jourParvum = $derived(parvum ? parvumDuJour(parvum, date) : undefined);
 	const heuresParvum = $derived(jourParvum ? heuresDe(jourParvum.corps) : []);
@@ -224,7 +227,9 @@
 					{#each romain.deFrance ?? [] as m (m.fete)}
 						<span data-test="source-de-france"
 							>Mémoire de la France ({m.nom})&nbsp;: <a href={m.source.url}><em>{m.source.ouvrage}</em></a>, {m.source.edition}, p. {m
-								.source.page}.</span
+								.source.page}.{#if enRegard && m.francais}
+								Français : <a href={m.francais.source.url}><em>{m.francais.source.ouvrage}</em></a>, {m.francais.source.edition}, p. {m
+									.francais.source.page}.{/if}</span
 						>
 					{/each}
 					La traduction des leçons est sur

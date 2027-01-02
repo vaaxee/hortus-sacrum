@@ -32,10 +32,13 @@ GARDE_TRAIT = {'elle', 'elles', 'il', 'ils', 'on', 'même', 'mêmes', 'dessus', 
                'Christ', 'Esprit', 'Saint', 'dire'}
 
 # mots composés coupés à leur trait d'union : « non-/seulement », « tout-/puissant »
-COMPOSES = {('non', 'être'), ('non', 'êtres'), ('non', 'engendr'), ('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'simple')}
+COMPOSES = {('non', 'être'), ('non', 'êtres'), ('non', 'engendr'), ('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'simple'), ('soixante', 'quinziè')}
 
-# page imprimée = page du scan de 1880 moins le décalage ; tome II depuis la q. 27
-DECALAGE = {1: 3, 2: 9}
+# plusieurs réponses du latin que Lachat fond en un seul alinéa, numéros compris : (première, dernière)
+REUNIES = {'Iª q. 85 a. 6': (1, 3), 'Iª q. 85 a. 7': (1, 2)}
+
+# page imprimée = page du scan de 1880 moins le décalage ; tome II depuis la q. 27, tome III depuis la q. 65
+DECALAGE = {1: 3, 2: 9, 3: 9}
 
 
 def charger_corrections(path):
@@ -49,8 +52,8 @@ def charger_corrections(path):
 
 
 def page_entiere(n, tome=1):
-    """texte/NNN.txt (tome II : texte/t2/NNN.txt) : la page transcrite sur l'image, une ligne par ligne imprimée."""
-    chemin = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'texte', *(['t2'] if tome == 2 else []), f'{n}.txt')
+    """texte/NNN.txt (tomes II et III : texte/t2/NNN.txt, texte/t3/NNN.txt) : la page transcrite sur l'image, une ligne par ligne imprimée."""
+    chemin = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'texte', *([f't{tome}'] if tome > 1 else []), f'{n}.txt')
     return [dict(t=t.strip(), page=n) for t in open(chemin, encoding='utf-8') if t.strip()]
 
 
@@ -81,6 +84,12 @@ def recoller(a, b):
     avant = re.search(r'(\w+)-$', a)
     if avant and (avant.group(1).lower(), nu[:7]) in COMPOSES:
         return a + b
+    # « quel-/ques-uns » : le trait de coupure tombe, l'autre reste
+    if avant and avant.group(1).lower() == 'quel' and re.fullmatch(r'ques-unes?|ques-uns', nu):
+        return a[:-1] + b
+    # verbe coupé devant son pronom (« con-/noissent-ils ») : le trait de coupure tombe
+    if avant and re.fullmatch(r'[a-zà-ÿœæ]+-(t-)?(ils?|elles?|on|ce|je|tu|nous|vous)', nu) and not re.fullmatch(r'(ci|là|t)-.*', nu):
+        return a[:-1] + b
     if nu in GARDE_TRAIT or '-' in nu or (nu[:1].isupper() and not a[-2:-1].isupper()):
         return a + b
     return a[:-1] + b
@@ -100,7 +109,7 @@ def typo(s):
 
 
 INTITULE = re.compile(r'(A[RC]TICLES?|QUESTION)\b')
-MARQUE = re.compile(r'(\d+°|Il paro[iî]t|Mais |\(Conclusion|Il faut dire|Je réponds|Ces observations|Disons donc|'
+MARQUE = re.compile(r'(\d+°|Il paro[iî]t|Mais |\(Conclusion|Il faut dire|Je r[ée]ponds|Ces observations|Disons donc|'
                     r'(Premi|Deuxi|Secon|Troisi|Quatri|Cinqui|Sixi)[eè]m?e?ment\b)')
 FIN = re.compile(r'[.?!:»)]$')
 FORT = re.compile(r'[.»)]$')  # « 2° » après « : » ou « ? » : suite d'une énumération (prologues)
@@ -174,8 +183,9 @@ def decouper_article(ps, ref, sans_numero=None):
             # un seul alinéa, fermé d'ordinaire par « .) » (une fois par « » » : Iª q. 3 a. 1, faute d'impression)
             etat = 'apres-concl'
             continue
-        if p.startswith(('Je réponds aux', 'Je répond aux', 'Je réponds arguments', 'Ces observations renferment la réponse',
-                         'Ces réflexions donnent la réponse', 'Ces réflexions renferment la réponse')):
+        if p.startswith(('Je réponds aux', 'Je reponds aux', 'Je répond aux', 'Je réponds arguments', 'Ces observations renferment la réponse',
+                         'Ces réflexions donnent la réponse', 'Ces réflexions renferment la réponse',
+                         'A ces arguments, je réponds')):
             etat = 'rep'
             rep.append(p)
             continue
@@ -197,8 +207,6 @@ def decouper_article(ps, ref, sans_numero=None):
                 rep.append(p)
             else:
                 rep[-1] += '\n\n' + p
-    if not co:
-        raise SystemExit(f'{ref} : pas de corps de l’article')
     return obj, '\n\n'.join(sc), '\n\n'.join(co), rep
 
 
@@ -252,6 +260,13 @@ def main():
                             'isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation '
                             'du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image'},
     }
+    # depuis la q. 50, le latin est au tome V de l'édition léonine
+    LA_V = dict(source['la'],
+                ouvrage=source['la']['ouvrage'].replace('t. IV', 't. V').replace('I ad quaestionem XLIX', 'L ad quaestionem CXIX'),
+                edition=source['la']['edition'].replace('1888', '1889'),
+                url='https://archive.org/details/operaomniaiussu05thom',
+                transcription=source['la']['transcription'].replace('sth1001', 'sth1050'),
+                relecture=source['la']['relecture'].replace('1888', '1889').replace(' (corrections_la.txt)', ''))
     # depuis la q. 14 : pages entières lues à l'œil, l'exemplaire de 1855 (même composition) en contrôle
     SOURCE_1855 = dict(source['fr'], edition='Paris, Louis Vivès, 4e édition, 1880, tome premier (même composition que '
                                              'l’édition de 1855)',
@@ -264,9 +279,13 @@ def main():
         SOURCE_1855, edition=SOURCE_1855['edition'].replace('premier', 'deuxième'),
         url='https://archive.org/details/sommetheologique02thom',
         controle='https://archive.org/details/sommetheologique0002thom')}
+    SOURCES_1855[3] = dict(
+        SOURCE_1855, edition=SOURCE_1855['edition'].replace('premier', 'troisième'),
+        url='https://archive.org/details/sommetheologique03thom',
+        controle='https://archive.org/details/sommetheologique0003thom')
     for q in sorted(PAGES, key=int):
         p0, p1 = PAGES[q]
-        tome = 2 if int(q) >= 27 else 1
+        tome = 3 if int(q) >= 65 else 2 if int(q) >= 27 else 1
         decalage = DECALAGE[tome]
         lignes = []
         for n in range(p0, p1 + 1):
@@ -293,6 +312,12 @@ def main():
                 pages_art[cur][1] = l['page'] - decalage
         titre_fr = ps[1]
         i = 2
+        # question d'un seul article, sans intitulé (q. 71, 72) : la phrase d'annonce, puis l'article, au titre de la question
+        unique = not pages_art
+        if unique:
+            annonce, p1_ = re.match(r'(.+?[.]) ((?:Il paroît|Il semble) .*)$', ps[2], re.S).groups()
+            ps[2:3] = [annonce, 'ARTICLE I.', titre_fr, p1_]
+            pages_art[1] = [lignes[0]['page'] - decalage, lignes[-1]['page'] - decalage]
         pro = []
         while not INTITULE.match(ps[i]):
             pro.append(ps[i])
@@ -316,11 +341,16 @@ def main():
             titre = bloc[0]
             sans_numero = []
             obj, sc, co, rep = decouper_article(bloc[1:], ref, sans_numero)
+            if not co and la['co']:
+                raise SystemExit(f'{ref} : pas de corps de l’article')
             if len(obj) != len(la['arg']):
                 raise SystemExit(f'{ref} : {len(obj)} objections en français, {len(la["arg"])} en latin')
             joint = len(la['ad']) == len(rep) + 1 and la['ad'][-1].startswith('Ea vero quae sunt in contrarium')
             if joint:  # q. 13 a. 5
                 la['ad'][-2:] = ['\n\n'.join(la['ad'][-2:])]
+            reunies = REUNIES.get(ref)
+            if reunies:
+                la['ad'][reunies[0] - 1 : reunies[1]] = ['\n\n'.join(la['ad'][reunies[0] - 1 : reunies[1]])]
             if len(rep) != len(la['ad']) and not (len(rep) == 1 and len(la['ad']) <= 1):
                 print(f'{ref} : {len(rep)} réponses en français, {len(la["ad"])} en latin', file=sys.stderr)
             n = max(len(rep), len(la['ad']))
@@ -328,6 +358,10 @@ def main():
             reponses = [{'la': la['ad'][j] if j < len(la['ad']) else '', 'fr': rep[j] if j < len(rep) else ''}
                         for j in range(n)]
             notes = []
+            if unique:
+                notes.append('Cette question n’a qu’un article, sans intitulé propre : le titre est celui de la question.')
+            if not co and not la['co']:
+                notes.append('Cet article n’a pas de corps, ni dans l’édition léonine ni chez Lachat : les réponses suivent les objections.')
             if not sc and not la['sc']:
                 notes.append('Cet article n’a pas de « Sed contra », ni dans l’édition léonine ni chez Lachat.')
             elif not sc:
@@ -338,6 +372,8 @@ def main():
                 notes.append('Lachat numérote les raisons du « Sed contra » à la suite des objections ; les numéros sont rendus tels quels.')
             if joint:
                 notes.append(f'Lachat rend en une seule réponse, la {len(rep)}e, la dernière réponse du latin et la remarque qui la suit.')
+            if reunies:
+                notes.append(f'Lachat rend en un seul alinéa les réponses {reunies[0]} {"et" if reunies[1] - reunies[0] == 1 else "à"} {reunies[1]} du latin.')
             for j in non_traduites:
                 notes.append(f'La réponse {j} n’est pas traduite dans l’édition de Lachat : le latin est donné seul.')
             for s_ in sans_numero:
@@ -366,7 +402,7 @@ def main():
             'titre': {'la': tq['titre'], 'fr': titre_fr},
             'prooemium': {'la': Q['pr'], 'fr': '\n\n'.join(pro)},
             'articles': articles,
-            'source': dict(source, **({'fr': SOURCES_1855[tome]} if int(q) >= 14 else {}), pages_fr=[p0 - decalage, p1 - decalage]),
+            'source': dict(source, **({'fr': SOURCES_1855[tome]} if int(q) >= 14 else {}), **({'la': LA_V} if int(q) >= 50 else {}), pages_fr=[p0 - decalage, p1 - decalage]),
             'revision': 1,
         }
         coquilles.corriger(doc, coquilles.table().get(int(q), []))
