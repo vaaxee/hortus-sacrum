@@ -1,0 +1,232 @@
+{
+ "ref": "Iª q. 67",
+ "partie": "Ia",
+ "question": 67,
+ "titre": {
+  "la": "De opere distinctionis secundum se",
+  "fr": "De l’œuvre de distinction en elle-même."
+ },
+ "prooemium": {
+  "la": "Consequenter considerandum est de opere distinctionis secundum se et primo, de opere primae diei; secundo, de opere secundae diei; tertio, de opere tertiae. Circa primum quaeruntur quatuor. Primo, utrum lux proprie in spiritualibus dici possit. Secundo, utrum lux corporalis sit corpus. Tertio, utrum sit qualitas. Quarto, utrum conveniens fuit prima die fieri lucem.",
+  "fr": "Nous avons à étudier ensuite l’œuvre de distinction considérée en elle-même. Et d’abord l’œuvre du premier jour; puis celle du second jour; et enfin celle du troisième.\n\nSur le premier point quatre questions se présentent : 1° Le mot lumière s’applique-t-il proprement aux choses spirituelles? 2° La lumière corporelle est-elle un corps? 3° Est-elle une propriété? 4° Convenoit-il qu’elle fût faite le premier jour?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 67 a. 1",
+   "titre": {
+    "la": "Utrum lux proprie in spiritualibus dicatur",
+    "fr": "La lumière peut-elle être proprement rangée parmi les choses spirituelles?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod lux proprie in spiritualibus dicatur. Dicit enim Augustinus, IV super Gen. ad Litt., quod in spiritualibus melior et certior lux est, et quod *Christus non sic dicitur lux quo modo lapis, sed illud proprie, hoc figurative*.",
+     "fr": "Il paroît que le mot lumière s’applique proprement aux choses spirituelles. 1° Saint Augustin dit, Super Gen. ad lit. IV, 28 : « Dans les choses spirituelles, la lumière est plus parfaite et plus certaine. » Ce Père dit encore : « Le Christ n’est pas appelé lumière de la même manière qu’il est appelé pierre, le premier mot lui convient proprement et le second figurativement. »"
+    },
+    {
+     "la": "Praeterea, Dionysius, IV cap. de Div. Nom., ponit lumen inter nomina intelligibilia Dei. Nomina autem intelligibilia proprie dicuntur in spiritualibus. Ergo lux proprie dicitur in spiritualibus.",
+     "fr": "2° Saint Denis, dans son traité des Noms divins, place le mot lumière parmi les noms intelligibles de Dieu. Or les noms intelligibles s’appliquent proprement aux choses spirituelles. Donc la lumière a son sens propre dans les choses spirituelles."
+    },
+    {
+     "la": "Praeterea, apostolus dicit, ad Ephes. V, *omne quod manifestatur, lumen est*. Sed manifestatio magis proprie est in spiritualibus quam in corporalibus. Ergo et lux.",
+     "fr": "3° L’apôtre saint Paul dit, Ephes., V, 13 : « Tout ce qui se manifeste est lumière. » Mais la manifestation se réalise beaucoup plus proprement dans les choses spirituelles que dans les choses corporelles. Donc il en est de même de la lumière."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Ambrosius, in libro de fide, ponit splendorem inter ea quae de Deo metaphorice dicuntur.",
+    "fr": "Mais saint Ambroise dit au contraire, dans son traité de la Foi, que la splendeur est une des choses qui s’appliquent à Dieu d’une manière métaphorique."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod de aliquo nomine dupliciter convenit loqui, uno modo, secundum primam eius impositionem; alio modo, secundum usum nominis. Sicut patet in nomine visionis, quod primo impositum est ad significandum actum sensus visus; sed propter dignitatem et certitudinem huius sensus, extensum est hoc nomen, secundum usum loquentium, ad omnem cognitionem aliorum sensuum (dicimus enim, vide quomodo sapit, vel quomodo redolet, vel quomodo est calidum); et ulterius etiam ad cognitionem intellectus, secundum illud Matth. V, *beati mundo corde, quoniam ipsi Deum videbunt*. Et similiter dicendum est de nomine lucis. Nam primo quidem est institutum ad significandum id quod facit manifestationem in sensu visus, postmodum autem extensum est ad significandum omne illud quod facit manifestationem secundum quamcumque cognitionem. Si ergo accipiatur nomen luminis secundum suam primam impositionem, metaphorice in spiritualibus dicitur, ut Ambrosius dicit. Si autem accipiatur secundum quod est in usu loquentium ad omnem manifestationem extensum, sic proprie in spiritualibus dicitur.",
+    "fr": "Un nom peut être entendu de deux manières : Dans sa signification primitive d’abord et puis selon l’usage reçu. Cela paroît clairement dans le mot vision, lequel a été d’abord employé pour exprimer l’acte du sens de la vue; mais à cause de la noblesse et de la certitude qui distingue ce sens, ce mot s’applique par extension, dans l’usage ordinaire, à toutes connoissances résultant même des autres sens. Nous disons en effet : Voyez le goût de cet objet, voyez comme il sent, voyez comme il est chaud. Nous étendons ultérieurement ce mot à la connoissance intellectuelle, suivant cette parole de l’Evangile, Matth., V, 8 : « Heureux ceux qui ont le cœur pur, car ils verront Dieu. » Il faut donc en dire de même du mot lumière. En premier lieu il a été établi pour exprimer ce qui fai la manifestation au sens de la vue; puis il a exprimé par extension tout ce qui produit une manifestation ou connoissance quelconque. Si donc le mot lumière est pris dans sa signification primitive, ce n’est que métaphoriquement qu’on peut l’entendre des choses spirituelles, comme le dit saint Ambroise; mais s’il est entendu selon l’usage ordinaire qui l’applique à toute espèce de manifestation, il peut alors être proprement transporté aux choses spirituelles."
+   },
+   "reponses": [
+    {
+     "la": "Et per hoc patet responsio ad obiecta.",
+     "fr": "De là résulte clairement la réponse aux objections."
+    }
+   ],
+   "pages": {
+    "fr": [
+     36,
+     37
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 67 a. 2",
+   "titre": {
+    "la": "Utrum lux sit corpus",
+    "fr": "La lumière est-elle un corps?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod lux sit corpus. Dicit enim Augustinus, in libro de Lib. Arbit., quod *lux in corporibus primum tenet locum*. Ergo lux est corpus.",
+     "fr": "Il paroît que la lumière est un corps. 1° Saint Augustin dit, De lib. arbitr., V : « La lumière occupe le premier rang parmi les corps. » Donc la lumière est un corps."
+    },
+    {
+     "la": "Praeterea, philosophus dicit quod lumen est species ignis. Sed ignis est corpus. Ergo lumen est corpus.",
+     "fr": "2° Le Philosophe dit, Top., V, 3 : « La lumière est l’éclat du feu. » Or le feu est un corps. Donc la lumière l’est aussi."
+    },
+    {
+     "la": "Praeterea, ferri, intersecari, et reflecti est proprie corporum, haec autem omnia attribuuntur lumini vel radio. Coniunguntur etiam diversi radii et separantur, ut Dionysius dicit, II cap. de Div. Nom., quod etiam videtur non nisi corporibus convenire posse. Ergo lumen est corpus.",
+     "fr": "3° Etre transporté, divisé, réfléchi, c’est le propre des corps. Or tout cela convient à la lumière ou bien aux rayons; car divers rayons peuvent être réunis ou séparés, comme le dit saint Denis dans son traité des Noms divins. Puisque c’est là le propre des corps, il s’ensuit que la lumière est un corps."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, duo corpora non possunt simul esse in eodem loco. Sed lumen est simul cum aere. Ergo lumen non est corpus.",
+    "fr": "Mais c’est le contraire qu’il faut dire. Deux corps ne peuvent en effet se trouver ensemble dans le même lieu. Or la lumière se trouve avec l’air dans le même lieu. Donc la lumière n’est pas un corps."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod impossibile est lumen esse corpus. Quod quidem apparet tripliciter. Primo quidem, ex parte loci. Nam locus cuiuslibet corporis est alius a loco alterius corporis, nec est possibile, secundum naturam, duo corpora esse simul in eodem loco, qualiacumque corpora sint; quia contiguum requirit distinctionem in situ. Secundo, apparet idem ex ratione motus. Si enim lumen esset corpus, illuminatio esset motus localis corporis. Nullus autem motus localis corporis potest esse in instanti, quia omne quod movetur localiter, necesse est quod prius perveniat ad medium magnitudinis quam ad extremum. Illuminatio autem fit in instanti. Nec potest dici quod fiat in tempore imperceptibili. Quia in parvo spatio posset tempus latere, in magno autem spatio, puta ab oriente in occidentem, tempus latere non posset, statim enim cum sol est in puncto orientis, illuminatur totum hemisphaerium usque ad punctum oppositum. Est etiam aliud considerandum ex parte motus. Quia omne corpus habet motum naturalem determinatum, motus autem illuminationis est ad omnem partem, nec magis secundum circulum quam secundum rectitudinem. Unde manifestum est quod illuminatio non est motus localis alicuius corporis. Tertio, apparet idem ex parte generationis et corruptionis. Si enim lumen esset corpus, quando aer obtenebrescit per absentiam luminaris, sequeretur quod corpus luminis corrumperetur, et quod materia eius acciperet aliam formam. Quod non apparet, nisi aliquis dicat etiam tenebras esse corpus. Nec etiam apparet ex qua materia tantum corpus, quod replet medium hemisphaerium, quotidie generetur. Ridiculum est etiam dicere quod ad solam absentiam luminaris, tantum corpus corrumpatur. Si quis etiam dicat quod non corrumpitur, sed simul cum sole accedit et circumfertur, quid dici poterit de hoc, quod ad interpositionem alicuius corporis circa candelam, tota domus obscuratur? Nec videtur quod lumen congregetur circa candelam, quia non apparet ibi maior claritas post quam ante. Quia ergo omnia haec non solum rationi, sed sensui etiam repugnant, dicendum est quod impossibile est lumen esse corpus.",
+    "fr": "Il est impossible que la lumière soit un corps. Et cela peut être démontré de trois manières. Premièrement, sous le rapport du lieu. Car le lieu d’un corps quelconque est différent du lieu d’un autre corps; et il n’est pas possible dans l’ordre de la nature que deux corps occupent en même temps un même lieu, quels que soient ces corps, puisque la contiguïté exige la distinction des positions réciproques. Secondement, sous le rapport du mouvement. Si la lumière étoit un corps, l’illumination seroit un mouvement local et corporel. Or il n’est aucun mouvement local et corporel qui puisse être instantané; car tout ce qui a un mouvement local doit parvenir au milieu de l’espace par exemple avant d’en atteindre l’extrémité; et l’illumination est instantanée sur tous les points. On ne peut pas dire que l’illumination se produise dans un instant imperceptible; car si le temps pouvoit être inaperçu dans un petit espace, il ne pourroit l’être dans un espace très-considérable, par exemple de l’orient à l’occident. Aussitôt en effet que le soleil brille à un point de l’horizon, tout l’hémisphère est illuminé jusqu’à l’extrémité opposée. Sous le rapport du mouvement, il y a encore une autre chose à considérer : c’est que tout corps a son mouvement naturel et déterminé. Or le mouvement de l’illumination se fait sur tous les points, et pas plus en ligne circulaire qu’en ligne droite. Il est donc manifeste que l’illumination n’est pas le mouvement local d’un corps. Cela se démontre encore sous le rapport de la génération et de la corruption. Si la lumière étoit un corps, quand l’air s’obscurcit par l’absence du corps lumineux, la lumière devroit se corrompre, sa matière recevroit une autre forme. C’est ce qui n’est pas, à moins qu’on ne dise que les ténèbres aussi sont un corps. On ne voit pas d’ailleurs de quelle matière seroit chaque jour engendré un corps assez grand pour remplir tout un hémisphère. Il est en outre ridicule de dire qu’un si grand corps se corrompt par la seule absence du luminaire. Que si l’on prétend que la lumière ne se corrompt pas, mais bien qu’elle accompagne le soleil et se répand par son influence, que pourra-t-on dire quand une maison est plongée dans l’obscurité parce qu’un corps opaque aura été placé autour du flambeau qui l’éclairoit? Il ne paroît pas que la lumière se soit concentrée autour de ce flambeau, car il n’y a pas plus de clarté qu’auparavant. Ce n’est donc pas la raison seule, ce sont encore les sens qui nous obligent à conclure que la lumière ne sauroit être un corps."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Augustinus accipit lucem pro corpore lucido in actu, scilicet pro igne, quod inter quatuor elementa nobilissimum est.",
+     "fr": "Je réponds aux arguments : 1° Saint Augustin entend par lumière un corps lumineux en acte, c’est-à-dire le feu, le plus noble des quatre éléments."
+    },
+    {
+     "la": "Ad secundum dicendum quod Aristoteles lumen nominat ignem in propria materia, sicut ignis in materia aerea dicitur flamma, et in materia terrea dicitur carbo. Non tamen est multum curandum de eis exemplis quae Aristoteles inducit in libris logicalibus, quia inducit ea ut probabilia secundum opinionem aliorum.",
+     "fr": "2° Aristote nomme lumière le feu considéré dans sa matière propre; le feu dans la matière éthérée est appelé flamme, et charbon dans la matière terrestre. Du reste il ne faut pas attacher trop d’importance à ces exemples cités par Aristote dans ses Traités de Logique; car il ne les rapporte que comme des choses probables dans l’opinion d’autres auteurs."
+    },
+    {
+     "la": "Ad tertium dicendum quod omnia illa attribuuntur lumini metaphorice, sicut etiam possent attribui calori. Quia enim motus localis est naturaliter primus motuum, ut probatur in VIII Physic., utimur nominibus pertinentibus ad motum localem, in alteratione et in omnibus motibus, sicut etiam nomen distantiae derivatum est a loco ad omnia contraria, ut dicitur in X Metaphys.",
+     "fr": "3° Ce qui est dit de la lumière doit être entendu métaphoriquement et pourroit également être dit de la chaleur. Comme le mouvement local est en effet le premier des mouvements, suivant la doctrine d’Aristote, nous nous servons d’expressions appartenant au mouvement local pour les appliquer à toutes sortes de mouvements, en les détournant de leur sens primitif; de la même manière que le mot distance, par exemple, emprunté aux rapports de lieu, s’applique à toutes les choses contraires, comme le fait également observer le Philosophe."
+    }
+   ],
+   "pages": {
+    "fr": [
+     38,
+     40
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 67 a. 3",
+   "titre": {
+    "la": "Utrum lux sit qualitas",
+    "fr": "La lumière est-elle une qualité?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod lux non sit qualitas. Omnis enim qualitas permanet in subiecto etiam postquam agens discesserit; sicut calor in aqua postquam removetur ab igne. Sed lumen non remanet in aere recedente luminari. Ergo lumen non est qualitas.",
+     "fr": "Il paroît que la lumière n’est pas une qualité. 1° Toute qualité demeure dans son sujet, après même que l’agent s’est retiré; ainsi la chaleur demeure dans l’eau alors même que l’eau n’est plus sur le feu. Or la lumière ne demeure pas dans l’air quand le corps lumineux s’est retiré. Donc la lumière n’est pas une qualité."
+    },
+    {
+     "la": "Praeterea, omnis qualitas sensibilis habet contrarium; sicut calido contrariatur frigidum, et albo nigrum. Sed lumini nihil est contrarium, tenebra enim est privatio luminis. Ergo lumen non est qualitas sensibilis.",
+     "fr": "2° Toute qualité sensible a son contraire; ainsi le chaud a le froid pour contraire, au blanc est opposé le noir. Mais la lumière n’a pas de contraires; car l’obscurité n’est que la privation de la lumière. Donc la lumière n’est pas une qualité sensible."
+    },
+    {
+     "la": "Praeterea, causa est potior effectu. Sed lux caelestium corporum causat formas substantiales in istis inferioribus. Dat etiam esse spirituale coloribus, quia facit eos visibiles actu. Ergo lux non est aliqua qualitas sensibilis, sed magis substantialis forma, aut spiritualis.",
+     "fr": "3° La cause est antérieure à l’effet. Or la lumière des corps célestes produit les formes substantielles dans les corps inférieurs; elle donne même l’être intelligible aux couleurs, puisqu’elle les rend visibles en acte. Donc la lumière n’est pas une qualité sensible, mais plutôt une forme substantielle ou spirituelle."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Damascenus dicit, in libro I, quod lux est quaedam qualitas.",
+    "fr": "Mais saint Jean Damascène dit au contraire que la lumière est une certaine qualité."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod quidam dixerunt quod lumen in aere non habet esse naturale, sicut color in pariete; sed esse intentionale, sicut similitudo coloris in aere. Sed hoc non potest esse, propter duo. Primo quidem, quia lumen denominat aerem, fit enim aer luminosus in actu. Color vero non denominat ipsum, non enim dicitur aer coloratus. Secundo, quia lumen habet effectum in natura, quia per radios solis calefiunt corpora. Intentiones autem non causant transmutationes naturales. Alii vero dixerunt quod lux est forma substantialis solis. Sed hoc etiam apparet impossibile, propter duo. Primo quidem, quia nulla forma substantialis est per se sensibilis, quia quod quid est est obiectum intellectus, ut dicitur in III de anima. Lux autem est secundum se visibilis. Secundo, quia impossibile est ut id quod est forma substantialis in uno, sit forma accidentalis in alio, quia formae substantiali per se convenit constituere in specie; unde semper et in omnibus adest ei. Lux autem non est forma substantialis aeris, alioquin, ea recedente, corrumperetur. Unde non potest esse forma substantialis solis. Dicendum est ergo quod, sicut calor est qualitas activa consequens formam substantialem ignis, ita lux est qualitas activa consequens formam substantialem solis, vel cuiuscumque alterius corporis a se lucentis, si aliquod aliud tale est. Cuius signum est, quod radii diversarum stellarum habent diversos effectus, secundum diversas naturas corporum.",
+    "fr": "Quelques-uns ont prétendu que la lumière n’avoit pas dans l’air son être naturel, comme la couleur sur le mur; et qu’elle n’avoit là qu’une sorte d’être intentionnel, comme l’image de la couleur dans l’air. Mais cela ne sauroit avoir lieu pour deux raisons. La première, c’est que le nom de lumière s’applique immédiatement à l’air; ainsi l’air devient lumineux en acte; tandis qu’il n’en est pas de même de la couleur, puisqu’on ne dit pas que l’air est coloré. La seconde raison, c’est que la lumière exerce son action dans la nature, puisque les corps se réchauffent par les rayons du soleil; tandis que les vertus intentionnelles ne causent aucune modification dans la nature. D’autres ont prétendu que la lumière étoit la forme substantielle du soleil. Mais cela est également impossible pour deux raisons : d’abord parce qu’aucune forme substantielle n’est pas sensible par elle-même, car la substance même d’une chose est l’objet de l’intellect, comme le dit le Philosophe; et la lumière est visible par elle-même. Il est impossible, en second lieu, que ce qui est forme substantielle dans une chose soit forme accidentelle dans une autre; car c’est le propre de la forme substantielle de constituer l’être dans son espèce, et cette propriété lui est inhérente toujours et partout. Or la lumière n’est pas la forme substantielle de l’air; sans cela l’air se corromproit quand elle se retire. Donc elle n’est pas non plus la forme substantielle du soleil. Il faut dire par conséquent que comme la chaleur est la qualité active qui accompagne la forme substantielle du feu, la lumière est la qualité active qui accompagne la forme substantielle du soleil ou de tout autre corps lumineux de soi, s’il en existe. Et la preuve de cela, c’est que les rayons des diverses étoiles produisent des effets divers suivant les différentes natures des corps."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, cum qualitas consequatur formam substantialem, diversimode se habet subiectum ad receptionem qualitatis, sicut se habet ad receptionem formae. Cum enim materia perfecte recipit formam, firmiter stabilitur etiam qualitas consequens formam; sicut si aqua convertatur in ignem. Cum vero forma substantialis recipitur imperfecte, secundum inchoationem quandam, qualitas consequens manet quidem aliquandiu, sed non semper; sicut patet in aqua calefacta, quae redit ad suam naturam. Sed illuminatio non fit per aliquam transmutationem materiae ad susceptionem formae substantialis, ut fiat quasi inchoatio aliqua formae. Et ideo lumen non remanet nisi ad praesentiam agentis.",
+     "fr": "Je réponds aux arguments : 1° La qualité étant inhérente à la forme substantielle, le sujet peut être diversement affecté par la présence de cette qualité comme il l’est par la présence de la forme. Quand la matière reçoit parfaitement la forme, la qualité qui accompagne la forme a plus de force et de stabilité, comme par exemple si l’eau étoit changée en feu. Mais quand la forme substantielle est reçue d’une manière imparfaite et n’est en quelque sorte qu’ébauchée, la qualité qui l’accompagne ne subsiste que pour un temps limité; comme on le voit dans l’eau chauffée, laquelle revient ensuite à sa nature. L’illumination ne se produit pas par une certaine transformation de la matière provenant de la présence d’une forme substantielle, en sorte qu’il y ait au moins un commencement de forme. Et voilà pourquoi la lumière ne subsiste que pendant la présence de l’agent."
+    },
+    {
+     "la": "Ad secundum dicendum quod accidit luci quod non habeat contrarium, inquantum est qualitas naturalis primi corporis alterantis, quod est a contrarietate elongatum.",
+     "fr": "2° La lumière n’a pas de contraire comme étant une qualité naturelle d’un premier corps, qui est la source de cette même lumière et qui est exempt de contrariété."
+    },
+    {
+     "la": "Ad tertium dicendum quod, sicut calor agit ad formam ignis quasi instrumentaliter in virtute formae substantialis, ita lumen agit quasi instrumentaliter in virtute corporum caelestium ad producendas formas substantiales, et ad hoc quod faciat colores visibiles actu, inquantum est qualitas primi corporis sensibilis.",
+     "fr": "3° De même que la chaleur agit, pour produire la forme du feu, par manière d’instrument et par la vertu de la forme substantielle; de même aussi la lumière agit par manière d’instrument et par la vertu des corps célestes, pour produire des formes substantielles et pour rendre les couleurs visibles en acte; elle agit ainsi en tant qu’elle est une qualité du premier corps sensible."
+    }
+   ],
+   "pages": {
+    "fr": [
+     40,
+     43
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 67 a. 4",
+   "titre": {
+    "la": "Utrum convenienter lucis productio in prima die ponatur",
+    "fr": "La production de la lumière est-elle convenablement placée au premier jour?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod inconvenienter lucis productio in prima die ponatur. Est enim lux qualitas quaedam, ut dictum est. Qualitas autem, cum sit accidens, non habet rationem primi, sed magis rationem postremi. Non ergo prima die debet poni productio lucis.",
+     "fr": "Il paroît que la production de la lumière n’est pas convenablement placée au premier jour. 1° La lumière est une certaine qualité, comme on vient de le dire. Or une qualité étant un accident ne doit pas venir en premier lieu, et n’est rationnellement qu’une conséquence. Ce n’est donc pas au premier jour qu’il faut placer la production de la lumière."
+    },
+    {
+     "la": "Praeterea, per lucem distinguitur nox a die. Hoc autem fit per solem, qui ponitur factus die quarta. Ergo non debuit poni productio lucis prima die.",
+     "fr": "2° C’est au moyen de la lumière que la nuit est distinguée du jour. Or cela se fait par le soleil qui n’est dit avoir été créé que le quatrième jour. Donc ce n’est pas au premier jour que devoit être placée la création de la lumière."
+    },
+    {
+     "la": "Praeterea, nox et dies fit per circularem motum corporis lucidi. Sed circularis motus est proprius firmamenti, quod legitur factum die secunda. Ergo non debuit poni in prima die productio lucis distinguentis noctem et diem.",
+     "fr": "3° La nuit et le jour se produisent par le mouvement circulaire d’un corps lumineux. Or le mouvement circulaire est le mouvement propre du firmament qui n’est dit avoir été fait que le second jour. Donc ce n’est pas au premier jour que dut être créée la lumière destinée à marquer la distinction du jour et de la nuit."
+    },
+    {
+     "la": "Si dicatur quod intelligitur de luce spirituali, contra, lux quae legitur facta prima die, facit distinctionem a tenebris. Sed non erant in principio spirituales tenebrae, quia etiam Daemones fuerunt a principio boni, ut supra dictum est. Non ergo prima die debuit poni productio lucis.",
+     "fr": "4° Si l’on dit qu’il faut entendre cela de la lumière spirituelle, nous répondrons que la lumière créée au premier jour est mise en opposition avec les ténèbres. Or il n’y avoit pas au commencement des ténèbres spirituelles, puisque les démons avoient eux-mêmes été bons à l’origine, ainsi que nous l’avons expliqué plus haut. Donc il ne falloit pas placer au premier jour la création de la lumière."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, id sine quo non potest esse dies, oportuit fieri in prima die. Sed sine luce non potest esse dies. Ergo oportuit lucem fieri prima die.",
+    "fr": "Mais disons au contraire que la chose sans laquelle le jour ne peut pas être devoit sans doute être créée le premier jour. Or le jour ne peut pas être sans la lumière. Donc c’est au premier jour que la lumière a dû être faite."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod de productione lucis est duplex opinio. Augustino enim videtur quod non fuerit conveniens Moysen praetermisisse spiritualis creaturae productionem. Et ideo dicit quod, cum dicitur, in principio creavit Deus caelum et terram, per caelum intelligitur spiritualis natura adhuc informis, per terram autem intelligitur materia informis corporalis creaturae. Et quia natura spiritualis dignior est quam corporalis, fuit prius formanda. Formatio igitur spiritualis naturae significatur in productione lucis, ut intelligatur de luce spirituali formatio enim naturae spiritualis est per hoc quod illuminatur ut adhaereat verbo Dei. Aliis autem videtur quod sit praetermissa a Moyse productio spiritualis creaturae. Sed huius rationem diversimode assignant. Basilius enim dicit quod Moyses principium narrationis suae fecit a principio quod ad tempus pertinet sensibilium rerum; sed spiritualis natura, idest angelica, praetermittitur, quia fuit ante creata. Chrysostomus autem assignat aliam rationem. Quia Moyses loquebatur rudi populo, qui nihil nisi corporalia poterat capere; quem etiam ab idololatria revocare volebat. Assumpsissent autem idololatriae occasionem, si propositae fuissent eis aliquae substantiae supra omnes corporeas creaturas, eas enim reputassent deos, cum etiam proni essent ad hoc quod solem et lunam et stellas colerent tanquam deos; quod eis inhibetur Deut. IV. Praemissa autem fuerat Gen. I, circa creaturam corporalem multiplex informitas, una quidem in hoc quod dicebatur, terra erat inanis et vacua; alia vero in hoc quod dicebatur, tenebrae erant super faciem abyssi. Necessarium autem fuit ut informitas tenebrarum primo removeretur per lucis productionem, propter duo. Primo quidem, quia lux, ut dictum est, est qualitas primi corporis, unde secundum eam primo fuit mundus formandus. Secundo, propter communitatem lucis, communicant enim in ea inferiora corpora cum superioribus. Sicut autem in cognitione proceditur a communioribus, ita etiam in operatione, nam prius generatur vivum quam animal, et animal quam homo, ut dicitur in libro de Gener. Animal. Sic ergo oportuit ordinem divinae sapientiae manifestari, ut primo inter opera distinctionis produceretur lux, tanquam primi corporis forma, et tanquam communior. Basilius autem ponit tertiam rationem, quia per lucem omnia alia manifestantur. Potest et quarta ratio addi, quae in obiiciendo est tacta, quia dies non potest esse sine luce; unde oportuit in prima die fieri lucem.",
+    "fr": "Il existe deux sentiments sur la production de la lumière. Saint Augustin donnant à entendre qu’il ne convenoit pas que Moïse eût omis entièrement de rapporter la création spirituelle, dit que dans ce texte : Dieu créa au commencement le ciel et la terre, le mot ciel représente la nature spirituelle encore informe, et le mot terre représente la matière informe de la créature corporelle. Or comme la nature spirituelle est plus noble que la nature corporelle, elle a dû être formée la première; et la formation de la nature spirituelle est exprimée par la production de la lumière, laquelle doit être entendue de la lumière spirituelle, car la formation de la nature spirituelle consiste dans son illumination, c’est par là qu’elle adhère au Verbe de Dieu. D’autres Pères jugent que Moïse a réellement omis la production de la créature spirituelle. Mais ils expliquent diversement ce silence. Saint Basile dit que Moïse prend le commencement de sa narration à l’origine du temps tel qu’il s’applique aux choses sensibles; et que la nature spirituelle ou angélique devoit être omise par lui comme ayant été créée auparavant. Saint Chrysostôme en donne une autre raison : c’est que Moïse parloit à un peuple grossier qui ne pouvoit rien comprendre que les choses corporelles, et qu’il vouloit d’ailleurs détourner de l’idolâtrie. Et ce peuple eût trouvé une occasion d’idolâtrie dans la révélation des substances supérieures à toutes les créatures corporelles, substances qu’il n’auroit pas manqué de regarder comme des dieux, puisqu’il éprouvoit une si grande propension à rendre les honneurs divins au soleil, à la lune et aux étoiles; superstition qui lui est défendue par le Deutéronome. Moïse, en parlant de la créature corporelle, avoit posé sous plusieurs rapports la matière informe. Premièrement, quand il avoit dit : La terre étoit informe et toute nue; puis encore dans ces autres paroles : Les ténèbres étoient sur la face de l’abîme. Or il falloit que cet état informe des ténèbres fût écarté le premier par la production de la lumière, et cela pour deux raisons : d’abord parce que la lumière est comme nous l’avons dit la qualité du premier corps, c’est donc par elle qu’a dû commencer la formation du monde; puis à cause de la généralité de la lumière, car c’est par elle que les corps inférieurs sont en rapport avec les corps supérieurs. Et de même que dans l’intelligence des choses on va du plus commun au moins commun; de même en est-il dans l’opération. Ainsi l’être vivant vient à l’existence avant l’animal, et l’animal avant l’homme, comme il est dit dans le livre de la Génération des animaux. Il a donc fallu que dans l’ordre de la sagesse divine, parmi les œuvres de distinction, la lumière figurât la première, comme étant la forme du premier corps et la qualité la plus générale. Saint Basile ajoute une troisième raison, c’est que toutes les autres œuvres sont manifestées par la lumière. On peut enfin ajouter une quatrième raison qui a été touchée dans les objections, c’est que le jour ne peut pas exister sans la lumière. Il a donc fallu que la lumière ait été faite au premier jour."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, secundum opinionem quae ponit informitatem materiae duratione praecedere formationem, oportet dicere quod materia a principio fuerit creata sub formis substantialibus; postmodum vero fuerit formata secundum aliquas conditiones accidentales, inter quas primum locum obtinet lux.",
+     "fr": "Je réponds aux arguments : 1° Dans l’opinion de ceux qui veulent que la matière informe ait précédé par le temps la matière formée, il faut dire que la matière informe a été créée au commencement sous des formes substantielles, et qu’ensuite elle a été formée dans des conditions accidentelles parmi lesquelles la lumière occupe le premier rang."
+    },
+    {
+     "la": "Ad secundum dicendum quod quidam dicunt lucem illam fuisse quandam nubem lucidam, quae postmodum, facto sole, in materiam praeiacentem rediit. Sed istud non est conveniens. Quia Scriptura in principio Genesis commemorat institutionem naturae, quae postmodum perseverat, unde non debet dici quod aliquid tunc factum fuerit, quod postmodum esse desierit. Et ideo alii dicunt quod illa nubes lucida adhuc remanet, et est coniuncta soli, ut ab eo discerni non possit. Sed secundum hoc, illa nubes superflua remaneret, nihil autem est vanum in operibus Dei. Et ideo alii dicunt quod ex illa nube formatum est corpus solis. Sed hoc etiam dici non potest, si ponatur corpus solis non esse de natura quatuor elementorum, sed esse incorruptibile per naturam quia secundum hoc, materia eius non potest esse sub alia forma. Et ideo est dicendum, ut Dionysius dicit IV cap. de Div. Nom., quod illa lux fuit lux solis, sed adhuc informis, quantum ad hoc, quod iam erat substantia solis, et habebat virtutem illuminativam in communi; sed postmodum data est ei specialis et determinata virtus ad particulares effectus. Et secundum hoc, in productione huius lucis distincta est lux a tenebris, quantum ad tria. Primo quidem, quantum ad causam, secundum quod in substantia solis erat causa luminis, in opacitate autem terrae causa tenebrarum. Secundo, quantum ad locum, quia in uno hemisphaerio erat lumen, in alio tenebrae. Tertio, quantum ad tempus, quia in eodem hemisphaerio secundum unam partem temporis erat lumen, secundum aliam tenebrae. Et hoc est quod dicitur, *lucem vocavit diem, et tenebras noctem*.",
+     "fr": "2° Quelques-uns pensent que la lumière fut d’abord une sorte de nuée lumineuse, et que celle-ci revint à sa matière première après la création du soleil. Mais c’est là une chose qu’on ne sauroit admettre; car l’Ecriture pose au commencement de la Genèse l’institution de la nature, qui a dû persister ensuite; il n’est donc pas permis de dire qu’une chose faite à ce moment a cessé d’être plus tard. Aussi quelques-uns disent-ils que cette nuée lumineuse subsiste encore et qu’elle est unie au soleil de manière à ne pouvoir en être discernée. Mais dans cette opinion cette nuée seroit inutile; et il n’y a rien d’inutile dans les œuvres de Dieu. Et voilà pourquoi d’autres ont dit que de cette nuée a été formé le corps du soleil. Mais c’est ce qu’il n’est pas non plus permis de dire, si l’on suppose que le corps du soleil n’est pas de la nature des quatre éléments et qu’il est incorruptible par nature; car alors sa matière ne peut être sous une autre forme. Il faut dire par conséquent avec saint Denis que cette lumière étoit la lumière même du soleil, mais dans un état encore informe, c’est-à-dire étant déjà la substance du soleil et possédant en général la puissance lumineuse, et qu’ensuite cette puissance est devenue spéciale et déterminée, propre à produire certains effets. Et dans ce sens, dès la création de cette lumière, la lumière a été distinguée des ténèbres sous un triple rapport : D’abord sous le rapport de la cause, en tant que dans la substance du soleil se trouvoit la cause de la lumière, et dans l’opacité de la terre la cause des ténèbres; puis sous le rapport du lieu, puisque dans un hémisphère se trouvoit la lumière, et l’obscurité dans un autre; enfin sous le rapport du temps, puisque dans le même hémisphère la lumière et les ténèbres se succédoient dans des temps différents; ce qui est exprimé par ces mots : Il appela la lumière jour et les ténèbres nuit."
+    },
+    {
+     "la": "Ad tertium dicendum quod Basilius dicit lucem et tenebras tunc fuisse per emissionem et contractionem luminis, et non per motum. Sed contra hoc obiicit Augustinus quod nulla ratio esset huius vicissitudinis emittendi et retrahendi luminis; cum homines et animalia non essent, quorum usibus hoc deserviret. Et praeterea hoc non habet natura corporis lucidi, ut retrahat lumen in sui praesentia, sed miraculose potest hoc fieri, in prima autem institutione naturae non quaeritur miraculum, sed quid natura rerum habeat, ut Augustinus dicit. Et ideo dicendum est quod duplex est motus in caelo. Unus communis toti caelo, qui facit diem et noctem, et iste videtur institutus primo die. Alius autem est, qui diversificatur per diversa corpora; secundum quos motus fit diversitas dierum ad invicem, et mensium et annorum. Et ideo in prima die fit mentio de sola distinctione noctis et diei, quae fit per motum communem. In quarta autem die fit mentio de diversitate dierum et temporum et annorum, cum dicitur, *ut sint in tempora et dies et annos*; quae quidem diversitas fit per motus proprios.",
+     "fr": "3° D’après saint Basile, la lumière et les ténèbres se succédoient alors par l’émission et le retrait de la lumière et non par le mouvement.\n\nMais à cela saint Augustin objecte qu’il n’existoit alors aucune raison pour que la lumière fût ainsi successivement émise et retirée, puisqu’il n’y avoit ni hommes ni animaux à qui cette succession pût être utile. La nature d’un corps lumineux ne sauroit en outre retirer la lumière tandis que ce corps est présent; cela ne pourroit avoir lieu que d’une manière miraculeuse. Or dans la première institution de la nature, il ne faut pas avoir recours au miracle, on doit voir seulement ce qu’exige la nature des choses, comme le dit le même saint Augustin. Voilà pourquoi il faut reconnoître qu’il existe dans le ciel un double mouvement : un mouvement commun à tout le ciel et duquel résulte le jour et la nuit, et celui-là paroît avoir été établi le premier jour; un mouvement qui se diversifie suivant les différents corps et duquel résulte la diversité des jours entre eux aussi bien que celle des mois et des années. C’est pour cela qu’au premier jour se trouve seulement mentionnée la distinction du jour et de la nuit, laquelle est produite par le mouvement commun. C’est au quatrième jour qu’il est question de la diversité des jours, des temps et des années, quand il est dit des luminaires du firmament : « Pour qu’ils servent à marquer les temps, les jours et les années. » Cette diversité est produite par les mouvements propres."
+    },
+    {
+     "la": "Ad quartum dicendum quod, secundum Augustinum, informitas non praecedit formationem duratione. Unde oportet dicere quod per lucis productionem intelligatur formatio spiritualis creaturae non quae est per gloriam perfecta, cum qua creata non fuit; sed quae est per gratiam perfecta, cum qua creata fuit, ut dictum est. Per hanc ergo lucem facta est divisio a tenebris, idest ab informitate alterius creaturae non formatae. Vel, si tota creatura simul formata fuit, facta est distinctio a tenebris spiritualibus, non quae tunc essent (quia Diabolus non fuit creatus malus); sed quas Deus futuras praevidit.",
+     "fr": "4° La matière informe n’ayant pas précédé par le temps, suivant saint Augustin, la matière formée, la production de la lumière, signifie dans cette opinion, la formation de la créature spirituelle, non de celle qui a été perfectionnée par la gloire, puisqu’elle n’a pas été créée avec cette gloire, comme nous l’avons dit ailleurs, mais de celle qui existoit par la grace, avec laquelle elle fut créée. Or par cette formation, la lumière se trouve encore séparée des ténèbres, c’est-à-dire d’une autre créature laissée dans un état informe. Si toute la créature a néanmoins été formée en même temps, la distinction n’a pas été faite par rapport à des ténèbres spirituelles déjà existantes, puisque le diable n’a pas été fait mauvais; elle l’a été par rapport à des ténèbres que Dieu prévoyoit devoir exister."
+    }
+   ],
+   "pages": {
+    "fr": [
+     43,
+     48
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome troisième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique03thom",
+   "controle": "https://archive.org/details/sommetheologique0003thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   35,
+   48
+  ]
+ },
+ "revision": 1
+}

@@ -34,8 +34,8 @@ GARDE_TRAIT = {'elle', 'elles', 'il', 'ils', 'on', 'même', 'mêmes', 'dessus', 
 # mots composés coupés à leur trait d'union : « non-/seulement », « tout-/puissant »
 COMPOSES = {('non', 'être'), ('non', 'êtres'), ('non', 'engendr'), ('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'simple')}
 
-# page imprimée = page du scan de 1880 moins le décalage ; tome II depuis la q. 27
-DECALAGE = {1: 3, 2: 9}
+# page imprimée = page du scan de 1880 moins le décalage ; tome II depuis la q. 27, tome III depuis la q. 65
+DECALAGE = {1: 3, 2: 9, 3: 9}
 
 
 def charger_corrections(path):
@@ -49,8 +49,8 @@ def charger_corrections(path):
 
 
 def page_entiere(n, tome=1):
-    """texte/NNN.txt (tome II : texte/t2/NNN.txt) : la page transcrite sur l'image, une ligne par ligne imprimée."""
-    chemin = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'texte', *(['t2'] if tome == 2 else []), f'{n}.txt')
+    """texte/NNN.txt (tomes II et III : texte/t2/NNN.txt, texte/t3/NNN.txt) : la page transcrite sur l'image, une ligne par ligne imprimée."""
+    chemin = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'texte', *([f't{tome}'] if tome > 1 else []), f'{n}.txt')
     return [dict(t=t.strip(), page=n) for t in open(chemin, encoding='utf-8') if t.strip()]
 
 
@@ -178,7 +178,8 @@ def decouper_article(ps, ref, sans_numero=None):
             etat = 'apres-concl'
             continue
         if p.startswith(('Je réponds aux', 'Je reponds aux', 'Je répond aux', 'Je réponds arguments', 'Ces observations renferment la réponse',
-                         'Ces réflexions donnent la réponse', 'Ces réflexions renferment la réponse')):
+                         'Ces réflexions donnent la réponse', 'Ces réflexions renferment la réponse',
+                         'A ces arguments, je réponds')):
             etat = 'rep'
             rep.append(p)
             continue
@@ -200,8 +201,6 @@ def decouper_article(ps, ref, sans_numero=None):
                 rep.append(p)
             else:
                 rep[-1] += '\n\n' + p
-    if not co:
-        raise SystemExit(f'{ref} : pas de corps de l’article')
     return obj, '\n\n'.join(sc), '\n\n'.join(co), rep
 
 
@@ -274,9 +273,13 @@ def main():
         SOURCE_1855, edition=SOURCE_1855['edition'].replace('premier', 'deuxième'),
         url='https://archive.org/details/sommetheologique02thom',
         controle='https://archive.org/details/sommetheologique0002thom')}
+    SOURCES_1855[3] = dict(
+        SOURCE_1855, edition=SOURCE_1855['edition'].replace('premier', 'troisième'),
+        url='https://archive.org/details/sommetheologique03thom',
+        controle='https://archive.org/details/sommetheologique0003thom')
     for q in sorted(PAGES, key=int):
         p0, p1 = PAGES[q]
-        tome = 2 if int(q) >= 27 else 1
+        tome = 3 if int(q) >= 65 else 2 if int(q) >= 27 else 1
         decalage = DECALAGE[tome]
         lignes = []
         for n in range(p0, p1 + 1):
@@ -303,6 +306,12 @@ def main():
                 pages_art[cur][1] = l['page'] - decalage
         titre_fr = ps[1]
         i = 2
+        # question d'un seul article, sans intitulé (q. 71, 72) : la phrase d'annonce, puis l'article, au titre de la question
+        unique = not pages_art
+        if unique:
+            annonce, p1_ = re.match(r'(.+?[.]) ((?:Il paroît|Il semble) .*)$', ps[2], re.S).groups()
+            ps[2:3] = [annonce, 'ARTICLE I.', titre_fr, p1_]
+            pages_art[1] = [lignes[0]['page'] - decalage, lignes[-1]['page'] - decalage]
         pro = []
         while not INTITULE.match(ps[i]):
             pro.append(ps[i])
@@ -326,6 +335,8 @@ def main():
             titre = bloc[0]
             sans_numero = []
             obj, sc, co, rep = decouper_article(bloc[1:], ref, sans_numero)
+            if not co and la['co']:
+                raise SystemExit(f'{ref} : pas de corps de l’article')
             if len(obj) != len(la['arg']):
                 raise SystemExit(f'{ref} : {len(obj)} objections en français, {len(la["arg"])} en latin')
             joint = len(la['ad']) == len(rep) + 1 and la['ad'][-1].startswith('Ea vero quae sunt in contrarium')
@@ -338,6 +349,10 @@ def main():
             reponses = [{'la': la['ad'][j] if j < len(la['ad']) else '', 'fr': rep[j] if j < len(rep) else ''}
                         for j in range(n)]
             notes = []
+            if unique:
+                notes.append('Cette question n’a qu’un article, sans intitulé propre : le titre est celui de la question.')
+            if not co and not la['co']:
+                notes.append('Cet article n’a pas de corps, ni dans l’édition léonine ni chez Lachat : les réponses suivent les objections.')
             if not sc and not la['sc']:
                 notes.append('Cet article n’a pas de « Sed contra », ni dans l’édition léonine ni chez Lachat.')
             elif not sc:

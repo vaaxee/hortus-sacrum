@@ -9,3 +9,5 @@
 56	2	arg2	omnis intelligentia sit quod est supra se	omnis intelligentia scit quod est supra se
 57	2	sc	* et cetera.	* etc.
 58	7	arg2	* et cetera.	* etc.
+65	2	co	Unde haec positione remota	Unde hac positione remota
+71	1	ad4	* et cetera.	* etc.
