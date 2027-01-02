@@ -62,6 +62,12 @@ describe('grande bibliothèque : données', () => {
 		expect(passagesDe(l)).toHaveLength(l.chapitres.length);
 		expect(enClairChapitre(f, 'avant-a2')).toBe('En tête du livre, préface');
 	});
+	it('le Combat spirituel, en troisième : l’avertissement, 66 chapitres, puis la Paix de l’âme (15) et deux prières', () => {
+		expect(index.livres.map((f) => f.id)).toEqual(['imitation', 'introduction-vie-devote', 'combat-spirituel']);
+		const { f, l } = livres[2];
+		expect(f.parties.map((p) => p.chapitres.length)).toEqual([1, 66, 17]);
+		expect(passagesDe(l)).toHaveLength(l.chapitres.length);
+	});
 });
 
 describe('grande bibliothèque : lecture', () => {

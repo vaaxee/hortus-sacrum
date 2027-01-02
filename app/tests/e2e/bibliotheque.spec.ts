@@ -72,6 +72,22 @@ test('télécharger, lire, reprendre, retirer', async ({ page }, info) => {
 	expect(erreurs, erreurs.join('\n')).toEqual([]);
 });
 
+test('le Combat spirituel : en troisième, rien de téléchargé d’avance, la table et un chapitre', async ({ page }) => {
+	const pris: string[] = [];
+	page.on('request', (q) => q.url().includes('/data/livres/') && pris.push(q.url().split('/').pop()!));
+	await page.goto('/lecture/bibliotheque');
+	await expect(page.locator('.livres strong').nth(2)).toHaveText('Le Combat spirituel');
+	await page.goto('/lecture/bibliotheque/combat-spirituel');
+	await expect(page.getByRole('button', { name: 'Télécharger' })).toBeVisible();
+	expect(pris).not.toContain('combat-spirituel.json');
+	await page.getByRole('button', { name: 'Télécharger' }).click();
+	await expect(page.getByRole('heading', { name: 'De la paix de l’âme' })).toBeVisible();
+	expect(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1), 'défilement horizontal').toBe(false);
+	await page.goto('/lecture/bibliotheque/combat-spirituel?ch=I-66');
+	await expect(page.locator('.etiquette')).toHaveText('Le Combat spirituel, chapitre LXVI');
+	await expect(page.locator('.lecture p').first()).toBeVisible();
+});
+
 test('Introduction à la vie dévote : la table, une méditation, un chapitre entier par jour', async ({ page }) => {
 	await page.goto('/lecture/bibliotheque/introduction-vie-devote');
 	await page.getByRole('button', { name: 'Télécharger' }).click();

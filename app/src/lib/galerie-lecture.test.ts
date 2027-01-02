@@ -18,13 +18,19 @@ describe('galerie de Lecture', () => {
 				question: (i % 119) + 1,
 				meditation: { recueil: 'hamon', cle: `T:${j.tempora}` },
 				autres: ['lec:avent'],
-				livres: ['imitation', 'introduction-vie-devote']
+				livres: ['imitation', 'introduction-vie-devote', 'combat-spirituel']
 			});
 			const o = Object.values(g);
 			expect(o.every(Boolean), j.date).toBe(true);
 			expect(new Set(o.map((x) => x!.id)).size, j.date).toBe(o.length);
 			// jamais un autre auteur sur le livre de saint François de Sales
 			expect(g['introduction-vie-devote']!.sujets, j.date).toContain('visitation');
+			// le Combat spirituel : une peinture modelée, saint Michel ou Notre-Seigneur au jardin
+			expect(g['combat-spirituel']!.classique, j.date).toBe(true);
+			expect(
+				g['combat-spirituel']!.sujets.some((x) => x === 'saint-michel' || x === 'agonie'),
+				j.date
+			).toBe(true);
 			expect(g.evangile!.genre === 'gravure', j.date).toBe(!!gravureDuJour(d, j));
 			expect(o.filter((x) => x!.genre === 'gravure').length, j.date).toBeLessThanOrEqual(1);
 			const { saint, ...autres } = g;
