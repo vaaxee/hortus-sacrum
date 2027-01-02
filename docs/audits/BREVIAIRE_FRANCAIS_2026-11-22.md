@@ -637,14 +637,14 @@ Seconde attestation : *Breviarium Romanum*, Pars verna, Ratisbonne, Pustet, appr
 **Saints d'avril** (2 janvier 2027), `hugueny/saints-avril.json`, 149 pièces (fascicule IV des saints, pp. 26-114). Double lecture et contre-lecture de toutes les pages ; la
 contre-lecture a retrouvé un verset sauté (Isaïe, XI, 3-4, à cheval sur les pp. 27-28) et un guillemet fermant, ajoutés d'après l'image.
 
-**Coquilles des saints d'avril : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+**Coquilles des saints d'avril : à soumettre, rien de corrigé, sauf le n° 4.** `fr` garde la forme imprimée.
 
 | n° | imprimé | proposé | page | raison |
 | --- | --- | --- | --- | --- |
 | 1 | Isaie | Isaïe | 27 | tréma, présent dans le titre |
 | 2 | il règnera éternellement | régnera | 27, 33, 35 | accent ; même cas que VIII, 89 |
 | 3 | il possèdera son royaume | possédera | 29 | accent |
-| 4 | les prémisses des Martyrs | prémices | 88 | lettre |
+| 4 | les prémisses des Martyrs | prémices | 88 | **déjà corrigé à l'écran** : même coquille que p. LXXIV, accord du 1er janvier |
 | 5 | quatre-vingt dix-sept ; soixante dix-septième | quatre-vingt-dix-sept ; soixante-dix-septième | 98 | traits d'union |
 | 6 | la joie en Notre-Seigneur | la foi | 100-101 | latin *fidem* |
 | 7 | la Passion de son fils | Fils | 104 | majuscule, comme ailleurs |
