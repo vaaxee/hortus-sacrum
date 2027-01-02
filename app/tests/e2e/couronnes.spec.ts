@@ -93,6 +93,39 @@ test('mouvement réduit : la carte est là tout de suite', async ({ page }) => {
 	const voile = page.locator('.voile-couronne');
 	await expect(voile).toBeVisible({ timeout: 60_000 });
 	expect(await voile.evaluate((f) => getComputedStyle(f).animationName)).toBe('none');
+	// ni volets, ni éclat : l'objet est posé d'emblée
+	await expect(voile.locator('.recompense')).not.toHaveAttribute('data-phase');
+	expect(await voile.evaluate((f) => f.getAnimations({ subtree: true }).length)).toBe(0);
+});
+
+test('la réception : le retable s’ouvre une fois, sans débord, et la carte se ferme même pendant le mouvement', async ({ page }) => {
+	await page.clock.setFixedTime(new Date('2027-03-28T10:00:00+02:00'));
+	await semerLigne(page, 'prog:chapelet', '2027-02-10', '2027-03-27');
+	// une seule couronne nouvelle : le Carême
+	await page.goto('/');
+	const objet = annonceDe(page).locator('.recompense');
+	await expect(annonceDe(page)).toContainText('Quarante jours au désert', { timeout: 60_000 });
+	await expect(objet).toHaveAttribute('data-phase', /attend|joue/);
+	const debords = await page.locator('.voile-couronne').evaluate(
+		(v) =>
+			new Promise<number>((ok) => {
+				let pire = 0;
+				const voir = () => {
+					v.scrollLeft = 50;
+					pire = Math.max(pire, v.scrollLeft, document.documentElement.scrollWidth - innerWidth);
+					if (v.querySelector('[data-phase]')) requestAnimationFrame(voir);
+					else ok(pire);
+				};
+				voir();
+			})
+	);
+	expect(debords).toBe(0);
+	await expect(objet.locator('.volets')).toHaveCount(0);
+	// rouverte avant d'avoir été reçue, elle se referme pendant que les volets s'ouvrent
+	await page.reload();
+	await expect(objet).toHaveAttribute('data-phase', /attend|joue/, { timeout: 60_000 });
+	await annonceDe(page).getByRole('button', { name: 'Deo gratias' }).click();
+	await expect(annonceDe(page)).toHaveCount(0);
 });
 
 test('Mes couronnes : chaque couronne dans sa forme, celles en chemin au trait, la carte que le retour referme, sans débord à 150 %', async ({

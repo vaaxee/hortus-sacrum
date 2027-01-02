@@ -1,0 +1,142 @@
+{
+ "ref": "Iª q. 100",
+ "partie": "Ia",
+ "question": 100,
+ "titre": {
+  "la": "De conditione prolis generandae quantum ad iustitiam",
+  "fr": "De la condition où les enfants seroient nés par rapport à la justice."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de conditione prolis generandae quantum ad iustitiam. Et circa hoc quaeruntur duo. Primo, utrum homines fuissent nati cum iustitia. Secundo, utrum nascerentur in iustitia confirmati.",
+  "fr": "Nous avons maintenant à examiner la condition où les enfants seroient nés par rapport à la justice. Sur ce sujet deux questions se présentent : 1° Les hommes seroient-ils nés en état de justice? 2° Auroient-ils été en naissant confirmés dans la justice?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 100 a. 1",
+   "titre": {
+    "la": "Utrum homines fuissent nati cum iustitia",
+    "fr": "Les hommes seroient-ils nés en état de justice?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod homines non fuissent cum iustitia nati. Dicit enim Hugo de sancto Victore quod *primus homo ante peccatum generaret quidem filios sine peccato, sed non paternae iustitiae haeredes*.",
+     "fr": "Il paroît que les hommes ne seroient pas nés en état de justice. 1° Voici comment s’exprime Hugues de Saint-Victor : « L’homme, avant le péché, auroit sans doute engendré ses enfants sans péché, mais les enfants n’auroient pas hérité de la justice paternelle. »"
+    },
+    {
+     "la": "Praeterea, iustitia est per gratiam, ut apostolus dicit ad Rom. V. Sed gratia non transfunditur, quia sic esset naturalis; sed a solo Deo infunditur. Ergo pueri cum iustitia nati non fuissent.",
+     "fr": "2° La justice vient de la grace, comme le dit l’Apôtre, Rom., V. Or, la grace ne nous est pas transmise par la génération, car elle seroit alors quelque chose de naturel; elle nous est donnée par Dieu seul. Donc les enfants ne seroient pas nés en état de justice."
+    },
+    {
+     "la": "Praeterea, iustitia in anima est. Sed anima non est ex traduce. Ergo nec iustitia traducta fuisset a parentibus in filios.",
+     "fr": "3° La justice réside dans notre ame. Or l’ame n’est pas transmise par la génération. Donc la justice n’auroit pas non plus été transmise par les parents aux enfants."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Anselmus dicit, in libro de conceptu Virg., *quod simul cum rationalem haberent animam, iusti essent quos generaret homo, si non peccaret*.",
+    "fr": "Mais c’est le contraire qu’il faut dire, conformément à ces paroles de saint Anselme, De Concept. Virg., cap. 10 : « Les enfants que l’homme auroit engendrés, s’il n’eût pas péché, auroient possédé la justice aussitôt qu’une ame raisonnable. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod naturaliter homo generat sibi simile secundum speciem. Unde quaecumque accidentia consequuntur naturam speciei, in his necesse est quod filii parentibus similentur, nisi sit error in operatione naturae, qui in statu innocentiae non fuisset. In accidentibus autem individualibus non est necesse quod filii parentibus similentur. Iustitia autem originalis, in qua primus homo conditus fuit, fuit accidens naturae speciei, non quasi ex principiis speciei causatum, sed sicut quoddam donum divinitus datum toti naturae. Et hoc apparet, quia opposita sunt unius generis, peccatum autem originale, quod opponitur illi iustitiae, dicitur esse peccatum naturae; unde traducitur a parente in posteros. Et propter hoc etiam filii parentibus assimilati fuissent quantum ad originalem iustitiam.",
+    "fr": "L’homme engendre naturellement un être semblable à lui dans son espèce. Quels que soient donc les accidents que comporte la nature de cette espèce, il faut malgré cela que les enfants soient semblables à leurs parents, à moins qu’il n’y ait défectuosité dans les opérations de la nature, ce qui ne peut être supposé dans l’état d’innocence. Ce n’est que dans certain cas particulier que les enfants peuvent n’être pas semblables à leurs parents. Or la justice originelle dans laquelle le premier homme fut créé, étoit un accident qui affectoit la nature même de l’espèce, non sans doute comme une conséquence des principes mêmes de cette espèce, mais bien comme un don que Dieu avoit communiqué à toute la nature humaine. Et ce qui le prouve, c’est que les contraires appartiennent au même genre. Or, le péché originel, qui est le contraire de cette justice, se nomme le péché de nature; ce qui fait qu’il est transmis aux descendants. Voilà pourquoi les enfants auroient été semblables à leurs parents en ce qui regarde même la justice originelle."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod verbum Hugonis est intelligendum non quantum ad habitum iustitiae, sed quantum ad executionem actus.",
+     "fr": "Je réponds aux arguments : 1° Ce que dit Hugues de Saint-Victor doit être entendu, non de la justice habituelle, mais uniquement de l’accomplissement des œuvres."
+    },
+    {
+     "la": "Ad secundum dicendum quod quidam dicunt quod pueri non fuissent nati cum iustitia gratuita, quae est merendi principium, sed cum iustitia originali. Sed cum radix originalis iustitiae, in cuius rectitudine factus est homo, consistat in subiectione supernaturali rationis ad Deum, quae est per gratiam gratum facientem, ut supra dictum est; necesse est dicere quod, si pueri nati fuissent in originali iustitia, quod etiam nati fuissent cum gratia; sicut et de primo homine supra diximus quod fuit cum gratia conditus. Non tamen fuisset propter hoc gratia naturalis, quia non fuisset transfusa per virtutem seminis, sed fuisset collata homini statim cum habuisset animam rationalem. Sicut etiam statim cum corpus est dispositum infunditur a Deo anima rationalis, quae tamen non est ex traduce.",
+     "fr": "2° Quelques-uns pensent que les enfants ne seroient pas nés avec cette justice gratuite ou de grâce, qui est le principe du mérite, et qu’ils auroient eu seulement la justice originelle. Mais comme la source de la justice originelle, dans la rectitude de laquelle l’homme a été créé consiste dans une sujétion surnaturelle de la raison à Dieu, et comme un tel bienfait est un don de la grâce, ainsi que nous l’avons dit plus haut, il faut nécessairement admettre que si les enfants fussent nés dans la justice originelle, ils seroient également nés dans l’état de grace, tout comme nous avons établi que le premier homme avoit été créé en état de grace. Mais pour cela la grace n’auroit pas été une chose naturelle; car elle n’auroit pas été transmise par la génération, elle auroit été donnée à l’homme aussitôt qu’il eût possédé une ame raisonnable : ainsi, lorsque le corps est convenablement disposé, Dieu lui communique une ame raisonnable, laquelle n’est pas le résultat de la génération."
+    },
+    {
+     "la": "Unde patet solutio ad tertium.",
+     "fr": "De là résulte la réponse au troisième argument."
+    }
+   ],
+   "pages": {
+    "fr": [
+     567,
+     569
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 100 a. 2",
+   "titre": {
+    "la": "Utrum pueri in statu innocentiae nati fuissent in iustitia confirmati",
+    "fr": "Dans l’état d’innocence, les enfants auroient-ils été en naissant confirmés dans la justice?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod pueri in statu innocentiae nati fuissent in iustitia confirmati. Dicit enim Gregorius, IV Moralium, super illud, *somno meo requiescerem etc., si parentem primum nulla putredo peccati corrumperet, nequaquam ex se filios Gehennae generaret; sed hi qui nunc per redemptorem salvandi sunt, soli ab illo electi nascerentur*. Ergo nascerentur omnes in iustitia confirmati.",
+     "fr": "Il paroît que, dans l’état d’innocence, les enfants auroient été en naissant confirmés dans la justice. 1° Saint Grégoire, expliquant cette parole de Job : « J’aurois reposé dans mon sommeil, » dit ceci : « Si la corruption du péché n’avoit pas atteint le premier homme, il n’auroit nullement engendré des enfants de colère; ceux-là seuls qui sont maintenant élus et sauvés par la grâce de la rédemption, auroient reçu le jour. » Donc ils auroient tous été en naissant confirmés dans la justice."
+    },
+    {
+     "la": "Praeterea, Anselmus dicit, in libro cur Deus homo, quod *si primi parentes sic vixissent ut tentati non peccassent, ita confirmarentur cum omni propagine sua, ut ultra peccare non possent*. Ergo pueri nascerentur in iustitia confirmati.",
+     "fr": "2° Saint Anselme, dans le livre intitulé Pourquoi un Dieu homme? dit ceci : « Si nos premiers parents avoient remporté la victoire, s’ils n’avoient pas succombé à la tentation, ils auroient été tellement confirmés dans la justice, eux et tous leurs descendants, qu’ils n’eussent pu désormais pécher. » Donc les enfants auroient été en naissant confirmés dans la justice."
+    },
+    {
+     "la": "Praeterea, bonum est potentius quam malum. Sed propter peccatum primi hominis consecuta est necessitas peccandi in his qui nascuntur ex eo. Ergo si primus homo in iustitia perstitisset, derivaretur ad posteros necessitas observandi iustitiam.",
+     "fr": "3° Le bien est plus puissant que le mal. Mais du péché du premier homme est résultée pour ses descendants la nécessité de pécher. Donc si le premier homme eût persévéré dans la justice, il en fût résulté pour ses descendants la nécessité de conserver cette même justice."
+    },
+    {
+     "la": "Praeterea, Angelus adhaerens Deo aliis peccantibus, statim est in iustitia confirmatus, ut ulterius peccare non posset. Ergo similiter et homo, si tentationi restitisset, confirmatus fuisset. Sed qualis ipse fuit, tales alios generasset. Ergo et eius filii confirmati in iustitia nascerentur.",
+     "fr": "4° L’ange qui demeura fidèle à Dieu, quand les autres prévariquoient, fut aussitôt confirmé dans la justice, au point de ne pouvoir plus pécher. Donc si l’homme eût résisté à la tentation, il auroit été confirmé de la même manière. De plus ses enfants auroient été tels qu’il étoit lui-même. Donc les hommes en naissant auroient été confirmés dans la justice."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, XIV de Civ. Dei, *tam felix universa esset humana societas si nec illi*, scilicet primi parentes, *malum quod in posteros traiicerent, nec quisquam ex stirpe eorum iniquitatem committeret, quae damnationem reciperet*. Ex quo datur intelligi quod, etiam si primi homines non peccassent, aliqui ex eorum stirpe potuissent iniquitatem committere. Non ergo nascerentur in iustitia confirmati.",
+    "fr": "Mais saint Augustin dit au contraire, De Civit. Dei, XIV, 10 : « La société humaine eût alors été universellement heureuse si, d’une part, nos premiers parents n’eussent transmis aucun mal à leurs descendants, et si, de l’autre, aucun de leurs descendants n’avoit commis l’iniquité par laquelle il se fût attiré la damnation. » On voit clairement par là que lors même que nos premiers parents n’eussent pas péché, quelqu’un de leurs descendants auroit pu commettre le mal. Donc les hommes n’auroient pas été, en naissant, confirmés dans la justice."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod non videtur possibile quod pueri in statu innocentiae nascerentur in iustitia confirmati. Manifestum est enim quod pueri in sua nativitate non habuissent plus perfectionis quam eorum parentes in statu generationis. Parentes autem, quandiu generassent, non fuissent confirmati in iustitia. Ex hoc enim creatura rationalis in iustitia confirmatur, quod efficitur beata per apertam Dei visionem, cui viso non potest non inhaerere, cum ipse sit ipsa essentia bonitatis, a qua nullus potest averti, cum nihil desideretur et ametur nisi sub ratione boni. Et hoc dico secundum legem communem, quia ex aliquo privilegio speciali secus accidere potest, sicut creditur de virgine matre Dei. Quam cito autem Adam ad illam beatitudinem pervenisset quod Deum per essentiam videret, efficeretur spiritualis et mente et corpore, et animalis vita cessaret, in qua sola generationis usus fuisset. Unde manifestum est quod parvuli non nascerentur in iustitia confirmati.",
+    "fr": "Il ne semble pas possible que les enfants, dans l’état d’innocence, eussent été, en naissant, confirmés dans la justice. Il est évident, en effet, que les enfants ne pouvoient pas être, dans leur naissance, revêtus d’une plus haute perfection que les parents dont ils auroient tenu le jour. Or, ceux-ci n’auroient pas été confirmés dans la justice, tant qu’ils fussent restés soumis aux conditions ordinaires de la vie terrestre. Et voici pourquoi : la créature raisonnable ne se trouve confirmée dans la justice que parce qu’elle est rendue pleinement heureuse par la claire vision de Dieu; car une fois qu’elle a vu Dieu, elle ne peut pas ne pas s’y attacher, par la raison qu’il est l’essence même de la bonté, et que nul être dès lors ne peut s’en détourner, puisque rien ne peut être désiré et aimé, qui ne soit conçu comme un bien. Ceci ne doit s’entendre néanmoins que de la loi commune; car le contraire peut arriver par un privilége spécial, comme nous le croyons de la Vierge, mère de Dieu. Mais aussitôt qu’Adam seroit parvenu à cette béatitude que la vue de Dieu dans son essence lui eût procurée, il seroit devenu spirituel et dans son ame et dans son corps; la vie animale auroit pris fin, et, par conséquent, la génération des enfants. Nous concluons donc de tout cela que les enfants n’auroient pas été, en naissant, confirmés dans la justice."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, si Adam non peccasset, non generaret ex se filios Gehennae, ita scilicet quod ab ipso peccatum contraherent, quod est causa Gehennae. Possent tamen fieri filii Gehennae per liberum arbitrium peccando. Vel, si filii Gehennae non fierent per peccatum, hoc non esset propter hoc, quia essent in iustitia confirmati; sed propter divinam providentiam, per quam a peccato conservarentur immunes.",
+     "fr": "Je réponds aux arguments : 1° Si Adam n’eût pas péché, il n’eût pas sans doute engendré des enfants de colère; mais dans ce sens qu’il ne leur auroit transmis aucune souillure propre à les rendre un objet de colère et de damnation. Ils eussent pu néanmoins devenir plus tard des enfants de colère, en abusant de leur libre arbitre pour pécher. Et s’ils n’étoient pas réellement devenus enfants de colère par le péché, ce n’est pas qu’ils eussent été confirmés dans la justice, mais bien par l’action de la divine Providence qui les eût conservés exempts de tout péché."
+    },
+    {
+     "la": "Ad secundum dicendum quod Anselmus hoc non dicit asserendo, sed opinando. Quod patet ex ipso modo loquendi, cum dicit, videtur quod, si vixissent et cetera.",
+     "fr": "2° Ce que saint Anselme dit dans le passage cité, est moins une affirmation qu’une simple conjecture; ce qui se voit par les expressions mêmes qu’il emploie : « Il semble que si nos premiers parents avoient remporté la victoire..... »"
+    },
+    {
+     "la": "Ad tertium dicendum quod ratio ista non est efficax, quamvis per eam Anselmus motus fuisse videatur, ut ex eius verbis apparet. Non enim sic per peccatum primi parentis eius posteri necessitatem peccandi incurrunt, ut ad iustitiam redire non possint, quod est tantum in damnatis. Unde nec ita necessitatem non peccandi transmisisset ad posteros, quod omnino peccare non possent, quod est tantum in beatis.",
+     "fr": "3° La raison qui nous est opposée n’est pas solide, quoique saint Anselme paroisse en avoir été ébranlé, comme on en peut juger par ses paroles. Par le péché de nos premiers parents nous n’avons pas été, en effet, tellement soumis à la nécessité de pécher, que nous ne puissions revenir à la justice; les damnés seuls sont dans l’impossibilité d’y revenir. Par la même raison, nos premiers parents ne nous auroient pas transmis une telle impossibilité de pécher, que nous n’eussions pu absolument tomber dans le mal; car les bienheureux seuls possèdent un tel privilége."
+    },
+    {
+     "la": "Ad quartum dicendum quod non est simile de homine et Angelo. Nam homo habet liberum arbitrium vertibile et ante electionem et post, non autem Angelus, sicut supra dictum est, cum de Angelis ageretur.",
+     "fr": "4° On ne peut pas dire de l’homme ce que l’on dit de l’ange. L’homme garde complètement son libre arbitre, avant son élection et même après; il n’en est pas de même de l’ange, comme nous l’avons dit plus haut en traitant de la nature angélique."
+    }
+   ],
+   "pages": {
+    "fr": [
+     570,
+     572
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome troisième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique03thom",
+   "controle": "https://archive.org/details/sommetheologique0003thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   567,
+   573
+  ]
+ },
+ "revision": 1
+}

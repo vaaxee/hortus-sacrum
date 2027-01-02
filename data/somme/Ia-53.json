@@ -33,7 +33,14 @@
    ],
    "sed_contra": {
     "la": "Sed contra, eiusdem rationis est Angelum beatum moveri, et animam beatam moveri. Sed necesse est dicere animam beatam localiter moveri, cum sit articulus fidei quod Christus secundum animam, descendit ad Inferos. Ergo Angelus beatus movetur localiter.",
-    "fr": "Mais les anges se trouvent, à l’égard du mouvement, dans les mêmes conditions que les ames bienheureuses. Or les ames bienheureuses se meuvent localement; car c’est un article de foi que l’ame de Jésus-Christ descendit aux enfers après la résurrection. Donc les anges se meuvent aussi."
+    "fr": "Mais les anges se trouvent, à l’égard du mouvement, dans les mêmes conditions que les ames bienheureuses. Or les ames bienheureuses se meuvent localement; car c’est un article de foi que l’ame de Jésus-Christ descendit aux enfers après la résurrection. Donc les anges se meuvent aussi.",
+    "notes_latin": [
+     {
+      "livre": "descendit aux enfers après la résurrection",
+      "latin": "secundum animam, descendit ad Inferos",
+      "sens": "descendit aux enfers selon son ame"
+     }
+    ]
    },
    "respondeo": {
     "la": "Respondeo dicendum quod Angelus beatus potest moveri localiter. Sed sicut esse in loco aequivoce convenit corpori et Angelo, ita etiam et moveri secundum locum. Corpus enim est in loco, inquantum continetur sub loco, et commensuratur loco. Unde oportet quod etiam motus corporis secundum locum, commensuretur loco, et sit secundum exigentiam eius. Et inde est quod secundum continuitatem magnitudinis est continuitas motus; et secundum prius et posterius in magnitudine, est prius et posterius in motu locali corporis, ut dicitur in IV Physic. Sed Angelus non est in loco ut commensuratus et contentus, sed magis ut continens. Unde motus Angeli in loco, non oportet quod commensuretur loco, nec quod sit secundum exigentiam eius, ut habeat continuitatem ex loco; sed est motus non continuus. Quia enim Angelus non est in loco nisi secundum contactum virtutis, ut dictum est, necesse est quod motus Angeli in loco nihil aliud sit quam diversi contactus diversorum locorum successive et non simul, quia Angelus non potest simul esse in pluribus locis, ut supra dictum est. Huiusmodi autem contactus non est necessarium esse continuos. Potest tamen in huiusmodi contactibus continuitas quaedam inveniri. Quia, ut dictum est, nihil prohibet Angelo assignare locum divisibilem, per contactum suae virtutis; sicut corpori assignatur locus divisibilis, per contactum suae magnitudinis. Unde sicut corpus successive, et non simul, dimittit locum in quo prius erat, et ex hoc causatur continuitas in motu locali eius; ita etiam Angelus potest dimittere successive locum divisibilem in quo prius erat, et sic motus eius erit continuus. Et potest etiam totum locum simul dimittere, et toti alteri loco simul se applicare, et sic motus eius non erit continuus.",
@@ -144,7 +151,14 @@
     },
     {
      "la": "Ad tertium dicendum quod obiectio illa procedit de tempore continuo. Tempus autem motus Angeli potest esse non continuum. Et sic Angelus in uno instanti potest esse in uno loco, et in alio instanti in alio loco, nullo tempore intermedio existente. Si autem tempus motus Angeli sit continuum, Angelus in toto tempore praecedenti ultimum nunc, variatur per infinita loca, ut prius expositum est. Est tamen partim in uno locorum continuorum et partim in alio, non quod substantia illius sit partibilis; sed quia virtus sua applicatur ad partem primi loci et ad partem secundi, ut etiam supra dictum est.",
-     "fr": "3° L’objection repose tout entière sur la continuité du temps. Cependant rien n’empêche que le temps angélique ne soit discret; et l’habitant du ciel peut alors être dans un lieu pendant un instant et dans un autre lieu pendant un autre instant, sans qu’il se passe aucun temps intermédiaire. Mais quand le temps est discret, l’ange, pendant tout le temps qui précède le dernier instant, traverse une infinité de lieux; alors il est partie dans un des lieux continus et partie dans un autre, non pas que sa substance soit divisible, mais parce que sa vertu touche une partie du premier lieu et une partie du second. Nous avons expliqué cela plus haut."
+     "fr": "3° L’objection repose tout entière sur la continuité du temps. Cependant rien n’empêche que le temps angélique ne soit discret; et l’habitant du ciel peut alors être dans un lieu pendant un instant et dans un autre lieu pendant un autre instant, sans qu’il se passe aucun temps intermédiaire. Mais quand le temps est discret, l’ange, pendant tout le temps qui précède le dernier instant, traverse une infinité de lieux; alors il est partie dans un des lieux continus et partie dans un autre, non pas que sa substance soit divisible, mais parce que sa vertu touche une partie du premier lieu et une partie du second. Nous avons expliqué cela plus haut.",
+     "notes_latin": [
+      {
+       "livre": "quand le temps est discret",
+       "latin": "Si autem tempus motus Angeli sit continuum",
+       "sens": "quand le temps est continu"
+      }
+     ]
     }
    ],
    "pages": {
@@ -175,5 +189,5 @@
    481
   ]
  },
- "revision": 1
+ "revision": 2
 }

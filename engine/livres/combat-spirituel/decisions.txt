@@ -1,0 +1,81 @@
+# Passages tranchés après la copie (texte.txt les porte déjà).
+# image | lu d'abord | retenu
+# Lettres effacées par une poussière du film : retrouvées au même endroit de la même traduction, éditions de Paris, Durand, 1774
+# (lecombatspiritue00scup) et de Paris, 1818 (LeCombatSpirituel1818), sauf 111, tranché par le sens (1818 : « traîne après soi la médisance »)
+# et 228, dont le chiffre romain à demi effacé est celui du verset cité.
+021 | les[?] | les
+025 | conv[?]ation | conversation
+026 | suggé[?]er | suggérer
+031 | f[?]heuses | fâcheuses
+031 | pres[?]e | presque
+031 | qu'i[?] aime | qu'il aime
+033 | [?]e montrer | le montrer
+045 | aimabl[?] | aimable
+045 | partic[?]ment | particulièrement
+045 | surnaturell[?] [?] | surnaturelles que
+049 | [?]ugement | jugement
+053 | c[?]n | chacun
+066 | a[?]es | actes
+066 | c'es[?] | c'est
+066 | spi[?]ituel | spirituel
+068 | l[?]s | les
+068 | pas[?] faire[?] | pas faire
+082 | et [?]es soupçons | et des soupçons
+092 | fa[?] l[?]i | faut lui
+092 | notre [?]e | notre vie
+111 | avec [?] la | avec lui la
+117 | e[?] nous | en nous
+117 | o[?] l'amour-propre | ou l'amour-propre
+134 | qu'[?] donne | qu'il donne
+143 | acqu[?] [?]ans | acquérir dans
+143 | contr[?] | contre
+143 | p[?]ssédant | possédant
+144 | s'arr[?]te | s'arrête
+151 | connaissa[?] [?]ertaine | connaissance certaine
+151 | n[?]s voir | nous voir
+161 | d'u[?] progrès | d'un progrès
+190 | rebelles[?] votre | rebelles, votre
+200 | mon co[?] | mon corps.
+202 | qu[?] ne | qui ne
+228 | (Luc., X[?] 42) | (Luc., XXII, 42)
+240 | fond[?] [?]r la | fondée sur la
+240 | peut [?] [?]ésagréable | peut être désagréable
+240 | po[?] [?]e les | point de les
+248 | [?]ltérés | altérés
+258 | qu'[?]ne | qu'une
+260 | qua[?] [?] est | quand elle est
+260 | sain[?] Pierre | saint Pierre
+261 | Ma[?] comme | Mais comme
+261 | bien[?] elle | bien, elle
+261 | no[?] seulement | non seulement
+261 | s[?] la | sur la
+273 | rentre[?] [?]ans | rentrer dans
+273 | s[?]nquiètent | s'inquiètent
+282 | sin[?]ulièrement | singulièrement
+# Accents à demi effacés (encore visibles), rendus entiers : même, arrêt-, empêch-, être, plaît, déplaît, paraît (partout) ;
+025 | connaitre | connaître
+122 | péche (premier) | péché
+132 | deplait | déplaît
+152 | dérégles | déréglés
+118 | blèssure | blessure
+# Virgules dont la queue est usée : au milieu d'une phrase, un point suivi d'une minuscule est rendu par une virgule.
+044 | haïr. l'entendement | haïr, l'entendement
+047 | qu'amour-propre. qu'orgueil | qu'amour-propre, qu'orgueil
+053 | maladie. soit | maladie, soit
+053 | desseins. parce | desseins, parce
+085 | chasser. méprisez-les | chasser, méprisez-les
+124 | aujourd'hui. dès | aujourd'hui, dès
+124 | Mais. quand | Mais, quand
+124 | entière. serait-ce | entière, serait-ce
+147 | entendement. éclairé | entendement, éclairé
+149 | saints. toutes | saints, toutes
+150 | Dieu. qnand | Dieu, qnand
+153 | Dieu. et | Dieu, et
+228 | prière. vous | prière, vous
+261 | faiblesses. ces | faiblesses, ces
+# Espace ou signe déplacé à la composition
+148 | deveni rsolidement | devenir solidement
+144 | l exercice | l'exercice
+185 | bienheu reuse (bout de ligne sans trait) | bienheureuse
+241 | Fin du Combat spirituel | mention non reprise
+# Titres : le point final, imprimé à certains et non à d'autres, n'est pas repris.

@@ -37,6 +37,14 @@
     }
    ]
   },
+  "2029-05-13": {
+   "mentions": [
+    {
+     "fete": "France/solennite-jeanne-d-arc",
+     "texte": "En France, solennité de sainte Jeanne d’Arc, célébrée ce dimanche"
+    }
+   ]
+  },
   "2029-05-15": {
    "propre": "France",
    "fete_propre": "France/05-15"

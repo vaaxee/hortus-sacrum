@@ -1,0 +1,133 @@
+{
+ "ref": "Iª q. 101",
+ "partie": "Ia",
+ "question": 101,
+ "titre": {
+  "la": "De conditione prolis generandae quantum ad scientiam",
+  "fr": "De la condition où les enfants seroient nés par rapport à la science."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de conditione prolis generandae quantum ad scientiam. Et circa hoc quaeruntur duo. Primo, utrum pueri nascerentur in scientia perfecti. Secundo, utrum statim post nativitatem habuissent perfectum usum rationis.",
+  "fr": "Nous avons à examiner ensuite la condition où les enfants seroient nés par rapport à la science; et sur ce point, deux questions à poser : 1° Les enfants seroient-ils nés avec une science parfaite? 2° Auroient-ils eu, aussitôt après leur naissance, le parfait usage de leur raison?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 101 a. 1",
+   "titre": {
+    "la": "Utrum in statu innocentiae pueri nati fuissent in scientia perfecti",
+    "fr": "Dans l’état d’innocence, les enfants seroient-ils nés avec une science parfaite?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod in statu innocentiae pueri nati fuissent in scientia perfecti. Qualis enim fuit Adam, tales filios generasset. Sed Adam fuit in scientia perfectus, ut supra dictum est. Ergo filii nascerentur ab eo in scientia perfecti.",
+     "fr": "Il paroît que, dans l’état d’innocence, les enfants seroient nés avec une science parfaite. 1° Tel étoit Adam, tels eussent été ses enfants. Or, Adam possédoit la science parfaite, comme il a été dit en son lieu. Donc les enfants qui seroient nés de lui auroient eu la même science."
+    },
+    {
+     "la": "Praeterea, ignorantia ex peccato causatur, ut Beda dicit. Sed ignorantia est privatio scientiae. Ergo ante peccatum pueri mox nati omnem scientiam habuissent.",
+     "fr": "2° L’ignorance vient du péché, selon l’expression de Bède. Or, l’ignorance n’est autre chose que la privation de la science. Donc, avant le péché, les enfants auroient eu, en naissant, une science parfaite."
+    },
+    {
+     "la": "Praeterea, pueri mox nati iustitiam habuissent. Sed ad iustitiam requiritur scientia, quae dirigit in agendis. Ergo etiam scientiam habuissent.",
+     "fr": "3° Les enfants seroient nés dans l’état de justice. Mais la justice exige la science, puisque celle-ci est la règle des œuvres. Donc ils auroient aussi possédé la science."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod anima nostra per naturam est sicut tabula rasa in qua nihil est scriptum, ut dicitur in III de anima. Sed eadem animae natura est modo, quae tunc fuisset. Ergo animae puerorum in principio scientia caruissent.",
+    "fr": "Mais le contraire résulte de ce que notre ame est naturellement, suivant l’expression du Philosophe, « une table rase où rien n’est écrit; » et comme la nature de l’ame eût été alors ce qu’elle est aujourd’hui, il faut dire que les ames des enfants n’auroient pas eu la science dans les premières années de la vie."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra dictum est, de his quae sunt supra naturam, soli auctoritati creditur, unde ubi auctoritas deficit, sequi debemus naturae conditionem. Est autem naturale homini ut scientiam per sensus acquirat, sicut supra dictum est, et ideo anima unitur corpori, quia indiget eo ad suam propriam operationem; quod non esset, si statim a principio scientiam haberet non acquisitam per sensitivas virtutes. Et ideo dicendum est quod pueri in statu innocentiae non nascerentur perfecti in scientia; sed eam in processu temporis absque difficultate acquisivissent, inveniendo vel addiscendo.",
+    "fr": "Dans les choses qui sont au-dessus de la nature, nous devons, comme nous l’avons dit plus haut, nous en rapporter uniquement à l’autorité. Mais aussi, du moment où l’autorité ne s’y oppose pas, nous devons nous en rapporter au cours de la nature. Or, l’ordre de la nature veut que l’homme acquière la science par le secours des sens, suivant notre théorie fondamentale. C’est pour cela que l’ame est unie au corps; car elle a besoin de son concours pour accomplir les opérations qui lui sont propres; ce qui n’auroit pas lieu si elle possédoit la science tout d’abord et sans les concours des facultés sensitives. Voilà pourquoi nous disons que les enfants, dans l’état d’innocence, ne seroient pas nés avec la science qui perfectionne l’homme, mais qu’ils l’auroient aisément acquise dans la suite des années, soit par les leçons reçues, soit par leurs propres découvertes."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod esse perfectum in scientia fuit individuale accidens primi parentis, inquantum scilicet ipse instituebatur ut pater et instructor totius humani generis. Et ideo quantum ad hoc, non generabat filios similes sibi; sed solum quantum ad accidentia naturalia vel gratuita totius naturae.",
+     "fr": "Je réponds aux arguments : 1° Cette perfection instantanée dans la science, fut une chose propre et personnelle à notre premier père; elle lui fut donnée parce qu’il étoit établi chef et instituteur de tout le genre humain. Sous ce rapport donc, il n’eût pas engendré des enfants semblables à lui; cette ressemblance ne devant porter que sur les accidents naturels et sur les dons gratuits s’étendant à toute la nature."
+    },
+    {
+     "la": "Ad secundum dicendum quod ignorantia est privatio scientiae quae debet haberi pro tempore illo. Quod in pueris mox natis non fuisset, habuissent enim scientiam quae eis competebat secundum tempus illud. Unde ignorantia in eis non fuisset, sed nescientia respectu aliquorum. Quam etiam Dionysius ponit in Angelis sanctis, in VII Cael. Hier.",
+     "fr": "2° On ne peut appeler ignorance que la privation de la science nécessaire à tel âge en particulier. Or, une telle privation n’auroit pas existé chez les enfants, même aussitôt après leur naissance; car ils auroient eu dès lors la science qui convient à cet état. Ce n’est donc pas l’ignorance qui se fût trouvée en eux, mais bien une simple privation de science, telle que saint Denis l’admet même dans les anges fidèles."
+    },
+    {
+     "la": "Ad tertium dicendum quod pueri habuissent sufficientem scientiam ad dirigendum eos in operibus iustitiae in quibus homines diriguntur per universalia principia iuris; quam multo plenius tunc habuissent quam nunc naturaliter habemus, et similiter aliorum universalium principiorum.",
+     "fr": "3° Les enfants eussent possédé une science suffisante pour se diriger eux-mêmes dans les œuvres de la justice, œuvres où les hommes sont dirigés, soit par les principes généraux du droit naturel, que les hommes eussent bien mieux possédés alors que nous ne pouvons les posséder maintenant, soit par la connoissance des autres principes universels."
+    }
+   ],
+   "pages": {
+    "fr": [
+     573,
+     575
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 101 a. 2",
+   "titre": {
+    "la": "Utrum pueri mox nati habuissent perfectum usum rationis",
+    "fr": "Les enfants auroient-ils eu en naissant le parfait usage de leur raison?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod pueri in statu innocentiae mox nati habuissent perfectum usum rationis. Nunc enim pueri perfectum usum rationis non habent propter hoc, quod anima per corpus aggravatur. Hoc autem tunc non erat, quia, ut dicitur Sap. IX, *corpus quod corrumpitur, aggravat animam*. Ergo ante peccatum et corruptionem a peccato subsecutam, pueri mox nati perfectum usum rationis habuissent.",
+     "fr": "Il paroît que, dans l’état d’innocence, les enfants, à peine nés, auroient eu le parfait usage de leur raison. 1° Si les enfants n’ont pas maintenant le parfait usage de leur raison, cela tient à ce que l’ame est appesantie par le corps. Or, cela n’auroit pas eu lieu dans l’état primitif, puisqu’il est dit, Sap., IX, 15 : « C’est le corps qui, en se corrompant, appesantit l’ame. » Donc avant le péché et la corruption dont le péché a été la cause, les enfants, à peine nés, auroient eu le libre usage de leur raison."
+    },
+    {
+     "la": "Praeterea, quaedam alia animalia mox nata habent naturalis industriae usum, sicut agnus statim fugit lupum. Multo ergo magis homines in statu innocentiae mox nati habuissent usum perfectum rationis.",
+     "fr": "2° Certains animaux possèdent, aussitôt après leur naissance, l’exercice des instincts propres à leur espèce; ainsi l’agneau fuit instantanément à la vue du loup. Donc, à bien plus forte raison, les hommes, dans l’état primitif, auroient-ils eu, aussitôt après leur naissance, le parfait usage de leur raison."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod natura procedit ab imperfecto ad perfectum in omnibus generatis. Ergo pueri non statim a principio habuissent perfectum usum rationis.",
+    "fr": "Mais le contraire résulte de ce que la nature procède constamment de l’imparfait au parfait, dans tous les êtres soumis à la génération. Donc les enfants n’auroient pas eu, dès le premier instant de leur vie, le parfait usage de leur raison."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut ex supra dictis patet, usus rationis dependet quodammodo ex usu virium sensitivarum, unde ligato sensu, et impeditis interioribus viribus sensitivis, homo perfectum usum rationis non habet, ut patet in dormientibus et phreneticis. Vires autem sensitivae sunt virtutes quaedam corporalium organorum, et ideo, impeditis earum organis, necesse est quod earum actus impediantur, et per consequens rationis usus. In pueris autem est impedimentum harum virium, propter nimiam humiditatem cerebri. Et ideo in eis non est perfectus usus rationis, sicut nec aliorum membrorum. Et ideo pueri in statu innocentiae non habuissent perfectum usum rationis, sicut habituri erant in perfecta aetate. Habuissent tamen perfectiorem quam nunc, quantum ad ea quae ad eos pertinebant quantum ad statum illum; sicut et de usu membrorum superius est dictum.",
+    "fr": "Nous avons établi plus haut que l’usage de la raison dépendoit en quelque sorte du libre exercice des forces sensitives, puisque le sens étant suspendu et les puissances inférieures entravées, l’homme ne possède pas le libre usage de sa raison, ainsi qu’on le voit dans le sommeil et dans la frénésie. Or, les forces sensitives ou puissances inférieures sont elles-mêmes attachées aux organes corporels; aussi, quand leurs organes sont empêchés, il en résulte que leurs actes le sont également, et par là même l’usage de la raison. Or, dans les enfants, l’empêchement des forces sensitives vient de l’extrême humidité du cerveau; c’est là ce qui fait qu’ils n’ont ni le parfait usage de leur raison, ni celui de leurs membres. Les enfants n’auroient donc pas eu, dans l’état d’innocence, le parfait usage de leur raison, comme ils l’auroient eu plus tard dans l’âge convenable. La raison toutefois auroit été plus précoce qu’elle ne l’est maintenant, toujours quant aux choses qui conviennent à l’enfance; c’est ce que nous avons également dit plus haut, touchant l’usage des membres.",
+    "notes_latin": [
+     {
+      "livre": "les puissances inférieures entravées",
+      "latin": "impeditis interioribus viribus sensitivis",
+      "sens": "les puissances sensitives intérieures"
+     }
+    ]
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod aggravatio additur ex corruptione corporis in hoc, quod usus rationis impeditur quantum ad ea etiam quae pertinent ad hominem secundum quamcumque aetatem.",
+     "fr": "Je réponds aux arguments : 1° C’est la corruption du corps qui, en appesantissant l’ame, entrave et restreint l’usage de la raison, même quant aux choses qui conviennent aux différents âges de l’homme."
+    },
+    {
+     "la": "Ad secundum dicendum quod etiam alia animalia non habent ita perfectum usum industriae naturalis statim a principio, sicut postea. Quod ex hoc patet, quod aves docent volare pullos suos, et similia in aliis generibus animalium inveniuntur. Et tamen in homine est speciale impedimentum propter abundantiam humiditatis cerebri, ut supra dictum est.",
+     "fr": "2° Les animaux eux-mêmes ne possèdent pas au commencement certaines industries instinctives, dans un état aussi développé que par la suite. Ce que nous voyons par les oiseaux, qui montrent à leurs petits à voler, et par d’autres faits semblables observés chez les différentes espèces d’animaux. N’oublions pas toutefois que dans l’homme se trouve un empêchement particulier résultant de l’extrême humidité du cerveau."
+    }
+   ],
+   "pages": {
+    "fr": [
+     575,
+     577
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome troisième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique03thom",
+   "controle": "https://archive.org/details/sommetheologique0003thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   573,
+   577
+  ]
+ },
+ "revision": 2
+}

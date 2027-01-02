@@ -46,7 +46,8 @@ prières : ces deux systèmes ne changent pas.
 1. La bibliothèque, avec l'**Imitation de Jésus-Christ** (abbé Dassance, Curmer, 1837).
 2. **Introduction à la vie dévote** (texte de 1619, éd. Boulenger, Poussielgue, 1909 ; sans la préface ni les notes de l'éditeur, dont la
    date de mort n'est pas trouvée).
-3. **Combat spirituel** (P. Brignon S. J., éd. de Montréal, 1912, orthographe moderne).
+3. **Combat spirituel** (P. Brignon S. J., éd. de Montréal, 1912, orthographe moderne ; sans la préface de l'éditeur ni les
+   prières de la messe ; les notes, simples renvois, sont entre parenthèses dans le texte).
 4. **P. Pègues O. P.**, *Commentaire français littéral de la Somme* : Iª q. 1-13, replié sous « Comprendre » au bas de chaque article.
 5. **Chaîne d'or** (abbé Péronne, Vivès, 1868-1869) et **Trésors de Cornelius a Lapide** (abbé Barbier, 1876), en commençant par les
    évangiles des dimanches, repliés sous l'évangile.
@@ -61,4 +62,5 @@ aujourd'hui limité au Pentateuque. Cette exception ne vaut que pour ce commenta
 Deux lectures automatiques du scan (celle d'archive.org, puis Tesseract), comparées ; chaque page recopiée en regardant l'image ; puis
 contrôle mot à mot de cette copie contre ces lectures et, s'il existe, celle d'un second exemplaire (`engine/livres/controler.py`),
 chaque écart tranché sur l'image (`decisions.txt`). Les fautes de l'imprimé sont gardées et listées dans l'audit du livre
-(`docs/audits/IMITATION_2027-01-01.md`, `INTRODUCTION_VIE_DEVOTE_2027-01-01.md`) ; un caractère effacé sur un exemplaire et net sur l'autre est rétabli.
+(`docs/audits/IMITATION_2027-01-01.md`, `INTRODUCTION_VIE_DEVOTE_2027-01-01.md`,
+`COMBAT_SPIRITUEL_2027-01-02.md`) ; un caractère effacé sur un exemplaire et net sur l'autre est rétabli.

@@ -1,0 +1,247 @@
+{
+ "ref": "Iª q. 97",
+ "partie": "Ia",
+ "question": 97,
+ "titre": {
+  "la": "De his quae pertinent ad statum primi hominis quantum ad individui conservationem",
+  "fr": "De ce qui regarde l’état du premier homme quant à la conservation de l’individu."
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est de his quae pertinent ad statum primi hominis secundum corpus. Et primo, quantum ad conservationem individui; secundo, quantum ad conservationem speciei. Circa primum quaeruntur quatuor. Primo, utrum homo in statu innocentiae esset immortalis. Secundo, utrum esset impassibilis. Tertio, utrum indigeret cibis. Quarto, utrum per lignum vitae immortalitatem consequeretur.",
+  "fr": "Venons maintenant à ce qui regarde l’état physique du premier homme, d’abord quant à la conservation de l’individu, puis quant à la conservation de l’espèce.\n\nSur le premier point, quatre questions à faire : 1° L’homme, dans l’état d’innocence, eût-il été immortel? 2° Eût-il été impassible? 3° Eût-il eu besoin de nourriture? 4° Eût-il été immortel par le fruit de l’arbre de vie?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 97 a. 1",
+   "titre": {
+    "la": "Utrum homo in statu innocentiae esset immortalis",
+    "fr": "L’homme dans l’état d’innocence eût-il été immortel?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod homo in statu innocentiae non erat immortalis. Mortale enim ponitur in definitione hominis. Sed remota definitione, aufertur definitum. Ergo si homo erat, non poterat esse immortalis.",
+     "fr": "Il paroît que l’homme, dans l’état d’innocence, n’étoit pas immortel. 1° La qualité de mortel rentre dans la définition de l’homme. Or le défini disparoît avec la définition. Donc par là-même qu’il étoit homme, Adam ne pouvoit être immortel."
+    },
+    {
+     "la": "Praeterea, corruptibile et incorruptibile genere differunt, ut dicitur in X Metaphys. Sed eorum quae differunt genere, non est transmutatio in invicem. Si ergo primus homo fuit incorruptibilis, non posset homo in statu isto esse corruptibilis.",
+     "fr": "2° Le corruptible et l’incorruptible constituent deux genres différents, comme le dit Aristote. Or les choses qui diffèrent de genre, ne peuvent être réciproquement transformées. Donc si le premier homme étoit incorruptible, l’homme ne pourroit pas être présentement sujet à la corruption."
+    },
+    {
+     "la": "Praeterea, si homo in statu innocentiae fuit immortalis, aut hoc habuit per naturam, aut per gratiam. Sed non per naturam, quia, cum natura eadem maneat secundum speciem, nunc quoque esset immortalis. Similiter nec per gratiam, quia primus homo gratiam per poenitentiam recuperavit, secundum illud Sap. X, *eduxit illum a delicto suo*; ergo immortalitatem recuperasset; quod patet esse falsum. Non ergo homo erat immortalis in statu innocentiae.",
+     "fr": "3° Si l’homme, dans l’état d’innocence, étoit immortel, il avoit cette propriété par nature ou par grace. Or ce n’étoit pas par nature, car la nature demeurant toujours spécifiquement la même, l’homme seroit encore immortel; ce n’étoit pas non plus par grace, car le premier homme recouvra la grace par la pénitence, suivant cette parole du livre saint, Sap., X, 2 : « Dieu le tira de son péché; » il eût donc récupéré l’immortalité. Or cela n’a pas évidemment lieu. Donc l’homme n’étoit pas immortel dans l’état d’innocence."
+    },
+    {
+     "la": "Praeterea, immortalitas promittitur homini in praemium; secundum illud Apoc. XXI, *mors ultra non erit*. Sed homo non fuit conditus in statu praemii, sed ut praemium mereretur. Ergo homo in statu innocentiae non fuit immortalis.",
+     "fr": "4° L’immortalité n’est promise à l’homme que comme récompense, suivant cette parole, Apoc., XXI, 4 : « Il n’y aura plus de mort. » Or l’homme ne fut pas établi dans l’état de récompense, mais bien dans l’état de mérite. Donc l’homme, dans l’état d’innocence, n’étoit pas immortel."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur ad Rom. V, quod *per peccatum intravit mors in mundum*. Ergo ante peccatum homo erat immortalis.",
+    "fr": "Mais le contraire suit de ces paroles de saint Paul, Rom., VII, 12 : « Par le péché la mort est entrée dans ce monde. » Donc, avant le péché, l’homme étoit immortel."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod aliquid potest dici incorruptibile tripliciter. Uno modo, ex parte materiae, eo scilicet quod vel non habet materiam, sicut Angelus; vel habet materiam quae non est in potentia nisi ad unam formam, sicut corpus caeleste. Et hoc dicitur secundum naturam incorruptibile. Alio modo dicitur aliquid incorruptibile ex parte formae, quia scilicet rei corruptibili per naturam, inhaeret aliqua dispositio per quam totaliter a corruptione prohibetur. Et hoc dicitur incorruptibile secundum gloriam, quia, ut dicit Augustinus in epistola ad Dioscorum, *tam potenti natura Deus fecit animam, ut ex eius beatitudine redundet in corpus plenitudo sanitatis*, idest incorruptionis vigor. Tertio modo dicitur aliquid incorruptibile ex parte causae efficientis. Et hoc modo homo in statu innocentiae fuisset incorruptibilis et immortalis. Quia, ut Augustinus dicit in libro de quaest. Vet. et Nov. Test., *Deus hominem fecit, qui quandiu non peccaret, immortalitate vigeret, ut ipse sibi auctor esset aut ad vitam aut ad mortem*. Non enim corpus eius erat indissolubile per aliquem immortalitatis vigorem in eo existentem; sed inerat animae vis quaedam supernaturaliter divinitus data, per quam poterat corpus ab omni corruptione praeservare, quandiu ipsa Deo subiecta mansisset. Quod rationabiliter factum est. Quia enim anima rationalis excedit proportionem corporalis materiae, ut supra dictum est. Conveniens fuit ut in principio ei virtus daretur, per quam corpus conservare posset supra naturam corporalis materiae.",
+    "fr": "Un être peut être appelé incorruptible de trois manières différentes. En premier lieu, sous le rapport de la matière; ou bien parce qu’il n’y a pas de matière en lui, comme, par exemple, dans l’ange; ou bien parce qu’il a une matière qui n’est en puissance que pour une forme, comme le corps céleste; et c’est ce qu’on appelle un être incorruptible par nature. En second lieu, un être peut être incorruptible par sa forme; car quoiqu’étant corruptible par nature, il peut être ainsi disposé qu’il soit complètement à l’abri de la corruption. Et c’est ce qu’on appelle un être incorruptible par la gloire. Ce qui fait dire à saint Augustin, Epist. ad Diosc., LVI : « Dieu a fait l’ame d’une nature si puissante, que de sa béatitude rejaillit sur le corps une pleine intégrité, une sorte de vigueur immortelle. » Un être peut enfin être appelé incorruptible par la vertu d’une cause efficiente; et c’est ainsi que l’homme, dans l’état d’innocence, eût été incorruptible et immortel; car, comme le dit encore saint Augustin, Quæst. vet. et nov. Test. : « Dieu a ainsi fait l’homme qu’il possédât l’immortalité en ne péchant pas, en sorte que l’homme pouvoit à son gré ou posséder la vie, ou tomber dans la mort. » Si le corps étoit incorruptible, ce n’est pas, en effet, qu’il y eût en lui comme un principe d’immortalité; c’étoit parce que l’ame possédoit une vertu surnaturelle et divine par laquelle elle avoit le pouvoir de mettre le corps à l’abri de la corruption, tant qu’elle demeureroit elle-même soumise à Dieu. Et l’on en comprend la raison : l’ame, étant un être raisonnable, dépasse les proportions de la matière corporelle, ainsi que nous l’avons dit plus haut; il convenoit donc qu’elle possédât au commencement une vertu par laquelle il lui seroit donné d’élever le corps au-dessus des conditions de la matière corporelle."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo et secundum dicendum quod rationes illae procedunt de incorruptibili et immortali per naturam.",
+     "fr": "Je réponds aux arguments : 1° et 2° Les raisons données ici reposent sur la notion de l’incorruptible et de l’immortel par nature."
+    },
+    {
+     "la": "Ad tertium dicendum quod vis illa praeservandi corpus a corruptione, non erat animae humanae naturalis, sed per donum gratiae. Et quamvis gratiam recuperaverit ad remissionem culpae et meritum gloriae, non tamen ad amissae immortalitatis effectum. Hoc enim reservabatur Christo, per quem naturae defectus in melius reparandus erat, ut infra dicetur.",
+     "fr": "3° Le pouvoir de conserver le corps à l’abri de la corruption n’étoit pas naturel à l’ame humaine; c’étoit un don de la grace. Or, quoique l’homme ait recouvré la grace quant à la rémission du péché et au droit de mériter la gloire, il ne l’a pas recouvrée quant à l’immortalité perdue. C’étoit un bienfait que devoit nous accorder Jésus-Christ, par qui les défauts de notre nature sont réparés d’une manière éminente, comme nous le dirons plus tard."
+    },
+    {
+     "la": "Ad quartum dicendum quod differt immortalitas gloriae, quae promittitur in praemium, ab immortalitate quae fuit homini collata in statu innocentiae.",
+     "fr": "4° L’immortalité de la gloire qui nous est promise comme récompense, est bien différente de celle qui avoit été accordée à l’homme dans l’état primitif."
+    }
+   ],
+   "pages": {
+    "fr": [
+     544,
+     546
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 97 a. 2",
+   "titre": {
+    "la": "Utrum homo in statu innocentiae fuisset passibilis",
+    "fr": "L’homme dans l’état d’innocence eût-il été passible?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod homo in statu innocentiae fuisset passibilis. Sentire enim est pati quoddam. Sed homo in statu innocentiae fuisset sensibilis. Ergo fuisset passibilis.",
+     "fr": "Il paroît que l’homme, dans l’état d’innocence, eût été passible. 1° Sentir, c’est souffrir quelque chose. Or l’homme, dans l’état d’innocence, eût été doué de sensibilité. Donc il eût été passible."
+    },
+    {
+     "la": "Praeterea, somnus passio quaedam est. Sed homo in statu innocentiae dormivisset; secundum illud Gen. II, *immisit Deus soporem in Adam*. Ergo fuisset passibilis.",
+     "fr": "2° Le sommeil est une sorte de passibilité. Mais l’homme, dans l’état d’innocence, eût été sujet au sommeil, selon cette parole de la Genèse : « Dieu envoya un sommeil à Adam. » Donc l’homme eût été passible."
+    },
+    {
+     "la": "Praeterea, ibidem subditur quod tulit unam de costis eius. Ergo fuisset passibilis etiam per abscissionem partis.",
+     "fr": "3° Le même livre ajoute : « Dieu lui ôta une de ses côtes. » Donc l’homme eût souffert, même par le retranchement d’une partie de son corps."
+    },
+    {
+     "la": "Praeterea, corpus hominis molle fuit. Sed molle naturaliter passivum est a duro. Ergo si corpori primi hominis obvium fuisset aliquod corpus durum, ab eo passum fuisset. Et sic primus homo fuit passibilis.",
+     "fr": "4° Le corps de l’homme étoit une matière molle. Or un corps mou est dans un état passif à l’égard d’un corps dur. Donc si le corps du premier homme se fût heurté contre un corps dur, il en eût souffert quelque chose; et, par conséquent, l’homme étoit passible."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quia, si fuit passibilis, fuit etiam corruptibilis, quia passio, magis facta, abiicit a substantia.",
+    "fr": "Mais c’est le contraire qu’il faut dire; car si l’homme eût été passible, il eût été sujet à la corruption, selon ce principe du Philosophe : « Une passion ou impression profonde produit une altération dans la substance. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod passio dupliciter dicitur. Uno modo, proprie, et sic pati dicitur quod a sua naturali dispositione removetur. Passio enim est effectus actionis, in rebus autem naturalibus contraria agunt et patiuntur ad invicem, quorum unum removet alterum a sua naturali dispositione. Alio modo, dicitur passio communiter, secundum quamcumque mutationem, etiam si pertineat ad perfectionem naturae; sicut intelligere vel sentire dicitur pati quoddam. Hoc igitur secundo modo, homo in statu innocentiae passibilis erat, et patiebatur, et secundum animam et secundum corpus. Primo autem modo dicta passione, erat impassibilis et secundum animam et secundum corpus, sicut et immortalis, poterat enim passionem prohibere, sicut et mortem, si absque peccato perstitisset.",
+    "fr": "La passion ou état de passivité peut être entendue de deux manières. D’abord dans son sens propre et direct; et dans ce sens, on dit que la passion tire un être de son état naturel; car la passion est l’effet produit par l’action. Or dans les choses naturelles, les contraires sont réciproquement dans un état d’action ou de passion, en tant que l’un écarte l’autre de son état naturel. En second lieu, la passion se prend généralement pour toute modification, pour celle même qui a pour objet de perfectionner la nature; ainsi, connoître ou sentir peuvent être pris pour une sorte de passion. De cette seconde manière, l’homme, dans l’état d’innocence, étoit sujet à la passion et la subissoit en effet, et dans son ame et dans son corps. Mais dans le premier sens, l’homme étoit impassible aussi bien qu’immortel, dans son corps et dans son ame; il avoit le pouvoir d’écarter la passion et la mort, en se maintenant à l’abri du péché."
+   },
+   "reponses": [
+    {
+     "la": "Et per hoc patet responsio ad duo prima. Nam sentire et dormire non removent hominem a naturali dispositione, sed ad bonum naturae ordinantur.",
+     "fr": "Je réponds aux arguments : Le premier et le second se trouvent résolus par ce qui vient d’être dit; car la sensation et le sommeil ne sont pas en dehors de la nature humaine; ils ont, au contraire, son bien pour objet."
+    },
+    {
+     "la": "Ad tertium dicendum quod, sicut supra dictum est, costa illa fuit in Adam, inquantum erat principium humani generis; sicut semen est in homine, inquantum est principium per generationem. Sicut igitur decisio seminis non est cum passione quae removeat hominem a naturali dispositione, ita etiam est dicendum de separatione illius costae.",
+     "fr": "3° Cette côte étoit dans Adam, parce qu’il devoit être le principe du genre humain; c’est ainsi que le sperme est dans l’homme, parce qu’il est également principe par la génération. Et comme l’acte séminal n’est pas un état en dehors des dispositions naturelles de l’homme, il en faut dire de même de la séparation de cette côte."
+    },
+    {
+     "la": "Ad quartum dicendum quod corpus hominis in statu innocentiae poterat praeservari ne pateretur laesionem ab aliquo duro, partim quidem per propriam rationem, per quam poterat nociva vitare; partim etiam per divinam providentiam, quae sic ipsum tuebatur, ut nihil ei occurreret ex improviso, a quo laederetur.",
+     "fr": "4° Le corps de l’homme, dans l’état d’innocence, pouvoit aisément être mis à l’abri de toute lésion provenant d’un corps dur; il le pouvoit par les conditions mêmes de son existence, laquelle repoussoit alors tout objet nuisible; il le pouvoit aussi par le secours de la divine Providence, qui ne permettoit pas qu’il fût menacé d’aucun danger.",
+     "notes_latin": [
+      {
+       "livre": "par les conditions mêmes de son existence, laquelle repoussoit alors tout objet nuisible",
+       "latin": "per propriam rationem, per quam poterat nociva vitare",
+       "sens": "par sa propre raison, qui pouvoit éviter ce qui nuit"
+      }
+     ]
+    }
+   ],
+   "pages": {
+    "fr": [
+     546,
+     548
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 97 a. 3",
+   "titre": {
+    "la": "Utrum homo in statu innocentiae indigebat cibis",
+    "fr": "L’homme dans l’état d’innocence avoit-il besoin de nourriture?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod homo in statu innocentiae non indigebat cibis. Cibus enim necessarius est homini ad restaurationem deperditi. Sed in corpore Adae, ut videtur, nulla fiebat deperditio, quia incorruptibile erat. Ergo non erat ei cibus necessarius.",
+     "fr": "Il paroît que, dans l’état d’innocence, l’homme n’avoit pas besoin de nourriture. 1° La nourriture n’est nécessaire à l’homme que pour réparer la déperdition de ses forces. Mais le corps de l’homme n’éprouvoit alors aucune déperdition, puisqu’il étoit incorruptible. Donc l’homme n’avoit pas besoin de nourriture."
+    },
+    {
+     "la": "Praeterea, cibus est necessarius ad nutriendum. Sed nutritio non est sine passione. Cum ergo corpus hominis esset impassibile, non erat ei cibus necessarius, ut videtur.",
+     "fr": "2° Les aliments ne sont pris que pour la nutrition. Or la nutrition implique un état de passion. Donc le corps de l’homme étant alors impassible, il ne devoit pas prendre d’aliments."
+    },
+    {
+     "la": "Praeterea, cibus dicitur esse nobis necessarius ad vitae conservationem. Sed Adam aliter vitam poterat conservare, quia si non peccaret, non moreretur. Ergo cibus non erat ei necessarius.",
+     "fr": "3° On dit encore que la nourriture est nécessaire pour conserver la vie. Mais Adam pouvoit sans cela conserver sa vie, puisqu’il auroit évité la mort en évitant le péché. Donc la nourriture ne lui étoit pas nécessaire."
+    },
+    {
+     "la": "Praeterea, ad sumptionem cibi sequitur emissio superfluitatum, quae habent quandam turpitudinem non convenientem dignitati primi status. Ergo videtur quod homo in primo statu cibis non uteretur.",
+     "fr": "4° La nourriture a pour conséquence l’évacuation du superflu, ce qui ne convenoit nullement à la dignité de l’état primitif. Donc il paroît bien que, dans cet état, l’homme n’eût pas usé d’aliments."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Gen. II, *de omni ligno quod est in Paradiso, comedetis*.",
+    "fr": "Mais le contraire est exprimé dans ces mots de la Genèse : « Vous mangerez du fruit de tous les arbres qui sont dans le paradis. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod homo in statu innocentiae habuit vitam animalem cibis indigentem; post resurrectionem vero habebit vitam spiritualem cibis non indigentem. Ad cuius evidentiam, considerandum est quod anima rationalis et anima est et spiritus. Dicitur autem esse anima secundum illud quod est sibi commune et aliis animabus, quod est vitam corpori dare, unde dicitur Gen. II, *factus est homo in animam viventem*, idest vitam corpori dantem. Sed spiritus dicitur secundum illud quod est proprium sibi et non aliis animabus, quod scilicet habeat virtutem intellectivam immaterialem. In primo igitur statu anima rationalis communicabat corpori id quod competit ei inquantum est anima, et ideo corpus illud dicebatur animale, inquantum scilicet habebat vitam ab anima. Primum autem principium vitae in istis inferioribus, ut dicitur in libro de anima, est anima vegetabilis, cuius opera sunt alimento uti et generare et augeri. Et ideo haec opera homini in primo statu competebant. In ultimo vero statu post resurrectionem, anima communicabit quodammodo corpori ea quae sunt sibi propria inquantum est spiritus, immortalitatem quidem, quantum ad omnes; impassibilitatem vero et gloriam et virtutem, quantum ad bonos, quorum corpora spiritualia dicentur. Unde post resurrectionem homines cibis non indigebunt, sed in statu innocentiae eis indigebant.",
+    "fr": "Dans l’état d’innocence, l’homme possédoit la vie animale, vie à laquelle les aliments sont nécessaires; après la résurrection, il possèdera une vie spirituelle et affranchie d’une telle nécessité. Pour rendre cette proposition évidente, il faut considérer que l’ame raisonnable est à la fois ame et esprit. Elle est appelée ame à cause de ce qu’elle a de commun avec toutes les autres ames, à savoir la propriété de donner la vie au corps. De là cette parole de la Genèse : « L’homme fut fait en une ame vivante; » c’est-à-dire vivifiante ou donnant la vie au corps. Mais elle est appelée esprit, à cause de ce qui la distingue de toutes les autres ames, et qui est de posséder une vertu intellective immatérielle. Dans l’état primitif, l’ame communiquoit au corps ce qu’elle possède en tant qu’ame. C’est pour cela que le corps étoit nommé un corps animal, comme recevant la vie de l’ame (anima). Or le premier principe de vie pour les choses inférieures, comme le dit Aristote, De anima, II, c’est l’ame végétative, dont les effets propres sont la nutrition, la génération et l’accroissement. Aussi ce triple effet convenoit-il à l’homme dans l’état primitif. Mais dans le dernier état, celui qui suivra la résurrection, l’ame communiquera d’une certaine façon au corps les propriétés qu’elle a comme esprit, c’est-à-dire l’immortalité, indifféremment chez tous les hommes; et l’impassibilité, la gloire et la puissance, seulement dans les bons, dont les corps pourront être appelés spirituels. Les hommes, par conséquent, n’auront pas besoin de nourriture après la résurrection; ils en avoient besoin dans l’état d’innocence."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, sicut dicit Augustinus in libro de quaest. Vet. et Nov. Test., *quomodo immortale corpus habebat, quod cibo sustentabatur? Immortale enim non eget esca neque potu*. Dictum est enim supra quod immortalitas primi status erat secundum vim quandam supernaturalem in anima residentem; non autem secundum aliquam dispositionem corpori inhaerentem. Unde per actionem caloris aliquid de humido illius corporis poterat deperdi; et ne totaliter consumeretur, necesse erat per assumptionem cibi homini subveniri.",
+     "fr": "Je réponds aux arguments : 1° Saint Augustin dit, il est vrai, Quæst. vet. et nov. Test., qu. 19 : « Comment un corps immortel pouvoit-il être sustenté par la nourriture? Un être immortel n’a besoin ni de manger ni de boire. » Mais nous avons dit plus haut que l’immortalité de l’état primitif émanoit d’une vertu surnaturelle inhérente à l’ame, et non d’une disposition naturelle du corps. L’action de la chaleur auroit, par conséquent, fait perdre au corps quelque chose de ses éléments humides. Il falloit donc, pour qu’il ne fût pas entièrement consumé, que l’homme se sustentât en prenant des aliments."
+    },
+    {
+     "la": "Ad secundum dicendum quod in nutritione est quaedam passio et alteratio, scilicet ex parte alimenti, quod convertitur in substantiam eius quod alitur. Unde ex hoc non potest concludi quod corpus hominis fuerit passibile, sed quod cibus assumptus erat passibilis. Quamvis etiam talis passio esset ad perfectionem naturae.",
+     "fr": "2° Il y a sans doute dans la nutrition une passion et une altération subies, mais seulement par la nourriture qui doit ainsi être changée en la substance de celui qui la prend. Il faut donc en conclure, non que le corps de l’homme étoit passible, mais que la nourriture subissoit une altération. On peut ajouter qu’une telle passion avoit pour objet le perfectionnement de la nature."
+    },
+    {
+     "la": "Ad tertium dicendum quod, si homo sibi non subveniret de cibo, peccaret; sicut peccavit sumendo vetitum cibum. Simul enim sibi praeceptum fuit ut a ligno scientiae boni et mali abstineret, et ut de omni alio ligno Paradisi vesceretur.",
+     "fr": "3° L’homme eût péché en ne prenant pas de nourriture, comme en mangeant du fruit défendu; car il lui fut ordonné de manger du fruit de tous les arbres du paradis, en même temps qu’il lui fut défendu de toucher à l’arbre de la science du bien et du mal."
+    },
+    {
+     "la": "Ad quartum dicendum quod quidam dicunt quod homo in statu innocentiae non assumpsisset de cibo nisi quantum fuisset ei necessarium, unde non fuisset ibi superfluitatum emissio. Sed hoc irrationabile videtur, quod in cibo assumpto non esset aliqua faeculentia, quae non esset apta ut converteretur in hominis nutrimentum. Unde oportebat superfluitates emitti. Tamen fuisset divinitus provisum ut nulla ex hoc indecentia esset.",
+     "fr": "4° Quelques-uns ont pensé que dans l’état d’innocence, l’homme n’auroit pris que la nourriture strictement nécessaire, et que, par conséquent, il n’auroit été soumis à aucune éjection. Mais on ne sauroit raisonnablement admettre que la nourriture prise n’eût renfermé aucun élément impropre à la nutrition. L’homme auroit donc été sujet à l’évacuation du superflu; seulement Dieu auroit permis qu’une telle nécessité n’eût rien de honteux."
+    }
+   ],
+   "pages": {
+    "fr": [
+     549,
+     551
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 97 a. 4",
+   "titre": {
+    "la": "Utrum homo in statu innocentiae per lignum vitae immortalitatem consecutus fuisset",
+    "fr": "L’homme dans l’état d’innocence auroit-il acquis l’immortalité par le fruit de l’arbre de vie?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod lignum vitae non poterat esse causa immortalitatis. Nihil enim potest agere ultra suam speciem, effectus enim non excedit causam. Sed lignum vitae erat corruptibile, alioquin non potuisset in nutrimentum assumi, quia alimentum convertitur in substantiam nutriti, ut dictum est. Ergo lignum vitae incorruptibilitatem seu immortalitatem conferre non poterat.",
+     "fr": "Il paroît que l’homme, dans l’état d’innocence, ne pouvoit trouver dans le fruit de l’arbre de vie une cause d’immortalité. 1° Rien ne peut agir en dehors de son espèce; car l’effet ne sauroit dépasser la cause. Or le fruit de l’arbre de vie étoit corruptible, puisqu’il n’auroit pu sans cela servir d’aliment, l’aliment devant, comme nous venons de le dire, être changé en la substance de celui qui le prend. Donc le fruit de l’arbre de vie ne pouvoit pas donner l’incorruptibilité, c’est-à-dire l’immortalité."
+    },
+    {
+     "la": "Praeterea, effectus qui causantur a virtutibus plantarum et aliarum naturalium rerum, sunt naturales. Si ergo lignum vitae immortalitatem causasset, fuisset illa immortalitas naturalis.",
+     "fr": "2° Les effets produits par les vertus des plantes et des autres choses de la nature, sont naturels. Si donc l’arbre de vie eût communiqué l’immortalité, cette immortalité eût été naturelle."
+    },
+    {
+     "la": "Praeterea, hoc videtur redire in fabulas antiquorum, qui dixerunt quod dii qui comedebant de quodam cibo, facti sunt immortales, quos irridet philosophus in III Metaphys.",
+     "fr": "3° Ceci semble revenir aux fables des anciens qui prétendoient que leurs dieux, en prenant une certaine nourriture, étoient immortels; le Philosophe en rit, Metaph., III."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Gen. III, *ne forte mittat manum suam et sumat de ligno vitae, et comedat et vivat in aeternum*.\n\nPraeterea, Augustinus in libro de quaest. Vet. et Nov. Test., dicit, *gustus arboris vitae corruptionem corporis inhibebat, denique etiam post peccatum potuit insolubilis manere, si permissum esset illi edere de arbore vitae*.",
+    "fr": "Mais le contraire est exprimé dans ces mots, Genèse, III, 22 : « De peur qu’il porte la main sur l’arbre de vie, qu’il en mange et qu’il soit immortel. » Saint Augustin ajoute, Quæst. vet. et nov. Test. : « Le fruit de l’arbre de vie éloignoit la corruption, et l’homme eût pu rester incorruptible, même après le péché, s’il lui avoit été permis de manger du fruit de cet arbre. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod lignum vitae quodammodo immortalitatem causabat, non autem simpliciter. Ad cuius evidentiam, considerandum est quod duo remedia ad conservationem vitae habebat homo in primo statu, contra duos defectus. Primus enim defectus est deperditio humidi per actionem caloris naturalis, qui est animae instrumentum. Et contra hunc defectum subveniebatur homini per esum aliorum lignorum Paradisi, sicut et nunc subvenitur nobis, per cibos quos sumimus. Secundus autem defectus est quia, ut philosophus dicit I de Generat., illud quod generatur ex aliquo extraneo, adiunctum ei quod prius erat humido praeexistenti, imminuit virtutem activam speciei, sicut aqua adiuncta vino, primo quidem convertitur in saporem vini, sed secundum quod magis et magis additur, diminuit vini fortitudinem, et tandem vinum fit aquosum. Sic igitur videmus quod in principio virtus activa speciei est adeo fortis, quod potest convertere de alimento non solum quod sufficit ad restaurationem deperditi, sed etiam quod sufficit ad augmentum. Postmodum vero quod aggeneratur non sufficit ad augmentum, sed solum ad restaurationem deperditi. Tandem vero, in statu senectutis, nec ad hoc sufficit, unde sequitur decrementum, et finaliter naturalis dissolutio corporis. Et contra hunc defectum subveniebatur homini per lignum vitae, habebat enim virtutem fortificandi virtutem speciei contra debilitatem provenientem ex admixtione extranei. Unde Augustinus dicit, in XIV de Civ. Dei, quod *cibus aderat homini ne esuriret, potus ne sitiret, et lignum vitae ne senectus eum dissolveret*. Et in libro de quaest. Vet. et Nov. Test., dicit quod *vitae arbor medicinae modo corruptionem hominum prohibebat*. Non tamen simpliciter immortalitatem causabat. Quia neque virtus quae inerat animae ad conservandum corpus, causabatur ex ligno vitae, neque etiam poterat immortalitatis dispositionem corpori praestare, ut nunquam dissolvi posset. Quod ex hoc patet, quia virtus cuiuscumque corporis est finita. Unde non poterat virtus ligni vitae ad hoc se extendere ut daret corpori virtutem Durandi tempore infinito, sed usque ad determinatum tempus. Manifestum est enim quod, quanto aliqua virtus est maior, tanto imprimit durabiliorem effectum. Unde cum virtus ligni vitae esset finita, semel sumptum praeservabat a corruptione usque ad determinatum tempus; quo finito, vel homo translatus fuisset ad spiritualem vitam, vel indiguisset iterum sumere de ligno vitae.",
+    "fr": "Le fruit de l’arbre de vie communiquoit à l’homme une sorte d’immortalité, mais relative et non absolue. Pour mettre cette vérité dans tout son jour, il faut considérer que dans l’état primitif, l’homme avoit deux remèdes contre les défauts de sa nature. Le premier défaut consistoit dans la déperdition de l’élément humide, causée par la chaleur naturelle qui est le premier instrument de l’ame; et l’homme remédioit à ce défaut en mangeant du fruit de tous les arbres qui étoient dans le paradis, comme nous y remédions actuellement nous-mêmes par la nourriture que nous prenons. Le second défaut consiste en ce que, suivant le raisonnement du Philosophe, une chose provenant d’une cause extrinsèque et s’ajoutant au principe natif d’un être, principe dont l’humidité se prête à cette assimilation, en diminue graduellement la force et l’activité; ainsi l’eau ajoutée au vin prend d’abord la saveur de ce dernier liquide, mais suivant qu’il en est encore plus ou moins ajouté, le vin perd sa force, de telle sorte qu’il prend lui-même le goût de l’eau. De même nous voyons dans l’homme la vertu spécifique, la puissance native, d’abord tellement forte, qu’elle peut s’assimiler des aliments, non-seulement ce qui lui suffit pour la nutrition, mais encore ce qui est nécessaire pour l’accroissement; nous voyons ensuite ce qui est absorbé ne plus suffire pour l’accroissement et réparer uniquement l’effet de la déperdition; enfin, ne plus suffire même pour cela, quand la vieillesse est venue; ce qui amène la décroissance et finalement la dissolution du corps. Et c’est à ce défaut qu’il étoit obvié par le fruit de l’arbre de vie. Ce fruit avoit la propriété de fortifier la vertu native de l’espèce contre la débilitation produite par le mélange des éléments extrinsèques. Ce qui fait dire à saint Augustin, De Civit. Dei, XIV, 26 : « L’homme avoit un aliment qui le mettoit à l’abri de la faim, une boisson qui le mettoit à l’abri de la soif, et, de plus, le fruit de l’arbre de vie contre les infirmités de la vieillesse. » Et encore, dans l’ouvrage cité plus haut : « Le fruit de l’arbre de vie étoit comme un remède qui devoit empêcher l’humanité de se corrompre. » Et cependant, on ne sauroit dire d’une manière absolue que ce fruit donnoit l’immortalité; car la puissance que l’ame avoit de conserver le corps, n’étoit pas un effet produit par l’arbre de vie, et le fruit de cet arbre ne pouvoit pas non plus communiquer au corps ces conditions d’immortalité qui ne lui permettoient pas de tomber en dissolution. Et la raison en est que la puissance d’un corps est nécessairement finie; la vertu de l’arbre de vie ne pouvoit donc pas aller jusqu’à donner au corps humain une durée infinie; elle ne pouvoit agir que pour un temps déterminé. Il est évident, en effet, que plus une vertu est grande, et plus est durable l’effet qu’elle produit. Par conséquent, la vertu de l’arbre de vie étant une vertu bornée, elle ne pouvoit préserver le corps humain de la corruption que pour un temps limité, après lequel, ou bien l’homme auroit été transféré à la vie spirituelle, ou bien il auroit été de nouveau dans la nécessité de manger du fruit de cet arbre."
+   },
+   "reponses": [
+    {
+     "la": "Et per hoc patet responsio ab obiecta. Nam primae rationes concludunt quod non causabat incorruptibilitatem simpliciter. Aliae vero concludunt quod causabat incorruptibilitatem impediendo corruptionem, secundum modum praedictum.",
+     "fr": "De là résulte clairement la réponse aux objections. Car les unes vont à conclure que ce fruit ne donnoit pas l’immortalité d’une manière absolue, et les autres, qu’il empêchoit la corruption, de la manière que nous venons de l’expliquer."
+    }
+   ],
+   "pages": {
+    "fr": [
+     551,
+     554
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome troisième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique03thom",
+   "controle": "https://archive.org/details/sommetheologique0003thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. V : Pars prima Summae theologiae a quaestione L ad quaestionem CXIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1889",
+   "url": "https://archive.org/details/operaomniaiussu05thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1050.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1889 (latin_controle.py), écarts isolés vus sur l’image ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   543,
+   554
+  ]
+ },
+ "revision": 2
+}

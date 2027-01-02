@@ -37,7 +37,14 @@
    "heure": "matines",
    "fr": "Quatre années après, un concile s'étant réuni à Séleucie, ville d'Isaurie, Hilaire fut contraint d'y assister. Il partit ensuite pour Constantinople, où il remarqua l'extrême péril qu'y courait la foi, et, par trois requêtes publiques, demanda audience à l'empereur, afin de discuter sur la foi avec ses adversaires, en sa présence. Mais Ursacius et Valens, évêques Ariens, qu'Hilaire avait réfutés par ses écrits, craignant la présence d'un adversaire si érudit, persuadèrent à Constance de le rétablir dans son épiscopat, comme pour lui faire honneur. Alors, au dire de saint Jérôme, l'Église des Gaules reçut à bras ouverts Hilaire revenant du combat contre les hérétiques. Martin qui, plus tard fut préposé au siège de Tours, le suivit dans son évêché. Combien il profita des leçons de ce docteur, sa sainteté le montra dans la suite.",
    "page": "5",
-   "source": "s2"
+   "source": "s2",
+   "a_l_ecran": [
+    [
+     "plus tard fut préposé",
+     "plus tard, fut préposé"
+    ]
+   ],
+   "lecture": "« qui, plus tard fut préposé » : ainsi imprimé"
   },
   {
    "la_sha1": "c980317e4edd",
@@ -118,7 +125,14 @@
    "heure": "matines",
    "fr": "Marcel, né à Rome, exerça le Souverain Pontificat depuis Constance et Galère, jusqu'à Maxence. C'est d'après ses exhortations que, Lucine, matrone Romaine, fit l'Église de Dieu héritière de ses biens. Le nombre des fidèles s'étant accru à Rome, pour leur utilité, pour l'administration du baptême et de la pénitence à ceux qui embrasseraient la religion chrétienne et aussi pour donner la sépulture aux Martyrs, il institua de nouveaux Titres de paroisses et partagea la ville en divers districts. Enflammé de colère par ce progrès de l'Église, Maxence menaça Marcel de rigoureux supplices, s'il ne déposait pas le Pontificat et ne sacrifiait pas aux idoles.",
    "page": "12",
-   "source": "s2"
+   "source": "s2",
+   "a_l_ecran": [
+    [
+     "que, Lucine",
+     "que Lucine"
+    ]
+   ],
+   "lecture": "« exhortations que, Lucine » : ainsi imprimé"
   },
   {
    "la_sha1": "a7888dd3f090",
@@ -169,8 +183,8 @@
    "source": "s2"
   },
   {
-   "la_sha1": "b0822c19687b",
-   "la": "Hic conculcándæ philosophíæ opiniónes, hic dissolvéndæ erant terrénæ sapiéntiæ vanitátes, hic confutándi dǽmonum cultus, hic ómnium sacrilegiórum impíetas destruénda, ubi diligentíssima superstitióne habebátur colléctum quidquid usquam fúerat vanis erróribus institútum. Ad hanc ergo urbem tu, beatíssime Petre Apóstole, veníre non métuis, et, consórte glóriæ tuæ Paulo Apóstolo, aliárum adhuc ecclesiárum ordinatiónibus occupáto, silvam istam freméntium bestiárum, et turbullentíssimæ profunditátis océanum, constántior quam cum supra mare graderéris, ingréderis.",
+   "la_sha1": "78b3978cde09",
+   "la": "Hic conculcándæ philosophíæ opiniónes, hic dissolvéndæ erant terrénæ sapiéntiæ vanitátes, hic confutándi dǽmonum cultus, hic ómnium sacrilegiórum impíetas destruénda, ubi diligentíssima superstitióne habebátur colléctum quidquid usquam fúerat vanis erróribus institútum. Ad hanc ergo urbem tu, beatíssime Petre Apóstole, veníre non métuis, et, consórte glóriæ tuæ Paulo Apóstolo, aliárum adhuc ecclesiárum ordinatiónibus occupáto, silvam istam freméntium bestiárum, et turbulentíssimæ profunditátis océanum, constántior quam cum supra mare graderéris, ingréderis.",
    "heure": "matines",
    "fr": "C'est ici qu'il fallait fouler aux pieds les opinions de la philosophie, ici qu'il fallait dissiper les vaines pensées de la sagesse humaine, ici qu'il fallait confondre le culte des démons, ici qu'il fallait détruire l'impiété de tous les sacrilèges, dans le lieu même où une superstition très diligente avait réuni tout ce que les vaines erreurs avaient quelque part institué. C'est donc en cette ville que toi, bienheureux apôtre Pierre, tu ne crains point de venir, et, qu'avec l'apôtre Paul, compagnon de ta gloire, occupé encore par la direction d'autres Églises, tu entres comme dans une forêt peuplée de bêtes frémissantes et que tu marches comme sur un océan aux profondeurs orageuses, avec plus de fermeté que jadis sur la mer.",
    "page": "22",
@@ -185,22 +199,27 @@
    "source": "s2"
   },
   {
-   "la_sha1": "207878185b95",
-   "la": "Dóminus a discípulis requírit, quem se hómines esse dícerent; ut adjécit, hóminis fílium. Hæc enim confessiónis tenénda rátio est, ut sicut Dei Fílium, ita et fílium hóminis meminérimus: quia álterum sine áltero nihil spei tríbuit ad salútem. Editis ítaque, quæ diversæ de eo erant, hóminum opiniónibus, quid de se ipse séntiant quærit. Petrus respóndit: Tu es Christus Fílius Dei vivi. Sed Petrus conditiónes propositiónis expénderat. Dóminus enim díxerat: Quem me hómines esse dicunt, fílium hóminis? Et certe fílium hóminis contemplátio córporis præferébat. Sed addéndo, Quem me esse dicunt, significávit, præter id quod in se videbátur, esse áliud sentiéndum: erat enim hóminis fílius. Quod ígitur de se opinándi judícium desiderábat? Non illud arbitrámur, quod de se ipse conféssus est: sed occúltum erat de quo quærebátur, in quod se credéntium fides debébat exténdere.",
+   "la_sha1": "0ffdacdcbb35",
+   "la": "Dóminus a discípulis requírit, quem se hómines esse dícerent; et adjécit, hóminis fílium. Hæc enim confessiónis tenénda rátio est, ut sicut Dei Fílium, ita et fílium hóminis meminérimus: quia álterum sine áltero nihil spei tríbuit ad salútem. Editis ítaque, quæ diversæ de eo erant, hóminum opiniónibus, quid de se ipsi séntiant quærit. Petrus respóndit: Tu es Christus Fílius Dei vivi. Sed Petrus conditiónes propositiónis expénderat. Dóminus enim díxerat: Quem me hómines esse dicunt, fílium hóminis? Et certe fílium hóminis contemplátio córporis præferébat. Sed addéndo, Quem me esse dicunt, significávit, præter id quod in se videbátur, esse áliud sentiéndum: erat enim hóminis fílius. Quod ígitur de se opinándi judícium desiderábat? Non illud arbitrámur, quod de se ipse conféssus est: sed occúltum erat de quo quærebátur, in quod se credéntium fides debébat exténdere.",
    "heure": "matines",
    "fr": "Le Seigneur s'informa près de ses disciples de ce que les hommes disaient qu'il était, lui, qui s'appelait lui-même, le Fils de l'homme. La raison, en effet, de cette profession de foi est que nous nous souvenions de lui, comme Fils de Dieu aussi bien que Fils de l'homme ; parce que l'appeler séparément de l'un ou l'autre titre ne nous donne aucune espérance de salut. Une fois connues les opinions des hommes qui étaient diverses à son sujet, il demanda ce qu'eux-mêmes pensaient de lui. Pierre répondit : Vous êtes le Christ, Fils du Dieu vivant. Mais Pierre avait pesé les éléments de la question. Le Seigneur avait dit, en effet : « Que disent les hommes de ce que je suis, moi, Fils de l'homme ? » Et certes, la vie de son corps mettait en avant l'idée de fils de l'homme. Mais en ajoutant : « Que disent-ils que je suis ? », il signifiait qu'outre ce qui paraissait en lui, il fallait encore discerner autre chose ; car il était bien fils de l'homme. Quel jugement désirait-il donc qu'on portât sur lui ? Nous ne pensons pas que ce fut celui qu'il avait affirmé de lui-même ; mais mystérieuse était la vérité sur laquelle il interrogeait, et jusqu'où devait s'étendre la foi des fidèles.",
    "page": "24",
    "source": "s2",
-   "lecture": "« que ce fut celui » : ainsi imprimé, sans accent circonflexe"
+   "lecture": "« que ce fut celui » : ainsi imprimé, sans accent circonflexe",
+   "a_l_ecran": [
+    [
+     "que ce fut celui",
+     "que ce fût celui"
+    ]
+   ]
   },
   {
-   "la_sha1": "fc6d11565108",
-   "la": "Et dignum plane conféssio Petri præmium consecúta est, quia Dei Fílium in hómine vidísset. Beátus hic est, qui ultra humánum óculos intendísse et vidísse laudátus est: non id quod ex carne et sánguine erat cóntuens, sed Dei Fílium cæléstis Patris revelatióne conspíciens; dignúsque judicátus, qui quod in Christo Dei esset, primus agnósceret. O in nuncupatióne novi nóminis felix Ecclésiæ fundaméntum, dígnaque ædificatióne illíus petra, quæ inférnas leges, et tártari portas, et ómnia mortis claustra dissólveret! O beátus cæli jánitor, cujus arbítrio claves ætérni áditus tradúntur, cujus terréstre judícium præjudicáta auctóritas sit in cælo!",
+   "la_sha1": "1cfce12dfbd9",
+   "la": "Et dignum plane conféssio Petri præmium consecúta est, quia Dei Fílium in hómine vidísset. Beátus hic est, qui ultra humánum óculos intendísse et vidísse laudátus est: non id quod ex carne et sánguine erat cóntuens, sed Dei Fílium cæléstis Patris revelatióne conspíciens; dignúsque judicátus, qui quod in Christo Dei esset, primus agnósceret. O in nuncupatióne novi nóminis felix Ecclésiæ fundaméntum, dígnaque ædificatióne illíus petra, quæ inférnas leges, et tártari portas, et ómnia mortis claustra dissólveret! O beátus cæli jánitor, cujus arbítrio claves ætérni áditus tradúntur, cujus terréstre judícium præjudicáta auctóritas sit in cælo; ut quæ in terris aut ligáta sint aut solúta, statúti ejúsdem conditiónem obtíneant et in cælo.",
    "heure": "matines",
-   "fr": "Et bien digne est la récompense qui suivit la confession de Pierre, parce qu'il avait vu, dans l'homme, le Fils de Dieu. Bienheureux est celui-ci qui a été loué pour avoir porté les yeux et vu au-delà de l'humain, ne s'arrêtant pas à ce qui était formé de chair et de sang, mais considérant le Fils de Dieu qui lui était révélé par le Père céleste ; et voici de quoi fut jugé digne celui qui avait reconnu le premier la qualité divine du Christ. Sous la désignation d'un nouveau nom, heureux fondement de l'Église, et pierre digne de la construction de cette Église, il devait briser les lois de l'enfer, les portes du tartare et toutes les barrières de la mort ! O bienheureux portier du ciel, c'est à votre discrétion que les clefs de l'entrée de l'éternel séjour sont confiées, votre jugement sur terre est ratifié par avance dans le ciel",
+   "fr": "Et bien digne est la récompense qui suivit la confession de Pierre, parce qu'il avait vu, dans l'homme, le Fils de Dieu. Bienheureux est celui-ci qui a été loué pour avoir porté les yeux et vu au-delà de l'humain, ne s'arrêtant pas à ce qui était formé de chair et de sang, mais considérant le Fils de Dieu qui lui était révélé par le Père céleste ; et voici de quoi fut jugé digne celui qui avait reconnu le premier la qualité divine du Christ. Sous la désignation d'un nouveau nom, heureux fondement de l'Église, et pierre digne de la construction de cette Église, il devait briser les lois de l'enfer, les portes du tartare et toutes les barrières de la mort ! O bienheureux portier du ciel, c'est à votre discrétion que les clefs de l'entrée de l'éternel séjour sont confiées, votre jugement sur terre est ratifié par avance dans le ciel, de sorte que ce qui sur terre est lié ou délié est sanctionné de même façon dans le ciel.",
    "page": "25",
-   "source": "s2",
-   "lecture": "le livre continue, après une virgule : « de sorte que ce qui sur terre est lié ou délié est sanctionné de même façon dans le ciel. » ; le latin du livre continue aussi (*ut quæ in terris aut ligáta sint aut solúta, statúti ejúsdem conditiónem obtíneant et in cælo*), le nôtre finit la leçon à « in cælo »"
+   "source": "s2"
   },
   {
    "la_sha1": "6c89c357402a",
@@ -274,7 +293,13 @@
    "fr": "Tous croyant qu'il était mort, une sainte femme, nommée Irène, le fit enlever la nuit, pour l'ensevelir ; mais celle-ci l'ayant trouvé encore vivant, le soigna dans sa maison. Aussi, peu de temps après, la santé recouvrée, Sébastien se tint sur le passage de Dioclétien et lui reprocha très librement son impiété. A son aspect, l'empereur fut d'abord saisi de stupeur ; puis, irrité par l'inattendu de ce fait et les vifs reproches de Sébastien, il le fit battre de verges jusqu'à ce qu'il rendit son âme à Dieu. Son corps fut jeté dans un cloaque ; mais Lucine, avertie en songe, par Sébastien, du lieu où il se trouvait et de celui où il voulait être inhumé, l'ensevelit aux Catacombes. On y édifia depuis une église célèbre sous le nom de saint Sébastien.",
    "page": "30",
    "source": "s2",
-   "lecture": "« jusqu'à ce qu'il rendit » : ainsi imprimé, sans accent circonflexe"
+   "lecture": "« jusqu'à ce qu'il rendit » : ainsi imprimé, sans accent circonflexe",
+   "a_l_ecran": [
+    [
+     "jusqu'à ce qu'il rendit son âme",
+     "jusqu'à ce qu'il rendît son âme"
+    ]
+   ]
   },
   {
    "la_sha1": "eedcc0562b09",
@@ -500,7 +525,13 @@
    "fr": "℟. J'aime le Christ, j'entrerai dans l'intimité de celui dont la mère est vierge et dont le Père ne connaît pas de femme et dont les chants raisonnent pour moi en accords harmonieux :",
    "page": "34",
    "source": "s2",
-   "lecture": "« les chants raisonnent » : ainsi imprimé"
+   "lecture": "« les chants raisonnent » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "les chants raisonnent",
+     "les chants résonnent"
+    ]
+   ]
   },
   {
    "la_sha1": "f4d2ffe94fdd",
@@ -548,7 +579,14 @@
    "heure": "matines",
    "fr": "[r]Ant.[/r] J'ai reçu de sa bouche, le miel et le lait, et son sang a coloré mes joues.",
    "page": "35",
-   "source": "s2"
+   "source": "s2",
+   "a_l_ecran": [
+    [
+     "sa bouche, le miel",
+     "sa bouche le miel"
+    ]
+   ],
+   "lecture": "« sa bouche, le miel » : ainsi imprimé"
   },
   {
    "la_sha1": "7a60bf0ad484",
@@ -556,7 +594,14 @@
    "heure": "matines",
    "fr": "[r]Ant.[/r] J'ai reçu de sa bouche, le miel et le lait, et son sang a coloré mes joues.",
    "page": "35",
-   "source": "s2"
+   "source": "s2",
+   "a_l_ecran": [
+    [
+     "sa bouche, le miel",
+     "sa bouche le miel"
+    ]
+   ],
+   "lecture": "« sa bouche, le miel » : ainsi imprimé"
   },
   {
    "la_sha1": "affb9ee48fe8",
@@ -564,7 +609,14 @@
    "heure": "matines",
    "fr": "[r]Ant.[/r] C'est à lui seul, que je garde ma foi, à lui que je me livre en toute confiance.",
    "page": "35",
-   "source": "s2"
+   "source": "s2",
+   "a_l_ecran": [
+    [
+     "à lui seul, que je garde",
+     "à lui seul que je garde"
+    ]
+   ],
+   "lecture": "« à lui seul, que je garde » : ainsi imprimé"
   },
   {
    "la_sha1": "91586bd7e877",
@@ -572,7 +624,14 @@
    "heure": "matines",
    "fr": "[r]Ant.[/r] C'est à lui seul, que je garde ma foi, à lui que je me livre en toute confiance.",
    "page": "35",
-   "source": "s2"
+   "source": "s2",
+   "a_l_ecran": [
+    [
+     "à lui seul, que je garde",
+     "à lui seul que je garde"
+    ]
+   ],
+   "lecture": "« à lui seul, que je garde » : ainsi imprimé"
   },
   {
    "la_sha1": "08bd6a78d034",
@@ -589,7 +648,13 @@
    "fr": "C'est aujourd'hui la naissance céleste d'une Vierge, imitons sa pureté. C'est le jour de naissance d'une Martyre, immolons des victimes. C'est le jour de naissance de sainte Agnès ; que les hommes admirent, que les enfants ne désespèrent point, que les femmes mariées soient émerveillées, que les vierges l'imitent. Mais que pouvons-nous dire, qui soit digne de celle dont le nom même contient déjà quelque louange ? Sa donation à Dieu est au-dessus de son âge, son courage au-dessus de sa nature, de sorte qu'elle ne me paraît pas avoir eu un nom de créature humaine, mais un nom prophétique de Martyre. qui présageait ce qu'elle serait. Le nom de Vierge est un titre de pureté. En l'appelant Martyre, je l'ai assez louée. Elle s'étend largement la louange qu'on n'a pas cherchée, mais qu'on retient. Personne n'est plus digne d'éloge que celui qui peut être loué par tous. Autant d'hommes qui prononcent son nom, autant de hérauts qui louent la Martyre.",
    "page": "35",
    "source": "s2",
-   "lecture": "« de Martyre. qui présageait » : ainsi imprimé, un point pour une virgule"
+   "lecture": "« de Martyre. qui présageait » : ainsi imprimé, un point pour une virgule",
+   "a_l_ecran": [
+    [
+     "Martyre. qui présageait",
+     "Martyre, qui présageait"
+    ]
+   ]
   },
   {
    "la_sha1": "9e740ac20a64",
@@ -854,7 +919,13 @@
    "fr": "Ecoutez, Seigneur, nos supplications, afin que, reconnaissant l'iniquité qui nous rend coupables, nous en soyons délivrés par l'intercession de vos bienheureux Martyrs, Vincent et Anastase.",
    "page": "43",
    "source": "s2",
-   "lecture": "« Ecoutez » : ainsi imprimé, lettrine sans accent"
+   "lecture": "« Ecoutez » : ainsi imprimé, lettrine sans accent",
+   "a_l_ecran": [
+    [
+     "Ecoutez, Seigneur, nos supplications",
+     "Écoutez, Seigneur, nos supplications"
+    ]
+   ]
   },
   {
    "la_sha1": "6fc470e8ed55",
@@ -1001,7 +1072,13 @@
    "fr": "et lui demanda des lettres pour les synagogues de Damas, afin que, s'il trouvait des hommes et des femmes engagés dans cette voie, il les conduisit enchaînés à Jérusalem.",
    "page": "55",
    "source": "s2",
-   "lecture": "« il les conduisit » : ainsi imprimé, sans accent circonflexe ; p. 53, au capitule : « conduisît »"
+   "lecture": "« il les conduisit » : ainsi imprimé, sans accent circonflexe ; p. 53, au capitule : « conduisît »",
+   "a_l_ecran": [
+    [
+     "il les conduisit enchaînés",
+     "il les conduisît enchaînés"
+    ]
+   ]
   },
   {
    "la_sha1": "35db1d40a419",
@@ -1065,7 +1142,14 @@
    "heure": "matines",
    "fr": "Et tremblant et stupéfait il dit : « Seigneur que voulez-vous que je fasse ? »",
    "page": "55",
-   "source": "s2"
+   "source": "s2",
+   "a_l_ecran": [
+    [
+     "Seigneur que voulez-vous",
+     "Seigneur, que voulez-vous"
+    ]
+   ],
+   "lecture": "« Seigneur que voulez-vous » : ainsi imprimé, sans virgule"
   },
   {
    "la_sha1": "4932c2cd5893",
@@ -1301,7 +1385,13 @@
    "fr": "Quoi donc ? est-il toujours loup ravisseur ? Nullement ; mais celui qui, le matin, ravit la proie, partage, le soir, le butin. Cela se réalisa chez l'Apôtre Paul, car c'est de lui que cela avait été dit. Voyons-le maintenant, s'il vous plaît, le matin, ravissant et, le soir, partageant le butin. Matin et soir ont été écrits ici, comme pour dire : d'abord et ensuite. Nous l'entendrons donc ainsi. D'abord il ravira, ensuite il partagera le butin. Considérez le ravisseur : « Saul, dit l'Écriture, ayant reçu des lettres, des princes des prêtres, s'en allait afin que, partout où il rencontrerait des Chrétiens, il les traînât et les amenât aux prêtres pour être punis.",
    "page": "58",
    "source": "s2",
-   "lecture": "le guillemet ouvert devant « Saul » n'est pas fermé"
+   "lecture": "le guillemet ouvert devant « Saul » n'est pas fermé",
+   "a_l_ecran": [
+    [
+     "aux prêtres pour être punis.",
+     "aux prêtres pour être punis. »"
+    ]
+   ]
   },
   {
    "la_sha1": "15a75d0bc270",
@@ -1677,7 +1767,13 @@
    "fr": "Polycarpe, disciple de l'Apôtre Jean et ordonné par lui évêque de Smyrne, fut le primat de toute l'Asie, parce qu'il avait connu et eu pour maîtres quelques-uns des Apôtres et plusieurs de ceux qui avaient vu le Seigneur. Au sujet de certaines questions concernant le jour de Pâques, il vint à Rome, sous l'empereur Antonin le Pieux, alors qu'Anicet en gouvernait l'Église. Il y ramena à la foi un grand nombre de fidèles séduits par les artifices de Marcion et de Valentin. Un jour qu'il rencontra Marcion lui disant : « Nous connais-tu ? » il répondit : Je te reconnais pour être le fils aîné du diable. Mais plus tard, sous le règne de Marc Antoine et de Lucius-Aurélius Commode, lors de la quatrième persécution après Néron, il fut livré au feu, à Smyrne, sous les yeux du proconsul siégeant dans l'amphithéâtre et en présence du peuple tout entier qui poussait des clameurs contre lui. Il avait écrit aux Philippiens une Épître fort utile qui est encore lue dans les assemblées des Églises d'Asie.",
    "page": "65",
    "source": "s2",
-   "lecture": "« Marc Antoine » pour *Marco Antoníno* : ainsi imprimé"
+   "lecture": "« Marc Antoine » pour *Marco Antoníno* : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "Marc Antoine et de",
+     "Marc Antonin et de"
+    ]
+   ]
   },
   {
    "la_sha1": "6105cb919955",
@@ -1718,7 +1814,13 @@
    "fr": "Mais, tandis qu'au cours d'un concile tenu à Rome, un décret du Pontife Innocent I le rétablissait sur son siège, il fut accablé de mauvais traitements et de maux inouïs, pendant le voyage, par les soldats qui le gardaient. Pendant qu'il traversait l'Arménie, le Martyr saint Basilisque, dans l'église duquel il avait auparavant prié, lui parla ainsi la nuit : « Jean, mon frère, la journée de demain nous réunira dans le même lieu. » Aussi, le lendemain, après avoir reçu le sacrement de l'Eucharistie et s'être muni du signe de la croix, il rendit son âme à Dieu, le dix-huit des Calendes d'Octobre. Après sa mort, une grêle effroyable s'abattit sur Constantinople, et le quatrième jour suivant, l'Impératrice cessa de vivre. Théodose, fils d'Arcadius, prit soin de rendre les honneurs à son corps en grande pompe, au milieu d'une foule immense, de le faire transporter à Constantinople et de l'y ensevelir avec magnificence, le dix des Calendes de Février. En vénérant les restes du saint évêque, il implora le pardon de ses parents. Le saint corps fut ensuite transporté à Rome et déposé dans la basilique Vaticane. Tous admirent le nombre, la piété et la beauté de ses sermons et de ses autres écrits, sa manière d'interpréter et d'expliquer le sens littéral des saints livres. Il mérita, pense-t-on, que l'Apôtre Paul, qu'il honorait d'une façon extraordinaire, parût lui avoir dicté beaucoup de choses quand il écrivait et prêchait. C'est pourquoi ce très illustre Docteur de l'Église universelle a été déclaré et institué par le Souverain Pontife Pie X céleste patron des orateurs sacrés.",
    "page": "68",
    "source": "s2",
-   "lecture": "« le dix des Calendes de Février » pour *sexto Kaléndas* : ainsi imprimé"
+   "lecture": "« le dix des Calendes de Février » pour *sexto Kaléndas* : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "le dix des Calendes de Février",
+     "le six des Calendes de Février"
+    ]
+   ]
   },
   {
    "la_sha1": "aae83c991d75",
@@ -1802,8 +1904,8 @@
    "source": "s2"
   },
   {
-   "la_sha1": "858c76f86eb9",
-   "la": "Mortuo Granerio, qui eum sibi coadjutórem decerni curáverat, epíscopus consecratus, sanctitátis suæ radios circumquaque diffudit, zelo ecclesiásticæ disciplinæ, pacis studio, misericórdia in páuperes, omnique virtúte conspicuus. Ad divini cultus augméntum novum ordinem sanctimoniálium instituit, a Visitatióne beátæ Vírginis nuncupátum, sub regula sancti Augustíni; cui addidit constitutiónes sapiéntia, discretióne et suavitáte mirábiles. Suis étiam scriptis cælésti doctrina refertis Ecclésiam illustrávit, quibus iter ad christianam perfectiónem tutum et planum demonstrat. Annum denique agens quinquagesimum quintum, dum e Gállia Annesium regréditur, post Sacrum in die sancti Joánnis Evangelistæ Lugduni celebrátum, gravi morbo correptus, sequénti die migrávit in cælum, anno Dómini millesimo sexcentésimo vigesimo secundo. Ejus corpus Annesium delátum, in ecclésia moniálium dicti ordinis honorifice cónditum fuit, cœpitque statis miraculis claréscere. Quibus rite probátis, ab Alexandro septimo Pontifice máximo in Sanctórum númerum relátus est, assignáta ejus festivitáti die vigesima nona Januarii; et a summo Pontifice Pio nono, ex sacrórum Rituum Congregatiónis consulto, universalis Ecclésiæ Doctor fuit declaratus.",
+   "la_sha1": "7e2710222159",
+   "la": "Mortuo Granerio, qui eum sibi coadjutórem decerni curáverat, epíscopus consecratus, sanctitátis suæ radios circumquaque diffudit, zelo ecclesiásticæ disciplinæ, pacis studio, misericórdia in páuperes, omnique virtúte conspicuus. Ad divini cultus augméntum novum ordinem sanctimoniálium instituit, a Visitatióne beátæ Vírginis nuncupátum, sub regula sancti Augustíni; cui addidit constitutiónes sapiéntia, discretióne et suavitáte mirábiles. Suis étiam scriptis cælésti doctrina refertis Ecclésiam illustrávit, quibus iter ad christianam perfectiónem tutum et planum demonstrat. Annum denique agens quinquagesimum quintum, dum e Gállia Annesium regréditur, post Sacrum in die sancti Joánnis Evangelistæ Lugduni celebrátum, gravi morbo correptus, sequénti die migrávit in cælum, anno Dómini millesimo sexcentésimo vigesimo secundo. Ejus corpus Annesium delátum, in ecclésia moniálium dicti ordinis honorifice cónditum fuit, cœpitque statim miraculis claréscere. Quibus rite probátis, ab Alexandro septimo Pontifice máximo in Sanctórum númerum relátus est, assignáta ejus festivitáti die vigesima nona Januarii; et a summo Pontifice Pio nono, ex sacrórum Rituum Congregatiónis consulto, universalis Ecclésiæ Doctor fuit declaratus.",
    "heure": "matines",
    "fr": "A la mort de l'évêque Granier qui avait eu soin de se l'adjoindre comme coadjuteur, il fut consacré évêque et fit rayonner sa sainteté tout autour de lui, par son zèle pour la discipline ecclésiastique, son amour de la paix, sa miséricorde envers les pauvres et toutes sortes de vertus. Pour l'accroissement du culte divin, il institua un nouvel Ordre de religieuses, dit de la Visitation de la Bienheureuse Vierge, sous la règle de saint Augustin, à laquelle il ajouta des Constitutions remarquables de sagesse, de discrétion et de douceur. Il illustra aussi l'Église par ses écrits remplis d'une doctrine céleste, où il trace un chemin sûr et facile pour atteindre la perfection chrétienne. Enfin, âgé de cinquante-cinq ans, revenant de France à Annecy, après avoir célébré les saints Mystères à Lyon, au jour de saint Jean l'Évangéliste, il tomba gravement malade et s'en alla le lendemain au ciel, l'an du Seigneur mil six cent vingt-deux. Transporté à Annecy, son corps fut inhumé avec honneur dans l'église des moniales de l'Ordre susdit et commença aussitôt à s'illustrer par des miracles. Après approbation canonique de ces miracles, le Pape Alexandre VII mit François au nombre des Saints, en fixant son jour de fête, au vingt-neuf Janvier. Le Souverain Pontife Pie IX, sur l'avis de la Sacrée Congrégation des Rites, le déclara Docteur de l'Église universelle.",
    "page": "75",

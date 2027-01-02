@@ -28,6 +28,8 @@
 	import { ANTIENNES } from '#lib/chant.ts';
 	import Partition from '#lib/Partition.svelte';
 	import { depliees, plierMorceaux, premiereLangue } from '#lib/langues.ts';
+	import NoteDesIntentions from '#lib/NoteDesIntentions.svelte';
+	import { selonLeSiege, siegeVacant, TEXTES_DES_INTENTIONS } from '#lib/siege-vacant.ts';
 	import { langueDuLatin, lierSignes, rendre, type Renvoi } from '#lib/markup.ts';
 	import { apparier, genreDe, paragraphes, type Bloc } from '#lib/regard.ts';
 	import { reperes } from '#lib/reperes.ts';
@@ -136,8 +138,9 @@
 	const titreVersion = (v: Version) => (JSON.parse(v.contenu) as Texte).titre;
 
 	/** Le latin en regard du français, paragraphe contre paragraphe ; null si l'appariement n'est pas sûr. */
-	const paires = $derived(texte.v ? apparier(texte.v.corps, texte.v.latin) : null);
-	const blocs = $derived<Bloc[]>(paires ?? (texte.v ? paragraphes(texte.v.corps).map((p) => ({ genre: genreDe(p), fr: p })) : []));
+	const corps = $derived(texte.v ? selonLeSiege(id, texte.v.corps, $siegeVacant) : '');
+	const paires = $derived(texte.v ? apparier(corps, texte.v.latin) : null);
+	const blocs = $derived<Bloc[]>(paires ?? (texte.v ? paragraphes(corps).map((p) => ({ genre: genreDe(p), fr: p })) : []));
 	const aDuLatin = $derived(!!texte.v?.latin.trim());
 	const montreLatin = $derived(aDuLatin && (premiere === 'la' || ouvert));
 	const montreFrancais = $derived(!aDuLatin || premiere === 'fr' || ouvert);
@@ -286,6 +289,7 @@
 							{/if}
 						{/each}
 					{/if}
+					{#if TEXTES_DES_INTENTIONS.includes(id)}<NoteDesIntentions />{/if}
 				</article>
 
 				<aside class="marge" aria-label="Indulgence et source">

@@ -43,8 +43,8 @@ celle du 12 novembre 2026 (« pas de propre de France, calendrier romain univers
     « Teruánæ »). Paris et Versailles ont une autre oraison (« Deus, qui per beáti Remígii Pontíficis documénta ») et des leçons
     plus courtes : non suivis.
   - Français des leçons : livret de 1936. Il s'écarte du latin par endroits (dates, Tournai, Vermand, la légende, la
-    translation de 1049) : gardé tel quel. « l'hérésie aérienne » (Ve leçon) est une faute du livre pour « arienne » : à soumettre
-    avant de corriger. L'oraison de S. Jérôme, que le livret renvoie « au Bréviaire », est celle d'Hugueny.
+    translation de 1049) : gardé tel quel. « l'hérésie aérienne » (Ve leçon) est une faute du livre, corrigée en « arienne » (le latin a
+    « ab ariána hǽresi » ; accord de l'utilisateur, 2 janvier 2027). L'oraison de S. Jérôme, que le livret renvoie « au Bréviaire », est celle d'Hugueny.
   - La page du saint mène à Matines pour les leçons d'une fête de France transcrite, et le dit.
 - **Office entier de Ste Thérèse** (dimanche 3 octobre 2027, 2e classe) : fiche `engine/office/france/10-03.txt`, d'après le propre de Lille
   (1950, automne, p. 28-40), tout entier propre, psaumes du Commun. Vêpres du 2 (mémoires des saints Anges et du dimanche), complies du dimanche le 2 (« Complet. de Dom. »),
@@ -131,8 +131,9 @@ Une ligne sous le titre du jour (`mentions`, calculée par `solennites()` dans `
   non le 5 ; Fête-Dieu le 14 juin ; saint Pierre le 5 juillet.
 - **Quand il n'y a pas de ligne** : la fête tombe un dimanche ; ou ce dimanche est de 1re classe, et la messe de la solennité y est empêchée (*Missale
   Romanum*, Pustet, Ratisbonne, 1939, Additiones, tit. IV, n. 3, p. (28)). De 2026 à 2031 : le Précieux Sang, 1er juillet 2029.
-- **À décider : sainte Jeanne d'Arc.** Deux usages : le 2e dimanche de mai (Rouen, calendrier de 1951, p. 6 ; *Le Foyer paroissial*, 10 mai 1936
-  et 8 mai 1938, « Solennité nationale ») ; le dimanche dans l'octave de l'Ascension, permis par indult (Chartres, 1921, p. 3). Aucune ligne pour l'instant.
+- **Sainte Jeanne d'Arc : le 2e dimanche de mai** (choix de l'utilisateur, 2 janvier 2027). Témoins : Rouen, calendrier de 1951, p. 6 ; *Le Foyer
+  paroissial*, 10 mai 1936 et 8 mai 1938, « Solennité nationale ». Écarté : le dimanche dans l'octave de l'Ascension, permis par indult à Chartres
+  (1921, p. 3). Pas de ligne si ce dimanche est la Pentecôte (2035). La fête garde son jour et son office.
 - **Sainte Thérèse** : dernier dimanche de septembre, à Rouen seulement (p. 10, marqué propre au diocèse). Non retenu.
 
 ## S. Denis, 9 octobre (office de Lille, 1950, p. 44-49)
@@ -147,4 +148,3 @@ Un mot s'écarte de Divinum Officium : « instrúctus » (Lille, et Hugueny 1934
 1. Office du Bréviaire pour la France, calculé hors ligne : fait pour l'année 2026-2027. L'avertissement et la retenue de
    `propre-de-france.ts` restent pour une fête dont le fichier manquerait.
 2. Textes manquants : voir `A_FOURNIR.md`.
-3. Solennité de sainte Jeanne d'Arc : le dimanche à choisir.

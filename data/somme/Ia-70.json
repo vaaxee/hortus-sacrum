@@ -101,7 +101,14 @@
     },
     {
      "la": "Praeterea, luna non praeest nocti quando est prima. Probabile autem est quod luna facta fuerit prima, sic enim homines incipiunt computare. Ergo luna non est facta ut praesit nocti.",
-     "fr": "5° La lune ne préside pas à la nuit quand elle est pleine. Or il est probable que la lune a été créée pleine, car les hommes partent de là dans leurs calculs. Donc la lune n’a pas été créée pour présider à la nuit."
+     "fr": "5° La lune ne préside pas à la nuit quand elle est pleine. Or il est probable que la lune a été créée pleine, car les hommes partent de là dans leurs calculs. Donc la lune n’a pas été créée pour présider à la nuit.",
+     "notes_latin": [
+      {
+       "livre": "La lune ne préside pas à la nuit quand elle est pleine",
+       "latin": "luna non praeest nocti quando est prima",
+       "sens": "quand elle est nouvelle ; créée nouvelle"
+      }
+     ]
     }
    ],
    "sed_contra": {
@@ -227,5 +234,5 @@
    84
   ]
  },
- "revision": 1
+ "revision": 2
 }

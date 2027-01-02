@@ -336,4 +336,18 @@ Il remplace la liste du § 6 là où les deux diffèrent.
   pas dans la liste approuvée ; celle de sainte Jeanne d'Arc attend le choix de l'utilisateur, et sa médaille avec elle.
 - **Titres** : des mots de mise en page, à relire par l'utilisateur.
 - **Limite** : « Heureuse la nation » ne compte que les fêtes de France que le réglage « Fêtes propres à la France » affiche.
-- **Reste à l'étape 3** : réceptions animées, avec la version sans mouvement ; volets et sceau du retable.
+
+## 10. Ce que l'étape 3 a changé
+
+Sur la carte d'annonce seulement, l'objet arrive par un mouvement propre à sa forme, une fois, en moins de deux secondes
+(`Recompense.svelte`, `recue`). Images fixes : `couronnes-receptions.webp`. Ensuite, il est exactement celui de « Mes couronnes ».
+
+- **Médaille** : elle descend, se balance à peine, un éclat la traverse.
+- **Retable** : les deux volets s'ouvrent, et chacun emporte la moitié du sceau.
+- **Image** : elle sort de derrière son carton.
+- **Enluminure** : la marge se peint côté après côté, puis la peinture paraît.
+- **Couronne** : les fleurs se tressent du pied au sommet, par les deux côtés.
+
+Rien que des déplacements et de l'opacité ; le mouvement attend les images, une seconde au plus. Le texte et les boutons sont là tout de
+suite, et aucun calque ne prend le toucher. Quand le téléphone demande moins de mouvement, l'objet est posé d'emblée. Mesuré dans Chromium
+avec un processeur ralenti quatre fois : environ 50 images par seconde ; un vrai iPhone reste à essayer.

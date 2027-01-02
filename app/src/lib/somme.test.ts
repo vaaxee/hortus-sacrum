@@ -8,8 +8,8 @@ const dossier = new URL('../../../data/somme/', import.meta.url);
 const lire = <T>(f: string) => JSON.parse(readFileSync(new URL(f, dossier), 'utf8')) as T;
 const index = lire<IndexSomme>('index.json');
 const fichiers = readdirSync(dossier)
-	.filter((f) => /^Ia-\d\d\.json$/.test(f))
-	.sort();
+	.filter((f) => /^Ia-\d{2,3}\.json$/.test(f))
+	.sort((a, b) => parseInt(a.slice(3)) - parseInt(b.slice(3)));
 const questions = fichiers.map((f) => lire<Question>(f));
 
 /** Fautes d'impression de 1880 corrigées d'après l'exemplaire de 1855 (engine/somme/coquilles_1855.tsv). */
@@ -69,6 +69,14 @@ describe('Somme : données', () => {
 			for (const a of q.articles) {
 				expect(a.titre.la && a.titre.fr, a.ref).toBeTruthy();
 				expect(a.objections.length, a.ref).toBeGreaterThan(0);
+				// Iª q. 119 a. 2 : Lachat le laisse en latin et dit pourquoi ; seul cas, rien n'est traduit à sa place
+				if (a.ref === 'Iª q. 119 a. 2') {
+					for (const p of [...a.objections, a.sed_contra, a.respondeo, ...a.reponses]) expect([!!p.la, p.fr]).toEqual([true, '']);
+					expect(a.notes?.join(' ')).toMatch(
+						/^Lachat n’a pas traduit cet article : .* « \(Nous n’avons jugé ni utile ni convenable de traduire/
+					);
+					continue;
+				}
 				// Iª q. 10 a. 1 n'a pas de « Sed contra » dans la léonine : les deux langues sont vides, et la note le dit
 				if (!a.sed_contra.la && !a.sed_contra.fr) expect(a.notes?.join(' '), a.ref).toMatch(/n’a pas de « Sed contra »/);
 				// Iª q. 29 a. 1 : Lachat en traduit un que la léonine n'a pas
@@ -76,7 +84,14 @@ describe('Somme : données', () => {
 				// Iª q. 74 a. 3 : ni la léonine ni Lachat n'ont de corps d'article, et la note le dit
 				const corps = !!(a.respondeo.la || a.respondeo.fr);
 				if (!corps) expect(a.notes?.join(' '), a.ref).toMatch(/n’a pas de corps/);
-				for (const p of [...a.objections, ...(a.sed_contra.la ? [a.sed_contra] : []), ...(corps ? [a.respondeo] : []), ...a.reponses]) {
+				// Iª q. 91 a. 4 : Lachat met une phrase là où la léonine passe tout de suite aux réponses
+				if (!a.respondeo.la && a.respondeo.fr) expect(a.notes?.join(' '), a.ref).toMatch(/léonine n’a pas de corps/);
+				for (const p of [
+					...a.objections,
+					...(a.sed_contra.la ? [a.sed_contra] : []),
+					...(a.respondeo.la ? [a.respondeo] : []),
+					...a.reponses
+				]) {
 					expect(p.la.trim(), a.ref).not.toBe('');
 					// Lachat omet parfois le « Sed contra » (Iª q. 1 a. 5) : le manque est dit dans les notes de l'article
 					if (p === a.sed_contra && !p.fr) expect(a.notes?.join(' '), a.ref).toMatch(/Sed contra/);
@@ -104,7 +119,7 @@ describe('Somme : données', () => {
 							: /^(Mais,?|D’une autre part,|A tout cela nous opposons|Saint Augustin,? (prouve )?au contraire,?) /
 					);
 				expect(a.reponses[0].fr, a.ref).toMatch(
-					/^(Je r[ée]ponds? aux |Il est facile maintenant de répondre aux objections|On peut répondre aux arguments de deux manières|Ces principes renferment la réponse aux objections|Je réponds arguments |Ces observations|Restent quelques appropriations|De là résulte clairement la réponse |Ce que nous avons dit renferme clairement la réponse |La réponse au premier argument ressort évidemment |A ces arguments, je réponds : |1° Le jour même |Par cette démonstration se trouvent résolues |Ces réflexions (donnent|renferment) la réponse)/
+					/^(Je r[ée]ponds? aux |Il est facile maintenant de répondre aux objections|On peut répondre aux arguments de deux manières|Ces principes renferment la réponse aux objections|Je réponds arguments |Ces observations|Restent quelques appropriations|De là résulte (clairement )?la réponse |Et de là résulte clairement la réponse |La réponse aux objections est renfermée |De ce que nous avons dit résulte clairement la réponse |Ainsi s’évanouissent les difficultés |Ce que nous avons dit renferme clairement la réponse |La réponse au premier argument ressort évidemment |A ces arguments, je réponds : |1° Le jour même |Par cette démonstration se trouvent résolues |Ces réflexions (donnent|renferment) la réponse)/
 				);
 				expect(a.objections.length, a.ref).toBe(a.objections.filter((o) => o.la).length);
 				expect(a.pages.fr[0]).toBeLessThanOrEqual(a.pages.fr[1]);
@@ -128,8 +143,8 @@ describe('Somme : données', () => {
 		const nu = (s: string) => s.replace(/\(\d\)|[\s\-¶§¤]/g, '').replaceAll('’', "'");
 		for (const q of questions.filter((x) => x.question >= 14)) {
 			const [p0, p1] = q.source.pages_fr;
-			// tome II depuis la q. 27, III depuis la q. 65 : pages dans texte/t2/ et t3/, page imprimée = page du scan moins 9 (tome I : moins 3)
-			const [decalage, tome] = q.question >= 65 ? [9, 't3/'] : q.question >= 27 ? [9, 't2/'] : [3, ''];
+			// tome II depuis la q. 27, III depuis la q. 65, IV depuis la q. 106 : pages dans texte/t2/, t3/ et t4/, page imprimée = page du scan moins 9 (tome I : moins 3)
+			const [decalage, tome] = q.question >= 106 ? [9, 't4/'] : q.question >= 65 ? [9, 't3/'] : q.question >= 27 ? [9, 't2/'] : [3, ''];
 			let livre = '';
 			for (let n = p0 + decalage; n <= p1 + decalage; n++) livre += readFileSync(new URL(`${tome}${n}.txt`, pages), 'utf8');
 			livre = nu(livre);
@@ -141,7 +156,7 @@ describe('Somme : données', () => {
 	});
 
 	it("fautes d'impression : chaque correction est faite une fois, à sa page, et la forme de 1880 n'est plus dans le texte", () => {
-		expect(coquilles).toHaveLength(310);
+		expect(coquilles).toHaveLength(324);
 		for (const c of coquilles) {
 			const q = questions[c.question - 1];
 			const ou = `t. ${c.tome}, p. ${c.page} : ${c.f1880}`;
@@ -150,7 +165,7 @@ describe('Somme : données', () => {
 			expect([combien(c.f1880), combien(c.f1855)], ou).toEqual([0, 1]);
 			const [p0, p1] = q.source.pages_fr;
 			const imprimee = c.page - (c.tome >= 2 ? 9 : 3);
-			expect(c.tome, ou).toBe(c.question >= 65 ? 3 : c.question >= 27 ? 2 : 1);
+			expect(c.tome, ou).toBe(c.question >= 106 ? 4 : c.question >= 65 ? 3 : c.question >= 27 ? 2 : 1);
 			expect(imprimee >= p0 && imprimee <= p1, ou).toBe(true);
 			// corrigées après leur première livraison ; depuis la q. 44, la question arrive déjà corrigée
 			if (c.question <= 43) expect(q.revision, ou).toBeGreaterThanOrEqual(2);
@@ -179,6 +194,93 @@ describe('Somme : données', () => {
 			const t = comme1880(i + 1, francais(questions[i]).join('\n\n'));
 			expect(createHash('sha256').update(t).digest('hex').slice(0, 16), `q. ${i + 1}`).toBe(e);
 		});
+	});
+
+	// fautes du livre qui changent le sens : « garder, avec une note » (utilisateur, 2 janv. 2027)
+	const parties = (q: Question) => [
+		q.titre,
+		q.prooemium,
+		...q.articles.flatMap((a) => [a.titre, ...a.objections, a.sed_contra, a.respondeo, ...a.reponses])
+	];
+
+	it('notes sur le latin : mots du livre et du latin cités tels quels, sens donné par le tableau de l’audit', () => {
+		const audit = readFileSync(new URL('../../../docs/audits/SOMME_FRANCAIS_LATIN_2027-01-02.md', import.meta.url), 'utf8')
+			.split('\n')
+			.filter((l) => l.startsWith('| q. '))
+			.map((l) => l.slice(2, -2).split(' | '))
+			.map((c) => `${c[0].match(/^q\. (\d+)/)![1]} ${c[3].replaceAll("'", '’')}`);
+		const posees = questions.flatMap((q) =>
+			parties(q).flatMap((p) =>
+				(p.notes_latin ?? []).map((n) => {
+					expect(p.fr.split(n.livre).length, `${q.ref} : ${n.livre}`).toBe(2);
+					expect(p.la.replaceAll('*', '').split(n.latin).length, `${q.ref} : ${n.latin}`).toBe(2);
+					return `${q.question} ${n.sens}`;
+				})
+			)
+		);
+		// chaque ligne du tableau a sa note, et aucune note n'est hors du tableau
+		expect([...new Set(posees)].sort()).toEqual([...new Set(audit)].sort());
+	});
+
+	it('notes sur le latin : le texte imprimé n’a pas bougé (empreintes prises avant les notes)', () => {
+		const avant: Record<number, string> = {
+			51: '208421ba23c398a4',
+			53: '0d796bf8243b831f',
+			58: '83636ba5eb08ecce',
+			61: 'b9d11622e873d4eb',
+			64: 'b5f239bb058218b7',
+			65: '5d0e6ce9947b8f66',
+			66: 'f94548115c53c0ec',
+			67: '89573f03eea54dfa',
+			70: '0b24347c56f0d170',
+			71: 'f3da2fc2e2e6150e',
+			73: 'fca94f3e593ca7ae',
+			76: '919cc38bff79bbc4',
+			77: '5a756476183b1461',
+			78: '8258c399bb013a15',
+			79: 'a10127d9526512c0',
+			80: '76d36f800e71df44',
+			82: 'c5d1bf80fb97bc4b',
+			84: 'fd4df0ad442a9f81',
+			85: '6f86c283efde1bd9',
+			86: '11b0364e64000616',
+			87: 'ed559846c5d388ac',
+			88: 'd6cab032a6acc533',
+			89: '83b9eed451fe6a68',
+			90: '80079178c9a554bb',
+			91: '96b116c3b2a0e6c6',
+			92: 'd5ed5250a4e107d4',
+			93: '4f18d5c505e13599',
+			94: '8c5e6cff87d2fc2b',
+			95: '1ab18e73ab5cd866',
+			96: '47cce0e5686d098b',
+			97: 'dbfbdd4b028a5094',
+			98: '87b757e5cf028350',
+			101: '3542ad7018cbb15e',
+			103: 'c121d00b481d4e51',
+			104: '8a982cd0e2d95c03',
+			105: '2301152d59734956',
+			106: 'a064aa05c1391973',
+			107: '32d91aad2c71543d',
+			108: '72702d0b6b3b3ae8',
+			109: 'ea84c4efffe01ebc',
+			110: '00678ce5251bee0c',
+			111: 'a447a35a25b20762',
+			112: 'e629c2759578ac7a',
+			113: '0fea5c2cd37935dc',
+			114: 'd0d016b7e4e78d20',
+			115: 'f458b459cea87aa4',
+			116: '0ff4d5c77d68b295',
+			117: 'fc00941dfe411f9c',
+			118: 'd8ed7db43dc5e4b6',
+			119: '1972a883d1ff4e63'
+		};
+		for (const q of questions.filter((x) => parties(x).some((p) => p.notes_latin))) {
+			const t = parties(q)
+				.map((p) => `${p.fr}\n\n${p.la}`)
+				.join('\n\n');
+			expect(createHash('sha256').update(t).digest('hex').slice(0, 16), q.ref).toBe(avant[q.question]);
+		}
 	});
 
 	it('chaque question porte sa source et sa révision', () => {
