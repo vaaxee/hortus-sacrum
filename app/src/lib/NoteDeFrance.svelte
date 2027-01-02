@@ -18,11 +18,7 @@
 
 {#if propre}<p class="france pc">{propre}</p>{/if}
 {#if remise}<p class="france">{remise}</p>{/if}
-{#if incomplet && transcrit !== undefined}
-	<p class="france">
-		{transcrit ? 'La messe de cette fête n’est pas encore' : 'La messe et l’office de cette fête ne sont pas encore'} dans l’app.
-	</p>
-{/if}
+{#if incomplet && transcrit === false}<p class="france">L’office de cette fête n’est pas encore dans l’app.</p>{/if}
 {#each jour.mentions ?? [] as m (m.fete)}<p class="france">{m.texte}.</p>{/each}
 
 <style>

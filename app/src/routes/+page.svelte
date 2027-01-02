@@ -615,7 +615,7 @@
 								</div>
 							{/if}
 						</div>
-						<p class="source imprime">Missel romain, d’après Divinum Officium.</p>
+						<p class="source imprime">{jour.introit.source ?? 'Missel romain, d’après Divinum Officium.'}</p>
 						{#if introitOuvert}{#key jour.date}<Partition {jour} />{/key}{/if}
 					{/if}
 				</details>
