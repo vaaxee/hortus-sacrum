@@ -1059,3 +1059,12 @@ Remarque de l'utilisateur : la dévotion des premiers samedis ne se voyait pas d
 sous le Chapelet. Elle a maintenant sa ligne, comme le premier vendredi (`programme.json › plan › premier-samedi-du-mois`),
 avec `jardin:premiers-samedis-du-mois` : la demande de Notre-Dame à Pontevedra, les quatre exercices, la promesse. Le texte
 et le compte de la série ne changent pas ; la ligne se coche à part du Chapelet.
+
+## Siège apostolique vacant (2 janv. 2027, branche `claude/siege-vacant`)
+
+Décision de l'utilisateur, le 1er janvier 2027 : « considère le siège vacant oui ». Le Bréviaire romain omet donc d'office, aux prières
+fériales de Laudes et de Vêpres, « Orémus pro beatíssimo Papa nostro N. » et son répons, latin et français (Hugueny, pp. XLI et XCIV : « En
+cas de vacance du Siège Apostolique ou du siège épiscopal, on omet le verset et le répons correspondants. »). Règle et réglage :
+`app/src/lib/siege-vacant.ts` ; Profil › L'application › Calendrier pour le remettre. Aucun texte effacé. Le verset de l'évêque n'est pas
+touché. Reste à décider : « Orémus pro Pontífice nostro N. » des litanies des Saints (25 avril et Rogations, à Laudes), et les autres prières
+de l'app qui nomment le pape.

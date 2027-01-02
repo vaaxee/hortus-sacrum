@@ -6,6 +6,7 @@
 	import { dansLAnnee, jourDu, RANG, type Jour, type JourDeLAnnee } from '#lib/calendrier.ts';
 	import { lendemainDe } from '#lib/oraison.ts';
 	import { manquesDuBreviaire, officeAVenir } from '#lib/propre-de-france.ts';
+	import { siegeVacant } from '#lib/siege-vacant.ts';
 	import Icone from '#lib/design/Icone.svelte';
 	import Ornement from '#lib/design/Ornement.svelte';
 	import Illustration from '#lib/design/Illustration.svelte';
@@ -79,6 +80,7 @@
 		if (breviaire !== 'romain') return;
 		const d = date;
 		void essai;
+		void $siegeVacant;
 		romain = undefined;
 		breviaireDuJour(d).then(async (j) => {
 			const hors = !j && (await horsDuBreviaire(d));

@@ -6,8 +6,10 @@
  * le texte d'un jour avec un titre de niveau 2 par heure, pour le composant Office (une heure à la fois).
  */
 
+import { get } from 'svelte/store';
 import { dansLAnnee } from '../calendrier.ts';
 import { officeAVenir } from '../propre-de-france.ts';
+import { sansVersetDuPape, siegeVacant } from '../siege-vacant.ts';
 
 export interface CommunsBreviaire {
 	titre: string;
@@ -42,11 +44,12 @@ export function paragraphe(c: CommunsBreviaire, j: FichierJour, ref: number): st
 	return p;
 }
 
-export function jourDuBreviaire(c: CommunsBreviaire, j: FichierJour): JourBreviaire {
+/** Les huit heures d'un jour ; le Siège tenu pour vacant, sans le verset pour le pape (siege-vacant.ts). */
+export function jourDuBreviaire(c: CommunsBreviaire, j: FichierJour, vacant = get(siegeVacant)): JourBreviaire {
 	const corps = c.heures
 		.map((h, i) => `## ${h.nom} · ${h.latin}\n\n${(j.heures[i] ?? []).map((r) => paragraphe(c, j, r)).join('\n\n')}`)
 		.join('\n\n');
-	return { date: j.date, office: j.office, corps };
+	return { date: j.date, office: j.office, corps: vacant ? sansVersetDuPape(corps) : corps };
 }
 
 export interface LeconsDeMatines {
