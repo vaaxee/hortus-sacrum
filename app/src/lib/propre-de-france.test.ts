@@ -3,7 +3,7 @@
  * eux-mêmes sont prouvés par engine/tests/test_propre_france.py, un test par fête avec sa source.
  */
 import { readdirSync, readFileSync } from 'node:fs';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { anneeLiturgique, dansLAnnee, RANG, type Jour } from './calendrier.ts';
 import { breviaireDuJour, horsDuBreviaire, oraisonDuJour } from './office/breviaire.ts';
 import { journee } from './programme/journee.ts';
@@ -91,7 +91,7 @@ describe('le Bréviaire ne contredit jamais la date', () => {
 		const retenus: string[] = [];
 		for (const j of annee) {
 			const office = await breviaireDuJour(j.date, servir);
-			expect(!office, j.date).toBe(officeAVenir(j) && !['2027-06-07', '2027-10-01', '2027-10-03'].includes(j.date));
+			expect(!office, j.date).toBe(officeAVenir(j) && !['2027-06-07', '2027-10-01', '2027-10-03', '2027-10-09'].includes(j.date));
 			if (office?.officeDeFrance) continue;
 			if (office) expect(manques(j.date), j.date).not.toEqual([]);
 			else {
@@ -100,7 +100,7 @@ describe('le Bréviaire ne contredit jamais la date', () => {
 				expect(await horsDuBreviaire(j.date, servir), j.date).toBe(false);
 			}
 		}
-		expect(retenus).toEqual(['2027-10-09']);
+		expect(retenus).toEqual([]);
 	});
 	it('réglage éteint, les heures de l’universel reviennent', async () => {
 		franceActive.set(false);
@@ -395,6 +395,66 @@ describe('sainte Thérèse, 3 octobre 2027 : l’office entier (Lille 1950, p. 2
 			const la = Object.keys(fr).find((l) => l.startsWith(debut))!;
 			expect(oraisonEnFrancais(hugueny, la)!.corps.startsWith(fr[la] + ' Par Notre-Seigneur')).toBe(true);
 		}
+	});
+});
+
+describe('un office de France dont le fichier manque', () => {
+	it('le jour, rien de l’universel ; la veille, un mot', async () => {
+		const sans = (async (u: string) => (/breviaire-france\/2026-2027\/10-0[89]/.test(u) ? { ok: false } : servir(u))) as typeof fetch;
+		vi.resetModules();
+		const neuf = await import('./office/breviaire.ts');
+		expect(await neuf.breviaireDuJour('2027-10-09', sans)).toBeNull();
+		expect(await neuf.horsDuBreviaire('2027-10-09', sans)).toBe(false);
+		expect((await neuf.breviaireDuJour('2027-10-08', sans))!.officeDeFrance).toBeUndefined();
+		expect(manques('2027-10-08')).not.toEqual([]);
+	});
+});
+
+describe('saint Denis, 9 octobre 2027 : l’office entier (Lille 1950, p. 44-49)', () => {
+	const heures = async (d: string) => (await breviaireDuJour(d, servir))!.corps.split(/^## /m).slice(1);
+	const fiche = readFileSync('../engine/office/france/10-09.txt', 'utf-8');
+	const denis = (
+		JSON.parse(readFileSync('../data/office/breviaire-france/offices.json', 'utf-8')) as { offices: OfficeDeFrance[] }
+	).offices.find((o) => o.fete === 'France/10-09')!;
+	const BRIGITTE = 'S. Birgittæ Viduæ';
+	const LEONARDI = 'S. Joannis Leonardi Confessoris';
+	it('les mémoires du livre : sainte Brigitte, saint Jean Léonardi, saint François de Borgia', async () => {
+		const [veille, jour, apres] = [await heures('2027-10-08'), await heures('2027-10-09'), await heures('2027-10-10')];
+		franceActive.set(false);
+		const [brigitte, leonardi, dimanche] = [await heures('2027-10-08'), await heures('2027-10-09'), await heures('2027-10-10')];
+		franceActive.set(true);
+		expect(veille.map((h, i) => h === brigitte[i])).toEqual([true, true, true, true, true, true, false, true]);
+		expect(jour[7]).toBe(leonardi[7]);
+		expect(apres).toEqual(dimanche);
+		const mem = (h: string) => [...h.matchAll(/^\[r\]Commemoratio (.*)\[\/r\]$/gm)].map((m) => m[1]);
+		expect(mem(veille[6])).toEqual([BRIGITTE, LEONARDI]);
+		expect(mem(jour[1])).toEqual([LEONARDI]);
+		expect(mem(jour[6])).toEqual(['Ss. Dionysii Episcopi, Rustici et Eleutherii Martyrum', LEONARDI, 'S. Francisci Borgiæ Confessoris']);
+		// homélie « Atténdite a ferménto » et IXe leçon de saint Jean Léonardi, comme p. 47
+		expect(jour[0]).toMatch(
+			/### Lectio 7\n[^]*Atténdite a ferm[^]*### Lectio 9\n\n\[r\]Commemoratio: S\. Joannis Leonardi[^]*Joánnes Leonárdi/
+		);
+		expect(jour[0].match(/^### Lectio/gm)).toHaveLength(9);
+		for (const r of ['Sancti tui, Dómine, mirábile', 'Vérbera carníficum', 'Tamquam aurum in fornáce']) expect(jour[0]).toContain(r);
+	});
+	it('chaque texte propre du livre est dans les heures, avec son français ; rien n’est dit manquant', async () => {
+		const lignes = [(await heures('2027-10-08'))[6], ...(await heures('2027-10-09'))].join('\n').split('\n');
+		const fr = denis.francais!.lignes;
+		const propres = fiche.split('\n').filter((l) => l.length > 60);
+		expect(propres).toHaveLength(4);
+		for (const l of propres) {
+			expect(lignes).toContain(l);
+			expect(fr[l]).toMatch(/Denys|Rustique/);
+		}
+		for (const l of Object.keys(fr)) expect(lignes, l).toContain(l);
+		const hugueny = JSON.parse(readFileSync('../data/office/breviaire-fr/oraisons-hugueny.json', 'utf-8')) as OraisonsFr;
+		expect(oraisonEnFrancais(hugueny, propres[0])!.corps.startsWith(fr[propres[0]] + ' Par Notre-Seigneur')).toBe(true);
+		for (const d of ['2027-10-08', '2027-10-09']) {
+			const o = (await breviaireDuJour(d, servir))!.officeDeFrance!;
+			expect(o).toEqual(denis);
+			expect(manquesDuBreviaire(FRANCE.get(d), FRANCE.get(lendemain(d)), clair, [o.nom])).toEqual([]);
+		}
+		expect(await oraisonDuJour('2027-10-09', servir)).toMatch(/^Deus, qui hodiérna die beátum Dionýsium/);
 	});
 });
 
