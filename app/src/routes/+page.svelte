@@ -45,10 +45,13 @@
 		type DonneesIllustrations
 	} from '#lib/illustrations.ts';
 	import NoteDuReport from '#lib/NoteDuReport.svelte';
+	import NoteDeFrance from '#lib/NoteDeFrance.svelte';
+	import { sansDoublon } from '#lib/propre-de-france.ts';
 	import SaintDuJour from '#lib/SaintDuJour.svelte';
 	import { actif, avancement, type CombatExamen } from '#lib/examen/carnet.ts';
 	import { chargerExamens } from '#lib/examen/donnees.ts';
-	import { actionsDeGraces } from '#lib/anniversaires.ts';
+	import { gracesIlYAUnAn } from '#lib/graces.ts';
+	import { actionsDeGraces, memoireDuDefunt, nomDuDefunt, prieresPour } from '#lib/anniversaires.ts';
 	import Accueil from '#lib/design/Accueil.svelte';
 	import CarteCouronne from '#lib/design/CarteCouronne.svelte';
 	import CarteCommunion from '#lib/design/CarteCommunion.svelte';
@@ -297,7 +300,13 @@
 		const md = [d.getMonth() + 1, d.getDate()];
 		return () => db.fetes.where('[mois+jour]').equals(md).toArray();
 	}, [] as FetePerso[]);
-	const fetesDuJour = $derived(fetes.v.filter((f) => !f.supprimeLe));
+	const graceDUnAn = $derived(gracesIlYAUnAn(date).length > 0);
+	const fetesDuJour = $derived(
+		sansDoublon(
+			fetes.v.filter((f) => !f.supprimeLe && (f.profil !== 'defunt' || memoireDuDefunt(f, d.getFullYear()))),
+			jour
+		)
+	);
 	const elogesDuJour = $derived(eloges(jour?.martyrologe ?? []));
 
 	// note du jour : dépliée quand elle est écrite
@@ -427,13 +436,22 @@
 	}
 	// couronnes : une quête achevée s'annonce une fois, par une carte (recalculée quand on coche)
 	let nouvelle = $state<Couronne | null>(null);
+	let tour = 0;
+	async function annoncer() {
+		const moi = ++tour;
+		const [cs, v] = await Promise.all([couronnesDeLaBase(date), vues()]);
+		// une demande plus récente est partie : elle seule répond, une carte déjà reçue ne revient pas
+		if (moi === tour) nouvelle = [...cs].reverse().find((c) => !v.has(c.id)) ?? null;
+	}
+	const listeAffichee = $derived(!!jr);
 	$effect(() => {
 		void cochesDuJour.v.length;
 		void faitsDuJour.v.length;
-		if (!estAujourdhui) return;
-		Promise.all([couronnesDeLaBase(date), vues()]).then(([cs, v]) => {
-			nouvelle = [...cs].reverse().find((c) => !v.has(c.id)) ?? null;
-		});
+		void date;
+		// l'historique se lit après l'affichage de la liste, sans la retarder
+		if (!estAujourdhui || !listeAffichee) return;
+		const attente = setTimeout(() => annoncer().catch((e) => console.error(e)), 50);
+		return () => clearTimeout(attente);
 	});
 	// la barre d'onglets se retire derrière la carte, comme pour l'écran d'accueil
 	$effect(() => {
@@ -443,8 +461,7 @@
 	});
 	async function rendreGrace() {
 		if (nouvelle) await marquerVue(nouvelle.id);
-		const [cs, v] = await Promise.all([couronnesDeLaBase(date), vues()]);
-		nouvelle = [...cs].reverse().find((c) => !v.has(c.id)) ?? null;
+		await annoncer();
 	}
 </script>
 
@@ -517,6 +534,7 @@
 				<h1 class:fete class:etendu={jour.office.length > 40}><TitreLie texte={jour.office} /></h1>
 				<p class="rang pc" title="Couleur liturgique : {jour.couleur}">{rangLisible(jour)} · {jour.couleur}</p>
 				<NoteDuReport {jour} />
+				<NoteDeFrance {jour} />
 				{#if jour.commemoraisons.length}
 					<p class="comm"><span class="pc">Comm.</span> {jour.commemoraisons.join('\u00a0; ')}</p>
 				{/if}
@@ -542,16 +560,34 @@
 			{#if offertes?.regle}<p class="regle-communion">{offertes.regle}</p>{/if}
 
 			{#each fetesDuJour as f (f.id)}
-				<p class="perso"><span class="signe-perso" aria-hidden="true">✦</span> {f.titre}{quantieme(f, d.getFullYear())}</p>
+				{#if f.profil === 'defunt'}
+					<p class="perso">
+						<span class="signe-perso" aria-hidden="true">†</span>
+						{nomDuDefunt(f)}&nbsp;: {memoireDuDefunt(f, d.getFullYear())}
+					</p>
+					<p class="graces petit">
+						<span class="pc rub">Pour son âme :</span>
+						{#each prieresPour(f.profil) as [id, nom], i (id)}{i ? ' · ' : ''}<a href="/prieres/{encodeURIComponent(id)}">{nom}</a>{/each}
+					</p>
+				{:else}
+					<p class="perso"><span class="signe-perso" aria-hidden="true">✦</span> {f.titre}{quantieme(f, d.getFullYear())}</p>
+				{/if}
 				{#if actionsDeGraces(f.profil, jr?.textes).length}
 					<p class="graces petit">
 						<span class="pc rub">En action de grâces :</span>
-						{#each actionsDeGraces(f.profil, jr?.textes) as [id, nom], i (id)}{#if i}
-								·
-							{/if}<a href="/prieres/{encodeURIComponent(id)}">{nom}</a>{/each}
+						{#each actionsDeGraces(f.profil, jr?.textes) as [id, nom], i (id)}{i ? ' · ' : ''}<a href="/prieres/{encodeURIComponent(id)}"
+								>{nom}</a
+							>{/each}
 					</p>
 				{/if}
 			{/each}
+
+			{#if graceDUnAn}
+				<p class="perso">
+					<span class="signe-perso" aria-hidden="true">✦</span> Il y a un an, vous avez noté une grâce.
+					<a href="/profil/moi/graces">La relire</a>
+				</p>
+			{/if}
 
 			{#if jour.introit_incipit}
 				<details class="introit" ontoggle={(e) => (introitOuvert ||= e.currentTarget.open)}>

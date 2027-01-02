@@ -66,6 +66,8 @@ export const LOCAL_DU_COMPTE: Record<string, string | null> = {
 	'hs-eglise': 'non',
 	/** Habit des grandes fêtes (habits.ts) : allumé d'office. */
 	'hs-habits': 'oui',
+	/** Fêtes propres à la France par-dessus le calendrier universel (propre-de-france.ts) : allumées d'office. */
+	'calendrier-france': 'oui',
 	/** Le samedi, une ligne d'Aujourd'hui vers la messe du lendemain (messe.ts) : éteinte d'office. */
 	'messe-samedi': 'non',
 	/** Sommaire de Hamon la veille au soir, bouquet spirituel à l'Angélus (oraison.ts) : éteints d'office. */
@@ -96,6 +98,7 @@ export const LOCAL_APPAREIL = [
 	'note-attente:',
 	'marque-attente',
 	'treves',
+	'graces',
 	'confession-notes',
 	'confession-derniere',
 	'intime-de-cote:',

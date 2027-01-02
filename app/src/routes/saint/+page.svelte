@@ -14,6 +14,7 @@
 	import PasEncoreLa from '#lib/PasEncoreLa.svelte';
 	import { chargerRecueil, type EntreeRecueil, type Recueil } from '#lib/meditations.ts';
 	import NoteDuReport from '#lib/NoteDuReport.svelte';
+	import NoteDeFrance from '#lib/NoteDeFrance.svelte';
 	import { breviaireDuJour, leconsDeMatines, type LeconsDeMatines } from '#lib/office/breviaire.ts';
 	import OraisonEnLatin from '#lib/OraisonEnLatin.svelte';
 	import { priereDuSaintVivante } from '#lib/priere-du-saint.svelte.ts';
@@ -74,6 +75,7 @@
 					<em>{rangAffiche(jour)}{jour.commemoraisons.length ? ` ; mémoire : ${jour.commemoraisons.join(', ')}` : ''}</em>
 				</p>
 				<NoteDuReport {jour} />
+				<NoteDeFrance {jour} />
 			{/if}
 			<Pourquoi id="lec:saint" {date} />
 			<Ornement nom="fleuron" />
@@ -100,7 +102,7 @@
 			<div class="cul"><Ornement nom="pampre" taille={30} /></div>
 		{:else if charge && !breviaire}
 			<PasEncoreLa quoi="Le livre des leçons" reessayer={() => essai++} />
-		{:else if charge}
+		{:else if charge && !(jour?.fete_propre && !jour.fichier_divinum_officium)}
 			<div class="centre sans-lecons">
 				<p>Les leçons de ce jour n’ont pas ici de traduction française.</p>
 				{#if matines}

@@ -4,6 +4,7 @@
  */
 import { readFileSync } from 'node:fs';
 import { avecFetes, type Jour } from '../calendrier.ts';
+import { avecFrance } from '../propre-de-france.ts';
 import { pratiquesDuPlan } from '../plan.ts';
 import { pieceVersTexte } from '../livret.ts';
 import type { Pratique, Texte } from '../types.ts';
@@ -22,6 +23,16 @@ export const corps = (id: string) => TEXTES.get(id)?.corps;
 /** Une année liturgique (« 2028-2029 »), lue comme dans l'app (calendrier.ts). */
 export const calendrierDe = (annee: string): Jour[] => avecFetes(lire<Jour[]>(`calendar/${annee}.json`));
 export const CALENDRIER = calendrierDe('2026-2027');
+/** La même année avec le propre de France, jointe comme le fait scripts/seed.mjs. */
+export const calendrierDeFrance = (annee: string): Jour[] => {
+	const { jours } = lire<{ jours: Record<string, Partial<Jour>> }>(`calendar-france/${annee}.json`);
+	return avecFetes(
+		avecFrance(
+			lire<Jour[]>(`calendar/${annee}.json`).map((j) => ({ ...j, france: jours[j.date] })),
+			true
+		)
+	);
+};
 
 /** Plan importé comme le fait l'app (importerPlan). */
 export const planDe = (annee: Jour[]): Pratique[] =>

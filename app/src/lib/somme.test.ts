@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { articleDuJour, romain, voisins, type IndexSomme, type Question } from './somme.ts';
@@ -10,6 +11,33 @@ const fichiers = readdirSync(dossier)
 	.filter((f) => /^Ia-\d\d\.json$/.test(f))
 	.sort();
 const questions = fichiers.map((f) => lire<Question>(f));
+
+/** Fautes d'impression de 1880 corrigées d'après l'exemplaire de 1855 (engine/somme/coquilles_1855.tsv). */
+const coquilles = readFileSync(new URL('../../../engine/somme/coquilles_1855.tsv', import.meta.url), 'utf8')
+	.split('\n')
+	.filter((l) => l && !l.startsWith('#'))
+	.map((l) => {
+		const [tome, page, question, f1880, f1855] = l.split('\t');
+		return { tome: +tome, page: +page, question: +question, f1880, f1855 };
+	});
+/** « ^ » : début d'alinéa ; « $ » : fin d'alinéa. */
+const motif = (f: string) =>
+	new RegExp(
+		(f.startsWith('^') ? '(?<=^|\\n\\n)' : '') +
+			nuForme(f).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') +
+			(f.endsWith('$') ? '(?=\\n\\n|$)' : ''),
+		'g'
+	);
+const nuForme = (f: string) => f.replace(/^\^|\$$/g, '');
+/** Tous les textes français d'une question, dans l'ordre du livre. */
+const francais = (q: Question) => [
+	q.titre.fr,
+	q.prooemium.fr,
+	...q.articles.flatMap((a) => [a.titre, ...a.objections, a.sed_contra, a.respondeo, ...a.reponses].map((p) => p.fr))
+];
+/** Le texte tel que 1880 l'imprime : les corrections défaites. */
+const comme1880 = (q: number, t: string) =>
+	coquilles.filter((c) => c.question === q).reduce((x, c) => x.replace(motif(c.f1855), () => nuForme(c.f1880)), t);
 
 describe('Somme : données', () => {
 	it('les questions se suivent depuis la Iª q. 1, sans trou', () => {
@@ -65,7 +93,7 @@ describe('Somme : données', () => {
 					else if (note) expect(o.fr, a.ref).toMatch(/^\d+° /);
 					else expect(o.fr, a.ref).toMatch(new RegExp(`^${k + 2}(°|\\. )`));
 				});
-				expect(a.objections[0].fr, a.ref).toMatch(/^Il paro[iî]t/);
+				expect(a.objections[0].fr, a.ref).toMatch(/^Il par[oa][iî]t/);
 				if (a.sed_contra.fr)
 					expect(a.sed_contra.fr, a.ref).toMatch(
 						a.notes?.some((n) => n.includes('numérote les raisons')) ? /^\d° / : /^(Mais,?|D’une autre part,) /
@@ -102,8 +130,50 @@ describe('Somme : données', () => {
 			livre = nu(livre);
 			for (const a of q.articles)
 				for (const p of [a.titre, ...a.objections, a.sed_contra, a.respondeo, ...a.reponses])
-					for (const alinea of p.fr.split('\n\n')) expect(livre.includes(nu(alinea)), `${a.ref} : ${alinea.slice(0, 60)}`).toBe(true);
+					for (const alinea of comme1880(q.question, p.fr).split('\n\n'))
+						expect(livre.includes(nu(alinea)), `${a.ref} : ${alinea.slice(0, 60)}`).toBe(true);
 		}
+	});
+
+	it("fautes d'impression : chaque correction est faite une fois, à sa page, et la forme de 1880 n'est plus dans le texte", () => {
+		expect(coquilles).toHaveLength(286);
+		for (const c of coquilles) {
+			const q = questions[c.question - 1];
+			const ou = `t. ${c.tome}, p. ${c.page} : ${c.f1880}`;
+			const combien = (f: string) => francais(q).reduce((n, t) => n + [...t.matchAll(motif(f))].length, 0);
+			expect(c.f1880, ou).not.toBe(c.f1855);
+			expect([combien(c.f1880), combien(c.f1855)], ou).toEqual([0, 1]);
+			const [p0, p1] = q.source.pages_fr;
+			const imprimee = c.page - (c.tome === 2 ? 9 : 3);
+			expect(c.tome, ou).toBe(c.question >= 27 ? 2 : 1);
+			expect(imprimee >= p0 && imprimee <= p1, ou).toBe(true);
+			// corrigées après leur première livraison ; depuis la q. 44, la question arrive déjà corrigée
+			if (c.question <= 43) expect(q.revision, ou).toBeGreaterThanOrEqual(2);
+			expect(q.source.fr.relecture, ou).toContain('coquilles_1855.tsv');
+		}
+	});
+
+	it("rien d'autre n'a bougé : corrections défaites, les q. 1 à 13 sont celles d'avant", () => {
+		// depuis la q. 14, c'est l'essai « mot pour mot celui des pages transcrites » qui le garde
+		const empreintes = [
+			'7ec81ab5c2cac43d',
+			'e2ee1e7d53c3117a',
+			'f7f8eab4e951ea00',
+			'779d6dc36410f0fb',
+			'fe2d25eeff2a333b',
+			'dad2797a033be857',
+			'6c7e1aaa4ecfa92c',
+			'420bd56e688ff73a',
+			'10b21aff750ff063',
+			'c7e4078cccd808b0',
+			'f9feee1b6b89ce7c',
+			'6dae352822302699',
+			'021c0deba8c2bc8a'
+		];
+		empreintes.forEach((e, i) => {
+			const t = comme1880(i + 1, francais(questions[i]).join('\n\n'));
+			expect(createHash('sha256').update(t).digest('hex').slice(0, 16), `q. ${i + 1}`).toBe(e);
+		});
 	});
 
 	it('chaque question porte sa source et sa révision', () => {

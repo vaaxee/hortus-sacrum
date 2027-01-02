@@ -15,7 +15,7 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
 | 4 | Couronne des 50 Requiem | Remplacée par le **chapelet des Morts** (Pie IX, bref du 13 juin 1873 ; Beringer 1925, t. II, archiconfrérie N.-D. du Suffrage, Nîmes). Le lundi. | **Fait** (13 nov.) : Beringer 1925, t. II, n° 306 a, p. 322-323, avec le *De profundis* du Paroissien 1890 (p. 26-27). Indulgences réservées aux associés et au chapelet spécial, mentionné dans la fiche. |
 | 5 | Litanies et dons du Saint-Esprit | La proposition est mise telle quelle ; l'utilisateur l'ajustera dans l'app, où tout sera modifiable. | **Litanies faites** (13 nov.) : saint Nom, sainte Vierge, Saints (Paroissien 1890) ; Sacré-Cœur (Beringer, n° 377). Une ligne « Litanies du jour » par jour de la semaine, en alternance selon la semaine du mois. **Restent** : litanies des défunts (lundi), des saints Anges (mardi), du Saint-Sacrement (jeudi) à trouver ; saint Joseph (mercredi) : **fait** (Beringer, n° 487). Dons : la *Neuvaine du Saint-Esprit* authentique de S. Alphonse (*Œuvres*, trad. française, 1876, t. XIV, p. 373-391, archive.org `07430208.1657.emory.edu`) est faite de dix méditations sur l'amour divin, **sans prière par don** ; les prières par don qui circulent sous son nom lui sont attribuées à tort. **Fait** (13 nov., choix de l'utilisateur) : une invocation par jour tirée de « En l'honneur du Cœur affligé de Marie » (Beringer 1925, n° 450), dont chacune demande un don. |
 | 6 | Mois | **Février : Sainte Famille**, par coutume. Mention dans l'app : aucune indulgence propre au mois dans l'*Enchiridion* 1952. **Avril : mois eucharistique** (Ench. 1952, n° 175). | Trouver un recueil ancien de « mois de la Sainte Famille » (étape méditations). |
-| 7 | Propre de France | **Abandonné.** On reste sur le calendrier romain universel. L'utilisateur ajoutera lui-même ses fêtes dans l'app. | — |
+| 7 | Propre de France | **Oui, sans diocèse particulier** (décision du 1er janvier 2027, qui remplace l'abandon du 12 novembre). `docs/conception/PROPRE_DE_FRANCE.md`. | Montré dans l'app. Textes manquants : voir « Propre de France », plus bas. |
 
 ## Restent ouverts
 - **Hamon, huit notes de bas de page abîmées (26 déc.)** : le scan de Google Livres y est illisible ; l'app met « … ». À fournir : une
@@ -189,13 +189,13 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
     `cihm_04796`, et Beringer t. I-II) ; courtes prières du cordon (notice de Québec 1876, Beringer t. II n° 272).
 - **Indulgences à vérifier sur le scan de l'*Enchiridion* 1952** : n° 594 (prières pour chaque jour de la semaine
   pour les âmes) et n° 643 (*Fac nos, Domine Iesu*) : numéros et teneur lus sur l'OCR seulement.
-- **Somme théologique (lot 10)** : Iª q. 1-43 livrées (q. 1-5 le 22 nov., q. 6-11 le 25 nov., q. 12-13 le 29 déc., q. 14-26 le
-  1er janv. ; tome I complet ; q. 27-43, tome II). Endroits effacés en 1880 et 1874 : **tous lus** le 1er janv. sur un troisième exemplaire, celui de 1855
+- **Somme théologique (lot 10)** : Iª q. 1-49 livrées (q. 1-5 le 22 nov., q. 6-11 le 25 nov., q. 12-13 le 29 déc., q. 14-26 le
+  1er janv. ; tome I complet ; q. 27-49, tome II). Endroits effacés en 1880 et 1874 : **tous lus** le 1er janv. sur un troisième exemplaire, celui de 1855
   (archive.org `sommetheologique0001thom`, même composition) : p. 241 « à l'égard des êtres inférieurs », p. 244
-  « dépendance » ; q. 10 « seulement », « toujours », « si l'on », q. 11 « par son » confirmés. **Suite** : en cours
-  jusqu'à la q. 43 (décision de l'utilisateur, 1er janv. : traité de la Trinité compris), dans le
-  t. II (`sommetheologique02thom`, 1880 ; `sommetheologique0002thom`, 1855). Latin : relecture intégrale sur l'image de l'édition léonine non faite (seulement les écarts
-  isolés de l'alignement et les intitulés).
+  « dépendance » ; q. 10 « seulement », « toujours », « si l'on », q. 11 « par son » confirmés. **Suite** : q. 50 et
+  suivantes (décision de l'utilisateur, 1er janv.), dans le t. II (`sommetheologique02thom`, 1880 ; `sommetheologique0002thom`, 1855). Latin : relecture intégrale sur l'image de l'édition léonine non faite (seulement les écarts
+  isolés de l'alignement et les intitulés). Fautes d'impression que l'exemplaire de 1855 porte aussi (surtout t. II, q. 31 à 43) : laissées, liste dans
+  `docs/audits/COQUILLES_SOMME_2027-01-01.md` ; une troisième édition de Lachat, d'une autre composition, les trancherait.
 - **Bréviaire romain et Officium parvum en français (édition bilingue ancienne)** : recherche du 22 nov.,
   `docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md`. *Petit office* : retenu **Montréal 1905** (archive.org `cihm_98272`,
   permis d'imprimer de Mgr Racicot) ; **toutes les heures transcrites** (`data/office/parvum-fr.json`, 201 paragraphes
@@ -257,7 +257,7 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
 - **Litanies des défunts (lundi)** : **fait** (14 nov.) avec les textes donnés par l'utilisateur : FSSPX Canada (litanies pour la délivrance des âmes du purgatoire) et salve-regina.com (litanies pour les fidèles défunts) ; en plus, litanies de la bonne mort (Le Petit Sacristain).
 - **Formule de renouvellement de la consécration au cordon de saint Joseph** (demandée le 13 nov., chaque mercredi) : **introuvable** dans Beringer 1925, l'*Enchiridion* 1952, la *Raccolta* 1949 et le *Livre d'or*. Seule existe la bénédiction du cordon, en latin, réservée au prêtre (Beringer, t. II, n° 475). En attendant, le mercredi porte la prière n° 480 « A saint Joseph pour obtenir la vertu de pureté » (Pie IX, 1877), qui répond à la fin du cordon. Piste : un manuel ancien de l'archiconfrérie de Saint-Joseph (Rome, Saint-Roch) ou de Vérone. **14 nov. : à la demande de l'utilisateur, une formule a été composée pour l'app** (`hortus:renouvellement-cordon-saint-joseph`, marquée comme telle) ; à remplacer si une formule ancienne est trouvée.
 - **Dévotion du lundi et du jeudi** : compléments à prendre dans le *Livre d'or des âmes du purgatoire* (1925) et dans Beringer 1925. Chaque pièce sera soumise une par une avant ajout.
-- **Indult français des fêtes de précepte** : le moteur l'applique (abstinence maintenue le vendredi 1er janvier 2027 en France). La référence exacte de l'indult reste à citer.
+- **Indult français des fêtes de précepte** : le moteur l'applique (abstinence maintenue le vendredi 1er janvier 2027 en France). **Référence trouvée** (1er janv. 2027) : indult du cardinal Caprara, 9 avril 1802, *Moniteur universel*, n° 318, 6 août 1802, p. 1301-1302, vu sur l'image.
 - **29 pièces du livret sans ligne « source »** : rattacher leur provenance à partir de `docs/notes_sources/`. Quatre actes du matin et les cinq Devoirs de charité n'ont aucune piste dans le dossier.
 - ~~*Traité de la vraie dévotion*, n° 227-233~~ : **fait** (14 nov.), édition Gaume 1843, p. 200-204 (préparation) et p. 204 (petite couronne).
 - ~~**Promesses de saint Michel**~~ : **fait** (28 déc. 2026), *Le Précieux Sang et les saints Anges, ou Nouveau mois de saint Michel*, Saint-Hyacinthe, 1893, p. 40-41 (archive.org `cihm_52301`), relu sur l'image : `moissaintmichel1893:origine-couronne-angelique`. Ancienne mention : (notice du chapelet de saint Michel, apparition de 1751 à Antonia d'Astonaco) : à vérifier mot pour mot sur la *Raccolta* (1910) ou une autre édition ancienne. (Audit du 17 nov. : la seule mention trouvée dans les notes venait d'un site banni ; la mention a été retirée.)
@@ -483,12 +483,12 @@ la carte cite une adoration de la Trinité. À trouver : une prière ancienne, a
 Olier, neuvaines de la Pentecôte).
 
 ### Illustrations (24 décembre 2026)
-En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux tons.
+En couleur seulement (décision de l'utilisateur) : ni gravure, ni image en deux tons, hors les cinq gravures de Gustave Doré (1er janvier 2027).
 - **Sacré-Cœur** : pas de beau tableau du Sacré-Cœur libre de droits trouvé (cherché encore le 1er janvier 2027 : Papety à Marseille,
   photographie sous licence et de biais ; atelier de Vicente López Portaña, allégorie ; tôle mexicaine abîmée) ; l'« Adoration des cinq plaies » de Simon Bening (le Cœur
   au centre) en tient lieu.
 - **Cœur immaculé de Marie** : même manque ; une Vierge à l'Enfant. **Anges gardiens** : trouvé (Murillo, cathédrale de Séville).
-- **Ascension** : L'Ascension de Gustave Doré (1879, Petit Palais, PDUT1438), domaine public, proposée à l'utilisateur ; pas encore livrée.
+- **Ascension** : trouvé (Gustave Doré, 1879, Petit Palais, accepté par l'utilisateur le 1er janvier 2027).
 - **S. Eustache** : sa gravure est retirée, pas de peinture en couleur trouvée.
 - **Saints sans image** (leur page n'en montre pas) : entre autres S. François de Sales, Ste Thérèse, S. Bruno,
   Ste Marguerite-Marie. À chercher dans d'autres musées à images libres.
@@ -620,3 +620,13 @@ Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1
 - **Douloureux avec les saints Anges** (mardi) : rien sur la Flagellation et le Portement de croix ; la Sainte Face est proposée le mardi.
 - **Août** (Cœur immaculé) et **septembre** (Sept Douleurs) : aucun livre du Rosaire propre.
 - Tesnière et Monsabré sur le Rosaire : trouvés en anglais seulement ; l'original français est à fournir. Gallica n'a pas pu être consulté (accès refusé).
+
+## Propre de France (1er janv. 2027)
+
+- **Textes propres** de Ste Geneviève, Ste Jeanne d'Arc et Ste Clotilde (messe et office) : pas encore transcrits. Latin repéré dans
+  les propres de Lille 1950, Rouen 1951, Versailles 1945 et 1948, Paris 1953, Chartres et Strasbourg 1949 (archive.org). Le français
+  d'un livre d'avant 1955 est à trouver. Rien n'est traduit par nous.
+- **Ordo français de 1954 à 1959** : pour vérifier l'ordre entre Marie Reine et Ste Jeanne d'Arc quand les deux sont remises (2027).
+- **Parties de printemps et d'automne** des fascicules « Officia propria pro Gallia » (Mame, 1949) : absentes du volume d'Avignon.
+- **Pièce nationale d'avant 1955** donnant la liste entière : rescrit du 14 janvier 1914 et décret du 2 mai 1941, connus par
+  *La Maison-Dieu* seulement.

@@ -1,0 +1,279 @@
+{
+ "ref": "Iª q. 46",
+ "partie": "Ia",
+ "question": 46,
+ "titre": {
+  "la": "De principio durationis rerum creatarum",
+  "fr": "Du commencement de la durée dans les choses créées."
+ },
+ "prooemium": {
+  "la": "Consequenter considerandum est de principio durationis rerum creatarum. Et circa hoc quaeruntur tria. Primo, utrum creaturae semper fuerint. Secundo, utrum eas incoepisse sit articulus fidei. Tertio, quomodo Deus dicatur in principio caelum et terram creasse.",
+  "fr": "Nous passons à la question relative à la durée des choses créées.\n\nOn demande ici : 1° Les choses créées ont-elles toujours existé? 2° Peut-on prouver démonstrativement que ces choses n’ont pas toujours existé? 3° Leur création a-t-elle eu lieu au commencement du temps?"
+ },
+ "articles": [
+  {
+   "ref": "Iª q. 46 a. 1",
+   "titre": {
+    "la": "Utrum universitas creaturarum semper fuerit",
+    "fr": "L’universalité des choses créées a-t-elle commencé ou toujours existé?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod universitas creaturarum, quae mundi nomine nuncupatur, non incoeperit, sed fuerit ab aeterno. Omne enim quod incoepit esse, antequam fuerit, possibile fuit ipsum esse, alioquin impossibile fuisset ipsum fieri. Si ergo mundus incoepit esse, antequam inciperet, possibile fuit ipsum esse. Sed quod possibile est esse, est materia, quae est in potentia ad esse, quod est per formam, et ad non esse, quod est per privationem. Si ergo mundus incoepit esse, ante mundum fuit materia. Sed non potest esse materia sine forma, materia autem mundi cum forma, est mundus. Fuit ergo mundus antequam esse inciperet, quod est impossibile.",
+     "fr": "Il paroît que l’universalité des choses créées, c’est-à-dire le monde, n’a pas commencé, mais qu’elle a toujours existé. 1° Ce qui commence d’être étoit possible avant qu’il fût; car, autrement, il ne commenceroit pas d’être : donc le monde, s’il a commencé, étoit possible avant qu’il fût. Or ce qui est possible constitue la matière première, qui peut être par la forme et ne pas être par la privation de cette entité : donc la matière existoit avant le monde, s’il a commencé. Mais la matière ne peut être sans la forme, et la matière avec la forme est le monde : donc le monde, s’il a commencé, étoit avant le monde; conséquence absurde, qui montre la fausseté du principe."
+    },
+    {
+     "la": "Praeterea, nihil quod habet virtutem ut sit semper, quandoque est et quandoque non est, quia ad quantum se extendit virtus alicuius rei, tandiu est. Sed omne incorruptibile habet virtutem ut sit semper, non enim virtutem habet ad determinatum durationis tempus. Nullum ergo incorruptibile quandoque est et quandoque non est. Sed omne quod incipit esse, quandoque est et quandoque non est. Nullum ergo incorruptibile incipit esse. Sed multa sunt in mundo incorruptibilia, ut corpora caelestia, et omnes substantiae intellectuales. Ergo mundus non incoepit esse.",
+     "fr": "2° Ce qui a la vertu d’être toujours, ne peut être dans un temps et ne pas être dans un autre; car l’existence s’étend aussi loin que la vertu qui la soutient. Or les choses incorruptibles ont la vertu d’être toujours, parce qu’elles ne sont pas limitées à un point de la durée : donc les choses incorruptibles ne peuvent être dans un temps et ne pas être dans un autre. Mais tout ce qui commence d’être est dans un temps et n’est pas dans un autre : donc les choses incorruptibles n’ont pas commencé d’être. Eh bien, nous voyons dans le monde beaucoup de choses incorruptibles, par exemple les corps célestes et les substances intellectuelles : donc le monde n’a pas commencé d’être."
+    },
+    {
+     "la": "Praeterea, nullum ingenitum incoepit esse. Sed philosophus probat in I Physic., quod materia est ingenita; et in I de caelo et mundo, quod caelum est ingenitum. Non ergo universitas rerum incoepit esse.",
+     "fr": "3° Ce qui ne doit pas l’existence à la génération, n’a pas commencé d’être. Or le Philosophe prouve que la matière première et le ciel ne doivent pas l’existence à la génération : donc l’univers n’a pas commencé d’être."
+    },
+    {
+     "la": "Praeterea, vacuum est ubi non est corpus, sed possibile est esse. Sed si mundus incoepit esse, ubi nunc est corpus mundi, prius non fuit aliquod corpus, et tamen poterat ibi esse, alioquin nunc ibi non esset. Ergo ante mundum fuit vacuum, quod est impossibile.",
+     "fr": "4° Où il n’y a pas de corps lorsqu’il pourroit y en avoir, là est le vide. Or si le monde a commencé d’être, il n’y avoit pas de corps où il est; puis il pouvoit y en avoir, puisqu’il y en a maintenant. Donc, si le monde a commencé, le vide a existé; ce qui est impossible."
+    },
+    {
+     "la": "Praeterea, nihil de novo incipit moveri, nisi per hoc quod movens vel mobile aliter se habet nunc quam prius. Sed quod aliter se habet nunc quam prius, movetur. Ergo ante omnem motum de novo incipientem, fuit aliquis motus. Motus ergo semper fuit. Ergo et mobile, quia motus non est nisi in mobili.",
+     "fr": "5° Quand une chose commence à se mouvoir, le moteur ou le mobile est autrement qu’il n’étoit auparavant. Or ce qui est dans un instant donné autrement qu’il n’étoit auparavant, est en mouvement. Donc il y a toujours un mouvement qui précède le mouvement qui commence; donc le mouvement et par conséquent le mobile ont toujours été, car ces deux choses ne peuvent être l’une sans l’autre."
+    },
+    {
+     "la": "Praeterea, omne movens aut est naturale, aut est voluntarium. Sed neutrum incipit movere, nisi aliquo motu praeexistente. Natura enim semper eodem modo operatur. Unde, nisi praecedat aliqua immutatio vel in natura moventis vel in mobili, non incipiet a movente naturali esse motus, qui non fuit prius. Voluntas autem absque sui immutatione retardat facere quod proponit, sed hoc non est nisi per aliquam immutationem quam imaginatur, ad minus ex parte ipsius temporis. Sicut qui vult facere domum cras, et non hodie, expectat aliquid futurum cras, quod hodie non est; et ad minus expectat quod dies hodiernus transeat, et crastinus adveniat; quod sine mutatione non est, quia tempus est numerus motus. Relinquitur ergo quod ante omnem motum de novo incipientem, fuit alius motus. Et sic idem quod prius.",
+     "fr": "6° Il y a deux sortes de moteurs : le moteur naturel et le moteur volontaire. Or ni l’un ni l’autre ne meut qu’à la suite d’un mouvement précédent. En effet la nature agit toujours de la même manière : donc le moteur naturel n’imprime pas un mouvement nouveau, qui n’existoit pas encore, lorsqu’un changement ne s’est pas opéré dans lui. Ensuite la volonté peut, nous le savons, différer l’accomplissement de ses déterminations sans changer elle-même; mais cet attermoiement suppose toujours un changement dans le temps : ainsi l’architecte qui veut commencer un édifice demain, non aujourd’hui, attend un événement qui ne doit pas arriver aujourd’hui, mais demain; il attend du moins que le jour d’aujourd’hui passe et que celui de demain vienne. Or tout cela implique un mouvement, car le mouvement a le temps pour mesure, Donc tout mouvement qui commence suit, nous devons le redire, un mouvement qui précède; donc, etc."
+    },
+    {
+     "la": "Praeterea, quidquid est semper in principio et semper in fine, nec incipere nec desinere potest, quia quod incipit, non est in suo fine; quod autem desinit, non est in suo principio. Sed tempus semper est in suo principio et fine, quia nihil est temporis nisi nunc, quod est finis praeteriti, et principium futuri. Ergo tempus nec incipere nec desinere potest. Et per consequens nec motus, cuius numerus tempus est.",
+     "fr": "7° Ce qui est toujours à son commencement et toujours à sa fin, ne peut ni commencer ni finir; car ce qui commence n’est pas à sa fin, et ce qui finit n’est pas à son commencement. Or le temps est toujours à son commencement et toujours à sa fin, pourquoi? parce qu’il est l’instant, fin du passé et commencement de l’avenir. Donc le temps ne peut ni commencer ni finir; donc le mouvement non plus, puisqu’il a le temps pour mesure."
+    },
+    {
+     "la": "Praeterea, Deus aut est prior mundo natura tantum, aut duratione. Si natura tantum, ergo, cum Deus sit ab aeterno, et mundus est ab aeterno. Si autem est prior duratione; prius autem et posterius in duratione constituunt tempus, ergo ante mundum fuit tempus; quod est impossibile.",
+     "fr": "8° Dieu est avant le monde, ou dans l’idée seulement ou dans la durée. Si dans l’idée seulement, le monde est éternel, puisque Dieu l’est; si dans la durée, le temps a existé avant le monde, puisqu’il est l’antériorité et la postériorité renfermées dans la durée. Mais cette conséquence est inadmissible : donc, etc."
+    },
+    {
+     "la": "Praeterea, posita causa sufficienti, ponitur effectus, causa enim ad quam non sequitur effectus, est causa imperfecta, indigens alio ad hoc quod effectus sequatur. Sed Deus est sufficiens causa mundi; et finalis, ratione suae bonitatis; et exemplaris, ratione suae sapientiae; et effectiva, ratione suae potentiae; ut ex superioribus patet. Cum ergo Deus sit ab aeterno, et mundus fuit ab aeterno.",
+     "fr": "9° Posez la cause suffisante, vous posez l’effet; car la cause qui ne le produit pas est imparfaite, et réclame un secours étranger. Or, nous l’avons prouvé, Dieu est la cause suffisante du monde : la cause finale par sa bonté, la cause exemplaire par sa sagesse et la cause efficiente par sa puissance. Donc le monde existe, ainsi que Dieu, de toute éternité."
+    },
+    {
+     "la": "Praeterea, cuius actio est aeterna, et effectus aeternus. Sed actio Dei est eius substantia, quae est aeterna. Ergo et mundus est aeternus.",
+     "fr": "10° Lorsque l’action est éternelle, l’effet l’est aussi. Or l’action de Dieu est éternelle, puisqu’elle est son essence. Donc le monde est éternel."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Ioan. XVII, *clarifica me, pater, apud temetipsum, claritate quam habui priusquam mundus fieret*; et Proverb. VIII, *dominus possedit me in initio viarum suarum, antequam quidquam faceret a principio*.",
+    "fr": "Mais il est écrit, Jean, XVII, 5 : « Père, glorifiez-moi en vous-même de la gloire que j’ai eue en vous avant que le monde fût. » Et Prov., VIII, 22 : « Le Seigneur m’a possédée au commencement de ses voies, avant qu’il créât aucune chose, j’étois dès lors. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum nihil praeter Deum ab aeterno fuisse. Et hoc quidem ponere non est impossibile. Ostensum est enim supra quod voluntas Dei est causa rerum. Sic ergo aliqua necesse est esse, sicut necesse est Deum velle illa, cum necessitas effectus ex necessitate causae dependeat, ut dicitur in V Metaphys. Ostensum est autem supra quod, absolute loquendo, non est necesse Deum velle aliquid nisi seipsum. Non est ergo necessarium Deum velle quod mundus fuerit semper. Sed eatenus mundus est, quatenus Deus vult illum esse, cum esse mundi ex voluntate Dei dependeat sicut ex sua causa. Non est igitur necessarium mundum semper esse. Unde nec demonstrative probari potest. Nec rationes quas ad hoc Aristoteles inducit, sunt demonstrativae simpliciter, sed secundum quid, scilicet ad contradicendum rationibus antiquorum, ponentium mundum incipere secundum quosdam modos in veritate impossibiles. Et hoc apparet ex tribus. Primo quidem, quia tam in VIII Physic. quam in I de caelo, praemittit quasdam opiniones, ut Anaxagorae et Empedoclis et Platonis, contra quos rationes contradictorias inducit. Secundo, quia, ubicumque de hac materia loquitur, inducit testimonia antiquorum, quod non est demonstratoris, sed probabiliter persuadentis. Tertio, quia expresse dicit in I Lib. Topic., quod quaedam sunt problemata dialectica, de quibus rationes non habemus, ut utrum mundus sit aeternus.",
+    "fr": "Il faut dire ceci : Dieu seul est nécessairement éternel, et cela peut s’établir par des raisons solides. Nous avons démontré que la volonté de Dieu est la cause des choses : donc les choses ne sont nécessaires qu’autant qu’il l’est que Dieu les veuille; car la nécessité de l’effet dépend de la nécessité de la cause. Or, et nous l’avons prouvé pareillement, il n’est pas nécessaire, absolument parlant, que Dieu veuille autre chose que lui-même : donc il n’est pas nécessaire que Dieu veuille que le monde ait toujours été. Mais le monde est comme Dieu veut qu’il soit, puisque l’être du monde a sa raison dans la volonté de Dieu comme dans sa cause : donc il n’est pas nécessaire que le monde soit toujours.\n\nIl suit de là qu’on ne peut établir démonstrativement l’éternité du monde. Aussi le Philosophe n’entend-il pas, dans ses arguments, l’appuyer sur des démonstrations absolues; il veut seulement combattre, par des preuves relatives, les fausses théories de ses devanciers sur l’origine des choses : cela nous paroît incontestable pour trois raisons. D’abord il expose diverses opinions, par exemple celles d’Anaxagore, d’Empédocle et de Platon, pour y opposer des preuves contradictoires. Ensuite il rapporte toujours, en parlant de cette matière, les témoignages des anciens : ressource de l’orateur qui veut persuader, et non du philosophe qui cherche la démonstration. Enfin il dit que la dialectique a des problèmes insolubles, telle que la question de savoir si le monde est éternel."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, antequam mundus esset, possibile fuit mundum esse, non quidem secundum potentiam passivam, quae est materia; sed secundum potentiam activam Dei. Et etiam secundum quod dicitur aliquid absolute possibile, non secundum aliquam potentiam sed ex sola habitudine terminorum, qui sibi non repugnant; secundum quod possibile opponitur impossibili, ut patet per philosophum, in V Metaphys.",
+     "fr": "Je réponds aux arguments : 1° Avant son existence, le monde étoit possible, non par la puissance passive qui forme la matière, mais par la puissance active de Dieu. Et quand on dit absolument une chose possible, on n’entend point qu’elle l’est d’une manière extrinsèque, par une puissance quelconque, mais on entend qu’elle l’est en elle-même, par la convenance de ses termes, comme n’impliquant point contradiction, dans le sens qu’on oppose le mot possible à celui d’impossible."
+    },
+    {
+     "la": "Ad secundum dicendum quod illud quod habet virtutem ut sit semper ex quo habet illam virtutem, non quandoque est et quandoque non est, sed antequam haberet illam virtutem, non fuit. Unde haec ratio, quae ponitur ab Aristotele in I de caelo, non concludit simpliciter quod incorruptibilia non incoeperunt esse, sed quod non incoeperunt esse per modum naturalem, quo generabilia et corruptibilia incipiunt esse.",
+     "fr": "2° La chose qui a la vertu d’être toujours, ne cesse point d’être une fois qu’elle a cette vertu, cela est vrai; mais avant qu’elle la possède, elle n’est point. Le raisonnement du Philosophe ne prouve donc pas que les corps incorruptibles n’ont commencé d’aucune manière, mais qu’ils n’ont pas commencé, comme les choses corruptibles, par la génération naturelle."
+    },
+    {
+     "la": "Ad tertium dicendum quod Aristoteles, in I Physic., probat materiam esse ingenitam, per hoc quod non habet subiectum de quo sit. In I autem de caelo et mundo, probat caelum ingenitum, quia non habet contrarium ex quo generetur. Unde patet quod per utrumque non concluditur nisi quod materia et caelum non incoeperunt per generationem, ut quidam ponebant, praecipue de caelo. Nos autem dicimus quod materia et coelum producta sunt in esse per creationem, ut ex dictis patet.",
+     "fr": "3° Aristote prouve que la matière première n’est pas engendrée, parce qu’elle n’est pas tirée d’un sujet; puis il prouve que le ciel ne l’est pas non plus, parce qu’il n’est pas produit de son contraire. Il établit donc une seule chose, que le ciel et la matière n’ont pas commencé, comme plusieurs le soutenoient, par la génération. Nous disons, nous, que la matière et le ciel ont été produits par la création, et cela résulte manifestement de ce qui précède."
+    },
+    {
+     "la": "Ad quartum dicendum quod ad rationem vacui non sufficit in quo nihil est, sed requiritur quod sit spatium capax corporis, in quo non sit corpus, ut patet per Aristotelem, in IV Physic. Nos autem dicimus non fuisse locum aut spatium ante mundum.",
+     "fr": "4° Le vide implique non-seulement l’absence de tout être, mais encore un espace capable de contenir un corps. Or nous disons que, avant le monde, il n’y avoit ni espace ni lieu."
+    },
+    {
+     "la": "Ad quintum dicendum quod primus motor semper eodem modo se habuit primum autem mobile non semper eodem modo se habuit, quia incoepit esse, cum prius non fuisset. Sed hoc non fuit per mutationem, sed per creationem, quae non est mutatio, ut supra dictum est. Unde patet quod haec ratio, quam ponit Aristoteles in VIII Physic., procedit contra eos qui ponebant mobilia aeterna, sed motum non aeternum; ut patet ex opinionibus Anaxagorae et Empedoclis. Nos autem ponimus, ex quo mobilia incoeperunt, semper fuisse motum.",
+     "fr": "5° Le premier moteur a toujours été de la même manière; mais on n’en peut dire autant du premier mobile, car il a commencé d’être lorsqu’il n’étoit pas. Toutefois le commencement de son existence ne s’est pas opéré par le changement, mais par la création, qui ne consiste pas à rendre un être existant autre qu’il n’étoit auparavant. Le raisonnement d’Aristote prouve donc contre ceux qui admettoient, comme Anaxagore et Empédocle, l’éternité des mobiles sans admettre celle du mouvement; mais nous disons, nous, que le mouvement a toujours été depuis qu’il y a des mobiles."
+    },
+    {
+     "la": "Ad sextum dicendum quod primum agens est agens voluntarium. Et quamvis habuit voluntatem aeternam producendi aliquem effectum, non tamen produxit aeternum effectum. Nec est necesse quod praesupponatur aliqua mutatio, nec etiam propter imaginationem temporis. Aliter enim est intelligendum de agente particulari, quod praesupponit aliquid, et causat alterum, et aliter de agente universali, quod producit totum. Sicut agens particulare producit formam, et praesupponit materiam, unde oportet quod formam inducat secundum proportionem ad debitam materiam. Unde rationabiliter in ipso consideratur quod inducit formam in talem materiam et non in aliam, ex differentia materiae ad materiam. Sed hoc non rationabiliter consideratur in Deo, qui simul producit formam et materiam, sed consideratur rationabiliter in eo, quod ipse producit materiam congruam formae et fini. Agens autem particulare praesupponit tempus, sicut et materiam. Unde rationabiliter consideratur in eo, quod agit in tempore posteriori et non in priori, secundum imaginationem successionis temporis post tempus. Sed in agente universali, quod producit rem et tempus, non est considerare quod agat nunc et non prius, secundum imaginationem temporis post tempus, quasi tempus praesupponatur eius actioni, sed considerandum est in eo, quod dedit effectui suo tempus quantum voluit, et secundum quod conveniens fuit ad suam potentiam demonstrandam. Manifestius enim mundus ducit in cognitionem divinae potentiae creantis, si mundus non semper fuit, quam si semper fuisset, omne enim quod non semper fuit, manifestum est habere causam; sed non ita manifestum est de eo quod semper fuit.",
+     "fr": "6° Le premier agent est un agent volontaire. Bien qu’il ait eu la volonté éternelle de produire des effets, il n’a point produit d’effet éternel, et cela n’emporte aucun changement en lui, pas même sous le rapport du temps. Il n’en est point de l’agent particulier qui produit seulement une partie des choses, comme de l’agent universel qui produit les choses tout entières. Puisque l’agent particulier effectue la forme et suppose la matière, il faut qu’il établisse des rapports de proportion entre la forme et la matière, il faut qu’il revête de telle ou telle forme telle ou telle matière : mais comme l’agent universel réalise tout ensemble ces deux choses, il produit une matière convenable à la forme. Ensuite l’agent particulier présuppose le temps, de même que la matière; il agit donc, à partir du commencement de la durée successive, après le temps, non avant. Au contraire l’agent universel produit le temps avec les choses; il n’agit donc pas après le temps, puisque son action n’en est pas précédée; mais il donne le temps à son effet quand il veut, autant qu’il veut, selon qu’il le juge convenable pour la manifestation de sa puissance. Or le monde qui n’a pas toujours été révèle, plus manifestement qu’un monde éternel, la puissance divine du Créateur; car l’évidence nous commande de donner une cause à ce qui a commencé, mais elle parle moins impérieusement au sujet de ce qui n’a pas commencé."
+    },
+    {
+     "la": "Ad septimum dicendum quod, sicut dicitur in IV Physic., prius et posterius est in tempore, secundum quod prius et posterius est in motu. Unde principium et finis accipienda sunt in tempore, sicut et in motu. Supposita autem aeternitate motus, necesse est quod quodlibet momentum in motu acceptum sit principium et terminus motus, quod non oportet, si motus incipiat. Et eadem ratio est de nunc temporis. Et sic patet quod ratio illa instantis nunc, quod semper sit principium et finis temporis, praesupponit aeternitatem temporis et motus. Unde Aristoteles hanc rationem inducit, in VIII Physic., contra eos qui ponebant aeternitatem temporis, sed negabant aeternitatem motus.",
+     "fr": "7° La priorité et la postériorité sont dans le temps comme elles sont dans le mouvement; d’où il suit que le commencement et la fin sont aussi de la même manière dans ces deux choses. Or si le mouvement est éternel, tous les instants qu’il renferme en sont le commencement et la fin; mais cela n’a plus lieu, si le mouvement a commencé, et nous devons en dire autant de l’instant compris dans le temps. Quand donc l’objection nous dit que l’instant est toujours le commencement et la fin du temps, elle suppose l’éternité du temps et celle du mouvement. Aussi le Philosophe oppose-t-il son raisonnement à ceux qui admettoient l’éternité du temps, tout en rejetant celle du mouvement."
+    },
+    {
+     "la": "Ad octavum dicendum quod Deus est prior mundo duratione. Sed ly prius non designat prioritatem temporis, sed aeternitatis. Vel dicendum quod designat aeternitatem temporis imaginati, et non realiter existentis. Sicut, cum dicitur, supra caelum nihil est, ly supra designat locum imaginatum tantum, secundum quod possibile est imaginari dimensionibus caelestis corporis dimensiones alias superaddi.",
+     "fr": "8° Dieu est avant le temps; mais avant désigne ici une priorité dans l’éternité, et non dans le temps. On peut dire aussi que ce mot dénonce une éternité de temps imaginaire, mais non réel : ainsi dans cette proposition : « Il n’y a rien au-delà du ciel, » au-delà désigne un espace imaginaire, que l’on conçoit en ajoutant des dimensions fictives aux dimensions du ciel."
+    },
+    {
+     "la": "Ad nonum dicendum quod, sicut effectus sequitur a causa agente naturaliter secundum modum suae formae, ita sequitur ab agente per voluntatem secundum formam ab eo praeconceptam et definitam, ut ex superioribus patet. Licet igitur Deus ab aeterno fuerit sufficiens causa mundi, non tamen oportet quod ponatur mundus ab eo productus, nisi secundum quod est in praedefinitione suae voluntatis; ut scilicet habeat esse post non esse, ut manifestius declaret suum auctorem.",
+     "fr": "9° Comme la cause naturelle produit l’effet selon le mode de sa forme, ainsi l’agent volontaire le produit selon la forme qu’il a préconçue dans sa détermination : voilà ce que nous avons dit souvent. Bien donc que Dieu soit de toute éternité la cause suffisante du monde, il ne devoit le produire que selon la détermination de sa volonté : il devoit le produire de la manière qui fait éclater le plus manifestement sa toute-puissance; il devoit le produire en un mot de telle sorte qu’il eût l’existence après la non-existence."
+    },
+    {
+     "la": "Ad decimum dicendum quod, posita actione, sequitur effectus secundum exigentiam formae quae est principium actionis. In agentibus autem per voluntatem, quod conceptum est et praedefinitum, accipitur ut forma quae est principium actionis. Ex actione igitur Dei aeterna non sequitur effectus aeternus, sed qualem Deus voluit, ut scilicet haberet esse post non esse.",
+     "fr": "10° L’effet suit l’action comme l’exige la forme qui la produit. Or qu’est-ce que la forme qui produit l’action dans les agents volontaires, si ce n’est la détermination de la volonté? De ce donc que l’action divine est éternelle, il ne s’ensuit pas que l’effet le soit; mais il est ce que Dieu a voulu, c’est-à-dire il est être après avoir été non-être."
+    }
+   ],
+   "pages": {
+    "fr": [
+     365,
+     373
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 46 a. 2",
+   "titre": {
+    "la": "Utrum mundum incoepisse sit articulus fidei",
+    "fr": "Peut-on prouver démonstrativement ou la foi nous révèle-t-elle seule que le monde a commencé?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod mundum incoepisse non sit articulus fidei, sed conclusio demonstrabilis. Omne enim factum habet principium suae durationis. Sed demonstrative probari potest quod Deus sit causa effectiva mundi, et hoc etiam probabiliores philosophi posuerunt. Ergo demonstrative probari potest quod mundus incoeperit.",
+     "fr": "Il paroît qu’on peut prouver démonstrativement, et que la foi ne nous révèle pas seule que le monde a commencé. 1° Tout ce qui est créé a commencé. Or on peut établir par des preuves démonstratives que Dieu a créé le monde; voilà ce qu’enseignent les plus graves philosophes. Donc on peut établir par des preuves démonstratives que le monde a commencé."
+    },
+    {
+     "la": "Praeterea, si necesse est dicere quod mundus factus est a Deo, aut ergo ex nihilo, aut ex aliquo. Sed non ex aliquo, quia sic materia mundi praecessisset mundum; contra quod procedunt rationes Aristotelis ponentis caelum ingenitum. Ergo oportet dicere quod mundus sit factus ex nihilo. Et sic habet esse post non esse. Ergo oportet quod esse incoeperit.",
+     "fr": "2° Puisqu’il est nécessaire d’admettre que Dieu a créé le monde, il faut dire qu’il l’a fait de quelque chose ou de rien. Or s’il l’avoit fait de quelque chose, la matière première seroit avant le monde; conséquence dont le Philosophe démontre la fausseté, en établissant que le ciel n’a pas été produit par génération : donc Dieu a fait le monde de rien. Mais, dans cette hypothèse, le monde a reçu l’existence lorsqu’il n’existoit pas : donc il est prouvé scientifiquement qu’il a commencé."
+    },
+    {
+     "la": "Praeterea, omne quod operatur per intellectum, a quodam principio operatur, ut patet in omnibus artificibus. Sed Deus est agens per intellectum. Ergo a quodam principio operatur mundus igitur, qui est eius effectus, non fuit semper.",
+     "fr": "3° L’être qui agit par l’intelligence opère d’après un principe, comme on le voit dans tous les ouvrages d’art. Or Dieu agit par l’intelligence : donc il opère d’après un principe; donc il est prouvé rationnellement que le monde n’a pas toujours été."
+    },
+    {
+     "la": "Praeterea, manifeste apparet artes aliquas, et habitationes regionum, ex determinatis temporibus incoepisse. Sed hoc non esset, si mundus semper fuisset. Mundum igitur non semper fuisse manifestum est.",
+     "fr": "4° On voit avec évidence que certains arts et l’habitation de certaines régions ont commencé à des époques déterminées. Or cela ne seroit pas, si le monde n’avoit pas commencé lui-même : donc il est prouvé par l’évidence que le monde a commencé."
+    },
+    {
+     "la": "Praeterea, certum est nihil Deo aequari posse. Sed si mundus semper fuisset, aequipararetur Deo in duratione. Ergo certum est non semper mundum fuisse.",
+     "fr": "5° Il est certain que rien ne peut être égal à Dieu. Or si le monde avoit toujours existé, il seroit égal à Dieu en durée : donc il est certain que le monde n’a pas toujours existé."
+    },
+    {
+     "la": "Praeterea, si mundus semper fuit, infiniti dies praecesserunt diem istum. Sed infinita non est pertransire. Ergo nunquam fuisset perventum ad hunc diem, quod est manifeste falsum.",
+     "fr": "6° Si le monde existoit de toute éternité, un nombre infini de jours auroit précédé le jour d’aujourd’hui. Or une série infinie de jours ne peut s’écouler : donc le jour actuel ne seroit jamais arrivé, ce qui est contre l’évidence même."
+    },
+    {
+     "la": "Praeterea, si mundus fuit aeternus, et generatio fuit ab aeterno. Ergo unus homo genitus est ab alio in infinitum. Sed pater est causa efficiens filii, ut dicitur in II Physic. Ergo in causis efficientibus est procedere in infinitum, quod improbatur in II Metaphys.",
+     "fr": "7° Si le monde étoit éternel, la génération s’accompliroit de toute éternité : donc l’homme seroit engendré par l’homme toujours, sans cesse, indéfiniment. Or le Père est la cause efficiente du Fils, comme le dit le Philosophe : donc nous devrions remonter de causes efficientes en causes efficientes indéfiniment; ce qui est absurde d’après Aristote."
+    },
+    {
+     "la": "Praeterea, si mundus et generatio semper fuit, infiniti homines praecesserunt. Sed anima hominis est immortalis. Ergo infinitae animae humanae nunc essent actu, quod est impossibile. Ergo ex necessitate sciri potest quod mundus incoeperit; et non sola fide tenetur.",
+     "fr": "8° Si le monde et la génération avoient existé toujours, un nombre infini d’hommes nous auroient précédés sur la terre. Or l’ame humaine est immortelle : donc il y auroit en ce moment un nombre infini d’ames humaines, ce qui est impossible. Donc la science prouve la non-éternité du monde, donc la foi ne nous révèle pas seule cette vérité."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, fidei articuli demonstrative probari non possunt, *quia fides de non apparentibus est*, ut dicitur ad Hebr. XI. Sed Deum esse creatorem mundi, sic quod mundus incoeperit esse, est articulus fidei, dicimus enim, credo in unum Deum et cetera. Et iterum, Gregorius dicit, in Homil. I in Ezech., quod Moyses prophetizavit de praeterito, dicens in principio creavit Deus caelum et terram; in quo novitas mundi traditur. Ergo novitas mundi habetur tantum per revelationem. Et ideo non potest probari demonstrative.",
+    "fr": "Mais les articles de foi ne peuvent être prouvés démonstrativement, parce que la foi a pour objet, selon saint Paul, les choses que l’on ne voit point. Or que Dieu soit le souverain Créateur des êtres, qu’ainsi le monde ait commencé, c’est un article de foi; car nous disons dans le Symbole : « Je crois en Dieu le Père tout-puissant Créateur du ciel et de la terre. » De plus saint Grégoire écrit, Homil. I, in Ezech. : « Moïse nous a révélé le passé, disant : Au commencement Dieu créa le ciel et la terre; » parole qui nous fait connoître la non-éternité du monde. Donc nous avons reçu cette vérité de la révélation; donc nous ne pouvons la démontrer rationnellement."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod mundum non semper fuisse, sola fide tenetur, et demonstrative probari non potest, sicut et supra de mysterio Trinitatis dictum est. Et huius ratio est, quia novitas mundi non potest demonstrationem recipere ex parte ipsius mundi. Demonstrationis enim principium est quod quid est. Unumquodque autem, secundum rationem suae speciei, abstrahit ab hic et nunc, propter quod dicitur quod universalia sunt ubique et semper. Unde demonstrari non potest quod homo, aut caelum, aut lapis non semper fuit. Similiter etiam neque ex parte causae agentis, quae agit per voluntatem. Voluntas enim Dei ratione investigari non potest, nisi circa ea quae absolute necesse est Deum velle, talia autem non sunt quae circa creaturas vult, ut dictum est. Potest autem voluntas divina homini manifestari per revelationem, cui fides innititur. Unde mundum incoepisse est credibile, non autem demonstrabile vel scibile. Et hoc utile est ut consideretur, ne forte aliquis, quod fidei est demonstrare praesumens, rationes non necessarias inducat, quae praebeant materiam irridendi infidelibus, existimantibus nos propter huiusmodi rationes credere quae fidei sunt.",
+    "fr": "Il faut dire ceci : comme nous l’avons vu pour le mystère de la sainte Trinité, nous croyons par la foi seule et nous ne pouvons prouver démonstrativement que le monde n’a pas toujours été. En voici la raison. On ne peut trouver, ni dans le monde, ni dans la cause qui l’a produit, la preuve scientifique de sa non-éternité. D’abord la démonstration se fonde sur l’essence des choses. Or l’essence des choses est l’idée de l’espèce séparée des circonstances de temps et de lieu; si bien qu’elle est, comme toutes les entités générales, partout et toujours. Donc on ne peut prouver que l’homme, ou le ciel, ou la pierre n’ont pas toujours existé. Ensuite la cause du monde, c’est la volonté de Dieu. Eh bien, la volonté de Dieu ne peut être connue, par les lumières naturelles de la raison, que dans les choses que Dieu veut nécessairement, et nous savons qu’il ne veut pas de cette manière les choses créées. Mais cette volonté souveraine nous est notifiée, certifiée par la révélation : la non-éternité du monde est donc l’objet de la foi, et non de la science. — Il ne faut jamais perdre de vue cette observation. Si l’on vouloit démontrer témérairement les choses de la foi, on pourroit apporter des preuves peu solides, non concluantes, et fournir matière aux dérisions des impies en leur persuadant que nous croyons les dogmes révélés sur ces raisons."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, sicut dicit Augustinus, XI de Civ. Dei, philosophorum ponentium aeternitatem mundi, duplex fuit opinio. Quidam enim posuerunt quod substantia mundi non sit a Deo. Et horum est intollerabilis error; et ideo ex necessitate refellitur. Quidam autem sic posuerunt mundum aeternum, quod tamen mundum a Deo factum dixerunt. *Non enim mundum temporis volunt habere, sed suae creationis initium, ut quodam modo vix intelligibili semper sit factus. Id autem quomodo intelligant, invenerunt*, ut idem dicit in X de Civ. Dei. *Sicut enim, inquiunt, si pes ex aeternitate semper fuisset in pulvere, semper subesset vestigium, quod a calcante factum nemo dubitaret; sic et mundus semper fuit, semper existente qui fecit*. Et ad hoc intelligendum, considerandum est quod causa efficiens quae agit per motum, de necessitate praecedit tempore suum effectum, quia effectus non est nisi in termino actionis, agens autem omne oportet esse principium actionis. Sed si actio sit instantanea, et non successiva, non est necessarium faciens esse prius facto duratione; sicut patet in illuminatione. Unde dicunt quod non sequitur ex necessitate, si Deus est causa activa mundi, quod sit prior mundo duratione, quia creatio, qua mundum produxit, non est mutatio successiva, ut supra dictum est.",
+     "fr": "Je réponds aux arguments : 1° Les philosophes qui admettoient l’éternité du monde se divisoient, comme le remarque saint Augustin, d’opinions. Les uns disoient que le monde n’a pas été créé par Dieu; erreur grossière, inconcevable, que l’on peut réfuter scientifiquement. Les autres soutenoient, au contraire, que le monde a été fait par Dieu, mais qu’il n’en est pas moins éternel, parce que la création est hors du temps. Il n’est pas facile de comprendre ce que c’est que créer dans ce système; voici comment nos philosophes expliquoient la chose, et c’est encore saint Augustin qui rapporte leurs paroles, De Civit. Dei, X, 31 : « Si votre pied avoit foulé la poussière de toute éternité, il y auroit imprimé des traces éternelles que tout le monde regarderoit comme faites par l’homme : c’est ainsi que le monde a toujours été, de même que son auteur. » Expliquons ce raisonnement. La cause efficiente, quand elle agit par le mouvement, précède l’effet de toute nécessité; car l’effet se trouve à la fin de l’action, tandis que la cause est au commencement. Mais quand l’action n’est pas successive, quand elle s’accomplit instantanément, il n’est pas nécessaire, comme on le voit dans l’illumination, que la cause précède l’effet sous le rapport de la durée. Voilà pourquoi nos philosophes disoient que Dieu peut être la cause active du monde, sans le précéder dans le temps; car la création n’est pas, comme nous l’avons dit ailleurs, un changement successif."
+    },
+    {
+     "la": "Ad secundum dicendum quod illi qui ponerent mundum aeternum, dicerent mundum factum a Deo ex nihilo, non quod factus sit post nihilum, secundum quod nos intelligimus per nomen creationis; sed quia non est factus de aliquo. Et sic etiam non recusant aliqui eorum creationis nomen, ut patet ex Avicenna in sua metaphysica.",
+     "fr": "2° Ceux qui disent le monde éternel, répondroient que Dieu l’a produit de rien, non pas qu’il l’ait fait après le néant (comme nous l’enseignons), mais parce qu’il ne l’a pas fait de quelque chose. Pris dans ce sens, le mot de création ne répugne pas, comme on le voit dans Avicenne, aux philosophes dont nous parlons."
+    },
+    {
+     "la": "Ad tertium dicendum quod illa est ratio Anaxagorae, quae ponitur in III Physic. Sed non de necessitate concludit, nisi de intellectu qui deliberando investigat quid agendum sit, quod est simile motui. Talis autem est intellectus humanus, sed non divinus, ut supra patet.",
+     "fr": "3° L’intelligence qui agit successivement, après avoir délibéré sur ce qu’elle doit faire, opère d’après un principe, cela est vrai; mais l’intelligence divine n’opère pas de cette manière. L’argument d’Anaxagore, tel qu’il est développé dans l’objection, s’applique donc à l’intelligence humaine, mais non à l’intelligence infinie : nous l’avons démontré précédemment."
+    },
+    {
+     "la": "Ad quartum dicendum quod ponentes aeternitatem mundi, ponunt aliquam regionem infinities esse mutatam de inhabitabili in habitabilem, et e converso. Et similiter ponunt quod artes, propter diversas corruptiones et accidentia, infinities fuerunt inventae, et iterum corruptae. Unde Aristoteles dicit, in libro Meteor., quod ridiculum est ex huiusmodi particularibus mutationibus opinionem accipere de novitate mundi totius.",
+     "fr": "4° Ceux qui professent l’éternité du monde, disent que les hommes ont habité tour à tour et délaissé certaines régions du globe, puis qu’une foule d’accidents divers, des vicissitudes innombrables ont fait perdre et retrouver les arts des millions de fois. Il seroit donc absurde, comme le remarque le Philosophe, de se fonder sur ces phénomènes particuliers pour établir que le monde entier a commencé d’être."
+    },
+    {
+     "la": "Ad quintum dicendum quod, etsi mundus semper fuisset, non tamen parificaretur Deo in aeternitate, ut dicit Boetius, in fine de Consolat., quia esse divinum est esse totum simul, absque successione; non autem sic est de mundo.",
+     "fr": "5° On peut dire le monde éternel, comme le remarque Boèce, sans le dire égal à Dieu dans l’éternité; car le Souverain Etre est toujours tout entier dans tous les temps, mais le monde n’est pas de cette manière."
+    },
+    {
+     "la": "Ad sextum dicendum quod transitus semper intelligitur a termino in terminum. Quaecumque autem praeterita dies signetur, ab illa usque ad istam sunt finiti dies, qui pertransiri poterunt. Obiectio autem procedit ac si, positis extremis, sint media infinita.",
+     "fr": "6° Toute série s’écoule par parties. Quel que soit donc le nombre des jours qui forment le passé, chacun de ces jours est fini et peut dès lors s’écouler. Mais l’objection suppose une série dont les extrêmes sont partagés par des intermédiaires infinis."
+    },
+    {
+     "la": "Ad septimum dicendum quod in causis efficientibus impossibile est procedere in infinitum per se; ut puta si causae quae per se requiruntur ad aliquem effectum, multiplicarentur in infinitum; sicut si lapis moveretur a baculo, et baculus a manu, et hoc in infinitum. Sed per accidens in infinitum procedere in causis agentibus non reputatur impossibile; ut puta si omnes causae quae in infinitum multiplicantur, non teneant ordinem nisi unius causae, sed earum multiplicatio sit per accidens; sicut artifex agit multis martellis per accidens, quia unus post unum frangitur. Accidit ergo huic martello, quod agat post actionem alterius martelli. Et similiter accidit huic homini, inquantum generat, quod sit generatus ab alio, generat enim inquantum homo, et non inquantum est filius alterius hominis; omnes enim homines generantes habent gradum unum in causis efficientibus, scilicet gradum particularis generantis. Unde non est impossibile quod homo generetur ab homine in infinitum. Esset autem impossibile, si generatio huius hominis dependeret ab hoc homine, et a corpore elementari, et a sole, et sic in infinitum.",
+     "fr": "7° Lorsque les causes concourent nécessairement à la production de l’effet, comme lorsque la pierre est mue par le levier, le levier par la main, ainsi de suite, on ne peut en supposer un nombre infini, nous le savons; mais quand les causes se multiplient d’une manière accidentelle et n’en forment qu’une seule, comme lorsque l’ouvrier emploie plusieurs marteaux qui se sont brisés les uns après les autres dans sa main, on peut en admettre indéfiniment. Or les causes se succèdent accidentellement dans la génération : les hommes engendrent comme hommes, non comme fils d’un autre homme; ils occupent sous ce rapport, parmi les causes efficientes, le rang d’agent particulier. Les hommes ont donc pu s’engendrer les uns le autres toujours, sans cesse, à l’infini; mais cela ne pourroit être, si la génération de tel homme dépendoit de tel autre homme, puis de tel corps élémentaire, puis du soleil, ainsi de suite indéfiniment."
+    },
+    {
+     "la": "Ad octavum dicendum quod hanc rationem ponentes aeternitatem mundi multipliciter effugiunt quidam enim non reputant impossibile esse infinitas animas actu; ut patet in metaphysica Algazelis, dicentis hoc esse infinitum per accidens. Sed hoc improbatum est superius. Quidam vero dicunt animam corrumpi cum corpore. Quidam vero quod ex omnibus animabus remanet una tantum. Alii vero, ut Augustinus dicit, posuerunt propter hoc circuitum animarum; ut scilicet animae separatae a corporibus, post determinata temporum curricula, iterum redirent ad corpora. De quibus omnibus in sequentibus est agendum. Considerandum tamen quod haec ratio particularis est. Unde posset dicere aliquis quod mundus fuit aeternus, vel saltem aliqua creatura, ut Angelus; non autem homo. Nos autem intendimus universaliter, an aliqua creatura fuerit ab aeterno.",
+     "fr": "8° Les défenseurs de l’éternité du monde échappent à l’objection de plusieurs manières. Les uns répondent qu’il peut y avoir un nombre sans fin d’ames humaines : Car c’est là, dit Algazel, un infini accidentel; mais nous avons vu plus haut que cette opinion ne peut s’admettre. D’autres soutiennent que les ames périssent avec le corps; d’autres, qu’elles se réunissent toutes en une seule; d’autres encore, qu’elles rentrent par une migration continuelle dans de nouveaux corps un certain temps après la mort. Nous examinerons ces systèmes plus tard; en attendant, nous nous contentons de remarquer que l’existence et le nombre des ames constituent un fait particulier. Nous pourrions donc répondre que, si le monde n’est pas éternel dans toutes ses parties, il l’est du moins dans certains êtres, dans l’ange par exemple, sinon dans l’homme. Effectivement la question que nous avons soulevée est celle-ci : La créature peut-elle exister de toute éternité?"
+    }
+   ],
+   "pages": {
+    "fr": [
+     373,
+     379
+    ]
+   }
+  },
+  {
+   "ref": "Iª q. 46 a. 3",
+   "titre": {
+    "la": "Utrum creatio rerum fuerit in principio temporis",
+    "fr": "La création du monde a-t-elle eu lieu au commencement du temps?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod creatio rerum non fuit in principio temporis. Quod enim non est in tempore, non est in aliquo temporis. Sed creatio rerum non fuit in tempore, per creationem enim rerum substantia in esse producta est; tempus autem non mensurat substantiam rerum, et praecipue incorporalium. Ergo creatio non fuit in principio temporis.",
+     "fr": "Il paroît que la création du monde n’a pas eu lieu au commencement du temps. 1° Ce qui n’est pas dans le temps n’est pas à son commencement. Or la création n’est pas dans le temps; car elle produit la substance des choses qui ont, principalement dans le monde corporel, la durée successive pour mesure. Donc la création n’a pas eu lieu au commencement du temps."
+    },
+    {
+     "la": "Praeterea, philosophus probat quod omne quod fit, fiebat, et sic omne fieri habet prius et posterius. In principio autem temporis, cum sit indivisibile, non est prius et posterius. Ergo, cum creari sit quoddam fieri, videtur quod res non sint creatae in principio temporis.",
+     "fr": "2° Tout ce qui est fait a été fait, comme le prouve le Philosophe : donc être fait implique priorité et postériorité. Mais le commencement du temps n’a ni priorité ni postériorité, car il est un instant indivisible. Puis donc qu’être créé, c’est être fait sous un rapport, la création ne s’est pas accomplie au commencement du temps."
+    },
+    {
+     "la": "Praeterea, ipsum etiam tempus creatum est. Sed non potest creari in principio temporis, cum tempus sit divisibile, principium autem temporis indivisibile. Non ergo creatio rerum fuit in principio temporis.",
+     "fr": "3° Le temps lui-même est créé. Or le temps ne peut être créé au commencement du temps, puisqu’il est divisible et que son commencement ne l’est pas. Donc la création ne s’est point effectuée au commencement du temps."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Gen. I dicitur, *in principio creavit Deus caelum et terram*.",
+    "fr": "Mais il est écrit, Gen., I, 1 : « Dans le principe Dieu créa le ciel et la terre. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod illud verbum Genes. I, *in principio creavit Deus caelum et terram*, tripliciter exponitur, ad excludendum tres errores. Quidam enim posuerunt mundum semper fuisse, et tempus non habere principium. Et ad hoc excludendum, exponitur, in principio, scilicet temporis. Quidam vero posuerunt duo esse creationis principia, unum bonorum, aliud malorum. Et ad hoc excludendum, exponitur, in principio, idest in filio. Sicut enim principium effectivum appropriatur patri, propter potentiam, ita principium exemplare appropriatur filio, propter sapientiam, ut sicut dicitur, omnia in sapientia fecisti, ita intelligatur Deum omnia fecisse in principio, idest in filio; secundum illud apostoli ad Coloss. I, in ipso, scilicet filio, condita sunt universa. Alii vero dixerunt corporalia esse creata a Deo mediantibus creaturis spiritualibus. Et ad hoc excludendum, exponitur, in principio creavit Deus caelum et terram, idest ante omnia. Quatuor enim ponuntur simul creata, scilicet caelum Empyreum, materia corporalis (quae nomine terrae intelligitur), tempus, et natura angelica.",
+    "fr": "Il faut dire ceci : la parole de la Genèse : « Dans le principe Dieu créa le ciel et la terre, » a reçu trois interprétations, qui combattent trois erreurs. D’abord, nous le savons, quelques philosophes ont avancé que le monde, existant de toute éternité, n’a pas eu de commencement : pour repousser cette erreur, des interprètes ont dit : Dieu a créé les choses dans le principe, c’est-à-dire au commencement du temps. Ensuite des hérétiques ont admis deux principes de la création, l’un auteur du bien, l’autre cause du mal : pour bannir cette erreur, un grand nombre de commentateurs ont dit : Dieu a créé dans le principe, c’est-à-dire dans le Fils. Car, de même que le Père est, par l’appropriation de la puissance, le principe effectif des êtres, ainsi le Fils en est la cause exemplaire par l’appropriation de la sagesse; et si le prophète dit à Dieu, Ps. CIII, 14 : « Vous avez fait toutes choses dans la sagesse, » pour nous faire comprendre qu’il a tout produit dans le Verbe; l’Apôtre nous dit aussi, Coloss., I, 16 : « Toutes les choses ont été créées en lui, » dans le Fils. Enfin des esprits téméraires ont soutenu que Dieu a fait les choses corporelles par les créatures spirituelles : pour proscrire cette erreur, quelques Pères ont dit : Dieu a créé le ciel et la terre dans le principe, c’est-à-dire avant toutes choses. Ces interprètes croyoient que Dieu a fait quatre choses en même temps : le ciel, la terre, le temps et les anges."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod non dicuntur in principio temporis res esse creatae, quasi principium temporis sit creationis mensura sed quia simul cum tempore caelum et terra creata sunt.",
+     "fr": "Je réponds aux arguments : 1° Quand on dit que la création s’est faite au commencement du temps, cela ne veut pas dire que le commencement du temps est la mesure de la création, mais que le ciel et la terre ont été créés avec le temps."
+    },
+    {
+     "la": "Ad secundum dicendum quod verbum illud philosophi intelligitur de fieri quod est per motum, vel quod est terminus motus. Quia cum in quolibet motu sit accipere prius et posterius, ante quodcumque signum in motu signato, dum scilicet aliquid est in moveri et fieri, est accipere prius, et etiam aliquid post ipsum, quia quod est in principio motus, vel in termino, non est in moveri. Creatio autem neque est motus neque terminus motus, ut supra dictum est. Unde sic aliquid creatur, quod non prius creabatur.",
+     "fr": "2° Le Philosophe parle des choses qui se font par le mouvement, ou qui sont le terme du mouvement. Comme le mouvement implique priorité et postériorité, il faut admettre, cela est vrai, quelque chose avant et après tous les points qui le divisent, car ce qui est au commencement ou à la fin du mouvement n’est pas en mouvement. Mais la création n’est ni mouvement ni terme du mouvement, comme nous l’avons vu; ce donc qui se fait par création, n’a pas été fait auparavant."
+    },
+    {
+     "la": "Ad tertium dicendum quod nihil fit nisi secundum quod est. Nihil autem est temporis nisi nunc. Unde non potest fieri nisi secundum aliquod nunc, non quia in ipso primo nunc sit tempus, sed quia ab eo incipit tempus.",
+     "fr": "3° Les choses sont faites autant qu’elles ont l’être, ni plus ni moins. Or l’instant seul a l’être dans le temps : donc le temps n’est fait que dans l’instant, non pas que le premier instant soit le temps, mais parce qu’il le commence."
+    }
+   ],
+   "pages": {
+    "fr": [
+     380,
+     382
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome deuxième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique02thom",
+   "controle": "https://archive.org/details/sommetheologique0002thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image (engine/somme/coquilles_1855.tsv) ; les autres gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. IV : Pars prima Summae theologiae a quaestione I ad quaestionem XLIX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1888",
+   "url": "https://archive.org/details/operaomniaiussui04thom",
+   "transcription": "https://www.corpusthomisticum.org/sth1001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1888 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   364,
+   382
+  ]
+ },
+ "revision": 1
+}

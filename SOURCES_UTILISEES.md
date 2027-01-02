@@ -10,6 +10,9 @@
 | Saint Antoine de Padoue, « Docteur de l’Église », messe « In médio » : contrôle, sans copie de texte | *Carmelite Daily Missal*, 1953, p. 1089, vue sur l’image ; titre latin de Divinum Officium (1954) | `engine/hebdo/names.py` | archive.org `carmelite-daily-missal-1953` (n1133) |
 | Les deux mêmes Introïts du samedi, français | dom Guéranger, *L’Année liturgique*, Oudin : t. XIV, p. 194 (Salve) ; t. V, *Le Carême*, 19e éd., 1911, p. 602-603 (Vultum ; « Vous les puissants » y est une lettrine intervertie avec sa voisine, la reprise porte « Tous les puissants ») ; vus sur l’image | samedis de la Sainte Vierge | archive.org `lanneliturgiqu14gu` (n199), `lanneliturgiqu05gu` (n617-n618) |
 | *Breviarium Romanum*, rubriques : *Rubricæ generales*, *Additiones ad normam Divino Afflatu*, tables d’occurrence | texte latin reproduit par Divinum Officium (commit `454a86ea`), `web/www/horas/Help/Rubrics` (`R07`, `R10`, `N3`, `N4`, `Tabellae`) ; l’édition imprimée n’y est pas dite | occurrences et translations (Annonciation 2029, 30 décembre, 2 novembre) | https://github.com/DivinumOfficium/divinum-officium |
+| Propre de France : fêtes et rangs, sans copie de texte | *Officia propria* d'Avignon, avec les fascicules « pro Gallia », Tours, Mame, imprimatur du 12 avril 1949 ; calendriers de Lille, 1950, p. 3-5, et de Rouen, 1951, p. 3-12 ; vus sur l’image. Liste nationale : *La Maison-Dieu*, n° 72, 1962 (texte numérisé). Patronnes : *Acta Apostolicæ Sedis*, t. 14, p. 185-187, et t. 36, p. 329-330 | `engine/hebdo/propres.py`, `engine/tests/test_propre_france.py` | archive.org `propre-d-avignon-1948-breviaire`, `propre-de-lille-1950-breviaire`, `propre-de-rouen-1951-breviaire` |
+| Translation de Ste Jeanne d’Arc, Pâques le 28 mars : contrôle | *Le Foyer paroissial*, Saint-Pierre (Saint-Pierre-et-Miquelon), n° 161, 15 mai 1937, p. 92, vu sur l’image | `engine/tests/test_propre_france.py` | https://cdn.arche-musee-et-archives.net/presse/Le%20Foyer%20Paroissial/1937/1937-05-15.pdf |
+| Indult du cardinal Caprara, 9 avril 1802 : fêtes de précepte en France | *Moniteur universel*, n° 318, 6 août 1802, p. 1301-1302, vu sur l’image | `engine/hebdo/fasting.py` | archive.org `gazettenationale1802panc` |
 | ***Missale Romanum*** | édition typique, 1920 | stations romaines (relevé repris de `moteur/stations.py`) ; communion des Jeudi et Vendredi saints, p. 206 et 228 (vu sur l'image) | archive.org `000missaleromanum-1920` (recomposition moderne du texte de l'édition, non un scan du livre) |
 | **Code de droit canonique** | 1917, can. 1247, 1250-1254 ; can. 867, § 2 et 3 | jeûne et abstinence ; communion des Vendredi et Samedi saints | can. 867 : https://droitcanonique.fr/codes/cic-1917-15/c-867-cic-1917-2631 |
 | ***Le Jardin de l'âme*** | livret validé, 84 p. | 62 pièces extraites mot pour mot vers `data/prieres/jardin.json` | `docs/livret/source/*.tex` |
@@ -66,14 +69,19 @@ et fascicules) pour le reste ; choix confirmé par l'utilisateur le 22 nov.
 | *Somme théologique*, Iª pars, q. 12 et 13 (25 articles), français et latin | Même édition (Lachat, Vivès 1880, t. I, p. 181-268, scan n184-n271) ; chaque page lue en entier sur l'image, l'exemplaire de 1874 en contrôle (`engine/somme/texte/NNN.txt`), second regard ; latin léonin du Corpus Thomisticum contrôlé sur le scan de 1888, intitulés relus sur l'image | idem |
 | *Somme théologique*, Iª pars, q. 14 à 26 (80 articles ; fin du tome I), français et latin | Même édition (Lachat, Vivès 1880, t. I, p. 268-539, scan n271-n542), une page par fichier (`engine/somme/texte/NNN.txt`) ; chaque page transcrite en entier à l'œil sur l'image, puis comparée par machine à quatre lectures (Tesseract et ABBYY, exemplaires de 1880 et de 1855) ; chaque désaccord revu sur l'image (`comparer.py`, `bandes.py`) ; latin léonin du Corpus Thomisticum aligné sur le scan de 1888, intitulés relus sur l'image | archive.org `sommetheologique01thom` ; contrôle `sommetheologique0001thom` (Vivès, 1855, même composition) ; https://www.corpusthomisticum.org/sth1003.html et suiv. |
 | *Somme théologique*, Iª pars, q. 27 à 43 (74 articles ; tome II), français et latin | Même édition et même méthode qu'aux q. 14-26 : Lachat, Vivès 1880, **tome deuxième**, p. 1-320, scan n10-n329, une page par fichier (`engine/somme/texte/t2/NNN.txt` ; page imprimée = page du scan moins 9) ; contrôle par l'exemplaire de 1855, dont la fin du volume est du même tirage ou presque | archive.org `sommetheologique02thom` ; contrôle `sommetheologique0002thom` ; https://www.corpusthomisticum.org |
+| *Somme théologique*, Iª pars, q. 44 à 49 (27 articles ; tome II), français et latin | Même édition et même méthode qu'aux q. 27-43 : Lachat, Vivès 1880, tome deuxième, p. 321-425, scan n330-n434 (`engine/somme/texte/t2/NNN.txt`) ; fautes évidentes corrigées d'après l'exemplaire de 1855 ; latin léonin du Corpus Thomisticum contrôlé sur le scan de 1888, intitulés relus sur l'image | archive.org `sommetheologique02thom` ; contrôle `sommetheologique0002thom` ; https://www.corpusthomisticum.org |
 
-Points laissés tels qu'imprimés (Lachat) : « Ici se présente dix questions » (q. 1), « 2. » pour « 2° » (q. 3 a. 4,
+**Depuis le 1er janvier 2027**, les fautes d'impression évidentes de 1880 sont corrigées d'après l'exemplaire de 1855 quand il porte le bon mot
+(décision de l'utilisateur) : tableau et fautes laissées dans `docs/audits/COQUILLES_SOMME_2027-01-01.md`, formes de 1880 dans
+`engine/somme/coquilles_1855.tsv`. Les listes qui suivent sont celles du livre ; ce qui n'est pas dans ce tableau reste tel qu'imprimé.
+
+Relevé dans l'édition de 1880 (Lachat) : « Ici se présente dix questions » (q. 1), « 2. » pour « 2° » (q. 3 a. 4,
 obj. 2), deux réponses numérotées « 3° » (q. 5 a. 3, la quatrième), « il y beaucoup de bien » (q. 5 a. 5, lettre tombée
 à l'impression, même chose sur les deux exemplaires), « impartaite » (q. 4 a. 3), « consiste-elle » (q. 5). Le *Sed
 contra* de la q. 1 a. 5 n'est pas traduit par Lachat : le latin est donné seul (note dans l'article). Le latin n'a pas été
 relu mot à mot sur l'image : seuls les écarts isolés de l'alignement automatique l'ont été.
 
-Iª q. 14-43 (1er janv.) : fautes de 1880 laissées telles qu'imprimées, page par page dans `engine/somme/texte/A_REPRENDRE.txt` (par exemple « ctete », « l'intelligenee », « rompés par les sens », « dor » pour « donc », « Vainenent ») ; l'exemplaire de 1855 ne les a pas.
+Iª q. 14-43 (1er janv.) : fautes de 1880, page par page dans `engine/somme/texte/A_REPRENDRE.txt` (par exemple « ctete », « l'intelligenee », « rompés par les sens », « dor » pour « donc », « Vainenent ») ; corrigées depuis quand l'exemplaire de 1855 porte le bon mot.
 
 Iª q. 6-11 (25 nov.) : laissés tels qu'imprimés « Dieu est il-le souverain bien? » et « Dieu seul est-il-bon par essence? » (q. 6), réponse 1 numérotée « 2° » (q. 7 a. 2), « 5° » pour « 3° » (q. 10 a. 2, obj. 3, note dans l'article), « 3. » (q. 10 a. 4, rép. 3), « l'éternié » (q. 10 a. 3), « non-seulemnt » (q. 11 a. 3), « opposé ou multiple » (q. 11 a. 2). Numéros absents chez Lachat (marque « § » dans `corrections_fr.txt`, note dans l'article) : q. 6 a. 1 obj. 2, q. 7 a. 3 rép. 4, q. 11 a. 3 rép. 2. La q. 10 a. 1 n'a pas de *Sed contra* (léonine et Lachat). Mots abîmés sur les deux exemplaires, complétés par le contexte : voir `A_FOURNIR.md`.
 
@@ -526,7 +534,7 @@ avec le numéro d'inventaire et le lien :
 **Fonds d'or de la direction grecque (26 déc. 2026)** : 121 œuvres de plus (Getty 53, Metropolitan Museum of Art 50, National Gallery 14, Cleveland 4), CC0, listées
 au même endroit.
 
-**Tableaux baroques, classiques et romantiques (1er janvier 2027)** : 75 œuvres de plus, du domaine public, par Wikimedia Commons
+**Tableaux baroques, classiques et romantiques (1er janvier 2027)** : 79 œuvres de plus, du domaine public, par Wikimedia Commons
 (fichiers du domaine public seulement), le Metropolitan Museum of Art, Cleveland, l'Art Institute of Chicago et la National Gallery
 of Art de Washington ; listées au même endroit.
 

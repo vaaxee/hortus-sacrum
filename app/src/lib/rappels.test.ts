@@ -62,6 +62,14 @@ describe('rappels du jour', () => {
 		expect(r.find((x) => x.titre.startsWith('Demain'))!.corps).toContain('Immaculée Conception');
 		expect(r.find((x) => x.titre.startsWith('Demain'))!.corps).toContain('Mon baptême');
 	});
+	it('le nom d’un défunt n’est dit dans aucun rappel, ni la veille ni le jour même', async () => {
+		const mort = { ...ctx.fetes[0], titre: '† Jeanne', profil: 'defunt' };
+		for (const date of ['2026-12-07', '2026-12-08']) {
+			const r = await rappelsDu(date, { ...REGLAGES_DEFAUT, actif: true }, { ...ctx, fetes: [mort] } as never);
+			expect(JSON.stringify(r)).not.toContain('Jeanne');
+			expect(JSON.stringify(r)).toMatch(/nniversaire d’un de vos défunts/);
+		}
+	});
 	it('respecte les rappels désactivés', async () => {
 		const r = await rappelsDu('2026-12-07', { ...REGLAGES_DEFAUT, actif: true, heuresFixes: false, soir: '', veille: '' }, ctx as never);
 		expect(r.map((x) => x.titre)).toEqual(['Aujourd’hui, lundi 7 décembre']);

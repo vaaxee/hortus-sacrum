@@ -1,7 +1,7 @@
 # Illustrations livrées
 
 Données : `data/programme/illustrations.json`. Fichiers : `app/static/illustrations/` (560 px) et `app/static/oeuvres/` (1200 px au plus), recadrés et réduits, sans retouche. Peintures et
-enluminures en couleur seulement (décision de l'utilisateur, 24 déc. 2026).
+enluminures en couleur seulement (décision de l'utilisateur, 24 déc. 2026), hors cinq gravures de Gustave Doré (1er janvier 2027, en fin de page).
 
 | Fichier | Œuvre | Auteur, date | Musée, inventaire | Droits |
 |---|---|---|---|---|
@@ -624,7 +624,7 @@ gravures, les grisailles, et la gouache de Boucher du Metropolitan (1997.95), qu
 
 ## Tableaux baroques, classiques et romantiques (1er janvier 2027)
 
-75 tableaux choisis sur planche par l'utilisateur, tous du domaine public ; peintres catholiques. Le lien mène à la notice du musée,
+79 tableaux choisis par l'utilisateur (75 sur planche, puis quatre de Gustave Doré), tous du domaine public ; peintres catholiques. Le lien mène à la notice du musée,
 ou à la page du fichier sur Wikimedia Commons quand le musée ne donne pas l'image librement.
 
 | Fichier | Titre | Auteur, date | Musée, inventaire | Licence |
@@ -667,6 +667,10 @@ ou à la page du fichier sur Wikimedia Commons quand le musée ne donne pas l'im
 | `saintes-femmes-bouguereau` | Les Saintes Femmes au tombeau | William Bouguereau, 1890 | [Musée royal des Beaux-Arts, Anvers, 1580](https://commons.wikimedia.org/wiki/File:William-Adolphe%20Bouguereau%20%281825-1905%29%20-%20Le%20saintes%20femmes%20au%20tombeau%20%281890%29%20img%202.jpg) | domaine public |
 | `emmaus-velazquez` | Le Souper à Emmaüs | Diego Velázquez, 1622-1623 | [The Metropolitan Museum of Art, New York, 14.40.631](https://www.metmuseum.org/art/collection/search/437871) | domaine public |
 | `thomas-caravage` | L’Incrédulité de saint Thomas | Caravage, v. 1601 | [Palais de Sanssouci, Potsdam, GK I 5438](https://commons.wikimedia.org/wiki/File:Caravaggio%20incredulity.jpg) | domaine public |
+| `ascension-dore` | L’Ascension | Gustave Doré, 1879 | [Petit Palais, Paris, PDUT1438](https://commons.wikimedia.org/wiki/File:Gustave%20Dor%C3%A9%20-%20L%27Ascension%20-%20PDUT1438%20-%20mus%C3%A9e%20des%20Beaux-Arts%20de%20la%20ville%20de%20Paris.jpg) | domaine public |
+| `pretoire-dore` | Le Christ quittant le prétoire (détail) | Gustave Doré, 1867-1872 | [Musée d’art moderne et contemporain, Strasbourg, 55.988.4.1](https://www.navigart.fr/mamcs/artwork/gustave-dore-le-christ-quittant-le-pretoire-250000000002062) | domaine public |
+| `condamne-dore` | Le Christ condamné | Gustave Doré, 1877 | [Musée d’art moderne et contemporain, Strasbourg, 55.2017.13.1](https://www.navigart.fr/mamcs/artwork/gustave-dore-le-christ-condamne-250000000138878) | domaine public |
+| `vallee-dore` | La Vallée de larmes (détail) | Gustave Doré, 1883 | [Petit Palais, Paris, PDUT1437](https://www.petitpalais.paris.fr/oeuvre/la-vallee-de-larmes) | CC0 |
 | `pentecote-maino` | La Pentecôte | Juan Bautista Maíno, années 1610 | [Musée du Prado, Madrid, P003018](https://commons.wikimedia.org/wiki/File:Maino%20Pentecost%C3%A9s.%20Lienzo.%20285%20x%20163%20cm.%20Museo%20del%20Prado.jpg) | domaine public |
 | `trinite-ribera` | La Sainte Trinité | José de Ribera, v. 1635 | [Musée du Prado, Madrid, P001069](https://commons.wikimedia.org/wiki/File:Jos%C3%A9%20de%20Ribera%20047.jpg) | domaine public |
 | `hostie-ingres` | La Vierge adorant l’hostie | Jean-Auguste-Dominique Ingres, 1852 | [The Metropolitan Museum of Art, New York, 2005.186](https://www.metmuseum.org/art/collection/search/438434) | domaine public |
@@ -704,3 +708,17 @@ ou à la page du fichier sur Wikimedia Commons quand le musée ne donne pas l'im
 | `martin-van-dyck` | Saint Martin et le mendiant | Antoine van Dyck, v. 1621 | [Église Saint-Martin, Zaventem, sans numéro](https://commons.wikimedia.org/wiki/File:Anthony%20van%20Dyck%20-%20Saint%20Martin%20sharing%20his%20cloak%20with%20a%20beggar.jpg) | domaine public |
 | `cecile-raphael` | L’Extase de sainte Cécile | Raphaël, v. 1514 | [Pinacothèque nationale, Bologne, 577](https://commons.wikimedia.org/wiki/File:Bologna%20Pinacoteca%20Nazionale%20-%20Rafa%C3%ABl%20Santi%20%281483-1520%29%20-%20Heilige%20Cecilia%20in%20extase%20met%20Paulus%2C%20Johannes%20%28evangelist%29%2C%20Augustinus%20en%20Maria%20Magdalena%20-%2026-04-2012%209-13-18.jpg) | domaine public |
 | `andre-batoni` | Saint André | Pompeo Batoni, 1740-1743 | [Art Institute of Chicago, 1960.50](https://www.artic.edu/artworks/11575) | CC0 |
+
+## Gravures de Gustave Doré (1er janvier 2027)
+
+Seule exception à la couleur, décidée par l'utilisateur : cinq jours par an, sur la page Lecture du jour seulement. *La Sainte Bible selon la
+Vulgate. Traduction nouvelle avec les dessins de Gustave Doré*, Tours, Mame, 1866, tome II ; exemplaire de la Bibliothèque nationale de
+France, [copie sur archive.org](https://archive.org/details/bnf-bpt6k10443187). Domaine public. « Vue » : page du fichier PDF.
+
+| Fichier | Planche | Vue | Jour |
+|---|---|---|---|
+| `transfiguration-dore` | La Transfiguration | 369 | Transfiguration, 6 août |
+| `oliviers-dore` | Jésus au jardin des Oliviers | 467 | Jeudi saint |
+| `mort-dore` | Mort du Christ | 533 | Vendredi saint |
+| `sepulcre-dore` | L’ange et les saintes femmes | 559 | Pâques |
+| `emmaus-dore` | Jésus et les disciples d’Emmaüs | 565 | Lundi de Pâques |

@@ -78,7 +78,7 @@ test('les polices viennent de l’app, et de nulle part ailleurs', async ({ page
 test('Lecture : chaque bréviaire s’ouvre par son lien, et son latin est annoncé comme du latin', async ({ page }) => {
 	for (const [lien, titre] of [
 		[/Bréviaire romain/, 'Bréviaire romain'],
-		[/Officium parvum/, 'Officium parvum']
+		[/le petit office/, 'Officium parvum']
 	] as const) {
 		await page.goto('/lecture' + NOEL);
 		await expect(page.getByText('en préparation')).toHaveCount(0);

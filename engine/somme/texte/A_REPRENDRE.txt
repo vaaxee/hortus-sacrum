@@ -1,3 +1,6 @@
+Depuis le 1er janvier 2027, les fautes évidentes ci-dessous que l'exemplaire de 1855 permet de corriger le sont dans l'app : coquilles_1855.tsv,
+coquilles.py, docs/audits/COQUILLES_SOMME_2027-01-01.md. Les pages de ce dossier restent telles que 1880 les imprime ; « gardées » s'entend d'elles.
+
 Iª q. 12-13, pages 184 à 271 du scan de 1880 : relues sur l'image, une ligne par ligne imprimée. Reste : porter dans corrections_fr.txt, construire, second regard, tests, PR.
 Marquées ⟦?⟧ (absentes des deux exemplaires) : p. 244 dernière ligne ; p. 247 l. 1 « dépendanc⟦?⟧ ».
 Fautes d'impression gardées : 191 connoisance, veront ; 184 esence ; 192 dependant ; 203 « qui'l dit », « de même afin, que vous » ; 205 « cette lumière. » ;
@@ -66,3 +69,11 @@ Fautes d'impression gardées : 223 « ? » absent du titre, « l'emploi-t-il » 
 259 « De Trin., : », guillemet inversé, « attibuer » ; 262 guillemet non ouvert, « Augustion » ; 269 « XV, 131 » ; 272 « puissanee » ; 276 guillemet non fermé, « le père engendre » ;
 281-282 « 3° » imprimé deux fois (q. 42 a. 1) ; 288 « plus on moins » ; 295 « II. 6 » ; 309 « ACTICLE » ; 310 « IV. 20 » ; 312 « mais nous ne le possédons, mais il n'habite » (un mot manque) ; 320 « se fait â l'égard ».
 Écart avec 1855 : 319 « tous ceux » / « à tous ceux » (Conclusion, non reprise).
+
+Iª q. 44-49, pages 330 à 434 du tome II (fin du tome IV de l'édition léonine). Rien d'illisible. Lettres abîmées en 1880, lues sur 1855 : 349, 394, 398, 402, 407.
+Trait d'union de coupure rétabli : 386 pré-. Blancs rétablis : 351 « estdans la cr éature », 430 « défectueuse,comme », 433 « perfectionnement?De ».
+Fautes d'impression des pages, corrigées dans l'app d'après 1855 : 340, 373, 374, 430 points absents ; 355 « composees » ; 379 « pas que le corps », « n'on pas » ; 425 « devonsdonc ».
+Fautes gardées (1855 les porte aussi) : 341 « tautôt » ; 344 « Il paraît » ; 376 « pour mesure, Donc » ; 387 « les uns le autres » ; 398 « suprème » ;
+403, 404 « une essence? » ; 407 « être on non-être » ; 412 « 2. » ; 416 titre fini par un point ; 423 question finie par un point ; 427 « Amos., » ;
+429 « 4° » après « 2° » ; 430 « 5° » pour « 4° ».
+Marque « ¤ » : 417 « Mais, d'une autre part » (Sed contra de la q. 48 a. 5), 419 « Pour répondre à l'argument contraire » (sa réponse, sans numéro).

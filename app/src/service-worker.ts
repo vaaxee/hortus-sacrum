@@ -22,23 +22,32 @@ const PAGE = '/';
 // chemins relatifs à la racine du site (base vide)
 // les recueils de méditations et de lectures (~20 Mo) et les jours du Bréviaire romain (et son français) ne sont pas préchargés : chaque
 // fichier est gardé dès sa première lecture (la page Office précharge la semaine qui vient)
+// De l'Écriture (~9,5 Mo), les Évangiles et les psaumes, dont la journée se sert, s'installent avec l'app ; les autres livres
+// sont pris d'avance, ensuite.
+const ECRITURE_INSTALLEE = /^\/data\/ecriture\/(mt|mc|lc|jn|ps|source)\.json$/;
 const A_GARDER = [PAGE, ...[...immutable, ...assets].map((f) => '/' + String(f.path).replace(/^\//, ''))].filter(
 	(f) =>
 		!f.includes('/essai/') &&
 		!f.startsWith('/data/recueils/') &&
 		!f.startsWith('/data/office/breviaire/') &&
+		(!f.startsWith('/data/ecriture/') || ECRITURE_INSTALLEE.test(f)) &&
+		// la Somme (~2,3 Mo) : l'index seul, toujours celui de cette version ; les questions sont prises d'avance, ensuite
+		(!f.startsWith('/data/somme/') || f === '/data/somme/index.json') &&
 		// la grande bibliothèque : l'index seul ; chaque livre se télécharge quand on le demande (lib/livres.ts)
 		(!f.startsWith('/data/livres/') || f === '/data/livres/index.json') &&
 		!f.startsWith('/data/office/breviaire-fr/hugueny/') &&
 		!f.startsWith('/illustrations/') &&
 		!f.startsWith('/oeuvres/')
 );
-// Ces mêmes fichiers (~47 Mo, illustrations comprises) sont téléchargés d'avance, en arrière-plan, quand la page le demande (au premier
+// Ces mêmes fichiers (~57 Mo, illustrations comprises) sont téléchargés d'avance, en arrière-plan, quand la page le demande (au premier
 // lancement avec réseau, puis à chaque ouverture : seuls les fichiers manquants sont pris) : sur un appareil sans
 // carte SIM, l'app doit tout avoir avant de quitter le wifi.
 const D_AVANCE = assets
 	.map((f) => '/' + String(f.path).replace(/^\//, ''))
-	.filter((f) => /^\/(data\/recueils|data\/office\/breviaire|data\/office\/breviaire-fr\/hugueny|illustrations)\//.test(f));
+	.filter((f) =>
+		/^\/(data\/recueils|data\/somme|data\/ecriture|data\/office\/breviaire|data\/office\/breviaire-fr\/hugueny|illustrations)\//.test(f)
+	)
+	.filter((f) => !A_GARDER.includes(f));
 // Les mêmes illustrations en grand ne sont pas prises d'avance : gardées une fois vues, et remplacées sans réseau par la petite.
 // Sauf sur demande (Profil › L'application › Sans réseau, « Garder aussi les grandes images ») : GRANDES, après tout le reste.
 const GRANDES = assets.map((f) => '/' + String(f.path).replace(/^\//, '')).filter((f) => f.startsWith('/oeuvres/'));
@@ -62,7 +71,7 @@ function reseau(req: Request, ms: number): Promise<Response> {
 type Fin = 'fini' | 'reseau' | 'place';
 /** Un seul téléchargement à la fois : l'ouverture de l'app et le retour du réseau peuvent le demander ensemble. */
 let enCours: Promise<Fin> | undefined;
-const garderTout = () => (enCours ??= toutGarder().finally(() => (enCours = undefined)));
+const garderTout = (premiers: string[] = []) => (enCours ??= toutGarder(premiers).finally(() => (enCours = undefined)));
 
 /** Combien de ces fichiers sont dans ce cache. */
 async function dans(nom: string, voulus: string[]) {
@@ -75,7 +84,8 @@ async function etatHorsLigne() {
 	return { gardes: (await dans(CACHE, A_GARDER)) + (await dans(DONNEES, D_AVANCE)), total: A_GARDER.length + D_AVANCE.length };
 }
 
-async function toutGarder(): Promise<Fin> {
+/** `premiers` : à prendre avant le reste (les livres des messes qui viennent, lib/messe.ts). */
+async function toutGarder(premiers: string[]): Promise<Fin> {
 	const donnees = await caches.open(DONNEES);
 	// les illustrations qui ne sont plus livrées, et les polices prises autrefois chez Google, sont effacées de l'appareil
 	for (const r of await donnees.keys()) {
@@ -83,7 +93,7 @@ async function toutGarder(): Promise<Fin> {
 		if (/^fonts\.g(oogleapis|static)\.com$/.test(hostname) || (/^\/(illustrations|oeuvres)\//.test(pathname) && !IMAGES.has(pathname)))
 			await donnees.delete(r);
 	}
-	return prendre(donnees, D_AVANCE);
+	return prendre(donnees, [...premiers.filter((f) => D_AVANCE.includes(f)), ...D_AVANCE]);
 }
 
 /**
@@ -135,6 +145,8 @@ async function etatGrandes() {
 }
 
 sw.addEventListener('message', (e) => {
+	if (e.data?.quoi === 'tout-garder') e.waitUntil(garderTout(e.data.premiers));
+	// une page de la version d'avant, encore ouverte
 	if (e.data === 'tout-garder') e.waitUntil(garderTout());
 	if (e.data === 'grandes-images') e.waitUntil(garderGrandes());
 	if (e.data === 'grandes-images-arret') arret?.abort();
@@ -175,10 +187,30 @@ sw.addEventListener('install', (e) => {
 	e.waitUntil(installer().then(() => sw.skipWaiting()));
 });
 
+/**
+ * Un fichier autrefois installé avec l'app, aujourd'hui pris d'avance (la Somme, l'Écriture) : l'appareil qui l'a déjà le garde. Il
+ * passe de l'ancienne version, qui va être effacée, aux données ; sans réseau après la mise à jour, il se lit toujours.
+ */
+async function reprendreDesAnciennes() {
+	const donnees = await caches.open(DONNEES);
+	const la = new Set((await donnees.keys()).map((r) => new URL(r.url).pathname));
+	for (const nom of (await caches.keys()).filter((k) => k !== CACHE && k !== DONNEES)) {
+		const ancienne = await caches.open(nom);
+		for (const { url } of await ancienne.keys()) {
+			const f = new URL(url).pathname;
+			if (la.has(f) || !D_AVANCE.includes(f)) continue;
+			const rep = await ancienne.match(f);
+			if (rep) await donnees.put(f, rep);
+			la.add(f);
+		}
+	}
+}
+
 sw.addEventListener('activate', (e) => {
 	e.waitUntil(
-		caches
-			.keys()
+		reprendreDesAnciennes()
+			.catch(() => undefined) // plus de place : la nouvelle version s'installe quand même
+			.then(() => caches.keys())
 			.then((cles) => Promise.all(cles.filter((k) => k !== CACHE && k !== DONNEES).map((k) => caches.delete(k))))
 			.then(() => sw.clients.claim())
 	);

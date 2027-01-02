@@ -9,7 +9,6 @@
  */
 import { CLES_DES_SACREMENTS } from './dates-profil.ts';
 import { estModifie, fidele, pareil } from './db.ts';
-import { reunirCombats } from './examen/carnet.ts';
 import { fondre, noteLibre } from './notes-libres.ts';
 import { DEPART, RETIRES } from './seed.ts';
 import type { Base, ElementRoue, Pratique } from './types.ts';
@@ -97,7 +96,6 @@ export function adopter(collection: string, local: Ligne | undefined, distant: L
  */
 export function fusionner(collection: string, local: Ligne, distant: Ligne, localPlusRecent: boolean): { garde: Ligne; ecarte?: Ligne } {
 	const [recent, ancien] = localPlusRecent ? [local, distant] : [distant, local];
-	if (collection === 'examens') return { garde: reunirCombats(recent as never, ancien as never) as never };
 	if (collection === 'programme') return { garde: { ...ancien, ...recent } };
 	if (livre(collection, distant) && livre(collection, local) && collection !== 'liste') {
 		const [l, d] = [reecrit(local), reecrit(distant)];

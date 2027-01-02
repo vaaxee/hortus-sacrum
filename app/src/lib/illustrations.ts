@@ -11,8 +11,8 @@ import { vaut } from './programme/quand.ts';
 
 export interface Oeuvre {
 	id: string;
-	/** En couleur seulement : ni gravure, ni grisaille. */
-	genre: 'tableau' | 'enluminure' | 'émail';
+	/** En couleur seulement : ni grisaille, ni gravure, hors celles de `gravures`. */
+	genre: 'tableau' | 'enluminure' | 'émail' | 'gravure';
 	/** Tableau de la haute Renaissance, baroque, classique ou romantique : passe d'abord, hors des bréviaires, en latine et en française. */
 	classique?: true;
 	/** Peinture très sombre, regardée et gardée, sous le seuil de couleur du contrôle. */
@@ -109,6 +109,11 @@ export interface DonneesIllustrations {
 	grecques: Oeuvre[];
 	/** Œuvres faites en France, montrées seulement en direction française, de même. */
 	francaises: Oeuvre[];
+	/**
+	 * La seule exception à la couleur (décision de l'utilisateur, 1er janvier 2027) : cinq gravures de la Bible de Gustave Doré,
+	 * cinq jours par an, sur la page Lecture du jour seulement, à la place de son image (gravureDuJour).
+	 */
+	gravures: (Oeuvre & { quand: Quand })[];
 	/** Posé par selonDirection : qui passe d'abord, pour chaque sujet (ORDRES). */
 	dAbord?: Ordre;
 }
@@ -380,6 +385,9 @@ export function oeuvreDeLecture(
 	const suite = autresDuJour(d, j);
 	return suite.length ? suite[(HEURES_CANONIALES.length + Math.max(0, PAGES_DU_JOUR.indexOf(page))) % suite.length] : null;
 }
+
+/** La gravure de la page Lecture du jour, les cinq jours qui en ont une ; elle prend la place de l'image habituelle. */
+export const gravureDuJour = (d: DonneesIllustrations, j: JourIllustre): Oeuvre | null => d.gravures.find((g) => vaut(g.quand, j)) ?? null;
 
 /** Un passage de l'Écriture : la scène qu'il raconte quand elle est sûre, puis l'auteur sacré ou la figure du livre. */
 export function sujetsDuPassage(d: DonneesIllustrations, r: Ref): string[][] {

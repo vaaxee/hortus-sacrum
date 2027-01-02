@@ -6,12 +6,15 @@
 	/**
 	 * Réglages techniques : une partie à la fois, chacune sur sa page de « L’application » (Profil).
 	 */
+	import { franceActive, reglerFrance } from '#lib/propre-de-france.ts';
+	import { suiteDesReponses } from '#lib/vos-reponses.ts';
 	import { habitsActifs, reglerHabits } from '#lib/habits.ts';
 	import { basculeHoraire, choisirTheme, choixEnVigueur, direction, reglerBascule, type Direction, type Theme } from '#lib/apparence.ts';
 	import Badge from '#lib/Badge.svelte';
 	import { enregistrerUneCopie } from '#lib/copie.ts';
 	import { estPleine } from '#lib/place.ts';
 	import { etatSync, refleterTout } from '#lib/sync.ts';
+	import { gracesRecues } from '#lib/graces.ts';
 	import { db, exporter, importer, sortirDeLaCorbeille, supprimerDefinitivement, type Sauvegarde } from '#lib/db.ts';
 	import { vivant } from '#lib/live.ts';
 	import type { Texte } from '#lib/types.ts';
@@ -30,7 +33,7 @@
 	} from '#lib/rappels.ts';
 	import { longue } from '#lib/rappels-textes.ts';
 
-	let { partie }: { partie: 'rappels' | 'apparence' | 'sans-reseau' | 'sauvegarde' | 'corbeille' } = $props();
+	let { partie }: { partie: 'rappels' | 'apparence' | 'calendrier' | 'sans-reseau' | 'sauvegarde' | 'corbeille' } = $props();
 	const corbeille = vivant(async () => (await db.textes.toArray()).filter((t) => t.supprimeLe), [] as Texte[]);
 	const compte = vivant(async () => ({ textes: await db.textes.count(), versions: await db.versions.count() }), {
 		textes: 0,
@@ -135,6 +138,8 @@
 	/** L'état d'avant un « Tout remplacer », gardé le temps de cette page : un geste de trop se rattrape. */
 	let avant: Sauvegarde | undefined = $state.raw();
 	let importe = $state(false);
+	const SANS_GRACES =
+		'Mais la mémoire de cet appareil est pleine : le carnet de grâces du fichier n’a pas pu être gardé. Celui qui était ici n’a pas changé. Gardez le fichier, libérez de la place, puis recommencez.';
 	async function importerIci(s: Sauvegarde, mode: 'remplacer' | 'fusionner', retour = false): Promise<number | null> {
 		importe = true;
 		try {
@@ -158,10 +163,17 @@
 		if (n === null) return;
 		avant = precedent;
 		message = `Import terminé : ${n} élément${n > 1 ? 's' : ''} ${mode === 'remplacer' ? 'restaurés' : 'ajoutés ou mis à jour'}.`;
+		if (!gracesRecues(attente.graces)) message += ` ${SANS_GRACES}`;
 		attente = undefined;
 	}
 	async function revenir() {
 		if (!avant || (await importerIci(avant, 'remplacer', true)) === null) return;
+		if (!gracesRecues(avant.graces)) {
+			// l'état d'avant reste à portée : c'est alors la seule copie de ce carnet
+			message =
+				'Le reste est revenu, mais pas le carnet de grâces : la mémoire de cet appareil est pleine. Ne quittez pas cette page ; libérez de la place, puis recommencez.';
+			return;
+		}
 		avant = undefined;
 		message = 'Tout est revenu comme avant l’import.';
 	}
@@ -311,6 +323,23 @@
 		<p class="aide">
 			Dix-huit fêtes de l’année, et leur octave, changent les couleurs et les ornements de l’app. Les prières et votre liste restent les
 			mêmes.
+		</p>
+	</section>
+{:else if partie === 'calendrier'}
+	<section>
+		<label class="case"
+			><input
+				type="checkbox"
+				checked={$franceActive}
+				onchange={(e) => {
+					reglerFrance(e.currentTarget.checked);
+					void suiteDesReponses();
+				}}
+			/> Fêtes propres à la France</label
+		>
+		<p class="aide">
+			Sainte Jeanne d’Arc, sainte Geneviève et sainte Clotilde, et le rang de fêtes comme saint Louis et saint Martin, sans diocèse
+			particulier. Case décochée, l’app suit le calendrier romain universel. Vos prières et vos fêtes ne changent pas.
 		</p>
 	</section>
 {:else if partie === 'sans-reseau'}
