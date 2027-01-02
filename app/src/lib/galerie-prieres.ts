@@ -42,7 +42,7 @@ export const RAYONS: { titre: string; portes: Porte[] }[] = [
 				id: 'communion-et-confession',
 				titre: 'Communion et confession',
 				sujets: ['eucharistie'],
-				parties: ['Saint-Sacrement'],
+				parties: ['Saint-Sacrement', 'Prie-Dieu de Mgr de Ségur (adoration du Saint Sacrement)'],
 				objets: ['eucharistie'],
 				mots: ['communion', 'messe', 'confession', 'contrition', 'saint sacrement', 'eucharistie']
 			},
