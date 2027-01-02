@@ -349,4 +349,15 @@ Vêpres de la Trinité comprises. Rien à changer dans l'application.
 - Restent en latin : les oraisons des saints de mai, celle du Ier dimanche après la Pentecôte en mémoire, le psaume 94.
 - Latin : une faute de Divinum Officium corrigée (19 mai, antienne du *Magnificat*).
 - Coquilles du fascicule X (quatre) et trois formes déjà accordées ailleurs : corrigées à l'écran (accord du 2 janvier 2027, audit).
-- Suite : les saints de mai (Propre des saints, fascicule V) ; puis la Trinité et la Fête-Dieu (même fascicule X, pp. 60-217).
+- Suite : § 27.
+
+## 27. Propre des saints : mai (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/saints-mai.json`, 286 pièces (Propre des saints, fascicule V, `s5`, pp. 8-123 ; l'invitatoire de sainte Monique est du Commun). Rien
+à changer dans l'application. Seuls sont pris les textes que l'année 2026-2027 dit : les fêtes simplifiées n'ont que leur leçon abrégée.
+
+- Part des lignes des jours du 1er au 15, du 19 et du 20 mai qui ont leur français : Matines 98 % (92 avant), Laudes 78 % (74), petites heures 99 % (96 à 97),
+  Vêpres 99 % (92).
+- Restent en latin : les litanies des Rogations et leurs oraisons (Laudes des 3 au 5 mai), le psaume 94, et l'oraison des papes du 25 mai (*Deus, qui Ecclésiam tuam*),
+  qui n'est pas au livre.
+- Suite : la Trinité, la Fête-Dieu et la fin de mai (Propre du temps, fascicule X, pp. 60-217 ; Propre des saints, fascicule VI).

@@ -708,3 +708,22 @@ Douteux, **non proposés** : « une multitude s'assembla, qui disaient » (23), 
 
 **Latin corrigé** : mercredi des Quatre-Temps de la Pentecôte, antienne du *Magnificat*. Divinum Officium y répète *dicit Dóminus*, qui n'est qu'à celle du *Benedictus*.
 Hugueny (fascicule X, p. 45) et Pustet (1927, p. 631) ne l'ont pas, vus sur l'image. Corrigé par `engine/office/corrections_latin.json`.
+
+**Saints de mai** (2 janvier 2027), `hugueny/saints-mai.json`, 286 pièces (Propre des saints, fascicule V, pp. 8-123 ; deux du Commun). Double lecture et
+contre-lecture de toutes les pages : aucun écart.
+
+**Coquilles du fascicule V des saints : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+
+| n° | imprimé | proposé | page | raison |
+| --- | --- | --- | --- | --- |
+| 1 | pour leur donner à manger ? | à manger ? » | 8 | guillemet non fermé |
+| 2 | sans qu'il parut aucune trace | parût | 50 | subjonctif |
+| 3 | je suis venu à cause de tes paroles. | paroles. » | 56 | guillemet non fermé |
+| 4 | Le Fils de l'Homme. est venu | l'Homme est venu | 67 | point de trop |
+| 5 | souvenez-nous de nous | souvenez-vous | 71 | latin *esto memor nostri* |
+| 6 | refusé de sacrificier | sacrifier | 79 | faute de lettre |
+| 7 | auprès du fils du Seigneur | du seigneur | 81 | latin *réguli* ; « le fils d'un seigneur » plus haut |
+| 8 | Grégoire X le porta | Grégoire XV | 121 | latin *décimus quintus* |
+
+Douteux, **non proposés** : « et c'est témoignage de Jésus-Christ » (51 et 68), fautif, mais sans correction sûre ; « sans trève » (116) ; le répons IV de saint Michel (60)
+n'a pas d'*alléluia*, et le verset du VIe (62) en a un que le latin n'a pas.
