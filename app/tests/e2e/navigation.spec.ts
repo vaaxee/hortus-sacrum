@@ -25,6 +25,7 @@ const PAGES = [
 	{ nom: 'Compte et sauvegarde', chemin: '/profil/application/compte' },
 	{ nom: 'Rappels', chemin: '/profil/application/rappels' },
 	{ nom: 'Apparence', chemin: '/profil/application/apparence' },
+	{ nom: 'Calendrier (réglage)', chemin: '/profil/application/calendrier' },
 	{ nom: 'Sans réseau', chemin: '/profil/application/sans-reseau' },
 	{ nom: 'Corbeille', chemin: '/profil/application/corbeille' },
 	{ nom: 'Mon année de prière', chemin: '/historique' },

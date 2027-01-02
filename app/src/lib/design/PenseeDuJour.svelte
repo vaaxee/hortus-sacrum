@@ -8,6 +8,7 @@
 	import { ecrireRef, enClair, lireRef, passage, type Ref } from '../ecriture.ts';
 	import { anneeDe, debutDuPassage, penseeDu, place, SERIES, type Pensee } from '../pensee.ts';
 	import type { ElementRoue } from '../types.ts';
+	import Icone from './Icone.svelte';
 	import Rosace from './Rosace.svelte';
 
 	let { date, roue }: { date: string; roue?: string } = $props();
@@ -20,6 +21,8 @@
 		verset?: { texte: string; entier: boolean };
 	}
 	let vue = $state.raw<Vue | undefined>();
+	/** La date dont on a la réponse : avant elle, la place est gardée, et la suite de la page ne bouge pas. */
+	let su = $state('');
 
 	/** Les éléments de la série : la roue de l'appareil (ses noms ont pu être changés), sinon celle qui est livrée. */
 	async function elementsDe({ serie }: Pensee): Promise<ElementRoue[] | undefined> {
@@ -40,8 +43,8 @@
 	$effect(() => {
 		const d = date;
 		chercher(d).then(
-			(v) => d === date && (vue = v),
-			() => d === date && (vue = undefined) // hors ligne au premier lancement : la page s'en passe
+			(v) => d === date && ((vue = v), (su = d)),
+			() => d === date && ((vue = undefined), (su = d)) // hors ligne au premier lancement : la page s'en passe
 		);
 	});
 	const v = $derived(vue?.date === date ? vue : undefined);
@@ -78,7 +81,7 @@
 		{/if}
 		{#if !roue}
 			<details>
-				<summary>La série entière</summary>
+				<summary>La série entière<Icone nom="chevron" taille={18} /></summary>
 				<ol>
 					{#each v.elements as e, k (k)}<li aria-current={k === v.pensee.rang ? 'true' : undefined}>{e.fr}</li>{/each}
 				</ol>
@@ -86,9 +89,15 @@
 			<p class="petit">La pensée du jour suit le temps de l’année. Les roues, plus bas, suivent chacune leur compte.</p>
 		{/if}
 	</section>
+{:else if su !== date}
+	<div class="attente"></div>
 {/if}
 
 <style>
+	.attente {
+		min-height: 26rem;
+		margin-block: var(--hs-e6);
+	}
 	.pensee {
 		display: grid;
 		justify-items: center;
@@ -135,8 +144,19 @@
 		min-height: 44px;
 	}
 	summary {
-		padding: 10px 0;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 8px;
+		min-height: 44px;
 		color: var(--hs-encre-douce);
+	}
+	summary :global(svg) {
+		flex: none;
+		transform: rotate(90deg);
+	}
+	details[open] > summary :global(svg) {
+		transform: rotate(-90deg);
 	}
 	ol {
 		display: inline-block;

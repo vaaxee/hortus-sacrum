@@ -7,6 +7,7 @@
 	import SansCalendrier from '#lib/SansCalendrier.svelte';
 	import { invocation } from '#lib/invocations.ts';
 	import { elementDu } from '#lib/roues.ts';
+	import { sansDoublon } from '#lib/propre-de-france.ts';
 	import type { FetePerso, Pratique } from '#lib/types.ts';
 	import type { Ligne, Moment } from '#lib/programme/types.ts';
 	import { journeeVivante } from '#lib/programme/vivant.svelte.ts';
@@ -77,7 +78,7 @@
 					{` — comm. ${jour.commemoraisons.join('\u00a0; ')}`}{/if}
 			</p>
 			{#if jour.jeune_abstinence}<p class="rub">{jour.jeune_abstinence.libelle}</p>{/if}
-			{#each fetes as f, i (i)}<p class="rub">✦ {f.titre}</p>{/each}
+			{#each sansDoublon(fetes, jour) as f, i (i)}<p class="rub">✦ {f.titre}</p>{/each}
 			{#if jour.introit_incipit}<p class="introit">
 					<span class="pc">Introït</span> <em lang="la">{jour.introit_incipit}</em>{#if jour.station}
 						· {jour.station}{/if}

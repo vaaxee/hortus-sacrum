@@ -15,7 +15,7 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
 | 4 | Couronne des 50 Requiem | Remplacée par le **chapelet des Morts** (Pie IX, bref du 13 juin 1873 ; Beringer 1925, t. II, archiconfrérie N.-D. du Suffrage, Nîmes). Le lundi. | **Fait** (13 nov.) : Beringer 1925, t. II, n° 306 a, p. 322-323, avec le *De profundis* du Paroissien 1890 (p. 26-27). Indulgences réservées aux associés et au chapelet spécial, mentionné dans la fiche. |
 | 5 | Litanies et dons du Saint-Esprit | La proposition est mise telle quelle ; l'utilisateur l'ajustera dans l'app, où tout sera modifiable. | **Litanies faites** (13 nov.) : saint Nom, sainte Vierge, Saints (Paroissien 1890) ; Sacré-Cœur (Beringer, n° 377). Une ligne « Litanies du jour » par jour de la semaine, en alternance selon la semaine du mois. **Restent** : litanies des défunts (lundi), des saints Anges (mardi), du Saint-Sacrement (jeudi) à trouver ; saint Joseph (mercredi) : **fait** (Beringer, n° 487). Dons : la *Neuvaine du Saint-Esprit* authentique de S. Alphonse (*Œuvres*, trad. française, 1876, t. XIV, p. 373-391, archive.org `07430208.1657.emory.edu`) est faite de dix méditations sur l'amour divin, **sans prière par don** ; les prières par don qui circulent sous son nom lui sont attribuées à tort. **Fait** (13 nov., choix de l'utilisateur) : une invocation par jour tirée de « En l'honneur du Cœur affligé de Marie » (Beringer 1925, n° 450), dont chacune demande un don. |
 | 6 | Mois | **Février : Sainte Famille**, par coutume. Mention dans l'app : aucune indulgence propre au mois dans l'*Enchiridion* 1952. **Avril : mois eucharistique** (Ench. 1952, n° 175). | Trouver un recueil ancien de « mois de la Sainte Famille » (étape méditations). |
-| 7 | Propre de France | **Oui, sans diocèse particulier** (décision du 1er janvier 2027, qui remplace l'abandon du 12 novembre). `docs/conception/PROPRE_DE_FRANCE.md`. | Calculé, pas encore montré. Textes manquants : voir « Propre de France », plus bas. |
+| 7 | Propre de France | **Oui, sans diocèse particulier** (décision du 1er janvier 2027, qui remplace l'abandon du 12 novembre). `docs/conception/PROPRE_DE_FRANCE.md`. | Montré dans l'app. Textes manquants : voir « Propre de France », plus bas. |
 
 ## Restent ouverts
 - **Hamon, huit notes de bas de page abîmées (26 déc.)** : le scan de Google Livres y est illisible ; l'app met « … ». À fournir : une
@@ -623,7 +623,8 @@ Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1
 
 ## Propre de France (1er janv. 2027)
 
-- **Textes propres** de Ste Geneviève, Ste Jeanne d'Arc et Ste Clotilde (messe et office) : pas encore transcrits. Latin repéré dans
+- **Textes propres** de Ste Geneviève, Ste Jeanne d'Arc et Ste Clotilde (messe et office) : pas encore transcrits, sauf la mémoire de
+  Ste Geneviève au Saint Nom de Jésus (latin, Rouen 1951). Latin repéré dans
   les propres de Lille 1950, Rouen 1951, Versailles 1945 et 1948, Paris 1953, Chartres et Strasbourg 1949 (archive.org). Le français
   d'un livre d'avant 1955 est à trouver. Rien n'est traduit par nous.
 - **Ordo français de 1954 à 1959** : pour vérifier l'ordre entre Marie Reine et Ste Jeanne d'Arc quand les deux sont remises (2027).

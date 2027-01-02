@@ -52,6 +52,9 @@ compact(join(racine, 'data', 'prieres', 'dimensions-textes.json'), join(cible, '
 // Officium parvum B.M.V. (engine/office/parvum.py, d'après Divinum Officium)
 mkdirSync(join(cible, 'office'), { recursive: true });
 compact(join(racine, 'data', 'office', 'parvum.json'), join(cible, 'office', 'parvum.json'));
+// mémoires du propre de France, posées sur les heures du Bréviaire romain (app/src/lib/office/breviaire-france.ts)
+mkdirSync(join(cible, 'office', 'breviaire-france'), { recursive: true });
+compact(join(racine, 'data', 'office', 'breviaire-france', 'memoires.json'), join(cible, 'office', 'breviaire-france', 'memoires.json'));
 // psautier du Bréviaire romain en français (Fillion 1917, engine/recueils/relecture/fillion), en regard du latin
 mkdirSync(join(cible, 'office', 'breviaire-fr'), { recursive: true });
 compact(
@@ -82,7 +85,11 @@ const calendrier = separer(
 		readdirSync(join(racine, 'data', 'calendar')).map((f) => [f, JSON.parse(readFileSync(join(racine, 'data', 'calendar', f), 'utf-8'))])
 	)
 );
-for (const [f, jours] of Object.entries(calendrier.annees)) writeFileSync(join(cible, 'calendar', f), JSON.stringify(jours));
+// propre de France : chaque jour porte ce que la France y change (`france`) ; l'app le pose ou l'ôte selon le réglage
+for (const [f, jours] of Object.entries(calendrier.annees)) {
+	const { jours: france } = JSON.parse(readFileSync(join(racine, 'data', 'calendar-france', f), 'utf-8'));
+	writeFileSync(join(cible, 'calendar', f), JSON.stringify(jours.map((j) => (france[j.date] ? { ...j, france: france[j.date] } : j))));
+}
 mkdirSync(join(cible, 'calendar', 'martyrologe'), { recursive: true });
 for (const [m, x] of Object.entries(calendrier.mois)) writeFileSync(join(cible, 'calendar', 'martyrologe', `${m}.json`), JSON.stringify(x));
 // recueils de méditations et de lectures, découpés par jour (data/recueils/*.json)

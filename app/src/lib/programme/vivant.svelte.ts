@@ -2,7 +2,9 @@
  * La journée calculée, tenue à jour dans un composant : programme livré, jour liturgique, pratiques, réglages de
  * l'utilisateur et textes (pour couper les pages hôtes et estimer les durées). À appeler pendant l'initialisation.
  */
+import { fromStore } from 'svelte/store';
 import { jourDu, type Jour } from '../calendrier.ts';
+import { franceActive } from '../propre-de-france.ts';
 import { db } from '../db.ts';
 import type { FetePerso, Pratique, Texte } from '../types.ts';
 import { vivantSelon } from '../vivant.svelte.ts';
@@ -20,7 +22,9 @@ import type { ClassementTexte, Cycles, Journee, Programme, ReglageProgramme, Voc
 function jourVivant(date: () => string | null): { readonly v: Jour | undefined; readonly absent: boolean } {
 	let jour = $state.raw<Jour | undefined>();
 	let absent = $state<string | null>(null);
+	const france = fromStore(franceActive);
 	$effect(() => {
+		void france.current;
 		const d = date();
 		if (d)
 			jourDu(d).then((j) => {

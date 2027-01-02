@@ -5,6 +5,7 @@
 	import PageProfil from '#lib/profil/PageProfil.svelte';
 	import Rangs from '#lib/profil/Rangs.svelte';
 	import { lireReglages, type ReglagesRappels } from '#lib/rappels.ts';
+	import { franceActive } from '#lib/propre-de-france.ts';
 	import { etatSync } from '#lib/sync.ts';
 
 	const NOMS: Record<Direction, string> = { latine: 'latine', grecque: 'grecque', francaise: 'française' };
@@ -30,6 +31,11 @@
 			},
 			{ href: '/profil/application/rappels', titre: 'Rappels', note: noteRappels },
 			{ href: '/profil/application/apparence', titre: 'Apparence', note: `${NOMS[$direction]}, clair et sombre, habit des fêtes` },
+			{
+				href: '/profil/application/calendrier',
+				titre: 'Calendrier',
+				note: $franceActive ? 'avec les fêtes de la France' : 'romain universel'
+			},
 			{ href: '/profil/application/sans-reseau', titre: 'Sans réseau', note: 'ce qui est déjà sur l’appareil' },
 			{
 				href: '/profil/application/corbeille',

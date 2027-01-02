@@ -3,6 +3,9 @@
  * martyrologe, un fichier par mois pour toutes les années (calendar/martyrologe/MM.json, scripts/martyrologe.mjs).
  */
 
+import { get } from 'svelte/store';
+import { avecFrance, franceActive } from './propre-de-france.ts';
+
 export interface Jour {
 	date: string;
 	jour: string;
@@ -27,6 +30,16 @@ export interface Jour {
 	fetes?: FetesCelebrees;
 	/** Le dimanche empêché dont on fait l'office ce jour-là (ajouté à la lecture : `avecReports`). */
 	report?: Report;
+	/** Ce que le propre de France change ce jour-là, tel que livré ; posé sur le jour, ou ôté, à la lecture (`avecFrance`). */
+	france?: Partial<Jour>;
+	/** Fête du propre de France (« France/05-30 »), la même au jour où elle est remise. */
+	fete_propre?: string;
+	/** « Patronne secondaire de la France ». */
+	titre_propre?: string;
+	/** Ce que la France signale sans changer l'office du jour (Dédicace des églises consacrées). */
+	mentions?: { fete: string; texte: string }[];
+	/** Ce que le calendrier universel célébrait, quand la France change l'office, son rang ou ses mémoires. */
+	universel?: Pick<Jour, 'office' | 'rang' | 'commemoraisons'>;
 }
 
 /** Un jour lu dans son année, sans les éloges du martyrologe : seul `jourDu` les ajoute. */
@@ -74,19 +87,22 @@ export function avecReports<J extends JourDeLAnnee>(annee: J[]): J[] {
 export const CALENDRIER_LIVRE = { debut: '2025-11-30', fin: '2031-11-29' };
 export const horsDuCalendrier = (date: string) => date < CALENDRIER_LIVRE.debut || date > CALENDRIER_LIVRE.fin;
 
-const cache = new Map<number, Promise<JourDeLAnnee[] | null>>();
+/** Années lues, avec ou sans le propre de France : le réglage peut changer sans rien relire du réseau de l'autre calendrier. */
+const cache = new Map<string, Promise<JourDeLAnnee[] | null>>();
 
 function annee(a: number, fetchFn: typeof fetch): Promise<JourDeLAnnee[] | null> {
-	if (!cache.has(a)) {
+	const france = get(franceActive);
+	const cle = `${a}:${france}`;
+	if (!cache.has(cle)) {
 		cache.set(
-			a,
+			cle,
 			fetchFn(`/data/calendar/${a}-${a + 1}.json`)
-				.then((r) => (r.ok ? (r.json() as Promise<JourDeLAnnee[]>).then((l) => avecReports(avecFetes(l))) : null))
+				.then((r) => (r.ok ? (r.json() as Promise<JourDeLAnnee[]>).then((l) => avecReports(avecFetes(avecFrance(l, france)))) : null))
 				// pas de réseau : la prochaine demande réessaie
-				.catch(() => (cache.delete(a), null))
+				.catch(() => (cache.delete(cle), null))
 		);
 	}
-	return cache.get(a)!;
+	return cache.get(cle)!;
 }
 
 /** Tous les jours de l'année liturgique qui commence à l'Avent de l'année a (ou null si elle n'est pas générée). */
@@ -129,7 +145,8 @@ async function elogesDu(date: string, fetchFn: typeof fetch): Promise<Jour['mart
 	return (jours[date] ?? []).map((k) => eloges[k]);
 }
 
-async function dansLAnnee(date: string, fetchFn: typeof fetch): Promise<JourDeLAnnee | undefined> {
+/** Le même jour sans les éloges du martyrologe : une seule lecture, celle de l'année. */
+export async function dansLAnnee(date: string, fetchFn: typeof fetch = fetch): Promise<JourDeLAnnee | undefined> {
 	for (const a of anneesPossibles(date)) {
 		const trouve = (await annee(a, fetchFn))?.find((j) => j.date === date);
 		if (trouve) return trouve;
