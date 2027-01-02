@@ -298,4 +298,18 @@ l'application. Mêmes règles qu'au § 14.
 - Restent en latin : les saints d'avril (Annonciation le 5, S. Herménégilde, S. Justin, S. Anicet, S. Anselme, SS. Soter et Caius, S. Georges, S. Fidèle,
   S. Marc aux Vêpres du 24) et « O Doctor óptime », au Propre des saints, fascicule IV ; deux abrégés du samedi de la Sainte Vierge (*Regína cæli.*,
   *Dóminus tecum*) ; le psaume 94, les conclusions abrégées, *Misereátur*.
-- Suite : saints d'avril (Propre des saints, fascicule IV), puis fascicule IX du temps.
+- Suite : § 23.
+
+## 23. Propres : saints d'avril (2 janvier 2027)
+
+`data/office/breviaire-fr/hugueny/saints-avril.json`, 149 pièces : l'Annonciation (le 5 avril en 2027), puis les saints jusqu'à sainte Catherine de Sienne (30 avril)
+et les premières Vêpres de saint Philippe et saint Jacques (Propre des saints, fascicule IV, pp. 26-114, `s4`). Rien à changer dans l'application. Mêmes règles qu'au § 14.
+L'alléluia du Temps pascal, entre parenthèses au livre (« T. P. »), est donné sans elles.
+
+- Six textes viennent du Commun (`corps`) : « O Docteur des plus sages » avec le nom de S. Isidore, S. Léon et S. Anselme, comme pour les autres docteurs, et les premiers
+  mots de trois antiennes ; l'alléluia y suit la règle de la p. [3]. Ils ne sont pas dans `temps-pascal.json`, faute du latin sans alléluia dans l'année.
+- Part des lignes du 3 au 30 avril qui ont leur français : Matines 95 % (93 avant), Laudes 93 % (91), Prime 100 % (99,5), petites heures 99 % (98),
+  Vêpres 99 % (95), Complies 99 % (99).
+- Restent en latin : l'Écriture et les répons du 25 au 30 avril (fascicule IX du temps) ; les litanies du 25 ; *Gregem tuum* pour deux papes ensemble (22 et
+  26 avril), le livre ne donnant que le singulier (p. [289]) ; le psaume 94, les conclusions abrégées, *Misereátur*.
+- Suite : fascicule IX du temps (du IVe dimanche après Pâques à la vigile de la Pentecôte).
