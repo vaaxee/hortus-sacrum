@@ -683,7 +683,7 @@ contre-lecture de toutes les pages : aucun écart de mot. Un répons pris p. 107
 
 **Mêmes formes que celles déjà accordées, à d'autres endroits : corrigées à l'écran** (même accord) : « par le Saint Esprit envoyé du Ciel » (IX, 38) ;
 « le Père et le Saint Esprit » (III, 5) ; « Dieu tout puissant » (Carême, 116). « Saint Esprit » dans les hymnes en vers (XIV et 3) n'est pas proposé.
-Trouvée depuis, **à soumettre** : « ses ordres par le Saint Esprit, aux Apôtres » (IX, 73).
+Trouvée depuis : « ses ordres par le Saint Esprit, aux Apôtres » (IX, 73), **corrigée à l'écran** en « Saint-Esprit » (accord « Dix-sept coquilles du bréviaire : tout corriger. »).
 
 Douteux, **non proposés** : « il vous enverra » (84) pour *dabit* ; « du Père » (122), que le latin n'a pas à cet endroit. P. 97, « ℟. Vous qui montez » est un
 verset : le signe suit le latin.
@@ -712,7 +712,7 @@ Hugueny (fascicule X, p. 45) et Pustet (1927, p. 631) ne l'ont pas, vus sur l'im
 **Saints de mai** (2 janvier 2027), `hugueny/saints-mai.json`, 286 pièces (Propre des saints, fascicule V, pp. 8-123 ; deux du Commun). Double lecture et
 contre-lecture de toutes les pages : aucun écart.
 
-**Coquilles du fascicule V des saints : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+**Coquilles du fascicule V des saints : corrigées à l'écran** (accord de l'utilisateur du 2 janvier 2027, rapporté par la session principale : « Dix-sept coquilles du bréviaire : tout corriger. »). `fr` garde la forme imprimée, `a_l_ecran` donne la forme montrée.
 
 | n° | imprimé | proposé | page | raison |
 | --- | --- | --- | --- | --- |
@@ -731,7 +731,7 @@ n'a pas d'*alléluia*, et le verset du VIe (62) en a un que le latin n'a pas.
 **Trinité et Fête-Dieu** (2 janvier 2027), `hugueny/trinite-temps.json`, 495 pièces (fascicule X du temps, pp. 60-216). Double lecture et contre-lecture de toutes les
 pages : une fin de leçon oubliée (Trinité, leçon III, p. 66-67), ajoutée ; aucun autre écart.
 
-**Coquilles du fascicule X, pp. 60-216, et du Psautier, p. 74 : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+**Coquilles du fascicule X, pp. 60-216, et du Psautier, p. 74 : corrigées à l'écran** (accord de l'utilisateur du 2 janvier 2027, rapporté par la session principale : « Dix-sept coquilles du bréviaire : tout corriger. »). `fr` garde la forme imprimée, `a_l_ecran` donne la forme montrée.
 
 | n° | imprimé | proposé | page | raison |
 | --- | --- | --- | --- | --- |
@@ -767,14 +767,14 @@ La même phrase d'Isaïe sans *Deus* se lit aussi chez Divinum Officium le 4 dé
 **Sacré-Cœur et son octave** (2 janvier 2027), `hugueny/sacre-coeur-temps.json`, 286 pièces (fascicule XI du temps, pp. 4-146). Double lecture et contre-lecture de
 toutes les pages : aucun écart.
 
-**Coquilles du fascicule XI, pp. 4-146 : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+**Coquilles du fascicule XI, pp. 4-146 : corrigées à l'écran** (règle du 2 janvier 2027 : fautes évidentes du livre corrigées sans être soumises). `fr` garde la forme imprimée, `a_l_ecran` donne la forme montrée.
 
 | n° | imprimé | proposé | page | raison |
 | --- | --- | --- | --- | --- |
 | 1 | Christ, Rédemteur de tous | Rédempteur | 13 | lettre tombée à la coupure « Rédem-/teur » |
 | 2 | des témoinages insignes | témoignages | 31 | lettre tombée à la coupure « témoi-/nages » |
 | 3 | Il lui precrivit | prescrivit | 32 | lettre manquante ; latin *præcépit* |
-| 4 | frappez Amalac | Amalec | 132 | « Amalec » quatre lignes plus haut |
+| 4 | frappez Amalac | Amalec | 132 | latin *Amalec* ; « Amalec » quatre lignes plus haut et p. 133 |
 | 5 | le Seigneur regarde le cœur. | le cœur. » | 144 | guillemet non fermé |
 
 Douteux, **non proposés** : guillemet fermé sans avoir été ouvert (« suivant le Seigneur votre Dieu. », 100) ; deux guillemets ouverts, un seul fermé (132) ; « Saul » sans
@@ -802,13 +802,14 @@ Laissé : *typho supérbiæ* (6 juin, leçon VII), *typo* dans les deux livres :
 **Saints du 28 mai au 26 juin** (2 janvier 2027), `hugueny/saints-juin.json`, 251 pièces (fascicule VI des saints, pp. 6-126). Double lecture et contre-lecture de
 toutes les pages : aucun écart dans le corps des textes ; une virgule finale rétablie (105).
 
-**Coquilles du fascicule VI des saints : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+**Coquilles du fascicule VI des saints : corrigées à l'écran, sauf les n° 4 et 5** (règle du 2 janvier 2027 : fautes évidentes du livre corrigées sans être soumises). `fr` garde la forme imprimée, `a_l_ecran` donne la forme montrée.
+Les n° 4 et 5 changent le sens (un mois pour un autre) : **à soumettre, rien de corrigé**.
 
 | n° | imprimé | proposé | page | raison |
 | --- | --- | --- | --- | --- |
 | 1 | le seize des Calendes de Décembre Au même instant | Décembre. Au même instant | 59 | point tombé |
 | 2 | et de prières, Dès sa tendre enfance | et de prières. Dès | 67 | virgule pour un point |
-| 3 | Grégoire de Naziance | Nazianze | 76 | « Nazianze » p. 74 et dans la leçon abrégée |
+| 3 | Grégoire de Naziance | Nazianze | 76 ; X du temps, 76 | « Nazianze » p. 74 et dans la leçon abrégée |
 | 4 | le quatorze des Calendes de Juin | Juillet | 82 | latin *Kaléndas Júlii* ; il s'agit du 18 juin |
 | 5 | le onze des Calendes de Juin | Juillet | 94 | latin *Kaléndas Júlii* ; il s'agit du 21 juin |
 | 6 | C'est de façon toute extraordinaire. / Que Dieu te console | extraordinaire / Que Dieu | 86 | point au milieu de la phrase |

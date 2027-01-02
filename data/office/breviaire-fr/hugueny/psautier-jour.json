@@ -2789,7 +2789,13 @@
    "heure": "laudes",
    "fr": "Véritable soleil, rayonne,\nBrillant d'un éclat perpétuel,\nEt de l'ardeur du Saint-Esprit,\nPénètre nos sentiments",
    "page": "74",
-   "lecture": "sans point final : ainsi imprimé"
+   "lecture": "sans point final : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "Pénètre nos sentiments",
+     "Pénètre nos sentiments."
+    ]
+   ]
   },
   {
    "la_sha1": "7954eb615e8a",

@@ -286,11 +286,14 @@ Pentecôte** (2 janvier, branche `claude/hugueny-ascension`) : `hugueny/ascensio
 soumettre ; latin des 13 et 14 mai corrigé. **Pentecôte et son
 octave** (2 janvier, branche `claude/hugueny-pentecote`) : `hugueny/pentecote-temps.json`, 190 pièces (fasc. X, pp. 4-62 ; plan, § 26) ; coquilles des fascicules IX et X corrigées à l'écran (2 janvier) ;
 latin du 19 mai corrigé. **Saints de mai** (2 janvier, branche
-`claude/hugueny-saints-mai`) : `hugueny/saints-mai.json`, 286 pièces (fasc. V des saints, pp. 8-123 ; plan, § 27) ; huit coquilles à soumettre. **Trinité et Fête-Dieu** (2 janvier, branche
-`claude/hugueny-trinite`) : `hugueny/trinite-temps.json`, 495 pièces (fasc. X, pp. 60-216 ; plan, § 28) ; huit coquilles à soumettre ; dix fautes du latin corrigées. **Sacré-Cœur et son octave** (2 janvier, branche
-`claude/hugueny-sacre-coeur`) : `hugueny/sacre-coeur-temps.json`, 286 pièces (fasc. XI, pp. 4-146 ; plan, § 29) ; cinq coquilles à soumettre ; dix autres fautes du latin corrigées. **Saints du
+`claude/hugueny-saints-mai`) : `hugueny/saints-mai.json`, 286 pièces (fasc. V des saints, pp. 8-123 ; plan, § 27) ; huit coquilles corrigées. **Trinité et Fête-Dieu** (2 janvier, branche
+`claude/hugueny-trinite`) : `hugueny/trinite-temps.json`, 495 pièces (fasc. X, pp. 60-216 ; plan, § 28) ; huit coquilles corrigées ; dix fautes du latin corrigées. **Sacré-Cœur et son octave** (2 janvier, branche
+`claude/hugueny-sacre-coeur`) : `hugueny/sacre-coeur-temps.json`, 286 pièces (fasc. XI, pp. 4-146 ; plan, § 29) ; cinq coquilles corrigées ; dix autres fautes du latin corrigées. **Saints du
 28 mai au 26 juin** (2 janvier, branche `claude/hugueny-saints-juin`) : `hugueny/saints-juin.json`, 251 pièces (fasc. VI des saints, pp. 6-126 ; plan, § 30) ;
-quatorze coquilles à soumettre ; huit fautes du latin corrigées. **Suite** : semaines après la Pentecôte (fasc. XI, pp. 147 et suivantes, puis XII), puis le reste de l'année.
+douze coquilles corrigées, deux à soumettre (« Calendes de Juin » pour *Júlii*, pp. 82 et 94) ; huit fautes du latin corrigées. **Suite** : semaines après la Pentecôte (fasc. XI, pp. 147 et suivantes, puis XII), puis le reste de l'année.
+**Règle de l'utilisateur, 2 janvier 2027** : les fautes évidentes du livre imprimé (accents, lettres, points, guillemets) se corrigent à l'écran sans être
+soumises ; forme imprimée et page gardées (`fr`, `a_l_ecran`, audit). On soumet seulement les cas douteux et ceux qui changent le sens (un nom, un chiffre, un mot
+pour un autre).
 Les 64 coquilles des cinq premiers lots de propres sont corrigées à l'écran (accords du 1er janvier 2027) : audit. Trois mots du latin de Divinum
 Officium suivent le bréviaire imprimé : table `engine/office/corrections_latin.json`, appliquée à la génération ; toute correction du latin passe par elle.
 Celles des saints de janvier (14, le n° 12 est laissé) et de l'Épiphanie (12) le sont aussi (accord du 2 janvier 2027).
