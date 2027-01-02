@@ -128,6 +128,25 @@ Les 97 autres livres pris (61 utiles, 36 peu utiles ou déjà dans l'app) ont la
 - Les livres n'ont pas été lus en entier : tables, pages de titre et recherches par mots.
 - Indulgences de ces livres : toutes antérieures à 1952, à ne pas reprendre (l'*Enchiridion* de 1952 fait foi).
 
+## Deuxième et troisième paquets (2 janv. 2027)
+
+58 livres de plus, soit 193 en tout : 27 (Ségur, mois de Marie, saint Alphonse) et 31 (sainte Vierge, saint Joseph, saint Alphonse). Un seul
+lien mort : une copie du *Jésus dans la dévotion à son Cœur Sacré* de Caron. Éditions, approbations et pages : `catalogue.json` et `fiches.tsv` (`p2-…`, `p3-…`).
+
+Ce qui mérite d'être repris, dans l'ordre proposé :
+
+1. **Huguet, *Pouvoir de saint Joseph*** (1859, approuvé par le cardinal de Bonald) : huit méditations pour l'octave du Patronage de saint Joseph,
+   que l'app n'a pas.
+2. **Saint Alphonse, *L'Arme du chrétien*** (1875, imprimatur de Tournai) : trois prières (persévérance, grâce de toujours prier, prière de chaque jour).
+3. **Saint Alphonse, *Le saint nom de Marie*** (1869) : cinq psaumes du nom de Marie, pour le 12 septembre ou le samedi.
+4. **Binet, *Tableau des divines faveurs*** (1866, approuvé par l'évêque d'Amiens) : prières et litanies de sainte Anne.
+5. **Delassus, *Notre-Dame de la Treille*** (1891, permis d'imprimer) : prières des époux, des mères et des enfants ; petit office.
+6. **Ségur, *La France au pied du Saint-Sacrement*** (1886) : amende honorable pour la France.
+7. **Avrillon, *Conduite pour l'Avent*** (1830) : une lecture par jour ; livre entier, à décider.
+
+Déjà livrés : Notre-Dame de Bon Conseil (1887) et sainte Philomène (vers 1880). À ne pas copier : Convert, *Ma retraite* (1932, droits).
+Peu utiles : récits de pèlerinages et de miracles, panégyriques, révélations privées (sœur Bertine).
+
 ## Refaire le relevé
 
 Dans `engine/recueils/bibliotheque_catholique/`, avec `python3 -I` : `relever.py` (catalogue), `prendre.py` (téléchargement), `titres.py` (pages de titre), puis

@@ -569,5 +569,100 @@
    "segur-apres.md"
   ],
   "note_interne": "Recopié sur l’image, double lecture ; petites capitales du livre en capitales. Lettres non venues à l’impression restituées entre crochets. Fautes gardées : docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md. Aucune approbation vue dans le volume."
+ },
+ {
+  "id": "bonconseil1887:neuvaine",
+  "titre": "Neuvaine en l’honneur de Notre-Dame de Bon Conseil",
+  "partie": "Prières à la Sainte Vierge",
+  "categorie": "",
+  "usage": "Neuf jours avant sa fête du 26 avril : une considération et une prière.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Une religieuse bénédictine du Prieuré du Sacré-Cœur de Ventnor, La Vierge Mère de Bon Conseil, nouveau Mois de Marie",
+   "edition": "Liège, H. Dessain, imprimeur de l'évêché, s. d. ; imprimatur de Liège, M. Rutten, vicaire général, 6 avril 1887",
+   "page": "245-261 (PDF p. 273-289)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/mariologie/Mgr%20George%20Francis%20Dillon%20-%20La%20Vierge%20me%CC%80re%20du%20bon%20conseil%20-%20Nouveau%20mois%20de%20Marie%20extrait,%20en%20grande%20partie,%20de%20l'histoire%20de%20la%20Madone%20de%20bon%20conseil.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "conseil-neuvaine.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture. Faute gardée : « obtenez nous ce zèle » ; guillemets du 9e jour mal fermés. Signe non imprimé, entre crochets : « considérable[.] »."
+ },
+ {
+  "id": "bonconseil1887:petite-couronne",
+  "titre": "Petite couronne de Notre-Dame de Bon Conseil",
+  "partie": "Prières à la Sainte Vierge",
+  "categorie": "",
+  "usage": "Neuf prières, chacune suivie d’un Je vous salue, Marie et d’un Gloire au Père.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Une religieuse bénédictine du Prieuré du Sacré-Cœur de Ventnor, La Vierge Mère de Bon Conseil, nouveau Mois de Marie",
+   "edition": "Liège, H. Dessain, imprimeur de l'évêché, s. d. ; imprimatur de Liège, M. Rutten, vicaire général, 6 avril 1887",
+   "page": "262-269 (PDF p. 290-297)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/mariologie/Mgr%20George%20Francis%20Dillon%20-%20La%20Vierge%20me%CC%80re%20du%20bon%20conseil%20-%20Nouveau%20mois%20de%20Marie%20extrait,%20en%20grande%20partie,%20de%20l'histoire%20de%20la%20Madone%20de%20bon%20conseil.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "conseil-couronne.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture. Le livre la dit « recommandée par saint Alphonse ». Non imprimés, entre crochets : « [R]ecommandée », « Saint-Esprit[.] »."
+ },
+ {
+  "id": "bonconseil1887:litanie",
+  "titre": "Litanie de Notre-Dame de Bon Conseil",
+  "partie": "Prières à la Sainte Vierge",
+  "categorie": "",
+  "usage": "Litanie pour la prière privée.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Une religieuse bénédictine du Prieuré du Sacré-Cœur de Ventnor, La Vierge Mère de Bon Conseil, nouveau Mois de Marie",
+   "edition": "Liège, H. Dessain, imprimeur de l'évêché, s. d. ; imprimatur de Liège, M. Rutten, vicaire général, 6 avril 1887",
+   "page": "269-272 (PDF p. 297-300)",
+   "url": "https://pdfs.bibliotheque-catholique.com/pdfs/mariologie/Mgr%20George%20Francis%20Dillon%20-%20La%20Vierge%20me%CC%80re%20du%20bon%20conseil%20-%20Nouveau%20mois%20de%20Marie%20extrait,%20en%20grande%20partie,%20de%20l'histoire%20de%20la%20Madone%20de%20bon%20conseil.pdf"
+  },
+  "latin": "",
+  "fichiers": [
+   "conseil-litanie.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture. Réponses imprimées en marge, remises après chaque invocation ; ponctuation de fin de ligne unifiée. Faute gardée : « Etoile du chrétiens »."
+ },
+ {
+  "id": "philomene1880:neuvaine",
+  "titre": "Neuvaine à sainte Philomène",
+  "partie": "Neuvaines",
+  "categorie": "",
+  "usage": "Du 1er au 9 août, avant le 10 août ; le livre dit qu’on peut la faire en tout temps.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Jean Darche, Vie très-complète de sainte Philomène",
+   "edition": "Paris, Perisse frères, Bourguet-Calas, 5e éd., s. d. (vers 1880)",
+   "page": "245 et 248-253 (PDF p. 263 et 266-271)",
+   "url": "https://archive.org/details/vietrescomplet00darc"
+  },
+  "latin": "",
+  "fichiers": [
+   "philomene-neuvaine.md"
+  ],
+  "note_interne": "Recopié sur l’image, double lecture. Aucune approbation vue dans le livre. Faute gardée : « des ses persécuteurs » (7e jour). P. 253 : bord gauche rogné, lettres en partie visibles, toutes lisibles. Oraison de la p. 245. Prière de chaque jour (p. 254-255) non livrée : lignes coupées."
+ },
+ {
+  "id": "moissaintmichel1893:neuvaine-saints-anges",
+  "titre": "Neuvaine en l’honneur des saints Anges",
+  "partie": "Neuvaines",
+  "categorie": "",
+  "usage": "Du 23 septembre au 1er octobre, avant la fête de l’Ange gardien ; aussi avant la Saint-Michel.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Le Précieux Sang et les saints Anges, ou Nouveau mois de saint Michel archange et des saints Anges",
+   "edition": "Saint-Hyacinthe (Canada), Monastère du Précieux-Sang, [1893] ; approbation de Mgr L.-Z. Moreau, évêque de Saint-Hyacinthe, du 29 septembre 1893",
+   "page": "95-97",
+   "url": "https://archive.org/details/cihm_52301"
+  },
+  "latin": "",
+  "fichiers": [
+   "anges-neuvaine.md"
+  ],
+  "note_interne": "Lu sur l’image (images n102-n103 d’archive.org). Parenthèse fermante cassée après « spécifiez-la ». « Sang » et « Puissances » sont en petites capitales. Non recopié : l’avis de la p. 95 et la citation de Boudon, p. 97."
  }
 ]

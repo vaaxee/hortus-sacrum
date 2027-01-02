@@ -125,7 +125,7 @@ les prières.
 | Neuvaine avant la Fête-Dieu ; triduum dans l'octave | n° 649, 652 | 9 jours avant la Fête-Dieu | non intégrée (prières au choix) |
 | Onze neuvaines des fêtes de la sainte Vierge (Présentation, Annonciation, Visitation, Purification, Sept Douleurs, Cœur de Marie…) | n° 757 | 9 jours avant chaque fête | Immaculée, Nativité, Assomption, Rosaire au plan ; les autres sans texte propre |
 | Douze samedis ou dimanches (premier du mois) en l'honneur de Marie Immaculée | n° 760 | 1er samedi ou dimanche de 12 mois | recouvre les premiers samedis (plan) |
-| Neuvaines à S. Raphaël et à l'Ange gardien | n° 775 | à tout moment ; Ange gardien avant le 2 oct. | non intégrées (texte à choisir) |
+| Neuvaines à S. Raphaël et à l'Ange gardien | n° 775 | à tout moment ; Ange gardien avant le 2 oct. | Ange gardien : fait le 2 janv. 2027 (point 24) ; S. Raphaël : sans texte |
 | Mois de mars à S. Joseph | n° 777 | mars | mars : Douleurs et Allégresses le mercredi (programme) ; mois de S. Joseph de Montréal à transcrire (§ 6) |
 | Neuf mardis et neuvaine à sainte Anne | n° 778 | 9 mardis avant le 26 juillet ; 17-25 juill. | aucun texte au corpus : à chercher (manuel de Sainte-Anne-de-Beaupré) |
 | Neuvaine ou mois de S. François d'Assise | n° 781 | 25 sept.-3 oct. | texte de Québec 1867 à transcrire (§ 6) |
@@ -442,6 +442,34 @@ Décisions de l'utilisateur : la neuvaine de la sainte Face reste du 20 au 28 ju
 23. **Saint Vincent de Paul et saint Joseph en janvier** (2 janv. 2027, branche `claude/bibliotheque-catholique`) : neuvaine de saint
    Vincent (Paris, 1808), du 10 au 18 juillet ; neuvaine à saint Joseph de Huguet (Paris, 1863), du 14 au 22 janvier, avant le
    23 janvier que le livre nomme. Détail et fautes des livres : `BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md`.
+
+24. **Neuvaines qui manquaient** (2 janv. 2027, étape 2, même branche ; l'utilisateur a autorisé à ajouter celles qui conviennent). Cherché : les
+   135 livres pris sur bibliotheque-catholique.com, puis `sources.json`.
+   - **Notre-Dame de Bon Conseil** (`bonconseil1887:*`, 3 pièces nouvelles) : *La Vierge Mère de Bon Conseil*, Liège, Dessain, imprimatur du
+     6 avril 1887, p. 245-272. `prog:neuvaine-notre-dame-bon-conseil`, du 17 au 25 avril (fête du 26 avril, p. 325 ; elle n'est pas au
+     calendrier romain général). Petite couronne repliée, litanie dans Prières.
+   - **Âmes du purgatoire** (`liguori1841:neuvaine-ames-du-purgatoire`, déjà livrée) : `prog:neuvaine-ames-du-purgatoire`, du 2 au 10 novembre. Le
+     livre dit « la semaine qui précède le jour des trépassés, ou toute autre semaine » : celle qui précède a déjà la Toussaint. Elle tient
+     aussi lieu de prière pour l'octave des Morts.
+   - **Sainte Thérèse d'Avila** (`liguori1841:therese-*`, déjà livrées) : `prog:neuvaine-sainte-therese`, du 6 au 14 octobre. Textes longs (2 700 mots
+     par jour) : le fruit et la prière sont ouverts, la considération et la petite couronne repliées. La méditation du jour de la fête
+     (`therese-fete`) reste dans Prières.
+   - **Sainte Philomène** (`philomene1880:neuvaine`, nouvelle) : Jean Darche, *Vie très-complète de sainte Philomène*, 5e éd., Perisse, p. 245-253.
+     `prog:neuvaine-sainte-philomene`, du 1er au 9 août (« ordinairement du 1er au 10 août », p. 248). Aucune approbation vue dans le livre ; la
+     fête n'est pas au calendrier romain général. La prière de chaque jour (p. 254-255) est coupée au bord du scan : non livrée.
+   - **Saints Anges, avant l'Ange gardien** (`moissaintmichel1893:neuvaine-saints-anges`, nouvelle) : *Nouveau mois de saint Michel*,
+     Saint-Hyacinthe, approbation de Mgr Moreau du 29 sept. 1893, p. 95-97 (archive.org `cihm_52301`). `prog:neuvaine-saints-anges`, du
+     23 septembre au 1er octobre, jour donné par le livre. Une courte prière.
+   - **Jours communs** (2026-2027) : Bon Conseil avec saint Georges (17-22 avr., courte) et la neuvaine de Montfort, qui n'a pas de texte
+     (19-25) ; sainte Thérèse avec saint Denis (6-8 oct., courte) ; purgatoire avec la neuvaine du premier vendredi (2-4 nov.) ; sainte
+     Philomène avec la réparation au Sacré-Cœur (1er-9 août) et l'Assomption (6-9 août) ; saints Anges avec saint
+     François d'Assise (25 sept.-1er oct.), toutes courtes.
+   - **À faire ensuite** : octave de la Solennité de saint Joseph (Huguet, *Pouvoir de saint Joseph*, 6e éd., 1859, approuvé par le cardinal de
+     Bonald ; huit méditations, environ 80 pages à recopier).
+   - **Écarté** : petite neuvaine à Notre-Dame du Sacré-Cœur (Weber, *Notre Mère*, p. 421-434 : pas de date dans le livre) ; *Mater admirabilis*
+     (Monnin : neuf longs récits, mêmes jours que sainte Thérèse) ; neuvaines au Sacré-Cœur (Borgo, Bonnardel, Gautrelet) et au Saint-Esprit (Maréchaux), à saint Joseph (Weber, *Notre Bon Père*) :
+     l'app en a déjà une à ces dates. *Triduum d'adoration* (Monteuuis) : pas de date propre.
+   - **Toujours sans texte** : Rosaire, saint Raphaël, sainte Trinité jour par jour, Montfort.
 
 **Restent** (27 nov.) : S. Raphaël,
 âmes du purgatoire, Ange gardien : rien d'approuvé trouvé.

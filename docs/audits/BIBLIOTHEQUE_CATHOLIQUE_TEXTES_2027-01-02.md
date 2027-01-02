@@ -67,6 +67,11 @@ citation de M. Olier jamais fermée ; 21 « prédilection Elle » (point absent)
 rendaient » (elles) et « dans ton ton cœur » (mot doublé) ; 361 « Jéruralem » (Jérusalem) ; 363 « Saint-Sacrement. (1). » ; 364
 « poux expier » (pour) et « ne fit de mon corps » (fît) ; 369 « que tu pourras. en réparation » (virgule).
 
+**Bon Conseil, 1887 (étape 2).** 259 un guillemet mal fermé ; 260 « obtenez nous ce » (obtenez-nous) ; 270 « Etoile du chrétiens » (des
+chrétiens, ou du chrétien).
+
+**Sainte Philomène, vers 1880 (étape 2).** 251 « des ses persécuteurs » (de ses).
+
 **Ségur, 1863.** 10 « important, » en fin d'alinéa (point) ; 42 « La méditation et la récitation … offre » (offrent) ; 48 phrase sans
 verbe principal (« L'esprit de sagesse… ») ; 51 « Là ou sera » (où) ; 54 « Mitte. Domine. quem » (virgules) ; 56 « seul. pour ne
 s'attacher » (virgule) ; 57 « Beati mites quoniam » (virgule) ; 63 « du grand saint, Ignace » (sans virgule) ; 85 « postest »

@@ -19,7 +19,9 @@
 - **Recueils des saints, fin du dépouillement** (29 déc., branche `claude/recueils-saints-fin`) : 102 pièces (Eudes, d'Alcantara,
   Olier, Bonaventure), non branchées ; tableau à jour dans `docs/audits/RECUEILS_DES_SAINTS_2026-12-03.md` § 6.
 - **Livres de bibliotheque-catholique.com** (décision du 2 janv. 2027 : « tout, doucement, dans cet ordre ») : étape 1 faite, 30 pièces
-  (saint Vincent 1808, Huguet 1863, Weber, Prie-Dieu de Ségur) et deux neuvaines au calendrier ; restent le Rosaire de Mgr Gay, puis les
+  (saint Vincent 1808, Huguet 1863, Weber, Prie-Dieu de Ségur) et deux neuvaines au calendrier ; étape 2 faite, cinq neuvaines de plus
+  (Bon Conseil, âmes du purgatoire, sainte Thérèse, sainte Philomène, saints Anges ; `NEUVAINES_2026-11-26.md`, point 24) ; restent
+  l'octave de saint Joseph (Huguet, *Pouvoir de saint Joseph*), le Rosaire de Mgr Gay, puis les
   livres entiers. `docs/audits/BIBLIOTHEQUE_CATHOLIQUE_TEXTES_2027-01-02.md`.
 - Arbitrage : piété, cohérence, praticité, tradition. Tout doit rester modifiable dans l'app.
 - Secrets Supabase (VAPID, clé cron) : dans le Vault, jamais dans le dépôt.

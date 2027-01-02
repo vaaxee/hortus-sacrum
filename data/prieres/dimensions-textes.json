@@ -2474,6 +2474,133 @@
       "personne": ["soi-meme"],
       "forme": ["oraison"],
       "releve": "2027-01-02"
+    },
+    "bonconseil1887:neuvaine": {
+      "fin": ["demande"],
+      "objet": ["sainte-vierge"],
+      "grace": ["vertus", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "meditation", "oraison"],
+      "releve": "2027-01-02"
+    },
+    "bonconseil1887:petite-couronne": {
+      "fin": ["action-de-graces", "demande"],
+      "objet": ["sainte-vierge"],
+      "grace": ["vertus", "salut"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-02"
+    },
+    "bonconseil1887:litanie": {
+      "fin": ["demande"],
+      "objet": ["sainte-vierge"],
+      "personne": ["soi-meme"],
+      "forme": ["litanie"],
+      "releve": "2027-01-02"
+    },
+    "liguori1841:neuvaine-ames-du-purgatoire": {
+      "fin": ["intercession", "demande"],
+      "objet": ["ames-du-purgatoire", "jesus-christ"],
+      "grace": ["perseverance-finale"],
+      "personne": ["defunts", "soi-meme"],
+      "forme": ["neuvaine", "meditation", "oraison"],
+      "releve": "2027-01-02"
+    },
+    "liguori1841:therese-petite-couronne": {
+      "fin": ["action-de-graces", "demande"],
+      "objet": ["jesus-christ", "saints"],
+      "grace": ["vertus", "charite"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-02"
+    },
+    "liguori1841:therese-1": {
+      "fin": ["demande"],
+      "objet": ["saints"],
+      "grace": ["vertus", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "meditation"],
+      "releve": "2027-01-02"
+    },
+    "liguori1841:therese-2": {
+      "fin": ["demande"],
+      "objet": ["saints"],
+      "grace": ["vertus", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "meditation"],
+      "releve": "2027-01-02"
+    },
+    "liguori1841:therese-3": {
+      "fin": ["demande"],
+      "objet": ["saints"],
+      "grace": ["vertus", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "meditation"],
+      "releve": "2027-01-02"
+    },
+    "liguori1841:therese-4": {
+      "fin": ["demande"],
+      "objet": ["saints"],
+      "grace": ["vertus", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "meditation"],
+      "releve": "2027-01-02"
+    },
+    "liguori1841:therese-5": {
+      "fin": ["demande"],
+      "objet": ["saints"],
+      "grace": ["vertus", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "meditation"],
+      "releve": "2027-01-02"
+    },
+    "liguori1841:therese-6": {
+      "fin": ["demande"],
+      "objet": ["saints"],
+      "grace": ["vertus", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "meditation"],
+      "releve": "2027-01-02"
+    },
+    "liguori1841:therese-7": {
+      "fin": ["demande"],
+      "objet": ["saints"],
+      "grace": ["vertus", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "meditation"],
+      "releve": "2027-01-02"
+    },
+    "liguori1841:therese-8": {
+      "fin": ["demande"],
+      "objet": ["saints"],
+      "grace": ["vertus", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "meditation"],
+      "releve": "2027-01-02"
+    },
+    "liguori1841:therese-9": {
+      "fin": ["demande"],
+      "objet": ["saints"],
+      "grace": ["vertus", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "meditation"],
+      "releve": "2027-01-02"
+    },
+    "philomene1880:neuvaine": {
+      "fin": ["demande"],
+      "objet": ["saints"],
+      "grace": ["vertus", "sanctification"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine", "meditation"],
+      "releve": "2027-01-02"
+    },
+    "moissaintmichel1893:neuvaine-saints-anges": {
+      "fin": ["demande"],
+      "objet": ["anges"],
+      "grace": ["protection-et-sante"],
+      "personne": ["soi-meme"],
+      "forme": ["neuvaine"],
+      "releve": "2027-01-02"
     }
   }
 }
