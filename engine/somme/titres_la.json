@@ -1048,5 +1048,67 @@
    "3": "Utrum Adam habuerit omnes virtutes",
    "4": "Utrum opera primi hominis fuerint minus efficacia ad merendum quam opera nostra"
   }
+ },
+ "96": {
+  "titre": "De dominio quod homini in statu innocentiae competebat",
+  "page_scan": 435,
+  "articles": {
+   "1": "Utrum Adam in statu innocentiae animalibus dominaretur",
+   "2": "Utrum homo habuisset dominium super omnes alias creaturas",
+   "3": "Utrum homines in statu innocentiae fuissent aequales",
+   "4": "Utrum homo in statu innocentiae homini dominabatur"
+  }
+ },
+ "97": {
+  "titre": "De his quae pertinent ad statum primi hominis quantum ad individui conservationem",
+  "page_scan": 440,
+  "articles": {
+   "1": "Utrum homo in statu innocentiae esset immortalis",
+   "2": "Utrum homo in statu innocentiae fuisset passibilis",
+   "3": "Utrum homo in statu innocentiae indigebat cibis",
+   "4": "Utrum homo in statu innocentiae per lignum vitae immortalitatem consecutus fuisset"
+  }
+ },
+ "98": {
+  "titre": "De pertinentibus ad conservationem speciei",
+  "page_scan": 445,
+  "articles": {
+   "1": "Utrum in statu innocentiae fuisset generatio",
+   "2": "Utrum in statu innocentiae fuisset generatio per coitum"
+  }
+ },
+ "99": {
+  "titre": "De conditione prolis generandae quantum ad corpus",
+  "page_scan": 449,
+  "articles": {
+   "1": "Utrum pueri in statu innocentiae, mox nati, virtutem perfectam habuissent ad motum membrorum",
+   "2": "Utrum in primo statu feminae natae fuissent"
+  }
+ },
+ "100": {
+  "titre": "De conditione prolis generandae quantum ad iustitiam",
+  "page_scan": 452,
+  "articles": {
+   "1": "Utrum homines fuissent nati cum iustitia",
+   "2": "Utrum pueri in statu innocentiae nati fuissent in iustitia confirmati"
+  }
+ },
+ "101": {
+  "titre": "De conditione prolis generandae quantum ad scientiam",
+  "page_scan": 455,
+  "articles": {
+   "1": "Utrum in statu innocentiae pueri nati fuissent in scientia perfecti",
+   "2": "Utrum pueri mox nati habuissent perfectum usum rationis"
+  }
+ },
+ "102": {
+  "titre": "De loco hominis, qui est Paradisus",
+  "page_scan": 457,
+  "articles": {
+   "1": "Utrum Paradisus sit locus corporeus",
+   "2": "Utrum Paradisus fuerit locus conveniens habitationi humanae",
+   "3": "Utrum homo sit positus in Paradiso ut operaretur et custodiret illum",
+   "4": "Utrum homo factus fuerit in Paradiso"
+  }
  }
 }

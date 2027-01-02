@@ -1,4 +1,4 @@
-# Somme, Iª q. 50 à 95 : le français relu face au latin (2 janvier 2027)
+# Somme, Iª q. 50 à 102 : le français relu face au latin (2 janvier 2027)
 
 Chaque paragraphe du français de Lachat a été relu face au latin léonin (un lecteur, puis un contrôleur).
 Chaque point signalé a ensuite été vu sur l'image des deux éditions, 1880 et 1855.
@@ -71,6 +71,12 @@ Une nouvelle ligne du tableau demande sa note : l'essai `somme.test.ts` le véri
 | q. 94 a. 4, corps | III, 528 | fuite naturelle du péché | fuite tranquille du péché |
 | q. 95 a. 3, sed contra | III, 536 | revêtu de charité | resplendissant de clarté |
 | q. 95 a. 3, corps | III, 537 | quoique le péché, la douleur et la misère répugnent | car le péché, la douleur et la misère répugnent |
+| q. 96 a. 3, rép. 3 | III, 549 | et sans autre défaut dans la nature elle-même | sans aucun défaut de la nature |
+| q. 96 a. 4, corps | III, 551 | qui a la charge de gouverner et de diriger des enfants | des hommes libres |
+| q. 97 a. 2, rép. 4 | III, 557 | par les conditions mêmes de son existence, laquelle repoussoit tout objet nuisible | par sa propre raison, qui pouvoit éviter ce qui nuit |
+| q. 98 a. 2, obj. 4 | III, 567 | Donc la virginité n'eût pas été altérée | donc l'union des sexes n'eût pas existé |
+| q. 98 a. 2, rép. 2 | III, 569 | de cette autorité suprême qui leur donna l'empire sur toutes choses | de qui ils reçurent le commandement universel |
+| q. 101 a. 2, corps | III, 585 | les puissances inférieures entravées | les puissances sensitives intérieures |
 
 ## Autres fautes du livre, gardées
 
@@ -125,3 +131,15 @@ Sans faute, après examen : q. 54 a. 1 rép. 3, « il l'est seulement dans l'exp
   (latin : le livre des quatre-vingt-trois questions) ; q. 93 a. 4 corps « réconciliation » (latin : recréation) ; q. 94 a. 3 corps « pierres précieuses » (latin : petites pierres).
 - **Ordre** : prologue de la q. 93, les questions 6°, 7° et 8° ne suivent pas l'ordre du latin.
 - **Parties** : q. 91 a. 4, le latin n'a pas de corps, Lachat met une phrase ; q. 94 a. 2, la réponse 1 est imprimée à la fin du corps. Une note le dit sous chaque article.
+
+### Questions 96 à 102
+
+- **Renvois** : q. 97 a. 1 sed contra, Rom. VII → V ; q. 99 a. 1 corps, Eccli. VII (le verset est de l'Ecclésiaste ; le latin dit « l'Ecriture »).
+  Livre ou renvoi du latin omis : q. 96 a. 2 obj. 1, De Trin. III ; q. 98 a. 2 rép. 2, Super Gen. ad litt. IX ; rép. 4, De Civ. Dei XIV.
+  Numéros ajoutés par Lachat, non vérifiés : q. 98 a. 2 corps, De Civit. Dei XIV, 16 ; q. 102 a. 1 corps, Etymol. XIV, 30.
+- **Mots** : q. 96 a. 1 rép. 4 « les cigognes » (latin : les grues) ; q. 100 a. 1 corps « malgré cela » (latin : en cela) ; q. 101 a. 1 corps « les concours » (pour « le concours »),
+  rép. 2 « une simple privation de science » (latin : nescience) ; a. 2 corps « forces sensitives ou puissances inférieures » (le latin n'a que les premières) ;
+  q. 102 a. 2 rép. 4 « soit parce que », seul (latin : et parce que).
+- **Phrases du latin que Lachat n'a pas traduites** : q. 96 a. 3 sed contra, « Ordo autem maxime videtur in disparitate consistere » ; q. 98 a. 1 corps, « Est autem considerandum… quod est semper et perpetuum » ;
+  q. 98 a. 2 rép. 3, « fuisset enim tanto maior delectatio sensibilis… » et « Tunc autem fuisset fecunditas absque libidine » ; rép. 4, la citation de saint Augustin, résumée : Lachat le dit lui-même entre parenthèses.
+- **Réponse sans numéro** : q. 96 a. 2 et a. 4, q. 97 a. 4, q. 100 a. 1, q. 102 a. 3, rendue comme dans le livre. q. 102 a. 1, l'objection 2 n'a pas de numéro : une note le dit sous l'article.

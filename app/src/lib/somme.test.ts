@@ -8,8 +8,8 @@ const dossier = new URL('../../../data/somme/', import.meta.url);
 const lire = <T>(f: string) => JSON.parse(readFileSync(new URL(f, dossier), 'utf8')) as T;
 const index = lire<IndexSomme>('index.json');
 const fichiers = readdirSync(dossier)
-	.filter((f) => /^Ia-\d\d\.json$/.test(f))
-	.sort();
+	.filter((f) => /^Ia-\d{2,3}\.json$/.test(f))
+	.sort((a, b) => parseInt(a.slice(3)) - parseInt(b.slice(3)));
 const questions = fichiers.map((f) => lire<Question>(f));
 
 /** Fautes d'impression de 1880 corrigées d'après l'exemplaire de 1855 (engine/somme/coquilles_1855.tsv). */
@@ -148,7 +148,7 @@ describe('Somme : données', () => {
 	});
 
 	it("fautes d'impression : chaque correction est faite une fois, à sa page, et la forme de 1880 n'est plus dans le texte", () => {
-		expect(coquilles).toHaveLength(313);
+		expect(coquilles).toHaveLength(314);
 		for (const c of coquilles) {
 			const q = questions[c.question - 1];
 			const ou = `t. ${c.tome}, p. ${c.page} : ${c.f1880}`;
@@ -244,7 +244,11 @@ describe('Somme : données', () => {
 			92: 'd5ed5250a4e107d4',
 			93: '4f18d5c505e13599',
 			94: '8c5e6cff87d2fc2b',
-			95: '1ab18e73ab5cd866'
+			95: '1ab18e73ab5cd866',
+			96: '47cce0e5686d098b',
+			97: 'dbfbdd4b028a5094',
+			98: '87b757e5cf028350',
+			101: '3542ad7018cbb15e'
 		};
 		for (const q of questions.filter((x) => parties(x).some((p) => p.notes_latin))) {
 			const t = parties(q)

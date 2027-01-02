@@ -516,6 +516,21 @@ Gardé comme en 1880 : 528 « l'amour de sa propre excellence et une pensée d'o
 
 Aucun écart de mots entre 1880 et 1855 dans ces pages.
 
+## Questions 96 à 102
+
+Lues le 2 janvier 2027 (l'état d'innocence, les enfants dans cet état, le paradis), avec la même règle.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 98 | III, 564 | de la génération, c est la corruption | de la génération, c'est la corruption |
+
+Blanc mal placé en 1880, remis d'après 1855 : scan 573 « en revenirà dire ».
+
+Laissées, 1855 les porte aussi (page du scan) : 550 « pas empire » ; 558 « possèdera » ; 567 « leur perfection, Par conséquent » et « les avoit fait » ; 578 « a été créé consiste », sans virgule ;
+583 « les concours » ; 589 « quelqnes obstacles » ; 592 « cemme un séjour ».
+
+Aucun écart de mots entre 1880 et 1855 dans ces pages.
+
 ## Écarts de mots : 1880 gardé
 
 Déjà relevés pour les q. 14 à 43 dans `A_REPRENDRE.txt`. Vus en plus aux q. 1 à 11 (page du scan ; 1880 / 1855) : 48 « s'explique » / « s'exprime » ;
