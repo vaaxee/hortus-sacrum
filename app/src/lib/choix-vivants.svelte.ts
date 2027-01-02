@@ -50,17 +50,20 @@ export function choixVivants(vie: ReturnType<typeof journeeVivante>, neuf: () =>
 		return new Map(
 			CHOIX.filter((c) => !c.lecture).map((c) => [
 				c.id,
-				Math.round(
-					tout -
-						total(
-							vie.selon({
-								...sans,
-								...Object.fromEntries(CHOIX.filter((x) => x.suit === c.id).map((x) => [cleDuChoix(x.id), 'oui'])),
-								[cleDuChoix(c.id)]: 'non'
-							}),
-							'supererogatoria'
+				// une prière qu'on ajoute soi-même n'est dans aucun temps : elle se compte en plus
+				c.ajoutee
+					? Math.round(total(vie.selon({ ...sans, [cleDuChoix(c.id)]: 'oui' }), 'supererogatoria') - tout)
+					: Math.round(
+							tout -
+								total(
+									vie.selon({
+										...sans,
+										...Object.fromEntries(CHOIX.filter((x) => x.suit === c.id).map((x) => [cleDuChoix(x.id), 'oui'])),
+										[cleDuChoix(c.id)]: 'non'
+									}),
+									'supererogatoria'
+								)
 						)
-				)
 			])
 		);
 	});

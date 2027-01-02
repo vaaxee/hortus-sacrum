@@ -34,6 +34,8 @@ export interface Choix {
 	derriere?: string;
 	/** Sans réponse à elle, la case suit celle-ci : les deux n'en faisaient qu'une (janvier 2027), et rien ne change pour qui l'avait dite. */
 	suit?: string;
+	/** Aucun temps ne la coche : elle n'existe que si on l'ajoute soi-même, et changer de temps la garde (janvier 2027). */
+	ajoutee?: true;
 }
 export interface Groupe {
 	id: 'jour' | 'annee' | 'petites';
@@ -51,20 +53,46 @@ export const GROUPES: Groupe[] = [
 
 const prog = (...ids: string[]) => ids.map((i) => `prog:${i}`);
 
+const LES_SIENS = 'Vos proches et l’Église';
+
 export const CHOIX: Choix[] = [
 	{
-		id: 'saint-michel',
+		id: 'communion-spirituelle',
 		groupe: 'jour',
-		nom: 'Chapelet de saint Michel',
-		entrees: prog('couronne-angelique'),
-		oeuvre: 'michel-lathem'
+		nom: 'Communion spirituelle',
+		aide: 'De saint Alphonse, à la fin de la prière du matin',
+		entrees: prog('communion-spirituelle'),
+		horsRang: true,
+		ajoutee: true,
+		oeuvre: 'communion-heures'
 	},
 	{
-		id: 'petite-couronne',
+		id: 'souvenez-vous',
 		groupe: 'jour',
-		nom: 'Petite couronne de la sainte Vierge',
-		entrees: prog('petite-couronne'),
-		oeuvre: 'vierge-lochner'
+		nom: 'Souvenez-vous',
+		aide: 'À la sainte Vierge, à la fin du chapelet',
+		entrees: prog('souvenez-vous'),
+		horsRang: true,
+		ajoutee: true,
+		oeuvre: 'vierge-memling'
+	},
+	{
+		id: 'famille',
+		groupe: 'jour',
+		nom: 'Pour votre famille',
+		aide: 'Le soir',
+		entrees: prog('pour-votre-famille'),
+		horsRang: true,
+		ajoutee: true
+	},
+	{
+		id: 'defunts',
+		groupe: 'jour',
+		nom: 'Pour vos défunts',
+		aide: 'Le De profundis, le soir',
+		entrees: prog('pour-vos-defunts'),
+		horsRang: true,
+		ajoutee: true
 	},
 	{
 		id: 'brigitte',
@@ -84,6 +112,32 @@ export const CHOIX: Choix[] = [
 		derriere: 'Jésus'
 	},
 	{
+		id: 'petite-couronne',
+		groupe: 'jour',
+		nom: 'Petite couronne de la sainte Vierge',
+		entrees: prog('petite-couronne'),
+		oeuvre: 'vierge-lochner',
+		derriere: 'Marie'
+	},
+	{
+		id: 'lourdes',
+		groupe: 'jour',
+		nom: 'Prière à Notre-Dame de Lourdes',
+		entrees: prog('notre-dame-de-lourdes'),
+		horsRang: true,
+		ajoutee: true,
+		oeuvre: 'immaculee-murillo',
+		derriere: 'Marie'
+	},
+	{
+		id: 'saint-michel',
+		groupe: 'jour',
+		nom: 'Chapelet de saint Michel',
+		entrees: prog('couronne-angelique'),
+		oeuvre: 'michel-lathem',
+		derriere: 'Les saints'
+	},
+	{
 		id: 'joseph',
 		groupe: 'jour',
 		nom: 'Sept Gloria Patri à saint Joseph',
@@ -91,6 +145,63 @@ export const CHOIX: Choix[] = [
 		quand: 'chaque jour',
 		oeuvre: 'joseph-kupelwieser',
 		derriere: 'Les saints'
+	},
+	{
+		id: 'antoine',
+		groupe: 'jour',
+		nom: 'À saint Antoine de Padoue',
+		entrees: prog('saint-antoine-du-mardi'),
+		horsRang: true,
+		quand: 'le mardi',
+		ajoutee: true,
+		derriere: 'Les saints'
+	},
+	{
+		id: 'therese',
+		groupe: 'jour',
+		nom: 'Oraison de sainte Thérèse de l’Enfant Jésus',
+		entrees: prog('sainte-therese-du-soir'),
+		horsRang: true,
+		ajoutee: true,
+		derriere: 'Les saints'
+	},
+	{
+		id: 'malade',
+		groupe: 'jour',
+		nom: 'Pour un malade',
+		entrees: prog('pour-un-malade'),
+		horsRang: true,
+		ajoutee: true,
+		derriere: LES_SIENS
+	},
+	{
+		id: 'mere',
+		groupe: 'jour',
+		nom: 'Prière d’une mère',
+		aide: 'Pour son époux et ses enfants',
+		entrees: prog('priere-d-une-mere'),
+		horsRang: true,
+		quand: 'le samedi',
+		ajoutee: true,
+		derriere: LES_SIENS
+	},
+	{
+		id: 'pretres',
+		groupe: 'jour',
+		nom: 'Pour les prêtres',
+		entrees: prog('pour-les-pretres'),
+		horsRang: true,
+		ajoutee: true,
+		derriere: LES_SIENS
+	},
+	{
+		id: 'france',
+		groupe: 'jour',
+		nom: 'Pour la France',
+		entrees: prog('pour-la-france'),
+		horsRang: true,
+		ajoutee: true,
+		derriere: LES_SIENS
 	},
 	{
 		id: 'semaine',
@@ -159,6 +270,16 @@ export const CHOIX: Choix[] = [
 		plan: 'longues',
 		horsRang: true,
 		quand: 'à leurs jours'
+	},
+	{
+		id: 'chemin-de-croix',
+		groupe: 'annee',
+		nom: 'Le chemin de la Croix',
+		aide: 'Le vendredi, sauf au temps pascal et aux grandes fêtes',
+		entrees: prog('chemin-de-croix'),
+		quand: 'le vendredi',
+		ajoutee: true,
+		oeuvre: 'crucifixion-weyden'
 	},
 	{
 		id: 'courtes',
@@ -259,13 +380,20 @@ export const DEMANDEES: Record<string, [cle: string, valeur: string] | null> = {
 	'prog:meditations-du-chapelet': null,
 	'prog:reine-du-carmel': null,
 	'prog:flos-carmeli': null,
-	'prog:saint-michel-du-soir': null
+	'prog:saint-michel-du-soir': null,
+	// à qui est inscrit à l'une d'elles (ouverture/parcours.ts, APPARTENANCES)
+	'prog:offrande-apostolat': null,
+	'prog:douze-pater': ['tiers-ordre-saint-francois', 'oui'],
+	'prog:heure-de-garde': ['garde-d-honneur', 'oui']
 };
 
 export type Reponses = Record<string, string>;
 const PREFIXE = 'choix:';
 export const cleDuChoix = (id: string) => PREFIXE + id;
 export const estUnChoix = (cle: string) => cle.startsWith(PREFIXE);
+const AJOUTEES = new Set(CHOIX.filter((c) => c.ajoutee).map((c) => cleDuChoix(c.id)));
+/** Une case que le temps choisi règle ; celles qu'on a ajoutées soi-même n'en dépendent pas. */
+const suitLeTemps = (cle: string) => estUnChoix(cle) && !AJOUTEES.has(cle);
 /** Ce qui vaut pour une case : sa réponse, sinon celle de la case qu'elle suit. */
 const reponseDe = (c: Choix, r?: Reponses): string | undefined => r?.[cleDuChoix(c.id)] || (c.suit && r?.[cleDuChoix(c.suit)]) || undefined;
 
@@ -289,7 +417,7 @@ export const rangDuNiveau = (n: Niveau): Rang => NIVEAUX.find((x) => x.id === n)
 const non = (ids: string[]): Reponses => Object.fromEntries(ids.map((id) => [cleDuChoix(id), 'non']));
 /** Ce que chaque temps écarte et que le rang ne peut pas écarter : insertions, plan et lectures. */
 export const ECARTES: Record<Niveau, Reponses> = {
-	essentiel: non(CHOIX.filter((c) => c.horsRang && !c.suit).map((c) => c.id)),
+	essentiel: non(CHOIX.filter((c) => c.horsRang && !c.suit && !c.ajoutee).map((c) => c.id)),
 	plus: non(['saint', 'somme', 'breviaire']),
 	tout: {}
 };
@@ -303,15 +431,15 @@ export const ECARTES_NEUF: Record<Niveau, Reponses> = {
 	tout: non(['brigitte', 'breviaire', 'somme', 'particulieres'])
 };
 const ecartes = (n: Niveau, neuf: boolean) => (neuf ? ECARTES_NEUF : ECARTES)[n];
-/** Les réponses, avec les cases du temps choisi à la place de celles d'avant. */
+/** Les réponses, avec les cases du temps choisi à la place de celles d'avant ; ce qu'on a ajouté soi-même reste. */
 export const reponsesDuNiveau = (n: Niveau, avant?: Reponses, neuf = false): Reponses => ({
-	...Object.fromEntries(Object.entries(avant ?? {}).filter(([k]) => !estUnChoix(k))),
+	...Object.fromEntries(Object.entries(avant ?? {}).filter(([k]) => !suitLeTemps(k))),
 	...ecartes(n, neuf),
 	[CLE_TEMPS]: n
 });
 /** La même chose pour la base : chaque case y est, vide quand elle suit le temps, pour l'emporter sur un autre appareil. */
 export const aEcrire = (n: Niveau, neuf = false): Record<string, string | null> => ({
-	...Object.fromEntries(CHOIX.map((c) => [cleDuChoix(c.id), null])),
+	...Object.fromEntries(CHOIX.filter((c) => !c.ajoutee).map((c) => [cleDuChoix(c.id), null])),
 	...ecartes(n, neuf),
 	[CLE_TEMPS]: n
 });
@@ -345,6 +473,16 @@ export function appliquerChoix(reglages: ReglageProgramme[] = [], reponses?: Rep
 	return [...out.values()];
 }
 
+/** Ce qui n'existe dans la journée que sur un « oui » : les prières qu'on ajoute soi-même, et ce que demande une confrérie. */
+const SUR_DEMANDE: Record<string, string> = {
+	...Object.fromEntries(CHOIX.filter((c) => c.ajoutee).flatMap((c) => c.entrees.map((id) => [id, cleDuChoix(c.id)]))),
+	'prog:offrande-apostolat': 'apostolat-de-la-priere',
+	'prog:douze-pater': 'tiers-ordre-saint-francois',
+	'prog:heure-de-garde': 'garde-d-honneur'
+};
+/** Non demandée : « Régler le programme » ne la montre pas, puisqu'aucun réglage ne la ferait paraître. */
+export const nonDemandee = (id: string, reponses?: Reponses): boolean => !!SUR_DEMANDE[id] && reponses?.[SUR_DEMANDE[id]] !== 'oui';
+
 /** Les deux cases qui écartent une pratique du plan. */
 export const estDuPlan = (cle: string) => cle === cleDuChoix('longues') || cle === cleDuChoix('neuvaines');
 /** Les deux pratiques que « Mon jardin » calcule à la date de la personne (jardin.ts) : clés du plan, sans année. */
@@ -375,6 +513,7 @@ export interface EtatDesChoix {
  * Les lignes suivent leur rang ; les insertions, les lectures et le plan, non.
  */
 function part(c: Choix, e: EtatDesChoix): 'rien' | 'partie' | 'tout' {
+	if (c.ajoutee && reponseDe(c, e.reponses) !== 'oui') return 'rien';
 	const ecarte = reponseDe(c, e.reponses) === 'non';
 	const livrees = e.programme.entrees.filter((x) => c.entrees.includes(x.id));
 	const actives = appliquerReglages(
