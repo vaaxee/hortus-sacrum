@@ -90,6 +90,19 @@ function fragmentsDe(id: string, extrait: Parameters<typeof extraire>[1], rang =
 	return f;
 }
 
+/**
+ * Part d'un texte contenue dans un autre. Les deux mêmes textes se rencontrent des centaines de jours : chaque couple n'est
+ * compté qu'une fois (`fragmentsDe` rend toujours le même ensemble pour le même extrait).
+ */
+const parts = new WeakMap<Set<string>, WeakMap<Set<string>, number>>();
+function partDe(a: Set<string>, b: Set<string>): number {
+	let deA = parts.get(a);
+	if (!deA) parts.set(a, (deA = new WeakMap()));
+	let part = deA.get(b);
+	if (part === undefined) deA.set(b, (part = partIncluse(a, b)));
+	return part;
+}
+
 // un baptême fictif au 8 décembre : la neuvaine des quatorze saints Auxiliaires (ancre du profil) entre dans l'année
 // et recouvre les neuvaines de l'Immaculée Conception, du premier vendredi et de sainte Barbe
 const PROFIL = { bapteme: '12-08' };
@@ -129,7 +142,7 @@ describe(`unicité sur ${CALENDRIER.length} jours (${CALENDRIER[0].date} → ${C
 					if (repetee(PROGRAMME, a.texte!, a.origine, b.origine)) continue;
 					const fa = frag(a);
 					if (fa.size < 2) continue;
-					const part = partIncluse(fa, frag(b));
+					const part = partDe(fa, frag(b));
 					if (part >= 1 / 3) inclus.add(`${a.texte} (${a.origine}) ⊂ ${b.texte} (${b.origine}) : ${Math.round(part * 100)} %`);
 				}
 		}
