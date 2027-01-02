@@ -50,7 +50,7 @@ export function noteDeRemise(j: Pick<Jour, 'date' | 'fete_propre'>): string | nu
 
 type Change = Pick<Jour, 'office' | 'rang' | 'commemoraisons' | 'universel'>;
 
-/** L'office de ce jour n'est pas celui de l'universel, ou n'y était qu'un simple : ses heures ne sont pas encore livrées. */
+/** L'office de ce jour n'est pas celui de l'universel, ou n'y était qu'un simple : celles de l'universel ne valent pas. */
 export const officeAVenir = (j: Change | undefined): boolean =>
 	!!j?.universel && (j.office !== j.universel.office || (j.rang !== j.universel.rang && j.universel.rang === 'simple'));
 
@@ -60,7 +60,7 @@ export const memoiresDeFrance = (j: Change | undefined): string[] =>
 
 /**
  * Ce que les heures livrées du Bréviaire romain, calculées sur le calendrier universel, n'ont pas ce jour-là en France :
- * un rang plus élevé, une mémoire, les vêpres de la veille d'une fête. `posees` : les mémoires déjà ajoutées d'après un livre.
+ * un rang plus élevé, une mémoire, les vêpres de la veille d'une fête. `posees` : les mémoires et les offices déjà mis d'après un livre.
  */
 export function manquesDuBreviaire(
 	j: Change | undefined,
@@ -75,7 +75,7 @@ export function manquesDuBreviaire(
 		for (const c of memoiresDeFrance(j))
 			if (!posees.includes(c)) out.push(`La mémoire de la France n’est pas encore dans ces heures : ${c}.`);
 	}
-	if (demain?.universel && (officeAVenir(demain) || demain.rang !== demain.universel.rang))
+	if (demain?.universel && !posees.includes(demain.office) && (officeAVenir(demain) || demain.rang !== demain.universel.rang))
 		out.push(
 			`Demain, fête propre à la France : ${demain.office}. Les vêpres de ce soir peuvent changer ; celles d’ici suivent le calendrier universel.`
 		);

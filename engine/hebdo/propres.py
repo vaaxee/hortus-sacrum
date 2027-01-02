@@ -14,18 +14,21 @@ Sources, lues sur l'image sauf mention contraire (détail : docs/conception/PROP
 from __future__ import annotations
 
 import contextlib
+import datetime as dt
 import json
 import sys
 
-from . import build, do, liturgy
+from . import build, do, enrich, liturgy
 
 OUT = build.ROOT / "data" / "calendar-france"
 NOM = "France"
+# les Introïts que DO n'a pas, avec leurs livres
+MESSES = json.loads((build.ROOT / "engine" / "messe" / "france.json").read_text(encoding="utf-8"))
 RANGS = {"2e cl.": 5.0, "dbl maj.": 4.0, "dbl": 3.0}
 
 
 def _nouvelle(office: str, latin: str, rang: str, **plus) -> dict:
-    """Fête absente du calendrier universel : aucun fichier DO, donc ni messe ni office tant qu'un texte n'est pas sourcé."""
+    """Fête absente du calendrier universel : aucun fichier DO ; son Introït vient de MESSES (`_introit`)."""
     return {"office": office, "latin": latin, "rank": rang, "rank_value": RANGS[rang], "color": "blanc", "path": "", **plus}
 
 
@@ -37,6 +40,17 @@ def _elevee(fichier: str, rang: str | None = None, **plus) -> dict:
     return {"office": nom, "latin": do.title(chemin)[1] or "", "path": chemin, "remplace": chemin,
             "rank": rang or liturgy.rlabel(chemin, False, nom, r), "rank_value": RANGS[rang] if rang else r,
             "color": "rouge" if "Martyr" in nom else "blanc", **plus}
+
+
+def _introit(cle: str) -> dict:
+    """L'Introït d'une fête de France, et le livre à citer sous lui."""
+    i = MESSES["introits"].get(cle)
+    if not i:
+        return {}
+    s = MESSES["sources"]
+    source = (f"{s['la']['ouvrage']}, 1921, p. {i['page_la']} ; français : {s['fr']['ouvrage']}, "
+              f"1949, p. {i['page_fr']}.")
+    return {"introit": {"la": i["la"], "fr": i["fr"], "source": source}, "introit_incipit": enrich.debut_antienne(i["la"])}
 
 
 SECONDAIRE = "Patronne secondaire de la France"
@@ -69,13 +83,30 @@ MENTIONS = {
 }
 
 
+def solennites(annee: int) -> dict[str, dict]:
+    """Solennités que l'indult du 9 avril 1802 remet au dimanche ; année civile, date → mention. L'office du dimanche demeure.
+    Le dimanche est celui qui suit la fête (calendrier imprimé de 1936 : 12 janvier, 14 juin, 5 juillet). Rien quand la fête
+    tombe un dimanche, ni quand ce dimanche est de 1re classe (Missel, Additiones, tit. IV, n. 3 : Précieux Sang, 2029)."""
+    fetes_ = {"epiphanie": (dt.date(annee, 1, 6), "l’Épiphanie"),
+              "fete-dieu": (liturgy.easter(annee) + dt.timedelta(60), "la Fête-Dieu"),
+              "pierre-et-paul": (dt.date(annee, 6, 29), "saints Pierre et Paul")}
+    out = {}
+    for cle, (jour, nom) in fetes_.items():
+        dimanche = jour + dt.timedelta((6 - jour.weekday()) % 7)
+        if dimanche == jour or (dimanche.month, dimanche.day) == (7, 1):
+            continue
+        de = "des" if nom.startswith("saints") else "de"
+        out[dimanche.isoformat()] = {"fete": f"France/solennite-{cle}", "texte": f"En France, solennité {de} {nom}, remise à ce dimanche"}
+    return out
+
+
 @contextlib.contextmanager
 def france():
     """Calcule avec le propre de France ; à la sortie, le moteur est rendu au calendrier universel."""
     liturgy.clear_local()
     try:
         for md, f in fetes().items():
-            liturgy.register_local(md, {"propre": NOM, "cle": f"France/{md}", **f})
+            liturgy.register_local(md, {"propre": NOM, "cle": f"France/{md}", **_introit(f"France/{md}"), **f})
         yield
     finally:
         liturgy.clear_local()
@@ -86,10 +117,11 @@ def differences(y: int) -> dict[str, dict]:
     universel = build.build_year(y)
     with france():
         local = build.build_year(y)
+    remises = {**solennites(y), **solennites(y + 1)}
     out = {}
     for u, f in zip(universel, local, strict=True):
         diff = {k: v for k, v in f.items() if u.get(k) != v}
-        if m := MENTIONS.get(u["date"][5:]):
+        if m := MENTIONS.get(u["date"][5:]) or remises.get(u["date"]):
             diff["mentions"] = [m]
         if diff:
             out[u["date"]] = diff

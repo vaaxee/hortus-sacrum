@@ -138,3 +138,9 @@ Blancs rétablis d'après 1855 : 324 « sanceim matérielle » ; 340 « Ep ître
 Traits d'union sans espaces : 328, 333, 337, 343-362, 394, 399, 401.
 Faute corrigée dans l'app d'après 1855 : 392. Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 84 à 86 ».
 Marques : « ¤ » 343, 385, 391, 397 (réponse sans numéro ou qui en réunit plusieurs).
+
+Iª q. 87-89, pages 401 à 451 du tome III (texte/t3/). Rien d'illisible. Lettres abîmées ou rognées en 1880, lues sur 1855 : 404 (bord gauche), 407, 415.
+Traits d'union sans espaces : 449, 450, 451.
+Fautes corrigées dans l'app d'après 1855 : 408, 444. 451 « production de l'homme » sans point en 1880 (q. 90, prochain lot ; 1855 a le point).
+Fautes gardées : docs/audits/COQUILLES_SOMME_2027-01-01.md, « Questions 87 à 89 ».
+Marques : « ¤ » 436 (Sed contra numéroté 3° et 4°).

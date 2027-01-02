@@ -1,7 +1,18 @@
 <script lang="ts">
+	import { nombre } from '#lib/medailles.ts';
 	import { pushState } from '$app/navigation';
 	import { page } from '$app/state';
-	import { couronnesDeLaBase, dateFr, enCoursDeLaBase, type Couronne, type EnCours } from '#lib/couronnes.ts';
+	import {
+		cartesAllumees,
+		couronnesDeLaBase,
+		dateFr,
+		enCoursDeLaBase,
+		marquerVues,
+		objetsDe,
+		reglerCartes,
+		type Couronne,
+		type EnCours
+	} from '#lib/couronnes.ts';
 	import CarteCouronne from '#lib/design/CarteCouronne.svelte';
 	import Embleme from '#lib/design/Couronne.svelte';
 	import Recompense from '#lib/design/Recompense.svelte';
@@ -18,7 +29,7 @@
 	let tresor = $state<Couronne[] | null>(null);
 	let enCours = $state<EnCours[]>([]);
 	$effect(() => {
-		couronnesDeLaBase(jourCourant.date).then((c) => (tresor = c));
+		couronnesDeLaBase(jourCourant.date).then((c) => (tresor = objetsDe(c)));
 		enCoursDeLaBase(jourCourant.date).then((q) => (enCours = q));
 	});
 	const rangs = $derived(
@@ -28,7 +39,12 @@
 
 	// la carte ouverte est une entrée de l'historique : le bouton retour du téléphone la referme
 	const ouverte = $derived(tresor?.find((c) => c.id === page.state.couronne));
-	const ouvrir = (id: string) => pushState('', { ...page.state, couronne: id });
+	const ouvrir = (id: string) => {
+		// ce que l'on a déjà regardé ici ne s'annonce plus
+		marquerVues([id]).catch((e) => console.error(e));
+		pushState('', { ...page.state, couronne: id });
+	};
+	let cartes = $state(cartesAllumees());
 	function montrer(el: HTMLDialogElement) {
 		const avant = document.activeElement as HTMLElement | null;
 		el.showModal();
@@ -40,7 +56,7 @@
 	}
 	/** Sous une médaille, la prière et ses jours : plusieurs portent le même titre. Sous les autres, le jour où on l'a reçue. */
 	const dessous = (c: Couronne) =>
-		(c.forme === 'medaille' ? c.quete.replace(/ \([^)]*\)/, '').replace(' de suite', '') : dateFr(c.date)) +
+		(c.forme === 'medaille' || c.niveau ? c.quete.replace(/ \([^)]*\)/, '').replace(' de suite', '') : dateFr(c.date)) +
 		(c.fois > 1 ? `, ${c.fois}e fois` : '');
 </script>
 
@@ -93,7 +109,7 @@
 									<Embleme c={q} />
 									<span class="mots">
 										<span class="quete">{q.quete}</span>
-										<span class="quand">{q.fait} sur {q.total}</span>
+										<span class="quand">{nombre(q.fait)} sur {nombre(q.total)}</span>
 									</span>
 								</li>
 							{/each}
@@ -106,7 +122,22 @@
 						Une prière de chaque jour donne une médaille ; un long effort mené au bout, un retable ; une neuvaine, une image ; une lecture,
 						une enluminure ; un mois, une couronne.
 					</p>
-					<p>La série se mène sans manquer de jour : sinon, elle recommence.</p>
+					<p>
+						Ce qui se prie chaque jour ou chaque semaine se compte au total : un jour sans prière n’enlève rien. Une neuvaine, elle, se mène
+						sans manquer de jour ; sinon, elle recommence.
+					</p>
+					<p>Une même dévotion garde son objet, qui s’enrichit avec les années.</p>
+					<label class="reglage">
+						<input
+							type="checkbox"
+							checked={cartes}
+							onchange={(ev) => {
+								cartes = ev.currentTarget.checked;
+								reglerCartes(cartes);
+							}}
+						/>
+						<span>Montrer une carte, une par jour au plus, quand je reçois une couronne</span>
+					</label>
 				</details>
 			</div>
 		{/if}
@@ -264,6 +295,19 @@
 	}
 	details[open] summary i {
 		transform: rotate(225deg);
+	}
+	.reglage {
+		display: flex;
+		align-items: center;
+		gap: var(--hs-e3);
+		min-height: 48px;
+		margin-bottom: var(--hs-e4);
+	}
+	.reglage input {
+		flex: none;
+		width: 22px;
+		height: 22px;
+		accent-color: var(--hs-rubrique);
 	}
 	details p {
 		margin: 0 0 var(--hs-e4);

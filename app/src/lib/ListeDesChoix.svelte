@@ -80,6 +80,8 @@
 <style>
 	.liste-choix {
 		display: grid;
+		/* un mot long, texte agrandi, n'élargit jamais la page */
+		grid-template-columns: minmax(0, 1fr);
 		gap: var(--hs-e2);
 	}
 	/* une prière : une ligne entière à toucher */
@@ -201,6 +203,9 @@
 	details[open] summary svg {
 		transform: rotate(180deg);
 	}
+	summary .dit {
+		flex: 0 1 auto;
+	}
 	.voir {
 		flex: 1;
 		font-size: 1.125rem;
@@ -221,6 +226,7 @@
 	.nom {
 		flex: 1;
 		min-width: 0;
+		overflow-wrap: break-word;
 		margin: 0;
 		font: inherit;
 		font-size: 1.125rem;

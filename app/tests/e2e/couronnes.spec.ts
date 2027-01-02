@@ -65,13 +65,23 @@ test('l’annonce montre la couronne dans sa forme, et chacune une seule fois', 
 	await expect(annonce.locator('.recompense')).toHaveAttribute('data-forme', 'medaille');
 	await expect(annonce.locator('blockquote .fr')).toContainText('Alors Jésus fut conduit par l’Esprit dans le désert');
 	await annonce.getByRole('button', { name: 'Deo gratias' }).click();
-	await expect(annonce).toContainText('Veilleur de Bethléem');
+	// une carte par jour au plus : la seconde attend demain
+	await expect(annonce).toHaveCount(0);
+	await page.reload();
+	await expect(page.locator('main ul li[id^="ligne-"]').first()).toBeVisible({ timeout: 60_000 });
+	await page.waitForTimeout(1000);
+	await expect(annonce).toHaveCount(0);
+	await page.clock.setFixedTime(new Date('2026-12-25T10:00:00+01:00'));
+	await page.reload();
+	await expect(annonce).toContainText('Veilleur de Bethléem', { timeout: 60_000 });
 	await expect(annonce.locator('.recompense')).toHaveAttribute('data-forme', 'image');
 	await annonce.getByRole('button', { name: 'Deo gratias' }).click();
 	await expect(annonce).toHaveCount(0);
 	expect(await largeur()).toBe(voilee);
+	await page.clock.setFixedTime(new Date('2026-12-26T10:00:00+01:00'));
 	await page.reload();
 	await expect(page.locator('main ul li[id^="ligne-"]').first()).toBeVisible({ timeout: 60_000 });
+	await page.waitForTimeout(1000);
 	await expect(annonce).toHaveCount(0);
 	expect(erreurs).toEqual([]);
 });
@@ -126,7 +136,7 @@ test('au-delà de cinq couronnes : une rangée par forme, les trois dernières, 
 	const rang = page.getByRole('region', { name: 'Couronnes des mois' });
 	await expect(rang.getByRole('button')).toHaveCount(3, { timeout: 60_000 });
 	// rien n'annonce les formes encore vides
-	await expect(page.locator('.rang h2')).toHaveText(['Médailles', 'Couronnes des mois']);
+	await expect(page.locator('.rang h2')).toHaveText(['Médailles', 'Retables', 'Images', 'Enluminures', 'Couronnes des mois']);
 	await rang.getByRole('link', { name: 'Couronnes des mois : voir les 11' }).click();
 	await expect(page.locator('h1')).toHaveText('Couronnes des mois');
 	await expect(page.locator('#couronnes').getByRole('button')).toHaveCount(11);
@@ -203,6 +213,49 @@ test('le quarantième jour, coché ici ou dans un autre onglet, donne la couronn
 	await page.waitForTimeout(800);
 	await expect(annonceDe(page)).toHaveCount(0);
 	await mesCouronnes(1);
+});
+
+test('ce que l’historique donnait déjà tient en une seule carte ; une dévotion garde un seul objet, avec ses étapes', async ({ page }) => {
+	await page.clock.setFixedTime(new Date('2028-03-10T10:00:00+01:00'));
+	await semerLigne(page, 'prog:priere-du-matin', '2027-01-01', '2028-02-29');
+	await page.goto('/');
+	const resume = page.getByRole('dialog', { name: 'Ce que vous avez reçu' });
+	await expect(resume.locator('li', { hasText: 'Sentinelle du matin' })).toHaveCount(1, { timeout: 60_000 });
+	await expect(resume.locator('li', { hasText: 'Sentinelle du matin' })).toContainText('Prière du matin, 365 jours');
+	expect(await resume.evaluate((d) => d.scrollWidth - d.clientWidth)).toBeLessThanOrEqual(0);
+	await resume.getByRole('button', { name: 'Deo gratias' }).click();
+	await expect(resume).toHaveCount(0);
+	await page.reload();
+	await expect(page.locator('main ul li[id^="ligne-"]').first()).toBeVisible({ timeout: 60_000 });
+	await page.waitForTimeout(1000);
+	await expect(page.locator('.voile-couronne')).toHaveCount(0);
+	await page.goto('/profil/prieres/couronnes?forme=medaille');
+	const matin = page.locator('#couronnes').getByRole('button', { name: /Sentinelle du matin/ });
+	await expect(matin).toHaveCount(1, { timeout: 60_000 });
+	await matin.click();
+	await expect(page.getByRole('dialog', { name: 'Sentinelle du matin' })).toContainText('100 jours, 10 avril 2027');
+});
+
+test('une couronne cachée : rien ne l’annonce, puis elle est là ; cartes éteintes, la page la garde quand même', async ({ page }) => {
+	await page.clock.setFixedTime(new Date('2028-02-28T10:00:00+01:00'));
+	await semerLigne(page, 'prog:chapelet', '2028-02-25', '2028-02-28');
+	await page.goto('/profil/prieres/couronnes');
+	await expect(page.locator('#couronnes')).toBeVisible({ timeout: 60_000 });
+	await page.waitForTimeout(1000);
+	await expect(page.locator('#couronnes')).not.toContainText(/cach|secr|Le jour donné en plus|29 février/i);
+	await semerLigne(page, 'prog:chapelet', '2028-02-29', '2028-02-29');
+	await page.clock.setFixedTime(new Date('2028-02-29T10:00:00+01:00'));
+	await page.goto('/profil/prieres/couronnes');
+	await expect(page.locator('#couronnes').getByRole('button', { name: /Le jour donné en plus/ })).toBeVisible({ timeout: 60_000 });
+	await page.getByText('Comment on les reçoit').click();
+	await page.getByRole('checkbox', { name: /Montrer une carte/ }).uncheck();
+	await page.reload();
+	await page.getByText('Comment on les reçoit').click();
+	await expect(page.getByRole('checkbox', { name: /Montrer une carte/ })).not.toBeChecked();
+	await page.goto('/');
+	await expect(page.locator('main ul li[id^="ligne-"]').first()).toBeVisible({ timeout: 60_000 });
+	await page.waitForTimeout(1000);
+	await expect(page.locator('.voile-couronne')).toHaveCount(0);
 });
 
 test('le mois s’achève à minuit, l’app étant ouverte : sa couronne vient avec le jour nouveau', async ({ page }) => {

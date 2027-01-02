@@ -8,6 +8,7 @@
 	import { estUnChoix } from './choix.ts';
 	import { dateDuProfil } from './dates-profil.ts';
 	import { vivant } from './live.ts';
+	import { APPARTENANCES, OBJETS, type Objet } from './ouverture/parcours.ts';
 	import { estDeLaRecollection } from './recollection.ts';
 	import { lireReponses, repondre, type ProfilReponses } from './reponses.ts';
 	import { choisirReponse as choisir, suiteDesReponses } from './vos-reponses.ts';
@@ -22,6 +23,8 @@
 		Object.entries($profil?.reponses ?? {}).filter(([cle, r]) => r.v && !estUnChoix(cle) && !estDeLaRecollection(cle))
 	);
 	const renseigne = $derived(deSoi.length > 0);
+	// les objets qui n'ajoutent rien et les confréries : les mêmes lignes qu'à la première ouverture
+	const AUTRES = OBJETS.filter((o) => ['medaille-saint-benoit', 'scapulaire-autre', 'medaille-scapulaire', 'cordon-autre'].includes(o.id));
 	let confirmer = $state(false);
 	async function toutEffacer() {
 		for (const [cle] of deSoi) await repondre(cle, null);
@@ -30,11 +33,26 @@
 	}
 </script>
 
+{#snippet simple(o: Objet, titre: string)}
+	<div class="question">
+		<label
+			><span>{titre}</span>
+			<select value={valeur(o.id)} onchange={(ev) => choisir(o.id, ev.currentTarget.value)}>
+				<option value="">Non renseigné</option>
+				<option value="oui">Oui</option>
+				<option value="non">Non</option>
+			</select></label
+		>
+		<p class="aide">{o.quoi} <cite>{o.source}</cite></p>
+		{#if valeur(o.id) === 'oui'}<p class="effet" role="status">{o.effet}</p>{/if}
+	</div>
+{/snippet}
+
 <section id="reponses">
 	<h2>Vos réponses</h2>
 	<p class="aide">
-		Ce que vous portez. Rien n’est renseigné d’avance : sans réponse, votre journée ne change pas. Seul un «&nbsp;non&nbsp;» retire une
-		ligne ; tout se rallume ici.
+		Ce que vous portez, et ce dont vous faites partie. Rien n’est renseigné d’avance : sans réponse, votre journée ne change pas. Seul un
+		«&nbsp;non&nbsp;» retire une ligne ; tout se rallume ici.
 	</p>
 
 	<div class="question">
@@ -164,6 +182,17 @@
 			<p class="effet" role="status">Les sept Gloria Patri sont dans votre journée, tant que saint Joseph est coché.</p>
 		{/if}
 	</div>
+
+	<details class="question">
+		<summary>D’autres objets bénits</summary>
+		{#each AUTRES as o (o.id)}{@render simple(o, o.aide ? `${o.nom} (${o.aide.toLowerCase()})` : o.nom)}{/each}
+	</details>
+
+	<details class="question">
+		<summary>Confréries et tiers-ordre</summary>
+		<p class="aide">Seulement si vous y êtes inscrit. Sinon, passez : rien ne vous est demandé.</p>
+		{#each APPARTENANCES as o (o.id)}{@render simple(o, o.nom)}{/each}
+	</details>
 
 	{#if $bapteme}
 		<div class="question">

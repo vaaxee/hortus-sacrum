@@ -51,8 +51,11 @@ def introit_lines(path: str, lang: str = "Latin", depth: int = 0, ecrit: list[st
 
 
 def incipit(path: str) -> str | None:
-    b = introit_lines(path)
-    for l in corrige_introit(b or []):
+    return debut_antienne(corrige_introit(introit_lines(path) or []))
+
+
+def debut_antienne(lignes: list[str]) -> str | None:
+    for l in lignes:
         if l.startswith("v. "):
             parts = re.split(r"[:,;.!?]", l[3:])
             t = parts[0].strip()

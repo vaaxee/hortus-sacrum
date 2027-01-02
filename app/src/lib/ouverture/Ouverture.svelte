@@ -34,6 +34,7 @@
 	import ChampDate from './ChampDate.svelte';
 	import { COMMENCE, enCours, FINI, jamaisVu } from './etat.ts';
 	import {
+		APPARTENANCES,
 		changements,
 		jourEtMois,
 		neuvaineAvant,
@@ -155,7 +156,7 @@
 	const tete = $derived(Math.round(52 + HAUT * echelle + 28));
 
 	/** La croix se pose à la clef quand tout ce que « Tout » coche est là. */
-	const TOTAL = $derived(QUATRE.length + CHOIX.length - (neuf ? Object.keys(ECARTES_NEUF.tout).length : 0));
+	const TOTAL = $derived(QUATRE.length + CHOIX.filter((c) => !c.ajoutee).length - (neuf ? Object.keys(ECARTES_NEUF.tout).length : 0));
 	const gardees = $derived(ecran === 'bienvenue' || ecran === 'compte' ? 0 : QUATRE.length + choix.pris.size);
 
 	// la prière qu'on vient de cocher montre son œuvre ; l'écran suivant reprend la sienne
@@ -253,7 +254,7 @@
 	}
 	/** Ce qui était dit en arrivant : une case touchée par erreur le retrouve. */
 	const ditAvant = untrack(() => profilAuDepart)?.reponses ?? {};
-	const portes = $derived(new Set(OBJETS.filter((o) => porte(valeur(o.id))).map((o) => o.id)));
+	const portes = $derived(new Set([...OBJETS, ...APPARTENANCES].filter((o) => porte(valeur(o.id))).map((o) => o.id)));
 	function porter(o: Objet, oui: boolean) {
 		if (oui) touchee = { ecran, id: o.oeuvre };
 		return choisir(o.id, reponseObjet(o, oui, ditAvant[o.id]?.v ?? ''));
@@ -269,7 +270,7 @@
 	const neuvaine = $derived(bapteme ? neuvaineAvant(bapteme.jour, bapteme.mois) : null);
 	const repondu = $derived.by(() => {
 		if (!question) return false;
-		if (question.genre === 'objets') return portes.size > 0;
+		if (question.genre === 'objets') return !!question.objets?.some((o) => portes.has(o.id));
 		if (question.genre === 'choix') return !!valeur(question.cle!);
 		if (question.genre === 'bapteme') return !!bapteme;
 		return ['communion', 'communion-solennelle', 'confirmation'].some((c) => dateDe(c));
@@ -289,6 +290,11 @@
 	const dateLongue = $derived(new Date(date + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }));
 	const nomsDe = (l: Choix[]) => l.map((c) => c.nom.replace(/^Les? /, (x) => x.toLowerCase())).join(', ');
 	const aLeurDate = $derived(CHOIX.filter((c) => c.quand && c.groupe === 'annee' && choix.pris.has(c.id)));
+	/** Ce qui se dit dans les quatre prières, sans ligne à soi. */
+	const auMilieu = $derived([
+		...CHOIX.filter((c) => c.ajoutee && c.horsRang && choix.pris.has(c.id)).map((c) => (c.quand ? `${c.nom} (${c.quand})` : c.nom)),
+		...(choix.pris.has('courtes') || choix.pris.has('particulieres') ? ['les petites prières'] : [])
+	]);
 	const aLire = $derived(CHOIX.filter((c) => c.lecture && choix.pris.has(c.id)));
 
 	/** Ce que les réponses sur soi changent aujourd'hui : la même journée, comparée avec les cases seules. */
@@ -449,7 +455,7 @@
 						<h1 tabindex="-1" id="ouverture-question">{question.titre}</h1>
 						{#if question.genre === 'objets'}
 							<p class="aide">{question.aide}</p>
-							<ListeDesChoix lignes={OBJETS} pris={portes} cocher={porter}>
+							<ListeDesChoix lignes={question.objets ?? []} pris={portes} cocher={porter}>
 								{#snippet suite(o)}
 									<div class="precision">
 										{#if o.imposition}
@@ -470,7 +476,7 @@
 							</ListeDesChoix>
 							<details class="source">
 								<summary>Ce que c’est, et d’où cela vient</summary>
-								{#each OBJETS as o (o.id)}<p><strong>{o.nom}.</strong> {o.quoi} <cite>{o.source}</cite></p>{/each}
+								{#each question.objets ?? [] as o (o.id)}<p><strong>{o.nom}.</strong> {o.quoi} <cite>{o.source}</cite></p>{/each}
 							</details>
 						{:else if question.genre === 'choix'}
 							<div class="liste" role="radiogroup" aria-labelledby="ouverture-question">
@@ -551,9 +557,7 @@
 									</div>
 								{/if}
 							{/each}
-							{#if choix.pris.has('courtes') || choix.pris.has('particulieres')}<p class="toujours">
-									Au milieu des quatre : les petites prières.
-								</p>{/if}
+							{#if auMilieu.length}<p class="toujours">Au milieu des quatre : {auMilieu.join(', ')}.</p>{/if}
 							{#if aLeurDate.length}<p class="toujours">À leur date : {nomsDe(aLeurDate)}.</p>{/if}
 							{#if aLire.length}<p class="toujours">À lire : {nomsDe(aLire)}.</p>{/if}
 						{/if}
