@@ -855,5 +855,62 @@
    "3": "Utrum convenienter distinguantur quinque sensus exteriores",
    "4": "Utrum interiores sensus convenienter distinguantur"
   }
+ },
+ "79": {
+  "titre": "De potentiis intellectivis",
+  "page_scan": 267,
+  "articles": {
+   "1": "Utrum intellectus sit aliqua potentia animae",
+   "2": "Utrum intellectus sit potentia passiva",
+   "3": "Utrum sit ponere intellectum agentem",
+   "4": "Utrum intellectus agens sit aliquid animae",
+   "5": "Utrum intellectus agens sit unus in omnibus",
+   "6": "Utrum memoria sit in parte intellectiva animae",
+   "7": "Utrum alia potentia sit memoria intellectiva, et alia intellectus",
+   "8": "Utrum ratio sit alia potentia ab intellectu",
+   "9": "Utrum ratio superior et inferior sint diversae potentiae",
+   "10": "Utrum intelligentia sit alia potentia ab intellectu",
+   "11": "Utrum intellectus speculativus et practicus sint diversae potentiae",
+   "12": "Utrum synderesis sit quaedam specialis potentia ab aliis distincta",
+   "13": "Utrum conscientia sit quaedam potentia"
+  }
+ },
+ "80": {
+  "titre": "De potentiis appetitivis in communi",
+  "page_scan": 291,
+  "articles": {
+   "1": "Utrum appetitus sit aliqua specialis animae potentia",
+   "2": "Utrum appetitus sensitivus et intellectivus sint diversae potentiae"
+  }
+ },
+ "81": {
+  "titre": "De sensualitate",
+  "page_scan": 297,
+  "articles": {
+   "1": "Utrum sensualitas solum sit appetitiva",
+   "2": "Utrum appetitus sensitivus distinguatur in irascibilem et concupiscibilem, sicut in potentias diversas",
+   "3": "Utrum irascibilis et concupiscibilis obediant rationi"
+  }
+ },
+ "82": {
+  "titre": "De voluntate",
+  "page_scan": 302,
+  "articles": {
+   "1": "Utrum voluntas aliquid ex necessitate appetat",
+   "2": "Utrum voluntas ex necessitate omnia velit quaecumque vult",
+   "3": "Utrum voluntas sit altior potentia quam intellectus",
+   "4": "Utrum voluntas moveat intellectum",
+   "5": "Utrum irascibilis et concupiscibilis distingui debeant in appetitu superiori"
+  }
+ },
+ "83": {
+  "titre": "De libero arbitrio",
+  "page_scan": 316,
+  "articles": {
+   "1": "Utrum homo sit liberi arbitrii",
+   "2": "Utrum liberum arbitrium sit potentia",
+   "3": "Utrum liberum arbitrium sit potentia appetitiva",
+   "4": "Utrum liberum arbitrium sit alia potentia a voluntate"
+  }
  }
 }

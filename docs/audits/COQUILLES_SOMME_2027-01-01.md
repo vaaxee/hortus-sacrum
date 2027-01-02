@@ -452,6 +452,23 @@ premier », « ily a » ; 140 « De div. Nom, » ; 169 « cemme » ; 173 « orme
 | 132 | tribuoient l'une et l'autre | tribuoient l'une à l'autre |
 | 133 | Dans un être quelconque, en effet, l'être et l'action sont toujours de même nature. | Tous les individus de la même espèce ont, encore une fois, le même être et la même action. |
 
+## Questions 79 à 83
+
+Lues le 2 janvier 2027 (l'intelligence, l'appétit, la volonté, le libre arbitre), avec la même règle.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| 79 | III, 259 | aux choses jugées (sans point) | aux choses jugées. |
+| 79 | III, 267 | egalement | également |
+| 80 | III, 270 | comme en deux diverses puissances (sans signe) | puissances? |
+| 83 | III, 302 | du libre arbitre (sans point) | du libre arbitre. |
+
+Laissées, 1855 les porte aussi (page du scan) : 242 « en ce que il obéit » ; 243 « Si l'en objecte » ; 244, 270 « en actes » ; 264 « II, 22., dit » ; 265 « la voix de déduction » ;
+271 « le même acteur » ; 273 numéro « 2° » omis ; 274 « semblant former », « était » ; 279 « genéral » ; 283 « quel es êtres » ; 284 « réthorique » ; 290 « conservation inhérente » ;
+302 « qne », « connnoissance » ; 308 « raisonnnable » ; 310 « QUESTION LXXIII » (pour LXXXIII) ; 316 « facultédé signe » ; 318 guillemet jamais fermé ; 320 « il ait une autre », « sauroît ».
+
+Aucun écart de mots entre 1880 et 1855 dans ces pages.
+
 ## Écarts de mots : 1880 gardé
 
 Déjà relevés pour les q. 14 à 43 dans `A_REPRENDRE.txt`. Vus en plus aux q. 1 à 11 (page du scan ; 1880 / 1855) : 48 « s'explique » / « s'exprime » ;

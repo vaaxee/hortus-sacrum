@@ -1,4 +1,4 @@
-# Somme, Iª q. 50 à 78 : le français relu face au latin (2 janvier 2027)
+# Somme, Iª q. 50 à 83 : le français relu face au latin (2 janvier 2027)
 
 Chaque paragraphe du français de Lachat a été relu face au latin léonin (un lecteur, puis un contrôleur).
 Chaque point signalé a ensuite été vu sur l'image des deux éditions, 1880 et 1855.
@@ -37,6 +37,11 @@ Les deux éditions les portent. Rien n'est corrigé : la décision revient à l'
 | q. 76 a. 6, sed contra | III, 180 | l'accident est postérieur à la puissance | à la substance |
 | q. 77 a. 5, rép. 3 | III, 206 | produit par l'être sensible | par l'être qui sent |
 | q. 78 a. 4, corps | III, 231 | la puissance sensitive étant dans l'acte de l'organe | étant l'acte de l'organe |
+| q. 79 a. 2, obj. 1 | III, 239 | l'intellect est passif sous le rapport de la matière | toute chose est passive selon la matière |
+| q. 79 a. 4, corps | III, 249 | en traitant de l'acte possible | de l'intellect possible |
+| q. 79 a. 9, rép. 1 | III, 266 | toute sorte de participation suffit | toute sorte de partage (partition) |
+| q. 80 a. 2, rép. 2 | III, 284 | l'appétit naturel | l'appétit intellectif |
+| q. 82 a. 4, rép. 1 | III, 306 | ces puissances s'excluent réciproquement | s'incluent |
 
 ## Autres fautes du livre, gardées
 
@@ -57,3 +62,11 @@ Les deux éditions les portent aussi ; le sens général n'en souffre pas.
 - **Phrase du latin que Lachat n'a pas traduite** : q. 65 a. 2, corps, « Ulterius autem, singulae creaturae sunt propter perfectionem totius universi » (rien entre les deux phrases voisines, 1880 et 1855).
 
 Sans faute, après examen : q. 54 a. 1 rép. 3, « il l'est seulement dans l'expression » dit bien le latin.
+
+### Questions 79 à 83
+
+- **Renvois et noms** : q. 80 a. 2 corps, Metaph. XI → XII ; q. 82 a. 1 sed contra, De Trin. XII → XIII ; a. 3 obj. 3, Corinth. II, 13 → I Cor. XIII ; q. 83 a. 1 sed contra, Eccles. XV → Eccli. XV.
+- **Mots** : q. 79, annonce, 5° (le latin demande si l'intellect agent est un pour tous) ; a. 1 rép. 1 « une espèce » (latin : un esprit) ; a. 4 rép. 3 « ce qui fait l'ame toutes choses possibles », obscur ;
+  a. 7 rép. 3 « comparée » (latin : égalée) ; a. 13 corps « la lumière de notre intellect » (latin : la loi) ; q. 81 a. 2 rép. 2 « non-seulement… mais encore » (latin : non… mais) ;
+  q. 83 a. 3 rép. 2 « cette conclusion tient, ou bien… », phrase boiteuse.
+- **Guillemet jamais fermé** : q. 83 a. 3, corps.
