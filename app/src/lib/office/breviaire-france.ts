@@ -5,6 +5,7 @@
  */
 import type { Jour } from '../calendrier.ts';
 import { memoiresDeFrance } from '../propre-de-france.ts';
+import type { HeureFr } from './hugueny-fr.ts';
 
 export interface MemoireDeFrance {
 	fete: string;
@@ -12,11 +13,19 @@ export interface MemoireDeFrance {
 	/** L'office du jour pour lequel le livre donne cette règle. */
 	avec: string;
 	source: { ouvrage: string; edition: string; page: string; url: string; note?: string };
+	/** Français d'un livre ancien, ligne latine → ligne française ; le Commun est déjà dans Hugueny (hugueny-fr.ts). */
+	francais?: { source: MemoireDeFrance['source']; lignes: Record<string, string> };
 	veille?: string;
 	lecon9?: string;
 	laudes?: string;
 	vepres?: string;
 }
+/** Le français d'une heure, avec celui des mémoires posées. */
+export function avecLeFrancais(h: HeureFr | null | undefined, memoires: MemoireDeFrance[] = []): HeureFr | null | undefined {
+	if (!memoires.some((m) => m.francais)) return h;
+	return { apres: {}, strophes: [], ...h, lignes: Object.assign({}, h?.lignes, ...memoires.map((m) => m.francais?.lignes)) };
+}
+
 type JourLu = Pick<Jour, 'date' | 'office' | 'rang' | 'commemoraisons' | 'universel'>;
 
 let memoires: Promise<MemoireDeFrance[]> | null = null;

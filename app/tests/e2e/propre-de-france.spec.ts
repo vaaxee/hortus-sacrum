@@ -64,6 +64,26 @@ test('sainte Geneviève : sa mémoire aux vêpres du 2 janvier et à Laudes du 3
 	expect(erreurs).toEqual([]);
 });
 
+test('sainte Clotilde : sa mémoire en latin et en français, aux vêpres du 2 juin et à Laudes du 3', async ({ page }) => {
+	const erreurs = ecouter(page);
+	for (const [date, heure, francais] of [
+		['2027-06-02', 'vepres', /Vous êtes l.honneur de notre peuple/],
+		['2027-06-03', 'laudes', /Lorsque Clotilde eut invoqué Dieu/]
+	] as const) {
+		await page.goto(`/lecture/office?date=${date}&breviaire=romain&heure=${heure}`);
+		await expect(page.getByText(/S\. Clotildis Reginæ/).first()).toBeVisible({ timeout: 45_000 });
+		const bouton = page.getByRole('button', { name: 'Français' });
+		if ((await bouton.getAttribute('aria-pressed')) !== 'true' && (await bouton.getAttribute('aria-expanded')) !== 'true')
+			await bouton.click();
+		await expect(page.getByText(francais)).toBeVisible();
+		await expect(page.getByText(/regardez favorablement la nation française/)).toBeVisible();
+		await expect(page.locator('[data-test="source-de-france"]')).toContainText('Desclée De Brouwer');
+		await expect(page.locator('[data-test="manque-de-france"]')).toHaveCount(0);
+		expect(await tient(page)).toBe(true);
+	}
+	expect(erreurs).toEqual([]);
+});
+
 test('le réglage : une case, et le calendrier universel revient, puis la France', async ({ page }) => {
 	const erreurs = ecouter(page);
 	await page.goto('/profil/application');

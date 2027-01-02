@@ -3,6 +3,7 @@
  * Tout est déduit de l'historique déjà enregistré et synchronisé (faits des pratiques, coches de la liste) :
  * rien à stocker, sinon les couronnes déjà montrées (meta locale « couronnes-vues »).
  * Un jour manqué n'est jamais rattrapé : la série recommence (décision du 14 nov.).
+ * Chaque couronne a sa forme, qui dépend de ce que l'on a prié, et son tableau (design/Recompense.svelte).
  */
 import { MOIS_DEVOTION, NOMS_MOIS } from './calendrier.ts';
 import type { Jours, JoursParCle } from './couronnes-memoire.ts';
@@ -12,10 +13,16 @@ import type { Coche, ElementListe, Fait, Pratique } from './types.ts';
 
 export type Genre = 'serie' | 'mois' | 'constance' | 'lecture';
 
+/** Une prière de chaque jour donne une médaille ; un long effort, un retable ; une neuvaine, une image ; une lecture, une enluminure ; un mois, une couronne. */
+export type Forme = 'medaille' | 'retable' | 'image' | 'enluminure' | 'couronne';
+
 export interface Couronne {
 	/** Identité stable : sert à ne montrer la carte qu'une fois. */
 	id: string;
 	genre: Genre;
+	forme: Forme;
+	/** Œuvre de data/programme/illustrations.json : toujours une peinture, jamais une miniature. */
+	tableau: string;
 	/** Titre d'honneur, tiré de la tradition. */
 	titre: string;
 	/** La quête accomplie, dite en clair. */
@@ -36,6 +43,7 @@ interface Modele {
 	re: RegExp;
 	titre: string;
 	verset: string;
+	tableau: string;
 	grace?: string;
 	/** la grâce ne vaut que pour une série de cette longueur */ pour?: number;
 }
@@ -49,6 +57,7 @@ const SERIES: Modele[] = [
 		re: /premiers samedis/i,
 		titre: 'Enfant du Cœur Immaculé',
 		verset: 'Jn 19, 27',
+		tableau: 'immaculee-murillo-prado',
 		pour: 5,
 		grace:
 			'« Vois mon Cœur entouré des épines qu’y enfoncent les hommes ingrats, par leurs blasphèmes et leurs ingratitudes. Toi, du moins, tâche de me consoler et dis que tous ceux qui, pendant cinq mois, le premier samedi, se confesseront, recevront la sainte communion, réciteront un chapelet, me tiendront compagnie pendant quinze minutes en méditant sur les quinze mystères du Rosaire, en esprit de réparation, je promets de les assister à l’heure de la mort, avec toutes les grâces nécessaires pour le salut de leur âme. » (Pontevedra, 10 décembre 1925 ; La Porte Latine, FSSPX, « La grande promesse des premiers samedis ».)'
@@ -57,6 +66,7 @@ const SERIES: Modele[] = [
 		re: /premiers samedis/i,
 		titre: 'Enfant du Cœur Immaculé',
 		verset: 'Jn 19, 27',
+		tableau: 'immaculee-murillo-prado',
 		pour: 8,
 		grace:
 			'Pour qui fait les exercices de réparation huit premiers samedis de suite, une fois dans sa vie : indulgence plénière à l’article de la mort (S. C. du Saint-Office, 13 juin 1912 ; Ench. 1952, n° 367).'
@@ -65,50 +75,85 @@ const SERIES: Modele[] = [
 		re: /premiers vendredis/i,
 		titre: 'Consolateur du Sacré-Cœur',
 		verset: 'Ps 69, 21 | 68, 21',
+		tableau: 'epines-reni',
 		pour: 9,
 		grace:
 			'Une pratique qui était familière à la V. M.-M., et que Notre Seigneur lui avait suggérée, en lui faisant espérer, pour ceux qui l’observeraient, la grâce de la pénitence finale et celle de recevoir les sacrements de l’Église avant de mourir, c’est de faire une neuvaine de communions à cette intention et pour honorer le cœur de Jésus-Christ, en plaçant chacune de ces communions à chaque premier vendredi du mois, pendant neuf mois de suite. (P. F.-X. Gautrelet, S. J., Le premier vendredi de chaque mois sanctifié par la dévotion au Sacré-Cœur de Jésus, Lyon-Paris, Périsse, 1855, p. 12.)'
 	},
-	{ re: /montfort|consécration/i, titre: 'Esclave d’amour de Jésus en Marie', verset: 'Jn 19, 27' },
-	{ re: /douze samedis/i, titre: 'Couronne de douze étoiles', verset: 'Ap 12, 1' },
-	{ re: /sept dimanches.*immacul/i, titre: 'Lis de l’Immaculée', verset: 'Ct 2, 2' },
-	{ re: /sept dimanches.*joseph/i, titre: 'Familier de saint Joseph', verset: 'Mt 1, 24' },
-	{ re: /sept dimanches/i, titre: 'Fidèle des sept dimanches', verset: 'Ex 20, 8' },
-	{ re: /trentain/i, titre: 'Libérateur des âmes', verset: '2 M 12, 46' },
-	{ re: /immacul/i, titre: 'Servant de l’Immaculée', verset: 'Ct 4, 7' },
-	{ re: /sacré-c(œ|oe)ur/i, titre: 'Adorateur du Sacré-Cœur', verset: 'Mt 11, 29' },
-	{ re: /noël/i, titre: 'Veilleur de Bethléem', verset: 'Lc 2, 15' },
-	{ re: /assomption/i, titre: 'Cortège de l’Assomption', verset: 'Ct 8, 5' },
-	{ re: /nativité de notre-dame|nativité de la/i, titre: 'Héraut de l’Aurore', verset: 'Ct 6, 10 | 6, 9' },
-	{ re: /saint-esprit|pentecôte/i, titre: 'Temple de l’Esprit-Saint', verset: '1 Co 6, 19' },
-	{ re: /rosaire|chapelet/i, titre: 'Rosiériste de Marie', verset: 'Lc 1, 28' },
-	{ re: /toussaint|saints/i, titre: 'Concitoyen des saints', verset: 'Ep 2, 19' },
-	{ re: /joseph/i, titre: 'Familier de saint Joseph', verset: 'Mt 1, 24' },
-	{ re: /neuvaine/i, titre: 'Fidèle de la neuvaine', verset: 'Lc 18, 1' },
-	{ re: /./, titre: 'Fidèle jusqu’au bout', verset: 'Mt 24, 13' }
+	{ re: /montfort|consécration/i, titre: 'Esclave d’amour de Jésus en Marie', verset: 'Jn 19, 27', tableau: 'visitation-champaigne' },
+	{ re: /douze samedis/i, titre: 'Couronne de douze étoiles', verset: 'Ap 12, 1', tableau: 'immaculee-reni' },
+	{ re: /sept dimanches.*immacul/i, titre: 'Lis de l’Immaculée', verset: 'Ct 2, 2', tableau: 'immaculee-murillo' },
+	{ re: /sept dimanches.*joseph/i, titre: 'Familier de saint Joseph', verset: 'Mt 1, 24', tableau: 'famille-murillo' },
+	{ re: /sept dimanches/i, titre: 'Fidèle des sept dimanches', verset: 'Ex 20, 8', tableau: 'trinite-ribera' },
+	{ re: /trentain/i, titre: 'Libérateur des âmes', verset: '2 M 12, 45-46', tableau: 'tombeau-caravage' },
+	{ re: /immacul/i, titre: 'Servant de l’Immaculée', verset: 'Ct 4, 7', tableau: 'immaculee-murillo' },
+	{ re: /sacré-c(œ|oe)ur/i, titre: 'Adorateur du Sacré-Cœur', verset: 'Mt 11, 29', tableau: 'thomas-caravage' },
+	{ re: /noël/i, titre: 'Veilleur de Bethléem', verset: 'Lc 2, 15', tableau: 'bergers-mengs' },
+	{ re: /assomption/i, titre: 'Cortège de l’Assomption', verset: 'Ct 8, 5', tableau: 'assomption-reni' },
+	{ re: /nativité de notre-dame|nativité de la/i, titre: 'Héraut de l’Aurore', verset: 'Ct 6, 10 | 6, 9', tableau: 'anne-murillo' },
+	{ re: /saint-esprit|pentecôte/i, titre: 'Temple de l’Esprit-Saint', verset: '1 Co 6, 19', tableau: 'pentecote-maino' },
+	{ re: /rosaire|chapelet/i, titre: 'Rosiériste de Marie', verset: 'Lc 1, 28', tableau: 'rosaire-murillo' },
+	{ re: /toussaint|saints/i, titre: 'Concitoyen des saints', verset: 'Ep 2, 19-20', tableau: 'couronnement-velazquez' },
+	{ re: /joseph/i, titre: 'Familier de saint Joseph', verset: 'Mt 1, 24', tableau: 'joseph-reni' },
+	{ re: /neuvaine/i, titre: 'Fidèle de la neuvaine', verset: 'Lc 18, 1', tableau: 'vierge-sassoferrato' },
+	{ re: /./, titre: 'Fidèle jusqu’au bout', verset: 'Mt 24, 13', tableau: 'ange-gardien-murillo' }
 ];
 
-/** Titre d'honneur de chaque mois entier, avec son verset. */
-const MOIS: Record<number, [string, string]> = {
-	1: ['Héraut du saint Nom', 'Ph 2, 10'],
-	2: ['Hôte de Nazareth', 'Lc 2, 51'],
-	3: ['Familier de saint Joseph', 'Mt 1, 24'],
-	4: ['Adorateur du très saint Sacrement', 'Jn 6, 51 | 6, 51-52'],
-	5: ['Fleur du mois de Marie', 'Ct 2, 12'],
-	6: ['Disciple du Cœur de Jésus', 'Mt 11, 29'],
-	7: ['Serviteur du Précieux Sang', '1 P 1, 18-19'],
-	8: ['Enfant du Cœur Immaculé', 'Lc 2, 19'],
-	9: ['Compagnon de Notre-Dame des Douleurs', 'Lc 2, 35'],
-	10: ['Rosiériste de Marie', 'Lc 1, 28'],
-	11: ['Ami des âmes du purgatoire', '2 M 12, 46'],
-	12: ['Servant de l’Immaculée', 'Ct 4, 7']
+/** Titre d'honneur de chaque mois entier, avec son verset et son tableau. */
+const MOIS: Record<number, [titre: string, verset: string, tableau: string]> = {
+	1: ['Héraut du saint Nom', 'Ph 2, 9-11', 'bergers-mengs'],
+	2: ['Hôte de Nazareth', 'Lc 2, 51', 'famille-murillo'],
+	3: ['Familier de saint Joseph', 'Mt 1, 24', 'joseph-reni'],
+	4: ['Adorateur du très saint Sacrement', 'Jn 6, 51 | 6, 51-52', 'hostie-ingres'],
+	5: ['Fleur du mois de Marie', 'Ct 2, 11-13', 'vierge-bouguereau'],
+	6: ['Disciple du Cœur de Jésus', 'Mt 11, 29', 'bon-pasteur-murillo'],
+	7: ['Serviteur du Précieux Sang', 'Ep 2, 13', 'crucifixion-velazquez'],
+	8: ['Enfant du Cœur Immaculé', 'Lc 2, 19', 'vierge-sassoferrato'],
+	9: ['Compagnon de Notre-Dame des Douleurs', 'Lc 2, 34-35', 'pieta-bouguereau'],
+	10: ['Rosiériste de Marie', 'Lc 1, 28', 'rosaire-murillo'],
+	11: ['Ami des âmes du purgatoire', '2 M 12, 45-46', 'carmel-aguilera'],
+	12: ['Servant de l’Immaculée', 'Ct 4, 7', 'immaculee-murillo-prado']
 };
 
 /** Paliers de constance : jours de suite sans manquer une ligne quotidienne. */
-const PALIERS: [number, string, string][] = [
-	[40, 'Compagnon du désert', 'Mt 4, 1-2'],
-	[365, 'Colonne du temple', 'Ap 3, 12']
+const PALIERS: [jours: number, titre: string, verset: string, tableau: string][] = [
+	[40, 'Compagnon du désert', 'Mt 4, 1-2', 'jean-baptiste-murillo'],
+	[365, 'Colonne du temple', 'Ap 3, 12', 'presentation-champaigne']
 ];
+/** Tableau propre à une prière de chaque jour. Sainte Brigitte garde celui du palier (monitum du Saint-Office, 28 janvier 1954). */
+const TABLEAUX: Record<string, string> = {
+	'prog:priere-du-matin': 'bon-pasteur-murillo',
+	'prog:angelus': 'annonciation-murillo',
+	'prog:chapelet': 'rosaire-murillo',
+	'prog:petite-couronne': 'vierge-bouguereau',
+	'prog:couronne-angelique': 'michel-reni',
+	'prog:salut-plaies': 'resurrection-seghers',
+	'prog:priere-du-soir': 'emmaus-velazquez'
+};
+
+/**
+ * Titres qui conviennent à tous (1er janvier 2027). Une couronne achevée avant garde celui qu'elle a reçu : la date
+ * d'achèvement suffit à trancher, sans rien enregistrer.
+ */
+const TITRES_NEUFS_DEPUIS = '2027-01-04';
+const TITRES_NEUFS: Record<string, string> = {
+	'Consolateur du Sacré-Cœur': 'Consolation du Sacré-Cœur',
+	'Libérateur des âmes': 'Délivrance des âmes',
+	'Servant de l’Immaculée': 'Au service de l’Immaculée',
+	'Adorateur du Sacré-Cœur': 'Adoration du Sacré-Cœur',
+	'Veilleur de Bethléem': 'Veille à Bethléem',
+	'Familier de saint Joseph': 'Dans la maison de saint Joseph',
+	'Héraut de l’Aurore': 'L’annonce de l’Aurore',
+	'Concitoyen des saints': 'Dans la cité des saints',
+	'Héraut du saint Nom': 'À la gloire du saint Nom',
+	'Adorateur du très saint Sacrement': 'Adoration du très saint Sacrement',
+	'Serviteur du Précieux Sang': 'Au prix du Précieux Sang',
+	'Compagnon de Notre-Dame des Douleurs': 'Auprès de Notre-Dame des Douleurs',
+	'Ami des âmes du purgatoire': 'Secours des âmes du purgatoire',
+	'Compagnon du désert': 'Quarantaine au désert',
+	'Héraut de l’Évangile': 'L’annonce de l’Évangile'
+};
+const titreAu = (titre: string, date: string) => (date < TITRES_NEUFS_DEPUIS ? titre : (TITRES_NEUFS[titre] ?? titre));
 
 /** Date en clair, avec « 1er » : 1er décembre 2026. */
 export const dateFr = (iso: string) =>
@@ -142,7 +187,10 @@ function deSeries(pratiques: Pratique[], parPratique: JoursParCle, aujourdhui: s
 			out.push({
 				id: `serie:${p.id}:${s[0].date}`,
 				genre: 'serie',
-				titre: modele.titre,
+				// une neuvaine ou une octave se suit d'un jour à l'autre ; les samedis, les dimanches et les longues préparations font un retable
+				forme: s.length <= 10 && lendemain(s[0].date) === s[1]?.date ? 'image' : 'retable',
+				tableau: modele.tableau,
+				titre: titreAu(modele.titre, date),
 				verset: modele.verset,
 				quete: `${p.titre}, ${s.length} sur ${s.length}`,
 				date,
@@ -186,11 +234,13 @@ function deMois(liste: ElementListe[], parLigne: JoursParCle, aujourdhui: string
 			if (!tous) continue;
 			const fois = (parMois.get(String(mo)) ?? 0) + 1;
 			parMois.set(String(mo), fois);
-			const [titre, verset] = MOIS[mo];
+			const [titre, verset, tableau] = MOIS[mo];
 			out.push({
 				id: `mois:${m}`,
 				genre: 'mois',
-				titre,
+				forme: 'couronne',
+				tableau,
+				titre: titreAu(titre, fin),
 				verset,
 				date: fin,
 				fois,
@@ -213,14 +263,16 @@ function deConstance(liste: ElementListe[], parLigne: JoursParCle, aujourdhui: s
 		let debut = jours[0],
 			long = 1;
 		const verifier = (d: string) => {
-			for (const [palier, titre, verset] of PALIERS) {
+			for (const [palier, titre, verset, tableau] of PALIERS) {
 				if (long !== palier) continue;
 				const n = (fois.get(palier) ?? 0) + 1;
 				fois.set(palier, n);
 				out.push({
 					id: `constance:${e.id}:${palier}:${debut}`,
 					genre: 'constance',
-					titre,
+					forme: 'medaille',
+					tableau: TABLEAUX[e.id] ?? tableau,
+					titre: titreAu(titre, d),
 					verset,
 					date: d,
 					fois: n,
@@ -243,17 +295,29 @@ function deConstance(liste: ElementListe[], parLigne: JoursParCle, aujourdhui: s
 }
 
 /** Lectures : chaque Évangile lu en entier (coches « lecture:Mt 5 »), puis les quatre. */
-const EVANGILES: [string, string, string][] = [
-	['Mt', 'Disciple de saint Matthieu', 'Mt 28, 19-20'],
-	['Mc', 'Disciple de saint Marc', 'Mc 16, 15'],
-	['Lc', 'Disciple de saint Luc', 'Lc 1, 3-4'],
-	['Jn', 'Disciple de saint Jean', 'Jn 20, 31']
+const EVANGILES: [abr: string, titre: string, verset: string, tableau: string][] = [
+	['Mt', 'Disciple de saint Matthieu', 'Mt 28, 19-20', 'matthieu-caravage'],
+	['Mc', 'Disciple de saint Marc', 'Mc 16, 15', 'ascension-dore'],
+	['Lc', 'Disciple de saint Luc', 'Lc 21, 33', 'annonciation-gentileschi'],
+	['Jn', 'Disciple de saint Jean', 'Jn 20, 31', 'thomas-caravage']
 ];
+const TOUS_LES_EVANGILES: [verset: string, tableau: string] = ['Is 52, 7', 'transfiguration-raphael'];
+
+/** Les versets et les tableaux que l'app peut montrer, pour les contrôles (couronnes.test.ts). */
+export const MODELES = [
+	...SERIES.map((m) => [m.verset, m.tableau]),
+	...Object.values(MOIS).map((m) => m.slice(1)),
+	...PALIERS.map((p) => p.slice(2)),
+	...EVANGILES.map((e) => e.slice(2)),
+	TOUS_LES_EVANGILES,
+	...Object.values(TABLEAUX).map((t) => [PALIERS[0][2], t])
+] as [verset: string, tableau: string][];
+
 function deLectures(parLigne: JoursParCle): Couronne[] {
 	const premierJour = (jours: Jours | undefined) => [...(jours?.keys() ?? [])].sort().at(0);
 	const out: Couronne[] = [];
 	const fins: string[] = [];
-	for (const [abr, titre, verset] of EVANGILES) {
+	for (const [abr, titre, verset, tableau] of EVANGILES) {
 		const n = LIVRES[abr]?.chapitres ?? 0;
 		const dates = Array.from({ length: n }, (_, i) => premierJour(parLigne.get(`lecture:${abr} ${i + 1}`)));
 		if (!n || dates.some((d) => !d)) continue;
@@ -262,6 +326,8 @@ function deLectures(parLigne: JoursParCle): Couronne[] {
 		out.push({
 			id: `lecture:${abr}`,
 			genre: 'lecture',
+			forme: 'enluminure',
+			tableau,
 			titre,
 			verset,
 			date,
@@ -270,12 +336,15 @@ function deLectures(parLigne: JoursParCle): Couronne[] {
 		});
 	}
 	if (fins.length === 4) {
+		const date = fins.sort().at(-1)!;
 		out.push({
 			id: 'lecture:evangiles',
 			genre: 'lecture',
-			titre: 'Héraut de l’Évangile',
-			verset: 'Is 52, 7',
-			date: fins.sort().at(-1)!,
+			forme: 'enluminure',
+			tableau: TOUS_LES_EVANGILES[1],
+			titre: titreAu('Héraut de l’Évangile', date),
+			verset: TOUS_LES_EVANGILES[0],
+			date,
 			fois: 1,
 			quete: 'Les quatre Évangiles lus en entier'
 		});
@@ -338,7 +407,7 @@ function calculerEnCours(p: Donnees): EnCours[] {
 		const passes = e.serie.filter((o) => o.date < aujourdhui);
 		if (e.phase !== 'en_cours' || e.faites === e.serie.length || passes.some((o) => !faits.has(o.date))) continue;
 		const m = SERIES.find((x) => x.re.test(pr.titre)) ?? SERIES[SERIES.length - 1];
-		out.push({ id: pr.id, genre: 'serie', titre: m.titre, quete: pr.titre, fait: e.faites, total: e.serie.length });
+		out.push({ id: pr.id, genre: 'serie', titre: titreAu(m.titre, aujourdhui), quete: pr.titre, fait: e.faites, total: e.serie.length });
 	}
 	const parLigne = p.coches;
 	const [an, mo, jour] = aujourdhui.split('-').map(Number);
@@ -355,7 +424,7 @@ function calculerEnCours(p: Donnees): EnCours[] {
 		out.push({
 			id: 'mois',
 			genre: 'mois',
-			titre: MOIS[mo][0],
+			titre: titreAu(MOIS[mo][0], aujourdhui),
 			quete: MOIS_DEVOTION[mo]?.nom ?? 'Dévotion du mois',
 			fait: suivis,
 			total: new Date(an, mo, 0).getDate()
