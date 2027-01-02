@@ -251,7 +251,7 @@ ne donne pas envie de prier, elle n'entre pas ; mieux vaut un saint sans image. 
 statue du curé d'Ars, la photographie de sainte Bernadette.
 
 Planche de vingt-cinq peintures montrée à l'utilisateur ; sa réponse : « Tableaux refusés : 11. » Le n° 11 est la Jeanne d'Arc
-de Bastien-Lepage : elle n'entre pas ; Jeanne reste sans image. Les vingt-quatre autres sont dans l'app (liens et
+de Bastien-Lepage : elle n'entre pas (sa remplaçante : plus bas). Les vingt-quatre autres sont dans l'app (liens et
 inventaires : `docs/notes_sources/illustrations.md`) :
 
 - `matthieu-dolci` : Saint Matthieu écrit son Évangile, Carlo Dolci, XVIIe siècle
@@ -284,11 +284,14 @@ Comment elles passent :
 - **`peints`** (`illustrations.json`) : les dix-sept sujets qui ont maintenant leur peinture. En latine et en française, leurs
   images plates ne sortent plus, même un jour sur deux. En grecque, rien ne change pour eux : ces peintures n'y paraissent pas.
   Les bréviaires gardent l'œuvre médiévale d'abord. Aucune image livrée n'est retirée.
-- **Saints nouveaux** : Vincent de Paul, Bruno, Hilaire, Remi ; Clotilde dans ses prières seulement (au propre de France elle
-  n'est que mémoire). Louis a une seconde peinture.
+- **Saints nouveaux** : Vincent de Paul, Bruno, Hilaire, Remi ; Clotilde dans ses prières et les années où elle a son office
+  au propre de France (2026, 2030). Louis a une seconde peinture.
 - **À savoir** : le saint Louis de Champaigne a le visage du poète Vincent Voiture, et le titre le dit. Clotilde, à gauche du
   Baptême de Clovis, est nommée par la notice de Reims. Les photographies de Reims n'existent, sans formulaire, qu'en 1024
   points de haut : elles restent à cette taille.
+- **Jeanne d'Arc** : deux autres peintures montrées ; réponse de l'utilisateur : « Sainte Jeanne d'Arc : l'étendard. »
+  `jeanne-matejko`, détail d'une esquisse de Jan Matejko, 1883. Elle paraît le jour de son office et dans ses prières. Le
+  dimanche de sa solennité garde l'image de son propre office : le calendrier n'y met qu'une note.
 
 ## Hors ligne
 

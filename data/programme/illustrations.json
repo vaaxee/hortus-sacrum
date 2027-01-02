@@ -596,6 +596,18 @@
       }
     },
     {
+      "sujets": ["sainte-jeanne-d-arc"],
+      "quand": {
+        "office": "^Ste Jeanne d’Arc"
+      }
+    },
+    {
+      "sujets": ["sainte-clotilde"],
+      "quand": {
+        "office": "^Ste Clotilde"
+      }
+    },
+    {
       "sujets": ["saint-louis"],
       "quand": {
         "office": "^S\\. Louis, Roi"
@@ -790,6 +802,7 @@
     "prog:neuvaine-sept-douleurs-septembre": ["douleurs"],
     "prog:neuvaine-sept-douleurs-careme": ["douleurs"],
     "prog:trentaine-sainte-vierge": ["vierge"],
+    "plan:premier-samedi-du-mois": ["vierge"],
     "prog:neuvaine-saint-francois": ["saint-francois"],
     "prog:ames-du-soir": ["purgatoire"],
     "prog:sainte-famille": ["famille"],
@@ -2032,6 +2045,10 @@
       {
         "nom": "clotilde",
         "sujets": ["sainte-clotilde"]
+      },
+      {
+        "nom": "jeanne d.arc",
+        "sujets": ["sainte-jeanne-d-arc"]
       }
     ],
     "suite": [
@@ -11660,6 +11677,27 @@
       "couleur": 21.4,
       "fond": "#6c543c",
       "grand": [1200, 1535]
+    },
+    {
+      "id": "jeanne-matejko",
+      "genre": "tableau",
+      "classique": true,
+      "sujets": ["sainte-jeanne-d-arc"],
+      "titre": "Jeanne d’Arc entre à Reims (détail d’une esquisse)",
+      "auteur": "Jan Matejko",
+      "date": "1883",
+      "musee": "Musée national, Cracovie",
+      "inventaire": "MNK II-a-383",
+      "licence": "CC0",
+      "page": "https://zbiory.mnk.pl/en/search-result/advance/catalog/360437",
+      "fichier": "https://cdn-zbiory.mnk.pl/upload/multimedia/9c/95/9c95cd784c4e2f43e950bcf6654c789d.jpg",
+      "recadrage": [44.5, 4.6, 25.9, 37.1],
+      "centre": [50, 55],
+      "l": 560,
+      "h": 718,
+      "couleur": 15.8,
+      "fond": "#8a6541",
+      "grand": [1184, 1519]
     }
   ],
   "grecques": [

@@ -774,7 +774,13 @@
    "fr": "D'ou viennent les guerres et les procès entre vous ? N'est-ce pas de là ? des convoitises qui combattent en vos membres ?",
    "page": "29",
    "source": "t9",
-   "lecture": "« D'ou » : petites capitales sans accent"
+   "lecture": "« D'ou » : petites capitales sans accent",
+   "a_l_ecran": [
+    [
+     "D'ou viennent",
+     "D'où viennent"
+    ]
+   ]
   },
   {
    "la_sha1": "748e65097c81",
@@ -1071,7 +1077,13 @@
    "fr": "cherchant quel temps et quelles circonstances leur manifestait l'Esprit du Christ qui était en eux ; prédisant les souffrances et les gloires postérieures du Chirst.",
    "page": "38",
    "source": "t9",
-   "lecture": "« Chirst » : ainsi imprimé"
+   "lecture": "« Chirst » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "Chirst",
+     "Christ"
+    ]
+   ]
   },
   {
    "la_sha1": "baf4424d4156",
@@ -1216,7 +1228,13 @@
    "fr": "Jusqu'a présent, dit-il, vous n'avez rien demandé en mon nom. Demandez et vous recevrez, afin que votre joie soit entière. Ce qu'il appelle joie entière, ce n'est point une joie charnelle, mais une joie spirituelle ; et quand elle sera telle qu'on ne pourra plus rien y ajouter, alors sans aucun doute elle sera entière. Tout ce que nous demandons doit donc appartenir aux moyens d'acquérir cette joie et c'est au nom du Christ qu'il nous faut le demander, si nous comprenons ce qu'est la grâce divine, si nous aspirons vraiment à la vie bienheureuse. Demander toute autre chose, c'est ne rien demander, non pas qu'il n'existe absolument rien autre chose, mais parce qu'en comparaison d'un si grand bien, tout ce qu'on peut désirer d'autre n'est rien.",
    "page": "47",
    "source": "t9",
-   "lecture": "« Jusqu'a » : petites capitales sans accent"
+   "lecture": "« Jusqu'a » : petites capitales sans accent",
+   "a_l_ecran": [
+    [
+     "Jusqu'a présent",
+     "Jusqu'à présent"
+    ]
+   ]
   },
   {
    "la_sha1": "d054335f7f87",
@@ -1436,7 +1454,13 @@
    "fr": "Et si c'est comme chrétien, qu'il ne rougisse point, mais qu'il glorifie Dieu en ce monde.",
    "page": "59",
    "source": "t9",
-   "lecture": "« en ce monde » pour *in isto nómine* : ainsi imprimé"
+   "lecture": "« en ce monde » pour *in isto nómine* : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "glorifie Dieu en ce monde",
+     "glorifie Dieu en ce nom"
+    ]
+   ]
   },
   {
    "la_sha1": "4a2a27d60129",

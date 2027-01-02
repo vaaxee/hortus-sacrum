@@ -581,7 +581,8 @@ la reprise suit le latin livré, avec les mots du répons entier.
 **1er-5 janvier** (2 janvier 2027), `hugueny/circoncision-temps.json`, 344 pièces (fascicule II du temps, pp. 43-239). Double lecture et contre-lecture de
 toutes les pages, sans écart de texte ; doutes tranchés sur l'image.
 
-**Coquilles des 1er-5 janvier : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+**Coquilles des 1er-5 janvier : n° 1 à 13 corrigées à l'écran**
+(accord de l'utilisateur du 2 janvier 2027, rapporté par la session principale : « Coquilles du bréviaire : tout corriger. ») ; `fr` garde la forme imprimée, `a_l_ecran` donne la forme montrée.
 
 1. P. 206, hymne de Laudes du Saint Nom : « Seigneur, baignez-vous de votre lumière » (*nos illústra lúmine*) → « baignez-nous ».
 2. P. 213, antienne de l'octave de saint Jean : « Celui-ci. est Jean » → « Celui-ci est Jean ».
@@ -601,7 +602,7 @@ toutes les pages, sans écart de texte ; doutes tranchés sur l'image.
 **Temps pascal, 1. De Quasimodo au samedi de la IIIe semaine après Pâques** (2 janvier 2027), `hugueny/quasimodo-temps.json`, 565 pièces (fascicule VIII du
 temps, pp. 5-193). Double lecture et contre-lecture de toutes les pages, sans écart de texte ; doutes tranchés sur l'image.
 
-**Coquilles du fascicule VIII : à soumettre, rien de corrigé, sauf le n° 14.** `fr` garde la forme imprimée.
+**Coquilles du fascicule VIII : n° 1 à 19 corrigées à l'écran** (même accord du 2 janvier 2027).
 
 | n° | imprimé | proposé | page | raison |
 | --- | --- | --- | --- | --- |
@@ -637,7 +638,7 @@ Seconde attestation : *Breviarium Romanum*, Pars verna, Ratisbonne, Pustet, appr
 **Saints d'avril** (2 janvier 2027), `hugueny/saints-avril.json`, 149 pièces (fascicule IV des saints, pp. 26-114). Double lecture et contre-lecture de toutes les pages ; la
 contre-lecture a retrouvé un verset sauté (Isaïe, XI, 3-4, à cheval sur les pp. 27-28) et un guillemet fermant, ajoutés d'après l'image.
 
-**Coquilles des saints d'avril : à soumettre, rien de corrigé, sauf le n° 4.** `fr` garde la forme imprimée.
+**Coquilles des saints d'avril : n° 1 à 9 corrigées à l'écran** (même accord du 2 janvier 2027).
 
 | n° | imprimé | proposé | page | raison |
 | --- | --- | --- | --- | --- |
@@ -657,7 +658,10 @@ Douteux, **non proposés** : « l'héritage paternel » (103) et « par son pèr
 lecture et contre-lecture de toutes les pages : aucun écart. Les versets de saint Pierre et de saint Jacques déjà transcrits ailleurs gardent le français de leur
 première place.
 
-**Coquilles du fascicule IX, pp. 4-66 : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+**Mêmes formes à d'autres endroits, hors de la liste accordée** (trouvées en corrigeant, **à soumettre, rien de corrigé**) : « par le Saint Esprit envoyé du Ciel » (IX, 38) ;
+« le Père et le Saint Esprit » (III, 5) ; « Dieu tout puissant » (Carême, 116). « Saint Esprit » dans les hymnes en vers (XIV et 3) n'est pas proposé.
+
+**Coquilles du fascicule IX, pp. 4-66 : n° 1 à 4 corrigées à l'écran** (même accord du 2 janvier 2027).
 
 | n° | imprimé | proposé | page | raison |
 | --- | --- | --- | --- | --- |
@@ -665,3 +669,24 @@ première place.
 | 2 | les gloires postérieures du Chirst | Christ | 38 | lettres |
 | 3 | Jusqu'a présent | Jusqu'à | 47 | accent, sur des petites capitales |
 | 4 | qu'il glorifie Dieu en ce monde | en ce nom | 59 | latin *in isto nómine* |
+
+**De l'Ascension à la vigile de la Pentecôte** (2 janvier 2027), `hugueny/ascension-temps.json`, 311 pièces (fascicule IX du temps, pp. 64-203). Double lecture et
+contre-lecture de toutes les pages : aucun écart de mot. Un répons pris p. 107 avec deux *alléluia* a été remplacé par celui de la p. 85, qui en a trois comme le latin.
+
+**Coquilles du fascicule IX, pp. 64-203 : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+
+| n° | imprimé | proposé | page | raison |
+| --- | --- | --- | --- | --- |
+| 1 | le monde créé (…) fléchissent le genou | fléchisse | 67 | accord |
+| 2 | toute vérité, alléluia, | alléluia. | 133 | fin du répons, point p. 202 |
+| 3 | Par la se font connaître | Par là | 142 | accent |
+| 4 | nous obtiendront plus tard | obtiendrons | 174 | accord |
+| 5 | mes bien aimés | bien-aimés | 184 | trait d'union, comme ailleurs |
+| 6 | cent-vingt personnes | cent vingt | 188 | trait d'union |
+
+Douteux, **non proposés** : « il vous enverra » (84) pour *dabit* ; « du Père » (122), que le latin n'a pas à cet endroit. P. 97, « ℟. Vous qui montez » est un
+verset : le signe suit le latin.
+
+**Latin corrigé** : deux fautes de Divinum Officium, et non du livre, par `engine/office/corrections_latin.json`. Jour octave de l'Ascension, leçon V : *interúntur*
+pour *inferúntur* (Hugueny, p. 175 ; Pustet, 1927, p. 602). Le lendemain, leçon V : *In illo ítaque (…) impósuit* donné deux fois de suite (Hugueny, p. 185 ; Pustet,
+1927, p. 606). Les deux livres sont vus sur l'image.

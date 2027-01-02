@@ -274,14 +274,16 @@ janvier** (même jour, branche `claude/hugueny-saints-janvier`) : `hugueny/saint
 **Épiphanie et temps après l'Épiphanie** (2 janvier, branche `claude/hugueny-epiphanie`) : `hugueny/epiphanie-temps.json`, 637 pièces, du 5 janvier au soir au
 samedi avant la Septuagésime (fasc. III et IV du temps ; plan, § 20).
 **1er-5 janvier** (2 janvier, branche `claude/hugueny-circoncision`) : `hugueny/circoncision-temps.json`, 344 pièces, Circoncision, Saint Nom de Jésus,
-octaves, vigile de l'Épiphanie (fasc. II du temps ; plan, § 21). Ses 13 coquilles sont soumises, non corrigées : audit. Janvier à l'octave de Pâques est fini.
+octaves, vigile de l'Épiphanie (fasc. II du temps ; plan, § 21). Ses 13 coquilles sont corrigées à l'écran (accord du 2 janvier 2027). Janvier à l'octave de Pâques est fini.
 **Temps pascal, 1** (2 janvier, branche `claude/hugueny-temps-pascal-1`) : `hugueny/quasimodo-temps.json`, 565 pièces, de Quasimodo au samedi de la IIIe
-semaine après Pâques, saint Joseph et son octave compris (fasc. VIII du temps ; plan, § 22). Ses coquilles (18, et une déjà accordée ailleurs) sont à soumettre, et un endroit du latin du
+semaine après Pâques, saint Joseph et son octave compris (fasc. VIII du temps ; plan, § 22). Ses 19 coquilles sont corrigées à l'écran (même accord), et un endroit du latin du
 14 avril à vérifier : audit. **Saints d'avril** (2 janvier, branche
-`claude/hugueny-saints-avril`) : `hugueny/saints-avril.json`, 149 pièces, Annonciation comprise (fasc. IV des saints ; plan, § 23). Huit coquilles à soumettre (une neuvième déjà accordée ailleurs).
+`claude/hugueny-saints-avril`) : `hugueny/saints-avril.json`, 149 pièces, Annonciation comprise (fasc. IV des saints ; plan, § 23). Ses neuf coquilles sont corrigées à l'écran (même accord).
 **IVe dimanche après
 Pâques à la veille de l'Ascension** (2 janvier, branche `claude/hugueny-rogations`) : `hugueny/rogations-temps.json`, 203 pièces (fasc. IX, pp. 4-66 ; plan, § 24) ;
-quatre coquilles à soumettre ; latin du 14 avril corrigé. **Suite** : Ascension à la vigile de la Pentecôte, saints de mai, puis le reste de l'année.
+quatre coquilles corrigées (PR à part) ; latin du 14 avril corrigé. **Ascension à la vigile de la
+Pentecôte** (2 janvier, branche `claude/hugueny-ascension`) : `hugueny/ascension-temps.json`, 311 pièces (fasc. IX, pp. 64-203 ; plan, § 25) ; six coquilles à
+soumettre ; latin des 13 et 14 mai corrigé. **Suite** : saints du 1er au 15 mai (fasc. V des saints), Pentecôte (fasc. X du temps), puis le reste de l'année.
 Les 64 coquilles des cinq premiers lots de propres sont corrigées à l'écran (accords du 1er janvier 2027) : audit. Trois mots du latin de Divinum
 Officium suivent le bréviaire imprimé : table `engine/office/corrections_latin.json`, appliquée à la génération ; toute correction du latin passe par elle.
 Celles des saints de janvier (14, le n° 12 est laissé) et de l'Épiphanie (12) le sont aussi (accord du 2 janvier 2027).
@@ -862,8 +864,8 @@ Deuxième livre (branche `claude/introduction-vie-devote`) : l'Introduction à l
 1909). « Un passage par jour » y donne le chapitre entier. Doutes et fautes gardées :
 `docs/audits/INTRODUCTION_VIE_DEVOTE_2027-01-01.md`.
 Troisième livre (2 janv. 2027, branche `claude/combat-spirituel`) : le Combat spirituel, traduction du P. Brignon (Montréal, 1912).
-Sa couverture est toujours une peinture (`PEINTURE_SEULE`, `galerie-lecture.ts`). Doutes et fautes gardées, à soumettre à
-l'utilisateur : `docs/audits/COMBAT_SPIRITUEL_2027-01-02.md`.
+Sa couverture est toujours une peinture (`PEINTURE_SEULE`, `galerie-lecture.ts`). Doutes, et fautes de l'imprimé corrigées à la
+demande de l'utilisateur (`revision` 2) : `docs/audits/COMBAT_SPIRITUEL_2027-01-02.md`.
 
 ## Dévotions en galerie (1er janv. 2027, branche `claude/lecture-devotions`)
 
@@ -1108,6 +1110,13 @@ Remarque de l'utilisateur : la dévotion des premiers samedis ne se voyait pas d
 sous le Chapelet. Elle a maintenant sa ligne, comme le premier vendredi (`programme.json › plan › premier-samedi-du-mois`),
 avec `jardin:premiers-samedis-du-mois` : la demande de Notre-Dame à Pontevedra, les quatre exercices, la promesse. Le texte
 et le compte de la série ne changent pas ; la ligne se coche à part du Chapelet.
+
+**Ses prières** (2 janv., branche `claude/premiers-samedis-prieres`). Remarque de l'utilisateur : la page expliquait la dévotion sans rien
+donner à prier. Suivent maintenant, sous la demande de Notre-Dame : la prière en réparation des injures contre la sainte Vierge
+(`thesaurisons:reparation-injures-sainte-vierge`, *Thésaurisons* n° 281 ; Ench. 1952, n° 329, 500 jours), la consécration au Cœur de Marie
+(Desgenettes, 1852), et, repliée, l'explication des quinze mystères de saint Alphonse (1841) pour le quart d'heure de méditation. Confession,
+communion et chapelet gardent leurs propres lignes. L'explication de saint Alphonse ne sert au Chapelet que le vendredi : rien n'est dit deux fois.
+L'autre acte de réparation (Ench. 1952, n° 328) n'a pas de français ancien trouvé : `A_FOURNIR.md`.
 
 ## Siège apostolique vacant (2 janv. 2027, branche `claude/siege-vacant`)
 
