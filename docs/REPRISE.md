@@ -307,8 +307,14 @@ le test compare l'ordre et le latin à Prime du Bréviaire livré.
 Première tranche, tomes I à XI et XV (68 lectures, dont saint Alban au t. XII) : les colonnes mêlées par la lecture automatique sont relues sur
 l'image. Relues trois fois de plus le 1er janvier 2027 (2 311 corrections), puis les 1 030 dernières pages, en entier (branche
 `claude/gueranger-pages-restantes`, 275 mots et 30 suites d'alinéas). Tomes XII à XIV et fin du t. XV : faits le 2 janvier 2027
-(branche `claude/gueranger-tomes-12-14`, 49 lectures, 810 pages). `app/src/lib/gueranger-colonnes.test.ts` garde les quinze tomes. **Suite** : séparer
-les jours collés à la veille (saint Laurent, saint Louis, saint Martin…), dans tous les tomes. Liste, coquilles gardées, pages non relues : `docs/audits/GUERANGER_COLONNES_2026-12-30.md`.
+(branche `claude/gueranger-tomes-12-14`, 49 lectures, 810 pages). `app/src/lib/gueranger-colonnes.test.ts` garde les quinze tomes. Liste, coquilles gardées, pages non relues : `docs/audits/GUERANGER_COLONNES_2026-12-30.md`.
+
+## Guéranger : chaque jour sa lecture (2 janv. 2027, branche `claude/gueranger-jours-propres`)
+
+Le découpage d'origine avait laissé 113 jours à la suite d'un autre : la Chandeleur sous saint Pierre Nolasque, saint Martin sous le 9 novembre,
+presque tout le temps pascal sous le 2e dimanche après Pâques. Chaque jour a maintenant sa lecture (`jours_separes.tsv`), **ajoutée en fin de
+tome** : aucun rang ne change, les corrections de l'utilisateur restent à leur place. Fêtes de dimanche mises à leur date de 1954. Essai :
+`app/src/lib/gueranger-jours.test.ts`. Détail et textes encore absents : `docs/audits/GUERANGER_JOURS_2027-01-02.md`.
 
 ## Oraison à saint Gabriel (29 déc., branche `claude/oraison-saint-gabriel`)
 

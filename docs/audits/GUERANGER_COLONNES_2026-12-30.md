@@ -55,8 +55,7 @@ qui en a refusé deux.
   au t. XIV). À relire sur l'image.
 - T. XIV, p. 270 : le bord de la page est caché par la reliure ; les mots perdus sont marqués […] (`A_FOURNIR.md`).
 - Quelques points mis pour des virgules peuvent rester, là où les deux lectures automatiques s'accordaient.
-- **Jours collés à la veille** : dans plusieurs tomes, la lecture d'un jour (saint Laurent, saint Louis, saint Martin…) suit celle de la veille
-  dans la même entrée. Rien n'est perdu, mais elle ne se montre pas à son jour. À séparer dans une PR à part.
+- Jours collés à la veille : séparés le 2 janvier 2027 (`GUERANGER_JOURS_2027-01-02.md`).
 
 ## Coquilles imprimées, gardées telles quelles (choix)
 - T. III et IV : « cemplex », « alaciter ».
