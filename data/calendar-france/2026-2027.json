@@ -6,6 +6,22 @@
     "Ste Geneviève, Vierge"
    ]
   },
+  "2027-01-10": {
+   "mentions": [
+    {
+     "fete": "France/solennite-epiphanie",
+     "texte": "En France, solennité de l’Épiphanie, remise à ce dimanche"
+    }
+   ]
+  },
+  "2027-05-30": {
+   "mentions": [
+    {
+     "fete": "France/solennite-fete-dieu",
+     "texte": "En France, solennité de la Fête-Dieu, remise à ce dimanche"
+    }
+   ]
+  },
   "2027-06-03": {
    "commemoraisons": [
     "Ste Clotilde, Reine, Veuve"
@@ -43,6 +59,14 @@
     "source": "Missæ propriæ ad usum insignis Ecclesiæ Carnutensis, 1921, p. 31 ; français : Propre du diocèse de Strasbourg, 1949, p. 50."
    },
    "notice_martyrologe": "À Rouen, sainte Jeanne d’Arc, Vierge, nommée la “Pucelle d’Orléans”. Après avoir courageusement combattu pour sa patrie, elle fut livrée au pouvoir des ennemis, condamnée par un jugement inique et brûlée vive. […]"
+  },
+  "2027-07-04": {
+   "mentions": [
+    {
+     "fete": "France/solennite-pierre-et-paul",
+     "texte": "En France, solennité des saints Pierre et Paul, remise à ce dimanche"
+    }
+   ]
   },
   "2027-07-19": {
    "rang": "dbl maj.",

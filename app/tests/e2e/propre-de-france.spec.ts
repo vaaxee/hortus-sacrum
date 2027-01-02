@@ -40,6 +40,24 @@ for (const theme of ['jour', 'nuit'])
 		expect(erreurs).toEqual([]);
 	});
 
+test('les solennités remises au dimanche : une ligne, et l’office du dimanche demeure', async ({ page }) => {
+	const erreurs = ecouter(page);
+	for (const [date, office, ligne] of [
+		['2027-01-10', 'Sainte Famille', 'En France, solennité de l’Épiphanie, remise à ce dimanche.'],
+		['2027-05-30', '2e dimanche après la Pentecôte', 'En France, solennité de la Fête-Dieu, remise à ce dimanche.'],
+		['2027-07-04', '7e dimanche après la Pentecôte', 'En France, solennité des saints Pierre et Paul, remise à ce dimanche.']
+	]) {
+		await page.goto('/?date=' + date);
+		await expect(page.getByText(ligne)).toHaveCount(1, { timeout: 45_000 });
+		await expect(titre(page)).toContainText(office);
+		expect(await tient(page)).toBe(true);
+	}
+	await page.goto('/?date=2027-05-31');
+	await expect(titre(page)).toBeVisible({ timeout: 45_000 });
+	await expect(page.getByText('remise à ce dimanche')).toHaveCount(0);
+	expect(erreurs).toEqual([]);
+});
+
 test('le Bréviaire romain : sainte Jeanne d’Arc dès les vêpres du 6, en latin et en français, avec ses livres', async ({ page }) => {
 	const erreurs = ecouter(page);
 	const livre = page.locator('[data-test="source-de-france"]');

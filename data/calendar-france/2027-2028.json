@@ -29,6 +29,14 @@
     "source": "Missæ propriæ ad usum insignis Ecclesiæ Carnutensis, 1921, p. 10 ; français : Propre du diocèse de Strasbourg, 1949, p. 19."
    }
   },
+  "2028-01-09": {
+   "mentions": [
+    {
+     "fete": "France/solennite-epiphanie",
+     "texte": "En France, solennité de l’Épiphanie, remise à ce dimanche"
+    }
+   ]
+  },
   "2028-05-15": {
    "propre": "France",
    "fete_propre": "France/05-15"
@@ -70,6 +78,22 @@
   "2028-06-03": {
    "commemoraisons": [
     "Ste Clotilde, Reine, Veuve"
+   ]
+  },
+  "2028-06-18": {
+   "mentions": [
+    {
+     "fete": "France/solennite-fete-dieu",
+     "texte": "En France, solennité de la Fête-Dieu, remise à ce dimanche"
+    }
+   ]
+  },
+  "2028-07-02": {
+   "mentions": [
+    {
+     "fete": "France/solennite-pierre-et-paul",
+     "texte": "En France, solennité des saints Pierre et Paul, remise à ce dimanche"
+    }
    ]
   },
   "2028-07-19": {
