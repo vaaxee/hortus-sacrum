@@ -214,7 +214,13 @@
    "fr": "Bienheureux auteur du monde, Christ, Rédemteur de tous, lumière de la lumière du Père, et vrai Dieu issu de Dieu !",
    "page": "13",
    "source": "t11",
-   "lecture": "« Rédemteur » : ainsi imprimé (coupé « Rédem-/teur »)"
+   "lecture": "« Rédemteur » : ainsi imprimé (coupé « Rédem-/teur »)",
+   "a_l_ecran": [
+    [
+     "Rédemteur",
+     "Rédempteur"
+    ]
+   ]
   },
   {
    "la_sha1": "07b43897ec75",
@@ -583,7 +589,13 @@
    "fr": "Parmi les merveilleux développements de la piété et de la doctrine sacrée, par lesquels les desseins de la divine Sagesse se manifestent chaque jour plus clairement à l'Église, il n'en est guère de plus remarquable que la progression triomphale du culte du Sacré Cœur de Jésus. Très souvent, en effet, au cours des premiers temps, des Pères, des Docteurs, des Saints ont célébré l'amour de notre Rédempteur ; ils ont dit que la blessure ouverte au côté du Christ est la source mystérieuse de toutes les grâces. Mais, à partir du moyen âge, quand une religion plus tendre, en quelque sorte, envers la très sainte Humanité du Sauveur commença de toucher les fidèles, les âmes contemplatives se firent comme une habitude de pénétrer par cette plaie jusqu'au Cœur lui-même, blessé par amour pour les hommes. Et dès ce moment, cette contemplation devint chez quelques grands saints tellement familière qu'il n'est point de région ni d'Ordre religieux où l'on n'en trouve, à cette époque, des témoinages insignes. Enfin dans des temps plus rapprochés, et particulièrement en celui où des hérétiques, sous le prétexte d'une fausse piété, s'efforçaient de détourner les chrétiens de la très sainte Eucharistie, on commença de rendre publiquement un culte au Sacré Cœur, grâce surtout à saint Jean Eudes qui, avec raison, est appelé l'auteur du culte liturgique des sacrés Cœurs de Jésus et de Marie.",
    "page": "30",
    "source": "t11",
-   "lecture": "« témoinages » : ainsi imprimé (coupé « témoi-/nages »)"
+   "lecture": "« témoinages » : ainsi imprimé (coupé « témoi-/nages »)",
+   "a_l_ecran": [
+    [
+     "témoinages",
+     "témoignages"
+    ]
+   ]
   },
   {
    "la_sha1": "3ef42f6c134e",
@@ -624,7 +636,13 @@
    "fr": "Mais, pour établir complètement et parfaitement le culte du sacré Cœur de Jésus et le propager dans le monde entier, Dieu lui-même se choisit pour instrument une très humble vierge de l'Ordre de la Visitation, sainte Marguerite-Marie Alacoque. A celle-ci, brûlant d'amour dès son enfance envers le sacrement de l'Eucharistie, le Christ Seigneur apparut souvent et daigna manifester les richesses et les désirs de son divin Cœur. La plus célèbre de ces apparitions est celle où Jésus se présenta à ses regards pendant qu'elle priait devant l'Eucharistie. Il lui montra son sacré Cœur et se plaignit de ce qu'en retour de son immense charité il ne recevait que les outrages des hommes ingrats. Il lui precrivit de travailler à l'institution d'une nouvelle fête, le vendredi après l'octave du Corps du Christ, en laquelle son Cœur serait honoré dignement, et où les injures que les pécheurs lui infligent dans son Sacrement d'amour seraient expiées par de dignes hommages. Personne n'ignore le nombre et la grandeur des difficultés que la servante de Dieu rencontra dans l'accomplissement du mandat du Christ. Cependant, encouragée par le Seigneur lui-même, et fortement aidée par les religieux, directeurs de son âme, qui, avec une ardeur incroyable, travaillèrent à promouvoir ce culte, elle ne cessa point de s'acquitter fidèlement jusqu'à sa mort de la céleste mission qui lui avait été confiée.",
    "page": "31",
    "source": "t11",
-   "lecture": "« precrivit » : ainsi imprimé, sans accent"
+   "lecture": "« precrivit » : ainsi imprimé, sans accent",
+   "a_l_ecran": [
+    [
+     "precrivit",
+     "prescrivit"
+    ]
+   ]
   },
   {
    "la_sha1": "20eb53b20af7",
@@ -2100,7 +2118,13 @@
    "fr": "C'est pourquoi allez, et frappez Amalac, et détruisez tout ce qui est à lui. Ne l'épargnez pas et ne désirez rien de ce qui lui appartient ; mais tuez tout, depuis l'homme jusqu'à la femme, jusqu'aux petits enfants, aux nourrissons, jusqu'aux bœufs, aux brebis, aux chameaux et aux ânes. »",
    "page": "132",
    "source": "t11",
-   "lecture": "« Amalac » : ainsi imprimé, pour Amalec"
+   "lecture": "« Amalac » : ainsi imprimé, pour Amalec",
+   "a_l_ecran": [
+    [
+     "Amalac",
+     "Amalec"
+    ]
+   ]
   },
   {
    "la_sha1": "6a3516c8a1a4",
@@ -2261,7 +2285,13 @@
    "fr": "Et le Seigneur dit à Samuel : « Ne regarde pas à son visage, ni à la hauteur de sa stature, car je l'ai rejeté, et ce n'est pas d'après le regard de l'homme que je juge ; car l'homme voit ce qui paraît, mais le Seigneur regarde le cœur.",
    "page": "144",
    "source": "t11",
-   "lecture": "guillemet jamais fermé : ainsi imprimé"
+   "lecture": "guillemet jamais fermé : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "le Seigneur regarde le cœur.",
+     "le Seigneur regarde le cœur. »"
+    ]
+   ]
   },
   {
    "la_sha1": "cdd3df50ad29",

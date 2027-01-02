@@ -38,6 +38,7 @@ RUBRIQUE = re.compile(
 
 # Français court pour son latin, mais conforme au livre : chaque cas a été vu sur l'image (empreinte du latin : raison).
 COURTES = {
+    "d562e206f7f1": "propre des saints VI, p. 32 : entier, tour plus bref",
     "bba95ba99945": "propre du temps VIII, p. 42 : entier, tour plus bref",
     "55bf64991f5a": "propre du temps VIII, p. 43 : entier, tour plus bref",
     "0e22d1bbacb0": "propre du temps VIII, p. 77 : entier, tour plus bref",

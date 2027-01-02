@@ -359,7 +359,13 @@
    "fr": "et que le Seigneur ait éloigné les hommes, et que le désert s'étende au milieu du pays.",
    "page": "66-67",
    "source": "t10",
-   "lecture": "guillemet jamais fermé : ainsi imprimé"
+   "lecture": "guillemet jamais fermé : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "au milieu du pays.",
+     "au milieu du pays. »"
+    ]
+   ]
   },
   {
    "la_sha1": "3833b119741b",
@@ -663,7 +669,13 @@
    "heure": "matines",
    "fr": "Homélie de saint Grégoire de Naziance",
    "page": "76",
-   "source": "t10"
+   "source": "t10",
+   "a_l_ecran": [
+    [
+     "Naziance",
+     "Nazianze"
+    ]
+   ]
   },
   {
    "la_sha1": "73dea10b45f9",
@@ -2820,7 +2832,13 @@
    "fr": "Mais afin que le peuple des fidèles honorât par un office intégral et solennel l'institution d'un si grand Sacrement, le Pontife Romain Urbain IV, pénétré de dévotion envers ce Sacrement, ordonna pieusement que la mémoire de cette institution soit célébrée par tous les fidèles, le premier jeudi après l'Octave de la Pentecôte. De cette façon, usant pour notre salut de ce Sacrement pendant tout le cours de l'année, nous pourrions honorer spécialement son institution, au temps même où l'Esprit-Saint éclaira le cœurs des disciples, pour leur donner une pleine connaissance des mystères de ce Sacrement. Car ce fut aussi en ce temps que les fidèles commencèrent à fréquenter ce Sacrement.",
    "page": "143",
    "source": "t10",
-   "lecture": "« le cœurs » : ainsi imprimé"
+   "lecture": "« le cœurs » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "éclaira le cœurs",
+     "éclaira les cœurs"
+    ]
+   ]
   },
   {
    "la_sha1": "6dd79cd72570",
@@ -3119,7 +3137,17 @@
    "heure": "matines",
    "fr": "Aussi, mes bien aimés, veillons sur nous-mêmes qui jouissons de tels biens. Et quand nous serons tentés de dire quelque parole inconvenante, ou que nous nous sentirons emportés par la colère ou quelqu'autre vice de ce genre, songeons de quels biens nous avons été rendus dignes. Qu'une telle pensée réprime nos mouvements déraisonnables. Toutes les fois que nous participons à ce corps, toutes les fois que nous goûtons ce sang, pensons que celui qui est assis dans les cieux et que les Anges adorent, tout proche de la puissance indéfectible du Père, est celui-là même que nous goûtons. Malheur à moi ! que de moyens nous sont offerts pour notre salut ! Jésus nous a faits son propre corps ; il nous a communiqué son propre corps, et rien de tout cela ne nous détourne du mal.",
    "page": "155",
-   "source": "t10"
+   "source": "t10",
+   "a_l_ecran": [
+    [
+     "Aussi, mes bien aimés",
+     "Aussi, mes bien-aimés"
+    ],
+    [
+     "quelqu'autre vice de ce",
+     "quelque autre vice de ce"
+    ]
+   ]
   },
   {
    "la_sha1": "4fad982c4d03",
@@ -3354,7 +3382,13 @@
    "fr": "Voila pourquoi nous aussi, nés au milieu des misères de cet exil, nous sommes arrivés à un tel dégoût que nous ne savons plus ce que nous devons désirer. Et notre dégoût maladif s'aggrave d'autant plus que notre âme s'abstient davantage de l'usage de cet aliment plein de douceur. Elle a d'autant moins d'appétit pour les jouissances intérieures qu'elle a perdu depuis plus longtemps l'habitude de les goûter. Aussi, par suite de notre dégoût, nous dépérissons et nous sommes épuisés par une funeste et longue privation. Et parce que nous ne voulons pas goûter au dedans la douceur qui nous est préparée, nous aimons au dehors cette faim qui nous rend malheureux.",
    "page": "170",
    "source": "t10",
-   "lecture": "« Voila » : ainsi imprimé, en capitales après la lettrine"
+   "lecture": "« Voila » : ainsi imprimé, en capitales après la lettrine",
+   "a_l_ecran": [
+    [
+     "Voila pourquoi nous aussi",
+     "Voilà pourquoi nous aussi"
+    ]
+   ]
   },
   {
    "la_sha1": "44cc3e38b8ed",
@@ -3493,7 +3527,13 @@
    "fr": "Ils envoyèrent donc l'arche de Dieu à Accaron. Et lorsque l'arche de Dieu fut venue à Accaron, les habitants de la ville se mirent à crier et à dire : « Il nous ont amené l'arche du Dieu d'Israël, pour qu'elle nous tue, nous et notre peuple. »",
    "page": "176",
    "source": "t10",
-   "lecture": "« Il nous ont amené » : ainsi imprimé"
+   "lecture": "« Il nous ont amené » : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "Il nous ont amené",
+     "Ils nous ont amené"
+    ]
+   ]
   },
   {
    "la_sha1": "85b293d0e175",
@@ -3734,7 +3774,13 @@
    "fr": "Alors les Bethsamites dirent : « Qui pourra subsister en la présence de ce Seigneur, de ce Dieu si saint ? Et chez lequel d'entre nous pourra-t-il demeurer ?",
    "page": "197",
    "source": "t10",
-   "lecture": "guillemet jamais fermé : ainsi imprimé"
+   "lecture": "guillemet jamais fermé : ainsi imprimé",
+   "a_l_ecran": [
+    [
+     "pourra-t-il demeurer ?",
+     "pourra-t-il demeurer ? »"
+    ]
+   ]
   },
   {
    "la_sha1": "a83c5ef1d84c",
