@@ -642,3 +642,8 @@ Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1
 - **Prière des époux** (Enchiridion de 1952, n° 769, p. 586-587) et **prière des parents pour leurs enfants** (n° 770-771, p. 588-589) :
   latin seul. Il manque un français d'un livre d'avant 1955. Rien n'est traduit par nous ; aucune case ne les propose.
 - **Prière d'un père de famille** : rien trouvé dans les livres du projet. La prière d'une mère (Desgenettes, 1852) est proposée.
+
+## Siège apostolique vacant : français de la collecte (2 janv. 2027)
+
+- **Collecte « Súpplici, Dómine, humilitáte depóscimus »** (messe « Pro eligendo Summo Pontifice ») : latin seul à la carte de communion. Il
+  manque un français d'un missel d'avant 1955. Pas encore cherché dans les missels des fidèles ; rien n'est traduit par nous.

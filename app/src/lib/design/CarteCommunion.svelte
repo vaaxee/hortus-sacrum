@@ -8,7 +8,10 @@
 	 */
 	import { lireIntentions } from '#lib/intentions.ts';
 	import MesIntentions from '#lib/MesIntentions.svelte';
+	import NoteDesIntentions from '#lib/NoteDesIntentions.svelte';
+	import { siegeVacant } from '#lib/siege-vacant.ts';
 	import { onMount } from 'svelte';
+	import { get } from 'svelte/store';
 	import type { Jour } from '../calendrier.ts';
 	import {
 		chargerCommunion,
@@ -19,6 +22,7 @@
 		motifsDuJour,
 		passageDuMotif,
 		plenieresDuJour,
+		pourLeSiege,
 		prieresDuJour,
 		type DonneesCommunion,
 		type GenreDeCarte,
@@ -72,7 +76,7 @@
 
 	let donnees = $state.raw<DonneesCommunion | null>(null);
 	let cycles = $state.raw<Cycles | null>(null);
-	chargerCommunion().then((d) => (donnees = d));
+	chargerCommunion().then((d) => (donnees = d && pourLeSiege(d, get(siegeVacant))));
 	chargerCycles().then((c) => (cycles = c));
 	const fetes = vivantSelon(() => () => db.fetes.toArray(), [] as FetePerso[]);
 	const motifs = $derived(motifsDuJour({ jour, jr, programme, pratiques, cycles, fetes: fetes.v }));
@@ -270,6 +274,7 @@
 		<ol class="conditions">
 			{#each donnees.conditions.ordinaires as c (c)}<li>{c} ;</li>{/each}
 		</ol>
+		<NoteDesIntentions />
 		<p class="source imprime">{donnees.conditions.source}.</p>
 	{/if}
 {/snippet}

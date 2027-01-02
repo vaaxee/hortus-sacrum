@@ -348,8 +348,8 @@
 			><input type="checkbox" checked={$siegeVacant} onchange={(e) => reglerSiegeVacant(e.currentTarget.checked)} /> Siège apostolique vacant</label
 		>
 		<p class="aide">
-			Le Bréviaire romain omet alors le verset pour le pape et son répons, à Laudes et à Vêpres, comme le livre le prescrit. Case décochée,
-			il les donne.
+			Le Bréviaire romain omet alors les versets pour le pape et pour l’évêque, et les litanies des saints suivent le Rituel. À la
+			communion, on prie pour l’élection d’un pape. Case décochée, tout revient.
 		</p>
 	</section>
 {:else if partie === 'sans-reseau'}

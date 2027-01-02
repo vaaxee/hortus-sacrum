@@ -55,6 +55,8 @@ export interface MotifDeFin extends Citation {
 	/** Titre de l'application, distinct de la phrase citée. */
 	libelle: string;
 	quand?: Quand;
+	/** Ne vaut que le Siège apostolique étant vacant, ou occupé (siege-vacant.ts) ; sans mention, toujours. */
+	siege?: 'vacant' | 'occupe';
 	/** Tourne aussi les jours sans motif propre (d'office quand il n'a pas de `quand`). */
 	roulement?: boolean;
 	/** Péché dont on dit aussi de qui il est. */
@@ -88,6 +90,14 @@ export function chargerCommunion(fetchFn: typeof fetch = fetch): Promise<Donnees
 		});
 	return donnees;
 }
+
+/** Les motifs tels qu'ils valent selon le réglage « Siège apostolique vacant » : l'un prend la place de l'autre. */
+export const pourLeSiege = (d: DonneesCommunion, vacant: boolean): DonneesCommunion => ({
+	...d,
+	motifs: Object.fromEntries(
+		Object.entries(d.motifs).map(([fin, l]) => [fin, l.filter((m) => !m.siege || (m.siege === 'vacant') === vacant)])
+	)
+});
 
 // ------------------------------------------------------------------ prière du jour
 
