@@ -20,6 +20,8 @@ import {
 export interface SujetsDeLecture {
 	evangile?: Ref;
 	question?: number;
+	/** Partie de la Somme, absente pour la première. */
+	partie?: string;
 	meditation?: { recueil: string; cle: string | null };
 	/** Autres lectures spirituelles du programme. */
 	autres: string[];
@@ -57,7 +59,7 @@ export function galerieDeLecture(d: DonneesIllustrations, j: JourIllustre, s: Su
 	// le saint passe tôt : il n'a souvent qu'une image à lui, et la garde même si Aujourd'hui la montre
 	poser('saint', (r) => illustrationDuSaint(r, j) ?? illustrationDuSaint(d, j) ?? oeuvreDeLecture(r, [], j));
 	lecture('meditation', s.meditation ? sujetsDuRecueil(d, s.meditation.recueil, s.meditation.cle) : []);
-	lecture('somme', sujetsDeLaSomme(d, s.question ?? 0));
+	lecture('somme', sujetsDeLaSomme(d, s.question ?? 0, s.partie));
 	for (const id of s.autres) lecture(id, []);
 	poser('sacre-coeur', (r) => oeuvreDeLHeure(r, 'sacre-coeur', 'vepres', j));
 	poser('parvum', (r) => oeuvreDeLHeure(r, 'parvum', 'matines', j));

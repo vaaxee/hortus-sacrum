@@ -11,3 +11,6 @@
 58	7	arg2	* et cetera.	* etc.
 65	2	co	Unde haec positione remota	Unde hac positione remota
 71	1	ad4	* et cetera.	* etc.
+# Iª-IIæ : édition léonine, t. VI, Rome, 1891 (archive.org operaomniaiussui06thom), p. n42 et n53 du scan ; clés des questions : parties.py
+Ia-IIae 3	5	co	licet imperfectae	licet imperfecte
+Ia-IIae 4	5	co	quando anima perfectior	quanto anima perfectior

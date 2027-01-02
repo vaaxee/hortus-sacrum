@@ -1,4 +1,4 @@
-# Somme, Iª q. 50 à 119 : le français relu face au latin (2 janvier 2027)
+# Somme, Iª q. 50 à 119 et Iª-IIæ q. 1 à 5 : le français relu face au latin (2 janvier 2027)
 
 Chaque paragraphe du français de Lachat a été relu face au latin léonin (un lecteur, puis un contrôleur).
 Chaque point signalé a ensuite été vu sur l'image des deux éditions, 1880 et 1855.
@@ -11,6 +11,7 @@ Aucun texte décalé, aucune erreur de mot dans la recopie.
 
 - Espaces autour du trait d'union (imprimées ainsi, sans valeur) : q. 73 « Jésus-Christ », « lui-même » ; q. 74 « quelques-unes », « vingt-quatre » ;
   q. 76 « au-dessus », « elle-même ».
+- Mot composé coupé en fin de ligne, mal recollé par l'outil : Iª-IIæ q. 4 a. 3, « ici-bas ».
 - Mot coupé en fin de ligne, mal recollé par l'outil : q. 12 a. 13 et q. 62 a. 4, « quelques-uns » (et non « quel-ques-uns »).
 - Faute de 1880, corrigée d'après 1855 : q. 78 a. 3, obj. 3, virgule après « du froid et du chaud ».
 
@@ -106,6 +107,16 @@ Une nouvelle ligne du tableau demande sa note : l'essai `somme.test.ts` le véri
 | q. 117 a. 3, rép. 3 | IV, 179 | pour que l'ame puisse percevoir certains objets, que l'appétit sensitif soit excité | qu'à la suite de ce que l'ame perçoit, l'appétit sensitif soit excité |
 | q. 118 a. 1, rép. 4 | IV, 185 | L'ame végétative et l'ame sensitive ne se trouvent d'abord dans l'animal qu'en puissance | l'ame végétative est là dès le commencement, en acte premier |
 | q. 118 a. 2, rép. 5 | IV, 191 | le désordre de la volonté | le désordre de la volupté |
+| Iª-IIæ q. 1 a. 5, corps | IV, 221 | Telle est la dernière fin d'un homme par rapport à un autre homme | ce que la dernière fin de l'homme est pour tout le genre humain, la dernière fin de tel homme l'est pour lui |
+| Iª-IIæ q. 2 a. 1, obj. 2 | IV, 229 | pour servir comme d'un fidei-commis | pour servir comme de garant |
+| Iª-IIæ q. 2 a. 1, corps | IV, 230 | ainsi les derniers, par exemple | ainsi les deniers, la monnaie |
+| Iª-IIæ q. 2 a. 3, obj. 1 | IV, 234 | La béatitude paroît telle, parce qu'elle est accordée aux saints | la béatitude paroît consister en ce qui est accordé aux saints |
+| Iª-IIæ q. 2 a. 6, corps | IV, 244 | les choses invisibles sont, en quelque sorte, infinies | les choses immatérielles |
+| Iª-IIæ q. 2 a. 8, obj. 2 | IV, 249 | est, par rapport à l'homme, appelé le petit monde | est, par rapport à l'homme, qui est appelé le petit monde |
+| Iª-IIæ q. 3 a. 2, obj. 4 | IV, 254 | est une chose qui se transmet | ne demeure pas, mais passe |
+| Iª-IIæ q. 3 a. 4, rép. 4 | IV, 263 | La délectation surpasse la connoissance dans l'impulsion à donner au mouvement; mais la connoissance devance la délectation | l'amour, et non la délectation, les deux fois |
+| Iª-IIæ q. 3 a. 8, corps | IV, 274 | de manière même à savoir ce qu'elle est | sans pouvoir par là connoître l'essence de la cause, ni savoir ce qu'elle est |
+| Iª-IIæ q. 4 a. 3, corps | IV, 282 | la délectation parfaite qu'elle produit répond à la délectation imparfaite de la vie présente | la délectation dans la fin déjà présente répond à l'amour |
 
 ## Autres fautes du livre, gardées
 
@@ -205,3 +216,17 @@ Sans faute, après examen : q. 54 a. 1 rép. 3, « il l'est seulement dans l'exp
 - **Phrases du latin que Lachat n'a pas traduites** : q. 115 a. 2 rép. 3, la fin ; q. 118 a. 1 rép. 3, depuis « Et ideo non oportet quod ista vis activa » ; rép. 4, abrégée en grande partie.
   À l'inverse, q. 119 a. 1 sed contra, il ajoute une citation des Confessions.
 - **Réponse sans numéro**, ou qui en réunit plusieurs : q. 112 a. 3, q. 113 a. 6 et a. 8, q. 114 a. 2, a. 3 et a. 5, q. 116 a. 1 et a. 3, rendue comme dans le livre ; q. 114 a. 2, réponse 2, une note le dit.
+
+### Iª-IIæ, questions 1 à 5
+
+- **Renvois** : q. 2 a. 1 obj. 1 et obj. 3, Eccli. → Eccle. (l'Ecclésiaste) ; sed contra, Boëce, III → II ; rép. 3, Joan. VI, 13 → IV ; a. 3 rép. 1, Matth. VIII → Marc. VIII ;
+  a. 5 corps, « questions 74 et 95 » (le latin dit seulement : plus haut) ; a. 6 obj. 2, « le Philosophe » (latin : le livre des Causes) ; a. 8 obj. 1, De div. Nom., IV → VII ;
+  q. 3 a. 2 rép. 1, Joan. XVII, 4 (sans doute 3) ; a. 7 sed contra, Jerem. IX, 4 (sans doute 24) ; q. 4 a. 5 obj. 4, Ethic. X → VII ; a. 6 corps, De Civit. Dei XII → XXII ;
+  a. 7 obj. 1, Luc. XX → XXII ; corps, Ethic. I → X ; q. 5 a. 1 rép. 2, « quest. 74 et 89 » ; a. 5 corps, « question 13 » et « quest. 2, art. 4 » (sans doute 12) ;
+  a. 6 obj. 1, « quest. 100, art. 1 » (le latin dit seulement : dans la première partie).
+- **Mots** : q. 2 a. 4 corps « autre chose » (latin au pluriel) ; a. 6 rép. 1 « prépositive » (sans doute « préposition ») ; a. 8 obj. 2 « dans son action parfaite » (latin : dans ce qui est sa perfection) ;
+  q. 4 a. 7 rép. 3 « est désigné la hauteur ».
+- **Ponctuation** : q. 5 a. 7 corps, la citation d'Aristote se ferme une phrase trop loin.
+- **Réponses réunies** : q. 1 a. 8 (une seule dans le latin aussi) ; q. 3 a. 2, la cinquième et la sixième ensemble, comme dans le latin ; q. 5 a. 8, réponse 1 sans numéro.
+- **q. 3 a. 8, corps** : le latin que Lachat imprime au bas de la même page porte « per quam possit cognosci », sans « non » : le contresens du français vient sans doute de là. Le texte de l'app suit la léonine, « per quam non possit ».
+- Aucune phrase du latin laissée sans français.

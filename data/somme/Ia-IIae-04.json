@@ -1,0 +1,462 @@
+{
+ "ref": "Iª-IIæ q. 4",
+ "partie": "Ia-IIae",
+ "question": 4,
+ "titre": {
+  "la": "De his quae ad beatitudinem exiguntur",
+  "fr": "Des conditions requises pour la béatitude."
+ },
+ "prooemium": {
+  "la": "Deinde, considerandum est de his quae exiguntur ad beatitudinem. Et circa hoc quaeruntur octo. Primo, utrum delectatio requiratur ad beatitudinem. Secundo, quid sit principalius in beatitudine, utrum delectatio vel visio. Tertio, utrum requiratur comprehensio. Quarto, utrum requiratur rectitudo voluntatis. Quinto, utrum ad beatitudinem hominis requiratur corpus. Sexto, utrum perfectio corporis. Septimo, utrum aliqua exteriora bona. Octavo, utrum requiratur societas amicorum.",
+  "fr": "Nous avons à rechercher maintenant quelles sont les conditions requises pour la béatitude.\n\nA ce sujet huit questions se présentent : 1° La délectation est-elle requise pour la béatitude? 2° Quel est le point culminant dans la béatitude, est-ce la délectation, est-ce la vision? 3° La compréhension est-elle requise? 4° La rectitude de la volonté l’est-elle aussi? 5° Le corps est-il requis pour la béatitude de l’homme? 6° Faut-il un corps parfait? 7° Faut-il des biens extérieurs? 8° Faut-il une société d’amis?"
+ },
+ "articles": [
+  {
+   "ref": "Iª-IIæ q. 4 a. 1",
+   "titre": {
+    "la": "Utrum delectatio requiratur ad beatitudinem",
+    "fr": "La délectation est-elle requise pour la béatitude?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod delectatio non requiratur ad beatitudinem. Dicit enim Augustinus, in I de Trin., quod *visio est tota merces fidei*. Sed id quod est praemium vel merces virtutis, est beatitudo, ut patet per philosophum in I Ethic. Ergo nihil aliud requiritur ad beatitudinem nisi sola visio.",
+     "fr": "Il paroît que la délectation n’est pas requise pour la béatitude. 1° Saint Augustin dit, De Trin., I, 8 : « La vision est toute la récompense de la foi. » Or, le prix ou la récompense de la vertu, c’est la béatitude, selon la doctrine même du Philosophe. Donc plus rien n’est requis pour la béatitude, si ce n’est la vision."
+    },
+    {
+     "la": "Praeterea, beatitudo est per se sufficientissimum bonum, ut philosophus dicit I Ethic. Quod autem eget aliquo alio, non est per se sufficiens. Cum igitur essentia beatitudinis in visione Dei consistat, ut ostensum est; videtur quod ad beatitudinem non requiratur delectatio.",
+     "fr": "2° La béatitude est par elle-même un bien surabondant, comme s’exprime le Philosophe, Ethic., I, 5; tandis qu’il n’en est pas ainsi d’un bien qui en réclame un autre. Donc, l’essence de la béatitude consistant dans la vision de Dieu, comme on vient de le démontrer, il semble que la délectation ne soit pas requise pour la béatitude."
+    },
+    {
+     "la": "Praeterea, operationem felicitatis seu beatitudinis oportet esse non impeditam, ut dicitur in VII Ethic. Sed delectatio impedit actionem intellectus corrumpit enim aestimationem prudentiae, ut dicitur in VI Ethic. Ergo delectatio non requiritur ad beatitudinem.",
+     "fr": "3° L’opération dans laquelle consiste la béatitude ou félicité, doit être sans entraves, comme le dit encore le Philosophe. Or, la délectation entrave l’action de l’intellect, puisque, au sentiment du même auteur, elle altère le coup d’œil de la prudence. Donc la délectation n’est pas requise pour la béatitude."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, X Confess., quod *beatitudo est gaudium de veritate*.",
+    "fr": "Mais saint Augustin dit, au contraire, Confes. X, 23 : « La béatitude est la joie qui résulte de la vérité. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod quadrupliciter aliquid requiritur ad aliud. Uno modo, sicut praeambulum vel praeparatorium ad ipsum, sicut disciplina requiritur ad scientiam. Alio modo, sicut perficiens aliquid, sicut anima requiritur ad vitam corporis. Tertio modo, sicut coadiuvans extrinsecum, sicut amici requiruntur ad aliquid agendum. Quarto modo, sicut aliquid concomitans, ut si dicamus quod calor requiritur ad ignem. Et hoc modo delectatio requiritur ad beatitudinem. Delectatio enim causatur ex hoc quod appetitus requiescit in bono adepto. Unde, cum beatitudo nihil aliud sit quam adeptio summi boni, non potest esse beatitudo sine delectatione concomitante.",
+    "fr": "Une chose peut être requise pour une autre de quatre manières différentes : d’abord, comme condition préliminaire ou comme préparation, ainsi la discipline est requise pour la science; en second lieu, comme perfectionnement, ainsi l’ame est requise pour la vie du corps; en troisième lieu, comme auxiliaire extérieur, ainsi le concours des amis est requis pour certaines œuvres; quatrièmement enfin, par concomitance, comme si l’on disoit que la chaleur est nécessaire au feu : et c’est dans ce dernier sens que la délectation est requise pour la béatitude. La délectation, en effet, vient de ce que l’appétit se repose dans le bien acquis; et comme la béatitude n’est autre chose que l’acquisition du souverain bien, la délectation doit nécessairement par concomitance se trouver dans la béatitude."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod ex hoc ipso quod merces alicui redditur, voluntas merentis requiescit, quod est delectari. Unde in ipsa ratione mercedis redditae delectatio includitur.",
+     "fr": "Je réponds aux arguments : 1° par cela seul que la récompense est accordée à celui qui l’a méritée, la volonté de celui-ci goûte le repos, c’est-à-dire, la délectation : d’où il suit que l’acquisition de la récompense implique nécessairement délectation."
+    },
+    {
+     "la": "Ad secundum dicendum quod ex ipsa visione Dei causatur delectatio. Unde ille qui Deum videt, delectatione indigere non potest.",
+     "fr": "2° La délectation résulte de la vision même de Dieu : celui qui voit Dieu ne sauroit donc être privé d’un tel sentiment."
+    },
+    {
+     "la": "Ad tertium dicendum quod delectatio concomitans operationem intellectus, non impedit ipsam, sed magis eam confortat, ut dicitur, in X Ethic., ea enim quae delectabiliter facimus, attentius et perseverantius operamur. Delectatio autem extranea impedit operationem, quandoque quidem ex intentionis distractione; quia, sicut dictum est, ad ea in quibus delectamur, magis intenti sumus; et dum uni vehementer intendimus, necesse est quod ab alio intentio retrahatur. Quandoque autem etiam ex contrarietate, sicut delectatio sensus contraria rationi, impedit aestimationem prudentiae magis quam aestimationem speculativi intellectus.",
+     "fr": "3° La délectation qui accompagne l’opération de l’intellect, fortifie cette opération, bien loin de l’entraver, au témoignage même du Philosophe, dans l’ouvrage cité plus haut. Les choses, en effet, que nous faisons avec plaisir, nous les faisons avec plus d’attention et de persévérance; tandis qu’une délectation étrangère à notre opération est un obstacle pour celle-ci, soit parce que notre intention est divisée, et, comme nous nous appliquons fortement aux choses qui nous font plaisir, ainsi que nous venons de le dire, l’attention que nous portons à une chose doit nécessairement nous distraire d’une autre; soit à cause de l’opposition ou contrariété qui existe entre différentes opérations; ainsi la délectation sensitive, étant contraire à la raison, nuit plutôt au coup d’œil de la prudence qu’au jugement de l’intellect spéculatif."
+    }
+   ],
+   "pages": {
+    "fr": [
+     267,
+     269
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 4 a. 2",
+   "titre": {
+    "la": "Utrum in beatitudine sit principalius visio quam delectatio",
+    "fr": "Qu’y a-t-il de principal dans la béatitude, est-ce la vision, est-ce la délectation?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod delectatio sit principalius in beatitudine quam visio. Delectatio enim, ut dicitur in X Ethic., est perfectio operationis. Sed perfectio est potior perfectibili. Ergo delectatio est potior operatione intellectus, quae est visio.",
+     "fr": "Il paroît que la délectation l’emporte sur la vision dans la béatitude. 1° « La délectation, selon la pensée du Philosophe, Ethic., X, 4, est ce qui perfectionne l’action. » Or, la perfection l’emporte sur l’objet perfectible. Donc la délectation l’emporte sur l’opération de l’intellect, qui est la vision."
+    },
+    {
+     "la": "Praeterea, illud propter quod aliquid est appetibile, est potius. Sed operationes appetuntur propter delectationem ipsarum, unde et natura operationibus necessariis ad conservationem individui et speciei, delectationem apposuit, ut huiusmodi operationes ab animalibus non negligantur. Ergo delectatio est potior in beatitudine quam operatio intellectus, quae est visio.",
+     "fr": "2° Ce pourquoi une chose est désirable, est supérieur à cette chose. Or, les opérations sont désirées à cause de la délectation qui les accompagne : d’où vient que la nature a joint une délectation aux opérations nécessaires à la conservation de la vie, afin que ces opérations ne fussent pas négligées par les animaux. Donc la délectation l’emporte dans la béatitude sur l’opération de l’intellect, qui est la vision."
+    },
+    {
+     "la": "Praeterea, visio respondet fidei, delectatio autem, sive fruitio, caritati. Sed caritas est maior fide, ut dicit apostolus I ad Cor. XIII. Ergo delectatio, sive fruitio, est potior visione.",
+     "fr": "3° La vision répond à la foi, et la délectation à la charité. Or, la charité est supérieure à la foi, comme le dit l’Apôtre, I. Corinth., XIII. Donc la délectation est supérieure aussi à la vision."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, causa est potior effectu. Sed visio est causa delectationis. Ergo visio est potior quam delectatio.",
+    "fr": "Mais c’est le contraire qu’il faut dire. La cause l’emporte sur l’effet. Or, la vision est la cause de la délectation. Donc la vision est supérieure à la délectation."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod istam quaestionem movet philosophus in X Ethic., et eam insolutam dimittit. Sed si quis diligenter consideret, ex necessitate oportet quod operatio intellectus, quae est visio, sit potior delectatione. Delectatio enim consistit in quadam quietatione voluntatis. Quod autem voluntas in aliquo quietetur, non est nisi propter bonitatem eius in quo quietatur. Si ergo voluntas quietatur in aliqua operatione, ex bonitate operationis procedit quietatio voluntatis. Nec voluntas quaerit bonum propter quietationem, sic enim ipse actus voluntatis esset finis, quod est contra praemissa. Sed ideo quaerit quod quietetur in operatione, quia operatio est bonum eius. Unde manifestum est quod principalius bonum est ipsa operatio in qua quietatur voluntas, quam quietatio voluntatis in ipso.",
+    "fr": "Le Philosophe se pose la même question, Ethic., X, 5, mais sans y répondre. Si l’on veut, toutefois, considérer les choses de près, il faudra nécessairement reconnoître que l’opération de l’intellect, c’est-à-dire, la vision, est supérieure à la délectation. La délectation, en effet, consiste dans un certain repos de la volonté. Or, si la volonté se repose sur un objet, c’est uniquement à cause de la bonté de cet objet. Donc si la volonté trouve son repos dans une opération, ce repos ne provient que de la bonté de cette opération même. Mais la volonté ne cherche pas le bien pour le repos; car s’il en étoit ainsi, l’acte de la volonté seroit sa propre fin, ce que nous avons dit ne pouvoir être; la volonté cherche son repos dans une opération, parce que cette opération est son bien véritable. Il résulte delà clairement que le bien principal c’est l’opération dans laquelle la volonté trouve son repos, et non ce repos même de la volonté."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod, sicut philosophus ibidem dicit, *delectatio perficit operationem sicut decor iuventutem*, qui est ad iuventutem consequens. Unde delectatio est quaedam perfectio concomitans visionem; non sicut perfectio faciens visionem esse in sua specie perfectam.",
+     "fr": "Je réponds aux arguments : 1° « La délectation perfectionne l’opération, selon l’expression même du Philosophe, comme la beauté perfectionne la jeunesse, » beauté qui est une conséquence de la jeunesse même : d’où il suit que la délectation est une sorte de perfection qui accompagne la vision, et non la perfection qui rend la vision parfaite dans son espèce."
+    },
+    {
+     "la": "Ad secundum dicendum quod apprehensio sensitiva non attingit ad communem rationem boni, sed ad aliquod bonum particulare quod est delectabile. Et ideo secundum appetitum sensitivum, qui est in animalibus, operationes quaeruntur propter delectationem. Sed intellectus apprehendit universalem rationem boni, ad cuius consecutionem sequitur delectatio. Unde principalius intendit bonum quam delectationem. Et inde est quod divinus intellectus, qui est institutor naturae, delectationes apposuit propter operationes. Non est autem aliquid aestimandum simpliciter secundum ordinem sensitivi appetitus, sed magis secundum ordinem appetitus intellectivi.",
+     "fr": "2° La perception des sens ne s’élève pas jusqu’à l’idée générale du bien, elle se borne à un bien particulier, le bien délectable : d’où il suit que sous l’empire de l’appétit sensitif, le seul qui soit dans les animaux, les opérations sont recherchées pour la délectation seule. L’intellect, au contraire, saisit l’idée générale du bien, perception dont la délectation est seulement la conséquence : d’où il suit que l’intellect se propose plus essentiellement le bien que la délectation. C’est pour cela que l’intellect divin, ce grand instituteur de la nature, a placé la délectation à côté de certaines opérations, comme une garantie pour ces dernières. Ce n’est pas toutefois d’après l’appétit sensitif qu’une chose doit être appréciée, c’est bien plutôt dans l’ordre de l’appétit intellectif."
+    },
+    {
+     "la": "Ad tertium dicendum quod caritas non quaerit bonum dilectum propter delectationem, sed hoc est ei consequens, ut delectetur in bono adepto quod amat. Et sic delectatio non respondet ei ut finis, sed magis visio, per quam primo finis fit ei praesens.",
+     "fr": "3° Ce n’est pas à cause de la délectation que la charité cherche le bien aimé; c’est par voie de conséquence qu’elle trouve sa délectation dans la possession du bien qu’elle aime; aussi n’est-ce pas la délectation qu’elle se propose, c’est la vision, puisque c’est la vision qui lui rend sa fin présente."
+    }
+   ],
+   "pages": {
+    "fr": [
+     269,
+     271
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 4 a. 3",
+   "titre": {
+    "la": "Utrum ad beatitudinem requiratur comprehensio",
+    "fr": "La compréhension est-elle requise pour la béatitude?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod ad beatitudinem non requiratur comprehensio. Dicit enim Augustinus, ad Paulinam de videndo Deum, *attingere mente Deum magna est beatitudo, comprehendere autem est impossibile*. Ergo sine comprehensione est beatitudo.",
+     "fr": "Il paroît que la compréhension n’est pas requise pour la béatitude. 1° Saint Augustin dit, en parlant à Pauline de la vision de Dieu : « Arriver à Dieu par la pensée, c’est le bonheur suprême; mais l’embrasser est une chose impossible. » Donc la béatitude existe sans la compréhension."
+    },
+    {
+     "la": "Praeterea, beatitudo est perfectio hominis secundum intellectivam partem, in qua non sunt aliae potentiae quam intellectus et voluntas, ut in primo dictum est. Sed intellectus sufficienter perficitur per visionem Dei, voluntas autem per delectationem in ipso. Ergo non requiritur comprehensio tanquam aliquod tertium.",
+     "fr": "2° La béatitude est la perfection de l’homme considéré dans sa partie intellective, partie qui ne comprend que l’intellect et la volonté, comme nous l’avons dit ailleurs. Or l’intellect est suffisamment perfectionné par la vision de Dieu, et la volonté par la délectation qu’elle y trouve. Donc la compréhension n’est pas requise comme une troisième condition."
+    },
+    {
+     "la": "Praeterea, beatitudo in operatione consistit. Operationes autem determinantur secundum obiecta. Obiecta autem generalia sunt duo, verum et bonum, verum correspondet visioni, et bonum correspondet delectationi. Ergo non requiritur comprehensio quasi aliquod tertium.",
+     "fr": "3° La béatitude consiste dans une opération. Or les opérations sont déterminées d’après leurs objets, et en général il n’y a que deux sortes d’objets, le vrai et le bien : le vrai correspond à la vision, et le bien correspond à la délectation. Donc il ne faut pas une troisième chose, qui seroit la compréhension."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod apostolus dicit, I ad Cor. IX, *sic currite ut comprehendatis*. Sed spiritualis cursus terminatur ad beatitudinem, unde ipse dicit, II ad Tim. ult., *bonum certamen certavi, cursum consummavi, fidem servavi; in reliquo reposita est mihi corona iustitiae*. Ergo comprehensio requiritur ad beatitudinem.",
+    "fr": "Mais l’Apôtre dit, au contraire, I. Corinth., IX, 24 : « Courez de manière à saisir, » ou comprendre, suivant la valeur de l’expression latine. Or la course de la vie spirituelle a pour terme la béatitude; ce qui fait dire au même Apôtre, II. Tim., ult. 7 et 8 : « J’ai combattu le bon combat, j’ai terminé ma course, j’ai conservé ma foi; il ne me reste plus qu’à recevoir la couronne qui m’est réservée. » Donc la compréhension est requise pour la béatitude."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, cum beatitudo consistat in consecutione ultimi finis, ea quae requiruntur ad beatitudinem sunt consideranda ex ipso ordine hominis ad finem. Ad finem autem intelligibilem ordinatur homo partim quidem per intellectum, partim autem per voluntatem. Per intellectum quidem, inquantum in intellectu praeexistit aliqua cognitio finis imperfecta. Per voluntatem autem, primo quidem per amorem, qui est primus motus voluntatis in aliquid, secundo autem, per realem habitudinem amantis ad amatum, quae quidem potest esse triplex. Quandoque enim amatum est praesens amanti, et tunc iam non quaeritur. Quandoque autem non est praesens, sed impossibile est ipsum adipisci, et tunc etiam non quaeritur. Quandoque autem possibile est ipsum adipisci, sed est elevatum supra facultatem adipiscentis, ita ut statim haberi non possit, et haec est habitudo sperantis ad speratum, quae sola habitudo facit finis inquisitionem. Et istis tribus respondent aliqua in ipsa beatitudine. Nam perfecta cognitio finis respondet imperfectae; praesentia vero ipsius finis respondet habitudini spei; sed delectatio in fine iam praesenti consequitur dilectionem, ut supra dictum est. Et ideo necesse est ad beatitudinem ista tria concurrere, scilicet visionem, quae est cognitio perfecta intelligibilis finis; comprehensionem, quae importat praesentiam finis; delectationem, vel fruitionem, quae importat quietationem rei amantis in amato.",
+    "fr": "Puisque la béatitude consiste dans l’acquisition de la fin dernière, les choses requises pour la béatitude doivent être envisagées dans l’ordre même qui met l’homme en rapport avec sa fin. Or, l’homme est ordonné, par rapport à la fin intelligible, en partie par son intellect, et en partie par sa volonté : par l’intellect d’abord, en tant qu’il préexiste en lui quelque connoissance imparfaite de la fin; par la volonté ensuite, dont l’amour est le premier mobile vers un objet quelconque, et dont l’habitude acquise met l’être aimant en rapport avec l’objet aimé. Or, cette habitude, ou relation établie, peut exister de trois manières : parfois l’objet aimé est présent à l’être aimant, et dès lors il n’y a plus de recherche; parfois il est absent, on est même dans l’impossibilité de l’acquérir, et encore alors il n’est l’objet d’aucune recherche; parfois enfin il est possible de l’acquérir, quoiqu’il soit placé hors de notre portée, en sorte que nous ne pouvons l’obtenir tout de suite : et voilà l’habitude ou relation qui existe entre l’être qui espère et l’objet espéré; et c’est là le seul mobile qui pousse à la recherche de la fin. Mais dans la béatitude il y a quelque chose qui répond à ces trois situations : la connoissance parfaite de la fin répond à la connoissance imparfaite que nous en avons ici-bas; la présence réelle de cette même fin répond à notre espérance; et la délectation parfaite qu’elle produit répond à la délectation imparfaite de la vie présente. Il suit de là que pour la béatitude il faut le concours de ces trois choses : la vision d’abord, qui est la connoissance parfaite de la fin intelligible; la compréhension ensuite, qui implique la présence de cette même fin; et la délectation, qui est le repos de l’être aimant dans la possession de l’être aimé.",
+    "notes_latin": [
+     {
+      "livre": "la délectation parfaite qu’elle produit répond à la délectation imparfaite de la vie présente",
+      "latin": "delectatio in fine iam praesenti consequitur dilectionem",
+      "sens": "la délectation dans la fin déjà présente répond à l’amour"
+     }
+    ]
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod comprehensio dicitur dupliciter. Uno modo, inclusio comprehensi in comprehendente, et sic omne quod comprehenditur a finito, est finitum. Unde hoc modo Deus non potest comprehendi ab aliquo intellectu creato. Alio modo comprehensio nihil aliud nominat quam tentionem alicuius rei iam praesentialiter habitae, sicut aliquis consequens aliquem, dicitur eum comprehendere quando tenet eum. Et hoc modo comprehensio requiritur ad beatitudinem.",
+     "fr": "Je réponds aux arguments : 1° La compréhension peut être entendue de deux manières : dans ce sens d’abord que l’objet compris soit embrassé par l’être qui comprend; et de la sorte tout ce qui est compris par un être fini, est également fini par cela même; il est évident que Dieu ne peut pas être ainsi compris par un intellect créé. En second lieu, comprendre peut signifier simplement saisir, saisir une chose, que l’on possède alors d’une manière réelle : ainsi quand un homme en atteint un autre, on dira qu’il le tient ou le saisit; et c’est ce genre de compréhension qui est requis pour la béatitude."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut ad voluntatem pertinet spes et amor, quia eiusdem est amare aliquid et tendere in illud non habitum; ita etiam ad voluntatem pertinet et comprehensio et delectatio, quia eiusdem est habere aliquid et quiescere in illo.",
+     "fr": "2° De même que l’espérance et l’amour appartiennent à la volonté; car c’est la même puissance qui aime un objet et tend vers l’objet aimé : de même la compréhension et la délectation appartiennent aussi à la volonté; car c’est la même puissance qui possède une chose et s’y repose."
+    },
+    {
+     "la": "Ad tertium dicendum quod comprehensio non est aliqua operatio praeter visionem, sed est quaedam habitudo ad finem iam habitum. Unde etiam ipsa visio, vel res visa secundum quod praesentialiter adest, est obiectum comprehensionis.",
+     "fr": "3° La compréhension n’est pas une opération différente de la vision; c’est un simple rapport de l’être qui possède avec la fin à laquelle il est parvenu : aussi la vision elle-même, ou plutôt l’objet vu et réellement présent, voilà l’objet de la compréhension."
+    }
+   ],
+   "pages": {
+    "fr": [
+     272,
+     274
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 4 a. 4",
+   "titre": {
+    "la": "Utrum ad beatitudinem requiratur rectitudo voluntatis",
+    "fr": "La droiture de la volonté est-elle requise pour la béatitude?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod rectitudo voluntatis non requiratur ad beatitudinem. Beatitudo enim essentialiter consistit in operatione intellectus, ut dictum est. Sed ad perfectam intellectus operationem non requiritur rectitudo voluntatis, per quam homines mundi dicuntur, dicit enim Augustinus, in libro Retract., *non approbo quod in oratione dixi, Deus qui non nisi mundos verum scire voluisti. Responderi enim potest multos etiam non mundos multa scire vera*. Ergo rectitudo voluntatis non requiritur ad beatitudinem.",
+     "fr": "Il paroît que la droiture de la volonté n’est pas requise pour la béatitude. 1° La béatitude consiste dans l’opération de l’intellect, ainsi que nous l’avons dit. Or, pour la parfaite opération de l’intellect n’est pas requise la droiture de la volonté, qui fait que les hommes sont purs; car saint Augustin dit, Retractat., I, 4 : « Je n’approuve pas ce que j’ai dit dans la prière : O Dieu, qui n’avez voulu faire connoître la vérité qu’aux ames pures...; car on peut répondre à cela que beaucoup d’ames impures connoissent plusieurs vérités. » Donc la droiture de la volonté n’est pas requise pour la béatitude."
+    },
+    {
+     "la": "Praeterea, prius non dependet a posteriori. Sed operatio intellectus est prior quam operatio voluntatis. Ergo beatitudo, quae est perfecta operatio intellectus, non dependet a rectitudine voluntatis.",
+     "fr": "2° Ce qui précède ne dépend pas de ce qui suit. Or l’opération de l’intellect précède celle de la volonté. Donc la béatitude, qui est la parfaite opération de l’intellect, ne dépend pas de la rectitude de la volonté."
+    },
+    {
+     "la": "Praeterea, quod ordinatur ad aliquid tanquam ad finem, non est necessarium adepto iam fine, sicut navis postquam pervenitur ad portum. Sed rectitudo voluntatis, quae est per virtutem, ordinatur ad beatitudinem tanquam ad finem. Ergo, adepta beatitudine, non est necessaria rectitudo voluntatis.",
+     "fr": "3° Ce qui est ordonné par rapport à une chose comme par rapport à sa fin, cesse d’être nécessaire quand la fin est obtenue; ainsi le navire, quand on est arrivé au port. Or la rectitude de la volonté, c’est-à-dire la vertu, est ordonnée par rapport à la béatitude comme par rapport à sa fin. Donc, la béatitude une fois obtenue, la droiture de la volonté n’est plus nécessaire."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Matth. V, *beati mundo corde, quoniam ipsi Deum videbunt*. Et Heb. XII, *pacem sequimini cum omnibus, et sanctimoniam, sine qua nemo videbit Deum*.",
+    "fr": "Mais c’est le contraire qu’il faut dire, conformément à ces textes de l’Ecriture, Matth., V, 8 : « Heureux ceux qui ont le cœur pur, parce qu’ils verront Dieu. » Hebr., XII, 14 : « Conservez la paix avec tous, ainsi que la sainteté, sans laquelle personne ne verra Dieu. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod rectitudo voluntatis requiritur ad beatitudinem et antecedenter et concomitanter. Antecedenter quidem, quia rectitudo voluntatis est per debitum ordinem ad finem ultimum. Finis autem comparatur ad id quod ordinatur ad finem, sicut forma ad materiam. Unde sicut materia non potest consequi formam, nisi sit debito modo disposita ad ipsam, ita nihil consequitur finem, nisi sit debito modo ordinatum ad ipsum. Et ideo nullus potest ad beatitudinem pervenire, nisi habeat rectitudinem voluntatis. Concomitanter autem, quia, sicut dictum est, beatitudo ultima consistit in visione divinae essentiae, quae est ipsa essentia bonitatis. Et ita voluntas videntis Dei essentiam, ex necessitate amat quidquid amat, sub ordine ad Deum; sicut voluntas non videntis Dei essentiam, ex necessitate amat quidquid amat, sub communi ratione boni quam novit. Et hoc ipsum est quod facit voluntatem rectam. Unde manifestum est quod beatitudo non potest esse sine recta voluntate.",
+    "fr": "La droiture de la volonté est requise pour la béatitude, et comme condition préalable et par concomitance. D’abord comme condition préalable; car la droiture de la volonté rentre nécessairement dans l’ordre de la fin dernière, et la fin est, par rapport aux moyens qui y conduisent, comme la forme par rapport à la matière : ainsi donc, de même que la matière ne peut acquérir la forme sans y être convenablement disposée; de même aucune chose ne parvient à sa fin sans être dans l’ordre voulu pour cela. Voilà pourquoi nul ne parvient à la béatitude sans avoir une volonté droite. Cette droiture de volonté est également requise par concomitance; car, comme nous l’avons dit, la suprême béatitude consiste dans la vision de l’essence divine, qui est en même temps l’essence de la bonté : et de la sorte la volonté de celui qui voit l’essence de Dieu, a nécessairement toutes ses affections réglées dans l’ordre de Dieu même. Ainsi la volonté de celui qui ne voit pas encore l’essence divine, ne sauroit aimer une chose que sous l’idée générale du bien, idée qu’elle connoît déjà; et c’est là ce qui fait la droiture de la volonté. Il résulte clairement de là que la béatitude ne peut exister sans la droiture de la volonté."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Augustinus loquitur de cognitione veri quod non est ipsa essentia bonitatis.",
+     "fr": "Je réponds aux arguments : 1° Saint Augustin parle en cet endroit de la connoissance du vrai, qui n’est pas l’essence même de la bonté."
+    },
+    {
+     "la": "Ad secundum dicendum quod omnis actus voluntatis praeceditur ab aliquo actu intellectus, aliquis tamen actus voluntatis est prior quam aliquis actus intellectus. Voluntas enim tendit in finalem actum intellectus, qui est beatitudo. Et ideo recta inclinatio voluntatis praeexigitur ad beatitudinem, sicut rectus motus sagittae ad percussionem signi.",
+     "fr": "2° Tout acte de la volonté procède d’un acte de l’intellect. Il est néanmoins tel acte de la volonté antérieur à tel acte de l’intellect; car la volonté tend à la béatitude, qui est l’acte final de l’intellect. Voilà pourquoi la droite inclination de la volonté est préalablement requise pour la béatitude, comme la bonne direction de la flèche, pour que le but soit atteint."
+    },
+    {
+     "la": "Ad tertium dicendum quod non omne quod ordinatur ad finem, cessat adveniente fine, sed id tantum quod se habet in ratione imperfectionis, ut motus. Unde instrumenta motus non sunt necessaria postquam pervenitur ad finem, sed debitus ordo ad finem est necessarius.",
+     "fr": "3° Tout ce qui est ordonné par rapport à la fin ne cesse pas quand la fin est obtenue; mais cela seul doit cesser qui implique une imperfection, comme le mouvement : d’où il suit que les moyens de mouvement ne sont pas nécessaires quand la fin est obtenue; mais l’ordre qui les conduit à la fin est toujours une chose nécessaire."
+    }
+   ],
+   "pages": {
+    "fr": [
+     274,
+     276
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 4 a. 5",
+   "titre": {
+    "la": "Utrum ad beatitudinem hominis requiratur corpus",
+    "fr": "Le corps est-il requis pour la béatitude de l’homme?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod ad beatitudinem requiratur corpus. Perfectio enim virtutis et gratiae praesupponit perfectionem naturae. Sed beatitudo est perfectio virtutis et gratiae. Anima autem sine corpore non habet perfectionem naturae, cum sit pars naturaliter humanae naturae, omnis autem pars est imperfecta a suo toto separata. Ergo anima sine corpore non potest esse beata.",
+     "fr": "Il paroît que le corps est requis pour la béatitude de l’homme. 1° La perfection de la vertu et de la grace suppose la perfection de la nature. Or, la béatitude est la perfection de la vertu et de la grace; tandis que l’ame sans le corps n’a pas sa perfection naturelle, puisqu’elle forme par sa destination même une partie de la nature humaine, et que toute partie est imparfaite quand elle est séparée de son tout. Donc l’ame sans le corps ne peut pas posséder la béatitude."
+    },
+    {
+     "la": "Praeterea, beatitudo est operatio quaedam perfecta, ut supra dictum est. Sed operatio perfecta sequitur esse perfectum, quia nihil operatur nisi secundum quod est ens in actu. Cum ergo anima non habeat esse perfectum quando est a corpore separata, sicut nec aliqua pars quando separata est a toto; videtur quod anima sine corpore non possit esse beata.",
+     "fr": "2° La béatitude est une opération parfaite, ainsi que nous l’avons déjà dit. Mais l’opération parfaite suppose l’être parfait; car une chose n’opère qu’autant qu’elle est en acte. Ainsi donc, comme l’ame n’a pas son être parfait quand elle est séparée du corps, pas plus qu’une partie quand elle est séparée du tout, il semble que l’ame sans le corps ne sauroit posséder la béatitude."
+    },
+    {
+     "la": "Praeterea, beatitudo est perfectio hominis. Sed anima sine corpore non est homo. Ergo beatitudo non potest esse in anima sine corpore.",
+     "fr": "3° La béatitude est la perfection de l’homme. Mais l’ame sans le corps n’est pas l’homme. Donc la béatitude ne sauroit être dans l’ame séparée du corps."
+    },
+    {
+     "la": "Praeterea, secundum philosophum, in VII Ethic., felicitatis operatio, in qua consistit beatitudo, est non impedita. Sed operatio animae separatae est impedita, quia, ut dicit Augustinus XII super Gen. ad Litt., *inest ei naturalis quidam appetitus corpus administrandi, quo appetitu retardatur quodammodo ne tota intentione pergat in illud summum caelum*, idest in visionem essentiae divinae. Ergo anima sine corpore non potest esse beata.",
+     "fr": "4° D’après le Philosophe, Ethic., X, 7, l’opération dans laquelle consiste la béatitude ne doit pas avoir d’empêchement. Or, l’opération de l’ame séparée du corps subit un empêchement; car, comme le dit saint Augustin, Genes. ad lit., XII, 35 : « L’ame a comme un appétit naturel de régir le corps, et par cet appétit elle est en quelque sorte empêchée de tendre par toutes ses forces vers le ciel suprême, » c’est-à-dire, vers la vision de l’essence divine. Donc l’ame sans le corps ne sauroit avoir la béatitude."
+    },
+    {
+     "la": "Praeterea, beatitudo est sufficiens bonum, et quietat desiderium. Sed hoc non convenit animae separatae, quia adhuc appetit corporis unionem, ut Augustinus dicit. Ergo anima separata a corpore non est beata.",
+     "fr": "5° La béatitude est un bien surabondant, et tout désir s’y repose. Mais cela ne convient pas à l’ame séparée, puisqu’elle désire encore se réunir au corps, ainsi que nous venons de le voir dans saint Augustin. Donc l’ame séparée du corps ne sauroit avoir la béatitude."
+    },
+    {
+     "la": "Praeterea, homo in beatitudine est Angelis aequalis. Sed anima sine corpore non aequatur Angelis, ut Augustinus dicit. Ergo non est beata.",
+     "fr": "6° L’homme dans la béatitude est égal aux anges. Mais l’ame sans le corps n’est pas égale aux anges, selon la pensée du même saint Augustin. Donc elle n’a pas la béatitude."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Apoc. XIV, *beati mortui qui in domino moriuntur*.",
+    "fr": "Mais c’est le contraire qu’il faut dire, conformément à cette parole de l’Ecriture, Apoc., XIV, 13 : « Heureux les morts qui meurent dans le Seigneur. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod duplex est beatitudo, una imperfecta, quae habetur in hac vita; et alia perfecta, quae in Dei visione consistit. Manifestum est autem quod ad beatitudinem huius vitae, de necessitate requiritur corpus. Est enim beatitudo huius vitae operatio intellectus, vel speculativi vel practici. Operatio autem intellectus in hac vita non potest esse sine phantasmate, quod non est nisi in organo corporeo, ut in primo habitum est. Et sic beatitudo quae in hac vita haberi potest, dependet quodammodo ex corpore. Sed circa beatitudinem perfectam, quae in Dei visione consistit, aliqui posuerunt quod non potest animae advenire sine corpore existenti; dicentes quod animae sanctorum a corporibus separatae, ad illam beatitudinem non perveniunt usque ad diem iudicii, quando corpora resument. Quod quidem apparet esse falsum et auctoritate, et ratione. Auctoritate quidem, quia apostolus dicit, II ad Cor. V, *quandiu sumus in corpore, peregrinamur a domino*; et quae sit ratio peregrinationis ostendit, subdens, *per fidem enim ambulamus, et non per speciem*. Ex quo apparet quod quandiu aliquis ambulat per fidem et non per speciem, carens visione divinae essentiae, nondum est Deo praesens. Animae autem sanctorum a corporibus separatae, sunt Deo praesentes, unde subditur, *audemus autem, et bonam voluntatem habemus peregrinari a corpore, et praesentes esse ad dominum*. Unde manifestum est quod animae sanctorum separatae a corporibus, ambulant per speciem, Dei essentiam videntes, in quo est vera beatitudo. Hoc etiam per rationem apparet. Nam intellectus ad suam operationem non indiget corpore nisi propter phantasmata, in quibus veritatem intelligibilem contuetur, ut in primo dictum est. Manifestum est autem quod divina essentia per phantasmata videri non potest, ut in primo ostensum est. Unde, cum in visione divinae essentiae perfecta hominis beatitudo consistat, non dependet beatitudo perfecta hominis a corpore. Unde sine corpore potest anima esse beata. Sed sciendum quod ad perfectionem alicuius rei dupliciter aliquid pertinet. Uno modo, ad constituendam essentiam rei, sicut anima requiritur ad perfectionem hominis. Alio modo requiritur ad perfectionem rei quod pertinet ad bene esse eius, sicut pulchritudo corporis, et velocitas ingenii pertinet ad perfectionem hominis. Quamvis ergo corpus primo modo ad perfectionem beatitudinis humanae non pertineat, pertinet tamen secundo modo. Cum enim operatio dependeat ex natura rei, quanto anima perfectior erit in sua natura, tanto perfectius habebit suam propriam operationem, in qua felicitas consistit. Unde Augustinus, in XII super Gen. ad Litt., cum quaesivisset, *utrum spiritibus defunctorum sine corporibus possit summa illa beatitudo praeberi*, respondet quod *non sic possunt videre incommutabilem substantiam, ut sancti Angeli vident; sive alia latentiore causa, sive ideo quia est in eis naturalis quidam appetitus corpus administrandi*.",
+    "fr": "Il y a, comme on l’a vu, deux sortes de béatitudes, l’une imparfaite et telle que nous pouvons l’avoir dans la vie présente, l’autre parfaite et qui consiste dans la vision de Dieu. Or, il est manifeste que pour la béatitude de la vie présente le corps est nécessairement requis. En effet, la béatitude de la vie présente est une opération de l’intellect ou spéculatif ou pratique. Mais l’opération de l’intellect, dans l’état de la vie présente, ne sauroit avoir lieu sans les images, et par conséquent sans le concours des organes corporels, comme nous l’avons établi dans la première partie, question 84, article 7 : et de la sorte la béatitude, telle que nous pouvons la posséder dans cette vie, dépend du corps à certains égards. Concernant même la béatitude parfaite, qui consiste dans la vision de Dieu, quelques-uns ont pensé que l’ame séparée du corps ne pouvoit en jouir, et que les ames des saints n’y parviennent qu’au jour du jugement, après avoir repris leurs corps respectifs. Mais cela est faux; nous pouvons le démontrer par l’autorité et la raison. Et d’abord par l’autorité; car voici ce que dit l’Apôtre, II. Corinth., V, 6 : « Tant que nous vivons dans ce corps nous voyageons loin du Seigneur. » Puis il nous dit quelle est la nature de ce pèlerinage, en ajoutant : « Nous marchons par la foi, et non par la vision. » Il suit de là que l’homme qui marche par la foi et qui est privé de la claire vision de l’essence divine, tant qu’il demeure dans cet état, n’est pas présent à Dieu. Mais les ames des saints, une fois séparées de leur corps, sont présentes à Dieu; ce qui fait que l’Apôtre ajoute : « Dans notre confiance, nous désirons sortir de notre corps, afin d’être présents à Dieu. » Par conséquent, les ames des saints, une fois séparées du corps, marchent dans la vision, contemplent l’essence de Dieu, dans laquelle consiste la vraie béatitude. Cette vérité ne nous est pas moins démontrée par la raison; car l’intellect n’a besoin du corps pour son opération qu’à cause des images ou fantômes, puisque c’est par leur moyen qu’il voit la vérité intelligible, comme nous l’avons dit dans l’endroit cité plus haut. Or, il est manifeste que l’essence divine ne peut pas être vue au moyen des fantômes, ainsi que nous l’avons également montré dans la première partie, question 12, article 8. Donc, puisque la parfaite béatitude de l’homme consiste dans la vision de l’essence divine, cette béatitude ne sauroit dépendre du corps, elle peut être dans l’ame séparée. Remarquons ici qu’une chose peut rentrer dans la perfection d’une autre de deux manières : d’abord, de manière à constituer son essence même, ainsi l’ame rentre dans la perfection de l’homme; puis, de manière à compléter simplement sa perfection, ainsi la beauté du corps, ou celle du talent, rentre dans la perfection de l’homme. Dans le premier sens, le corps n’est pas requis pour la béatitude de l’homme; mais il l’est dans le second. Comme l’opération dépend, en effet, de la nature même d’un être, plus l’ame sera parfaite dans sa nature, plus sera parfaite l’opération de l’ame, dans laquelle consiste la félicité. Ce qui fait que saint Augustin, Genes. ad litt., XII, 35, après s’être demandé si les ames des morts peuvent jouir sans le corps de la suprême béatitude, répond en ces termes : « Elles ne peuvent pas voir la substance immuable de la même manière que les anges la voient, soit pour une raison cachée, soit à cause du désir naturel qu’elles ont de posséder et de régir leur corps. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod beatitudo est perfectio animae ex parte intellectus, secundum quem anima transcendit corporis organa, non autem secundum quod est forma naturalis corporis. Et ideo illa naturae perfectio manet secundum quam ei beatitudo debetur, licet non maneat illa naturae perfectio secundum quam est corporis forma.",
+     "fr": "Je réponds aux arguments : 1° La béatitude perfectionne l’ame du côté de l’intellect, et par l’intellect l’ame s’élève au-dessus des organes du corps; mais la béatitude ne perfectionne pas l’ame en tant que celle-ci est la forme naturelle du corps : d’où il suit que l’ame possède ce genre de perfection qui lui permet de posséder la béatitude, bien qu’elle n’ait pas sa perfection naturelle comme forme du corps."
+    },
+    {
+     "la": "Ad secundum dicendum quod anima aliter se habet ad esse quam aliae partes. Nam esse totius non est alicuius suarum partium, unde vel pars omnino desinit esse, destructo toto, sicut partes animalis destructo animali; vel, si remanent, habent aliud esse in actu, sicut pars lineae habet aliud esse quam tota linea. Sed animae humanae remanet esse compositi post corporis destructionem, et hoc ideo, quia idem est esse formae et materia, et hoc est esse compositi. Anima autem subsistit in suo esse, ut in primo ostensum est. Unde relinquitur quod post separationem a corpore perfectum esse habeat, unde et perfectam operationem habere potest; licet non habeat perfectam naturam speciei.",
+     "fr": "2° L’ame n’est pas par rapport à l’être comme d’autres parties d’un tout; car l’être d’un tout n’est pas toujours l’être d’une de ses parties : ou bien la partie cesse entièrement d’être quand le tout est détruit, ainsi les parties de l’animal quand l’animal périt; ou bien si elles demeurent, elles ont actuellement un autre être, ainsi une partie de la ligne a un autre être que la ligne entière. Mais l’être de l’ame humaine demeure celui du composé, même après la destruction du corps; et cela, parce que l’être de la forme et de la matière est le même, et cet être est également celui du composé. Or, l’ame subsiste dans son être, comme nous l’avons démontré dans la première partie, quest. 75, art. 2. Il suit de là que même après avoir été séparée du corps elle conserve son être parfait : d’où il suit encore qu’elle peut avoir une opération parfaite, bien que n’ayant pas la perfection de sa nature."
+    },
+    {
+     "la": "Ad tertium dicendum quod beatitudo est hominis secundum intellectum, et ideo, remanente intellectu, potest inesse ei beatitudo. Sicut dentes Aethiopis possunt esse albi, etiam post evulsionem, secundum quos Aethiops dicitur albus.",
+     "fr": "3° C’est par son intellect que l’homme possède la béatitude : tant que son intellect demeure, il peut donc avoir la béatitude. Ainsi les dents d’un Ethiopien demeurent blanches après même qu’on les a arrachées, et l’on peut dire encore que par là l’Ethiopien est blanc."
+    },
+    {
+     "la": "Ad quartum dicendum quod dupliciter aliquid impeditur ab alio. Uno modo, per modum contrarietatis, sicut frigus impedit actionem caloris, et tale impedimentum operationis repugnat felicitati. Alio modo, per modum cuiusdam defectus, quia scilicet res impedita non habet quidquid ad omnimodam sui perfectionem requiritur, et tale impedimentum operationis non repugnat felicitati, sed omnimodae perfectioni ipsius. Et sic separatio a corpore dicitur animam retardare, ne tota intentione tendat in visionem divinae essentiae. Appetit enim anima sic frui Deo, quod etiam ipsa fruitio derivetur ad corpus per redundantiam, sicut est possibile. Et ideo quandiu ipsa fruitur Deo sine corpore, appetitus eius sic quiescit in eo quod habet, quod tamen adhuc ad participationem eius vellet suum corpus pertingere.",
+     "fr": "4° Une chose peut être empêchée par une autre de deux manières : d’abord, par manière de contrariété, comme le froid empêche l’action de la chaleur; et un tel empêchement répugne à la béatitude. En second lieu par manière de défaut, c’est-à-dire, parce que la chose empêchée n’aura pas tout ce qui est requis pour sa complète perfection; et un tel empêchement dans l’opération ne répugne pas à la béatitude, il répugne seulement à la complète perfection de l’être. C’est dans ce sens que l’ame séparée du corps est comme empêchée de tendre par toutes ses forces vers la vision de l’essence divine; car l’ame désire jouir de Dieu de telle sorte que son bonheur puisse dériver et refluer sur le corps, comme cela est possible. Aussi, tant qu’elle jouit de Dieu sans le corps, son appétit ne se repose pas tellement dans le bien suprême, qu’elle ne désire voir son corps arriver à la participation de son bonheur."
+    },
+    {
+     "la": "Ad quintum dicendum quod desiderium animae separatae totaliter quiescit ex parte appetibilis, quia scilicet habet id quod suo appetitui sufficit. Sed non totaliter requiescit ex parte appetentis, quia illud bonum non possidet secundum omnem modum quo possidere vellet. Et ideo, corpore resumpto, beatitudo crescit non intensive, sed extensive.",
+     "fr": "5° Le désir de l’ame séparée est totalement satisfait du côté de l’objet appétible, puisqu’elle possède tout ce qui suffit à son appétit; mais il ne l’est pas absolument du côté de l’être qui appète, puisque l’ame ne possède pas ce bien suprême dans la manière dont elle voudroit le posséder : aussi, quand elle aura repris son corps à la résurrection, son bonheur croîtra, non en intensité, mais en étendue."
+    },
+    {
+     "la": "Ad sextum dicendum quod id quod ibidem dicitur, quod *spiritus defunctorum non sic vident Deum sicut Angeli*, non est intelligendum secundum inaequalitatem quantitatis, quia etiam modo aliquae animae beatorum sunt assumptae ad superiores ordines Angelorum, clarius videntes Deum quam inferiores Angeli. Sed intelligitur secundum inaequalitatem proportionis, quia Angeli, etiam infimi, habent omnem perfectionem beatitudinis quam sunt habituri, non autem animae separatae sanctorum.",
+     "fr": "6° Quand on dit que les ames des morts ne voient pas Dieu de la même manière que les anges, cela ne signifie pas qu’il y ait inégalité dans cette vue; car il arrive même à présent que certaines ames bienheureuses sont élevées aux ordres supérieurs des anges, et voient Dieu par conséquent avec plus de clarté que les anges inférieurs; cela doit être entendu d’une manière relative, dans ce sens que les anges mêmes inférieurs possèdent la béatitude dans toute la perfection dont ils sont susceptibles, tandis qu’ils n’en est pas ainsi des ames justes séparées des corps."
+    }
+   ],
+   "pages": {
+    "fr": [
+     277,
+     282
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 4 a. 6",
+   "titre": {
+    "la": "Utrum ad beatitudinem requiratur aliqua perfectio corporis",
+    "fr": "La perfection du corps est-elle requise pour la béatitude?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod perfectio corporis non requiratur ad beatitudinem hominis perfectam. Perfectio enim corporis est quoddam corporale bonum. Sed supra ostensum est quod beatitudo non consistit in corporalibus bonis. Ergo ad beatitudinem hominis non requiritur aliqua perfecta dispositio corporis.",
+     "fr": "Il paroît que la perfection du corps n’est pas requise pour la béatitude parfaite de l’homme. 1° La perfection du corps n’est évidemment qu’un bien corporel. Or, il a été démontré plus haut que la béatitude ne consiste pas dans ces sortes de biens. Donc la béatitude de l’homme n’exige pas une parfaite disposition dans son corps."
+    },
+    {
+     "la": "Praeterea, beatitudo hominis consistit in visione divinae essentiae, ut ostensum est. Sed ad hanc operationem nihil exhibet corpus, ut dictum est. Ergo nulla dispositio corporis requiritur ad beatitudinem.",
+     "fr": "2° La béatitude de l’homme consiste, comme on l’a dit, dans la vision de l’essence divine. Mais le corps n’entre pour rien dans une telle opération, ainsi qu’on l’a vu. Donc il n’est aucune disposition corporelle qui soit requise pour la béatitude."
+    },
+    {
+     "la": "Praeterea, quanto intellectus est magis abstractus a corpore, tanto perfectius intelligit. Sed beatitudo consistit in perfectissima operatione intellectus. Ergo oportet omnibus modis animam esse abstractam a corpore. Nullo ergo modo requiritur aliqua dispositio corporis ad beatitudinem.",
+     "fr": "3° Plus l’intellect se dégage du corps, plus il a de puissance. Or, la béatitude consiste dans la plus haute opération de l’intellect. Donc il faut pour cela que l’ame soit absolument dégagée du corps; aucune disposition corporelle n’est requise dès lors pour la béatitude."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, praemium virtutis est beatitudo, unde dicitur Ioan. XIII, *beati eritis, si feceritis ea*. Sed sanctis repromittitur pro praemio non solum visio Dei et delectatio, sed etiam corporis bona dispositio, dicitur enim Isaiae ult., *videbitis, et gaudebit cor vestrum, et ossa vestra quasi herba germinabunt*. Ergo bona dispositio corporis requiritur ad beatitudinem.",
+    "fr": "Mais c’est le contraire qu’il faut dire. La béatitude est la récompense de la vertu, conformément à ce qui est dit dans l’Evangile, Joan., XIII, 17 : « Vous serez heureux si vous accomplissez toutes ces choses. » Or, Dieu promet aux Saints, non-seulement la vision de son essence et la délectation qui en est la suite, mais encore la perfection relative de leur corps; car il est encore écrit, Isa., LXVI, 14 : « Vous verrez, et votre cœur sera dans la joie, et vos os germeront comme l’herbe. » Donc la perfection relative du corps est requise pour la béatitude."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, si loquamur de beatitudine hominis qualis in hac vita potest haberi, manifestum est quod ad eam ex necessitate requiritur bona dispositio corporis. Consistit enim haec beatitudo, secundum philosophum, in operatione virtutis perfectae. Manifestum est autem quod per invaletudinem corporis, in omni operatione virtutis homo impediri potest. Sed si loquamur de beatitudine perfecta, sic quidam posuerunt quod non requiritur ad beatitudinem aliqua corporis dispositio, immo requiritur ad eam ut omnino anima sit a corpore separata. Unde Augustinus, XXII de Civ. Dei, introducit verba Porphyrii dicentis quod *ad hoc quod beata sit anima, omne corpus fugiendum est*. Sed hoc est inconveniens. Cum enim naturale sit animae corpori uniri, non potest esse quod perfectio animae naturalem eius perfectionem excludat. Et ideo dicendum est quod ad beatitudinem omnibus modis perfectam, requiritur perfecta dispositio corporis et antecedenter et consequenter. Antecedenter quidem, quia, ut Augustinus dicit XII super Gen. ad Litt., *si tale sit corpus, cuius sit difficilis et gravis administratio, sicut caro quae corrumpitur et aggravat animam, avertitur mens ab illa visione summi caeli*. Unde concludit quod, *cum hoc corpus iam non erit animale, sed spirituale, tunc Angelis adaequabitur, et erit ei ad gloriam, quod sarcinae fuit*. Consequenter vero, quia ex beatitudine animae fiet redundantia ad corpus, ut et ipsum sua perfectione potiatur. Unde Augustinus dicit, in Epist. ad Dioscorum, *tam potenti natura Deus fecit animam, ut ex eius plenissima beatitudine redundet in inferiorem naturam incorruptionis vigor*.",
+    "fr": "Si nous parlons de la béatitude de l’homme, telle qu’on peut la posséder dans la vie présente, il est évident que la bonne disposition du corps est requise de toute nécessité pour cette béatitude, puisque celle-ci consiste, d’après le Philosophe, dans l’opération de la vertu parfaite; il est manifeste que la mauvaise disposition du corps peut entraver toute opération de la vertu ou puissance humaine. Mais si nous parlons de la béatitude parfaite, quelques-uns ont pensé que cette béatitude n’exigeoit aucune disposition dans le corps, et que même, pour en jouir, l’ame devoit être entièrement dégagée du corps : aussi saint Augustin, De Civit. Dei, XII, 26, met-il ces paroles dans la bouche de Porphyre : « Pour que l’ame soit heureuse, le corps doit être entièrement abandonné. » Mais cela répugne; car comme il est dans la nature de l’ame qu’elle soit unie à un corps, il n’est pas possible que la perfection de l’ame exclue la perfection du corps. Voilà pourquoi il faut dire que pour une béatitude absolument parfaite, il faut une certaine perfection corporelle, soit comme condition préalable, soit comme conséquence. Comme condition préalable d’abord; car, ainsi que le dit saint Augustin, Genes. ad Lit., XII, 35 : « Si le corps est tel qu’il soit difficile en même temps et pénible de le gouverner, comme l’est une chair qui se corrompt et qui appesantit l’ame, l’esprit est détourné de la vision du bien suprême. » D’où ce même docteur conclut : « Ce ne sera plus là un corps animal, mais bien un corps spirituel; alors l’ame sera égalée aux anges, et ce qui lui fut un fardeau lui deviendra une gloire. » Cela doit être également par voie de conséquence; car la béatitude de l’ame refluera sur le corps, en sorte qu’il possède lui-même toute sa perfection : ce qui fait dire à saint Augustin, Epist. ad Diosc., LXVI : « Dieu a fait l’ame d’une nature si puissante, que de la plénitude de sa félicité il rejaillit sur la nature inférieure une force d’incorruption. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod in corporali bono non consistit beatitudo sicut in obiecto beatitudinis, sed corporale bonum potest facere ad aliquem beatitudinis decorem vel perfectionem.",
+     "fr": "Je réponds aux arguments : 1° Sans doute, la béatitude ne consiste pas dans un bien corporel comme dans son objet même; mais un bien corporel peut contribuer en quelque sorte à l’ornement et à la dernière perfection de la béatitude."
+    },
+    {
+     "la": "Ad secundum dicendum quod, etsi corpus nihil conferat ad illam operationem intellectus qua Dei essentia videtur, tamen posset ab hac impedire. Et ideo requiritur perfectio corporis, ut non impediat elevationem mentis.",
+     "fr": "2° Quoique le corps n’entre pour rien dans cette opération de l’intellect qui constitue la vision de l’essence divine, il pourroit néanmoins être un obstacle à cette opération : d’où il suit que la perfection du corps est requise, pour qu’il n’y ait pas d’obstacle à l’élévation de l’ame."
+    },
+    {
+     "la": "Ad tertium dicendum quod ad perfectam operationem intellectus requiritur quidem abstractio ab hoc corruptibili corpore, quod aggravat animam, non autem a corpore spirituali, quod erit totaliter spiritui subiectum, de quo in tertia parte huius operis dicetur.",
+     "fr": "3° Il est vrai que pour la parfaite opération de l’intellect, celui-ci doit se dégager de ce corps corruptible qui appesantit l’ame; mais nullement de ce corps spirituel qui sera soumis à l’esprit de la manière la plus absolue, et dont nous traiterons dans la troisième partie de cet ouvrage."
+    }
+   ],
+   "pages": {
+    "fr": [
+     282,
+     285
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 4 a. 7",
+   "titre": {
+    "la": "Utrum ad beatitudinem requirantur aliqua exteriora bona",
+    "fr": "La béatitude exige-t-elle quelques biens extérieurs?"
+   },
+   "objections": [
+    {
+     "la": "Ad septimum sic proceditur. Videtur quod ad beatitudinem requirantur etiam exteriora bona. Quod enim in praemium sanctis promittitur, ad beatitudinem pertinet. Sed sanctis repromittuntur exteriora bona, sicut cibus et potus, divitiae et regnum, dicitur enim Luc. XXII, *ut edatis et bibatis super mensam meam in regno meo*; et Matth. VI, *thesaurizate vobis thesauros in caelo*; et Matth. XXV, *venite, benedicti patris mei, possidete regnum*. Ergo ad beatitudinem requiruntur exteriora bona.",
+     "fr": "Il paroît que la béatitude exige des biens extérieurs. 1° Tout ce qui est promis aux saints comme récompense, rentre dans la béatitude. Or, Dieu promet aux saints des biens extérieurs, ainsi la nourriture et la boisson, les richesses et la royauté, conformément à ces paroles, Luc., XX, 30 : « Je vous ai préparé un royaume, pour que vous mangiez et buviez à ma table; » et, Matth., VI, 20 : « Amassez-vous un trésor pour le ciel; » et encore, Matth., XXV, 34 : « Venez les bénis de mon Père, posséder le royaume qui vous a été préparé. » Donc les biens extérieurs sont requis pour la béatitude."
+    },
+    {
+     "la": "Praeterea, secundum Boetium, in III de Consol., *beatitudo est status omnium bonorum aggregatione perfectus*. Sed exteriora sunt aliqua hominis bona, licet minima, ut Augustinus dicit. Ergo ipsa etiam requiruntur ad beatitudinem.",
+     "fr": "2° Selon l’expression souvent citée de Boëce, « la béatitude est un état parfait par la réunion de tous les biens. » Or, l’homme compte des biens extérieurs, bien qu’ils soient les moindres, comme le dit saint Augustin en plusieurs endroits de ses ouvrages. Donc ces biens mêmes sont requis pour la béatitude."
+    },
+    {
+     "la": "Praeterea, dominus, Matth. V, dicit, *merces vestra multa est in caelis*. Sed esse in caelis significat esse in loco. Ergo saltem locus exterior requiritur ad beatitudinem.",
+     "fr": "3° Le Seigneur dit, Matth., V, 12 : « Votre récompense est grande dans les cieux. » Or, quand on dit dans les cieux, on détermine un lieu particulier. Donc le lieu, chose éminemment extérieure, est du moins requis pour la béatitude."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur in Psalmo LXXII, *quid enim mihi est in caelo? Et a te quid volui super terram?* Quasi dicat, nihil aliud volo nisi hoc quod sequitur, *mihi adhaerere Deo bonum est*. Ergo nihil aliud exterius ad beatitudinem requiritur.",
+    "fr": "Mais le contraire résulte de ces paroles, Psalm. LXXII, 25 : « Qu’y a-t-il pour moi dans le ciel, et qu’ai-je désiré sur la terre, si ce n’est vous, mon Dieu? » C’est comme si le Psalmiste disoit : Je ne veux rien, si ce n’est l’accomplissement de ce vœu : pour moi, m’unir à Dieu, c’est mon bonheur. Donc aucun autre bien que Dieu n’est requis pour la béatitude."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod ad beatitudinem imperfectam, qualis in hac vita potest haberi, requiruntur exteriora bona, non quasi de essentia beatitudinis existentia, sed quasi instrumentaliter deservientia beatitudini, quae consistit in operatione virtutis, ut dicitur in I Ethic. Indiget enim homo in hac vita necessariis corporis tam ad operationem virtutis contemplativae quam etiam ad operationem virtutis activae, ad quam etiam plura alia requiruntur, quibus exerceat opera activae virtutis. Sed ad beatitudinem perfectam, quae in visione Dei consistit, nullo modo huiusmodi bona requiruntur. Cuius ratio est quia omnia huiusmodi bona exteriora vel requiruntur ad sustentationem animalis corporis; vel requiruntur ad aliquas operationes quas per animale corpus exercemus, quae humanae vitae conveniunt. Illa autem perfecta beatitudo quae in visione Dei consistit, vel erit in anima sine corpore; vel erit in anima corpori unita non iam animali, sed spirituali. Et ideo nullo modo huiusmodi exteriora bona requiruntur ad illam beatitudinem, cum ordinentur ad vitam animalem. Et quia in hac vita magis accedit ad similitudinem illius perfectae beatitudinis felicitas contemplativa quam activa, utpote etiam Deo similior, ut ex dictis patet; ideo minus indiget huiusmodi bonis corporis, ut dicitur in X Ethic.",
+    "fr": "Pour la béatitude imparfaite, telle qu’on peut la posséder dans la vie présente, les biens extérieurs sont requis, non comme appartenant à l’essence même de la béatitude, mais comme des instruments dont elle a besoin, puisqu’elle consiste dans l’opération de la vertu, selon l’expression déjà citée du Philosophe. L’homme, en effet, dans le cours de la vie présente, a besoin des biens du corps, autant pour l’opération de la vertu contemplative que pour celle de la vertu active; mais il est d’autres biens extérieurs qui sont spécialement requis pour l’exercice de cette dernière. Pour la béatitude parfaite, au contraire, laquelle consiste dans la vision de Dieu, les biens de cette nature ne sont nullement requis. Et la raison en est que tous ces biens extérieurs sont requis, ou bien pour la sustentation de la vie animale, ou bien pour certaines opérations que nous exerçons par le moyen du corps et qui conviennent à la vie humaine; mais quant à la béatitude parfaite qui consiste dans la vision de Dieu, ou bien elle est le partage de l’ame séparée du corps, ou bien, quand elle est possédée par l’ame unie au corps, ce corps est devenu lui-même spirituel et n’a plus rien d’animal : d’où il suit que ces biens extérieurs, qui n’ont de rapport qu’à la vie animale, ne sont en aucune façon requis pour la béatitude. Et comme, dans le cours même de cette vie, le bonheur de la contemplation se rapporte à la béatitude parfaite beaucoup plus que celui de l’action, parce qu’on y voit une plus grande ressemblance avec Dieu, ainsi qu’on peut le conclure de ce qui a été dit plus haut, la vie contemplative est moins que tout autre dépendante de ces sortes de biens, selon la doctrine même du Philosophe, Ethic., I, 10."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod omnes illae corporales promissiones quae in sacra Scriptura continentur, sunt metaphorice intelligendae, secundum quod in Scripturis solent spiritualia per corporalia designari, *ut ex his quae novimus, ad desiderandum incognita consurgamus*, sicut Gregorius dicit in quadam homilia. Sicut per cibum et potum intelligitur delectatio beatitudinis; per divitias, sufficientia qua homini sufficiet Deus; per regnum, exaltatio hominis usque ad coniunctionem cum Deo.",
+     "fr": "Je réponds aux arguments : 1° Toutes ces promesses de biens corporels renfermées dans les saintes Ecritures, doivent être entendues d’une manière métaphorique, puisque l’Ecriture a coutume de nous représenter les choses spirituelles sous l’image des objets corporels, « afin que l’idée des choses que nous voyons excite en nous le désir des choses qui nous sont inconnues, » comme le dit saint Grégoire dans une de ses homélies. Ainsi, par la nourriture et la boisson, il faut entendre la délectation qui suit la béatitude; par les richesses, l’abondance de tous les biens renfermés en Dieu seul; par la royauté, l’élévation de l’homme dans son union avec Dieu."
+    },
+    {
+     "la": "Ad secundum dicendum quod bona ista deservientia animali vitae, non competunt vitae spirituali in qua beatitudo perfecta consistit. Et tamen erit in illa beatitudine omnium bonorum congregatio, quia quidquid boni invenitur in istis, totum habebitur in summo fonte bonorum.",
+     "fr": "2° Ces biens qui servent à la vie animale, ne conviennent plus à la vie spirituelle, dans laquelle seule consiste la parfaite béatitude. Et toutefois dans cette même béatitude se trouve la réunion de tous les biens; car tout ce qu’ils renferment de réellement bien, sera possédé dans la source même de toute bonté."
+    },
+    {
+     "la": "Ad tertium dicendum quod, secundum Augustinum in libro de Serm. Dom. in monte, merces sanctorum non dicitur esse in corporeis caelis, sed per caelos intelligitur altitudo spiritualium bonorum. Nihilominus tamen locus corporeus, scilicet caelum Empyreum, aderit beatis, non propter necessitatem beatitudinis, sed secundum quandam congruentiam et decorem.",
+     "fr": "3° Saint Augustin dit, en expliquant le sermon sur la montagne : « Il ne faut pas entendre que la récompense des saints se trouve dans les cieux visibles et corporels; par les cieux est désigné la hauteur même des biens spirituels. » Les bienheureux néanmoins ont pour séjour un lieu corporel, à savoir, le ciel empyrée, non que ce lieu soit nécessaire à la béatitude, mais par un simple rapport de convenance et de beauté."
+    }
+   ],
+   "pages": {
+    "fr": [
+     285,
+     287
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 4 a. 8",
+   "titre": {
+    "la": "Utrum ad beatitudinem requiratur societas amicorum",
+    "fr": "La société des amis est-elle nécessaire à la béatitude?"
+   },
+   "objections": [
+    {
+     "la": "Ad octavum sic proceditur. Videtur quod amici sint necessarii ad beatitudinem. Futura enim beatitudo in Scripturis frequenter nomine gloriae designatur. Sed gloria consistit in hoc quod bonum hominis ad notitiam multorum deducitur. Ergo ad beatitudinem requiritur societas amicorum.",
+     "fr": "Il paroît que la société des amis est nécessaire à la béatitude. 1° Le bonheur à venir nous est souvent représenté sous le nom de gloire, dans les Livres saints. Or, la gloire consiste à ce que le bien de l’homme soit connu par les autres. Donc la société des amis est requise pour la béatitude."
+    },
+    {
+     "la": "Praeterea, Boetius dicit quod *nullius boni sine consortio iucunda est possessio*. Sed ad beatitudinem requiritur delectatio. Ergo etiam requiritur societas amicorum.",
+     "fr": "2° Boëce dit : « La possession d’un bien est sans plaisir si elle n’est partagée. » Or, le plaisir ou la délectation est nécessaire à la béatitude. Donc la société des amis l’est également."
+    },
+    {
+     "la": "Praeterea, caritas in beatitudine perficitur. Sed caritas se extendit ad dilectionem Dei et proximi. Ergo videtur quod ad beatitudinem requiratur societas amicorum.",
+     "fr": "5° La charité trouve sa perfection dans la béatitude. Or, la charité embrasse l’amour de Dieu et celui du prochain. Donc la société des amis semble être requise pour la béatitude."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Sap. VII, *venerunt mihi omnia bona pariter cum illa*, scilicet cum divina sapientia, quae consistit in contemplatione Dei. Et sic ad beatitudinem nihil aliud requiritur.",
+    "fr": "Mais, au contraire, l’Esprit saint nous dit de la sagesse, Sapient., VII, 11 : « Tous les biens à la fois me sont venus avec elle; » et cette divine sagesse consiste dans la contemplation de Dieu; de telle sorte que plus rien n’est requis pour la béatitude."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, si loquamur de felicitate praesentis vitae, sicut philosophus dicit in IX Ethic., felix indiget amicis, non quidem propter utilitatem, cum sit sibi sufficiens; nec propter delectationem, quia habet in seipso delectationem perfectam in operatione virtutis; sed propter bonam operationem, ut scilicet eis benefaciat, et ut eos inspiciens benefacere delectetur, et ut etiam ab eis in benefaciendo adiuvetur. Indiget enim homo ad bene operandum auxilio amicorum, tam in operibus vitae activae, quam in operibus vitae contemplativae. Sed si loquamur de perfecta beatitudine quae erit in patria, non requiritur societas amicorum de necessitate ad beatitudinem, quia homo habet totam plenitudinem suae perfectionis in Deo. Sed ad bene esse beatitudinis facit societas amicorum. Unde Augustinus dicit, VIII super Gen. ad Litt., quod *creatura spiritualis, ad hoc quod beata sit, non nisi intrinsecus adiuvatur aeternitate, veritate, caritate creatoris. Extrinsecus vero, si adiuvari dicenda est, fortasse hoc solo adiuvatur, quod invicem vident, et de sua societate gaudent in Deo*.",
+    "fr": "S’il s’agit du bonheur de la vie présente, « l’homme heureux a besoin d’amis, » selon l’expression du Philosophe, non pour son utilité propre, puisqu’il se suffit à lui-même, ni pour sa délectation, puisque l’opération de la vertu lui fait trouver en lui-même la délectation parfaite; mais pour la perfection de son opération, c’est-à-dire, pour avoir la possibilité de leur faire du bien, et pour trouver une délectation dans le bien accompli par les autres, et un secours dans le bien accompli par lui-même. L’homme, en effet, a besoin, pour faire le bien, du secours des amis, tant dans les œuvres de la vie active que dans celles de la vie contemplative. Mais s’il s’agit de la parfaite béatitude, telle que nous devons la posséder dans la patrie, la société des amis n’est pas nécessairement requise; car l’homme trouve en Dieu toute la plénitude de sa perfection. La société des amis, toutefois, est une chose qui s’accorde bien avec la béatitude; ce qui fait dire à saint Augustin, Genes. ad Lit., VIII, 26 : « La créature spirituelle trouve intérieurement son bonheur dans l’éternité, la vérité et la charité de son Dieu; et si elle reçoit du dehors quelque surcroît de joie, ce ne peut être qu’en voyant son bonheur partagé par d’autres êtres, et dans son union avec eux. »"
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod gloria quae est essentialis beatitudini, est quam habet homo non apud hominem, sed apud Deum.",
+     "fr": "Je réponds aux arguments : 1° La gloire essentielle à la béatitude n’est pas celle dont on jouit auprès de l’homme, mais celle dont on jouit auprès de Dieu."
+    },
+    {
+     "la": "Ad secundum dicendum quod verbum illud intelligitur, quando in eo bono quod habetur, non est plena sufficientia. Quod in proposito dici non potest, quia omnis boni sufficientiam habet homo in Deo.",
+     "fr": "2° La parole de Boëce doit s’entendre d’un bien qui ne suffit pas pleinement à notre ame; mais cela ne s’applique pas à l’objet présent, puisque l’homme trouve en Dieu l’abondance de tous les biens."
+    },
+    {
+     "la": "Ad tertium dicendum quod perfectio caritatis est essentialis beatitudini quantum ad dilectionem Dei, non autem quantum ad dilectionem proximi. Unde si esset una sola anima fruens Deo, beata esset, non habens proximum quem diligeret. Sed supposito proximo, sequitur dilectio eius ex perfecta dilectione Dei. Unde quasi concomitanter se habet amicitia ad beatitudinem perfectam.",
+     "fr": "3° La perfection de la charité essentielle à la béatitude, regarde l’amour de Dieu, mais ne comprend pas nécessairement l’amour du prochain. En effet, lors même qu’il n’y auroit qu’une ame jouissant de la vue de Dieu, elle seroit encore heureuse, bien qu’elle n’eût pas un autre être à aimer; mais du moment où il y a d’autres êtres jouissant du même bonheur, l’amour qu’on leur porte découle du parfait amour que l’on a pour Dieu : c’est donc par une sorte de concomitance que l’amitié se trouve dans la parfaite béatitude."
+    }
+   ],
+   "pages": {
+    "fr": [
+     288,
+     290
+    ]
+   },
+   "notes": [
+    "Lachat imprime « 5° » au lieu de « 3° » devant l’objection 3 ; le numéro est rendu tel quel."
+   ]
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. VI : Prima Secundae Summae theologiae a quaestione I ad quaestionem LXX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1891",
+   "url": "https://archive.org/details/operaomniaiussui06thom",
+   "transcription": "https://www.corpusthomisticum.org/sth2001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1891 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   267,
+   290
+  ]
+ },
+ "revision": 1
+}

@@ -1,0 +1,477 @@
+{
+ "ref": "Iª-IIæ q. 3",
+ "partie": "Ia-IIae",
+ "question": 3,
+ "titre": {
+  "la": "Quid sit beatitudo",
+  "fr": "Qu’est-ce que la béatitude?"
+ },
+ "prooemium": {
+  "la": "Deinde considerandum est quid sit beatitudo; et quae requirantur ad ipsam. Circa primum quaeruntur octo. Primo, utrum beatitudo sit aliquid increatum. Secundo, si est aliquid creatum, utrum sit operatio. Tertio, utrum sit operatio sensitivae partis, an intellectivae tantum. Quarto, si est operatio intellectivae partis, utrum sit operatio intellectus, an voluntatis. Quinto, si est operatio intellectus, utrum sit operatio intellectus speculativi, aut practici. Sexto, si est operatio intellectus speculativi, utrum consistat in speculatione scientiarum speculativarum. Septimo, utrum consistat in speculatione substantiarum separatarum, scilicet Angelorum. Octavo, utrum in sola speculatione Dei qua per essentiam videtur.",
+  "fr": "Nous avons à voir maintenant ce qu’est la béatitude, et quelles sont les conditions qu’elle exige.\n\nTouchant le premier objet, huit questions se présentent : 1° La béatitude est-elle quelque chose d’incréé? 2° La béatitude est-elle une opération? 3° Est-elle une opération de la partie sensitive de l’ame, ou bien de la partie intellective seulement? 4° En supposant qu’elle soit une opération de la partie intellective, appartient-elle à l’intellect ou bien à la volonté? 5° Est-elle une opération de l’intellect spéculatif ou de l’intellect pratique? 6° En supposant qu’elle soit une opération de l’intellect spéculatif, consiste-t-elle dans l’étude spéculative des théories scientifiques? 7° Consiste-t-elle dans l’étude spéculative des substances séparées, c’est-à-dire des anges? 8° Consiste-t-elle dans la contemplation de Dieu se manifestant par son essence?"
+ },
+ "articles": [
+  {
+   "ref": "Iª-IIæ q. 3 a. 1",
+   "titre": {
+    "la": "Utrum beatitudo sit aliquid increatum",
+    "fr": "La béatitude est-elle quelque chose d’incréé?"
+   },
+   "objections": [
+    {
+     "la": "Ad primum sic proceditur. Videtur quod beatitudo sit aliquid increatum. Dicit enim Boetius, in III de Consol., *Deum esse ipsam beatitudinem necesse est confiteri*.",
+     "fr": "Il paroît que la béatitude est quelque chose d’incréé. 1° Boëce dit, De consol., III, 10 : « Il faut nécessairement reconnoître que Dieu est la béatitude même. »"
+    },
+    {
+     "la": "Praeterea, beatitudo est summum bonum. Sed esse summum bonum convenit Deo. Cum ergo non sint plura summa bona, videtur quod beatitudo sit idem quod Deus.",
+     "fr": "2° La béatitude est le souverain bien. Or, il ne convient qu’à Dieu d’être appelé le souverain bien. Par conséquent, comme il ne sauroit y avoir plusieurs souverains biens, il semble que la béatitude soit la même chose que Dieu."
+    },
+    {
+     "la": "Praeterea, beatitudo est ultimus finis, in quem naturaliter humana voluntas tendit. Sed in nullum aliud voluntas tanquam in finem tendere debet nisi in Deum; quo solo fruendum est, ut Augustinus dicit. Ergo beatitudo est idem quod Deus.",
+     "fr": "3° La béatitude est cette fin dernière vers laquelle la volonté humaine se porte naturellement. Or, la volonté doit mettre sa fin en Dieu seul, puisque c’est là l’unique objet dont il soit permis de jouir, selon la parole de saint Augustin. Donc la béatitude est la même chose que Dieu."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, nullum factum est increatum. Sed beatitudo hominis est aliquid factum, quia secundum Augustinum, I de Doctr. Christ., *illis rebus fruendum est, quae nos beatos faciunt*. Ergo beatitudo non est aliquid increatum.",
+    "fr": "Mais c’est le contraire qu’il faut dire. Rien de ce qui est fait n’est incréé. Or, la béatitude de l’homme est une chose qui se fait; car, comme le dit encore saint Augustin, De doctr. christ., I : « Nous pouvons uniquement jouir de ce qui fait notre béatitude. » Donc la béatitude n’est pas quelque chose d’incréé."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra dictum est, finis dicitur dupliciter. Uno modo, ipsa res quam cupimus adipisci, sicut avaro est finis pecunia. Alio modo, ipsa adeptio vel possessio, seu usus aut fruitio eius rei quae desideratur, sicut si dicatur quod possessio pecuniae est finis avari, et frui re voluptuosa est finis intemperati. Primo ergo modo, ultimus hominis finis est bonum increatum, scilicet Deus, qui solus sua infinita bonitate potest voluntatem hominis perfecte implere. Secundo autem modo, ultimus finis hominis est aliquid creatum in ipso existens, quod nihil est aliud quam adeptio vel fruitio finis ultimi. Ultimus autem finis vocatur beatitudo. Si ergo beatitudo hominis consideretur quantum ad causam vel obiectum, sic est aliquid increatum, si autem consideretur quantum ad ipsam essentiam beatitudinis, sic est aliquid creatum.",
+    "fr": "Comme nous l’avons déjà dit plusieurs fois, la fin peut être entendue de deux manières : d’abord pour l’objet même que nous nous proposons, ainsi l’argent est la fin de l’avare; ensuite, pour la possession, l’usage ou la jouissance de cet objet même : ainsi l’on dira que la possession de l’argent est la fin de l’avare, et le plaisir sensuel, celle du voluptueux. Dans le premier sens, la fin dernière de l’homme est sans doute un bien incréé, puisque c’est Dieu lui-même, qui seul, par l’infinie bonté de sa nature, peut combler parfaitement la volonté de l’homme. Dans le second sens, au contraire, la fin dernière de l’homme est un bien créé et qui subsiste dans l’homme même, puisque ce n’est pas là autre chose que l’acquisition ou la jouissance de la fin, et que la fin dernière elle-même n’est autre chose que la béatitude. Si donc on considère la béatitude de l’homme dans sa cause ou son objet, elle est quelque chose d’incréé; si on la considère dans son essence, c’est une chose créée."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Deus est beatitudo per essentiam suam, non enim per adeptionem aut participationem alicuius alterius beatus est, sed per essentiam suam. Homines autem sunt beati, sicut ibidem dicit Boetius, per participationem; sicut et dii per participationem dicuntur. Ipsa autem participatio beatitudinis secundum quam homo dicitur beatus, aliquid creatum est.",
+     "fr": "Je réponds aux arguments : 1° En Dieu, la béatitude est son essence même; car ce n’est ni par acquisition ni par participation que la béatitude est en Dieu, Dieu est heureux par son essence. Les hommes, au contraire, ne sont heureux, comme le remarque Boëce, que par une participation à un bien extrinsèque, et c’est de la même manière qu’ils sont appelés des dieux. Eh bien, cette participation à la béatitude, ce bonheur qui est donné à l’homme, c’est une chose créée."
+    },
+    {
+     "la": "Ad secundum dicendum quod beatitudo dicitur esse summum hominis bonum, quia est adeptio vel fruitio summi boni.",
+     "fr": "2° La béatitude est appelée le souverain bien de l’homme, parce qu’elle est pour lui l’acquisition ou la jouissance du souverain bien."
+    },
+    {
+     "la": "Ad tertium dicendum quod beatitudo dicitur ultimus finis, per modum quo adeptio finis dicitur finis.",
+     "fr": "3° La béatitude est appelée fin dernière, de la même manière que l’acquisition de la fin est elle-même appelée fin."
+    }
+   ],
+   "pages": {
+    "fr": [
+     243,
+     245
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 3 a. 2",
+   "titre": {
+    "la": "Utrum beatitudo sit operatio",
+    "fr": "La béatitude est-elle une opération?"
+   },
+   "objections": [
+    {
+     "la": "Ad secundum sic proceditur. Videtur quod beatitudo non sit operatio. Dicit enim apostolus, Rom. VI, *habetis fructum vestrum in sanctificationem, finem vero vitam aeternam*. Sed vita non est operatio, sed ipsum esse viventium. Ergo ultimus finis, qui est beatitudo, non est operatio.",
+     "fr": "Il paroît que la béatitude n’est pas une opération. 1° L’Apôtre dit, Rom., VI, 22 : « Vous avez maintenant pour fruit votre propre sanctification, et à la fin, vous aurez la vie éternelle. » Or, la vie n’est pas une opération, puisqu’elle est l’être même de celui qui vit. Donc la fin dernière, ou la béatitude, n’est pas une opération."
+    },
+    {
+     "la": "Praeterea, Boetius dicit, in III de Consol., quod *beatitudo est status omnium bonorum aggregatione perfectus*. Sed status non nominat operationem. Ergo beatitudo non est operatio.",
+     "fr": "2° Boëce dit dans un endroit que nous avons déjà cité : « La béatitude est un état parfait par la réunion de tous les biens. » Mais un état ne désigne pas une opération. Donc la béatitude n’est pas une opération."
+    },
+    {
+     "la": "Praeterea, beatitudo significat aliquid in beato existens, cum sit ultima perfectio hominis. Sed operatio non significat ut aliquid existens in operante, sed magis ut ab ipso procedens. Ergo beatitudo non est operatio.",
+     "fr": "3° La béatitude est quelque chose d’inhérent à l’être heureux, puisqu’elle est sa perfection dernière. Mais l’opération ne représente pas une chose inhérente à celui qui opère, c’est là plutôt une chose qui procède de lui. Donc la béatitude n’est pas une opération."
+    },
+    {
+     "la": "Praeterea, beatitudo permanet in beato. Operatio autem non permanet, sed transit. Ergo beatitudo non est operatio.",
+     "fr": "4° La béatitude est quelque chose de permanent dans son sujet. L’opération, au contraire, est une chose qui se transmet. Donc la béatitude n’est pas une opération.",
+     "notes_latin": [
+      {
+       "livre": "est une chose qui se transmet",
+       "latin": "non permanet, sed transit",
+       "sens": "ne demeure pas, mais passe"
+      }
+     ]
+    },
+    {
+     "la": "Praeterea, unius hominis est una beatitudo. Operationes autem sunt multae. Ergo beatitudo non est operatio.",
+     "fr": "5° Un homme ne possède qu’une seule béatitude, tandis qu’il a plusieurs opérations. Donc la béatitude n’est pas une opération."
+    },
+    {
+     "la": "Praeterea, beatitudo inest beato absque interruptione. Sed operatio humana frequenter interrumpitur puta somno, vel aliqua alia occupatione, vel quiete. Ergo beatitudo non est operatio.",
+     "fr": "6° La béatitude demeure sans interruption dans l’être heureux. Or, l’opération est souvent interrompue, par le sommeil, par une opération différente, ou par le repos. Donc la béatitude n’est pas une opération."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod philosophus dicit, in I Ethic., quod *felicitas est operatio secundum virtutem perfectam*.",
+    "fr": "Mais le contraire est exprimé par le Philosophe, Ethic., I : « La félicité est une opération accomplie selon une vertu parfaite. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, secundum quod beatitudo hominis est aliquid creatum in ipso existens necesse est dicere quod beatitudo hominis sit operatio. Est enim beatitudo ultima hominis perfectio. Unumquodque autem intantum perfectum est, inquantum est actu, nam potentia sine actu imperfecta est. Oportet ergo beatitudinem in ultimo actu hominis consistere. Manifestum est autem quod operatio est ultimus actus operantis; unde et actus secundus a philosopho nominatur, in II de anima, nam habens formam potest esse in potentia operans, sicut sciens est in potentia considerans. Et inde est quod in aliis quoque rebus res unaquaeque dicitur esse propter suam operationem, ut dicitur in II de caelo. Necesse est ergo beatitudinem hominis operationem esse.",
+    "fr": "Si l’on considère la béatitude comme une chose créée et qui existe dans l’homme, il faut nécessairement dire que la béatitude de l’homme est une opération. La béatitude, en effet, est la dernière perfection de l’homme. Or, un être n’est parfait qu’en tant qu’il est en acte; car la puissance sans l’acte est l’imperfection même. Il faut donc que la béatitude de l’homme consiste dans son acte suprême et parfait. Il est d’ailleurs manifeste que l’opération est le dernier acte du sujet qui opère, ce qui fait que le Philosophe la nomme l’acte second. L’être qui possède la forme peut, en effet, être seulement en puissance par rapport à l’opération; ainsi l’homme qui possède la science, ne considère pas toujours actuellement ce qu’il sait. De là vient qu’en parlant de toutes les autres choses, le Philosophe dit : « Toute chose doit être regardée comme existant pour son opération. » Donc la béatitude de l’homme est nécessairement une opération."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod vita dicitur dupliciter. Uno modo, ipsum esse viventis. Et sic beatitudo non est vita, ostensum est enim quod esse unius hominis, qualecumque sit, non est hominis beatitudo; solius enim Dei beatitudo est suum esse. Alio modo dicitur vita ipsa operatio viventis, secundum quam principium vitae in actum reducitur, et sic nominamus vitam activam, vel contemplativam, vel voluptuosam. Et hoc modo vita aeterna dicitur ultimus finis. Quod patet per hoc quod dicitur Ioan. XVII, *haec est vita aeterna, ut cognoscant te, Deum verum unum*.",
+     "fr": "Je réponds aux arguments : 1° La vie peut être entendue de deux manières : d’abord on peut entendre par là l’être même de celui qui vit; et, dans ce sens, la béatitude n’est pas la vie; car nous avons déjà démontré que l’être d’un homme ne sauroit, en aucune façon, être sa béatitude. En second lieu, la vie peut être entendue pour l’opération même qui la manifeste, et par laquelle le principe de la vie est réduit en acte; et c’est dans ce sens que nous distinguons plusieurs sortes de vie, la vie active, la vie contemplative, la vie charnelle; et c’est également dans ce sens que la vie éternelle est appelée notre dernière fin : ce qui se voit clairement par ces paroles, Joan., XVII, 4 : « La vie éternelle consiste à vous connoître, vous qui êtes le seul vrai Dieu. »"
+    },
+    {
+     "la": "Ad secundum dicendum quod Boetius, definiendo beatitudinem, consideravit ipsam communem beatitudinis rationem. Est enim communis ratio beatitudinis quod sit bonum commune perfectum; et hoc significavit cum dixit quod *est status omnium bonorum aggregatione perfectus*, per quod nihil aliud significatur nisi quod beatus est in statu boni perfecti. Sed Aristoteles expressit ipsam essentiam beatitudinis, ostendens per quid homo sit in huiusmodi statu, quia per operationem quandam. Et ideo in I Ethic. ipse etiam ostendit quod beatitudo est bonum perfectum.",
+     "fr": "2° En définissant la béatitude, Boëce l’a considérée d’une manière commune et générale; car la béatitude, dans sa signification la plus étendue, c’est le bien parfait de tout être; et c’est ce que cet auteur exprime en disant : « La béatitude est un état parfait, par la réunion de tous les biens : » ce qui revient à dire que le bienheureux est dans un état parfait. Mais Aristote désigne l’essence même de la béatitude, en montrant ce par quoi l’homme se trouve dans cet état; ce qu’il attribue à une certaine opération. Lui-même, du reste, désigne la béatitude comme le bien parfait, ainsi que nous l’avons vu plus haut."
+    },
+    {
+     "la": "Ad tertium dicendum quod, sicut dicitur in IX Metaphys., duplex est actio. Una quae procedit ab operante in exteriorem materiam, sicut urere et secare. Et talis operatio non potest esse beatitudo, nam talis operatio non est actio et perfectio agentis, sed magis patientis, ut ibidem dicitur. Alia est actio manens in ipso agente, ut sentire, intelligere et velle, et huiusmodi actio est perfectio et actus agentis. Et talis operatio potest esse beatitudo.",
+     "fr": "3° Le Philosophe nous apprend à distinguer deux sortes d’action : l’une qui va de l’agent à une matière extérieure, comme brûler ou couper; ce n’est pas une telle opération qui peut constituer la béatitude, puisqu’elle n’est pas l’acte ou la perfection de l’agent, mais plutôt de l’être sur lequel l’opération s’exerce. Il est un second genre d’action qui demeure dans l’agent lui-même, comme sentir, entendre, vouloir; et cette action constituant l’acte ou la perfection de l’agent, peut aussi constituer la béatitude."
+    },
+    {
+     "la": "Ad quartum dicendum quod, cum beatitudo dicat quandam ultimam perfectionem, secundum quod diversae res beatitudinis capaces ad diversos gradus perfectionis pertingere possunt, secundum hoc necesse est quod diversimode beatitudo dicatur. Nam in Deo est beatitudo per essentiam, quia ipsum esse eius est operatio eius, qua non fruitur alio, sed seipso. In Angelis autem beatis est ultima perfectio secundum aliquam operationem, qua coniunguntur bono increato, et haec operatio in eis est unica et sempiterna. In hominibus autem, secundum statum praesentis vitae, est ultima perfectio secundum operationem qua homo coniungitur Deo, sed haec operatio nec continua potest esse, et per consequens nec unica est, quia operatio intercisione multiplicatur. Et propter hoc in statu praesentis vitae, perfecta beatitudo ab homine haberi non potest. Unde philosophus, in I Ethic., ponens beatitudinem hominis in hac vita, dicit eam imperfectam, post multa concludens, beatos autem dicimus ut homines. Sed promittitur nobis a Deo beatitudo perfecta, quando erimus sicut Angeli in caelo, sicut dicitur Matth. XXII. Quantum ergo ad illam beatitudinem perfectam, cessat obiectio, quia una et continua et sempiterna operatione in illo beatitudinis statu mens hominis Deo coniungetur. Sed in praesenti vita, quantum deficimus ab unitate et continuitate talis operationis, tantum deficimus a beatitudinis perfectione. Est tamen aliqua participatio beatitudinis, et tanto maior, quanto operatio potest esse magis continua et una. Et ideo in activa vita, quae circa multa occupatur, est minus de ratione beatitudinis quam in vita contemplativa, quae versatur circa unum, idest circa veritatis contemplationem. Et si aliquando homo actu non operetur huiusmodi operationem, tamen quia in promptu habet eam semper operari; et quia etiam ipsam cessationem, puta somni vel occupationis alicuius naturalis, ad operationem praedictam ordinat; quasi videtur operatio continua esse.",
+     "fr": "4° Comme la béatitude implique une sorte de perfection suprême, les différents êtres capables de bonheur étant destinés à divers degrés de perfection, il faut nécessairement que la béatitude soit entendue de plusieurs manières. En Dieu, la béatitude existe par essence, puisque l’être même de Dieu est son opération, Dieu ne trouvant son bonheur qu’en lui-même. Dans les anges, la béatitude, qui perfectionne leur être, emporte l’idée d’une certaine opération par laquelle ils s’unissent au bien incréé; et cette opération est une et perpétuelle. Quant à ce qui regarde l’homme, dans l’état de la vie présente, sa perfection dernière exige aussi une opération par laquelle il s’unit à Dieu. Mais cette opération ne sauroit être continue, ni par conséquent unique; car l’opération se multiplie en se brisant : et voilà pourquoi, dans l’état de la vie présente, la parfaite béatitude ne peut se trouver dans l’homme. Aussi le Philosophe, tout en plaçant la béatitude de l’homme dans cette vie, finit néanmoins par reconnoître, après bien des raisonnements, qu’elle est imparfaite, puisqu’il dit : « Nous les appelons heureux, mais comme il convient à des hommes. » Pour nous, chrétiens, nous avons de Dieu la promesse de posséder un jour la parfaite béatitude, quand « nous serons comme les anges dans le ciel, » Matth., XXII, 30. L’objection ne touche donc pas à cette béatitude parfaite, puisque, dans cet état, l’ame humaine est unie à Dieu par une opération une, continue et sempiternelle. Mais, dans la vie présente, autant cette opération est loin d’être une et continue, autant nous sommes nous-mêmes éloignés de la béatitude parfaite. Nous y participons, toutefois, jusqu’à un certain point; et plus l’opération devient en nous une et continue, plus elle se rapproche de l’essence de la béatitude : et voilà pourquoi la vie active, qui se répand sur beaucoup d’objets, s’accorde moins avec l’essence de la béatitude, que la vie contemplative, qui s’applique à un seul objet, à savoir, la contemplation de la vérité; et lors même que cette dernière opération n’est pas actuellement accomplie par l’homme, celui-ci est toujours, néanmoins, en disposition de l’accomplir, et peut l’accomplir en effet. Comme il peut même ordonner, par rapport à cette opération, les interruptions qu’elle subit, soit à cause du sommeil, par exemple, soit à cause de toute autre occupation naturelle, il semble que cette opération soit continue."
+    },
+    {
+     "la": "Et per hoc patet solutio ad quintum, et ad sextum.",
+     "fr": "De là résulte clairement la réponse à la cinquième et à la sixième objection."
+    }
+   ],
+   "pages": {
+    "fr": [
+     245,
+     249
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 3 a. 3",
+   "titre": {
+    "la": "Utrum beatitudo sit operatio sensitivae partis, aut intellectivae tantum",
+    "fr": "La béatitude est-elle une opération de la partie sensitive de l’ame, ou bien uniquement de la partie intellective?"
+   },
+   "objections": [
+    {
+     "la": "Ad tertium sic proceditur. Videtur quod beatitudo consistat etiam in operatione sensus. Nulla enim operatio invenitur in homine nobilior operatione sensitiva, nisi intellectiva. Sed operatio intellectiva dependet in nobis ab operatione sensitiva, quia non possumus intelligere sine phantasmate, ut dicitur in III de anima. Ergo beatitudo consistit etiam in operatione sensitiva.",
+     "fr": "Il paroît que la béatitude consiste en partie dans l’opération de l’ame sensitive. 1° Il n’est pas, dans l’homme, d’opération plus noble que celle de la partie sensitive de l’ame, si ce n’est celle de la partie intellective. Or, l’opération intellective dépend en nous de l’opération sensitive, puisque notre intellect ne peut entrer en exercice qu’avec le secours des images, comme nous l’avons plusieurs fois dit, d’après le Philosophe, en parlant des facultés de l’ame. Donc la béatitude consiste en partie dans l’opération sensitive."
+    },
+    {
+     "la": "Praeterea, Boetius dicit, in III de Consol., quod *beatitudo est status omnium bonorum aggregatione perfectus*. Sed quaedam bona sunt sensibilia, quae attingimus per sensus operationem. Ergo videtur quod operatio sensus requiratur ad beatitudinem.",
+     "fr": "2° Selon la définition de Boëce, déjà citée plusieurs fois, « La béatitude est un état parfait par la réunion de tous les biens. » Or, il y a des biens sensibles, que nous n’atteignons que par l’opération sensitive. Donc il semble que cette opération soit nécessaire pour constituer la béatitude."
+    },
+    {
+     "la": "Praeterea, beatitudo est bonum perfectum, ut probatur in I Ethic., quod non esset, nisi homo perficeretur per ipsam secundum omnes partes suas. Sed per operationes sensitivas quaedam partes animae perficiuntur. Ergo operatio sensitiva requiritur ad beatitudinem.",
+     "fr": "3° Selon le mot également connu du Philosophe, « la béatitude est le bien parfait; » ce qui ne sauroit être si l’homme n’étoit perfectionné par elle sous tous les rapports, et dans toutes les parties de son être. Or, il est des parties de l’ame qui sont perfectionnées par les opérations sensitives. Donc ces sortes d’opérations sont requises pour la béatitude."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra, in operatione sensitiva communicant nobiscum bruta animalia. Non autem in beatitudine. Ergo beatitudo non consistit in operatione sensitiva.",
+    "fr": "Mais c’est le contraire qu’il faut dire. L’opération sensitive nous est commune avec les animaux privés de raison, mais non la béatitude. Donc la béatitude ne consiste pas dans l’opération sensitive."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod ad beatitudinem potest aliquid pertinere tripliciter, uno modo, essentialiter; alio modo, antecedenter; tertio modo, consequenter. Essentialiter quidem non potest pertinere operatio sensus ad beatitudinem. Nam beatitudo hominis consistit essentialiter in coniunctione ipsius ad bonum increatum, quod est ultimus finis, ut supra ostensum est, cui homo coniungi non potest per sensus operationem. Similiter etiam quia, sicut ostensum est, in corporalibus bonis beatitudo hominis non consistit, quae tamen sola per operationem sensus attingimus. Possunt autem operationes sensus pertinere ad beatitudinem antecedenter et consequenter. Antecedenter quidem, secundum beatitudinem imperfectam, qualis in praesenti vita haberi potest, nam operatio intellectus praeexigit operationem sensus. Consequenter autem, in illa perfecta beatitudine quae expectatur in caelo, quia post resurrectionem, ex ipsa beatitudine animae, ut Augustinus dicit in epistola ad Dioscorum, *fiet quaedam refluentia in corpus et in sensus corporeos, ut in suis operationibus perficiantur*; ut infra magis patebit, cum de resurrectione agetur. Non autem tunc operatio qua mens humana Deo coniungetur, a sensu dependebit.",
+    "fr": "Une chose peut rentrer dans la béatitude de trois manières différentes : ou d’une manière essentielle; ou comme antécédent; ou comme conséquence. Or, l’opération sensitive ne sauroit appartenir à la béatitude d’une manière essentielle; car la béatitude de l’homme consiste essentiellement dans son union avec le bien incréé, lequel est sa dernière fin, comme nous l’avons déjà dit; et l’homme ne peut s’unir à ce bien par l’opération sensitive. Nous avons également démontré que la béatitude de l’homme ne consiste pas dans les biens corporels, les seuls néanmoins que puisse atteindre l’opération sensitive. Mais cette opération peut appartenir à la béatitude comme antécédent ou comme conséquence : comme antécédent d’abord, à ne considérer la béatitude que dans son état imparfait, telle que nous pouvons l’obtenir dans la vie présente, puisque l’opération de l’intellect exige l’opération du sens; puis comme conséquence, si l’on considère cette parfaite béatitude qui nous est réservée dans le ciel; car après la résurrection, la béatitude de l’ame, selon la pensée de saint Augustin, refluera sur le corps etles sens corporels, de telle sorte qu’ils soient perfectionnés dans leurs opérations; ce que nous verrons plus clairement dans la suite, quand nous traiterons de la résurrection. Mais, dans cet état même, l’opération par laquelle l’ame sera unie à Dieu, ne dépendra pas des sens."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod obiectio illa probat quod operatio sensus requiritur antecedenter ad beatitudinem imperfectam, qualis in hac vita haberi potest.",
+     "fr": "Je réponds aux arguments : 1° Cette première objection prouve que l’opération sensitive est requise comme antécédent pour la béatitude imparfaite, telle que nous pouvons la posséder dans la vie présente."
+    },
+    {
+     "la": "Ad secundum dicendum quod beatitudo perfecta, qualem Angeli habent, habet congregationem omnium bonorum per coniunctionem ad universalem fontem totius boni; non quod indigeat singulis particularibus bonis. Sed in hac beatitudine imperfecta, requiritur congregatio bonorum sufficientium ad perfectissimam operationem huius vitae.",
+     "fr": "2° La béatitude parfaite actuellement possédée par les anges, résume en elle tous les biens possibles par son union avec la source universelle du bien; ce qui ne veut pas dire qu’elle ait besoin de chaque bien individuel et particulier. Mais dans la béatitude imparfaite de la vie présente, il faut une réunion de biens suffisants pour donner à cette vie l’exercice le plus parfait possible."
+    },
+    {
+     "la": "Ad tertium dicendum quod in perfecta beatitudine perficitur totus homo, sed in inferiori parte per redundantiam a superiori. In beatitudine autem imperfecta praesentis vitae, e converso a perfectione inferioris partis proceditur ad perfectionem superioris.",
+     "fr": "3° Dans la béatitude parfaite, tout l’homme est perfectionné sans doute, mais de telle sorte que la partie inférieure de son être ne l’est que par l’effusion de la partie supérieure; tandis que dans la béatitude imparfaite de la vie présente, le perfectionnement suit une marche contraire, et va de la partie inférieure de l’être humain à sa partie supérieure."
+    }
+   ],
+   "pages": {
+    "fr": [
+     249,
+     251
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 3 a. 4",
+   "titre": {
+    "la": "Utrum, si beatitudo est intellectivae partis, sit operatio intellectus, an voluntatis",
+    "fr": "Supposé que la béatitude soit une opération de la partie intellective, est-elle l’opération de l’intellect ou celle de la volonté?"
+   },
+   "objections": [
+    {
+     "la": "Ad quartum sic proceditur. Videtur quod beatitudo consistat in actu voluntatis. Dicit enim Augustinus, XIX de Civ. Dei, quod beatitudo hominis in pace consistit, unde in Psalmo CXLVII, qui posuit fines tuos pacem. Sed pax ad voluntatem pertinet. Ergo beatitudo hominis in voluntate consistit.",
+     "fr": "Il paroît que la béatitude consiste dans l’acte de la volonté. 1° Saint Augustin dit, De Civit. Dei, XIX, 11 : « La béatitude de l’homme consiste dans la paix; » ce qui fait dire au Prophète royal, Ps. CXLVII, 3 : « Il a fait de tes frontières le séjour de la paix. » Mais la paix est du ressort de la volonté. Donc la béatitude de l’homme consiste dans la volonté."
+    },
+    {
+     "la": "Praeterea, beatitudo est summum bonum. Sed bonum est obiectum voluntatis. Ergo beatitudo in operatione voluntatis consistit.",
+     "fr": "2° La béatitude est le souverain bien. Or, le bien est l’objet de la volonté. Donc la béatitude consiste dans l’opération de la volonté."
+    },
+    {
+     "la": "Praeterea, primo moventi respondet ultimus finis, sicut ultimus finis totius exercitus est victoria, quae est finis ducis, qui omnes movet. Sed primum movens ad operandum est voluntas, quia movet alias vires, ut infra dicetur. Ergo beatitudo ad voluntatem pertinet.",
+     "fr": "3° Au premier moteur répond la dernière fin : ainsi la dernière fin de toute une armée c’est la victoire, et c’est là aussi la fin du général, qui meut toutes les parties de ce corps. Or, le premier moteur de toute opération c’est la volonté, puisqu’elle met en mouvement toutes les autres forces humaines, comme nous aurons à le dire plus tard, question 9. Donc c’est à la volonté qu’appartient la béatitude."
+    },
+    {
+     "la": "Praeterea, si beatitudo est aliqua operatio, oportet quod sit nobilissima operatio hominis. Sed nobilior operatio est dilectio Dei, quae est actus voluntatis, quam cognitio, quae est operatio intellectus, ut patet per apostolum, I ad Cor. XIII. Ergo videtur quod beatitudo consistat in actu voluntatis.",
+     "fr": "4° Si la béatitude est une opération, il faut qu’elle soit la plus noble des opérations de l’homme. Or, l’amour de Dieu, qui est un acte de la volonté, est plus noble que la connoissance, qui est l’opération de l’intellect; c’est ce que nous voyons dans l’apôtre saint Paul, I. Corinth., XIII. Donc il paroît que la béatitude consiste dans un acte de la volonté."
+    },
+    {
+     "la": "Praeterea, Augustinus dicit, in XIII de Trin., quod *beatus est qui habet omnia quae vult, et nihil vult male*. Et post pauca subdit, *propinquat beato qui bene vult quodcumque vult, bona enim beatum faciunt, quorum bonorum iam habet aliquid, ipsam scilicet bonam voluntatem*. Ergo beatitudo in actu voluntatis consistit.",
+     "fr": "5° Saint Augustin dit, De Trin., XIII : « Celui-là est heureux qui a tout ce qu’il veut, et qui ne veut rien de mal. » Et peu après il ajoute : « Celui-là se rapproche de cet état de bonheur, qui veut selon le bien tout ce qu’il veut; car c’est le bien qui rend heureux, et il possède déjà quelque chose de ce bien, à savoir, sa bonne volonté elle-même. » Donc la béatitude consiste dans un acte de la volonté."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dominus dicit, Ioan. XVII, *haec est vita aeterna, ut cognoscant te, Deum verum unum*. Vita autem aeterna est ultimus finis, ut dictum est. Ergo beatitudo hominis in cognitione Dei consistit, quae est actus intellectus.",
+    "fr": "Mais c’est le contraire qu’il faut dire, conformément à ces paroles de Notre-Seigneur, Joan., XVII, 3 : « La vie éternelle consiste à vous connoître, vous le seul vrai Dieu. » Or, la vie éternelle est notre dernière fin, ainsi que nous l’avons dit. Donc la béatitude de l’homme consiste dans la connoissance de Dieu, c’est-à-dire, dans un acte de l’intellect."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod ad beatitudinem, sicut supra dictum est, duo requiruntur, unum quod est essentia beatitudinis; aliud quod est quasi per se accidens eius, scilicet delectatio ei adiuncta. Dico ergo quod, quantum ad id quod est essentialiter ipsa beatitudo, impossibile est quod consistat in actu voluntatis. Manifestum est enim ex praemissis quod beatitudo est consecutio finis ultimi. Consecutio autem finis non consistit in ipso actu voluntatis. Voluntas enim fertur in finem et absentem, cum ipsum desiderat; et praesentem, cum in ipso requiescens delectatur. Manifestum est autem quod ipsum desiderium finis non est consecutio finis, sed est motus ad finem. Delectatio autem advenit voluntati ex hoc quod finis est praesens, non autem e converso ex hoc aliquid fit praesens, quia voluntas delectatur in ipso. Oportet igitur aliquid aliud esse quam actum voluntatis, per quod fit ipse finis praesens volenti. Et hoc manifeste apparet circa fines sensibiles. Si enim consequi pecuniam esset per actum voluntatis, statim a principio cupidus consecutus esset pecuniam, quando vult eam habere. Sed a principio quidem est absens ei; consequitur autem ipsam per hoc quod manu ipsam apprehendit, vel aliquo huiusmodi; et tunc iam delectatur in pecunia habita. Sic igitur et circa intelligibilem finem contingit. Nam a principio volumus consequi finem intelligibilem; consequimur autem ipsum per hoc quod fit praesens nobis per actum intellectus; et tunc voluntas delectata conquiescit in fine iam adepto. Sic igitur essentia beatitudinis in actu intellectus consistit, sed ad voluntatem pertinet delectatio beatitudinem consequens; secundum quod Augustinus dicit, X Confess., quod beatitudo est gaudium de veritate; quia scilicet ipsum gaudium est consummatio beatitudinis.",
+    "fr": "Ainsi que nous l’avons dit plus haut, deux choses sont requises pour la béatitude : d’abord, l’être même ou l’essence de la béatitude; puis, ce qu’on peut en regarder comme l’accident, à savoir, la délectation dont elle est suivie. D’après cela, je dis que sous le rapport de son essence même, la béatitude ne sauroit consister dans un acte de la volonté. Il résulte évidemment de ce que nous avons dit que la béatitude est l’acquisition ou possession de la fin dernière. Or, cette acquisition ne consiste pas dans un acte de la volonté; car la volonté se porte vers la fin, soit qu’elle ne l’ait pas encore, soit qu’elle la possède déjà, dans le premier cas par le désir, dans le second par la délectation et le repos. Mais il est manifeste que le désir de la fin n’en est pas la possession, puisque ce désir est un mouvement vers la fin; et la délectation n’existe dans la volonté que parce que la fin est obtenue, et l’on ne peut dire réciproquement qu’une chose est obtenue parce que la volonté s’y délecte. Il faut donc que ce soit par un acte différent de celui de la volonté, que la fin est rendue présente à cette même volonté. Et cela paroîtra plus clair si nous en faisons l’application à une fin sensible : si l’on pouvoit, par exemple, acquérir de l’argent par un acte de la volonté, l’avare seroit riche tout d’abord, c’est-à-dire, aussitôt qu’il veut la richesse; et cependant il arrive qu’il ne la possède pas dès le premier abord, il faut qu’il étende la main pour la saisir, ou qu’il emploie d’autres moyens ayant le même effet; et c’est alors qu’il se délecte dans l’argent qu’il possède. La même chose arrive par rapport à notre fin intelligible : nous voulons dès l’abord acquérir cette fin, mais nous ne l’acquérons en réalité que parce qu’elle nous est rendue présente par un acte de l’intellect; et notre volonté se délecte alors dans une fin déjà acquise. Ainsi donc l’essence de la béatitude consiste dans un acte de l’intellect, et la délectation qui suit la béatitude appartient à la volonté : ce qui fait dire à saint Augustin, Confess., X, 23 : « La béatitude est la joie qui résulte de la vérité; » on peut dire, en effet, que la joie est la consommation de la béatitude."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod pax pertinet ad ultimum hominis finem, non quasi essentialiter sit ipsa beatitudo; sed quia antecedenter et consequenter se habet ad ipsam. Antecedenter quidem, inquantum iam sunt remota omnia perturbantia, et impedientia ab ultimo fine. Consequenter vero, inquantum iam homo, adepto ultimo fine, remanet pacatus, suo desiderio quietato.",
+     "fr": "Je réponds aux arguments : 1° La paix rentre dans la fin dernière de l’homme, non comme étant l’essence même de la béatitude, mais comme condition préalable en même temps, et comme conséquence; car il faut d’abord que toutes les causes de trouble et tous les obstacles à la fin dernière aient disparu; puis, une fois entré en possession de cette fin dernière, l’homme repose en paix par la satisfaction de tous ses désirs."
+    },
+    {
+     "la": "Ad secundum dicendum quod primum obiectum voluntatis non est actus eius sicut nec primum obiectum visus est visio, sed visibile. Unde ex hoc ipso quod beatitudo pertinet ad voluntatem tanquam primum obiectum eius, sequitur quod non pertineat ad ipsam tanquam actus ipsius.",
+     "fr": "2° Le premier objet de la volonté ce n’est pas l’acte, pas plus que le premier objet de la vue n’est la vision, mais bien l’objet visible. Aussi, par là même que la béatitude est le premier objet de notre volonté, il faut dire qu’elle ne sauroit être son acte."
+    },
+    {
+     "la": "Ad tertium dicendum quod finem primo apprehendit intellectus quam voluntas, tamen motus ad finem incipit in voluntate. Et ideo voluntati debetur id quod ultimo consequitur consecutionem finis, scilicet delectatio vel fruitio.",
+     "fr": "3° L’intellect saisit la fin préalablement à la volonté; mais c’est dans la volonté que prend naissance le mouvement vers la fin : c’est pour cela qu’il faut attribuer à la volonté ce qui résulte en définitive de l’acquisition de la fin, c’est-à-dire, la délectation ou la joie."
+    },
+    {
+     "la": "Ad quartum dicendum quod dilectio praeeminet cognitioni in movendo, sed cognitio praevia est dilectioni in attingendo, non enim diligitur nisi cognitum, ut dicit Augustinus in X de Trin. Et ideo intelligibilem finem primo attingimus per actionem intellectus; sicut et finem sensibilem primo attingimus per actionem sensus.",
+     "fr": "4° La délectation surpasse la connoissance dans l’impulsion à donner au mouvement; mais la connoissance devance la délectation pour atteindre la fin, puisqu’on ne sauroit aimer une chose inconnue, comme le dit saint Augustin : il suit de là que c’est par l’action de l’intellect que nous atteignons d’abord la fin intelligible; de même que nous atteignons d’abord la fin sensible par l’action du sens.",
+     "notes_latin": [
+      {
+       "livre": "La délectation surpasse la connoissance dans l’impulsion à donner au mouvement; mais la connoissance devance la délectation",
+       "latin": "dilectio praeeminet cognitioni in movendo, sed cognitio praevia est dilectioni",
+       "sens": "l’amour, et non la délectation, les deux fois"
+      }
+     ]
+    },
+    {
+     "la": "Ad quintum dicendum quod ille qui habet omnia quae vult, ex hoc est beatus, quod habet ea quae vult, quod quidem est per aliud quam per actum voluntatis. Sed nihil male velle requiritur ad beatitudinem sicut quaedam debita dispositio ad ipsam. Voluntas autem bona ponitur in numero bonorum quae beatum faciunt, prout est inclinatio quaedam in ipsa, sicut motus reducitur ad genus sui termini, ut alteratio ad qualitatem.",
+     "fr": "5° Celui qui possède tout ce qu’il désire, est par là même heureux; mais une telle condition ne se réalise pas par un acte de la volonté. Seulement il est requis, comme une sorte de disposition préalable à la béatitude, de ne rien vouloir de mal; et cette volonté bien réglée est mise au rang des biens qui constituent le bonheur, en tant qu’elle conduit à ces biens : ainsi le mouvement rentre dans le genre du terme auquel il aboutit, comme l’altération préable rentre dans le genre de la qualité."
+    }
+   ],
+   "pages": {
+    "fr": [
+     251,
+     255
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 3 a. 5",
+   "titre": {
+    "la": "Utrum beatitudo sit operatio intellectus speculativi, an practici",
+    "fr": "La béatitude est-elle une opération de l’intellect spéculatif ou de l’intellect pratique?"
+   },
+   "objections": [
+    {
+     "la": "Ad quintum sic proceditur. Videtur quod beatitudo consistat in operatione intellectus practici. Finis enim ultimus cuiuslibet creaturae consistit in assimilatione ad Deum. Sed homo magis assimilatur Deo per intellectum practicum, qui est causa rerum intellectarum, quam per intellectum speculativum, cuius scientia accipitur a rebus. Ergo beatitudo hominis magis consistit in operatione intellectus practici quam speculativi.",
+     "fr": "Il paroît que la béatitude consiste dans une opération de l’intellect pratique. 1° La fin dernière de toute créature consiste dans son assimilation avec Dieu. Or l’homme ressemble plus à Dieu par l’intellect pratique, cause et principe de son objet même, que par l’intellect spéculatif, dont la science, au contraire, provient de son objet. Donc la béatitude de l’homme consiste dans l’opération de l’intellect pratique plutôt que dans celle de l’intellect spéculatif."
+    },
+    {
+     "la": "Praeterea, beatitudo est perfectum hominis bonum. Sed intellectus practicus magis ordinatur ad bonum quam speculativus, qui ordinatur ad verum. Unde et secundum perfectionem practici intellectus, dicimur boni, non autem secundum perfectionem speculativi intellectus, sed secundum eam dicimur scientes vel intelligentes. Ergo beatitudo hominis magis consistit in actu intellectus practici quam speculativi.",
+     "fr": "2° La béatitude est le bien parfait de l’homme. Mais l’intellect pratique se rapporte au bien, plutôt que l’intellect spéculatif, qui se rapporte au vrai : aussi est-ce par la perfection de son intellect pratique que l’homme est appelé bon; et ce n’est pas par la perfection de son intellect spéculatif, qui le fait seulement nommer habile ou savant. Donc la béatitude de l’homme consiste dans l’acte de l’intellect pratique, plutôt que dans celui de l’intellect spéculatif."
+    },
+    {
+     "la": "Praeterea, beatitudo est quoddam bonum ipsius hominis. Sed speculativus intellectus occupatur magis circa ea quae sunt extra hominem, practicus autem intellectus occupatur circa ea quae sunt ipsius hominis, scilicet circa operationes et passiones eius. Ergo beatitudo hominis magis consistit in operatione intellectus practici quam intellectus speculativi.",
+     "fr": "3° La béatitude est un genre de bien qui est dans l’homme même. Or, l’intellect spéculatif s’applique surtout aux choses qui sont en dehors de l’homme; tandis que l’intellect pratique s’applique aux choses de l’homme même, c’est-à-dire, à ses opérations et à ses passions. Donc la béatitude de l’homme consiste plus dans l’opération de l’intellect pratique que dans celle de l’intellect spéculatif."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod Augustinus dicit, in I de Trin., quod *contemplatio promittitur nobis, actionum omnium finis, atque aeterna perfectio gaudiorum*.",
+    "fr": "Mais c’est le contraire qu’il faut dire, d’après ces paroles de saint Augustin, De Trin., I, 8 : « La contemplation qui nous est promise est la fin de toutes les actions et l’accomplissement éternel de toutes les joies. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod beatitudo magis consistit in operatione speculativi intellectus quam practici. Quod patet ex tribus. Primo quidem, ex hoc quod, si beatitudo hominis est operatio, oportet quod sit optima operatio hominis. Optima autem operatio hominis est quae est optimae potentiae respectu optimi obiecti. Optima autem potentia est intellectus, cuius optimum obiectum est bonum divinum, quod quidem non est obiectum practici intellectus, sed speculativi. Unde in tali operatione, scilicet in contemplatione divinorum, maxime consistit beatitudo. *Et quia unusquisque videtur esse id quod est optimum in eo*, ut dicitur in IX et X Ethic., ideo talis operatio est maxime propria homini, et maxime delectabilis. Secundo apparet idem ex hoc quod contemplatio maxime quaeritur propter seipsam. Actus autem intellectus practici non quaeritur propter seipsum, sed propter actionem. Ipsae etiam actiones ordinantur ad aliquem finem. Unde manifestum est quod ultimus finis non potest consistere in vita activa, quae pertinet ad intellectum practicum. Tertio idem apparet ex hoc quod in vita contemplativa homo communicat cum superioribus, scilicet cum Deo et Angelis, quibus per beatitudinem assimilatur. Sed in his quae pertinent ad vitam activam, etiam alia animalia cum homine aliqualiter communicant, licet imperfecte. Et ideo ultima et perfecta beatitudo, quae expectatur in futura vita, tota consistit in contemplatione. Beatitudo autem imperfecta, qualis hic haberi potest, primo quidem et principaliter consistit in contemplatione, secundario vero in operatione practici intellectus ordinantis actiones et passiones humanas, ut dicitur in X Ethic.",
+    "fr": "La béatitude consiste plus dans l’opération de l’intellect spéculatif que dans celle de l’intellect pratique; et cela se prouve de trois manières : D’abord, la béatitude de l’homme étant une opération, il faut qu’elle soit son opération la plus parfaite; et la plus parfaite opération de l’homme est celle de sa puissance la plus élevée et concernant l’objet le plus digne. Or, la puissance la plus élevée de l’homme, c’est l’intellect; et son objet le plus digne, c’est le bien qui est Dieu même, objet de l’intellect spéculatif, et non de l’intellect pratique. C’est par conséquent dans une telle opération, à savoir, dans la contemplation des choses divines, que consiste surtout notre béatitude; et comme « tout être semble s’identifier avec ce qu’il a de meilleur en lui, » suivant la remarque du Philosophe, il faut dire que cette opération est celle qui convient le mieux à l’homme et qui lui procure la plus vive délectation. En second lieu, la contemplation qui fait la béatitude est éminemment recherchée pour elle-même. Or, l’acte de l’intellect pratique n’est pas recherché pour lui-même, mais pour l’action qui en résulte; et l’action elle-même est ordonnée vers une fin. On voit donc clairement par là que la fin dernière ne consiste pas dans la vie active, laquelle est du ressort de l’intellect pratique. Troisièmement enfin, par la vie contemplative l’homme a un rapport avec les êtres supérieurs, avec Dieu et les anges, à qui il doit être assimilé par la béatitude. En ce qui regarde la vie active, les animaux ont certains points communs avec l’homme, ils participent à ce genre de vie, quoique d’une manière très-imparfaite. Voilà pourquoi la dernière et suprême béatitude, qui nous est promise dans la vie future, consiste uniquement dans la contemplation; tandis que la béatitude imparfaite, telle qu’on peut l’avoir ici-bas, consiste sans doute avant tout et principalement dans la contemplation, mais exige aussi secondairement l’opération de l’intellect pratique, afin de diriger vers le bien les actions et les passions humaines."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod similitudo praedicta intellectus practici ad Deum, est secundum proportionalitatem; quia scilicet se habet ad suum cognitum, sicut Deus ad suum. Sed assimilatio intellectus speculativi ad Deum, est secundum unionem vel informationem; quae est multo maior assimilatio. Et tamen dici potest quod, respectu principalis cogniti, quod est sua essentia, non habet Deus practicam cognitionem, sed speculativam tantum.",
+     "fr": "Je réponds aux arguments : 1° La ressemblance établie entre l’intellect pratique et l’être divin, n’existe que par une certaine proportion, dans ce sens qu’il est par rapport à son objet comme Dieu par rapport au sien. Mais la ressemblance de l’intellect spéculatif avec Dieu existe par union et par communication, ce qui constitue une ressemblance beaucoup plus parfaite. On peut même ajouter qu’à l’égard du principal objet de ses connoissances, c’est-à-dire, à l’égard de son essence propre, Dieu ne possède pas une science pratique, mais seulement spéculative."
+    },
+    {
+     "la": "Ad secundum dicendum quod intellectus practicus ordinatur ad bonum quod est extra ipsum, sed intellectus speculativus habet bonum in seipso, scilicet contemplationem veritatis. Et si illud bonum sit perfectum, ex eo totus homo perficitur et fit bonus, quod quidem intellectus practicus non habet sed ad illud ordinat.",
+     "fr": "2° L’intellect pratique n’atteint qu’un bien placé hors de lui; tandis que l’intellect spéculatif possède le bien en lui-même, par la contemplation de la vérité; et si c’est là un bien parfait, tout l’homme se trouve perfectionné et comme informé par ce bien : c’est ce qu’on ne peut dire de l’intellect pratique, qui ne fait qu’ordonner l’homme vers ce but."
+    },
+    {
+     "la": "Ad tertium dicendum quod ratio illa procederet, si ipsemet homo esset ultimus finis suus, tunc enim consideratio et ordinatio actuum et passionum eius esset eius beatitudo. Sed quia ultimus hominis finis est aliquod bonum extrinsecum, scilicet Deus, ad quem per operationem intellectus speculativi attingimus; ideo magis beatitudo hominis in operatione intellectus speculativi consistit, quam in operatione intellectus practici.",
+     "fr": "3° La raison donnée dans cet argument auroit une valeur, si l’homme étoit lui-même sa fin dernière; car alors c’est dans la considération et la coordination de ses passions et de ses actes qu’il trouveroit la béatitude. Mais comme la fin dernière de l’homme est un bien placé en dehors de lui, à savoir, Dieu même, lequel ne peut être atteint que par l’opération de l’intellect spéculatif, il faut en revenir à dire que la béatitude de l’homme consiste plus dans l’opération de l’intellect spéculatif que dans celle de l’intellect pratique."
+    }
+   ],
+   "pages": {
+    "fr": [
+     255,
+     258
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 3 a. 6",
+   "titre": {
+    "la": "Utrum beatitudo consistat in consideratione scientiarum speculativarum",
+    "fr": "La béatitude consiste-t-elle dans la considération des sciences spéculatives?"
+   },
+   "objections": [
+    {
+     "la": "Ad sextum sic proceditur. Videtur quod beatitudo hominis consistat in consideratione speculativarum scientiarum. Philosophus enim dicit, in libro Ethic., quod *felicitas est operatio secundum perfectam virtutem*. Et distinguens virtutes, non ponit speculativas nisi tres, scientiam, sapientiam et intellectum; quae omnes pertinent ad considerationem scientiarum speculativarum. Ergo ultima hominis beatitudo in consideratione scientiarum speculativarum consistit.",
+     "fr": "Il paroît que la béatitude de l’homme consiste dans la considération des sciences spéculatives. 1° Le Philosophe dit, Ethic., I, 10 : « Le bonheur est une opération accomplie selon la vertu parfaite; » et quand il distingue les vertus spéculatives, il n’en admet que trois, la science, la sagesse et l’intellect, qui toutes appartiennent à la considération des sciences spéculatives. Donc la suprême béatitude de l’homme se trouve dans la considération des sciences spéculatives."
+    },
+    {
+     "la": "Praeterea, illud videtur esse ultima hominis beatitudo, quod naturaliter desideratur ab omnibus propter seipsum. Sed huiusmodi est consideratio speculativarum scientiarum, quia, ut dicitur in I Metaphys., *omnes homines natura scire desiderant*; et post pauca subditur quod speculativae scientiae propter seipsas quaeruntur. Ergo in consideratione scientiarum speculativarum consistit beatitudo.",
+     "fr": "2° Ce qui doit être la dernière béatitude de l’homme, c’est sans doute le bien que tous les hommes désirent naturellement et pour lui-même. Or, telle est la considération des sciences spéculatives; car, selon la parole du Philosophe, « tous les hommes désirent naturellement de savoir; » et peu après il ajoute : « Les sciences spéculatives sont recherchées pour elles-mêmes. » Donc la béatitude consiste dans la considération des sciences spéculatives."
+    },
+    {
+     "la": "Praeterea, beatitudo est ultima hominis perfectio. Unumquodque autem perficitur secundum quod reducitur de potentia in actum. Intellectus autem humanus reducitur in actum per considerationem scientiarum speculativarum. Ergo videtur quod in huiusmodi consideratione ultima hominis beatitudo consistat.",
+     "fr": "3° La béatitude est la perfection suprême de l’homme. Or, un être quelconque n’est conduit à sa perfection qu’en passant de la puissance à l’acte; et l’intellect humain est réduit en acte par la considération des sciences spéculatives. Donc c’est dans la considération de ces sortes de sciences que la béatitude de l’homme doit consister."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Ierem. IX, *non glorietur sapiens in sapientia sua*; et loquitur de sapientia speculativarum scientiarum. Non ergo consistit in harum consideratione ultima hominis beatitudo.",
+    "fr": "Mais c’est le contraire qu’il faut dire, d’après cette parole du Prophète, Jerem., IX, 23 : « Que le sage ne se glorifie pas dans sa sagesse; » et il est question là de la sagesse qui consiste dans les sciences spéculatives. Donc ce n’est pas dans cette considération que se trouve la béatitude de l’homme."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut supra dictum est, duplex est hominis beatitudo, una perfecta, et alia imperfecta. Oportet autem intelligere perfectam beatitudinem, quae attingit ad veram beatitudinis rationem, beatitudinem autem imperfectam, quae non attingit, sed participat quandam particularem beatitudinis similitudinem. Sicut perfecta prudentia invenitur in homine, apud quem est ratio rerum agibilium, imperfecta autem prudentia est in quibusdam animalibus brutis, in quibus sunt quidam particulares instinctus ad quaedam opera similia operibus prudentiae. Perfecta igitur beatitudo in consideratione scientiarum speculativarum essentialiter consistere non potest. Ad cuius evidentiam, considerandum est quod consideratio speculativae scientiae non se extendit ultra virtutem principiorum illius scientiae, quia in principiis scientiae virtualiter tota scientia continetur. Prima autem principia scientiarum speculativarum sunt per sensum accepta; ut patet per philosophum in principio Metaphys., et in fine Poster. Unde tota consideratio scientiarum speculativarum non potest ultra extendi quam sensibilium cognitio ducere potest. In cognitione autem sensibilium non potest consistere ultima hominis beatitudo, quae est ultima eius perfectio. Non enim aliquid perficitur ab aliquo inferiori, nisi secundum quod in inferiori est aliqua participatio superioris. Manifestum est autem quod forma lapidis, vel cuiuslibet rei sensibilis, est inferior homine. Unde per formam lapidis non perficitur intellectus inquantum est talis forma, sed inquantum in ea participatur aliqua similitudo alicuius quod est supra intellectum humanum, scilicet lumen intelligibile, vel aliquid huiusmodi. Omne autem quod est per aliud, reducitur ad id quod est per se. Unde oportet quod ultima perfectio hominis sit per cognitionem alicuius rei quae sit supra intellectum humanum. Ostensum est autem quod per sensibilia non potest deveniri in cognitionem substantiarum separatarum, quae sunt supra intellectum humanum. Unde relinquitur quod ultima hominis beatitudo non possit esse in consideratione speculativarum scientiarum. Sed sicut in formis sensibilibus participatur aliqua similitudo superiorum substantiarum, ita consideratio scientiarum speculativarum est quaedam participatio verae et perfectae beatitudinis.",
+    "fr": "Comme nous l’avons dit plus haut, il faut distinguer deux sortes de béatitude dans l’homme, la béatitude parfaite et la béatitude imparfaite. Or, nous devons appeler béatitude parfaite celle qui réalise pleinement l’idée de béatitude; et béatitude imparfaite, celle qui ne va pas jusque-là, et qui n’est qu’une image ou une participation de la vraie béatitude : ainsi, l’on appellera prudence parfaite, celle de l’homme qui voit clairement la raison des choses à faire; et prudence imparfaite, celle que l’on remarque dans les animaux privés de raison et que l’instinct conduit comme une sorte de prudence dans certaines choses en particulier. Cela posé, nous disons que la parfaite béatitude ne peut pas essentiellement consister dans la considération des sciences spéculatives. Pour rendre cette proposition évidente, il faut d’abord observer que la considération d’une science spéculative ne sauroit dépasser la portée des principes de cette science; car toute science est virtuellement renfermée dans ses principes. Or, les principes des sciences spéculatives sont reçus par les sens, comme le Philosophe l’a plusieurs fois démontré. Donc toute considération dans les sciences spéculatives ne peut aller que jusqu’où le conduit la connoissance des choses sensibles. Mais ce n’est pas dans la connoissance des choses sensibles que peut consister la dernière béatitude de l’homme, ou sa perfection suprême; car un être n’est pas perfectionné par une chose qui lui est inférieure, à moins que celle-ci ne participe d’un bien supérieur à cet être. Il est évident, par exemple, que la forme de la pierre ou de tout autre objet sensible est quelque chose d’inférieur à l’homme. Par conséquent, ce n’est pas par la forme de la pierre que l’intellect humain est perfectionné, en tant qu’il devient en quelque sorte cette forme; il ne peut l’être qu’en participant ainsi à quelque chose de supérieur à l’intellect humain, c’est-à-dire à la lumière intelligible pure, ou à tout autre principe de ce genre. Mais une chose qui n’est que par une autre doit toujours être ramenée à celle qui est de soi : par suite, la dernière perfection de l’homme doit nécessairement avoir lieu par la connoissance d’une chose supérieure à l’intellect humain. Nous avons démontré ailleurs que par le moyen des objets sensibles on ne pouvoit pas parvenir à la connoissance des substances séparées, lesquelles sont au-dessus de l’intellect humain. Il suit donc de tout cela que la dernière béatitude de l’homme ne sauroit consister dans la considération des sciences spéculatives. Mais comme dans les formes sensibles on retrouve toujours une certaine ressemblance avec les substances supérieures, la considération des sciences spéculatives présente également une certaine participation de la béatitude réelle et parfaite."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod philosophus loquitur in libro Ethicorum de felicitate imperfecta, qualiter in hac vita haberi potest, ut supra dictum est.",
+     "fr": "Je réponds aux arguments : 1° Le Philosophe parle, dans l’endroit cité, de la béatitude imparfaite, telle que nous pouvons l’obtenir dans la vie présente; c’est ce que nous avons déjà dit."
+    },
+    {
+     "la": "Ad secundum dicendum quod naturaliter desideratur non solum perfecta beatitudo, sed etiam qualiscumque similitudo vel participatio ipsius.",
+     "fr": "2° La nature nous pousse à désirer, non-seulement la béatitude parfaite, mais encore toute image ou participation de béatitude."
+    },
+    {
+     "la": "Ad tertium dicendum quod per considerationem scientiarum speculativarum reducitur intellectus noster aliquo modo in actum, non autem in ultimum et completum.",
+     "fr": "3° Par la considération des sciences spéculatives, notre intellect est sans doute réduit d’une certaine manière en acte, mais il n’obtient pas ainsi son acte suprême et complet."
+    }
+   ],
+   "pages": {
+    "fr": [
+     258,
+     261
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 3 a. 7",
+   "titre": {
+    "la": "Utrum beatitudo consistat in cognitione substantiarum separatarum, scilicet angelorum",
+    "fr": "La béatitude consiste-t-elle dans la connoissance des substances séparées, c’est-à-dire des anges?"
+   },
+   "objections": [
+    {
+     "la": "Ad septimum sic proceditur. Videtur quod beatitudo hominis consistat in cognitione substantiarum separatarum, idest Angelorum. Dicit enim Gregorius, in quadam homilia, *nihil prodest interesse festis hominum, si non contingat interesse festis Angelorum*; per quod finalem beatitudinem designat. Sed festis Angelorum interesse possumus per eorum contemplationem. Ergo videtur quod in contemplatione Angelorum ultima hominis beatitudo consistat.",
+     "fr": "Il paroît que la béatitude consiste dans la connoissance des substances séparées, ou bien des anges. 1° Saint Grégoire dit, Homil. XXVI, sup. Evang. : « Il ne sert de rien d’assister aux fêtes des hommes, si nous n’avons le bonheur d’assister aux fêtes des anges; » par où le saint docteur désigne la béatitude finale. Or, nous assistons aux fêtes des anges par la contemplation de ces purs esprits. Donc c’est dans la contemplation des anges que doit consister la dernière béatitude de l’homme."
+    },
+    {
+     "la": "Praeterea, ultima perfectio uniuscuiusque rei est ut coniungatur suo principio, unde et circulus dicitur esse figura perfecta, quia habet idem principium et finem. Sed principium cognitionis humanae est ab ipsis Angelis, per quos homines illuminantur, ut dicit Dionysius, IV cap. Cael. Hier. Ergo perfectio humani intellectus est in contemplatione Angelorum.",
+     "fr": "2° La dernière perfection de toute chose, c’est de s’unir à son principe : d’où vient que le cercle est appelé la figure parfaite, parce que son principe se confond toujours avec sa fin. Or, le principe de la connoissance humaine est dans les anges, puisque c’est par eux que les hommes sont illuminés, au témoignage de saint Denis, De cœlest. hierarch., IV. Donc la perfection de l’intellect humain consiste dans la contemplation des anges."
+    },
+    {
+     "la": "Praeterea, unaquaeque natura perfecta est, quando coniungitur superiori naturae, sicut ultima perfectio corporis est ut coniungatur naturae spirituali. Sed supra intellectum humanum, ordine naturae, sunt Angeli. Ergo ultima perfectio intellectus humani est ut coniungatur per contemplationem ipsis Angelis.",
+     "fr": "3° Toute nature est perfectionnée quand elle s’unit à une nature supérieure : ainsi la dernière perfection du corps consiste dans son union avec la nature spirituelle. Mais au-dessus de l’intellect humain se trouvent placés, dans l’ordre de la nature, les esprits angéliques. Donc la dernière perfection de l’intellect humain, c’est que par la contemplation il soit uni aux anges."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur Ierem. IX, *in hoc glorietur qui gloriatur, scire et nosse me*. Ergo ultima hominis gloria, vel beatitudo, non consistit nisi in cognitione Dei.",
+    "fr": "Mais c’est le contraire qu’il faut dire, d’après cette parole de Dieu dans le prophète, Jerem., IX, 4 : « Que celui qui se glorifie, fasse uniquement consister sa gloire à me connoître et à me contempler. » Donc la gloire suprême ou la dernière béatitude de l’homme consiste dans la connoissance de Dieu."
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod, sicut dictum est, perfecta hominis beatitudo non consistit in eo quod est perfectio intellectus secundum alicuius participationem, sed in eo quod est per essentiam tale. Manifestum est autem quod unumquodque intantum est perfectio alicuius potentiae, inquantum ad ipsum pertinet ratio proprii obiecti illius potentiae. Proprium autem obiectum intellectus est verum. Quidquid ergo habet veritatem participatam, contemplatum non facit intellectum perfectum ultima perfectione. Cum autem eadem sit dispositio rerum in esse sicut in veritate, ut dicitur in II Metaphys.; quaecumque sunt entia per participationem, sunt vera per participationem. Angeli autem habent esse participatum, quia solius Dei suum esse est sua essentia, ut in primo ostensum est. Unde relinquitur quod solus Deus sit veritas per essentiam, et quod eius contemplatio faciat perfecte beatum. Aliqualem autem beatitudinem imperfectam nihil prohibet attendi in contemplatione Angelorum; et etiam altiorem quam in consideratione scientiarum speculativarum.",
+    "fr": "Comme nous l’avons déjà dit, la parfaite béatitude de l’homme ne consiste pas dans ce qui perfectionne son intellect uniquement par participation; mais bien dans ce qui le perfectionne par essence. Or, il est évident qu’une chose ne peut perfectionner une puissance qu’autant qu’elle peut être regardée comme l’objet propre de cette même puissance; et l’objet propre de l’intellect c’est le vrai : d’où il suit que la contemplation d’une chose qui n’a qu’une vérité participée ne sauroit être la dernière perfection de l’intellect. Mais comme les choses sont par rapport à l’être ce qu’elles sont par rapport à la vérité, ainsi que le dit Aristote, celles qui n’ont qu’un être participé, n’ont également qu’une vérité participée. Mais les anges n’ont qu’un être participé; car en Dieu seul l’être et l’essence se confondent, comme nous l’avons démontré dans la première partie. Il reste donc que Dieu seul est la vérité par essence, et que la contemplation de Dieu fait seule la parfaite béatitude. Rien n’empêche toutefois de dire qu’il y a une certaine béatitude imparfaite dans la contemplation des anges, et que cette béatitude même est supérieure à celle que procure la considération des sciences spéculatives."
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod festis Angelorum intererimus non solum contemplantes Angelos, sed simul cum ipsis, Deum.",
+     "fr": "Je réponds aux arguments : 1° Nous prendrons part aux fêtes des anges, non-seulement en contemplant ces purs esprits, mais encore en contemplant Dieu, de concert avec eux-mêmes."
+    },
+    {
+     "la": "Ad secundum dicendum quod, secundum illos qui ponunt animas humanas esse ab Angelis creatas, satis conveniens videtur quod beatitudo hominis sit in contemplatione Angelorum, quasi in coniunctione ad suum principium. Sed hoc est erroneum, ut in primo dictum est. Unde ultima perfectio intellectus humani est per coniunctionem ad Deum, qui est primum principium et creationis animae et illuminationis eius. Angelus autem illuminat tanquam minister, ut in primo habitum est. Unde suo ministerio adiuvat hominem ut ad beatitudinem perveniat, non autem est humanae beatitudinis obiectum.",
+     "fr": "2° Ceux qui supposent que les ames humaines ont été créées par les anges, sont conséquents avec eux-mêmes en disant que la béatitude de l’homme consiste dans la contemplation des anges, puisque l’homme remonteroit ainsi à son principe. Mais cette hypothèse est erronée, comme nous l’avons démontré dans la première partie de cet ouvrage. Donc la dernière perfection de l’intellect humain est dans son union avec Dieu, principe de l’ame humaine et de son illumination. L’ange illumine seulement comme instrument et ministre, ainsi que nous l’avons encore dit ailleurs : son ministère a pour but d’aider l’homme dans la conquête de la béatitude; mais il n’est pas lui-même l’objet de la béatitude humaine."
+    },
+    {
+     "la": "Ad tertium dicendum quod attingi superiorem naturam ab inferiori contingit dupliciter. Uno modo, secundum gradum potentiae participantis, et sic ultima perfectio hominis erit in hoc quod homo attinget ad contemplandum sicut Angeli contemplantur. Alio modo, sicut obiectum attingitur a potentia, et hoc modo ultima perfectio cuiuslibet potentiae est ut attingat ad id in quo plene invenitur ratio sui obiecti.",
+     "fr": "3° Une nature inférieure peut atteindre à la nature supérieure, sous un double rapport : en premier lieu, par le degré de participation à la même puissance; et dans ce sens la dernière perfection de l’homme consistera en ce que l’homme participe à la contemplation qui est le partage des anges. En second lieu, comme une puissance atteint son objet; et dans ce sens la dernière perfection de toute puissance consiste dans la possession de l’être qui est l’objet total et parfait de cette puissance."
+    }
+   ],
+   "pages": {
+    "fr": [
+     261,
+     264
+    ]
+   }
+  },
+  {
+   "ref": "Iª-IIæ q. 3 a. 8",
+   "titre": {
+    "la": "Utrum beatitudo hominis sit in visione divinae essentiae",
+    "fr": "La béatitude de l’homme consiste-t-elle dans la vision de l’essence divine?"
+   },
+   "objections": [
+    {
+     "la": "Ad octavum sic proceditur. Videtur quod beatitudo hominis non sit in visione ipsius divinae essentiae. Dicit enim Dionysius, in I cap. Myst. Theol., quod per id quod est supremum intellectus, homo Deo coniungitur sicut omnino ignoto. Sed id quod videtur per essentiam, non est omnino ignotum. Ergo ultima intellectus perfectio, seu beatitudo, non consistit in hoc quod Deus per essentiam videtur.",
+     "fr": "Il paroît que la béatitude de l’homme n’est pas dans la vision même de l’essence divine. 1° Saint Denis dit, Theol. myst. I : « Par ce qu’il y a de plus élevé dans son intellect, l’homme s’unit à Dieu, comme à un être pleinement inconnu. » Or, ce qui est vu dans son essence n’est pas une chose pleinement inconnue. Donc, la dernière perfection de l’intellect, ou bien la béatitude, ne consiste pas à voir Dieu dans son essence."
+    },
+    {
+     "la": "Praeterea, altioris naturae altior est perfectio. Sed haec est perfectio divini intellectus propria, ut suam essentiam videat. Ergo ultima perfectio intellectus humani ad hoc non pertingit, sed infra subsistit.",
+     "fr": "2° Plus une nature est élevée, plus est sublime ce qui fait sa perfection. Or, la perfection propre de l’intellect divin, c’est de contempler son essence. Donc la dernière perfection de l’intellect humain ne sauroit aller jusque-là, et se borne à quelque chose de moindre."
+    }
+   ],
+   "sed_contra": {
+    "la": "Sed contra est quod dicitur I Ioan. III, *cum apparuerit, similes ei erimus, et videbimus eum sicuti ipse est*.",
+    "fr": "Mais le contraire nous est ainsi révélé, I. Joan., III, 2 : « Quand il apparoîtra, nous serons semblables à lui et nous le verrons tel qu’il est. »"
+   },
+   "respondeo": {
+    "la": "Respondeo dicendum quod ultima et perfecta beatitudo non potest esse nisi in visione divinae essentiae. Ad cuius evidentiam, duo consideranda sunt. Primo quidem, quod homo non est perfecte beatus, quandiu restat sibi aliquid desiderandum et quaerendum. Secundum est, quod uniuscuiusque potentiae perfectio attenditur secundum rationem sui obiecti. Obiectum autem intellectus est quod quid est, idest essentia rei, ut dicitur in III de anima. Unde intantum procedit perfectio intellectus, inquantum cognoscit essentiam alicuius rei. Si ergo intellectus aliquis cognoscat essentiam alicuius effectus, per quam non possit cognosci essentia causae, ut scilicet sciatur de causa quid est; non dicitur intellectus attingere ad causam simpliciter, quamvis per effectum cognoscere possit de causa an sit. Et ideo remanet naturaliter homini desiderium, cum cognoscit effectum, et scit eum habere causam, ut etiam sciat de causa quid est. Et illud desiderium est admirationis, et causat inquisitionem, ut dicitur in principio Metaphys. Puta si aliquis cognoscens eclipsim solis, considerat quod ex aliqua causa procedit, de qua, quia nescit quid sit, admiratur, et admirando inquirit. Nec ista inquisitio quiescit quousque perveniat ad cognoscendum essentiam causae. Si igitur intellectus humanus, cognoscens essentiam alicuius effectus creati, non cognoscat de Deo nisi an est; nondum perfectio eius attingit simpliciter ad causam primam, sed remanet ei adhuc naturale desiderium inquirendi causam. Unde nondum est perfecte beatus. Ad perfectam igitur beatitudinem requiritur quod intellectus pertingat ad ipsam essentiam primae causae. Et sic perfectionem suam habebit per unionem ad Deum sicut ad obiectum, in quo solo beatitudo hominis consistit, ut supra dictum est.",
+    "fr": "La dernière et parfaite béatitude ne peut consister que dans la vision de l’essence divine. Pour rendre cette proposition évidente, nous avons deux choses à considérer : d’abord, que l’homme ne sauroit être parfaitement heureux tant qu’il lui reste quelque chose à désirer ou à découvrir; puis, que la perfection de toute puissance doit être appréciée selon la nature de son objet. Or, l’objet de l’intellect, c’est la quiddité de l’être, ou bien l’essence de chaque chose, comme nous l’avons dit ailleurs, à la suite du Philosophe. D’où il résulte que la perfection de l’intellect se mesure sur la connoissance qu’il a de l’essence des choses. Quand donc un intellect, par la connoissance qu’il a d’un effet, remonte à la connoissance de la cause, de manière même à savoir ce qu’elle est, on ne dit pas pour cela qu’un intellect saisit purement et absolument une cause, quoique l’existence de cette cause soit manifestée par l’effet. Voilà pourquoi l’homme, connoissant un effet et sachant que cet effet a une cause, conçoit naturellement le désir de savoir ce qu’est cette cause; et c’est là ce que le Philosophe appelle un désir d’étonnement et la source des investigations humaines. Ainsi quelqu’un voyant une éclipse de soleil, se demande quelle peut en être la cause; et comme il l’ignore, son esprit est dans l’étonnement ou l’admiration; et ce sentiment le pousse à faire des recherches; et il n’aura de repos que lorsqu’il sera parvenu à connoître l’essence même de cette cause. De même, l’intellect humain, connoissant les effets créés, et ne sachant de Dieu qu’une chose, à savoir, qu’il est, ne possède pas encore cette perfection qui l’unit à la cause première, il lui reste un désir de la rechercher et de la connoître : il n’est donc pas encore parfaitement heureux. Pour la parfaite béatitude, il faut donc que l’intellect atteigne à l’essence même de la cause première : c’est ainsi qu’il obtiendra sa perfection par son union avec Dieu comme avec son objet, puisqu’en Dieu seul consiste la béatitude de l’homme, comme nous l’avons démontré plus haut.",
+    "notes_latin": [
+     {
+      "livre": "de manière même à savoir ce qu’elle est",
+      "latin": "per quam non possit cognosci essentia causae, ut scilicet sciatur de causa quid est",
+      "sens": "sans pouvoir par là connoître l’essence de la cause, ni savoir ce qu’elle est"
+     }
+    ]
+   },
+   "reponses": [
+    {
+     "la": "Ad primum ergo dicendum quod Dionysius loquitur de cognitione eorum qui sunt in via, tendentes ad beatitudinem.",
+     "fr": "Je réponds aux arguments : 1° Saint Denis ne parle en cet endroit que de la connoissance de ceux qui sont encore dans la voie et qui marchent vers leur béatitude."
+    },
+    {
+     "la": "Ad secundum dicendum quod, sicut supra dictum est, finis potest accipi dupliciter. Uno modo, quantum ad rem ipsam quae desideratur, et hoc modo idem est finis superioris et inferioris naturae, immo omnium rerum, ut supra dictum est. Alio modo, quantum ad consecutionem huius rei, et sic diversus est finis superioris et inferioris naturae, secundum diversam habitudinem ad rem talem. Sic igitur altior est beatitudo Dei suam essentiam intellectu comprehendentis, quam hominis vel Angeli videntis, et non comprehendentis.",
+     "fr": "2° Ainsi que nous l’avons déjà dit, la fin peut être entendue de deux manières : d’abord pour la chose même que l’on poursuit; et dans ce sens, des natures inégales, et même tous les êtres sans exception ont une même fin, comme nous l’avons également dit. Puis la fin peut être entendue pour la manière dont on en saisit l’objet; et, sous ce rapport, des natures inégales doivent avoir diverses fins, suivant leur relation naturelle avec cet objet. D’où il suit que la béatitude de Dieu embrassant toute l’étendue de son essence par son intellect, est bien supérieure à la béatitude de l’homme ou de l’ange qui peuvent voir, mais n’embrassent pas."
+    }
+   ],
+   "pages": {
+    "fr": [
+     264,
+     266
+    ]
+   }
+  }
+ ],
+ "source": {
+  "fr": {
+   "ouvrage": "Somme théologique de S. Thomas d’Aquin, traduite en français et annotée par F. Lachat",
+   "edition": "Paris, Louis Vivès, 4e édition, 1880, tome quatrième (même composition que l’édition de 1855)",
+   "url": "https://archive.org/details/sommetheologique04thom",
+   "controle": "https://archive.org/details/sommetheologique0004thom",
+   "relecture": "chaque page transcrite en entier sur l’image de 1880 (engine/somme/texte), puis comparée par machine à quatre lectures (Tesseract et ABBYY sur les scans de 1880 et de 1855) ; chaque désaccord revu sur l’image ; fautes d’impression gardées ; notes de Lachat et « (Conclusion. — …) » des éditeurs non repris"
+  },
+  "la": {
+   "ouvrage": "Sancti Thomae Aquinatis Opera omnia iussu impensaque Leonis XIII P. M. edita, t. VI : Prima Secundae Summae theologiae a quaestione I ad quaestionem LXX",
+   "edition": "Romae, ex Typographia Polyglotta S. C. de Propaganda Fide, 1891",
+   "url": "https://archive.org/details/operaomniaiussui06thom",
+   "transcription": "https://www.corpusthomisticum.org/sth2001.html (E. Alarcón, d’après l’édition léonine)",
+   "relecture": "alignement mot à mot sur la lecture ABBYY du scan de 1891 (latin_controle.py), écarts isolés vus sur l’image (corrections_la.txt) ; intitulés relus sur l’image ; ponctuation du Corpus Thomisticum ; pas de relecture intégrale du latin sur l’image"
+  },
+  "pages_fr": [
+   242,
+   266
+  ]
+ },
+ "revision": 1
+}

@@ -71,7 +71,7 @@
 	const article = $derived<Article | undefined>(question?.articles.find((a) => a.ref === entree?.ref));
 	const vue = oeuvreDePage(
 		() => date,
-		(d, j) => (entree ? oeuvreDeLecture(d, sujetsDeLaSomme(d, entree.question), j, 'doctrine', entree.question) : null)
+		(d, j) => (entree ? oeuvreDeLecture(d, sujetsDeLaSomme(d, entree.question, entree.partie), j, 'doctrine', entree.question) : null)
 	);
 	const proches = $derived(index && entree ? voisins(index, entree.ref) : {});
 	const premierDeLaQuestion = $derived(entree?.article === 1);
@@ -142,6 +142,17 @@
 	<div class="page-droite">
 		{#if question && article && entree}
 			<article class="texte" class:bilingue={latin}>
+				{#if premierDeLaQuestion && question.prologue_partie}
+					{@const p = question.prologue_partie}
+					<header class="intitule">
+						<p class="pc rub">{p.titre.fr}</p>
+						{#if latin}<p class="la" lang="la">{p.titre.la}</p>{/if}
+					</header>
+					<section class="bloc prologue" aria-label="Prologue de la partie">
+						<div class="fr">{@html rendre(p.texte.fr)}</div>
+						{#if latin}<div class="la" lang="la">{@html rendre(p.texte.la)}</div>{/if}
+					</section>
+				{/if}
 				<header class="intitule">
 					<p class="pc rub">Question {romain(question.question)}. {question.titre.fr.replace(/\.$/, '')}</p>
 					{#if latin}<p class="la" lang="la">{question.titre.la}</p>{/if}

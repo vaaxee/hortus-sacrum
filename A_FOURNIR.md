@@ -194,8 +194,8 @@ Les points réglés sont gardés pour l'historique. Dernière mise à jour : 27 
   1er janv. ; tome I complet ; q. 27-64, tome II, complet ; q. 65-105, tome III, complet ; q. 106-119, tome IV). Endroits effacés en 1880 et 1874 : **tous lus** le 1er janv. sur un troisième exemplaire, celui de 1855
   (archive.org `sommetheologique0001thom`, même composition) : p. 241 « à l'égard des êtres inférieurs », p. 244
   « dépendance » ; q. 10 « seulement », « toujours », « si l'on », q. 11 « par son » confirmés. **Manque** : q. 119 a. 2,
-  que Lachat laisse en latin, à dessein ; il faudrait une autre traduction ancienne. **Suite** : la Iª-IIæ commence au t. IV, scan n206 (`sommetheologique04thom`, 1880 ; `sommetheologique0004thom`, 1855),
-  sur ordre seulement. Latin : relecture intégrale sur l'image de l'édition léonine non faite (seulement les écarts
+  que Lachat laisse en latin, à dessein ; il faudrait une autre traduction ancienne. **Iª-IIæ** : q. 1-5 livrées le
+  2 janv. 2027 (t. IV). **Suite** : q. 6 et suivantes, t. IV, scan n323 (`sommetheologique04thom`, 1880 ; `sommetheologique0004thom`, 1855), sur ordre seulement. Latin : relecture intégrale sur l'image de l'édition léonine non faite (seulement les écarts
   isolés de l'alignement et les intitulés). Fautes d'impression que l'exemplaire de 1855 porte aussi (surtout t. II, q. 31 à 43) : laissées, liste dans
   `docs/audits/COQUILLES_SOMME_2027-01-01.md` ; une troisième édition de Lachat, d'une autre composition, les trancherait.
 - **Bréviaire romain et Officium parvum en français (édition bilingue ancienne)** : recherche du 22 nov.,

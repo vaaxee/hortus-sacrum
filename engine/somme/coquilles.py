@@ -17,6 +17,9 @@ import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import parties  # noqa: E402
+
 TABLE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'coquilles_1855.tsv')
 METHODE = (' ; fautes d’impression évidentes de 1880 corrigées d’après l’exemplaire de 1855, vu sur l’image '
            '(engine/somme/coquilles_1855.tsv) ; les autres gardées')
@@ -27,7 +30,7 @@ def table():
     for ligne in open(TABLE, encoding='utf-8'):
         if ligne.strip() and not ligne.startswith('#'):
             q, ancien, nouveau = ligne.rstrip('\n').split('\t')[2:5]
-            out.setdefault(int(q), []).append((ancien, nouveau))
+            out.setdefault(q, []).append((ancien, nouveau))
     return out
 
 
@@ -76,11 +79,11 @@ def corriger(doc, paires):
 
 
 def main():
-    dossier, seules = sys.argv[1], {int(x) for x in sys.argv[2:]}
-    for q, paires in sorted(table().items()):
+    dossier, seules = sys.argv[1], set(sys.argv[2:])
+    for q, paires in sorted(table().items(), key=lambda x: parties.rang(x[0])):
         if seules and q not in seules:
             continue
-        chemin = os.path.join(dossier, f'Ia-{q:02d}.json')
+        chemin = os.path.join(dossier, parties.fichier(q))
         doc = json.load(open(chemin, encoding='utf-8'))
         n = corriger(doc, paires)
         if n:

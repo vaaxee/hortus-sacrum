@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Notes là où le français imprimé dit autre chose que le latin (Iª q. 50 et suivantes).
+"""Notes là où le français imprimé dit autre chose que le latin (Iª q. 50 et suivantes, Iª-IIæ).
 
 Règle de l'utilisateur (2 janvier 2027) : le mot du livre reste ; une courte note, distincte du texte, dit ce que porte
 le latin. notes_latin.tsv donne les mots du livre et ceux du latin, tels quels, et le sens donné dans l'audit
@@ -13,6 +13,9 @@ import json
 import os
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import parties  # noqa: E402
+
 TABLE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'notes_latin.tsv')
 
 
@@ -21,7 +24,7 @@ def table():
     for ligne in open(TABLE, encoding='utf-8'):
         if ligne.strip() and not ligne.startswith('#'):
             _, _, q, a, partie, livre, latin, sens = ligne.rstrip('\n').split('\t')
-            out.setdefault(int(q), []).append((int(a), partie, {'livre': livre, 'latin': latin, 'sens': sens}))
+            out.setdefault(q, []).append((int(a), partie, {'livre': livre, 'latin': latin, 'sens': sens}))
     return out
 
 
@@ -55,11 +58,11 @@ def annoter(doc, notes):
 
 
 def main():
-    dossier, seules = sys.argv[1], {int(x) for x in sys.argv[2:]}
-    for q, notes in sorted(table().items()):
+    dossier, seules = sys.argv[1], set(sys.argv[2:])
+    for q, notes in sorted(table().items(), key=lambda x: parties.rang(x[0])):
         if seules and q not in seules:
             continue
-        chemin = os.path.join(dossier, f'Ia-{q:02d}.json')
+        chemin = os.path.join(dossier, parties.fichier(q))
         doc = json.load(open(chemin, encoding='utf-8'))
         if annoter(doc, notes):
             doc['revision'] += 1
