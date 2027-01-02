@@ -1079,7 +1079,8 @@ la date de naissance reste sur l'appareil. Décisions, modèle et points à savo
 
 Décision de l'utilisateur, qui remplace celle du 12 novembre : propre de France, sans diocèse particulier. Le moteur le calcule
 par-dessus le calendrier universel, resté intact ; l'app le montre d'office (Profil › L'application › Calendrier pour l'éteindre).
-Les heures du Bréviaire romain n'y sont pas encore : ces jours-là, l'app le dit et ne montre pas un autre office. Fêtes, preuves, choix
+Le Bréviaire romain a les mémoires de Ste Geneviève et de Ste Clotilde, les offices de Ste Jeanne d’Arc et de S. Remi ; pour Ste Thérèse et S. Denis,
+l’app dit que l’office manque et n’en montre pas un autre. Fêtes, preuves, choix
 confirmés et suite : `docs/conception/PROPRE_DE_FRANCE.md`.
 
 ## Premier samedi du mois : sa ligne (1er janv. 2027, branche `claude/premier-samedi`)

@@ -1,0 +1,25 @@
+[Officium]
+S. Remigii Episcopi et Confessoris
+
+[Rank]
+;;Duplex majus;;4;;vide C4
+
+[Rule]
+vide C4;mtv
+9 lectiones
+
+[Name]
+Remígii
+
+[Oratio]
+Da, quǽsumus, omnípotens Deus: ut beáti Remígii Confessóris tui atque Pontíficis veneránda solémnitas, et devotiónem nobis áugeat, et salútem.
+$Per Dominum
+
+[Lectio4]
+Remígius, qui et Remédius, Laudúni natus est, paréntibus nobílibus, Æmílio et sancta Cilínia, ætáte jam provéctis, et grátia apud suos nominatíssimis. Ortum ejus prædíxerat solitárius quidam cæcus, nómine Montánus, qui et visum póstea recépit, admóto ad óculos lacte quo infans Remígius alebátur. Stúdiis et oratiónibus primos impendébat annos futúrus Francórum apóstolus, secéssum colens: quo magis hóminum frequéntiam fúgere conabátur, eo nótior toti provínciæ fiébat. Annos natus duos et vigínti, post tránsitum Bennádii archiepíscopi Rheménsis, ob seníles in adolescéntia mores, ad sedem Rheménsem ómnium votis raptus pótius quam eléctus fuit. Onus episcopále effúgere cúpiens, divínis mónitis suscípere cógitur. Ab epíscopis provínciæ consecrátus, se tamquam veteránum gessit in regímine ecclésiæ suæ. Vir éloquens, potens in Scriptúris, exémplum erat fidélium. Quod ore docébat, implébat ópere. Grege suo summo labóre ac vigilántia mystériis fídei imbúto, et disciplína in clero constitúta, regnum Christi in Bélgio promovéndum suscépit; pópulis ad fidem convérsis, novos episcopátus instítuit: Teruánæ, ubi sanctum Antimúndum; Atrebátis, ubi sanctum Vedástum; Laudúni, ubi sanctum Genebáldum præfécit.
+
+[Lectio5]
+Clodovéi et Francórum ánimi, cúltui pagáno adhuc déditi, movebántur stupéndis Remígii opéribus, quæ ubíque vulgabántur. Cum autem Clodovéus, Gallórum victor, Alemánnos Tolbíaci, invocáto Christi nómine, debellásset, Remígium ad se evocátum, de religióne christiána disseréntem libénter áudiit. Et instánti Remígio ut fidem profiterétur, cum respondísset veréri se ne per pópulum sibi non licéret; id ubi rescívit pópulus, statim acclamávit: Mortáles deos abígimus, pie rex: et Deum, quem Remígius prǽdicat immortálem, sequi paráti sumus. Tum Remígius jejúnia secúndum Ecclésiæ morem illis indíxit, et regem, quem fídei documéntis coram sancta Clotílde regína imbúerat, baptizávit ipso die Natális Dómini, his eum verbis allocútus: Mitis depóne colla, Sicámber: adóra quod incendísti; incénde quod adorásti. Baptizátum sacro inúnxit chrísmate cum signáculo crucis Christi. De exércitu autem ejus ter mille et ámplius baptísmo initiáti sunt, simul et Alboflédis Clodovéi soror: quæ cum paulo post de vivis decessísset, regem per lítteras consolátus est Remígius. Lanthíldis quoque, áltera soror regis, ab ariána hǽresi revocáta, sacro chrísmate inúncta est, et Ecclésiæ reconciliáta.
+
+[Lectio6]
+Exímia fuit ipsíus erga páuperes liberálitas, et cleméntia in pœniténtes singuláris: Neque enim, inquiébat, nos pósuit Dóminus ad iracúndiam, sed ad hóminum curam. Ariánum epíscopum in sýnodo, divína virtúte, mutum réddidit; eíque per nutus véniam poscénti, vocem his verbis restítuit: In nómine Dómini nostri Jesu Christi, si sic de eo recte sentis, lóquere; et de illo, sicut cathólica credit Ecclésia, confitére. Recépto ille vocis usu, crédere se et in eádem fide moritúrum pollícitus est. Sub finem vitæ oculórum usu orbátus est Remígius, quem tamen paulo ante mortem recuperávit. Tránsitus diem non ignórans, finítis Missárum solémniis, plebe sacro Christi córpore confirmáta, valefáciens clero et pópulo, dans síngulis pacem in ósculo oris Dómini, plenus diérum et óperum ex hac vita decéssit Idibus Januárii, anno ætátis nonagésimo sexto, post Christum quingentésimo trigésimo tértio. Sepúltus est in ædícula sancti Christóphori; et mórtuus, sicut et vivus, cláruit miráculis.

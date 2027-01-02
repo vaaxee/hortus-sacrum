@@ -48,6 +48,25 @@ test('le Bréviaire romain : sainte Jeanne d’Arc dès les vêpres du 6, en lat
 	expect(erreurs).toEqual([]);
 });
 
+test('saint Remi : ses vêpres le 30 septembre, ses leçons le 1er, en latin et en français', async ({ page }) => {
+	const erreurs = ecouter(page);
+	const livre = page.locator('[data-test="source-de-france"]');
+	await page.goto('/lecture/office?date=2027-09-30&breviaire=romain&heure=vepres');
+	await expect(page.getByText('ut beáti Remígii').first()).toBeVisible({ timeout: 45_000 });
+	await expect(page.getByText('O Doctor óptime').first()).toBeVisible();
+	await expect(livre).toContainText('p. 25-28');
+	await page.goto('/saint?date=2027-10-01');
+	await expect(page.getByText('Ses leçons propres se lisent à Matines, en latin et en français')).toBeVisible({ timeout: 45_000 });
+	await page.getByRole('link', { name: 'Ouvrir Matines' }).click();
+	await expect(page.getByText('Mitis depóne colla').first()).toBeVisible({ timeout: 45_000 });
+	await page.getByRole('button', { name: 'Français' }).click();
+	await expect(page.getByText('Deviens doux, fier Sicambre')).toBeVisible();
+	await expect(livre).toContainText(/Français : .*19 septembre 1936, p\. \[21\]-\[24\]/);
+	await expect(page.locator('[data-test="manque-de-france"], [data-test="office-a-venir"]')).toHaveCount(0);
+	expect(await tient(page)).toBe(true);
+	expect(erreurs).toEqual([]);
+});
+
 test('une fête dont l’office manque : rien ce jour-là, un mot la veille, les heures les autres jours', async ({ page }) => {
 	const erreurs = ecouter(page);
 	const denis = 'Ss. Denis, Évêque, Rustique';

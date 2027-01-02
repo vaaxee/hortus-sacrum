@@ -9,6 +9,7 @@ import { breviaireDuJour, horsDuBreviaire, oraisonDuJour } from './office/brevia
 import { journee } from './programme/journee.ts';
 import { avecLeFrancais, type MemoireDeFrance, type OfficeDeFrance } from './office/breviaire-france.ts';
 import { traduits, type HeureFr } from './office/hugueny-fr.ts';
+import { oraisonEnFrancais, type OraisonsFr } from './office/oraisons-fr.ts';
 import { calendrierDe, calendrierDeFrance, corps, planDe, PROGRAMME } from './programme/donnees-de-test.ts';
 import {
 	avecFrance,
@@ -90,7 +91,7 @@ describe('le Bréviaire ne contredit jamais la date', () => {
 		const retenus: string[] = [];
 		for (const j of annee) {
 			const office = await breviaireDuJour(j.date, servir);
-			expect(!office, j.date).toBe(officeAVenir(j) && j.date !== '2027-06-07');
+			expect(!office, j.date).toBe(officeAVenir(j) && !['2027-06-07', '2027-10-01'].includes(j.date));
 			if (office?.officeDeFrance) continue;
 			if (office) expect(manques(j.date), j.date).not.toEqual([]);
 			else {
@@ -99,7 +100,7 @@ describe('le Bréviaire ne contredit jamais la date', () => {
 				expect(await horsDuBreviaire(j.date, servir), j.date).toBe(false);
 			}
 		}
-		expect(retenus).toEqual(['2027-10-01', '2027-10-03', '2027-10-09']);
+		expect(retenus).toEqual(['2027-10-03', '2027-10-09']);
 	});
 	it('réglage éteint, les heures de l’universel reviennent', async () => {
 		franceActive.set(false);
@@ -264,6 +265,74 @@ describe('sainte Jeanne d’Arc, 7 juin 2027 : l’office entier (Rouen 1951, p.
 		});
 		expect(seules).toHaveLength(1);
 		expect(seules[0]).toMatch(/^Pius tandem undécimus/);
+	});
+});
+
+describe('saint Remi, 1er octobre 2027 : l’office entier (Lille 1950, p. 25-28)', () => {
+	const heures = async (d: string) => (await breviaireDuJour(d, servir))!.corps.split(/^## /m).slice(1);
+	const fiche = readFileSync('../engine/office/france/10-01.txt', 'utf-8');
+	const remi = (
+		JSON.parse(readFileSync('../data/office/breviaire-france/offices.json', 'utf-8')) as { offices: OfficeDeFrance[] }
+	).offices.find((o) => o.fete === 'France/10-01')!;
+	it('neuf leçons, les vêpres de la veille, et le soir les saints Anges avec sa mémoire', async () => {
+		const [veille, jour, apres] = [await heures('2027-09-30'), await heures('2027-10-01'), await heures('2027-10-02')];
+		franceActive.set(false);
+		const [jerome, simple, anges] = [await heures('2027-09-30'), await heures('2027-10-01'), await heures('2027-10-02')];
+		franceActive.set(true);
+		expect(veille.map((h, i) => h === jerome[i])).toEqual([true, true, true, true, true, true, false, true]);
+		expect(apres).toEqual(anges);
+		expect(simple[0].match(/^### Lectio/gm)).toHaveLength(3);
+		expect(jour[0].match(/^### Lectio/gm)).toHaveLength(9);
+		for (const h of [veille[6], jour[0]]) expect(h).toContain('Hac die lætus méruit suprémos\nLaudis honóres.'); // « m. t. v. »
+		const mem = (h: string) => [...h.matchAll(/^\[r\]Commemoratio (.*)\[\/r\]$/gm)].map((m) => m[1]);
+		expect(mem(veille[6])).toEqual(['S. Hieronymi Presbyteris Confessoris et Ecclesiæ Doctoris']);
+		expect(mem(jour[1])).toEqual([]);
+		expect(mem(jour[6])).toEqual(['S. Remigii Episcopi et Confessoris']);
+		expect(jour[6]).toMatch(/Amávit eum Dóminus, et ornávit eum: stolam[^]*Justum dedúxit[^]*beáti Remígii/);
+	});
+	it('chaque texte propre du livre est dans les heures ; rien n’est dit manquant', async () => {
+		const jour = (await heures('2027-10-01')).join('\n');
+		const propres = fiche.split('\n').filter((l) => l.length > 60);
+		expect(propres).toHaveLength(4);
+		for (const l of propres) expect(jour).toContain(l);
+		for (const d of ['2027-09-30', '2027-10-01']) {
+			const o = (await breviaireDuJour(d, servir))!.officeDeFrance!;
+			expect(o).toEqual(remi);
+			expect(manquesDuBreviaire(FRANCE.get(d), FRANCE.get(lendemain(d)), clair, [o.nom])).toEqual([]);
+		}
+		expect(await oraisonDuJour('2027-10-01', servir)).toMatch(/^Da, quǽsumus, omnípotens Deus: ut beáti Remígii/);
+	});
+	it('aux vêpres et à Matines, tout ce qui change avec la fête a son français', async () => {
+		for (const [d, i, heure] of [
+			['2027-09-30', 6, 'vepres'],
+			['2027-10-01', 0, 'matines'],
+			['2027-10-01', 1, 'laudes'],
+			['2027-10-01', 6, 'vepres']
+		] as const) {
+			const hugueny = JSON.parse(readFileSync(`static/data/office/breviaire-fr/hugueny/${heure}.json`, 'utf-8')) as HeureFr;
+			const ici = (await heures(d))[i].split('\n');
+			franceActive.set(false);
+			const universel = new Set((await heures(d))[i].split('\n'));
+			franceActive.set(true);
+			const t = traduits(ici, avecLeFrancais(hugueny, [remi], heure)!);
+			const couvertes = new Set([...t.values()].flatMap((p) => Array.from({ length: p.a - p.de }, (_, k) => p.de + k)));
+			// Ier nocturne : Esther est de la férie, dont le français n’est pas encore transcrit
+			const debut = heure === 'matines' ? ici.indexOf('[r]Nocturnus II[/r]') : 0;
+			expect(debut).toBeGreaterThanOrEqual(0);
+			expect(
+				ici.filter((l, k) => k >= debut && l.length > 12 && !/^(###|\[r\](?!Ant))/.test(l) && !universel.has(l) && !couvertes.has(k)),
+				heure
+			).toEqual([]);
+		}
+	});
+	it('le français de 1936 : chaque clé est une ligne latine, et les trois leçons l’ont', async () => {
+		const lignes = [(await heures('2027-09-30'))[6], ...(await heures('2027-10-01'))].join('\n').split('\n');
+		const fr = remi.francais!.lignes;
+		for (const l of Object.keys(fr)) expect(lignes, l).toContain(l);
+		const hugueny = JSON.parse(readFileSync('../data/office/breviaire-fr/oraisons-hugueny.json', 'utf-8')) as OraisonsFr;
+		const jerome = Object.keys(fr).find((l) => l.startsWith('Deus, qui Ecclésiæ tuæ in exponéndis'))!;
+		expect(oraisonEnFrancais(hugueny, jerome)!.corps.startsWith(fr[jerome] + ' Par Notre-Seigneur')).toBe(true);
+		for (const n of [4, 5, 6]) expect(fr[fiche.split(`[Lectio${n}]\n`)[1].split('\n')[0]], `leçon ${n}`).toMatch(/Remi/);
 	});
 });
 
