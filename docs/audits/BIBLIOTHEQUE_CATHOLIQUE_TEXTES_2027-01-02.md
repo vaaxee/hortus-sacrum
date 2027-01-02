@@ -74,3 +74,10 @@ Orthographe du temps, gardée : « parceque », « evangelisandum ».
 - Langues (`langues.test.ts`) : cinq pièces de plus dans la liste « français d'abord, latin sous le bouton » (règle générale du 31 décembre).
   Cinq ont du latin que le livre ne met pas en regard d'un français : il reste visible, comme le veut la même règle (Ségur : passion, *Veni
   Creator*, conclusion ; saint Vincent : litanies latines, suivies des françaises, et oraison latine du neuvième jour).
+
+## Rosaire de Mgr Gay (2 janvier 2027)
+
+Un passage court pour chacun des quinze mystères, choisi dans les *Entretiens* (1887, 2 tomes) et recopié sur l'image. Pages dans
+`pieces.json`. Seule coupure dans une phrase : l'Agonie, t. I, p. 375, signe « […] ». Titres des mystères : de l'app. Appels de notes non repris.
+Aucune faute évidente dans ces passages. Les joyeux servent les lundis de l'Avent, si « Méditer selon le temps et le jour » est allumé :
+`docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`.

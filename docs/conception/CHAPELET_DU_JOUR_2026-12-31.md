@@ -24,7 +24,7 @@ Quatre étages, du plus fort au plus faible : temps fort, touche propre du jour 
 
 | Temps | Joyeux (lun., jeu.) | Douloureux (mar., ven.) | Glorieux (mer., sam., dim.) |
 |---|---|---|---|
-| Avent | lun. ordinaire ; jeu. Eucharistie | mar. Sainte Face ; ven. comme le reste de l'année | ordinaire |
+| Avent | lun. Mgr Gay (depuis le 2 janv. 2027) ; jeu. Eucharistie | mar. Sainte Face ; ven. comme le reste de l'année | ordinaire |
 | 25 déc. – 13 janv. | lun. Guéranger t. 1-3 ; jeu. Eucharistie | S. Alphonse : l'Enfant déjà offert | ordinaire |
 | Carême et Passion | lun. Précieux Sang ; jeu. Eucharistie | mar. Sainte Face ; ven. Guéranger t. 6 | Précieux Sang |
 | Temps pascal | lun. ordinaire ; jeu. Eucharistie | Guéranger t. 7-9 : les plaies glorieuses | Guéranger t. 7-13 |
@@ -33,9 +33,9 @@ Quatre étages, du plus fort au plus faible : temps fort, touche propre du jour 
 | Novembre (avant l'Avent) | lun. ordinaire ; jeu. Eucharistie | mar. Sainte Face ; ven. comme le reste de l'année | Jour des Morts |
 | Reste de l'année | lun. ordinaire ; jeu. Eucharistie | mar. Sainte Face ; ven. Liguori 1841 (Passion), 1er ven. Sacré-Cœur | ordinaire |
 
-Couverture calculée sur `data/calendar/2026-2027.json` (364 jours) : 252 jours ont un livre propre, 112 prennent la *Rose mystique*.
+Couverture calculée sur `data/calendar/2026-2027.json` (364 jours) : 256 jours ont un livre propre, 108 prennent la *Rose mystique*.
 Eucharistie 52, Précieux Sang 46, Sainte Face 41, Sacré-Cœur 27, Guéranger pascal glorieux 24, Liguori 20, plaies glorieuses 16, Jour des Morts 11,
-S. Alphonse 6, Guéranger Passion 6, Guéranger Noël 3.
+S. Alphonse 6, Guéranger Passion 6, Mgr Gay 4, Guéranger Noël 3.
 
 ## Sources
 
@@ -92,3 +92,12 @@ retenue) ; réglage éteint = page identique à celle d'aujourd'hui.
 - *Rose mystique*, 4e joyeux, 2e considération (p. 25) : d'abord laissée dehors, puis **remise mot pour mot** par décision de
   l'utilisateur (1er janvier 2027, « B, la remettre »), relue sur l'image ; `revision` 2.
 - Les mystères douloureux de la *Rose mystique* sont dans la bibliothèque ; la règle ne les appelle jamais (mardi et vendredi ont toujours un livre).
+
+## Ajout du 2 janvier 2027 : Mgr Gay, les lundis de l'Avent
+
+- Mgr Gay, *Entretiens sur les mystères du Saint Rosaire*, Paris, H. Oudin, 1887, 2 tomes : livre du Rosaire, quinze entretiens longs. Un court
+  passage par mystère est dans Prières (`gay1887:quinze-mysteres`), lu sur l'image. Ordre accepté par l'utilisateur : « les prières, le Rosaire de Mgr
+  Gay par extraits, les livres entiers ».
+- Les cinq joyeux remplacent la *Rose mystique* les lundis de l'Avent (4 jours en 2026), où le plan notait un manque (Présentation, Recouvrement).
+  Ils méditent le mystère et ne parlent pas de l'Avent. Rien d'autre ne change.
+- *Rose mystique* : 108 jours au lieu de 112. Programme : 18 insertions, toujours une seule vraie chaque jour.

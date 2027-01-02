@@ -1031,6 +1031,11 @@
             "source": "Livre ancien : Lalieu, Le Rosaire médité, « Jour des Morts », 1894 ; tout le mois : choix de l’app"
           },
           {
+            "quand": {"jours_semaine": [1], "tempora": ["Temps de l’Avent"]},
+            "texte": "Les lundis de l’Avent, vous méditez chaque mystère joyeux avec Mgr Gay.",
+            "source": "Livre ancien : Mgr Gay, Entretiens sur les mystères du Saint Rosaire, 1887 ; les lundis de l’Avent : choix de l’app"
+          },
+          {
             "quand": {
               "ou": [
                 {
@@ -1038,6 +1043,7 @@
                   "sauf": {
                     "ou": [
                       {"autour": {"ancre": "12-25", "de": 0, "a": 19}},
+                      {"tempora": ["Temps de l’Avent"]},
                       {"tempora": ["Temps du Carême", "Temps de la Passion"]},
                       {"mois": [7]},
                       {"mois": [6], "sauf": {"tempora": ["Temps pascal"]}}
@@ -1062,7 +1068,7 @@
           }
         ]
       },
-      "revision": 1,
+      "revision": 2,
       "source": "docs/conception/CHAPELET_DU_JOUR_2026-12-31.md ; accord écrit de l’utilisateur (décembre 2026) : un seul livre pour les cinq dizaines, une ou deux phrases visibles, l’offrande de Montfort cède quand le livre a la sienne (choix 1 B), la Rose mystique effeuillée les jours sans livre propre (choix 2 B). Éteint au départ : réponse « chapelet-selon-le-temps ».",
       "insertions": [
         {
@@ -1844,9 +1850,66 @@
           "quand": {
             "reponses": {"chapelet-selon-le-temps": "oui"},
             "jours_semaine": [1],
+            "tempora": ["Temps de l’Avent"]
+          },
+          "sections": [
+            {
+              "texte": "gay1887:quinze-mysteres",
+              "extrait": {
+                "section": "## Premier mystère joyeux : l'Annonciation",
+                "de": "Ne l'écouterai-je donc pas votre parole, ô Dieu, et s'il est nécessaire, ne ferai-je pas tout taire hors de moi et en moi pour l'entendre ? Quelle qu'elle soit, quoi qu'elle me dise, me commande, me conseille ou me propose, ne la recevrai-je pas, ne la concevrai-je pas comme Marie a d'abord conçu votre Verbe personnel, pour ensuite le concevoir même corporellement ? Et en m'ouvrant, en me livrant tout entier à cette parole féconde, ne lui ferai-je pas produire son fruit, son fruit qui sera votre œuvre et la mienne, comme le fruit de Marie a été votre Fils et le sien ?"
+              },
+              "meditation": {"livre": "Mgr Gay, *Entretiens sur les mystères du Saint Rosaire*, 1887"}
+            },
+            {
+              "texte": "gay1887:quinze-mysteres",
+              "extrait": {
+                "section": "## Deuxième mystère joyeux : la Visitation",
+                "de": "On n'est pas chrétien seulement pour croire et aimer Dieu ; il faut de plus aimer le prochain ; et l'aimer, c'est lui voulant d'abord tout le bien possible, lui faire ensuite celui qu'on peut. La visite est l'une des formes de cette charité effective. Il faut qu'emplis de Dieu comme Marie, nous allions, pour le leur porter, faire visite à nos frères."
+              },
+              "meditation": {"livre": "Mgr Gay, *Entretiens sur les mystères du Saint Rosaire*, 1887"},
+              "suite": true
+            },
+            {
+              "texte": "gay1887:quinze-mysteres",
+              "extrait": {
+                "section": "## Troisième mystère joyeux : la Nativité",
+                "de": "Jésus, votre Dieu, votre maître, votre exemplaire, est un enfant, un vrai enfant, innocent, simple, candide, docile. Pensez-vous être des siens si, comme il est possible, vous ne maintenez pas vos cœurs purs ; si vous êtes orgueilleux et hautains, prudents jusqu'à l'astuce, indépendants jusqu'à la rébellion ? O sainte enfance chrétienne, esprit de vérité, de droiture, d'humilité, de mansuétude, d'obéissance et d'abandon, que vous êtes nécessaire, et cependant que vous êtes rare !"
+              },
+              "meditation": {"livre": "Mgr Gay, *Entretiens sur les mystères du Saint Rosaire*, 1887"},
+              "suite": true
+            },
+            {
+              "texte": "gay1887:quinze-mysteres",
+              "extrait": {
+                "section": "## Quatrième mystère joyeux : la Présentation de Jésus au Temple",
+                "de": "Mais quand Marie s'est purifiée, Jésus se consacre et se livre à son Père, et il le fait par Marie, si bien que cette purification et cette consécration ne forment qu'un même mystère. Heureuse oblation, tradition plus heureuse encore, qui, étant acceptée par Dieu, fonde une appartenance à lui ineffablement sainte et douce où commencent, pour quiconque s'y engage, les bienheureux états de la Patrie. Appartenir à Dieu ! Avez-vous jamais bien compris ce que cela veut dire et renferme ?"
+              },
+              "meditation": {"livre": "Mgr Gay, *Entretiens sur les mystères du Saint Rosaire*, 1887"},
+              "suite": true
+            },
+            {
+              "texte": "gay1887:quinze-mysteres",
+              "extrait": {
+                "section": "## Cinquième mystère joyeux : le Recouvrement de Jésus au Temple",
+                "de": "Cherchez-le dans la pénitence : c'est parfois là qu'il nous attend, et le rendez-vous qu'il nous donne. Cherchez-le dans la prière, soit mentale, soit vocale. Cherchez-le dans les pieuses lectures et surtout celle des Livres Saints. Cherchez-le dans les bonnes œuvres et les actes de miséricorde, dans la pratique plus généreuse de vos devoirs d'état, dans un redoublement de ferveur à porter toutes vos croix."
+              },
+              "meditation": {"livre": "Mgr Gay, *Entretiens sur les mystères du Saint Rosaire*, 1887"},
+              "suite": true
+            }
+          ]
+        },
+        {
+          "hote": "prog:chapelet",
+          "point": "fin-dizaine",
+          "repartir": true,
+          "quand": {
+            "reponses": {"chapelet-selon-le-temps": "oui"},
+            "jours_semaine": [1],
             "sauf": {
               "ou": [
                 {"autour": {"ancre": "12-25", "de": 0, "a": 19}},
+                {"tempora": ["Temps de l’Avent"]},
                 {"tempora": ["Temps du Carême", "Temps de la Passion"]},
                 {"mois": [7]},
                 {"mois": [6], "sauf": {"tempora": ["Temps pascal"]}}
