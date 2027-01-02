@@ -305,13 +305,13 @@
 				"phrase": "Gloire à vous, Seigneur Jésus, montant au ciel, le Visage tourné vers les rivages de la patrie bienheureuse."
 			},
 			{
-				"id": "tres-sainte-trinite-le-saint-esprit-avec-le-pere-et-le-fils",
-				"libelle": "la très sainte Trinité, le Saint-Esprit avec le Père et le Fils",
+				"id": "saint-esprit-vrai-dieu-avec-le-pere-et-le-fils",
+				"libelle": "le Saint-Esprit, vrai Dieu avec le Père et le Fils",
 				"quand": {
 					"office": "^(Dimanche|Vigile) de la Pentecôte|de Pentecôte"
 				},
-				"texte": "gertrude:messe-kyrie",
-				"phrase": "Je vous adore, ô glorieuse, ô rayonnante de gloire et toujours immuable Trinité, Père, Fils et Esprit-Saint"
+				"texte": "liguori1862:adoration-saint-esprit",
+				"phrase": "Esprit-Saint, divin Consolateur ! je vous adore comme mon vrai Dieu, ainsi que Dieu le Père et Dieu le Fils."
 			},
 			{
 				"id": "jesus-ressuscite",

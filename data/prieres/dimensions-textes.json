@@ -2056,6 +2056,14 @@
       "forme": ["oraison"],
       "releve": "2027-01-01"
     },
+    "olier1856:chapelet-grandeurs-de-notre-seigneur": {
+      "fin": ["adoration", "louange", "reparation"],
+      "objet": ["jesus-christ", "trinite", "sainte-vierge"],
+      "grace": ["sanctification", "vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["chapelet", "meditation"],
+      "releve": "2027-01-02"
+    },
     "olier1856:chapelet-grandeurs-de-la-sainte-vierge": {
       "fin": ["louange", "adoration", "action-de-graces", "intercession"],
       "objet": ["sainte-vierge", "trinite", "ames-du-purgatoire"],
@@ -2393,6 +2401,14 @@
     "beringer:douze-pater-tiers-ordre": {
       "fin": ["adoration", "demande"],
       "objet": ["trinite", "sainte-vierge"],
+      "personne": ["soi-meme"],
+      "forme": ["oraison"],
+      "releve": "2027-01-02"
+    },
+    "liguori1862:adoration-saint-esprit": {
+      "fin": ["adoration", "louange", "action-de-graces", "demande"],
+      "objet": ["saint-esprit"],
+      "grace": ["preservation-du-peche"],
       "personne": ["soi-meme"],
       "forme": ["oraison"],
       "releve": "2027-01-02"
