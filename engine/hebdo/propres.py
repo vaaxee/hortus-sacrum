@@ -14,6 +14,7 @@ Sources, lues sur l'image sauf mention contraire (détail : docs/conception/PROP
 from __future__ import annotations
 
 import contextlib
+import datetime as dt
 import json
 import sys
 
@@ -82,6 +83,23 @@ MENTIONS = {
 }
 
 
+def solennites(annee: int) -> dict[str, dict]:
+    """Solennités que l'indult du 9 avril 1802 remet au dimanche ; année civile, date → mention. L'office du dimanche demeure.
+    Le dimanche est celui qui suit la fête (calendrier imprimé de 1936 : 12 janvier, 14 juin, 5 juillet). Rien quand la fête
+    tombe un dimanche, ni quand ce dimanche est de 1re classe (Missel, Additiones, tit. IV, n. 3 : Précieux Sang, 2029)."""
+    fetes_ = {"epiphanie": (dt.date(annee, 1, 6), "l’Épiphanie"),
+              "fete-dieu": (liturgy.easter(annee) + dt.timedelta(60), "la Fête-Dieu"),
+              "pierre-et-paul": (dt.date(annee, 6, 29), "saints Pierre et Paul")}
+    out = {}
+    for cle, (jour, nom) in fetes_.items():
+        dimanche = jour + dt.timedelta((6 - jour.weekday()) % 7)
+        if dimanche == jour or (dimanche.month, dimanche.day) == (7, 1):
+            continue
+        de = "des" if nom.startswith("saints") else "de"
+        out[dimanche.isoformat()] = {"fete": f"France/solennite-{cle}", "texte": f"En France, solennité {de} {nom}, remise à ce dimanche"}
+    return out
+
+
 @contextlib.contextmanager
 def france():
     """Calcule avec le propre de France ; à la sortie, le moteur est rendu au calendrier universel."""
@@ -99,10 +117,11 @@ def differences(y: int) -> dict[str, dict]:
     universel = build.build_year(y)
     with france():
         local = build.build_year(y)
+    remises = {**solennites(y), **solennites(y + 1)}
     out = {}
     for u, f in zip(universel, local, strict=True):
         diff = {k: v for k, v in f.items() if u.get(k) != v}
-        if m := MENTIONS.get(u["date"][5:]):
+        if m := MENTIONS.get(u["date"][5:]) or remises.get(u["date"]):
             diff["mentions"] = [m]
         if diff:
             out[u["date"]] = diff

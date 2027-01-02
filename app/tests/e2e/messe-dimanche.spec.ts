@@ -43,6 +43,7 @@ test('une fête qui prend le dimanche ; la Passion des Rameaux ; après le calen
 	await page.goto('/messe?date=2027-08-15');
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Assomption de la Bienheureuse Vierge Marie');
 	await expect(page.getByText('Saint Luc, chapitre 1, versets 41 à 50')).toBeVisible();
+	await expect(page.locator('.source')).toContainText('Divinum Officium. Texte suivi');
 	await page.goto('/messe?date=2027-03-21');
 	await expect(page.getByText('Saint Matthieu, chapitre 27, versets 1 à 66')).toBeVisible();
 	await page.goto('/messe?date=2031-11-30');
