@@ -2,8 +2,8 @@
 	import { untrack, type Snippet } from 'svelte';
 	import { NOMS_MOIS } from '#lib/calendrier.ts';
 	import type { Couronne } from '#lib/couronnes.ts';
-	import { cadrage, chargerIllustrations, fichier, srcset, type Oeuvre } from '#lib/illustrations.ts';
-	import { dentelle, email, fleurs, marge, moisDe, monture, rond } from '#lib/recompenses.ts';
+	import { chargerIllustrations, fichier, srcset, type Oeuvre } from '#lib/illustrations.ts';
+	import { dentelle, email, fleurs, marge, moisDe, monture, place, rond } from '#lib/recompenses.ts';
 
 	/**
 	 * Une couronne reçue, dans sa forme : médaille, retable, image de dentelle, page enluminée ou couronne de fleurs.
@@ -49,7 +49,7 @@
 		sizes={grande ? 'min(20rem, 90vw)' : undefined}
 		alt=""
 		decoding="async"
-		style:object-position={cadrage(o)}
+		style:object-position={place(o)}
 	/>
 {/snippet}
 {#snippet medaillon(o: Oeuvre, forme: 'medaille' | 'couronne')}

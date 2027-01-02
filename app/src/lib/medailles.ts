@@ -563,21 +563,12 @@ export const CATALOGUE: Medaille[] = [
 	}),
 
 	// saints de France (propre-de-france.ts)
-	image(
-		[
-			'jeanne',
-			'La fête de sainte Jeanne d’Arc, patronne de la France',
-			'Sous la bannière de sainte Jeanne d’Arc',
-			'Ps 20, 6 | 19, 6-7',
-			'jeanne-matejko'
-		],
-		{
-			// sa fête, même remise, ou sa solennité : une année compte une fois
-			unites: (h) => (h.reperes.jeanne ?? []).flatMap((an) => an.filter((d) => h.fait('lec:saint', d)).slice(0, 1)),
-			paliers: [1, 3, 7],
-			mots: ANNEES
-		}
-	),
+	image(['jeanne', 'La fête de sainte Jeanne d’Arc', 'Sous la bannière de sainte Jeanne d’Arc', 'Ps 20, 6 | 19, 6-7', 'jeanne-matejko'], {
+		// sa fête, même remise, ou sa solennité : une année compte une fois
+		unites: (h) => (h.reperes.jeanne ?? []).flatMap((an) => an.filter((d) => h.fait('lec:saint', d)).slice(0, 1)),
+		paliers: [1, 3, 7],
+		mots: ANNEES
+	}),
 	image(['martin', 'La fête de saint Martin, évêque de Tours', 'La moitié du manteau', 'Mt 25, 40', 'martin-van-dyck'], {
 		unites: (h) => h.jours('lec:saint').filter((d) => d.endsWith('-11-11')),
 		paliers: [1, 3, 7],
