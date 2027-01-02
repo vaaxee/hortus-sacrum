@@ -141,7 +141,7 @@ describe('Somme : données', () => {
 	});
 
 	it("fautes d'impression : chaque correction est faite une fois, à sa page, et la forme de 1880 n'est plus dans le texte", () => {
-		expect(coquilles).toHaveLength(308);
+		expect(coquilles).toHaveLength(310);
 		for (const c of coquilles) {
 			const q = questions[c.question - 1];
 			const ou = `t. ${c.tome}, p. ${c.page} : ${c.f1880}`;

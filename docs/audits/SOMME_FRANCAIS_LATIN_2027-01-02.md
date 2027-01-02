@@ -1,4 +1,4 @@
-# Somme, Iª q. 50 à 86 : le français relu face au latin (2 janvier 2027)
+# Somme, Iª q. 50 à 89 : le français relu face au latin (2 janvier 2027)
 
 Chaque paragraphe du français de Lachat a été relu face au latin léonin (un lecteur, puis un contrôleur).
 Chaque point signalé a ensuite été vu sur l'image des deux éditions, 1880 et 1855.
@@ -49,6 +49,11 @@ Les deux éditions les portent. Rien n'est corrigé : la décision revient à l'
 | q. 85 a. 3, corps | III, 372 | quelqu'un qui sait une chose distinctement est encore en puissance | qui la sait indistinctement |
 | q. 85 a. 8, sed contra | III, 387 | l'indivisible est connu par abstraction | par privation |
 | q. 86 a. 3, corps | III, 397 | les raisons universelles des choses sensibles | des choses qu'on peut savoir (scibilium) |
+| q. 87 a. 3, rép. 2 | III, 411 | l'acte et la perfection de la nature intelligible | de la nature matérielle connue |
+| q. 88 a. 1, corps (4°) | III, 419 | les moyens qui conduisent à la fin d'une espèce | les êtres de l'espèce, qui atteindroient rarement leur fin |
+| q. 88 a. 1, rép. 2 | III, 421 | les ressemblances des choses, abstraction faite des images | les ressemblances tirées (abstraites) des images |
+| q. 89 a. 6, rép. 3 | III, 445 | non d'une manière juste, c'est-à-dire purement par plaisir | non justement, c'est-à-dire avec plaisir (ce qui manque, c'est le plaisir) |
+| q. 89 a. 8, obj. 1 | III, 448 | que Moïse avertisse mes cinq frères | pas de nom ; dans l'Evangile, c'est Lazare |
 
 ## Autres fautes du livre, gardées
 
@@ -87,3 +92,10 @@ Sans faute, après examen : q. 54 a. 1 rép. 3, « il l'est seulement dans l'exp
   a. 7 corps « chaque être en particulier » (latin : la quiddité), rép. 3 « composition » (latin : éminence) ; q. 85 a. 4 rép. 1, phrase sans verbe ;
   a. 5 rép. 2 « les actes » (latin : en acte) ; q. 86 a. 4 rép. 2 « dans nos sens » (latin : l'imagination).
 - **Réponses fondues** : q. 85 a. 6, Lachat met les trois réponses en un alinéa ; a. 7, les deux premières. Une note le dit sous l'article.
+
+### Questions 87 à 89
+
+- **Renvoi** : q. 89 a. 8 rép. 2, Eccles. XLVI → Eccli. XLVI.
+- **Mots** : q. 87 a. 1 corps « par lui-même » (pour « par elle-même ») ; q. 88 a. 1 corps (1°), « l'intellect » (latin : l'intellect possible), rép. 1 « le Philosophe même » (latin : les philosophes) ;
+  (5°) guillemet placé au milieu de « en tête ».
+- **Réponses fondues** : q. 89 a. 1, les deux premières en un alinéa. Une note le dit sous l'article.

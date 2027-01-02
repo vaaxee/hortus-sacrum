@@ -271,11 +271,13 @@ plan, § 16). **Triduum et octave de Pâques** (même jour, branche `claude/hugu
 (fasc. VII du temps ; plan, § 17). **Septuagésime** (même jour, branche `claude/hugueny-septuagesime`) :
 `hugueny/septuagesime-temps.json`, 437 pièces, jusqu'au mardi de la Quinquagésime (fasc. IV et V du temps ; plan, § 18). **Saints du 14 au 31
 janvier** (même jour, branche `claude/hugueny-saints-janvier`) : `hugueny/saints-janvier.json`, 235 pièces (fasc. II des saints ; plan, § 19).
+**Épiphanie et temps après l'Épiphanie** (2 janvier, branche `claude/hugueny-epiphanie`) : `hugueny/epiphanie-temps.json`, 637 pièces, du 5 janvier au soir au
+samedi avant la Septuagésime (fasc. III et IV du temps ; plan, § 20) ; les 1er-5 janvier (fasc. II) restent à faire.
 **Suite** : le reste de l'année,
 une PR par temps liturgique.
 Les 64 coquilles des cinq premiers lots de propres sont corrigées à l'écran (accords du 1er janvier 2027) : audit. Trois mots du latin de Divinum
 Officium suivent le bréviaire imprimé : table `engine/office/corrections_latin.json`, appliquée à la génération ; toute correction du latin passe par elle.
-Celles des saints de janvier (15) et sept différences de latin sont soumises, non corrigées : audit.
+Celles des saints de janvier (15), de l'Épiphanie (12) et les différences de latin sont soumises, non corrigées : audit.
 
 ## IXe leçon et jours dans l'octave (2 janv. 2027, branche `claude/propre-de-france`)
 
@@ -931,7 +933,7 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
     data/somme`. Les fichiers intermédiaires (R.json, V.json, LA.json, TL.json, Dsel.json, scans) sont hors dépôt : à
     régénérer avec les scripts s'ils sont perdus. App : `app/src/lib/somme.ts` (article du jour d'après le marque-page
     de l'appareil, meta `marque-somme`), `/lecture/doctrine` (latin en regard comme l'Évangile), `lec:doctrine` comptée
-    dans « Lectures du jour » (programme, révision 2). **Suite** : q. 6-11 faites (25 nov., branche `claude/somme-suite`, « § » en tête d'une ligne corrigée = numéro qu'omet Lachat) ; q. 12-13 faites (29 déc., branche `claude/somme-q12-13` : pages entières dans `engine/somme/texte/`, portées dans `corrections_fr.txt` ; `R.json` n'est plus nécessaire pour elles ; « ¤ » en tête d'une ligne = raison du *Sed contra* que Lachat numérote avec les objections) ; q. 14-26 faites, tome I complet (1er janv. 2027, branches `claude/somme-q14`, `claude/somme-q19` ; q. 27-43, tome II, pages dans `texte/t2/`, branches `claude/somme-q39`, `claude/somme-q33`, `claude/somme-q27` : pages entières prises directement par `construire.py`, exemplaire de 1855 en contrôle, outils `comparer.py` et `bandes.py`, audit `docs/audits/RELECTURE_SOMME_2027-01-01.md`) ; fautes d'impression de 1880 corrigées d'après 1855, q. 1-43 (1er janv., branche `claude/somme-coquilles` : `engine/somme/coquilles_1855.tsv`, `coquilles.py`, audit `docs/audits/COQUILLES_SOMME_2027-01-01.md` ; les écarts de mots entre les deux tirages restent ceux de 1880) ; q. 44-49 faites (1er janv., branche `claude/somme-q44`, même règle dès le départ ; fin du t. IV de la léonine : depuis la q. 50, latin au t. V) ; q. 50-64 faites (1er janv., branche `claude/somme-q50` : le traité des anges, fin du tome II) ; q. 65-74 faites (2 janv., branche `claude/somme-q65` : l'œuvre des six jours ; tome III, pages dans `texte/t3/`, page imprimée = scan moins 9 ; exemplaire de 1855 : scan moins 2) ; q. 75-78 faites (2 janv., branche `claude/somme-q75` : l'ame, son union au corps, ses puissances ; q. 50-78 relues face au latin, `docs/audits/SOMME_FRANCAIS_LATIN_2027-01-02.md`, à refaire à chaque lot) ; q. 79-83 faites (2 janv., branche `claude/somme-q79` : l'intelligence, la volonté, le libre arbitre) ; q. 84-86 faites (branche `claude/somme-q84` : comment l'ame connoît les choses matérielles) ; suite : q. 87 et suivantes (scan n401), même tome ; latin : t. V de la léonine jusqu'à la q. 119. Points douteux : `SOURCES_UTILISEES.md` (Somme).
+    dans « Lectures du jour » (programme, révision 2). **Suite** : q. 6-11 faites (25 nov., branche `claude/somme-suite`, « § » en tête d'une ligne corrigée = numéro qu'omet Lachat) ; q. 12-13 faites (29 déc., branche `claude/somme-q12-13` : pages entières dans `engine/somme/texte/`, portées dans `corrections_fr.txt` ; `R.json` n'est plus nécessaire pour elles ; « ¤ » en tête d'une ligne = raison du *Sed contra* que Lachat numérote avec les objections) ; q. 14-26 faites, tome I complet (1er janv. 2027, branches `claude/somme-q14`, `claude/somme-q19` ; q. 27-43, tome II, pages dans `texte/t2/`, branches `claude/somme-q39`, `claude/somme-q33`, `claude/somme-q27` : pages entières prises directement par `construire.py`, exemplaire de 1855 en contrôle, outils `comparer.py` et `bandes.py`, audit `docs/audits/RELECTURE_SOMME_2027-01-01.md`) ; fautes d'impression de 1880 corrigées d'après 1855, q. 1-43 (1er janv., branche `claude/somme-coquilles` : `engine/somme/coquilles_1855.tsv`, `coquilles.py`, audit `docs/audits/COQUILLES_SOMME_2027-01-01.md` ; les écarts de mots entre les deux tirages restent ceux de 1880) ; q. 44-49 faites (1er janv., branche `claude/somme-q44`, même règle dès le départ ; fin du t. IV de la léonine : depuis la q. 50, latin au t. V) ; q. 50-64 faites (1er janv., branche `claude/somme-q50` : le traité des anges, fin du tome II) ; q. 65-74 faites (2 janv., branche `claude/somme-q65` : l'œuvre des six jours ; tome III, pages dans `texte/t3/`, page imprimée = scan moins 9 ; exemplaire de 1855 : scan moins 2) ; q. 75-78 faites (2 janv., branche `claude/somme-q75` : l'ame, son union au corps, ses puissances ; q. 50-78 relues face au latin, `docs/audits/SOMME_FRANCAIS_LATIN_2027-01-02.md`, à refaire à chaque lot) ; q. 79-83 faites (2 janv., branche `claude/somme-q79` : l'intelligence, la volonté, le libre arbitre) ; q. 84-86 faites (branche `claude/somme-q84` : comment l'ame connoît les choses matérielles) ; q. 87-89 faites (branche `claude/somme-q87` : l'ame se connoît, ce qui est au-dessus d'elle, l'ame séparée du corps) ; suite : q. 90 et suivantes (scan n451), même tome ; latin : t. V de la léonine jusqu'à la q. 119. Points douteux : `SOURCES_UTILISEES.md` (Somme).
 14. **Cartes de communion et de communion spirituelle : faites (24 déc., branche `claude/carte-communion`).** Deux boutons sur
     Aujourd'hui ; conception et décisions dans `docs/conception/CARTE_COMMUNION_2026-12-24.md`.
     **Motif du jour pour chaque fin : fait (24 déc., branche `claude/carte-communion-motifs`)** : tableau approuvé dans
@@ -1031,7 +1033,9 @@ Sources et droits : `SOURCES_UTILISEES.md`. Tests : `app/src/lib/chant.test.ts`,
     facultatif, rien n'entre seul dans Aujourd'hui, rien de facultatif n'est montré comme manqué.
     - **La messe du dimanche.** Page `/messe` (par Lecture) : Introït du calendrier, épître et évangile. `engine/messe/lectures.py` écrit
       `data/messe/lectures.json` : les **références** du missel (Divinum Officium, 1954), une messe par fichier d'office qui tombe un
-      dimanche de 2025 à 2031 (89), chacune contrôlée sur un missel imprimé (Benziger 1942-1944 : `SOURCES_UTILISEES.md`). Un renvoi vers un
+      dimanche de 2025 à 2031 (90), chacune contrôlée sur un missel imprimé (Benziger 1942-1944 : `SOURCES_UTILISEES.md` ; Ste Thérèse,
+      dimanche en 2027 : Pustet 1939, p. 760). Le verset est donné entier, même quand le missel s'arrête avant sa fin (26 lectures, comme Is 66, 14 « servis ejus »
+      à Ste Thérèse) : la note au bas de la page le dit. Un renvoi vers un
       fichier absent, ou une condition de Divinum Officium que le script ne sait pas lire, arrête le script : jamais un autre commun à la place ; le texte est celui de la Bible livrée. Ecclésiastique 24 et
       Actes 7 : numéros de Crampon et de la Vulgate donnés à part. Une ligne d'Aujourd'hui le samedi, seulement si l'on coche la case
       au bas de la page (`messe-samedi`, éteinte d'office). À relancer quand une année du calendrier s'ajoute (`messe.test.ts` le dit).
@@ -1081,6 +1085,7 @@ Décision de l'utilisateur, qui remplace celle du 12 novembre : propre de France
 par-dessus le calendrier universel, resté intact ; l'app le montre d'office (Profil › L'application › Calendrier pour l'éteindre).
 Le Bréviaire romain a les mémoires de Ste Geneviève et de Ste Clotilde, les offices de Ste Jeanne d’Arc, de S. Remi, de Ste Thérèse et de S. Denis.
 L'Introït de Ste Geneviève, de Ste Jeanne d’Arc et de Ste Clotilde, absentes de Divinum Officium, vient de `engine/messe/france.json`.
+Le dimanche où l'indult de 1802 remet la solennité de l'Épiphanie, de la Fête-Dieu ou des saints Pierre et Paul, une ligne le dit ; l'office ne change pas.
 Si le fichier d’un office manque, l’app le dit et n’en montre pas un autre. Fêtes, preuves, choix
 confirmés et suite : `docs/conception/PROPRE_DE_FRANCE.md`.
 
@@ -1107,3 +1112,11 @@ derrière « En voir d'autres » ; une seule question sur ce que l'on porte. Rie
 synchronisation. Détail et mécanisme : `docs/conception/QUESTIONNAIRE_2027-01.md`, § 6. Douze prières et quatre appartenances (confréries,
 tiers-ordre) s'ajoutent à la demande, jamais cochées d'avance : § 7. Une case `ajoutee` n'appartient à aucun temps ; sans « oui », son
 entrée n'existe ni dans la journée ni dans « Régler le programme ».
+
+## Guéranger : Noël, Pâques, la Fête-Dieu, le Sacré-Cœur (2 janv. 2027, branche `claude/gueranger-textes-absents`)
+22 lectures absentes ajoutées en fin de tome, comparées mot à mot au livre (74 corrections vues sur l'image) ; messe et vêpres du Sacré-Cœur recopiées
+des images. Dédicace des églises : sa lecture, au 9 novembre. Détail : `docs/audits/GUERANGER_ABSENTS_2027-01-02.md`.
+
+## Fêtes reportées : leur lecture les suit (2 janv. 2027, branche `claude/fetes-transferees`)
+Le 5 avril 2027, l'office est de l'Annonciation, mais Guéranger, Hamon et Chaignon ouvraient saint Vincent Ferrier. `clesDuJour` (`meditations.ts`) met
+la date propre de la fête reportée devant celle du jour, d'après `fichier_divinum_officium`. Exception : la Vierge Reine (31 mai), absente des livres.

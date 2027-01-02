@@ -75,6 +75,13 @@ describe('méditation du jour', () => {
 		expect(clesDuJour('2027-10-03', { tempora: 'Pent19-0' })[0]).toBe('O:10-1');
 		expect(clesDuJour('2027-10-17', { tempora: 'Pent21-0' })[0]).toBe('O:10-3');
 	});
+	it('une fête reportée amène sa lecture, devant celle de la date', () => {
+		const le = (date: string, f: string) => clesDuJour(date, { tempora: 'Pasc1-1', fichier_divinum_officium: f });
+		expect(le('2027-04-05', 'Sancti/03-25')).toEqual(['D:03-25', 'D:04-05', 'T:Pasc1-1']);
+		expect(le('2027-03-25', 'Sancti/03-25')).toEqual(['D:03-25', 'T:Pasc1-1']);
+		// la Vierge Reine (1954) : au 31 mai, les livres ont sainte Angèle
+		expect(le('2027-06-05', 'Sancti/05-31')).toEqual(['D:06-05', 'T:Pasc1-1']);
+	});
 });
 
 describe('Palatin 1877, exercices pour le mois des morts (relus sur l’image)', () => {
@@ -329,7 +336,7 @@ describe('leçons du Bréviaire (engine/recueils/breviaire.py)', () => {
 });
 
 describe('Chaignon : chaque méditation de l’année liturgique au jour de son titre imprimé (2026-2030)', () => {
-	type J = { date: string; tempora: string | null; est_fete_sanctorale: boolean; office: string };
+	type J = { date: string; tempora: string | null; est_fete_sanctorale: boolean; office: string; fichier_divinum_officium: string | null };
 	const lire = <T>(p: string) => JSON.parse(readFileSync(new URL(`../../../data/${p}`, import.meta.url), 'utf-8')) as T;
 	const ch = lire<Omit<Recueil, 'entrees'> & { entrees: (Recueil['entrees'][number] & { numero: string })[] }>('recueils/chaignon.json');
 	const jours = [2025, 2026, 2027, 2028, 2029, 2030]
@@ -355,7 +362,13 @@ describe('Chaignon : chaque méditation de l’année liturgique au jour de son 
 				expect(attendu, j.date).toEqual(n === '-' ? [] : [n]);
 				if (n !== '-' && !j.est_fete_sanctorale) expect(de(j)[0], j.date).toBe(n);
 			}
-			for (const [n, x] of vus) expect(x, `${a} ${n}`).toBe(1);
+			// une fête reportée a la sienne deux fois : en second à sa date, en tête au jour où elle se célèbre
+			const dates = jours
+				.filter((x) => x.date.startsWith(`${a}`))
+				.map((x) => [x.date.slice(5), /^Sancti\/(\d\d-\d\d)$/.exec(x.fichier_divinum_officium ?? '')?.[1]])
+				.flatMap(([date, md]) => (md && md !== date ? [`D:${md}`] : []));
+			const reportees = ch.entrees.filter((e) => dates.includes(e.cle ?? '')).map((e) => e.numero);
+			for (const [n, x] of vus) expect(x, `${a} ${n}`).toBe(reportees.includes(n) ? 2 : 1);
 		}
 	});
 	it('fin du temps après la Pentecôte : le jugement universel au dernier dimanche ; dimanches repris de l’Épiphanie sans méditation', () => {
@@ -475,7 +488,7 @@ describe('ordre des méditations du jour : celle de l’office d’abord (2026-2
 		enTete.forEach((x, i) => expect(x.cle, x.date).toBe(`chaignon S:${(i % T) + 1}`));
 		// les 106 passent en tête avant la fin d'août 2028, et au moins trois fois en quatre ans
 		expect(new Set(enTete.filter((x) => x.date <= '2028-08-31').map((x) => x.cle)).size).toBe(T);
-		expect(enTete.length).toBeGreaterThan(3 * T);
+		expect(enTete.length).toBeGreaterThanOrEqual(3 * T);
 		// pendant un mois consacré, le rang ne bouge pas, et la méditation qui attend est la première d'après
 		const rang = (d: string) => rangParcours(d, jours.find(({ j }) => j.date === d)!.an, ha, ch);
 		expect(rang('2027-06-14')).toBe(rang('2027-07-30'));
@@ -507,7 +520,7 @@ describe('ordre des méditations du jour : celle de l’office d’abord (2026-2
 });
 
 describe('Guéranger : la lecture de l’office d’abord, aucune cachée (2026-2030)', () => {
-	type J = { date: string; tempora: string | null; est_fete_sanctorale: boolean };
+	type J = { date: string; tempora: string | null; est_fete_sanctorale: boolean; fichier_divinum_officium: string | null };
 	const lire = <T>(p: string) => JSON.parse(readFileSync(new URL(`../../../data/${p}`, import.meta.url), 'utf-8')) as T;
 	const { index } = lire<{ index: Record<string, [number, number][]> }>('recueils/gueranger/index.json');
 	const jours = [2025, 2026, 2027, 2028, 2029, 2030]
@@ -523,7 +536,10 @@ describe('Guéranger : la lecture de l’office d’abord, aucune cachée (2026-
 			expect(new Set(r).size, j.date).toBe(r.length);
 			if (fixe.length && temps.length) {
 				deux++;
-				expect(r[0], j.date).toBe((j.est_fete_sanctorale ? fixe : temps)[0]);
+				// fête reportée : la sienne, puis celle de la date (la Vierge Reine, de 1954, n'en a pas)
+				const md = /^Sancti\/(\d\d-\d\d)$/.exec(j.fichier_divinum_officium ?? '')?.[1];
+				const deLaFete = md && md !== '05-31' ? index[`D:${md}`]?.map(String) : undefined;
+				expect(r[0], j.date).toBe((j.est_fete_sanctorale ? (deLaFete ?? fixe) : temps)[0]);
 			}
 		}
 		expect(deux).toBeGreaterThan(0);

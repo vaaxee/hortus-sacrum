@@ -101,6 +101,21 @@ class PropreDeFrance(unittest.TestCase):
         for y in range(2026, 2032):
             self.assertEqual(list(self.diff[f"{y}-11-06"]), ["mentions"])
 
+    def test_solennites_remises_au_dimanche(self):
+        # indult du 9 avril 1802 ; « Le Foyer paroissial », Saint-Pierre, 1936 : 12 janvier, 14 juin et 5 juillet
+        self.assertEqual(list(propres.solennites(1936)), ["1936-01-12", "1936-06-14", "1936-07-05"])
+        lues = {d: [m["texte"] for m in x["mentions"]] for d, x in self.diff.items() if "mentions" in x and d[5:] != "11-06"}
+        self.assertEqual({d: t for d, t in lues.items() if d.startswith("2027")}, {
+            "2027-01-10": ["En France, solennité de l’Épiphanie, remise à ce dimanche"],
+            "2027-05-30": ["En France, solennité de la Fête-Dieu, remise à ce dimanche"],
+            "2027-07-04": ["En France, solennité des saints Pierre et Paul, remise à ce dimanche"]})
+        self.assertTrue(all(dt.date.fromisoformat(d).weekday() == 6 for d in lues))
+        # la fête tombe un dimanche (Épiphanie 2030) ; le dimanche est de 1re classe (Précieux Sang, 1er juillet 2029) : rien
+        self.assertEqual([d for d in lues if d.startswith("2030-01") or d.startswith("2029-07")], [])
+        # une ligne, et l'office du dimanche ne change pas
+        for d in lues:
+            self.assertEqual(self.jours[d]["office"], self.universel[d]["office"], d)
+
     def test_martin_11_novembre_double_majeur(self):
         # [L] « 11 S. Martini Ep. et Conf., dupl. maj. Com. S. Mennæ Mart. » ; [A] de même
         self.attendu("2027-11-11", rang="dbl maj.", propre="France", commemoraisons=["S. Menne, Martyr"])
