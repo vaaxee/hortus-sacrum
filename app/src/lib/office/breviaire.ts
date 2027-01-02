@@ -6,9 +6,11 @@
  * le texte d'un jour avec un titre de niveau 2 par heure, pour le composant Office (une heure à la fois).
  */
 
+import { get } from 'svelte/store';
 import { dansLAnnee } from '../calendrier.ts';
 import { memoiresDeFrance, officeAVenir } from '../propre-de-france.ts';
 import { chargerMemoires, poserMemoires, type MemoireDeFrance } from './breviaire-france.ts';
+import { sansVersetDuPape, siegeVacant } from '../siege-vacant.ts';
 
 export interface CommunsBreviaire {
 	titre: string;
@@ -46,9 +48,15 @@ export function paragraphe(c: CommunsBreviaire, j: FichierJour, ref: number): st
 }
 
 const heuresDuJour = (c: CommunsBreviaire, j: FichierJour) => c.heures.map((_, i) => (j.heures[i] ?? []).map((r) => paragraphe(c, j, r)));
-export function jourDuBreviaire(c: CommunsBreviaire, j: FichierJour, heures = heuresDuJour(c, j)): JourBreviaire {
+/** Les huit heures d'un jour ; le Siège tenu pour vacant, sans le verset pour le pape (siege-vacant.ts). */
+export function jourDuBreviaire(
+	c: CommunsBreviaire,
+	j: FichierJour,
+	vacant = get(siegeVacant),
+	heures = heuresDuJour(c, j)
+): JourBreviaire {
 	const corps = c.heures.map((h, i) => `## ${h.nom} · ${h.latin}\n\n${heures[i].join('\n\n')}`).join('\n\n');
-	return { date: j.date, office: j.office, corps };
+	return { date: j.date, office: j.office, corps: vacant ? sansVersetDuPape(corps) : corps };
 }
 
 export interface LeconsDeMatines {
@@ -119,7 +127,7 @@ export async function breviaireDuJour(date: string, fetchFn: typeof fetch = fetc
 		const [jour, demain] = await Promise.all([dansLAnnee(date, fetchFn), dansLAnnee(lendemain(date), fetchFn)]);
 		if (!memoiresDeFrance(jour).length && !memoiresDeFrance(demain).length) return jourDuBreviaire(c, j);
 		const { heures, memoires } = poserMemoires(heuresDuJour(c, j), jour, demain, await chargerMemoires(fetchFn));
-		return { ...jourDuBreviaire(c, j, heures), deFrance: memoires };
+		return { ...jourDuBreviaire(c, j, undefined, heures), deFrance: memoires };
 	}
 	return null;
 }
