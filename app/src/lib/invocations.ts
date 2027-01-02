@@ -41,8 +41,8 @@ function liste(noms: string[]): string {
 
 /** Génère l'invocation d'une entrée du martyrologe, ou null si le nom n'est pas sûr. */
 export function invocation(eloge: string): Invocation | null {
-	// « des Basiliques de Saint Pierre et de Saint Paul » : un seul sujet, deux saints
-	const phrase = premierePhrase(eloge).replace(/\s+et\s+de\s+(?:[Ss]aint|[Ss]ainte)\s+(?=\p{Lu})/gu, ' et ');
+	// « de Saint Pierre et de Saint Paul », « saint Pierre et saint Paul » : un seul sujet, deux saints
+	const phrase = premierePhrase(eloge).replace(/\s+et\s+(?:de\s+)?(?:[Ss]aint|[Ss]ainte)\s+(?=\p{Lu})/gu, ' et ');
 	const m = RE_SUJET.exec(phrase);
 	if (!m) return null;
 	const genre = m[1].toLowerCase();

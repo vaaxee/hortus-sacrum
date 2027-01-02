@@ -727,3 +727,9 @@ Choisis par l'utilisateur, lus sur l'image. Facultatifs : à trouver dans Prièr
 |---|---|---|---|
 | Fin du huitième dimanche après la Pentecôte (oraison, préface), absente de la numérisation de 1911 | Dom Guéranger, *L'Année liturgique*, Le temps après la Pentecôte, t. II, 6e éd., Paris, H. Oudin, 1890 | p. 210-211, lues sur l'image | archive.org `lanneliturgique00fromgoog` |
 | Trois mots de la p. 270 du t. XIV (« au », « de », « à »), Notre-Dame des Sept Douleurs | Transcription d'abbe-pivert.com (exception nommée) | — | https://abbe-pivert.com/dom-gueranger-annee-liturgique/15-septembre-les-sept-douleurs-de-la-bienheureuse-vierge-marie/ |
+
+## Martyrologe : les deux éloges en latin seul (2 janvier 2027)
+
+| Texte | Source | Pages | Accès |
+|---|---|---|---|
+| Éloges français du 6 juillet (octave des saints Pierre et Paul) et du 29 juillet (S. Félix II) | *Martyrologe romain*, d'après l'édition de Rome de 1873, Paris, Poussielgue frères ; imprimatur de l'archevêque de Tours, 1878 | p. 205 et 233-234, lues sur l'image | archive.org `martyrologeromai00cath` |

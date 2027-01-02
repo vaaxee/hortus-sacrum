@@ -594,12 +594,12 @@ droite est coupée, reste aussi à contrôler.
 
 ## Martyrologe romain : éloges sans français ou sans texte (29 déc. 2026)
 
-- **Traduction ancienne à trouver** (Martyrologe romain en français, avant 1955) : 6 juillet, octave des saints Pierre et Paul ; 29 juillet,
-  S. Félix II. L'app les montre en latin seul.
-- **Texte à voir sur un Martyrologe romain imprimé, édition en usage en 1954** : quatorze clés que la liste latine de Divinum Officium appelle
-  et dont la section est vide, en latin comme en français : 18 avril, 27 avril, 16 mai, 29 mai, 15 juin, 17 juin, 9 juillet, 9 septembre,
-  25 septembre, 3 octobre, 23 octobre, 14 novembre, 27 novembre, 26 décembre (noms dans `docs/audits/MARTYROLOGE_LATIN_1954_2026-12-29.md`).
-  Dire si l'éloge y est lu ce jour-là, et son texte.
+- ~~6 juillet et 29 juillet en latin seul~~ **Fait le 2 janvier 2027** : français d'un *Martyrologe romain* de Paris, Poussielgue, 1878
+  (`data/source/martyrologe_francais.json`, voir `SOURCES_UTILISEES.md`).
+- **Quatorze éloges vides** (clés que la liste latine de Divinum Officium appelle, sans texte ni en latin ni en français) : cherché le
+  2 janvier 2027 dans le texte OCR des Martyrologes latins imprimés de 1902 et de 1928 (archive.org `gtu_32400004276022`,
+  `bwb_C0-CEZ-272`) : ces saints n'y sont pas lus à ces dates. L'app n'a rien à montrer. Reste à voir : une édition de 1930 à 1954
+  (aucune lisible trouvée).
 
 ## Itinéraire (prière du départ en voyage) : livré, un passage sans français
 

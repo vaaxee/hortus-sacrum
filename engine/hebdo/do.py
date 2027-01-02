@@ -6,6 +6,7 @@ Chemin des données : variable d'environnement HEBDO_DO, sinon vendor/do/web/www
 from __future__ import annotations
 
 import functools
+import json
 import os
 import re
 from pathlib import Path
@@ -322,14 +323,22 @@ def liste_1954(annee: int, md: str) -> list[tuple[str, str]]:
     return out
 
 
+@functools.lru_cache(maxsize=None)
+def martyrologe_complements() -> dict[tuple[str, str], str]:
+    """Éloges que le français de Divinum Officium n'a pas, recopiés d'un Martyrologe français ancien
+    (data/source/martyrologe_francais.json, avec leur édition et leur page)."""
+    f = ROOT / "data" / "source" / "martyrologe_francais.json"
+    return {(e["jour"], e["cle"]): e["texte"] for e in json.loads(f.read_text(encoding="utf-8"))}
+
+
 def martyrologe_1954(annee: int, md: str) -> list[tuple[str, str, str | None]]:
-    """(clé, français, latin) des éloges de 1954. Sans français, le latin reste seul ; sans aucun texte dans la source, ou
+    """(clé, français, latin) des éloges de 1954. Sans français chez DO, le complément sourcé ; à défaut le latin reste seul ; sans aucun texte dans la source, ou
     quand la section n'est qu'une rubrique (/: … :/), l'éloge n'est pas rendu."""
     out = []
     for jour, cle in liste_1954(annee, md):
         fr, la = (dict(martyrology(jour, lang)).get(cle) for lang in ("Francais", "Latin"))
         if (fr or la) and not RUBRIQUE_SEULE.match(la or ""):
-            out.append((cle, fr or "", la))
+            out.append((cle, fr or martyrologe_complements().get((jour, cle), ""), la))
     return out
 
 
