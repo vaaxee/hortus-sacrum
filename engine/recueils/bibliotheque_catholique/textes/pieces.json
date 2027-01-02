@@ -664,5 +664,24 @@
    "anges-neuvaine.md"
   ],
   "note_interne": "Lu sur l’image (images n102-n103 d’archive.org). Parenthèse fermante cassée après « spécifiez-la ». « Sang » et « Puissances » sont en petites capitales. Non recopié : l’avis de la p. 95 et la citation de Boudon, p. 97."
+ },
+ {
+  "id": "gay1887:quinze-mysteres",
+  "titre": "Le Rosaire de Mgr Gay : un passage pour chaque mystère",
+  "partie": "Rosaire",
+  "categorie": "",
+  "usage": "Un court passage pour chaque dizaine du Rosaire, tiré des quinze Entretiens de Mgr Gay.",
+  "indulgence": "",
+  "source": {
+   "ouvrage": "Mgr L.-Charles Gay, évêque d'Anthédon, ancien auxiliaire du cardinal Pie, Entretiens sur les mystères du Saint Rosaire (extraits)",
+   "edition": "Paris, H. Oudin, 1887, 2 tomes",
+   "page": "t. I, p. 130, 180, 223, 267, 321, 375, 418 ; t. II, p. 49, 81, 160, 229, 287, 345-346, 397, 451",
+   "url": "https://www.bibliotheque-catholique.com/mariologie/mgr-charles-louis-gay/entretiens-sur-les-myseres-du-saint-rosaire-tome-1"
+  },
+  "latin": "",
+  "fichiers": [
+   "gay-rosaire.md"
+  ],
+  "note_interne": "Extraits choisis, recopiés sur l’image, puis comparés à l’OCR de Google. Titres des mystères : de l’app. Appels de notes (références bibliques) non repris. Agonie : la fin de la phrase (« : car c'est là, en définitive… ») est coupée, signe […]. T. I, PDF = page + 17 ; t. II, PDF = page + 9. Aucune approbation vue dans les premières pages ; l’auteur est évêque."
  }
 ]

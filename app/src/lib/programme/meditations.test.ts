@@ -66,7 +66,7 @@ describe('chapelet selon le temps et le jour', () => {
 			n[k] = (n[k] ?? 0) + 1;
 		}
 		expect(n).toEqual({
-			'rosemystique1862:quinze-mysteres': 112,
+			'rosemystique1862:quinze-mysteres': 108,
 			'lalieu1894:mysteres-joyeux-eucharistie': 52,
 			'palatin1884:rosaire-precieux-sang': 46,
 			'janvier:rosaire-sainte-face': 41,
@@ -77,6 +77,7 @@ describe('chapelet selon le temps et le jour', () => {
 			'lalieu1894:mysteres-glorieux-jour-des-morts': 11,
 			'liguori:meditations-neuvaine-noel': 6,
 			'gueranger : Mystères douloureux, au Carême et à la Passion': 6,
+			'gay1887:quinze-mysteres': 4,
 			'gueranger : Mystères joyeux, au temps de Noël': 3
 		});
 	});
@@ -131,6 +132,15 @@ describe('chapelet selon le temps et le jour', () => {
 		for (const { jr } of ALLUME)
 			for (const s of lues(jr.lignes))
 				expect(!!s.meditation!.hors_chapelet).toBe(/^gueranger:|^liguori:meditations-neuvaine-noel/.test(s.texte!));
+	});
+
+	it('Mgr Gay : les cinq joyeux, les lundis de l’Avent et eux seuls ; quinze mystères dans la bibliothèque', () => {
+		expect(TEXTES.get('gay1887:quinze-mysteres')!.corps.split(/^(?=## )/m)).toHaveLength(15);
+		for (const { j, jr } of ALLUME)
+			expect(
+				lues(jr.lignes).every((s) => s.texte === 'gay1887:quinze-mysteres'),
+				j.date
+			).toBe(new Date(j.date + 'T12:00:00Z').getUTCDay() === 1 && j.date >= '2026-11-29' && j.date <= '2026-12-24');
 	});
 
 	it('la Rose mystique : le fruit nommé d’abord ; la 2e considération du 4e joyeux (p. 25) mot pour mot, à sa place', () => {

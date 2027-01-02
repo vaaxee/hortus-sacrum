@@ -57,13 +57,15 @@ les fichiers `.md`. Les lettres et points non venus à l'impression, d'abord ent
 
 **Cas douteux, laissés tels quels** (page : ce qui est imprimé, ce qui était peut-être voulu) :
 
-- Saint Vincent, 1808 : 195 « quelqu'atteintes » (quelques atteintes).
-- Huguet, 1863 : 5 « d'un chœurs des Anges » (d'un des chœurs) ; 20, une citation de M. Olier jamais fermée ; 46 « au plus haut degré
+- Huguet, 1863 : 46 « au plus haut degré
   que toutes les autres » ; 58 « du salut des hommes dont Jésus fut dévoré pour le salut des hommes » ; 60 « et si sa demande doit »
   (« et » de trop).
 - Weber : 343 « Luc, XXIII, 45 » (référence à vérifier).
-- Bon Conseil, 1887 : 270 « Etoile du chrétiens » (des chrétiens, ou du chrétien).
 - Ségur, 1863 : 42 « La méditation et la récitation … offre » (offrent) ; 48, phrase sans verbe principal (« L'esprit de sagesse… »).
+
+Quatre autres, d'abord douteux, sont corrigés ensuite (`revision` 2), à la demande de la session qui dirige le projet : « quelqu'atteintes » (quelques
+atteintes), « d'un chœurs des Anges » (d'un des chœurs), « Etoile du chrétiens » (des chrétiens) et la citation de M. Olier, fermée après
+« saint Epoux » comme dans l'*Année miséricordieuse de saint Joseph* du même auteur.
 
 Orthographe du temps, gardée : « parceque », « evangelisandum ».
 
@@ -74,3 +76,10 @@ Orthographe du temps, gardée : « parceque », « evangelisandum ».
 - Langues (`langues.test.ts`) : cinq pièces de plus dans la liste « français d'abord, latin sous le bouton » (règle générale du 31 décembre).
   Cinq ont du latin que le livre ne met pas en regard d'un français : il reste visible, comme le veut la même règle (Ségur : passion, *Veni
   Creator*, conclusion ; saint Vincent : litanies latines, suivies des françaises, et oraison latine du neuvième jour).
+
+## Rosaire de Mgr Gay (2 janvier 2027)
+
+Un passage court pour chacun des quinze mystères, choisi dans les *Entretiens* (1887, 2 tomes) et recopié sur l'image. Pages dans
+`pieces.json`. Seule coupure dans une phrase : l'Agonie, t. I, p. 375, signe « […] ». Titres des mystères : de l'app. Appels de notes non repris.
+Aucune faute évidente dans ces passages. Les joyeux servent les lundis de l'Avent, si « Méditer selon le temps et le jour » est allumé :
+`docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`.
