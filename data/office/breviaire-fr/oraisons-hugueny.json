@@ -72,6 +72,12 @@
     "edition": "Bruges, Desclée De Brouwer, sans date (1942 ou peu après), relié avec le Sanctoral des diocèses de France, quelques offices propres (1936)",
     "titre": "cote archive.org france-offices-fr-1936-2",
     "url": "https://archive.org/details/france-offices-fr-1936-2"
+   },
+   "france": {
+    "ouvrage": "Sanctoral des diocèses de France, quelques offices propres",
+    "edition": "Desclée De Brouwer, imprimatur du 19 septembre 1936",
+    "titre": "cote archive.org france-offices-fr-1936-2",
+    "url": "https://archive.org/details/france-offices-fr-1936-2"
    }
   }
  },
@@ -753,6 +759,17 @@
    "corps": "O Dieu, qui avez élevé le bienheureux Philippe, votre Confesseur, à la gloire de vos Saints, accordez-nous miséricordieusement, que nous réjouissant de sa fête, nous progressions par l'exemple de ses vertus. Par Notre-Seigneur Jésus-Christ, votre Fils qui vit et règne avec vous, dans l'unité du Saint-Esprit, Dieu, dans tous les siècles des siècles.",
    "source": "s5",
    "page": "124"
+  },
+  {
+   "jours": [
+    "06-07"
+   ],
+   "office": "Ste Jeanne d’Arc, Vierge",
+   "latin": "Deus, qui beátam Joánnam Vírginem ad fidem ac pátriam tuéndam mirabíliter suscitásti: da, quǽsumus, ejus intercessióne; ut Ecclésia tua, hóstium superátis insídiis, perpétua pace fruátur.",
+   "corps": "O Dieu, qui avez suscité, d'une façon merveilleuse, la bienheureuse Jeanne, pour protéger la foi et la patrie, nous vous en prions, faites que, par son intercession, votre Église triomphe des embûches des ennemis, et jouisse d'une paix perpétuelle. Par Notre-Seigneur Jésus-Christ, votre Fils qui vit et règne avec vous, dans l'unité du Saint-Esprit, Dieu, dans tous les siècles des siècles.",
+   "source": "france",
+   "page": "[2]",
+   "accord": "la conclusion, que le livre abrège (« Par N.-S. J.-C. »), écrite en entier"
   },
   {
    "jours": [
