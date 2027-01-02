@@ -17,7 +17,6 @@ import argparse
 import datetime as dt
 import json
 import shutil
-import subprocess
 import tempfile
 from pathlib import Path
 
@@ -46,7 +45,7 @@ def fetes(annee: int) -> dict[str, str]:
 
 def moteur_avec(dossier: Path, posees: dict[str, str]) -> None:
     """Copie de liens du moteur, où les fêtes de la France sont au calendrier de 1954."""
-    subprocess.run(["cp", "-rs", str(b.DO / "web"), str(dossier / "web")], check=True)
+    b.CGI = b.moteur_corrige(dossier)
     www = dossier / "web" / "www"
     kal = www / "Tabulae" / "Kalendaria" / "1954.txt"
     texte = kal.read_text(encoding="utf-8")
@@ -73,7 +72,6 @@ def main() -> None:
     fichiers: dict[str, dict] = {}
     with tempfile.TemporaryDirectory() as tmp:
         moteur_avec(Path(tmp), posees)
-        b.CGI = Path(tmp) / "web" / "cgi-bin" / "horas"
         for date, fiche in posees.items():
             jour = dt.date.fromisoformat(date)
             veille = jour - dt.timedelta(days=1)

@@ -54,6 +54,13 @@ describe('Bréviaire romain 2026-2027', () => {
 		expect(laudes).toContain('[r]Psalmus 92[/r]');
 	});
 
+	it('5 juin : la IXe leçon est de S. Boniface, non du jour dans l’octave du Sacré-Cœur (Rubriques, tit. IX, n. 10)', () => {
+		const matines = jourDuBreviaire(communs, lire<FichierJour>('06-05.json')).corps.split('## Laudes')[0];
+		const neuvieme = matines.split('### Lectio 9')[1];
+		expect(neuvieme).toContain('[r]Commemoratio: S. Bonifatii Episcopi et Martyris[/r]\nBonifátius, ántea Winfrídus appellátus');
+		expect(neuvieme).not.toContain('Joannes 19:31-37');
+	});
+
 	it('un échec passager du chargement n’est pas gardé : la demande suivante réessaie', async () => {
 		const enPanne = (async () => ({ ok: false, json: async () => null })) as unknown as typeof fetch;
 		expect(await chargerCommuns(2099, enPanne)).toBeNull();

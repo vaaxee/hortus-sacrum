@@ -277,6 +277,16 @@ Les 64 coquilles des cinq premiers lots de propres sont corrigées à l'écran (
 Officium suivent le bréviaire imprimé : table `engine/office/corrections_latin.json`, appliquée à la génération ; toute correction du latin passe par elle.
 Celles des saints de janvier (15) et sept différences de latin sont soumises, non corrigées : audit.
 
+## IXe leçon et jours dans l'octave (2 janv. 2027, branche `claude/propre-de-france`)
+
+Le moteur de Divinum Officium donnait, le 5 juin 2027 (Marie Reine), une IXe leçon tirée du jour dans l'octave du Sacré-Cœur. Les Rubriques
+générales du Bréviaire l'interdisent (tit. IX, n. 10) : « nec etiam nona Lectio legitur de die infra Octavam, quando de ea fit commemoratio […]
+licet habeat Evangelium proprium et Homiliam ». `engine/office/breviaire.py` corrige la condition dans une copie du moteur (`moteur_corrige`) ;
+la IXe leçon est celle de S. Boniface, « pro hoc Festo simplificato » (bréviaire de 1942, p. 598-599). Seul jour touché en 2026-2027 ; neuf
+autres de 2028 à 2031 : 31 mai, 24 et 29 juin 2028 ; 9 juin 2029 ; 31 mai, 24 et 29 juin, 2 juillet 2030 ; 24 juin 2031. Les fichiers sont renumérotés (paragraphes
+communs), sans autre changement de texte. `test_breviaire.py` s'arrête si le dépôt de Divinum Officium manque : il passait alors sans
+comparer une seule oraison.
+
 ## Communion des Vendredi et Samedi saints (29 déc., branche `claude/vendredi-saint-communion`)
 
 `cartesDuJour()` (`app/src/lib/communion.ts`) dit quelles cartes le jour offre : le Vendredi saint, la communion spirituelle seule ; le
