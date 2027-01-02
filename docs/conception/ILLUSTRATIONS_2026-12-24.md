@@ -239,6 +239,18 @@ n'ont que 960 points de large, ce qui suffit au téléphone.
 **Poids** : téléchargement d'avance + 2,3 Mo (petites images, 31,6 → 33,8 Mo) ; grandes, prises une à une quand on les voit,
 109,9 → 117,6 Mo sur le serveur. Rien de plus avant l'accueil que dix kilo-octets de données.
 
+### Peinture réaliste seulement (2 janvier 2027)
+
+Réponse de l'utilisateur à la planche des saints de France : « non certaines images sont hideuses, en trouver d'autres dans
+les styles un peu réalistes ». Règle pour toute nouvelle image de saint, en latine et en française : une peinture réaliste,
+corps et visages modelés, lumière, profondeur (XVIe-XIXe siècle, à la manière de Doré, Champaigne ou Delaroche). Plus
+d'enluminure plate, de vitrail, de statue photographiée ni de dessin en aplats. Chaque image est regardée en grand : si elle
+ne donne pas envie de prier, elle n'entre pas ; mieux vaut un saint sans image. Le style grec garde ses icônes.
+
+Écartées : Geneviève (Boucicaut), Louis et Denis (Bourdichon), le vitrail de saint Louis, Jeanne d'Arc de Boutet de Monvel, la
+statue du curé d'Ars, la photographie de sainte Bernadette. Les remplaçantes sont proposées à l'utilisateur ; rien ne change
+dans l'app avant sa réponse.
+
 ## Hors ligne
 
 Les grandes images ne sont **pas** téléchargées d'avance : chacune est gardée une fois vue. Sans réseau, ou s'il est trop lent
