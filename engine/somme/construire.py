@@ -35,7 +35,7 @@ GARDE_TRAIT = {'elle', 'elles', 'il', 'ils', 'on', 'même', 'mêmes', 'dessus', 
 COMPOSES = {('non', 'être'), ('non', 'êtres'), ('non', 'engendr'), ('non', 'seuleme'), ('tout', 'puissan'), ('toute', 'puissan'), ('très', 'parfait'), ('très', 'simple'), ('soixante', 'quinziè')}
 
 # plusieurs réponses du latin que Lachat fond en un seul alinéa, numéros compris : (première, dernière)
-REUNIES = {'Iª q. 85 a. 6': (1, 3), 'Iª q. 85 a. 7': (1, 2)}
+REUNIES = {'Iª q. 85 a. 6': (1, 3), 'Iª q. 85 a. 7': (1, 2), 'Iª q. 89 a. 1': (1, 2)}
 
 # page imprimée = page du scan de 1880 moins le décalage ; tome II depuis la q. 27, tome III depuis la q. 65
 DECALAGE = {1: 3, 2: 9, 3: 9}
@@ -86,6 +86,9 @@ def recoller(a, b):
         return a + b
     # « quel-/ques-uns » : le trait de coupure tombe, l'autre reste
     if avant and avant.group(1).lower() == 'quel' and re.fullmatch(r'ques-unes?|ques-uns', nu):
+        return a[:-1] + b
+    # nombre coupé dans son premier mot (« cin-/quante-neuvième ») : même règle
+    if avant and re.match(r'(vingt|trente|quarante|cinquante|soixante|quatre)-', avant.group(1).lower() + nu):
         return a[:-1] + b
     # verbe coupé devant son pronom (« con-/noissent-ils ») : le trait de coupure tombe
     if avant and re.fullmatch(r'[a-zà-ÿœæ]+-(t-)?(ils?|elles?|on|ce|je|tu|nous|vous)', nu) and not re.fullmatch(r'(ci|là|t)-.*', nu):

@@ -950,5 +950,38 @@
    "3": "Utrum intellectus sit cognoscitivus contingentium",
    "4": "Utrum intellectus noster cognoscat futura"
   }
+ },
+ "87": {
+  "titre": "Quomodo anima intellectiva seipsam, et ea quae sunt in ipsa, cognoscat",
+  "page_scan": 364,
+  "articles": {
+   "1": "Utrum anima intellectiva seipsam cognoscat per suam essentiam",
+   "2": "Utrum intellectus noster cognoscat habitus animae per essentiam eorum",
+   "3": "Utrum intellectus cognoscat proprium actum",
+   "4": "Utrum intellectus intelligat actum voluntatis"
+  }
+ },
+ "88": {
+  "titre": "Quomodo anima humana cognoscat ea quae supra se sunt",
+  "page_scan": 373,
+  "articles": {
+   "1": "Utrum anima humana, secundum statum vitae praesentis, possit intelligere substantias immateriales per seipsas",
+   "2": "Utrum intellectus noster per cognitionem rerum materialium possit pervenire ad intelligendum substantias immateriales",
+   "3": "Utrum Deus sit primum quod a mente humana cognoscitur"
+  }
+ },
+ "89": {
+  "titre": "De cognitione animae separatae",
+  "page_scan": 379,
+  "articles": {
+   "1": "Utrum anima separata aliquid intelligere possit",
+   "2": "Utrum anima separata intelligat substantias separatas",
+   "3": "Utrum anima separata omnia naturalia cognoscat",
+   "4": "Utrum anima separata cognoscat singularia",
+   "5": "Utrum habitus scientiae hic acquisitae remaneat in anima separata",
+   "6": "Utrum actus scientiae hic acquisitae maneat in anima separata",
+   "7": "Utrum distantia localis impediat cognitionem animae separatae",
+   "8": "Utrum animae separatae cognoscant ea quae hic aguntur"
+  }
  }
 }
