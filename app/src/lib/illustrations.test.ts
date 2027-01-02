@@ -44,7 +44,9 @@ const programme = lire<{ entrees: { id: string; titres?: { titre: string }[]; pa
 	'programme.json'
 );
 const jours = readdirSync(join(racine, 'data', 'calendar')).flatMap((f) => lire<Jour[]>('calendar', f));
-const joursDeFrance = readdirSync(join(racine, 'data', 'calendar-france')).flatMap((f) => lire<Jour[]>('calendar-france', f));
+const joursDeFrance = readdirSync(join(racine, 'data', 'calendar-france')).flatMap((f) =>
+	Object.entries(lire<{ jours: Record<string, Partial<Jour>> }>('calendar-france', f).jours).map(([date, j]) => ({ ...j, date }) as Jour)
+);
 const fichiers = join(racine, 'app', 'static', 'illustrations');
 const grands = join(racine, 'app', 'static', 'oeuvres');
 
@@ -57,7 +59,7 @@ describe('œuvres', () => {
 			if (o.genre === 'gravure') expect(o.page, o.id).toBe('https://archive.org/details/bnf-bpt6k10443187');
 			else
 				expect(o.page, o.id).toMatch(
-					/^https:\/\/(clevelandart\.org|www\.artic\.edu|www\.nga\.gov|www\.getty\.edu|www\.metmuseum\.org|artgallery\.yale\.edu|art\.thewalters\.org|id\.rijksmuseum\.nl|www\.slam\.org|musees-reims\.fr|commons\.wikimedia\.org|www\.navigart\.fr|www\.petitpalais\.paris\.fr)\//
+					/^https:\/\/(clevelandart\.org|www\.artic\.edu|www\.nga\.gov|www\.getty\.edu|www\.metmuseum\.org|artgallery\.yale\.edu|art\.thewalters\.org|id\.rijksmuseum\.nl|www\.slam\.org|musees-reims\.fr|zbiory\.mnk\.pl|commons\.wikimedia\.org|www\.navigart\.fr|www\.petitpalais\.paris\.fr)\//
 				);
 		}
 		expect(new Set(toutes.map((o) => o.id)).size).toBe(toutes.length);
@@ -132,6 +134,16 @@ describe('les saints en peinture réaliste seulement (2 janvier 2027)', () => {
 		const grecque = selonDirection(livrees, 'grecque');
 		for (const s of livrees.peints) expect(choisir(grecque, [s], '2027-02-01')!.classique, s).toBeUndefined();
 		for (const s of ['saint-luc', 'saint-nicolas']) expect(choisir(grecque, [s], '2027-02-01')!.or, s).toBe(true);
+	});
+});
+
+describe('sainte Jeanne d’Arc', () => {
+	it('sa peinture le jour de son office, même remis, et dans ses prières', () => {
+		const siens = joursDeFrance.filter((j) => /^Ste Jeanne d’Arc/.test(j.office ?? ''));
+		expect(siens.length).toBeGreaterThan(0);
+		for (const j of siens) expect(illustrationDuSaint(d, j)?.id, j.date).toBe('jeanne-matejko');
+		for (const titre of ['Prière à sainte Jeanne d’Arc', "À sainte Jeanne d'Arc"])
+			expect(sujetsDeLaPriere(d, { id: 'x', titre }, []).sujets, titre).toEqual(['sainte-jeanne-d-arc']);
 	});
 });
 

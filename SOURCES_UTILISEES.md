@@ -567,6 +567,7 @@ avec le numéro d'inventaire et le lien :
 `docs/notes_sources/illustrations.md`. Recadrées et réduites, sans retouche.
 2 janvier 2027 : vingt-quatre peintures de saints de plus (Getty, National Gallery of Art, Art Institute, Cleveland, Walters, Yale et
 Rijksmuseum, CC0 ; Metropolitan, Saint Louis et Reims, domaine public, photographes de Reims nommés).
+Puis sainte Jeanne d'Arc : détail d'une esquisse de Jan Matejko, 1883, Musée national de Cracovie, MNK II-a-383 (CC0).
 
 **Fonds d'or de la direction grecque (26 déc. 2026)** : 121 œuvres de plus (Getty 53, Metropolitan Museum of Art 50, National Gallery 14, Cleveland 4), CC0, listées
 au même endroit.
