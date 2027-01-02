@@ -1775,6 +1775,14 @@
       "forme": ["chapelet", "meditation"],
       "releve": "2027-01-01"
     },
+    "gay1887:quinze-mysteres": {
+      "fin": ["demande", "adoration"],
+      "objet": ["jesus-christ", "sainte-vierge"],
+      "grace": ["vertus"],
+      "personne": ["soi-meme"],
+      "forme": ["chapelet", "meditation"],
+      "releve": "2027-01-02"
+    },
     "saintnom1899:petit-office-saint-nom-de-jesus": {
       "fin": ["louange", "adoration", "demande"],
       "objet": ["jesus-christ"],

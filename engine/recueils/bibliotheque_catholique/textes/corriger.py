@@ -12,7 +12,7 @@ notes = {}
 for ligne in (ICI / 'coquilles.tsv').read_text(encoding='utf-8').splitlines()[1:]:
     ident, page, avant, apres = ligne.split('\t')
     p = pieces[ident]
-    if avant in p['corps']:
+    if avant in p['corps'].replace(apres, ''):
         p['corps'] = p['corps'].replace(avant, apres)
     elif apres not in p['corps']:
         raise SystemExit(f'introuvable : {ligne}')

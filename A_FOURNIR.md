@@ -637,7 +637,7 @@ Plan : `docs/conception/CHAPELET_DU_JOUR_2026-12-31.md`. Livres anciens (avant 1
 
 - **Glorieux avec saint Joseph** (mercredi, mars) : rien sur l'Ascension, la Pentecôte et l'Assomption. Hamon n'a que la Résurrection et le Couronnement.
 - **Joyeux avec les âmes du purgatoire** (lundi) : rien.
-- **Joyeux de l'Avent** : rien sur la Présentation et le Recouvrement. **Glorieux de Noël** : rien.
+- ~~Joyeux de l'Avent~~ : Mgr Gay, 1887, les lundis de l'Avent (2 janv. 2027). Aucun livre trouvé ne les médite dans l'esprit de l'Avent. **Glorieux de Noël** : rien.
 - **Douloureux avec les saints Anges** (mardi) : rien sur la Flagellation et le Portement de croix ; la Sainte Face est proposée le mardi.
 - **Août** (Cœur immaculé) et **septembre** (Sept Douleurs) : aucun livre du Rosaire propre.
 - Tesnière et Monsabré sur le Rosaire : trouvés en anglais seulement ; l'original français est à fournir. Gallica n'a pas pu être consulté (accès refusé).
