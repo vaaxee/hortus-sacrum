@@ -665,3 +665,24 @@ première place.
 | 2 | les gloires postérieures du Chirst | Christ | 38 | lettres |
 | 3 | Jusqu'a présent | Jusqu'à | 47 | accent, sur des petites capitales |
 | 4 | qu'il glorifie Dieu en ce monde | en ce nom | 59 | latin *in isto nómine* |
+
+**De l'Ascension à la vigile de la Pentecôte** (2 janvier 2027), `hugueny/ascension-temps.json`, 311 pièces (fascicule IX du temps, pp. 64-203). Double lecture et
+contre-lecture de toutes les pages : aucun écart de mot. Un répons pris p. 107 avec deux *alléluia* a été remplacé par celui de la p. 85, qui en a trois comme le latin.
+
+**Coquilles du fascicule IX, pp. 64-203 : à soumettre, rien de corrigé.** `fr` garde la forme imprimée.
+
+| n° | imprimé | proposé | page | raison |
+| --- | --- | --- | --- | --- |
+| 1 | le monde créé (…) fléchissent le genou | fléchisse | 67 | accord |
+| 2 | toute vérité, alléluia, | alléluia. | 133 | fin du répons, point p. 202 |
+| 3 | Par la se font connaître | Par là | 142 | accent |
+| 4 | nous obtiendront plus tard | obtiendrons | 174 | accord |
+| 5 | mes bien aimés | bien-aimés | 184 | trait d'union, comme ailleurs |
+| 6 | cent-vingt personnes | cent vingt | 188 | trait d'union |
+
+Douteux, **non proposés** : « il vous enverra » (84) pour *dabit* ; « du Père » (122), que le latin n'a pas à cet endroit. P. 97, « ℟. Vous qui montez » est un
+verset : le signe suit le latin.
+
+**Latin corrigé** : deux fautes de Divinum Officium, et non du livre, par `engine/office/corrections_latin.json`. Jour octave de l'Ascension, leçon V : *interúntur*
+pour *inferúntur* (Hugueny, p. 175 ; Pustet, 1927, p. 602). Le lendemain, leçon V : *In illo ítaque (…) impósuit* donné deux fois de suite (Hugueny, p. 185 ; Pustet,
+1927, p. 606). Les deux livres sont vus sur l'image.
