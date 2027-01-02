@@ -54,22 +54,34 @@ type Change = Pick<Jour, 'office' | 'rang' | 'commemoraisons' | 'universel'>;
 export const officeAVenir = (j: Change | undefined): boolean =>
 	!!j?.universel && (j.office !== j.universel.office || (j.rang !== j.universel.rang && j.universel.rang === 'simple'));
 
+/** Les mémoires que la France ajoute à un jour dont l'office reste celui de l'universel. */
+export const memoiresDeFrance = (j: Change | undefined): string[] =>
+	j?.universel && j.office === j.universel.office ? j.commemoraisons.filter((c) => !j.universel!.commemoraisons.includes(c)) : [];
+
 /**
  * Ce que les heures livrées du Bréviaire romain, calculées sur le calendrier universel, n'ont pas ce jour-là en France :
- * un rang plus élevé, une mémoire, les vêpres de la veille d'une fête.
+ * un rang plus élevé, une mémoire, les vêpres de la veille d'une fête. `posees` : les mémoires déjà ajoutées d'après un livre.
  */
-export function manquesDuBreviaire(j: Change | undefined, demain: Change | undefined, rang: (r: string) => string): string[] {
+export function manquesDuBreviaire(
+	j: Change | undefined,
+	demain: Change | undefined,
+	rang: (r: string) => string,
+	posees: string[] = []
+): string[] {
 	const out: string[] = [];
 	if (j?.universel && !officeAVenir(j)) {
 		if (j.rang !== j.universel.rang)
 			out.push(`En France, cette fête est ${rang(j.rang)}. Les heures ci-dessous gardent son rang du calendrier universel.`);
-		for (const c of j.commemoraisons)
-			if (!j.universel.commemoraisons.includes(c)) out.push(`La mémoire de la France n’est pas encore dans ces heures : ${c}.`);
+		for (const c of memoiresDeFrance(j))
+			if (!posees.includes(c)) out.push(`La mémoire de la France n’est pas encore dans ces heures : ${c}.`);
 	}
 	if (demain?.universel && (officeAVenir(demain) || demain.rang !== demain.universel.rang))
 		out.push(
 			`Demain, fête propre à la France : ${demain.office}. Les vêpres de ce soir peuvent changer ; celles d’ici suivent le calendrier universel.`
 		);
+	for (const c of memoiresDeFrance(demain))
+		if (!posees.includes(c))
+			out.push(`Demain, la France fait mémoire : ${c}. Cette mémoire peut s’ajouter dès les vêpres de ce soir ; elle n’y est pas encore.`);
 	return out;
 }
 

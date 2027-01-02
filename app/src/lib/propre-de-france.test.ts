@@ -8,7 +8,15 @@ import { anneeLiturgique, dansLAnnee, RANG, type Jour } from './calendrier.ts';
 import { breviaireDuJour, horsDuBreviaire, oraisonDuJour } from './office/breviaire.ts';
 import { journee } from './programme/journee.ts';
 import { calendrierDe, calendrierDeFrance, corps, planDe, PROGRAMME } from './programme/donnees-de-test.ts';
-import { avecFrance, franceActive, manquesDuBreviaire, noteDeRemise, officeAVenir, sansDoublon } from './propre-de-france.ts';
+import {
+	avecFrance,
+	franceActive,
+	manquesDuBreviaire,
+	memoiresDeFrance,
+	noteDeRemise,
+	officeAVenir,
+	sansDoublon
+} from './propre-de-france.ts';
 
 const ANNEES = readdirSync('../data/calendar')
 	.filter((f) => /^\d{4}-\d{4}\.json$/.test(f))
@@ -98,7 +106,7 @@ describe('le Bréviaire ne contredit jamais la date', () => {
 	it('la veille d’une fête de France, les vêpres sont signalées ; les autres jours, rien', () => {
 		for (const j of CHANGES) {
 			const veille = new Date(Date.parse(j.date + 'T12:00:00Z') - 864e5).toISOString().slice(0, 10);
-			const fete = officeAVenir(j) || j.rang !== j.universel!.rang;
+			const fete = officeAVenir(j) || j.rang !== j.universel!.rang || memoiresDeFrance(j).length > 0;
 			expect(
 				manques(veille).some((m) => m.startsWith('Demain')),
 				veille
@@ -108,6 +116,48 @@ describe('le Bréviaire ne contredit jamais la date', () => {
 			CHANGES.flatMap((j) => [j.date, new Date(Date.parse(j.date + 'T12:00:00Z') - 864e5).toISOString().slice(0, 10)])
 		);
 		for (const d of FRANCE.keys()) if (!touches.has(d)) expect(manques(d), d).toEqual([]);
+	});
+});
+
+describe('sainte Geneviève, 3 janvier 2027 : mémoire au Saint Nom de Jésus (Rouen 1951, p. 28-30)', () => {
+	const heures = async (d: string) => (await breviaireDuJour(d, servir))!.corps.split(/^## /m).slice(1);
+	const ORAISON = 'Effúnde super nos, Dómine, spíritum agnitiónis et dilectiónis tuæ, quo ancíllam tuam Genovéfam implevísti';
+	it('premières vêpres le soir du 2, IXe leçon, Laudes et vêpres le 3 ; rien ailleurs', async () => {
+		const [veille, jour] = [await heures('2027-01-02'), await heures('2027-01-03')];
+		expect(veille.map((h) => h.includes('S. Genovefæ'))).toEqual([false, false, false, false, false, false, true, false]);
+		expect(jour.map((h) => h.includes('S. Genovefæ'))).toEqual([true, true, false, false, false, false, true, false]);
+		expect(veille[6]).toMatch(/Deus, qui unigénitum[\s\S]*Spécie tua et pulchritúdine tua[\s\S]*Effúnde[\s\S]*### Conclusio/);
+		expect(jour[0]).toMatch(/### Lectio 9\n\n\[r\]Commemoratio: S\. Genovefæ Virginis\[\/r\]\nGenovéfa, in agro Parisiénsi nata/);
+		expect(jour[0]).not.toContain('Ex Tractatu sancti Augustíni Epíscopi in Joánnem');
+		for (const h of [veille[6], jour[1], jour[6]]) expect(h.split(ORAISON)).toHaveLength(2);
+		// à Laudes, l'octave de saint Jean suit, et une seule conclusion vaut pour les deux mémoires
+		const laudes = jour[1].slice(jour[1].indexOf('S. Genovefæ'), jour[1].indexOf('### Conclusio'));
+		expect(laudes.indexOf('Símile est regnum')).toBeLessThan(laudes.indexOf('In Octava S. Joannis'));
+		expect(laudes.match(/Per Dóminum nostrum/g)).toHaveLength(1);
+	});
+	it('l’oraison du jour reste celle de l’office, et rien n’est plus dit manquant', async () => {
+		expect(await oraisonDuJour('2027-01-03', servir)).toMatch(/^Deus, qui unigénitum/);
+		const posees = (await breviaireDuJour('2027-01-03', servir))!.deFrance!.map((m) => m.nom);
+		expect(posees).toEqual(['Ste Geneviève, Vierge']);
+		expect(manquesDuBreviaire(FRANCE.get('2027-01-03'), FRANCE.get('2027-01-04'), clair, posees)).toEqual([]);
+		expect(manquesDuBreviaire(FRANCE.get('2027-01-02'), FRANCE.get('2027-01-03'), clair, posees)).toEqual([]);
+	});
+	it('réglage éteint : les heures de l’universel, telles quelles', async () => {
+		franceActive.set(false);
+		for (const d of ['2027-01-02', '2027-01-03']) expect((await breviaireDuJour(d, servir))!.corps).not.toContain('S. Genovefæ Virginis');
+		franceActive.set(true);
+	});
+	it('chaque mémoire livrée porte son livre, et sert à un jour du calendrier', () => {
+		const { memoires } = JSON.parse(readFileSync('../data/office/breviaire-france/memoires.json', 'utf-8')) as {
+			memoires: { fete: string; nom: string; avec: string; source: Record<string, string> }[];
+		};
+		for (const m of memoires) {
+			for (const k of ['ouvrage', 'edition', 'page', 'url']) expect(m.source[k], m.nom).toBeTruthy();
+			expect(
+				CHANGES.some((j) => j.date.endsWith(m.fete) && j.office === m.avec && j.commemoraisons.includes(m.nom)),
+				m.nom
+			).toBe(true);
+		}
 	});
 });
 
