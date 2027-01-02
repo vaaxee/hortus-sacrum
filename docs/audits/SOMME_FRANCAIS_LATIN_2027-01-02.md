@@ -54,20 +54,20 @@ Les deux éditions les portent. Rien n'est corrigé : la décision revient à l'
 | q. 88 a. 1, rép. 2 | III, 421 | les ressemblances des choses, abstraction faite des images | les ressemblances tirées (abstraites) des images |
 | q. 89 a. 6, rép. 3 | III, 445 | non d'une manière juste, c'est-à-dire purement par plaisir | non justement, c'est-à-dire avec plaisir (ce qui manque, c'est le plaisir) |
 | q. 89 a. 8, obj. 1 | III, 448 | que Moïse avertisse mes cinq frères | pas de nom ; dans l'Evangile, c'est Lazare |
-| q. 90 a. 4, obj. 1 | III, 450 | le corps a pour fin l'ornement | le corps fut fait à la fin de l'œuvre d'ornement |
-| q. 90 a. 4, corps | III, 452 | l'ame, aussi bien que le corps, a été produite à part dans les œuvres | « à part » n'est pas dans le latin et va contre la suite |
-| q. 91 a. 2, rép. 2 | III, 459 | ne peuvent être engendrés par l'influence d'un corps céleste | par la seule vertu d'un corps céleste |
-| q. 91 a. 4, obj. 5 | III, 465 | l'ame, d'après saint Augustin, ne fut pas faite avant le corps | fut faite avant le corps |
-| q. 92 a. 3, rép. 1 | III, 475 | et s'il n'y a qu'un agrandissement dans les dimensions | sans addition, sinon en ce qu'elle reçoit de plus grandes dimensions |
-| q. 93 a. 6, rép. 4 | III, 496 | ni dans la vision corporelle ni dans la vision intellectuelle | ni dans la vision spirituelle (par images) |
-| q. 93 a. 7, obj. 1 | III, 496 | selon que nous dirigeons notre être et notre connoissance | selon que nous aimons notre être et notre connoissance |
-| q. 93 a. 7, rép. 3 | III, 499 | ne sont pas seulement trois puissances | ne sont pas trois puissances |
-| q. 93 a. 8, corps | III, 501 | n'est pas spécifiquement la même chose que l'amour | l'amour non plus n'est pas de même espèce |
-| q. 93 a. 8, rép. 3 | III, 503 | la mémoire, la connoissance et l'amour de Dieu n'existent en nous que par la grace | la connoissance et l'amour méritoires |
-| q. 94 a. 1, corps | III, 510 | les rayons de son incommunicable vérité | de sa vérité immuable |
-| q. 94 a. 4, corps | III, 519 | fuite naturelle du péché | fuite tranquille du péché |
-| q. 95 a. 3, sed contra | III, 527 | revêtu de charité | resplendissant de clarté |
-| q. 95 a. 3, corps | III, 528 | quoique le péché, la douleur et la misère répugnent | car le péché, la douleur et la misère répugnent |
+| q. 90 a. 4, obj. 1 | III, 459 | le corps a pour fin l'ornement | le corps fut fait à la fin de l'œuvre d'ornement |
+| q. 90 a. 4, corps | III, 461 | l'ame, aussi bien que le corps, a été produite à part dans les œuvres | « à part » n'est pas dans le latin et va contre la suite |
+| q. 91 a. 2, rép. 2 | III, 468 | ne peuvent être engendrés par l'influence d'un corps céleste | par la seule vertu d'un corps céleste |
+| q. 91 a. 4, obj. 5 | III, 474 | l'ame, d'après saint Augustin, ne fut pas faite avant le corps | fut faite avant le corps |
+| q. 92 a. 3, rép. 1 | III, 484 | et s'il n'y a qu'un agrandissement dans les dimensions | sans addition, sinon en ce qu'elle reçoit de plus grandes dimensions |
+| q. 93 a. 6, rép. 4 | III, 505 | ni dans la vision corporelle ni dans la vision intellectuelle | ni dans la vision spirituelle (par images) |
+| q. 93 a. 7, obj. 1 | III, 505 | selon que nous dirigeons notre être et notre connoissance | selon que nous aimons notre être et notre connoissance |
+| q. 93 a. 7, rép. 3 | III, 508 | ne sont pas seulement trois puissances | ne sont pas trois puissances |
+| q. 93 a. 8, corps | III, 510 | n'est pas spécifiquement la même chose que l'amour | l'amour non plus n'est pas de même espèce |
+| q. 93 a. 8, rép. 3 | III, 512 | la mémoire, la connoissance et l'amour de Dieu n'existent en nous que par la grace | la connoissance et l'amour méritoires |
+| q. 94 a. 1, corps | III, 519 | les rayons de son incommunicable vérité | de sa vérité immuable |
+| q. 94 a. 4, corps | III, 528 | fuite naturelle du péché | fuite tranquille du péché |
+| q. 95 a. 3, sed contra | III, 536 | revêtu de charité | resplendissant de clarté |
+| q. 95 a. 3, corps | III, 537 | quoique le péché, la douleur et la misère répugnent | car le péché, la douleur et la misère répugnent |
 
 ## Autres fautes du livre, gardées
 
