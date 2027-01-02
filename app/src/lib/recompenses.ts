@@ -4,7 +4,7 @@
  * (docs/conception/COURONNES_2027-01.md, § 5) ; les tableaux sont ceux de data/programme/illustrations.json.
  */
 import type { Couronne, Forme } from './couronnes.ts';
-import type { Oeuvre } from './illustrations.ts';
+import { cadrage, type Oeuvre } from './illustrations.ts';
 
 /** L'ordre des rangées de « Mes couronnes », toujours le même. */
 export const FORMES: [forme: Forme, nom: string][] = [
@@ -49,6 +49,10 @@ const DANS_LES_FLEURS: Record<string, Carre> = {
 	'joseph-kupelwieser': [0.5, 0.42, 1],
 	'couronnement-velazquez': [0.5, 0.36, 1]
 };
+
+/** Dans un cadre haut et étroit, quand le centre ordinaire de l'œuvre couperait l'essentiel : ici, l'étendard. */
+const DANS_LE_CADRE: Record<string, string> = { 'jeanne-matejko': '88% 55%' };
+export const place = (o: Oeuvre) => DANS_LE_CADRE[o.id] ?? cadrage(o);
 
 /** Place de l'image dans son rond, en % du rond : largeur, gauche, haut. L'œuvre le remplit toujours. */
 export function rond(o: Pick<Oeuvre, 'id' | 'l' | 'h'>, forme: 'medaille' | 'couronne'): { largeur: number; gauche: number; haut: number } {

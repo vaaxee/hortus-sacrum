@@ -573,6 +573,19 @@ Laissées, 1855 les porte aussi (page du scan) : 87 « « 1° L'imagination », 
 
 Aucun écart de mots entre 1880 et 1855 dans ces pages.
 
+## Iª-IIæ, questions 1 à 5
+
+Lues le 2 janvier 2027 (le prologue de la partie, la fin dernière, la béatitude), tome IV, avec la même règle.
+
+| Question | Tome, page | 1880 | Corrigé (1855) |
+| --- | --- | --- | --- |
+| Iª-IIæ 1 | IV, 212 | doué de cette faculté (sans point) | doué de cette faculté. |
+
+Laissées, 1855 les porte aussi (page du scan) : 209 « êtres faites » ; 211 « naurelle » ; 218 « progession » ; 230 « derniers » pour « deniers » (une note le dit) ; 245 « la matière, : d'où » ; 247 « l'appetit » ;
+259 « etles » ; 264 « préable » ; 279 « delà » ; 291 « qu'ils n'en est pas ainsi » ; 297 « 5° » pour « 3° » (une note le dit) ; 301 « facon » ; 305 « d'un côte » ; 315 « parfaiet ».
+
+Aucun écart de mots entre 1880 et 1855 dans ces pages.
+
 ## Écarts de mots : 1880 gardé
 
 Déjà relevés pour les q. 14 à 43 dans `A_REPRENDRE.txt`. Vus en plus aux q. 1 à 11 (page du scan ; 1880 / 1855) : 48 « s'explique » / « s'exprime » ;

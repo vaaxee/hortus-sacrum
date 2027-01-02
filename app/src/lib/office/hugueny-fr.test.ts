@@ -88,7 +88,7 @@ describe('Hugueny, mot pour mot', () => {
 	});
 });
 
-describe('coquilles du livre : cent cinquante-cinq endroits corrigés à l’écran (accords des 1er et 2 janvier 2027), gardées dans la donnée', () => {
+describe('coquilles du livre : cent soixante-huit endroits corrigés à l’écran (accords des 1er et 2 janvier 2027), gardées dans la donnée', () => {
 	/** [imprimé, montré, pages] ; liste et raisons : docs/audits/BREVIAIRE_FRANCAIS_2026-11-22.md. */
 	const COQUILLES: [string, string, string][] = [
 		['notre puissance', 'votre puissance', '245'],
@@ -252,7 +252,20 @@ describe('coquilles du livre : cent cinquante-cinq endroits corrigés à l’éc
 		["D'ou viennent", "D'où viennent", 'IX, 29'],
 		['Chirst', 'Christ', 'IX, 38'],
 		["Jusqu'a présent", "Jusqu'à présent", 'IX, 47'],
-		['glorifie Dieu en ce monde', 'glorifie Dieu en ce nom', 'IX, 59']
+		['glorifie Dieu en ce monde', 'glorifie Dieu en ce nom', 'IX, 59'],
+		['soumis, fléchissent le genou', 'soumis, fléchisse le genou', 'IX, 67'],
+		['toute vérité, alléluia,', 'toute vérité, alléluia.', 'IX, 133'],
+		['Par la se font', 'Par là se font', 'IX, 142'],
+		['nous obtiendront plus tard', 'nous obtiendrons plus tard', 'IX, 174'],
+		['mes bien aimés', 'mes bien-aimés', 'IX, 184'],
+		['cent-vingt personnes', 'cent vingt personnes', 'IX, 188'],
+		["quelqu'ami", 'quelque ami', 'X, 24'],
+		["jour où l'esprit Paraclet", "jour où l'Esprit Paraclet", 'X, 26'],
+		['avons entendu célébrer', 'avons entendus célébrer', 'X, 29'],
+		['puisque le Christ lui-même attire.', 'puisque le Christ lui-même attire ?', 'X, 42'],
+		['le Saint Esprit envoyé', 'le Saint-Esprit envoyé', 'IX, 38'],
+		['avec le Père et le Saint Esprit', 'avec le Père et le Saint-Esprit', 'III, 5'],
+		['Dieu tout puissant, que', 'Dieu tout-puissant, que', 'Carême, 116']
 	];
 	/** Le français seul : les clés sont le latin (« Cain », « Heber », « non despérent »). */
 	const montre = Object.values(heures)
@@ -273,7 +286,7 @@ describe('coquilles du livre : cent cinquante-cinq endroits corrigés à l’éc
 		const changees = pieces.filter((p) =>
 			p.a_l_ecran?.some(([a]) => COQUILLES.some(([c]) => a.includes(c.replace(/.*(?=votre Martyre)/, ''))))
 		);
-		expect(changees).toHaveLength(179);
+		expect(changees).toHaveLength(193);
 		const sansAlleluia = (p: (typeof pieces)[number]) =>
 			!/allel/i.test(p.la) && p.a_l_ecran!.every(([a, b]) => a.replace(', alléluia', '') === b && a !== b);
 		const reste = pieces.filter((x) => !changees.includes(x) && x.a_l_ecran);

@@ -108,6 +108,7 @@
 			? galerieDeLecture(illustrations, vie.jour, {
 					evangile: evangile.v,
 					question: somme.v?.question,
+					partie: somme.v?.partie,
 					meditation: meditation.v,
 					autres: autresSpirituelles.map((x) => x.lecture.id),
 					livres: livres.map((l) => l.id)

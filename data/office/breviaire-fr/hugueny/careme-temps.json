@@ -3843,7 +3843,13 @@
    "heure": "laudes",
    "fr": "Accordez-nous, Dieu tout puissant, que votre famille qui se prive d'aliments par la mortification de la chair, s'abstienne du péché par la pratique de la justice.",
    "page": "116",
-   "source": "t5"
+   "source": "t5",
+   "a_l_ecran": [
+    [
+     "Dieu tout puissant, que",
+     "Dieu tout-puissant, que"
+    ]
+   ]
   },
   {
    "la_sha1": "9c55b27aff82",

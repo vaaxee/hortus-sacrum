@@ -424,6 +424,8 @@ describe('lectures', () => {
 		expect(oeuvreDeLecture(d, sujetsDeLaSomme(d, 1), ordinaire)?.id).toBe('thomas-aquin-zurbaran');
 		expect(oeuvreDeLecture(d, sujetsDeLaSomme(d, 3), ordinaire, 'doctrine', 3)?.sujets).toContain('majeste');
 		expect(oeuvreDeLecture(d, sujetsDeLaSomme(d, 90), ordinaire)?.id).toBe('thomas-aquin-zurbaran');
+		// la q. 3 de la deuxième partie (la béatitude) ne prend pas le sujet de la q. 3 de la première
+		expect(sujetsDeLaSomme(d, 3, 'Ia-IIae')[0]).toEqual(d.lectures.somme.defaut);
 	});
 	it('une entrée de recueil montre sa fête, son temps ou son mystère', () => {
 		for (const [r, cle, sujet] of [

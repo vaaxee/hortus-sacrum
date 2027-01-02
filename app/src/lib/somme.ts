@@ -41,6 +41,8 @@ export interface Question {
 	ref: string;
 	partie: string;
 	question: number;
+	/** Prologue de saint Thomas en tête d'une partie (Iª-IIæ), sur sa première question. */
+	prologue_partie?: { titre: Bilingue; texte: Bilingue; page_fr: number };
 	titre: Bilingue;
 	prooemium: Bilingue;
 	articles: Article[];
@@ -50,6 +52,8 @@ export interface Question {
 export interface EntreeIndex {
 	ref: string;
 	fichier: string;
+	/** Absente : première partie. « Ia-IIae » : première partie de la seconde. */
+	partie?: string;
 	question: number;
 	article: number;
 }

@@ -410,9 +410,9 @@ export function sujetsDuPassage(d: DonneesIllustrations, r: Ref): string[][] {
 	return [...scenes.map(([, s]) => s), ...(d.lectures.livres[r.livre] ?? []).map((s) => [s])];
 }
 
-/** Une question de la Somme : son sujet s'il est clair, sinon saint Thomas. */
-export const sujetsDeLaSomme = (d: DonneesIllustrations, question: number): string[][] => [
-	d.lectures.somme.questions[question] ?? d.lectures.somme.defaut,
+/** Une question de la Somme : son sujet s'il est clair, sinon saint Thomas. Les sujets ne sont donnés que pour la première partie. */
+export const sujetsDeLaSomme = (d: DonneesIllustrations, question: number, partie?: string): string[][] => [
+	(partie ? undefined : d.lectures.somme.questions[question]) ?? d.lectures.somme.defaut,
 	d.lectures.somme.defaut
 ];
 

@@ -7,10 +7,23 @@ import { articleDuJour, romain, voisins, type IndexSomme, type Question } from '
 const dossier = new URL('../../../data/somme/', import.meta.url);
 const lire = <T>(f: string) => JSON.parse(readFileSync(new URL(f, dossier), 'utf8')) as T;
 const index = lire<IndexSomme>('index.json');
-const fichiers = readdirSync(dossier)
-	.filter((f) => /^Ia-\d{2,3}\.json$/.test(f))
-	.sort((a, b) => parseInt(a.slice(3)) - parseInt(b.slice(3)));
+const numero = (f: string) => +f.match(/(\d+)\.json$/)![1];
+/** Les parties dans l'ordre du livre : nom, forme des références. */
+const PARTIES = [
+	['Ia', 'Iª'],
+	['Ia-IIae', 'Iª-IIæ']
+] as const;
+const fichiersDe = (partie: string) =>
+	readdirSync(dossier)
+		.filter((f) => new RegExp(`^${partie}-\\d{2,3}\\.json$`).test(f))
+		.sort((a, b) => numero(a) - numero(b));
+const fichiers = PARTIES.flatMap(([p]) => fichiersDe(p));
 const questions = fichiers.map((f) => lire<Question>(f));
+/** Clé d'une question dans les tableaux (engine/somme/parties.py) : « 12 », « Ia-IIae 1 ». */
+const cle = (q: { partie?: string; question: number }) => (q.partie && q.partie !== 'Ia' ? `${q.partie} ${q.question}` : `${q.question}`);
+const entiere = (q: Question) => q.partie !== 'Ia' || q.question >= 14;
+/** Tome de l'édition de 1880 où la question commence. */
+const tomeDe = (q: Question) => (q.partie !== 'Ia' || q.question >= 106 ? 4 : q.question >= 65 ? 3 : q.question >= 27 ? 2 : 1);
 
 /** Fautes d'impression de 1880 corrigées d'après l'exemplaire de 1855 (engine/somme/coquilles_1855.tsv). */
 const coquilles = readFileSync(new URL('../../../engine/somme/coquilles_1855.tsv', import.meta.url), 'utf8')
@@ -18,7 +31,7 @@ const coquilles = readFileSync(new URL('../../../engine/somme/coquilles_1855.tsv
 	.filter((l) => l && !l.startsWith('#'))
 	.map((l) => {
 		const [tome, page, question, f1880, f1855] = l.split('\t');
-		return { tome: +tome, page: +page, question: +question, f1880, f1855 };
+		return { tome: +tome, page: +page, question, f1880, f1855 };
 	});
 /** « ^ » : début d'alinéa ; « $ » : fin d'alinéa. */
 const motif = (f: string) =>
@@ -36,26 +49,44 @@ const francais = (q: Question) => [
 	...q.articles.flatMap((a) => [a.titre, ...a.objections, a.sed_contra, a.respondeo, ...a.reponses].map((p) => p.fr))
 ];
 /** Le texte tel que 1880 l'imprime : les corrections défaites. */
-const comme1880 = (q: number, t: string) =>
+const comme1880 = (q: string, t: string) =>
 	coquilles.filter((c) => c.question === q).reduce((x, c) => x.replace(motif(c.f1855), () => nuForme(c.f1880)), t);
 
 describe('Somme : données', () => {
-	it('les questions se suivent depuis la Iª q. 1, sans trou', () => {
-		expect(fichiers.length).toBeGreaterThanOrEqual(2);
-		questions.forEach((q, i) => {
-			expect(q.question).toBe(i + 1);
-			expect(q.ref).toBe(`Iª q. ${i + 1}`);
-			expect(q.partie).toBe('Ia');
-		});
+	it('dans chaque partie, les questions se suivent depuis la q. 1, sans trou ; la première en a 119', () => {
+		for (const [partie, ref] of PARTIES)
+			fichiersDe(partie)
+				.map((f) => lire<Question>(f))
+				.forEach((q, i) => {
+					expect(q.question).toBe(i + 1);
+					expect(q.ref).toBe(`${ref} q. ${i + 1}`);
+					expect(q.partie).toBe(partie);
+				});
+		expect(fichiersDe('Ia')).toHaveLength(119);
+		expect(readdirSync(dossier).sort()).toEqual([...fichiers, 'index.json'].sort());
+	});
+
+	it('la deuxième partie vient après : rien ne change dans la première', () => {
+		const suite = index.articles.findIndex((e) => e.partie);
+		expect(suite).toBe(584);
+		expect(index.articles.slice(suite).every((e) => e.partie === 'Ia-IIae')).toBe(true);
+		const [fin, debut] = [index.articles[suite - 1], index.articles[suite]];
+		expect([fin.ref, debut.ref]).toEqual(['Iª q. 119 a. 2', 'Iª-IIæ q. 1 a. 1']);
+		// qui avait tout lu reprend à la suite
+		expect(articleDuJour(index, { ref: fin.ref, date: '2027-01-02' }, '2027-01-03')).toEqual({ entree: debut, fin: false });
+		expect(voisins(index, debut.ref).avant).toBe(fin);
+		const avecPrologue = questions.filter((q) => q.prologue_partie);
+		expect(avecPrologue.map((q) => q.ref)).toEqual(['Iª-IIæ q. 1']);
+		expect(avecPrologue[0].prologue_partie!.texte.la).toMatch(/^Quia, sicut Damascenus dicit/);
 	});
 
 	it("l'index donne tous les articles, dans l'ordre, et rien d'autre", () => {
 		const attendus = questions.flatMap((q, i) => q.articles.map((a) => ({ ref: a.ref, fichier: fichiers[i] })));
 		expect(index.articles.map(({ ref, fichier }) => ({ ref, fichier }))).toEqual(attendus);
 		index.articles.forEach((e, i) => {
-			expect(e.ref).toBe(`Iª q. ${e.question} a. ${e.article}`);
+			expect(e.ref).toBe(`${PARTIES.find(([p]) => p === (e.partie ?? 'Ia'))![1]} q. ${e.question} a. ${e.article}`);
 			const prec = index.articles[i - 1];
-			if (prec)
+			if (prec && prec.partie === e.partie)
 				expect(e.question === prec.question ? e.article === prec.article + 1 : e.question === prec.question + 1 && e.article === 1).toBe(
 					true
 				);
@@ -119,7 +150,7 @@ describe('Somme : données', () => {
 							: /^(Mais,?|D’une autre part,|A tout cela nous opposons|Saint Augustin,? (prouve )?au contraire,?) /
 					);
 				expect(a.reponses[0].fr, a.ref).toMatch(
-					/^(Je r[ée]ponds? aux |Il est facile maintenant de répondre aux objections|On peut répondre aux arguments de deux manières|Ces principes renferment la réponse aux objections|Je réponds arguments |Ces observations|Restent quelques appropriations|De là résulte (clairement )?la réponse |Et de là résulte clairement la réponse |La réponse aux objections est renfermée |De ce que nous avons dit résulte clairement la réponse |Ainsi s’évanouissent les difficultés |Ce que nous avons dit renferme clairement la réponse |La réponse au premier argument ressort évidemment |A ces arguments, je réponds : |1° Le jour même |Par cette démonstration se trouvent résolues |Ces réflexions (donnent|renferment) la réponse)/
+					/^(Je r[ée]ponds? aux |Il est facile maintenant de répondre aux objections|On peut répondre aux arguments de deux manières|Ces principes renferment la réponse aux objections|Je réponds arguments |Ces observations|Restent quelques appropriations|De là résulte (clairement )?la réponse |Et de là résulte clairement la réponse |La réponse aux objections est renfermée |De ce que nous (avons dit|venons de dire) résulte clairement la réponse |Ainsi s’évanouissent les difficultés |Ce que nous avons dit renferme clairement la réponse |La réponse au premier argument ressort évidemment |A ces arguments, je réponds : |1° Le jour même |Par cette démonstration se trouvent résolues |Ces réflexions (donnent|renferment) la réponse)/
 				);
 				expect(a.objections.length, a.ref).toBe(a.objections.filter((o) => o.la).length);
 				expect(a.pages.fr[0]).toBeLessThanOrEqual(a.pages.fr[1]);
@@ -141,34 +172,40 @@ describe('Somme : données', () => {
 		const pages = new URL('../../../engine/somme/texte/', import.meta.url);
 		// tout sauf les espaces, les traits d'union (coupures de fin de ligne) et les appels de notes « (1) »
 		const nu = (s: string) => s.replace(/\(\d\)|[\s\-¶§¤]/g, '').replaceAll('’', "'");
-		for (const q of questions.filter((x) => x.question >= 14)) {
+		for (const q of questions.filter(entiere)) {
 			const [p0, p1] = q.source.pages_fr;
 			// tome II depuis la q. 27, III depuis la q. 65, IV depuis la q. 106 : pages dans texte/t2/, t3/ et t4/, page imprimée = page du scan moins 9 (tome I : moins 3)
-			const [decalage, tome] = q.question >= 106 ? [9, 't4/'] : q.question >= 65 ? [9, 't3/'] : q.question >= 27 ? [9, 't2/'] : [3, ''];
+			const t = tomeDe(q);
+			const [decalage, tome] = t > 1 ? [9, `t${t}/`] : [3, ''];
 			let livre = '';
 			for (let n = p0 + decalage; n <= p1 + decalage; n++) livre += readFileSync(new URL(`${tome}${n}.txt`, pages), 'utf8');
 			livre = nu(livre);
 			for (const a of q.articles)
 				for (const p of [a.titre, ...a.objections, a.sed_contra, a.respondeo, ...a.reponses])
-					for (const alinea of comme1880(q.question, p.fr).split('\n\n'))
+					for (const alinea of comme1880(cle(q), p.fr).split('\n\n'))
 						expect(livre.includes(nu(alinea)), `${a.ref} : ${alinea.slice(0, 60)}`).toBe(true);
+			const prologue = q.prologue_partie;
+			if (prologue)
+				expect(nu(readFileSync(new URL(`${tome}${prologue.page_fr + decalage}.txt`, pages), 'utf8'))).toContain(
+					nu(`PROLOGUE.${prologue.texte.fr}`)
+				);
 		}
 	});
 
 	it("fautes d'impression : chaque correction est faite une fois, à sa page, et la forme de 1880 n'est plus dans le texte", () => {
-		expect(coquilles).toHaveLength(324);
+		expect(coquilles).toHaveLength(325);
 		for (const c of coquilles) {
-			const q = questions[c.question - 1];
+			const q = questions.find((x) => cle(x) === c.question)!;
 			const ou = `t. ${c.tome}, p. ${c.page} : ${c.f1880}`;
 			const combien = (f: string) => francais(q).reduce((n, t) => n + [...t.matchAll(motif(f))].length, 0);
 			expect(c.f1880, ou).not.toBe(c.f1855);
 			expect([combien(c.f1880), combien(c.f1855)], ou).toEqual([0, 1]);
 			const [p0, p1] = q.source.pages_fr;
 			const imprimee = c.page - (c.tome >= 2 ? 9 : 3);
-			expect(c.tome, ou).toBe(c.question >= 106 ? 4 : c.question >= 65 ? 3 : c.question >= 27 ? 2 : 1);
+			expect(c.tome, ou).toBe(tomeDe(q));
 			expect(imprimee >= p0 && imprimee <= p1, ou).toBe(true);
 			// corrigées après leur première livraison ; depuis la q. 44, la question arrive déjà corrigée
-			if (c.question <= 43) expect(q.revision, ou).toBeGreaterThanOrEqual(2);
+			if (q.partie === 'Ia' && q.question <= 43) expect(q.revision, ou).toBeGreaterThanOrEqual(2);
 			expect(q.source.fr.relecture, ou).toContain('coquilles_1855.tsv');
 		}
 	});
@@ -191,7 +228,7 @@ describe('Somme : données', () => {
 			'021c0deba8c2bc8a'
 		];
 		empreintes.forEach((e, i) => {
-			const t = comme1880(i + 1, francais(questions[i]).join('\n\n'));
+			const t = comme1880(`${i + 1}`, francais(questions[i]).join('\n\n'));
 			expect(createHash('sha256').update(t).digest('hex').slice(0, 16), `q. ${i + 1}`).toBe(e);
 		});
 	});
@@ -206,15 +243,18 @@ describe('Somme : données', () => {
 	it('notes sur le latin : mots du livre et du latin cités tels quels, sens donné par le tableau de l’audit', () => {
 		const audit = readFileSync(new URL('../../../docs/audits/SOMME_FRANCAIS_LATIN_2027-01-02.md', import.meta.url), 'utf8')
 			.split('\n')
-			.filter((l) => l.startsWith('| q. '))
+			.filter((l) => /^\| (Iª-IIæ )?q\. /.test(l))
 			.map((l) => l.slice(2, -2).split(' | '))
-			.map((c) => `${c[0].match(/^q\. (\d+)/)![1]} ${c[3].replaceAll("'", '’')}`);
+			.map((c) => {
+				const [, seconde, n] = c[0].match(/^(Iª-IIæ )?q\. (\d+)/)!;
+				return `${seconde ? 'Ia-IIae ' : ''}${n} ${c[3].replaceAll("'", '’')}`;
+			});
 		const posees = questions.flatMap((q) =>
 			parties(q).flatMap((p) =>
 				(p.notes_latin ?? []).map((n) => {
 					expect(p.fr.split(n.livre).length, `${q.ref} : ${n.livre}`).toBe(2);
 					expect(p.la.replaceAll('*', '').split(n.latin).length, `${q.ref} : ${n.latin}`).toBe(2);
-					return `${q.question} ${n.sens}`;
+					return `${cle(q)} ${n.sens}`;
 				})
 			)
 		);
@@ -223,7 +263,7 @@ describe('Somme : données', () => {
 	});
 
 	it('notes sur le latin : le texte imprimé n’a pas bougé (empreintes prises avant les notes)', () => {
-		const avant: Record<number, string> = {
+		const avant: Record<string, string> = {
 			51: '208421ba23c398a4',
 			53: '0d796bf8243b831f',
 			58: '83636ba5eb08ecce',
@@ -273,13 +313,18 @@ describe('Somme : données', () => {
 			116: '0ff4d5c77d68b295',
 			117: 'fc00941dfe411f9c',
 			118: 'd8ed7db43dc5e4b6',
-			119: '1972a883d1ff4e63'
+			119: '1972a883d1ff4e63',
+			'Ia-IIae 1': '6933b536c519d6d1',
+			'Ia-IIae 2': '98c7d4857bbfaa41',
+			'Ia-IIae 3': '4de6b3dc046b0ae0',
+			'Ia-IIae 4': '160bed8c9b9c11d4',
+			'Ia-IIae 5': 'a9da48eda9afd30a'
 		};
 		for (const q of questions.filter((x) => parties(x).some((p) => p.notes_latin))) {
 			const t = parties(q)
 				.map((p) => `${p.fr}\n\n${p.la}`)
 				.join('\n\n');
-			expect(createHash('sha256').update(t).digest('hex').slice(0, 16), q.ref).toBe(avant[q.question]);
+			expect(createHash('sha256').update(t).digest('hex').slice(0, 16), q.ref).toBe(avant[cle(q)]);
 		}
 	});
 

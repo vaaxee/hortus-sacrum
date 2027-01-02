@@ -276,7 +276,7 @@ Les **titres nouveaux sont des mots de mise en page**, à relire par l'utilisate
 
 | Dévotion | Titre | Forme | Clé | Ce qui se compte | Paliers | Verset | Tableau | Cachée | Calculable |
 |---|---|---|---|---|---|---|---|---|---|
-| Fête de sainte Jeanne d’Arc, patronne secondaire de la France | Sous la bannière de sainte Jeanne d’Arc | image | lec:saint le jour de la fête, avec le calendrier | années différentes | 1 · 3 · 7 | 1 Co 1, 27 | `(à trouver, session 8)` |  | oui, avec le calendrier |
+| Fête de sainte Jeanne d’Arc, patronne secondaire de la France | Sous la bannière de sainte Jeanne d’Arc | image | lec:saint le jour de la fête ou de la solennité, avec le calendrier | années différentes | 1 · 3 · 7 | Ps 20, 6 \| 19, 6-7 | `jeanne-matejko` |  | oui, avec le calendrier |
 | Fête de saint Martin, évêque de Tours | La moitié du manteau | image | lec:saint le 11 novembre | années différentes | 1 · 3 · 7 | Mt 25, 40 | `martin-van-dyck` | cachée | oui |
 | Les saints de France, une même année | Heureuse la nation | retable | lec:saint à chaque fête retenue au propre de France, avec le calendrier | fêtes de l’année | une année | Ps 33, 12 \| 32, 12 | `louis-signol` |  | oui, avec le calendrier |
 
@@ -333,9 +333,12 @@ Il remplace la liste du § 6 là où les deux diffèrent.
 - **Rien** pour la messe, la communion ni la confession. Sainte Brigitte : ni promesse, ni palier d'un an.
 - **Une seule promesse** nouvelle : celle des 5 466 saluts, mot pour mot du texte `gertrude:salut-plaies` déjà dans l'app.
 - **Tableaux** : des peintures modelées déjà dans l'app. L'image de saint François-Xavier est *L'Ascension* de Doré, car son tableau n'est
-  pas dans la liste approuvée ; celle de sainte Jeanne d'Arc attend le choix de l'utilisateur, et sa médaille avec elle.
+  pas dans la liste approuvée.
+- **Sainte Jeanne d'Arc** : l'étendard de Matejko, choisi par l'utilisateur. On compte la lecture du saint à sa fête, même remise, ou à sa
+  solennité, le deuxième dimanche de mai ; une année compte une fois. Le verset (Ps 20, 6) parle de l'étendard ; 1 Co 1, 27, prévu au § 6,
+  s'arrêtait au milieu d'une phrase.
 - **Titres** : des mots de mise en page, à relire par l'utilisateur.
-- **Limite** : « Heureuse la nation » ne compte que les fêtes de France que le réglage « Fêtes propres à la France » affiche.
+- **Limite** : « Heureuse la nation » et sainte Jeanne d'Arc ne comptent que si le réglage « Fêtes propres à la France » est allumé.
 
 ## 10. Ce que l'étape 3 a changé
 
