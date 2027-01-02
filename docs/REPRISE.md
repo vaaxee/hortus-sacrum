@@ -1129,6 +1129,10 @@ synchronisation. Détail et mécanisme : `docs/conception/QUESTIONNAIRE_2027-01.
 tiers-ordre) s'ajoutent à la demande, jamais cochées d'avance : § 7. Une case `ajoutee` n'appartient à aucun temps ; sans « oui », son
 entrée n'existe ni dans la journée ni dans « Régler le programme ».
 
+## Guéranger : mots abîmés des tomes XII à XIV (2 janv. 2027, branche `claude/gueranger-mots-abimes`)
+884 passages rendus d'après l'image, 49 notes non lues ; la vigile de la Toussaint a son jour (et la veille quand elle est anticipée).
+Détail : `docs/audits/GUERANGER_MOTS_2027-01-02.md`.
+
 ## Guéranger : Noël, Pâques, la Fête-Dieu, le Sacré-Cœur (2 janv. 2027, branche `claude/gueranger-textes-absents`)
 22 lectures absentes ajoutées en fin de tome, comparées mot à mot au livre (74 corrections vues sur l'image) ; messe et vêpres du Sacré-Cœur recopiées
 des images. Dédicace des églises : sa lecture, au 9 novembre. Détail : `docs/audits/GUERANGER_ABSENTS_2027-01-02.md`.

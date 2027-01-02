@@ -44,10 +44,10 @@ type JourDesCles = Pick<Jour, 'tempora'> & Partial<Pick<Jour, 'fichier_divinum_o
 
 /**
  * Date propre (« MM-JJ ») d'une fête reportée à ce jour : l'Annonciation le 5 avril 2027, saint Matthias le 25 février d'une
- * année bissextile. Le 31 mai ne compte pas : la Vierge Reine est de 1954, les livres y ont un autre saint.
+ * année bissextile ; la vigile de la Toussaint (« 10-31v ») le 30 octobre, quand le 31 est un dimanche. Le 31 mai ne compte pas : la Vierge Reine est de 1954, les livres y ont un autre saint.
  */
 function feteReportee(date: string, jour?: JourDesCles | null): string | undefined {
-	const md = /^Sancti\/(\d\d-\d\d)$/.exec(jour?.fichier_divinum_officium ?? '')?.[1];
+	const md = /^Sancti\/(\d\d-\d\d)v?$/.exec(jour?.fichier_divinum_officium ?? '')?.[1];
 	return md && md !== date.slice(5) && md !== '05-31' ? md : undefined;
 }
 

@@ -44,6 +44,19 @@ describe('Guéranger : chaque jour a sa lecture', () => {
 	it('aucune note moderne du site recopié', () => {
 		for (const e of tomes.flat()) expect(e.corps, e.cle).not.toMatch(/Note de l'éditeur|Pie XII|^Haut de page$|\[\d+\]/m);
 	});
+	it('mots abîmés des tomes XII à XIV : l’imprimé, et la vigile de la Toussaint à son jour', () => {
+		const textes = (v: number) => tomes[v - 1].map((e) => e.corps).join('\n');
+		for (const [v, bon, abime] of [
+			[12, 'præibis ante Dominum parare vias', 'prasibis'],
+			[13, 'LEVITA Laurentius bonum opus operatus est', 'Laurenbonum'],
+			[14, 'protection merveilleuse du ciel sur notre patrie', 'p otecuon']
+		] as [number, string, string][]) {
+			expect(textes(v)).toContain(bon);
+			expect(textes(v)).not.toContain(abime);
+		}
+		expect(entree(index['D:10-31'][0]).corps).toMatch(/^PRÉPARONS nos âmes aux grâces/);
+		expect(entree(index['D:10-28'][0]).corps).not.toContain('Toussaint');
+	});
 	it('les grands jours ouvrent leur lecture (2027)', () => {
 		const jours = [2026, 2027].flatMap((a) => lire<Jour[]>(`calendar/${a}-${a + 1}.json`));
 		const titre = (date: string) => {
@@ -67,6 +80,8 @@ describe('Guéranger : chaque jour a sa lecture', () => {
 			['2027-03-29', 'Le Lundi de Pâques'],
 			['2027-04-03', 'Le Samedi de Pâques'],
 			['2027-04-04', 'Le Dimanche de Quasimodo'],
+			// le 31 est un dimanche : la vigile se dit le 30
+			['2027-10-30', 'La Vigile de la Toussaint'],
 			// fêtes reportées : l'Annonciation (Semaine sainte), saint Matthias (bissextile)
 			['2027-04-05', 'L’Annonciation'],
 			['2027-04-06', 'Le Mardi de la deuxième semaine après Pâques'],
